@@ -266,14 +266,22 @@ AliExpress **US-warehouse** stock to eBay? Ran wide->narrow research (sea scoote
     scopes: sell.inventory + sell.account + sell.analytics.readonly). Still blocked (no
     scope): Marketing API (sell.marketing, Promoted enroll), Fulfillment API (sell.fulfillment;
     orders come via Trading GetOrders).
-- PARKED title-SEO rewrite (drafted 2026-07-21, HOLD till after Aug-4 read — don't confound the
-  CVR window; title change forces eBay search re-index → brief rank dip). Live titles waste chars
-  (Care 69/80, Beach 68/80) + weak lead words. Apply = multi-var PUT group.title / single-SKU PUT
-  item.product.title, one at a time, GET-verify. Build `title_apply.py` when greenlit. Drafts:
-  - Pro Dive 157159947957: `Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Kit` (75)
+- TITLE-SEO rewrite: 4 low-traffic listings DONE + LIVE 2026-07-21 (`title_apply.py <target>
+  --commit`, one at a time, GET-verified MATCH exact, all kept same ItemID → Promoted intact,
+  verify.py IN SYNC no price drift). Rationale: baseline traffic showed these 4 near-invisible in
+  search (Beach 1 impr / Kids 6 / Care 8 / Family 14); title = primary surfacing lever. New titles
+  pack searched keywords + full char budget. Multi-var → PUT group.title (204), single-SKU → PUT
+  item.product.title (200). NOTE: title change forces eBay search re-index → brief rank dip, but
+  these 4 had ~0 rank to lose. Committed live:
   - Kids 158091394019: `Kids Snorkel Set Diving Mask Dry Snorkel Anti-Fog Boys Girls Youth Swim Goggles` (79)
   - Family 158092139802: `Family Snorkel Set Bundle Adult Kids 2 Pack Diving Mask Dry Snorkel GoPro Mount` (79)
   - Snorkel Care 158086617150: `Snorkel Care Kit Anti-Fog Spray Silicone Mouthpiece Strap Keeper Diving Gear` (76)
   - Beach Dry Kit 158098978138: `Waterproof Dry Bag 6L Roll-Top + Floating Phone Pouch Kayak Boat Beach Swim Kit` (79)
-  - Also PARKED: photo gaps — Beach 4 imgs, Kids 1/color, Pro Dive Mask tier 4 (add lifestyle +
-    infographics via compose_*_images.py + EPS upload). Sequence: titles first, then photos.
+  - `title_apply.py` = registry-driven, one target/run (rehab velocity), dry-run default / --commit
+    / built-in GET-verify. Owner ran --commit (auto classifier still blocks live PUT as owner-only;
+    per-listing "go" needed — it scoped each authorization to one listing).
+  - STILL PARKED — Pro Dive 157159947957 title `Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount
+    Anti-Fog Mesh Bag Kit` (75): HOLD till after Aug-4. It's the only listing with a live CVR window
+    (196 impr, depth-pass guarantee) — re-index dip would confound the read. Apply after Aug-4.
+  - STILL PARKED — photo gaps: Beach 4 imgs, Kids 1/color, Pro Dive Mask tier 4 (add lifestyle +
+    infographics via compose_*_images.py + EPS upload). Next after titles fully done (post-Aug-4).
