@@ -1,0 +1,30 @@
+{
+  "type": "listing-upgrade",
+  "appliesTo": "EXISTING live hero listing 'Dive Mask & Snorkel Set' (do NOT create a new competing listing)",
+  "reason": "Reuse the proven listing's 15-sale history, ranking, and watchers. Reframe bare set -> complete kit to escape the $30 price war. Uses dead-stock anti-fog + a cheap mesh bag as value-adds.",
+  "title": "Snorkel Set Diving Mask Dry Top Snorkel Anti-Fog Mesh Bag Complete Pro Dive Kit",
+  "titleChars": 79,
+  "price": 59.99,
+  "includedInKit": [
+    "Diving mask (tempered glass, low-volume) - the proven base",
+    "Dry-top snorkel",
+    "Anti-fog spray 20ml (was dead stock SKU)",
+    "Mesh carry/drain bag (new cheap add, ~$2)"
+  ],
+  "descriptionHtml": "<h2>Complete Pro Dive Kit - ready to hit the water out of the box</h2><p>Everything you need for snorkeling in one kit. No hunting for extras, no foggy mask, no lost gear.</p><ul><li><b>Tempered-glass diving mask</b> - low-volume design, wide clear view, comfortable silicone seal.</li><li><b>Dry-top snorkel</b> - keeps water out at the surface so you breathe easy.</li><li><b>Anti-fog spray (20ml)</b> - a few drops = crystal-clear lens all day. Most sellers make you buy this separately.</li><li><b>Mesh carry bag</b> - drains, dries, and stores the whole kit. Toss it in your beach bag.</li></ul><p><b>Why this kit:</b> bare mask-and-snorkel sets leave you fogging up and buying add-ons later. This is the full setup at one price - snorkel-ready the day it arrives.</p><p>Fast dispatch. Message us with any question - we want you diving happy.</p>",
+  "score": {
+    "note": "Real eBay fee model = 19.55% + $0.40 (see score.py). At current $32 set cost the kit is AMBER (positive but thin margin, and price above our $40 green band). Positive profit, acceptable to run, but NOT the margin lever.",
+    "at_price_59_99": {"landed": 38.0, "fees": 11.73, "profit": 9.86, "margin": 0.164, "verdict": "AMBER"}
+  },
+  "marginLever": {
+    "problem": "$32 landed on the set is the real ceiling on profit.",
+    "fix": "Source the SAME mask+snorkel set at <= $20 delivered.",
+    "payoff": "At $20 landed, even the plain $48.99 set nets $19.01 (38.8% margin). The kit upgrade then stacks perceived value ON TOP of real margin."
+  },
+  "supplierHunt": {
+    "searchTerms": ["diving mask dry snorkel set", "snorkel set tempered glass anti-fog", "scuba mask snorkel kit adult"],
+    "mustHave": ["tempered glass mask", "dry-top snorkel", "adult/universal fit", "Choice tag preferred (consolidated ship)"],
+    "priceCeiling": "<= $20.00 delivered to US",
+    "supplierGates": [">=95% positive", ">=500 orders on listing", "US/local warehouse option preferred for faster dispatch"]
+  }
+}

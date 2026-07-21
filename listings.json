@@ -1,0 +1,95 @@
+{
+  "_note": "SINGLE SOURCE OF TRUTH for live listing state (itemId, offerIds, intended price, confirmed landed cost). verify.py diffs this against LIVE eBay and flags drift. When you reprice/relist, edit HERE, push live, then run verify.py. Do NOT re-copy prices into CLAUDE.md prose - point at this file.",
+  "feesModel": {
+    "fvfPct": 0.135,
+    "fvfFixed": 0.40,
+    "promotedPct": 0.04,
+    "_note": "eBay final value fee 13.5% + $0.40/order; all listings promoted at 4% of sale price."
+  },
+  "listings": [
+    {
+      "key": "pro-dive-kit",
+      "itemId": "157159947957",
+      "title": "Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Pro Dive Kit",
+      "groupKey": "dive-mask-and-snorkel-set-with-grp",
+      "tiers": [
+        {
+          "tier": "Complete Pro Dive Kit",
+          "price": "57.99",
+          "landed": 35.65,
+          "skus": ["dive-mask-and-snorkel-set-with-v05", "dive-mask-and-snorkel-set-with-v06", "dive-mask-and-snorkel-set-with-v07", "dive-mask-and-snorkel-set-with-v08"],
+          "offers": ["208971920011", "208971918011", "208971923011", "208971916011"]
+        },
+        {
+          "tier": "Mask + Mount Only",
+          "price": "39.99",
+          "landed": 23.81,
+          "skus": ["dive-mask-and-snorkel-set-with-v01", "dive-mask-and-snorkel-set-with-v02", "dive-mask-and-snorkel-set-with-v03", "dive-mask-and-snorkel-set-with-v04"],
+          "offers": ["208971921011", "208971919011", "208971917011", "208971922011"]
+        }
+      ]
+    },
+    {
+      "key": "snorkel-care-kit",
+      "itemId": "158086617150",
+      "title": "Snorkel Care Kit",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "23.95",
+          "landed": 10.64,
+          "skus": ["KIT-snorkel-care-kit"],
+          "offers": ["208951241011"]
+        }
+      ]
+    },
+    {
+      "key": "kids-snorkel-set",
+      "itemId": "158091394019",
+      "title": "Kids Snorkel Set Diving Mask Dry Snorkel Anti-Fog Swim Goggles Tube 4 Colors",
+      "groupKey": "kids-snorkel-set-grp",
+      "tiers": [
+        {
+          "tier": "By Color",
+          "price": "19.99",
+          "landed": 7.36,
+          "skus": ["kids-snorkel-v01", "kids-snorkel-v02", "kids-snorkel-v03", "kids-snorkel-v04"],
+          "offers": ["209403447011", "209403471011", "209403491011", "209403508011"]
+        }
+      ]
+    },
+    {
+      "key": "family-bundle",
+      "itemId": "158092139802",
+      "title": "Family Snorkel Set Bundle Adult + Kids Diving Mask Dry Snorkel GoPro Mount",
+      "groupKey": "family-snorkel-bundle-grp",
+      "_note": "v2 LIVE 2026-07-17. Multi-variation (Adult Color x Kids Color), 5 curated combos. Replaced v1 single-SKU 158092018890 (ended). SKU prefix KIT-fam2-.",
+      "tiers": [
+        {
+          "tier": "Color Combos (5)",
+          "price": "64.99",
+          "landed": 35.76,
+          "skus": ["KIT-fam2-blk-blu", "KIT-fam2-blu-blu", "KIT-fam2-blk-red", "KIT-fam2-ylw-ylw", "KIT-fam2-wht-blu"],
+          "offers": ["209542440011", "209542452011", "209542468011", "209542517011", "209542537011"]
+        }
+      ]
+    },
+    {
+      "key": "beach-dry-kit",
+      "itemId": "158098978138",
+      "title": "Beach Dry Kit: Waterproof 6L Roll-Top Dry Bag + Floating Phone Pouch",
+      "groupKey": "",
+      "_note": "v1 LIVE 2026-07-19. Single-SKU bundle: Blue 6L roll-top dry bag + Black floating phone pouch. Category 87089. New need-segment (haul+protect valuables at water), upsell to snorkel buyers. v2 idea: multi-variation on bag color/size.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "21.99",
+          "landed": 9.82,
+          "skus": ["KIT-beach-dry-kit"],
+          "offers": ["210886499011"]
+        }
+      ]
+    }
+  ]
+}

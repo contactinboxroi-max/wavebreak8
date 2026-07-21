@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+"""order_prep.py - resolve a buyer's UNSHIPPED eBay order into an AliExpress
+"prep plan": per line item, which supplier item(s) to order and which exact
+variant to pick, plus the buyer ship-to address to fill at AliExpress checkout.
+
+READ-ONLY. Talks to eBay Trading GetOrders only. Writes nothing, orders nothing.
+The browser step (add-to-cart + fill address, STOP before pay) is done live by
+Claude via Chrome MCP using this plan.
+
+    python order_prep.py <x>          # x = eBay username OR buyer name (substring, ci)
+    python order_prep.py <x> --all    # include already-shipped orders too
+    python order_prep.py <x> --json   # also emit machine-readable plan JSON
+
+Flow: you say "get x's order ready to ship" -> run this -> Claude drives AliExpress.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+import list as L
+import active_listings as A
+
+FULFILLMENT = Path(__file__).with_name("fulfillment.json")
+LISTINGS = Path(__file__).with_name("listings.json")
+
+KIDS_COLOR_CODE = {"green": "G", "yellow": "YY", "red": "R", "blue": "L"}
+
+
+def g1(pat, s, flags=re.S):
+    m = re.search(pat, s, flags)
+    return m.group(1) if m else ""
+
+
+def tagval(name, s):
+    return g1(f"<{name}>(.*?)</{name}>", s)
+
+
+def get_orders(days=30, status="All"):
+    xml = A.trading("GetOrders", L.mint_access_token(),
+                    f"<NumberOfDays>{days}</NumberOfDays><OrderStatus>{status}</OrderStatus>")
+    return re.findall(r"<Order>(.*?)</Order>", xml, re.S)
+
+
+def parse_order(o):
+    ab = g1(r"<ShippingAddress>(.*?)</ShippingAddress>", o)
+    ship = {f: tagval(f, ab) for f in
+            ("Name", "Street1", "Street2", "CityName", "StateOrProvince",
+             "PostalCode", "CountryName", "Phone")}
+    lines = []
+    for tr in re.findall(r"<Transaction>(.*?)</Transaction>", o, re.S):
+        var = {}
+        vs = g1(r"<VariationSpecifics>(.*?)</VariationSpecifics>", tr)
+        for nv in re.findall(r"<NameValueList>(.*?)</NameValueList>", vs, re.S):
+            var[tagval("Name", nv)] = tagval("Value", nv)
+        lines.append({
+            "itemId": tagval("ItemID", tr),
+            "sku": tagval("SKU", tr),
+            "title": tagval("Title", tr),
+            "qty": int(tagval("QuantityPurchased", tr) or "1"),
+            "color": var.get("Color", ""),
+            "packageOption": var.get("Package Option", ""),
+            "shipped": bool(tagval("ShippedTime", tr)),
+        })
+    return {
+        "orderId": tagval("OrderID", o),
+        "buyer": tagval("BuyerUserID", o),
+        "ship": ship,
+        "lines": lines,
+    }
+
+
+def pick_tier(product, line):
+    tiers = product["tiers"]
+    if len(tiers) == 1:
+        return tiers[0]
+    opt = (line["packageOption"] or "").lower()
+    for t in tiers:
+        lbl = t["tier"].lower()
+        if "mask only" in opt and "mask only" in lbl:
+            return t
+        if ("complete" in opt or "set" in opt) and "complete" in lbl:
+            return t
+    # fallback: match SKU against listings.json tier skus
+    return None
+
+
+def resolve_variant(note, color):
+    n = note.lower()
+    if "set mount" in n and color:
+        return f"{color} Set Mount"
+    if "mask mount" in n and color:
+        return f"{color} Mask Mount"
+    if "color code" in n and color:
+        code = KIDS_COLOR_CODE.get(color.lower(), "?")
+        return f"{color} (code {code})"
+    # fixed-variant components (anti-fog 20ml, mesh Black, mouthpiece BLUE, keeper)
+    return note or "(default variant)"
+
+
+def build_plan(order, fjson):
+    prods = {p["itemId"]: p for p in fjson["products"] if p.get("itemId")}
+    plan_lines = []
+    for ln in order["lines"]:
+        prod = prods.get(ln["itemId"])
+        comps = []
+        tier_label = ""
+        if not prod:
+            comps.append({"warn": f"no fulfillment map for itemId {ln['itemId']} "
+                                  f"(title {ln['title'][:40]!r})"})
+        else:
+            tier = pick_tier(prod, ln)
+            if not tier:
+                comps.append({"warn": f"could not pick tier for Package Option "
+                                      f"{ln['packageOption']!r} in {prod['title'][:30]!r}"})
+            else:
+                tier_label = tier["tier"]
+                for c in tier["components"]:
+                    comps.append({
+                        "name": c["name"],
+                        "supplierUrl": c["supplierUrl"],
+                        "variant": resolve_variant(c.get("note", ""), ln["color"]),
+                        "cost": c.get("cost"),
+                        "qty": ln["qty"],
+                    })
+        plan_lines.append({"line": ln, "tier": tier_label, "components": comps})
+    return plan_lines
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    flags = [a for a in sys.argv[1:] if a.startswith("--")]
+    if not args:
+        sys.exit("usage: python order_prep.py <buyer-username-or-name> [--all] [--json]")
+    x = args[0].lower()
+    include_shipped = "--all" in flags
+    want_json = "--json" in flags
+
+    fjson = json.loads(FULFILLMENT.read_text(encoding="utf-8"))
+    orders = [parse_order(o) for o in get_orders()]
+
+    hits = []
+    for o in orders:
+        if x in o["buyer"].lower() or x in (o["ship"]["Name"] or "").lower():
+            unshipped = [l for l in o["lines"] if not l["shipped"]]
+            if include_shipped or unshipped:
+                hits.append(o)
+
+    if not hits:
+        print(f"No {'matching' if include_shipped else 'UNSHIPPED'} order for {args[0]!r}. "
+              f"(Try --all to include shipped.)")
+        return
+
+    for o in hits:
+        s = o["ship"]
+        print("=" * 64)
+        print(f"ORDER {o['orderId']}   buyer {o['buyer']}")
+        print("SHIP-TO (dropship -> fill at AliExpress checkout):")
+        print(f"  {s['Name']}")
+        print(f"  {s['Street1']}" + (f"  {s['Street2']}" if s['Street2'] else ""))
+        print(f"  {s['CityName']}, {s['StateOrProvince']} {s['PostalCode']}")
+        print(f"  {s['CountryName']}   ph {s['Phone']}")
+        print("PREP PLAN:")
+        plan = build_plan(o, fjson)
+        for pl in plan:
+            ln = pl["line"]
+            flag = "SHIPPED" if ln["shipped"] else "unshipped"
+            print(f"\n  Line: {ln['title'][:50]}  [{flag}]")
+            print(f"    variation: Color={ln['color'] or '-'}  "
+                  f"Package={ln['packageOption'] or '-'}  qty={ln['qty']}  sku={ln['sku'] or '-'}")
+            print(f"    tier: {pl['tier'] or '(unresolved)'}")
+            for c in pl["components"]:
+                if "warn" in c:
+                    print(f"    !! {c['warn']}")
+                else:
+                    print(f"    order: {c['name']}")
+                    print(f"           {c['supplierUrl']}")
+                    print(f"           PICK: {c['variant']}   x{c['qty']}   (~${c['cost']} landed)")
+        if want_json:
+            print("\n  JSON:")
+            print(json.dumps({"order": o["orderId"], "ship": s, "plan": plan},
+                             indent=2, ensure_ascii=False))
+    print("=" * 64)
+    print("Next: Claude opens each supplierUrl, picks the variant, Add to Cart, "
+          "fills the ship-to above, STOPS at cart. Owner pays.")
+
+
+if __name__ == "__main__":
+    main()

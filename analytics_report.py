@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""analytics_report.py - per-listing traffic + conversion via eBay Analytics API
+(getTrafficReport). Read-only. Prints views, impressions, click-through rate,
+sales-conversion rate, transactions, quantity sold for each wavebreak8 listing over a
+date window. Labels rows from listings.json.
+
+SCOPE GATE: needs sell.analytics.readonly, which the CURRENT refresh token does NOT
+have (it was minted with sell.inventory + sell.account only). Until the owner re-consents
+to add the scope and swaps in a new EBAY_REFRESH_TOKEN, every call 403s. The script
+detects that and prints the exact re-consent steps instead of a cryptic error.
+
+Re-consent (owner-only; OAuth/credentials):
+  1. eBay dev portal: enable sell.analytics.readonly on the App ID.
+  2. Run the user-consent (authorization code) flow granting the added scope.
+  3. Exchange the code for a NEW refresh token; put it in .env EBAY_REFRESH_TOKEN.
+Nothing here is needed once inventory/account already work EXCEPT the added scope.
+
+Usage:
+    python analytics_report.py                 # last 14 days
+    python analytics_report.py --days 30
+    python analytics_report.py --from 20260721 --to 20260804
+"""
+import argparse
+import base64
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+
+import list as L
+
+ANALYTICS_SCOPE = "https://api.ebay.com/oauth/api_scope/sell.analytics.readonly"
+
+# Metrics we care about for the conversion-watch. Names per eBay Analytics API
+# getTrafficReport (QUANTITY_SOLD is NOT a valid traffic_report metric -> use TRANSACTION).
+METRICS = [
+    "LISTING_IMPRESSION_TOTAL",
+    "LISTING_VIEWS_TOTAL",
+    "CLICK_THROUGH_RATE",
+    "SALES_CONVERSION_RATE",
+    "TRANSACTION",
+]
+
+
+def mint_analytics_token():
+    """Mint an access token scoped for analytics. The refresh grant narrows the token
+    to scopes the refresh token was consented for, so if analytics wasn't granted the
+    returned token simply won't carry it -> the API call 403s (handled by caller)."""
+    import requests
+    tok = L.cfg("EBAY_OAUTH_TOKEN")
+    if tok:
+        return tok  # a manually-set token; assume owner scoped it correctly
+    refresh = L.cfg("EBAY_REFRESH_TOKEN", required=True)
+    app = L.cfg("EBAY_APP_ID", required=True)
+    cert = L.cfg("EBAY_CERT_ID", required=True)
+    basic = base64.b64encode(f"{app}:{cert}".encode()).decode()
+    r = requests.post(
+        f"{L.base_url()}/identity/v1/oauth2/token",
+        headers={"Authorization": f"Basic {basic}",
+                 "Content-Type": "application/x-www-form-urlencoded"},
+        data={"grant_type": "refresh_token", "refresh_token": refresh,
+              "scope": ANALYTICS_SCOPE},
+        timeout=30,
+    )
+    if r.status_code != 200:
+        print(f"Token refresh failed {r.status_code}: {r.text[:400]}")
+        print_reconsent()
+        sys.exit(1)
+    return r.json()["access_token"]
+
+
+def print_reconsent():
+    print("\n--- sell.analytics.readonly NOT granted on the current token. ---")
+    print("Owner re-consent needed (OAuth/credentials - owner does this):")
+    print("  1. eBay dev portal: enable sell.analytics.readonly on the App ID.")
+    print("  2. Run the authorization-code consent flow granting the added scope.")
+    print("  3. Put the NEW refresh token in .env EBAY_REFRESH_TOKEN, then re-run.")
+
+
+def daterange(args):
+    if args.__dict__["from"] and args.to:
+        return args.__dict__["from"], args.to
+    end = dt.date.today()
+    start = end - dt.timedelta(days=args.days)
+    return start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
+
+
+def labels():
+    """itemId -> 'key / tier' from listings.json, for readable rows."""
+    p = Path(__file__).with_name("listings.json")
+    data = json.loads(p.read_text(encoding="utf-8"))
+    out = {}
+    for lst in data.get("listings", []):
+        iid = str(lst.get("itemId", ""))
+        tiers = lst.get("tiers", [])
+        tlabel = tiers[0]["tier"] if tiers else ""
+        out[iid] = f"{lst.get('key','')} / {tlabel}" if tlabel else lst.get("key", "")
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Per-listing traffic + conversion report")
+    ap.add_argument("--days", type=int, default=14, help="window size (default 14)")
+    ap.add_argument("--from", dest="from", default=None, help="YYYYMMDD start (with --to)")
+    ap.add_argument("--to", default=None, help="YYYYMMDD end (with --from)")
+    args = ap.parse_args()
+
+    if L.env_name() != "production":
+        print(f"WARN env={L.env_name()} (expected production).")
+
+    start, end = daterange(args)
+    print(f"ENV {L.env_name()}  traffic report {start}..{end}")
+
+    tok = mint_analytics_token()
+
+    lab = labels()
+    our_ids = [i for i in lab.keys() if i]  # our 5 wavebreak8 itemIds
+
+    mp = L.cfg("EBAY_MARKETPLACE_ID", default="EBAY_US")
+    flt = f"marketplace_ids:{{{mp}}},date_range:[{start}..{end}]"
+    if our_ids:
+        # restrict to our listings (account also has unrelated active listings)
+        flt += f",listing_ids:{{{'|'.join(our_ids)}}}"
+    q = (f"/sell/analytics/v1/traffic_report"
+         f"?dimension=LISTING"
+         f"&filter={flt}"
+         f"&metric={','.join(METRICS)}"
+         f"&sort=LISTING_VIEWS_TOTAL")
+    ok, resp = L.api("GET", q, tok)
+    if not ok:
+        body = json.dumps(resp, ensure_ascii=False) if isinstance(resp, dict) else str(resp)
+        # Only a scope/permission problem warrants the re-consent steps. Other 4xx
+        # (bad metric, bad date range) are request bugs - surface them plainly.
+        scope_err = ("scope" in body.lower()
+                     or "insufficient" in body.lower()
+                     or ("access" in body.lower() and "denied" in body.lower()))
+        print(body[:600])
+        if scope_err:
+            print_reconsent()
+        sys.exit(1)
+
+    # eBay returns metrics in ITS OWN order under header.metrics - map by returned key.
+    metric_keys = [m.get("key") for m in resp.get("header", {}).get("metrics", [])]
+    print(f"\n{'LISTING':<40}{'VIEWS':>7}{'IMPR':>8}{'CTR%':>8}{'CVR%':>8}{'TXN':>5}")
+    for rec in resp.get("records", []):
+        dv = [x.get("value") for x in rec.get("dimensionValues", [])]
+        iid = str(dv[0]) if dv else "?"
+        mv = {metric_keys[i]: x.get("value")
+              for i, x in enumerate(rec.get("metricValues", []))
+              if i < len(metric_keys)}
+        def g(k):
+            v = mv.get(k)
+            return v if v is not None else "-"
+        name = lab.get(iid, iid)[:38]
+        print(f"{name:<40}"
+              f"{str(g('LISTING_VIEWS_TOTAL')):>7}"
+              f"{str(g('LISTING_IMPRESSION_TOTAL')):>8}"
+              f"{str(g('CLICK_THROUGH_RATE')):>8}"
+              f"{str(g('SALES_CONVERSION_RATE')):>8}"
+              f"{str(g('TRANSACTION')):>5}")
+    if not resp.get("records"):
+        print("(no records - listings may have zero traffic in window, or data lag ~1 day)")
+    print("\nCTR = impressions->click. CVR = sales conversion rate (sales / listing page "
+          "views), eBay definition.")
+    print("Low-traffic rows are noisy; need ~100+ views before CVR means much.")
+
+
+if __name__ == "__main__":
+    main()

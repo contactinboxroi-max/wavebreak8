@@ -1,0 +1,237 @@
+#!/usr/bin/env python3
+"""list.py - publish a scored product/kit JSON to eBay via the Sell Inventory API.
+
+SAFETY: dry-run by default. Prints every payload and the exact requests it WOULD
+send, and touches the network zero times. Pass --live to actually call eBay.
+Even --live defaults to SANDBOX (EBAY_ENV); production requires EBAY_ENV=production
+AND --i-understand-production, so nothing hits the rehabilitated live account by
+accident.
+
+Flow (Inventory API):
+  1) PUT  /sell/inventory/v1/inventory_item/{sku}   (create/replace SKU)
+  2) POST /sell/inventory/v1/offer                  (create offer for SKU)
+  3) POST /sell/inventory/v1/offer/{offerId}/publish
+
+Creds come from .env (never hardcode). Sell APIs need a USER OAuth token; we mint a
+short-lived access token from EBAY_REFRESH_TOKEN, or reuse EBAY_OAUTH_TOKEN if set.
+
+Usage:
+    python list.py snorkel_care_kit.json                 # dry-run (default)
+    python list.py snorkel_care_kit.json --live          # sandbox, real calls
+    python list.py snorkel_care_kit.json --sku KIT-SNORKEL-01 --qty 1
+"""
+
+import argparse
+import base64
+import json
+import sys
+from pathlib import Path
+
+from dotenv import dotenv_values
+
+
+# ---------- env / config ----------
+
+CFG = {**dotenv_values(Path(__file__).with_name(".env"))}
+
+HOSTS = {
+    "sandbox":    "https://api.sandbox.ebay.com",
+    "production": "https://api.ebay.com",
+}
+# Refresh grant narrows the token to the scopes requested here, so list BOTH:
+# sell.inventory (create/publish listings) + sell.account (business policies).
+OAUTH_SCOPE = ("https://api.ebay.com/oauth/api_scope/sell.inventory"
+               " https://api.ebay.com/oauth/api_scope/sell.account")
+
+
+def env_name():
+    # Read EBAY_ENV directly (never env-scoped) to avoid recursion with cfg().
+    return (CFG.get("EBAY_ENV") or "sandbox").strip().lower()
+
+
+def cfg(key, required=False, default=None):
+    """Env-scoped config: for env=production, EBAY_APP_ID resolves to
+    EBAY_PRODUCTION_APP_ID if set, else falls back to plain EBAY_APP_ID.
+    Lets one .env hold both sandbox (plain keys) and production (prefixed) so
+    prod setup never clobbers the working sandbox creds."""
+    v = ""
+    if key.startswith("EBAY_") and key != "EBAY_ENV":
+        scoped = f"EBAY_{env_name().upper()}_{key[len('EBAY_'):]}"
+        v = (CFG.get(scoped) or "").strip()
+    if not v:
+        v = (CFG.get(key) or "").strip()
+    if not v and required:
+        sys.exit(f"Missing {key} in .env (copy .env.example -> .env and fill it).")
+    return v or default
+
+
+def base_url():
+    e = env_name()
+    if e not in HOSTS:
+        sys.exit(f"EBAY_ENV must be sandbox|production, got '{e}'.")
+    return HOSTS[e]
+
+
+# ---------- SKU / payload builders (pure, no network) ----------
+
+def make_sku(kit, override=None):
+    if override:
+        return override
+    slug = "".join(c if c.isalnum() else "-" for c in kit.get("title", "item").lower())
+    slug = "-".join(p for p in slug.split("-") if p)[:40].strip("-")
+    return f"KIT-{slug}" if kit.get("type") == "bundle" else slug
+
+
+def build_description(kit):
+    """Minimal HTML from components; real copy lives in the drafted listing.
+    Kept here so a headless publish still ships a sane description."""
+    parts = kit.get("components") or []
+    lis = "".join(f"<li>{c.get('title','')[:80]}</li>" for c in parts)
+    color = kit.get("mouthpieceColor")
+    note = f"<p>Mouthpiece color: {color}.</p>" if color else ""
+    return (f"<h2>{kit.get('title','')}</h2>"
+            f"<ul>{lis}</ul>{note}"
+            "<p>Ships fast. Universal fit. Skin-safe silicone.</p>")
+
+
+def build_inventory_item(kit, qty):
+    imgs = [u for u in (kit.get("imageUrls") or []) if u.startswith("https://")]
+    return {
+        "availability": {"shipToLocationAvailability": {"quantity": qty}},
+        "condition": "NEW",
+        "product": {
+            "title": kit.get("title", "")[:80],
+            "description": build_description(kit),
+            "aspects": {
+                "Brand": ["Unbranded"],
+                "MPN": ["Does Not Apply"],
+                "Country/Region of Manufacture": ["China"],
+            },
+            "imageUrls": imgs[:24],
+        },
+    }
+
+
+def build_offer(kit, sku, qty):
+    price = (kit.get("score") or {}).get("plannedPrice")
+    if price is None:
+        sys.exit("kit.score.plannedPrice missing - score it first.")
+    return {
+        "sku": sku,
+        "marketplaceId": "EBAY_US",
+        "format": "FIXED_PRICE",
+        "availableQuantity": qty,
+        "categoryId": cfg("EBAY_CATEGORY_ID", default="1300"),
+        "listingDescription": build_description(kit),
+        "pricingSummary": {"price": {"value": f"{price:.2f}", "currency": "USD"}},
+        "listingPolicies": {
+            "fulfillmentPolicyId": cfg("EBAY_FULFILLMENT_POLICY_ID"),
+            "paymentPolicyId": cfg("EBAY_PAYMENT_POLICY_ID"),
+            "returnPolicyId": cfg("EBAY_RETURN_POLICY_ID"),
+        },
+        "merchantLocationKey": cfg("EBAY_MERCHANT_LOCATION_KEY"),
+    }
+
+
+# ---------- network (only reached on --live) ----------
+
+def mint_access_token():
+    import requests
+    tok = cfg("EBAY_OAUTH_TOKEN")
+    if tok:
+        return tok
+    refresh = cfg("EBAY_REFRESH_TOKEN", required=True)
+    app = cfg("EBAY_APP_ID", required=True)
+    cert = cfg("EBAY_CERT_ID", required=True)
+    basic = base64.b64encode(f"{app}:{cert}".encode()).decode()
+    r = requests.post(
+        f"{base_url()}/identity/v1/oauth2/token",
+        headers={"Authorization": f"Basic {basic}",
+                 "Content-Type": "application/x-www-form-urlencoded"},
+        data={"grant_type": "refresh_token", "refresh_token": refresh,
+              "scope": OAUTH_SCOPE},
+        timeout=30,
+    )
+    if r.status_code != 200:
+        sys.exit(f"Token refresh failed {r.status_code}: {r.text}")
+    return r.json()["access_token"]
+
+
+def api(method, path, token, body=None):
+    import requests
+    url = f"{base_url()}{path}"
+    headers = {"Authorization": f"Bearer {token}",
+               "Content-Type": "application/json",
+               "Content-Language": "en-US"}
+    r = requests.request(method, url, headers=headers,
+                         data=json.dumps(body) if body is not None else None,
+                         timeout=30)
+    ok = r.status_code < 300
+    print(f"  {method} {path} -> {r.status_code}")
+    if not ok:
+        print(f"    {r.text[:500]}")
+    return ok, (r.json() if r.text and r.headers.get("content-type","").startswith("application/json") else {})
+
+
+# ---------- orchestration ----------
+
+def main():
+    ap = argparse.ArgumentParser(description="Publish a scored JSON to eBay (dry-run default)")
+    ap.add_argument("kit", help="scored product/kit .json")
+    ap.add_argument("--sku", default=None)
+    ap.add_argument("--qty", type=int, default=1)
+    ap.add_argument("--live", action="store_true", help="actually call eBay (else dry-run)")
+    ap.add_argument("--i-understand-production", action="store_true",
+                    help="required guard to allow EBAY_ENV=production")
+    args = ap.parse_args()
+
+    kit = json.loads(Path(args.kit).read_text(encoding="utf-8"))
+
+    if (kit.get("score") or {}).get("verdict") != "GREEN":
+        print(f"WARN verdict={ (kit.get('score') or {}).get('verdict') } (not GREEN).")
+
+    sku = make_sku(kit, args.sku)
+    item = build_inventory_item(kit, args.qty)
+    offer = build_offer(kit, sku, args.qty)
+
+    print(f"ENV     {env_name()}")
+    print(f"SKU     {sku}")
+    print(f"PRICE   ${(kit.get('score') or {}).get('plannedPrice')}")
+    print(f"IMAGES  {len(item['product']['imageUrls'])}")
+
+    if not args.live:
+        print("\n--- DRY RUN (no network). Payloads below. Pass --live to send. ---")
+        print("\n[1] PUT /sell/inventory/v1/inventory_item/%s" % sku)
+        print(json.dumps(item, indent=2, ensure_ascii=False))
+        print("\n[2] POST /sell/inventory/v1/offer")
+        print(json.dumps(offer, indent=2, ensure_ascii=False))
+        print("\n[3] POST /sell/inventory/v1/offer/{offerId}/publish")
+        sys.exit(0)
+
+    # live guards
+    if env_name() == "production" and not args.i_understand_production:
+        sys.exit("Refusing production without --i-understand-production.")
+
+    token = mint_access_token()
+
+    print("\n[1] create/replace inventory item")
+    ok, _ = api("PUT", f"/sell/inventory/v1/inventory_item/{sku}", token, item)
+    if not ok:
+        sys.exit("Stopped: inventory_item failed.")
+
+    print("[2] create offer")
+    ok, resp = api("POST", "/sell/inventory/v1/offer", token, offer)
+    if not ok:
+        sys.exit("Stopped: offer create failed.")
+    offer_id = resp.get("offerId")
+
+    print(f"[3] publish offer {offer_id}")
+    ok, resp = api("POST", f"/sell/inventory/v1/offer/{offer_id}/publish", token)
+    if not ok:
+        sys.exit("Stopped: publish failed.")
+
+    print(f"\nPUBLISHED. listingId={resp.get('listingId')}  (env={env_name()})")
+
+
+if __name__ == "__main__":
+    main()

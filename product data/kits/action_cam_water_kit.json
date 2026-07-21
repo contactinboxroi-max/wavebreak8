@@ -1,0 +1,75 @@
+{
+  "title": "Action Cam Water Kit",
+  "type": "bundle",
+  "variesBy": null,
+  "variations": [],
+  "allChoice": false,
+  "fulfillmentModel": "US_WAREHOUSE_SINGLE_STORE",
+  "supplierStore": {
+    "name": "TELESIN Brand Local Store",
+    "storeId": "1105280525",
+    "warehouse": "US (TELESIN Official Local Warehouse)",
+    "shipDays": "3-7 (page badge); binding checkout estimate ~9d (Jul 24-Aug 01 seen)",
+    "freeShip": true,
+    "singleParcel": true,
+    "orderNote": "Order on aliexpress.US (USD) ship-to FL. The .com/ILS redirect flips ship-to context and shows 'cannot ship to your address' + hides add-to-cart. Both components live in ONE store (1105280525) so AliExpress groups them into ONE shipping group = one parcel."
+  },
+  "components": [
+    {
+      "title": "TELESIN Buoyancy Bar Floating Grip Waterproof Selfie Stick With Hand Strap (Remote Buoyancy Bar)",
+      "goods": 21.00,
+      "estCharges": 1.60,
+      "landed": 22.60,
+      "isChoice": false,
+      "itemId": "1005010795066633",
+      "storeId": "1105280525",
+      "sourceUrl": "https://www.aliexpress.us/item/1005010795066633.html?shipFromCountry=US",
+      "role": "float - camera won't sink; universal action-cam mount",
+      "rating": "4.8 (228 reviews)"
+    },
+    {
+      "title": "TELESIN Action Camera Phone Suction Cup Holder 360 Rotation Car Mount (for GoPro Insta360 DJI OSMO)",
+      "goods": 15.46,
+      "estCharges": 1.09,
+      "landed": 16.55,
+      "isChoice": false,
+      "itemId": "3256811413809788",
+      "storeId": "1105280525",
+      "sourceUrl": "https://www.aliexpress.us/item/3256811413809788.html?shipFromCountry=US",
+      "role": "mount anywhere - kayak/board/boat/car; universal",
+      "rating": "5.0 (2 reviews), sold 17"
+    }
+  ],
+  "imageUrls": [],
+  "imagesNote": "TODO: capture component photo alicdn URLs + compose hero/value. Must EPS-host ALL (single-SKU also rejects self-hosted+EPS mix, error 25014 - confirmed on Beach Dry Kit).",
+  "score": {
+    "landedCost": 39.15,
+    "plannedPrice": 64.99,
+    "flags": ["LOW_VELOCITY", "US_WAREHOUSE_PREMIUM_COST"],
+    "fees": 11.77,
+    "profit": 14.07,
+    "margin": 0.2165,
+    "verdict": "RED - DEAD",
+    "note": "KILLED by eBay sold-comps 2026-07-20. Accessory-only floating grip market = COMMODITY race-to-bottom: grip solo sells $5-24, Telesin 4-in-1 (3pc) $20-23, mega 39-50pc mount kits $8-49. Ceiling for a grip+suction 2-item bundle ~ $30-35. Our landed 39.15 EXCEEDS market price -> negative margin. US-warehouse costs ($39 landed) cannot compete with Chinese sellers landing $3-5 selling $10-20. Only $100-300 sales = actual CAMERA bundles (Hero 7/11/13 + gear), not accessory-only. 'Fast ship premium' theory FAILS on commodity mounts - $12-accessory buyers don't pay 3x for 3-day ship. Do NOT build."
+  },
+  "landedBasis": {
+    "source": "live AliExpress product pages, .us USD, ship-to FL implied, 2026-07-20",
+    "grip": {"goods": 21.00, "estCharges": 1.60, "itemId": "1005010795066633"},
+    "suction": {"goods": 15.46, "estCharges": 1.09, "itemId": "3256811413809788"},
+    "shipping": 0.00,
+    "estimatedTotal": 39.15,
+    "note": "Both items store 1105280525 -> single shipping group -> ONE parcel. estCharges = 'Estimated charges' line shown on each product page (import fee). Cart-grouping test partly done: suction confirmed under 'TELESIN Brand Local Store' group; grip add did not register once (.com/ILS redirect). Same-store identity proves single-parcel structurally."
+  },
+  "ecosystemNote": "UNIVERSAL lane only (standard GoPro-finger / 1/4 mount -> fits GoPro Hero, DJI Osmo Action, Insta360). Do NOT add the store's Waterproof Case ($10.85) or ND Filter Set ($23.87) - those are molded/threaded to DJI Osmo Action 6 body ONLY; mixing breaks a GoPro-titled listing. A DJI-Osmo-lane bundle (grip+case+filter) is a separate future SKU.",
+  "titleGuidance": "GoPro is a trademark - title 'for GoPro / DJI / Insta360' (compatible-with), never 'GoPro <product>'. Avoids VeRO takedown.",
+  "categoryGuidance": "Cameras & Photo > Camera & Photo Accessories (NOT scuba 1300/71161). Verify leaf supports single-SKU before publish.",
+  "preBuildChecklist": [
+    "Verify eBay sold-comps 'gopro floating grip suction bundle' support $64.99 (prior scan: $46-104 water-cam bundles move)",
+    "Confirm single-parcel by carting BOTH from store 1105280525 on .us USD ship-to FL (one seller group)",
+    "Capture component alicdn image URLs, compose hero/value, EPS-host ALL",
+    "Confirm category leaf",
+    "PROMOTE new ItemID @ ~4-8% after publish (owner - token lacks sell.marketing scope)"
+  ],
+  "listed": false,
+  "promotedRate": 0.04
+}

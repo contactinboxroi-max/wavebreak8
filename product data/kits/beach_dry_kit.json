@@ -1,0 +1,44 @@
+{
+  "_note": "Beach Dry Kit — SOURCED 2026-07-18, NOT YET LIVE. Curated bundle: waterproof roll-top dry bag + floating phone pouch. New need-segment (haul+protect valuables at water), zero overlap with mask/snorkel listings, upsell to every snorkel buyer. Differentiate via composed wavebreak8 hero/value images (nobody sells this as one SKU). Landed = checkout-confirm method, ship-to FL US, incl import charges.",
+  "key": "beach-dry-kit",
+  "sku": "KIT-beach-dry-kit",
+  "categoryId": "87089",
+  "status": "LIVE 2026-07-19 — ItemID 158098978138, offer 210886499011, price 21.99",
+  "plannedPrice": "21.99",
+  "shipRule": "Bag+pouch items = $7.32 < $10 Choice threshold -> cart pays ~$1.99 ship (one shipment). Both isChoice.",
+  "landedTotalEst": 9.82,
+  "score": {"price": 21.99, "landed": 9.82, "feePct": 0.1955, "profit": 7.47, "margin": 0.34, "verdict": "GREEN", "flags": []},
+  "components": [
+    {
+      "name": "Waterproof roll-top dry bag 24L",
+      "supplierItem": "3256805854917781",
+      "supplierUrl": "https://www.aliexpress.us/item/3256805854917781.html",
+      "store": "Arrowhunt Store",
+      "isChoice": true,
+      "trust": "10,000+ sold, 5171 reviews, 4.6 star, 11.1K wishlist — deep stock",
+      "colors": ["Green", "Orange", "Blue", "Yellow", "Red"],
+      "sizes": ["6L", "12L", "24L"],
+      "pickedVariant": "Blue 6L",
+      "landedBySize": {"6L": 3.69, "12L": 4.70, "24L": 5.48},
+      "note": "Prices incl import charges. 6L $3.45/+0.24, 12L $4.46/+0.24, 24L $5.17/+0.31. Bulk discounts at 2+/5+ units."
+    },
+    {
+      "name": "Floating waterproof phone pouch w/ strap",
+      "supplierItem": "3256811467458989",
+      "supplierUrl": "https://www.aliexpress.us/item/3256811467458989.html",
+      "isChoice": true,
+      "trust": "10,000+ sold",
+      "colors": ["Blue", "Black", "White"],
+      "pickedVariant": "Black",
+      "landed": 4.14,
+      "note": "$3.87 item + ~$0.27 tax. Free ship only in >$10 cart."
+    }
+  ],
+  "buildPlan": {
+    "variationStructure": "RECOMMEND single-SKU v1 (Blue 6L bag + Black pouch) — cleanest cold-start listing, slow-velocity rule. 6L honest to composed hero (shows 6L). Expand to bag-color/size variations in v2 (proven Family/Pro playbook).",
+    "category": "87089 — Sporting Goods > Water Sports > Kayaking, Canoeing & Rafting > Accessories. RESOLVED 2026-07-19 via Browse API: 82/96 live 'waterproof dry bag' listings sit here (modal leaf), live-verified valid leaf. GetSuggestedCategories/GetCategories both edge-blocked (Akamai 'Service Unavailable').",
+    "images": "Compose hero + value PNG (compose_kit_images.py style): dry bag + pouch, 'Beach Dry Kit', value bullets (waterproof, floats, fits phone+towel+keys). EPS-upload local PNG.",
+    "files": "Add block to fulfillment.json + entry to listings.json after build.",
+    "publish": "Owner publishes (slow-velocity rule) + enrolls Promoted Listings 4%."
+  }
+}

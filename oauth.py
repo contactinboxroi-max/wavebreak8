@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""oauth.py - do the eBay OAuth authorization-code flow with OUR keyset.
+
+Why this exists: the Developer portal "Get a User Token" tool binds the token to
+whichever keyset the tool picks, which can differ from EBAY_APP_ID/EBAY_CERT_ID in
+.env -> the refresh token then fails to redeem with
+  invalid_grant: "issued to another client".
+Running the flow ourselves guarantees the token is issued to the exact client_id
+(App ID) we later redeem with.
+
+Two steps:
+  1) python oauth.py url
+        Prints a consent URL. Open it, sign in as the SANDBOX SELLER test user,
+        click Agree. Browser redirects to your RuName's accept URL with ?code=...
+        Copy the whole redirected URL from the address bar (or just the code).
+  2) python oauth.py exchange "<pasted code OR full redirect URL>"
+        Swaps the code for a refresh token and writes it into .env in place.
+        Prints lengths only, never the secret.
+
+Sandbox only unless EBAY_ENV=production. Secrets stay in .env.
+"""
+
+import sys
+import base64
+from pathlib import Path
+from urllib.parse import quote, urlparse, parse_qs, unquote
+
+from dotenv import dotenv_values
+
+ENV_PATH = Path(__file__).with_name(".env")
+CFG = {**dotenv_values(ENV_PATH)}
+
+AUTH_HOSTS = {
+    "sandbox":    "https://auth.sandbox.ebay.com",
+    "production": "https://auth.ebay.com",
+}
+API_HOSTS = {
+    "sandbox":    "https://api.sandbox.ebay.com",
+    "production": "https://api.ebay.com",
+}
+# sell.inventory -> create/publish listings; sell.account -> create business policies
+SCOPES = [
+    "https://api.ebay.com/oauth/api_scope/sell.inventory",
+    "https://api.ebay.com/oauth/api_scope/sell.account",
+]
+
+
+def env_name():
+    e = (CFG.get("EBAY_ENV") or "sandbox").strip().lower()
+    if e not in AUTH_HOSTS:
+        sys.exit(f"EBAY_ENV must be sandbox|production, got '{e}'")
+    return e
+
+
+def cfg(key, required=True):
+    # Env-scoped: EBAY_PRODUCTION_<x> overrides EBAY_<x> when env=production.
+    v = ""
+    if key.startswith("EBAY_") and key != "EBAY_ENV":
+        scoped = f"EBAY_{env_name().upper()}_{key[len('EBAY_'):]}"
+        v = (CFG.get(scoped) or "").strip()
+    if not v:
+        v = (CFG.get(key) or "").strip()
+    if not v and required:
+        sys.exit(f"Missing {key} in .env")
+    return v
+
+
+def build_url():
+    e = env_name()
+    app = cfg("EBAY_APP_ID")
+    runame = cfg("EBAY_RUNAME")
+    scope = quote(" ".join(SCOPES))
+    return (f"{AUTH_HOSTS[e]}/oauth2/authorize"
+            f"?client_id={quote(app)}"
+            f"&redirect_uri={quote(runame)}"
+            f"&response_type=code"
+            f"&scope={scope}")
+
+
+def extract_code(arg):
+    """Accept a bare code or a full redirect URL and return the decoded code."""
+    if arg.startswith("http"):
+        qs = parse_qs(urlparse(arg).query)
+        code = (qs.get("code") or [None])[0]
+        if not code:
+            sys.exit("No ?code= found in that URL.")
+        return code
+    # bare code from address bar is URL-encoded; decode once
+    return unquote(arg)
+
+
+def refresh_key():
+    # Prod writes to EBAY_PRODUCTION_REFRESH_TOKEN; sandbox keeps plain key.
+    return ("EBAY_PRODUCTION_REFRESH_TOKEN" if env_name() == "production"
+            else "EBAY_REFRESH_TOKEN")
+
+
+def write_refresh_token(token):
+    """Replace the env-appropriate refresh-token line in .env, preserving the rest."""
+    key = refresh_key()
+    lines = ENV_PATH.read_text(encoding="utf-8").splitlines()
+    out, done = [], False
+    for ln in lines:
+        if ln.startswith(key + "="):
+            out.append(f"{key}={token}")
+            done = True
+        else:
+            out.append(ln)
+    if not done:
+        out.append(f"{key}={token}")
+    ENV_PATH.write_text("\n".join(out) + "\n", encoding="utf-8")
+
+
+def exchange(code):
+    import requests
+    e = env_name()
+    app = cfg("EBAY_APP_ID")
+    cert = cfg("EBAY_CERT_ID")
+    runame = cfg("EBAY_RUNAME")
+    basic = base64.b64encode(f"{app}:{cert}".encode()).decode()
+    r = requests.post(
+        f"{API_HOSTS[e]}/identity/v1/oauth2/token",
+        headers={"Authorization": f"Basic {basic}",
+                 "Content-Type": "application/x-www-form-urlencoded"},
+        data={"grant_type": "authorization_code",
+              "code": code,
+              "redirect_uri": runame},
+        timeout=30,
+    )
+    if r.status_code != 200:
+        sys.exit(f"Exchange failed {r.status_code}: {r.text}")
+    body = r.json()
+    refresh = body.get("refresh_token")
+    access = body.get("access_token")
+    if not refresh:
+        sys.exit(f"No refresh_token in response: {list(body)}")
+    write_refresh_token(refresh)
+    print(f"OK. refresh_token len={len(refresh)} written to .env")
+    print(f"    access_token len={len(access or '')} (valid ~{body.get('expires_in')}s)")
+    print(f"    refresh valid ~{body.get('refresh_token_expires_in')}s")
+
+
+def main():
+    if len(sys.argv) < 2 or sys.argv[1] not in ("url", "exchange"):
+        sys.exit("Usage: python oauth.py url  |  python oauth.py exchange \"<code or redirect URL>\"")
+    if sys.argv[1] == "url":
+        who = "your REAL eBay seller account" if env_name() == "production" else "the SANDBOX SELLER test user"
+        print(f"ENV {env_name()}")
+        print(f"Open this, sign in as {who}, click Agree:\n")
+        print(build_url())
+        print("\nThen copy the redirected address-bar URL and run:")
+        print('  python oauth.py exchange "<paste that URL>"')
+    else:
+        if len(sys.argv) < 3:
+            sys.exit('Pass the code: python oauth.py exchange "<code or redirect URL>"')
+        exchange(extract_code(sys.argv[2]))
+
+
+if __name__ == "__main__":
+    main()

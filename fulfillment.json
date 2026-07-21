@@ -1,0 +1,119 @@
+{
+  "_note": "FULFILLMENT REGISTRY - single source of truth for reordering. When a buyer purchases, look up the eBay ItemID here to get the exact AliExpress supplier link(s) to reorder, per variation tier. Rendered in dashboard.py under 'Reorder on sale'. Append a block for every NEW product you list.",
+  "_schema": {
+    "itemId": "eBay ItemID (string) - matches active listing; '' if not yet live",
+    "title": "human label",
+    "groupKey": "inventory_item_group key (variation listings) or '' for singles",
+    "tiers": "list of purchase options a buyer can pick; each tier lists the components YOU must order to fulfill it",
+    "component": {"name": "", "supplierUrl": "", "cost": "landed USD est", "isChoice": true, "note": "which variant/color to pick"}
+  },
+  "products": [
+    {
+      "itemId": "157159947957",
+      "title": "Pro Dive Kit - Snorkel Set + Anti-Fog + Mesh Bag (was Dive Mask & Snorkel Set)",
+      "groupKey": "dive-mask-and-snorkel-set-with-grp",
+      "tiers": [
+        {
+          "tier": "COMPLETE PRO DIVE KIT ($59.99, offers 208971920011/918011/923011/916011, SKUs v05-v08)",
+          "components": [
+            {"name": "Mask + dry-snorkel + GoPro mount SET (base)", "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html", "cost": 30.39, "isChoice": false, "note": "Pick matching color '*Set Mount' variant: Black/White/Blue/Yellow Set Mount. Landed confirmed 2026-07-17 (item 28.98 - 0.58 + free ship + 1.99 tax)"},
+            {"name": "Anti-fog spray 20ml", "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html", "cost": 2.42, "isChoice": true, "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)"},
+            {"name": "Mesh quick-dry carry/drain bag", "supplierUrl": "https://www.aliexpress.us/item/3256809198370250.html", "cost": 2.84, "isChoice": true, "note": "Black. Landed in >$10 Choice cart = item 2.65 + tax 0.19, ship FREE."}
+          ]
+        },
+        {
+          "tier": "MASK ONLY ($39.99 as of 2026-07-17 reprice, was $41.99; offers 208971921011/919011/917011/922011, SKUs v01-v04)",
+          "components": [
+            {"name": "Mask + GoPro mount (no snorkel add-ons)", "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html", "cost": 23.81, "isChoice": false, "note": "Pick matching color '*Mask Mount' variant. Landed confirmed 2026-07-17 (item 22.18 + tax 1.63, free ship)"}
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "158086617150",
+      "title": "Snorkel Care Kit ($23.95 as of 2026-07-17 reprice, was $27.95) - keeper + anti-fog + mouthpiece bundle",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($23.95 as of 2026-07-17 reprice, was $27.95) - order all 3 as ONE Choice cart (~$1.99 ship, cart <$10 so NOT free)",
+          "components": [
+            {"name": "Snorkel keeper clip / strap retainer", "supplierUrl": "https://www.aliexpress.us/item/3256809366609092.html", "cost": 2.28, "isChoice": true, "note": "Landed 2026-07-17: item 2.13 + tax 0.15. NOTE 3-part cart = $8.07 items < $10 -> pays ~1.99 ship split across bundle"},
+            {"name": "Anti-fog spray 20ml", "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html", "cost": 2.42, "isChoice": true, "note": "same SKU as Pro Dive Kit anti-fog. item 2.25 + tax 0.17"},
+            {"name": "Silicone snorkel mouthpiece", "supplierUrl": "https://www.aliexpress.us/item/3256809620554550.html", "cost": 3.95, "isChoice": true, "note": "BLUE variant. item 3.69 + tax 0.26"}
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "158091394019",
+      "title": "Kids Snorkel Set ($19.99) - anti-fog mask + dry-top snorkel, 4 colors",
+      "groupKey": "kids-snorkel-set-grp",
+      "tiers": [
+        {
+          "tier": "By color (SKUs kids-snorkel-v01 Green / v02 Yellow / v03 Red / v04 Blue; offers 209403447011/209403471011/209403491011/209403508011)",
+          "components": [
+            {"name": "Kids snorkel set (mask + dry snorkel)", "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html", "cost": 7.36, "isChoice": true, "note": "Pick matching color code: Green=G, Yellow=YY, Red=R, Blue=L. Landed confirmed 2026-07-17 (item 4.94 - 0.05 + 1.99 ship + 0.48 tax). Standalone item $4.94 < $10 so pays ship."}
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "158092139802",
+      "title": "Family Snorkel Bundle v2 ($64.99) - adult dive set + kids snorkel set, 5 color combos (Adult Color x Kids Color)",
+      "groupKey": "family-snorkel-bundle-grp",
+      "_note": "Replaced v1 single-SKU 158092018890 (ended 2026-07-17). Buyer's chosen combo (Adult Color + Kids Color) maps to ONE row below. Order BOTH items as ONE Choice cart (>$10 -> ships FREE).",
+      "tiers": [
+        {
+          "tier": "Black + Blue [KIT-fam2-blk-blu, offer 209542440011]",
+          "components": [
+            {"name": "Adult base set", "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html", "cost": 30.39, "isChoice": false, "note": "Pick 'Black Set Mount'."},
+            {"name": "Kids snorkel set", "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html", "cost": 5.37, "isChoice": true, "note": "Pick color code L (Blue)."}
+          ]
+        },
+        {
+          "tier": "Blue + Blue [KIT-fam2-blu-blu, offer 209542452011]",
+          "components": [
+            {"name": "Adult base set", "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html", "cost": 30.39, "isChoice": false, "note": "Pick 'Blue Set Mount'."},
+            {"name": "Kids snorkel set", "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html", "cost": 5.37, "isChoice": true, "note": "Pick color code L (Blue)."}
+          ]
+        },
+        {
+          "tier": "Black + Red [KIT-fam2-blk-red, offer 209542468011]",
+          "components": [
+            {"name": "Adult base set", "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html", "cost": 30.39, "isChoice": false, "note": "Pick 'Black Set Mount'."},
+            {"name": "Kids snorkel set", "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html", "cost": 5.37, "isChoice": true, "note": "Pick color code R (Red)."}
+          ]
+        },
+        {
+          "tier": "Yellow + Yellow [KIT-fam2-ylw-ylw, offer 209542517011]",
+          "components": [
+            {"name": "Adult base set", "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html", "cost": 30.39, "isChoice": false, "note": "Pick 'Yellow Set Mount'."},
+            {"name": "Kids snorkel set", "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html", "cost": 5.37, "isChoice": true, "note": "Pick color code YY (Yellow)."}
+          ]
+        },
+        {
+          "tier": "White + Blue [KIT-fam2-wht-blu, offer 209542537011]",
+          "components": [
+            {"name": "Adult base set", "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html", "cost": 30.39, "isChoice": false, "note": "Pick 'White Set Mount'."},
+            {"name": "Kids snorkel set", "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html", "cost": 5.37, "isChoice": true, "note": "Pick color code L (Blue)."}
+          ]
+        }
+      ]
+    },
+    {
+      "itemId": "158098978138",
+      "title": "Beach Dry Kit ($21.99) - waterproof 6L roll-top dry bag + floating phone pouch",
+      "groupKey": "",
+      "_note": "Single-SKU bundle, LIVE 2026-07-19. Order BOTH items as ONE Choice cart. Items total ~$7.32 < $10 -> cart pays ~$1.99 ship (one shipment). Landed ~$9.82.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($21.99, offer 210886499011, SKU KIT-beach-dry-kit)",
+          "components": [
+            {"name": "Waterproof roll-top dry bag 6L", "supplierUrl": "https://www.aliexpress.us/item/3256805854917781.html", "cost": 3.69, "isChoice": true, "note": "Pick Blue 6L (color code L, size 6L). item ~3.45 + tax 0.24. Store: Arrowhunt."},
+            {"name": "Floating waterproof phone pouch w/ strap", "supplierUrl": "https://www.aliexpress.us/item/3256811467458989.html", "cost": 4.14, "isChoice": true, "note": "Pick Black. item ~3.87 + tax 0.27."}
+          ]
+        }
+      ]
+    }
+  ]
+}

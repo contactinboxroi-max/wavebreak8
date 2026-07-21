@@ -1,0 +1,21 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      { "source": "/api/store", "function": "store" },
+      { "source": "/api/ebay-notify", "function": "ebay_notify" }
+    ]
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "runtime": "python312",
+      "ignore": ["venv", ".git", "*.local"]
+    }
+  ],
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

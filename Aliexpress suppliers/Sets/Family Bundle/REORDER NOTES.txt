@@ -1,0 +1,37 @@
+FAMILY SNORKEL BUNDLE v2 - REORDER GUIDE
+eBay listing ItemID: 158092139802  (v2 LIVE 2026-07-17)
+Title: Family Snorkel Set Bundle Adult + Kids Diving Mask Dry Snorkel GoPro Mount
+Sells: $64.99   |   Landed: $35.76   |   Net: $17.46 (26.9%)
+
+v2 = MULTI-VARIATION, 5 curated color combos (Adult Color x Kids Color).
+(v1 single-combo ItemID 158092018890 / offer 209526661011 was ENDED when v2 published.)
+
+When a buyer purchases, read their chosen combo -> order BOTH items as ONE Choice
+cart. Cart total >$10 -> ships FREE (kids drops its standalone ship).
+
+================================================================
+COMBO -> WHAT TO PICK  (adult item 3256804453967780 + kids item 3256807148383180)
+================================================================
+  Black + Blue    [KIT-fam2-blk-blu, offer 209542440011]
+       adult -> "Black Set Mount"     kids -> code L (Blue)
+  Blue + Blue     [KIT-fam2-blu-blu, offer 209542452011]
+       adult -> "Blue Set Mount"      kids -> code L (Blue)
+  Black + Red     [KIT-fam2-blk-red, offer 209542468011]
+       adult -> "Black Set Mount"     kids -> code R (Red)
+  Yellow + Yellow [KIT-fam2-ylw-ylw, offer 209542517011]
+       adult -> "Yellow Set Mount"    kids -> code YY (Yellow)
+  White + Blue    [KIT-fam2-wht-blu, offer 209542537011]
+       adult -> "White Set Mount"     kids -> code L (Blue)
+
+  Per combo: adult ~$30.39 + kids ~$5.37 in-cart = ~$35.76 landed.
+  Net ~ $17.46 after eBay fees (13.5%+$0.40) + 4% promoted.
+
+================================================================
+NOTES
+- Adult base set = SAME listing as Pro Dive Kit base (item 3256804453967780).
+  Family bundle uses "<Color> Set Mount" variant (mask+snorkel+mount), NOT "Mask Mount".
+- Kids item = SAME as Kids Snorkel Set listing (item 3256807148383180).
+  Color codes: Blue=L, Red=R, Yellow=YY, Green=G.
+- Ship-to = eBay BUYER address (dropship). Fill at AliExpress checkout, STOP before pay.
+- Full per-combo registry: fulfillment.json in project root (dashboard.py "Reorder on sale").
+- order_prep.py resolves a buyer's combo automatically from the eBay order.
