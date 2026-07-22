@@ -2,6 +2,14 @@
 
 Persistent context for Claude. Read this first every session.
 
+## New-session bootstrap (get fully current)
+1. This file (CLAUDE.md) = auto-loaded. Rules, API gotchas, live listings, scripts, strategy.
+2. `listings.json` = SINGLE SOURCE OF TRUTH for live per-listing state (itemId/offerIds/price/
+   landed/fees). Trust prices HERE, not CLAUDE.md prose (prose drifts).
+3. `fulfillment.json` = reorder registry (supplier URLs + variant picks + landed per component).
+4. Run `python verify.py` → diffs listings.json vs LIVE eBay, prints profit table, flags drift.
+   "IN SYNC" = trustworthy. Do this first thing in any new session.
+
 ## What this is
 eBay dropshipping store **wavebreak8** (snorkel / dive / beach niche). Supplier =
 AliExpress (Choice items preferred for free ship). Strategy: differentiate via
