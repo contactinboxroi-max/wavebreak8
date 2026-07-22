@@ -297,5 +297,10 @@ AliExpress **US-warehouse** stock to eBay? Ran wide->narrow research (sea scoote
   - STILL PARKED — Pro Dive 157159947957 title `Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount
     Anti-Fog Mesh Bag Kit` (75): HOLD till after Aug-4. It's the only listing with a live CVR window
     (196 impr, depth-pass guarantee) — re-index dip would confound the read. Apply after Aug-4.
-  - STILL PARKED — photo gaps: Beach 4 imgs, Kids 1/color, Pro Dive Mask tier 4 (add lifestyle +
-    infographics via compose_*_images.py + EPS upload). Next after titles fully done (post-Aug-4).
+  - PHOTO GAPS — Pro Dive Mask tier DONE + LIVE 2026-07-23 (`compose_mask_tier_images.py` +
+    `pro_mask_images_apply.py --commit`, owner-run). Prepended composed hero+value (mask+snorkel+
+    GoPro mount ONLY — no antifog/mesh, those are Complete-tier) onto v01-v04 → 4→6 imgs. Same
+    ItemID 157159947957 (group image edit + republish → Promoted intact), image-only so NO
+    re-index (safe pre-Aug-4), separate Package Option set so Complete 8-img gallery untouched.
+    verify.py still IN SYNC (no price change). STILL PARKED: Beach 6 imgs, Kids 1/color (lower
+    leverage — ~0 traffic; do after Aug-4 conversion read shows what surfaces).
