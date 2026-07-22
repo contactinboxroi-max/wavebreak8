@@ -1,0 +1,94 @@
+{
+  "_note": "Beach Dry SET v3 - DRAFT / NOT LIVE / NOT BUILT / awaiting owner approval. STRATEGIC FORK from v2. v2 (size x color, dry bag + floating phone pouch) is a THIN-MOAT discoverability/impulse tail - the components are the most-commoditized water items on the platform and rivals already bundle bag+pouch. v3 DEEPENS the bundle into a coherent 3-layer 'keep every valuable dry' SYSTEM so a single-item dry-bag shopper would NOT self-assemble it -> escapes the commodity price-compare ceiling (Path-2 moat logic). Added 3rd component = small waterproof card/cash/keys pouch worn on-body. Framed + photographed as a workflow (shore bag -> in-water floating phone -> on-body cash/cards), NOT a pouch pile. Cap at 3 components (more SKUs = more per-sale sourcing + more INR/defect surface on rehab account).",
+  "key": "beach-dry-set-v3",
+  "sku": "KIT-beach3-set",
+  "status": "LIVE 2026-07-22 - ItemID 158106701694, offer 212826159011, $27.99, cat 87089, 6 EPS imgs. REPLACED v1 Beach (158098978138 / offer 210886499011 withdrawn same run). verify.py IN SYNC. PROMOTED enrolled @ 4% 2026-07-22.",
+  "itemId": "158106701694",
+  "offerId": "212826159011",
+  "relationToV2": "DECISION NEEDED: v3 is meant to REPLACE the Beach identity, not run alongside v2. Two Beach listings (v2 thin-moat + v3 deep) would cannibalize search + split promoted spend. Recommend: if v3 approved, either (a) never publish v2 (it's staged-only/parked), or (b) end v2 when v3 goes live (same replace-pattern as v1->v2). Pick one Beach.",
+  "categoryId": "87089",
+  "_categoryNote": "87089 = Water Sports > Kayaking/Canoeing/Rafting > Accessories. PROVEN leaf for this product (v1 live there, Browse-API-verified). Supports multi-variation (GetCategoryFeatures VariationsEnabled=true, probed 2026-07-21) so a v4 size x color expansion is safe here later.",
+  "buildStructure": "Single-SKU v3 (ONE size + ONE color + fixed pouch set) - cleanest cold-start, slow-velocity rule. Prove the DEEPER bundle converts before adding axes. v4 idea: size (6L/12L/24L) x color (Blue/Green/Orange) once proven, same 87089.",
+  "chosenVariant": "12L bag (day-kit size, justifies higher price vs 6L) + Blue (code L, deepest confirmed stock) + Black floating phone pouch + card/cash pouch. Reconfirm all at cart-build.",
+  "plannedPrice": "27.99",
+  "priceLadder": {
+    "27.99": {"landed": 12.92, "fees": 5.87, "profit": 9.20, "margin": 0.329},
+    "24.99": {"landed": 12.92, "fees": 5.29, "profit": 6.78, "margin": 0.271}
+  },
+  "_priceNote": "Recommend $27.99: deeper set + higher absolute profit ($10.42 vs v2 6L $7.47) and still comfortably GREEN. $24.99 fallback if it stalls. Buyer 'buy 3 separately' anchor: dry bag ~$13 + floating pouch ~$10 + card pouch ~$7 = ~$30 -> kit at $27.99 shows a save AND removes the assembly work.",
+  "landedTotalEst": 12.92,
+  "_landedNote": "LIVE US CART READ 2026-07-21 (ship-to US / USD, prices Incl. import charges): 12L bag Blue $4.45 + floating pouch Black $4.16 + card pouch Black $3.32 = items subtotal $11.93 > $10 -> FREE Choice ship. + est US buyer-state sales tax (bag $0.32 + pouch $0.37 + card $0.30 = $0.99) -> landed ~$12.92. State tax varies by buyer ship-to state (est shown on each PDP); import charges already in item prices. Landed rose vs prior $11.49 est because US Black floating pouch is $4.16 (not $3.71) + state tax now included. STILL GREEN @ 27.99 (profit $9.20 / 32.9%).",
+  "score": {"price": 27.99, "landed": 12.92, "feePct": 0.1955, "profit": 9.20, "margin": 0.329, "verdict": "GREEN", "flags": [], "note": "GREEN: profit >=5, margin >=25%, price in $10-40. No fit/fragile/bulky flags (soft goods, no sizing-fit risk). LIVE US CART landed $12.92 (all incl import + est state tax, cart >$10 free ship). Profit $9.20 / 32.9% at $27.99 - down from est but still comfortably GREEN + deeper moat vs v2. $24.99 floor still GREEN (27.1%)."},
+  "components": [
+    {
+      "name": "Roll-top waterproof dry bag (12L, shoulder strap)",
+      "role": "LAYER 1 - big stuff, stays on shore/boat",
+      "supplierItem": "3256805854917781",
+      "supplierUrl": "https://www.aliexpress.us/item/3256805854917781.html",
+      "isChoice": true,
+      "trust": "10,000+ sold, 4.6 star, Choice",
+      "variantPick": "Color Blue = code L (confirmed), Size 12L. (Green=G, Orange=O also confirmed for v4.)",
+      "priceIlsSale": 15.35,
+      "priceUsdTaxIn": 4.45,
+      "priceUsdStateTaxEst": 0.32,
+      "note": "Same proven supplier as v1/v2. 12L chosen over 6L: holds towel+shirt+day kit, justifies the higher set price. US CART 2026-07-21: Blue=code L, 12L -> $4.45 incl import charges (+est state tax $0.32), 14 available, Choice free-ship-over-$10, Delivery Jul 27-Aug 01. US price matches prior $4.46 est."
+    },
+    {
+      "name": "Floating waterproof phone pouch (clear window, neck strap, floats)",
+      "role": "LAYER 2 - phone, goes IN the water, floats + usable",
+      "supplierItem": "3256811467458989",
+      "supplierUrl": "https://www.aliexpress.us/item/3256811467458989.html",
+      "isChoice": true,
+      "trust": "10,000+ sold, 4.9 star, Choice",
+      "variantPick": "Color Black (middle swatch).",
+      "priceIlsSale": 12.76,
+      "priceUsdTaxIn": 4.16,
+      "priceUsdStateTaxEst": 0.37,
+      "note": "Same pouch as v1/v2. US CART 2026-07-21: Black -> $4.16 incl import charges (+est state tax $0.37), Choice free-ship-over-$10, Delivery Jul 28-Aug 01. US Black price ($4.16) HIGHER than prior $3.71 IL-conversion est; Blue variant was $3.89. Kept Black for v1/v2 gallery consistency (Black pouch is the photographed item). STOCK: Black showed 'only 2 left' deal-counter (10k+ sold, multi-seller Choice -> restocks; per-sale reorder picks in-stock variant at order time)."
+    },
+    {
+      "name": "Small waterproof card/cash/keys pouch (worn on-body: waist or wrist)",
+      "role": "LAYER 3 - cash/cards/keys/keycard stay dry ON YOU while swimming - the non-obvious layer",
+      "supplierItem": "3256811824788746",
+      "_altItemId": "1005012011103498 = the .com/IL-domain ID; under US ship-to it resolves to US listing 3256811824788746 (same waterproof waist/swim pouch). USE THE US ID for real US-buyer dropship orders.",
+      "supplierUrl": "https://www.aliexpress.us/item/3256811824788746.html",
+      "isChoice": true,
+      "trust": "1,609 reviews, 4.9 star, thousands sold (900+/1000+/5000+ across sellers) - CLEARS gate (>=500 sold, >=4.6 star, deep stock, AliExpress-fulfilled free-ship-over-$10). Sourced 2026-07-21.",
+      "variantPick": "Pink (matches the product hero photo used in the composed images -> truthful, avoids 'not as described'). US listing offers many colors (Black/Blue/Pink/Green/etc); Pink is the supplier lead color w/ good stock. Reconfirm in-stock color at order-time; if reordering a different color, keep it consistent with the live listing photo.",
+      "priceUsd": 3.32,
+      "priceUsdTaxIn": 3.32,
+      "note": "THE differentiator - a dry-bag shopper does not add this, so the SET is non-obvious. US SHIP CONFIRMED 2026-07-21: under US ship-to (Abbeville/USD) add-to-cart LIVE, NO ship block, Delivery Jul 28-Aug 01, free shipping over $10. Prior 'cannot ship to your address' was Israel-route artifact ONLY. US price $3.32 (50% off $6.64) = real USD cost basis (no ILS conversion needed). Reconfirm exact cart total at build via US-context clean cart."
+    }
+  ],
+  "listingCopy": {
+    "title": "Waterproof Beach Dry Set 12L Bag + Floating Phone Pouch + Cash Card Pouch Kayak",
+    "titleLen": 78,
+    "guaranteeBrand": "Stay-Dry Guarantee",
+    "angle": "Sell the WORKFLOW/system, not 3 pouches. Hero line = 'Everything you bring to the water stays dry - shore to swim.'",
+    "descriptionBullets": [
+      "3-LAYER DRY SYSTEM: (1) roll-top dry bag for the big stuff on shore or boat, (2) floating phone pouch you can use IN the water, (3) on-body cash/card pouch so your keys, cash & cards stay dry while you swim. One order, one box.",
+      "LAYER 1 - DRY BAG (12L): fold-and-clip roll-top seal, adjustable shoulder strap. Fits a towel, shirt, sunscreen & a day's kit. Keeps the bulk dry on the sand or in the kayak.",
+      "LAYER 2 - FLOATING PHONE POUCH: clear touch-through window, full waterproof seal, and it FLOATS - a dropped phone won't sink. Neck strap so it's always reachable.",
+      "LAYER 3 - CASH/CARD POUCH: small waterproof pouch worn on your waist or wrist - hotel keycard, cash, bank cards & keys stay dry ON YOU while you're in the water. This is the piece nobody remembers to pack.",
+      "WHY THE SET: a plain dry bag only solves half the problem - your phone and your cash still need protecting, in different ways. This solves all three, at one bundle price, instead of hunting three sellers and paying three shipments.",
+      "STAY-DRY GUARANTEE: not happy within 30 days? Full refund - we even cover return shipping. Zero risk.",
+      "Fast, tracked shipping. Ships from our supply partner. wavebreak8 - beach & water gear that just works."
+    ]
+  },
+  "buildPlan": {
+    "images": "MOAT = the infographic, not just a hero. Compose (compose_beach_images.py style): (1) HERO - all 3 items laid out, red band, 'Beach Dry Set - 3 Layers Stay Dry'. (2) WORKFLOW/VALUE - a beach scene split into 3 numbered zones: shore=bag, water=floating phone, on-body=cash pouch, each with a one-line label. (3) 'WHAT FITS' - the 12L bag with icon call-outs (towel + shirt + sunscreen + sandals). EPS-upload ALL images incl raw component photos (single-SKU still rejects self-hosted+EPS mix -> error 25014, confirmed on Beach v1).",
+    "files": "After build: add block to fulfillment.json (3 supplier URLs + picked variants + per-component landed) + entry to listings.json (itemId/offerId/landed/price). Capture real card-pouch supplierItem ID + variant code at cart-build.",
+    "publish": "Owner publishes (slow-velocity rule) + enrolls new ItemID in Promoted General @ 4% (token lacks sell.marketing). If replacing v2/v1, use the same end-old + publish-new pattern; new ItemID -> owner re-enrolls Promoted.",
+    "apply": "Single-SKU build -> reuse beach_dry_kit_apply.py pattern (dry-run/--stage/--publish), OR extend it for 3 components. NOT the v2 multi-variation script.",
+    "openSteps": [
+      "1. Owner approves this draft + the v2-vs-v3 fork decision (recommend v3 replaces Beach).",
+      "2. DONE 2026-07-21: LAYER-3 sourced = US item 3256811824788746 (.com ID 1005012011103498; 4.9 star, 1609 reviews, thousands sold - clears gate), Black, US $3.32. US SHIP CONFIRMED (add-to-cart live, Delivery Jul 28-Aug 01, free ship over $10). Reconfirm exact cart total in step 3.",
+      "3. Confirm to-the-cent landed via clean Choice cart (bag 12L + Black pouch + card pouch, read order-review incl import, STOP before pay).",
+      "4. Compose 3 images (hero + workflow + what-fits) + EPS-upload all.",
+      "5. Build/adapt apply script, --stage -> GET-verify.",
+      "6. Owner publishes -> owner enrolls Promoted 4% -> if replacing, end the old Beach listing.",
+      "7. Update fulfillment.json + listings.json + CLAUDE.md Live listings."
+    ]
+  },
+  "listed": true
+}

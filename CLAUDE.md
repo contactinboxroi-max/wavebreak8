@@ -77,21 +77,27 @@ AliExpress (Choice items preferred for free ship). Strategy: differentiate via
 - v1 history: was single-SKU `KIT-family-bundle` ItemID 158092018890 (ENDED 2026-07-17 when v2 published).
 - v3 idea: expand combos or add per-color mask images.
 
-### Beach Dry Kit — ItemID 158098978138 — $21.99 (v1 LIVE 2026-07-19)
-- Single-SKU bundle (no variations). SKU `KIT-beach-dry-kit`, offer 210886499011. Blue 6L
-  roll-top dry bag + Black floating phone pouch. Category **87089** (Water Sports > Kayaking,
-  Canoeing & Rafting > Accessories — modal leaf for dry bags, Browse-API-verified; Trading
-  GetSuggestedCategories/GetCategories both edge-blocked by Akamai "Service Unavailable").
-  Landed $9.82 → net $7.92 (36%). New need-segment (haul+protect valuables at water), upsell
-  to snorkel buyers.
-- 4-image gallery ALL EPS: composed beach_hero + beach_value (`compose_beach_images.py`,
-  raw-multipart `upload_local`) + raw bag + pouch photos EPS-mirrored (`eps_upload.upload_one`).
-  GOTCHA CONFIRMED: single-SKU listings ALSO reject self-hosted+EPS mix (error 25014) — must
-  EPS-host ALL images, not just the local composed ones.
-- Built by `beach_dry_kit_apply.py` (dry-run / --stage / --publish; from beach_dry_kit.json).
-- v2 idea: multi-variation on bag color (Green/Orange/Blue/Yellow/Red) and/or size (6L/12L/24L);
-  verify 87089 supports multi-variation first (may hit 25005 like 1300 did).
-- Reorder: bag item 3256805854917781 (Blue 6L = code L) + pouch 3256811467458989 (Black), ONE Choice cart.
+### Beach Dry Set v3 — ItemID 158106701694 — $27.99 (v3 LIVE 2026-07-22)
+- Single-SKU 3-LAYER "keep every valuable dry" system. SKU `KIT-beach3-set`, offer 212826159011.
+  LAYER 1 Blue **12L** roll-top dry bag (shore/boat) + LAYER 2 Black floating phone pouch (in
+  water) + LAYER 3 Pink cash/card/keys pouch (worn on-body). Category **87089**.
+  Landed $12.92 (all incl import + est state tax, US cart >$10 free ship) → net $9.77 (34.9%).
+  DEEP-moat fork of v2: a 3-piece workflow a single-item dry-bag shopper won't self-assemble →
+  escapes commodity price-compare ceiling (Path-2). Guarantee brand "Stay-Dry Guarantee".
+- **REPLACED v1 Beach Dry Kit** (ItemID 158098978138 / offer 210886499011) — v1 offer withdrawn
+  same `--commit` run, v3 published back-to-back. Same replace-pattern as family v1→v2.
+- 6-image gallery ALL EPS: 3 composed (beach3_hero + beach3_workflow infographic + beach3_fits,
+  `compose_beach_v3_images.py`, raw-multipart `upload_local`) + 3 raw bag/pouch/card photos
+  EPS-mirrored (`eps_upload.upload_one`). GOTCHA: single-SKU rejects self-hosted+EPS mix (25014)
+  → EPS ALL 6. Bag photo is printed "6L"; `stamp_size()` overlays a "12L" badge (kit ships 12L).
+- Built by `beach_dry_kit_v3_apply.py` (dry-run / --stage / --commit; from beach_dry_kit_v3.json).
+  `--commit` withdraws v1 offer then publishes v3 (owner-run — auto classifier blocks live publish).
+- PROMOTED: owner enrolled ItemID 158106701694 in Promoted General @ 4% 2026-07-22. Net above assumes 4%.
+- v4 idea: size (6L/12L/24L) × color (Blue/Green/Orange) multi-variation, same 87089
+  (VariationsEnabled=true confirmed).
+- Reorder: ALL 3 as ONE Choice cart — bag 3256805854917781 (Blue 12L=code L) + pouch
+  3256811467458989 (Black) + card pouch 3256811824788746 (Pink; .com ID 1005012011103498
+  resolves to this US ID). Subtotal >$10 → free ship.
 
 ## Fulfillment / reorder (when a buyer purchases)
 - **`fulfillment.json`** (project root) = single source of truth. Maps eBay ItemID →

@@ -1,0 +1,43 @@
+{
+  "title": "Waterproof Dry Bag + Floating Phone Pouch Kit Roll-Top Kayak Boat Beach Swim",
+  "_labelTitle": "Beach Dry Kit v2 - dry bag (Size x Color) + Black floating phone pouch",
+  "groupKey": "beach-dry-kit-grp",
+  "categoryId": "87089",
+  "_categoryNote": "87089 VariationsEnabled=true confirmed via GetCategoryFeatures 2026-07-21 (probe _probe_catvar.py; control 71161=true, 1300=false). Multi-variation safe here, no 25005.",
+  "_replaces": "single-SKU listing ItemID 158098978138 / SKU KIT-beach-dry-kit / offer 210886499011 (ended on --commit)",
+  "reuseGalleryFromSku": "KIT-beach-dry-kit",
+  "_galleryNote": "v2 apply script GETs the LIVE v1 inventory_item KIT-beach-dry-kit imageUrls (already all EPS: composed hero + value + raw bag + pouch) and reuses them as ONE shared gallery. aspectsImageVariesBy OMITTED -> shared set across every combo (no per-color image -> no 25014). v3 idea: add per-color bag EPS shots + set aspectsImageVariesBy=Color.",
+  "pouch": "Black floating phone pouch (fixed, not a variation axis)",
+  "capacities": ["6L", "12L", "24L"],
+  "colors": ["Blue", "Green", "Orange"],
+  "priceBySize": {"6L": "21.99", "12L": "23.99", "24L": "25.99"},
+  "landedBySize": {"6L": 9.82, "12L": 10.83, "24L": 11.61},
+  "_landedNote": "Per-size = bag(incl import tax) + Black pouch + ~$1.99 Choice ship (bag+pouch cart <$10 all sizes). CART-BUILD 2026-07-21 (browser ship-to IL, ILS/3.7, +~7.5% tax): live bag sale ILS 6L 12.55 / 12L 15.35 / 24L 17.43 -> tax-in USD ~3.65 / 4.46 / 5.06 = ALL BELOW prior v1 estimate (6L 3.69, 12L 4.70, 24L 5.48). Black pouch ILS 12.76 -> ~$3.71 tax-in (below v1 confirmed $4.14). Net: landed ESTIMATE (9.82/10.83/11.61) is CONSERVATIVE - real costs moved down, every size still GREEN. To-the-cent cart order-review NOT completable this session (Black pouch blocked under IL ship-to; owner cart also dirty). Prior v1 6L kit landed $9.82 confirmed to-the-cent via checkout method.",
+  "variations": [
+    {"sku": "KIT-beach2-6l-blu",  "capacity": "6L",  "color": "Blue",   "price": "21.99", "landed": 9.82,  "bagCode": "L"},
+    {"sku": "KIT-beach2-6l-grn",  "capacity": "6L",  "color": "Green",  "price": "21.99", "landed": 9.82,  "bagCode": "G"},
+    {"sku": "KIT-beach2-6l-org",  "capacity": "6L",  "color": "Orange", "price": "21.99", "landed": 9.82,  "bagCode": "O"},
+    {"sku": "KIT-beach2-12l-blu", "capacity": "12L", "color": "Blue",   "price": "23.99", "landed": 10.83, "bagCode": "L"},
+    {"sku": "KIT-beach2-12l-grn", "capacity": "12L", "color": "Green",  "price": "23.99", "landed": 10.83, "bagCode": "G"},
+    {"sku": "KIT-beach2-12l-org", "capacity": "12L", "color": "Orange", "price": "23.99", "landed": 10.83, "bagCode": "O"},
+    {"sku": "KIT-beach2-24l-blu", "capacity": "24L", "color": "Blue",   "price": "25.99", "landed": 11.61, "bagCode": "L"},
+    {"sku": "KIT-beach2-24l-grn", "capacity": "24L", "color": "Green",  "price": "25.99", "landed": 11.61, "bagCode": "G"},
+    {"sku": "KIT-beach2-24l-org", "capacity": "24L", "color": "Orange", "price": "25.99", "landed": 11.61, "bagCode": "O"}
+  ],
+  "reorder": {
+    "bagUrl": "https://www.aliexpress.us/item/3256805854917781.html",
+    "pouchUrl": "https://www.aliexpress.us/item/3256811467458989.html",
+    "note": "Per order: pick bag <Color> + <Size>, pouch Black. Order both as ONE Choice cart -> ~$1.99 ship (cart <$10). Bag color codes ALL confirmed at cart-build 2026-07-21: Blue=L, Green=G, Orange=O. Pouch = Black (middle swatch). CART NOTE: under browser ship-to=Israel, Black pouch SKU showed 'cannot ship to your address' (IL-route gap, variant-specific) - NOT a US-dropship block (v1 shipped Black to US buyers fine); default Blue pouch added normally. Real orders ship to US buyer -> unaffected."
+  },
+  "score": {
+    "feePct": 0.1955,
+    "perSize": {
+      "6L":  {"price": 21.99, "landed": 9.82,  "fees": 4.70, "profit": 7.47, "margin": 0.340, "verdict": "GREEN"},
+      "12L": {"price": 23.99, "landed": 10.83, "fees": 5.09, "profit": 8.07, "margin": 0.336, "verdict": "GREEN"},
+      "24L": {"price": 25.99, "landed": 11.61, "fees": 5.48, "profit": 8.90, "margin": 0.342, "verdict": "GREEN"}
+    },
+    "verdict": "GREEN",
+    "note": "All 3 size tiers GREEN (profit >=5, margin >=25%, price in $10-40). Color adds no cost -> same price within a size. Reconfirm landed via clean cart before --commit."
+  },
+  "listed": false
+}
