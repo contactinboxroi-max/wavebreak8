@@ -131,9 +131,15 @@ tax, and summed per-item $1.99 ship). Verified via checkout-confirm method. Real
 - Kit landed: Kids $7.36 · Pro Mask-Only $23.81 · Pro Complete **$35.65** (30.39+2.42+2.84,
   cart >$10 free ship) · Snorkel Care **$10.64** (2.28+2.42+3.95 + ~1.99 ship, cart $8.07 <$10).
 
-## Pricing (FVF 13.5% + $0.40; all listings PROMOTED 4%) — "ideal" set 2026-07-17
-Net profit/sale at promoted 4%: Kids $19.99 → **$8.73** (43.7%) · Pro Mask-Only $39.99 →
-**$8.78** (22%) · Pro Complete $59.99 → **$13.44** (22.4%) · Snorkel Care $23.95 → **$8.72** (36.4%).
+## Pricing (FVF 13.5% + $0.40; promoted rate PER-LISTING) — "ideal" set 2026-07-17
+PROMOTED RATES NOT UNIFORM (owner-set 2026-07-23, elevated early to buy visibility while
+ranking builds; dial back once traffic comes). Encoded per-listing in listings.json
+`promotedPct` (default 4% when absent); verify.py reads it + prints a PROMO% column + TRUE net:
+Pro Dive **4%** · Beach v3 **4%** · Family **7%** · Snorkel Care **10%** · Kids **10%**.
+True net/sale @ these rates (verify.py 2026-07-23): Pro Complete $57.99 → **$11.79** (20.3%) ·
+Pro Mask-Only $39.99 → **$8.78** (22%) · Family $64.99 → **$15.51** (23.9%) · Snorkel Care
+$23.95 → **$7.28** (30.4%) · Kids $19.99 → **$7.53** (37.7%) · Beach $27.99 → **$9.77** (34.9%).
+All still profitable at elevated rates (Pro Dive tightest but it's already at 4%).
 Reprice DONE + LIVE (GET-verified) 2026-07-17 via `reprice_apply.py --commit`: Mask-Only 4
 offers → $39.99, Snorkel Care offer 208951241011 → $23.95. Kids + Pro Complete unchanged.
 

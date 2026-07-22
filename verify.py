@@ -18,8 +18,9 @@ import list as L
 STATE = Path(__file__).with_name("listings.json")
 
 
-def fees(price, m):
-    return round(m["fvfPct"] * price + m["fvfFixed"] + m["promotedPct"] * price, 2)
+def fees(price, m, promoted_pct=None):
+    pp = m["promotedPct"] if promoted_pct is None else promoted_pct
+    return round(m["fvfPct"] * price + m["fvfFixed"] + pp * price, 2)
 
 
 def main():
@@ -60,8 +61,9 @@ def main():
                     drift += 1
             # profit at the intended price
             price = float(want)
-            net = round(price - t["landed"] - fees(price, m), 2)
-            profit.append((label, want, t["landed"], net, round(100 * net / price, 1)))
+            pp = lst.get("promotedPct", m["promotedPct"])
+            net = round(price - t["landed"] - fees(price, m, pp), 2)
+            profit.append((label, want, t["landed"], net, round(100 * net / price, 1), round(100 * pp)))
 
     if rows:
         w = max(len(r[0]) for r in rows)
@@ -71,11 +73,11 @@ def main():
     elif quiet:
         print("All offers in sync (quiet mode).")
 
-    print("\nPROFIT @ intended price (fees: FVF 13.5%+$0.40, promoted 4%)")
+    print("\nPROFIT @ intended price (fees: FVF 13.5%+$0.40, promoted per-listing)")
     w2 = max(len(p[0]) for p in profit)
-    print(f"{'LISTING':<{w2}}  {'PRICE':>7}  {'LANDED':>7}  {'NET':>7}  MARGIN")
-    for lbl, price, landed, net, marg in profit:
-        print(f"{lbl:<{w2}}  {price:>7}  {landed:>7}  {net:>7}  {marg}%")
+    print(f"{'LISTING':<{w2}}  {'PRICE':>7}  {'LANDED':>7}  {'PROMO':>5}  {'NET':>7}  MARGIN")
+    for lbl, price, landed, net, marg, promo in profit:
+        print(f"{lbl:<{w2}}  {price:>7}  {landed:>7}  {promo:>4}%  {net:>7}  {marg}%")
 
     print(f"\n{'DRIFT: ' + str(drift) + ' issue(s).' if drift else 'IN SYNC. No drift.'}")
     sys.exit(1 if drift else 0)
