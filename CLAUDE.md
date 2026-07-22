@@ -310,4 +310,11 @@ AliExpress **US-warehouse** stock to eBay? Ran wide->narrow research (sea scoote
     the GROUP imageUrls drive thumbnail+main gallery, so editing group is safe + DOES improve the
     thumbnail without making the color swatches identical. All-EPS (no 25014 mix). Same ItemID
     158091394019 (Promoted intact), image-only → no re-index, verify.py IN SYNC.
-  - STILL PARKED: Beach 6 imgs (already decent; lowest priority; do after Aug-4 read).
+  - PHOTO GAPS — Beach REVIEWED 2026-07-23, verdict NO GAP → PARKED. Already best-covered
+    listing: 6 imgs = composed hero (3 pieces + "3 LAYERS EVERYTHING STAYS DRY" + 12L badge) +
+    workflow infographic (SHORE→SWIM→ON YOU 3-step) + fits + 3 raw product shots. Only
+    non-redundant add = a Stay-Dry Guarantee value banner, but that message already lives in the
+    hero + description depth-pass → marginal. Not worth a live republish on a ~0-traffic listing
+    (rehab velocity). Revisit only if Aug-4 read shows Beach getting traffic but not converting.
+  - PHOTO-GAP PASS COMPLETE (Mask + Kids live 2026-07-23, Beach parked). No further image work
+    till Aug-4 conversion read.
