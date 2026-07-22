@@ -132,14 +132,17 @@ tax, and summed per-item $1.99 ship). Verified via checkout-confirm method. Real
   cart >$10 free ship) · Snorkel Care **$10.64** (2.28+2.42+3.95 + ~1.99 ship, cart $8.07 <$10).
 
 ## Pricing (FVF 13.5% + $0.40; promoted rate PER-LISTING) — "ideal" set 2026-07-17
-PROMOTED RATES NOT UNIFORM (owner-set 2026-07-23, elevated early to buy visibility while
-ranking builds; dial back once traffic comes). Encoded per-listing in listings.json
-`promotedPct` (default 4% when absent); verify.py reads it + prints a PROMO% column + TRUE net:
-Pro Dive **4%** · Beach v3 **4%** · Family **7%** · Snorkel Care **10%** · Kids **10%**.
-True net/sale @ these rates (verify.py 2026-07-23): Pro Complete $57.99 → **$11.79** (20.3%) ·
-Pro Mask-Only $39.99 → **$8.78** (22%) · Family $64.99 → **$15.51** (23.9%) · Snorkel Care
-$23.95 → **$7.28** (30.4%) · Kids $19.99 → **$7.53** (37.7%) · Beach $27.99 → **$9.77** (34.9%).
-All still profitable at elevated rates (Pro Dive tightest but it's already at 4%).
+PROMOTED = uniform **12%** across all 5 listings (owner-set 2026-07-23, elevated to buy
+visibility while ranking builds; DIAL BACK once traffic comes — revisit at Aug-4 read).
+PLS Standard is pay-per-SALE → higher % costs nothing until a sale lands, only trims net
+per sale. Encoded per-listing in listings.json `promotedPct` (default 4% when absent);
+verify.py reads it + prints a PROMO% column + TRUE net. NOTE: Pro Dive is ONE listing/
+ItemID with 2 tiers (Complete + Mask) → ONE promoted rate covers both; Pro Mask is the
+margin floor. True net/sale @ 12% (verify.py 2026-07-23): Pro Complete $57.99 → **$7.15**
+(12.3%) · Pro Mask $39.99 → **$5.58** (14%) · Family $64.99 → **$12.26** (18.9%) · Snorkel
+Care $23.95 → **$6.80** (28.4%) · Kids $19.99 → **$7.13** (35.7%) · Beach $27.99 → **$7.53**
+(26.9%). All profitable; Pro Mask thinnest. Prior 2026-07-23 non-uniform set (Pro/Beach 4,
+Family 7, Care/Kids 10) superseded same day by uniform 12%.
 Reprice DONE + LIVE (GET-verified) 2026-07-17 via `reprice_apply.py --commit`: Mask-Only 4
 offers → $39.99, Snorkel Care offer 208951241011 → $23.95. Kids + Pro Complete unchanged.
 
