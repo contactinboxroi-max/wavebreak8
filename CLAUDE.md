@@ -302,5 +302,12 @@ AliExpress **US-warehouse** stock to eBay? Ran wide->narrow research (sea scoote
     GoPro mount ONLY — no antifog/mesh, those are Complete-tier) onto v01-v04 → 4→6 imgs. Same
     ItemID 157159947957 (group image edit + republish → Promoted intact), image-only so NO
     re-index (safe pre-Aug-4), separate Package Option set so Complete 8-img gallery untouched.
-    verify.py still IN SYNC (no price change). STILL PARKED: Beach 6 imgs, Kids 1/color (lower
-    leverage — ~0 traffic; do after Aug-4 conversion read shows what surfaces).
+    verify.py still IN SYNC (no price change).
+  - PHOTO GAPS — Kids Snorkel DONE + LIVE 2026-07-23 (`compose_kids_images.py` +
+    `kids_images_apply.py --commit`, owner-run). Prepended composed hero (2x2 color grid) +
+    value onto the GROUP gallery → 6→8 imgs; hero is now the search thumbnail. KEY: listing is
+    aspectsImageVariesBy=Color — per-color picker swatches come from per-SKU imageUrls (untouched);
+    the GROUP imageUrls drive thumbnail+main gallery, so editing group is safe + DOES improve the
+    thumbnail without making the color swatches identical. All-EPS (no 25014 mix). Same ItemID
+    158091394019 (Promoted intact), image-only → no re-index, verify.py IN SYNC.
+  - STILL PARKED: Beach 6 imgs (already decent; lowest priority; do after Aug-4 read).
