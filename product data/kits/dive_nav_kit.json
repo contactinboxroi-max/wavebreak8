@@ -1,0 +1,73 @@
+{
+  "_note": "Dive Navigation Kit — SOURCED 2026-07-21, DRAFT / NOT YET LIVE / NOT YET BUILT. Curated bundle: wrist dive compass + wrist writing slate (pencil incl.) + coil gear lanyard. New need-segment (underwater navigation + note-taking + gear retention), zero overlap with mask/snorkel/beach listings, upsell to snorkel + Pro Dive buyers. Differentiate via composed wavebreak8 hero/value images (nobody lists this as one nav SKU). Landed = LIVE Choice sale prices (ILS grid /3.7) + ~7.5% import tax + Choice free-ship (cart >$10). NOT a to-the-cent checkout-confirm yet (owner cart dirty; needs clean cart for true order-review read).",
+  "key": "dive-nav-kit",
+  "sku": "KIT-dive-nav-kit",
+  "categoryId": "TBD — resolve via Browse API before build. Candidate: 1300 'Other Scuba & Snorkeling' (single-SKU OK, no multi-var). Prefer a compass/instrument leaf if one exists; verify live-listing modal leaf like Beach 87089 was resolved.",
+  "status": "DRAFT 2026-07-21 — awaiting owner approval to build. Not sourced to cart, not staged, not live.",
+  "plannedPrice": "29.99",
+  "shipRule": "3 Choice items subtotal ~$11.68 (>$10) -> free Choice ship, ONE cart. Under $10 would pay ~$1.99; comfortably over.",
+  "landedTotalEst": 12.56,
+  "score": {"price": 29.99, "landed": 12.56, "feePct": 0.1955, "profit": 11.17, "margin": 0.372, "verdict": "GREEN", "flags": []},
+  "priceLadder": {"29.99": {"profit": 11.17, "margin": 0.372}, "27.99": {"profit": 9.56, "margin": 0.341}},
+  "components": [
+    {
+      "name": "Wrist dive compass (adjustable strap, side-read bearing)",
+      "supplierItem": "TBD — capture at cart-build",
+      "supplierUrl": "https://www.aliexpress.com/w/wholesale-scuba-diving-compass-wrist.html?SortType=total_tranpro_desc",
+      "isChoice": true,
+      "trust": "462 sold, 4.8 star, Choice",
+      "priceIls": 13.86,
+      "priceUsd": 3.75,
+      "note": "Live sale price ₪13.86. Alt sturdier super-dial compass ₪32.77 ($8.86) if returns/quality push; even then kit stays GREEN."
+    },
+    {
+      "name": "Wrist writing slate + attached pencil",
+      "supplierItem": "TBD — capture at cart-build",
+      "supplierUrl": "https://www.aliexpress.com/w/wholesale-scuba-diving-writing-slate.html?SortType=total_tranpro_desc",
+      "isChoice": true,
+      "trust": "1,000+ sold, 4.5 star, Choice",
+      "priceIls": 19.64,
+      "priceUsd": 5.31,
+      "note": "Live sale price ₪19.64. Pencil included -> covers the 3rd 'pencil' component, no separate SKU needed."
+    },
+    {
+      "name": "Coil gear lanyard (clip both ends, spring coil)",
+      "supplierItem": "TBD — capture at cart-build",
+      "supplierUrl": "https://www.aliexpress.com/w/wholesale-scuba-diving-retractable-lanyard-clip.html?SortType=total_tranpro_desc",
+      "isChoice": true,
+      "trust": "900+ sold, 4.9 star, Choice",
+      "priceIls": 9.7,
+      "priceUsd": 2.62,
+      "note": "Live sale price ₪9.7 (orange coil). Secures compass+slate to BCD D-ring. Cheaper bolt-snap ₪4.8 alt if coil out of stock."
+    }
+  ],
+  "listingCopy": {
+    "title": "Scuba Diving Navigation Kit Wrist Compass + Slate + Pencil + Coil Gear Lanyard",
+    "titleLen": 78,
+    "guaranteeBrand": "Clear-View Guarantee",
+    "descriptionBullets": [
+      "3-PIECE DIVE NAV KIT: wrist compass + underwater writing slate w/ pencil + coil gear lanyard. Everything you need to navigate, note, and secure — in one bundle.",
+      "NAVIGATE: side-read wrist compass with rotating bezel to lock a heading and find your way back to the boat or shore.",
+      "LOG IT: waterproof writing slate + attached pencil — record depth, air, times, or sketch a site map. Wipes clean, reuse every dive.",
+      "SECURE IT: spring coil lanyard clips compass + slate to your BCD D-ring so nothing floats off or drops to the seabed.",
+      "CLEAR-VIEW GUARANTEE: not satisfied in 30 days? Full refund — we even cover return shipping. Zero risk.",
+      "Fast, tracked shipping. Ships from our supply partner. wavebreak8 — snorkel & dive gear that works."
+    ]
+  },
+  "buildPlan": {
+    "variationStructure": "Single-SKU v1 (one compass color + one slate + coil lanyard) — cleanest cold-start, slow-velocity rule. v2 idea: variation on compass style (wrist vs console) or slate size once proven.",
+    "category": "RESOLVE categoryId via Browse API (live-listing modal leaf) before staging — do NOT guess. Single-SKU so 1300 is a safe fallback (no multi-var 25005 risk).",
+    "images": "Compose hero + value PNG (compose_kit_images.py style): 3 items laid out, 'Dive Navigation Kit', value bullets (navigate / log / secure). EPS-upload ALL images incl raw component photos (single-SKU still rejects self-hosted+EPS mix -> error 25014, confirmed on Beach).",
+    "files": "After build: add block to fulfillment.json (supplier URLs + picked variants + per-component landed) + entry to listings.json (itemId/offerId/landed/price). Capture real supplierItem IDs at cart-build.",
+    "publish": "Owner publishes (slow-velocity rule) + enrolls new ItemID in Promoted Listings General campaign @ 4% (token lacks sell.marketing).",
+    "openSteps": [
+      "1. Owner approves this draft.",
+      "2. Confirm to-the-cent landed via clean Choice cart (compass+slate+lanyard, read order-review total incl import charge, STOP before pay).",
+      "3. Resolve eBay categoryId.",
+      "4. Compose + EPS-upload images.",
+      "5. Build apply script (dive_nav_kit_apply.py, dry-run/--stage/--publish pattern like beach_dry_kit_apply.py).",
+      "6. Stage -> GET-verify -> owner publishes -> owner enrolls Promoted 4%.",
+      "7. Update fulfillment.json + listings.json + CLAUDE.md Live listings."
+    ]
+  }
+}
