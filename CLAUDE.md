@@ -16,6 +16,8 @@ AliExpress (Choice items preferred for free ship). Strategy: differentiate via
 **bundle kits**, not single items.
 
 ## CRITICAL rules
+- **NO em dashes.** Never use em dashes in ANY output: chat, drafts, listings, buyer
+  replies, code comments, commits. Use periods, commas, or parentheses instead.
 - **Rehabilitated eBay account → keep listing velocity SLOW.** Do NOT bulk-publish,
   automate product selection, or mass-revise. One listing at a time, deliberate.
 - **Owner performs all irreversible actions**: publishing/republishing live listings,
@@ -324,6 +326,22 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
   Owner runs --commit (auto classifier blocks live publish).
 
 ## Open tasks
+- ACCOUNT TRUST / STORE SETUP (surfaced 2026-07-24, GetUser/GetStore/GetFeedback):
+  - Feedback = 23 score, **85.7% positive** (12mo: 17 pos / 0 neu / 2 neg). Both negs are
+    seller-fault (NOT removable, no profanity/extortion grounds): (1) "Never got it" 2026-04-27,
+    buyer steve095, INR on #157159947957 $34.99 (ages out ~2027-04); (2) "Order cancelled by
+    seller" 2026-01-16, buyer idopalmon, legacy neck fan #156815585795 (ages out ~2027-01).
+    Public replies POSTED to both 2026-07-24 (owner, via fdbk profile Received-as-seller).
+    Recovery = prevent repeat (INR: China-ship w/ tracking + long delivery estimate; cancel:
+    verify supplier stock, no oversell) + dilute (~26 more positives → 95%) + age-out.
+  - **NO eBay Store subscription** (GetStore: "User must have a store subscription"). Lever:
+    Basic Store (~$5-8/mo annual) lowers FVF + free-listing quota + Promoted discount. Do FVF
+    math as SKU count grows.
+  - Promotions Manager NOT checked — Marketing API blocked (no sell.marketing scope), owner
+    must inspect Seller Hub manually. Empty = free cross-sell/AOV lever (chain dive→nav kit etc).
+  - Listing video: none on any listing. $0 conversion add, whenever.
+  - Sales tally (sales_report.py, 90d): only real converter = Pro Dive **Mask tier** (2 units,
+    OLD not recent). No open/unshipped orders (last 30d = 1 legacy full-face mask, Completed).
 - Kids snorkel set: DONE — LIVE as ItemID 158091394019 (see Live listings). Priced $19.99.
 - Reprice: DONE + LIVE 2026-07-17. Mask-Only $41.99→$39.99, Snorkel Care $27.95→$23.95
   (`reprice_apply.py`), Pro Complete $59.99→$57.99 + title/desc sharpen (`pro_complete_repricesharpen.py`). All GET-verified, verify.py IN SYNC.
