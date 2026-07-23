@@ -361,7 +361,9 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
     w/ persistent lower-third (cyan "wavebreak8" + rotating true-to-product captions), 2.2s outro.
     Output `kit images/pro_dive_branded.mp4` (1280x720, ~25.8s, 12.6MB, H.264/yuv420p). Source
     `prodive_supplier.mp4` + all mp4 outputs gitignored (`kit images/*.mp4`). IP/VeRO risk of using
-    supplier footage ACCEPTED by owner. Upload to Pro Dive listing = owner-run (live listing change).
+    supplier footage ACCEPTED by owner. UPLOADED to Pro Dive listing 157159947957 by owner 2026-07-24
+    (owner-run live change; Claude got the revise page open, auto classifier blocks the click). eBay
+    moderates the video async (minutes-hours) before it renders on the live listing.
   - Sales tally (sales_report.py, 90d): only real converter = Pro Dive **Mask tier** (2 units,
     OLD not recent). No open/unshipped orders (last 30d = 1 legacy full-face mask, Completed).
 - Kids snorkel set: DONE — LIVE as ItemID 158091394019 (see Live listings). Priced $19.99.
