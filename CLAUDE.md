@@ -375,7 +375,8 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
     top-left "JUNHAIINS" supplier watermark → `_panel(crop_top=0.13)` crops it off cleanly (kids
     clean). Slides: Blue|Blue, Yellow|Yellow, Black|Red, White|Green. Output `kit images/family_
     branded.mp4` (1280x720, ~11.4s, 1.5MB) APPROVED by owner 2026-07-24. Build: `python compose_video.py
-    split`. Upload to Family listing 158092139802 = owner-run (live change; auto classifier blocks click).
+    split`. UPLOADED to Family listing 158092139802 by owner 2026-07-24, CONFIRMED live on gallery
+    (video tile + split-slide main image render; verify.py IN SYNC).
     Rejected iterations: adult-only reuse (undersold 2-pack), hybrid adult-footage+kids-Ken-Burns
     (`build_hybrid`, family job w/ kids_imgs; owner wanted BOTH sides cycling color instead).
     REMAINING listings still need video (owner-run per rehab velocity): Kids 158091394019, Snorkel
