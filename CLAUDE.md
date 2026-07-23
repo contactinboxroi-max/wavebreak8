@@ -337,8 +337,14 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
   - **NO eBay Store subscription** (GetStore: "User must have a store subscription"). Lever:
     Basic Store (~$5-8/mo annual) lowers FVF + free-listing quota + Promoted discount. Do FVF
     math as SKU count grows.
-  - Promotions Manager NOT checked — Marketing API blocked (no sell.marketing scope), owner
-    must inspect Seller Hub manually. Empty = free cross-sell/AOV lever (chain dive→nav kit etc).
+  - Promotions Manager CHECKED via browser 2026-07-24 (Seller Hub > Marketing > Discounts,
+    /sh/mktv2/promotionmanager/dashboard) — accessible, NOT store-gated. Effectively empty:
+    only 2 stale Volume-pricing promos on LEGACY items (Full Face Snorkel Mask #157159947957
+    old-title + Waterproof Keychain), both $0 sales / 0 qty / 0 orders, cover NONE of the 6 live
+    bundles. Cross-sell/AOV lever UNUSED: no order-size discount, no coupon, no markdown across
+    live catalog. TODO: set up General order discount + bundle cross-sell (chain dive→nav kit,
+    Pro Dive→Care). Owner-run publish; Claude can draft config. (Marketing API still API-blocked,
+    no sell.marketing scope — this was browser-verified, not API.)
   - Listing video: none on any listing. $0 conversion add, whenever.
   - Sales tally (sales_report.py, 90d): only real converter = Pro Dive **Mask tier** (2 units,
     OLD not recent). No open/unshipped orders (last 30d = 1 legacy full-face mask, Completed).
