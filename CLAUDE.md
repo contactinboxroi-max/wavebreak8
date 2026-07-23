@@ -107,6 +107,29 @@ AliExpress (Choice items preferred for free ship). Strategy: differentiate via
   3256811467458989 (Black) + card pouch 3256811824788746 (Pink; .com ID 1005012011103498
   resolves to this US ID). Subtotal >$10 → free ship.
 
+### Dive Navigation Kit — ItemID 158112804122 — $34.99 (LIVE 2026-07-23)
+- Single-SKU 3-piece bundle. SKU `KIT-dive-nav-kit`, offer 214653726011. Category **1300**.
+  Luminous wrist compass + underwater writing slate w/ pencil + quick-release coil gear
+  lanyard = navigate / log / secure. New need-segment (underwater nav + note-taking + gear
+  retention), zero overlap w/ mask/snorkel/beach → upsell to snorkel + Pro Dive buyers.
+- Landed **$19.80** = REAL US-ship PDP prices (compass $10.19 + slate $3.96 + lanyard $4.28
+  = $18.43, free Choice ship cart >$10) + ~7.5% US buyer-state sales tax. GOTCHA: earlier
+  ILS-grid /3.7 estimate ($17.80) was WRONG — owner caught AliExpress ship-to still set to
+  IL; reconfirmed under US ship-to (prices HIGHER than ILS/3.7). Net @ 12% promoted = **$5.87
+  (16.8%)** — THINNEST margin in store. Owner listed at $34.99 for now; premium compass held
+  for quality/return-protection on rehab acct — supplier hunt found no better Choice dive
+  compass (only cheaper was $8.56 @ 4.0★, worse than locked $10.19 @ 4.4★). Reprice/repackage
+  candidate if Aug-4 read shows traffic but no conversion.
+- 5-image gallery ALL EPS (single-SKU rejects self-hosted+EPS mix, 25014): hero (3-item row +
+  NAVIGATE-LOG-SECURE band) + value banner + 3 raw component photos. `compose_dive_nav_images.py`
+  (local PNG) + `dive_nav_kit_apply.py` (dry-run/--stage/--commit; owner ran --commit — auto
+  classifier blocks live publish).
+- Reorder: ALL 3 as ONE Choice cart — compass 3256807881346615 (single Wristband Compass
+  variant; .com 1005008067661367) + slate 3256805913911437 (pick '1 Page' w/ pencil; .com
+  1005006100226189) + lanyard 1005010426720784. Subtotal >$10 → free ship.
+- v2 idea: variation on compass style (wrist vs console) or slate size once proven.
+- PROMOTED: REMIND owner to enroll ItemID 158112804122 in Promoted General @ 12%.
+
 ## Fulfillment / reorder (when a buyer purchases)
 - **`fulfillment.json`** (project root) = single source of truth. Maps eBay ItemID →
   tiers → components → AliExpress supplier URL + cost + which color variant to pick.
