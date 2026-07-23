@@ -338,13 +338,22 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
     Basic Store (~$5-8/mo annual) lowers FVF + free-listing quota + Promoted discount. Do FVF
     math as SKU count grows.
   - Promotions Manager CHECKED via browser 2026-07-24 (Seller Hub > Marketing > Discounts,
-    /sh/mktv2/promotionmanager/dashboard) — accessible, NOT store-gated. Effectively empty:
-    only 2 stale Volume-pricing promos on LEGACY items (Full Face Snorkel Mask #157159947957
-    old-title + Waterproof Keychain), both $0 sales / 0 qty / 0 orders, cover NONE of the 6 live
-    bundles. Cross-sell/AOV lever UNUSED: no order-size discount, no coupon, no markdown across
-    live catalog. TODO: set up General order discount + bundle cross-sell (chain dive→nav kit,
-    Pro Dive→Care). Owner-run publish; Claude can draft config. (Marketing API still API-blocked,
-    no sell.marketing scope — this was browser-verified, not API.)
+    /sh/mktv2/promotionmanager/dashboard). Dashboard VIEWABLE without a store, but CREATING
+    Order-discount + Buy-X-Get-Y promos is **STORE-GATED** (clicking Create > Order discount
+    redirects to /sub/subscriptions "Review Store plans"). Only **Volume pricing** is free
+    (no store) = why the 2 existing legacy promos are both Volume-pricing: Full Face Snorkel
+    Mask #157159947957 old-title + Waterproof Keychain, both $0 / 0 qty / 0 orders, cover NONE
+    of the 6 live bundles. Cross-sell/AOV lever UNUSED and BLOCKED without a store sub.
+  - PROMOTION PLAN DRAFTED + PARKED 2026-07-24 (store-gated, not worth a monthly fee at
+    ~$32 sales/90d + near-zero traffic). Re-evaluate AFTER Aug-4 read; subscribe (Starter
+    $4.95/mo-1yr or Basic $21.95) only when proven traffic + multi-item browsing OR listing
+    count makes FVF savings alone cover the fee. Ready-to-publish configs when store active:
+    (a) Order discount, tiered, all listings: $40+ =5%, $70+ =8%, $100+ =10%. Combine OFF.
+    (b) Buy-X-Get-Y "Complete Your Dive Setup": buy Pro Dive #157159947957 -> Dive Nav
+        #158112804122 12% off. Combine OFF. (worst pair Mask+Nav nets ~$7.25/2-item order.)
+    (c) Buy-X-Get-Y "Care For Your Gear": buy Pro Dive -> Snorkel Care #158086617150 15% off.
+    Store tiers: Starter $4.95(1yr)/$7.95 · Basic $21.95/$27.95 · Premium $59.95 · Anchor
+    $299.95 · Enterprise $2999.95. (Marketing API also API-blocked, no sell.marketing scope.)
   - Listing video: none on any listing. $0 conversion add, whenever.
   - Sales tally (sales_report.py, 90d): only real converter = Pro Dive **Mask tier** (2 units,
     OLD not recent). No open/unshipped orders (last 30d = 1 legacy full-face mask, Completed).
