@@ -286,6 +286,43 @@ traveler wanting one done-for-you kit NOW).
 - Rehab note: self-fulfill w/ fast tracking IMPROVES account metrics (good), but keep batch small
   (capital exposed if suspended).
 
+### Diversification — counter-seasonal new listings (SPEC'D 2026-07-23)
+Snorkel/dive/beach = summer-only. Beat seasonality + feed Path-3 pipeline w/ year-round /
+counter-seasonal bundles reusing same supplier base + bundle skill. Ranked: (1) CRUISE
+essentials kit — Caribbean cruise peaks Nov-Mar = fills summer trough, spec'd below; (2) Indoor
+pool swim kit (goggles+cap+earplugs+training) — indoor pools year-round, flat demand; (3) Dry-bag
+→ 4-season (repackage Beach as Kayak/Fishing/Ski Dry Kit); (4) Q4 gift-boxed dive sets (Nov-Dec
+gifting spike); (5) Travel organizers (year-round, biggest TAM). Build as China-dropship first ($0),
+let data pick Path-3 winner.
+
+#### Cruise Essentials Kit — SOURCED + PARKED 2026-07-23
+Concept "Cruise Essentials Kit — Shore Days + Cabin Hacks". Single-SKU bundle. Positioning =
+cruise-cabin + shore essentials (NOT dry-focused — avoids cannibalizing Beach v3). Target = cruise
+passenger, counter-seasonal (winter Caribbean). Category = Travel/Luggage-Accessory (NOT scuba) —
+TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
+- Components sourced LIVE on AliExpress.us (US ship-to, USD — owner had ship-to on IL, switched to
+  US mid-session; SAME Dive-Nav trap, always verify US context). Real prices (SuperDeals flicker,
+  reconfirm at build):
+  1. Floating airbag phone pouch (black) — item 3256806677515929 — $2.15, 4.9★/2151, Choice
+  2. Magnetic cruise hooks 3pc — item 3256806726433255 — $3.04, 4.8★/1713, Choice (title literally
+     "...Magnetic Hooks Cruis[e]...")
+  3. RFID waterproof passport holder — item 3256806984730755 — $2.40, 4.9★/321, Choice — GOTCHA:
+     only 4 in stock, find higher-stock alt at build
+  4. Cruise lanyard w/ waterproof holder — $2.18, 4.9★/281, Choice (item ID not locked — bundle-
+     redirect churn; grab at build)
+  5. Black retractable badge reel — $1.59, 4.9★/10k+, Choice (item ID not locked; grab at build)
+- Landed: subtotal $11.36 → >$10 Choice free ship (PDP-confirmed $10 threshold, $1.36 buffer only)
+  + ~7.5% US tax = **~$12.21 landed**. Price $29.99 → net @12% promoted **$9.73 (32.4%)**, @4%
+  mature **$12.13 (40.5%)**. Beats store avg, clears Path-3 ≥25% cushion.
+- Cart-tax test NOT completed cleanly: owner's pre-existing cart items + mini-cart/region display
+  flux made checkout tax unreadable. Exact tax deferred to reorder/build (clear cart first for
+  clean read). 3 items (pouch/magnetic/RFID) left in owner's AliExpress cart from the test — not
+  purchased.
+- NEXT if greenlit: lock lanyard+badge IDs + higher-stock RFID alt → build cruise_kit.json +
+  cruise_kit_apply.py (mirror dive_nav_kit_apply.py: dry-run/--stage/--commit) + compose_cruise_
+  images.py (hero + value banner, all-EPS to dodge 25014) + fulfillment.json block + reorder folder.
+  Owner runs --commit (auto classifier blocks live publish).
+
 ## Open tasks
 - Kids snorkel set: DONE — LIVE as ItemID 158091394019 (see Live listings). Priced $19.99.
 - Reprice: DONE + LIVE 2026-07-17. Mask-Only $41.99→$39.99, Snorkel Care $27.95→$23.95
