@@ -117,13 +117,100 @@ def build(slides, out_path):
     writer.close()
 
 
+# ---------------------------------------------------------------------------
+# Supplier-clip composite: branded intro -> supplier footage w/ persistent
+# lower-third -> CTA outro. Landscape, matches source dims. Own-brand overlay
+# on licensed-risk supplier footage (owner accepted the IP risk).
+# ---------------------------------------------------------------------------
+LAND_W, LAND_H = 1280, 720
+SUP_TRIM = 22.0          # seconds of supplier footage to keep
+INTRO_SEC = 1.6
+OUTRO_SEC = 2.2
+BRAND = "wavebreak8"
+INTRO_TITLE = "PRO DIVE KIT"
+CAPTIONS = [             # rotating lower-third, MUST be true to product
+    "Anti-Fog Tempered Glass",
+    "GoPro Mount Included",
+    "Dry-Top Snorkel Set",
+    "Clear-View Guarantee",
+]
+CAP_EVERY = 5.0          # seconds each caption shows
+
+
+def card_landscape(lines, sizes, bg=(14, 32, 48)):
+    im = Image.new("RGB", (LAND_W, LAND_H), bg)
+    d = ImageDraw.Draw(im)
+    fonts = [load_font(s) for s in sizes]
+    h = sum((d.textbbox((0, 0), l, font=f)[3] + 40) for l, f in zip(lines, fonts))
+    y = (LAND_H - h) // 2
+    for l, f in zip(lines, fonts):
+        bb = d.textbbox((0, 0), l, font=f)
+        d.text(((LAND_W - (bb[2] - bb[0])) // 2, y), l, font=f, fill=(255, 255, 255))
+        y += (bb[3] - bb[1]) + 40
+    return np.asarray(im)
+
+
+def overlay_lower_third(frame_arr, caption):
+    im = Image.fromarray(frame_arr).convert("RGB")
+    if im.size != (LAND_W, LAND_H):
+        im = im.resize((LAND_W, LAND_H), Image.LANCZOS)
+    band = Image.new("RGBA", (LAND_W, 96), (10, 24, 38, 200))
+    im = im.convert("RGBA")
+    im.alpha_composite(band, (0, LAND_H - 96))
+    d = ImageDraw.Draw(im)
+    fb = load_font(40)
+    fc = load_font(34, bold=False)
+    d.text((28, LAND_H - 74), BRAND, font=fb, fill=(94, 214, 255, 255))
+    cb = d.textbbox((0, 0), caption, font=fc)
+    d.text((LAND_W - (cb[2] - cb[0]) - 28, LAND_H - 70), caption,
+           font=fc, fill=(255, 255, 255, 255))
+    return np.asarray(im.convert("RGB"))
+
+
+def build_supplier(src, out_path):
+    reader = imageio.get_reader(src)
+    meta = reader.get_meta_data()
+    fps = int(round(meta.get("fps", 25)))
+    writer = imageio.get_writer(out_path, fps=fps, codec="libx264",
+                                quality=8, macro_block_size=8,
+                                ffmpeg_params=["-pix_fmt", "yuv420p"])
+    # intro
+    intro = card_landscape([BRAND, INTRO_TITLE], [64, 88])
+    for _ in range(int(INTRO_SEC * fps)):
+        writer.append_data(intro)
+    # supplier footage w/ rotating lower-third
+    max_frames = int(SUP_TRIM * fps)
+    for i, fr in enumerate(reader):
+        if i >= max_frames:
+            break
+        cap = CAPTIONS[int((i / fps) // CAP_EVERY) % len(CAPTIONS)]
+        writer.append_data(overlay_lower_third(fr, cap))
+    reader.close()
+    # outro
+    outro = card_landscape(["Clear-View Guarantee",
+                            "Free Tracked Shipping"], [70, 54])
+    for _ in range(int(OUTRO_SEC * fps)):
+        writer.append_data(outro)
+    writer.close()
+
+
 def main():
-    out = os.path.join(IMGDIR, "pro_dive_video.mp4")
-    build(PRO_DIVE, out)
-    sz = os.path.getsize(out) / 1e6
-    dur = (len(PRO_DIVE) + 1) * HOLD - len(PRO_DIVE) * XFADE
-    print(f"WROTE {out}")
-    print(f"  {SIZE}x{SIZE}  ~{dur:.1f}s  {sz:.1f} MB  H.264/yuv420p")
+    mode = sys.argv[1] if len(sys.argv) > 1 else "slideshow"
+    if mode == "supplier":
+        src = os.path.join(IMGDIR, "prodive_supplier.mp4")
+        out = os.path.join(IMGDIR, "pro_dive_branded.mp4")
+        build_supplier(src, out)
+        dur = INTRO_SEC + SUP_TRIM + OUTRO_SEC
+        print(f"WROTE {out}")
+        print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
+              f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
+    else:
+        out = os.path.join(IMGDIR, "pro_dive_video.mp4")
+        build(PRO_DIVE, out)
+        dur = (len(PRO_DIVE) + 1) * HOLD - len(PRO_DIVE) * XFADE
+        print(f"WROTE {out}")
+        print(f"  {SIZE}x{SIZE}  ~{dur:.1f}s  "
+              f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
 
 
 if __name__ == "__main__":

@@ -354,7 +354,14 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
     (c) Buy-X-Get-Y "Care For Your Gear": buy Pro Dive -> Snorkel Care #158086617150 15% off.
     Store tiers: Starter $4.95(1yr)/$7.95 · Basic $21.95/$27.95 · Premium $59.95 · Anchor
     $299.95 · Enterprise $2999.95. (Marketing API also API-blocked, no sell.marketing scope.)
-  - Listing video: none on any listing. $0 conversion add, whenever.
+  - Listing video: `compose_video.py` built (two modes). Slideshow mode (own-asset Ken Burns +
+    crossfade + CTA, copyright-safe) rejected by owner as looking wrong. Supplier-composite mode
+    (`python compose_video.py supplier`) is the accepted deliverable: wraps AliExpress supplier
+    footage (item 3256804453967780) with wavebreak8 branding = 1.6s intro card, 22s supplier clip
+    w/ persistent lower-third (cyan "wavebreak8" + rotating true-to-product captions), 2.2s outro.
+    Output `kit images/pro_dive_branded.mp4` (1280x720, ~25.8s, 12.6MB, H.264/yuv420p). Source
+    `prodive_supplier.mp4` + all mp4 outputs gitignored (`kit images/*.mp4`). IP/VeRO risk of using
+    supplier footage ACCEPTED by owner. Upload to Pro Dive listing = owner-run (live listing change).
   - Sales tally (sales_report.py, 90d): only real converter = Pro Dive **Mask tier** (2 units,
     OLD not recent). No open/unshipped orders (last 30d = 1 legacy full-face mask, Completed).
 - Kids snorkel set: DONE — LIVE as ItemID 158091394019 (see Live listings). Priced $19.99.
