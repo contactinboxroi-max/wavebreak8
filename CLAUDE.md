@@ -363,7 +363,24 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
     `prodive_supplier.mp4` + all mp4 outputs gitignored (`kit images/*.mp4`). IP/VeRO risk of using
     supplier footage ACCEPTED by owner. UPLOADED to Pro Dive listing 157159947957 by owner 2026-07-24
     (owner-run live change; Claude got the revise page open, auto classifier blocks the click). eBay
-    moderates the video async (minutes-hours) before it renders on the live listing.
+    moderates the video async (minutes-hours) before it renders on the live listing. CONFIRMED live
+    on the listing gallery 2026-07-24 (video tile w/ play icon renders; verify.py still IN SYNC).
+  - Listing video ALL-LISTINGS pass (owner wants video on every listing): `compose_video.py` now has
+    a per-listing SUPPLIER_JOBS registry + 3 build modes. `split` mode = side-by-side color slideshow
+    (left adult set / right kids set, one color pair per slide, crossfade, brand intro + Clear-View
+    outro) built for FAMILY bundle. Kids supplier PDP (3256807148383180) has NO video, so per-color
+    stills sourced instead: adult swatches from AliExpress item 3256804453967780 (Black/White/Blue/
+    Yellow) + kids swatches from 3256807148383180 (L=Blue/YY=Yellow/R=Red/G=Green), full-res .jpg
+    downloaded to `kit images/_colorslides/` (gitignored `kit images/_*`). Adult swatches carry a
+    top-left "JUNHAIINS" supplier watermark → `_panel(crop_top=0.13)` crops it off cleanly (kids
+    clean). Slides: Blue|Blue, Yellow|Yellow, Black|Red, White|Green. Output `kit images/family_
+    branded.mp4` (1280x720, ~11.4s, 1.5MB) APPROVED by owner 2026-07-24. Build: `python compose_video.py
+    split`. Upload to Family listing 158092139802 = owner-run (live change; auto classifier blocks click).
+    Rejected iterations: adult-only reuse (undersold 2-pack), hybrid adult-footage+kids-Ken-Burns
+    (`build_hybrid`, family job w/ kids_imgs; owner wanted BOTH sides cycling color instead).
+    REMAINING listings still need video (owner-run per rehab velocity): Kids 158091394019, Snorkel
+    Care 158086617150, Beach 158106701694, Dive Nav 158112804122 — most have no supplier video, so
+    likely split/slideshow style from owned stills.
   - Sales tally (sales_report.py, 90d): only real converter = Pro Dive **Mask tier** (2 units,
     OLD not recent). No open/unshipped orders (last 30d = 1 legacy full-face mask, Completed).
 - Kids snorkel set: DONE — LIVE as ItemID 158091394019 (see Live listings). Priced $19.99.

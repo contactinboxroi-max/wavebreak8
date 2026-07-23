@@ -123,18 +123,54 @@ def build(slides, out_path):
 # on licensed-risk supplier footage (owner accepted the IP risk).
 # ---------------------------------------------------------------------------
 LAND_W, LAND_H = 1280, 720
-SUP_TRIM = 22.0          # seconds of supplier footage to keep
 INTRO_SEC = 1.6
 OUTRO_SEC = 2.2
 BRAND = "wavebreak8"
-INTRO_TITLE = "PRO DIVE KIT"
-CAPTIONS = [             # rotating lower-third, MUST be true to product
-    "Anti-Fog Tempered Glass",
-    "GoPro Mount Included",
-    "Dry-Top Snorkel Set",
-    "Clear-View Guarantee",
-]
 CAP_EVERY = 5.0          # seconds each caption shows
+
+# Per-listing supplier-composite jobs. Run: python compose_video.py supplier <key>
+# Captions MUST be true to what the footage actually shows (rehab/VeRO safety).
+# "src" is a file in IMGDIR (gitignored). Reuse allowed when the listing shares
+# the same supplier item (e.g. family reuses the Pro Dive adult-set footage).
+SUPPLIER_JOBS = {
+    "pro_dive": {
+        "src": "prodive_supplier.mp4",
+        "out": "pro_dive_branded.mp4",
+        "title": "PRO DIVE KIT",
+        "trim": 22.0,
+        "captions": [
+            "Anti-Fog Tempered Glass",
+            "GoPro Mount Included",
+            "Dry-Top Snorkel Set",
+            "Clear-View Guarantee",
+        ],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+    "family": {
+        # HYBRID: adult footage (Pro Dive supplier clip, item 3256804453967780)
+        # then a Ken-Burns kids segment over real kids product photos. The kids
+        # supplier PDP (3256807148383180) has NO video, so the kids half is shown
+        # with owned/composed stills, honestly representing the 2-set bundle.
+        "src": "prodive_supplier.mp4",
+        "out": "family_branded.mp4",
+        "title": "FAMILY SNORKEL SET",
+        "trim": 12.0,          # adult footage seconds (shorter, room for kids)
+        "captions": [          # over adult footage, adult-true
+            "Anti-Fog Tempered Glass",
+            "Dry-Top Snorkel",
+            "GoPro Mount Included",
+        ],
+        "kids_imgs": ["kids_hero.png", "kids_value.png"],
+        "kids_secs": 8.0,      # Ken-Burns kids stills
+        "kids_captions": [     # over kids stills, kids-true
+            "Kids Sizes Included",
+            "Anti-Fog Kids Mask",
+            "Dry-Top Kids Snorkel",
+            "4 Fun Colors",
+        ],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+}
 
 
 def card_landscape(lines, sizes, bg=(14, 32, 48)):
@@ -167,7 +203,155 @@ def overlay_lower_third(frame_arr, caption):
     return np.asarray(im.convert("RGB"))
 
 
-def build_supplier(src, out_path):
+# ---------------------------------------------------------------------------
+# Side-by-side color slideshow: left = adult set, right = kids set, one color
+# pair per slide, cycling. Own/supplier stills, no motion footage. For the
+# Family Bundle (adult set + kids set = the 2-pack selling point).
+# ---------------------------------------------------------------------------
+SPLIT_PAIRS = [          # (adult color, kids color) per slide
+    ("blue", "blue"),
+    ("yellow", "yellow"),
+    ("black", "red"),
+    ("white", "green"),
+]
+SPLIT_HOLD = 2.4         # seconds per slide
+SPLIT_XF = 0.4           # crossfade seconds
+HEADER_H = 74
+
+
+def _panel(canvas, img_path, label, x0, crop_top=0.0):
+    """Paste a square product image + label into the panel starting at x0 (width 640).
+    crop_top removes a top fraction first (adult swatches carry a top-left supplier
+    watermark that a ~13% top crop cleanly removes)."""
+    d = ImageDraw.Draw(canvas)
+    pw = 640
+    box = 470
+    im = Image.open(img_path).convert("RGB")
+    if crop_top:
+        w, h = im.size
+        im = im.crop((0, int(h * crop_top), w, h))
+    im = im.resize((box, box), Image.LANCZOS)
+    ix = x0 + (pw - box) // 2
+    iy = HEADER_H + (LAND_H - HEADER_H - box - 70) // 2
+    canvas.paste(im, (ix, iy))
+    f = load_font(38)
+    bb = d.textbbox((0, 0), label, font=f)
+    d.text((x0 + (pw - (bb[2] - bb[0])) // 2, iy + box + 16), label,
+           font=f, fill=(255, 255, 255))
+
+
+def split_frame(a_color, k_color):
+    im = Image.new("RGB", (LAND_W, LAND_H), (14, 32, 48))
+    d = ImageDraw.Draw(im)
+    # header band
+    d.rectangle([0, 0, LAND_W, HEADER_H], fill=(10, 24, 38))
+    fb = load_font(40)
+    d.text((28, 16), BRAND, font=fb, fill=(94, 214, 255))
+    ft = load_font(34)
+    t = "FAMILY SNORKEL SET"
+    tb = d.textbbox((0, 0), t, font=ft)
+    d.text((LAND_W - (tb[2] - tb[0]) - 28, 20), t, font=ft, fill=(255, 255, 255))
+    # panels
+    base = os.path.join(IMGDIR, "_colorslides")
+    _panel(im, os.path.join(base, f"adult_{a_color}.jpg"),
+           f"ADULT - {a_color.capitalize()}", 0, crop_top=0.13)
+    _panel(im, os.path.join(base, f"kids_{k_color}.jpg"),
+           f"KIDS - {k_color.capitalize()}", LAND_W // 2)
+    # center divider
+    d.line([(LAND_W // 2, HEADER_H + 10), (LAND_W // 2, LAND_H - 10)],
+           fill=(60, 90, 115), width=2)
+    return np.asarray(im)
+
+
+def build_split(out_path):
+    hold_n = int(SPLIT_HOLD * FPS)
+    xf_n = int(SPLIT_XF * FPS)
+    seqs = [[split_frame(a, k)] * hold_n for a, k in SPLIT_PAIRS]
+    intro = card_landscape([BRAND, "FAMILY SNORKEL SET"], [64, 88])
+    outro = card_landscape(["Clear-View Guarantee", "Free Tracked Shipping"], [70, 54])
+    all_seqs = [[intro] * int(INTRO_SEC * FPS)] + seqs + [[outro] * int(OUTRO_SEC * FPS)]
+    writer = imageio.get_writer(out_path, fps=FPS, codec="libx264",
+                                quality=8, macro_block_size=8,
+                                ffmpeg_params=["-pix_fmt", "yuv420p"])
+    prev_tail = None
+    for seq in all_seqs:
+        if prev_tail is not None:
+            for k in range(xf_n):
+                writer.append_data(blend(prev_tail, seq[k], k / xf_n))
+            body = seq[xf_n:]
+        else:
+            body = seq
+        for fr in body:
+            writer.append_data(fr)
+        prev_tail = seq[-1]
+    writer.close()
+    n = len(all_seqs)
+    dur = INTRO_SEC + len(SPLIT_PAIRS) * SPLIT_HOLD + OUTRO_SEC - (n - 1) * SPLIT_XF
+    return out_path, dur
+
+
+def kb_landscape(img_path, n, z0=1.0, z1=1.08):
+    """Yield n landscape frames: square img pillarboxed on dive-blue, slow zoom."""
+    base = Image.new("RGB", (LAND_W, LAND_H), (14, 32, 48))
+    im = Image.open(img_path).convert("RGB").resize((LAND_H, LAND_H), Image.LANCZOS)
+    base.paste(im, ((LAND_W - LAND_H) // 2, 0))
+    arr = np.asarray(base)
+    for i in range(n):
+        t = i / max(n - 1, 1)
+        z = z0 + (z1 - z0) * t
+        cw, ch = int(LAND_W / z), int(LAND_H / z)
+        ox, oy = (LAND_W - cw) // 2, (LAND_H - ch) // 2
+        crop = arr[oy:oy + ch, ox:ox + cw]
+        yield np.asarray(Image.fromarray(crop).resize((LAND_W, LAND_H), Image.LANCZOS))
+
+
+def build_hybrid(job):
+    """Adult supplier footage then a Ken-Burns kids-stills segment. For bundles
+    whose kids half has no supplier video (family)."""
+    src = os.path.join(IMGDIR, job["src"])
+    out_path = os.path.join(IMGDIR, job["out"])
+    reader = imageio.get_reader(src)
+    fps = int(round(reader.get_meta_data().get("fps", 25)))
+    writer = imageio.get_writer(out_path, fps=fps, codec="libx264",
+                                quality=8, macro_block_size=8,
+                                ffmpeg_params=["-pix_fmt", "yuv420p"])
+    # intro
+    intro = card_landscape([BRAND, job["title"]], [64, 88])
+    for _ in range(int(INTRO_SEC * fps)):
+        writer.append_data(intro)
+    # adult footage w/ rotating lower-third
+    caps = job["captions"]
+    max_frames = int(job["trim"] * fps)
+    for i, fr in enumerate(reader):
+        if i >= max_frames:
+            break
+        cap = caps[int((i / fps) // CAP_EVERY) % len(caps)]
+        writer.append_data(overlay_lower_third(fr, cap))
+    reader.close()
+    # kids Ken-Burns segment over composed stills
+    kcaps = job["kids_captions"]
+    imgs = job["kids_imgs"]
+    total = int(job["kids_secs"] * fps)
+    per = max(total // len(imgs), 1)
+    fi = 0
+    for name in imgs:
+        for fr in kb_landscape(os.path.join(IMGDIR, name), per):
+            cap = kcaps[int((fi / fps) // CAP_EVERY) % len(kcaps)]
+            writer.append_data(overlay_lower_third(fr, cap))
+            fi += 1
+    # outro
+    outro = card_landscape(job["outro"], [70, 54])
+    for _ in range(int(OUTRO_SEC * fps)):
+        writer.append_data(outro)
+    writer.close()
+    return out_path, INTRO_SEC + job["trim"] + job["kids_secs"] + OUTRO_SEC
+
+
+def build_supplier(job):
+    src = os.path.join(IMGDIR, job["src"])
+    out_path = os.path.join(IMGDIR, job["out"])
+    trim = job["trim"]
+    captions = job["captions"]
     reader = imageio.get_reader(src)
     meta = reader.get_meta_data()
     fps = int(round(meta.get("fps", 25)))
@@ -175,32 +359,41 @@ def build_supplier(src, out_path):
                                 quality=8, macro_block_size=8,
                                 ffmpeg_params=["-pix_fmt", "yuv420p"])
     # intro
-    intro = card_landscape([BRAND, INTRO_TITLE], [64, 88])
+    intro = card_landscape([BRAND, job["title"]], [64, 88])
     for _ in range(int(INTRO_SEC * fps)):
         writer.append_data(intro)
     # supplier footage w/ rotating lower-third
-    max_frames = int(SUP_TRIM * fps)
+    max_frames = int(trim * fps)
     for i, fr in enumerate(reader):
         if i >= max_frames:
             break
-        cap = CAPTIONS[int((i / fps) // CAP_EVERY) % len(CAPTIONS)]
+        cap = captions[int((i / fps) // CAP_EVERY) % len(captions)]
         writer.append_data(overlay_lower_third(fr, cap))
     reader.close()
     # outro
-    outro = card_landscape(["Clear-View Guarantee",
-                            "Free Tracked Shipping"], [70, 54])
+    outro = card_landscape(job["outro"], [70, 54])
     for _ in range(int(OUTRO_SEC * fps)):
         writer.append_data(outro)
     writer.close()
+    return out_path, INTRO_SEC + trim + OUTRO_SEC
 
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "slideshow"
-    if mode == "supplier":
-        src = os.path.join(IMGDIR, "prodive_supplier.mp4")
-        out = os.path.join(IMGDIR, "pro_dive_branded.mp4")
-        build_supplier(src, out)
-        dur = INTRO_SEC + SUP_TRIM + OUTRO_SEC
+    if mode == "split":
+        out = os.path.join(IMGDIR, "family_branded.mp4")
+        out, dur = build_split(out)
+        print(f"WROTE {out}")
+        print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
+              f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
+    elif mode == "supplier":
+        key = sys.argv[2] if len(sys.argv) > 2 else "pro_dive"
+        if key not in SUPPLIER_JOBS:
+            print(f"unknown job '{key}'. known: {', '.join(SUPPLIER_JOBS)}")
+            sys.exit(1)
+        job = SUPPLIER_JOBS[key]
+        out, dur = (build_hybrid(job) if "kids_imgs" in job
+                    else build_supplier(job))
         print(f"WROTE {out}")
         print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
               f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
