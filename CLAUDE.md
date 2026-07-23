@@ -264,6 +264,28 @@ AliExpress **US-warehouse** stock to eBay? Ran wide->narrow research (sea scoote
   bulk = China cost + US speed) breaks "no capital" — only real way to win the fast-ship lane, needs $.
 - Dead SKU record: `product data/kits/action_cam_water_kit.json` (verdict RED-DEAD). Do NOT rebuild.
 
+### Path-3 "graduate one winner to US-ship" — SPEC'D + PARKED 2026-07-23
+Owner may want AFTER a proven winner. Trigger = Aug-4 conversion read names a converter. Idea:
+take ONE proven SKU, self-hold, US-ship fast → escape China-ship, charge convenience premium +
+capture trip-deadline buyers China-ship LOSES (arrive-before-vacation). US-ship is NOT a price
+lever (Path-1) — it's a CONVERSION/access lever for the rich-CONVENIENCE segment (time-poor
+traveler wanting one done-for-you kit NOW).
+- GATE: no purchase before Aug-4 CVR data. Buying for unproven SKU burns "no capital" wall.
+- SKU criteria (ALL): proven CVR + ≥25% current margin (US label eats ~$5/sale) + single-SKU
+  (inventory ONE thing not 8 variations) + small/light (cheap label). Qualify: Beach 26.9%,
+  Snorkel Care 28.4%, Kids 35.7%. FAIL (no cushion): Dive Nav 16.8%, Pro Mask 14%. Pro Dive has
+  traffic but 8-SKU = inventory nightmare, skip v1. Likely pick = Beach or Snorkel Care.
+- Phase A (validate cheap): bulk pre-buy 25-30 units via AliExpress (no factory discount yet),
+  self-ship US domestic. ~$388 capital @ risk (30×$12.92). Worked ex (Beach): price $27.99→$34.99,
+  +$5 label, promoted 12%→4% (self-fulfill ranks better) → net $7.53→**~$10.55/sale**. Capital
+  recovered after selling all 30, then restock = pure $10.55. KILL: <15/30 sold in 60d → stop,
+  liquidate at cost (loss capped ~$190). WIN: >25/30 in 45d → Phase B.
+- Phase B (only if A wins): Alibaba factory-direct MOQ 50-100, unit ~$9 → net **~$14.47/sale**.
+- BLOCKER to resolve before Phase A: where does US inventory physically live + who ships? Owner
+  US-based = ship from home. Not US = need US address/3PL (adds $/unit + setup). UNANSWERED.
+- Rehab note: self-fulfill w/ fast tracking IMPROVES account metrics (good), but keep batch small
+  (capital exposed if suspended).
+
 ## Open tasks
 - Kids snorkel set: DONE — LIVE as ItemID 158091394019 (see Live listings). Priced $19.99.
 - Reprice: DONE + LIVE 2026-07-17. Mask-Only $41.99→$39.99, Snorkel Care $27.95→$23.95
