@@ -128,7 +128,7 @@ AliExpress (Choice items preferred for free ship). Strategy: differentiate via
   variant; .com 1005008067661367) + slate 3256805913911437 (pick '1 Page' w/ pencil; .com
   1005006100226189) + lanyard 1005010426720784. Subtotal >$10 → free ship.
 - v2 idea: variation on compass style (wrist vs console) or slate size once proven.
-- PROMOTED: REMIND owner to enroll ItemID 158112804122 in Promoted General @ 12%.
+- PROMOTED: owner enrolled ItemID 158112804122 in Promoted General @ 12% 2026-07-23. Net above assumes 12%.
 
 ## Fulfillment / reorder (when a buyer purchases)
 - **`fulfillment.json`** (project root) = single source of truth. Maps eBay ItemID →
@@ -155,7 +155,7 @@ tax, and summed per-item $1.99 ship). Verified via checkout-confirm method. Real
   cart >$10 free ship) · Snorkel Care **$10.64** (2.28+2.42+3.95 + ~1.99 ship, cart $8.07 <$10).
 
 ## Pricing (FVF 13.5% + $0.40; promoted rate PER-LISTING) — "ideal" set 2026-07-17
-PROMOTED = uniform **12%** across all 5 listings (owner-set 2026-07-23, elevated to buy
+PROMOTED = uniform **12%** across all 6 listings (owner-set 2026-07-23, elevated to buy
 visibility while ranking builds; DIAL BACK once traffic comes — revisit at Aug-4 read).
 PLS Standard is pay-per-SALE → higher % costs nothing until a sale lands, only trims net
 per sale. Encoded per-listing in listings.json `promotedPct` (default 4% when absent);
