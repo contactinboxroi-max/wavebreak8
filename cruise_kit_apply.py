@@ -86,6 +86,8 @@ ASPECTS = {
     "Brand": ["Unbranded"],
     "MPN": ["Does Not Apply"],
     "Type": ["Travel Accessory Set"],
+    "Color": ["Multicolor"],  # REQUIRED by 169271 (publish 25002). Kit = mostly
+    # black/dark pieces + mixed-color wallet -> Multicolor is the honest bundle value.
     "Bundle Listing": ["Yes"],
     "Features": ["RFID Blocking", "Waterproof", "Floating"],
     "Country/Region of Manufacture": ["China"],
