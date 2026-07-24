@@ -521,6 +521,30 @@ HYBRID_JOBS = {
         "still_secs": 3.2,
         "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
     },
+    # cruise: 2 alt-seller demo clips (floating pouch dunk/seal by pool =
+    # landscape; magnetic hooks holding key+umbrella on a white wall = portrait)
+    # + 3 Ken-Burns stills for the RFID wallet / lanyard / badge reel (no clips
+    # exist for those). Neither clip is our reorder link -> function demo only,
+    # same IP/VeRO caveat class as Pro Dive / Beach. Pouch clip has burnt-in
+    # Chinese promo captions only in its later swim segment (t>15) -> we window
+    # t2.5-9.5 (clean seal+hold). Hooks clip clean throughout its t3.5-9 window.
+    "cruise": {
+        "out": "cruise_branded.mp4",
+        "title": "CRUISE ESSENTIALS KIT",
+        "clips": [
+            {"src": "_cruise_pouch_supplier.mp4", "start": 2.5, "dur": 7.0,
+             "cap": "Floating Waterproof Pouch", "portrait": False},
+            {"src": "_cruise_hooks_supplier.mp4", "start": 3.5, "dur": 5.5,
+             "cap": "Heavy-Duty Magnetic Hooks", "portrait": True},
+        ],
+        "stills": [
+            ("_cruise_rfid.jpg", "RFID Passport Wallet"),
+            ("_cruise_lanyard.jpg", "Cruise Lanyard + Card Holder"),
+            ("_cruise_badge.jpg", "Retractable Badge Reel"),
+        ],
+        "still_secs": 3.0,
+        "outro": ["Smooth-Sailing Guarantee", "Free Tracked Shipping"],
+    },
 }
 
 

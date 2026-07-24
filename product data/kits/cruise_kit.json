@@ -1,0 +1,93 @@
+{
+  "_note": "Cruise Essentials Kit - SOURCED + component IDs LOCKED 2026-07-24, DRAFT / NOT YET LIVE. Counter-seasonal (winter Caribbean cruise) single-SKU bundle: floating phone pouch + magnetic cabin hooks (3pc) + RFID waterproof passport wallet + cruise lanyard w/ waterproof card holder + retractable badge reel. Positioning = cruise cabin + shore essentials (NOT dry-focused -> avoids cannibalizing Beach v3). Category = Travel Accessories 33697 (GetCategoryFeatures Ack=Success; NOT scuba). Owner chose SWAP-CHEAP path 2026-07-24: keep price $29.99, use cheaper RFID wallet + basic cruise lanyard to protect margin (premium leather-RFID + teal cruise lanyard priced landed to ~$16.30 -> net only 18.8%, rejected).",
+  "key": "cruise-kit",
+  "sku": "KIT-cruise-kit",
+  "categoryId": "33697",
+  "categoryName": "Travel Accessories (Travel > Travel Accessories) - GetCategoryFeatures Ack=Success. Single-SKU so no multi-var 25005 risk. Final leaf validation = offer POST at --stage.",
+  "status": "DRAFT - files built 2026-07-24, NOT staged, NOT live. Awaiting owner review of composed images + dry-run, then --stage (Claude, non-live) -> owner --commit -> owner enrolls Promoted @ 12%.",
+  "plannedPrice": "29.99",
+  "shipRule": "5 Choice items ONE cart. Free-ship threshold is now $12 on PDPs (was $10). Swap-cheap subtotal ~$11.85-12.61 depending on RFID variant -> reorder MUST pick RFID default ($2.94) or bump a qty to clear $12 for free Choice ship. Confirm to-the-cent at reorder cart-test (clear owner cart first).",
+  "landedTotalEst": 13.50,
+  "landedNote": "Swap-cheap BOM subtotal ~$11.85 (grid) to ~$12.61 (RFID default variant). At >$12 = free Choice ship; add ~7.5% US buyer-state tax -> ~$13.50 landed. If subtotal dips under $12 (RFID cheap variant) cart pays ~$1.99 ship -> ~$14.7 landed. Reorder should keep cart >$12.",
+  "decidedNet": {"price": 29.99, "landed": 13.50, "fvf": 4.45, "promoted12": 3.60, "net12": 8.44, "margin12": 0.282, "promoted4mature": 1.20, "net4": 10.84, "margin4": 0.361},
+  "priceLadder_landed13.50": {"29.99": {"net12": 8.44, "margin12": 0.282}, "27.99": {"net12": 6.68, "margin12": 0.239}, "32.99": {"net12": 10.68, "margin12": 0.324}},
+  "components": [
+    {
+      "name": "Floating airbag waterproof phone pouch (black)",
+      "supplierItem": "1005006863830681",
+      "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
+      "isChoice": true,
+      "trust": "10,000+ sold, 4.9 star, Choice",
+      "priceUsd": 2.18,
+      "rawImg": "https://ae-pic-a1.aliexpress-media.com/kf/Scc40d36ff3e4469fa0e3c097d568e162y.jpg",
+      "note": "LOCKED. In-water use: keeps phone dry + floats if dropped overboard. Pick black."
+    },
+    {
+      "name": "Magnetic cruise hooks, heavy-duty, 3pc",
+      "supplierItem": "1005006912748007",
+      "supplierUrl": "https://www.aliexpress.us/item/1005006912748007.html",
+      "isChoice": true,
+      "trust": "10,000+ sold, 4.8 star, Choice",
+      "priceUsd": 3.06,
+      "rawImg": "https://ae-pic-a1.aliexpress-media.com/kf/S98110551e29c40dd8f62233fcb9961f9k.jpg",
+      "note": "LOCKED. Cruise cabin walls are steel -> hang wet swimsuits, hats, lanyards, keys. Pick 3pc BLACK variant."
+    },
+    {
+      "name": "RFID-blocking waterproof faux-leather passport wallet",
+      "supplierItem": "1005007038227129",
+      "supplierUrl": "https://www.aliexpress.us/item/1005007038227129.html",
+      "isChoice": true,
+      "trust": "5,000+ sold, 4.9 star, Choice",
+      "priceUsd": 2.60,
+      "priceNote": "grid $2.39 (each >=2pc) / default variant $2.94 -> use ~$2.60. Pick default variant to keep cart >$12 free-ship.",
+      "rawImg": "https://ae-pic-a1.aliexpress-media.com/kf/S9b9ceecd36c94dabb70207bfcebab3227.jpg",
+      "note": "LOCKED (swap-cheap replacement for the $4.30 leather RFID). RFID true + waterproof true (PDP text). Protects passport + cards from skimming."
+    },
+    {
+      "name": "Cruise lanyard with waterproof ID card holder (solid color)",
+      "supplierItem": "1005004373438103",
+      "supplierUrl": "https://www.aliexpress.us/item/1005004373438103.html",
+      "isChoice": true,
+      "trust": "281 sold, 4.9 star, Choice",
+      "priceUsd": 2.18,
+      "rawImg": "https://ae-pic-a1.aliexpress-media.com/kf/S57f36bf7de0b41d08c675ad47d108812q.jpg",
+      "note": "LOCKED (swap-cheap replacement for the $3.79 teal retractable). Neck lanyard + waterproof sleeve for cruise card / room key. Pick a solid dark color."
+    },
+    {
+      "name": "Black retractable badge reel set w/ lobster clasp + waterproof holder",
+      "supplierItem": "1005008715647741",
+      "supplierUrl": "https://www.aliexpress.us/item/1005008715647741.html",
+      "isChoice": true,
+      "trust": "10,000+ sold, 4.9 star, Choice",
+      "priceUsd": 1.83,
+      "rawImg": "https://ae-pic-a1.aliexpress-media.com/kf/S0028ebcdda1f46ada48d5d63886b9423F.jpg",
+      "note": "LOCKED. Clip-on retractable reel for cruise card at gangway scan-out. Distinct from the neck lanyard (worn vs clipped). Pick BLACK."
+    }
+  ],
+  "listingCopy": {
+    "title": "Cruise Essentials Kit Floating Phone Pouch Magnetic Hooks RFID Passport Lanyard",
+    "titleLen": 79,
+    "guaranteeBrand": "Smooth-Sailing Guarantee",
+    "descriptionBullets": [
+      "5-PIECE CRUISE KIT: floating phone pouch + 3 magnetic cabin hooks + RFID passport wallet + cruise lanyard w/ waterproof holder + retractable badge reel. Everything for shore days and cabin life, one bundle.",
+      "KEEP YOUR PHONE DRY: floating airbag pouch seals out water and floats if dropped off the boat or at the beach. Touchscreen works through the window.",
+      "TAME THE CABIN: cruise cabin walls are steel. Three heavy-duty magnetic hooks hang wet swimsuits, hats, keys and lanyards to free up scarce space.",
+      "PROTECT YOUR DOCS: RFID-blocking faux-leather wallet shields your passport and cards from skimming; water-resistant cover for splashes.",
+      "WEAR YOUR CARD: cruise lanyard with a waterproof sleeve plus a retractable badge reel so your room card is always on you at scan-out.",
+      "SMOOTH-SAILING GUARANTEE: not satisfied in 30 days? Full refund, we even cover return shipping. Zero risk.",
+      "Fast, tracked shipping. wavebreak8 - travel & water gear that just works."
+    ]
+  },
+  "buildPlan": {
+    "variationStructure": "Single-SKU v1 (one color set) - cleanest cold-start under slow-velocity rehab rule. v2 idea: color variation on pouch/lanyard once proven.",
+    "images": "compose_cruise_images.py -> cruise_hero.png + cruise_value.png (5-tile row, title, SHORE-SHIP-CABIN band). EPS-upload ALL 7 (2 composed + 5 raw component photos) - single-SKU rejects self-hosted+EPS mix (error 25014).",
+    "files": "cruise_kit_apply.py (dry-run / --stage / --commit, mirrors dive_nav_kit_apply.py). After live: add fulfillment.json block + listings.json entry + CLAUDE.md Live listing + reorder folder.",
+    "openSteps": [
+      "1. Owner reviews composed hero/value + this draft.",
+      "2. Claude runs --stage (non-live: EPS upload + inventory item + UNPUBLISHED offer + GET-verify). Validates category 33697 for real.",
+      "3. Confirm to-the-cent landed via clean Choice cart (clear owner cart first).",
+      "4. Owner runs --commit (publish) + enrolls new ItemID in Promoted General @ 12%.",
+      "5. Update fulfillment.json + listings.json + CLAUDE.md; run verify.py."
+    ]
+  }
+}
