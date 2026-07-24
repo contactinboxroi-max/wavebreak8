@@ -366,6 +366,50 @@ def build_colors(job):
     return out_path, dur
 
 
+# ---------------------------------------------------------------------------
+# Stills slideshow: Ken-Burns over already-composed square images (self-branded
+# hero/workflow/value cards), pillarboxed, crossfade, brand intro + outro.
+# For single-SKU listings with no supplier video (Beach, Dive Nav, Snorkel Care).
+# ---------------------------------------------------------------------------
+STILL_HOLD = 2.8         # seconds per still (incl. its zoom)
+STILLS_JOBS = {
+    "beach": {
+        "out": "beach_branded.mp4",
+        "title": "BEACH DRY SET",
+        "imgs": ["beach3_hero.png", "beach3_workflow.png", "beach3_fits.png"],
+        "outro": ["Stay-Dry Guarantee", "Free Tracked Shipping"],
+    },
+}
+
+
+def build_stills(job):
+    out_path = os.path.join(IMGDIR, job["out"])
+    hold_n = int(STILL_HOLD * FPS)
+    xf_n = int(SPLIT_XF * FPS)
+    seqs = [list(kb_landscape(os.path.join(IMGDIR, n), hold_n)) for n in job["imgs"]]
+    intro = card_landscape([BRAND, job["title"]], [64, 88])
+    outro = card_landscape(job["outro"], [70, 54])
+    all_seqs = [[intro] * int(INTRO_SEC * FPS)] + seqs + [[outro] * int(OUTRO_SEC * FPS)]
+    writer = imageio.get_writer(out_path, fps=FPS, codec="libx264",
+                                quality=8, macro_block_size=8,
+                                ffmpeg_params=["-pix_fmt", "yuv420p"])
+    prev_tail = None
+    for seq in all_seqs:
+        if prev_tail is not None:
+            for k in range(xf_n):
+                writer.append_data(blend(prev_tail, seq[k], k / xf_n))
+            body = seq[xf_n:]
+        else:
+            body = seq
+        for fr in body:
+            writer.append_data(fr)
+        prev_tail = seq[-1]
+    writer.close()
+    n = len(all_seqs)
+    dur = INTRO_SEC + len(job["imgs"]) * STILL_HOLD + OUTRO_SEC - (n - 1) * SPLIT_XF
+    return out_path, dur
+
+
 def kb_landscape(img_path, n, z0=1.0, z1=1.08):
     """Yield n landscape frames: square img pillarboxed on dive-blue, slow zoom."""
     base = Image.new("RGB", (LAND_W, LAND_H), (14, 32, 48))
@@ -423,6 +467,128 @@ def build_hybrid(job):
     return out_path, INTRO_SEC + job["trim"] + job["kids_secs"] + OUTRO_SEC
 
 
+# ---------------------------------------------------------------------------
+# Per-listing hybrid: ONE product has real supplier footage, the rest are
+# Ken-Burns stills. For single-SKU kits whose hero component has an alt-seller
+# demo clip but the smaller components are stills-only (Beach Dry Set:
+# dry-bag dunk-test footage + pouch/card stills).
+# ---------------------------------------------------------------------------
+HYBRID_JOBS = {
+    "beach": {
+        "src": "_beach_bag_supplier.mp4",   # portrait dunk-test clip (alt seller)
+        "out": "beach_branded.mp4",
+        "title": "BEACH DRY SET",
+        "clip_start": 24.0,                  # seconds into src to begin
+        "clip_dur": 7.0,                     # seconds of footage to keep
+        "clip_cap": "12L Roll-Top Dry Bag",
+        "stills": [
+            ("_beach_pouch.jpg", "Floating Phone Pouch"),
+            ("_beach_card.jpg", "Cash + Card Pouch"),
+        ],
+        "still_secs": 3.2,
+        "outro": ["Stay-Dry Guarantee", "Free Tracked Shipping"],
+    },
+    # dive_nav uses "clips" (multi-clip path) not stills: all 3 components have
+    # real supplier footage (compass own-supplier landscape; slate + coil lanyard
+    # alt-seller KEEP DIVING portrait clips). Routed to build_multiclip in main().
+    "dive_nav": {
+        "out": "dive_nav_branded.mp4",
+        "title": "DIVE NAVIGATION KIT",
+        "clips": [
+            {"src": "_divenav_compass_supplier.mp4", "start": 22.0, "dur": 7.0,
+             "cap": "Luminous Wrist Compass", "portrait": False},
+            {"src": "_divenav_slate_supplier.mp4", "start": 15.0, "dur": 7.0,
+             "cap": "Underwater Writing Slate", "portrait": True},
+            {"src": "_divenav_lanyard_supplier.mp4", "start": 17.0, "dur": 7.0,
+             "cap": "Quick-Release Gear Lanyard", "portrait": True},
+        ],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+}
+
+
+def build_multiclip(job):
+    """Hybrid where EVERY component has real supplier footage (no stills).
+    Stitches N clips (each with own start/dur/caption/portrait flag) between a
+    brand intro and guarantee outro. Output normalized to 30fps + LAND size."""
+    out_path = os.path.join(IMGDIR, job["out"])
+    fps = 30
+    writer = imageio.get_writer(out_path, fps=fps, codec="libx264",
+                                quality=8, macro_block_size=8,
+                                ffmpeg_params=["-pix_fmt", "yuv420p"])
+    intro = card_landscape([BRAND, job["title"]], [64, 88])
+    for _ in range(int(INTRO_SEC * fps)):
+        writer.append_data(intro)
+    total = 0.0
+    for clip in job["clips"]:
+        reader = imageio.get_reader(os.path.join(IMGDIR, clip["src"]))
+        sfps = reader.get_meta_data().get("fps", 30) or 30
+        portrait = clip.get("portrait", True)
+        nframes = int(clip["dur"] * fps)
+        for k in range(nframes):
+            t = clip["start"] + k / fps
+            fr = reader.get_data(int(round(t * sfps)))
+            frame = pillarbox_portrait(fr) if portrait else fr
+            writer.append_data(overlay_lower_third(frame, clip["cap"]))
+        reader.close()
+        total += clip["dur"]
+    outro = card_landscape(job["outro"], [70, 54])
+    for _ in range(int(OUTRO_SEC * fps)):
+        writer.append_data(outro)
+    writer.close()
+    return out_path, INTRO_SEC + total + OUTRO_SEC
+
+
+def pillarbox_portrait(frame_arr):
+    """Fit a portrait frame into LAND_W x LAND_H on dive-blue, no stretch."""
+    im = Image.fromarray(frame_arr).convert("RGB")
+    w, h = im.size
+    nw = int(round(w * (LAND_H / h)))
+    im = im.resize((nw, LAND_H), Image.LANCZOS)
+    base = Image.new("RGB", (LAND_W, LAND_H), (14, 32, 48))
+    base.paste(im, ((LAND_W - nw) // 2, 0))
+    return np.asarray(base)
+
+
+def build_beach_hybrid(job):
+    src = os.path.join(IMGDIR, job["src"])
+    out_path = os.path.join(IMGDIR, job["out"])
+    reader = imageio.get_reader(src)
+    fps = int(round(reader.get_meta_data().get("fps", 30)))
+    writer = imageio.get_writer(out_path, fps=fps, codec="libx264",
+                                quality=8, macro_block_size=8,
+                                ffmpeg_params=["-pix_fmt", "yuv420p"])
+    # intro
+    intro = card_landscape([BRAND, job["title"]], [64, 88])
+    for _ in range(int(INTRO_SEC * fps)):
+        writer.append_data(intro)
+    # hero supplier clip segment (portrait -> pillarbox) w/ lower-third
+    start_f = int(job["clip_start"] * fps)
+    end_f = start_f + int(job["clip_dur"] * fps)
+    portrait = job.get("portrait", True)
+    for i, fr in enumerate(reader):
+        if i < start_f:
+            continue
+        if i >= end_f:
+            break
+        frame = pillarbox_portrait(fr) if portrait else fr
+        writer.append_data(overlay_lower_third(frame, job["clip_cap"]))
+    reader.close()
+    # remaining components: Ken-Burns stills w/ lower-third
+    per = int(job["still_secs"] * fps)
+    for name, cap in job["stills"]:
+        for fr in kb_landscape(os.path.join(IMGDIR, name), per):
+            writer.append_data(overlay_lower_third(fr, cap))
+    # outro
+    outro = card_landscape(job["outro"], [70, 54])
+    for _ in range(int(OUTRO_SEC * fps)):
+        writer.append_data(outro)
+    writer.close()
+    dur = (INTRO_SEC + job["clip_dur"]
+           + len(job["stills"]) * job["still_secs"] + OUTRO_SEC)
+    return out_path, dur
+
+
 def build_supplier(job):
     src = os.path.join(IMGDIR, job["src"])
     out_path = os.path.join(IMGDIR, job["out"])
@@ -468,6 +634,26 @@ def main():
             print(f"unknown job '{key}'. known: {', '.join(COLOR_JOBS)}")
             sys.exit(1)
         out, dur = build_colors(COLOR_JOBS[key])
+        print(f"WROTE {out}")
+        print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
+              f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
+    elif mode == "hybrid":
+        key = sys.argv[2] if len(sys.argv) > 2 else "beach"
+        if key not in HYBRID_JOBS:
+            print(f"unknown job '{key}'. known: {', '.join(HYBRID_JOBS)}")
+            sys.exit(1)
+        job = HYBRID_JOBS[key]
+        out, dur = (build_multiclip(job) if "clips" in job
+                    else build_beach_hybrid(job))
+        print(f"WROTE {out}")
+        print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
+              f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
+    elif mode == "stills":
+        key = sys.argv[2] if len(sys.argv) > 2 else "beach"
+        if key not in STILLS_JOBS:
+            print(f"unknown job '{key}'. known: {', '.join(STILLS_JOBS)}")
+            sys.exit(1)
+        out, dur = build_stills(STILLS_JOBS[key])
         print(f"WROTE {out}")
         print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
               f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")

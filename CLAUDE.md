@@ -385,9 +385,46 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
     0.6MB), slides Green/Yellow/Red/Blue from clean kids swatches in `_colorslides/` (no watermark).
     UPLOADED to Kids listing 158091394019 by owner 2026-07-24, CONFIRMED live on gallery (video tile;
     verify.py IN SYNC).
-    REMAINING listings still need video (owner-run per rehab velocity): Snorkel Care 158086617150,
-    Beach 158106701694, Dive Nav 158112804122 — no supplier video, build split/slideshow from owned
-    stills (Beach/Dive Nav single-SKU = slideshow of composed hero/component shots; Snorkel Care same).
+    `hybrid` mode = ONE product has real supplier footage, rest are Ken-Burns stills. Built for BEACH:
+    the 3 kit products' OWN supplier PDPs have NO video (checked live 2026-07-24), but an ALT SELLER
+    of the same "WATER PROOF BAG 12L" (item 1005006756459784, exact print match) hosts a dunk-in-bucket
+    waterproof-test clip. Extracted its portrait mp4 (video.aliexpress-media.com URL via <video>.src
+    title-smuggle; `definition=h264` swap for ffmpeg compat) → `kit images/_beach_bag_supplier.mp4`.
+    Build: intro card → 7s bag-dunk clip (portrait pillarboxed on dive-blue via `pillarbox_portrait` +
+    lower-third "12L Roll-Top Dry Bag", trim window clip_start=24s/clip_dur=7s) → Ken-Burns stills for
+    pouch (`_beach_pouch.jpg`) + card pouch (`_beach_card.jpg`, both full-res kf images grabbed from
+    supplier PDPs, gitignored `kit images/_*`) w/ lower-thirds → Stay-Dry outro. `python compose_video.py
+    hybrid beach` → `kit images/beach_branded.mp4` (1280x720, ~17.2s, 10.4 MB), driven by HYBRID_JOBS
+    registry + `build_beach_hybrid`. Replaces the earlier stills-only beach_branded.mp4 (STILLS_JOBS +
+    `build_stills` still in file, `stills` mode, but hybrid preferred = has real motion of hero product).
+    Caveats ACCEPTED by owner: clip bag is GREEN vs listing's BLUE 12L (same product, demos function not
+    color); footage is alt-seller (not our reorder link — that now redirects to a non-shippable item);
+    IP/VeRO risk same as Pro Dive supplier footage. APPROVED + UPLOADED to Beach listing 158106701694 by
+    owner 2026-07-24. Gallery video tile present (aria-label "Video" + play btns; eBay lazy-loads <video>
+    until click, moderates async). verify.py IN SYNC (video is gallery asset, no price/offer change).
+    SUPPLIER-VIDEO AUDIT 2026-07-24 (all 9 remaining-listing components, live PDP check): only Dive Nav
+    COMPASS (3256807881346615) hosts its own video. Beach bag/pouch/card = none; Dive Nav slate/lanyard =
+    none; Snorkel Care keeper/antifog/mouthpiece = none. Alt-seller video exists for commodities but no
+    search filter → must open PDPs one by one (bag found 1st try, pouch not in 2 tries).
+    DIVE NAV video DONE + LIVE 2026-07-24. `multiclip` mode (NEW): hybrid where EVERY component has real
+    supplier footage (no stills). New `build_multiclip` + job uses a `clips` list (each clip:
+    src/start/dur/cap/portrait), routed in main() when job has "clips" (else falls to build_beach_hybrid).
+    Output normalized to 30fps + LAND_W x LAND_H; portrait clips pillarboxed on dive-blue, landscape clips
+    passthrough. 3 clips each 7s w/ lower-third: compass (own-supplier `_divenav_compass_supplier.mp4`,
+    landscape, start 22s "Luminous Wrist Compass") + slate (ALT-seller KEEP DIVING item 1005010314007035
+    `_divenav_slate_supplier.mp4`, portrait, start 15s "Underwater Writing Slate") + coil lanyard
+    (ALT-seller KEEP DIVING item 1005004058606901 `_divenav_lanyard_supplier.mp4`, portrait, start 17s
+    "Quick-Release Gear Lanyard"), brand intro + Clear-View outro. Build: `python compose_video.py hybrid
+    dive_nav` -> `kit images/dive_nav_branded.mp4` (1280x720, ~24.8s, 7.9 MB). Supplier-video detection
+    method refined: probe PDP HTML for `video.aliexpress-media.com` substring (self-retrying JS keyed on
+    img[src*="/kf/"] count >20 as load signal; earlier `videoId`/`videoUrl` key regex was WRONG). Slate +
+    coil videos have no `?definition=` param -> append `?definition=h264` for ffmpeg decode. Both alt-seller
+    clips carry faint "KEEP DIVING" watermark top-left + are NOT our reorder links (ours have no video) =
+    function demo only. IP/VeRO risk same as Pro Dive. APPROVED + UPLOADED to Dive Nav 158112804122 by
+    owner 2026-07-24. (Rejected iteration: compass-clip + slate/lanyard Ken-Burns stills; owner wanted
+    real footage for all 3, so hunted alt-seller clips instead.)
+    REMAINING listing still needs video (owner-run per rehab velocity): Snorkel Care 158086617150 =
+    0 component videos (keeper/antifog/mouthpiece all none) -> hunt alt-seller clip or stills-only.
   - Sales tally (sales_report.py, 90d): only real converter = Pro Dive **Mask tier** (2 units,
     OLD not recent). No open/unshipped orders (last 30d = 1 legacy full-face mask, Completed).
 - Kids snorkel set: DONE — LIVE as ItemID 158091394019 (see Live listings). Priced $19.99.
