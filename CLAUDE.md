@@ -379,9 +379,15 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
     (video tile + split-slide main image render; verify.py IN SYNC).
     Rejected iterations: adult-only reuse (undersold 2-pack), hybrid adult-footage+kids-Ken-Burns
     (`build_hybrid`, family job w/ kids_imgs; owner wanted BOTH sides cycling color instead).
-    REMAINING listings still need video (owner-run per rehab velocity): Kids 158091394019, Snorkel
-    Care 158086617150, Beach 158106701694, Dive Nav 158112804122 — most have no supplier video, so
-    likely split/slideshow style from owned stills.
+    `colors` mode = single-product color slideshow (one centered set per slide, cycling color, brand
+    intro + Clear-View outro), driven by COLOR_JOBS registry + `color_frame`/`build_colors`. Built for
+    KIDS: `python compose_video.py colors kids` → `kit images/kids_branded.mp4` (1280x720, ~11.4s,
+    0.6MB), slides Green/Yellow/Red/Blue from clean kids swatches in `_colorslides/` (no watermark).
+    UPLOADED to Kids listing 158091394019 by owner 2026-07-24, CONFIRMED live on gallery (video tile;
+    verify.py IN SYNC).
+    REMAINING listings still need video (owner-run per rehab velocity): Snorkel Care 158086617150,
+    Beach 158106701694, Dive Nav 158112804122 — no supplier video, build split/slideshow from owned
+    stills (Beach/Dive Nav single-SKU = slideshow of composed hero/component shots; Snorkel Care same).
   - Sales tally (sales_report.py, 90d): only real converter = Pro Dive **Mask tier** (2 units,
     OLD not recent). No open/unshipped orders (last 30d = 1 legacy full-face mask, Completed).
 - Kids snorkel set: DONE — LIVE as ItemID 158091394019 (see Live listings). Priced $19.99.

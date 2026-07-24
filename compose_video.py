@@ -290,6 +290,82 @@ def build_split(out_path):
     return out_path, dur
 
 
+# ---------------------------------------------------------------------------
+# Single-product color slideshow: one centered product image per slide, cycling
+# color. For single-line multi-color listings (Kids). Driven by COLOR_JOBS.
+# ---------------------------------------------------------------------------
+COLOR_JOBS = {
+    "kids": {
+        "out": "kids_branded.mp4",
+        "title": "KIDS SNORKEL SET",
+        "slides": [          # (label, file in _colorslides/, crop_top)
+            ("Green", "kids_green.jpg", 0.0),
+            ("Yellow", "kids_yellow.jpg", 0.0),
+            ("Red", "kids_red.jpg", 0.0),
+            ("Blue", "kids_blue.jpg", 0.0),
+        ],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+}
+
+
+def _header(d, title):
+    d.rectangle([0, 0, LAND_W, HEADER_H], fill=(10, 24, 38))
+    d.text((28, 16), BRAND, font=load_font(40), fill=(94, 214, 255))
+    ft = load_font(34)
+    tb = d.textbbox((0, 0), title, font=ft)
+    d.text((LAND_W - (tb[2] - tb[0]) - 28, 20), title, font=ft, fill=(255, 255, 255))
+
+
+def color_frame(title, label, fname, crop_top):
+    im = Image.new("RGB", (LAND_W, LAND_H), (14, 32, 48))
+    d = ImageDraw.Draw(im)
+    _header(d, title)
+    box = 500
+    src = Image.open(os.path.join(IMGDIR, "_colorslides", fname)).convert("RGB")
+    if crop_top:
+        w, h = src.size
+        src = src.crop((0, int(h * crop_top), w, h))
+    src = src.resize((box, box), Image.LANCZOS)
+    ix = (LAND_W - box) // 2
+    iy = HEADER_H + (LAND_H - HEADER_H - box - 70) // 2
+    im.paste(src, (ix, iy))
+    fl = load_font(46)
+    lb = d.textbbox((0, 0), label, font=fl)
+    d.text(((LAND_W - (lb[2] - lb[0])) // 2, iy + box + 14), label,
+           font=fl, fill=(255, 255, 255))
+    return np.asarray(im)
+
+
+def build_colors(job):
+    out_path = os.path.join(IMGDIR, job["out"])
+    hold_n = int(SPLIT_HOLD * FPS)
+    xf_n = int(SPLIT_XF * FPS)
+    seqs = [[color_frame(job["title"], lab, fn, ct)] * hold_n
+            for lab, fn, ct in job["slides"]]
+    intro = card_landscape([BRAND, job["title"]], [64, 88])
+    outro = card_landscape(job["outro"], [70, 54])
+    all_seqs = [[intro] * int(INTRO_SEC * FPS)] + seqs + [[outro] * int(OUTRO_SEC * FPS)]
+    writer = imageio.get_writer(out_path, fps=FPS, codec="libx264",
+                                quality=8, macro_block_size=8,
+                                ffmpeg_params=["-pix_fmt", "yuv420p"])
+    prev_tail = None
+    for seq in all_seqs:
+        if prev_tail is not None:
+            for k in range(xf_n):
+                writer.append_data(blend(prev_tail, seq[k], k / xf_n))
+            body = seq[xf_n:]
+        else:
+            body = seq
+        for fr in body:
+            writer.append_data(fr)
+        prev_tail = seq[-1]
+    writer.close()
+    n = len(all_seqs)
+    dur = INTRO_SEC + len(job["slides"]) * SPLIT_HOLD + OUTRO_SEC - (n - 1) * SPLIT_XF
+    return out_path, dur
+
+
 def kb_landscape(img_path, n, z0=1.0, z1=1.08):
     """Yield n landscape frames: square img pillarboxed on dive-blue, slow zoom."""
     base = Image.new("RGB", (LAND_W, LAND_H), (14, 32, 48))
@@ -383,6 +459,15 @@ def main():
     if mode == "split":
         out = os.path.join(IMGDIR, "family_branded.mp4")
         out, dur = build_split(out)
+        print(f"WROTE {out}")
+        print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
+              f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
+    elif mode == "colors":
+        key = sys.argv[2] if len(sys.argv) > 2 else "kids"
+        if key not in COLOR_JOBS:
+            print(f"unknown job '{key}'. known: {', '.join(COLOR_JOBS)}")
+            sys.exit(1)
+        out, dur = build_colors(COLOR_JOBS[key])
         print(f"WROTE {out}")
         print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
               f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
