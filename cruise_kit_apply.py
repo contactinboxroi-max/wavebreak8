@@ -41,7 +41,11 @@ VALUE = IMG_DIR / "cruise_value.png"
 SKU = "KIT-cruise-kit"
 QTY = 2  # slow-velocity rehab: low on-hand
 PRICE = "29.99"
-CATEGORY = "33697"  # Travel Accessories (GetCategoryFeatures Ack=Success); leaf validated at offer POST
+CATEGORY = "169271"  # ID & Document Holders. 33697 (Travel Accessories) FAILED
+# publish w/ error 25005 "invalid category" - GetCategoryFeatures Ack=Success
+# was MISLEADING (returns features, does NOT prove a listable US leaf; POST
+# offer at --stage also passed but publish is the real validator). 169271
+# proven listable by live comparable cruise-kit listings (Trading GetItem).
 
 # raw supplier photos of the 5 LOCKED components (main gallery alicdn images)
 RAW_POUCH = "https://ae-pic-a1.aliexpress-media.com/kf/Scc40d36ff3e4469fa0e3c097d568e162y.jpg"
