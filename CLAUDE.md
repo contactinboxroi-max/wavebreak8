@@ -423,8 +423,19 @@ TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
     function demo only. IP/VeRO risk same as Pro Dive. APPROVED + UPLOADED to Dive Nav 158112804122 by
     owner 2026-07-24. (Rejected iteration: compass-clip + slate/lanyard Ken-Burns stills; owner wanted
     real footage for all 3, so hunted alt-seller clips instead.)
-    REMAINING listing still needs video (owner-run per rehab velocity): Snorkel Care 158086617150 =
-    0 component videos (keeper/antifog/mouthpiece all none) -> hunt alt-seller clip or stills-only.
+    SNORKEL CARE video DONE + LIVE 2026-07-24 -> VIDEO PASS COMPLETE, all 6 listings have video.
+    `hybrid snorkel_care` job (build_multiclip, 2 clips + 1 still): antifog (ALT-seller LJM bottle
+    `_care_antifog_supplier.mp4` item 1005009851493716, portrait, start 4s "Anti-Fog Spray") +
+    mouthpiece (ALT-seller `_care_mp2.mp4` item 1005007479345364, portrait, start 2s "Silicone
+    Mouthpiece", crop_bottom=0.20 to drop burnt-in red Chinese bottom captions) + keeper Ken-Burns
+    still (`_care_keeper.jpg` from keeper PDP 1005009337216926, 3.2s "Snorkel Strap Keeper") + brand
+    intro + Clear-View outro. Build: `python compose_video.py hybrid snorkel_care` -> `kit images/
+    care_branded.mp4` (1280x720, ~21.0s, 7.4 MB). NO keeper supplier video exists (all 6 probed PDPs
+    none) -> still. Mouthpiece clip retains faint top-right "爱默户外 专注潜水" watermark (outside
+    bottom-crop; same accepted watermark-caveat class as KEEP DIVING/JUNHAIINS). All clips alt-seller
+    (not our reorder links), IP/VeRO risk same as Pro Dive. APPROVED + UPLOADED to Snorkel Care
+    158086617150 by owner 2026-07-24. (Rejected mouthpiece candidate: lung-trainer promo 1005012017201122
+    w/ burnt-in English captions.)
   - Sales tally (sales_report.py, 90d): only real converter = Pro Dive **Mask tier** (2 units,
     OLD not recent). No open/unshipped orders (last 30d = 1 legacy full-face mask, Completed).
 - Kids snorkel set: DONE — LIVE as ItemID 158091394019 (see Live listings). Priced $19.99.

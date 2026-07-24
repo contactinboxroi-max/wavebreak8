@@ -504,13 +504,31 @@ HYBRID_JOBS = {
         ],
         "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
     },
+    # snorkel_care: clips + stills mix. Antifog + mouthpiece have alt-seller
+    # demo clips (both portrait); the strap keeper has no clip anywhere -> still.
+    # mouthpiece clip carries cycling burnt-in Chinese promo captions in the
+    # bottom band -> crop_bottom 0.2 removes them (our lower-third covers rest).
+    "snorkel_care": {
+        "out": "care_branded.mp4",
+        "title": "SNORKEL CARE KIT",
+        "clips": [
+            {"src": "_care_antifog_supplier.mp4", "start": 4.0, "dur": 7.0,
+             "cap": "Anti-Fog Spray", "portrait": True},
+            {"src": "_care_mp2.mp4", "start": 2.0, "dur": 7.0,
+             "cap": "Silicone Mouthpiece", "portrait": True, "crop_bottom": 0.20},
+        ],
+        "stills": [("_care_keeper.jpg", "Snorkel Strap Keeper")],
+        "still_secs": 3.2,
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
 }
 
 
 def build_multiclip(job):
-    """Hybrid where EVERY component has real supplier footage (no stills).
-    Stitches N clips (each with own start/dur/caption/portrait flag) between a
-    brand intro and guarantee outro. Output normalized to 30fps + LAND size."""
+    """Hybrid where each component has real supplier footage. Stitches N clips
+    (each with own start/dur/caption/portrait flag) between a brand intro and
+    guarantee outro, then optional Ken-Burns stills (job['stills']) for any
+    component that has no clip. Output normalized to 30fps + LAND size."""
     out_path = os.path.join(IMGDIR, job["out"])
     fps = 30
     writer = imageio.get_writer(out_path, fps=fps, codec="libx264",
@@ -524,14 +542,23 @@ def build_multiclip(job):
         reader = imageio.get_reader(os.path.join(IMGDIR, clip["src"]))
         sfps = reader.get_meta_data().get("fps", 30) or 30
         portrait = clip.get("portrait", True)
+        crop_b = clip.get("crop_bottom", 0.0)   # drop bottom fraction (burnt-in captions)
         nframes = int(clip["dur"] * fps)
         for k in range(nframes):
             t = clip["start"] + k / fps
             fr = reader.get_data(int(round(t * sfps)))
+            if crop_b > 0:
+                fr = fr[: int(fr.shape[0] * (1 - crop_b)), :, :]
             frame = pillarbox_portrait(fr) if portrait else fr
             writer.append_data(overlay_lower_third(frame, clip["cap"]))
         reader.close()
         total += clip["dur"]
+    still_secs = job.get("still_secs", STILL_HOLD)
+    per = int(still_secs * fps)
+    for name, cap in job.get("stills", []):
+        for fr in kb_landscape(os.path.join(IMGDIR, name), per):
+            writer.append_data(overlay_lower_third(fr, cap))
+        total += still_secs
     outro = card_landscape(job["outro"], [70, 54])
     for _ in range(int(OUTRO_SEC * fps)):
         writer.append_data(outro)
