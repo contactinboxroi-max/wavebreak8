@@ -172,14 +172,14 @@ AliExpress (Choice items preferred for free ship). Strategy: differentiate via
   14.2MB): 2 alt-seller demo clips (floating pouch dunk/seal by pool item 1005006306449682
   landscape + magnetic hooks holding key/bag item 1005006807147492 portrait) + 3 Ken-Burns
   stills (RFID wallet / lanyard / badge). Alt-seller clips = function demo only (not our
-  reorder links), IP/VeRO risk same as Pro Dive. NOT yet uploaded — owner uploads after review.
+  reorder links), IP/VeRO risk same as Pro Dive. UPLOADED to listing by owner 2026-07-25
+  (revise w/ video; eBay moderates async before it renders on gallery).
 - Reorder: ALL 5 as ONE Choice cart >$12 = free ship. pouch 1005006863830681 (Black) + hooks
   1005006912748007 (3pc Black) + RFID 1005007038227129 (DEFAULT variant $2.94) + lanyard
   1005004373438103 (dark solid) + badge 1005008715647741 (Black). Folder `Aliexpress
   suppliers/Sets/Cruise Essentials Kit/` (5 .url + REORDER NOTES). Cart-tax test PENDING
   (clear owner cart first). v2 idea: color variation on pouch/lanyard once proven.
-- PROMOTED: **PENDING** — REMIND owner to enroll ItemID 158117343063 in Promoted General @ 12%.
-  Net above assumes 12%.
+- PROMOTED: owner enrolled ItemID 158117343063 in Promoted General @ 12% 2026-07-25. Net above assumes 12%.
 
 ## Fulfillment / reorder (when a buyer purchases)
 - **`fulfillment.json`** (project root) = single source of truth. Maps eBay ItemID →
@@ -361,7 +361,7 @@ section kept for build-history only.
   $2.39 grid) · lanyard 1005004373438103 $2.18 · badge reel 1005008715647741 $1.83.
 - Free-ship threshold ROSE $10 -> $12. RFID DEFAULT variant ($2.94) puts subtotal ~$12.19 -> free
   Choice ship. Landed ~$13.50 incl ~7.5% US tax. Net @12% promoted = **$8.44 (28.1%)** (verify.py).
-- Video: cruise_branded.mp4 built (`compose_video.py hybrid cruise`) — owner to review + upload.
+- Video: cruise_branded.mp4 built (`compose_video.py hybrid cruise`) — uploaded by owner 2026-07-25.
 - CART-TAX TEST STILL PENDING: clear owner's AliExpress cart first, add all 5, confirm to-the-cent
   subtotal clears $12 + tax on a clean US-ship cart.
 
