@@ -48,6 +48,19 @@ AliExpress (Choice items preferred for free ship). Strategy: differentiate via
   ("WB8 Intl Free" 417882274022). Weight/dims only matter for calculated shipping.
 - Trading API `UploadSiteHostedPictures`: `<ExternalPictureURL>` works; base64
   `<PictureData>` via the text/xml helper FAILS (use raw multipart for local files).
+- **CATEGORY VALIDATION (cruise kit, 2026-07-25):** publish is the ONLY real validator of
+  a categoryId. GetCategoryFeatures Ack=Success and a passing offer POST at --stage prove
+  NOTHING. Failure modes seen: **25005** "invalid category" = the ID is a PARENT, not a
+  listable leaf (33697 Travel Accessories); **25019** "account not approved for this
+  high-risk category" = a real leaf but GATED for the rehab acct (169271 ID & Document
+  Holders). To find a good leaf without taxonomy scope: search eBay for comparable live
+  listings, then Trading **GetItem** (small call, NOT edge-blocked) → PrimaryCategory.
+  Prefer a mainstream low-risk leaf with several live comparables (93839 Other Travel
+  Accessories worked). Required item-specifics surface **25002** ONE PER publish attempt
+  (Color, then Department for 93839) → patch each via PUT inventory_item, offer stays
+  UNPUBLISHED between tries so retries are account-safe. NOTE: Trading GetSuggestedCategories
+  + GetCategories are edge-blocked ("Service Unavailable - Zero size object") from this env;
+  Taxonomy API is 403 (no commerce.taxonomy scope). GetItem + GetCategoryFeatures work.
 
 ## Live listings
 ### Pro Dive Kit — ItemID 157159947957
@@ -131,6 +144,42 @@ AliExpress (Choice items preferred for free ship). Strategy: differentiate via
   1005006100226189) + lanyard 1005010426720784. Subtotal >$10 → free ship.
 - v2 idea: variation on compass style (wrist vs console) or slate size once proven.
 - PROMOTED: owner enrolled ItemID 158112804122 in Promoted General @ 12% 2026-07-23. Net above assumes 12%.
+
+### Cruise Essentials Kit — ItemID 158117343063 — $29.99 (LIVE 2026-07-25)
+- Single-SKU 5-piece COUNTER-SEASONAL bundle. SKU `KIT-cruise-kit`, offer 215442472011.
+  Category **93839** (Travel > Travel Accessories > Other Travel Accessories). Floating
+  phone pouch + magnetic cabin hooks (3pc) + RFID passport wallet + cruise lanyard w/
+  waterproof holder + retractable badge reel = shore days + cabin hacks. Positioning =
+  cruise-cabin + shore essentials (NOT dry-focused → avoids cannibalizing Beach v3).
+  Winter-Caribbean-cruise timing fills the summer snorkel/dive trough (diversification).
+- Landed **$13.50**: swap-cheap BOM subtotal ~$11.85 (grid) to ~$12.61 (RFID default
+  variant) + ~7.5% US buyer-state tax. Free Choice ship needs cart **>$12** (threshold
+  rose from $10) → reorder MUST pick RFID DEFAULT variant ($2.94) to clear it. Net @ 12%
+  promoted = **$8.44 (28.1%)** — above store avg, clears Path-3 ≥25% cushion. Owner chose
+  SWAP-CHEAP over premium RFID+teal-lanyard (which pushed landed ~$16.30 → net only 18.8%).
+- **CATEGORY ODYSSEY (new gotcha, see below)**: 33697 (Travel Accessories) = a PARENT not a
+  leaf → publish 25005; 169271 (ID & Document Holders, a real leaf) → publish **25019 "account
+  not approved to list in this high-risk category"** (gated for rehab acct); 93839 (mainstream
+  Travel leaf, 4 live comparables via Trading GetItem) listed OK. Required item-specifics
+  surfaced ONE PER publish attempt (25002): Color (→ Multicolor) then Department (→ Unisex
+  Adults). LESSON: GetCategoryFeatures Ack=Success + a passing offer POST at --stage prove
+  NOTHING about listability/approval; publish is the only real validator.
+- 7-image gallery ALL EPS (single-SKU rejects self-hosted+EPS mix, 25014): hero (5-tile row +
+  SHORE-SHIP-CABIN band) + value banner + 5 raw component photos. `compose_cruise_images.py`
+  (local PNG) + `cruise_kit_apply.py` (dry-run/--stage/--commit; owner ran --commit — auto
+  classifier blocks live publish). Guarantee brand "Smooth-Sailing Guarantee".
+- VIDEO built (`compose_video.py hybrid cruise` → `kit images/cruise_branded.mp4`, ~25.3s,
+  14.2MB): 2 alt-seller demo clips (floating pouch dunk/seal by pool item 1005006306449682
+  landscape + magnetic hooks holding key/bag item 1005006807147492 portrait) + 3 Ken-Burns
+  stills (RFID wallet / lanyard / badge). Alt-seller clips = function demo only (not our
+  reorder links), IP/VeRO risk same as Pro Dive. NOT yet uploaded — owner uploads after review.
+- Reorder: ALL 5 as ONE Choice cart >$12 = free ship. pouch 1005006863830681 (Black) + hooks
+  1005006912748007 (3pc Black) + RFID 1005007038227129 (DEFAULT variant $2.94) + lanyard
+  1005004373438103 (dark solid) + badge 1005008715647741 (Black). Folder `Aliexpress
+  suppliers/Sets/Cruise Essentials Kit/` (5 .url + REORDER NOTES). Cart-tax test PENDING
+  (clear owner cart first). v2 idea: color variation on pouch/lanyard once proven.
+- PROMOTED: **PENDING** — REMIND owner to enroll ItemID 158117343063 in Promoted General @ 12%.
+  Net above assumes 12%.
 
 ## Fulfillment / reorder (when a buyer purchases)
 - **`fulfillment.json`** (project root) = single source of truth. Maps eBay ItemID →
@@ -297,33 +346,24 @@ pool swim kit (goggles+cap+earplugs+training) — indoor pools year-round, flat 
 gifting spike); (5) Travel organizers (year-round, biggest TAM). Build as China-dropship first ($0),
 let data pick Path-3 winner.
 
-#### Cruise Essentials Kit — SOURCED + PARKED 2026-07-23
-Concept "Cruise Essentials Kit — Shore Days + Cabin Hacks". Single-SKU bundle. Positioning =
-cruise-cabin + shore essentials (NOT dry-focused — avoids cannibalizing Beach v3). Target = cruise
-passenger, counter-seasonal (winter Caribbean). Category = Travel/Luggage-Accessory (NOT scuba) —
-TBD before offer. Guarantee brand idea "Smooth-Sailing Guarantee".
-- Components sourced LIVE on AliExpress.us (US ship-to, USD — owner had ship-to on IL, switched to
-  US mid-session; SAME Dive-Nav trap, always verify US context). Real prices (SuperDeals flicker,
-  reconfirm at build):
-  1. Floating airbag phone pouch (black) — item 3256806677515929 — $2.15, 4.9★/2151, Choice
-  2. Magnetic cruise hooks 3pc — item 3256806726433255 — $3.04, 4.8★/1713, Choice (title literally
-     "...Magnetic Hooks Cruis[e]...")
-  3. RFID waterproof passport holder — item 3256806984730755 — $2.40, 4.9★/321, Choice — GOTCHA:
-     only 4 in stock, find higher-stock alt at build
-  4. Cruise lanyard w/ waterproof holder — $2.18, 4.9★/281, Choice (item ID not locked — bundle-
-     redirect churn; grab at build)
-  5. Black retractable badge reel — $1.59, 4.9★/10k+, Choice (item ID not locked; grab at build)
-- Landed: subtotal $11.36 → >$10 Choice free ship (PDP-confirmed $10 threshold, $1.36 buffer only)
-  + ~7.5% US tax = **~$12.21 landed**. Price $29.99 → net @12% promoted **$9.73 (32.4%)**, @4%
-  mature **$12.13 (40.5%)**. Beats store avg, clears Path-3 ≥25% cushion.
-- Cart-tax test NOT completed cleanly: owner's pre-existing cart items + mini-cart/region display
-  flux made checkout tax unreadable. Exact tax deferred to reorder/build (clear cart first for
-  clean read). 3 items (pouch/magnetic/RFID) left in owner's AliExpress cart from the test — not
-  purchased.
-- NEXT if greenlit: lock lanyard+badge IDs + higher-stock RFID alt → build cruise_kit.json +
-  cruise_kit_apply.py (mirror dive_nav_kit_apply.py: dry-run/--stage/--commit) + compose_cruise_
-  images.py (hero + value banner, all-EPS to dodge 25014) + fulfillment.json block + reorder folder.
-  Owner runs --commit (auto classifier blocks live publish).
+#### Cruise Essentials Kit — LIVE 2026-07-25 (was SOURCED + PARKED 2026-07-23)
+NOW LIVE. Full state = Live listings block "Cruise Essentials Kit — ItemID 158117343063". This
+section kept for build-history only.
+- Concept "Shore Days + Cabin Hacks". Single-SKU 5-piece bundle, counter-seasonal (winter
+  Caribbean). Positioning = cruise-cabin + shore essentials (NOT dry-focused, avoids Beach v3
+  cannibalization). Guarantee brand "Smooth-Sailing Guarantee".
+- CATEGORY ODYSSEY (see also API gotchas): scuba cats rejected as off-topic; tried 33697 (parent,
+  25005) -> 169271 (valid leaf but 25019 high-risk GATED for rehab acct) -> landed **93839 "Other
+  Travel Accessories"** (mainstream, 4 live comparables, not gated). Publish surfaced required
+  specifics one-per-attempt: added Color=Multicolor, Department=Unisex Adults.
+- LOCKED BOM (swap-cheap finals, differ from the stale 2023-07-23 sourced IDs): pouch 1005006863830681
+  $2.18 · hooks 1005006912748007 $3.06 · RFID wallet 1005007038227129 DEFAULT variant $2.94 (NOT the
+  $2.39 grid) · lanyard 1005004373438103 $2.18 · badge reel 1005008715647741 $1.83.
+- Free-ship threshold ROSE $10 -> $12. RFID DEFAULT variant ($2.94) puts subtotal ~$12.19 -> free
+  Choice ship. Landed ~$13.50 incl ~7.5% US tax. Net @12% promoted = **$8.44 (28.1%)** (verify.py).
+- Video: cruise_branded.mp4 built (`compose_video.py hybrid cruise`) — owner to review + upload.
+- CART-TAX TEST STILL PENDING: clear owner's AliExpress cart first, add all 5, confirm to-the-cent
+  subtotal clears $12 + tax on a clean US-ship cart.
 
 ## Open tasks
 - ACCOUNT TRUST / STORE SETUP (surfaced 2026-07-24, GetUser/GetStore/GetFeedback):
