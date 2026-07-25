@@ -1,0 +1,101 @@
+{
+  "_note": "Pool Swim Training Kit - COMPONENTS LOCKED 2026-07-26 (Mid tier, owner-picked). NOT staged, NOT live. Diversification #2 from strategy.md (counter-seasonal: indoor pools run year-round, beats summer-only snorkel/beach seasonality). Single-SKU 4-piece lap-swim bundle: anti-fog mirrored goggles + silicone swim cap + ear plugs & nose clip set (w/ case) + quick-dry drawstring mesh gear bag. Positioning = INDOOR POOL / LAP SWIM starter kit (chlorine, training, fitness), deliberately distinct from open-water snorkel/dive kits so it does NOT cannibalize Pro Dive / Kids / Family / Care / Cruise. Component IDs + prices below are LOCKED from AliExpress US-ship PDPs 2026-07-26 (Choice, per-item prices to the cent). TIER DECISION: owner chose MID = keep mirrored hero goggle ($5.04, drives the photo) + budget drawstring mesh bag ($2.73). Rejected: Budget (basic goggle, ~27% margin) and Premium (heavy drawstring backpack $4.17, ~10% margin).",
+  "key": "pool-swim-kit",
+  "sku": "KIT-pool-swim-kit",
+  "categoryId": "TO-VALIDATE",
+  "categoryName": "Sporting Goods > Water Sports > Swimming (leaf TBD). Publish is the ONLY real validator (see docs/ebay-api.md). Method: Trading GetItem on 3-4 live comparable multi-piece swim-kit listings -> take their PrimaryCategory, pick a mainstream low-risk swimming leaf with comparables. Do NOT trust GetCategoryFeatures Ack=Success alone. Candidate leaves to check: Swimming > Goggles & Masks; or a general Swimming leaf that permits mixed swim accessories.",
+  "status": "LIVE 2026-07-26 (Mid tier) - listingId 158119731817, offer 216545555011 PUBLISHED, cat 74051, price 24.99, 6 EPS images. Category validated via GetItem on 8 comparables, confirmed by clean publish. Scripts: compose_pool_swim_images.py + pool_swim_kit_apply.py. Registry updated: listings.json + fulfillment.json + CLAUDE.md Live-listings entry all added; verify.py IN SYNC (net $3.94 / 15.8% @12%). REMAINING: owner enroll 158119731817 in Promoted @12% via 'python promoted_apply.py \"Swim Training Kit\" --commit' (matcher reads listings.json, works now).",
+  "plannedPrice": "24.99",
+  "priceRationale": "Commodity swim gear is price-anchored (buyers know a single goggle is ~$5-10), so the bundle moat is WEAKER here than for the snorkel/travel kits and the price ceiling is low. $24.99 balances a defensible margin against comparable eBay swim kits (~$18-25). Going higher for a fatter margin risks conversion. At Mid-tier landed $14.28 the kit nets 15.8% @12% promoted / 23.8% @4% mature - modest; year-round demand (not margin) is the reason to list.",
+  "landedTotalEst": 14.28,
+  "landedNote": "LOCKED Mid-tier BOM (US-ship Choice PDP prices to the cent, 2026-07-26): goggle 5.04 + cap 3.04 + ear/nose set 2.47 + drawstring mesh bag 2.73 = subtotal $13.28. Clears $10 US free-ship threshold -> FREE ship. +~7.5% US buyer-state tax -> landed ~$14.28. NOTE: single-unit bag = $2.73 ($2.59 was the >=2pc tier). LOW STOCK flags at lock: goggle 'Only 5 left', cap 'Only 3 left', bag 'Only 2 left' - these are per-variant, restock, but RECONFIRM stock at order-time (2-day handling rule). Cart-tax test skipped: tax not shown in cart (added at checkout, buyer-state dependent), free-ship obvious >$10; per-item PDP prices are authoritative to the cent.",
+  "marginModel": "FVF 13.5% + $0.40 + promoted%. At LOCKED landed $14.28:",
+  "priceLadder_landed14.28": {
+    "23.99": {"fvf": 3.64, "promoted12": 2.88, "net12": 3.19, "margin12": 0.133, "promoted4": 0.96, "net4": 5.11, "margin4": 0.213},
+    "24.99": {"fvf": 3.77, "promoted12": 3.00, "net12": 3.94, "margin12": 0.158, "promoted4": 1.00, "net4": 5.94, "margin4": 0.238},
+    "26.99": {"fvf": 4.04, "promoted12": 3.24, "net12": 5.43, "margin12": 0.201, "promoted4": 1.08, "net4": 7.59, "margin4": 0.281},
+    "27.99": {"fvf": 4.18, "promoted12": 3.36, "net12": 6.17, "margin12": 0.220, "promoted4": 1.12, "net4": 8.41, "margin4": 0.300}
+  },
+  "marginCaution": "At the elevated 12% promoted rate the kit is THIN (~15.8% at $24.99), near Dive-Nav territory (16.8%). It reaches ~23.8% only once promoted dials back toward the mature 4% (planned post-Aug-4). Decision inputs: (a) year-round demand vs the seasonal kits is the real reason to list; (b) if margin blocks, cut to a 3-piece (goggles + cap + ear/nose set, drop bag) -> landed ~$11.4, or reposition (see altPositioning), or list at $26.99-27.99 (net 20-22% @12%). Owner picked Mid tier accepting the modest 12% margin, banking on the mature-4% recovery.",
+  "altPositioning": [
+    "KIDS learn-to-swim kit (junior goggles + cap + ear/nose set): escapes adult commodity price-compare, gift-able, and pairs with the existing Kids Snorkel Set audience.",
+    "'Lap Swim / Fitness' framing (training, chlorine protection, gym pool) to reach year-round fitness buyers rather than seasonal vacationers."
+  ],
+  "components": [
+    {
+      "name": "Anti-fog mirrored/electroplated swim goggles, adult (standalone, NOT pre-bundled with accessories - avoids overlap with ear/nose set)",
+      "supplierItem": "3256807121837230",
+      "supplierUrl": "https://www.aliexpress.us/item/3256807121837230.html?shipTo=US",
+      "isChoice": true,
+      "trust": "4.9 star, 1545 reviews, 10,000+ total sales, Choice",
+      "priceUsd": 5.04,
+      "variant": "Color: Black electroplate",
+      "rawImg": "https://ae01.alicdn.com/kf/S5cbf58e0d16a46c79388352ede9979c9e.jpg",
+      "priceNote": "Locked US-ship PDP 2026-07-26: $5.04 (SuperDeals; base $10.50; upcoming $4.83). HERO piece = mirrored/tinted electroplate anti-fog + anti-UV. Confirmed standalone (no ear/nose bundle). Stock 'Only 5 left' at lock - reconfirm at order.",
+      "note": "CORE hero piece, drives the listing photo."
+    },
+    {
+      "name": "Silicone swim cap, adult, solid black",
+      "supplierItem": "3256806808835010",
+      "supplierUrl": "https://www.aliexpress.us/item/3256806808835010.html?shipTo=US",
+      "isChoice": true,
+      "trust": "4.9 star, 363 reviews, 4,000+ total sales, Choice",
+      "priceUsd": 3.04,
+      "variant": "Color: YM300 Black, Size: One Size",
+      "rawImg": "https://ae01.alicdn.com/kf/Sbf37fd6bfcd04013b7940de9c4d48cf2W.jpg",
+      "priceNote": "Locked US-ship PDP 2026-07-26: $3.04 (SuperDeals; base $6.34). Black matches hero. Stock 'Only 3 left' at lock - reconfirm at order.",
+      "note": "Keeps hair out, reduces drag, chlorine protection."
+    },
+    {
+      "name": "Ear plugs + nose clip 2-in-1 set with carry case",
+      "supplierItem": "3256807158813616",
+      "supplierUrl": "https://www.aliexpress.us/item/3256807158813616.html?shipTo=US",
+      "isChoice": true,
+      "trust": "4.9 star, 3,000+ sold, Choice",
+      "priceUsd": 2.47,
+      "variant": "pick a dark color variant at order (default shows Blue)",
+      "rawImg": "https://ae01.alicdn.com/kf/S3226700fefaa4fd689fd15fd964f86cfk.jpg",
+      "priceNote": "Locked US-ship PDP 2026-07-26: $2.47. '2-in-1 Set' silicone earplugs + nose clip WITH case (confirmed). Adds piece-count + perceived value cheaply.",
+      "note": "Chlorine + ear/sinus protection for lap swimmers."
+    },
+    {
+      "name": "Quick-dry drawstring mesh swim gear bag (ventilated, drains)",
+      "supplierItem": "3256807068512988",
+      "supplierUrl": "https://www.aliexpress.us/item/3256807068512988.html?shipTo=US",
+      "isChoice": true,
+      "trust": "4.6 star, 196 reviews, 1,000+ sold, Choice",
+      "priceUsd": 2.73,
+      "variant": "Color: Default (black mesh)",
+      "rawImg": "https://ae01.alicdn.com/kf/S46e248305ee24f04bdca64e91fc21364y.jpg",
+      "priceNote": "Locked US-ship PDP 2026-07-26: single-unit $2.73 (SuperDeals; base $4.79; the $2.59 is the >=2pc tier). Title confirms 'Drawstring...Quick Drying Mesh Bag' so copy stays honest. Stock 'Only 2 left' at lock - reconfirm at order.",
+      "note": "The 'carry everything' hook that ties the kit together + drains pool water."
+    }
+  ],
+  "listingCopy": {
+    "title": "Swim Training Kit Anti-Fog Goggles Silicone Cap Ear Plugs Nose Clip Mesh Bag",
+    "titleLen": 76,
+    "guaranteeBrand": "Clear-View Guarantee (reuse - anti-fog vision theme fits; already used on Pro Dive/Family/Care/Kids). ALT: new 'Lap-Ready Guarantee' if you want a swim-specific brand.",
+    "descriptionBullets": [
+      "COMPLETE POOL SWIM KIT: anti-fog goggles + silicone swim cap + ear plugs and nose clip set + quick-dry mesh gear bag. Everything a lap swimmer needs in one bundle, ready for the pool.",
+      "SEE CLEARLY, SWIM LONGER: anti-fog, mirrored UV-tinted goggles give a clear leak-free view lap after lap. Soft silicone gaskets seal without pressure marks.",
+      "CHLORINE PROTECTION: silicone cap cuts drag and shields hair; the ear plugs and nose clip keep water and chlorine out of your ears and sinuses.",
+      "CARRY AND DRAIN: ventilated drawstring mesh bag holds the whole kit, drains pool water and dries fast so nothing sits wet.",
+      "YEAR-ROUND, INDOOR OR OUT: built for indoor pools, gym laps and swim training, not just summer. Adult universal fit.",
+      "CLEAR-VIEW GUARANTEE: not satisfied in 30 days? Full refund, we even cover return shipping. Zero risk.",
+      "Fast, tracked shipping. wavebreak8 - water gear that just works."
+    ]
+  },
+  "buildPlan": {
+    "variationStructure": "Single-SKU v1 (one goggle/cap color set) - cleanest cold-start under slow-velocity rehab rule. v2 idea: color variation once proven.",
+    "images": "compose_pool_swim_images.py (mirror compose_cruise_images.py) -> pool_swim_hero.png + pool_swim_value.png (4-tile row, title, SEE-SEAL-CARRY band). EPS-upload ALL (composed + raw component photos); single-SKU rejects self-hosted+EPS mix (error 25014).",
+    "files": "pool_swim_kit_apply.py (dry-run / --stage / --commit, mirror cruise_kit_apply.py). After live: add fulfillment.json block + listings.json entry + CLAUDE.md Live listing + reorder folder.",
+    "openSteps": [
+      "1. DONE - Owner GO on concept + price (Mid tier, margin thin at 12% promoted - see marginCaution).",
+      "2. DONE - Locked the 4 component IDs + variants + prices to the cent (US Choice PDPs 2026-07-26). Cart-tax test skipped (tax not shown in cart; free-ship obvious >$10). Reconfirm low-stock items at order-time.",
+      "3. DONE - Validated leaf via Trading GetItem on 8 comparable swim-kit listings: 74051 (Swimming > Goggles) most common (3x, 2 exact goggle-combo kits). Fallback 36269 (Other Swimming). Set CATEGORY=74051 in apply script.",
+      "4. DONE - Built pool_swim_kit_apply.py + compose_pool_swim_images.py; ran --stage 2026-07-26 -> offer 216545555011 UNPUBLISHED, cat 74051, 6 EPS images verified.",
+      "5. TODO - Owner runs 'python pool_swim_kit_apply.py --commit' (publish, ONLY real category validator) + enrolls new ItemID in Promoted @ 12% via promoted_apply.py. If 74051 bounces at publish, switch CATEGORY to 36269 and re-stage.",
+      "6. TODO - Update fulfillment.json + listings.json + CLAUDE.md; run verify.py."
+    ]
+  }
+}

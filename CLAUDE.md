@@ -78,6 +78,14 @@ All promoted 12% except Beach 4%. All have video live (see docs/video.md). Guara
   US-ship subtotal $11.84 (pouch 2.15 + hooks 3.04 + RFID 2.96 + lanyard 1.60 + badge 2.09) ->
   Shipping FREE, est total $11.67 pre-tax. LOW STOCK at test: RFID "1 left", lanyard dark blue
   "2 left". v2 idea: color variation once proven.
+- **Swim Training Kit** 158119731817 - cat **74051** (Swimming > Goggles). single-SKU 4-piece,
+  COUNTER-SEASONAL (indoor pool / lap swim, year-round). SKU `KIT-pool-swim-kit`, offer
+  216545555011. Diversification #2. Guarantee "Clear-View". THIN margin (~15.8% @12% / 23.8% @4%
+  mature). Reorder (ONE Choice cart, subtotal $13.28 > $10 US free-ship): goggle 3256807121837230
+  (Black electroplate) + cap 3256806808835010 (YM300 Black) + ear/nose set 3256807158813616 (dark
+  variant, w/ case) + mesh bag 3256807068512988 (Default black; single-unit $2.73 NOT $2.59). LOW
+  STOCK at lock 2026-07-26: goggle "5 left", cap "3 left", bag "2 left" - reconfirm at order-time.
+  v2 idea: color variation once proven.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress
