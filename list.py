@@ -41,7 +41,9 @@ HOSTS = {
 # Refresh grant narrows the token to the scopes requested here, so list BOTH:
 # sell.inventory (create/publish listings) + sell.account (business policies).
 OAUTH_SCOPE = ("https://api.ebay.com/oauth/api_scope/sell.inventory"
-               " https://api.ebay.com/oauth/api_scope/sell.account")
+               " https://api.ebay.com/oauth/api_scope/sell.account"
+               " https://api.ebay.com/oauth/api_scope/sell.analytics.readonly"
+               " https://api.ebay.com/oauth/api_scope/sell.marketing")
 
 
 def env_name():

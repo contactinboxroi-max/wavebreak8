@@ -63,8 +63,9 @@ def build_body():
 
 
 def existing(token):
+    # getPromotions lists ALL promotion types; /item_promotion has no collection GET.
     ok, r = L.api("GET",
-                  f"/sell/marketing/v1/item_promotion?marketplace_id={MARKETPLACE}",
+                  f"/sell/marketing/v1/promotion?marketplace_id={MARKETPLACE}",
                   token)
     if not ok:
         return None, r  # r holds error detail (e.g. 403 no scope)
