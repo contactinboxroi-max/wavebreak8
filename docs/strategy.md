@@ -58,3 +58,12 @@ Reprice + title-SEO (4 listings) + depth-pass guarantees (all) + SEO item-specif
 (Pro Mask + Kids heroes) all LIVE 2026-07-17..23, verify.py IN SYNC. Video pass = all 7 live (see
 docs/video.md). Return policy 417870064022 = 30-day MONEY_BACK, seller pays return ship (guarantee
 "we cover return shipping" is literally true).
+- **Item-specifics fill pass (2026-07-26)** LIVE all 7. Root-caused: multi-var shared specifics
+  render from inventory_item_GROUP.aspects, NOT per-SKU (prior seo_enrich wrote per-SKU -> never
+  surfaced). Fixed seo_enrich_aspects.py (group path + target-name filter). Pro Dive 3->10, Kids
+  4->10, Family 4->10, Care 7->11, Beach 8->11, Dive Nav 7->10, Cruise 8->11. Material added
+  universally (was missing all 7). Same ItemIDs -> Promoted intact, verify.py IN SYNC. audit tool =
+  audit_specifics.py. Impression lift (if any) reads in Aug-4 window; Pro Dive = the one to watch.
+- **Handling time 4->2 days (2026-07-26)** LIVE all 7 via shared policy "WB8 Intl Free" 417882274022
+  (handling_time_apply.py). Cassini + trust signal + faster stated delivery. NOTE: 2-day handling =
+  must order AliExpress within 2 business days per sale or late-ship defect.
