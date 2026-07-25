@@ -21,6 +21,7 @@ re-run (no promotion is created on a 400, so retries are safe).
 """
 import json
 import sys
+from datetime import datetime, timedelta, timezone
 
 import list as L
 
@@ -41,24 +42,35 @@ LISTING_IDS = [
 TIERS = [(2, "5"), (3, "10")]
 
 
+def _iso(dt):
+    return dt.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+
 def build_body():
-    discounts = []
+    # VOLUME_DISCOUNT schema (confirmed via API 400s): discountRules (not
+    # selectedInventoryDiscounts), inventoryCriterion at TOP level, start/end dates
+    # required, promotionStatus SCHEDULED (RUNNING is a runtime-only status).
+    now = datetime.now(timezone.utc) + timedelta(minutes=5)  # startDate must be >= now
+    end = now + timedelta(days=365)
+    rules = []
     for i, (qty, pct) in enumerate(TIERS, start=1):
-        discounts.append({
+        rules.append({
             "ruleOrder": i,
             "discountBenefit": {"percentageOffItem": pct},
             "discountSpecification": {"numberOfItems": qty},
-            "inventoryCriterion": {
-                "inventoryCriterionType": "INVENTORY_BY_VALUE",
-                "listingIds": LISTING_IDS,
-            },
         })
     return {
         "marketplaceId": MARKETPLACE,
         "name": PROMO_NAME,
         "promotionType": "VOLUME_DISCOUNT",
-        "promotionStatus": "RUNNING",
-        "selectedInventoryDiscounts": discounts,
+        "promotionStatus": "SCHEDULED",
+        "startDate": _iso(now),
+        "endDate": _iso(end),
+        "inventoryCriterion": {
+            "inventoryCriterionType": "INVENTORY_BY_VALUE",
+            "listingIds": LISTING_IDS,
+        },
+        "discountRules": rules,
     }
 
 
