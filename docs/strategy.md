@@ -1,0 +1,60 @@
+# Strategy, account, and status log
+
+READ THIS for strategy decisions, store/promo decisions, the Aug-4 conversion read, or to check
+what parked/done work exists.
+
+## Path model
+- **Path-1 (US-warehouse fast-ship + $0 capital + arbitrage) = DEAD** (2026-07-20). AliExpress
+  US-warehouse stock priced near-RETAIL at every ticket size -> no arbitrage spread. Fast-ship is
+  NOT a price lever (sold price tracks BRAND + tier, not ship-origin). US-ship DOES buy conversion
+  lift + search ranking + fewer INR cases (backend, protects rehab acct) but can't rescue a thin
+  SKU. Dead SKU: `product data/kits/action_cam_water_kit.json` (RED-DEAD, do NOT rebuild).
+- **Path-2 (China-ship bundles) = current model.** Only model holding all 3 walls: no capital
+  (dropship, buyer pays first), fragile rehab acct (go slow, no inventory risk), no brand (bundle =
+  the moat, escapes commodity price-compare ceiling).
+- **Path-3 (graduate one winner to US-ship) = SPEC'D + PARKED.** GATE: no purchase before Aug-4 CVR
+  data. Take ONE proven SKU, self-hold, US-ship fast for a convenience premium + trip-deadline
+  buyers. SKU criteria (ALL): proven CVR + >=25% margin + single-SKU + small/light. Qualify: Beach
+  26.9%, Snorkel Care 28.4%, Kids 35.7%, Cruise 28.1%. FAIL: Dive Nav 16.8%, Pro Mask 14%. Phase A
+  = bulk pre-buy 25-30 units (~$388 @ risk), self-ship US; KILL <15/30 in 60d, WIN >25/30 in 45d ->
+  Phase B (Alibaba factory-direct MOQ 50-100, unit ~$9). BLOCKER: where does US inventory live + who
+  ships? UNANSWERED.
+- **Diversification (counter-seasonal) = SPEC'D.** Beat summer-only seasonality. Ranked: (1) Cruise
+  kit = DONE/LIVE; (2) Indoor pool swim kit; (3) Dry-bag -> 4-season repackage (Kayak/Fishing/Ski);
+  (4) Q4 gift-boxed dive sets; (5) Travel organizers (biggest TAM). China-dropship first ($0), let
+  data pick the Path-3 winner.
+
+## Account trust / store (surfaced 2026-07-24)
+- Feedback 23 score, **85.7% positive** (12mo: 17 pos / 0 neu / 2 neg). Both negs seller-fault, NOT
+  removable: (1) INR steve095 #157159947957, ages out ~2027-04; (2) seller-cancel idopalmon legacy
+  neck fan #156815585795, ages out ~2027-01. Public replies posted 2026-07-24. Recovery = prevent
+  repeat (tracking + long delivery estimate; no oversell) + dilute (~26 more positives -> 95%) +
+  age-out.
+- **NO eBay Store subscription.** Order-discount + Buy-X-Get-Y promos are STORE-GATED; only Volume
+  pricing is free. PROMOTION PLAN DRAFTED + PARKED (not worth a monthly fee at ~$32 sales/90d +
+  near-zero traffic). Re-evaluate after Aug-4; subscribe only when proven traffic OR listing-count
+  FVF savings cover the fee. Ready configs when store active: (a) tiered order discount all listings
+  $40+ =5% / $70+ =8% / $100+ =10%; (b) BXGY Pro Dive -> Dive Nav 12% off; (c) BXGY Pro Dive ->
+  Snorkel Care 15% off. Tiers: Starter $4.95(1yr)/$7.95 · Basic $21.95/$27.95 · Premium $59.95.
+
+## Conversion watch
+Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->
+`analytics_report.py --days 14`. Baseline (14d to 2026-07-21, PRE-maturity, noisy): Pro Dive
+Complete 16 views / 196 impr / 0.02% CTR / 0 txn · Family 1/14 · Care 0/8 · Kids 0/6 · Beach 0/1.
+Only Pro Dive has real volume. CVR meaningless until ~100+ views/listing. Sales 90d: only real
+converter = Pro Dive Mask tier (2 units, old).
+
+## Parked (revisit after Aug-4)
+- **Pro Dive title-SEO** HOLD: new title `Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount
+  Anti-Fog Mesh Bag Kit` (75) ready but a re-index dip would confound the only live CVR window.
+  Apply after Aug-4. (Other 4 low-traffic titles already rewritten + live 2026-07-21.)
+- **Beach photo gap**: reviewed, NO gap (best-covered listing). Revisit only if Aug-4 shows Beach
+  traffic-no-conversion.
+- **Cruise cart-tax test**: pending (clear owner AliExpress cart, add all 5, confirm subtotal >$12
+  free-ship + tax on a clean US-ship cart).
+
+## Done (reference; full detail in git history)
+Reprice + title-SEO (4 listings) + depth-pass guarantees (all) + SEO item-specifics + photo gaps
+(Pro Mask + Kids heroes) all LIVE 2026-07-17..23, verify.py IN SYNC. Video pass = all 7 live (see
+docs/video.md). Return policy 417870064022 = 30-day MONEY_BACK, seller pays return ship (guarantee
+"we cover return shipping" is literally true).
