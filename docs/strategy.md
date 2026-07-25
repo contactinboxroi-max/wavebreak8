@@ -50,8 +50,11 @@ converter = Pro Dive Mask tier (2 units, old).
   Apply after Aug-4. (Other 4 low-traffic titles already rewritten + live 2026-07-21.)
 - **Beach photo gap**: reviewed, NO gap (best-covered listing). Revisit only if Aug-4 shows Beach
   traffic-no-conversion.
-- **Cruise cart-tax test**: pending (clear owner AliExpress cart, add all 5, confirm subtotal >$12
-  free-ship + tax on a clean US-ship cart).
+- **Cruise cart-tax test**: DONE 2026-07-26. US-ship (owner cart had 10 real items -> used checkbox
+  selection, did NOT clear it). 5 Cruise items subtotal $11.84 -> Shipping FREE, est total $11.67
+  pre-tax. KEY: free-ship threshold = **$10 under US** (not $12; $12 was IL-context). Tax not shown
+  in cart (added at checkout, buyer-state dependent ~7.5%). LOW STOCK flagged: RFID '1 left', lanyard
+  dark blue '2 left'. Docs (CLAUDE.md + fulfillment.json) corrected.
 
 ## Done (reference; full detail in git history)
 Reprice + title-SEO (4 listings) + depth-pass guarantees (all) + SEO item-specifics + photo gaps

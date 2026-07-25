@@ -71,20 +71,23 @@ All promoted 12% except Beach 4%. All have video live (see docs/video.md). Guara
   candidate if Aug-4 shows traffic-no-conversion.
 - **Cruise Essentials Kit** 158117343063 - cat **93839** (Other Travel Accessories). single-SKU
   5-piece, COUNTER-SEASONAL (winter Caribbean). SKU `KIT-cruise-kit`, offer 215442472011. Aspects
-  Color=Multicolor, Department=Unisex Adults. Reorder (ONE Choice cart, subtotal must clear **$12**
-  free-ship threshold): pouch 1005006863830681 (Black) + hooks 1005006912748007 (3pc Black) + RFID
-  1005007038227129 (**DEFAULT** variant $2.94, NOT the $2.39 grid - clears $12) + lanyard
-  1005004373438103 (dark) + badge 1005008715647741 (Black). CART-TAX TEST PENDING. v2 idea: color
-  variation once proven.
+  Color=Multicolor, Department=Unisex Adults. Reorder (ONE Choice cart, subtotal must clear **$10**
+  US free-ship threshold): pouch 1005006863830681 (Black) + hooks 1005006912748007 (3pc Black) + RFID
+  1005007038227129 (either variant OK; default $2.96 or $2.39 grid both clear $10) + lanyard
+  1005004373438103 (dark blue) + badge 1005008715647741 (Black). CART-TAX TEST DONE 2026-07-26:
+  US-ship subtotal $11.84 (pouch 2.15 + hooks 3.04 + RFID 2.96 + lanyard 1.60 + badge 2.09) ->
+  Shipping FREE, est total $11.67 pre-tax. LOW STOCK at test: RFID "1 left", lanyard dark blue
+  "2 left". v2 idea: color variation once proven.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress
   URL + cost + which variant to pick. `Aliexpress suppliers/Sets/<Kit>/` = clickable `.url`
   shortcuts + `REORDER NOTES.txt`. Append a block per NEW listing.
 - **Choice-cart ship rule**: a SET = ONE Choice cart. Free ship only when subtotal clears the
-  threshold (was $10, ROSE to **$12** as of 2026-07-25). Under -> ~$1.99 flat ship. Ship-to = eBay
-  BUYER address (true dropship). **STOP at cart, owner pays.** AliExpress prices HIGHER under US
-  ship-to than ILS/3.7 estimate - always confirm US context.
+  threshold. Threshold is SHIP-COUNTRY dependent: **US = $10** (confirmed live 2026-07-26 cart-tax
+  test); IL context reads $12 (irrelevant - real dropship ships to US buyer). Under -> ~$1.99 flat
+  ship. Ship-to = eBay BUYER address (true dropship). **STOP at cart, owner pays.** AliExpress prices
+  HIGHER under US ship-to than ILS/3.7 estimate - always confirm US context (top-nav flag = US).
 
 ### Order flow - trigger "get x's order ready to ship" (x = buyer username or name)
 1. `python order_prep.py x` -> resolves buyer's UNSHIPPED eBay order to a prep plan (itemId ->
