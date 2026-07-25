@@ -38,8 +38,10 @@ LISTING_IDS = [
     "158117343063",  # cruise-kit
 ]
 
-# (numberOfItems, percentOff). buy 2 = 5%, buy 3+ = 10%.
-TIERS = [(2, "5"), (3, "10")]
+# (minQuantity, percentOffOrder) as STRINGS. eBay volume pricing REQUIRES a baseline
+# rule at qty 1 / 0%, then ascending tiers (each % strictly higher than the last).
+# buy 1 = 0%, buy 2 = 5%, buy 3+ = 10%.
+TIERS = [("1", "0"), ("2", "5"), ("3", "10")]
 
 
 def _iso(dt):
@@ -53,11 +55,11 @@ def build_body():
     now = datetime.now(timezone.utc) + timedelta(minutes=5)  # startDate must be >= now
     end = now + timedelta(days=365)
     rules = []
-    for i, (qty, pct) in enumerate(TIERS, start=1):
+    for i, (minq, pct) in enumerate(TIERS, start=1):
         rules.append({
-            "ruleOrder": i,
-            "discountBenefit": {"percentageOffItem": pct},
-            "discountSpecification": {"numberOfItems": qty},
+            "ruleOrder": str(i),
+            "discountBenefit": {"percentageOffOrder": pct},
+            "discountSpecification": {"minQuantity": minq},
         })
     return {
         "marketplaceId": MARKETPLACE,

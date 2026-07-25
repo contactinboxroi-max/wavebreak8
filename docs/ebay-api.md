@@ -46,8 +46,15 @@ Cruise-kit odyssey (2026-07-25): 33697 (parent, 25005) -> 169271 (leaf but 25019
   granted. UNBLOCKABLE via `marketing_scope_grant.py` (OAuth re-consent url/exchange, mirrors
   analytics_scope_grant.py). Prereq: enable sell.marketing on the App keyset. Once granted:
   `volume_pricing_apply.py` (VOLUME_DISCOUNT) + `promoted_apply.py` (PLS Standard enroll) work.
-  VOLUME_DISCOUNT + PLS-Standard body schemas are best-effort (untested pre-grant) -> first
-  --commit surfaces any 400 detail to adjust; nothing is created on error.
+  PLS-Standard enroll = bulk_create_ads_by_listing_id into an existing COST_PER_SALE campaign.
+- **VOLUME_DISCOUNT schema (confirmed via API 400s + eBay docs 2026-07-26):** list promotions via
+  getPromotions `GET /sell/marketing/v1/promotion` (NOT /item_promotion, which has no collection
+  GET). Create body: promotionType VOLUME_DISCOUNT, promotionStatus SCHEDULED (RUNNING is runtime-
+  only), startDate + endDate BOTH required, `inventoryCriterion` at TOP level (not per-rule),
+  `discountRules` (NOT selectedInventoryDiscounts). Each rule = {ruleOrder, discountSpecification:
+  {minQuantity}, discountBenefit:{percentageOffOrder}} ALL string values. MUST include a baseline
+  rule minQuantity 1 / percentageOffOrder 0, then 1-3 ascending tiers (each % strictly higher).
+  eBay docs edge-block curl/WebFetch (Akamai) same as Trading GetCategories; WebSearch surfaced it.
 - WORKING: Trading GetItem + GetCategoryFeatures + GetOrders + GetUser/GetStore/GetFeedback.
 - Token scopes: sell.inventory + sell.account + sell.analytics.readonly (+ sell.marketing after
   the grant flow).
