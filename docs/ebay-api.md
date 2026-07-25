@@ -40,7 +40,14 @@ Cruise-kit odyssey (2026-07-25): 33697 (parent, 25005) -> 169271 (leaf but 25019
 
 ## Blocked / working from this env
 - BLOCKED: Taxonomy API 403 (no commerce.taxonomy scope); Trading GetSuggestedCategories +
-  GetCategories edge-blocked ("Service Unavailable - Zero size object"); Marketing API 403 (no
-  sell.marketing -> Claude CANNOT enroll Promoted); Fulfillment API 403 (no sell.fulfillment).
+  GetCategories edge-blocked ("Service Unavailable - Zero size object"); Fulfillment API 403 (no
+  sell.fulfillment).
+- Marketing API (volume pricing + Promoted): 403/1100 or 400/2004 ACCESS until sell.marketing is
+  granted. UNBLOCKABLE via `marketing_scope_grant.py` (OAuth re-consent url/exchange, mirrors
+  analytics_scope_grant.py). Prereq: enable sell.marketing on the App keyset. Once granted:
+  `volume_pricing_apply.py` (VOLUME_DISCOUNT) + `promoted_apply.py` (PLS Standard enroll) work.
+  VOLUME_DISCOUNT + PLS-Standard body schemas are best-effort (untested pre-grant) -> first
+  --commit surfaces any 400 detail to adjust; nothing is created on error.
 - WORKING: Trading GetItem + GetCategoryFeatures + GetOrders + GetUser/GetStore/GetFeedback.
-- Token scopes: sell.inventory + sell.account + sell.analytics.readonly.
+- Token scopes: sell.inventory + sell.account + sell.analytics.readonly (+ sell.marketing after
+  the grant flow).
