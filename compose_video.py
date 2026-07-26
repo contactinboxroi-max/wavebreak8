@@ -379,6 +379,12 @@ STILLS_JOBS = {
         "imgs": ["beach3_hero.png", "beach3_workflow.png", "beach3_fits.png"],
         "outro": ["Stay-Dry Guarantee", "Free Tracked Shipping"],
     },
+    "pool_swim": {
+        "out": "pool_swim_branded.mp4",
+        "title": "SWIM TRAINING KIT",
+        "imgs": ["pool_swim_hero.png", "pool_swim_value.png"],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
 }
 
 

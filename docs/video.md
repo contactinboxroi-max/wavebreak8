@@ -1,7 +1,7 @@
 # Listing video (compose_video.py)
 
-READ THIS when building or revising a listing video. PASS COMPLETE: all 7 listings have live video
-(uploaded + confirmed 2026-07-24/25).
+READ THIS when building or revising a listing video. PASS COMPLETE: all 8 listings have live video
+(7 uploaded 2026-07-24/25; Swim Training Kit pool_swim_branded.mp4 uploaded 2026-07-26).
 
 ## Script
 `compose_video.py` modes: supplier / split / colors / stills / hybrid. `hybrid` routes to
@@ -17,6 +17,8 @@ READ THIS when building or revising a listing video. PASS COMPLETE: all 7 listin
 - dive_nav_branded.mp4 - `hybrid dive_nav` (multiclip: compass own + slate/lanyard alt-seller)
 - care_branded.mp4 - `hybrid snorkel_care` (antifog + mouthpiece alt-seller clips + keeper still)
 - cruise_branded.mp4 - `hybrid cruise` (floating-pouch + magnetic-hooks alt-seller clips + 3 stills)
+- pool_swim_branded.mp4 - `stills pool_swim` (own composed hero + value cards, Ken-Burns; no supplier
+  footage - policy-safe own assets)
 
 ## Reusable technique
 - Detect supplier video: probe PDP HTML for `video.aliexpress-media.com` substring (JS self-retry
