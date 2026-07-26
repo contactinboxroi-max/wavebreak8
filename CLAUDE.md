@@ -41,8 +41,8 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `fulfillment.json`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All promoted 12% except Beach 4%. All have video live (see docs/video.md). Guarantee brands:
-"Clear-View" (Pro Dive/Family/Care/Kids), "Stay-Dry" (Beach), "Smooth-Sailing" (Cruise).
+All promoted 12% except Beach 4%. All 8 have video live (see docs/video.md). Guarantee brands:
+"Clear-View" (Pro Dive/Family/Care/Kids/Swim), "Stay-Dry" (Beach), "Smooth-Sailing" (Cruise).
 
 - **Pro Dive Kit** 157159947957 - cat 71161. group `dive-mask-and-snorkel-set-with-grp`. 8 var
   v01-v08, axes Package Option + Color (Black/White/Blue/Yellow). Weight 1.5 lb all. Complete tier
