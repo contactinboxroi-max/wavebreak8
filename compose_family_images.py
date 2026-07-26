@@ -91,14 +91,14 @@ def main():
     # ---- hero (search thumbnail - must read 'whole family' at a glance) ----
     hero, dh = base(imgs, "FAMILY SNORKEL BUNDLE", sub)
     dh.rectangle([0, H - 150, W, H], fill=RED)
-    ctext(dh, W / 2, H - 122, "ADULT + KIDS  —  ONE BUNDLE, SHIPS IN ONE BOX",
+    ctext(dh, W / 2, H - 122, "ADULT + KIDS  -  ONE BUNDLE, SHIPS IN ONE BOX",
           font("arialbd.ttf", 52), "white")
     hero.save(OUT_DIR / "family_hero.png")
 
     # ---- value image ----
     val, d = base(imgs, "FAMILY SNORKEL BUNDLE", sub)
     d.rectangle([0, H - 130, W, H], fill=YELLOW)
-    ctext(d, W / 2, H - 108, f"SAVE ${SAVE}  —  CHEAPER THAN BUYING THE TWO SETS SEPARATELY",
+    ctext(d, W / 2, H - 108, f"SAVE ${SAVE}  -  CHEAPER THAN BUYING THE TWO SETS SEPARATELY",
           font("arialbd.ttf", 42), INK)
     val.save(OUT_DIR / "family_value.png")
     print(f"wrote {OUT_DIR/'family_hero.png'}, {OUT_DIR/'family_value.png'}")

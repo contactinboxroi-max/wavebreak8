@@ -385,6 +385,38 @@ STILLS_JOBS = {
         "imgs": ["pool_swim_hero.png", "pool_swim_value.png"],
         "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
     },
+    # Rebuilt 2026-07-26 as own-composed stills (eBay moderation stripped the
+    # supplier-footage versions). Reuse each listing's own hero/value composites.
+    "pro_dive": {
+        "out": "pro_dive_branded.mp4",
+        "title": "PRO DIVE KIT",
+        "imgs": ["kit_hero.png", "kit_value.png", "mask_hero.png", "mask_value.png"],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+    "kids": {
+        "out": "kids_branded.mp4",
+        "title": "KIDS SNORKEL SET",
+        "imgs": ["kids_hero.png", "kids_value.png"],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+    "family": {
+        "out": "family_branded.mp4",
+        "title": "FAMILY SNORKEL BUNDLE",
+        "imgs": ["family_hero.png", "family_value.png"],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+    "dive_nav": {
+        "out": "dive_nav_branded.mp4",
+        "title": "DIVE NAVIGATION KIT",
+        "imgs": ["dive_nav_hero.png", "dive_nav_value.png"],
+        "outro": ["30-Day Money-Back", "Free Tracked Shipping"],
+    },
+    "snorkel_care": {
+        "out": "care_branded.mp4",
+        "title": "SNORKEL CARE KIT",
+        "imgs": ["care_hero.png", "care_value.png"],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
 }
 
 
@@ -413,6 +445,109 @@ def build_stills(job):
     writer.close()
     n = len(all_seqs)
     dur = INTRO_SEC + len(job["imgs"]) * STILL_HOLD + OUTRO_SEC - (n - 1) * SPLIT_XF
+    return out_path, dur
+
+
+# ---------------------------------------------------------------------------
+# Showcase: item-by-item Ken-Burns over REAL PRODUCT PHOTOS (not marketing
+# cards). Each item gets 1-3 of its own photos (different angles), a branded
+# lower-third naming it, wrapped in brand intro + guarantee outro. This is the
+# "hybrid" style the owner asked for: own-composed intro/outro + real item
+# footage, showing the buyer the actual gear instead of a slide deck.
+# Photos are curated supplier crops kept local in `kit images` (gitignored).
+# ---------------------------------------------------------------------------
+SHOW_PER = 2.4           # seconds per photo (incl. its zoom)
+SHOWCASE_JOBS = {
+    "snorkel_care": {
+        "out": "care_branded.mp4",
+        "title": "SNORKEL CARE KIT",
+        "items": [
+            {"cap": "Anti-Fog Spray 20ml", "imgs": ["_care_c1.jpg", "_af0.jpg"]},
+            {"cap": "Silicone Mouthpiece (Blue)", "imgs": ["_mpblue1.jpg", "_mpblue2.jpg"]},
+            {"cap": "Snorkel Strap Keeper", "imgs": ["_care_c4.jpg", "_care_c0.jpg"]},
+        ],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+    # No supplier motion footage for these three -> showcase REAL product photos
+    # (Ken-Burns, item-by-item) instead of the old marketing-card slideshow.
+    # _pd_*.jpg = adult dive-set photos, watermark cropped (base 3256804453967780,
+    # shared by Pro Dive + Family adult). _colorslides/kids_*.jpg = clean kids sets.
+    "pro_dive": {
+        "out": "pro_dive_branded.mp4",
+        "title": "PRO DIVE KIT",
+        # every kit component gets its own beat so the buyer sees all 5 pieces,
+        # not just the mask. _pdg3 (antifog 20ml) + _pdg2 (mesh) are clean live
+        # gallery raws; _pd_* / _pdg5c are full-set shots (watermark cropped).
+        "items": [
+            {"cap": "Anti-Fog Tempered Glass Mask", "imgs": ["_pd_black.jpg", "_pd_blue.jpg"]},
+            {"cap": "Dry-Top Snorkel + GoPro Mount", "imgs": ["_pdg5c.jpg"]},
+            {"cap": "Anti-Fog Spray 20ml", "imgs": ["_pdg3.jpg"]},
+            {"cap": "Mesh Carry Bag", "imgs": ["_pdg2.jpg"]},
+            {"cap": "4 Colors Available", "imgs": ["_pd_white.jpg", "_pd_yellow.jpg"]},
+        ],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+    "kids": {
+        "out": "kids_branded.mp4",
+        "title": "KIDS SNORKEL SET",
+        "items": [
+            {"cap": "Youth-Fit Mask + Snorkel (Green)", "imgs": ["_colorslides/kids_green.jpg"]},
+            {"cap": "Youth-Fit Mask + Snorkel (Yellow)", "imgs": ["_colorslides/kids_yellow.jpg"]},
+            {"cap": "Youth-Fit Mask + Snorkel (Red)", "imgs": ["_colorslides/kids_red.jpg"]},
+            {"cap": "Youth-Fit Mask + Snorkel (Blue)", "imgs": ["_colorslides/kids_blue.jpg"]},
+        ],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+    "family": {
+        "out": "family_branded.mp4",
+        "title": "FAMILY SNORKEL BUNDLE",
+        "items": [
+            {"cap": "Adult Dive Set", "imgs": ["_pd_blue.jpg", "_pd_black.jpg"]},
+            {"cap": "Kids Snorkel Set", "imgs": ["_colorslides/kids_blue.jpg", "_colorslides/kids_red.jpg"]},
+        ],
+        "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
+    },
+}
+
+
+def build_showcase(job):
+    out_path = os.path.join(IMGDIR, job["out"])
+    fps = FPS
+    per = int(SHOW_PER * fps)
+    xf_n = int(SPLIT_XF * fps)
+    # one Ken-Burns seq per photo, tagged with its item caption
+    seqs = []
+    for item in job["items"]:
+        for name in item["imgs"]:
+            p = os.path.join(IMGDIR, name)
+            if not os.path.exists(p):
+                print(f"  MISSING {name}, skip")
+                continue
+            # gentle zoom (1.05) keeps multi-piece set shots fully in frame
+            frames = [overlay_lower_third(fr, item["cap"])
+                      for fr in kb_landscape(p, per, z1=1.05)]
+            seqs.append(frames)
+    intro = card_landscape([BRAND, job["title"]], [64, 88])
+    outro = card_landscape(job["outro"], [70, 54])
+    all_seqs = ([[intro] * int(INTRO_SEC * fps)] + seqs
+                + [[outro] * int(OUTRO_SEC * fps)])
+    writer = imageio.get_writer(out_path, fps=fps, codec="libx264",
+                                quality=8, macro_block_size=8,
+                                ffmpeg_params=["-pix_fmt", "yuv420p"])
+    prev_tail = None
+    for seq in all_seqs:
+        if prev_tail is not None:
+            for k in range(xf_n):
+                writer.append_data(blend(prev_tail, seq[k], k / xf_n))
+            body = seq[xf_n:]
+        else:
+            body = seq
+        for fr in body:
+            writer.append_data(fr)
+        prev_tail = seq[-1]
+    writer.close()
+    n = len(all_seqs)
+    dur = INTRO_SEC + (len(all_seqs) - 2) * SHOW_PER + OUTRO_SEC - (n - 1) * SPLIT_XF
     return out_path, dur
 
 
@@ -488,8 +623,10 @@ HYBRID_JOBS = {
         "clip_dur": 7.0,                     # seconds of footage to keep
         "clip_cap": "12L Roll-Top Dry Bag",
         "stills": [
-            ("_beach_pouch.jpg", "Floating Phone Pouch"),
-            ("_beach_card.jpg", "Cash + Card Pouch"),
+            # clean product crops from the live gallery raw photos (the old
+            # _beach_pouch/_beach_card were text-heavy supplier collages).
+            ("_beach_pouch_c.jpg", "Floating Phone Pouch"),
+            ("_beach_card_c.jpg", "Cash + Card Pouch"),
         ],
         "still_secs": 3.2,
         "outro": ["Stay-Dry Guarantee", "Free Tracked Shipping"],
@@ -503,11 +640,13 @@ HYBRID_JOBS = {
         "clips": [
             {"src": "_divenav_compass_supplier.mp4", "start": 22.0, "dur": 7.0,
              "cap": "Luminous Wrist Compass", "portrait": False},
-            {"src": "_divenav_slate_supplier.mp4", "start": 15.0, "dur": 7.0,
-             "cap": "Underwater Writing Slate", "portrait": True},
             {"src": "_divenav_lanyard_supplier.mp4", "start": 17.0, "dur": 7.0,
-             "cap": "Quick-Release Gear Lanyard", "portrait": True},
+             "cap": "Quick-Release Gear Lanyard", "portrait": True, "crop_top": 0.12},
         ],
+        # slate clip carried a KEEP DIVING logo printed ON the product (uncroppable
+        # without cutting the slate) -> use the clean white-bg product still instead.
+        "stills": [("_divenav_slate.jpg", "Underwater Writing Slate")],
+        "still_secs": 3.2,
         "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
     },
     # snorkel_care: clips + stills mix. Antifog + mouthpiece have alt-seller
@@ -573,10 +712,13 @@ def build_multiclip(job):
         sfps = reader.get_meta_data().get("fps", 30) or 30
         portrait = clip.get("portrait", True)
         crop_b = clip.get("crop_bottom", 0.0)   # drop bottom fraction (burnt-in captions)
+        crop_t = clip.get("crop_top", 0.0)      # drop top fraction (supplier logo/watermark)
         nframes = int(clip["dur"] * fps)
         for k in range(nframes):
             t = clip["start"] + k / fps
             fr = reader.get_data(int(round(t * sfps)))
+            if crop_t > 0:
+                fr = fr[int(fr.shape[0] * crop_t):, :, :]
             if crop_b > 0:
                 fr = fr[: int(fr.shape[0] * (1 - crop_b)), :, :]
             frame = pillarbox_portrait(fr) if portrait else fr
@@ -702,6 +844,15 @@ def main():
         job = HYBRID_JOBS[key]
         out, dur = (build_multiclip(job) if "clips" in job
                     else build_beach_hybrid(job))
+        print(f"WROTE {out}")
+        print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
+              f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
+    elif mode == "showcase":
+        key = sys.argv[2] if len(sys.argv) > 2 else "snorkel_care"
+        if key not in SHOWCASE_JOBS:
+            print(f"unknown job '{key}'. known: {', '.join(SHOWCASE_JOBS)}")
+            sys.exit(1)
+        out, dur = build_showcase(SHOWCASE_JOBS[key])
         print(f"WROTE {out}")
         print(f"  {LAND_W}x{LAND_H}  ~{dur:.1f}s  "
               f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")

@@ -106,7 +106,7 @@ def main():
     ctext(d, 1040, 1400, "MESH CARRY BAG", font("arialbd.ttf", 36), INK)
     # yellow savings banner bottom - the same-price wedge vs branded rivals
     d.rectangle([0, H - 130, W, H], fill=YELLOW)
-    ctext(d, W / 2, H - 108, "SAME PRICE AS A BARE SET  —  ANTI-FOG + BAG INCLUDED FREE",
+    ctext(d, W / 2, H - 108, "SAME PRICE AS A BARE SET  -  ANTI-FOG + BAG INCLUDED FREE",
           font("arialbd.ttf", 42), INK)
     val.save(OUT_DIR / "kit_value.png")
     print(f"wrote {OUT_DIR/'kit_hero.png'}, {OUT_DIR/'kit_value.png'}")

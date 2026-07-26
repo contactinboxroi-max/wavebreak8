@@ -41,8 +41,13 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `fulfillment.json`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All promoted 12% except Beach 4%. All 8 have video live (see docs/video.md). Guarantee brands:
-"Clear-View" (Pro Dive/Family/Care/Kids/Swim), "Stay-Dry" (Beach), "Smooth-Sailing" (Cruise).
+All promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014). VIDEO: all 8 listings carry video (attached via Seller Hub web UI
+2026-07-27). Cruise + Swim original; other 6 rebuilt as item showcase after owner rejected the
+slideshow: MOTION (care/beach/dive_nav = real demo clips, may get stripped async ~24h -> fall back
+to showcase) + SHOWCASE (pro_dive/kids/family = Ken-Burns over real per-item photos, strip-safe).
+videoIds + style in product data/video_ids.json. No programmatic attach (Inventory-API) -> web UI
+only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Kids/Swim), "Stay-Dry" (Beach),
+"Smooth-Sailing" (Cruise), "Adventure-Dry" (Adventure Dry Bag).
 
 - **Pro Dive Kit** 157159947957 - cat 71161. group `dive-mask-and-snorkel-set-with-grp`. 8 var
   v01-v08, axes Package Option + Color (Black/White/Blue/Yellow). Weight 1.5 lb all. Complete tier
@@ -63,7 +68,7 @@ All promoted 12% except Beach 4%. All 8 have video live (see docs/video.md). Gua
   cart. v1 158092018890 ENDED 2026-07-17.
 - **Beach Dry Set v3** 158106701694 - cat 87089. single-SKU 3-LAYER. SKU `KIT-beach3-set`, offer
   212826159011. Reorder: bag 3256805854917781 (Blue 12L=L) + pouch 3256811467458989 (Black) + card
-  pouch 3256811824788746 (Pink). Replaced v1 158098978138. Promoted 4%. v4 idea: size x color
+  pouch 3256811824788746 (Pink). Replaced v1 158098978138. Promoted 12%. v4 idea: size x color
   multi-var. Bag photo prints "6L"; `stamp_size()` overlays "12L".
 - **Dive Navigation Kit** 158112804122 - cat 1300. single-SKU 3-piece. SKU `KIT-dive-nav-kit`, offer
   214653726011. THINNEST margin (16.8% @12%). Reorder: compass 3256807881346615 (Wristband Compass)
@@ -86,6 +91,14 @@ All promoted 12% except Beach 4%. All 8 have video live (see docs/video.md). Gua
   variant, w/ case) + mesh bag 3256807068512988 (Default black; single-unit $2.73 NOT $2.59). LOW
   STOCK at lock 2026-07-26: goggle "5 left", cap "3 left", bag "2 left" - reconfirm at order-time.
   v2 idea: color variation once proven.
+- **Adventure Dry Bag Kit** 158121294734 - cat **87089** (reused proven leaf from Beach v3, not
+  gated). single-SKU 3-piece OUTDOOR dry-bag system, LIVE 2026-07-26 (offer 216897180011). SKU
+  `KIT-adv-drybag`. Guarantee "Adventure-Dry". DISTINCT from Beach (outdoor kayak/fishing/camping vs
+  beach/valuables) - do NOT cannibalize Beach's live traffic + Aug-4 CVR window. Net $9.54 / 27.3%
+  @12%. Aspects Color=Multicolor, main bag=Blue. Reorder (ONE Choice cart, subtotal $15.00 > $10 US
+  free-ship): rugged 20L 3256811634940679 (20L Blue) + 5PC nesting set 3256811634580798 (Default) +
+  IPX8 pouch 3256809762426441 (Black). NO video (own-composed stills only pending; supplier footage
+  gets stripped). v2 idea: size x color multi-var once proven.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress

@@ -1,0 +1,85 @@
+{
+  "_note": "Adventure Dry Bag Kit - DRAFT / NOT LIVE / awaiting owner --stage/--commit. 9th listing, single-SKU, Path-2 China-dropship. STRATEGIC POSITION: a DISTINCT outdoor/adventure listing (kayak/fishing/camping/rafting), NOT a Beach clone. Beach Dry Set v3 (158106701694, cat 87089) stays UNTOUCHED - it has the only live traffic + the Aug-4 CVR window; do NOT cannibalize it. Differentiation: Beach = 3-layer 'valuables stay dry at the beach' (bag + floating phone + on-body card pouch). Adventure = 'total dry-bag system for the outdoors' (1 heavy-duty 20L main bag + 5 ultralight nesting bags 2-20L to sort gear + IPX8 floating phone pouch). Different keywords, different photos, same proven category leaf. Moat = the graduated size-ladder set a single-bag shopper would not self-assemble.",
+  "key": "adventure-drybag-kit",
+  "sku": "KIT-adv-drybag",
+  "status": "DRAFT - not built, not live. Awaiting owner --stage then --commit.",
+  "categoryId": "87089",
+  "_categoryNote": "87089 = Water Sports > Kayaking/Canoeing/Rafting > Accessories. PROVEN listable + not gated for a dry-bag bundle (Beach Dry Set v3 158106701694 live there since 2026-07-22). Reuse -> skip the taxonomy hunt.",
+  "buildStructure": "Single-SKU (ONE bag color + fixed set) - cleanest cold-start under slow-velocity rehab rule. v2 idea: size (20L/40L) x color once proven.",
+  "plannedPrice": "34.99",
+  "priceLadder": {
+    "34.99": {"landed": 16.13, "feePct": 0.295, "profit": 9.54, "margin": 0.273, "promo": 0.12},
+    "34.99_mature": {"landed": 16.13, "feePct": 0.215, "profit": 12.34, "margin": 0.353, "promo": 0.04},
+    "29.99": {"landed": 16.13, "feePct": 0.295, "profit": 6.69, "margin": 0.223, "promo": 0.12}
+  },
+  "_priceNote": "Recommend $34.99: bundle of 7 dry bags + IPX8 pouch, buy-separately anchor ~$30+ but the 6-bag size ladder is the value story. GREEN @ 12% promoted (27.3%); dials to 35.3% at mature 4%. $29.99 floor drops under 25% at 12% promoted -> hold at $34.99.",
+  "landedTotalEst": 16.13,
+  "_landedNote": "SOURCED 2026-07-26 (ship-to US / USD, Choice). Rugged 20L $8.95 (variant-confirmed) + 5PC nested set 2-20L $4.06 + IPX8 floating phone pouch $1.99 = subtotal $15.00 > $10 US free-ship threshold -> FREE Choice ship (ONE cart). + est ~7.5% US buyer-state sales tax $1.13 -> landed ~$16.13. State tax varies by buyer ship-to state. RECONFIRM exact cart total via clean US-context Choice cart at order-time (STOP before pay). Confirm all 3 items are Choice-eligible in the same cart to keep the free-ship threshold.",
+  "score": {"price": 34.99, "landed": 16.13, "feePct": 0.295, "profit": 9.54, "margin": 0.273, "verdict": "GREEN", "flags": [], "note": "GREEN: profit >=5, margin >=25% (27.3% @12% promoted), price in $10-40. Soft goods, no fit/fragile risk. Two 20L bags (1 heavy-duty main + 1 in nested set) is intentional: rugged main vs ultralight organizers - framed as such."},
+  "components": [
+    {
+      "name": "Heavy-duty roll-top dry bag (20L, shoulder strap)",
+      "role": "MAIN - the tough waterproof haul bag for the boat/trail",
+      "supplierItem": "3256811634940679",
+      "supplierUrl": "https://www.aliexpress.us/item/3256811634940679.html",
+      "isChoice": true,
+      "trust": "4.5 star, Choice, kayak/rafting/camping listing (sizes 5/10/20/40/70L)",
+      "variantPick": "20L, color Blue (Blue is shown in the supplier hero photo used in our composed images -> truthful, avoids 'not as described'). Reconfirm swatch + stock at cart. 20L chosen: confirmed $8.95, day-haul size, keeps set at $34.99.",
+      "priceUsdTaxIn": 8.95,
+      "images": [
+        "https://ae01.alicdn.com/kf/Sb466ec0d5c16485e96b79f8ad1e9bfcbR.jpg",
+        "https://ae01.alicdn.com/kf/Sbf1b3978a1bc4512b790dd44920f2fadT.jpg"
+      ],
+      "note": "US variant-confirmed $8.95 single-unit. Thick TPU/nylon vs the thin nested bags -> real differentiation, not duplicate."
+    },
+    {
+      "name": "5PC nesting dry bag set (2L / 5L / 10L / 15L / 20L)",
+      "role": "ORGANIZERS - graduated ultralight bags to sort gear inside the main bag / by activity",
+      "supplierItem": "3256811634580798",
+      "supplierUrl": "https://www.aliexpress.us/item/3256811634580798.html",
+      "isChoice": true,
+      "trust": "4.5 star, 107+ sold, Choice",
+      "variantPick": "Default 5PC set (assorted colors). Reconfirm in-stock at cart.",
+      "priceUsdTaxIn": 4.06,
+      "images": [
+        "https://ae01.alicdn.com/kf/Sab04e7d11fa34905be63dfca450ad021v.jpg",
+        "https://ae01.alicdn.com/kf/S950385e592a5492e81c1ffca2542c90b0.jpg"
+      ],
+      "note": "THE value find - 5 roll-top bags at $4.06. Size ladder 2-20L is the moat: a single-bag shopper would not self-assemble this."
+    },
+    {
+      "name": "IPX8 floating waterproof phone pouch (clear window, lanyard)",
+      "role": "PHONE - goes in the water, floats, touch-through",
+      "supplierItem": "3256809762426441",
+      "supplierUrl": "https://www.aliexpress.us/item/3256809762426441.html",
+      "isChoice": true,
+      "trust": "5 star, Choice (alt: TOPK 3256... $4.59, 4000+ sold if this thins out)",
+      "variantPick": "Black (reconfirm swatch + stock at cart).",
+      "priceUsdTaxIn": 1.99,
+      "images": [
+        "https://ae01.alicdn.com/kf/S2198115c82b443828a175c1496ac21c1c.jpg",
+        "https://ae01.alicdn.com/kf/S19b18cc228b44dcb83b60b2116fee557k.jpg"
+      ],
+      "note": "Rounds out the set: keeps the phone usable + floating in the water. Cheapest component but completes the 'total dry system' story."
+    }
+  ],
+  "listingCopy": {
+    "title": "Waterproof Dry Bag Set 20L + 5 Nesting Bags 2-20L Floating Phone Pouch Kayak",
+    "guaranteeBrand": "Adventure-Dry Guarantee",
+    "angle": "Sell the SYSTEM: one tough main bag + a full size ladder to organize + a floating phone pouch. Hero line = 'Everything stays dry, on the water or the trail.'"
+  },
+  "buildPlan": {
+    "images": "compose_adventure_drybag_images.py: (1) HERO - 20L bag + nested set fan + phone pouch on white, teal header, red '7 DRY BAGS + PHONE POUCH' band. (2) VALUE - size-ladder infographic (6 bags 2L->20L stacked + phone pouch, capacity call-outs + use cases). EPS-upload ALL images incl raw component photos (single-SKU rejects self-hosted+EPS mix -> 25014).",
+    "publish": "Owner runs --stage (GET-verify draft) then --commit (publish LIVE). Then owner enrolls new ItemID in Promoted General @ 12% via promoted_apply.py (matches on key 'adventure-drybag-kit').",
+    "openSteps": [
+      "1. DONE 2026-07-26: components sourced + images captured (US context, cart NOT touched).",
+      "2. Compose 2 images + EPS-upload all (2 composed + 3 raw = 5).",
+      "3. adventure_drybag_kit_apply.py --stage -> GET-verify.",
+      "4. Owner --commit -> publish LIVE.",
+      "5. Owner enrolls Promoted @ 12%.",
+      "6. Add records to listings.json + fulfillment.json + CLAUDE.md Live listings, run verify.py.",
+      "7. Reconfirm to-the-cent landed via clean US Choice cart at first order (STOP before pay)."
+    ]
+  },
+  "listed": false
+}
