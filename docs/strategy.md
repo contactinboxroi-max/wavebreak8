@@ -20,7 +20,8 @@ what parked/done work exists.
   Phase B (Alibaba factory-direct MOQ 50-100, unit ~$9). BLOCKER: where does US inventory live + who
   ships? UNANSWERED.
 - **Diversification (counter-seasonal) = SPEC'D.** Beat summer-only seasonality. Ranked: (1) Cruise
-  kit = DONE/LIVE; (2) Indoor pool swim kit; (3) Dry-bag -> 4-season repackage (Kayak/Fishing/Ski);
+  kit = DONE/LIVE; (2) Indoor pool swim kit = DONE/LIVE (Swim Training Kit 158119731817, video +
+  promoted @12% 2026-07-26); (3) Dry-bag -> 4-season repackage (Kayak/Fishing/Ski);
   (4) Q4 gift-boxed dive sets; (5) Travel organizers (biggest TAM). China-dropship first ($0), let
   data pick the Path-3 winner.
 
