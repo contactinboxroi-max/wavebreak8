@@ -120,8 +120,11 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
   @12%. Aspects Color=Black, Battery=Lithium-Ion (18650), Waterproof=IP68. Reorder = TWO separate
   Choice carts (different sellers): torch 3256807182295197 (battery-incl pkg, $12.40 clears $10 free-
   ship alone) + strobe 3256803541471682 (default single, $2.82 +~$1.99 flat ship). Landed ~$18.50.
-  Video dive_light_branded.mp4 = SHOWCASE (Ken-Burns real per-item photos, strip-safe), ATTACH via
-  Seller Hub. v2 idea: color/lumen multi-var once proven.
+  Video dive_light_branded.mp4 = HYBRID (real torch supplier demo clip: diver lighting reef +
+  swimming with lit torch, 2 motion beats + Ken-Burns strobe still). Torch clip scraped from PDP
+  runParams WITHOUT gallery-click (video URL in page source). Motion beat may strip ~24h -> falls
+  back to strobe still. ATTACH via Seller Hub (staged videoId in video_ids.json). v2 idea:
+  color/lumen multi-var once proven.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress

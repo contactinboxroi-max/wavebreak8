@@ -567,18 +567,23 @@ def build_showcase(job):
 
 
 def kb_landscape(img_path, n, z0=1.0, z1=1.08):
-    """Yield n landscape frames: square img pillarboxed on dive-blue, slow zoom."""
+    """Yield n landscape frames: square img pillarboxed on dive-blue, slow zoom.
+
+    Uses a SUB-PIXEL float crop box (PIL resize `box=` arg) instead of integer
+    numpy slicing. Integer crop offsets snap to whole pixels and jump non-
+    monotonically as the zoom ramps -> the crop window jitters +-1px per frame,
+    which reads as a visible shake. Float box sampling is smooth = no shake."""
     base = Image.new("RGB", (LAND_W, LAND_H), (14, 32, 48))
     im = Image.open(img_path).convert("RGB").resize((LAND_H, LAND_H), Image.LANCZOS)
     base.paste(im, ((LAND_W - LAND_H) // 2, 0))
-    arr = np.asarray(base)
     for i in range(n):
         t = i / max(n - 1, 1)
         z = z0 + (z1 - z0) * t
-        cw, ch = int(LAND_W / z), int(LAND_H / z)
-        ox, oy = (LAND_W - cw) // 2, (LAND_H - ch) // 2
-        crop = arr[oy:oy + ch, ox:ox + cw]
-        yield np.asarray(Image.fromarray(crop).resize((LAND_W, LAND_H), Image.LANCZOS))
+        cw, ch = LAND_W / z, LAND_H / z            # float crop size
+        left = (LAND_W - cw) / 2.0                 # float, subpixel-centered
+        top = (LAND_H - ch) / 2.0
+        box = (left, top, left + cw, top + ch)
+        yield np.asarray(base.resize((LAND_W, LAND_H), Image.LANCZOS, box=box))
 
 
 def build_hybrid(job):
@@ -630,6 +635,28 @@ def build_hybrid(job):
 # dry-bag dunk-test footage + pouch/card stills).
 # ---------------------------------------------------------------------------
 HYBRID_JOBS = {
+    # dive_light: the TORCH has a real supplier demo clip (diver lighting a reef +
+    # swimming with the lit torch underwater, landscape 1280x720 native = LAND size,
+    # no pillarbox). Scraped from the torch PDP runParams (video.aliexpress-media,
+    # 5000257462016.mp4) WITHOUT a gallery-click - the video URL sits in page source.
+    # Two windows of that clip = two motion beats. The STROBE PDP has no video ->
+    # Ken-Burns real strobe photo (now subpixel-smooth, no shake). Motion beat may
+    # get moderation-stripped ~24h -> falls back to the strobe still + showcase.
+    "dive_light": {
+        "out": "dive_light_branded.mp4",
+        "title": "DIVE LIGHT KIT",
+        "clips": [
+            {"src": "_dive_torch_supplier.mp4", "start": 3.0, "dur": 6.0,
+             "cap": "IP68 100M Dive Torch", "portrait": False},
+            {"src": "_dive_torch_supplier.mp4", "start": 11.0, "dur": 7.0,
+             "cap": "Bright Beam, Real Waterproof Rating", "portrait": False},
+        ],
+        "stills": [
+            ("_dive_strobe_1.jpg", "Water-Activated Safety Strobe"),
+        ],
+        "still_secs": 3.4,
+        "outro": ["Bright-Dive Guarantee", "Free Tracked Shipping"],
+    },
     # swim_buoy: the kit's floating phone pouch IS the Cruise pouch (reused
     # component 1005006863830681) -> reuse its real dunk/seal demo clip for a
     # genuine motion beat. The buoy + whistle have no sourceable clip (buoy PDP
