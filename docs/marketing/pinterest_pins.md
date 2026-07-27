@@ -19,6 +19,7 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 | 10 | swim-buoy-kit | Open Water Swim Buoy: Hi-Vis Tow Float + Phone Pouch + Whistle | Swim Training | https://www.ebay.com/itm/158124328784 |
 | 11 | dive-light-kit | Scuba Dive Light Kit: IP68 100M Torch + Backup Safety Strobe | Snorkel and Dive Gear | https://www.ebay.com/itm/158124480574 |
 | 12 | kayak-deck-bag-kit | Kayak Deck Bag: Bungee-Mount Mesh Storage + Floating Phone Pouch | Dry Bags and Water Carry | https://www.ebay.com/itm/158124606956 |
+| 13 | scuba-mesh-gear-bag-kit | Scuba Gear Bag: Mesh Dive Duffel + Floating Phone Pouch + Anti-Fog | Snorkel and Dive Gear | https://www.ebay.com/itm/158125441569 |
 
 ---
 
@@ -108,9 +109,16 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 - **Description:** Keep gear on deck and your phone dry. A bungee-mount mesh deck bag that fits any kayak or SUP, plus a floating waterproof phone pouch. Snacks, keys and sunglasses within reach.
 - **Tags:** #kayaking #paddleboarding #sup #kayakfishing #paddling #watersports
 
+### Scuba Gear Bag: Mesh Dive Duffel + Floating Phone Pouch + Anti-Fog
+- **Listing:** scuba-mesh-gear-bag-kit (item 158125441569, $34.99)
+- **Board:** Snorkel and Dive Gear
+- **Link:** https://www.ebay.com/itm/158125441569
+- **Description:** Haul all your gear, keep your phone dry. A big mesh dive duffel that drains and quick-dries wet fins, mask, snorkel and wetsuit, plus a floating waterproof phone pouch and a bottle of mask anti-fog. One bag, car to boat to shore.
+- **Tags:** #scubadiving #snorkeling #divegear #gearbag #freediving #divebag
+
 ## Notes
-- Draft listings (e.g. scuba-mesh-gear-bag-kit) have copy staged here but NO live URL
-  until published. Skip posting those until they go live.
+- Draft listings have copy staged here but NO live URL until published. Skip posting
+  those until they go live. (scuba-mesh-gear-bag-kit went live 2026-07-27.)
 - Rotate boards so no single board floods. Re-pin evergreen seasonal kits ahead of season
   (cruise + pool swim into winter; snorkel + beach into spring/summer).
 - When a Pinterest account is connected, marketing_pins_post.py can push these via API on a
