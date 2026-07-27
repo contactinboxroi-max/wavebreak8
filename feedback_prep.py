@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+"""feedback_prep.py - find delivered orders that are ripe for a feedback request
+and print the buyers to nudge plus a ready-to-paste message.
+
+READ-ONLY. Talks to eBay Trading GetOrders + GetFeedback only. Writes nothing,
+sends nothing. The actual "Request feedback" click + buyer message is OWNER-only
+(project rule: sending buyer messages is an owner action; automated buyer
+messaging on a rehab account is exactly what trips a velocity flag). This tool
+just tells you WHO to request and hands you the copy.
+
+    python feedback_prep.py                 # default window
+    python feedback_prep.py --ship-min 10   # loosen "likely delivered" cutoff
+    python feedback_prep.py --json          # also emit machine-readable list
+
+Candidate rule (per order line):
+  * order has a ShippedTime (it left the door), AND
+  * shipped between --ship-min and --ship-max days ago (transit + 5-7d of use,
+    minus ancient orders not worth nagging), AND
+  * the buyer has NOT already left feedback on that item (cross-checked against
+    GetFeedback: a FeedbackDetail whose CommentingUser == the buyer and ItemID
+    matches = already reviewed -> skip).
+
+DELIVERY CAVEAT: eBay Trading gives ShippedTime, not a guaranteed delivery date.
+"days since ship" is a proxy. China-ship transit is long, hence the default
+--ship-min of 12. Owner eyeballs the tracking before requesting if unsure.
+"""
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import list as L
+import active_listings as A
+
+DEFAULT_LOOKBACK = 60   # days of orders to scan
+DEFAULT_SHIP_MIN = 12   # min days since ship to assume delivered + used
+DEFAULT_SHIP_MAX = 60   # don't nag orders older than this
+
+REQUEST_MESSAGE = (
+    "Hi, thanks for your order from wavebreak8. Hope the kit is working out on "
+    "the water. If you have a minute, a quick feedback rating really helps a "
+    "small shop like ours. Any issue at all, reply here first and we will make "
+    "it right, no hassle."
+)
+
+
+def g1(pat, s, flags=re.S):
+    m = re.search(pat, s, flags)
+    return m.group(1) if m else ""
+
+
+def tagval(name, s):
+    return g1(f"<{name}>(.*?)</{name}>", s)
+
+
+def parse_dt(s):
+    if not s:
+        return None
+    s = s.strip().replace("Z", "+00:00")
+    try:
+        return datetime.fromisoformat(s)
+    except ValueError:
+        # eBay sometimes has milliseconds without offset handling above
+        try:
+            return datetime.strptime(s[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+        except ValueError:
+            return None
+
+
+def days_ago(dt, now):
+    if not dt:
+        return None
+    return (now - dt).days
+
+
+def get_orders(token, days):
+    xml = A.trading("GetOrders", token,
+                    f"<NumberOfDays>{days}</NumberOfDays><OrderStatus>All</OrderStatus>")
+    return re.findall(r"<Order>(.*?)</Order>", xml, re.S)
+
+
+def parse_order(o):
+    ship_name = tagval("Name", g1(r"<ShippingAddress>(.*?)</ShippingAddress>", o))
+    lines = []
+    ship_times = []
+    for tr in re.findall(r"<Transaction>(.*?)</Transaction>", o, re.S):
+        st = tagval("ShippedTime", tr)
+        if st:
+            ship_times.append(st)
+        lines.append({
+            "itemId": tagval("ItemID", tr),
+            "title": tagval("Title", tr),
+            "qty": int(tagval("QuantityPurchased", tr) or "1"),
+            "shippedTime": st,
+        })
+    latest_ship = max(ship_times) if ship_times else ""
+    return {
+        "orderId": tagval("OrderID", o),
+        "buyer": tagval("BuyerUserID", o),
+        "shipName": ship_name,
+        "createdTime": tagval("CreatedTime", o),
+        "shippedTime": latest_ship,
+        "lines": lines,
+    }
+
+
+def get_reviewed_pairs(token):
+    """Return a set of (buyer_lower, itemId) the buyer has already left feedback on."""
+    xml = A.trading("GetFeedback", token,
+                    "<DetailLevel>ReturnAll</DetailLevel>"
+                    "<Pagination><EntriesPerPage>200</EntriesPerPage>"
+                    "<PageNumber>1</PageNumber></Pagination>")
+    pairs = set()
+    for fd in re.findall(r"<FeedbackDetail>(.*?)</FeedbackDetail>", xml, re.S):
+        user = (tagval("CommentingUser", fd) or "").lower()
+        item = tagval("ItemID", fd)
+        if user and item:
+            pairs.add((user, item))
+    return pairs
+
+
+def main():
+    flags = [a for a in sys.argv[1:] if a.startswith("--")]
+
+    def opt(name, default):
+        if name in flags:
+            i = sys.argv.index(name)
+            try:
+                return int(sys.argv[i + 1])
+            except (IndexError, ValueError):
+                sys.exit(f"{name} needs an integer")
+        return default
+
+    ship_min = opt("--ship-min", DEFAULT_SHIP_MIN)
+    ship_max = opt("--ship-max", DEFAULT_SHIP_MAX)
+    lookback = opt("--days", DEFAULT_LOOKBACK)
+    want_json = "--json" in flags
+
+    now = datetime.now(timezone.utc)
+    token = L.mint_access_token()
+
+    orders = [parse_order(o) for o in get_orders(token, lookback)]
+    reviewed = get_reviewed_pairs(token)
+
+    candidates = []
+    for o in orders:
+        if not o["shippedTime"]:
+            continue
+        d = days_ago(parse_dt(o["shippedTime"]), now)
+        if d is None or d < ship_min or d > ship_max:
+            continue
+        # skip if buyer already left feedback on every line item
+        unreviewed = [ln for ln in o["lines"]
+                      if (o["buyer"].lower(), ln["itemId"]) not in reviewed]
+        if not unreviewed:
+            continue
+        candidates.append({"order": o, "daysSinceShip": d, "unreviewed": unreviewed})
+
+    candidates.sort(key=lambda c: c["daysSinceShip"], reverse=True)
+
+    print(f"ENV {L.env_name()}   feedback-request candidates")
+    print(f"window: shipped {ship_min}-{ship_max} days ago, buyer has not left feedback yet")
+    print(f"(ShippedTime is a delivery proxy - eyeball tracking if unsure)\n")
+
+    if not candidates:
+        print("No ripe candidates. Either nothing shipped in the window, or every "
+              "shipped order already has buyer feedback. Nothing to request.")
+        return
+
+    print(f"{len(candidates)} order(s) to request feedback on:\n")
+    for c in candidates:
+        o = c["order"]
+        print("=" * 60)
+        print(f"BUYER {o['buyer']}   ({o['shipName']})")
+        print(f"  order {o['orderId']}   shipped {c['daysSinceShip']}d ago")
+        for ln in c["unreviewed"]:
+            print(f"  item {ln['itemId']}  {ln['title'][:52]}")
+    print("=" * 60)
+    print("\nOWNER STEPS (per buyer above):")
+    print("  1. Seller Hub > Orders > select the delivered order > Request feedback.")
+    print("  2. (optional) Leave the buyer a positive - reciprocity nudges them back.")
+    print("  3. If any buyer messages a complaint, refund-first via the guarantee.")
+    print("\nPASTE MESSAGE:")
+    print(f"  {REQUEST_MESSAGE}")
+
+    if want_json:
+        print("\nJSON:")
+        print(json.dumps([
+            {"buyer": c["order"]["buyer"], "order": c["order"]["orderId"],
+             "daysSinceShip": c["daysSinceShip"],
+             "items": [{"itemId": ln["itemId"], "title": ln["title"]}
+                       for ln in c["unreviewed"]]}
+            for c in candidates], indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
