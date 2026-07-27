@@ -385,6 +385,7 @@ STILLS_JOBS = {
         "imgs": ["pool_swim_hero.png", "pool_swim_value.png"],
         "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
     },
+    # swim_buoy MOVED to HYBRID_JOBS (real pouch demo clip + buoy/whistle stills).
     # Rebuilt 2026-07-26 as own-composed stills (eBay moderation stripped the
     # supplier-footage versions). Reuse each listing's own hero/value composites.
     "pro_dive": {
@@ -507,6 +508,20 @@ SHOWCASE_JOBS = {
         ],
         "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
     },
+    # Dive Light Kit: no sourceable/reusable motion clip for a dive torch or strobe
+    # -> SHOWCASE over REAL component photos (strip-safe own-asset per docs/video.md
+    # DEFAULT RULE). _dive_primary_* = torch (underwater + product + lanyard),
+    # _dive_strobe_* = water-activated clip-on beacon.
+    "dive_light": {
+        "out": "dive_light_branded.mp4",
+        "title": "DIVE LIGHT KIT",
+        "items": [
+            {"cap": "IP68 100M Rechargeable Dive Torch", "imgs": ["_dive_primary_1.jpg", "_dive_primary_3.jpg"]},
+            {"cap": "18650 Battery + Wrist Hand-Rope", "imgs": ["_dive_primary_2.jpg", "_dive_primary_4.jpg"]},
+            {"cap": "Water-Activated Safety Strobe", "imgs": ["_dive_strobe_1.jpg", "_dive_strobe_3.jpg"]},
+        ],
+        "outro": ["Bright-Dive Guarantee", "Free Tracked Shipping"],
+    },
 }
 
 
@@ -615,6 +630,26 @@ def build_hybrid(job):
 # dry-bag dunk-test footage + pouch/card stills).
 # ---------------------------------------------------------------------------
 HYBRID_JOBS = {
+    # swim_buoy: the kit's floating phone pouch IS the Cruise pouch (reused
+    # component 1005006863830681) -> reuse its real dunk/seal demo clip for a
+    # genuine motion beat. The buoy + whistle have no sourceable clip (buoy PDP
+    # 3256807159301515 has no video; browser read-tier blocks the gallery-click
+    # that lazy-loads video on alt-seller PDPs) -> Ken-Burns real product photos.
+    # Motion clip may get stripped by eBay moderation ~24h; stills survive.
+    "swim_buoy": {
+        "out": "swim_buoy_branded.mp4",
+        "title": "OPEN WATER SWIM BUOY KIT",
+        "clips": [
+            {"src": "_cruise_pouch_supplier.mp4", "start": 2.5, "dur": 7.0,
+             "cap": "Floating Phone Pouch", "portrait": False},
+        ],
+        "stills": [
+            ("_swim_buoy_buoy.jpg", "Hi-Vis Tow Float + Waist Belt"),
+            ("_swim_buoy_whistle.jpg", "Emergency Safety Whistle"),
+        ],
+        "still_secs": 3.4,
+        "outro": ["Safe-Swim Guarantee", "Free Tracked Shipping"],
+    },
     "beach": {
         "src": "_beach_bag_supplier.mp4",   # portrait dunk-test clip (alt seller)
         "out": "beach_branded.mp4",

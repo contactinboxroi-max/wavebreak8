@@ -1,5 +1,19 @@
 # Listing video (compose_video.py)
 
+## DEFAULT RULE (owner-set, do not regress)
+A listing video MUST show the real products, ideally in motion. Ranked, pick the HIGHEST buildable:
+  1. MOTION / HYBRID (`hybrid` -> build_multiclip / build_beach_hybrid) - real demo clip of the
+     product in use + Ken-Burns real photos for any component with no clip. BEST.
+  2. SHOWCASE (`showcase` -> build_showcase) - Ken-Burns over REAL per-item product photos, branded
+     lower-third naming each piece. Use when no motion clip is sourceable. Strip-safe.
+NEVER ship `stills` (STILLS_JOBS, Ken-Burns over marketing hero/value CARDS) as the FINAL video -
+owner rejected that as "just a slideshow, not showcasing the items." Stills is a temp fallback only.
+COMPONENT-CLIP REUSE: if a new kit reuses a component that already has a demo clip, reuse that clip
+for a real motion beat (e.g. Swim Buoy reuses the Cruise floating pouch -> reuses
+`_cruise_pouch_supplier.mp4`). Cheapest path to a genuine hybrid when the hero has no sourceable clip.
+Read-tier browser blocks the gallery-click that lazy-loads AliExpress video -> can't scrape new clips
+at read-tier; lean on component reuse + real-photo showcase instead of defaulting to stills.
+
 READ THIS when building or revising a listing video. STATUS 2026-07-27: all 8 listings now carry
 video. Owner rejected the `stills` rebuild ("just a slideshow, not showcasing the items") and asked
 for item showcase. The 6 rebuilt this way, ATTACHED via Seller Hub web UI 2026-07-27:
@@ -54,7 +68,9 @@ valid enum; "LISTING" -> serializes to null). Flow: POST create -> videoId in Lo
 - care_branded.mp4 - `hybrid snorkel_care` (antifog + mouthpiece alt-seller clips + keeper still)
 - cruise_branded.mp4 - `hybrid cruise` (floating-pouch + magnetic-hooks alt-seller clips + 3 stills)
 - pool_swim_branded.mp4 - `stills pool_swim` (own composed hero + value cards, Ken-Burns; no supplier
-  footage - policy-safe own assets)
+  footage - policy-safe own assets). NOTE: still-card fallback, upgrade to showcase/hybrid if revised.
+- swim_buoy_branded.mp4 - `hybrid swim_buoy` (multiclip: reused Cruise floating-pouch demo clip +
+  Ken-Burns real buoy + whistle photos). Buoy/whistle have no sourceable clip.
 
 ## Reusable technique
 - Detect supplier video: probe PDP HTML for `video.aliexpress-media.com` substring (JS self-retry

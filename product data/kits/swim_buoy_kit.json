@@ -1,0 +1,130 @@
+{
+  "_note": "Open Water Swim Buoy Safety Kit - DRAFT / NOT LIVE / awaiting owner --stage then --commit. 10th listing, single-SKU, Path-2 China-dropship. DATA-DECIDED (not guessed): chosen over 5 other candidates on real eBay Terapeak sold data (26 active sellers = LOW competition for a swim niche, avg sold ~$24.75, 7-8 top-sold units) + real AliExpress US-ship landed + our own analytics adjacency. STRATEGIC POSITION: counter-seasonal-ish + Swim Training Kit (158119731817) adjacency (same open-water/lap-swim buyer) WITHOUT cannibalizing it (that kit = pool/goggles; this = open-water safety/visibility). Differentiator = SAFETY + VISIBILITY bundle (hi-vis buoy + floating phone pouch + emergency whistle), not a bare buoy. One-size inflatable buoy = ZERO sizing/fit return risk (key rehab-account criterion). No electronics = no defect risk.",
+  "key": "swim-buoy-kit",
+  "sku": "KIT-swim-buoy",
+  "status": "DRAFT - not built, not live. Awaiting owner --stage then --commit.",
+  "categoryId": "79801",
+  "_categoryNote": "79801 = Sporting Goods > Water Sports > Swimming > Inflatable Swimming Floats & Tubes. DATA-CONFIRMED 2026-07-27 by reading the live breadcrumb of a comparable sold open-water swim buoy listing (ebay itm 366450555561: Sporting Goods > Water Sports > Swimming > Inflatable Floats & Tubes, path /b/Inflatable-Swimming-Floats-Tubes/79801/). Sibling of 74051 (Swimming > Goggles) which the Swim Training Kit lists in fine, so same Swimming parent (74050) -> low gating risk. VALIDATE FOR REAL at --stage/publish (publish is the only true listability test - see cruise lesson: 33697/169271 both failed publish despite GetCategoryFeatures success).",
+  "buildStructure": "Single-SKU (one buoy color = Orange hi-vis + fixed set) - cleanest cold-start under the slow-velocity rehab rule. v2 idea: buoy color (orange/pink/green) x size (15L/28L) multi-var once proven.",
+  "persona": {
+    "who": "Open-water swimmer / triathlete / lap-to-lake crossover swimmer, adult, safety-conscious. Trains in lakes, bays, quarries, ocean; often solo or in early-morning groups.",
+    "derivedFrom": "eBay Terapeak: buyers of open-water swim buoys skew adult endurance swimmers/triathletes (search co-terms 'tow float', 'triathlon', 'open water'); hi-vis ORANGE is the dominant sold color (visibility is the whole point). Our own store adjacency: Swim Training Kit (pool/lap) buyer graduates outdoors -> this is their next purchase. No kids sizing = the buoy is one-size inflatable, removing fit-return risk that plagues apparel/mask SKUs.",
+    "painPoints": [
+      "Boaters and jet-skis can't see a lone swimmer's head in chop -> wants HIGH VISIBILITY (hi-vis orange dominant).",
+      "Wants somewhere dry to stash phone/keys/nutrition on a long swim without a second bag -> the buoy's dry compartment + a floating phone pouch.",
+      "Solo/early swims need a way to signal for help -> emergency whistle.",
+      "Hates fit/return hassle -> one-size inflatable buoy, no sizing decision."
+    ],
+    "buyingTriggers": ["visibility for safety", "somewhere dry for phone + essentials", "solo-swim peace of mind", "one bundle vs sourcing 3 items"],
+    "listingImplications": {
+      "hero": "Lead with HI-VIS ORANGE + 'BE SEEN'. Buoy front and center, waist belt shown.",
+      "color": "Orange only for v1 (dominant sold color, max visibility). Pink/green = v2 variation.",
+      "copy": "Frame as a SAFETY SYSTEM (be seen + stay dry + signal), not a pool toy. Target keyword 'open water swim buoy tow float'.",
+      "aspects": "Sport/Activity: Open Water Swimming, Triathlon, Wild Swimming; Features: High Visibility, Waterproof, Inflatable, Floating."
+    }
+  },
+  "plannedPrice": "29.99",
+  "priceLadder": {
+    "29.99": {"landed": 13.36, "feePct": 0.255, "profit": 8.58, "margin": 0.286, "promo": 0.12},
+    "29.99_mature": {"landed": 13.36, "feePct": 0.175, "profit": 10.98, "margin": 0.366, "promo": 0.04},
+    "27.99": {"landed": 13.36, "feePct": 0.255, "profit": 7.09, "margin": 0.253, "promo": 0.12}
+  },
+  "_priceNote": "Recommend $29.99: Terapeak avg sold ~$24.75 across 26 sellers, but those are mostly BARE buoys; our 3-piece safety bundle (buoy + floating phone pouch + whistle) carries a bundle premium and still GREEN @ 12% promoted (28.6%). Dials to 36.6% at mature 4%. $27.99 floor still clears 25% at 12%. Hold at $29.99 - above bare-buoy median but justified by the bundle + safety framing.",
+  "landedTotalEst": 13.36,
+  "_landedNote": "SOURCED 2026-07-27 (ship-to US / USD, Choice). Buoy $8.73 (variant-confirmed Orange, waist belt incl) + floating phone pouch $2.18 (reused Cruise component, Black) + safety whistle $1.52 (Orange 1PC) = subtotal $12.43 > $10 US free-ship threshold -> FREE Choice ship (ONE cart). + est ~7.5% US buyer-state sales tax ~$0.93 -> landed ~$13.36. State tax varies by buyer ship-to state. RECONFIRM to-the-cent via a clean US-context Choice cart at first order (STOP before pay). BUOY LOW STOCK at lock: 'Only 3 left' - reconfirm stock + swatch at order-time; alt buoy sellers plentiful if it thins.",
+  "score": {"price": 29.99, "landed": 13.36, "feePct": 0.255, "profit": 8.58, "margin": 0.286, "verdict": "GREEN", "flags": [], "note": "GREEN: profit >=5, margin >=25% (28.6% @12% promoted), price in $10-40. Soft/inflatable goods, no fit/fragile/electronics risk. One-size buoy = no sizing returns. Low-competition swim niche (26 sellers)."},
+  "components": [
+    {
+      "name": "Open water swim buoy / tow float (hi-vis, dry compartment, waist belt)",
+      "role": "MAIN - the visibility + dry-storage float the swimmer tows behind them",
+      "supplierItem": "3256807159301515",
+      "supplierUrl": "https://www.aliexpress.us/item/3256807159301515.html",
+      "isChoice": true,
+      "trust": "Choice, water-sport swim-float listing, waist belt included",
+      "variantPick": "Orange (hi-vis, dominant sold color = max visibility; honest to hero photo). Waist belt included. Reconfirm swatch + stock at cart ('Only 3 left' at lock).",
+      "priceUsdTaxIn": 8.73,
+      "images": [
+        "https://ae01.alicdn.com/kf/S15f084c84933473d96534aad3d3eb26fO.jpg",
+        "https://ae01.alicdn.com/kf/S7e6cae02581941fda325b699bfb91783N.jpg"
+      ],
+      "note": "US variant-confirmed $8.73. Inflatable dry-bag buoy: tows behind the swimmer on a waist belt, dry compartment for phone/keys, hi-vis so boats see you. The safety anchor of the kit."
+    },
+    {
+      "name": "Floating airbag waterproof phone pouch (black)",
+      "role": "PHONE - dry + floats; goes in the buoy or on the belt",
+      "supplierItem": "1005006863830681",
+      "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
+      "isChoice": true,
+      "trust": "10,000+ sold, 4.9 star, Choice (REUSED from Cruise Essentials Kit - proven component)",
+      "variantPick": "Black (reconfirm swatch + stock at cart).",
+      "priceUsdTaxIn": 2.18,
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Scc40d36ff3e4469fa0e3c097d568e162y.jpg"
+      ],
+      "note": "Keeps the phone usable + floating even if it leaves the buoy. Touch-through window. Cheap, proven, rounds out the 'stay dry' half of the safety story."
+    },
+    {
+      "name": "Emergency safety whistle (hi-vis orange, single)",
+      "role": "SIGNAL - solo-swim emergency signalling",
+      "supplierItem": "3256802388918891",
+      "supplierUrl": "https://www.aliexpress.us/item/3256802388918891.html",
+      "isChoice": true,
+      "trust": "4.7 star, 66+ sold, Choice, kayak/scuba/marine rescue whistle listing",
+      "variantPick": "Orange 1PC (single unit, NOT the 2PC variant - 1PC keeps landed + honest to a single-whistle photo). Reconfirm at cart.",
+      "priceUsdTaxIn": 1.52,
+      "images": [
+        "https://ae01.alicdn.com/kf/S6aeeeedfc8384680a0a311f257ee79aat.jpg"
+      ],
+      "note": "The safety-signal piece a bare-buoy seller does not include. Loud pealess emergency whistle for open water - completes the 'be seen + be heard' safety angle."
+    }
+  ],
+  "listingCopy": {
+    "title": "Open Water Swim Buoy Tow Float Dry Bag + Floating Phone Pouch + Whistle Kit",
+    "titleLen": 75,
+    "guaranteeBrand": "Safe-Swim Guarantee",
+    "angle": "Sell the SAFETY SYSTEM: be seen (hi-vis tow buoy), stay dry (buoy dry compartment + floating phone pouch), be heard (emergency whistle). Hero line = 'Be seen. Stay dry. Swim safe.'"
+  },
+  "buildPlan": {
+    "images": "compose_swim_buoy_images.py: (1) HERO - buoy + phone pouch + whistle on white, teal header, red 'BE SEEN - STAY DRY - SWIM SAFE' band (thumbnail). (2) VALUE - 3-benefit infographic (VISIBILITY / DRY STORAGE / SIGNAL + open-water use cases). EPS-upload ALL images incl raw component photos (single-SKU rejects self-hosted+EPS mix -> 25014).",
+    "video": "compose_video.py stills swim_buoy -> Ken-Burns over hero+value composites (OWN-COMPOSED stills only = strip-safe; supplier motion footage gets moderation-stripped, see adventure lesson). Output pool-style branded mp4, attached via Seller Hub web UI (no programmatic attach on Inventory-API).",
+    "publish": "Owner runs --stage (GET-verify draft) then --commit (publish LIVE). Then owner enrolls new ItemID in Promoted General @ 12% via promoted_apply.py 'swim-buoy-kit' --commit.",
+    "readyBlocks": {
+      "_note": "Apply these AFTER owner --commit (keeps listings.json/fulfillment.json in sync with LIVE only, avoids verify.py drift). ItemID + offerId fill in from the --commit output.",
+      "listingsJsonEntry": {
+        "key": "swim-buoy-kit",
+        "itemId": "<FILL FROM COMMIT>",
+        "title": "Open Water Swim Buoy Tow Float Dry Bag + Floating Phone Pouch + Whistle Kit",
+        "groupKey": "",
+        "_note": "LIVE <date> (offer <FILL>). NEW single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle: hi-vis orange tow buoy w/ dry compartment + waist belt + floating phone pouch (reused Cruise component) + emergency whistle. Category 79801 (Swimming > Inflatable Floats & Tubes, breadcrumb-confirmed). Persona = open-water swimmer/triathlete, hi-vis orange, one-size buoy (no fit-return risk). Landed 13.36 (BOM subtotal $12.43 US-ship Choice: buoy 8.73 + pouch 2.18 + whistle 1.52, clears $10 free ship ONE cart, + ~7.5% tax). Net $8.58 / 28.6% @12% promoted, ~36.6% @4% mature. 5 EPS imgs (hero+value+3 raw). Built by swim_buoy_kit_apply.py. Video = own-composed stills (strip-safe). REMIND owner: enroll in Promoted General @ 12% + attach swim_buoy_branded.mp4 via Seller Hub.",
+        "tiers": [{"tier": "Single Bundle", "price": "29.99", "landed": 13.36, "skus": ["KIT-swim-buoy"], "offers": ["<FILL FROM COMMIT>"]}],
+        "promotedPct": 0.12
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "<FILL FROM COMMIT>",
+        "title": "Open Water Swim Buoy Tow Float Dry Bag + Floating Phone Pouch + Whistle Kit",
+        "groupKey": "",
+        "tiers": [{
+          "tier": "Single Bundle",
+          "sku": "KIT-swim-buoy",
+          "components": [
+            {"name": "Open water swim buoy (Orange, waist belt)", "supplierUrl": "https://www.aliexpress.us/item/3256807159301515.html", "cost": 8.73, "isChoice": true, "variantPick": "Orange, waist belt included", "note": "MAIN. 'Only 3 left' at lock - reconfirm stock/swatch."},
+            {"name": "Floating airbag waterproof phone pouch (Black)", "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html", "cost": 2.18, "isChoice": true, "variantPick": "Black", "note": "Reused Cruise component."},
+            {"name": "Emergency safety whistle (Orange 1PC)", "supplierUrl": "https://www.aliexpress.us/item/3256802388918891.html", "cost": 1.52, "isChoice": true, "variantPick": "Orange 1PC (single, NOT 2PC)", "note": "Signal piece."}
+          ],
+          "cartRule": "ONE Choice cart, subtotal $12.43 > $10 US free-ship threshold. Ship-to = eBay buyer address. STOP at cart, owner pays."
+        }]
+      }
+    },
+    "openSteps": [
+      "1. DONE 2026-07-27: decided (data) + persona + components sourced (US context, cart NOT touched).",
+      "2. Compose 2 images (compose_swim_buoy_images.py) + build video (compose_video.py stills swim_buoy).",
+      "3. swim_buoy_kit_apply.py --stage -> EPS-upload all 5 + inventory item + UNPUBLISHED offer + GET-verify. Validates category 79801 for real.",
+      "4. Owner --commit -> publish LIVE.",
+      "5. Owner enrolls Promoted @ 12% (promoted_apply.py 'swim-buoy-kit' --commit) + attaches swim_buoy_branded.mp4 via Seller Hub.",
+      "6. Apply readyBlocks to listings.json + fulfillment.json + CLAUDE.md Live listings, run verify.py.",
+      "7. Reconfirm to-the-cent landed via clean US Choice cart at first order (STOP before pay)."
+    ]
+  },
+  "listed": true,
+  "_liveNote": "LIVE 2026-07-27. itemId 158124328784, offerId 217562603011, cat 79801. Published via swim_buoy_kit_apply.py --commit. listings.json + fulfillment.json + CLAUDE.md updated."
+}

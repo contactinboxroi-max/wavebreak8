@@ -1,411 +1,476 @@
 {
- "_note": "FULFILLMENT REGISTRY - single source of truth for reordering. When a buyer purchases, look up the eBay ItemID here to get the exact AliExpress supplier link(s) to reorder, per variation tier. Rendered in dashboard.py under 'Reorder on sale'. Append a block for every NEW product you list.",
- "_schema": {
-  "itemId": "eBay ItemID (string) - matches active listing; '' if not yet live",
-  "title": "human label",
-  "groupKey": "inventory_item_group key (variation listings) or '' for singles",
-  "tiers": "list of purchase options a buyer can pick; each tier lists the components YOU must order to fulfill it",
-  "component": {
-   "name": "",
-   "supplierUrl": "",
-   "cost": "landed USD est",
-   "isChoice": true,
-   "note": "which variant/color to pick"
-  }
- },
- "products": [
-  {
-   "itemId": "157159947957",
-   "title": "Pro Dive Kit - Snorkel Set + Anti-Fog + Mesh Bag (was Dive Mask & Snorkel Set)",
-   "groupKey": "dive-mask-and-snorkel-set-with-grp",
-   "tiers": [
+  "_note": "FULFILLMENT REGISTRY - single source of truth for reordering. When a buyer purchases, look up the eBay ItemID here to get the exact AliExpress supplier link(s) to reorder, per variation tier. Rendered in dashboard.py under 'Reorder on sale'. Append a block for every NEW product you list.",
+  "_schema": {
+    "itemId": "eBay ItemID (string) - matches active listing; '' if not yet live",
+    "title": "human label",
+    "groupKey": "inventory_item_group key (variation listings) or '' for singles",
+    "tiers": "list of purchase options a buyer can pick; each tier lists the components YOU must order to fulfill it",
+    "component": {
+      "name": "",
+      "supplierUrl": "",
+      "cost": "landed USD est",
+      "isChoice": true,
+      "note": "which variant/color to pick"
+    }
+  },
+  "products": [
     {
-     "tier": "COMPLETE PRO DIVE KIT ($59.99, offers 208971920011/918011/923011/916011, SKUs v05-v08)",
-     "components": [
-      {
-       "name": "Mask + dry-snorkel + GoPro mount SET (base)",
-       "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
-       "cost": 30.39,
-       "isChoice": false,
-       "note": "Pick matching color '*Set Mount' variant: Black/White/Blue/Yellow Set Mount. Landed confirmed 2026-07-17 (item 28.98 - 0.58 + free ship + 1.99 tax)"
-      },
-      {
-       "name": "Anti-fog spray 20ml",
-       "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
-       "cost": 2.42,
-       "isChoice": true,
-       "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)"
-      },
-      {
-       "name": "Mesh quick-dry carry/drain bag",
-       "supplierUrl": "https://www.aliexpress.us/item/3256809198370250.html",
-       "cost": 2.84,
-       "isChoice": true,
-       "note": "Black. Landed in >$10 Choice cart = item 2.65 + tax 0.19, ship FREE."
-      }
-     ]
+      "itemId": "157159947957",
+      "title": "Pro Dive Kit - Snorkel Set + Anti-Fog + Mesh Bag (was Dive Mask & Snorkel Set)",
+      "groupKey": "dive-mask-and-snorkel-set-with-grp",
+      "tiers": [
+        {
+          "tier": "COMPLETE PRO DIVE KIT ($59.99, offers 208971920011/918011/923011/916011, SKUs v05-v08)",
+          "components": [
+            {
+              "name": "Mask + dry-snorkel + GoPro mount SET (base)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick matching color '*Set Mount' variant: Black/White/Blue/Yellow Set Mount. Landed confirmed 2026-07-17 (item 28.98 - 0.58 + free ship + 1.99 tax)"
+            },
+            {
+              "name": "Anti-fog spray 20ml",
+              "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
+              "cost": 2.42,
+              "isChoice": true,
+              "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)"
+            },
+            {
+              "name": "Mesh quick-dry carry/drain bag",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809198370250.html",
+              "cost": 2.84,
+              "isChoice": true,
+              "note": "Black. Landed in >$10 Choice cart = item 2.65 + tax 0.19, ship FREE."
+            }
+          ]
+        },
+        {
+          "tier": "MASK ONLY ($39.99 as of 2026-07-17 reprice, was $41.99; offers 208971921011/919011/917011/922011, SKUs v01-v04)",
+          "components": [
+            {
+              "name": "Mask + GoPro mount (no snorkel add-ons)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 23.81,
+              "isChoice": false,
+              "note": "Pick matching color '*Mask Mount' variant. Landed confirmed 2026-07-17 (item 22.18 + tax 1.63, free ship)"
+            }
+          ]
+        }
+      ]
     },
     {
-     "tier": "MASK ONLY ($39.99 as of 2026-07-17 reprice, was $41.99; offers 208971921011/919011/917011/922011, SKUs v01-v04)",
-     "components": [
-      {
-       "name": "Mask + GoPro mount (no snorkel add-ons)",
-       "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
-       "cost": 23.81,
-       "isChoice": false,
-       "note": "Pick matching color '*Mask Mount' variant. Landed confirmed 2026-07-17 (item 22.18 + tax 1.63, free ship)"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "itemId": "158086617150",
-   "title": "Snorkel Care Kit ($23.95 as of 2026-07-17 reprice, was $27.95) - keeper + anti-fog + mouthpiece bundle",
-   "groupKey": "",
-   "tiers": [
-    {
-     "tier": "SINGLE BUNDLE ($23.95 as of 2026-07-17 reprice, was $27.95) - order all 3 as ONE Choice cart (~$1.99 ship, cart <$10 so NOT free)",
-     "components": [
-      {
-       "name": "Snorkel keeper clip / strap retainer",
-       "supplierUrl": "https://www.aliexpress.us/item/3256809366609092.html",
-       "cost": 2.28,
-       "isChoice": true,
-       "note": "Landed 2026-07-17: item 2.13 + tax 0.15. NOTE 3-part cart = $8.07 items < $10 -> pays ~1.99 ship split across bundle"
-      },
-      {
-       "name": "Anti-fog spray 20ml",
-       "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
-       "cost": 2.42,
-       "isChoice": true,
-       "note": "same SKU as Pro Dive Kit anti-fog. item 2.25 + tax 0.17"
-      },
-      {
-       "name": "Silicone snorkel mouthpiece",
-       "supplierUrl": "https://www.aliexpress.us/item/3256809620554550.html",
-       "cost": 3.95,
-       "isChoice": true,
-       "note": "BLUE variant. item 3.69 + tax 0.26"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "itemId": "158091394019",
-   "title": "Kids Snorkel Set ($19.99) - anti-fog mask + dry-top snorkel, 4 colors",
-   "groupKey": "kids-snorkel-set-grp",
-   "tiers": [
-    {
-     "tier": "By color (SKUs kids-snorkel-v01 Green / v02 Yellow / v03 Red / v04 Blue; offers 209403447011/209403471011/209403491011/209403508011)",
-     "components": [
-      {
-       "name": "Kids snorkel set (mask + dry snorkel)",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
-       "cost": 7.36,
-       "isChoice": true,
-       "note": "Pick matching color code: Green=G, Yellow=YY, Red=R, Blue=L. Landed confirmed 2026-07-17 (item 4.94 - 0.05 + 1.99 ship + 0.48 tax). Standalone item $4.94 < $10 so pays ship."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "itemId": "158092139802",
-   "title": "Family Snorkel Bundle v2 ($64.99) - adult dive set + kids snorkel set, 5 color combos (Adult Color x Kids Color)",
-   "groupKey": "family-snorkel-bundle-grp",
-   "_note": "Replaced v1 single-SKU 158092018890 (ended 2026-07-17). Buyer's chosen combo (Adult Color + Kids Color) maps to ONE row below. Order BOTH items as ONE Choice cart (>$10 -> ships FREE).",
-   "tiers": [
-    {
-     "tier": "Black + Blue [KIT-fam2-blk-blu, offer 209542440011]",
-     "components": [
-      {
-       "name": "Adult base set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
-       "cost": 30.39,
-       "isChoice": false,
-       "note": "Pick 'Black Set Mount'."
-      },
-      {
-       "name": "Kids snorkel set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
-       "cost": 5.37,
-       "isChoice": true,
-       "note": "Pick color code L (Blue)."
-      }
-     ]
+      "itemId": "158086617150",
+      "title": "Snorkel Care Kit ($23.95 as of 2026-07-17 reprice, was $27.95) - keeper + anti-fog + mouthpiece bundle",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($23.95 as of 2026-07-17 reprice, was $27.95) - order all 3 as ONE Choice cart (~$1.99 ship, cart <$10 so NOT free)",
+          "components": [
+            {
+              "name": "Snorkel keeper clip / strap retainer",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809366609092.html",
+              "cost": 2.28,
+              "isChoice": true,
+              "note": "Landed 2026-07-17: item 2.13 + tax 0.15. NOTE 3-part cart = $8.07 items < $10 -> pays ~1.99 ship split across bundle"
+            },
+            {
+              "name": "Anti-fog spray 20ml",
+              "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
+              "cost": 2.42,
+              "isChoice": true,
+              "note": "same SKU as Pro Dive Kit anti-fog. item 2.25 + tax 0.17"
+            },
+            {
+              "name": "Silicone snorkel mouthpiece",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809620554550.html",
+              "cost": 3.95,
+              "isChoice": true,
+              "note": "BLUE variant. item 3.69 + tax 0.26"
+            }
+          ]
+        }
+      ]
     },
     {
-     "tier": "Blue + Blue [KIT-fam2-blu-blu, offer 209542452011]",
-     "components": [
-      {
-       "name": "Adult base set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
-       "cost": 30.39,
-       "isChoice": false,
-       "note": "Pick 'Blue Set Mount'."
-      },
-      {
-       "name": "Kids snorkel set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
-       "cost": 5.37,
-       "isChoice": true,
-       "note": "Pick color code L (Blue)."
-      }
-     ]
+      "itemId": "158091394019",
+      "title": "Kids Snorkel Set ($19.99) - anti-fog mask + dry-top snorkel, 4 colors",
+      "groupKey": "kids-snorkel-set-grp",
+      "tiers": [
+        {
+          "tier": "By color (SKUs kids-snorkel-v01 Green / v02 Yellow / v03 Red / v04 Blue; offers 209403447011/209403471011/209403491011/209403508011)",
+          "components": [
+            {
+              "name": "Kids snorkel set (mask + dry snorkel)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 7.36,
+              "isChoice": true,
+              "note": "Pick matching color code: Green=G, Yellow=YY, Red=R, Blue=L. Landed confirmed 2026-07-17 (item 4.94 - 0.05 + 1.99 ship + 0.48 tax). Standalone item $4.94 < $10 so pays ship."
+            }
+          ]
+        }
+      ]
     },
     {
-     "tier": "Black + Red [KIT-fam2-blk-red, offer 209542468011]",
-     "components": [
-      {
-       "name": "Adult base set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
-       "cost": 30.39,
-       "isChoice": false,
-       "note": "Pick 'Black Set Mount'."
-      },
-      {
-       "name": "Kids snorkel set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
-       "cost": 5.37,
-       "isChoice": true,
-       "note": "Pick color code R (Red)."
-      }
-     ]
+      "itemId": "158092139802",
+      "title": "Family Snorkel Bundle v2 ($64.99) - adult dive set + kids snorkel set, 5 color combos (Adult Color x Kids Color)",
+      "groupKey": "family-snorkel-bundle-grp",
+      "_note": "Replaced v1 single-SKU 158092018890 (ended 2026-07-17). Buyer's chosen combo (Adult Color + Kids Color) maps to ONE row below. Order BOTH items as ONE Choice cart (>$10 -> ships FREE).",
+      "tiers": [
+        {
+          "tier": "Black + Blue [KIT-fam2-blk-blu, offer 209542440011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'Black Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code L (Blue)."
+            }
+          ]
+        },
+        {
+          "tier": "Blue + Blue [KIT-fam2-blu-blu, offer 209542452011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'Blue Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code L (Blue)."
+            }
+          ]
+        },
+        {
+          "tier": "Black + Red [KIT-fam2-blk-red, offer 209542468011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'Black Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code R (Red)."
+            }
+          ]
+        },
+        {
+          "tier": "Yellow + Yellow [KIT-fam2-ylw-ylw, offer 209542517011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'Yellow Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code YY (Yellow)."
+            }
+          ]
+        },
+        {
+          "tier": "White + Blue [KIT-fam2-wht-blu, offer 209542537011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'White Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code L (Blue)."
+            }
+          ]
+        }
+      ]
     },
     {
-     "tier": "Yellow + Yellow [KIT-fam2-ylw-ylw, offer 209542517011]",
-     "components": [
-      {
-       "name": "Adult base set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
-       "cost": 30.39,
-       "isChoice": false,
-       "note": "Pick 'Yellow Set Mount'."
-      },
-      {
-       "name": "Kids snorkel set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
-       "cost": 5.37,
-       "isChoice": true,
-       "note": "Pick color code YY (Yellow)."
-      }
-     ]
+      "itemId": "158106701694",
+      "title": "Beach Dry Set v3 ($27.99) - 12L dry bag + floating phone pouch + cash/card pouch",
+      "groupKey": "",
+      "_note": "v3 single-SKU 3-LAYER bundle, LIVE 2026-07-22 (offer 212826159011). REPLACED v1 (ItemID 158098978138 ended). Order ALL 3 items as ONE Choice cart. US PDP prices incl import charges; subtotal $11.93 > $10 -> FREE Choice ship. + est US buyer-state sales tax ~$0.99 -> landed ~$12.92. Reconfirm exact color in-stock at order-time.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($27.99, offer 212826159011, SKU KIT-beach3-set)",
+          "components": [
+            {
+              "name": "Waterproof roll-top dry bag 12L",
+              "supplierUrl": "https://www.aliexpress.us/item/3256805854917781.html",
+              "cost": 4.45,
+              "isChoice": true,
+              "note": "Pick Blue 12L (color code L, size 12L). $4.45 incl import charges (+est state tax $0.32). Store: Arrowhunt."
+            },
+            {
+              "name": "Floating waterproof phone pouch w/ strap",
+              "supplierUrl": "https://www.aliexpress.us/item/3256811467458989.html",
+              "cost": 4.16,
+              "isChoice": true,
+              "note": "Pick Black (photographed variant). $4.16 incl import (+est state tax $0.37). Restocks via multi-seller Choice."
+            },
+            {
+              "name": "Small waterproof cash/card/keys pouch (worn on-body)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256811824788746.html",
+              "cost": 3.32,
+              "isChoice": true,
+              "note": "Pick Pink (matches listing photo). $3.32 incl import. .com ID 1005012011103498 resolves to this US ID under US ship-to. Reconfirm in-stock color at order-time; keep consistent with live photo."
+            }
+          ]
+        }
+      ]
     },
     {
-     "tier": "White + Blue [KIT-fam2-wht-blu, offer 209542537011]",
-     "components": [
-      {
-       "name": "Adult base set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
-       "cost": 30.39,
-       "isChoice": false,
-       "note": "Pick 'White Set Mount'."
-      },
-      {
-       "name": "Kids snorkel set",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
-       "cost": 5.37,
-       "isChoice": true,
-       "note": "Pick color code L (Blue)."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "itemId": "158106701694",
-   "title": "Beach Dry Set v3 ($27.99) - 12L dry bag + floating phone pouch + cash/card pouch",
-   "groupKey": "",
-   "_note": "v3 single-SKU 3-LAYER bundle, LIVE 2026-07-22 (offer 212826159011). REPLACED v1 (ItemID 158098978138 ended). Order ALL 3 items as ONE Choice cart. US PDP prices incl import charges; subtotal $11.93 > $10 -> FREE Choice ship. + est US buyer-state sales tax ~$0.99 -> landed ~$12.92. Reconfirm exact color in-stock at order-time.",
-   "tiers": [
+      "itemId": "158112804122",
+      "title": "Dive Navigation Kit ($34.99) - luminous wrist compass + writing slate w/ pencil + coil gear lanyard",
+      "groupKey": "",
+      "_note": "Single-SKU 3-piece bundle, LIVE 2026-07-23 (offer 214653726011). Order ALL 3 as ONE Choice cart (US PDP prices, subtotal $18.43 > $10 -> FREE Choice ship). + est US buyer-state sales tax ~7.5% -> landed ~$19.80. Reconfirm exact in-stock variant at order-time.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($34.99, offer 214653726011, SKU KIT-dive-nav-kit)",
+          "components": [
+            {
+              "name": "Luminous wrist dive compass",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807881346615.html",
+              "cost": 10.95,
+              "isChoice": true,
+              "note": "Single 'Wristband Compass' variant (4.4 star, 333 sold). US price $10.19 + ~$0.76 tax, free ship in >$10 cart. .com ID 1005008067661367 resolves here under US ship-to."
+            },
+            {
+              "name": "Underwater writing slate + attached pencil",
+              "supplierUrl": "https://www.aliexpress.us/item/3256805913911437.html",
+              "cost": 4.26,
+              "isChoice": true,
+              "note": "Pick the '1 Page' base slate WITH pencil ($3.96 + ~$0.30 tax). 4.5 star, 1,000+ sold. .com ID 1005006100226189 resolves here."
+            },
+            {
+              "name": "Quick-release coil gear lanyard",
+              "supplierUrl": "https://www.aliexpress.us/item/1005010426720784.html",
+              "cost": 4.6,
+              "isChoice": true,
+              "note": "Coil tether w/ quick-release buckle ($4.28 + ~$0.32 tax). 4.6 star, 370 sold. Clips compass+slate to BCD D-ring."
+            }
+          ]
+        }
+      ]
+    },
     {
-     "tier": "SINGLE BUNDLE ($27.99, offer 212826159011, SKU KIT-beach3-set)",
-     "components": [
-      {
-       "name": "Waterproof roll-top dry bag 12L",
-       "supplierUrl": "https://www.aliexpress.us/item/3256805854917781.html",
-       "cost": 4.45,
-       "isChoice": true,
-       "note": "Pick Blue 12L (color code L, size 12L). $4.45 incl import charges (+est state tax $0.32). Store: Arrowhunt."
-      },
-      {
-       "name": "Floating waterproof phone pouch w/ strap",
-       "supplierUrl": "https://www.aliexpress.us/item/3256811467458989.html",
-       "cost": 4.16,
-       "isChoice": true,
-       "note": "Pick Black (photographed variant). $4.16 incl import (+est state tax $0.37). Restocks via multi-seller Choice."
-      },
-      {
-       "name": "Small waterproof cash/card/keys pouch (worn on-body)",
-       "supplierUrl": "https://www.aliexpress.us/item/3256811824788746.html",
-       "cost": 3.32,
-       "isChoice": true,
-       "note": "Pick Pink (matches listing photo). $3.32 incl import. .com ID 1005012011103498 resolves to this US ID under US ship-to. Reconfirm in-stock color at order-time; keep consistent with live photo."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "itemId": "158112804122",
-   "title": "Dive Navigation Kit ($34.99) - luminous wrist compass + writing slate w/ pencil + coil gear lanyard",
-   "groupKey": "",
-   "_note": "Single-SKU 3-piece bundle, LIVE 2026-07-23 (offer 214653726011). Order ALL 3 as ONE Choice cart (US PDP prices, subtotal $18.43 > $10 -> FREE Choice ship). + est US buyer-state sales tax ~7.5% -> landed ~$19.80. Reconfirm exact in-stock variant at order-time.",
-   "tiers": [
+      "itemId": "158117343063",
+      "title": "Cruise Essentials Kit ($29.99) - floating phone pouch + magnetic cabin hooks 3pc + RFID passport wallet + cruise lanyard + retractable badge reel",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($29.99, offer 215442472011, SKU KIT-cruise-kit)",
+          "components": [
+            {
+              "name": "Floating airbag waterproof phone pouch (black)",
+              "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
+              "cost": 2.18,
+              "isChoice": true,
+              "note": "Pick BLACK. Keeps phone dry + floats if dropped overboard."
+            },
+            {
+              "name": "Magnetic cruise hooks, heavy-duty, 3pc",
+              "supplierUrl": "https://www.aliexpress.us/item/1005006912748007.html",
+              "cost": 3.06,
+              "isChoice": true,
+              "note": "Pick 3pc BLACK variant. Steel cabin walls -> hang wet swimsuits/hats/keys."
+            },
+            {
+              "name": "RFID-blocking waterproof faux-leather passport wallet",
+              "supplierUrl": "https://www.aliexpress.us/item/1005007038227129.html",
+              "cost": 2.94,
+              "isChoice": true,
+              "note": "Either variant OK: default ($2.96 US, 07-26) or $2.39 grid; both keep cart >$10 US free-ship threshold. NOTE 'Only 1 left' at 07-26 test - reconfirm stock at order-time. RFID + waterproof."
+            },
+            {
+              "name": "Cruise lanyard with waterproof ID card holder",
+              "supplierUrl": "https://www.aliexpress.us/item/1005004373438103.html",
+              "cost": 2.18,
+              "isChoice": true,
+              "note": "Pick solid dark color (dark blue used in 07-26 test, $1.60, 'Only 2 left'). Neck lanyard + waterproof sleeve for cruise card/room key."
+            },
+            {
+              "name": "Black retractable badge reel set w/ lobster clasp + waterproof holder",
+              "supplierUrl": "https://www.aliexpress.us/item/1005008715647741.html",
+              "cost": 1.83,
+              "isChoice": true,
+              "note": "Pick BLACK. Clip-on reel for cruise card at gangway scan-out."
+            }
+          ],
+          "note": "Order ALL 5 as ONE Choice cart. Free ship needs subtotal >$10 (US threshold, confirmed 2026-07-26 cart-tax test; earlier $12 was IL-context, irrelevant). Test cart US-ship: subtotal $11.84 (pouch 2.15 + hooks 3.04 + RFID 2.96 + lanyard dark-blue 1.60 + badge 2.09) -> Shipping FREE, est total $11.67 pre-tax. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$13). LOW STOCK at test: RFID 'Only 1 left', lanyard dark blue 'Only 2 left' - reconfirm at order-time. Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
+        }
+      ]
+    },
     {
-     "tier": "SINGLE BUNDLE ($34.99, offer 214653726011, SKU KIT-dive-nav-kit)",
-     "components": [
-      {
-       "name": "Luminous wrist dive compass",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807881346615.html",
-       "cost": 10.95,
-       "isChoice": true,
-       "note": "Single 'Wristband Compass' variant (4.4 star, 333 sold). US price $10.19 + ~$0.76 tax, free ship in >$10 cart. .com ID 1005008067661367 resolves here under US ship-to."
-      },
-      {
-       "name": "Underwater writing slate + attached pencil",
-       "supplierUrl": "https://www.aliexpress.us/item/3256805913911437.html",
-       "cost": 4.26,
-       "isChoice": true,
-       "note": "Pick the '1 Page' base slate WITH pencil ($3.96 + ~$0.30 tax). 4.5 star, 1,000+ sold. .com ID 1005006100226189 resolves here."
-      },
-      {
-       "name": "Quick-release coil gear lanyard",
-       "supplierUrl": "https://www.aliexpress.us/item/1005010426720784.html",
-       "cost": 4.6,
-       "isChoice": true,
-       "note": "Coil tether w/ quick-release buckle ($4.28 + ~$0.32 tax). 4.6 star, 370 sold. Clips compass+slate to BCD D-ring."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "itemId": "158117343063",
-   "title": "Cruise Essentials Kit ($29.99) - floating phone pouch + magnetic cabin hooks 3pc + RFID passport wallet + cruise lanyard + retractable badge reel",
-   "groupKey": "",
-   "tiers": [
+      "itemId": "158119731817",
+      "title": "Swim Training Kit ($24.99) - anti-fog mirrored goggles + silicone swim cap + ear plugs & nose clip set (w/ case) + quick-dry drawstring mesh gear bag",
+      "groupKey": "",
+      "_note": "Single-SKU 4-piece indoor-pool/lap-swim bundle, LIVE 2026-07-26 (offer 216545555011). Order ALL 4 as ONE Choice cart (US PDP prices, subtotal $13.28 > $10 -> FREE Choice ship). + est US buyer-state sales tax ~7.5% -> landed ~$14.28. LOW STOCK at lock 2026-07-26: goggle 'Only 5 left', cap 'Only 3 left', bag 'Only 2 left' - reconfirm exact in-stock variant at order-time (2-day handling rule). Ship-to = eBay buyer address. STOP at cart, owner pays.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($24.99, offer 216545555011, SKU KIT-pool-swim-kit)",
+          "components": [
+            {
+              "name": "Anti-fog mirrored/electroplated adult swim goggles (HERO)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807121837230.html",
+              "cost": 5.04,
+              "isChoice": true,
+              "note": "Pick 'Black electroplate'. Mirrored/tinted anti-fog + anti-UV. $5.04 US-ship (SuperDeals; base $10.50). 4.9 star, 1545 reviews, 10k+ sold. Standalone (no ear/nose bundle). Stock 'Only 5 left' at lock - reconfirm."
+            },
+            {
+              "name": "Silicone swim cap, adult, solid black",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806808835010.html",
+              "cost": 3.04,
+              "isChoice": true,
+              "note": "Pick 'YM300 Black, One Size'. $3.04 US-ship (SuperDeals; base $6.34). 4.9 star, 4k+ sold. Matches hero. Stock 'Only 3 left' at lock - reconfirm."
+            },
+            {
+              "name": "Ear plugs + nose clip 2-in-1 set with carry case",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807158813616.html",
+              "cost": 2.47,
+              "isChoice": true,
+              "note": "Pick a dark color variant (default shows Blue). Silicone earplugs + nose clip WITH case. $2.47 US-ship. 4.9 star, 3k+ sold."
+            },
+            {
+              "name": "Quick-dry drawstring mesh swim gear bag (ventilated, drains)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807068512988.html",
+              "cost": 2.73,
+              "isChoice": true,
+              "note": "Pick Default (black mesh). SINGLE-unit $2.73 (SuperDeals; base $4.79; $2.59 is the >=2pc tier - do NOT assume 2.59). 4.6 star, 1k+ sold. Stock 'Only 2 left' at lock - reconfirm."
+            }
+          ],
+          "note": "Order ALL 4 as ONE Choice cart. Subtotal $13.28 > $10 US free-ship threshold -> Shipping FREE. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$14.28). Cart-tax test skipped (tax not shown in cart; free-ship obvious >$10; per-item PDP prices authoritative to the cent). Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
+        }
+      ]
+    },
     {
-     "tier": "SINGLE BUNDLE ($29.99, offer 215442472011, SKU KIT-cruise-kit)",
-     "components": [
-      {
-       "name": "Floating airbag waterproof phone pouch (black)",
-       "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
-       "cost": 2.18,
-       "isChoice": true,
-       "note": "Pick BLACK. Keeps phone dry + floats if dropped overboard."
-      },
-      {
-       "name": "Magnetic cruise hooks, heavy-duty, 3pc",
-       "supplierUrl": "https://www.aliexpress.us/item/1005006912748007.html",
-       "cost": 3.06,
-       "isChoice": true,
-       "note": "Pick 3pc BLACK variant. Steel cabin walls -> hang wet swimsuits/hats/keys."
-      },
-      {
-       "name": "RFID-blocking waterproof faux-leather passport wallet",
-       "supplierUrl": "https://www.aliexpress.us/item/1005007038227129.html",
-       "cost": 2.94,
-       "isChoice": true,
-       "note": "Either variant OK: default ($2.96 US, 07-26) or $2.39 grid; both keep cart >$10 US free-ship threshold. NOTE 'Only 1 left' at 07-26 test - reconfirm stock at order-time. RFID + waterproof."
-      },
-      {
-       "name": "Cruise lanyard with waterproof ID card holder",
-       "supplierUrl": "https://www.aliexpress.us/item/1005004373438103.html",
-       "cost": 2.18,
-       "isChoice": true,
-       "note": "Pick solid dark color (dark blue used in 07-26 test, $1.60, 'Only 2 left'). Neck lanyard + waterproof sleeve for cruise card/room key."
-      },
-      {
-       "name": "Black retractable badge reel set w/ lobster clasp + waterproof holder",
-       "supplierUrl": "https://www.aliexpress.us/item/1005008715647741.html",
-       "cost": 1.83,
-       "isChoice": true,
-       "note": "Pick BLACK. Clip-on reel for cruise card at gangway scan-out."
-      }
-     ],
-     "note": "Order ALL 5 as ONE Choice cart. Free ship needs subtotal >$10 (US threshold, confirmed 2026-07-26 cart-tax test; earlier $12 was IL-context, irrelevant). Test cart US-ship: subtotal $11.84 (pouch 2.15 + hooks 3.04 + RFID 2.96 + lanyard dark-blue 1.60 + badge 2.09) -> Shipping FREE, est total $11.67 pre-tax. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$13). LOW STOCK at test: RFID 'Only 1 left', lanyard dark blue 'Only 2 left' - reconfirm at order-time. Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
-    }
-   ]
-  },
-  {
-   "itemId": "158119731817",
-   "title": "Swim Training Kit ($24.99) - anti-fog mirrored goggles + silicone swim cap + ear plugs & nose clip set (w/ case) + quick-dry drawstring mesh gear bag",
-   "groupKey": "",
-   "_note": "Single-SKU 4-piece indoor-pool/lap-swim bundle, LIVE 2026-07-26 (offer 216545555011). Order ALL 4 as ONE Choice cart (US PDP prices, subtotal $13.28 > $10 -> FREE Choice ship). + est US buyer-state sales tax ~7.5% -> landed ~$14.28. LOW STOCK at lock 2026-07-26: goggle 'Only 5 left', cap 'Only 3 left', bag 'Only 2 left' - reconfirm exact in-stock variant at order-time (2-day handling rule). Ship-to = eBay buyer address. STOP at cart, owner pays.",
-   "tiers": [
+      "itemId": "158121294734",
+      "title": "Adventure Dry Bag Kit ($34.99) - heavy-duty 20L roll-top bag + 5PC nesting dry bag set (2/5/10/15/20L) + IPX8 floating phone pouch",
+      "groupKey": "",
+      "_note": "Single-SKU 3-piece OUTDOOR dry-bag system, LIVE 2026-07-26 (offer 216897180011). Order ALL 3 as ONE Choice cart (US PDP prices, subtotal $15.00 > $10 -> FREE Choice ship). + est ~7.5% US buyer-state sales tax -> landed ~$16.13. Confirm all 3 are Choice-eligible in the same cart. Ship-to = eBay buyer address. STOP at cart, owner pays.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($34.99, offer 216897180011, SKU KIT-adv-drybag)",
+          "components": [
+            {
+              "name": "Heavy-duty roll-top dry bag 20L",
+              "supplierUrl": "https://www.aliexpress.us/item/3256811634940679.html",
+              "cost": 8.95,
+              "isChoice": true,
+              "note": "Pick 20L, color BLUE (matches listing photo). $8.95 US-ship variant-confirmed. Listing offers 5/10/20/40/70L; take 20L. Reconfirm swatch + stock at order-time."
+            },
+            {
+              "name": "5PC nesting dry bag set (2/5/10/15/20L)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256811634580798.html",
+              "cost": 4.06,
+              "isChoice": true,
+              "note": "Pick Default 5PC set (assorted colors). $4.06 US-ship. 4.5 star, 107+ sold. Reconfirm in-stock at order-time."
+            },
+            {
+              "name": "IPX8 floating waterproof phone pouch w/ lanyard",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809762426441.html",
+              "cost": 1.99,
+              "isChoice": true,
+              "note": "Pick Black. $1.99 US-ship. Backup if it thins out: TOPK IPX8 pouch (~$4.59, 4000+ sold). Reconfirm swatch + stock at order-time."
+            }
+          ],
+          "note": "Order ALL 3 as ONE Choice cart. Subtotal $15.00 > $10 US free-ship -> Shipping FREE. Tax added at checkout (~7.5% -> landed ~$16.13). Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
+        }
+      ]
+    },
     {
-     "tier": "SINGLE BUNDLE ($24.99, offer 216545555011, SKU KIT-pool-swim-kit)",
-     "components": [
-      {
-       "name": "Anti-fog mirrored/electroplated adult swim goggles (HERO)",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807121837230.html",
-       "cost": 5.04,
-       "isChoice": true,
-       "note": "Pick 'Black electroplate'. Mirrored/tinted anti-fog + anti-UV. $5.04 US-ship (SuperDeals; base $10.50). 4.9 star, 1545 reviews, 10k+ sold. Standalone (no ear/nose bundle). Stock 'Only 5 left' at lock - reconfirm."
-      },
-      {
-       "name": "Silicone swim cap, adult, solid black",
-       "supplierUrl": "https://www.aliexpress.us/item/3256806808835010.html",
-       "cost": 3.04,
-       "isChoice": true,
-       "note": "Pick 'YM300 Black, One Size'. $3.04 US-ship (SuperDeals; base $6.34). 4.9 star, 4k+ sold. Matches hero. Stock 'Only 3 left' at lock - reconfirm."
-      },
-      {
-       "name": "Ear plugs + nose clip 2-in-1 set with carry case",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807158813616.html",
-       "cost": 2.47,
-       "isChoice": true,
-       "note": "Pick a dark color variant (default shows Blue). Silicone earplugs + nose clip WITH case. $2.47 US-ship. 4.9 star, 3k+ sold."
-      },
-      {
-       "name": "Quick-dry drawstring mesh swim gear bag (ventilated, drains)",
-       "supplierUrl": "https://www.aliexpress.us/item/3256807068512988.html",
-       "cost": 2.73,
-       "isChoice": true,
-       "note": "Pick Default (black mesh). SINGLE-unit $2.73 (SuperDeals; base $4.79; $2.59 is the >=2pc tier - do NOT assume 2.59). 4.6 star, 1k+ sold. Stock 'Only 2 left' at lock - reconfirm."
-      }
-     ],
-     "note": "Order ALL 4 as ONE Choice cart. Subtotal $13.28 > $10 US free-ship threshold -> Shipping FREE. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$14.28). Cart-tax test skipped (tax not shown in cart; free-ship obvious >$10; per-item PDP prices authoritative to the cent). Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
-    }
-   ]
-  },
-  {
-   "itemId": "158121294734",
-   "title": "Adventure Dry Bag Kit ($34.99) - heavy-duty 20L roll-top bag + 5PC nesting dry bag set (2/5/10/15/20L) + IPX8 floating phone pouch",
-   "groupKey": "",
-   "_note": "Single-SKU 3-piece OUTDOOR dry-bag system, LIVE 2026-07-26 (offer 216897180011). Order ALL 3 as ONE Choice cart (US PDP prices, subtotal $15.00 > $10 -> FREE Choice ship). + est ~7.5% US buyer-state sales tax -> landed ~$16.13. Confirm all 3 are Choice-eligible in the same cart. Ship-to = eBay buyer address. STOP at cart, owner pays.",
-   "tiers": [
+      "itemId": "158124328784",
+      "title": "Open Water Swim Buoy Kit ($29.99) - hi-vis orange tow buoy + waist belt + floating phone pouch + emergency whistle",
+      "groupKey": "",
+      "_note": "Single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle, LIVE 2026-07-27 (offer 217562603011). Order ALL 3 as ONE Choice cart (US PDP prices, subtotal $12.43 > $10 -> FREE Choice ship). + est ~7.5% US buyer-state sales tax -> landed ~$13.36. BUOY LOW STOCK at lock: Only 3 left - reconfirm stock/swatch at order-time; alt buoy sellers plentiful. Ship-to = eBay buyer address. STOP at cart, owner pays.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($29.99, offer 217562603011, SKU KIT-swim-buoy)",
+          "components": [
+            {
+              "name": "Open water swim buoy / tow float (hi-vis, dry compartment, waist belt)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807159301515.html",
+              "cost": 8.73,
+              "isChoice": true,
+              "note": "Pick ORANGE (hi-vis, matches listing photo), waist belt included. $8.73 US-ship variant-confirmed. Only 3 left at lock - reconfirm stock/swatch at order-time."
+            },
+            {
+              "name": "Floating airbag waterproof phone pouch",
+              "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
+              "cost": 2.18,
+              "isChoice": true,
+              "note": "Pick BLACK. Reused Cruise component (10k+ sold, 4.9 star). $2.18 US-ship."
+            },
+            {
+              "name": "Emergency safety whistle",
+              "supplierUrl": "https://www.aliexpress.us/item/3256802388918891.html",
+              "cost": 1.52,
+              "isChoice": true,
+              "note": "Pick Orange 1PC (single unit, NOT 2PC). $1.52 US-ship. 4.7 star, 66+ sold."
+            }
+          ]
+        }
+      ]
+    },
     {
-     "tier": "SINGLE BUNDLE ($34.99, offer 216897180011, SKU KIT-adv-drybag)",
-     "components": [
-      {
-       "name": "Heavy-duty roll-top dry bag 20L",
-       "supplierUrl": "https://www.aliexpress.us/item/3256811634940679.html",
-       "cost": 8.95,
-       "isChoice": true,
-       "note": "Pick 20L, color BLUE (matches listing photo). $8.95 US-ship variant-confirmed. Listing offers 5/10/20/40/70L; take 20L. Reconfirm swatch + stock at order-time."
-      },
-      {
-       "name": "5PC nesting dry bag set (2/5/10/15/20L)",
-       "supplierUrl": "https://www.aliexpress.us/item/3256811634580798.html",
-       "cost": 4.06,
-       "isChoice": true,
-       "note": "Pick Default 5PC set (assorted colors). $4.06 US-ship. 4.5 star, 107+ sold. Reconfirm in-stock at order-time."
-      },
-      {
-       "name": "IPX8 floating waterproof phone pouch w/ lanyard",
-       "supplierUrl": "https://www.aliexpress.us/item/3256809762426441.html",
-       "cost": 1.99,
-       "isChoice": true,
-       "note": "Pick Black. $1.99 US-ship. Backup if it thins out: TOPK IPX8 pouch (~$4.59, 4000+ sold). Reconfirm swatch + stock at order-time."
-      }
-     ],
-     "note": "Order ALL 3 as ONE Choice cart. Subtotal $15.00 > $10 US free-ship -> Shipping FREE. Tax added at checkout (~7.5% -> landed ~$16.13). Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
+      "itemId": "158124480574",
+      "title": "Scuba Diving Flashlight Kit ($39.99) - IP68 100M rechargeable 18650 dive torch (battery + hand rope) + water-activated clip-on LED marker strobe (300hr)",
+      "groupKey": "",
+      "_note": "Single-SKU 2-piece DIVE LIGHT SAFETY SET, LIVE 2026-07-27 (offer 217583260011). TWO separate Choice carts (different sellers): torch $12.40 clears $10 US free-ship alone; strobe $2.82 pays ~$1.99 flat ship. + est ~7.5% US buyer-state tax -> landed ~$18.50. Ship-to = eBay buyer address. STOP at cart, owner pays. Reconfirm torch battery-included variant + strobe stock at order-time.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "sku": "KIT-dive-light",
+          "components": [
+            {
+              "name": "IP68 dive torch (18650 battery pkg + hand rope)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807182295197.html",
+              "cost": 12.4,
+              "isChoice": true,
+              "variantPick": "Battery-included package (2600mA); reconfirm base-vs-battery variant + price at cart",
+              "note": "MAIN. >$10 -> free Choice ship, OWN cart."
+            },
+            {
+              "name": "Water-activated clip-on LED marker strobe (300hr)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256803541471682.html",
+              "cost": 2.82,
+              "isChoice": true,
+              "variantPick": "Default single unit; reconfirm swatch/stock",
+              "note": "SIGNAL piece. <$10 -> OWN cart +~$1.99 ship."
+            }
+          ],
+          "cartRule": "TWO separate Choice carts (different sellers): torch $12.40 clears $10 free-ship alone; strobe $2.82 pays ~$1.99 flat ship. Ship-to = eBay buyer address. STOP at cart, owner pays."
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

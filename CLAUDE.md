@@ -47,7 +47,7 @@ slideshow: MOTION (care/beach/dive_nav = real demo clips, may get stripped async
 to showcase) + SHOWCASE (pro_dive/kids/family = Ken-Burns over real per-item photos, strip-safe).
 videoIds + style in product data/video_ids.json. No programmatic attach (Inventory-API) -> web UI
 only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Kids/Swim), "Stay-Dry" (Beach),
-"Smooth-Sailing" (Cruise), "Adventure-Dry" (Adventure Dry Bag).
+"Smooth-Sailing" (Cruise), "Adventure-Dry" (Adventure Dry Bag), "Safe-Swim" (Swim Buoy).
 
 - **Pro Dive Kit** 157159947957 - cat 71161. group `dive-mask-and-snorkel-set-with-grp`. 8 var
   v01-v08, axes Package Option + Color (Black/White/Blue/Yellow). Weight 1.5 lb all. Complete tier
@@ -99,6 +99,29 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
   free-ship): rugged 20L 3256811634940679 (20L Blue) + 5PC nesting set 3256811634580798 (Default) +
   IPX8 pouch 3256809762426441 (Black). NO video (own-composed stills only pending; supplier footage
   gets stripped). v2 idea: size x color multi-var once proven.
+- **Open Water Swim Buoy Kit** 158124328784 - cat **79801** (Swimming > Inflatable Floats & Tubes,
+  breadcrumb-confirmed on comparable sold listing). single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle,
+  LIVE 2026-07-27 (offer 217562603011). SKU `KIT-swim-buoy`. Guarantee "Safe-Swim". DATA-DECIDED over
+  5 candidates on Terapeak (26 sellers low-comp, avg sold ~$24.75). Persona = open-water
+  swimmer/triathlete, hi-vis ORANGE, one-size buoy (no fit-return risk). Swim Training Kit adjacency,
+  does NOT cannibalize it (pool/goggles vs open-water/safety). Net $8.58 / 28.6% @12%. Aspects
+  Color=Orange, Material=PVC. Reorder (ONE Choice cart, subtotal $12.43 > $10 US free-ship): buoy
+  3256807159301515 (Orange, waist belt; "Only 3 left" at lock) + floating pouch 1005006863830681
+  (Black, reused Cruise) + whistle 3256802388918891 (Orange 1PC). Video swim_buoy_branded.mp4 =
+  HYBRID (reused Cruise floating-pouch demo clip + Ken-Burns real buoy + whistle photos), ATTACH via
+  Seller Hub. Motion clip may strip ~24h -> fall back to showcase. v2 idea: buoy color x size
+  multi-var once proven.
+- **Dive Light Safety Set** 158124480574 - cat **29575** (Scuba & Snorkeling > Lights, GetItem-
+  confirmed on 4 live comps). single-SKU 2-piece DIVE LIGHT kit, LIVE 2026-07-27 (offer
+  217583260011). SKU `KIT-dive-light`. Guarantee "Bright-Dive". DATA-DECIDED (Terapeak diving-
+  flashlight lane, $30.08 avg sold, 56 sellers, 75% free-ship 90d). Persona = safety-minded rec
+  diver (night/wreck/spearfishing). MOAT = HONEST IP68/100M spec + backup marker strobe vs fake-
+  '300000LM' single-torch junk. ELECTRONICS risk (lithium 18650) owner-accepted. Net $10.89 / 27.2%
+  @12%. Aspects Color=Black, Battery=Lithium-Ion (18650), Waterproof=IP68. Reorder = TWO separate
+  Choice carts (different sellers): torch 3256807182295197 (battery-incl pkg, $12.40 clears $10 free-
+  ship alone) + strobe 3256803541471682 (default single, $2.82 +~$1.99 flat ship). Landed ~$18.50.
+  Video dive_light_branded.mp4 = SHOWCASE (Ken-Burns real per-item photos, strip-safe), ATTACH via
+  Seller Hub. v2 idea: color/lumen multi-var once proven.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress

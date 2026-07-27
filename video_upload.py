@@ -52,6 +52,7 @@ VIDEO_MAP = {
     "family":       {"mp4": "family_branded.mp4",   "key": "family-bundle",    "title": "Family Snorkel Bundle"},
     "beach":        {"mp4": "beach_branded.mp4",    "key": "beach-dry-set-v3", "title": "Beach Dry Set"},
     "dive_nav":     {"mp4": "dive_nav_branded.mp4", "key": "dive-nav-kit",     "title": "Dive Navigation Kit"},
+    "dive_light":   {"mp4": "dive_light_branded.mp4", "key": "dive-light-kit", "title": "Dive Light Kit"},
 }
 
 

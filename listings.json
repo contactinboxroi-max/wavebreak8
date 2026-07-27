@@ -156,7 +156,7 @@
         {
           "tier": "Single Bundle",
           "price": "34.99",
-          "landed": 19.80,
+          "landed": 19.8,
           "skus": [
             "KIT-dive-nav-kit"
           ],
@@ -177,7 +177,7 @@
         {
           "tier": "Single Bundle",
           "price": "29.99",
-          "landed": 13.50,
+          "landed": 13.5,
           "skus": [
             "KIT-cruise-kit"
           ],
@@ -225,6 +225,48 @@
           ],
           "offers": [
             "216897180011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12
+    },
+    {
+      "key": "swim-buoy-kit",
+      "itemId": "158124328784",
+      "title": "Open Water Swim Buoy Tow Float Dry Bag + Floating Phone Pouch + Whistle Kit",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-27 (offer 217562603011). NEW single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle: hi-vis orange tow buoy w/ dry compartment + waist belt + floating phone pouch (reused Cruise component) + emergency whistle. Category 79801 (Swimming > Inflatable Floats & Tubes, breadcrumb-confirmed on comparable sold listing). DATA-DECIDED over 5 candidates on Terapeak (26 sellers low-comp, avg sold ~$24.75). Persona = open-water swimmer/triathlete, hi-vis orange, one-size buoy (no fit-return risk). Landed 13.36 (BOM subtotal $12.43 US-ship Choice: buoy 8.73 + pouch 2.18 + whistle 1.52, clears $10 free ship ONE cart, + ~7.5% tax). Net $8.58 / 28.6% @12% promoted, ~36.6% @4% mature. 5 EPS imgs (hero+value+3 raw). Built by swim_buoy_kit_apply.py. Video swim_buoy_branded.mp4 = own-composed stills (strip-safe), attach via Seller Hub. REMIND owner: enroll 158124328784 in Promoted General @ 12%.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "29.99",
+          "landed": 13.36,
+          "skus": [
+            "KIT-swim-buoy"
+          ],
+          "offers": [
+            "217562603011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12
+    },
+    {
+      "key": "dive-light-kit",
+      "itemId": "158124480574",
+      "title": "Scuba Diving Flashlight Kit IP68 100M Rechargeable Dive Torch + Safety Strobe",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-27 (offer 217583260011). NEW single-SKU 2-piece DIVE LIGHT SAFETY SET: IP68 100M rechargeable 18650 dive torch (battery + hand rope incl) + water-activated clip-on LED marker strobe (300hr, carabiner). Category 29575 (Scuba & Snorkeling > Lights, GetItem-confirmed on 4 live comps). Persona = safety-minded recreational diver (night/wreck/spearfishing). Differentiator = honest IP68/100M spec + backup marker strobe vs fake-300000LM single-torch junk. ELECTRONICS risk (lithium 18650) owner-accepted. Landed 18.50 (torch 12.40 free-ship own cart + strobe 2.82 +~1.99 ship own cart = ~17.21 + ~7.5% tax; TWO carts not one). Net 10.89 / 27.2% @12% promoted, ~35.2% @4% mature. 4 EPS imgs (hero+value+2 raw). Built by dive_light_kit_apply.py. Video = showcase (strip-safe). REMIND owner: enroll Promoted General @ 12% + attach dive_light_branded.mp4 via Seller Hub.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "39.99",
+          "landed": 18.5,
+          "skus": [
+            "KIT-dive-light"
+          ],
+          "offers": [
+            "217583260011"
           ]
         }
       ],
