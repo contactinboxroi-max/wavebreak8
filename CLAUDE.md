@@ -41,10 +41,13 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `fulfillment.json`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014). VIDEO: all 8 listings carry video (attached via Seller Hub web UI
-2026-07-27). Cruise + Swim original; other 6 rebuilt as item showcase after owner rejected the
-slideshow: MOTION (care/beach/dive_nav = real demo clips, may get stripped async ~24h -> fall back
-to showcase) + SHOWCASE (pro_dive/kids/family = Ken-Burns over real per-item photos, strip-safe).
+All promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014). VIDEO: all 11 listings
+carry video (attached via Seller Hub web UI). Cruise + Swim original; 6 rebuilt as item showcase
+after owner rejected the slideshow: MOTION (care/beach/dive_nav = real demo clips, may get stripped
+async ~24h -> fall back to showcase) + SHOWCASE (pro_dive/kids/family = Ken-Burns over real per-item
+photos, strip-safe). Dive Light = HYBRID (real torch supplier clip + strobe still), attached
+2026-07-27. NOTE: Ken-Burns shake bug fixed in kb_landscape (sub-pixel float crop); the 7 older
+Ken-Burns videos still carry the pre-fix shake (owner opted not to rebuild).
 videoIds + style in product data/video_ids.json. No programmatic attach (Inventory-API) -> web UI
 only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Kids/Swim), "Stay-Dry" (Beach),
 "Smooth-Sailing" (Cruise), "Adventure-Dry" (Adventure Dry Bag), "Safe-Swim" (Swim Buoy).
