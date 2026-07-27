@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""cross_links.py - generate a "You may also like" cross-link HTML block per live listing.
+
+FREE on-eBay traffic layer. Every listing description gets a small block linking to 3 related
+wavebreak8 listings. Keeps a shopper inside the store (more page views per session = a Cassini
+positive signal, plus straightforward cross-sell). Links point at the live item URL
+(https://www.ebay.com/itm/<itemId>).
+
+Data-driven: reads listings.json (single source of truth) so titles/itemIds stay in sync. Affinity
+(which listings relate) lives in RELATED, keyed by listing key. SHORT gives each listing a compact
+anchor label so the block stays tidy.
+
+Output:
+  docs/marketing/cross_links.md   - human-readable index + the raw HTML block per listing
+  docs/marketing/cross_link_blocks/<key>.html - one paste-ready HTML fragment per listing
+
+The HTML is inline-styled (eBay descriptions strip <style>/<script> and external CSS). No JS, no
+tracking, plain anchors only. NO em dashes anywhere (project rule).
+
+Owner action: injecting a block into a LIVE description is a listing revise (public change) and is
+owner-gated. cross_links_apply.py handles that one listing at a time (rehab velocity). This script
+only PREPARES the blocks.
+
+    python cross_links.py
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+LISTINGS = ROOT / "listings.json"
+OUT_MD = ROOT / "docs" / "marketing" / "cross_links.md"
+OUT_DIR = ROOT / "docs" / "marketing" / "cross_link_blocks"
+
+# compact anchor label per listing (short, benefit-first, no em dashes).
+SHORT = {
+    "pro-dive-kit": "Pro Dive Snorkel Set (mask, snorkel, GoPro mount)",
+    "snorkel-care-kit": "Snorkel Care Kit (anti-fog, mouthpiece, strap)",
+    "kids-snorkel-set": "Kids Snorkel Set (anti-fog mask, 4 colors)",
+    "family-bundle": "Family Snorkel Bundle (adult + kids)",
+    "beach-dry-set-v3": "Beach Dry Set (12L bag + floating phone pouch)",
+    "dive-nav-kit": "Scuba Navigation Kit (compass + slate + lanyard)",
+    "cruise-kit": "Cruise Essentials Kit (pouch, hooks, RFID wallet)",
+    "pool-swim-kit": "Swim Training Kit (goggles, cap, ear plugs)",
+    "adventure-drybag-kit": "Dry Bag Set (20L + 5 nesting + phone pouch)",
+    "swim-buoy-kit": "Open Water Swim Buoy (tow float + whistle)",
+    "dive-light-kit": "Dive Light Kit (IP68 torch + safety strobe)",
+    "kayak-deck-bag-kit": "Kayak Deck Bag (mesh storage + phone pouch)",
+}
+
+# affinity: which 3 listings to surface on each listing. Chosen for genuine adjacency (a buyer of X
+# plausibly wants Y) WITHOUT cannibalizing a near-identical listing. Keys must exist in listings.json.
+RELATED = {
+    "pro-dive-kit": ["snorkel-care-kit", "dive-nav-kit", "dive-light-kit"],
+    "snorkel-care-kit": ["pro-dive-kit", "kids-snorkel-set", "dive-nav-kit"],
+    "kids-snorkel-set": ["family-bundle", "snorkel-care-kit", "pro-dive-kit"],
+    "family-bundle": ["kids-snorkel-set", "pro-dive-kit", "beach-dry-set-v3"],
+    "beach-dry-set-v3": ["adventure-drybag-kit", "kayak-deck-bag-kit", "cruise-kit"],
+    "dive-nav-kit": ["pro-dive-kit", "dive-light-kit", "snorkel-care-kit"],
+    "cruise-kit": ["beach-dry-set-v3", "pool-swim-kit", "snorkel-care-kit"],
+    "pool-swim-kit": ["swim-buoy-kit", "snorkel-care-kit", "cruise-kit"],
+    "adventure-drybag-kit": ["beach-dry-set-v3", "kayak-deck-bag-kit", "swim-buoy-kit"],
+    "swim-buoy-kit": ["pool-swim-kit", "beach-dry-set-v3", "adventure-drybag-kit"],
+    "dive-light-kit": ["pro-dive-kit", "dive-nav-kit", "snorkel-care-kit"],
+    "kayak-deck-bag-kit": ["adventure-drybag-kit", "beach-dry-set-v3", "swim-buoy-kit"],
+}
+
+
+def url(item_id):
+    return f"https://www.ebay.com/itm/{item_id}"
+
+
+def build_block(by_key, key):
+    """Return the inline-styled HTML fragment for one listing (or None if no valid related)."""
+    rel = [k for k in RELATED.get(key, []) if k in by_key and k != key]
+    if not rel:
+        return None
+    items = "".join(
+        f'<li style="margin:6px 0;">'
+        f'<a href="{url(by_key[r]["itemId"])}" '
+        f'style="color:#0284c7;text-decoration:none;font-weight:bold;">{SHORT[r]}</a>'
+        f"</li>"
+        for r in rel
+    )
+    return (
+        '<div style="max-width:760px;margin:22px auto;padding:16px 20px;'
+        'border:1px solid #e5e7eb;border-radius:10px;font-family:Arial,Helvetica,sans-serif;">'
+        '<div style="font-size:19px;font-weight:bold;color:#0f172a;margin-bottom:8px;">'
+        "More from wavebreak8 you may also like</div>"
+        '<ul style="list-style:none;padding:0;margin:0;font-size:16px;">'
+        f"{items}</ul>"
+        '<div style="font-size:13px;color:#6b7280;margin-top:10px;">'
+        "Bundle and save. Fast tracked shipping on every kit.</div>"
+        "</div>"
+    )
+
+
+def main():
+    data = json.loads(LISTINGS.read_text(encoding="utf-8"))
+    by_key = {x["key"]: x for x in data["listings"]}
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    md = [
+        "# Cross-link blocks - wavebreak8",
+        "",
+        "Generated by `cross_links.py` from listings.json. FREE on-eBay cross-sell / dwell-time layer.",
+        "Each listing gets a 'You may also like' block linking 3 related live listings. Inline-styled",
+        "HTML only (eBay strips <style>/<script>). No em dashes (project rule).",
+        "",
+        "Injecting a block into a LIVE description is a listing revise = OWNER action. Use",
+        "`cross_links_apply.py <key>` one listing at a time (rehab velocity). Raw fragments are also",
+        "saved under docs/marketing/cross_link_blocks/<key>.html.",
+        "",
+        "| Listing | Links to |",
+        "|---------|----------|",
+    ]
+    count = 0
+    for lst in data["listings"]:
+        key = lst["key"]
+        rel = [k for k in RELATED.get(key, []) if k in by_key and k != key]
+        md.append(f"| {key} | {', '.join(rel) if rel else '(none)'} |")
+
+    md += ["", "---", "", "## Raw HTML blocks (paste into description)", ""]
+    for lst in data["listings"]:
+        key = lst["key"]
+        block = build_block(by_key, key)
+        if not block:
+            continue
+        (OUT_DIR / f"{key}.html").write_text(block + "\n", encoding="utf-8")
+        md += [f"### {key}  (item {lst['itemId']})", "", "```html", block, "```", ""]
+        count += 1
+
+    OUT_MD.write_text("\n".join(md) + "\n", encoding="utf-8")
+    print(f"wrote {OUT_MD} + {count} html fragments in {OUT_DIR}")
+
+
+if __name__ == "__main__":
+    main()
