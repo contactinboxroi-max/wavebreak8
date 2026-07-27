@@ -22,6 +22,7 @@ saved under docs/marketing/cross_link_blocks/<key>.html.
 | swim-buoy-kit | pool-swim-kit, beach-dry-set-v3, adventure-drybag-kit |
 | dive-light-kit | pro-dive-kit, dive-nav-kit, snorkel-care-kit |
 | kayak-deck-bag-kit | adventure-drybag-kit, beach-dry-set-v3, swim-buoy-kit |
+| scuba-mesh-gear-bag-kit | pro-dive-kit, snorkel-care-kit, dive-light-kit |
 
 ---
 
@@ -97,5 +98,11 @@ saved under docs/marketing/cross_link_blocks/<key>.html.
 
 ```html
 <div style="max-width:760px;margin:22px auto;padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;font-family:Arial,Helvetica,sans-serif;"><div style="font-size:19px;font-weight:bold;color:#0f172a;margin-bottom:8px;">More from wavebreak8 you may also like</div><ul style="list-style:none;padding:0;margin:0;font-size:16px;"><li style="margin:6px 0;"><a href="https://www.ebay.com/itm/158121294734" style="color:#0284c7;text-decoration:none;font-weight:bold;">Dry Bag Set (20L + 5 nesting + phone pouch)</a></li><li style="margin:6px 0;"><a href="https://www.ebay.com/itm/158106701694" style="color:#0284c7;text-decoration:none;font-weight:bold;">Beach Dry Set (12L bag + floating phone pouch)</a></li><li style="margin:6px 0;"><a href="https://www.ebay.com/itm/158124328784" style="color:#0284c7;text-decoration:none;font-weight:bold;">Open Water Swim Buoy (tow float + whistle)</a></li></ul><div style="font-size:13px;color:#6b7280;margin-top:10px;">Bundle and save. Fast tracked shipping on every kit.</div></div>
+```
+
+### scuba-mesh-gear-bag-kit  (item 158125441569)
+
+```html
+<div style="max-width:760px;margin:22px auto;padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;font-family:Arial,Helvetica,sans-serif;"><div style="font-size:19px;font-weight:bold;color:#0f172a;margin-bottom:8px;">More from wavebreak8 you may also like</div><ul style="list-style:none;padding:0;margin:0;font-size:16px;"><li style="margin:6px 0;"><a href="https://www.ebay.com/itm/157159947957" style="color:#0284c7;text-decoration:none;font-weight:bold;">Pro Dive Snorkel Set (mask, snorkel, GoPro mount)</a></li><li style="margin:6px 0;"><a href="https://www.ebay.com/itm/158086617150" style="color:#0284c7;text-decoration:none;font-weight:bold;">Snorkel Care Kit (anti-fog, mouthpiece, strap)</a></li><li style="margin:6px 0;"><a href="https://www.ebay.com/itm/158124480574" style="color:#0284c7;text-decoration:none;font-weight:bold;">Dive Light Kit (IP68 torch + safety strobe)</a></li></ul><div style="font-size:13px;color:#6b7280;margin-top:10px;">Bundle and save. Fast tracked shipping on every kit.</div></div>
 ```
 
