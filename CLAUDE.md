@@ -41,8 +41,9 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `fulfillment.json`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014). VIDEO: all 12 listings
-carry video (attached via Seller Hub web UI). Cruise + Swim original; 6 rebuilt as item showcase
+All 13 promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba adId 4303306508014).
+VIDEO: 12 of 13 listings carry video (attached via Seller Hub web UI); scuba gear bag video staged,
+attach pending. Cruise + Swim original; 6 rebuilt as item showcase
 after owner rejected the slideshow: MOTION (care/beach/dive_nav = real demo clips, may get stripped
 async ~24h -> fall back to showcase) + SHOWCASE (pro_dive/kids/family = Ken-Burns over real per-item
 photos, strip-safe). Dive Light = HYBRID (real torch supplier clip + strobe still), attached
@@ -142,6 +143,22 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
   kayak_deck_bag_branded.mp4 = HYBRID (reused Cruise floating-pouch demo clip + Ken-Burns deck-bag
   stills). Motion beat may strip ~24h -> falls back to stills. ATTACH via Seller Hub (staged videoId
   in video_ids.json). v2 idea: bag color x size multi-var once proven.
+- **Scuba Mesh Gear Bag Kit** 158125441569 - cat **29576** (Scuba & Snorkeling > Gear Bags, GetItem-
+  confirmed on 5 comps, published clean = NOT gated). single-SKU 3-piece SCUBA/SNORKEL GEAR-HAUL
+  bundle, LIVE 2026-07-27 (offer 217747245011). SKU `KIT-scuba-gear-bag`. Guarantee "Dive-Ready".
+  DATA-DECIDED over broad Terapeak scout (36 sellers, avg sold $34.70, 43% free-ship); scout winner
+  kayak-anchor lane KILLED on BOM freight-trap, pivoted to freight-safe fabric bag. Persona =
+  recreational scuba diver/snorkeler hauling wet gear (fins/mask/snorkel/wetsuit). MOAT = gear-HAUL
+  mesh duffle (drains + dries), a job NO existing kit does. Honest: bag is MESH (drains, not sealed);
+  pouch is the waterproof piece. DISTINCT from Snorkel Care (mask care), Adventure Dry Bag (sealed),
+  Kayak Deck Bag (on-deck). Net $11.02 / 31.5% @12% (mature 4% = 39.5%). Aspects Color=Black,
+  Material=Mesh/Polyester. Reorder = ONE Choice cart (all 3 pool > $10 US free-ship, PLANNED not yet
+  cart-verified - RED ~13% if they do not pool): mesh duffle 3256810429518521 (base Black 70x28x28cm,
+  $9.11) + floating pouch 1005006863830681 (Black, reused Cruise, $2.15) + anti-fog 3256808266481523
+  (Default 20ml, reused Snorkel Care, $2.37). Landed ~$14.65. RECONFIRM pooling at first cart before
+  pay. Video scuba_gear_bag_branded.mp4 = HYBRID (reused Cruise pouch clip + Ken-Burns bag/antifog
+  stills). Motion beat may strip ~24h -> falls back to stills. ATTACH via Seller Hub. v2 idea: bag
+  size x color multi-var once proven.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress

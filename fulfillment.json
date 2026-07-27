@@ -501,6 +501,44 @@
           "cartRule": "TWO SEPARATE Choice carts (different sellers). Neither subtotal clears $10 US free-ship -> each pays ~$1.99 flat ship (baked into landed). Ship-to = eBay buyer address. STOP at cart, owner pays."
         }
       ]
+    },
+    {
+      "itemId": "158125441569",
+      "title": "Scuba Snorkel Dive Gear Mesh Bag Duffel + Floating Phone Pouch + Anti-Fog Kit",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "sku": "KIT-scuba-gear-bag",
+          "components": [
+            {
+              "name": "Large mesh scuba/snorkel gear duffle bag (Black, 70x28x28cm)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256810429518521.html",
+              "cost": 9.11,
+              "isChoice": true,
+              "variantPick": "Base Black 70x28x28cm",
+              "note": "MAIN. Choice, poolable ('add more Choice items' language + $10 free-ship). Reconfirm stock/swatch/price under US ship-to."
+            },
+            {
+              "name": "Floating airbag waterproof phone pouch (Black)",
+              "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
+              "cost": 2.15,
+              "isChoice": true,
+              "variantPick": "Black",
+              "note": "Reused Cruise/Swim/Kayak component. Choice, pools into the same free-ship cart."
+            },
+            {
+              "name": "Anti-fog spray for mask (20ml)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
+              "cost": 2.37,
+              "isChoice": true,
+              "variantPick": "Default 20ml",
+              "note": "Reused Snorkel Care component. Choice, pools into the same free-ship cart."
+            }
+          ],
+          "cartRule": "ONE Choice cart, all 3 items. Subtotal $13.63 > $10 US free-ship threshold -> FREE ship IF they pool (planned). RECONFIRM pooling at first cart: if any item does NOT pool, it pays ~$1.99 flat ship (margin risk). Ship-to = eBay buyer address. STOP at cart, owner pays."
+        }
+      ]
     }
   ]
 }
