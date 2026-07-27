@@ -23,7 +23,7 @@ Status verified 2026-07-27 via GET listingDescription (marker string check).
 | pool-swim-kit | swim-buoy-kit, snorkel-care-kit, cruise-kit | no |
 | adventure-drybag-kit | beach-dry-set-v3, kayak-deck-bag-kit, swim-buoy-kit | no |
 | swim-buoy-kit | pool-swim-kit, beach-dry-set-v3, adventure-drybag-kit | no |
-| dive-light-kit | pro-dive-kit, dive-nav-kit, snorkel-care-kit | no |
+| dive-light-kit | pro-dive-kit, dive-nav-kit, snorkel-care-kit | YES 2026-07-27 |
 | kayak-deck-bag-kit | adventure-drybag-kit, beach-dry-set-v3, swim-buoy-kit | no |
 | scuba-mesh-gear-bag-kit | pro-dive-kit, snorkel-care-kit, dive-light-kit | YES 2026-07-27 |
 
