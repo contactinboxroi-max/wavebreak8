@@ -33,6 +33,7 @@ promoted. Use the table (already fee + landed adjusted). Never exceed the "max %
 | swim-buoy-kit | 29.99 | 10% | ~26.99 | |
 | dive-light-kit | 39.99 | 10% | ~35.99 | |
 | kayak-deck-bag-kit | 34.99 | 7% | ~32.54 | velocity play, thin |
+| scuba-mesh-gear-bag-kit | 34.99 | 12% | ~30.79 | 31.5% margin, room; pooling-conditional |
 
 **Message tone:** short, friendly, no pressure, no em dashes. Example:
 > Thanks for watching. Here is a little off to get you out on the water. Fast tracked shipping.
@@ -80,9 +81,9 @@ positives during rehab.
 
 ## 4. Free levers already automated / live (do NOT redo manually)
 
-- **Promoted Listings General @ 12%** - all 12 live listings enrolled (campaign 92119803014).
+- **Promoted Listings General @ 12%** - all 13 live listings enrolled (campaign 92119803014).
 - **Volume pricing** (buy 2 = 5%, 3+ = 10%) - live on all 7 eligible, via volume_pricing_apply.py.
-- **Video** - all 12 carry a video (Seller Hub attach).
+- **Video** - all 13 carry a video (Seller Hub attach).
 - **Pinterest specs** - docs/marketing/pinterest_pins.md (owner posts; a later
   marketing_pins_post.py can push via API once an account is connected).
 - **Cross-link blocks** - docs/marketing/cross_link_blocks/ (owner injects via cross_links_apply.py).
