@@ -471,6 +471,36 @@
           "cartRule": "TWO separate Choice carts (different sellers): torch $12.40 clears $10 free-ship alone; strobe $2.82 pays ~$1.99 flat ship. Ship-to = eBay buyer address. STOP at cart, owner pays."
         }
       ]
+    },
+    {
+      "itemId": "158124606956",
+      "title": "Kayak SUP Paddleboard Deck Storage Bag Mesh Net + Floating Phone Pouch Kit",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "sku": "KIT-kayak-deck-bag",
+          "components": [
+            {
+              "name": "Mesh kayak/SUP deck storage bag (Black, base 'Large' size)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812583154471.html",
+              "cost": 9.66,
+              "isChoice": true,
+              "variantPick": "Base 'Large' 37.5x29.5cm, Black (NOT the $12.07 XL)",
+              "note": "MAIN. OWN Choice cart (seller Five gogogo), under $10 -> +$1.99 flat ship. Reconfirm stock/swatch."
+            },
+            {
+              "name": "Floating airbag waterproof phone pouch (Black)",
+              "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
+              "cost": 2.15,
+              "isChoice": true,
+              "variantPick": "Black",
+              "note": "Reused Cruise/Swim-Buoy component. SEPARATE Choice cart (different seller), under $10 -> +$1.99 flat ship."
+            }
+          ],
+          "cartRule": "TWO SEPARATE Choice carts (different sellers). Neither subtotal clears $10 US free-ship -> each pays ~$1.99 flat ship (baked into landed). Ship-to = eBay buyer address. STOP at cart, owner pays."
+        }
+      ]
     }
   ]
 }

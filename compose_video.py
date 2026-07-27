@@ -677,6 +677,26 @@ HYBRID_JOBS = {
         "still_secs": 3.4,
         "outro": ["Safe-Swim Guarantee", "Free Tracked Shipping"],
     },
+    # kayak_deck_bag: the kit's floating phone pouch IS the Cruise pouch (reused
+    # component 1005006863830681) -> reuse its real dunk/seal demo clip for a genuine
+    # motion beat. The mesh deck bag has no sourceable clip (own PDP 3256812583154471
+    # has no video; read-tier browser blocks the alt-seller gallery-click) -> Ken-Burns
+    # real in-use photos (bag on a kayak bow + on a SUP deck). Subpixel-smooth per the
+    # 2026-07-27 shake fix. Motion clip may get stripped ~24h; the stills survive.
+    "kayak_deck_bag": {
+        "out": "kayak_deck_bag_branded.mp4",
+        "title": "KAYAK DECK BAG KIT",
+        "clips": [
+            {"src": "_cruise_pouch_supplier.mp4", "start": 2.5, "dur": 7.0,
+             "cap": "Floating Waterproof Phone Pouch", "portrait": False},
+        ],
+        "stills": [
+            ("_kayak_deckbag_1.jpg", "Mesh Deck Bag, Bungee-Mounted"),
+            ("_kayak_deckbag_2.jpg", "Fits Any Kayak or SUP Deck"),
+        ],
+        "still_secs": 3.4,
+        "outro": ["Deck-Ready Guarantee", "Free Tracked Shipping"],
+    },
     "beach": {
         "src": "_beach_bag_supplier.mp4",   # portrait dunk-test clip (alt seller)
         "out": "beach_branded.mp4",

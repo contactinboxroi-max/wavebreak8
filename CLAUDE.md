@@ -41,7 +41,7 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `fulfillment.json`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014). VIDEO: all 11 listings
+All promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014). VIDEO: all 12 listings
 carry video (attached via Seller Hub web UI). Cruise + Swim original; 6 rebuilt as item showcase
 after owner rejected the slideshow: MOTION (care/beach/dive_nav = real demo clips, may get stripped
 async ~24h -> fall back to showcase) + SHOWCASE (pro_dive/kids/family = Ken-Burns over real per-item
@@ -128,6 +128,20 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
   runParams WITHOUT gallery-click (video URL in page source). Motion beat may strip ~24h -> falls
   back to strobe still. ATTACH via Seller Hub (staged videoId in video_ids.json). v2 idea:
   color/lumen multi-var once proven.
+- **Kayak Deck Bag Kit** 158124606956 - cat **87089** (reused proven Beach/Adventure leaf, not
+  gated). single-SKU 2-piece KAYAK/SUP DECK bundle, LIVE 2026-07-27 (offer 217606946011). SKU
+  `KIT-kayak-deck-bag`. Guarantee "Deck-Ready". DATA-DECIDED over 7 candidates on Terapeak (19
+  sellers LOW comp, avg sold $34.53, 73% free-ship). Persona = recreational kayaker/SUP paddler,
+  black mesh bungee-mount deck bag + floating phone pouch. MOAT = DECK ORGANIZATION + phone-safe.
+  Honest: bag is MESH (drains/quick-dry), the pouch is the waterproof piece. DISTINCT from Adventure
+  Dry Bag (mesh quick-access on-deck vs sealed dry-sack) - do NOT cannibalize it. Net $8.70 / 24.9%
+  @12% (OWNER-ACCEPTED velocity play at market avg; mature 4% = 32.9%). Aspects Color=Black,
+  Material=Mesh/Nylon. Reorder = TWO SEPARATE Choice carts (different sellers, neither clears $10):
+  deck bag 3256812583154471 (base 'Large' 37.5x29.5cm Black, $9.66 +~$1.99 ship) + floating pouch
+  1005006863830681 (Black, reused Cruise, $2.15 +~$1.99 ship). Landed ~$16.97. Video
+  kayak_deck_bag_branded.mp4 = HYBRID (reused Cruise floating-pouch demo clip + Ken-Burns deck-bag
+  stills). Motion beat may strip ~24h -> falls back to stills. ATTACH via Seller Hub (staged videoId
+  in video_ids.json). v2 idea: bag color x size multi-var once proven.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress
