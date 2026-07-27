@@ -69,8 +69,10 @@ positives during rehab.
 ## 3. Weekly cadence checklist (owner, ~15 min, Sunday)
 
 1. Run `python verify.py` - confirm IN SYNC, no price/fee drift.
-2. Watchers sweep: any listing with >= 3 watchers + no 7-day sale -> Send Offer (section 1 caps).
-3. Feedback sweep: any order delivered 5 to 7 days ago -> Request feedback (section 2 copy).
+2. Watchers sweep: run `python watchers_prep.py` (lists >= 3 watchers + no 7-day sale, with the
+   capped offer % + floor per listing) -> Send Offer (section 1 caps). Sunday reminder routine live.
+3. Feedback sweep: run `python feedback_prep.py` (lists orders shipped 12 to 60 days ago whose buyer
+   has not left feedback, + paste message) -> Request feedback (section 2 copy). Daily reminder live.
 4. Cross-link: if any listing description still lacks the "You may also like" block, run
    `python cross_links_apply.py <key> --commit` for ONE listing (rehab: one per day max).
 5. Pinterest: post 2 to 3 pins from docs/marketing/pinterest_pins.md, rotate boards (owner account).
@@ -87,6 +89,13 @@ positives during rehab.
 - **Pinterest specs** - docs/marketing/pinterest_pins.md (owner posts; a later
   marketing_pins_post.py can push via API once an account is connected).
 - **Cross-link blocks** - docs/marketing/cross_link_blocks/ (owner injects via cross_links_apply.py).
+- **feedback_prep.py** - READ-ONLY detector: lists delivered-ish orders whose buyer has not left
+  feedback yet + the paste message. Owner runs locally, then clicks Request feedback.
+- **watchers_prep.py** - READ-ONLY detector: lists listings with >= 3 watchers + no 7-day sale, with
+  the capped offer % + floor. Owner runs locally, then clicks Send Offer.
+- **Remote reminder routines** (CCR cloud, reminder-only, cannot run the scans): feedback-request
+  daily 8am, crosslink-daily 9am, watchers-offer Sunday 8am. They nudge; owner runs the local script
+  + clicks. Manage at claude.ai/code/routines.
 
 ## 5. What stays OWNER-only (never automate)
 

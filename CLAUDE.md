@@ -181,4 +181,8 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
 Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into AliExpress as
 "liron", USD. AliExpress ship-to defaults to IL - force US via `www.aliexpress.us/item/<id>.html?
 shipTo=US` and verify US context. Core scripts: `verify.py` (drift), `order_prep.py` (fulfillment),
-`dashboard.py` (localhost:8000). Full script inventory + apply-pattern -> docs/building-kits.md.
+`dashboard.py` (localhost:8000). Growth detectors (READ-ONLY, run locally, owner clicks the
+buyer-visible action): `feedback_prep.py` (orders ripe for a feedback request),
+`watchers_prep.py` (listings ripe for Send-Offer-to-watchers, with capped % + floor). Three CCR
+remote reminder routines (reminder-only, nudge owner to run the above): feedback daily 8am,
+cross-link inject daily 9am, watchers Sunday 8am. Full script inventory -> docs/building-kits.md.
