@@ -9,21 +9,22 @@ Injecting a block into a LIVE description is a listing revise = OWNER action. Us
 saved under docs/marketing/cross_link_blocks/<key>.html.
 
 Injected? = block live in the eBay description (owner ran cross_links_apply.py --commit).
+Status verified 2026-07-27 via GET listingDescription (marker string check).
 
 | Listing | Links to | Injected? |
 |---------|----------|-----------|
-| pro-dive-kit | snorkel-care-kit, dive-nav-kit, dive-light-kit | - |
-| snorkel-care-kit | pro-dive-kit, kids-snorkel-set, dive-nav-kit | - |
-| kids-snorkel-set | family-bundle, snorkel-care-kit, pro-dive-kit | - |
-| family-bundle | kids-snorkel-set, pro-dive-kit, beach-dry-set-v3 | - |
-| beach-dry-set-v3 | adventure-drybag-kit, kayak-deck-bag-kit, cruise-kit | - |
-| dive-nav-kit | pro-dive-kit, dive-light-kit, snorkel-care-kit | - |
-| cruise-kit | beach-dry-set-v3, pool-swim-kit, snorkel-care-kit | - |
-| pool-swim-kit | swim-buoy-kit, snorkel-care-kit, cruise-kit | - |
-| adventure-drybag-kit | beach-dry-set-v3, kayak-deck-bag-kit, swim-buoy-kit | - |
-| swim-buoy-kit | pool-swim-kit, beach-dry-set-v3, adventure-drybag-kit | - |
-| dive-light-kit | pro-dive-kit, dive-nav-kit, snorkel-care-kit | - |
-| kayak-deck-bag-kit | adventure-drybag-kit, beach-dry-set-v3, swim-buoy-kit | - |
+| pro-dive-kit | snorkel-care-kit, dive-nav-kit, dive-light-kit | no (HOLD till after Aug-4, live CVR window) |
+| snorkel-care-kit | pro-dive-kit, kids-snorkel-set, dive-nav-kit | no |
+| kids-snorkel-set | family-bundle, snorkel-care-kit, pro-dive-kit | no |
+| family-bundle | kids-snorkel-set, pro-dive-kit, beach-dry-set-v3 | no |
+| beach-dry-set-v3 | adventure-drybag-kit, kayak-deck-bag-kit, cruise-kit | no |
+| dive-nav-kit | pro-dive-kit, dive-light-kit, snorkel-care-kit | no |
+| cruise-kit | beach-dry-set-v3, pool-swim-kit, snorkel-care-kit | no |
+| pool-swim-kit | swim-buoy-kit, snorkel-care-kit, cruise-kit | no |
+| adventure-drybag-kit | beach-dry-set-v3, kayak-deck-bag-kit, swim-buoy-kit | no |
+| swim-buoy-kit | pool-swim-kit, beach-dry-set-v3, adventure-drybag-kit | no |
+| dive-light-kit | pro-dive-kit, dive-nav-kit, snorkel-care-kit | no |
+| kayak-deck-bag-kit | adventure-drybag-kit, beach-dry-set-v3, swim-buoy-kit | no |
 | scuba-mesh-gear-bag-kit | pro-dive-kit, snorkel-care-kit, dive-light-kit | YES 2026-07-27 |
 
 ---
