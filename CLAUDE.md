@@ -42,8 +42,7 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
 All 13 promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba adId 4303306508014).
-VIDEO: 12 of 13 listings carry video (attached via Seller Hub web UI); scuba gear bag video staged,
-attach pending. Cruise + Swim original; 6 rebuilt as item showcase
+VIDEO: all 13 listings carry video (attached via Seller Hub web UI). Cruise + Swim original; 6 rebuilt as item showcase
 after owner rejected the slideshow: MOTION (care/beach/dive_nav = real demo clips, may get stripped
 async ~24h -> fall back to showcase) + SHOWCASE (pro_dive/kids/family = Ken-Burns over real per-item
 photos, strip-safe). Dive Light = HYBRID (real torch supplier clip + strobe still), attached
