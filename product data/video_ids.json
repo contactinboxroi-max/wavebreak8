@@ -1,66 +1,98 @@
 {
+  "_note": "Live video state per listing. videoId = the VideoDetails/VideoID returned by Trading GetItem (source of truth for 'is a video attached'). status LIVE = confirmed on the live listing 2026-07-28. STRIPPED = eBay moderation pulled it (scraped supplier motion footage); rebuilt strip-safe (own-photo showcase) and staged in 'kit images', owner must re-attach via Seller Hub (no programmatic Inventory-API attach). Last live audit: 2026-07-28.",
   "dive_nav": {
-    "videoId": "a04c9fd719f0a62aae31608fffffe5de",
+    "videoId": "a04f12dc19f0ab8d2df2e61affff7b18",
     "status": "LIVE",
     "mp4": "dive_nav_branded.mp4",
     "attached": true,
     "style": "motion"
   },
   "pro_dive": {
-    "videoId": "a05a6ca119f0a67d52905063ffffd927",
+    "videoId": "a05b418919f0a61e2e472bdbffffe534",
     "status": "LIVE",
     "mp4": "pro_dive_branded.mp4",
     "attached": true,
     "style": "showcase"
   },
   "snorkel_care": {
-    "videoId": "a04bb12219f0a51353348c86ffff7c56",
+    "videoId": "a0532b6819f0ab48a77060e5ffff93f6",
     "status": "LIVE",
     "mp4": "care_branded.mp4",
     "attached": true,
     "style": "motion"
   },
   "kids": {
-    "videoId": "a04bfc7119f0a1c0c162a0f6ffff99cc",
+    "videoId": "a052169119f0a45b65473e06ffff7bc7",
     "status": "LIVE",
     "mp4": "kids_branded.mp4",
     "attached": true,
     "style": "showcase"
   },
   "family": {
-    "videoId": "a04c29d419f0a1c0c162a0f6ffff99cb",
+    "videoId": "a051226019f0a61e2e472bdbffffe547",
     "status": "LIVE",
     "mp4": "family_branded.mp4",
     "attached": true,
     "style": "showcase"
   },
   "beach": {
-    "videoId": "a04c558c19f0acf3cd528b15ffff877d",
+    "videoId": "a05655e219f0a5135785daf5ffffde52",
     "status": "LIVE",
     "mp4": "beach_branded.mp4",
     "attached": true,
     "style": "motion"
   },
-  "dive_light": {
-    "videoId": "a3d13c4d19f0a49fc203205effff9f0d",
+  "cruise": {
+    "videoId": "9d89ec1919f0a49f3e911f18ffff98a6",
     "status": "LIVE",
-    "mp4": "dive_light_branded.mp4",
+    "mp4": "cruise_branded.mp4",
+    "attached": true,
+    "style": "motion"
+  },
+  "pool_swim": {
+    "videoId": "9d9f58ce19f0a49fc203205effffa969",
+    "status": "LIVE",
+    "mp4": "pool_swim_branded.mp4",
+    "attached": true,
+    "style": "stills"
+  },
+  "swim_buoy": {
+    "videoId": "a399665619f0a5135785daf5ffffd86f",
+    "status": "LIVE",
+    "mp4": "swim_buoy_branded.mp4",
     "attached": true,
     "style": "hybrid"
   },
+  "adventure_drybag": {
+    "videoId": "",
+    "status": "NONE",
+    "mp4": "",
+    "attached": false,
+    "style": "",
+    "_note": "No video ever attached. Own-composed stills pending (supplier footage gets stripped). Not a strip - just never built."
+  },
+  "dive_light": {
+    "videoId": "",
+    "status": "STRIPPED_REBUILT_PENDING_ATTACH",
+    "mp4": "dive_light_branded.mp4",
+    "attached": false,
+    "style": "showcase",
+    "_note": "Hybrid (scraped torch/pouch motion clip) STRIPPED by moderation ~24h after 2026-07-27 attach. Rebuilt 2026-07-28 as strip-safe own-photo showcase (compose_video.py showcase dive_light). Owner re-attach via Seller Hub."
+  },
   "kayak_deck_bag": {
-    "videoId": "a3f5662419f0a49b3ba4481bffff8db2",
-    "status": "LIVE",
+    "videoId": "",
+    "status": "STRIPPED_REBUILT_PENDING_ATTACH",
     "mp4": "kayak_deck_bag_branded.mp4",
-    "attached": true,
-    "style": "hybrid"
+    "attached": false,
+    "style": "showcase",
+    "_note": "Hybrid (reused scraped Cruise-pouch motion clip) STRIPPED by moderation ~24h after 2026-07-27 attach. Rebuilt 2026-07-28 as strip-safe own-photo showcase (compose_video.py showcase kayak_deck_bag). Owner re-attach via Seller Hub."
   },
   "scuba_gear_bag": {
     "videoId": "",
-    "status": "LIVE",
+    "status": "STRIPPED_REBUILT_PENDING_ATTACH",
     "mp4": "scuba_gear_bag_branded.mp4",
-    "attached": true,
-    "style": "hybrid",
-    "_note": "Attached via Seller Hub web UI 2026-07-27 by owner. videoId not captured (web attach) - fill if needed."
+    "attached": false,
+    "style": "showcase",
+    "_note": "Hybrid (reused scraped Cruise-pouch motion clip) STRIPPED by moderation ~24h after 2026-07-27 attach. Rebuilt 2026-07-28 as strip-safe own-photo showcase (compose_video.py showcase scuba_gear_bag). Owner re-attach via Seller Hub."
   }
 }

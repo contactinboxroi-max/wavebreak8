@@ -522,6 +522,30 @@ SHOWCASE_JOBS = {
         ],
         "outro": ["Bright-Dive Guarantee", "Free Tracked Shipping"],
     },
+    # Strip-safe rebuilds (2026-07-28). The HYBRID versions of these three reused
+    # the scraped _cruise_pouch_supplier.mp4 motion clip -> eBay moderation pulled
+    # the whole video ~24h after attach. Pure own-photo Ken-Burns showcase survives.
+    # Shared Cruise floating pouch shown via clean crop _beach_pouch_c.jpg.
+    "kayak_deck_bag": {
+        "out": "kayak_deck_bag_branded.mp4",
+        "title": "KAYAK DECK BAG KIT",
+        "items": [
+            {"cap": "Mesh Deck Bag, Bungee-Mounted", "imgs": ["_kayak_deckbag_1.jpg", "_kayak_deckbag_main.jpg"]},
+            {"cap": "Fits Any Kayak or SUP Deck", "imgs": ["_kayak_deckbag_2.jpg", "_kayak_deckbag_marina.jpg"]},
+            {"cap": "Floating Waterproof Phone Pouch", "imgs": ["_beach_pouch_c.jpg"]},
+        ],
+        "outro": ["Deck-Ready Guarantee", "Free Tracked Shipping"],
+    },
+    "scuba_gear_bag": {
+        "out": "scuba_gear_bag_branded.mp4",
+        "title": "SCUBA GEAR BAG KIT",
+        "items": [
+            {"cap": "Mesh Dive Gear Duffle, Drains + Dries", "imgs": ["_scuba_bag_c.jpg", "_scuba_bag_a.jpg"]},
+            {"cap": "Floating Waterproof Phone Pouch", "imgs": ["_beach_pouch_c.jpg"]},
+            {"cap": "Mask Anti-Fog, Clear First Dive", "imgs": ["_scuba_antifog.jpg"]},
+        ],
+        "outro": ["Dive-Ready Guarantee", "Free Tracked Shipping"],
+    },
 }
 
 
