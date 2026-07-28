@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""compose_surf_changing_mat_images.py - Surf Wetsuit Changing Mat Kit marketing images.
+
+The MOAT is THE CHANGING MOMENT, not a bare bag. Two jobs:
+  STAND ON IT  - 70cm waterproof-lined mat to change out of a wetsuit sand-free,
+                 then drawstring it shut into a carry bag that holds the wet suit
+  KEEP IT DRY  - a floating waterproof phone pouch for the one thing that must stay sealed
+
+Honest framing: the mat is waterproof-LINED (holds a dripping wetsuit off your car),
+NOT a submersible dry bag. The pouch is the fully-sealed piece. Do NOT imply the mat
+is submersible.
+
+Outputs:
+  surf_changing_mat_hero.png  - white-bg dual-form mat (flat + carry bag) + pouch inset +
+                                dims strip, teal header, red CTA band
+  surf_changing_mat_value.png - benefit infographic (stand-on mat / cinch into a bag /
+                                waterproof-lined / floating pouch + use cases)
+
+    python compose_surf_changing_mat_images.py
+"""
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+OUT_DIR = Path(__file__).with_name("kit images")
+OUT_DIR.mkdir(exist_ok=True)
+
+W = H = 1600
+TEAL = (14, 165, 233)
+DEEP = (2, 132, 199)
+INK = (17, 24, 39)
+YELLOW = (250, 204, 21)
+GREY = (107, 114, 128)
+RED = (220, 38, 38)
+GREEN = (16, 185, 129)
+
+# real component photos (local copies of the alicdn gallery + reused Cruise pouch).
+# Downloaded 2026-07-28. mat item 1005006186892429; pouch reused Cruise 1005006863830681.
+SRC = {
+    "dual":   OUT_DIR / "_surfmat_0.jpg",   # DUAL FORM: flat mat + cinched carry bag
+    "dims":   OUT_DIR / "_surfmat_1.jpg",   # flat mat with 70cm/27.56Inch dims
+    "carry":  OUT_DIR / "_surfmat_2.jpg",   # cinched carry-bag with handles
+    "pouch":  OUT_DIR / "_kayak_pouch.jpg",  # floating waterproof phone pouch (reused)
+}
+
+
+def font(name, size):
+    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
+
+
+def load(p):
+    return Image.open(p).convert("RGB")
+
+
+def fit(img, box_w, box_h):
+    im = img.copy()
+    im.thumbnail((box_w, box_h), Image.LANCZOS)
+    return im
+
+
+def cover(img, box_w, box_h):
+    """Scale + center-crop to exactly fill box_w x box_h."""
+    im = img.copy()
+    src_r = im.width / im.height
+    box_r = box_w / box_h
+    if src_r > box_r:
+        nh = box_h
+        nw = int(nh * src_r)
+    else:
+        nw = box_w
+        nh = int(nw / src_r)
+    im = im.resize((nw, nh), Image.LANCZOS)
+    l = (nw - box_w) // 2
+    t = (nh - box_h) // 2
+    return im.crop((l, t, l + box_w, t + box_h))
+
+
+def paste_center(canvas, img, cx, cy):
+    x0, y0 = int(cx - img.width / 2), int(cy - img.height / 2)
+    canvas.paste(img, (x0, y0))
+    return (x0, y0, img.width, img.height)
+
+
+def ctext(d, cx, y, text, fnt, fill):
+    w = d.textbbox((0, 0), text, font=fnt)[2]
+    d.text((cx - w / 2, y), text, font=fnt, fill=fill)
+
+
+def check(d, x, y, s, color=GREEN):
+    d.line([(x, y + s * 0.55), (x + s * 0.35, y + s * 0.9)], fill=color, width=max(3, s // 8))
+    d.line([(x + s * 0.35, y + s * 0.9), (x + s, y)], fill=color, width=max(3, s // 8))
+
+
+def main():
+    imgs = {k: load(v) for k, v in SRC.items()}
+
+    # ---------- HERO (search thumbnail) ----------
+    c = Image.new("RGB", (W, H), "white")
+    d = ImageDraw.Draw(c)
+    d.rectangle([0, 0, W, 300], fill=TEAL)
+    ctext(d, W / 2, 40, "SURF CHANGING MAT KIT", font("impact.ttf", 108), "white")
+    ctext(d, W / 2, 214, "Wetsuit Changing Mat + Carry Bag  +  Floating Phone Pouch",
+          font("arialbd.ttf", 42), "white")
+
+    # main product (dual-form: flat mat + carry bag) left-center
+    dual = fit(imgs["dual"], 940, 780)
+    paste_center(c, dual, 560, 720)
+
+    # floating pouch inset top-right
+    pouch = fit(imgs["pouch"], 430, 430)
+    px = paste_center(c, pouch, 1260, 560)
+    d.rectangle([px[0] - 6, px[1] - 6, px[0] + px[2] + 6, px[1] + px[3] + 6], outline=DEEP, width=6)
+    ctext(d, 1260, px[1] + px[3] + 8, "floats + waterproof", font("arialbd.ttf", 30), DEEP)
+
+    # dims strip bottom-right (70cm mat)
+    dims = cover(imgs["dims"], 560, 300)
+    paste_center(c, dims, 1260, 1080)
+
+    d.rectangle([0, H - 150, W, H], fill=RED)
+    check(d, 250, H - 118, 70)
+    ctext(d, W / 2 + 55, H - 122, "STAND ON IT  -  CINCH IT SHUT",
+          font("arialbd.ttf", 58), "white")
+    c.save(OUT_DIR / "surf_changing_mat_hero.png")
+
+    # ---------- VALUE (benefit infographic) ----------
+    c = Image.new("RGB", (W, H), "white")
+    d = ImageDraw.Draw(c)
+    d.rectangle([0, 0, W, 230], fill=DEEP)
+    ctext(d, W / 2, 26, "CHANGE ANYWHERE, SAND-FREE", font("impact.ttf", 96), "white")
+    ctext(d, W / 2, 168, "Stand on it. Peel off the wetsuit. Cinch it shut.",
+          font("arialbd.ttf", 40), "white")
+
+    carry = cover(imgs["carry"], 720, 780)
+    paste_center(c, carry, 430, 720)
+
+    rows = [
+        ("STAND-ON CHANGING MAT", "70 cm - feet off cold sand and gravel"),
+        ("CINCHES INTO A CARRY BAG", "keeps the wet suit off your seats"),
+        ("WATERPROOF-LINED", "holds a dripping wetsuit inside"),
+        ("FLOATING PHONE POUCH", "sealed, touch-through, it floats"),
+        ("ONE SIZE FITS ALL", "70 cm - no fit guesswork, no returns"),
+    ]
+    fx, fy = 880, 320
+    for i, (cap, use) in enumerate(rows):
+        y = fy + i * 156
+        check(d, fx, y, 58)
+        d.text((fx + 92, y - 18), cap, font=font("impact.ttf", 50), fill=DEEP)
+        d.text((fx + 92, y + 50), use, font=font("arial.ttf", 32), fill=GREY)
+    d.rectangle([0, H - 130, W, H], fill=YELLOW)
+    ctext(d, W / 2, H - 106, "SURF  -  SCUBA  -  SWIM  -  TRIATHLON  -  KAYAK",
+          font("arialbd.ttf", 46), INK)
+    c.save(OUT_DIR / "surf_changing_mat_value.png")
+
+    print("wrote:", *(str(OUT_DIR / f) for f in
+                       ("surf_changing_mat_hero.png", "surf_changing_mat_value.png")))
+
+
+if __name__ == "__main__":
+    main()

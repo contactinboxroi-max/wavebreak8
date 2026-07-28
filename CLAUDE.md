@@ -41,8 +41,10 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `fulfillment.json`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All 13 promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba adId 4303306508014).
-VIDEO (live audit 2026-07-28): all 13 carry video LIVE. The earlier hybrids dive_light,
+All 14 promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba adId 4303306508014).
+surf_changing_mat (158128630249, LIVE 2026-07-28) promoted 12% + video attached 2026-07-28.
+VIDEO (live audit 2026-07-28): all 14 carry video LIVE; surf_changing_mat = own-photo showcase
+(strip-safe), videoId a9de2d2919f0ab410293f820ffff8725, GetItem-confirmed live. The earlier hybrids dive_light,
 kayak_deck_bag, scuba_gear_bag reused a scraped supplier motion clip -> eBay moderation stripped them
 ~24h after 2026-07-27 attach; REBUILT 2026-07-28 as strip-safe own-photo SHOWCASE
 (compose_video.py showcase <key>) and re-attached + confirmed live. adventure_drybag built same day as
@@ -160,6 +162,24 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
   pay. Video scuba_gear_bag_branded.mp4 = HYBRID (reused Cruise pouch clip + Ken-Burns bag/antifog
   stills). Motion beat may strip ~24h -> falls back to stills. ATTACH via Seller Hub. v2 idea: bag
   size x color multi-var once proven.
+- **Surf Changing Mat Kit** 158128630249 - cat **87089** (reused proven Beach/Adventure/Kayak leaf,
+  published clean = NOT gated). single-SKU 2-piece SURF/DIVE CHANGING bundle, LIVE 2026-07-28 (offer
+  218495412011). SKU `KIT-surf-changing-mat`. Guarantee "Change-Dry". DATA-DECIDED (cold-water swim
+  lane KILLED on margin -> pivoted to bag lane; ~17 sellers low comp, avg sold ~$28-32). Persona =
+  surfer/open-water swimmer/triathlete/diver at THE CHANGING MOMENT. MOAT = stand on 70cm waterproof-
+  lined mat to peel off wetsuit sand-free, drawstring it shut into a carry bag holding the wet suit +
+  floating phone pouch. Honest: mat is waterproof-LINED (holds a dripping suit off your car), NOT
+  submersible; pouch is the fully-sealed piece. DISTINCT from Beach Dry (valuables) / Adventure Dry
+  Bag (sealed roll-top) / Kayak Deck Bag (on-deck mesh) / Scuba Gear Bag (wet-gear duffle) - owns the
+  changing moment, no cannibalization. PRICED BELOW comp avg for velocity ($24.99 vs ~$28-32). Net
+  $7.07 / 28.3% @12% (mature 4% = 36.3%). Aspects Color=Blue Camo, Material=Oxford Cloth/Polyester.
+  Reorder = ONE pooled Choice cart (both Choice): mat 1005006186892429 ('1 Piece' Blue Camo 70cm,
+  $7.52, seller OutdoorExplore 97.1%) + floating pouch 1005006863830681 (Black, reused Cruise, $2.15).
+  Pooled ~$9.67 floor / ~$10.15 US-ship -> aim to clear $10 US free-ship. Landed ~$11.15. RECONFIRM
+  pooling at first cart before pay (worst-case no-pool = ~$14.70 landed / 14.1% -> bump price or add
+  tiny 3rd Choice item). Video surf_changing_mat_branded.mp4 = own-photo SHOWCASE (strip-safe, no
+  supplier motion clip). ATTACH via Seller Hub. PENDING owner: Promoted General @ 12% + volume
+  pricing + video attach. v2 idea: mat color x size multi-var once proven.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress

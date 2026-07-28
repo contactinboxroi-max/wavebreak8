@@ -552,6 +552,21 @@ SHOWCASE_JOBS = {
         ],
         "outro": ["Dive-Ready Guarantee", "Free Tracked Shipping"],
     },
+    # surf_changing_mat: no sourceable motion clip for the mat -> SHOWCASE over REAL
+    # component photos (strip-safe own-asset per docs/video.md DEFAULT RULE). Mat photos
+    # _surfmat_0 (dual form: flat mat + carry bag), _surfmat_1 (flat mat w/ 70cm dims),
+    # _surfmat_2 (cinched carry bag). Shared Cruise floating pouch shown via clean crop
+    # _beach_pouch_c.jpg. Blue-camo one-size mat, honest changing-mat framing.
+    "surf_changing_mat": {
+        "out": "surf_changing_mat_branded.mp4",
+        "title": "SURF CHANGING MAT KIT",
+        "items": [
+            {"cap": "Stand-On Wetsuit Changing Mat, 70cm", "imgs": ["_surfmat_0.jpg", "_surfmat_1.jpg"]},
+            {"cap": "Drawstrings Into a Carry Bag", "imgs": ["_surfmat_2.jpg"]},
+            {"cap": "Floating Waterproof Phone Pouch", "imgs": ["_beach_pouch_c.jpg"]},
+        ],
+        "outro": ["Change-Dry Guarantee", "Free Tracked Shipping"],
+    },
 }
 
 

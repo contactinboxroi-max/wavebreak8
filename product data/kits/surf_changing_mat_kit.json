@@ -1,0 +1,181 @@
+{
+  "_note": "Surf Wetsuit Changing Mat Kit - DRAFT / NOT LIVE / awaiting owner --stage then --commit. 15th listing, single-SKU, Path-2 China-dropship. DATA-DECIDED (not guessed): chosen after the cold-water swim lane was KILLED on margin (neoprene 3pc landed ~$18-22 vs a $24.99 sold ceiling = sub-15% + size-return risk). Pivoted to a BAG lane (our 4 best-margin SKUs are bags). Wetsuit changing mat = ONE cheap fabric item (~$7.5 landed) that sells ~$28-32, low comp (~17 sellers), one-size (no fit-return risk). STRATEGIC POSITION: a genuinely NEW job vs our other 4 bag kits - it owns THE CHANGING MOMENT (stand on the 70cm waterproof-lined mat so your feet stay sand/gravel-free, strip out of the wetsuit, pull the drawstring and the whole mat cinches into a carry bag holding the wet suit). Distinct from Beach Dry (valuables), Adventure Dry Bag (sealed roll-top gear haul), Kayak Deck Bag (on-deck mesh), Scuba Mesh Gear Bag (wet-gear duffle). Does NOT cannibalize any of them.",
+  "key": "surf-changing-mat-kit",
+  "sku": "KIT-surf-changing-mat",
+  "status": "LIVE 2026-07-28 (itemId 158128630249, offer 218495412011).",
+  "categoryId": "87089",
+  "_categoryNote": "87089 = Sporting Goods > Water Sports > (bag/accessory leaf). REUSED proven-listable, NOT-gated leaf (Beach Dry Set v3 158106701694 + Adventure Dry Bag 158121294734 + Kayak Deck Bag 158124606956 all LIVE there) = lowest gating risk for the rehab account. A wetsuit changing mat / carry bag is a legit water-sports accessory. VALIDATE FOR REAL at --stage/publish (publish is the only true listability test - see docs/ebay-api.md). Required specifics surface ONE-PER-ATTEMPT (25002); offer stays UNPUBLISHED between tries so retries are account-safe.",
+  "buildStructure": "Single-SKU (one mat color = Blue Camo + reused pouch) - cleanest cold-start under the slow-velocity rehab rule. v2 idea: mat color x size multi-var once proven.",
+  "persona": {
+    "who": "Surfer / open-water swimmer / triathlete / scuba diver who peels out of a wetsuit at the beach or a car park. Adult. Wants to change without standing barefoot on sand/gravel/wet tarmac, needs somewhere to stash the dripping wetsuit, and needs the phone + keys to stay dry.",
+    "derivedFrom": "AliExpress velocity (this exact mat 449 sold, 4.3, seller OutdoorExplore 97.1%) + eBay comp lane (wetsuit changing mat, ~17 sellers low comp, avg sold ~$28-32). One-size 70cm mat = zero fit/return risk. No electronics = no defect risk.",
+    "painPoints": [
+      "Changing out of a wetsuit means standing barefoot on sand/gravel -> wants a mat to stand on that keeps feet (and the wetsuit) off the ground.",
+      "A soaked wetsuit dumped in the car ruins the seats -> the mat's waterproof-lined interior drawstrings shut into a carry bag that holds the wet suit.",
+      "Phone + keys must stay dry + not sink if dropped -> a floating waterproof phone pouch (the mat is water-RESISTANT lined, the pouch is the fully-sealed piece).",
+      "Hates fit/return hassle -> one-size 70cm mat fits everyone."
+    ],
+    "buyingTriggers": [
+      "change without sand everywhere",
+      "wet wetsuit off the car seats",
+      "phone stays dry + floats",
+      "one bundle vs sourcing two items"
+    ],
+    "listingImplications": {
+      "hero": "Lead with the DUAL FORM (flat 70cm mat form + cinched carry-bag form, both in one supplier photo) + the floating pouch inset. Show the 70cm dimension.",
+      "color": "Blue Camo only for v1 (the shipped color). Color = v2 variation.",
+      "copy": "Frame as THE CHANGING MOMENT + phone-safe, keyword 'wetsuit changing mat surf swim triathlon waterproof carry bag'. Be honest: the mat is WATERPROOF-LINED (holds a wet suit, keeps it off your car) not a submersible dry bag - the pouch is the fully-sealed waterproof piece.",
+      "aspects": "Sport/Activity: Surfing, Scuba Diving, Swimming, Triathlon; Features: Waterproof, Sand-Free, Foldable, Drawstring."
+    }
+  },
+  "plannedPrice": "24.99",
+  "priceLadder": {
+    "24.99": {
+      "landed": 11.15,
+      "feePct": 0.255,
+      "profit": 7.07,
+      "margin": 0.283,
+      "promo": 0.12
+    },
+    "24.99_mature": {
+      "landed": 11.15,
+      "feePct": 0.175,
+      "profit": 9.07,
+      "margin": 0.363,
+      "promo": 0.04
+    },
+    "24.99_worstcart": {
+      "landed": 14.7,
+      "feePct": 0.255,
+      "profit": 3.52,
+      "margin": 0.141,
+      "promo": 0.12
+    }
+  },
+  "_priceNote": "OWNER CHOSE $24.99 (2026-07-28) = sit BELOW the ~$28-32 comp avg for velocity + price-competitiveness on the rehab account, with room because landed is low. Net $7.07 / 28.3% @12% promoted IF the two Choice components pool into one free-ship cart (see landedNote). $24.99 sits under market so the bundle-moat + price drives conversion. Mature 4% promoted lifts to 36.3%. RISK: if the mat + pouch do NOT pool to clear the $10 US Choice free-ship threshold, each pays ~$1.99 flat ship -> landed ~$14.70 -> 14.1% (24.99_worstcart). RECONFIRM pooling at first cart (STOP before pay); if it will not pool, either nudge to a 3rd tiny Choice item to clear $10 or bump price to $27.99.",
+  "landedTotalEst": 11.15,
+  "_landedNote": "SOURCED 2026-07-28 (ship-to US / USD, both Choice). Mat $7.52 floor (ILS 27.83 / 3.7; US-ship runs HIGHER per CLAUDE.md, likely ~$8) + floating pouch $2.15 (reused Cruise component 1005006863830681). BOTH are Choice items (mat Choice badge confirmed on PDP) -> they POOL into ONE Choice cart. Pooled subtotal ~$9.67 floor / ~$10.15 at real US-ship price -> clears the $10 US Choice free-ship threshold -> FREE ship. + est ~7.5% US buyer-state sales tax -> landed ~$11.15. If the pooled subtotal lands UNDER $10 at order time, add nothing and accept ~$1.99 flat ship (landed ~$13) or bump price. RECONFIRM to-the-cent via a clean US-context Choice cart at first order (STOP before pay). AliExpress account 'liron' is IL-based -> PDP shows ILS; force US via www.aliexpress.us/item/<id>.html?shipTo=US and verify US context (top-nav flag).",
+  "score": {
+    "price": 24.99,
+    "landed": 11.15,
+    "feePct": 0.255,
+    "profit": 7.07,
+    "margin": 0.283,
+    "verdict": "GREEN",
+    "flags": [
+      "margin 28.3% @12% promoted CLEARS the 25% bar - BUT depends on the two Choice components pooling to free-ship; worst-case two-flat-ship-cart landed drops it to 14.1%. RECONFIRM pooling at first cart."
+    ],
+    "note": "GREEN by the >=25% rule (28.3% @12% promoted) on the pooled-free-ship landed. Profit $7.07 >= $5, price in $10-40, soft goods (no fit/fragile/electronics risk), one-size 70cm mat = no sizing returns, low-competition niche. Dials to 36.3% at mature 4% promoted. AMBER-risk only if the cart will not pool to $10 free-ship (see landedNote/priceNote)."
+  },
+  "components": [
+    {
+      "name": "70cm waterproof-lined wetsuit changing mat / drawstring carry bag (Blue Camo)",
+      "role": "MAIN - stand-on changing mat that drawstrings into a wet-suit carry bag",
+      "supplierItem": "1005006186892429",
+      "supplierUrl": "https://www.aliexpress.us/item/1005006186892429.html",
+      "isChoice": true,
+      "trust": "Choice, 'OutdoorExplore Store' 97.1% positive / 7632 followers / 449 sold / 4.3 star, 90-day free returns, 9500 in stock",
+      "variantPick": "Only variant = '1 Piece' (Blue Camo, 70cm). Reconfirm swatch + stock at cart.",
+      "priceUsdTaxIn": 7.52,
+      "_priceNote": "$7.52 floor (ILS 27.83 / 3.7). US-ship likely ~$8. POOLS with the pouch into ONE Choice cart (both Choice) toward the $10 US free-ship threshold.",
+      "images": [
+        "https://ae01.alicdn.com/kf/S21f16807dd26480e8cc325e48153697ba.jpg",
+        "https://ae01.alicdn.com/kf/S0bb79b2262f947edbaa8dfdb1d3347b8C.jpg",
+        "https://ae01.alicdn.com/kf/S0d83815058154a6b8dc67c6bd02cea78p.jpg"
+      ],
+      "note": "Black rim + drawstring, silver waterproof-lined 70cm circle. Opens flat to stand on while changing (feet stay off sand/gravel), pull the drawstring and it cinches into a carry bag that holds the wet wetsuit off your car seats. One-size = no fit-return risk. Supplier photos: S21f16807 = DUAL FORM (flat mat + carry bag), S0bb79b2 = flat mat with '70cm/27.56Inch' dims, S0d83815 = cinched carry-bag with handles."
+    },
+    {
+      "name": "Floating airbag waterproof phone pouch (Black)",
+      "role": "PHONE - fully sealed + floats; the one item that must stay dry",
+      "supplierItem": "1005006863830681",
+      "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
+      "isChoice": true,
+      "trust": "10,000+ sold, 4.9 star, Choice (REUSED from Cruise Essentials + Swim Buoy + Kayak Deck Bag Kits - proven component, has a real demo clip for the video)",
+      "variantPick": "Black (reconfirm swatch + stock at cart).",
+      "priceUsdTaxIn": 2.15,
+      "_priceNote": "$2.15 item. POOLS with the mat into ONE Choice cart toward the $10 US free-ship threshold.",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Scc40d36ff3e4469fa0e3c097d568e162y.jpg"
+      ],
+      "note": "Touch-through window, full waterproof seal, FLOATS if dropped. The fully-sealed waterproof half of the kit (the mat is water-resistant lined, not submersible). Reuses the Cruise pouch demo clip for a real motion beat in the video."
+    }
+  ],
+  "listingCopy": {
+    "title": "Surf Wetsuit Changing Mat Waterproof Carry Bag + Floating Phone Pouch Kit",
+    "titleLen": 73,
+    "guaranteeBrand": "Change-Dry Guarantee",
+    "angle": "Sell THE CHANGING MOMENT + phone-safe: stand on the mat to peel off your wetsuit without sand everywhere, drawstring it shut into a carry bag that keeps the wet suit off your car, and keep your phone dry + floating in the pouch. Hero line = 'Stand on it. Change. Cinch it shut.' Honest: the mat is waterproof-LINED (holds a wet suit), the pouch is the fully-sealed piece."
+  },
+  "buildPlan": {
+    "images": "compose_surf_changing_mat_images.py: (1) HERO - white-bg DUAL-FORM mat photo (flat 70cm mat + cinched carry bag) + floating-pouch inset, teal header, red 'STAND ON IT - CINCH IT SHUT' band (thumbnail). (2) VALUE - benefit infographic (STAND-ON CHANGING MAT / DRAWSTRINGS INTO A CARRY BAG / WATERPROOF-LINED / FLOATING PHONE POUCH + surf/dive/tri use cases). EPS-upload ALL images incl raw component photos (single-SKU rejects a self-hosted alicdn + EPS mix -> 25014).",
+    "video": "compose_video.py showcase surf_changing_mat -> OWN-PHOTO SHOWCASE (Ken-Burns over the real mat + pouch photos, subpixel-smooth per the shake fix). Strip-safe (own photos, no scraped supplier motion clip -> avoids the ~24h moderation strip that hit the earlier hybrids). OPTIONAL hybrid variant reusing the Cruise pouch demo clip for one motion beat, but showcase is the safe default. Attach via Seller Hub web UI (no programmatic attach on Inventory-API).",
+    "publish": "Owner runs --stage (GET-verify draft, validates cat 87089 for real) then --commit (publish LIVE). Then owner enrolls the NEW ItemID in Promoted General @ 12% via promoted_apply.py 'surf-changing-mat-kit' --commit + volume_pricing_apply.py + attaches the video via Seller Hub.",
+    "readyBlocks": {
+      "_note": "Apply these AFTER owner --commit (keeps listings.json/fulfillment.json in sync with LIVE only, avoids verify.py drift). ItemID + offerId fill in from the --commit output.",
+      "listingsJsonEntry": {
+        "key": "surf-changing-mat-kit",
+        "itemId": "<FILL FROM COMMIT>",
+        "title": "Surf Wetsuit Changing Mat Waterproof Carry Bag + Floating Phone Pouch Kit",
+        "groupKey": "",
+        "_note": "LIVE <date> (offer <FILL>). NEW single-SKU 2-piece SURF/DIVE CHANGING bundle: 70cm waterproof-lined wetsuit changing mat that drawstrings into a carry bag (Blue Camo) + floating waterproof phone pouch (reused Cruise component). Category 87089 (reused proven Beach/Adventure/Kayak leaf). Persona = surfer/open-water swimmer/triathlete/diver at the changing moment. Landed 11.15 (ONE pooled Choice cart, both Choice: mat $7.52 + pouch $2.15, clears $10 US free-ship, +~7.5% tax). Net $7.07 / 28.3% @12% promoted, ~36.3% @4% mature. Owns THE CHANGING MOMENT - distinct from Beach Dry / Adventure Dry Bag / Kayak Deck Bag / Scuba Mesh Gear Bag. 5 EPS imgs (hero+value+3 raw). Built by surf_changing_mat_kit_apply.py. Video = own-photo SHOWCASE (strip-safe). REMIND owner: enroll Promoted General @ 12% + volume pricing + attach video via Seller Hub. RECONFIRM cart pooling at first order.",
+        "tiers": [
+          {
+            "tier": "Single Bundle",
+            "price": "24.99",
+            "landed": 11.15,
+            "skus": [
+              "KIT-surf-changing-mat"
+            ],
+            "offers": [
+              "<FILL FROM COMMIT>"
+            ]
+          }
+        ],
+        "promotedPct": 0.12
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "<FILL FROM COMMIT>",
+        "title": "Surf Wetsuit Changing Mat Waterproof Carry Bag + Floating Phone Pouch Kit",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single Bundle",
+            "sku": "KIT-surf-changing-mat",
+            "components": [
+              {
+                "name": "70cm waterproof-lined wetsuit changing mat / carry bag (Blue Camo)",
+                "supplierUrl": "https://www.aliexpress.us/item/1005006186892429.html",
+                "cost": 7.52,
+                "isChoice": true,
+                "variantPick": "Only variant '1 Piece', Blue Camo, 70cm",
+                "note": "MAIN. Choice. POOLS with the pouch in ONE Choice cart toward $10 US free-ship. Seller OutdoorExplore 97.1%. Reconfirm stock/swatch."
+              },
+              {
+                "name": "Floating airbag waterproof phone pouch (Black)",
+                "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
+                "cost": 2.15,
+                "isChoice": true,
+                "variantPick": "Black",
+                "note": "Reused Cruise/Swim-Buoy/Kayak component. Choice. POOLS with the mat in ONE Choice cart."
+              }
+            ],
+            "cartRule": "ONE pooled Choice cart (both components Choice). Subtotal ~$9.67 floor / ~$10.15 at US-ship price -> aim to clear the $10 US free-ship threshold for FREE ship (landed ~$11.15 w/ tax). If it lands under $10, accept ~$1.99 flat ship. Ship-to = eBay buyer address. STOP at cart, owner pays. RECONFIRM pooling + free-ship at first order."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "1. DONE 2026-07-28: decided (data, after cold-water swim killed on margin) + persona + components sourced (US context, cart NOT touched) + mat Choice-pooling confirmed on PDP + owner accepted $24.99/28.3%.",
+      "2. Compose 2 images (compose_surf_changing_mat_images.py) + build video (compose_video.py showcase surf_changing_mat).",
+      "3. surf_changing_mat_kit_apply.py --stage -> EPS-upload all 5 + inventory item + UNPUBLISHED offer + GET-verify. Validates category 87089 for real.",
+      "4. Owner --commit -> publish LIVE.",
+      "5. Owner enrolls Promoted @ 12% (promoted_apply.py 'surf-changing-mat-kit' --commit) + volume pricing + attaches the video via Seller Hub.",
+      "6. Apply readyBlocks to listings.json + fulfillment.json + CLAUDE.md Live listings, run verify.py.",
+      "7. Reconfirm to-the-cent landed + cart pooling via a clean US Choice cart at first order (STOP before pay)."
+    ]
+  },
+  "listed": true,
+  "liveItemId": "158128630249",
+  "liveOfferId": "218495412011"
+}

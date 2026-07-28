@@ -539,6 +539,36 @@
           "cartRule": "ONE Choice cart, all 3 items. Subtotal $13.63 > $10 US free-ship threshold -> FREE ship IF they pool (planned). RECONFIRM pooling at first cart: if any item does NOT pool, it pays ~$1.99 flat ship (margin risk). Ship-to = eBay buyer address. STOP at cart, owner pays."
         }
       ]
+    },
+    {
+      "itemId": "158128630249",
+      "title": "Surf Wetsuit Changing Mat Waterproof Carry Bag + Floating Phone Pouch Kit",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "sku": "KIT-surf-changing-mat",
+          "components": [
+            {
+              "name": "70cm waterproof-lined wetsuit changing mat / carry bag (Blue Camo)",
+              "supplierUrl": "https://www.aliexpress.us/item/1005006186892429.html",
+              "cost": 7.52,
+              "isChoice": true,
+              "variantPick": "Only variant '1 Piece', Blue Camo, 70cm",
+              "note": "MAIN. Choice. POOLS with the pouch in ONE Choice cart toward $10 US free-ship. Seller OutdoorExplore 97.1%. Reconfirm stock/swatch."
+            },
+            {
+              "name": "Floating airbag waterproof phone pouch (Black)",
+              "supplierUrl": "https://www.aliexpress.us/item/1005006863830681.html",
+              "cost": 2.15,
+              "isChoice": true,
+              "variantPick": "Black",
+              "note": "Reused Cruise/Swim-Buoy/Kayak component. Choice. POOLS with the mat in ONE Choice cart."
+            }
+          ],
+          "cartRule": "ONE pooled Choice cart (both components Choice). Subtotal ~$9.67 floor / ~$10.15 at US-ship price -> aim to clear the $10 US free-ship threshold for FREE ship (landed ~$11.15 w/ tax). If it lands under $10, accept ~$1.99 flat ship. Ship-to = eBay buyer address. STOP at cart, owner pays. RECONFIRM pooling + free-ship at first order."
+        }
+      ]
     }
   ]
 }
