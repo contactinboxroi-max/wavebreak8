@@ -42,11 +42,11 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
 All 13 promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba adId 4303306508014).
-VIDEO (live audit 2026-07-28): 9 of 13 carry video LIVE - pro_dive, snorkel_care, kids, family, beach,
-dive_nav, cruise, pool_swim, swim_buoy. 3 STRIPPED by eBay moderation ~24h after 2026-07-27 attach
-(they reused a scraped supplier motion clip): dive_light, kayak_deck_bag, scuba_gear_bag - REBUILT
-2026-07-28 as strip-safe own-photo SHOWCASE (compose_video.py showcase <key>), staged in kit images,
-OWNER must re-attach via Seller Hub. adventure_drybag = NONE (never built). Styles: MOTION
+VIDEO (live audit 2026-07-28): 12 of 13 carry video LIVE. The earlier hybrids dive_light,
+kayak_deck_bag, scuba_gear_bag reused a scraped supplier motion clip -> eBay moderation stripped them
+~24h after 2026-07-27 attach; REBUILT 2026-07-28 as strip-safe own-photo SHOWCASE
+(compose_video.py showcase <key>) and re-attached + confirmed live via GetItem VideoDetails.
+adventure_drybag = NONE (never built; own-stills pending). Styles: MOTION
 (care/beach/dive_nav = real demo clips) + SHOWCASE (pro_dive/kids/family/dive_light/kayak/scuba =
 Ken-Burns over real per-item photos, strip-safe). NOTE: Ken-Burns shake bug fixed in kb_landscape
 (sub-pixel float crop); older Ken-Burns videos still carry pre-fix shake (owner opted not to rebuild).
