@@ -83,9 +83,13 @@ positives during rehab.
 
 ## 4. Free levers already automated / live (do NOT redo manually)
 
-- **Promoted Listings General @ 12%** - all 13 live listings enrolled (campaign 92119803014).
-- **Volume pricing** (buy 2 = 5%, 3+ = 10%) - live on all 7 eligible, via volume_pricing_apply.py.
-- **Video** - all 13 carry a video (Seller Hub attach).
+- **Promoted Listings General @ 12%** - all 14 live listings enrolled (campaign 92119803014).
+- **Volume pricing** (buy 2 = 5%, 3+ = 10%) - all 14 enrolled 2026-07-28, via
+  volume_pricing_apply.py (promo 1616868090404@EBAY_US).
+  GOTCHA: this promo does NOT auto-pick up new listings, and the script used to be create-only,
+  so 7 kits sat unenrolled for two days without any warning. Run the dry-run after EVERY new
+  listing - it now prints the coverage gap. Same drift class as promoted enrollment: check both.
+- **Video** - all 14 carry a video (Seller Hub attach).
 - **Pinterest specs** - docs/marketing/pinterest_pins.md (owner posts; a later
   marketing_pins_post.py can push via API once an account is connected).
 - **Cross-link blocks** - docs/marketing/cross_link_blocks/ (owner injects via cross_links_apply.py).

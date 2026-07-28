@@ -28,8 +28,10 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 - **PROMOTE every new/replaced listing.** sell.marketing scope now GRANTED -> enroll via
   `promoted_apply.py "<name>" --commit` (bid from listings.json promotedPct, adds ad into existing
   COST_PER_SALE campaign 92119803014, auto-skips already-advertised). Owner runs --commit. Current =
-  uniform 12% (per listings.json). Volume pricing (buy 2=5% / 3+=10%, all 7) LIVE via
-  volume_pricing_apply.py 2026-07-26.
+  uniform 12% (per listings.json). Volume pricing (buy 2=5% / 3+=10%) LIVE via
+  volume_pricing_apply.py, promo 1616868090404@EBAY_US. Covered all 14 listings 2026-07-28
+  (was 7 - the script was create-only, so kits built after 2026-07-26 were never enrolled;
+  it now diffs coverage and PUTs the merged set). Re-run the dry-run after EVERY new listing.
 
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
