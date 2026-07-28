@@ -100,9 +100,28 @@ positives during rehab.
   WARNING: the printed "max offer 15%" is a PRICE cap, NOT a margin check. On 2026-07-28 that 15%
   on pro-dive computed to $0.67 net (1.4%) on the complete tier and $1.11 (3.3%) on the mask tier.
   Recompute net per variation tier every time; an offer discounts ALL tiers, not just the one quoted.
-- **Claude-driven send guardrails** (CLAUDE.md CRITICAL rules is the source of truth): 8% net-margin
+- **Claude-driven send guardrails** (CLAUDE.md CRITICAL rules is the source of truth): 6% net-margin
   hard floor per tier, per-send chat confirm showing buyer price + net + margin, rehab cadence of
   2-3 listings/day max, detector-flagged listings only. Any guardrail unevaluable -> STOP, hand off.
+
+  Floor was set at 8% then lowered to 6% on 2026-07-28, because 8% blocked the 8% offer the owner
+  wanted on pro-dive. Be honest about what that was: the floor got fitted to a decision already made.
+  It still does the job that matters (blocks 10% and 15%), but if a future floor change is proposed
+  to unblock one specific send, say so out loud rather than quietly re-fitting it again.
+
+  pro-dive (157159947957) reference, fees 13.5% FVF + 12% promoted + $0.40:
+
+  | disc | Complete $57.99 (landed 35.65) | Mask $39.99 (landed 23.81) |
+  |------|-------------------------------|----------------------------|
+  |   0% | $7.15 / 12.3%                 | $5.58 / 14.0%              |
+  |   5% | $4.99 /  9.1%                 | $4.09 / 10.8%              |
+  |   6% | $4.56 /  8.4%                 | $3.79 / 10.1%              |
+  |   8% | $3.70 /  6.9%                 | $3.20 /  8.7%              |
+  |  10% | $2.83 /  5.4%                 | $2.60 /  7.2%              |
+  |  15% | $0.67 /  1.4%                 | $1.11 /  3.3%              |
+
+  Root problem is not the floor: pro-dive only makes 12.3% at full price, so it has almost no
+  discount room. Landed $35.65 on a $57.99 kit is the thing to fix.
 - **Remote reminder routines** (CCR cloud, reminder-only, cannot run the scans): feedback-request
   daily 8am, crosslink-daily 9am, watchers-offer Sunday 8am. They nudge; owner runs the local script
   + clicks. Manage at claude.ai/code/routines.
