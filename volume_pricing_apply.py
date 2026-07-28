@@ -36,6 +36,16 @@ LISTING_IDS = [
     "158106701694",  # beach-dry-set-v3
     "158112804122",  # dive-nav-kit
     "158117343063",  # cruise-kit
+    # added 2026-07-28 - the 7 listings built after the original promo was created.
+    # Per-unit net stays positive at every tier (thinnest = pool-swim 9.2% at 3+,
+    # and absolute profit still rises vs a single-unit sale).
+    "158119731817",  # pool-swim-kit      THINNEST: 15.8% -> 12.7% @2 -> 9.2% @3+
+    "158121294734",  # adventure-drybag-kit
+    "158124328784",  # swim-buoy-kit
+    "158124480574",  # dive-light-kit
+    "158124606956",  # kayak-deck-bag-kit
+    "158125441569",  # scuba-mesh-gear-bag-kit
+    "158128630249",  # surf-changing-mat-kit
 ]
 
 # (minQuantity, percentOffOrder) as STRINGS. eBay volume pricing REQUIRES a baseline
@@ -86,6 +96,54 @@ def existing(token):
     return (r.get("promotions") or []), None
 
 
+def sync_listings(pid, token, commit):
+    """Add any LISTING_IDS missing from an existing promotion.
+
+    eBay's updateItemPromotion is a full PUT: the body must carry the WHOLE
+    promotion, not a patch. So GET it, union the listingIds (never drop one that
+    is already enrolled), and PUT the merged result back.
+    """
+    ok, cur = L.api("GET", f"/sell/marketing/v1/item_promotion/{pid}", token)
+    if not ok:
+        print("GET promotion detail failed. Nothing changed.")
+        return
+
+    live = list((cur.get("inventoryCriterion") or {}).get("listingIds") or [])
+    missing = [i for i in LISTING_IDS if i not in live]
+    print(f"\nenrolled: {len(live)}   wanted: {len(LISTING_IDS)}   missing: {len(missing)}")
+    for i in missing:
+        print(f"  + {i}")
+    if not missing:
+        print("\nAll listings already enrolled. Nothing to do.")
+        return
+
+    merged = live + missing  # union, preserving whatever is already live
+    body = dict(cur)
+    body.pop("promotionId", None)
+    body["promotionStatus"] = "SCHEDULED"  # RUNNING is runtime-only, PUT rejects it
+    body["inventoryCriterion"] = {
+        "inventoryCriterionType": "INVENTORY_BY_VALUE",
+        "listingIds": merged,
+    }
+
+    print(f"\nPUT /sell/marketing/v1/item_promotion/{pid}  ({len(merged)} listings)")
+    if not commit:
+        print("\nDRY-RUN. Nothing changed. Owner re-runs with --commit.")
+        return
+
+    ok, resp = L.api("PUT", f"/sell/marketing/v1/item_promotion/{pid}", token, body)
+    if not ok:
+        print(f"\nUPDATE FAILED -> {resp}\nPromotion unchanged.")
+        return
+    ok, after = L.api("GET", f"/sell/marketing/v1/item_promotion/{pid}", token)
+    now = list((after.get("inventoryCriterion") or {}).get("listingIds") or []) if ok else []
+    print(f"\nOK updated. verify: {len(now)} listings enrolled, "
+          f"status {after.get('promotionStatus') if ok else '?'}")
+    still = [i for i in LISTING_IDS if i not in now]
+    print("verify: all wanted listings enrolled." if not still
+          else f"verify: STILL MISSING {still}")
+
+
 def main():
     commit = "--commit" in sys.argv[1:]
     mode = "COMMIT (LIVE)" if commit else "DRY-RUN"
@@ -103,9 +161,10 @@ def main():
         print(f"  - {p.get('name')}  [{p.get('promotionStatus')}]  id={p.get('promotionId')}")
     dup = next((p for p in promos if p.get("name") == PROMO_NAME), None)
     if dup:
-        print(f"\nA promotion named '{PROMO_NAME}' already exists "
-              f"(id={dup.get('promotionId')}). Not creating a duplicate.")
-        return
+        pid = dup.get("promotionId")
+        print(f"\nA promotion named '{PROMO_NAME}' already exists (id={pid}).")
+        print("Not creating a duplicate. Checking listing coverage instead.")
+        return sync_listings(pid, token, commit)
 
     body = build_body()
     print("\nPOST /sell/marketing/v1/item_promotion body:")
