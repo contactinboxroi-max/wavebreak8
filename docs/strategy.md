@@ -38,6 +38,35 @@ what parked/done work exists.
   $40+ =5% / $70+ =8% / $100+ =10%; (b) BXGY Pro Dive -> Dive Nav 12% off; (c) BXGY Pro Dive ->
   Snorkel Care 15% off. Tiers: Starter $4.95(1yr)/$7.95 · Basic $21.95/$27.95 · Premium $59.95.
 
+## Untracked legacy listings (surfaced 2026-07-29)
+Seller Hub shows **22 active**, listings.json tracks **14**. The other 8 are pre-rehab Path-1
+singles. Nothing in the repo ever flagged them: verify.py iterates listings.json, so it can only
+answer "does what I track still match eBay", never "what is live that I do NOT track". New tool
+`coverage_audit.py` (READ-ONLY) closes that gap and should be run after any listing change.
+
+Audit result (270d window):
+- **7 of 8 sold nothing** in 270 days. Store-wide there were only 3 orders in that window.
+- **8 of 8 have NO supplier map** in fulfillment.json -> a sale cannot be sourced from the
+  documented order flow. On a 2-day handling time that is late-ship / INR risk.
+- The ONE unit that did sell (neck fan 156815585795, $9.97) became the **seller-cancel negative**
+  that still drags feedback to 85.7% and does not age out until ~2027-01. That is precisely the
+  failure mode of selling what you cannot source.
+- **24 watchers** sit on these listings, but every watched one is multi-variation, so none is
+  offer-eligible (eBay refuses Offers to Buyers on variations). The 3 single-SKU ones have 0
+  watchers. So the watcher-offer lever is closed STORE-WIDE, not just on pro-dive.
+- 226 units of "stated stock" is a number typed into eBay. No inventory backs it.
+- Titles on 156815585795 and 156814109229 contain an en dash (U+2013), violating the no-em-dash
+  project rule. Fixing = live revise = owner-only, and pointless if they are ending anyway.
+
+Recommendation: **end them.** Path-1 is already declared DEAD above, and these ARE Path-1. Staged
+in `end_untracked.py` (dry-run default, OWNER runs --commit, caps at 3/run for rehab cadence):
+- `--group components` = the 4 zero-watcher singles (anti-fog, GoPro grip, mouthpiece, keeper clip).
+  These are Snorkel Care Kit components listed separately, competing with the bundle they feed.
+  Clear-cut, 0 watchers lost.
+- `--group path1` = the 4 watched singles (sunglasses 9, neck fan 7, beach towel 7, microfiber 1).
+  Real trade: ending loses 24 warm watchers. Alternative is to source them properly into
+  fulfillment.json + listings.json. OWNER DECISION, not yet made.
+
 ## Conversion watch
 Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->
 `analytics_report.py --days 14`. Baseline (14d to 2026-07-21, PRE-maturity, noisy): Pro Dive

@@ -9,6 +9,11 @@ Persistent context for Claude. Read first every session.
 3. `fulfillment.json` = reorder registry (supplier URLs + variant picks + landed per component).
 4. `python verify.py` = diffs listings.json vs LIVE eBay, prints profit table, flags drift.
    "IN SYNC" = trustworthy. Run FIRST thing every session.
+5. `python coverage_audit.py` = the OTHER direction: ACTIVE eBay listings MISSING from
+   listings.json. verify.py iterates listings.json so it structurally cannot see them. Found 8
+   untracked pre-rehab Path-1 singles 2026-07-29 (22 active vs 14 tracked), none sourceable, 7 of 8
+   with zero sales in 270d. See docs/strategy.md "Untracked legacy listings". Run after any
+   listing add/end. Ender staged in `end_untracked.py` (owner runs --commit).
 
 ## What this is
 eBay store **wavebreak8** (snorkel / dive / beach / travel niche). Supplier = AliExpress (Choice
