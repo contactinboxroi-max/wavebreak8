@@ -55,6 +55,11 @@ Audit result (270d window):
   offer-eligible (eBay refuses Offers to Buyers on variations). The 3 single-SKU ones have 0
   watchers. So the watcher-offer lever is closed STORE-WIDE, not just on pro-dive.
 - 226 units of "stated stock" is a number typed into eBay. No inventory backs it.
+- **CORRECTION (same day): all 8 ARE promoted**, ads in campaign 92119803014 (4 at 12%, the 4
+  Snorkel Care components at 7%). The campaign carries 22 ads, not 14. The first version of
+  coverage_audit.py asserted "no promoted" instead of querying it, and was wrong. It now measures
+  promoted bid and volume-pricing enrolment live. Volume pricing genuinely is 14-only. So eBay is
+  spending ad placement on listings this project cannot source.
 - Titles on 156815585795 and 156814109229 contain an en dash (U+2013), violating the no-em-dash
   project rule. Fixing = live revise = owner-only, and pointless if they are ending anyway.
 
@@ -66,6 +71,33 @@ in `end_untracked.py` (dry-run default, OWNER runs --commit, caps at 3/run for r
 - `--group path1` = the 4 watched singles (sunglasses 9, neck fan 7, beach towel 7, microfiber 1).
   Real trade: ending loses 24 warm watchers. Alternative is to source them properly into
   fulfillment.json + listings.json. OWNER DECISION, not yet made.
+
+## Traffic reality check (2026-07-29) - the actual binding constraint
+Analytics scope now WORKS (no more 403; analytics_report.py just needs an end date before today,
+eBay rejects today as "future"). First real read, 14d 20260714..20260728, all 14 kits:
+
+**419 impressions, 18 VIEWS, 0 transactions. Store-wide. 14 days.**
+
+pro-dive alone = 244 impr / 15 views (83% of all traffic). The other 13 kits: 0 or 1 view each.
+Nine of them have literally zero views.
+
+This changes what Aug-4 can possibly tell us. CVR is undefined at 1.3 views/day; six more days
+adds maybe 8 views. **The bottleneck is not conversion, it is distribution.** Every lever the
+project has pulled for two weeks (videos on all 14, item specifics, cross-links, guarantees,
+volume pricing, title SEO) is conversion-side optimisation applied to listings nobody sees.
+
+Why so few impressions, ranked:
+1. **Rehab account.** 85.7% feedback, 23 count. Cassini suppresses low-trust sellers hard.
+2. **COST_PER_SALE promoted is the wrong instrument for a cold account.** Campaign 92119803014 is
+   RUNNING with 22 ads, but General/CPS only serves when eBay predicts a conversion. No sales
+   history plus 85.7% feedback means it predicts none, so it barely places. Raising the bid % does
+   not fix this: the gate is predicted conversion, not bid. Promoted Advanced (CPC) buys placement
+   directly, but that is real per-click spend and a budget decision the owner has not made.
+3. **Cold-start listings.** 13 of 14 kits were published 2026-07-26..28. No velocity, no history.
+4. NOT seasonality. Late July is peak snorkel season, so this is the favourable case.
+
+The trap is circular: no sales -> no feedback and no velocity -> no ranking -> no impressions ->
+no sales. Adding kit #16 does not break it. Neither does polishing kit #14.
 
 ## Conversion watch
 Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->

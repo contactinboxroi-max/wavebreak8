@@ -15,8 +15,12 @@ An untracked listing is not cosmetic. It has:
     and no report in this project would notice),
   * no entry in fulfillment.json, so a sale has no supplier map -> the order
     cannot be fulfilled from the documented flow (INR risk on a rehab account),
-  * no promoted enrollment and no volume pricing,
   * no growth-detector coverage.
+
+Promoted and volume-pricing coverage are QUERIED LIVE below, not assumed. The
+first version of this script asserted that untracked listings were unpromoted.
+That was false: all 22 are ads in campaign 92119803014. Assert nothing you can
+measure.
 
     python coverage_audit.py              # default 270d sales lookback
     python coverage_audit.py --days 90
@@ -43,6 +47,9 @@ ORDER_PAGE_DAYS = 30  # GetOrders NumberOfDays hard cap
 
 LISTINGS = Path(__file__).with_name("listings.json")
 FULFILLMENT = Path(__file__).with_name("fulfillment.json")
+
+CAMPAIGN_ID = "92119803014"                    # Promoted General, COST_PER_SALE
+VOLUME_PROMO_ID = "1616868090404@EBAY_US"      # WB8 Volume Pricing
 
 
 def g1(pat, s, flags=re.S):
@@ -84,6 +91,29 @@ def fulfillment_item_ids():
     raw = FULFILLMENT.read_text(encoding="utf-8")
     # fulfillment.json is keyed by ItemID at some level; match any 12-digit id.
     return set(re.findall(r"\b(\d{12})\b", raw))
+
+
+def promoted_ads(token):
+    """listingId -> bid% for every ad in the campaign. Measured, not assumed."""
+    ok, d = L.api("GET", f"/sell/marketing/v1/ad_campaign/{CAMPAIGN_ID}/ad?limit=200", token)
+    if not ok:
+        return None
+    return {a.get("listingId"): float(a.get("bidPercentage") or 0)
+            for a in d.get("ads", []) if a.get("listingId")}
+
+
+def volume_priced(token):
+    """Set of listingIds enrolled in the volume-pricing promotion."""
+    ok, d = L.api("GET", f"/sell/marketing/v1/item_promotion/{VOLUME_PROMO_ID}", token)
+    if not ok:
+        return None
+    ids = set()
+    for sel in d.get("inventoryCriterion", {}).get("listingIds", []) or []:
+        ids.add(str(sel))
+    for r in d.get("discountRules", []) or []:
+        for sel in r.get("inventoryCriterion", {}).get("listingIds", []) or []:
+            ids.add(str(sel))
+    return ids
 
 
 def active_listings(token):
@@ -207,12 +237,16 @@ def main():
         return
 
     sales = units_sold(token, days)
+    ads = promoted_ads(token)
+    vol = volume_priced(token)
 
     rows = []
     for iid, title in untracked:
         d = item_detail(token, iid)
         s = sales.get(iid, {"units": 0, "gross": 0.0, "last": None})
         rows.append({
+            "promotedBid": (ads.get(iid) if ads is not None else None),
+            "volumePriced": (iid in vol) if vol is not None else None,
             "itemId": iid,
             "title": title,
             "price": d["price"],
@@ -229,18 +263,20 @@ def main():
         })
     rows.sort(key=lambda r: (-r["watchers"], -r["unitsInWindow"]))
 
-    print(f"\nUNTRACKED ({len(rows)}). No landed cost, no margin, no promoted, "
-          "no volume pricing,\nno growth-detector coverage. Sourcing column = "
-          "present in fulfillment.json.\n")
+    print(f"\nUNTRACKED ({len(rows)}). No landed cost, so margin is unknown. No "
+          "growth-detector\ncoverage. src = supplier map in fulfillment.json.  "
+          "ad = promoted bid%.  vol = volume pricing.\n")
     print(f"{'ItemID':<14}{'watch':>6}{'var':>5}{'price':>8}{'avail':>7}"
-          f"{'sold':>6}{'src':>5}{'offer':>7}  title")
-    print("-" * 96)
+          f"{'sold':>6}{'src':>5}{'ad':>6}{'vol':>5}{'offer':>7}  title")
+    print("-" * 104)
     for r in rows:
+        bid = "-" if r["promotedBid"] in (None, 0) else f"{r['promotedBid']:.0f}%"
+        v = "?" if r["volumePriced"] is None else ("yes" if r["volumePriced"] else "NO")
         print(f"{r['itemId']:<14}{r['watchers']:>6}{r['variations']:>5}"
               f"{r['price']:>8.2f}{r['available']:>7}{r['unitsInWindow']:>6}"
-              f"{'yes' if r['hasSupplierMap'] else 'NO':>5}"
-              f"{'yes' if r['offerEligible'] else 'no':>7}  {r['title'][:36]}")
-    print("-" * 96)
+              f"{'yes' if r['hasSupplierMap'] else 'NO':>5}{bid:>6}{v:>5}"
+              f"{'yes' if r['offerEligible'] else 'no':>7}  {r['title'][:30]}")
+    print("-" * 104)
 
     watchers_total = sum(r["watchers"] for r in rows)
     stock_total = sum(max(r["available"], 0) for r in rows)
@@ -251,6 +287,12 @@ def main():
     print(f"\n{watchers_total} watcher(s) and {stock_total} unit(s) of stated stock sit "
           "outside every tracking mechanism in this project.")
     print(f"{len(dead)}/{len(rows)} sold NOTHING in {days}d.")
+
+    promoted_n = sum(1 for r in rows if r["promotedBid"])
+    if promoted_n:
+        print(f"NOTE: {promoted_n}/{len(rows)} ARE promoted (campaign {CAMPAIGN_ID}). "
+              "Untracked does not\n  mean unpromoted: eBay is spending ad placement on "
+              "listings this project cannot source.")
     if unsourced:
         print(f"{len(unsourced)}/{len(rows)} have NO supplier map in fulfillment.json: a sale "
               "cannot be\n  sourced from the documented order flow. On a rehab account that is "

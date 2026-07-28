@@ -4,10 +4,12 @@
 sales-conversion rate, transactions, quantity sold for each wavebreak8 listing over a
 date window. Labels rows from listings.json.
 
-SCOPE GATE: needs sell.analytics.readonly, which the CURRENT refresh token does NOT
-have (it was minted with sell.inventory + sell.account only). Until the owner re-consents
-to add the scope and swaps in a new EBAY_REFRESH_TOKEN, every call 403s. The script
-detects that and prints the exact re-consent steps instead of a cryptic error.
+SCOPE: needs sell.analytics.readonly. GRANTED and working as of 2026-07-29 (first
+successful pull). The re-consent steps below are kept only in case the token is ever
+re-minted without the scope; the script still detects a 403 and prints them.
+
+DATE GOTCHA: eBay rejects TODAY as the end date (errorId 50018, "cannot be in the
+future") because the day is not closed. daterange() ends on YESTERDAY.
 
 Re-consent (owner-only; OAuth/credentials):
   1. eBay dev portal: enable sell.analytics.readonly on the App ID.
@@ -80,7 +82,12 @@ def print_reconsent():
 def daterange(args):
     if args.__dict__["from"] and args.to:
         return args.__dict__["from"], args.to
-    end = dt.date.today()
+    # eBay rejects TODAY as an end date: errorId 50018 "Neither the start date
+    # nor the end date can be in the future." Today counts as future because the
+    # day is not closed yet. End on YESTERDAY. Without this the default
+    # invocation 400s, which is how the scheduled Aug-4 conversion check
+    # (analytics_report.py --days 14) would have failed on the day it mattered.
+    end = dt.date.today() - dt.timedelta(days=1)
     start = end - dt.timedelta(days=args.days)
     return start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
 
