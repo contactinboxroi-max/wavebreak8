@@ -3,10 +3,8 @@
 and print each one with its capped offer percent and floor price.
 
 READ-ONLY. Talks to eBay Trading GetItem (IncludeWatchCount) + GetOrders only.
-Writes nothing, sends nothing. The actual "Send offer to buyers" click is
-OWNER-only (project rule: offers are buyer-visible; auto-sending on a rehab
-account is exactly what trips a velocity flag). This tool just tells you WHICH
-listings qualify, how much you may discount, and hands you the copy.
+Writes nothing, sends nothing. It tells you WHICH listings qualify, the deepest
+discount that still clears the margin floor on EVERY tier, and the copy.
 
     python watchers_prep.py                 # default: >=3 watchers, no 7d sale
     python watchers_prep.py --min-watchers 5
@@ -18,9 +16,18 @@ Candidate rule (per listing):
   * WatchCount >= --min-watchers, AND
   * no order for that item in the last --stale-days days.
 
-Offer cap comes from docs/marketing/growth_sop.md section 1 (floor table). The
-cap protects net margin >= ~20% at 12% promoted. NEVER exceed the max % shown.
-Floor price = current price * (1 - max%). Owner sends at or above the floor.
+Two hard blockers, both learned the expensive way on 2026-07-28:
+
+  1. VARIATIONS. eBay Offers to Buyers does not support multi-variation
+     listings. pro-dive (8 variations) returns "Listings not eligible for
+     offers" in Seller Hub no matter the depth. Such listings print as
+     BLOCKED so nobody burns an afternoon trying to send one.
+
+  2. MARGIN. OFFER_CAP below is a PRICE cap only. It says nothing about
+     profit. The 15% cap on pro-dive computes to $0.67 net (1.4%) on the
+     complete tier. So the cap is now only a ceiling: the printed depth is
+     the deepest whole percent that also keeps EVERY tier at or above
+     MARGIN_FLOOR. An offer discounts all tiers, never just the headline one.
 """
 import json
 import re
@@ -34,6 +41,10 @@ import active_listings as A
 DEFAULT_MIN_WATCHERS = 3
 DEFAULT_STALE_DAYS = 7
 ORDER_LOOKBACK = 30  # days of orders to scan for "recent sale"
+
+FVF_PCT = 0.135      # eBay final value fee
+FIXED_FEE = 0.40     # per-order fixed fee
+MARGIN_FLOOR = 0.06  # CLAUDE.md hard floor: no tier may land under this post-discount
 
 # Max offer % per listing - SOURCE: docs/marketing/growth_sop.md section 1.
 # Keep in sync if that table changes. Protects >=20% net at 12% promoted.
@@ -91,17 +102,62 @@ def load_listings():
             "itemId": ls["itemId"],
             "title": ls.get("title", ""),
             "price": float(t0["price"]),
+            "promotedPct": float(ls.get("promotedPct", 0.0)),
+            "tiers": [{"tier": t.get("tier", ""),
+                       "price": float(t["price"]),
+                       "landed": float(t["landed"])} for t in ls["tiers"]],
         })
     return out
 
 
+def net_at(price, landed, promoted_pct, disc):
+    """Post-discount net dollars and margin for ONE tier.
+
+    An offer discounts EVERY variation tier, not just the one you had in mind,
+    so callers must run this over all tiers and take the worst.
+    """
+    buyer = price * (1 - disc)
+    fee_pct = FVF_PCT + promoted_pct
+    net = buyer * (1 - fee_pct) - FIXED_FEE - landed
+    return buyer, net, (net / buyer if buyer else 0.0)
+
+
+def safe_max_discount(ls, price_cap):
+    """Deepest whole-percent discount (<= price_cap) keeping EVERY tier >= MARGIN_FLOOR.
+
+    Returns (best_pct, per_tier_rows_at_best). best_pct is 0 when even a 0%
+    offer cannot clear the floor, which means the listing has no discount room
+    at all and the real fix is landed cost, not a shallower offer.
+    """
+    best = 0
+    for pct in range(int(price_cap * 100), -1, -1):
+        d = pct / 100.0
+        if all(net_at(t["price"], t["landed"], ls["promotedPct"], d)[2] >= MARGIN_FLOOR
+               for t in ls["tiers"]):
+            best = pct
+            break
+    rows = []
+    for t in ls["tiers"]:
+        buyer, net, margin = net_at(t["price"], t["landed"], ls["promotedPct"], best / 100.0)
+        rows.append({"tier": t["tier"], "buyer": round(buyer, 2),
+                     "net": round(net, 2), "margin": round(margin, 4)})
+    return best, rows
+
+
 def get_watch_count(token, item_id):
-    """Return (watchCount:int, active:bool). GetItem IncludeWatchCount is seller-visible."""
+    """Return (watchCount:int, active:bool, hasVariations:bool).
+
+    hasVariations matters: eBay's Offers to Buyers does NOT support
+    multi-variation listings. Seller Hub answers "Listings not eligible for
+    offers" and there is no way through. Confirmed live 2026-07-28 on pro-dive
+    (8 variations, rejected) vs snorkel-care (single SKU, Eligible (1)).
+    """
     xml = A.trading("GetItem", token,
                     f"<ItemID>{item_id}</ItemID><IncludeWatchCount>true</IncludeWatchCount>")
     wc = tagval("WatchCount", xml)
     state = tagval("ListingStatus", xml)  # Active / Completed / Ended
-    return (int(wc) if wc.isdigit() else 0, state == "Active")
+    has_var = "<Variations>" in xml
+    return (int(wc) if wc.isdigit() else 0, state == "Active", has_var)
 
 
 def last_sale_by_item(token, days):
@@ -146,7 +202,7 @@ def main():
 
     candidates = []
     for ls in listings:
-        wc, active = get_watch_count(token, ls["itemId"])
+        wc, active, has_var = get_watch_count(token, ls["itemId"])
         if not active or wc < min_watchers:
             continue
         last = sales.get(ls["itemId"])
@@ -155,6 +211,7 @@ def main():
             continue  # sold recently, leave it alone
         cap = OFFER_CAP.get(ls["key"], 0.05)
         floor = round(ls["price"] * (1 - cap), 2)
+        safe_pct, tier_rows = safe_max_discount(ls, cap)
         candidates.append({
             "key": ls["key"],
             "itemId": ls["itemId"],
@@ -164,9 +221,14 @@ def main():
             "price": ls["price"],
             "maxOfferPct": cap,
             "floorPrice": floor,
+            "hasVariations": has_var,
+            "sendable": (not has_var) and safe_pct > 0,
+            "safeMaxPct": safe_pct,
+            "tiers": tier_rows,
         })
 
-    candidates.sort(key=lambda c: c["watchers"], reverse=True)
+    # Sendable first, then most watchers. Blocked ones still print, with the reason.
+    candidates.sort(key=lambda c: (c["sendable"], c["watchers"]), reverse=True)
 
     print(f"ENV {L.env_name()}   send-offer-to-watchers candidates")
     print(f"rule: >= {min_watchers} watchers AND no sale in last {stale_days} days\n")
@@ -177,20 +239,48 @@ def main():
               f"{stale_days} days. Nothing to offer.")
         return
 
-    print(f"{len(candidates)} listing(s) to send an offer on:\n")
+    sendable = [c for c in candidates if c["sendable"]]
+    blocked = [c for c in candidates if not c["sendable"]]
+
+    print(f"{len(candidates)} watched listing(s): "
+          f"{len(sendable)} sendable, {len(blocked)} blocked\n")
     for c in candidates:
         sale = ("no sale in window" if c["daysSinceSale"] is None
                 else f"last sale {c['daysSinceSale']}d ago")
-        print("=" * 60)
-        print(f"{c['key']}   ({c['watchers']} watchers, {sale})")
+        print("=" * 62)
+        mark = "SENDABLE" if c["sendable"] else "BLOCKED"
+        print(f"[{mark}] {c['key']}   ({c['watchers']} watchers, {sale})")
         print(f"  item {c['itemId']}  {c['title'][:52]}")
-        print(f"  price ${c['price']:.2f}   max offer {int(c['maxOfferPct']*100)}%"
-              f"   floor ${c['floorPrice']:.2f}  (do NOT go below floor)")
-    print("=" * 60)
-    print("\nOWNER STEPS (per listing above):")
-    print("  1. Seller Hub > Marketing (or the listing's 'Send offer to buyers').")
-    print("  2. Set discount so the buyer price stays >= the floor above.")
-    print("  3. CADENCE GUARD (rehab): send on at most 2 to 3 listings per day,")
+        if c["hasVariations"]:
+            print("  BLOCKED: multi-variation listing. eBay Offers to Buyers does not")
+            print("           support variations. Seller Hub returns 'Listings not")
+            print("           eligible for offers'. No depth makes this sendable.")
+        elif c["safeMaxPct"] == 0:
+            print(f"  BLOCKED: no depth clears the {int(MARGIN_FLOOR*100)}% margin floor.")
+            print("           Landed cost is the problem, not the offer size.")
+        else:
+            print(f"  send at up to {c['safeMaxPct']}% off "
+                  f"(price cap {int(c['maxOfferPct']*100)}%, margin-checked)")
+        # Suppress the tier table on a variation block: printing buyer prices
+        # for a send that can never happen just invites someone to try it.
+        if not c["hasVariations"]:
+            for t in c["tiers"]:
+                print(f"    {t['tier'][:28]:<28} buyer ${t['buyer']:>6.2f}  "
+                      f"net ${t['net']:>6.2f}  {t['margin']*100:>5.1f}%")
+    print("=" * 62)
+
+    if not sendable:
+        print("\nNothing sendable today. Do NOT hand-drive a blocked listing.")
+        return
+
+    print("\nSTEPS (per SENDABLE listing above):")
+    print("  1. Seller Hub > Listings > tick the row > Sell it faster > Send offers.")
+    print("  2. Type = Percent off. Use the % field, never a flat dollar amount:")
+    print("     a percent scales every tier, a dollar amount does not.")
+    print("  3. UNCHECK 'Send automated offer'. It is ON by default and turns a")
+    print("     one-time send into a 7-day standing auto-offer rule.")
+    print("  4. Ignore eBay's suggested depth. It is not margin-aware.")
+    print("  5. CADENCE GUARD (rehab): at most 2 to 3 listings per day,")
     print("     not all at once. Looks organic, avoids a velocity flag.")
     print("\nPASTE MESSAGE:")
     print(f"  {OFFER_MESSAGE}")

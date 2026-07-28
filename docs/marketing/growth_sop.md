@@ -13,10 +13,27 @@ buyer who already flagged intent, and it does not touch the public price.
 
 **When:** a listing has >= 3 watchers and no sale in 7 days. Check weekly (Sunday).
 
-**Where:** Seller Hub > Marketing > (or the listing's "Send offer to buyers" button).
+**Where:** Seller Hub > Listings > tick the row > Sell it faster > Send offers.
 
-**Discount rule (protect the floor):** offer size is capped so net margin stays >= 20% at 12%
-promoted. Use the table (already fee + landed adjusted). Never exceed the "max %" column.
+**HARD LIMIT, confirmed live 2026-07-28: multi-variation listings CANNOT take offers.**
+eBay answers "Listings not eligible for offers" and there is no way through. Verified both
+directions the same day: pro-dive (8 variations) rejected, snorkel-care (single SKU) shows
+"Eligible (1)" and loads the form. This closes the lever on the ONE listing with real traffic,
+since pro-dive is both the highest-watcher listing and the only multi-variation one. A v2 that
+splits the tiers into two single-SKU listings would reopen it. watchers_prep.py now prints such
+listings as BLOCKED rather than as candidates.
+
+**Modal gotcha: "Send automated offer" is CHECKED by default** (7 day duration). That is a
+standing auto-offer rule, not a one-time send: it keeps offering to new watchers for a week.
+UNCHECK it unless a standing rule is what you actually want. "Allow counteroffers" is also on
+by default.
+
+**Use the Percent off field, never a flat dollar amount.** A percent scales every variation
+tier. A dollar amount does not, and lands much deeper on the cheap tier.
+
+**Discount rule (protect the floor):** the table below is a PRICE cap only, it is not a margin
+check. Run `python watchers_prep.py`, which computes the deepest whole percent that keeps EVERY
+tier at or above the 6% net floor, and use that number. Never exceed the "max %" column either.
 
 | Listing | Price | Max offer % | Floor price | Note |
 |---------|-------|-------------|-------------|------|
@@ -95,11 +112,16 @@ positives during rehab.
 - **Cross-link blocks** - docs/marketing/cross_link_blocks/ (owner injects via cross_links_apply.py).
 - **feedback_prep.py** - detector: lists delivered-ish orders whose buyer has not left feedback yet
   + the paste message. Since 2026-07-28 Claude may drive the send (see guardrails below).
-- **watchers_prep.py** - detector: lists listings with >= 3 watchers + no 7-day sale, with the capped
-  offer % + floor. Since 2026-07-28 Claude may drive the send (see guardrails below).
-  WARNING: the printed "max offer 15%" is a PRICE cap, NOT a margin check. On 2026-07-28 that 15%
-  on pro-dive computed to $0.67 net (1.4%) on the complete tier and $1.11 (3.3%) on the mask tier.
-  Recompute net per variation tier every time; an offer discounts ALL tiers, not just the one quoted.
+- **watchers_prep.py** - detector: lists listings with >= 3 watchers + no 7-day sale. Since
+  2026-07-28 Claude may drive the send (see guardrails below). REWRITTEN 2026-07-28 after both
+  of its outputs turned out to be unusable:
+  * it now marks multi-variation listings BLOCKED (eBay will not accept an offer on them at all),
+    instead of ranking pro-dive first every week as the top candidate;
+  * it now prints a MARGIN-CHECKED depth (deepest whole percent keeping every tier >= 6% net)
+    instead of only the price cap. The old "max offer 15%" on pro-dive computed to $0.67 net
+    (1.4%) complete / $1.11 (3.3%) mask. Math regression-tested against the table below.
+  Net effect today: 1 watched listing, 0 sendable. The lever is closed until a single-SKU
+  listing accumulates watchers, or pro-dive is split into single-SKU listings.
 - **Claude-driven send guardrails** (CLAUDE.md CRITICAL rules is the source of truth): 6% net-margin
   hard floor per tier, per-send chat confirm showing buyer price + net + margin, rehab cadence of
   2-3 listings/day max, detector-flagged listings only. Any guardrail unevaluable -> STOP, hand off.
