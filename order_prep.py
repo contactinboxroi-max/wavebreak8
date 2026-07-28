@@ -98,6 +98,25 @@ def resolve_variant(note, color):
     return note or "(default variant)"
 
 
+# Listings KNOWINGLY left live without a supplier map. The generic "no fulfillment
+# map" warning below is too quiet for these: the owner deliberately accepted the
+# risk (docs/strategy.md, decision B 2026-07-29), so if an order actually lands the
+# prep run must hand over the contingency plan instead of just a shrug.
+KNOWN_UNSOURCEABLE = {
+    "156815585795": (
+        "USB Neck Fan. Original AliExpress supplier 3256811604169448 is DEAD "
+        "(page not found; the old URL silently redirects to a DIFFERENT fan). "
+        "Listing photos are scraped images of that exact unit, so a substitute "
+        "risks an INAD case. CONTINGENCY: buy the closest bladeless 3-speed "
+        "neckband fan available and SHIP IT. Confirmed substitutes ran ~$18-19 "
+        "landed against a $15.99 sale price, so expect to lose roughly $6-8 on "
+        "the order. Take that loss over a seller-cancel: a cancel is a defect on "
+        "a rehab account already sitting at 85.7%. Message the buyer first if the "
+        "unit differs visibly. Do NOT let it sit past the 2-day handling time."
+    ),
+}
+
+
 def build_plan(order, fjson):
     prods = {p["itemId"]: p for p in fjson["products"] if p.get("itemId")}
     plan_lines = []
@@ -106,8 +125,12 @@ def build_plan(order, fjson):
         comps = []
         tier_label = ""
         if not prod:
-            comps.append({"warn": f"no fulfillment map for itemId {ln['itemId']} "
-                                  f"(title {ln['title'][:40]!r})"})
+            known = KNOWN_UNSOURCEABLE.get(ln["itemId"])
+            if known:
+                comps.append({"warn": f"UNSOURCEABLE BY DESIGN, itemId {ln['itemId']}. {known}"})
+            else:
+                comps.append({"warn": f"no fulfillment map for itemId {ln['itemId']} "
+                                      f"(title {ln['title'][:40]!r})"})
         else:
             tier = pick_tier(prod, ln)
             if not tier:

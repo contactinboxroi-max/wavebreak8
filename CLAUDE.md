@@ -13,7 +13,16 @@ Persistent context for Claude. Read first every session.
    listings.json. verify.py iterates listings.json so it structurally cannot see them. Found 8
    untracked pre-rehab Path-1 singles 2026-07-29 (22 active vs 14 tracked), none sourceable, 7 of 8
    with zero sales in 270d. **4 ENDED same day** via `end_untracked.py --commit` -> now
-   **18 active / 14 tracked / 4 untracked**. Remaining 4 carry 24 watchers, decision open.
+   **18 active / 14 tracked / 4 untracked**. Remaining 4 carry 24 watchers.
+   NECK FAN 156815585795 RESOLVED 2026-07-29: supplier link is DEAD (the old AliExpress URL
+   silently redirects to a DIFFERENT fan, so it looks alive), listing photos are scraped images of
+   that exact unit, and confirmed substitutes run ~$18-19 landed against a $15.99 price. Owner
+   chose KEEP LIVE, UNPROMOTED (ad 3392772440014 removed via `unpromote.py --commit`, campaign
+   18 -> 17). It is the ONLY live-but-unpromoted listing, on purpose: promoted placement under
+   COST_PER_SALE costs nothing but exists to raise the odds of a sale that cannot be shipped.
+   If it sells, `order_prep.py` KNOWN_UNSOURCEABLE prints the contingency: ship the closest
+   substitute at a ~$6-8 loss rather than take a seller-cancel defect on an 85.7% account.
+   Sunglasses 157162832377 KEEP. Two towels (156814109229, 157166964484) still open END candidates.
    See docs/strategy.md "Untracked legacy listings". Run after any listing add/end.
 6. `python analytics_report.py --all --days 30` = traffic. **ALWAYS pass --all.** Without it the
    report scopes to listings.json and hides untracked listings, which on 2026-07-29 hid the
@@ -69,6 +78,12 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   volume_pricing_apply.py, promo 1616868090404@EBAY_US. Covered all 14 listings 2026-07-28
   (was 7 - the script was create-only, so kits built after 2026-07-26 were never enrolled;
   it now diffs coverage and PUTs the merged set). Re-run the dry-run after EVERY new listing.
+  **ONE deliberate exception: neck fan 156815585795 is LIVE but UNPROMOTED** (ad 3392772440014
+  removed 2026-07-29 via `unpromote.py --commit`, campaign 18 -> 17 ads). Do NOT "fix" that by
+  re-promoting it. It has no working supplier, so promoted placement under COST_PER_SALE costs
+  nothing but exists purely to raise the odds of a sale that cannot be shipped. `unpromote.py`
+  is the reverse of promoted_apply.py; both are reversible. See docs/strategy.md "Living with
+  option B".
 
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
@@ -80,7 +95,9 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `fulfillment.json`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All 14 promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba adId 4303306508014).
+All 14 tracked kits promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba adId
+4303306508014). Campaign total = **17 ads** as of 2026-07-29 (14 kits + 3 untracked legacy; the neck
+fan's ad was removed that day, see the PROMOTE rule above).
 surf_changing_mat (158128630249, LIVE 2026-07-28) promoted 12% + video attached 2026-07-28.
 VIDEO (live audit 2026-07-28): all 14 carry video LIVE; surf_changing_mat = own-photo showcase
 (strip-safe), videoId a9de2d2919f0ab410293f820ffff8725, GetItem-confirmed live. The earlier hybrids dive_light,
@@ -242,7 +259,8 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
 Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into AliExpress as
 "liron", USD. AliExpress ship-to defaults to IL - force US via `www.aliexpress.us/item/<id>.html?
 shipTo=US` and verify US context. Core scripts: `verify.py` (drift), `order_prep.py` (fulfillment),
-`dashboard.py` (localhost:8000). Growth detectors (run locally, read-only themselves):
+`dashboard.py` (localhost:8000), `promoted_apply.py` / `unpromote.py` (add / remove ONE listing's ad
+in campaign 92119803014, both dry-run by default, owner runs --commit). Growth detectors (run locally, read-only themselves):
 `feedback_prep.py` (orders ripe for a feedback request), `watchers_prep.py` (listings ripe for
 Send-Offer-to-watchers). Since 2026-07-28 Claude MAY drive the send for
 these two under the guardrails in CRITICAL rules (6% net-margin floor, per-send chat confirm,

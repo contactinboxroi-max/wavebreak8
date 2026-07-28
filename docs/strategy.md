@@ -138,6 +138,119 @@ Consequences:
   the neck fan is the opposite: source it into fulfillment.json with a real landed cost so a sale
   is fulfillable, converting it from liability to asset, then price-test it.
 
+## Neck fan re-sourcing attempt (2026-07-29) - BLOCKED, owner decision needed
+
+Acting on the line above, the neck fan was taken to AliExpress to be sourced into fulfillment.json.
+It could not be. What was found:
+
+1. **The original supplier item is DEAD.** The `.url` shortcut in `Aliexpress suppliers/` points at
+   `3256811604169448` (= `1005011604169448`). That page now returns "Sorry, the page you requested
+   can not be found". AliExpress silently redirects the old-format URL to an unrelated fan
+   (`1005011790484200`, OUSSIRRO bladeless, 82.8% seller, "only 10 left"), which is how the link
+   can look alive while the product is gone. Check the landed page ID, not just that it loaded.
+2. **The listing photos are scraped supplier images of that specific unit** (9 photos, badge
+   overlays reading "White", "Three-gear wind adjustment", "Long Endurance", "Large Capacity
+   Battery"). No own photography exists. So any substitute fan has to match those images or a
+   fulfilled sale is an INAD case. That is the exact failure mode that produced the existing
+   negative feedback, on an 85.7% account.
+3. **Substitutes exist but none is a faithful match at a workable price.** Live IL-context single
+   unit prices seen: `1005006967865154` (10000mAh bladeless 3-speed) ILS 70.70 = ~$19.11;
+   `1005011887631264` (6000mAh 360) ILS 67.63 = ~$18.28; `1005009444878308` (900mAh clip fan,
+   wrong form factor) ILS 24.92 = ~$6.74. The ILS 26-32 teaser prices in the search grid are
+   coupon/Max-Combo stacked, not single-unit. Prices run HIGHER under US ship-to, and ship-to could
+   not be forced off IL this session (aliexpress.us kept redirecting to he.aliexpress.com,
+   `gatewayAdapt=usa2isr`, ILS). Every number here is a FLOOR, not a landed cost.
+
+Margin at the live $15.99 price, fees 13.5% FVF + $0.40 + promoted:
+
+| landed | net @12% promoted | net @4% mature |
+|--------|-------------------|----------------|
+| $7.16  | $4.35 / 27.2%     | $5.63 / 35.2%  |
+| $8.65  | $2.86 / 17.9%     | $4.14 / 25.9%  |
+| $10.50 | $1.01 /  6.3%     | $2.29 / 14.3%  |
+| $19.11 | -$7.60            | -$6.32         |
+
+The whole play only works at the very bottom of that range, which is also the range that could not
+be confirmed under US ship-to. So "source it and price-test it" is not currently executable.
+
+**DECIDED 2026-07-29: option B.** Leave it live and unsourced. Consequences and the follow-through
+are below the option list.
+
+Three options, OWNER decides. None is Claude's to take:
+- **A. Re-list it properly.** Pick one substitute, buy one unit, shoot own photos, revise the
+  listing to match. Kills the INAD risk and the strip-prone scraped images at the same time. Costs
+  a purchase plus a live revision, both owner-only. Note a revise may reset some listing history.
+- **B. Leave it live, unsourced, and accept the risk.** Cheapest, and it keeps 1253 impr/30d. But
+  it is the status quo that already produced one seller-cancel negative. Only defensible if the
+  0-sales-in-329-views rate is read as "it is never going to sell anyway", which is an odd thing
+  to bet the account's feedback on.
+- **C. End it.** Removes the risk and loses the store's largest traffic source and its only
+  fast-reading conversion signal. Hard to justify while it is the best evidence the account is not
+  suppressed.
+
+### Living with option B (chosen 2026-07-29)
+
+B keeps the impressions and keeps the risk. Two things follow from that, one done, one open.
+
+**DONE: order_prep.py now hands over a contingency instead of a shrug.** `KNOWN_UNSOURCEABLE` in
+order_prep.py carries 156815585795. If an order lands, the prep run prints the plan: buy the
+closest bladeless 3-speed neckband fan and SHIP IT, expect roughly $6-8 out of pocket (substitutes
+confirmed at ~$18-19 landed against a $15.99 sale), message the buyer if the unit differs visibly,
+and do not blow the 2-day handling time. Rationale: eating $8 beats a seller-cancel defect on an
+85.7% account. The generic "no fulfillment map" warning was too quiet to rely on for a listing we
+deliberately left exposed.
+
+**OPEN: the listing is still PROMOTED at 12%.** Ad 3392772440014 in campaign 92119803014, live and
+confirmed 2026-07-29. Under B this is the one thing that does not add up. Promoted General is
+COST_PER_SALE, so the ad costs nothing while it does not sell, but it is not free in the sense that
+matters here: its whole function is to raise the odds of the outcome B is exposed to, a sale that
+cannot be sourced. The listing produces no revenue under B either way, so promoted placement buys
+nothing and risks the account's feedback.
+
+Removing the ad is REVERSIBLE, unlike ending the listing, and it does not touch the listing itself,
+so organic impressions continue. Counter-argument to weigh honestly: some unknown share of the
+1253 impr/30d is promoted placement, and losing it would shrink the store's headline traffic
+number. That number is evidence, not income, and the evidence is already banked in v2 above.
+**EXECUTED 2026-07-29 by owner** (`python unpromote.py --commit`): DELETE returned 204, ad
+3392772440014 removed, campaign re-read confirms **18 -> 17 advertised listings**. The neck fan is
+now LIVE but UNPROMOTED. It is the only listing in the store in that state, and that is deliberate:
+it is the only listing that cannot be sourced.
+
+    python unpromote.py              # dry-run, re-reads campaign live
+    python unpromote.py --commit     # OWNER
+
+Removing an ad is not removing a listing. Re-enroll any time with
+`python promoted_apply.py "<name>" --commit`. When the impression count drops after
+this, that is the promoted share going away, not the account degrading. Do not re-run
+the suppression theory on it.
+
+### Supplier link rot: is it a class risk? UNKNOWN, and it cannot be checked automatically
+
+The dead fan link raised the obvious question of whether the 31 supplier URLs in fulfillment.json
+have rotted too. Two detection methods were tried and BOTH FAILED. Do not repeat them:
+
+- **Plain HTTP from Python** (urllib) gets `HTTP Error 302 ... infinite loop`. AliExpress bounces
+  non-browser clients.
+- **`fetch()` from a logged-in AliExpress tab** returns HTTP 200 and a ~76KB SPA shell for
+  everything, alive or dead. The "page can not be found" text is rendered client side, so it is
+  absent from the fetched HTML. A first pass using that marker reported 4 components DEAD; all 4
+  were FALSE POSITIVES. The `notFound` regex also matched a known-good item. Nothing was concluded
+  from it and nothing should be.
+
+What was actually verified, by rendering the page: **pro-dive base `3256804453967780` is ALIVE**
+(resolves to "Low Volume Diving Mask with Tempered Glass - Black", id `1005004640282532`). Note
+the ID changes on redirect and does NOT equal the naive `3256800000000000` offset arithmetic. That
+arithmetic is not a valid way to tell a real remap from a substitution, which is how the fan link
+initially looked alive. The only reliable test is loading the page and reading the rendered title.
+
+So: checking all 31 means a browser walk, roughly 31 page loads. Worth doing before the next order,
+not worth doing speculatively. The kits that matter most are the ones with live traffic.
+
+Worth stating plainly: the fan's demonstrated value to this project is as PROOF that eBay will
+serve this seller impressions in a commodity lane with an aged listing. That finding is already
+banked and does not depend on the fan continuing to exist. Its value as a PRODUCT is a $15.99
+commodity with 0 sales in 329 views and no confirmed supply. Do not conflate the two when deciding.
+
 ## Traffic reality check v1 (2026-07-29) - PARTLY WRONG, kept for the lesson
 Analytics scope now WORKS (no more 403; analytics_report.py just needs an end date before today,
 eBay rejects today as "future"). First real read, 14d 20260714..20260728, all 14 kits:
