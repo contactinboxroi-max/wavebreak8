@@ -15,6 +15,12 @@ Persistent context for Claude. Read first every session.
    with zero sales in 270d. **4 ENDED same day** via `end_untracked.py --commit` -> now
    **18 active / 14 tracked / 4 untracked**. Remaining 4 carry 24 watchers, decision open.
    See docs/strategy.md "Untracked legacy listings". Run after any listing add/end.
+6. `python analytics_report.py --all --days 30` = traffic. **ALWAYS pass --all.** Without it the
+   report scopes to listings.json and hides untracked listings, which on 2026-07-29 hid the
+   store's BIGGEST traffic source (untracked neck fan 156815585795: 1253 impr / 170 views per 30d,
+   ~4x all 14 kits combined). Read the AGE column before concluding anything: 13 of 14 kits are
+   0-13 days old, so their low traffic is cold start, NOT a dead lane. See docs/strategy.md
+   "Traffic reality check v2".
 
 ## What this is
 eBay store **wavebreak8** (snorkel / dive / beach / travel niche). Supplier = AliExpress (Choice

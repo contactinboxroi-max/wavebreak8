@@ -26,6 +26,7 @@ import argparse
 import base64
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -105,11 +106,50 @@ def labels():
     return out
 
 
+def all_active(token):
+    """itemId -> (title, ageDays) for EVERY active listing, not just tracked ones.
+
+    WHY THIS EXISTS: this report used to source its listing_ids from
+    listings.json only. That made the store's single largest traffic source
+    invisible. On 2026-07-29 the untracked USB neck fan (156815585795) turned
+    out to be pulling ~1200 impressions and 166 views per 30 days, roughly 4x
+    the entire 14-kit catalogue combined, while the report cheerfully showed
+    only the kits and their ~1.3 views/day. Same blind-spot class as verify.py:
+    a tool that iterates listings.json can never show you what it omits.
+    """
+    import active_listings as A
+    from datetime import datetime, timezone
+    xml = A.trading("GetMyeBaySelling", token,
+                    "<ActiveList><Include>true</Include>"
+                    "<Pagination><EntriesPerPage>200</EntriesPerPage>"
+                    "<PageNumber>1</PageNumber></Pagination></ActiveList>")
+    out = {}
+    for it in re.findall(r"<Item>(.*?)</Item>", xml, re.S):
+        iid = re.search(r"<ItemID>(.*?)</ItemID>", it)
+        if not iid:
+            continue
+        ti = re.search(r"<Title>(.*?)</Title>", it, re.S)
+        st = re.search(r"<StartTime>(.*?)</StartTime>", it)
+        age = None
+        if st:
+            try:
+                d = datetime.fromisoformat(st.group(1).replace("Z", "+00:00"))
+                age = (datetime.now(timezone.utc) - d).days
+            except ValueError:
+                pass
+        out[iid.group(1)] = ((ti.group(1) if ti else ""), age)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description="Per-listing traffic + conversion report")
     ap.add_argument("--days", type=int, default=14, help="window size (default 14)")
     ap.add_argument("--from", dest="from", default=None, help="YYYYMMDD start (with --to)")
     ap.add_argument("--to", default=None, help="YYYYMMDD end (with --from)")
+    ap.add_argument("--all", action="store_true",
+                    help="ALL active listings, not just those in listings.json. "
+                         "Adds listing age, which is the confound to watch: a new "
+                         "listing ranks poorly regardless of how busy its lane is.")
     args = ap.parse_args()
 
     if L.env_name() != "production":
@@ -121,7 +161,16 @@ def main():
     tok = mint_analytics_token()
 
     lab = labels()
-    our_ids = [i for i in lab.keys() if i]  # our 5 wavebreak8 itemIds
+    ages = {}
+    if args.all:
+        live = all_active(L.mint_access_token())
+        for iid, (title, age) in live.items():
+            ages[iid] = age
+            if iid not in lab:
+                lab[iid] = f"[UNTRACKED] {title}"
+        our_ids = list(live.keys())
+    else:
+        our_ids = [i for i in lab.keys() if i]
 
     mp = L.cfg("EBAY_MARKETPLACE_ID", default="EBAY_US")
     flt = f"marketplace_ids:{{{mp}}},date_range:[{start}..{end}]"
@@ -148,7 +197,8 @@ def main():
 
     # eBay returns metrics in ITS OWN order under header.metrics - map by returned key.
     metric_keys = [m.get("key") for m in resp.get("header", {}).get("metrics", [])]
-    print(f"\n{'LISTING':<40}{'VIEWS':>7}{'IMPR':>8}{'CTR%':>8}{'CVR%':>8}{'TXN':>5}")
+    agecol = f"{'AGEd':>6}" if args.all else ""
+    print(f"\n{'LISTING':<40}{'VIEWS':>7}{'IMPR':>8}{agecol}{'CTR%':>8}{'CVR%':>8}{'TXN':>5}")
     for rec in resp.get("records", []):
         dv = [x.get("value") for x in rec.get("dimensionValues", [])]
         iid = str(dv[0]) if dv else "?"
@@ -159,9 +209,14 @@ def main():
             v = mv.get(k)
             return v if v is not None else "-"
         name = lab.get(iid, iid)[:38]
+        agev = ""
+        if args.all:
+            a = ages.get(iid)
+            agev = f"{a:>6}" if a is not None else f"{'?':>6}"
         print(f"{name:<40}"
               f"{str(g('LISTING_VIEWS_TOTAL')):>7}"
               f"{str(g('LISTING_IMPRESSION_TOTAL')):>8}"
+              f"{agev}"
               f"{str(g('CLICK_THROUGH_RATE')):>8}"
               f"{str(g('SALES_CONVERSION_RATE')):>8}"
               f"{str(g('TRANSACTION')):>5}")

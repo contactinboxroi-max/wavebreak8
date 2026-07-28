@@ -77,19 +77,77 @@ nothing unless an item sells, so keeping them cost no money. The real argument w
 unsourceable sale on a 2-day handling clock is how you earn a negative, and feedback is this
 account's binding constraint.
 
-**STILL OPEN: `--group path1`** = the 4 watched singles (sunglasses 9 watchers, neck fan 7, beach
-towel 7, microfiber 1). Ending loses 24 warm watchers, so it is a real trade, unlike the components.
-Sharpening data as of 2026-07-29: these have been live **380 to 495 days**. In that time they
-produced **one** sale between them (neck fan, 2026-04-30, $9.97) and that single sale is the
-seller-cancel negative still capping feedback at 85.7% until ~2027-01. 24 watchers across 15 months
-that converted once, badly. Alternative to ending remains sourcing them into fulfillment.json +
-listings.json with a real landed cost. OWNER DECISION, not yet made.
+**`--group path1`: RECOMMENDATION REVERSED, DO NOT END AS A GROUP.** Ending all 4 was recommended
+twice on 2026-07-29 on a "no sales in 270 days" basis, WITHOUT ever checking traffic. Traffic was
+then checked and the recommendation collapsed: the neck fan is the single largest traffic source in
+the store (1253 impr / 170 views per 30d, sustained across three consecutive 30d windows, roughly
+4x the entire 14-kit catalogue) and the sunglasses are 24 views/30d. The auto-mode classifier
+blocked the group end and was correct to. Lesson: sales-per-day is not a listing's only value;
+check impressions before ending anything.
 
-## Traffic reality check (2026-07-29) - the actual binding constraint
+Per-listing verdicts now:
+- **USB Neck Fan 156815585795 - KEEP, and invest.** Traffic leader. 329 views / 90d / 0 sales is
+  the only conversion signal in this store big enough to read quickly. Next step is sourcing it
+  into fulfillment.json with a real landed cost (removes the unfulfillable-sale risk that made it
+  a liability), then a price test.
+- **Polarized Sunglasses 157162832377 - KEEP.** 226 impr / 24 views per 30d, second-best untracked.
+- **Peshtemal Beach Towel 156814109229 - END candidate.** 495 days mature, 106 impr, 2 views.
+- **Quick Dry Microfiber Towel 157166964484 - END candidate.** 380 days mature, 112 impr, 2 views.
+  These two are the only untracked listings where "mature and still nothing" actually holds.
+OWNER DECISION on the two towels, not yet made.
+
+## Traffic reality check v2 (2026-07-29, SUPERSEDES v1 below)
+Run `python analytics_report.py --all --days 30`. The `--all` flag is new and it matters: the
+report used to take its listing_ids from listings.json, so **the store's largest traffic source was
+invisible to it**. Same blind-spot class as verify.py. Always use --all.
+
+30d to 20260728, ALL 18 active, with listing AGE (the confound that decides everything):
+
+| listing | age | impr | views | txn |
+|---------|-----|------|-------|-----|
+| [untracked] USB Neck Fan       | 495d | 1253 | 170 | 0 |
+| **pro-dive-kit**               | 383d |  539 |  34 | 1 |
+| [untracked] Sunglasses         | 382d |  226 |  24 | 0 |
+| [untracked] Microfiber Towel   | 380d |  112 |   2 | 0 |
+| [untracked] Peshtemal Towel    | 495d |  106 |   2 | 0 |
+| all 13 other kits              | 0-13d| 0-31 | 0-1 | 0 |
+
+**Read this correctly, because two wrong readings were published earlier the same day:**
+
+1. **Do NOT compare the kits to the legacy singles.** Every kit except pro-dive is 0 to 13 days
+   old. Their near-zero traffic is COLD START, not a dead lane. Any claim that "snorkel kits have
+   no search volume" is unsupported by this table and was retracted.
+2. **Among mature listings (380d+), the snorkel kit does fine.** pro-dive is the #2 traffic source
+   in the whole store and the ONLY listing with a transaction in the window. The Path-2 bundle
+   thesis is NOT refuted by traffic data.
+3. **The account is NOT Cassini-suppressed.** 1253 impressions/30d on one listing disproves the
+   blanket-suppression theory, and with it the "must buy Promoted Advanced CPC to get placement"
+   recommendation. eBay serves this seller fine when the item has age and search demand.
+4. **The genuinely dead listings are the two towels.** 495d and 380d mature, ~110 impressions
+   each, 2 views each. Those are the only untracked listings whose ending is well-supported.
+5. **The real open problem is conversion on the traffic we DO get.** Neck fan: 170 views in 30d,
+   329 in 90d, ZERO sales. That is far past noise and is the one thing in this store measurable in
+   days rather than months. Suspects: price vs a commodity lane, the 85.7% feedback badge on the
+   listing, China-ship delivery estimate. Untested.
+
+Consequences:
+- **Aug-4 is too early for the 13 new kits.** At 0-13 days old they will have almost no data by
+  then. Re-scope that check to "did impressions start climbing", and put the real kit read at
+  roughly late August.
+- **Do not end the neck fan or the sunglasses.** They are the traffic base. The correct move on
+  the neck fan is the opposite: source it into fulfillment.json with a real landed cost so a sale
+  is fulfillable, converting it from liability to asset, then price-test it.
+
+## Traffic reality check v1 (2026-07-29) - PARTLY WRONG, kept for the lesson
 Analytics scope now WORKS (no more 403; analytics_report.py just needs an end date before today,
 eBay rejects today as "future"). First real read, 14d 20260714..20260728, all 14 kits:
 
-**419 impressions, 18 VIEWS, 0 transactions. Store-wide. 14 days.**
+**WRONG IN ITS CONCLUSION.** The numbers below are real but the sample excluded the untracked
+listings (see v2 above) and ignored listing age, so "the constraint is distribution" and
+"the account is suppressed" were both unsupported. Kept because the error is instructive: a report
+scoped to listings.json produced a confident store-wide claim about a store it could only half see.
+
+**419 impressions, 18 VIEWS, 0 transactions. 14 kits only, not store-wide. 14 days.**
 
 pro-dive alone = 244 impr / 15 views (83% of all traffic). The other 13 kits: 0 or 1 view each.
 Nine of them have literally zero views.
