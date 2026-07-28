@@ -385,6 +385,12 @@ STILLS_JOBS = {
         "imgs": ["pool_swim_hero.png", "pool_swim_value.png"],
         "outro": ["Clear-View Guarantee", "Free Tracked Shipping"],
     },
+    "adventure_drybag": {
+        "out": "adventure_drybag_branded.mp4",
+        "title": "ADVENTURE DRY BAG KIT",
+        "imgs": ["adv_drybag_hero.png", "adv_drybag_value.png"],
+        "outro": ["Adventure-Dry Guarantee", "Free Tracked Shipping"],
+    },
     # swim_buoy MOVED to HYBRID_JOBS (real pouch demo clip + buoy/whistle stills).
     # Rebuilt 2026-07-26 as own-composed stills (eBay moderation stripped the
     # supplier-footage versions). Reuse each listing's own hero/value composites.
