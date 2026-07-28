@@ -93,15 +93,26 @@ positives during rehab.
 - **Pinterest specs** - docs/marketing/pinterest_pins.md (owner posts; a later
   marketing_pins_post.py can push via API once an account is connected).
 - **Cross-link blocks** - docs/marketing/cross_link_blocks/ (owner injects via cross_links_apply.py).
-- **feedback_prep.py** - READ-ONLY detector: lists delivered-ish orders whose buyer has not left
-  feedback yet + the paste message. Owner runs locally, then clicks Request feedback.
-- **watchers_prep.py** - READ-ONLY detector: lists listings with >= 3 watchers + no 7-day sale, with
-  the capped offer % + floor. Owner runs locally, then clicks Send Offer.
+- **feedback_prep.py** - detector: lists delivered-ish orders whose buyer has not left feedback yet
+  + the paste message. Since 2026-07-28 Claude may drive the send (see guardrails below).
+- **watchers_prep.py** - detector: lists listings with >= 3 watchers + no 7-day sale, with the capped
+  offer % + floor. Since 2026-07-28 Claude may drive the send (see guardrails below).
+  WARNING: the printed "max offer 15%" is a PRICE cap, NOT a margin check. On 2026-07-28 that 15%
+  on pro-dive computed to $0.67 net (1.4%) on the complete tier and $1.11 (3.3%) on the mask tier.
+  Recompute net per variation tier every time; an offer discounts ALL tiers, not just the one quoted.
+- **Claude-driven send guardrails** (CLAUDE.md CRITICAL rules is the source of truth): 8% net-margin
+  hard floor per tier, per-send chat confirm showing buyer price + net + margin, rehab cadence of
+  2-3 listings/day max, detector-flagged listings only. Any guardrail unevaluable -> STOP, hand off.
 - **Remote reminder routines** (CCR cloud, reminder-only, cannot run the scans): feedback-request
   daily 8am, crosslink-daily 9am, watchers-offer Sunday 8am. They nudge; owner runs the local script
   + clicks. Manage at claude.ai/code/routines.
 
 ## 5. What stays OWNER-only (never automate)
 
-Sending offers, requesting feedback, replying to buyers, posting to Pinterest, revising a live
-description, any price change, any purchase/reorder. Claude drafts and reminds; owner clicks.
+Replying to buyers, posting to Pinterest, revising a live description, any price change, any
+purchase/reorder, any publish/republish. Claude drafts and reminds; owner clicks.
+
+CHANGED 2026-07-28 (owner-authorized): sending watcher offers and requesting feedback moved OUT of
+this list. Claude may drive those two under the CLAUDE.md guardrails. Everything above is unchanged
+and still owner-only. Note the per-send chat confirm is Claude's own baseline for buyer-facing sends
+and cannot be pre-authorized away in a file - each send gets its own explicit go.
