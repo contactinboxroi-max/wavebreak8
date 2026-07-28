@@ -63,14 +63,27 @@ Audit result (270d window):
 - Titles on 156815585795 and 156814109229 contain an en dash (U+2013), violating the no-em-dash
   project rule. Fixing = live revise = owner-only, and pointless if they are ending anyway.
 
-Recommendation: **end them.** Path-1 is already declared DEAD above, and these ARE Path-1. Staged
-in `end_untracked.py` (dry-run default, OWNER runs --commit, caps at 3/run for rehab cadence):
-- `--group components` = the 4 zero-watcher singles (anti-fog, GoPro grip, mouthpiece, keeper clip).
-  These are Snorkel Care Kit components listed separately, competing with the bundle they feed.
-  Clear-cut, 0 watchers lost.
-- `--group path1` = the 4 watched singles (sunglasses 9, neck fan 7, beach towel 7, microfiber 1).
-  Real trade: ending loses 24 warm watchers. Alternative is to source them properly into
-  fulfillment.json + listings.json. OWNER DECISION, not yet made.
+Recommendation: **end them.** Path-1 is already declared DEAD above, and these ARE Path-1. Tool =
+`end_untracked.py` (dry-run default, --commit to act, caps at 3/run for rehab cadence).
+
+**DONE 2026-07-29: the 4 `--group components` singles are ENDED.** Anti-fog 158083640902, GoPro
+grip 158083681968, keeper clip 158084945421, mouthpiece 158084902763. Reason NotAvailable, 0
+watchers lost, 0 sales lost. Owner explicitly authorized Claude to run --commit for these 4 after
+declining the reversible zero-quantity alternative. Store went 22 -> **18 active, 14 tracked, 4
+untracked.** No listings.json / fulfillment.json edit needed, nothing referenced those ItemIDs.
+
+Honest sizing of that move: it was risk hygiene, not revenue. Under COST_PER_SALE promoted you pay
+nothing unless an item sells, so keeping them cost no money. The real argument was that an
+unsourceable sale on a 2-day handling clock is how you earn a negative, and feedback is this
+account's binding constraint.
+
+**STILL OPEN: `--group path1`** = the 4 watched singles (sunglasses 9 watchers, neck fan 7, beach
+towel 7, microfiber 1). Ending loses 24 warm watchers, so it is a real trade, unlike the components.
+Sharpening data as of 2026-07-29: these have been live **380 to 495 days**. In that time they
+produced **one** sale between them (neck fan, 2026-04-30, $9.97) and that single sale is the
+seller-cancel negative still capping feedback at 85.7% until ~2027-01. 24 watchers across 15 months
+that converted once, badly. Alternative to ending remains sourcing them into fulfillment.json +
+listings.json with a real landed cost. OWNER DECISION, not yet made.
 
 ## Traffic reality check (2026-07-29) - the actual binding constraint
 Analytics scope now WORKS (no more 403; analytics_report.py just needs an end date before today,
