@@ -150,11 +150,27 @@ The retry succeeded once the ENDED v3 was pruned from the same body, so the caus
 or publish-time indexing lag (v4 was minutes old); it was NOT the listing being inactive and NOT a
 competing promotion, both checked and eliminated. volume_pricing_apply.py now diffs SENT against
 STORED and prints "eBay SILENTLY DROPPED" when they differ. Always read that verify line.
-**VIDEO STATE, live-audited 2026-08-02 by `python video_audit.py`: 14 of 16 carry video.** Run that
-script, never trust prose or video_ids.json alone. fishing-tool-kit 158144109700 was ATTACHED by the
-owner 2026-08-02 (videoId c12ba84f19f0acf3cd528b15ffff4729, GetItem-confirmed). The two without:
-beach-dry-set-v4 158144213253 and ski-snowboard-travel-kit 158137955003, nothing built for either,
-both deliberate.
+**VIDEO STATE, live-audited 2026-08-02 by `python video_audit.py`: 15 of 16 carry video.** Run that
+script, never trust prose or video_ids.json alone. The only one without is ski-snowboard-travel-kit
+158137955003, nothing built, deliberate (seasonal, parked).
+**PROGRAMMATIC ATTACH NOW WORKS. Stop routing attaches through Seller Hub.** The old "no
+programmatic attach path exists" finding was half wrong. Trading ReviseItem does still refuse
+Inventory-API listings, but the Sell Inventory API carries `videoIds` and it is NOT inert on an
+already-published offer. PROVEN 2026-08-02 on beach-dry-set-v4 158144213253:
+`python video_attach.py beach_v4 --commit` PUT top-level `videoIds` onto
+`inventory_item_group/beach-dry-set-v4-grp`, returned **204**, and GetItem then confirmed videoId
+c16e0e8319f0a1c0c162a0f6ffff59fa on the listing. verify.py stayed IN SYNC (video is a gallery asset,
+no price or offer touched). Flow is now `video_upload.py <job> --stage`, then `video_attach.py <job>`
+dry-run, then owner `--commit`. **Single-SKU listing -> `product.videoIds` on the inventory ITEM.
+Multi-variation listing -> TOP-LEVEL `videoIds` on the inventory item GROUP** (a group has no
+product wrapper; eBay propagates a group change to the live listing). The GROUP path is the proven
+one; the single-SKU path is written and dry-run-clean but has still never sent a PUT. Both are FULL
+REPLACE, so video_attach.py GETs the live resource, adds one key, PUTs that back, and refuses to
+write if the GET fails. **`videoIds` reads None on GET even on listings that demonstrably carry a
+video** (beach v4 read None immediately before the PUT that worked), so a None proves nothing; only
+GetItem speaks to the listing, which is what the script gates on and verifies with. A 204 is not
+proof either. Read the verify line. fishing-tool-kit 158144109700 was the LAST Seller Hub attach
+(owner, 2026-08-02, videoId c12ba84f19f0acf3cd528b15ffff4729).
 **GetItem CAN LIE ONCE. Never call a detach off a single read.** On 2026-08-02 two GetItem calls
 returned NO VideoDetails for adventure-drybag-kit 158121294734; later calls returned videoId
 a7d9860219f0ab8e2f606bd3ffff787e, stable across 4 more. The asset read `status=LIVE, moderation=null`
@@ -181,8 +197,8 @@ own-composed STILLS (compose_video.py stills adventure_drybag) + attached. Style
 (care/beach/dive_nav = real demo clips) + SHOWCASE (pro_dive/kids/family/dive_light/kayak/scuba =
 Ken-Burns over real per-item photos, strip-safe). NOTE: Ken-Burns shake bug fixed in kb_landscape
 (sub-pixel float crop); older Ken-Burns videos still carry pre-fix shake (owner opted not to rebuild).
-videoIds + style in product data/video_ids.json. No programmatic attach (Inventory-API) -> web UI
-only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Kids/Swim), "Stay-Dry" (Beach),
+videoIds + style in product data/video_ids.json. Attach programmatically via `video_attach.py`
+(Seller Hub is now the FALLBACK, not the path). See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Kids/Swim), "Stay-Dry" (Beach),
 "Smooth-Sailing" (Cruise), "Adventure-Dry" (Adventure Dry Bag), "Safe-Swim" (Swim Buoy).
 
 - **Pro Dive Kit** 157159947957 - cat 71161. group `dive-mask-and-snorkel-set-with-grp`. 8 var
@@ -222,10 +238,14 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
   ever drops below ~$5.08 the 24L cart falls back under $10 and the whole ladder needs recomputing.
   Cat 87089 variations confirmed 2026-08-02 by `_probe_87089_vars.py` (GetItem tally of 30 live
   comps: 28 in-cat, 21 carrying `<Variations>`) because GetCategoryFeatures is Akamai-blocked here.
+  VIDEO beach4_branded.mp4, own-photo showcase (strip-safe), videoId
+  c16e0e8319f0a1c0c162a0f6ffff59fa, ATTACHED 2026-08-02 via video_attach.py and GetItem-confirmed.
+  Bag stills carry a stamped size badge because the supplier photo is printed "6L" and this listing
+  sells three capacities off it. Do NOT reuse the v3 video (ORPHANED, shows the pink card pouch).
   Gallery is a NEW 6-image EPS set, NOT reused from v3: layer 3 physically changed from a pink card
   pouch to a black PVC waist pack, so every v3 frame showing that pouch was a "not as described"
   liability. Bag photo prints "6L"; `stamp_size()` overlays the size each appearance stands in for.
-  NO VIDEO. v5 idea: add Colour as a second axis (bag ships R/Y/L/O/G).
+  v5 idea: add Colour as a second axis (bag ships R/Y/L/O/G).
 - **Dive Navigation Kit** 158112804122 - cat 1300. single-SKU 3-piece. SKU `KIT-dive-nav-kit`, offer
   214653726011. THINNEST margin (16.8% @12%). Reorder: compass 3256807881346615 (Wristband Compass)
   + slate 3256805913911437 ('1 Page' w/ pencil) + lanyard 1005010426720784. Reprice/repackage
@@ -423,8 +443,10 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
 Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into AliExpress as
 "liron", USD. AliExpress ship-to defaults to IL - force US via `www.aliexpress.us/item/<id>.html?
 shipTo=US` and verify US context. Core scripts: `verify.py` (drift), `order_prep.py` (fulfillment),
-`video_audit.py` (GetItem per tracked listing, the ONLY proof a listing carries a video; caught the
-adventure-drybag detach 2026-08-02), `dashboard.py` (localhost:8000),
+`video_audit.py` (GetItem per tracked listing, the ONLY proof a listing carries a video; re-queries
+any miss because GetItem flaked once and produced a false detach report),
+`video_attach.py` (attach a staged library video to a live listing via Inventory-API videoIds,
+dry-run by default, owner runs --commit; PROVEN 2026-08-02), `dashboard.py` (localhost:8000),
 `promoted_apply.py` / `unpromote.py` (add / remove ONE listing's ad
 in campaign 92119803014, both dry-run by default, owner runs --commit). Growth detectors (run locally, read-only themselves):
 `feedback_prep.py` (orders ripe for a feedback request), `watchers_prep.py` (listings ripe for

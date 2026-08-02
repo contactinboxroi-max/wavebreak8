@@ -90,17 +90,38 @@ def stamp_size(d, box, label):
 
     The supplier's blue photo is printed '6L'. v4 sells 6L, 12L and 24L off that one
     photo, so every appearance of the bag gets stamped with the size it is actually
-    standing in for. Badge sits at ~x0.5, ~y0.61 of the (crop_top 0.12) bag image.
+    standing in for.
+
+    GEOMETRY IS MEASURED, NOT EYEBALLED (fixed 2026-08-02). The badge used to sit at
+    cy 0.605 with height 0.20, which covered only the BOTTOM of the printed shield and
+    left the top of the '6L' digits legible above it. Sampling the raw 800x800 photo for
+    low-saturation silver print puts the shield at x 0.400-0.647, y 0.441-0.671 of the
+    RAW image; after crop_top(0.12) that is y 0.365-0.626, centre 0.496, height 0.261.
+    So the badge is centred at 0.496 and given height 0.29 to clear it with margin.
+    A partly-covered '6L' is worse than no badge on the 24L variation, and the zoom in
+    the listing video draws the eye straight to it.
+
+    THE FONT IS FITTED TO THE BADGE, not derived from its height. Deriving it from
+    height alone silently overflows on long labels: raising the badge to 0.29 to fix
+    the coverage bug above made '6 / 12 / 24L' spill past both edges and render as
+    '/ 12 / 24', so the thumbnail advertised a size ladder that did not read. Height
+    sets the ceiling, width sets the real limit, and the label is measured against both.
     """
     x0, y0, w, h = box
     cx = x0 + w * 0.50
-    cy = y0 + h * 0.605
-    bw, bh = w * 0.46, h * 0.20
+    cy = y0 + h * 0.496
+    bw, bh = w * 0.46, h * 0.29
     d.rounded_rectangle([cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2],
                         radius=int(bh * 0.28), fill=DEEP)
-    f = font("impact.ttf", int(bh * 0.72))
-    tw = d.textbbox((0, 0), label, font=f)
-    d.text((cx - (tw[2] - tw[0]) / 2, cy - (tw[3] - tw[1]) / 2 - tw[1]),
+    size = int(bh * 0.72)
+    while size > 8:
+        f = font("impact.ttf", size)
+        tb = d.textbbox((0, 0), label, font=f)
+        if (tb[2] - tb[0]) <= bw * 0.86 and (tb[3] - tb[1]) <= bh * 0.78:
+            break
+        size -= 2
+    tb = d.textbbox((0, 0), label, font=f)
+    d.text((cx - (tb[2] - tb[0]) / 2 - tb[0], cy - (tb[3] - tb[1]) / 2 - tb[1]),
            label, font=f, fill="white")
 
 
@@ -169,8 +190,14 @@ def workflow(imgs):
     c.save(OUT_DIR / "beach4_workflow.png")
 
 
-def sizes(imgs):
-    """The panel v4 exists for: the size ladder is the variation axis."""
+def sizes(imgs, footer=True, save_as="beach4_sizes.png"):
+    """The panel v4 exists for: the size ladder is the variation axis.
+
+    footer=False drops the yellow "included with every size" band. The listing VIDEO
+    draws its own branded lower third across the bottom of every frame, which lands
+    exactly on that band and renders the two on top of each other. The lower third
+    already carries the same message, so the video build takes the footer-less cut.
+    """
     c = Image.new("RGB", (W, H), "white")
     d = ImageDraw.Draw(c)
     d.rectangle([0, 0, W, 260], fill=TEAL)
@@ -198,10 +225,46 @@ def sizes(imgs):
             check(d, cx - 200, y + 4, 44)
             d.text((cx - 130, y), t, font=font("arialbd.ttf", 42), fill=INK)
 
-    d.rectangle([0, H - 130, W, H], fill=YELLOW)
-    ctext(d, W / 2, H - 108, "PHONE POUCH + WAIST PACK INCLUDED WITH EVERY SIZE",
-          font("arialbd.ttf", 46), INK)
-    c.save(OUT_DIR / "beach4_sizes.png")
+    if footer:
+        d.rectangle([0, H - 130, W, H], fill=YELLOW)
+        ctext(d, W / 2, H - 108, "PHONE POUCH + WAIST PACK INCLUDED WITH EVERY SIZE",
+              font("arialbd.ttf", 46), INK)
+    c.save(OUT_DIR / save_as)
+
+
+def video_assets(imgs):
+    """Square per-item stills for the listing video (compose_video.py showcase beach_v4).
+
+    Written here rather than in compose_video.py for one reason: the bag photo is
+    printed '6L' and v4 sells three capacities off it, so EVERY appearance of that
+    bag has to carry the same stamp treatment the gallery uses. Keeping the stamp in
+    one file means the video can never drift from the gallery and show a buyer a
+    '6L' bag on the 24L variation. kb_landscape squares its input anyway, so these
+    are written square on white.
+    """
+    S = 1000
+
+    def square(img, pad=0.90, stamp=None):
+        c = Image.new("RGB", (S, S), "white")
+        d = ImageDraw.Draw(c)
+        box = paste_center(c, fit(img, int(S * pad), int(S * pad)), S / 2, S / 2)
+        if stamp:
+            stamp_size(d, box, stamp)
+        return c
+
+    out = {
+        # crop_top matches the gallery treatment of this same photo
+        "_b4v_bag.jpg": square(crop_top(imgs["bag"]), stamp="6 / 12 / 24L"),
+        # 24L is the fattest tier in the store (36.9%) and the one to push, so it
+        # gets its own beat rather than hiding inside the ladder card
+        "_b4v_bag_24.jpg": square(crop_top(imgs["bag"]), stamp="24L"),
+        "_b4v_waist.jpg": square(imgs["waist"]),
+    }
+    for name, im in out.items():
+        im.save(OUT_DIR / name, quality=94)
+    # size ladder without the yellow footer band, see sizes() docstring
+    sizes(imgs, footer=False, save_as="_b4v_sizes.png")
+    return list(out) + ["_b4v_sizes.png"]
 
 
 def main():
@@ -209,8 +272,9 @@ def main():
     hero(imgs)
     workflow(imgs)
     sizes(imgs)
+    vid = video_assets(imgs)
     print("wrote:", *(str(OUT_DIR / f) for f in
-          ("beach4_hero.png", "beach4_workflow.png", "beach4_sizes.png")))
+          ("beach4_hero.png", "beach4_workflow.png", "beach4_sizes.png", *vid)))
 
 
 if __name__ == "__main__":

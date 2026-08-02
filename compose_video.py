@@ -574,6 +574,33 @@ SHOWCASE_JOBS = {
     # _surfmat_0 (dual form: flat mat + carry bag), _surfmat_1 (flat mat w/ 70cm dims),
     # _surfmat_2 (cinched carry bag). Shared Cruise floating pouch shown via clean crop
     # _beach_pouch_c.jpg. Blue-camo one-size mat, honest changing-mat framing.
+    # Beach Dry Set v4. The v3 video (beach_branded.mp4, MOTION) is ORPHANED and must
+    # NOT be reused: v3's third layer was a pink card pouch and v4 ships a black PVC
+    # waist pack, so that footage shows a part that does not ship. Own-photo showcase,
+    # strip-safe, no supplier motion clip.
+    #
+    # BAG STILLS COME FROM compose_beach_v4_images.py (_b4v_*.jpg), never the raw
+    # supplier photo: that photo is printed '6L' and this listing sells 6L, 12L and 24L
+    # off it, so the size badge has to be stamped on. Same stamp function as the gallery,
+    # so video and gallery cannot drift into showing a buyer a different size.
+    #
+    # ONE composed card (beach4_sizes.png) earns its beat because size IS the variation
+    # axis and the reason v4 exists. Everything else is a real component photo, so this
+    # is item-showcase-led, not the marketing-card slideshow the owner rejected.
+    # Deliberately NO dedicated 24L beat even though 24L is the fattest tier (36.9%):
+    # one video plays on all three variation pages, so it stays size-neutral and lets
+    # the ladder card present the choice evenly.
+    "beach_v4": {
+        "out": "beach4_branded.mp4",
+        "title": "BEACH DRY SET",
+        "items": [
+            {"cap": "Roll-Top Dry Bag - 6L, 12L or 24L", "imgs": ["_b4v_bag.jpg"]},
+            {"cap": "Same 3-Layer Set at Every Size", "imgs": ["_b4v_sizes.png"]},
+            {"cap": "Floating Waterproof Phone Pouch", "imgs": ["_beach_pouch_c.jpg"]},
+            {"cap": "PVC Waist Pack, Clear Front Window", "imgs": ["_b4v_waist.jpg"]},
+        ],
+        "outro": ["Stay-Dry Guarantee", "Free Tracked Shipping"],
+    },
     "surf_changing_mat": {
         "out": "surf_changing_mat_branded.mp4",
         "title": "SURF CHANGING MAT KIT",

@@ -126,5 +126,14 @@
     "attached": true,
     "style": "showcase",
     "_note": "Own-photo showcase, strip-safe. Attached by owner via Seller Hub 2026-08-02, GetItem-confirmed the same day."
+  },
+  "beach_v4": {
+    "itemId": "158144213253",
+    "videoId": "c16e0e8319f0a1c0c162a0f6ffff59fa",
+    "status": "LIVE",
+    "mp4": "beach4_branded.mp4",
+    "attached": true,
+    "style": "showcase",
+    "_note": "Own-photo showcase, strip-safe (no supplier motion clip). FIRST PROGRAMMATIC ATTACH this account has ever done: `video_attach.py beach_v4 --commit` 2026-08-02 PUT top-level videoIds onto inventory_item_group/beach-dry-set-v4-grp, got 204, and Trading GetItem then confirmed the video on 158144213253. verify.py stayed IN SYNC. Seller Hub was not involved. Bag stills are _b4v_*.jpg from compose_beach_v4_images.py, size-badge stamped because the supplier photo is printed '6L' and this listing sells 6L/12L/24L off it. Do NOT reuse the v3 video (key 'beach', ORPHANED): it shows a pink card pouch that v4 does not ship."
   }
 }

@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""video_attach.py - attach a library video to an Inventory-API listing via product.videoIds.
+"""video_attach.py - attach a library video to an Inventory-API listing via videoIds.
+
+TWO RESOURCES, picked by whether listings.json carries a groupKey:
+  single-SKU     PUT inventory_item/{sku}                 product.videoIds
+  multi-variation PUT inventory_item_group/{groupKey}     TOP-LEVEL videoIds
+eBay propagates a group change to the live multi-variation listing automatically, so the
+group is the right place for a variation listing. Putting it on one child SKU would be a
+guess about which variation owns the video.
 
 WHY THIS EXISTS. docs/video.md has said since 2026-07-26 that no programmatic attach path
 exists, because Trading ReviseItem refuses Inventory-API listings. The ReviseItem half of
@@ -140,12 +147,33 @@ def main():
                  "not finished processing (or has blocked).")
 
     already, skus = item_facts(item_id, token)
-    if len(skus) != 1:
-        sys.exit(f"listing reports {len(skus)} SKU(s): {skus}. This script handles "
-                 f"single-SKU listings only. A variation group needs a deliberate decision "
-                 f"about which SKUs carry the video, so it is not guessed here.")
-    sku = skus[0]
-    print(f"sku      {sku}  (read from the live listing, not listings.json)")
+
+    # WHICH RESOURCE CARRIES THE VIDEO depends on whether the listing is multi-variation.
+    # A single-SKU listing keeps it at product.videoIds on the inventory ITEM. A variation
+    # listing keeps it at the TOP-LEVEL videoIds of the inventory item GROUP, and eBay
+    # propagates a group change to the live multi-variation listing automatically. Putting
+    # it on one child SKU would be a guess about which variation "owns" the video, which is
+    # why this script used to refuse variation listings outright.
+    #
+    # groupKey comes from listings.json, the registry that is the single source of truth for
+    # live state, NOT from the SKU list GetItem returns. GetItem hands back the group key
+    # mixed in with the child SKUs (beach v4: ['beach-dry-set-v4-grp', 'KIT-beach4-24l',
+    # 'KIT-beach4-12l', 'KIT-beach4-6l']) with nothing marking which is which, so picking
+    # the group out of that list would mean pattern-matching on a naming convention.
+    group_key = (row.get("groupKey") or "").strip() or None
+    if group_key:
+        res_url = f"{INV}/inventory_item_group/{group_key}"
+        res_desc = f"inventory_item_group/{group_key}"
+        drop_keys = {"inventoryItemGroupKey"}
+        print(f"group    {group_key}  (multi-variation, {len(skus)} SKU(s) on the listing)")
+    else:
+        if len(skus) != 1:
+            sys.exit(f"listing reports {len(skus)} SKU(s): {skus} but listings.json carries "
+                     f"no groupKey for it. Refusing to guess which resource owns the video.")
+        res_url = f"{INV}/inventory_item/{skus[0]}"
+        res_desc = f"inventory_item/{skus[0]}"
+        drop_keys = {"sku"}
+        print(f"sku      {skus[0]}  (read from the live listing, not listings.json)")
 
     if already == video_id:
         print("\nGetItem already reports this exact video on the listing. Nothing to do.")
@@ -156,30 +184,55 @@ def main():
         return
     print("GetItem confirms the listing carries NO video right now.")
 
-    r = requests.get(f"{INV}/inventory_item/{sku}",
+    r = requests.get(res_url,
                      headers={"Authorization": f"Bearer {token}",
                               "Content-Language": "en-US",
                               "Accept": "application/json"}, timeout=30)
     if r.status_code >= 300:
-        sys.exit(f"GET inventory_item failed {r.status_code}: {r.text[:300]}\n"
+        sys.exit(f"GET {res_desc} failed {r.status_code}: {r.text[:300]}\n"
                  f"Refusing to PUT a body I did not read first. A full replace built from "
                  f"guesses erases images and aspects.")
     live = r.json()
 
-    body = {k: v for k, v in live.items() if k != "sku"}
-    prod = dict(body.get("product") or {})
-    prior = prod.get("videoIds")
-    prod["videoIds"] = [video_id]
-    body["product"] = prod
+    # drop_keys are the path parameters. eBay rejects (or ignores) them in the body, and
+    # echoing sku / inventoryItemGroupKey back is how you accidentally rename a resource.
+    body = {k: v for k, v in live.items() if k not in drop_keys}
 
-    print(f"\nPUT {INV}/inventory_item/{sku}")
-    print("  FULL REPLACE. Body echoes the live item and changes exactly one key:")
-    print(f"    product.videoIds  {prior!r}  ->  {[video_id]!r}")
-    print(f"  carried through untouched: "
-          f"{', '.join(k for k in body if k != 'product')}, "
-          f"product.{{{', '.join(k for k in prod if k != 'videoIds')}}}")
-    print(f"  imageUrls preserved: {len(prod.get('imageUrls') or [])} url(s)")
-    print(f"  aspects preserved:   {len(prod.get('aspects') or {})} aspect(s)")
+    if group_key:
+        # GROUP: videoIds is TOP-LEVEL, a sibling of title/description/imageUrls/variantSKUs.
+        # There is no product wrapper on a group.
+        prior = body.get("videoIds")
+        body["videoIds"] = [video_id]
+        field = "videoIds"
+        carried = ", ".join(k for k in body if k != "videoIds")
+        imgs = body.get("imageUrls") or []
+        asp = body.get("aspects") or {}
+        extra = (f"  variantSKUs preserved: {len(body.get('variantSKUs') or [])}\n"
+                 f"  variesBy preserved:    {bool(body.get('variesBy'))}")
+    else:
+        # ITEM: videoIds hangs off product, next to imageUrls and aspects.
+        prod = dict(body.get("product") or {})
+        prior = prod.get("videoIds")
+        prod["videoIds"] = [video_id]
+        body["product"] = prod
+        field = "product.videoIds"
+        carried = (f"{', '.join(k for k in body if k != 'product')}, "
+                   f"product.{{{', '.join(k for k in prod if k != 'videoIds')}}}")
+        imgs = prod.get("imageUrls") or []
+        asp = prod.get("aspects") or {}
+        extra = None
+
+    print(f"\nPUT {res_url}")
+    print("  FULL REPLACE. Body echoes the live resource and changes exactly one key:")
+    print(f"    {field}  {prior!r}  ->  {[video_id]!r}")
+    # prior reads None even on a listing that demonstrably CARRIES a video (checked on
+    # pro-dive's group, 2026-08-02). videoIds does not round-trip on GET. So a None here
+    # is NOT evidence the resource has no video; the GetItem check above is the evidence.
+    print(f"  carried through untouched: {carried}")
+    print(f"  imageUrls preserved: {len(imgs)} url(s)")
+    print(f"  aspects preserved:   {len(asp)} aspect(s)")
+    if extra:
+        print(extra)
 
     if not a.commit:
         print("\nDRY RUN. Nothing sent. Owner re-runs with --commit.")
@@ -189,7 +242,7 @@ def main():
               "say so and go back to Seller Hub, do NOT retry blindly.")
         return
 
-    p = requests.put(f"{INV}/inventory_item/{sku}",
+    p = requests.put(res_url,
                      headers={"Authorization": f"Bearer {token}",
                               "Content-Type": "application/json",
                               "Content-Language": "en-US",

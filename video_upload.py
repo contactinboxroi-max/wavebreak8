@@ -50,7 +50,14 @@ VIDEO_MAP = {
     "snorkel_care": {"mp4": "care_branded.mp4",     "key": "snorkel-care-kit", "title": "Snorkel Care Kit"},
     "kids":         {"mp4": "kids_branded.mp4",     "key": "kids-snorkel-set", "title": "Kids Snorkel Set"},
     "family":       {"mp4": "family_branded.mp4",   "key": "family-bundle",    "title": "Family Snorkel Bundle"},
-    "beach":        {"mp4": "beach_branded.mp4",    "key": "beach-dry-set-v3", "title": "Beach Dry Set"},
+    # NOTE: the old "beach" job pointed at beach-dry-set-v3, which was ENDED 2026-08-02.
+    # It is removed rather than left to rot, because item_id_for() returns None for a key
+    # that is no longer in listings.json and the failure would surface as a confusing
+    # "no ItemID" rather than "you are aiming at a dead listing". The v3 MOTION video
+    # beach_branded.mp4 must NOT be re-attached to v4 anyway: v3's third layer was a pink
+    # card pouch and v4 ships a black PVC waist pack, so that footage shows a part that
+    # does not ship. video_ids.json carries that entry as status ORPHANED.
+    "beach_v4":     {"mp4": "beach4_branded.mp4",   "key": "beach-dry-set-v4", "title": "Beach Dry Set"},
     "dive_nav":     {"mp4": "dive_nav_branded.mp4", "key": "dive-nav-kit",     "title": "Dive Navigation Kit"},
     "dive_light":   {"mp4": "dive_light_branded.mp4", "key": "dive-light-kit", "title": "Dive Light Kit"},
     "kayak_deck_bag": {"mp4": "kayak_deck_bag_branded.mp4", "key": "kayak-deck-bag-kit", "title": "Kayak Deck Bag Kit"},
@@ -174,7 +181,15 @@ def stage_one(job, token, state):
         return None
     st = poll_status(vid, token)
     state.setdefault(job, {})
-    state[job].update({"videoId": vid, "status": st, "mp4": spec["mp4"]})
+    # itemId IS REQUIRED, not decoration. video_audit.py joins video_ids.json to the live
+    # listings ON itemId (the keys differ on purpose: jobs are short like beach_v4, listings
+    # are long like beach-dry-set-v4). An entry staged without itemId is invisible to the
+    # audit, so the listing reads as "nothing built" while a perfectly good video sits in
+    # the library. This happened to beach_v4 on 2026-08-02 and was patched by hand.
+    # attached=False is written explicitly for the same reason: absent is not the same as
+    # false to a reader, and the whole point of that flag is that staging != attached.
+    state[job].update({"itemId": item_id_for(spec["key"]), "videoId": vid,
+                       "status": st, "mp4": spec["mp4"], "attached": False})
     save_state(state)
     print(f"  STAGED {job}: videoId={vid} status={st} (cached, NOT attached)")
     return vid

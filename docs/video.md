@@ -53,26 +53,52 @@ ATTACH FINDING 2026-07-26: `video_upload.py dive_nav --commit` FAILED. Trading R
 Trading ReviseItem on an Inventory-API-created listing (every listing in this store is one). The
 minimal `<VideoDetails><VideoID>` payload is not the problem; the API path itself is a dead end.
 This also explains Cruise + Swim: their video was added via the Seller Hub WEB UI, not ReviseItem.
-ATTACH PATH (owner, manual): Seller Hub -> the listing -> Edit -> Videos/Media -> pick the
+ATTACH PATH (SUPERSEDED 2026-08-02 by video_attach.py, see the section below. Kept as the fallback
+for when a PUT is rejected or verifies as not-attached): Seller Hub -> the listing -> Edit -> Videos/Media -> pick the
 already-uploaded video from the account video library (Media-API videos land there once LIVE; match
 by videoId in product data/video_ids.json) -> Save. video_upload.py --stage (create+upload+poll)
 still works and is what puts the video in the library; only its --commit attach step is dead.
 
+## PROGRAMMATIC ATTACH WORKS. Proven 2026-08-02. Stop using Seller Hub.
+
 **CORRECTION 2026-08-02.** The sentence that used to sit here, "The Sell Inventory API has NO video
 field either. So there is NO programmatic attach path for these listings", was WRONG and it cost
-every attach since 2026-07-26 to the manual web UI. `createOrReplaceInventoryItem` takes
-**`product.videoIds`** (an array). The ReviseItem half of the finding stands; the Inventory-API half
-did not. `video_attach.py <key>` now drives it, dry-run by default, owner runs --commit.
+every attach from 2026-07-26 to 2026-08-02 to the manual web UI. The ReviseItem half of the finding
+stands; the Inventory-API half did not.
 
-Two caveats, neither resolved yet:
+**PROVEN, not theorised.** `python video_attach.py beach_v4 --commit` on 2026-08-02 returned **204**
+and Trading GetItem then reported `c16e0e8319f0a1c0c162a0f6ffff59fa` on live listing 158144213253.
+That is the first programmatic attach this account has ever done. `verify.py` stayed IN SYNC and
+`video_audit.py` went 14/16 to 15/16. So the field is NOT inert on an already-published offer, which
+was the open question. **Attach via `video_attach.py`, not Seller Hub, from now on.**
+
+TWO RESOURCES. `video_attach.py` picks by whether listings.json carries a `groupKey`:
+  - single-SKU:        PUT `inventory_item/{sku}`                 -> **`product.videoIds`**
+  - multi-variation:   PUT `inventory_item_group/{groupKey}`      -> **top-level `videoIds`**
+A group has no product wrapper. eBay propagates a group change to the live multi-variation listing
+automatically, which is why the group is the right resource: putting the video on one child SKU
+would be a guess about which variation owns it. The group path is the one that was proven above
+(beach v4 is 3 variations); **the single-SKU path is written and dry-run-clean but has still never
+sent a PUT.** Do not describe it as proven.
+
+The SKU comes from live GetItem, never from listings.json, which carries `sku: null` on plenty of
+rows. GetItem returns the group key mixed into the SKU list with nothing marking which is which
+(beach v4: `['beach-dry-set-v4-grp', 'KIT-beach4-24l', 'KIT-beach4-12l', 'KIT-beach4-6l']`), so the
+group key is read from listings.json instead of pattern-matched out of that list.
+
+Two caveats that survive the proof:
 1. **The field does not round-trip.** All 12 listings carrying a Seller-Hub-attached video read
-   `product.videoIds = None` on GET (checked 2026-08-02, every one). So a web-UI attach does NOT
-   write into the Inventory record, and the two systems are not mirrors. Whether a PUT of videoIds
-   attaches to an ALREADY-PUBLISHED offer is therefore unproven. The first --commit is the test, and
-   it verifies with Trading GetItem, which is the only thing that proves a listing carries a video.
-2. **createOrReplaceInventoryItem is a FULL REPLACE.** Anything omitted is erased: imageUrls,
-   aspects, brand, condition, availability. video_attach.py never composes a body, it GETs the live
-   item, adds one key and PUTs that back, and refuses to write at all if the GET fails. Every other
+   `videoIds = None` on GET (checked 2026-08-02, every one, item and group alike). Beach v4 read
+   None immediately before the PUT that worked. So **a None on GET is not evidence the listing has
+   no video**, and a web-UI attach does not write into the Inventory record. The two systems are
+   independent. Only Trading GetItem `VideoDetails/VideoID` speaks to the LISTING, which is why
+   video_attach.py gates on GetItem before writing and verifies with GetItem after.
+2. **createOrReplaceInventoryItem/Group is a FULL REPLACE.** Anything omitted is erased: imageUrls,
+   aspects, brand, condition, availability, and on a group also title, description, variantSKUs and
+   variesBy. video_attach.py never composes a body, it GETs the live
+   resource, adds one key and PUTs that back, and refuses to write at all if the GET fails. It also
+   strips the path parameter (`sku` / `inventoryItemGroupKey`) out of the echoed body, because
+   echoing it back is how you accidentally rename a resource. Every other
    *_apply.py in this repo that PUTs an inventory item has the same hazard, and if videoIds turns
    out to be where the video actually lives, those scripts are video-killers and need to echo it
    forward. **That hazard is now DISPROVEN for the inventory-item path, with a real experiment we
@@ -84,18 +110,38 @@ Two caveats, neither resolved yet:
    started this, that a revise had silently eaten the video, rested on a flaky GetItem read. No video
    was ever lost.
 
-**STILL UNTESTED.** The --commit run on adventure_drybag never sent the PUT: by the time it ran,
-GetItem reported the video already on the listing, and the script's own precondition check stopped
-it (correctly, it will not attach over an existing video). So the Inventory-API attach path is
-written and dry-run-clean but has never actually been exercised against eBay. The next listing that
-genuinely has no video is the real test. Do not describe this path as working until a --commit
-returns a GetItem-confirmed attach.
+HISTORICAL, kept because it explains why the proof took two attempts: the first --commit run, on
+adventure_drybag, never sent a PUT at all. GetItem reported the video already on the listing and the
+script's own precondition stopped it (correctly, it will not attach over an existing video). Beach
+v4 was the first listing that genuinely had no video, and it is what settled the question.
+
+PRECONDITIONS video_attach.py enforces before writing, all worth keeping:
+  - library asset must read `status=LIVE`. It refuses to attach a video eBay has not finished
+    processing or has blocked.
+  - GetItem must report NO video. Same video already on = no-op; a DIFFERENT video on = abort and
+    make a deliberate decision, never silently replace.
+  - GET must succeed. No GET, no PUT.
+  - target resolution is by key / itemId / videoId / listings.json key, and an unresolvable argument
+    is a hard exit. There is deliberately NO default target, because unpromote.py had one and it
+    silently aimed a --commit at the neck fan.
+
+**A 2xx is still not proof.** 204 means eBay accepted the body, not that the video landed. Same
+lesson as updateItemPromotion returning 200 while eBay stored 16 of 17 ids. The script re-queries
+GetItem after the PUT and that verify line is the only thing to trust. If it says the video is not
+there, go to Seller Hub and record it. Do NOT re-PUT.
 
 ## Programmatic upload (video_upload.py)
 Media API host = apim.ebay.com (NOT api/apiz). createVideo body needs classification=["ITEM"] (only
 valid enum; "LISTING" -> serializes to null). Flow: POST create -> videoId in Location header; POST
-{id}/upload octet-stream bytes; GET {id} poll until status LIVE; Trading ReviseItem
-<VideoDetails><VideoID>. Scope sell.inventory (granted). Video = gallery asset -> verify.py stays IN SYNC.
+{id}/upload octet-stream bytes; GET {id} poll until status LIVE. Scope sell.inventory (granted).
+Video = gallery asset -> verify.py stays IN SYNC (confirmed again after the beach v4 attach).
+
+video_upload.py's OWN --commit is the dead Trading ReviseItem path and stays dead. Use
+`video_upload.py <job> --stage` to get the asset into the library, then `video_attach.py <job>` to
+attach it. --stage writes `itemId` into video_ids.json, which is REQUIRED: video_audit.py joins the
+registry to the live listings on itemId (the keys differ on purpose, jobs are short like beach_v4,
+listings are long like beach-dry-set-v4), so an entry staged without it is invisible to the audit
+and the listing reads as "nothing built" while a good video sits in the library.
 
 ## Script
 `compose_video.py` modes: supplier / split / colors / stills / hybrid. `hybrid` routes to
@@ -107,7 +153,19 @@ valid enum; "LISTING" -> serializes to null). Flow: POST create -> videoId in Lo
 - pro_dive_branded.mp4 - `supplier` (own supplier footage item 3256804453967780)
 - family_branded.mp4 - `split` (side-by-side adult|kids color pairs)
 - kids_branded.mp4 - `colors` (single-product color slideshow)
-- beach_branded.mp4 - `hybrid beach` (alt-seller bag-dunk clip + Ken-Burns pouch/card stills)
+- beach_branded.mp4 - `hybrid beach` (alt-seller bag-dunk clip + Ken-Burns pouch/card stills).
+  **ORPHANED, do NOT reuse.** Built for Beach v3, which was ENDED 2026-08-02. Its third beat is a
+  pink card pouch and v4 ships a black PVC waist pack, so that footage shows a part that does not
+  ship. video_ids.json carries the `beach` entry as status ORPHANED.
+- beach4_branded.mp4 - `showcase beach_v4` (own-photo, strip-safe). 4 beats: bag, size-ladder card,
+  floating pouch, PVC waist pack. Bag stills come from `compose_beach_v4_images.py` (`_b4v_*.jpg`)
+  and NEVER from the raw supplier photo, because that photo is printed "6L" and this listing sells
+  6L/12L/24L off it, so `stamp_size()` covers the print with a badge naming the size the frame
+  stands in for. The size-ladder card is emitted with `sizes(footer=False)`: the video draws its own
+  branded lower third across the bottom of every frame and it lands exactly on the yellow footer
+  band, rendering the two on top of each other. Deliberately NO dedicated 24L beat even though 24L
+  is the fattest tier, because one video plays on all three variation pages and has to stay
+  size-neutral.
 - dive_nav_branded.mp4 - `hybrid dive_nav` (multiclip: compass own + slate/lanyard alt-seller)
 - care_branded.mp4 - `hybrid snorkel_care` (antifog + mouthpiece alt-seller clips + keeper still)
 - cruise_branded.mp4 - `hybrid cruise` (floating-pouch + magnetic-hooks alt-seller clips + 3 stills)
