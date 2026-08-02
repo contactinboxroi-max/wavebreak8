@@ -336,10 +336,47 @@ Per-listing verdicts now:
   into fulfillment.json with a real landed cost (removes the unfulfillable-sale risk that made it
   a liability), then a price test.
 - **Polarized Sunglasses 157162832377 - KEEP.** 226 impr / 24 views per 30d, second-best untracked.
-- **Peshtemal Beach Towel 156814109229 - END candidate.** 495 days mature, 106 impr, 2 views.
-- **Quick Dry Microfiber Towel 157166964484 - END candidate.** 380 days mature, 112 impr, 2 views.
-  These two are the only untracked listings where "mature and still nothing" actually holds.
-OWNER DECISION on the two towels, not yet made.
+  As of the 2026-08-02 live ad count it is the ONLY untracked listing still in campaign 92119803014
+  (adId 3616755726014 @ 12%).
+
+**The neck fan's unpromoted status reverted on its own, and nobody would have noticed.** Ad
+3392772440014 was deliberately removed 2026-07-29. On 2026-08-02, while counting ads for an
+unrelated check, the fan turned up promoted again at 12% under a NEW id **4312569263014**. New id =
+fresh enrolment, not an un-deleted old one. Investigated and eliminated: `promoted_apply.py` builds
+its target set from listings.json (the fan is untracked, so it is not a candidate) and hard-exits on
+an unresolvable positional since the near-miss fix; campaign `campaignCriterion` is `null`, so
+there is no rule auto-enrolling new or existing listings. Cause UNKNOWN. Most likely something
+Seller-Hub-side, an eBay promo suggestion accepted in the UI, which is outside this repo's reach.
+Removed again, campaign 18 -> 17.
+
+Two lessons. First, **a deliberate exception encoded only as a doc sentence is not enforced by
+anything.** The repo has no check that asserts "156815585795 must have no ad", so the revert was
+invisible for at least a day and was caught by luck. Second, this is the same shape as the video
+detach scare: state you set once and recorded in prose is not state you can assume still holds.
+Anything that matters gets re-read live. If it recurs, `coverage_audit.py` is the natural place to
+assert it, since it already queries promoted bid per untracked listing.
+- **Peshtemal Beach Towel 156814109229 - ENDED 2026-08-02.** 495 days mature, 106 impr, 2 views.
+- **Quick Dry Microfiber Towel 157166964484 - ENDED 2026-08-02.** 380 days mature, 112 impr, 2 views.
+  These two were the only untracked listings where "mature and still nothing" actually held.
+
+**RESOLVED 2026-08-02: owner ended both towels.** `end_untracked.py --items
+156814109229,157166964484 --commit`, reason NotAvailable, ended 07:23:31Z and 07:23:33Z. Store went
+**20 -> 18 active, 16 tracked, 2 untracked** (sunglasses + neck fan). Cost: **8 watchers**, the
+largest watcher loss of any end so far, which is the honest price of the decision and was accepted
+knowingly.
+
+The argument that decided it, and it is worth keeping because it cuts against the impressions rule
+established one paragraph above: **85 and 113 impressions per 30d BEAT most of the kit catalogue.**
+On the traffic-first logic that saved the neck fan, these should have been keeps. They were not,
+because impressions only argue for keeping a listing when a sale can be FULFILLED. Neither towel has
+a supplier map, both are 380 and 495 days mature at 2 views per 30d, and 0 sales over that whole
+life. So the rule is not "impressions beat sales", it is: **impressions veto an end only when the
+listing converts a sale into a shippable order.** Unsourceable traffic is not an asset, it is an
+INR waiting for a buyer. The neck fan survives that test only because the owner explicitly accepted
+the ~$6-8 substitute loss as its contingency.
+
+**Both ends AUTO-REMOVED their promoted ads** (campaign 20 -> 18 with no script run). Confirms the
+same behaviour seen on the ENDED Beach v3. Do NOT pair `unpromote.py` with an end.
 
 ## Traffic reality check v2 (2026-07-29, SUPERSEDES v1 below)
 Run `python analytics_report.py --all --days 30`. The `--all` flag is new and it matters: the

@@ -12,8 +12,11 @@ Persistent context for Claude. Read first every session.
 5. `python coverage_audit.py` = the OTHER direction: ACTIVE eBay listings MISSING from
    listings.json. verify.py iterates listings.json so it structurally cannot see them. Found 8
    untracked pre-rehab Path-1 singles 2026-07-29 (22 active vs 14 tracked), none sourceable, 7 of 8
-   with zero sales in 270d. **4 ENDED same day** via `end_untracked.py --commit` -> now
-   **18 active / 14 tracked / 4 untracked**. Remaining 4 carry 24 watchers.
+   with zero sales in 270d. **4 ENDED 2026-07-29** via `end_untracked.py --commit`, **2 more
+   (the towels 156814109229 + 157166964484) ENDED 2026-08-02** -> now
+   **18 active / 16 tracked / 2 untracked**, the 2 being sunglasses + neck fan, 16 watchers between
+   them. The towels went at 85 and 113 impressions per 30d, which BEAT most kits, but on 0 sales in
+   384 and 499 days with no supplier map that impression count is not worth the INR risk.
    NECK FAN 156815585795 RESOLVED 2026-07-29: supplier link is DEAD (the old AliExpress URL
    silently redirects to a DIFFERENT fan, so it looks alive), listing photos are scraped images of
    that exact unit, and confirmed substitutes run ~$18-19 landed against a $15.99 price. Owner
@@ -22,7 +25,20 @@ Persistent context for Claude. Read first every session.
    COST_PER_SALE costs nothing but exists to raise the odds of a sale that cannot be shipped.
    If it sells, `order_prep.py` KNOWN_UNSOURCEABLE prints the contingency: ship the closest
    substitute at a ~$6-8 loss rather than take a seller-cancel defect on an 85.7% account.
-   Sunglasses 157162832377 KEEP. Two towels (156814109229, 157166964484) still open END candidates.
+   **THE UNPROMOTED EXCEPTION IS NOT SELF-ENFORCING. It silently reverted once.** On 2026-08-02 the
+   neck fan was found promoted again at 12% under a NEW ad id **4312569263014** (the deliberate
+   removal on 2026-07-29 killed 3392772440014, a different id, so this was a fresh enrol, not a
+   resurrection). Ruled out: `promoted_apply.py` resolves targets from listings.json only and returns
+   early on an unmatched arg, and the campaign has `campaignCriterion: null` so there is no
+   auto-enroll rule. Cause never identified. Removed again via
+   `unpromote.py 156815585795 --commit` (campaign 18 -> 17). **So CHECK the neck fan's ad status
+   whenever you touch the campaign** rather than assuming a past removal still holds. A recurrence
+   means something outside this repo (a Seller Hub prompt, an eBay-side promo suggestion accepted in
+   the UI) is enrolling it, and the exception needs a real guard rather than a doc note.
+   Sunglasses 157162832377 KEEP. The towel END candidates are RESOLVED (both ended 2026-08-02),
+   so the untracked backlog is now empty of decisions: sunglasses KEEP, neck fan KEEP-UNPROMOTED.
+   **ENDING a listing auto-removed its ad both times** (campaign 20 -> 18 on the towels), so do NOT
+   run `unpromote.py` as part of an end.
    See docs/strategy.md "Untracked legacy listings". Run after any listing add/end.
 6. `python analytics_report.py --all --days 30` = traffic. **ALWAYS pass --all.** Without it the
    report scopes to listings.json and hides untracked listings, which on 2026-07-29 hid the
@@ -117,9 +133,15 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
 All **16** tracked kits promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba
-adId 4303306508014). Campaign total = **19 ads** as of 2026-08-01 (16 kits + 3 untracked legacy; the
-fishing kit 158144109700 was enrolled 2026-08-01 as adId 4312243283014, the ski kit 158137955003 on
-2026-07-31, the neck fan's ad was removed 2026-07-29, see the PROMOTE rule above).
+adId 4303306508014). Campaign total = **17 ads, live-counted 2026-08-02** (GET
+`/sell/marketing/v1/ad_campaign/92119803014/ad?limit=500`), all at 12.0%, = **all 16 kits + exactly
+one untracked legacy, sunglasses 157162832377 (adId 3616755726014)**. It got there by subtraction:
+the two towels ENDED 2026-08-02 and eBay auto-removed their ads, then
+`unpromote.py 156815585795 --commit` removed the neck fan's re-promoted ad 4312569263014.
+Newest kit ads: fishing 158144109700 = 4312243283014 (2026-08-01), beach v4 158144213253 =
+4312039647014 (2026-08-02), ski 158137955003 = 4309795401014 (2026-07-31).
+**Count the ads live before quoting a total here.** This line has drifted every time a listing
+ended, because ending removes an ad without any script in this repo running.
 beach-dry-set-v4 158144213253 is fully enrolled as of 2026-08-02: promoted (adId 4312039647014 @
 12%) and volume-priced (live-verified 16/16, promo RUNNING, ENDED v3 158106701694 pruned).
 **KEEP THE LESSON: a 200 from updateItemPromotion is NOT proof of enrolment.** The first attempt
