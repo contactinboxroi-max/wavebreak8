@@ -75,15 +75,36 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `promoted_apply.py "<name>" --commit` (bid from listings.json promotedPct, adds ad into existing
   COST_PER_SALE campaign 92119803014, auto-skips already-advertised). Owner runs --commit. Current =
   uniform 12% (per listings.json). Volume pricing (buy 2=5% / 3+=10%) LIVE via
-  volume_pricing_apply.py, promo 1616868090404@EBAY_US. Covered all 14 listings 2026-07-28
-  (was 7 - the script was create-only, so kits built after 2026-07-26 were never enrolled;
-  it now diffs coverage and PUTs the merged set). Re-run the dry-run after EVERY new listing.
+  volume_pricing_apply.py, promo 1616868090404@EBAY_US. Covered all **16** listings as of
+  2026-08-01 (fishing-tool-kit 158144109700 enrolled that day; ski-snowboard-travel-kit
+  158137955003 enrolled 2026-07-31; was 14 on 2026-07-28,
+  was 7 before that - the script was create-only, so kits built after 2026-07-26 were never
+  enrolled; it now diffs coverage and PUTs the merged set). Re-run the dry-run after EVERY new
+  listing. **NO hand-editing any more (changed 2026-08-02): the target set is now COMPUTED from
+  listings.json by `wanted_ids()`, so a kit is picked up the moment it lands in the registry.** The
+  old hardcoded LISTING_IDS was a standing trap (an un-appended kit was invisible and the script
+  falsely reported full coverage) and is kept only as a comment. Reconciliation is now ADD +
+  PRUNE-ENDED: an enrolled ItemID is dropped ONLY when eBay itself reports it no longer ACTIVE, so a
+  replaced listing stops lingering in the promo forever (the ENDED Beach v3 had). **The guard is NOT
+  the 6% offers-to-buyers floor** - that floor governs single-unit discounts and does not transfer
+  to volume pricing, where the $0.40 fee is per ORDER not per unit and a thinner percentage on 3
+  units can still be more dollars. A naive 6% test refused pro-dive on 2026-08-02 at "5.4%" when a
+  3-unit order there nets $9.30 vs $7.15 for a single sale. The guard is now: unit net must stay
+  above $0.50 at the deepest tier, AND a deepest-tier order must not net less than one single sale.
   **ONE deliberate exception: neck fan 156815585795 is LIVE but UNPROMOTED** (ad 3392772440014
   removed 2026-07-29 via `unpromote.py --commit`, campaign 18 -> 17 ads). Do NOT "fix" that by
   re-promoting it. It has no working supplier, so promoted placement under COST_PER_SALE costs
   nothing but exists purely to raise the odds of a sale that cannot be shipped. `unpromote.py`
   is the reverse of promoted_apply.py; both are reversible. See docs/strategy.md "Living with
   option B".
+  **ENDING a listing AUTO-REMOVES its ad. Do NOT run `unpromote.py` when replacing a listing.**
+  Confirmed 2026-08-02: v3's ad was already gone from the campaign before anything was run. Running
+  it anyway caused a NEAR-MISS: `unpromote.py "beach-dry-set-v3" --commit` silently IGNORED the
+  positional name and fell through to DEFAULT_ITEM, targeting the **NECK FAN 156815585795** instead.
+  It was a no-op only by luck (that ad had already been removed on 2026-07-29); with any other name
+  it would have deleted an ad nobody asked to touch. FIXED the same day: a positional is now
+  resolved against listings.json and an unresolvable argument is a hard exit, never a fallback to
+  the default. The default applies ONLY when no target argument is given at all.
 
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
@@ -95,11 +116,41 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `fulfillment.json`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All 14 tracked kits promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba adId
-4303306508014). Campaign total = **17 ads** as of 2026-07-29 (14 kits + 3 untracked legacy; the neck
-fan's ad was removed that day, see the PROMOTE rule above).
+All **16** tracked kits promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba
+adId 4303306508014). Campaign total = **19 ads** as of 2026-08-01 (16 kits + 3 untracked legacy; the
+fishing kit 158144109700 was enrolled 2026-08-01 as adId 4312243283014, the ski kit 158137955003 on
+2026-07-31, the neck fan's ad was removed 2026-07-29, see the PROMOTE rule above).
+beach-dry-set-v4 158144213253 is fully enrolled as of 2026-08-02: promoted (adId 4312039647014 @
+12%) and volume-priced (live-verified 16/16, promo RUNNING, ENDED v3 158106701694 pruned).
+**KEEP THE LESSON: a 200 from updateItemPromotion is NOT proof of enrolment.** The first attempt
+that day PUT 17 ids, returned 200, and eBay stored 16, silently discarding the newly published v4.
+The retry succeeded once the ENDED v3 was pruned from the same body, so the cause was that stale id
+or publish-time indexing lag (v4 was minutes old); it was NOT the listing being inactive and NOT a
+competing promotion, both checked and eliminated. volume_pricing_apply.py now diffs SENT against
+STORED and prints "eBay SILENTLY DROPPED" when they differ. Always read that verify line.
+**VIDEO STATE, live-audited 2026-08-02 by `python video_audit.py`: 14 of 16 carry video.** Run that
+script, never trust prose or video_ids.json alone. fishing-tool-kit 158144109700 was ATTACHED by the
+owner 2026-08-02 (videoId c12ba84f19f0acf3cd528b15ffff4729, GetItem-confirmed). The two without:
+beach-dry-set-v4 158144213253 and ski-snowboard-travel-kit 158137955003, nothing built for either,
+both deliberate.
+**GetItem CAN LIE ONCE. Never call a detach off a single read.** On 2026-08-02 two GetItem calls
+returned NO VideoDetails for adventure-drybag-kit 158121294734; later calls returned videoId
+a7d9860219f0ab8e2f606bd3ffff787e, stable across 4 more. The asset read `status=LIVE, moderation=null`
+throughout, and the owner had NOT re-attached anything that day (the attach dates from the original
+listing), so nothing changed on eBay's side between the reads. The video was on the listing the whole
+time and GetItem simply omitted it. That false reading produced a confident write-up here claiming a
+new failure mode and blaming a listing revise. There was no detach and there is no new failure mode.
+video_audit.py now RE-QUERIES any listing that reports no video (RECHECK_WAIT, default 4s) and
+reports a miss only if it survives the re-query; a read that flips is printed as a FLAKY READ rather
+than silently smoothed over. Do not reintroduce a detach narrative without a miss that survives.
+**LESSON THAT STANDS REGARDLESS: video_ids.json said `attached: true, status: LIVE` while GetItem
+reported no video, and the media API agreed with the registry, because BOTH describe the ASSET, not
+the listing.** Only Trading GetItem `VideoDetails/VideoID` speaks to the LISTING. video_audit.py
+joins on itemId, never on key (video_ids keys are short, listings.json keys are long; a key join
+reports "none staged" for every listing and would bury a real detach). Re-audit after any revise.
 surf_changing_mat (158128630249, LIVE 2026-07-28) promoted 12% + video attached 2026-07-28.
-VIDEO (live audit 2026-07-28): all 14 carry video LIVE; surf_changing_mat = own-photo showcase
+VIDEO (live audit 2026-07-28, superseded by the 2026-08-02 audit above): all 14 carried video LIVE
+then; surf_changing_mat = own-photo showcase
 (strip-safe), videoId a9de2d2919f0ab410293f820ffff8725, GetItem-confirmed live. The earlier hybrids dive_light,
 kayak_deck_bag, scuba_gear_bag reused a scraped supplier motion clip -> eBay moderation stripped them
 ~24h after 2026-07-27 attach; REBUILT 2026-07-28 as strip-safe own-photo SHOWCASE
@@ -129,10 +180,30 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
   209542452011 / Black+Red 209542468011 / Yellow+Yellow 209542517011 / White+Blue 209542537011.
   Reorder: adult 3256804453967780 "<Color> Set Mount" + kids 3256807148383180 (L/R/YY/G), ONE Choice
   cart. v1 158092018890 ENDED 2026-07-17.
-- **Beach Dry Set v3** 158106701694 - cat 87089. single-SKU 3-LAYER. SKU `KIT-beach3-set`, offer
-  212826159011. Reorder: bag 3256805854917781 (Blue 12L=L) + pouch 3256811467458989 (Black) + card
-  pouch 3256811824788746 (Pink). Replaced v1 158098978138. Promoted 12%. v4 idea: size x color
-  multi-var. Bag photo prints "6L"; `stamp_size()` overlays "12L".
+- **Beach Dry Set v4** 158144213253 - cat 87089. **MULTI-VARIATION, SIZE ONLY.** group
+  `beach-dry-set-v4-grp`, 3 SKUs `KIT-beach4-6l/12l/24l`, axis Capacity 6L/12L/24L, offers
+  221997134011 / 221997141011 / 221997163011. LIVE 2026-08-02, replaced v3 158106701694 (offer
+  212826159011 withdrawn same run; v3 had replaced v1 158098978138). Guarantee "Stay-Dry". Reorder:
+  bag 3256805854917781 (Blue=L, ordered size) + pouch **3256806677515929** (Black) + PVC waist pack
+  **3256808830355571** (Black).
+  **TWO reasons v4 exists.** (1) v3 was the worst-performing kit of its age cohort (7 impressions /
+  0 views at 10 days). That is an invisibility problem, not a conversion problem, and size is the
+  axis buyers actually type ("20L dry bag"); colour is not, so colour was deliberately left for v5
+  rather than shipping 15 SKUs on a rehab account. (2) **The v3 BOM BROKE between 2026-07-22 and
+  2026-08-02**: its floating pouch 3256811467458989 went DEAD under US ship-to, and its cash/card
+  pouch 3256811824788746 lost Pink (the photographed variant) and went $3.32 -> $7.12. Same failure
+  mode as the neck fan: the page still loads, so nothing flagged it. Both replacements are CHEAPER
+  than the parts they replace, so v4's 12L tier out-margins v3 (28.4% vs 26.9%) at a dollar LOWER
+  price. **LANDED IS NOT MONOTONIC: 24L lands CHEAPER than 12L** ($10.88 vs $12.05) because only the
+  24L cart ($10.05) clears the $10 US free-ship threshold. 6L ($8.40) and 12L ($9.29) take ~$1.99
+  flat ship. **24L is the fattest tier in the store at 36.9% and the one to push.** If the bag price
+  ever drops below ~$5.08 the 24L cart falls back under $10 and the whole ladder needs recomputing.
+  Cat 87089 variations confirmed 2026-08-02 by `_probe_87089_vars.py` (GetItem tally of 30 live
+  comps: 28 in-cat, 21 carrying `<Variations>`) because GetCategoryFeatures is Akamai-blocked here.
+  Gallery is a NEW 6-image EPS set, NOT reused from v3: layer 3 physically changed from a pink card
+  pouch to a black PVC waist pack, so every v3 frame showing that pouch was a "not as described"
+  liability. Bag photo prints "6L"; `stamp_size()` overlays the size each appearance stands in for.
+  NO VIDEO. v5 idea: add Colour as a second axis (bag ships R/Y/L/O/G).
 - **Dive Navigation Kit** 158112804122 - cat 1300. single-SKU 3-piece. SKU `KIT-dive-nav-kit`, offer
   214653726011. THINNEST margin (16.8% @12%). Reorder: compass 3256807881346615 (Wristband Compass)
   + slate 3256805913911437 ('1 Page' w/ pencil) + lanyard 1005010426720784. Reprice/repackage
@@ -236,6 +307,57 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
   tiny 3rd Choice item). Video surf_changing_mat_branded.mp4 = own-photo SHOWCASE (strip-safe, no
   supplier motion clip). ATTACH via Seller Hub. PENDING owner: Promoted General @ 12% + volume
   pricing + video attach. v2 idea: mat color x size multi-var once proven.
+- **Ski & Snowboard Travel Kit** 158137955003 - cat **21229** (Snow Sports > Skiing, Snowboarding &
+  Snowshoeing > Accessories > Bags & Backpacks). single-SKU 2-piece SKI/SNOWBOARD TRANSPORT bundle,
+  LIVE 2026-07-31 (offer 220093532011). SKU `KIT-ski-travel`. Guarantee "Snow-Ready". **FIRST listing
+  this account has ever placed in Snow Sports and it published clean = NOT gated.** Leaf resolved by
+  Trading GetItem against 25 live comps, 25/25 returned 21229; every documented lookup route is dead
+  here (GetSuggestedCategories + GetCategories are Akamai-blocked, Browse + Taxonomy 403), so
+  GetItem-tallying comps is THE method on this account. VariationsEnabled=true, so the v2 multi-var
+  idea is viable. Persona = skier/snowboarder who already owns the gear and needs to move it
+  car-to-mountain. **MOAT IS HONESTY:** the bag is an UNPADDED polyester sleeve and we say so on the
+  hero image, in the value panel and in bullet 1 of the description, because 7 of 79 supplier reviews
+  flag "thin material" and the lane is full of listings implying airline-grade protection on this
+  exact bag. **Do NOT soften that copy. Do NOT add the word "padded" anywhere.** On an 85.7% account
+  one overclaim-driven return plus a negative costs more than the sales the overclaim wins. Net
+  $10.75 / 26.9% @12% (mature 4% = 34.9%). Aspects Color=Black, Material=Polyester,
+  **Sport/Activity=Skiing (ONE value only - cat 21229 caps it at 1 and a 2-value list 25002s on
+  publish; snowboard reach rides in the title and in Type)**. Reorder = TWO separate Choice carts
+  (different sellers, but the bag clears $10 US free-ship ALONE so freight risk is the lowest of any
+  kit): bag 3256810086129447 (Black, OutdoorExplore 97.1%, $15.07 free-ship, supplier brand "MARJAQE"
+  stays out of our copy) + straps 3256810386577265 (Black, Stone Fully Managed, $2.27, only 20 units
+  at lock - reconfirm). Landed ~$18.64; worst case no-pool ~$20.78 = 21.5%, still above floor. NO
+  VIDEO, deliberate. **SEASONAL: listed into a lane whose data window is Nov-Feb. Near-zero traffic
+  until ~October is EXPECTED, not failure. Do NOT reprice, re-title or end it on the Aug-4 read or
+  any read before ~November. Parked on purpose.** v2 idea: bag length (155/182cm) x color multi-var.
+- **4 Piece Angler Fishing Tool Kit** 158144109700 - cat **179997** (Fishing > Fishing Equipment >
+  Pliers & Hook Removers). single-SKU 4-piece ANGLER HAND-TOOL bundle, LIVE 2026-08-01 (offer
+  221971246011). SKU `KIT-fishing-tool-kit`. Guarantee "Tackle-Ready". **FIRST FISHING listing this
+  account has ever placed and it published clean on the FIRST commit = NOT gated, AND no 25002, so
+  cat 179997 needs no required specifics past the ones we sent.** Leaf GetItem-confirmed on 3 live
+  comps; VariationsEnabled=true so the v2 multi-var idea is viable. Persona = shore/bank/pier/kayak
+  angler who owns rods and tackle and is missing the hand-tool layer. Cross-links Kayak Deck Bag
+  158124606956 (kayak anglers) without cannibalizing it. **THE PIECE COUNT IS 4 AND MUST NEVER GROW.**
+  Corrected down from a claimed 6 because the supplier title for the pliers reads "with Sheath &
+  Lanyard" and the gallery shows neither (the wire across the handles is the return spring). The lane
+  pads counts (top comp is a "7-Piece" whose extras are a lanyard and sheaths) so the MOAT IS
+  HONESTY: hero says "4 real tools. No padded piece count.", description says no sheath and no
+  lanyard ship. `fishing_tool_kit_apply.py` carries a **`guard_copy()` that hard-fails the build** if
+  sheath / lanyard / rustproof / saltwater proof / any 5-6-7-piece claim appears, or if the "4 real
+  tools" line goes missing. Do NOT weaken that guard. Material claim is "stainless, corrosion
+  resistant", NEVER rustproof. Net $6.63 / 26.5% @12% (mature 4% = 34.5%); no-pool downside 22.0% is
+  the agreed FLOOR, do NOT reprice below $24.99. Aspects Color=**Multicolor** (not Black: the
+  scissors PDP has no colour axis so the handle ships blue/black/red/orange at seller choice),
+  Material=Stainless Steel, Type=Fishing Pliers. **GALLERY IS 100% OWN-COMPOSED (6 EPS PNGs, ZERO raw
+  supplier mirrors)**, a deliberate break from every prior kit forced by the image-integrity audit:
+  3 of 4 components had an unusable gallery frame (branded wrong-variant gripper w/ "Fish Grip" logo
+  + 15KG scale, PROBEROS-watermarked scissors hero, 4PCS zinger pack shot). Reorder = ONE pooled
+  Choice cart, all four Choice, FOUR different sellers: pliers 3256809319525846 (black, $4.10) +
+  gripper 3256806718406668 (**variant E**, trigger style, no scale, $3.20) + scissors 3256805826801205
+  (single SKU, $1.60) + zinger 3256807377911459 (**1pc**, NOT a multi-pack, $1.88). Subtotal $10.78
+  clears the $10 US free-ship threshold by only **$0.78** across four sellers, so RECONFIRM pooling
+  at first cart. Landed ~$11.59. Video fishing_tool_branded.mp4 = own-photo SHOWCASE (strip-safe).
+  PENDING owner: Promoted @ 12% + volume pricing + video attach. v2 idea: pliers colour multi-var.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress
@@ -246,6 +368,26 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
   test); IL context reads $12 (irrelevant - real dropship ships to US buyer). Under -> ~$1.99 flat
   ship. Ship-to = eBay BUYER address (true dropship). **STOP at cart, owner pays.** AliExpress prices
   HIGHER under US ship-to than ILS/3.7 estimate - always confirm US context (top-nav flag = US).
+- **SUPPLIER LINK ROT is a recurring failure class, and it always fails SILENTLY** (neck fan, then
+  Beach v3's BOM). The page still loads, so nothing flags it. `python supplier_audit.py` = the
+  OFFLINE half (identity, duplicate ids, cost drift, shared-part blast radius). It deliberately does
+  NOT check liveness: a plain fetch against an AliExpress PDP returns an SPA shell that looks
+  identical for a healthy item, a dead item and a redirect, so a fetch-based checker passes exactly
+  the failures that matter. **Liveness needs a RENDERED page** (Chrome MCP: navigate to
+  `aliexpress.us/item/<id>.html?shipTo=US`, then compare the FINAL `location.href` id against the
+  requested one and confirm the variant you actually buy still exists).
+- **AliExpress serves one listing under two ids: `us_id = global_id + 2**51`.** A `1005...` link
+  redirecting to a `3256...` page therefore looks like the neck-fan failure and is NOT one.
+  CANONICALISE BEFORE PANICKING (`supplier_audit.canon()`). Verified 2026-08-02 on all 7 legacy
+  1005 links; every one hit the predicted id with the same product.
+- **FULL RENDERED AUDIT 2026-08-02: all 37 links checked, 36 distinct products, ZERO dead, ZERO
+  sold out, zero wrong-product redirects.** Pro-dive base 3256804453967780 CHANGED TITLE (now reads
+  "Low Volume Diving Mask...") which looks alarming but is fine: identity holds and all 8 Mask
+  Mount / Set Mount colour variants are still there. **Biggest concentration risk = floating pouch
+  3256806677515929, now in SIX kits**; it was recorded under both id forms and is now normalised to
+  the canonical id. Low stock at audit, reconfirm at cart: RFID passport wallet ("Only 1 left"),
+  snorkel mouthpiece 3256809620554550 ("Only 3 left"). Several parts read CHEAPER than the recorded
+  landed (kids set, keeper, mouthpiece), so margins are conservative, not at risk.
 
 ### Order flow - trigger "get x's order ready to ship" (x = buyer username or name)
 1. `python order_prep.py x` -> resolves buyer's UNSHIPPED eBay order to a prep plan (itemId ->
@@ -259,7 +401,9 @@ only. See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Ki
 Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into AliExpress as
 "liron", USD. AliExpress ship-to defaults to IL - force US via `www.aliexpress.us/item/<id>.html?
 shipTo=US` and verify US context. Core scripts: `verify.py` (drift), `order_prep.py` (fulfillment),
-`dashboard.py` (localhost:8000), `promoted_apply.py` / `unpromote.py` (add / remove ONE listing's ad
+`video_audit.py` (GetItem per tracked listing, the ONLY proof a listing carries a video; caught the
+adventure-drybag detach 2026-08-02), `dashboard.py` (localhost:8000),
+`promoted_apply.py` / `unpromote.py` (add / remove ONE listing's ad
 in campaign 92119803014, both dry-run by default, owner runs --commit). Growth detectors (run locally, read-only themselves):
 `feedback_prep.py` (orders ripe for a feedback request), `watchers_prep.py` (listings ripe for
 Send-Offer-to-watchers). Since 2026-07-28 Claude MAY drive the send for

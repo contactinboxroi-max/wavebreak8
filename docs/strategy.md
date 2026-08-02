@@ -25,6 +25,251 @@ what parked/done work exists.
   (4) Q4 gift-boxed dive sets; (5) Travel organizers (biggest TAM). China-dropship first ($0), let
   data pick the Path-3 winner.
 
+## Freight traps are PER-SELLER, not per-category (2026-07-30, REUSABLE)
+The kayak-anchor lesson got over-generalized into "long or bulky item = freight trap, kill the
+lane." **That is wrong as a category rule and it nearly killed a lane that shipped fine.**
+
+Ski and snowboard bags **ship folded flat**. The sourced 182cm bag goes as a 30 x 24 x 6 cm parcel
+at 0.325 kg; a 420D comparable ships at 10 x 10 x 5 cm / 0.255 kg. Both free-ship eligible.
+
+Proof in both directions, same search, same day, same US ship-to context:
+
+| Item | Price | Shipping | Landed | Verdict |
+|---|---|---|---|---|
+| 3256812529695636 | $11.13 | **$17.27** | $28.40 | KILLED |
+| 3256810086129447 | $15.07 | **FREE** | $15.07 | SHIPPED, now live |
+
+The second bag is physically LARGER and lands at half the cost. What differs is the seller's
+freight arrangement, not the product's bulk.
+
+**Rule: read the actual shipping line on the PDP before killing a lane on assumed bulk.** Judge
+freight per listing, never per category. A one-line check on two or three PDPs is cheap; discarding
+a whole viable lane on an assumption is not. This finding is what let the ski bag kit exist at all
+(live 2026-07-31, ItemID 158137955003, 26.9% net).
+
+## Terapeak scouting: the `dayRange` trap (2026-07-31, REUSABLE)
+Seller Hub Product Research **silently ignores `dayRange=365`** in the URL and serves the last ~30
+days instead. Nothing errors, nothing warns, and the numbers look perfectly plausible. Caught
+2026-07-31 while scouting winter lanes: the rendered date axis read "Jul 3 - Jul 31", so a WINTER
+product was about to be judged on JULY demand (top comp: 3 units sold). Kill or ship decisions were
+one glance away from being made on the wrong season entirely.
+
+**Always use an explicit custom window and always read the rendered date axis back before trusting
+any number on the page.**
+
+```
+https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=<terms>
+  &dayRange=CUSTOM&startDate=<epoch_ms>&endDate=<epoch_ms>
+  &categoryId=0&offset=0&limit=50&sorting=-itemssold&tabName=SOLD
+```
+
+Winter window used for the Q4 counter-seasonal scouts (last real snow season):
+`startDate=1761955200000&endDate=1772236800000` -> renders "Nov 1, 2025 - Feb 28, 2026".
+
+Two more scrape notes, same page:
+- The page hydrates late. A scrape run too early returns metric LABELS with no values. Re-scrape.
+- Metric label is **"Avg sold price"**, not "Average sold price". A regex on the long form matches
+  nothing and quietly falls through to whatever the fallback is, which is worse than an error.
+
+Counter-seasonal reads only mean something inside the season. A summer read on a winter product is
+not a weak signal, it is a wrong one.
+
+## Paired-search lane sizing: bare hero vs "<hero> kit" (REUSABLE)
+Every lane gets TWO Terapeak searches in the same window, not one: the bare hero term (`dry bag`,
+`fishing pliers`, `ski bag`) and the bundle form (`<hero> kit`, `<hero> set`). They answer different
+questions and only the pair is decisive.
+
+- **Bare hero** sizes total demand and tells you the price ceiling buyers already accept.
+- **Bundle form** tells you whether anyone is buying the BUNDLE framing at all, which is the only
+  thing this store sells. A fat bare-hero lane with a dead bundle lane is a lane where we would be
+  the only bundler, which reads as opportunity and is usually just proof that buyers in that lane
+  want one cheap item.
+
+The paired read also exposes the bundle premium directly: bundle avg sold minus bare avg sold is
+what the packaging is worth in that lane, and it is the number the margin model has to clear. If
+the premium does not cover the extra components' landed cost, the lane is dead no matter how big
+the bare-hero number looks.
+
+Run both inside the same custom window (see the `dayRange` trap above), and for counter-seasonal
+lanes inside the same SEASON window. Per-lane numbers for the lanes actually shipped are in git
+history on each kit's commit.
+
+## AliExpress scrape traps (REUSABLE, every one of these cost real time)
+- **Ship-to defaults to IL.** Force `www.aliexpress.us/item/<id>.html?shipTo=US` and then VERIFY the
+  US context on the rendered page (top-nav flag). Prices read HIGHER under US than an ILS/3.7
+  estimate, so an unverified read produces margins that do not exist.
+- **A fetch is not a page.** `fetch()` from a logged-in tab returns HTTP 200 and a ~76KB SPA shell
+  for a healthy item, a dead item and a redirect alike. Liveness needs a RENDERED page. See the
+  link-rot section below.
+- **"Almost sold out" contains "sold out".** A naive sold-out regex matched a promo badge on a
+  fully-stocked item. Compute the `almost` case FIRST and require its absence. Any substring test on
+  marketing copy needs the same treatment.
+- **Synthetic JS clicks do not switch variant chips.** The PDP is React and ignores a dispatched
+  click, so the price/stock you read after a scripted variant switch is the PREVIOUS variant's. To
+  confirm a variant exists without clicking, enumerate the variant image `alt` text.
+- **Video URLs are in the page source.** The PDP `runParams` carries the supplier video URL with no
+  gallery click needed. (Whether to USE supplier footage is a separate question; motion clips get
+  moderation-stripped, see docs/video.md.)
+- **One listing, two ids.** `us_id = global_id + 2**51`. Covered below, but it belongs on this list
+  because it looks exactly like a scrape failure and is not one.
+
+## Category lookup: GetItem-tallying is THE method on this account (REUSABLE)
+Every documented route to a leaf category id is dead here:
+
+| Route | State |
+|---|---|
+| Taxonomy API | 403, no `commerce.taxonomy` scope |
+| Browse API | 403 |
+| Trading `GetSuggestedCategories` | edge-blocked, "Service Unavailable - Zero size object" |
+| Trading `GetCategories` | edge-blocked, same |
+| Trading `GetCategoryFeatures` | edge-blocked (confirmed 2026-08-02 on the 87089 probe) |
+| Trading `GetItem` | **WORKS** |
+
+So the method is: find live competitor listings in the lane, run `GetItem` on each, and tally the
+`PrimaryCategory`. The modal id is the leaf. Sample sizes actually used: ski bags 25 comps, 25/25
+returned **21229**, and the listing published clean. Fishing tools 3 comps -> **179997**, published
+clean on the first commit with no 25002. Beach v4 needed a different question, does the leaf support
+variations, answered the same way: 30 live comps, 28 in-category, **21 of those carrying
+`<Variations>`** (`_probe_87089_vars.py`).
+
+Two things this buys beyond the id itself: a category that 25 live sellers use is a category this
+account is not gated out of, and the presence of `<Variations>` on real listings is better evidence
+than a feature flag we cannot read anyway.
+
+## A supplier TITLE is not evidence of what ships (REUSABLE, HARD RULE)
+The fishing kit was scoped as a 6-piece because the pliers listing reads "with Sheath & Lanyard".
+Opening the gallery, neither ships. The wire across the handles that looked like a lanyard is the
+return spring. The kit was corrected DOWN to 4 pieces before publish.
+
+**Rule: every advertised piece must be visible in a supplier gallery photo you actually opened and
+looked at.** Titles are SEO surface and are padded routinely; the lane's top comp is a "7-Piece"
+whose extras are a lanyard and sheaths.
+
+This is not a copy-quality issue, it is a defect-risk issue. On an 85.7% account one "not as
+described" return plus the negative that comes with it costs more than the sales the overclaim wins.
+`fishing_tool_kit_apply.py` enforces it in code: `guard_copy()` HARD-FAILS the build if sheath,
+lanyard, rustproof, saltwater-proof or any 5/6/7-piece claim appears, or if the honest "4 real
+tools. No padded piece count." line goes missing. Do not weaken that guard.
+
+## Image-integrity audit: check every frame against the variant that SHIPS (REUSABLE)
+Standard practice had been to reuse supplier gallery images. The fishing kit broke that: **3 of its
+4 components had at least one unusable frame.**
+
+| Component | Defect | Why it is disqualifying |
+|---|---|---|
+| Gripper | Wrong variant, branded "Fish Grip", 15KG scale visible | We ship variant E, trigger style, NO scale |
+| Scissors | PROBEROS watermark on the hero | Third-party brand on our listing |
+| Zinger | 4PCS pack shot | We ship 1pc |
+
+Every one of those is a "not as described" claim waiting to happen, and the watermark is a VeRO
+exposure on top. Result: the fishing gallery is **100% own-composed, 6 EPS PNGs, zero raw supplier
+mirrors**.
+
+Checklist before any gallery frame is reused:
+1. Is the exact variant we buy the one in the photo? Colour, style, and any bundled extra.
+2. Does the frame show a COUNT that matches what ships?
+3. Any third-party brand, logo or watermark visible?
+4. Any spec printed in the image (capacity, weight rating, lumens) that our copy does not claim?
+
+Beach v4 is the same rule applied to a rebuild: layer 3 changed from a pink card pouch to a black
+PVC waist pack, so every v3 frame showing that pouch was a liability and the gallery was rebuilt new
+rather than inherited.
+
+## Invisibility is not a conversion problem (REUSABLE diagnostic)
+Beach Dry Set v3 had **7 impressions and 0 views at 10 days old**, the worst of its age cohort. The
+reflex is to reprice or rewrite the copy. Both are conversion levers and neither does anything to a
+listing nobody is shown.
+
+**Separate the two before spending any effort:**
+- Impressions near zero -> DISTRIBUTION problem. Copy, price and photos are irrelevant. The lever is
+  the axis buyers actually search on, the category, or the title terms.
+- Impressions healthy, views near zero -> the thumbnail or title is failing.
+- Views healthy, no sales -> now, and only now, it is conversion.
+
+v4's fix was distribution: size became the variation axis because buyers type "20L dry bag" and
+nobody types a colour for a dry bag. Colour was deliberately deferred to v5 rather than ship 15 SKUs
+on a rehab account. See also "Traffic reality check v1" below, which made exactly this mistake at
+store scale and is kept for the lesson.
+
+## Lane kill taxonomy (REUSABLE)
+Roughly 15 lanes were scouted to ship 3 listings. Killing fast is the point, but the kill REASON
+matters because two of these are recoverable and the rest are not. Ranked by how often it fired:
+
+1. **Freight trap.** Landed cost dominated by shipping, usually a long or bulky item. Killed the
+   kayak-anchor lane outright. **RECOVERABLE:** freight is PER-SELLER, not per-category, and this
+   reason was over-applied until the ski bag proved it (see the top of this file). Read the actual
+   shipping line before killing.
+2. **Margin floor.** Comp price will not carry the BOM. Killed the cold-water swim lane, which then
+   pivoted to the bag lane and shipped as the Surf Changing Mat Kit.
+3. **BOM integrity.** The pieces cannot be honestly described, or the gallery does not show what
+   ships (see the supplier-title and image-integrity rules above). **RECOVERABLE** by re-scoping the
+   kit down, which is what turned a claimed 6-piece fishing kit into an honest 4-piece.
+4. **Cannibalisation.** The lane overlaps a live listing's job. Every bag kit was checked against
+   the others on the JOB it does, not the object it is: sealed roll-top vs on-deck mesh vs wet-gear
+   duffle vs the changing moment. Adjacent is fine, same job is not.
+5. **Wrong-season read.** Judged on a window outside the lane's season. Not a real kill, an artifact
+   (see the `dayRange` trap).
+
+A lane that dies on 1 or 3 is worth re-opening later with better sourcing. A lane that dies on 2 or 4
+is dead. A lane that "dies" on 5 was never evaluated.
+
+## When the tooling lies: three cases, three different fixes (REUSABLE)
+Every one of these returned a confident, plausible, WRONG answer. None of them errored.
+
+**1. A 200 is not proof of a write.** `updateItemPromotion` accepted a PUT of 17 listing ids,
+returned 200, and stored 16, silently discarding the newly published Beach v4. The cause was either
+the ENDED v3 sitting in the same body or publish-time indexing lag on a minutes-old listing; the
+retry with v3 pruned succeeded, so it was one of those two. It was NOT the listing being inactive and
+NOT a competing promotion, both checked and eliminated first.
+**Fix: diff SENT against STORED.** `volume_pricing_apply.py` now re-reads the promotion after the PUT
+and prints "eBay SILENTLY DROPPED" when they differ. Always read that line.
+
+**2. A guard can be confidently, arithmetically wrong.** The volume-pricing script refused pro-dive
+at "5.4% margin" using the 6% offers-to-buyers floor. **That floor does not transfer to volume
+pricing** and the formula behind it was wrong: the $0.40 final-value fee is charged **per ORDER, not
+per unit**, and a volume discount only fires at qty 2+. So a thinner headline percentage on 3 units
+can be more absolute dollars than a fatter one on 1:
+
+| Pro Dive tier | qty 1 net | qty 3 net at 10% off |
+|---|---|---|
+| Complete | $7.15 | **$9.30** |
+| Mask | $5.58 | **$8.20** |
+
+Refusing that enrolment would have cost money. **Fix: the guard is now unit net above $0.50 at the
+deepest tier AND a deepest-tier order must not net less than a single sale.** A percentage test
+cannot express either condition.
+
+**3. A read API can omit a field it returned seconds earlier.** Trading `GetItem` returned no
+`VideoDetails` for adventure-drybag-kit 158121294734 on two consecutive calls, then returned the
+video and held it stable across six more. Nothing was re-attached in between; the asset read
+`status=LIVE, moderation=null` throughout. **There was no detach.** That single flaky read produced a
+confident write-up in CLAUDE.md claiming a new failure mode and blaming a listing revise, all of it
+false.
+**Fix: `video_audit.py` re-queries any listing reporting no video and only reports a miss that
+survives**, printing a FLAKY READ line when a read flips rather than smoothing it over silently.
+
+The shared lesson: **the failure mode of an integration is rarely an exception, it is a plausible
+wrong answer.** Every one of these was caught by checking the result against a second, independent
+source. Prefer that over trusting a status code, a percentage, or a single read.
+
+## Near-miss: a positional argument that silently fell through to a default (2026-08-02)
+`unpromote.py "beach-dry-set-v3" --commit` IGNORED the name it was handed and fell through to
+`DEFAULT_ITEM`, targeting the **neck fan 156815585795** instead. It was a no-op purely by luck, that
+ad had already been removed on 2026-07-29. With any other name it would have deleted an ad nobody
+asked to touch, on the one listing in the store that is unpromoted on purpose.
+
+Two failures stacked:
+- **The script should never have run.** Ending a listing AUTO-REMOVES its ad. v3's ad was already
+  gone from the campaign before anything was run. There is no un-promote step when replacing a
+  listing.
+- **An unresolvable argument fell back instead of failing.** A default target is fine when NO target
+  is given. Silently substituting it for one that was given and not understood is how a
+  reversible-by-design tool aims itself at the wrong listing.
+
+Fixed the same day: a positional is resolved against listings.json and an unresolvable argument is a
+HARD EXIT. `video_attach.py` was written to the same rule from the start. **Any script here that
+takes a target and has a default needs this check.**
+
 ## Account trust / store (surfaced 2026-07-24)
 - Feedback 23 score, **85.7% positive** (12mo: 17 pos / 0 neu / 2 neg). Both negs seller-fault, NOT
   removable: (1) INR steve095 #157159947957, ages out ~2027-04; (2) seller-cancel idopalmon legacy
@@ -224,7 +469,69 @@ Removing an ad is not removing a listing. Re-enroll any time with
 this, that is the promoted share going away, not the account degrading. Do not re-run
 the suppression theory on it.
 
-### Supplier link rot: is it a class risk? UNKNOWN, and it cannot be checked automatically
+### Supplier link rot: ANSWERED 2026-08-02, it IS a class risk and it always fails silently
+
+**Superseded the "UNKNOWN" verdict below.** Full rendered audit done 2026-08-02: **all 37 links,
+36 distinct products after canonicalising, ZERO dead, ZERO sold out, zero wrong-product redirects.**
+
+But the class risk is confirmed by two independent instances, and both failed SILENTLY because the
+page still loads:
+1. **Neck fan** (2026-07-29): URL now redirects to a DIFFERENT fan. Listing photos are of a unit
+   nobody can buy.
+2. **Beach v3's BOM** (between 2026-07-22 and 2026-08-02): floating pouch 3256811467458989 went DEAD
+   under US ship-to, and the cash/card pouch 3256811824788746 lost Pink, the photographed variant,
+   and went $3.32 -> $7.12. Nothing flagged either. This is one of the two reasons v4 exists.
+
+**A sale we cannot source is the worst outcome available to an 85.7% account**, so this gets checked
+on a schedule, not on a hunch.
+
+#### The 2**51 alias rule, learn this before panicking about a redirect
+AliExpress serves one listing under two ids: the global `.com` id starting `1005...` and the US
+`.us` id starting `3256...`. The relation is EXACT:
+
+```
+us_id = global_id + 2**51        # 2251799813685248
+```
+
+Verified 2026-08-02 against all 7 legacy `1005...` links in the registry; every one redirected to the
+predicted `3256...` id with the same title and the same product. **So a `1005` link landing on a
+`3256` page looks exactly like the neck-fan failure and is not one.** Canonicalise first
+(`supplier_audit.canon()`), then decide. The earlier note below that "the ID changes on redirect and
+does NOT equal the naive offset arithmetic" was right that `3256800000000000` is not the offset, and
+wrong to conclude no arithmetic works.
+
+#### Two halves, and only one of them can be automated
+`supplier_audit.py` is the OFFLINE half and is deterministic: identity, duplicate ids, same product
+twice in one cart, cost drift, shared-part blast radius. It **deliberately does not check liveness**,
+because a fetch-based checker returns PASS on exactly the failures that matter (see the SPA shell
+trap above and the two failed methods below).
+
+Cost drift is keyed on `(canonical_id, variant note)`, not on the product alone. The first version
+flagged the pro-dive base at $23.81/$30.39 and the Beach bag at $3.48/$4.37/$5.13 as drift; those are
+different SIZES and TIERS bought deliberately. **A checker that flags expected variation trains you
+to ignore it**, which is worse than not having one. Same product AND same variant at two prices is
+the real signal.
+
+Liveness is the RENDERED half and stays manual: navigate to `aliexpress.us/item/<id>.html?shipTo=US`,
+compare the FINAL `location.href` id (canonicalised) against the requested one, and confirm the
+variant you actually buy still exists.
+
+#### What the audit found beyond "nothing is dead"
+- **Concentration risk, the real finding.** The floating pouch `3256806677515929` is in **SIX kits**
+  and was recorded under BOTH id forms at three different costs, so its blast radius was invisible in
+  the registry. Normalised to the canonical id. Next-largest shared parts: anti-fog spray
+  `3256808266481523` in 3 kits, kids set and pro-dive base in 2 each.
+- **A title change is not an identity change.** Pro-dive base `3256804453967780` now reads "Low
+  Volume Diving Mask...", which looks alarming. Identity holds and all 8 Mask Mount / Set Mount
+  colour variants are still there.
+- **Price moves were favourable.** Kids set, keeper and mouthpiece all read CHEAPER than the recorded
+  landed, so margins are conservative rather than at risk.
+- **Low stock to reconfirm at cart:** RFID passport wallet "Only 1 left", snorkel mouthpiece
+  `3256809620554550` "Only 3 left".
+
+---
+
+### (superseded) Supplier link rot: is it a class risk? UNKNOWN, and it cannot be checked automatically
 
 The dead fan link raised the obvious question of whether the 31 supplier URLs in fulfillment.json
 have rotted too. Two detection methods were tried and BOTH FAILED. Do not repeat them:

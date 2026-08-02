@@ -14,6 +14,13 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
   images EPS. Multi-var: variations sharing an `aspectsImageVariesBy` value share ONE image set.
   Fix: upload alicdn image to eBay EPS first (Trading `UploadSiteHostedPictures`), then use EPS URL.
 - **25709** = `weight.value` invalid (bulk migration left some at 0.0 POUND). Drop stale weight.
+  SCOPE AUDITED 2026-07-30: **65 of 79** inventory items carry 0.0 POUND, including **16 of 17
+  KIT- SKUs**. Only the 8 pro-dive variations (1.5 lb) are clean. Not an edge case: ANY
+  `PUT /sell/inventory/v1/inventory_item/<sku>` fires it, even when weight is untouched and only
+  the title changes. Every write path needs the drop guard, not just aspect enrichment.
+  Have it: `seo_enrich_aspects.py` (`_drop_bad_weight`), `title_apply.py` (`drop_bad_weight`,
+  added after this exact 400 on KIT-adv-drybag). Safe because all kits are FLAT_RATE free ship,
+  so the block is not needed. Check any NEW apply script before its first --commit.
 - **25004** "invalid quantity" often a misleading symptom of a variation-axis value mismatch on
   live sync, NOT a real qty=0.
 - **25005** two meanings: (a) offer categoryId does not support multi-variation (1300 "Other Scuba
@@ -21,8 +28,24 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
   leaf (e.g. 33697 Travel Accessories).
 - **25019** = category is a real leaf but GATED ("account not approved for this high-risk category")
   for the rehab acct (e.g. 169271 ID & Document Holders).
-- **25002** = required item-specific missing, surfaces ONE PER publish attempt. Patch via PUT
-  inventory_item; offer stays UNPUBLISHED between tries so retries are account-safe.
+- **25002** = generic "user error". THREE distinct failures wear this one id, so read the `message`,
+  not the id. Surfaces ONE PER publish attempt. Patch via PUT inventory_item; the offer stays
+  UNPUBLISHED between tries, so retries are account-safe.
+  1. **Required item-specific missing.** The original meaning. Add the aspect, retry.
+  2. **Aspect over its maxValues cap.** "Sport/Activity should contain only one value. Remove the
+     extra values and try again." Hit 2026-07-31 on cat 21229 with
+     `"Sport/Activity": ["Skiing", "Snowboarding"]`. The leaf name covers three snow sports but the
+     aspect still caps at 1. A too-long list reads as a MISSING-specific error, which sends you
+     hunting for a field that is not missing. When an aspect is a natural set (sport, colour, size),
+     assume cap 1 until proven otherwise and carry the extra keywords in the TITLE, where they cost
+     nothing.
+  3. **No-op offer PUT -> "Location information not found."** Red herring: the merchantLocationKey
+     is valid and ENABLED (check with `GET /sell/inventory/v1/location?limit=50`). eBay rejects a
+     `PUT /sell/inventory/v1/offer/<id>` whose body already equals the stored offer. Bites on
+     RE-STAGE, which is routine: aspects live on the inventory_item, so any aspect fix means a
+     second `--stage` against an unchanged offer. Fix = diff the live offer against the built body
+     and skip the PUT when nothing drifted (pattern in `ski_snowboard_travel_kit_apply.py` step 4).
+     Skipping a write is strictly safer than sending it. Do NOT "fix" this by recreating the offer.
 - **25101** "Invalid <ShippingPackage>" on publish = do NOT send `packageWeightAndSize` with a
   FLAT_RATE free-ship fulfillment policy ("WB8 Intl Free" 417882274022).
 
@@ -55,6 +78,10 @@ Cruise-kit odyssey (2026-07-25): 33697 (parent, 25005) -> 169271 (leaf but 25019
   {minQuantity}, discountBenefit:{percentageOffOrder}} ALL string values. MUST include a baseline
   rule minQuantity 1 / percentageOffOrder 0, then 1-3 ascending tiers (each % strictly higher).
   eBay docs edge-block curl/WebFetch (Akamai) same as Trading GetCategories; WebSearch surfaced it.
-- WORKING: Trading GetItem + GetCategoryFeatures + GetOrders + GetUser/GetStore/GetFeedback.
+- WORKING: Trading GetItem + GetOrders + GetUser/GetStore/GetFeedback.
+- **GetCategoryFeatures ALSO edge-blocked** (confirmed 2026-08-02 on the cat 87089 variations probe;
+  this line previously listed it as working). So EVERY category-metadata route is dead here and the
+  method is tallying `PrimaryCategory` from GetItem across live comps. See docs/strategy.md
+  "Category lookup: GetItem-tallying is THE method on this account".
 - Token scopes: sell.inventory + sell.account + sell.analytics.readonly (+ sell.marketing after
   the grant flow).
