@@ -46,6 +46,65 @@ Persistent context for Claude. Read first every session.
    ~4x all 14 kits combined). Read the AGE column before concluding anything: 13 of 14 kits are
    0-13 days old, so their low traffic is cold start, NOT a dead lane. See docs/strategy.md
    "Traffic reality check v2".
+7. `python audit_specifics.py` = item-aspect coverage, Inventory-API sourced. See the aspect trap
+   below before trusting ANY aspect number, including this script's own older output.
+
+## Account standing (measured 2026-08-02, do not re-guess it)
+**Seller level = ABOVE STANDARD** (past evaluation, current period, AND "if evaluated today"), read
+off `sellerstandards.ebay.com/dashboard?region=US` via Chrome MCP. Transaction defect rate 0.00%
+(0/15), late shipment 0.00% (0/8), cases closed without seller resolution 0.00% (0/15), return rate
+0.00% (0/15). 15 transactions / $339.67. Next evaluation **2026-08-20**.
+**So there is NO Best Match demotion on this account and low impressions are NOT a standing
+penalty.** Do not resurrect that hypothesis without re-reading the dashboard. `GetSellerDashboard`
+is Akamai-blocked here (HTML, Ack=None) like the other blocked Trading calls, so the dashboard host
+is the only route.
+**SELLER LEVEL AND FEEDBACK PERCENT ARE DIFFERENT THINGS AND ONLY ONE OF THEM AFFECTS SEARCH.**
+Feedback % is buyer-visible and hurts CONVERSION (a shopper reads the badge); seller level drives
+search placement. Above Standard with a mediocre badge is exactly this account's shape.
+**FEEDBACK HAS DRIFTED DOWN: it is 83.3% over 23 feedbacks, NOT the 85.7% written all over this
+repo.** The 85.7% figure is stale and appears in ~15 scripts and docs as risk framing. It was left
+in place deliberately: the CONCLUSION those comments draw (be honest in copy, never take an
+avoidable defect) is unchanged and in fact slightly stronger at 83.3%, so rewriting them is churn.
+When quoting a live number, quote 83.3% and re-measure.
+
+## The aspect trap (learned 2026-08-02, cost one false store-wide alarm)
+**Trading `GetItem` does NOT project Inventory-API aspects into `<ItemSpecifics>`.** On an
+Inventory-API listing the element is absent entirely, so a GetItem-based audit prints "0 aspects"
+for all 16 listings and reads like a catastrophe. It is a projection gap. Same family as the
+`videoIds` trap and the GetItem video flake: **GetItem is authoritative for the LISTING, and silent
+about anything the Inventory API owns.** Aspects live on `product.aspects` of the INVENTORY ITEM.
+**Second half of the trap: on a MULTI-VARIATION listing the aspects are SPLIT across two
+resources.** The per-SKU inventory item carries only the variation axes (Capacity, Color) and the
+inventory item GROUP carries every shared descriptive aspect. Reading only the SKU reported 1-2
+aspects on three healthy listings and nearly produced a second false alarm inside an hour.
+`audit_specifics.py` was rewritten to merge item + group, resolve targets from listings.json (the
+old version hardcoded 7 ItemIDs, one of them the ENDED Beach v3), and drop the
+`GetCategorySpecifics` diff (Akamai-blocked here, so there is no authoritative recommended list on
+this account; it compares against the store's own common set instead).
+**It also RETRIES once on the transient `25001` "A system error has occurred" that the Inventory
+API throws on random single SKUs.** Two consecutive runs hit it on two different SKUs, and before
+the retry a failed read rendered as "0 aspects", which is a read failure wearing the costume of a
+real gap. Never let an unreadable resource print as an empty one.
+LIVE RESULT: all 16 carry 8 to 12 aspects. **Nothing needs filling. All four flagged "gaps" were
+non-gaps** once each was checked against live data one at a time:
+- pool-swim-kit "missing Sport/Activity" -> it has carried `Sport = ['Swimming']` since launch.
+  **Cat 74051 names the aspect `Sport`; the outdoor cats name it `Sport/Activity`.** Alias, not gap.
+- fishing-tool-kit "missing Sport/Activity" -> **cat 179997 does not use that aspect at all.**
+  GetItem-tallied all 3 known live comps: Brand / Type / Color / Material are the common names
+  there and the listing already carries all four.
+- family-bundle "missing Color" -> carries Adult Color + Kids Color on purpose.
+- beach-dry-set-v4 + dive-light-kit "missing Material" -> the only arguably real ones (87089 comps
+  do use Material) but the VALUE is undocumented. Neither listing states a material anywhere in its
+  copy and the component registry records none; only the beach waist pack is documented as PVC.
+  Filling them means INVENTING a spec claim on a not-overclaiming account. **Left empty on purpose.**
+**THE LESSON: aspect NAMES are category-specific, so a store-wide diff MANUFACTURES false
+positives. Never fill an aspect because the audit flagged it.** GetItem-tally live comps in that
+exact leaf to confirm the category uses the name, then confirm the value is documented rather than
+assumed. `audit_specifics.py` now folds known aliases and prints its gap list as questions, not
+findings. `aspects_apply.py` exists as the safe filler (dry-run default, resolves from
+listings.json, refuses unresolvable names) but ships with an **empty PLAN** and all five listings
+in BLOCKED with the reason. **It INJECTS the videoId from video_ids.json rather than echoing the
+GET**, because a Seller-Hub-set videoId is invisible to the GET and a full replace would drop it.
 
 ## What this is
 eBay store **wavebreak8** (snorkel / dive / beach / travel niche). Supplier = AliExpress (Choice
@@ -166,13 +225,23 @@ Multi-variation listing -> TOP-LEVEL `videoIds` on the inventory item GROUP** (a
 product wrapper; eBay propagates a group change to the live listing). The GROUP path is the proven
 one; the single-SKU path is written and dry-run-clean but has still never sent a PUT. Both are FULL
 REPLACE, so video_attach.py GETs the live resource, adds one key, PUTs that back, and refuses to
-write if the GET fails. **`videoIds` round-trips on GET only if the API set it.** Beach v4's group now GETs its videoId back,
-but all 12 Seller-Hub-attached videos read None, and beach v4 itself read None immediately before the
-PUT that worked. So a None proves nothing (only GetItem speaks to the listing), AND an echo-the-GET
-full replace preserves an API-set video while silently DROPPING a Seller-Hub-set one. Any *_apply.py
-that PUTs an inventory item or group on a Seller-Hub-video listing should echo the videoId from
-video_ids.json forward explicitly. A 204 is not
-proof either. Read the verify line. fishing-tool-kit 158144109700 was the LAST Seller Hub attach
+write if the GET fails. **`videoIds` round-trip on GET is INCONSISTENT and tells you nothing.** The old rule here said it
+round-trips "only if the API set it". **That is WRONG, measured 2026-08-02 across all 16 tracked
+listings**: exactly two resources return a videoId (beach-dry-set-v4-grp, API-set, AND
+KIT-adv-drybag, which was attached through SELLER HUB), while video_audit proves 15 of 16 listings
+carry video. So a None on GET proves nothing about whether a video exists OR how it was attached.
+Only Trading GetItem speaks to the LISTING. A 204 is not proof either. Read the verify line.
+**THE RISK THAT FOLLOWS: an echo-the-GET full replace can omit a videoIds the listing really has,
+and a full replace erases anything absent from the body.** GUARDED CENTRALLY as of 2026-08-02 by
+`video_guard.py`, hooked into `list.api()`, which injects the staged videoId from video_ids.json
+into any PUT to an inventory item or group. That covers all 37 scripts routing through `api()` in
+one edit; video_attach.py and aspects_apply.py use requests directly and already handle it. The
+guard never overwrites a DIFFERENT video already in the body (that is a decision, not a repair), no-ops
+on unknown SKUs so pre-publish creates are untouched, and is wrapped so it can never fail a call.
+**BE HONEST ABOUT ITS STATUS: THE DROP IS UNPROVEN, NEVER OBSERVED.** No run here has been caught
+removing a video, and the one time it looked that way (adventure-drybag) the cause was a GetItem
+flake. This is cheap insurance on an asymmetric bet, not a fix for a confirmed bug. Do not cite it
+as evidence a drop happened. fishing-tool-kit 158144109700 was the LAST Seller Hub attach
 (owner, 2026-08-02, videoId c12ba84f19f0acf3cd528b15ffff4729).
 **GetItem CAN LIE ONCE. Never call a detach off a single read.** On 2026-08-02 two GetItem calls
 returned NO VideoDetails for adventure-drybag-kit 158121294734; later calls returned videoId
