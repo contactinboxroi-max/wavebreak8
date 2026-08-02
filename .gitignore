@@ -14,6 +14,9 @@ __pycache__/
 _probe_*.py
 _cand_*.jpg
 
+# personal Claude Code settings (machine-local, not shared)
+.claude/settings.local.json
+
 # build artifacts
 kit images/*.mp4
 kit images/_*
