@@ -465,6 +465,23 @@ def build_stills(job):
 # ---------------------------------------------------------------------------
 SHOW_PER = 2.4           # seconds per photo (incl. its zoom)
 SHOWCASE_JOBS = {
+    # 4 Piece Angler Tool Kit. Pans the CLEANED single-tool exports written by
+    # compose_fishing_tool_images.py (_fishv_*.png), never the raw supplier
+    # frames: the raw pliers shot carries four colourways we do not ship, the
+    # raw gripper detail shots are a branded "Fish Grip" variant we do not ship,
+    # the raw scissors hero is watermarked PROBEROS, and the raw zinger hero is
+    # a 4PCS pack. One beat per tool, four beats, matching the honest count.
+    "fishing_tool": {
+        "out": "fishing_tool_branded.mp4",
+        "title": "4 PIECE ANGLER TOOL KIT",
+        "items": [
+            {"cap": "Lip Gripper - control the fish", "imgs": ["_fishv_gripper.png"]},
+            {"cap": "Stainless Pliers - back the hook out", "imgs": ["_fishv_pliers.png"]},
+            {"cap": "Braid Scissors - cuts PE line", "imgs": ["_fishv_scissors.png"]},
+            {"cap": "Zinger Retractor - nothing lost overboard", "imgs": ["_fishv_zinger.png"]},
+        ],
+        "outro": ["Tackle-Ready Guarantee", "4 real tools. Free Tracked Shipping"],
+    },
     "snorkel_care": {
         "out": "care_branded.mp4",
         "title": "SNORKEL CARE KIT",

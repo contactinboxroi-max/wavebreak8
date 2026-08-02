@@ -1,0 +1,170 @@
+{
+  "_note": "Ski & Snowboard Travel Bag Kit - RESEARCH/BOM ONLY / NOT BUILT / NOT LIVE. 16th listing candidate, single-SKU, Path-2 China-dropship. DEPTH LIMIT: owner asked for research + BOM only (2026-07-30). NO images composed, NO video, NO apply script written, NOT staged, NOT published. Owner reviews economics BEFORE any build time is spent. DATA-DECIDED after THREE owner-selected counter-seasonal lanes were killed: (1) travel organizer / packing cubes WEAK (236 sellers, 4.91% sell-through, commodity $9-17 band, and a packing cube set is already a multi-piece bundle so our bundle-moat buys zero differentiation); (2) Q4 gift-boxed dive set DEAD ('snorkel set gift' Nov-Dec 2025 = 1 seller, 1 unit, entire window); (3) ski BOOT bag DEAD ON MARGIN (great traffic, $45.40 avg sold / 11.68% sell-through, but the US-context AliExpress floor for a real boot backpack is a stable $36-40, so $59.99 retail nets 10.5% @12% promoted; would need landed <=$28, does not exist). Pivoted within lane 3 from BOOT bag to BOARD/SKI bag.",
+  "key": "ski-snowboard-travel-kit",
+  "sku": "KIT-ski-travel",
+  "status": "LIVE 2026-07-31. ItemID 158137955003, offer 220093532011, cat 21229 (NOT gated). Registry synced (listings.json, fulfillment.json, CLAUDE.md); verify.py IN SYNC. Outstanding owner --commit: promoted @ 12% and volume pricing. SEASONAL PARK: do not judge on Aug/Sep traffic, see _seasonalWarning.",
+
+  "_freightFinding": "MAJOR REUSABLE FINDING (2026-07-30). The kayak-anchor lesson ('long/bulky item = freight trap, kill the lane') was applied to ski bags and is WRONG as a category rule. Ski and snowboard bags SHIP FOLDED FLAT: the sourced 182cm bag ships as a 30 x 24 x 6 cm parcel at 0.325 kg, and the 420D comparable at 10 x 10 x 5 cm / 0.255 kg. Both are free-ship eligible. The freight trap is PER-SELLER, not per-category. Proof both directions, same search, same day, same US context: item 3256812529695636 is $11.13 with $17.27 SHIPPING (= $28.40 landed, KILLED), while item 3256810086129447 is $15.07 with FREE shipping for a physically larger bag. LESSON: always read the actual shipping line on the PDP before killing a lane on assumed bulk. Worth promoting into docs/strategy.md.",
+
+  "_aliexpressContextFix": "SECOND REUSABLE FINDING (2026-07-30). The long-standing IL-context blocker (account 'liron' is IL-based, ?shipTo=US&currency=USD silently ignored, gatewayAdapt=usa2isr, prices in ILS, banner reads 'Free shipping over ILS42') is FIXED. Method: open the Ship-to panel via the header control, set Ship to = United States, Currency = USD, Save. Header then reads 'Abbeville/EN/USD' with the US flag, banner reads 'Free shipping on $10+ Choice orders', URL lands on gatewayAdapt=glo2usa. All prices in this file were read under that confirmed US context.",
+
+  "categoryId": "21229",
+  "_categoryNote": "RESOLVED 2026-07-30 via Trading GetItem against 25 LIVE competitor ski/snowboard bag listings. UNANIMOUS: 25 of 25 sit in leaf 21229 = 'Sporting Goods > Snow Sports > Skiing, Snowboarding & Snowshoeing > Accessories > Bags & Backpacks'. (eBay returns two CategoryName spellings for the same id, 'Snow Sports' on 15 and 'Winter Sports' on 10, which is a display-name variant, NOT two categories.) GetCategoryFeatures on 21229: Ack=Success, real listable leaf, and VariationsEnabled=TRUE via category override (site default is false), so the v2 length x color multi-var idea is viable in this leaf. NOTE on method: the two obvious lookup routes are BOTH DEAD on this account and cost time. Trading GetSuggestedCategories and GetCategories return an Akamai 'Service Unavailable - Zero size object' HTML page (not an eBay error), and both Browse item_summary/search and Taxonomy get_category_suggestions return 1100 ACCESS 'Insufficient permissions'. GetItem still works fine. So the reliable recipe is: scrape live comp itemIds off an ebay.com/sch search page, then GetItem each one and tally the leaf. GATING STILL UNKNOWN - 25019 only surfaces on publish, and this store has never listed in Snow Sports. Offer stays UNPUBLISHED until the publish attempt, which is account-safe. If it comes back gated, kill the lane rather than fight it. See docs/ebay-api.md.",
+  "_aspectsFromComps": "Item specifics harvested from 5 of the comps (GetItem IncludeItemSpecifics): Brand 5/5, Colour 4/5 (UK spelling as eBay returns it), Material 4/5 (dominant value '420D Oxford cloth'), Size 4/5 (as '185.00X33.00X0.50CM'), Feature 4/5, Type 2/5 ('Ski Bag'), Sport/Activity 1/5 ('Winter Sport'). Populate Brand=Unbranded, Type=Ski Bag, Material=Polyester, Color=Black, Sport/Activity=Skiing & Snowboarding, Features=Waterproof/Zippered/Carry Handle. Expect a 25002 required-specific loop on first publish; patch one per attempt, offer stays unpublished between tries.",
+
+  "buildStructure": "Single-SKU (one bag size + one strap color) - cleanest cold-start under the slow-velocity rehab rule, and matches the 2-piece precedent of Kayak Deck Bag and Surf Changing Mat. v2 idea: bag length (155/182cm) x color multi-var once proven.",
+
+  "lane": {
+    "source": "eBay Terapeak / Seller Hub Product Research, keyword 'snowboard bag', WINTER window (Nov 2025 - Feb 2026), sorted by units sold.",
+    "avgSoldPrice": 66.02,
+    "sellThroughPct": 23.64,
+    "sellerCount": 1269,
+    "_laneNote": "23.64% sell-through was the BEST number found across the entire day of scouting. The $66.02 average is INFLATED by DAKINE and other brand listings and must NOT be used as the price anchor. Use the non-branded movers instead.",
+    "nonBrandedComps": [
+      { "desc": "padded 160cm", "price": 15.03, "unitsSold": 30 },
+      { "desc": "Unigear 155cm", "price": 28.26, "unitsSold": 9 },
+      { "desc": "Caracaleap padded 195cm", "price": 39.10, "unitsSold": 9 },
+      { "desc": "waterproof padded 164cm", "price": 54.37, "unitsSold": 8 },
+      { "desc": "175cm with wheels", "price": 55.16, "unitsSold": 12 }
+    ],
+    "_compNote": "The $15.03 / 30-units comp is the price-floor threat: it is a PADDED 160cm bag selling for LESS than our unpadded 182cm bag costs landed. Our $39.99 has to be carried entirely by the bundle + honest positioning, not by the bag alone. The $39.10 Caracaleap (9 units) is the closest read on our target band."
+  },
+
+  "persona": {
+    "who": "Recreational skier or snowboarder driving or flying to the mountain. Adult. Owns the board/skis already, needs to get them there without shredding the car interior or paying for a $90 branded bag.",
+    "derivedFrom": "Terapeak winter snowboard-bag lane (23.64% sell-through, 1269 sellers) + AliExpress velocity on the sourced components (bag 700+ sold / 4.5 star; straps 2000+ total sales / 4.9 star). No electronics, no sizing, no fragility = low defect risk on a rehab account.",
+    "painPoints": [
+      "Loose skis or a board slide around the car and gouge the seats and trim -> needs a sleeve plus straps that clamp the pair together.",
+      "Airline check-in wants the board bagged -> needs a full-length zippered carry case with a handle.",
+      "Branded bags (DAKINE etc) run $80-120 for a job a $40 bag does -> price-sensitive buyer actively shopping down.",
+      "Skis flop apart when carried over the shoulder -> fastener straps with EVA-style pads hold them base-to-base without the edges chewing the topsheet."
+    ],
+    "buyingTriggers": [
+      "protect the car interior",
+      "fly with the board",
+      "carry skis without them flopping apart",
+      "one bundle instead of two separate purchases"
+    ],
+    "listingImplications": {
+      "hero": "Lead with the full-length bag laid out with skis inside + the strap pair as an inset. State 182cm prominently (it is the fit-decision the buyer makes).",
+      "color": "Black bag + Black straps for v1. Length/color = v2 variation.",
+      "copy": "Keyword 'ski bag snowboard bag 182cm waterproof travel carry case straps'. BE HONEST: this bag is a WATERPROOF POLYESTER SLEEVE, not a padded travel case. Say so in the first two lines. Position it as car-transport and gear-protection, NOT as checked-baggage armour. Overclaiming padding is the fastest route to a return plus a negative on an 85.7% account.",
+      "aspects": "Sport/Activity: Skiing, Snowboarding; Features: Waterproof, Zippered, Carry Handle; Color: Black; Material: Polyester."
+    }
+  },
+
+  "plannedPrice": "39.99",
+  "priceLadder": {
+    "39.99": { "landed": 18.64, "feePct": 0.255, "profit": 10.75, "margin": 0.269, "promo": 0.12 },
+    "39.99_mature": { "landed": 18.64, "feePct": 0.175, "profit": 13.95, "margin": 0.349, "promo": 0.04 },
+    "39.99_worstcart": { "landed": 20.78, "feePct": 0.255, "profit": 8.61, "margin": 0.215, "promo": 0.12 },
+    "34.99": { "landed": 18.64, "feePct": 0.255, "profit": 7.03, "margin": 0.201, "promo": 0.12 },
+    "44.99": { "landed": 18.64, "feePct": 0.255, "profit": 14.48, "margin": 0.322, "promo": 0.12 }
+  },
+  "_priceNote": "RECOMMEND $39.99. Sits right on the $39.10 Caracaleap comp that moved 9 units, well under the $54-55 padded comps, and far under the brand tier. Net $10.75 / 26.9% @12% promoted, in line with the store's healthy kits (adventure-drybag 27.3%, surf-changing-mat 28.3%). Mature 4% lifts to 34.9%. $34.99 drops to 20.1% and is NOT recommended: the bag is unpadded, so competing on price against the $15.03 padded comp is a losing frame. $44.99 (32.2%) is defensible only if the listing photos clearly justify it, which unpadded photos will not.",
+
+  "landedTotalEst": 18.64,
+  "_landedNote": "SOURCED 2026-07-30, ship-to US / USD confirmed (header 'Abbeville/EN/USD', US flag, banner 'Free shipping on $10+ Choice orders'). BOM subtotal $17.34 = bag $15.07 + straps $2.27. + est ~7.5% US buyer-state sales tax -> landed ~$18.64. CART RISK IS LOW HERE, unlike the surf mat: the BAG ALONE is $15.07 and therefore clears the $10 US Choice free-ship threshold on its own, so the main component free-ships regardless of pooling. Worst realistic case is the straps failing to pool with the bag (different sellers: OutdoorExplore vs Stone Fully Managed) and paying ~$1.99 flat ship on the $2.27 item -> landed ~$20.78 -> still 21.5% (39.99_worstcart). No scenario in this BOM breaks the margin floor. RECONFIRM to-the-cent via a clean US-context Choice cart at first order. STOP before pay.",
+
+  "score": {
+    "price": 39.99,
+    "landed": 18.64,
+    "feePct": 0.255,
+    "profit": 10.75,
+    "margin": 0.269,
+    "verdict": "AMBER",
+    "flags": [
+      "MARGIN IS FINE (26.9% @12%, 21.5% even in the worst cart). Margin is NOT what makes this amber.",
+      "CATEGORY RESOLVED 2026-07-30 = 21229, unanimous across 25 live comps, confirmed listable leaf with variations enabled. Residual risk narrowed to GATING ONLY, which cannot be tested before publish. Never listed in Snow Sports before.",
+      "PRODUCT-QUALITY RISK: 7 of 79 reviews on the main bag flag 'thin material'. It is a sleeve, not a padded case. Honest copy is mandatory, not optional.",
+      "PRICE-FLOOR THREAT: a PADDED 160cm competitor sells at $15.03 and moved 30 units, more than any other non-branded comp. Our unpadded bag costs more landed than that comp sells for. The entire $39.99 rests on the bundle plus positioning.",
+      "SEASONAL TIMING: listing on 2026-07-30 into a lane whose data window is Nov-Feb. Expect near-zero traffic until roughly October. This is a PARK-AND-WAIT listing, not a velocity play."
+    ],
+    "note": "AMBER not GREEN. Economics clear the bar comfortably and the freight trap that was assumed to kill this lane is disproven. The unresolved risks are category gating (unknown, blocking) and a genuine value-proposition gap against a cheap padded competitor. Recommend owner treat this as a deliberate counter-seasonal bet with ~2 months of dead time before it can be judged, not as a listing that will do anything in August."
+  },
+
+  "components": [
+    {
+      "name": "182cm ski / snowboard carry bag, waterproof polyester, zippered, carry handle (Black)",
+      "role": "MAIN - full-length transport sleeve",
+      "supplierItem": "3256810086129447",
+      "supplierUrl": "https://www.aliexpress.us/item/3256810086129447.html",
+      "isChoice": true,
+      "trust": "'OutdoorExplore Store' 97.1% positive / 7634 followers / 700+ sold / 4.5 star on 79 reviews / 9774 units in stock / free returns 15 days. SAME SELLER already used successfully for the Surf Changing Mat mat component = known-good counterparty.",
+      "variantPick": "Color: Black (only listed color). Reconfirm swatch + stock at cart.",
+      "priceUsdTaxIn": 15.07,
+      "_priceNote": "$15.07, FREE SHIPPING confirmed on PDP (AliExpress commitment, delivery Aug 08-13, 84.7% within 13 days). Clears the $10 US Choice free-ship threshold on its own. Upcoming price $14.78 flagged for Aug 1 - do NOT bank on it, treat $15.07 as the real cost.",
+      "shipsAs": "30 x 24 x 6 cm parcel, 0.325 kg. Folds flat. THIS IS WHY THE LANE SURVIVED - see _freightFinding.",
+      "brandOnSupplierPage": "MARJAQE",
+      "_brandNote": "Supplier lists brand 'MARJAQE'. Confirm nothing branded is visible in the photos we use, and do NOT put the brand in our title or aspects. Generic listing only.",
+      "honestyNote": "MUST BE DISCLOSED IN THE LISTING. This is a waterproof polyester SLEEVE, not a padded travel case. 7 of 79 reviews explicitly flag 'thin material'. One verified buyer of the near-identical 420D comparable wrote that it is fine for keeping skis and poles together in the car and stopping edges damaging the seats, but that they would not carry it by the handles or sling it over the shoulder as pictured. Position exactly there: car transport and gear protection. Do not imply airline-checked protection."
+    },
+    {
+      "name": "Ski fastener straps / adjustable wraps, snowboard binding straps (Black)",
+      "role": "SECOND PIECE - clamps skis base-to-base so they do not flop or scratch",
+      "supplierItem": "3256810386577265",
+      "supplierUrl": "https://www.aliexpress.us/item/3256810386577265.html",
+      "isChoice": true,
+      "trust": "'Stone Fully Managed Store' (AliExpress fully-managed) / 4.9 star on 246 reviews / seller 1,000+ sales, total 2,000+ / free returns 90 days. Reviews specifically praise it for tying skis for transport.",
+      "variantPick": "Color: Black. Reconfirm swatch + stock at cart.",
+      "priceUsdTaxIn": 2.27,
+      "_priceNote": "$2.27. Choice, 'Free shipping over $10.00' badge confirmed on PDP (delivery Aug 06-11). Pools with the bag into one Choice cart. STOCK WARNING: only 20 units available at lock time - reconfirm before ordering.",
+      "alternatesIfOutOfStock": [
+        { "desc": "4pcs nylon ski straps", "price": 5.26, "rating": 4.8, "sold": "600+", "note": "4-piece instead of 2, better bundle story, costs $2.99 more (landed -> ~$21.85, margin -> 21.4% at $39.99). Use only if the $2.27 dies." },
+        { "desc": "adjustable ski wraps with EVA protective pads", "price": 2.16, "rating": 5.0, "sold": 336, "note": "Cheapest and arguably the best feature (EVA pads protect the topsheet). Verify Choice status before substituting." },
+        { "desc": "2 Pcs ski straps, item 3256810190174486", "price": 4.14, "rating": 4.9, "sold": "1,000+", "note": "REJECTED as primary: only 4 units left at lock." }
+      ]
+    }
+  ],
+
+  "rejectedComponents": [
+    {
+      "item": "3256812529695636",
+      "desc": "Padded Snowboard Bag, heavy duty, water-resistant, adjustable",
+      "price": 11.13,
+      "reason": "KILLED ON FREIGHT. Shipping $17.27 on an $11.13 item = $28.40 landed. Also only 3 units left, seller 'Run Run Store' 96.3%, and the $11.13 is a promo starting Aug 1 with an 'upcoming price $10.10' flash pattern that reverts."
+    },
+    {
+      "item": "3256810577757512",
+      "desc": "Durable waterproof snowboard bag, 420D polyester",
+      "price": 14.88,
+      "reason": "KILLED ON STOCK + QUALITY. Free-ship and 5.0 star, but only 1 unit left, seller 'Outdoor Cycling Fishing Store' at 94.8% (below our comfort line), only 8 reviews, and a verified buyer review reads 'Very lightweight cheap construction... I would not try to carry it by the handles though, and especially wouldn't try to sling it around my shoulders like in the picture.'"
+    },
+    {
+      "item": "3256811920351070",
+      "desc": "Ski Bag with Handle, sturdy Oxford, padded carrier for air travel",
+      "price": 26.93,
+      "reason": "Base cost too high. At $26.93 landed ~$29 the kit would need $54.99+ to hold margin, which puts us against the padded $54.37 comp with an inferior offer."
+    }
+  ],
+
+  "listingCopy": {
+    "title": "Ski Bag 182cm Snowboard Travel Carry Case Waterproof + 2 Ski Fastener Straps",
+    "titleLen": 75,
+    "guaranteeBrand": "Snow-Ready Guarantee",
+    "angle": "Sell CAR-TO-MOUNTAIN TRANSPORT, not armour. Hero line = 'Strap them. Bag them. Go.' Lead honest: full-length 182cm waterproof polyester sleeve that keeps skis and board off your car seats and stops edges gouging the trim, plus fastener straps that clamp the pair together so nothing flops. Explicitly state it is a sleeve, not a padded case. The honesty IS the differentiator in a lane full of listings implying airline-grade protection.",
+    "_titleNote": "75 chars, under the 80 limit. Leads with 'Ski Bag' + '182cm' because length is the buyer's fit decision. Carries both 'Ski' and 'Snowboard' tokens."
+  },
+
+  "openSteps": [
+    "1. DONE 2026-07-30: three owner-selected lanes killed on data, lane pivoted, freight assumption disproven, US AliExpress context fixed, BOM sourced and priced under confirmed US ship-to, margins computed. Cart NOT touched.",
+    "2. DONE 2026-07-30: OWNER SAID GO.",
+    "3. DONE 2026-07-30: category leaf resolved to 21229, unanimous across 25 live comps, confirmed listable leaf. See _categoryNote.",
+    "4. DONE 2026-07-30: 12 supplier photos pulled from both PDP galleries, compose_ski_travel_images.py written, hero + value composed.",
+    "5. DONE 2026-07-30: ski_snowboard_travel_kit_apply.py written, dry-run clean, --stage run. Offer 220093532011 STAGED UNPUBLISHED, GET-verified (5 EPS images, price 39.99, cat 21229, status UNPUBLISHED). Nothing buyer-visible.",
+    "6a. DONE 2026-07-31: first --commit attempt REJECTED, but NOT on gating. Error was 25002 'Sport/Activity should contain only one value', i.e. cat 21229 caps that aspect at 1 and the build sent ['Skiing','Snowboarding']. Fixed to ['Skiing'] (182cm is a SKI length and the title leads 'Ski Bag'; snowboard reach is carried by the title keyword and by Type, which costs nothing). Re-staged: inventory_item PUT 204, aspect GET-verified single-valued, 5 images intact, offer still UNPUBLISHED. Nothing buyer-visible at any point.",
+    "6b. DONE 2026-07-31: the re-stage exposed a second trap. A no-op offer PUT 400s with a misleading 25002 'Location information not found' even though merchantLocationKey WB8IL1 is present and ENABLED. Apply script step 4 now diffs the live offer and SKIPS the PUT when nothing drifted, so re-stage is idempotent. Both traps written up in docs/ebay-api.md under 25002.",
+    "6c. OWNER: re-run `python ski_snowboard_travel_kit_apply.py --commit` to publish. GATING IS STILL UNTESTED: the first attempt died on the aspect before it ever reached a gating check, so 25019 remains possible. If it returns 25019, KILL the lane and leave the offer unpublished rather than fighting it. If it returns another 25002, read the message, they surface one per attempt and each retry is account-safe.",
+    "7. DONE 2026-07-31: PUBLISHED, ItemID 158137955003. Snow Sports NOT gated. Registry updated: listings.json + fulfillment.json + CLAUDE.md live-listings block. verify.py IN SYNC (16 offer rows, net $10.75 / 26.9% confirmed live). coverage_audit.py 19 active / 15 tracked / 4 untracked (the 4 are the known legacy set, unchanged). volume_pricing_apply.py LISTING_IDS appended (that list is hardcoded, NOT read from listings.json, and it reported a false 'all enrolled' at 14/14 before the append). REMAINING OWNER --commit: promoted_apply.py \"ski-snowboard-travel-kit\" --commit (dry-run shows ADD at 12.0%) and volume_pricing_apply.py --commit (dry-run shows missing 1, PUT of 15 listings; margins 26.9% @1 / 24.4% @2 / 21.6% @3+, all clear of the floor).",
+    "8. NO VIDEO yet. Deliberate. Supplier motion clips get stripped by moderation ~24h after attach (proved on dive_light / kayak_deck_bag / scuba_gear_bag), so if a video is wanted later build it as an own-photo SHOWCASE via compose_video.py."
+  ],
+
+  "_seasonalWarning": "DO NOT JUDGE THIS LISTING ON AUGUST OR SEPTEMBER TRAFFIC. It was listed 2026-07-30 into a lane whose entire data window is Nov-Feb. Near-zero impressions until roughly October is the EXPECTED outcome, not a failure signal. Do not reprice it, re-title it, or end it during the Aug-4 conversion read or any read before ~November. It is deliberately parked.",
+
+  "listed": true,
+  "staged": false,
+  "stagedOfferId": "220093532011",
+  "liveItemId": "158137955003",
+  "liveOfferId": "220093532011",
+  "_gatingResult": "NOT GATED. Published clean 2026-07-31 on the second --commit attempt (the first died on the Sport/Activity aspect cap, never reaching a gating check). This is the FIRST listing this account has placed in Snow Sports, so 21229 is now a PROVEN leaf and can be reused without re-testing gating."
+}

@@ -42,9 +42,20 @@ TARGETS = {
         "kind": "item", "sku": "KIT-snorkel-care-kit", "itemId": "158086617150",
         "title": "Snorkel Care Kit Anti-Fog Spray Silicone Mouthpiece Strap Keeper Diving Gear",
     },
+    # Repointed 2026-07-30. Was aimed at the v1 6L kit (KIT-beach-dry-kit / 158098978138),
+    # which was ENDED and replaced by Beach Dry Set v3. The v1 inventory record still
+    # resolves on GET, so the stale target looked healthy and would have edited a dead
+    # listing. Title below is what is already live on v3 -> runs as "No change needed"
+    # until someone deliberately rewrites it.
     "beach": {
-        "kind": "item", "sku": "KIT-beach-dry-kit", "itemId": "158098978138",
-        "title": "Waterproof Dry Bag 6L Roll-Top + Floating Phone Pouch Kayak Boat Beach Swim Kit",
+        "kind": "item", "sku": "KIT-beach3-set", "itemId": "158106701694",
+        "title": "Waterproof Beach Dry Set 12L Bag + Floating Phone Pouch + Cash Card Pouch Kayak",
+    },
+    # Winter-season keyword shift (2026-07-30). Drops "Bags" + "2-20L" (redundant with
+    # "5 Nesting" and "20L"), buys room for Ski + Snowboard. Same product, same ItemID.
+    "drybag": {
+        "kind": "item", "sku": "KIT-adv-drybag", "itemId": "158121294734",
+        "title": "Waterproof Dry Bag Set 20L + 5 Nesting Floating Phone Pouch Kayak Ski Snowboard",
     },
 }
 
@@ -71,6 +82,25 @@ def set_title(t, rec, new):
     else:
         rec.setdefault("product", {})["title"] = new
     return rec
+
+
+def drop_bad_weight(t, rec):
+    """Drop stale/invalid packageWeightAndSize before PUT.
+
+    Bulk migration left some inventory items at weight 0.0 POUND, which the
+    Inventory API rejects on write with 25709 "Invalid value for weight.value."
+    even when the title is the only field changing. These listings are FLAT_RATE
+    free ship, so the block is not needed. Items only (groups carry no weight).
+    """
+    if t["kind"] != "item":
+        return
+    pw = rec.get("packageWeightAndSize")
+    if not pw:
+        return
+    wv = (pw.get("weight") or {}).get("value")
+    if not wv or float(wv) <= 0:
+        rec.pop("packageWeightAndSize", None)
+        print(f"  (dropped invalid packageWeightAndSize weight={wv} to avoid 25709)")
 
 
 def read_title(t, rec):
@@ -109,6 +139,7 @@ def main():
         return
 
     rec = set_title(t, rec, new)
+    drop_bad_weight(t, rec)
     ok, resp = L.api("PUT", path, tok, rec)
     if not ok:
         print(json.dumps(resp, ensure_ascii=False)[:800])

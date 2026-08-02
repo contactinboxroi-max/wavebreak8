@@ -1,0 +1,299 @@
+{
+  "_note": "Angler Fishing Tool Kit - LIVE 2026-08-01 as 158144109700. 16th listing, single-SKU, Path-2 China-dropship. DATA-DECIDED after five consecutive counter-seasonal winter lanes died structurally; owner chose PIVOT TO PROVEN ADJACENCY (2026-07-31) = scout water sports / travel / outdoor lanes where suppliers sell loose freight-safe pieces. Seven lanes were scouted on a VERIFIED May 1 - Jul 31 2026 Terapeak window; this is the only survivor. STRATEGIC POSITION: first FISHING listing in the store. Real adjacency to the live Kayak Deck Bag Kit 158124606956 (kayak/SUP anglers) so it cross-links rather than cannibalizes, and it opens a whole new eBay category tree (179997) without touching any existing kit's lane.",
+  "key": "fishing-tool-kit",
+  "sku": "KIT-fishing-tool-kit",
+  "status": "LIVE 2026-08-01 as ItemID 158144109700 (offer 221971246011). Published clean on the first commit: no 25019 gating and no 25002 required-specific, so the Fishing tree is open to this account and cat 179997 needs nothing beyond the aspects we sent.",
+  "categoryId": "179997",
+  "_categoryNote": "179997 = Sporting Goods > Fishing > Fishing Equipment > Pliers & Hook Removers. GetItem-CONFIRMED on 3 live comps in this exact lane (187999274159 '7-Piece Fishing Tool Kit', 800206847266 'Beyond Fishing 5-Pc Fishing Tool Kit', 316526468718 'Fishing Crimping Tool Kit'). GetCategoryFeatures: listable LEAF, variations=true (supports the v2 multi-var idea). GetCategorySpecifics returned NO required aspects, which does NOT mean there are none: required specifics surface ONE-PER-ATTEMPT as 25002 on publish (see docs/ebay-api.md). NEW category tree for this store, so gating (25019) is UNPROVEN here and only surfaces on publish. Offer stays UNPUBLISHED between tries so retries are account-safe.",
+  "buildStructure": "Single-SKU (one all-black tool set) - cleanest cold-start under the slow-velocity rehab rule. v2 idea: pliers color (black / blue / red anodized) multi-var once proven.",
+  "persona": {
+    "who": "Shore, bank, pier and kayak angler. Adult, recreational, freshwater or inshore salt. Owns rods and tackle already, is missing the hand-tool layer that every trip needs and everyone loses.",
+    "derivedFrom": "eBay Terapeak SOLD, verified window May 1 - Jul 31 2026: query 'fishing pliers kit' = avg sold $30.14, 75 sellers, 91% free ship. 75 sellers at a $30 ticket is LOW competition for fishing. Top rows are generic UNBRANDED multi-piece tool kits (7-Piece Fishing Tool Kit w/ Lanyard and Sheaths $27.99, Beyond Fishing 5-Pc $24.99, 6-Piece Hemostat Set $14.53, 85Pc Backpack Set $37.99), NOT VeRO brands - so a rehab account can compete on bundle composition instead of brand. Cross-check: the bare hero query 'fishing pliers lip gripper' returns $15.82 / 30 sellers, which is the COMPONENT-level ticket. The gap between $15.82 bare and $30.14 kit IS the bundle premium this listing collects.",
+    "painPoints": [
+      "Hooks come out of a fish's mouth badly. Bare hands get finned, spined or hooked -> needs long-nose pliers plus a lip gripper so the fish is controlled before the hook is touched.",
+      "Braid (PE) line will not cut with regular scissors or nail clippers -> needs a dedicated braid-rated cutter.",
+      "Small tools go overboard or into the mud the first time they are set down -> the retractable zinger clips the scissors to a vest or belt so the piece most easily lost stays attached.",
+      "Cheap fishing tools rust solid after two salt trips -> stainless steel throughout, and honest about it (see honesty note)."
+    ],
+    "buyingTriggers": [
+      "unhook fish without getting finned",
+      "cuts braid, not just mono",
+      "everything tethered, nothing lost overboard",
+      "one kit vs buying four tools separately"
+    ],
+    "listingImplications": {
+      "hero": "Lead with the FLAT LAY: all four tools laid out (pliers, lip gripper, braid scissors, zinger retractor) so the count is legible at thumbnail size. Comps sell on piece count, so the count must be readable before the click, AND it must be the true count. Carry the honesty line on the hero itself: '4 real tools. No padded piece count.'",
+      "color": "Pliers, lip gripper and zinger all ship BLACK + stainless. The scissors have NO colour axis on their PDP and ship blue / black / red / orange at the seller's choice, so v1 must NOT be sold as 'all black'. eBay Color aspect = Multicolor (same call as Cruise / Adventure / Swim Buoy). Say 'scissors handle colour varies' in the description. Pliers colour is the v2 variation axis.",
+      "copy": "Frame as THE HAND-TOOL LAYER, keyword 'fishing pliers kit lip gripper braid line cutter scissors zinger tethered stainless'. HONESTY: call it stainless steel and CORROSION-RESISTANT, never 'rustproof' or 'saltwater proof'. These are budget stainless tools. Overclaiming here is exactly the kind of thing that turns into a not-as-described case on an 85.7% account.",
+      "aspects": "Type: Fishing Pliers; Material: Stainless Steel; Color: Multicolor; Brand: Unbranded; MPN: Does Not Apply; Features: Corrosion Resistant, Line Cutter, Hook Remover, Split Ring Tool. DO NOT list 'Lanyard Included' or 'Sheath Included' - neither ships. DO NOT list a built-in scale or weight capacity - gripper variant E has no scale. Color is Multicolor, NOT Black, because the scissors handle colour is not selectable. Item specifics are the first place eBay checks on a not-as-described claim."
+    }
+  },
+  "plannedPrice": "24.99",
+  "priceLadder": {
+    "24.99": {
+      "landed": 11.59,
+      "feePct": 0.255,
+      "profit": 6.63,
+      "margin": 0.265,
+      "promo": 0.12
+    },
+    "24.99_mature": {
+      "landed": 11.59,
+      "feePct": 0.175,
+      "profit": 8.63,
+      "margin": 0.345,
+      "promo": 0.04
+    },
+    "24.99_nopool": {
+      "landed": 12.73,
+      "feePct": 0.255,
+      "profit": 5.49,
+      "margin": 0.22,
+      "promo": 0.12
+    }
+  },
+  "_priceNote": "PRICED DOWN FROM $27.99 TO $24.99 ON 2026-07-31, owner decision, deliberate velocity play on a cold-start listing in a NEW category tree. $24.99 undercuts the $30.14 comp avg by 17% (vs 7% at $27.99) and sits under the top-selling comp 187999274159 at $27.99. Net $6.63 / 26.5% @12% promoted, still above Kayak Deck Bag (24.9%) and Swim Training (15.8%). Mature 4% promoted lifts to 34.5%. Downside no-pool case is 22.0%, which is the floor the owner and Claude agreed to hold. WHY NOT LOWER: at $19.99 margin falls to 14.6%, and on an 85.7% account one not-as-described return on a $20 kit eats roughly four sales of profit. Dive Nav already sits at 16.8% and is flagged in CLAUDE.md as a reprice/repackage candidate; do not build a second one on purpose. Budget ceiling at $24.99: 24.99 * (1 - 0.135 - 0.12) - 0.40 = $18.22 available, so landed <= $18.22 to break even and <= $14.30 to hold 22%. Actual landed $11.59. The REJECTED BOM variant used the $10.02 aluminium pliers 3256809152758462 instead of the $4.10 stainless multitool: landed would be ~$17.5, which at $24.99 is $0.72 net = 2.9%, so that pliers is even more firmly out of the BOM at the new price.",
+  "landedTotalEst": 11.59,
+  "_landedNote": "SOURCED 2026-07-31 (ship-to US / USD read directly off each PDP under www.aliexpress.us/item/<id>.html?shipTo=US, so no ILS/3.7 conversion uplift applies). Components $4.10 + $3.20 + $1.60 + $1.88 = $10.78 subtotal. ALL FOUR ARE CHOICE (badge confirmed on all four PDPs, each rendering the 'For free shipping add $1.03 more Choice items' line) -> ONE pooled Choice cart. $10.78 clears the $10 US Choice free-ship threshold -> FREE ship. + est ~7.5% US buyer-state sales tax -> landed ~$11.59. HEADROOM IS THIN: only $0.78 over the $10 threshold, across FOUR different sellers. If any single component price drifts down or goes out of stock, the cart can fall under $10 and pay ~$1.99 flat ship -> landed ~$12.73 -> 22.0% (24.99_nopool), the agreed floor. Cross-seller Choice pooling has store precedent: the Cruise Essentials cart pooled 5 items from different sellers and was cart-tax verified 2026-07-26. RECONFIRM to-the-cent via a clean US-context Choice cart at first order (STOP before pay).",
+  "score": {
+    "price": 24.99,
+    "landed": 11.59,
+    "feePct": 0.255,
+    "profit": 6.63,
+    "margin": 0.265,
+    "verdict": "GREEN",
+    "flags": [
+      "Margin 26.5% @12% promoted clears the 25% bar. No-pool downside is 22.0%, the agreed floor, with no room under it. Repriced from $27.99 (31.7%) to buy velocity in an unproven category tree.",
+      "NEW CATEGORY TREE (179997) for this account. Gating is UNPROVEN and only surfaces at publish as 25019. Fishing is not a commonly gated tree, but this is the real risk on the build, not the economics.",
+      "Cart headroom is only $0.78 over the $10 Choice threshold across four sellers. Reconfirm pooling at first order."
+    ],
+    "note": "GREEN. Profit $6.63 >= $5, price in the $10-40 band, hard goods with no fit/size return risk, no electronics, no lithium, no fragile glass. Light and small so the freight-trap risk that killed the kayak-anchor lane does not apply. Dials to 34.5% at mature 4% promoted. Offers-to-watchers still viable: the 6% net floor holds down to a post-discount price of ~$17.50, so a 25% offer depth is mathematically safe here. Return risk, not the offer floor, is what sets the price floor on this listing."
+  },
+  "components": [
+    {
+      "name": "Stainless steel fishing pliers multitool, black grips (12.4cm x 5.1cm)",
+      "role": "MAIN - long-nose jaws, split-ring tip, built-in line cutter, hook remover. PLIERS ONLY. No sheath, no lanyard.",
+      "supplierItem": "3256809319525846",
+      "supplierUrl": "https://www.aliexpress.us/item/3256809319525846.html",
+      "isChoice": true,
+      "trust": "Choice, seller 94.9% positive",
+      "variantPick": "Color: black (only shipped variant). Reconfirm swatch + stock at cart.",
+      "priceUsdTaxIn": 4.1,
+      "_priceNote": "$4.10 read under US ship-to. Supplies exactly ONE of the 4 advertised pieces. POOLS toward the $10 US free-ship threshold.",
+      "images": [
+        "https://ae01.alicdn.com/kf/S862f02c18e9c4b46ad42af81423991f30.jpg",
+        "https://ae01.alicdn.com/kf/Sdd66d9a303744402b77f2fbb8f753bfbi.jpg",
+        "https://ae01.alicdn.com/kf/S4be76bb9d6ca413499b7fcdb4a77358bF.jpg",
+        "https://ae01.alicdn.com/kf/S870006bbdc4d4c7dbf5d9904b0732174y.jpg",
+        "https://ae01.alicdn.com/kf/S650cb4cdc7194af3abd28fc26e6d29daa.jpg",
+        "https://ae01.alicdn.com/kf/Sd3ba2fcdab9c4deb9f81a15b125d1aadu.jpg"
+      ],
+      "_sheathWarning": "THE SUPPLIER TITLE LIES. It reads 'Fishing Pliers Multitool - Stainless Steel Line Cutter & Hook Remover with Sheath & Lanyard'. All six gallery images above were downloaded and inspected on 2026-07-31: five colourway shots (blue/yellow/orange/black/red), one jaw close-up, one dimension shot reading 12.4CM x 5.1CM. NO SHEATH AND NO LANYARD APPEAR IN ANY FRAME. The thin wire spanning the handles is the return spring. Treat the shipped product as PLIERS ONLY. This is why the kit is 4 pieces, not 6.",
+      "note": "REJECTED ALTERNATIVE: aluminium saltwater pliers 3256809152758462 at $10.02 (seller 95.5%) is the better tool but breaks the model - at $24.99 it would leave $0.72 net = 2.9%. Also REJECTED: ultralight aluminium pliers 3256812562064300 at $44-51 from a 0.0%-rated brand-new store, killed twice over on price and seller trust."
+    },
+    {
+      "name": "304 stainless steel folding fish lip gripper / fish controller",
+      "role": "CONTROL - grips the fish's lower jaw so the hook can be worked out without handling the fish",
+      "supplierItem": "3256806718406668",
+      "supplierUrl": "https://www.aliexpress.us/item/3256806718406668.html",
+      "isChoice": true,
+      "trust": "Choice. Seller rating did not render on the PDP scrape - VERIFY seller percentage at cart before pay.",
+      "variantPick": "Color: E. VARIANT AXIS READ LIVE 2026-07-31 off the PDP: five swatches A/B/C/D/E, E is the pre-selected default at $3.20. E = the 23.5cm / 9.25in TRIGGER-STYLE folding gripper, stainless barrel + black trigger + black foam handle, NO built-in scale, NO brand logo. Reconfirm at cart.",
+      "priceUsdTaxIn": 3.2,
+      "_priceNote": "$3.20 read under US ship-to. POOLS toward the $10 US free-ship threshold.",
+      "images": [
+        "https://ae01.alicdn.com/kf/S05ea21a747c246469db568c41e3e36b0t.jpg",
+        "https://ae01.alicdn.com/kf/Sf407ea479962489287c9582d30a48d20Y.jpg"
+      ],
+      "_variantWarning": "WRONG-VARIANT + BRAND TRAP, caught 2026-07-31 by downloading and inspecting the gallery. The gallery's two DETAIL shots (Sf407ea4...G at index 1 and S2a1d0ae...y at index 2, saved as _fish_gripper_1.jpg / _fish_gripper_2.jpg) do NOT show variant E. They show variant A: a 24.5cm gripper with a built-in 15KG/33LB spring SCALE and a blue oval 'Fish Grip' BRAND LOGO moulded into the head. Two independent reasons those files are banned from our images: (1) they depict a product we are not shipping, so using them invites a not-as-described case, and (2) they carry a third-party brand mark, which is a VeRO exposure on an 85.7% rehab account. ONLY the E swatch shot (S05ea21a...t.jpg, saved as _fish_grip_sw_E.jpg) and the trigger-style unit in the 4-up lineup (_fish_gripper_0.jpg, SECOND from left) may be used. DO NOT advertise a built-in scale or a weight readout. E has neither.",
+      "note": "REJECTED ALTERNATIVE: aluminium lip gripper 3256810607257623 at $5.89 (seller 96.6%) - nicer finish, $2.69 more, not worth it on a cold-start listing. NOTE the missing seller rating on the chosen item: that is the one open trust question in this BOM."
+    },
+    {
+      "name": "U-shape mini fishing scissors with cap, stainless steel handle (braid / PE line cutter)",
+      "role": "CUT - dedicated braid-rated line cutter, the job regular scissors fail at",
+      "supplierItem": "3256805826801205",
+      "supplierUrl": "https://www.aliexpress.us/item/3256805826801205.html",
+      "isChoice": true,
+      "trust": "Choice, seller 98.0% positive (best-rated seller in this BOM)",
+      "variantPick": "Default single variant. VARIANT AXIS READ LIVE 2026-07-31: this PDP has NO colour axis at all, only one buyable SKU at $1.60. The gallery shows the tool in BLUE, BLACK, ORANGE and RED, so the handle colour that actually ships is the seller's choice and we cannot pin it. Reconfirm stock at cart.",
+      "priceUsdTaxIn": 1.6,
+      "_priceNote": "$1.60 read under US ship-to. POOLS toward the $10 US free-ship threshold.",
+      "images": [
+        "https://ae01.alicdn.com/kf/S5352b628124447049226d413b633c4022.jpg",
+        "https://ae01.alicdn.com/kf/S95268dc1207143639aced833570f964ex.jpg",
+        "https://ae01.alicdn.com/kf/S6f5c2240e5344c7a875f3f08851ac238F.jpg"
+      ],
+      "_imageWarning": "WATERMARK + COLOUR TRAP, caught 2026-07-31. Gallery index 0 (S5352b62...2.jpg, saved as _fish_scissors_0.jpg) has the supplier's own brand name 'PROBEROS' burned into the top-left corner in large black type. It CANNOT be used unless that corner is cropped away. Index 1 (_fish_scissors_1.jpg, four closed colourways) and index 2 (_fish_scissors_2.jpg, single blue unit open with its blade cap off) are clean. COLOUR: since there is no colour axis, the listing must NOT claim a scissors colour. Say 'handle colour varies (blue, black, red or orange)' and show blue. This is also why the kit's eBay Color aspect is Multicolor, not Black.",
+      "note": "REJECTED ALTERNATIVES: 3256812448709810 at $4.52 (the first scissors sourced, $2.92 more for no added job) and 3256806483610409 at $8.90 (a second pliers, redundant). Also passed over 2255799989962354 at $1.15 - cheapest, but the U-shape-with-cap photographs better in the flat lay and comes from a 98.0% seller. Brand-avoidance: skipped Shawto, FLYSAND, Gamakatsu and Booms listings on VeRO grounds."
+    },
+    {
+      "name": "Retractable zinger retractor with quick-release spring clip (1pc)",
+      "role": "TETHER - clips the scissors to vest or belt so they cannot be dropped or lost",
+      "supplierItem": "3256807377911459",
+      "supplierUrl": "https://www.aliexpress.us/item/3256807377911459.html",
+      "isChoice": true,
+      "trust": "Choice, seller 94.3% positive",
+      "variantPick": "Color: 1pc (the listing sells 1-4pcs; pick the 1pc variant). Reconfirm at cart - picking a multi-pack variant silently changes the landed cost.",
+      "priceUsdTaxIn": 1.88,
+      "_priceNote": "$1.88 read under US ship-to for the 1pc variant. POOLS toward the $10 US free-ship threshold.",
+      "images": [
+        "https://ae01.alicdn.com/kf/Se30ac491f6cf4a988ea68af9a8814cb9j.jpg",
+        "https://ae01.alicdn.com/kf/S8d06ce999263452a85ee6f17fefc6793e.jpg",
+        "https://ae01.alicdn.com/kf/Scfa637e02bee4c32b5379442413c124bc.jpg"
+      ],
+      "_imageWarning": "PACK-SIZE TRAP, caught 2026-07-31. Gallery index 0 (Se30ac49...j.jpg, saved as _fish_zinger_0.jpg) is the MULTI-PACK hero: four retractors in a row under giant red '4PCS' type. We buy the 1pc variant, so that frame is BANNED AS A WHOLE - using it would advertise four retractors and ship one. It is still usable as a SOURCE if a SINGLE unit is cropped out of it (leftmost unit sits at approx x 0.05-0.29 / y 0.28-0.88, well clear of the red 4PCS type), which is what the compose script does because it is a clean white-bg product shot. Index 1 (_fish_zinger_1.jpg) and index 2 (_fish_zinger_2.jpg) are single-unit but in-hand, so they are the fallback, not the first choice.",
+      "note": "The cheapest piece in the kit and the one that makes the 'nothing goes overboard' story true rather than decorative. Sold on AliExpress as a fly-fishing zinger / badge-reel retractor."
+    }
+  ],
+  "listingCopy": {
+    "title": "4 Piece Fishing Pliers Kit Lip Gripper Braid Line Scissors Zinger Retractor Set",
+    "titleLen": 79,
+    "guaranteeBrand": "Tackle-Ready Guarantee",
+    "pieceCount": "4 pieces = pliers + lip gripper + braid line scissors + zinger retractor. FOUR, and the number is not negotiable upward. CORRECTED 2026-07-31 FROM A CLAIMED 6: the earlier draft counted a belt sheath and a coiled lanyard because the AliExpress listing TITLE for 3256809319525846 reads 'with Sheath & Lanyard'. All six gallery images were then pulled and inspected. They show the pliers alone (five colourway shots, one jaw detail, one 12.4cm x 5.1cm dimension shot). NO sheath appears in any frame. The wire visible across the handles is the plier's own return spring, not a lanyard. The accessory words are seller SEO stuffing in the supplier title. Shipping 4 against a claimed 6 is a textbook not-as-described case, and on an 85.7% account one such case costs more than the extra count could ever win. THE RULE: every counted piece must be visible in a supplier gallery photo we have actually opened. A supplier title is NOT evidence.",
+    "angle": "Sell THE HAND-TOOL LAYER: control the fish with the gripper, back the hook out with the pliers, cut braid with the scissors, keep the scissors tethered with the zinger. HONESTY IS THE POSITIONING, same play as the ski kit. This lane pads its counts by listing sheaths, lanyards and split rings as 'pieces' (the top comp 187999274159 is a '7-Piece' whose extras are lanyard and sheaths). We advertise FOUR REAL TOOLS and say so on the hero. Hero line = 'Grip it. Unhook it. Cut it.' Sub-line = '4 real tools. No padded piece count.' Also HONEST on material: stainless steel and CORROSION-RESISTANT, never 'rustproof' or 'saltwater proof'. Do NOT soften this copy later and do NOT reintroduce the words sheath or lanyard anywhere."
+  },
+  "buildPlan": {
+    "images": "compose_fishing_tool_images.py: (1) HERO - white-bg FLAT LAY of the four tools with the count legible at thumbnail size, teal header, red '4 PIECE ANGLER TOOL SET' band, plus the honesty sub-line '4 real tools. No padded piece count.' (2) VALUE - benefit infographic (LIP GRIPPER CONTROLS THE FISH / PLIERS BACK THE HOOK OUT / SCISSORS CUT BRAID / ZINGER KEEPS THEM ON YOU + shore/kayak/pier use cases). SOURCE FILES ARE NOT INTERCHANGEABLE, see _variantWarning / _imageWarning on the components: pliers = crop the BLACK unit out of the 5-colourway shot (_fish_pliers_1.jpg, black is 4th of 5, approx x 0.575-0.795 / y 0.26-0.84); gripper = _fish_grip_sw_E.jpg ONLY (the E swatch, crop the dimension callouts off), NEVER _fish_gripper_1/_2 which show the branded 'Fish Grip' scale model we do not ship; scissors = _fish_scissors_2.jpg (clean blue single) or _fish_scissors_1.jpg, NEVER _fish_scissors_0.jpg uncropped because PROBEROS is burned into the top-left; zinger = _fish_zinger_1.jpg or _2.jpg, NEVER _fish_zinger_0.jpg which is the 4PCS pack shot. EPS-upload ALL images incl raw component photos (single-SKU rejects a self-hosted alicdn + EPS mix -> 25014).",
+    "_imageIntegrityAudit": "2026-07-31: every one of the 15 downloaded supplier frames was opened and looked at before a single pixel was composed, per the rule the pliers taught us. Four defects found, all in files that a careless build would have shipped: a branded wrong-variant gripper, a watermarked scissors hero, a 4PCS zinger pack shot, and an unpinnable scissors colour. Zero of these are visible from the supplier TITLE or from the URL list. Repeat this audit on every future kit.",
+    "video": "compose_video.py showcase fishing_tool -> OWN-PHOTO SHOWCASE (Ken-Burns over the real component photos, subpixel-smooth per the shake fix). STRIP-SAFE by construction: no scraped supplier motion clip, so it avoids the ~24h moderation strip that hit dive_light / kayak_deck_bag / scuba_gear_bag. Attach via Seller Hub web UI (no programmatic attach on Inventory-API).",
+    "weight": "DECIDED 2026-07-31 AGAINST the earlier note in this field: send NO packageWeightAndSize at all. All 15 live listings omit it because the fulfillment policy is FLAT_RATE free ship and sending a package weight against that policy returns 25101 on publish. The 25709 'Invalid value for weight.value' the ski kit hit comes from a weight that is PRESENT and 0.0 (title_apply.py and seo_enrich_aspects.py both strip exactly that case), not from an absent one. Omitting avoids both errors. Precedent wins.",
+    "gallery": "DECIDED 2026-07-31: the gallery is 100% OWN-COMPOSED and 100% EPS-hosted, six local PNGs (hero + value + one clean square per component). This is a BREAK from every previous kit, which mirrored 3-4 raw supplier photos alongside the composed pair. It is the direct output of the image-integrity audit: of the four components, three had a gallery frame that could not be shipped (branded wrong-variant gripper, PROBEROS-watermarked scissors hero, 4PCS zinger pack shot) and the fourth only exists as one unit inside a 5-colourway lineup. Composing our own squares from measured crops sidesteps all four defects at once, and an all-EPS gallery also cannot trip the 25014 self-hosted-alicdn + EPS mix. Cost: no supplier-shot 'realness' in the gallery. Worth it here.",
+    "publish": "Owner runs --stage (GET-verify draft, validates cat 179997 for real) then --commit (publish LIVE). Category 179997 is a NEW tree for this account, so --stage is the first real listability signal and publish is the only true gating test.",
+    "readyBlocks": {
+      "_note": "Apply these AFTER owner --commit (keeps listings.json/fulfillment.json in sync with LIVE only, avoids verify.py drift). ItemID + offerId fill in from the --commit output.",
+      "listingsJsonEntry": {
+        "key": "fishing-tool-kit",
+        "itemId": "158144109700",
+        "title": "4 Piece Fishing Pliers Kit Lip Gripper Braid Line Scissors Zinger Retractor Set",
+        "groupKey": "",
+        "_note": "LIVE 2026-08-01 (offer 221971246011). NEW single-SKU 4-piece ANGLER HAND-TOOL kit: stainless pliers + 304 stainless folding lip gripper + U-shape braid scissors + zinger retractor. COUNT IS 4 AND WAS CORRECTED DOWN FROM 6 ON 2026-07-31: the supplier title claims a sheath and lanyard, the gallery shows neither, so neither is advertised. Category 179997 (Fishing > Fishing Equipment > Pliers & Hook Removers), FIRST listing in this tree for the account. Persona = shore/bank/pier/kayak angler. Landed 11.59 (ONE pooled Choice cart, all four Choice, subtotal $10.78 clears $10 US free-ship, +~7.5% tax). PRICED $24.99, a deliberate velocity play 17% under the $30.14 comp avg. Net $6.63 / 26.5% @12% promoted, ~34.5% @4% mature. Downside no-pool 22.0% is the floor; do NOT reprice below $24.99. First FISHING listing in the store; cross-links the Kayak Deck Bag Kit 158124606956 (kayak anglers) without cannibalizing it. Built by fishing_tool_kit_apply.py. Video = own-photo SHOWCASE (strip-safe). REMIND owner: enroll Promoted General @ 12% + volume pricing + attach video via Seller Hub. RECONFIRM cart pooling at first order (only $0.78 of headroom over the threshold). PUBLISHED CLEAN on the FIRST commit: no 25019, so the Fishing tree is NOT gated for this account, and no 25002, so cat 179997 genuinely has no required item specifics beyond what we sent. Both were open risks on the build. GALLERY IS 100% OWN-COMPOSED (6 EPS PNGs, zero raw supplier mirrors), a deliberate break from every prior kit forced by the image-integrity audit. NO packageWeightAndSize (FLAT_RATE free ship -> 25101).",
+        "tiers": [
+          {
+            "tier": "Single Bundle",
+            "price": "24.99",
+            "landed": 11.59,
+            "skus": [
+              "KIT-fishing-tool-kit"
+            ],
+            "offers": [
+              "221971246011"
+            ]
+          }
+        ],
+        "promotedPct": 0.12
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "158144109700",
+        "title": "4 Piece Fishing Pliers Kit Lip Gripper Braid Line Scissors Zinger Retractor Set",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single Bundle",
+            "sku": "KIT-fishing-tool-kit",
+            "components": [
+              {
+                "name": "Stainless steel fishing pliers multitool, black grips (PLIERS ONLY, no sheath, no lanyard)",
+                "supplierUrl": "https://www.aliexpress.us/item/3256809319525846.html",
+                "cost": 4.1,
+                "isChoice": true,
+                "variantPick": "Color: black",
+                "note": "MAIN. Choice. Supplies 1 of the 4 advertised pieces. Seller 94.9%. Supplier title falsely claims sheath + lanyard; gallery-verified they do not ship. POOLS in ONE Choice cart toward $10 US free-ship."
+              },
+              {
+                "name": "304 stainless steel folding fish lip gripper",
+                "supplierUrl": "https://www.aliexpress.us/item/3256806718406668.html",
+                "cost": 3.2,
+                "isChoice": true,
+                "variantPick": "Color: E",
+                "note": "Choice. Seller rating did not render on scrape - VERIFY at cart. POOLS in ONE Choice cart."
+              },
+              {
+                "name": "U-shape mini fishing scissors with cap (braid / PE cutter)",
+                "supplierUrl": "https://www.aliexpress.us/item/3256805826801205.html",
+                "cost": 1.6,
+                "isChoice": true,
+                "variantPick": "Default single variant",
+                "note": "Choice. Seller 98.0%. POOLS in ONE Choice cart."
+              },
+              {
+                "name": "Retractable zinger retractor with quick-release clip (1pc)",
+                "supplierUrl": "https://www.aliexpress.us/item/3256807377911459.html",
+                "cost": 1.88,
+                "isChoice": true,
+                "variantPick": "Color: 1pc (NOT a multi-pack variant)",
+                "note": "Choice. Seller 94.3%. Picking 2/3/4pc silently raises landed cost. POOLS in ONE Choice cart."
+              }
+            ],
+            "cartRule": "ONE pooled Choice cart, all four components Choice, four DIFFERENT sellers (cross-seller pooling has precedent: Cruise Essentials, cart-tax verified 2026-07-26). Subtotal $10.78 clears the $10 US free-ship threshold by only $0.78 -> FREE ship (landed ~$11.59 w/ tax). If any component drops out or drifts and the subtotal falls under $10, accept ~$1.99 flat ship (landed ~$12.73, still 27.6%) or add a tiny 4th-seller Choice filler. Ship-to = eBay buyer address. STOP at cart, owner pays. RECONFIRM pooling + free-ship at first order."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "1. DONE 2026-07-31: lane won on Terapeak (verified May 1 - Jul 31 2026 window, 7 lanes scouted, this the only survivor) + persona + all 4 components sourced and priced under US ship-to + all 4 Choice-confirmed + category 179997 GetItem-confirmed on 3 live comps + leaf/variations verified. Cart NOT touched.",
+      "2. DONE 2026-07-31: OWNER REVIEWED the economics and approved the build, choosing a thinner margin for velocity. Price cut $27.99 -> $24.99 (31.7% -> 26.5% @12%). Floor agreed at 22% (the no-pool downside case); do not go under.",
+      "3. DONE 2026-07-31: composed SIX images (compose_fishing_tool_images.py: hero + value + 4 component squares, all 1600x1600) and built the video (compose_video.py showcase fishing_tool -> fishing_tool_branded.mp4, 1280x720, ~11.4s, 1.1 MB). Every source frame was crop-measured by ink profile, not eyeballed, and all six outputs plus five extracted video frames were opened and visually checked: no watermark, no branded variant, no 4PCS pack shot, no neighbour residue.",
+      "4. DONE 2026-07-31: fishing_tool_kit_apply.py WRITTEN and DRY-RUN CLEAN. Carries a guard_copy() that hard-fails the build if 'sheath', 'lanyard', 'rustproof', 'saltwater proof' or any 5/6/7-piece claim appears in the title or description, or if the honesty line '4 real tools' goes missing. NO packageWeightAndSize (see the weight field). NOT YET STAGED - owner runs --stage, which is the first real listability test of category 179997.",
+      "5. DONE 2026-08-01: owner ran --commit, published LIVE first try. ItemID 158144109700, offer 221971246011. NO 25019 (Fishing tree NOT gated here) and NO 25002 (cat 179997 has no required specifics past Brand/MPN/Type/Bundle Listing/Color/Material/Features/Country). Both were the flagged risks on this build and both are now cleared for future fishing listings.",
+      "6. Owner enrolls Promoted @ 12% (promoted_apply.py 'fishing-tool-kit' --commit), appends the new ItemID to volume_pricing_apply.py LISTING_IDS then runs it --commit, and attaches the video via Seller Hub.",
+      "7. Apply readyBlocks to listings.json + fulfillment.json + CLAUDE.md Live listings, run verify.py then coverage_audit.py.",
+      "8. Reconfirm to-the-cent landed + cart pooling via a clean US Choice cart at first order (STOP before pay)."
+    ]
+  },
+  "laneEvidence": {
+    "window": "Terapeak SOLD, dayRange=CUSTOM, startDate=1777593600000 endDate=1785456000000, rendered axis read back as 'May 1, 2026 - Jul 31, 2026' on every page before the numbers were trusted.",
+    "scouted": [
+      {
+        "query": "fishing pliers kit",
+        "avgSold": 30.14,
+        "sellers": 75,
+        "freeShipPct": 91,
+        "verdict": "WINNER - low comp at a $30 ticket, top rows unbranded multi-piece kits"
+      },
+      {
+        "query": "fishing tackle bag",
+        "avgSold": 31.26,
+        "sellers": 879,
+        "freeShipPct": 59,
+        "verdict": "KILL - crowded and dominated by KastKing / Ozark / Reaction brands (VeRO risk)"
+      },
+      {
+        "query": "fishing pliers lip gripper",
+        "avgSold": 15.82,
+        "sellers": 30,
+        "freeShipPct": 92,
+        "verdict": "KILL as a lane, KEEP as evidence - this is the component-level ticket, the gap to $30.14 is the bundle premium"
+      },
+      {
+        "query": "hanging toiletry bag travel",
+        "avgSold": 20.98,
+        "sellers": 1034,
+        "freeShipPct": 44,
+        "verdict": "KILL - crowded beyond reach"
+      },
+      {
+        "query": "wet dry swim bag",
+        "avgSold": 14.84,
+        "sellers": 14,
+        "freeShipPct": 80,
+        "verdict": "KILL - resolves to dry bags the store already sells twice, and top rows were policy-removed"
+      },
+      {
+        "query": "kayak fishing accessories kit",
+        "avgSold": 29.64,
+        "sellers": 4,
+        "verdict": "KILL - Mossy Oak branded, and the query was a kit-name query (see method note)"
+      },
+      {
+        "query": "paddle board accessories kit",
+        "avgSold": 132.42,
+        "sellers": 4,
+        "verdict": "KILL - resolves to whole SUP boards, not accessories"
+      }
+    ],
+    "methodNote": "For a BUNDLE lane, query BOTH the bare hero AND '<hero> kit'. Searching only the kit name matches sellers who already sell a finished kit and hides the lane; searching only the bare hero shows component pricing and hides the bundle ticket. Here: bare hero $15.82 / 30 sellers vs '<hero> kit' $30.14 / 75 sellers. Both numbers were needed to price this listing. Write this up in docs/strategy.md."
+  },
+  "listed": true,
+  "liveItemId": "158144109700",
+  "liveOfferId": "221971246011"
+}

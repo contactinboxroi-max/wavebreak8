@@ -1,0 +1,104 @@
+{
+  "_note": "Beach Dry Set v4 - DRAFT / NOT LIVE / NOT BUILT. REPLACES live v3 (158106701694). Two forces drove v4, one strategic and one forced. STRATEGIC: v3 is the worst-performing kit of its age cohort (7 impressions / 0 views at 10 days). The bundle converts fine on paper but nobody sees it, so v4 buys IMPRESSION SURFACE by going multi-variation on SIZE. Size terms ride in buyer queries ('20L dry bag', '6L dry bag'); a multi-variation listing surfaces against all three. FORCED: the v3 BOM broke under the seller. Re-read live 2026-08-02, 2 of its 3 components are no longer buyable as recorded (floating pouch DEAD under US ship-to, cash/card pouch lost Pink and doubled to $7.12). v4 keeps the proven bag, swaps in the floating pouch already used by 5 other kits, and replaces layer 3 with a PVC waist pack. Same 3-LAYER story, all three parts confirmed live and gallery-verified.",
+  "key": "beach-dry-set-v4",
+  "title": "Waterproof Beach Dry Set Roll-Top Bag + Floating Phone Pouch + Waist Pack Kayak",
+  "_titleLen": 79,
+  "groupKey": "beach-dry-set-v4-grp",
+  "categoryId": "87089",
+  "_categoryNote": "87089 = Water Sports > Kayaking/Canoeing/Rafting > Accessories. PROVEN leaf (v1/v3 both published clean there, not gated). VARIATIONS CONFIRMED 2026-08-02 by _probe_87089_vars.py: GetCategoryFeatures is Akamai-blocked on this account so VariationsEnabled cannot be read directly, so 30 live listings scraped from /sch/87089/ were tallied via GetItem. 28 came back in 87089, 21 of those carry a <Variations> block, dominant axis pair Size x Color. Independently reproduces the 2026-07-21 GetCategoryFeatures probe recorded in beach_dry_kit_v3.json. A multi-variation publish here CANNOT fail with 25005.",
+  "_replaces": "LIVE listing ItemID 158106701694 / SKU KIT-beach3-set / offer 212826159011 (withdrawn on --commit, back-to-back with the v4 publish for minimal downtime)",
+  "buildStructure": "SIZE-ONLY, 3 variations. Deliberately NOT the size x color 15-SKU build the v3 file floated. Reasons: (1) the entire point of v4 is reach, and size is what buyers type, color is not (nobody searches 'blue dry bag' the way they search '20L dry bag'); (2) 15 SKUs means 15 order_prep variant mappings and per-color photo work on a rehab account with a slow-velocity rule; (3) color-varying the bag alone would be dishonest against a shared gallery unless per-color EPS shots are shot first. Color is the v5 idea, once size proves the lane.",
+  "sizes": ["6L", "12L", "24L"],
+  "_sizeNote": "Supplier offers 6L / 12L / 24L ONLY (re-read live 2026-08-02). It is not the 4-size ladder some comps show. Do not invent a 20L.",
+  "priceBySize": {"6L": "23.99", "12L": "26.99", "24L": "29.99"},
+  "landedBySize": {"6L": 11.09, "12L": 12.05, "24L": 10.88},
+  "_landedNote": "LIVE US READ 2026-08-02 (aliexpress.us, ship-to US, USD, prices incl import charges). Cart subtotals: 6L $8.40 / 12L $9.29 / 24L $10.05 (bag + $2.06 pouch + $2.86 waist pack). ONLY 24L clears the $10 US Choice free-ship threshold. 6L is short $1.60, 12L short $0.71, so both take ~$1.99 flat ship. Plus ~8.3% est US buyer-state sales tax. QUIRK WORTH KNOWING: 24L LANDS CHEAPER THAN 12L ($10.88 vs $12.05) because the bigger bag is what tips the cart over the free-ship line. That is why the 24L tier is the fattest margin in the kit and why its $29.99 price is not greed, it is the tier that should be pushed. If a future price change drags the 24L subtotal back under $10 the whole ladder needs recomputing.",
+  "variations": [
+    {"sku": "KIT-beach4-6l",  "size": "6L",  "price": "23.99", "landed": 11.09, "bagCode": "L", "bagSize": "6L"},
+    {"sku": "KIT-beach4-12l", "size": "12L", "price": "26.99", "landed": 12.05, "bagCode": "L", "bagSize": "12L"},
+    {"sku": "KIT-beach4-24l", "size": "24L", "price": "29.99", "landed": 10.88, "bagCode": "L", "bagSize": "24L"}
+  ],
+  "components": [
+    {
+      "name": "Roll-top waterproof dry bag (shoulder strap) - SIZE IS THE VARIATION AXIS",
+      "role": "LAYER 1 - big stuff, stays on shore or in the boat",
+      "supplierItem": "3256805854917781",
+      "supplierUrl": "https://www.aliexpress.us/item/3256805854917781.html",
+      "isChoice": true,
+      "trust": "10,000+ sold, 4.6 star, Choice. Store: Arrowhunt.",
+      "variantPick": "Color Blue = code L (confirmed live 2026-08-02, swatch row reads R / Y / L / O / G). Size = the ordered variation: 6L, 12L or 24L.",
+      "priceBySize": {"6L": 3.48, "12L": 4.37, "24L": 5.13},
+      "note": "SAME supplier as v1/v2/v3, and the ONLY v3 component that survived the 2026-08-02 re-read intact. Prices actually drifted DOWN (12L was recorded $4.45, now $4.37). Bag alone does not clear the $10 free-ship line at 6L or 12L."
+    },
+    {
+      "name": "Floating waterproof phone pouch (clear window, neck strap, floats)",
+      "role": "LAYER 2 - phone, goes IN the water, floats and stays usable",
+      "supplierItem": "3256806677515929",
+      "_altItemId": "1005006863830681 = the .com/IL-domain ID, redirects to US ID 3256806677515929. USE THE US ID.",
+      "supplierUrl": "https://www.aliexpress.us/item/3256806677515929.html",
+      "isChoice": true,
+      "trust": "Choice, seller HassleFreeFulfill, 90-day free returns. ALREADY THE POUCH IN 5 OTHER LIVE KITS (Cruise, Swim Buoy, Kayak Deck Bag, Scuba Gear Bag, Surf Changing Mat), so it is the single most-proven part in the store.",
+      "variantPick": "Black.",
+      "priceUsd": 2.06,
+      "note": "REPLACES the v3 pouch 3256811467458989, which is DEAD: under US ship-to that PDP returns 'Sorry, this item's currently unavailable in your location', confirmed on two separate page loads 2026-08-02. This one is $2.06, which is $2.10 CHEAPER than the dead part. Gallery photo opened and visually confirmed 2026-08-02: black-framed floating waterproof phone pouch with lanyard. STOCK at source: 'Only 5 left' on the read, but it is a deep multi-seller Choice part that has restocked repeatedly across 5 kits."
+    },
+    {
+      "name": "PVC waterproof waist pack (clear front window, webbing belt, 2 buckles)",
+      "role": "LAYER 3 - cash, cards, keys and keycard stay dry ON YOU while you swim",
+      "supplierItem": "3256808830355571",
+      "supplierUrl": "https://www.aliexpress.us/item/3256808830355571.html",
+      "isChoice": true,
+      "trust": "1000+ sold, 4.6 star, Choice, 16 colors. Free ship over $10.",
+      "variantPick": "Black.",
+      "priceUsd": 2.86,
+      "note": "REPLACES the v3 card/cash pouch 3256811824788746, which is UNBUYABLE AS SPECIFIED: the page still loads (which is exactly why nothing flagged it) but PINK IS GONE from the color axis and the price went $3.32 -> $7.12, more than double, with 'Only 3 left'. At $7.12 that part alone would have pushed the kit under the margin floor even if Pink returned. FULL-SIZE GALLERY PHOTO DOWNLOADED AND ACTUALLY VIEWED 2026-08-02 (kit images/_src_beach4/waistpack_black.jpg): PVC waist pack, adjustable webbing belt, two side-release buckles, fold-over clamp closure, clear front window holding phone/keys/cards. A supplier title is not evidence of what ships, so this is verified against a photo, not against the listing name. Correct like-for-like for the dead Pink pouch and $0.46 cheaper."
+    }
+  ],
+  "reorder": {
+    "bagUrl": "https://www.aliexpress.us/item/3256805854917781.html",
+    "pouchUrl": "https://www.aliexpress.us/item/3256806677515929.html",
+    "waistPackUrl": "https://www.aliexpress.us/item/3256808830355571.html",
+    "note": "Per order: bag Blue (code L) + the ORDERED SIZE, pouch Black, waist pack Black. ONE Choice cart, all three sellers pool. 24L cart clears $10 -> FREE ship. 6L and 12L carts do NOT -> ~$1.99 flat. Ship-to = eBay buyer address, US context (top-nav flag must read US, force with ?shipTo=US). STOP AT CART, owner pays. RECONFIRM stock at order time: pouch read 'Only 5 left' on 2026-08-02."
+  },
+  "listingCopy": {
+    "guaranteeBrand": "Stay-Dry Guarantee",
+    "angle": "Same WORKFLOW story that v3 was built on, unchanged: 'Everything you bring to the water stays dry, shore to swim.' Sell the system, not three pouches. The only copy change v4 forces is layer 3, which is now a waist pack with a clear window instead of a small card pouch.",
+    "descriptionBullets": [
+      "3-LAYER DRY SYSTEM: (1) roll-top dry bag for the big stuff on shore or in the boat, (2) floating phone pouch you can actually use IN the water, (3) waterproof waist pack so your keys, cash and cards stay dry ON YOU while you swim. One order, one box.",
+      "PICK YOUR SIZE: 6L for a phone, wallet and a shirt. 12L for a towel, sunscreen and a day's kit. 24L when the whole family's stuff has to stay dry. Same 3-layer set at every size.",
+      "LAYER 1 - ROLL-TOP DRY BAG: fold-and-clip roll-top seal with an adjustable shoulder strap. Keeps the bulk dry on the sand, in the kayak or in the bottom of the boat.",
+      "LAYER 2 - FLOATING PHONE POUCH: clear touch-through window, full waterproof seal, and it FLOATS, so a dropped phone will not sink. Neck strap keeps it reachable.",
+      "LAYER 3 - WATERPROOF WAIST PACK: clear front window, adjustable webbing belt, twin side-release buckles. Hotel keycard, cash, bank cards and keys ride on your waist and stay dry while you are in the water. This is the piece nobody remembers to pack.",
+      "WHY THE SET: a plain dry bag only solves half the problem. Your phone and your cash still need protecting, in different ways. This solves all three at one bundle price, instead of hunting three sellers and paying three shipments.",
+      "STAY-DRY GUARANTEE: not happy within 30 days? Full refund, and we cover return shipping. Zero risk.",
+      "Fast, tracked shipping. Ships from our supply partner. wavebreak8, beach and water gear that just works."
+    ]
+  },
+  "score": {
+    "feePct": 0.255,
+    "_feeNote": "13.5% FVF + 12% promoted. Plus the flat $0.40. Net = price * 0.745 - 0.40 - landed.",
+    "perSize": {
+      "6L":  {"price": 23.99, "landed": 11.09, "fees": 6.52, "profit": 6.38,  "margin": 0.266, "verdict": "GREEN"},
+      "12L": {"price": 26.99, "landed": 12.05, "fees": 7.28, "profit": 7.66,  "margin": 0.284, "verdict": "GREEN"},
+      "24L": {"price": 29.99, "landed": 10.88, "fees": 8.05, "profit": 11.06, "margin": 0.369, "verdict": "GREEN"}
+    },
+    "verdict": "GREEN",
+    "note": "All 3 tiers clear the 6% net-margin floor with enormous room, and the 12L tier BEATS live v3 (28.4% vs 26.9%) at a dollar LOWER price, because the re-sourced parts are cheaper than the ones they replace. Volume pricing (buy 2 = -5%, buy 3+ = -10%) also clears everywhere: worst case is 6L at 3+, which still nets ~$4.0 / ~18.5%. Reconfirm landed via a clean US Choice cart before --commit."
+  },
+  "buildPlan": {
+    "images": "CANNOT REUSE THE V3 GALLERY. v2 could reuse v1's because only the axes changed, but v4 swapped a physical component: layer 3 went from a Pink card pouch to a Black PVC waist pack, so every v3 image showing that pink pouch is now a 'not as described' liability. New composed set needed (compose_beach_v3_images.py is the pattern): (1) HERO, all 3 items, red band, 'Beach Dry Set, 3 Layers Stay Dry'; (2) WORKFLOW, beach scene split into 3 numbered zones (shore = bag, water = floating phone, on-body = waist pack); (3) SIZE CHART, the 6L / 12L / 24L ladder side by side with what fits in each, this one earns its slot now that size is the axis. EPS-upload EVERY image including raw component photos. Mixing self-hosted alicdn URLs with EPS URLs = error 25014.",
+    "variationShape": "ONE SHARED GALLERY across all 3 SKUs. aspectsImageVariesBy OMITTED (same trick as v2), variesBy.specifications = Capacity only. No per-size photo means no 25014 surface.",
+    "publish": "Owner runs --stage, GET-verifies, then --commit. --commit withdraws offer 212826159011 (v3) and publishes the v4 group back-to-back. Ending a live listing is IRREVERSIBLE and owner-only.",
+    "postPublish": [
+      "1. promoted_apply.py \"beach-dry-set-v4\" --commit (12%, campaign 92119803014). Also remove the v3 ad.",
+      "2. APPEND the new ItemID to the HARDCODED LISTING_IDS list at the top of volume_pricing_apply.py and REMOVE 158106701694, then re-run --commit. That list does not read listings.json, so an un-appended kit is invisible and the script will falsely report full coverage.",
+      "3. Update listings.json, fulfillment.json (the v3 Beach block carries BOM-BROKEN warnings, replace it wholesale) and the CLAUDE.md Live listings section.",
+      "4. Run verify.py and coverage_audit.py.",
+      "5. Video: none staged. Not a blocker."
+    ]
+  },
+  "status": "LIVE 2026-08-02 - ItemID 158144213253, group beach-dry-set-v4-grp, offers 6L 221997134011 / 12L 221997141011 / 24L 221997163011, cat 87089, 6 EPS imgs. REPLACED v3 (158106701694 / offer 212826159011 withdrawn same run). Published clean on the first commit: no 25005 (variations fine in 87089), no 25002 (the 3-value Sport/Activity carried over from the v3 script is accepted in this leaf), no 25014 (all 6 images EPS).",
+  "itemId": "158144213253",
+  "offerIds": {"6L": "221997134011", "12L": "221997141011", "24L": "221997163011"},
+  "listed": true
+}
