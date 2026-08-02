@@ -245,6 +245,10 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   c16e0e8319f0a1c0c162a0f6ffff59fa, ATTACHED 2026-08-02 via video_attach.py and GetItem-confirmed.
   Bag stills carry a stamped size badge because the supplier photo is printed "6L" and this listing
   sells three capacities off it. Do NOT reuse the v3 video (ORPHANED, shows the pink card pouch).
+  GALLERY BADGE CORRECTED LIVE 2026-08-02 by `beach4_gallery_revise.py --commit`: the 3 composed
+  panels published at launch carried a badge that sat too low and left the printed "6L" legible on
+  the 12L and 24L pages. Re-uploaded to EPS and PUT onto the group + all 3 inventory items, GetItem
+  PictureURL confirms the new urls on the live listing, video survived, verify.py IN SYNC.
   Gallery is a NEW 6-image EPS set, NOT reused from v3: layer 3 physically changed from a pink card
   pouch to a black PVC waist pack, so every v3 frame showing that pouch was a "not as described"
   liability. Bag photo prints "6L"; `stamp_size()` overlays the size each appearance stands in for.

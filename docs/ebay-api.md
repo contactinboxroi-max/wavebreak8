@@ -60,6 +60,20 @@ Cruise-kit odyssey (2026-07-25): 33697 (parent, 25005) -> 169271 (leaf but 25019
 ## Images
 - Trading `UploadSiteHostedPictures`: `<ExternalPictureURL>` works; base64 `<PictureData>` via the
   text/xml helper FAILS -> use raw multipart for local files (`eps_upload.upload_local`).
+- **REVISING the gallery on a LIVE listing works through the Inventory API. Trading is not needed
+  and would be refused anyway.** Proven 2026-08-02 on beach v4 158144213253
+  (`beach4_gallery_revise.py --commit`): EPS-upload the new panels, then PUT the new `imageUrls`.
+  All four PUTs returned 204 and GetItem `PictureURL` showed the new EPS urls on the live listing
+  immediately. verify.py stayed IN SYNC, because a gallery change touches no price or offer.
+- **On a multi-variation listing, imageUrls lives in FOUR places and they must agree**: the group,
+  plus `product.imageUrls` on every child inventory item. Update all of them in one run. The revise
+  script refuses to start if the children disagree with the group, and if the group PUT lands and a
+  child PUT then fails, the gallery is MIXED across resources; re-run to converge.
+- Keep the unchanged images by carrying their existing EPS urls through from the GET. Do not
+  re-upload an image that did not change, and do not assume gallery positions: assert the live list
+  is exactly what you expect first.
+- **A group PUT is a full replace, so it will drop `videoIds` unless the body carries it.** The GET
+  returns videoIds only when the API set it, never for a Seller-Hub attach. See docs/video.md.
 
 ## Blocked / working from this env
 - BLOCKED: Taxonomy API 403 (no commerce.taxonomy scope); Trading GetSuggestedCategories +
