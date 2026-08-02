@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""video_attach.py - attach a library video to an Inventory-API listing via product.videoIds.
+
+WHY THIS EXISTS. docs/video.md has said since 2026-07-26 that no programmatic attach path
+exists, because Trading ReviseItem refuses Inventory-API listings. The ReviseItem half of
+that is true and still true. The second half, "the Sell Inventory API has NO video field
+either", is WRONG: createOrReplaceInventoryItem takes product.videoIds. That error cost
+every attach since then to the Seller Hub web UI.
+
+UNPROVEN UNTIL IT RUNS. Two things are known and one is not:
+  KNOWN  the field exists in the API contract.
+  KNOWN  none of the 12 listings currently carrying video show videoIds on their inventory
+         item (checked 2026-08-02, all None), so a Seller Hub attach does NOT write back
+         into the Inventory record. The two systems do not mirror each other.
+  UNKNOWN whether a PUT of videoIds actually lands the video on an ALREADY-PUBLISHED offer.
+The first --commit is the experiment. It verifies with Trading GetItem afterwards, which is
+the only thing that proves a listing carries a video.
+
+THE DANGEROUS PART, read before running.
+createOrReplaceInventoryItem is a FULL REPLACE, not a patch. Anything absent from the body
+is ERASED: imageUrls, aspects, brand, mpn, condition, availability. So this script never
+composes a body from scratch. It GETs the live item, adds one key, and PUTs that back, and
+it prints the exact diff first. If the GET fails, it refuses to write.
+
+This may also explain the adventure-drybag detach. A full-replace PUT that omits videoIds is
+exactly the shape of "a listing revise silently dropped the video" (see CLAUDE.md). If that
+is the mechanism, then any script here that PUTs an inventory item is a video-killer, and the
+fix is that they all have to echo videoIds forward. Worth confirming.
+
+    python video_attach.py adventure_drybag              # dry run, prints the diff
+    python video_attach.py adventure_drybag --commit     # owner only
+"""
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+import requests
+
+import list as L
+from active_listings import trading, tag
+
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except (AttributeError, OSError):
+    pass
+
+HERE = Path(__file__).parent
+INV = "https://api.ebay.com/sell/inventory/v1"
+MEDIA = "https://apim.ebay.com/commerce/media/v1_beta"
+
+
+def load(rel):
+    return json.loads((HERE / rel).read_text(encoding="utf-8"))
+
+
+def resolve(name):
+    """key or itemId or sku -> (video_key, entry, listing_row). Hard exit if ambiguous.
+
+    No fallback to a default target. unpromote.py had one and it silently aimed a --commit
+    at the neck fan when handed a name it could not resolve. Never again.
+    """
+    vids = {k: v for k, v in load(Path("product data") / "video_ids.json").items()
+            if isinstance(v, dict)}
+    rows = load("listings.json")["listings"]
+    by_item = {str(r.get("itemId")): r for r in rows}
+
+    n = str(name).strip()
+    hit = None
+    if n in vids:
+        hit = n
+    else:
+        for k, v in vids.items():
+            if n in (str(v.get("itemId")), str(v.get("videoId"))):
+                hit = k
+                break
+        if hit is None:
+            for k, v in vids.items():
+                row = by_item.get(str(v.get("itemId")))
+                if row and n == row.get("key"):
+                    hit = k
+                    break
+    if hit is None:
+        sys.exit(f"cannot resolve '{name}' to a video entry. "
+                 f"known keys: {', '.join(sorted(vids))}")
+    entry = vids[hit]
+    row = by_item.get(str(entry.get("itemId")))
+    if row is None:
+        sys.exit(f"'{hit}' points at itemId {entry.get('itemId')}, which is not in "
+                 f"listings.json. Refusing to guess.")
+    return hit, entry, row
+
+
+def media_status(video_id, token):
+    r = requests.get(f"{MEDIA}/video/{video_id}",
+                     headers={"Authorization": f"Bearer {token}"}, timeout=30)
+    if r.status_code >= 300:
+        return None, r.text[:200]
+    j = r.json()
+    return j.get("status"), j.get("title")
+
+
+def item_facts(item_id, token):
+    """(live videoId or None, [SKUs on the listing]) straight from eBay.
+
+    The SKU comes from GetItem, NOT from listings.json: that registry carries sku=None on
+    plenty of rows (adventure-drybag-kit among them) while the listing really does have one.
+    Reading it off the live listing removes a whole class of "works for some kits" bug.
+    """
+    xml = trading("GetItem", token,
+                  f"<ItemID>{item_id}</ItemID><DetailLevel>ReturnAll</DetailLevel>")
+    skus = []
+    for s in re.findall(r"<SKU>(.*?)</SKU>", xml):
+        if s not in skus:
+            skus.append(s)
+    return tag(xml, "VideoID"), skus
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("target", help="video key, itemId, videoId or listings.json key")
+    ap.add_argument("--commit", action="store_true",
+                    help="actually PUT. Owner runs this, never Claude.")
+    a = ap.parse_args()
+
+    key, entry, row = resolve(a.target)
+    item_id = str(entry["itemId"])
+    video_id = entry["videoId"]
+
+    token = L.mint_access_token()
+    print(f"target   {key}")
+    print(f"itemId   {item_id}  {row.get('key')}")
+    print(f"videoId  {video_id}")
+
+    st, title = media_status(video_id, token)
+    print(f"library  status={st}  {title}")
+    if st != "LIVE":
+        sys.exit("video is not LIVE in the library. Refusing to attach a video eBay has "
+                 "not finished processing (or has blocked).")
+
+    already, skus = item_facts(item_id, token)
+    if len(skus) != 1:
+        sys.exit(f"listing reports {len(skus)} SKU(s): {skus}. This script handles "
+                 f"single-SKU listings only. A variation group needs a deliberate decision "
+                 f"about which SKUs carry the video, so it is not guessed here.")
+    sku = skus[0]
+    print(f"sku      {sku}  (read from the live listing, not listings.json)")
+
+    if already == video_id:
+        print("\nGetItem already reports this exact video on the listing. Nothing to do.")
+        return
+    if already:
+        print(f"\n!! listing currently carries a DIFFERENT video {already}. "
+              f"Attaching would replace it. Aborting; decide deliberately.")
+        return
+    print("GetItem confirms the listing carries NO video right now.")
+
+    r = requests.get(f"{INV}/inventory_item/{sku}",
+                     headers={"Authorization": f"Bearer {token}",
+                              "Content-Language": "en-US",
+                              "Accept": "application/json"}, timeout=30)
+    if r.status_code >= 300:
+        sys.exit(f"GET inventory_item failed {r.status_code}: {r.text[:300]}\n"
+                 f"Refusing to PUT a body I did not read first. A full replace built from "
+                 f"guesses erases images and aspects.")
+    live = r.json()
+
+    body = {k: v for k, v in live.items() if k != "sku"}
+    prod = dict(body.get("product") or {})
+    prior = prod.get("videoIds")
+    prod["videoIds"] = [video_id]
+    body["product"] = prod
+
+    print(f"\nPUT {INV}/inventory_item/{sku}")
+    print("  FULL REPLACE. Body echoes the live item and changes exactly one key:")
+    print(f"    product.videoIds  {prior!r}  ->  {[video_id]!r}")
+    print(f"  carried through untouched: "
+          f"{', '.join(k for k in body if k != 'product')}, "
+          f"product.{{{', '.join(k for k in prod if k != 'videoIds')}}}")
+    print(f"  imageUrls preserved: {len(prod.get('imageUrls') or [])} url(s)")
+    print(f"  aspects preserved:   {len(prod.get('aspects') or {})} aspect(s)")
+
+    if not a.commit:
+        print("\nDRY RUN. Nothing sent. Owner re-runs with --commit.")
+        print("NOTE: this is the FIRST test of the Inventory-API attach path on this "
+              "account. If it works it replaces the Seller Hub manual step for every "
+              "future listing. If eBay accepts the PUT but GetItem still shows no video, "
+              "say so and go back to Seller Hub, do NOT retry blindly.")
+        return
+
+    p = requests.put(f"{INV}/inventory_item/{sku}",
+                     headers={"Authorization": f"Bearer {token}",
+                              "Content-Type": "application/json",
+                              "Content-Language": "en-US",
+                              "Accept": "application/json"},
+                     data=json.dumps(body), timeout=60)
+    print(f"\nPUT -> {p.status_code}")
+    if p.text:
+        print(f"  {p.text[:500]}")
+    if p.status_code >= 300:
+        print("PUT rejected. Listing unchanged. Attach via Seller Hub instead.")
+        return
+
+    # A 2xx is NOT proof. Same lesson as updateItemPromotion returning 200 while eBay
+    # silently stored 16 of 17 ids. Only GetItem settles it.
+    now, _ = item_facts(item_id, token)
+    if now == video_id:
+        print(f"\nverify: GetItem reports {now}. ATTACHED. The Inventory-API path WORKS, "
+              f"update docs/video.md and CLAUDE.md.")
+    else:
+        print(f"\nverify: GetItem reports {now!r}, NOT {video_id}. eBay accepted the PUT "
+              f"and did not attach the video. The field is accepted but inert on an "
+              f"already-published offer. Fall back to Seller Hub and record this.")
+        print("Indexing lag is possible. Re-run `python video_audit.py` in a few minutes "
+              "before concluding, but do not re-PUT.")
+
+
+if __name__ == "__main__":
+    main()

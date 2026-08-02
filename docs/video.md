@@ -52,12 +52,44 @@ ATTACH FINDING 2026-07-26: `video_upload.py dive_nav --commit` FAILED. Trading R
 "Inventory-based listing management is not currently supported by this tool" - eBay refuses ANY
 Trading ReviseItem on an Inventory-API-created listing (every listing in this store is one). The
 minimal `<VideoDetails><VideoID>` payload is not the problem; the API path itself is a dead end.
-The Sell Inventory API has NO video field either. So there is NO programmatic attach path for these
-listings. This also explains Cruise + Swim: their video was added via the Seller Hub WEB UI, not
-ReviseItem. ATTACH PATH (owner, manual): Seller Hub -> the listing -> Edit -> Videos/Media -> pick
-the already-uploaded video from the account video library (Media-API videos land there once LIVE;
-match by videoId in product data/video_ids.json) -> Save. video_upload.py --stage (create+upload+
-poll) still works and is what puts the video in the library; only the --commit attach step is dead.
+This also explains Cruise + Swim: their video was added via the Seller Hub WEB UI, not ReviseItem.
+ATTACH PATH (owner, manual): Seller Hub -> the listing -> Edit -> Videos/Media -> pick the
+already-uploaded video from the account video library (Media-API videos land there once LIVE; match
+by videoId in product data/video_ids.json) -> Save. video_upload.py --stage (create+upload+poll)
+still works and is what puts the video in the library; only its --commit attach step is dead.
+
+**CORRECTION 2026-08-02.** The sentence that used to sit here, "The Sell Inventory API has NO video
+field either. So there is NO programmatic attach path for these listings", was WRONG and it cost
+every attach since 2026-07-26 to the manual web UI. `createOrReplaceInventoryItem` takes
+**`product.videoIds`** (an array). The ReviseItem half of the finding stands; the Inventory-API half
+did not. `video_attach.py <key>` now drives it, dry-run by default, owner runs --commit.
+
+Two caveats, neither resolved yet:
+1. **The field does not round-trip.** All 12 listings carrying a Seller-Hub-attached video read
+   `product.videoIds = None` on GET (checked 2026-08-02, every one). So a web-UI attach does NOT
+   write into the Inventory record, and the two systems are not mirrors. Whether a PUT of videoIds
+   attaches to an ALREADY-PUBLISHED offer is therefore unproven. The first --commit is the test, and
+   it verifies with Trading GetItem, which is the only thing that proves a listing carries a video.
+2. **createOrReplaceInventoryItem is a FULL REPLACE.** Anything omitted is erased: imageUrls,
+   aspects, brand, condition, availability. video_attach.py never composes a body, it GETs the live
+   item, adds one key and PUTs that back, and refuses to write at all if the GET fails. Every other
+   *_apply.py in this repo that PUTs an inventory item has the same hazard, and if videoIds turns
+   out to be where the video actually lives, those scripts are video-killers and need to echo it
+   forward. **That hazard is now DISPROVEN for the inventory-item path, with a real experiment we
+   did not have to run.** title_apply.py repointed the adventure-drybag title on 2026-07-30: a
+   full-replace PUT to `inventory_item/KIT-adv-drybag` whose body carried NO videoIds (the GET it was
+   built from does not return the field). The video a7d9860219f0ab8e2f606bd3ffff787e is still on the
+   listing today, GetItem-confirmed. So a full-replace inventory PUT that omits videoIds does NOT
+   detach a Seller-Hub-attached video, and the two systems really are independent. The suspicion that
+   started this, that a revise had silently eaten the video, rested on a flaky GetItem read. No video
+   was ever lost.
+
+**STILL UNTESTED.** The --commit run on adventure_drybag never sent the PUT: by the time it ran,
+GetItem reported the video already on the listing, and the script's own precondition check stopped
+it (correctly, it will not attach over an existing video). So the Inventory-API attach path is
+written and dry-run-clean but has never actually been exercised against eBay. The next listing that
+genuinely has no video is the real test. Do not describe this path as working until a --commit
+returns a GetItem-confirmed attach.
 
 ## Programmatic upload (video_upload.py)
 Media API host = apim.ebay.com (NOT api/apiz). createVideo body needs classification=["ITEM"] (only

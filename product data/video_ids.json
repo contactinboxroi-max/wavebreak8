@@ -1,6 +1,7 @@
 {
-  "_note": "Live video state per listing. videoId = the VideoDetails/VideoID returned by Trading GetItem (source of truth for 'is a video attached'). status LIVE = confirmed on the live listing 2026-07-28. STRIPPED = eBay moderation pulled it (scraped supplier motion footage); rebuilt strip-safe (own-photo showcase) and staged in 'kit images', owner must re-attach via Seller Hub (no programmatic Inventory-API attach). Last live audit: 2026-07-28.",
+  "_note": "Live video state per listing. videoId = the VideoDetails/VideoID returned by Trading GetItem, which is the ONLY source of truth for 'is a video attached'. The media API's own status is NOT that proof: it reports the ASSET in your library, and an asset can read LIVE with moderation=null while the listing carries no video at all (that is exactly the adventure_drybag case below). itemId is recorded on every entry so the audit can join on it: video_ids keys are short (adventure_drybag) and listings.json keys are long (adventure-drybag-kit), and matching on key silently reports 'none staged' for a listing that has a video. Run `python video_audit.py` to re-check against live. Last live audit: 2026-08-02.",
   "dive_nav": {
+    "itemId": "158112804122",
     "videoId": "a04f12dc19f0ab8d2df2e61affff7b18",
     "status": "LIVE",
     "mp4": "dive_nav_branded.mp4",
@@ -8,6 +9,7 @@
     "style": "motion"
   },
   "pro_dive": {
+    "itemId": "157159947957",
     "videoId": "a05b418919f0a61e2e472bdbffffe534",
     "status": "LIVE",
     "mp4": "pro_dive_branded.mp4",
@@ -15,6 +17,7 @@
     "style": "showcase"
   },
   "snorkel_care": {
+    "itemId": "158086617150",
     "videoId": "a0532b6819f0ab48a77060e5ffff93f6",
     "status": "LIVE",
     "mp4": "care_branded.mp4",
@@ -22,6 +25,7 @@
     "style": "motion"
   },
   "kids": {
+    "itemId": "158091394019",
     "videoId": "a052169119f0a45b65473e06ffff7bc7",
     "status": "LIVE",
     "mp4": "kids_branded.mp4",
@@ -29,6 +33,7 @@
     "style": "showcase"
   },
   "family": {
+    "itemId": "158092139802",
     "videoId": "a051226019f0a61e2e472bdbffffe547",
     "status": "LIVE",
     "mp4": "family_branded.mp4",
@@ -36,13 +41,16 @@
     "style": "showcase"
   },
   "beach": {
+    "itemId": "158106701694",
     "videoId": "a05655e219f0a5135785daf5ffffde52",
-    "status": "LIVE",
+    "status": "ORPHANED",
     "mp4": "beach_branded.mp4",
-    "attached": true,
-    "style": "motion"
+    "attached": false,
+    "style": "motion",
+    "_note": "Belonged to Beach Dry Set v3 158106701694, ENDED 2026-08-02. Do NOT re-attach to v4 158144213253: v3's third component was a pink card pouch and v4 ships a black PVC waist pack, so this footage now shows a part that does not ship. v4 needs its own video or none."
   },
   "cruise": {
+    "itemId": "158117343063",
     "videoId": "9d89ec1919f0a49f3e911f18ffff98a6",
     "status": "LIVE",
     "mp4": "cruise_branded.mp4",
@@ -50,6 +58,7 @@
     "style": "motion"
   },
   "pool_swim": {
+    "itemId": "158119731817",
     "videoId": "9d9f58ce19f0a49fc203205effffa969",
     "status": "LIVE",
     "mp4": "pool_swim_branded.mp4",
@@ -57,6 +66,7 @@
     "style": "stills"
   },
   "swim_buoy": {
+    "itemId": "158124328784",
     "videoId": "a399665619f0a5135785daf5ffffd86f",
     "status": "LIVE",
     "mp4": "swim_buoy_branded.mp4",
@@ -64,43 +74,57 @@
     "style": "hybrid"
   },
   "adventure_drybag": {
+    "itemId": "158121294734",
     "videoId": "a7d9860219f0ab8e2f606bd3ffff787e",
     "status": "LIVE",
     "mp4": "adventure_drybag_branded.mp4",
     "attached": true,
     "style": "stills",
-    "_note": "Own-composed Ken-Burns stills (zero VeRO). Attached + confirmed live 2026-07-28. All 14 listings now carry video (surf_changing_mat added 2026-07-28)."
+    "_note": "Own-composed Ken-Burns stills, zero VeRO. Attached at original listing 2026-07-28, still attached (GetItem-confirmed repeatedly 2026-08-02). NEVER DETACHED. On 2026-08-02 two GetItem calls returned no VideoDetails for this listing and later calls returned the video; nothing was re-attached in between, so GetItem simply omitted it. That flaky read caused a false detach report. video_audit.py now re-queries any miss before reporting it."
   },
   "dive_light": {
+    "itemId": "158124480574",
     "videoId": "a7d3368f19f0a49f3e911f18ffff863d",
     "status": "LIVE",
     "mp4": "dive_light_branded.mp4",
     "attached": true,
     "style": "showcase",
-    "_note": "Strip-safe own-photo showcase rebuild re-attached + confirmed live 2026-07-28 (prior hybrid w/ scraped clip was moderation-stripped)."
+    "_note": "Strip-safe own-photo showcase rebuild re-attached + confirmed live 2026-07-28 (prior hybrid w/ scraped clip was moderation-stripped). Still attached at the 2026-08-02 audit."
   },
   "kayak_deck_bag": {
+    "itemId": "158124606956",
     "videoId": "a7d4857e19f0ab48a77060e5ffff854c",
     "status": "LIVE",
     "mp4": "kayak_deck_bag_branded.mp4",
     "attached": true,
     "style": "showcase",
-    "_note": "Strip-safe own-photo showcase rebuild re-attached + confirmed live 2026-07-28 (prior hybrid w/ scraped clip was moderation-stripped)."
+    "_note": "Strip-safe own-photo showcase rebuild re-attached + confirmed live 2026-07-28 (prior hybrid w/ scraped clip was moderation-stripped). Still attached at the 2026-08-02 audit."
   },
   "scuba_gear_bag": {
+    "itemId": "158125441569",
     "videoId": "a7d5864a19f0a62aae31608fffffd82f",
     "status": "LIVE",
     "mp4": "scuba_gear_bag_branded.mp4",
     "attached": true,
     "style": "showcase",
-    "_note": "Strip-safe own-photo showcase rebuild re-attached + confirmed live 2026-07-28 (prior hybrid w/ scraped clip was moderation-stripped)."
+    "_note": "Strip-safe own-photo showcase rebuild re-attached + confirmed live 2026-07-28 (prior hybrid w/ scraped clip was moderation-stripped). Still attached at the 2026-08-02 audit."
   },
   "surf_changing_mat": {
+    "itemId": "158128630249",
     "videoId": "a9de2d2919f0ab410293f820ffff8725",
     "status": "LIVE",
     "mp4": "surf_changing_mat_branded.mp4",
     "attached": true,
     "style": "showcase",
-    "_note": "15th listing (158128630249, LIVE 2026-07-28). Own-photo showcase, strip-safe. Attached via Seller Hub + GetItem-confirmed live 2026-07-28."
+    "_note": "Own-photo showcase, strip-safe. Attached via Seller Hub 2026-07-28, still attached at the 2026-08-02 audit."
+  },
+  "fishing_tool": {
+    "itemId": "158144109700",
+    "videoId": "c12ba84f19f0acf3cd528b15ffff4729",
+    "status": "LIVE",
+    "mp4": "fishing_tool_branded.mp4",
+    "attached": true,
+    "style": "showcase",
+    "_note": "Own-photo showcase, strip-safe. Attached by owner via Seller Hub 2026-08-02, GetItem-confirmed the same day."
   }
 }
