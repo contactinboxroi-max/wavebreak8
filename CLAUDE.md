@@ -166,9 +166,12 @@ Multi-variation listing -> TOP-LEVEL `videoIds` on the inventory item GROUP** (a
 product wrapper; eBay propagates a group change to the live listing). The GROUP path is the proven
 one; the single-SKU path is written and dry-run-clean but has still never sent a PUT. Both are FULL
 REPLACE, so video_attach.py GETs the live resource, adds one key, PUTs that back, and refuses to
-write if the GET fails. **`videoIds` reads None on GET even on listings that demonstrably carry a
-video** (beach v4 read None immediately before the PUT that worked), so a None proves nothing; only
-GetItem speaks to the listing, which is what the script gates on and verifies with. A 204 is not
+write if the GET fails. **`videoIds` round-trips on GET only if the API set it.** Beach v4's group now GETs its videoId back,
+but all 12 Seller-Hub-attached videos read None, and beach v4 itself read None immediately before the
+PUT that worked. So a None proves nothing (only GetItem speaks to the listing), AND an echo-the-GET
+full replace preserves an API-set video while silently DROPPING a Seller-Hub-set one. Any *_apply.py
+that PUTs an inventory item or group on a Seller-Hub-video listing should echo the videoId from
+video_ids.json forward explicitly. A 204 is not
 proof either. Read the verify line. fishing-tool-kit 158144109700 was the LAST Seller Hub attach
 (owner, 2026-08-02, videoId c12ba84f19f0acf3cd528b15ffff4729).
 **GetItem CAN LIE ONCE. Never call a detach off a single read.** On 2026-08-02 two GetItem calls

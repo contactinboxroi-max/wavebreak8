@@ -87,12 +87,19 @@ rows. GetItem returns the group key mixed into the SKU list with nothing marking
 group key is read from listings.json instead of pattern-matched out of that list.
 
 Two caveats that survive the proof:
-1. **The field does not round-trip.** All 12 listings carrying a Seller-Hub-attached video read
-   `videoIds = None` on GET (checked 2026-08-02, every one, item and group alike). Beach v4 read
-   None immediately before the PUT that worked. So **a None on GET is not evidence the listing has
-   no video**, and a web-UI attach does not write into the Inventory record. The two systems are
-   independent. Only Trading GetItem `VideoDetails/VideoID` speaks to the LISTING, which is why
-   video_attach.py gates on GetItem before writing and verifies with GetItem after.
+1. **The field round-trips only if the API set it.** Refined 2026-08-02 after reading the group
+   back: `inventory_item_group/beach-dry-set-v4-grp` now GETs `videoIds:
+   ["c16e0e8319f0a1c0c162a0f6ffff59fa"]`, because video_attach.py wrote it. All 12 listings carrying
+   a SELLER-HUB-attached video read `videoIds = None` on GET, every one, item and group alike, and
+   beach v4 itself read None immediately before the PUT that worked. So:
+     - **A None on GET is NOT evidence the listing has no video.** Only Trading GetItem
+       `VideoDetails/VideoID` speaks to the LISTING, which is why video_attach.py gates on GetItem
+       before writing and verifies with GetItem after.
+     - **A full-replace PUT built by echoing a GET preserves an API-set video automatically, and
+       would silently DROP a Seller-Hub-set one.** That is the live hazard for every *_apply.py in
+       this repo that PUTs an inventory item or group. It has not bitten yet (see the title_apply.py
+       experiment below), but the safe move on any listing whose video came from Seller Hub is to
+       read the videoId out of video_ids.json and echo it forward explicitly.
 2. **createOrReplaceInventoryItem/Group is a FULL REPLACE.** Anything omitted is erased: imageUrls,
    aspects, brand, condition, availability, and on a group also title, description, variantSKUs and
    variesBy. video_attach.py never composes a body, it GETs the live
