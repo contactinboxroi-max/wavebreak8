@@ -119,7 +119,7 @@ Every documented route to a leaf category id is dead here:
 | Route | State |
 |---|---|
 | Taxonomy API | 403, no `commerce.taxonomy` scope |
-| Browse API | 403 |
+| Browse category suggestion | 403 |
 | Trading `GetSuggestedCategories` | edge-blocked, "Service Unavailable - Zero size object" |
 | Trading `GetCategories` | edge-blocked, same |
 | Trading `GetCategoryFeatures` | edge-blocked (confirmed 2026-08-02 on the 87089 probe) |
@@ -135,6 +135,14 @@ variations, answered the same way: 30 live comps, 28 in-category, **21 of those 
 Two things this buys beyond the id itself: a category that 25 live sellers use is a category this
 account is not gated out of, and the presence of `<Variations>` on real listings is better evidence
 than a feature flag we cannot read anyway.
+
+**The row above says Browse CATEGORY SUGGESTION, not Browse.** Corrected 2026-08-03: the table
+previously read "Browse API | 403" and that overstated it into a whole API. `GET
+/buy/browse/v1/item_summary/search` works fine on a `client_credentials` token, which is how the
+2026-08-03 twelve-lane scout ran with Chrome MCP down. It finds the comps that this GetItem tally
+then needs, so the two are complements, not alternatives. See CLAUDE.md "Browse
+`item_summary/search` WORKS here" for what it can and cannot measure (competition and asking price,
+never demand).
 
 ## A supplier TITLE is not evidence of what ships (REUSABLE, HARD RULE)
 The fishing kit was scoped as a 6-piece because the pliers listing reads "with Sheath & Lanyard".

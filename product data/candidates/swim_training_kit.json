@@ -1,0 +1,65 @@
+{
+  "title": "Swim Training Kit (working name)",
+  "type": "bundle",
+  "scoutDate": "2026-08-03",
+  "verdict": "AMBER - PENDING SOLD DATA. Do NOT build yet.",
+  "verdictNote": "Survived a 12-lane ACTIVE-listing scout as the best of two survivors. ACTIVE data sizes COMPETITION and ASKING price and says NOTHING about demand. The Terapeak SOLD half of the paired search (docs/strategy.md 'Paired-search lane sizing') has NOT been run because Chrome MCP was down on 2026-08-03. A lane is not green until the SOLD read agrees.",
+
+  "job": "Drill technique. Distinct from the live pool-swim-kit 158119731817, whose job is 'kit to go to the pool' (goggles + cap + ear/nose plugs + mesh bag). Same persona, different job, which the lane kill taxonomy rates as adjacent and therefore fine. Cross-sells to an existing listing rather than competing with it.",
+  "cannibalizationCheck": "PASS vs pool-swim-kit. Do NOT include a mesh bag: that is the one component both kits would share and it is what would turn adjacency into overlap.",
+
+  "proposedComponents": [
+    {"role": "hand paddles", "note": "SIZE is a real fit variable. Comps call out 'Medium' explicitly. v1 ships ONE size, stated plainly. Size becomes the variation axis in v2, same reasoning that made Capacity the axis on beach v4.", "budget": 4.50},
+    {"role": "finger / sculling paddles", "note": "one size, no fit claim", "budget": 2.50},
+    {"role": "center-mount training snorkel", "note": "adjustable head bracket, one size", "budget": 7.00}
+  ],
+  "landedBudget": {
+    "target": 14.14,
+    "derivation": "At $29.99 and 12% promoted: fees = 13.5% + 12% = 25.5% -> $7.65, plus $0.40 per order = $8.05. Net before COGS $21.94. To clear the ~26% margin the recent kits hold, landed must stay at or under $14.14.",
+    "feasibility": "Plausible at roughly $13.50 pooled IF all three are Choice from sellers that pool past the $10 US free-ship threshold. UNVERIFIED: needs a rendered AliExpress read under US ship-to, which is the same Chrome blocker."
+  },
+
+  "measured": {
+    "source": "Browse API item_summary/search, ACTIVE FIXED_PRICE NEW, EBAY_US, 2026-08-03",
+    "sourceCaveat": "Browse item_summary/search WORKS on this account with a client_credentials token. CLAUDE.md says 'Browse + Taxonomy 403', which holds for the taxonomy / category-suggestion path but NOT for this endpoint. Worth correcting there.",
+    "bareHero": {"q": "swim hand paddles", "kept": 382, "median": 19.52, "p25": 14.99, "p75": 23.99, "sellers": 257},
+    "bundle": {"q": "swim training kit", "pulled": 178, "filteredOut": 113, "kept": 65, "median": 35.33, "p25": 25.09, "p75": 45.99, "sellers": 55, "inBand20to45": "37/65 (56%)"},
+    "bundlePremium": 15.81,
+    "filterNote": "113 of 178 raw results were dropped as contamination (gym tracksuits, kids float vests, arcade sets). The UNFILTERED median was $35.61, which looked fine and was built on junk. The lane is genuinely SMALLER than the raw count suggests."
+  },
+
+  "pricingRead": "p25 $25.09 / median $35.33. A $29.99 launch sits below median, which is the same velocity play used on surf-changing-mat ($24.99 vs a ~$28-32 comp average).",
+
+  "risks": [
+    "SIZING. Hand paddles fit by hand width. This is the only kit in the store with a genuine fit variable, and fit returns are what an 83.3%-feedback account can least afford. Mitigation: state the size and the hand-width range plainly, never imply universal fit.",
+    "NO PERFORMANCE CLAIMS. 'Swim faster' is unfalsifiable and is exactly the overclaim pattern the store's moat rejects. Copy describes what the pieces ARE and what drills they are used for.",
+    "COMPETITION is higher than any lane this store has shipped: 55 sellers in the filtered bundle form, against 19 (kayak deck), 26 (swim buoy) and 36 (scuba bag) for the lanes actually chosen."
+  ],
+
+  "openGates": [
+    "TERAPEAK SOLD, paired: 'swim hand paddles' bare hero AND 'swim training kit' bundle form, same explicit custom window, and READ THE RENDERED DATE AXIS BACK (the dayRange trap silently serves ~30d). Not seasonal, so a recent window is valid.",
+    "ALIEXPRESS BOM: rendered page, www.aliexpress.us/item/<id>.html?shipTo=US, VERIFY the US context, confirm the exact variant exists, and cart-test whether the three pool past $10.",
+    "CATEGORY LEAF: GetItem-tally live comps (the only method that works on this account). Expect 74051 (Swimming > Goggles) is WRONG here; likely a Swimming accessories leaf. Confirm, do not assume.",
+    "IMAGE INTEGRITY: check every supplier frame against the variant that actually ships, per the audit rule that forced fishing-tool-kit to a 100% own-composed gallery."
+  ],
+
+  "runnerUp": {
+    "lane": "SUP / paddleboard",
+    "measured": {"bareHero": {"q": "paddle board leash", "median": 18.65, "sellers": 278}, "bundle": {"q": "sup accessories set", "kept": 89, "median": 32.99, "p25": 26.85, "sellers": 79}, "bundlePremium": 14.34},
+    "whyNotFirst": "The comps sitting nearest our price point are REPLACEMENT FINS and PUMP ADAPTER SETS, and both are compatibility parts: fin boxes come in US-box, slide-in and snap-lock, and valve adapters split Halkey-Roberts vs Boston. A kit whose value depends on a compatibility claim is the wrong risk on a rehab account, and it is BOM-integrity kill reason 3. A leash-plus-pouch kit that dodges fins entirely is the only version worth scouting, and that version is thinner."
+  },
+
+  "killed": [
+    {"lane": "Fishing tackle organisation", "reason": "margin floor / commodity", "evidence": "13641 active bundle listings; bundle median $21.11 vs bare-hero $32.84 = premium MINUS $11.73. Buyers there want one cheap item. This also kills the 'second fishing kit' idea on data."},
+    {"lane": "Save-a-Dive spares", "reason": "margin floor", "evidence": "bundle form is 14 listings and they are tank-valve rebuild parts, not a traveller spares kit; premium MINUS $6.14; bare-hero median $22.90 is a ceiling BELOW our $24.99 floor."},
+    {"lane": "Inflatable repair", "reason": "margin floor / commodity", "evidence": "1726 bundle listings, premium MINUS $0.16, median $17."},
+    {"lane": "Wetsuit care", "reason": "lane too thin + BOM", "evidence": "9 active bundle listings total; premium $4.11 cannot carry a BOM; the hero component is liquid shampoo, a shipping restriction."},
+    {"lane": "Waterproof dry box / case", "reason": "cannibalisation + competition", "evidence": "1586 bundle listings at 89-99 sellers, and beach-dry-set-v4 plus adventure-drybag-kit already own the sealed-storage job."},
+    {"lane": "Ice fishing", "reason": "commodity + second seasonal park", "evidence": "3589 bundle listings, bare-hero median $12.05. The ski kit is already dark until ~October; a second seasonal listing adds no near-term data."},
+    {"lane": "Boat / emergency signal", "reason": "commodity", "evidence": "608 bundle listings at 91 sellers, and the lane resolves to generic survival kits at $6."},
+    {"lane": "Surf traction / wax", "reason": "thin", "evidence": "56 bundle listings, premium $9.61, median $24.60 sits AT our price floor. Hero component is a consumable."},
+    {"lane": "Spearfishing", "reason": "headline number is an artifact", "evidence": "biggest raw premium ($43.56) but the median is dragged by $2000 spearguns; p25 is $24.98. The honest BOM also runs into knife shipping rules."}
+  ],
+
+  "listed": false
+}

@@ -67,6 +67,25 @@ in place deliberately: the CONCLUSION those comments draw (be honest in copy, ne
 avoidable defect) is unchanged and in fact slightly stronger at 83.3%, so rewriting them is churn.
 When quoting a live number, quote 83.3% and re-measure.
 
+## Browse `item_summary/search` WORKS here (corrected 2026-08-03)
+This repo said "Browse + Taxonomy 403" and that was too broad. It is true for the CATEGORY
+suggestion path. **`GET /buy/browse/v1/item_summary/search` is NOT blocked** and needs only a
+`client_credentials` token (no user OAuth, no extra scope). `_compedge.py` has quietly used it all
+along. Proven again 2026-08-03 across 24 keyword scans while Chrome MCP was down.
+**So a lane scout no longer hard-depends on the browser.** Filters that work:
+`buyingOptions:{FIXED_PRICE},conditions:{NEW}`, `limit` caps at 200, page with `offset`.
+Read `total`, the price distribution, and the distinct `seller.username` count.
+**KNOW WHAT IT CANNOT TELL YOU. Browse returns ACTIVE listings, so it measures COMPETITION and
+ASKING price. It says NOTHING about demand.** Terapeak SOLD is the other half of the paired search
+(docs/strategy.md "Paired-search lane sizing") and still needs Chrome. An ACTIVE-only read can rank
+which lane deserves a Terapeak window. It cannot green-light a lane, and treating it as demand is
+the same error as judging a winter product on a July window.
+**ALWAYS FILTER THE TITLES BEFORE TAKING A MEDIAN.** Keyword search drags in adjacent junk and the
+contaminated median looks perfectly plausible. On the 2026-08-03 scout, `swim training kit` pulled
+gym tracksuits and kids float vests and `sup accessories set` pulled billiard aiming trainers;
+113 of 178 results were junk, and the raw median ($35.61) survived filtering almost unchanged
+($35.33) purely by luck. Print how many rows the filter dropped so the filter itself can be judged.
+
 ## The aspect trap (learned 2026-08-02, cost one false store-wide alarm)
 **Trading `GetItem` does NOT project Inventory-API aspects into `<ItemSpecifics>`.** On an
 Inventory-API listing the element is absent entirely, so a GetItem-based audit prints "0 aspects"
@@ -429,9 +448,11 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   Snowshoeing > Accessories > Bags & Backpacks). single-SKU 2-piece SKI/SNOWBOARD TRANSPORT bundle,
   LIVE 2026-07-31 (offer 220093532011). SKU `KIT-ski-travel`. Guarantee "Snow-Ready". **FIRST listing
   this account has ever placed in Snow Sports and it published clean = NOT gated.** Leaf resolved by
-  Trading GetItem against 25 live comps, 25/25 returned 21229; every documented lookup route is dead
-  here (GetSuggestedCategories + GetCategories are Akamai-blocked, Browse + Taxonomy 403), so
-  GetItem-tallying comps is THE method on this account. VariationsEnabled=true, so the v2 multi-var
+  Trading GetItem against 25 live comps, 25/25 returned 21229; every documented CATEGORY lookup route
+  is dead here (GetSuggestedCategories + GetCategories are Akamai-blocked, Taxonomy and the Browse
+  category-suggestion path 403), so GetItem-tallying comps is THE method on this account FOR
+  CATEGORY. **That is a statement about CATEGORY lookup only. Browse `item_summary/search` is NOT
+  blocked** (see the scouting note below). VariationsEnabled=true, so the v2 multi-var
   idea is viable. Persona = skier/snowboarder who already owns the gear and needs to move it
   car-to-mountain. **MOAT IS HONESTY:** the bag is an UNPADDED polyester sleeve and we say so on the
   hero image, in the value panel and in bullet 1 of the description, because 7 of 79 supplier reviews
