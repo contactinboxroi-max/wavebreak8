@@ -146,7 +146,7 @@ def billboard():
     d = ImageDraw.Draw(c)
     asc, desc = f.getmetrics()
     ty = y + asc + 6
-    d.text((x + 4, ty), "beach  ·  water  ·  outdoor  —  ready-to-go gear",
+    d.text((x + 4, ty), "beach  ·  water  ·  outdoor  -  ready-to-go gear",
            font=font("arialbd.ttf", 40), fill=(233, 246, 255, 255))
     c.convert("RGB").save(OUT / "brand_billboard.png")
 

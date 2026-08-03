@@ -15,17 +15,17 @@ eBay sale/edit/end  --push-->  ebay_notify (webhook, Python fn)
 Pieces: Firebase **Hosting** (UI + Google sign-in) + two **Cloud Functions**
 (`store` for signed-in load/manual Sync, `ebay_notify` for eBay's push) +
 **Firestore** (live doc the browser subscribes to). Your eBay refresh token lives
-in **Secret Manager**, never in the browser. No polling — the page only changes
+in **Secret Manager**, never in the browser. No polling. The page only changes
 when eBay actually reports a change.
 
-You run every step below (they need your Google login / billing — I can't).
+You run every step below (they need your Google login and billing, which I do not have).
 
 ---
 
 ## 0. Prereqs
 - Firebase CLI installed (`firebase --version` works).
 - A Firebase project. Create one at https://console.firebase.google.com
-- **Blaze (pay-as-you-go) billing** enabled on that project — Python Cloud
+- **Blaze (pay-as-you-go) billing** enabled on that project. Python Cloud
   Functions (2nd gen) require it. Costs ~$0 at this traffic; it's just required.
 
 ## 1. Point this folder at your project
@@ -88,22 +88,22 @@ updates on its own, no refresh, no polling.
 ---
 
 ## What runs where
-- `public/index.html` — dashboard, served by Hosting. Google sign-in gate; after
+- `public/index.html` - dashboard, served by Hosting. Google sign-in gate; after
   login it subscribes to Firestore `store/current` (**onSnapshot** = live repaint)
   and calls `/api/store` once to seed a fresh pull. The "Sync" button forces a pull.
 - `functions/main.py`
-  - `store` — verifies ID token + email, pulls a snapshot, writes it to Firestore,
+  - `store` - verifies ID token + email, pulls a snapshot, writes it to Firestore,
     returns it. Used for the initial load and manual Sync.
-  - `ebay_notify` — eBay's webhook. Verifies eBay's notification signature
+  - `ebay_notify` - eBay's webhook. Verifies eBay's notification signature
     (`Base64(MD5(Timestamp+DevID+AppID+CertID))`), then re-pulls a snapshot and
     writes Firestore. This is the "smart" refresh: fires only on real events.
-- `firestore.rules` — read only for your email; client writes denied.
-- `firebase.json` — rewrites `/api/store`→`store`, `/api/ebay-notify`→`ebay_notify`.
+- `firestore.rules` - read only for your email; client writes denied.
+- `firebase.json` - rewrites `/api/store`→`store`, `/api/ebay-notify`→`ebay_notify`.
 
 ## Notes
 - **No polling / no timer.** Refresh is driven by eBay Platform Notifications.
   If you ever want a safety heartbeat (in case a push is missed), add a scheduled
-  function calling `write_snapshot("cron")` — left out on purpose per your ask.
+  function calling `write_snapshot("cron")`, left out on purpose per your ask.
 - Token scope is inventory + account (no orders). Orders panel would need the
   `sell.fulfillment` scope re-consented.
 - Webhook is public but authenticated by eBay's signature (needs `EBAY_DEV_ID`).

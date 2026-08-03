@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""score.py — Wavebreak8 listing scorecard.
+"""score.py - Wavebreak8 listing scorecard.
 
 Implements the store's fee model and go/no-go thresholds (spec section 1).
 
@@ -29,7 +29,7 @@ PRICE_MAX = 40.00
 # --- Amber threshold ---
 MIN_PROFIT_AMBER = 3.00
 
-# Risk flags — each traces to a real refund in this store's history.
+# Risk flags - each traces to a real refund in this store's history.
 # Any flag present forces RED (spec section 1).
 KNOWN_FLAGS = {
     "fit":         "Fit/size risk - buyer guesses a size, returns",

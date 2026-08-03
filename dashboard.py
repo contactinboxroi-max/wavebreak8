@@ -237,7 +237,7 @@ function render(){
   const P=data.policies,pc=[];
   const one=(k,arr)=>{const p=arr[0]||{};const extra=arr.length>1?` <span class=pill>+${arr.length-1} unused</span>`:'';
     pc.push(`<div class=p><div class=k><span class="dot g"></span> ${k}${extra}</div>
-    <div class=v>${esc(p.name)||'—'}</div><div class=id>${p.id||''}</div></div>`)};
+    <div class=v>${esc(p.name)||'-'}</div><div class=id>${p.id||''}</div></div>`)};
   one('Shipping',P.fulfillment_policy);one('Payment',P.payment_policy);one('Return',P.return_policy);
   (data.location||[]).sort((a,b)=>(a.key===data.active_location?-1:1)).forEach(l=>{
     const act=l.key===data.active_location;
@@ -279,7 +279,7 @@ function drawRows(){
     <td class=right>${i.sold}</td>
     <td class=right>${i.watch}</td>
     <td class=right>${i.nvar?`<span class="pill var">${i.nvar}</span>`:'<span class=pill>1</span>'}</td>
-    <td><span class="dot ${i.has_sku?'g':'b'}"></span> <span class=mono>${esc(i.sku)||'—'}</span></td>
+    <td><span class="dot ${i.has_sku?'g':'b'}"></span> <span class=mono>${esc(i.sku)||'-'}</span></td>
     <td><a href="${esc(i.url)}" target=_blank>view ↗</a>${i.has_reorder?' <a href="#ff" title="reorder links below">reorder ↓</a>':''}</td>
   </tr>`).join('');
 }

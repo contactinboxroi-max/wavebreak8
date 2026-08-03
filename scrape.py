@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""scrape.py — Wavebreak8 AliExpress product scraper.
+"""scrape.py - Wavebreak8 AliExpress product scraper.
 
 Paste an AliExpress product URL (or a Windows .url shortcut) -> product.json
 ready for list.py.
@@ -11,7 +11,7 @@ automated browsers (spec bug #6). Behind that captcha, the product body is a
 client-side React render, so title/price/variations don't exist in the initial
 HTML. Two facts make this tractable:
 
-  1. The image gallery IS in the server HTML, in `window._d_c_.DCData` — full-res
+  1. The image gallery IS in the server HTML, in `window._d_c_.DCData` - full-res
      and region-independent. So "no manual image download" always works, even
      if the captcha is up.
   2. A *persistent* browser profile that has solved the captcha once stays
@@ -196,7 +196,7 @@ def parse_product_api(api):
 
 def has_captcha(page):
     """True while the anti-bot gate is up. Checks the reCAPTCHA/slider iframe
-    and known punish text — no body-length guard (footer text is long)."""
+    and known punish text - no body-length guard (footer text is long)."""
     try:
         return page.evaluate(r"""() => {
           if (document.querySelector(
@@ -289,7 +289,7 @@ def scrape(url, headless, gallery_only, captcha_wait_s=180):
                     "The profile is then trusted for later runs. "
                     "(Gallery-only works headless: add --gallery-only.)")
             if captcha_hit:
-                print("reCAPTCHA detected — solve it in the browser window. "
+                print("reCAPTCHA detected - solve it in the browser window. "
                       f"Waiting up to {captcha_wait_s}s...")
 
             # Poll until the product body renders (covers both the captcha-solve
@@ -318,7 +318,7 @@ def scrape(url, headless, gallery_only, captcha_wait_s=180):
                 price_text = parsed["priceText"]
                 variations = parsed["variations"]
 
-            # DOM extraction — ONLY when the product body actually rendered.
+            # DOM extraction - ONLY when the product body actually rendered.
             if product_ready(page):
                 dom = page.evaluate(r"""() => {
                   // Title lives in <title>, suffixed ' - AliExpress <id>'.
@@ -431,7 +431,7 @@ def main():
           + (f" (by {product['variesBy']})" if product["variesBy"] else ""))
     print(f"Choice     {'yes' if product['isChoice'] else 'no'}")
     if not product["imageUrls"]:
-        print("WARNING: no gallery images — check the page manually.")
+        print("WARNING: no gallery images - check the page manually.")
     print(f"Wrote {args.out}")
 
 

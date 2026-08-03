@@ -1,9 +1,9 @@
 {
-  "_note": "Dive Navigation Kit — SOURCED 2026-07-21, DRAFT / NOT YET LIVE / NOT YET BUILT. Curated bundle: wrist dive compass + wrist writing slate (pencil incl.) + coil gear lanyard. New need-segment (underwater navigation + note-taking + gear retention), zero overlap with mask/snorkel/beach listings, upsell to snorkel + Pro Dive buyers. Differentiate via composed wavebreak8 hero/value images (nobody lists this as one nav SKU). Landed = LIVE Choice sale prices (ILS grid /3.7) + ~7.5% import tax + Choice free-ship (cart >$10). NOT a to-the-cent checkout-confirm yet (owner cart dirty; needs clean cart for true order-review read).",
+  "_note": "Dive Navigation Kit - SOURCED 2026-07-21, DRAFT / NOT YET LIVE / NOT YET BUILT. Curated bundle: wrist dive compass + wrist writing slate (pencil incl.) + coil gear lanyard. New need-segment (underwater navigation + note-taking + gear retention), zero overlap with mask/snorkel/beach listings, upsell to snorkel + Pro Dive buyers. Differentiate via composed wavebreak8 hero/value images (nobody lists this as one nav SKU). Landed = LIVE Choice sale prices (ILS grid /3.7) + ~7.5% import tax + Choice free-ship (cart >$10). NOT a to-the-cent checkout-confirm yet (owner cart dirty; needs clean cart for true order-review read).",
   "key": "dive-nav-kit",
   "sku": "KIT-dive-nav-kit",
-  "categoryId": "TBD — resolve via Browse API before build. Candidate: 1300 'Other Scuba & Snorkeling' (single-SKU OK, no multi-var). Prefer a compass/instrument leaf if one exists; verify live-listing modal leaf like Beach 87089 was resolved.",
-  "status": "LIVE 2026-07-23 — ItemID 158112804122, offer 214653726011, $34.99. Wired into listings.json + fulfillment.json + CLAUDE.md Live listings; verify.py IN SYNC. REMAINING owner action: enroll 158112804122 in Promoted General @ 12% (token lacks sell.marketing). REAL US landed $19.80 (not the ILS-est $17.80) -> net $5.87 (16.8%), thinnest in store.",
+  "categoryId": "TBD - resolve via Browse API before build. Candidate: 1300 'Other Scuba & Snorkeling' (single-SKU OK, no multi-var). Prefer a compass/instrument leaf if one exists; verify live-listing modal leaf like Beach 87089 was resolved.",
+  "status": "LIVE 2026-07-23 - ItemID 158112804122, offer 214653726011, $34.99. Wired into listings.json + fulfillment.json + CLAUDE.md Live listings; verify.py IN SYNC. REMAINING owner action: enroll 158112804122 in Promoted General @ 12% (token lacks sell.marketing). REAL US landed $19.80 (not the ILS-est $17.80) -> net $5.87 (16.8%), thinnest in store.",
   "itemId": "158112804122",
   "offerId": "214653726011",
   "landedRealUsd": 19.80,
@@ -12,7 +12,7 @@
   "shipRule": "3 Choice items pre-tax subtotal ~$16.55 (>$10) -> free Choice ship, ONE cart. Comfortably over.",
   "landedTotalEst": 17.8,
   "landedNote": "Locked-item landed (ILS /3.7 + ~7.5% import, free ship): compass $8.46 + slate $5.54 + lanyard $3.80 = $17.80. Higher than prior $12.56 est because premium luminous compass (₪29.13) locked over budget one (₪13.86). Budget-compass variant landed = ~$13.37.",
-  "score": {"price": 29.99, "landed": 17.8, "feeModel": "12% promoted", "profit": 4.14, "margin": 0.138, "verdict": "THIN@29.99 — reprice or swap compass"},
+  "score": {"price": 29.99, "landed": 17.8, "feeModel": "12% promoted", "profit": 4.14, "margin": 0.138, "verdict": "THIN@29.99 - reprice or swap compass"},
   "openDecision": "COMPASS TIER x PRICE. (A) premium compass + $34.99 -> net $7.87 (22.5%). (B) budget compass ₪13.86 + $29.99 -> net $8.57 (28.6%). (C) premium + $29.99 -> net $4.14 (13.8%, too thin). Fees all @ 12% promoted.",
   "priceLadder": {
     "premiumCompass_landed17.80": {"29.99": {"net": 4.14, "margin": 0.138}, "32.99": {"net": 6.38, "margin": 0.193}, "34.99": {"net": 7.87, "margin": 0.225}, "36.99": {"net": 9.36, "margin": 0.253}},
@@ -20,7 +20,7 @@
   },
   "components": [
     {
-      "name": "Wrist dive compass — premium luminous, single 'Wristband Compass' variant",
+      "name": "Wrist dive compass - premium luminous, single 'Wristband Compass' variant",
       "supplierItem": "1005008067661367",
       "supplierUrl": "https://www.aliexpress.com/item/1005008067661367.html",
       "isChoice": true,
@@ -28,7 +28,7 @@
       "priceIls": 29.13,
       "priceUsd": 7.87,
       "landedUsd": 8.46,
-      "note": "LOCKED. Premium/sturdier tier (luminous side-read). Budget alt = ₪13.86 (~$4.03 landed) if owner wants margin over quality — restores 28.6% at $29.99."
+      "note": "LOCKED. Premium/sturdier tier (luminous side-read). Budget alt = ₪13.86 (~$4.03 landed) if owner wants margin over quality - restores 28.6% at $29.99."
     },
     {
       "name": "Wrist writing slate + attached pencil",
@@ -58,17 +58,17 @@
     "titleLen": 78,
     "guaranteeBrand": "Clear-View Guarantee",
     "descriptionBullets": [
-      "3-PIECE DIVE NAV KIT: wrist compass + underwater writing slate w/ pencil + coil gear lanyard. Everything you need to navigate, note, and secure — in one bundle.",
+      "3-PIECE DIVE NAV KIT: wrist compass + underwater writing slate w/ pencil + coil gear lanyard. Everything you need to navigate, note, and secure - in one bundle.",
       "NAVIGATE: side-read wrist compass with rotating bezel to lock a heading and find your way back to the boat or shore.",
-      "LOG IT: waterproof writing slate + attached pencil — record depth, air, times, or sketch a site map. Wipes clean, reuse every dive.",
+      "LOG IT: waterproof writing slate + attached pencil - record depth, air, times, or sketch a site map. Wipes clean, reuse every dive.",
       "SECURE IT: spring coil lanyard clips compass + slate to your BCD D-ring so nothing floats off or drops to the seabed.",
-      "CLEAR-VIEW GUARANTEE: not satisfied in 30 days? Full refund — we even cover return shipping. Zero risk.",
-      "Fast, tracked shipping. Ships from our supply partner. wavebreak8 — snorkel & dive gear that works."
+      "CLEAR-VIEW GUARANTEE: not satisfied in 30 days? Full refund - we even cover return shipping. Zero risk.",
+      "Fast, tracked shipping. Ships from our supply partner. wavebreak8 - snorkel & dive gear that works."
     ]
   },
   "buildPlan": {
-    "variationStructure": "Single-SKU v1 (one compass color + one slate + coil lanyard) — cleanest cold-start, slow-velocity rule. v2 idea: variation on compass style (wrist vs console) or slate size once proven.",
-    "category": "RESOLVE categoryId via Browse API (live-listing modal leaf) before staging — do NOT guess. Single-SKU so 1300 is a safe fallback (no multi-var 25005 risk).",
+    "variationStructure": "Single-SKU v1 (one compass color + one slate + coil lanyard) - cleanest cold-start, slow-velocity rule. v2 idea: variation on compass style (wrist vs console) or slate size once proven.",
+    "category": "RESOLVE categoryId via Browse API (live-listing modal leaf) before staging - do NOT guess. Single-SKU so 1300 is a safe fallback (no multi-var 25005 risk).",
     "images": "Compose hero + value PNG (compose_kit_images.py style): 3 items laid out, 'Dive Navigation Kit', value bullets (navigate / log / secure). EPS-upload ALL images incl raw component photos (single-SKU still rejects self-hosted+EPS mix -> error 25014, confirmed on Beach).",
     "files": "After build: add block to fulfillment.json (supplier URLs + picked variants + per-component landed) + entry to listings.json (itemId/offerId/landed/price). Capture real supplierItem IDs at cart-build.",
     "publish": "Owner publishes (slow-velocity rule) + enrolls new ItemID in Promoted Listings General campaign @ 4% (token lacks sell.marketing).",

@@ -95,7 +95,7 @@ def main():
     ctext(d, 560, 1090, "6L DRY BAG", font("arialbd.ttf", 38), INK)
     ctext(d, 1180, 1090, "FLOATING POUCH", font("arialbd.ttf", 38), INK)
     d.rectangle([0, H - 130, W, H], fill=YELLOW)
-    ctext(d, W / 2, H - 108, "KEEP PHONE, KEYS & WALLET DRY  —  FLOATS, WON'T SINK",
+    ctext(d, W / 2, H - 108, "KEEP PHONE, KEYS & WALLET DRY  -  FLOATS, WON'T SINK",
           font("arialbd.ttf", 46), INK)
     val.save(OUT_DIR / "beach_value.png")
     print(f"wrote {OUT_DIR/'beach_hero.png'}, {OUT_DIR/'beach_value.png'}")

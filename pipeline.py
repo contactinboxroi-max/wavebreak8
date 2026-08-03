@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pipeline.py — scrape an AliExpress URL, then score it in one shot.
+"""pipeline.py - scrape an AliExpress URL, then score it in one shot.
 
 Ties scrape.py + score.py together for the "30-second human decision" the spec
 asks for: paste a URL, glance at the product, type the landed cost from your
@@ -9,12 +9,12 @@ Usage (interactive):
     python pipeline.py "https://www.aliexpress.us/item/....html"
     python pipeline.py "Aliexpress suppliers/Snorkel keeper clip.url"
 
-Usage (non-interactive — pass the numbers):
+Usage (non-interactive - pass the numbers):
     python pipeline.py <url> --landed 4.11 --price 12.95 --flags fragile
     python pipeline.py <url> --headless          # once the profile is warm
 
 Landed cost = your AliExpress checkout total, ship-to US, incl. 'Additional
-charges'. NOT the listing price. (Scraped price is a reference only — it's the
+charges'. NOT the listing price. (Scraped price is a reference only - it's the
 seller's regional price and often a promo.)
 """
 
@@ -56,7 +56,7 @@ def main():
     args = ap.parse_args()
 
     url = scrape.read_url(args.url)
-    print("Scraping... (a browser window may open — solve any captcha)")
+    print("Scraping... (a browser window may open - solve any captcha)")
     product = scrape.scrape(url, headless=args.headless,
                             gallery_only=args.gallery_only)
 
@@ -77,12 +77,12 @@ def main():
         return
 
     if not product["imageUrls"]:
-        print("\nWARNING: no gallery images — check the page before listing.")
+        print("\nWARNING: no gallery images - check the page before listing.")
 
     # --- Duplicate guard: don't relist something the store already sells ---
     dups = dedupe.find_duplicates(product["title"])
     if dups:
-        print("\n*** DUPLICATE RISK — matches active wavebreak8 listing(s):")
+        print("\n*** DUPLICATE RISK - matches active wavebreak8 listing(s):")
         for lst, s in dups:
             idtxt = lst.get("itemId") or "(no id)"
             print(f"    {s*100:4.0f}%  {lst['title'][:55]}  ${lst['price']}  [{idtxt}]")
