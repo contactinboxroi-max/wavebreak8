@@ -17,6 +17,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 import imageio.v2 as imageio
 
+from fonts import font
+
 SIZE = 1080
 FPS = 30
 HOLD = 3.2          # seconds each slide is on screen (incl. its zoom)
@@ -38,13 +40,12 @@ CTA_LINES = ["wavebreak8", "Clear-View Guarantee", "Free Tracked Shipping"]
 
 
 def load_font(size, bold=True):
-    for name in (["arialbd.ttf", "segoeuib.ttf", "calibrib.ttf"] if bold
-                 else ["arial.ttf", "segoeui.ttf"]):
-        try:
-            return ImageFont.truetype(name, size)
-        except OSError:
-            continue
-    return ImageFont.load_default()
+    # Resolution and per-platform fallback both live in fonts.py now. The old
+    # last resort here was ImageFont.load_default(), which returns a small
+    # bitmap face: it does not raise, it just silently renders a ruined frame
+    # at the wrong size, and you find out after the video is uploaded. Let it
+    # raise instead.
+    return font("arialbd.ttf" if bold else "arial.ttf", size)
 
 
 def fit_square(path):

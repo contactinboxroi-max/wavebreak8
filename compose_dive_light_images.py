@@ -15,6 +15,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+from fonts import font
+
 OUT_DIR = Path(__file__).with_name("kit images")
 OUT_DIR.mkdir(exist_ok=True)
 
@@ -34,10 +36,6 @@ SRC = {
     "torch2": OUT_DIR / "_dive_primary_2.jpg",   # clean torch product shot
     "strobe": OUT_DIR / "_dive_strobe_1.jpg",    # clip-on water-activated LED beacon
 }
-
-
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
 
 
 def load(p):

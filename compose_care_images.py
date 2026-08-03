@@ -22,6 +22,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+from fonts import font
+
 IMG_DIR = Path(__file__).with_name("kit images")
 
 W = H = 1600
@@ -32,10 +34,6 @@ GREY = (107, 114, 128)
 LINE = (203, 213, 225)
 RED = (220, 38, 38)
 GREEN = (16, 185, 129)
-
-
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
 
 
 def fit(img, box_w, box_h):

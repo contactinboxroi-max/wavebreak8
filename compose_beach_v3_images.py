@@ -18,6 +18,8 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
+from fonts import font
+
 OUT_DIR = Path(__file__).with_name("kit images")
 OUT_DIR.mkdir(exist_ok=True)
 
@@ -37,10 +39,6 @@ SRC = {
     "pouch": "https://ae01.alicdn.com/kf/S948f27dee3fc4c719ba446a43cfc241aP.jpg",                   # Black floating phone pouch
     "card":  "https://ae-pic-a1.aliexpress-media.com/kf/S2a02d65dde05498e9a89ef698473a6c6T.jpg",    # waist card/cash pouch worn (item 3256811824788746), 800px
 }
-
-
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
 
 
 def fetch(url):

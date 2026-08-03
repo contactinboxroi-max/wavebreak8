@@ -27,6 +27,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+from fonts import font
+
 OUT_DIR = Path(__file__).with_name("kit images")
 OUT_DIR.mkdir(exist_ok=True)
 
@@ -52,10 +54,6 @@ SRC = {
     "strap":   OUT_DIR / "_skistrap_0.jpg",  # strap pair, blue over BLACK
     "inuse":   OUT_DIR / "_skistrap_3.jpg",  # black strap clamping real skis
 }
-
-
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
 
 
 def load(p):

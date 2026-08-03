@@ -16,6 +16,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
+from fonts import font
+
 OUT = Path(__file__).with_name("brand")
 OUT.mkdir(exist_ok=True)
 
@@ -29,10 +31,6 @@ SUN = (255, 247, 214)
 SUN_GLOW = (255, 214, 120)
 FOAM = (255, 255, 255)
 INK_SHADOW = (4, 34, 54)
-
-
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
 
 
 def fit_font(text, fname, maxw, start):

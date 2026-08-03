@@ -23,6 +23,8 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
+from fonts import font
+
 OUT_DIR = Path(__file__).with_name("kit images")
 OUT_DIR.mkdir(exist_ok=True)
 SRC_DIR = OUT_DIR / "_src_beach4"
@@ -52,10 +54,6 @@ SRC_LOCAL = {
     # two side-release buckles, fold-over clamp closure, clear front window.
     "waist": SRC_DIR / "waistpack_black.jpg",
 }
-
-
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
 
 
 def fetch(url):

@@ -547,9 +547,19 @@ end-to-end readiness check (deps, .env, creds SET/MISSING without printing value
 the fulfillment-coverage join, token mint, one live GetOrders). Run it FIRST on any new machine.
 **`.env` is gitignored and has NEVER been committed (verified against full history, all branches),
 so a fresh clone cannot bring it and there is no copy on GitHub.** It must be hand-carried off the
-Windows box. **What does NOT travel: all 20 `compose_*_images.py` + the video pipeline hardcode
-`C:/Windows/Fonts/...` and will not run on macOS.** That blocks gallery/video rebuilds, not
-fulfillment. **The browser side does not travel either: the Chrome MCP config lives in the CLIENT
+Windows box. **FONTS ARE FIXED (2026-08-03): the 20 `compose_*_images.py` + `compose_video.py` no
+longer hardcode `C:/Windows/Fonts` and now run on macOS/Linux via `fonts.py`**, which maps the
+Windows font filenames onto whatever the machine has. `python3 fonts.py` prints the resolution per
+font, `ok` = real face, `sub` = substitute. **macOS ships genuine Arial / Arial Bold / Arial Black /
+Impact in `/System/Library/Fonts/Supplemental`, so a Mac renders the same faces Windows did.** Segoe
+UI + Calibri are Windows-only and fall back to Arial; nothing depended on them (they were already
+2nd/3rd choices behind Arial in compose_video.py). Checkmarks are drawn with LINE PRIMITIVES not
+glyphs, so substitution carries no missing-glyph risk. `requirements-media.txt` = the imaging deps,
+deliberately separate from `requirements.txt` so a fulfillment-only setup stays small.
+**DO NOT BLIND-COMMIT RE-RENDERED ART: output is not byte-identical even on the same font, and a
+`sub` resolution shifts every text position because panels are laid out by measured text width.**
+A test run here silently overwrote the committed brand assets and had to be reverted.
+**The browser side does not travel either: the Chrome MCP config lives in the CLIENT
 config (nothing in this repo records which server it was), and the AliExpress session lives in the
 gitignored `.ae_profile/`. Both are set up fresh on the Mac, and the first cart run should expect a
 reCAPTCHA to solve by hand** (scrape.py's persistent-profile + pinned-UA + US-cookie hardening

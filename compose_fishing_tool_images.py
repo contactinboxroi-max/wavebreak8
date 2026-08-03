@@ -34,6 +34,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+from fonts import font
+
 OUT_DIR = Path(__file__).with_name("kit images")
 OUT_DIR.mkdir(exist_ok=True)
 
@@ -83,10 +85,6 @@ CROP = {
 # vertically. Rotating them upright is what lets the hero be a clean 4-across
 # flat lay where all four tools read at the same scale.
 ROTATE = {"scissors": 90}
-
-
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
 
 
 def load(key, rotate=True):

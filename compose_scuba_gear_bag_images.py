@@ -22,6 +22,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+from fonts import font
+
 OUT_DIR = Path(__file__).with_name("kit images")
 OUT_DIR.mkdir(exist_ok=True)
 
@@ -46,10 +48,6 @@ SRC = {
     "pouch":   OUT_DIR / "_kayak_pouch.jpg",
     "antifog": OUT_DIR / "_scuba_antifog.jpg",
 }
-
-
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
 
 
 def load(p):

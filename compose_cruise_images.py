@@ -20,6 +20,8 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
+from fonts import font
+
 OUT_DIR = Path(__file__).with_name("kit images")
 OUT_DIR.mkdir(exist_ok=True)
 
@@ -37,10 +39,6 @@ ITEMS = [
     ("LANYARD",      "https://ae-pic-a1.aliexpress-media.com/kf/S57f36bf7de0b41d08c675ad47d108812q.jpg"),
     ("BADGE REEL",   "https://ae-pic-a1.aliexpress-media.com/kf/S0028ebcdda1f46ada48d5d63886b9423F.jpg"),
 ]
-
-
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
 
 
 def fetch(url):

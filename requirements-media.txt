@@ -1,0 +1,10 @@
+# Image and video composition only. NOT needed to fulfill orders.
+#   python3 -m pip install -r requirements-media.txt
+#
+# Font resolution is handled by fonts.py, which maps the Windows font filenames
+# these scripts ask for onto whatever the machine has. Check it first:
+#   python3 fonts.py
+pillow>=10.0
+numpy>=1.24
+imageio>=2.31
+imageio-ffmpeg>=0.4

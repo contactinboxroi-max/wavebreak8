@@ -146,18 +146,37 @@ Fulfillment never calls it.
 
 ---
 
-## 3. What does NOT work on macOS
+## 3. Image and video composition
 
-**Image and video composition.** All 20 `compose_*_images.py` scripts and the
-video pipeline hardcode `C:/Windows/Fonts/...` font paths and will fail on a
-Mac. They also need `pillow`, `numpy`, `imageio` and `imageio-ffmpeg`, which
-`requirements.txt` deliberately omits.
+This used to be the section saying composition did not work on a Mac. It does
+now. The 20 `compose_*_images.py` scripts and `compose_video.py` no longer
+hardcode `C:/Windows/Fonts`, they call `fonts.py`, which resolves the same
+logical font names on any platform.
 
-This does not affect fulfillment. It only matters if you need to rebuild a
-gallery or a video mid-trip. If that comes up, the font loader needs a
-cross-platform fix first. It is a small change, roughly one shared helper that
-resolves a font by name per platform, but it has to be made before those scripts
-will run at all.
+It is not installed by default, since fulfillment does not need it:
+
+```sh
+python3 -m pip install -r requirements-media.txt
+python3 fonts.py
+```
+
+`fonts.py` run directly prints how every font resolves on this machine, marking
+each `ok` (the real face) or `sub` (a substitute). Do that before composing, not
+after.
+
+**On macOS you should see `ok` for the four fonts that matter.** Arial, Arial
+Bold, Arial Black and Impact all ship in `/System/Library/Fonts/Supplemental`,
+so a Mac renders with the same faces Windows used and output matches. Segoe UI
+and Calibri are Windows-only and fall back to Arial. Nothing depends on them:
+they were already second and third choices behind Arial in `compose_video.py`.
+
+**Re-rendered images will not be byte-identical to what is committed**, even
+when the font is the same, so do not blind-commit regenerated art. Look at it
+first. If a font ever resolves as `sub` on a machine you publish from, treat
+every text position as suspect, since substitute faces have different metrics
+and panels are laid out by measured text width.
+
+## 4. What still does NOT work on macOS
 
 **Anything requiring the browser for supplier liveness.** Same as always: a
 plain fetch of an AliExpress PDP returns an SPA shell that looks identical for a
@@ -166,7 +185,7 @@ live item, a dead item, and a redirect. Liveness needs a rendered page. See
 
 ---
 
-## 4. Note on using a borrowed machine
+## 5. Note on using a borrowed machine
 
 You are putting production credentials for a live seller account on someone
 else's laptop. Worth being deliberate about:

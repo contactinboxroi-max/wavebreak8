@@ -58,6 +58,9 @@ firebase*/            hosting/functions
 
 ## Environment
 Windows. Python + Pillow 11.3.0 + ffmpeg. Fonts: arialbd, arial, ariblk, impact, segoeuib,
-calibrib (Arial has NO checkmark glyph - draw checks with lines). eBay env = production. Chrome MCP
+calibrib (Arial has NO checkmark glyph - draw checks with lines). **Font paths are no longer
+Windows-only: scripts ask for these same filenames and `fonts.py` resolves them per platform.
+Run `python3 fonts.py` to see what the current machine gives you (`ok` = real face, `sub` =
+substitute with different metrics). See docs/macos-setup.md.** eBay env = production. Chrome MCP
 logged into AliExpress as "liron", USD. AliExpress ship-to defaults to IL - force US via
 `www.aliexpress.us/item/<id>.html?shipTo=US` and verify US context.
