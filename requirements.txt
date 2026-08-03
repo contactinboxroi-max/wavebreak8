@@ -1,0 +1,15 @@
+# Core dependencies. This is everything the FULFILLMENT path needs:
+#   order_prep.py -> active_listings.py -> list.py
+# plus the read-only audits (verify.py, coverage_audit.py, video_audit.py,
+# analytics_report.py, audit_specifics.py, supplier_audit.py).
+#
+#   python3 -m pip install -r requirements.txt
+requests>=2.31
+python-dotenv>=1.0
+
+# Image and video composition (compose_*_images.py, compose_video.py) needs more:
+#   pillow, numpy, imageio, imageio-ffmpeg
+# Those are NOT required to fulfill orders and are deliberately left out so a
+# travel setup stays small. Install them only if you need to rebuild a gallery.
+# NOTE: the compose_* scripts hardcode C:/Windows/Fonts paths and will not run
+# on macOS without a font-path fix. See docs/macos-setup.md.

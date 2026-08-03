@@ -208,6 +208,7 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `docs/strategy.md`.
 - Prices / net / landed per listing -> `listings.json` (never trust prose). Reorder detail ->
   `fulfillment.json`.
+- Operating from a Mac / away from the Windows box (travel) -> READ `docs/macos-setup.md`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
 All **16** tracked kits promoted uniform 12% (live-confirmed 2026-07-27, campaign 92119803014; scuba
@@ -537,7 +538,18 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   resolver maps by itemId + variation specifics. (Sell Fulfillment API 403 -> uses Trading GetOrders.)
 
 ## Environment (essentials; full detail in docs/building-kits.md)
-Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into AliExpress as
+Windows. Python + Pillow + ffmpeg. eBay env = production.
+**TRAVEL SETUP (Aug-Sep 2026): owner is abroad (Japan then Thailand) on a borrowed MacBook, NO
+access to the Windows box.** Fulfillment is portable and needs only `requests` + `python-dotenv`
+(see `requirements.txt`); Trading GetOrders authenticates on the OAuth token alone, so the path
+reads just EBAY_ENV + APP_ID + CERT_ID + REFRESH_TOKEN. `python3 preflight.py` = read-only
+end-to-end readiness check (deps, .env, creds SET/MISSING without printing values, both registries,
+the fulfillment-coverage join, token mint, one live GetOrders). Run it FIRST on any new machine.
+**`.env` is gitignored and has NEVER been committed (verified against full history, all branches),
+so a fresh clone cannot bring it and there is no copy on GitHub.** It must be hand-carried off the
+Windows box. **What does NOT travel: all 20 `compose_*_images.py` + the video pipeline hardcode
+`C:/Windows/Fonts/...` and will not run on macOS.** That blocks gallery/video rebuilds, not
+fulfillment. Full detail -> `docs/macos-setup.md`. Chrome MCP logged into AliExpress as
 "liron", USD. AliExpress ship-to defaults to IL - force US via `www.aliexpress.us/item/<id>.html?
 shipTo=US` and verify US context. Core scripts: `verify.py` (drift), `order_prep.py` (fulfillment),
 `video_audit.py` (GetItem per tracked listing, the ONLY proof a listing carries a video; re-queries

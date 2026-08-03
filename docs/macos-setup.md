@@ -1,0 +1,148 @@
+# Operating wavebreak8 from a Mac (travel setup)
+
+Written for a six-week trip (Japan, then Thailand) with no access to the usual
+Windows machine, working from a borrowed MacBook. Goal: fulfill orders with the
+least manual work, and nothing else mandatory.
+
+The short version: the fulfillment path is portable and needs two pip packages.
+The only thing that does not travel is the `.env` file.
+
+---
+
+## 0. Before you lose access to the Windows machine
+
+**This is the one irreversible step. Everything else can be done later from anywhere.**
+
+Copy `.env` off that machine. It sits in the repo root next to `CLAUDE.md`.
+
+It is gitignored (`.gitignore` blocks `.env` and `*.env`) and has never been
+committed, verified against full history across all branches. So cloning the
+repo will NOT bring it. There is no copy on GitHub, and no way to recover it
+from this repo. If it is lost, the credentials must be re-minted from
+developer.ebay.com plus a fresh consent flow via `oauth.py`.
+
+Order fulfillment reads only four values:
+
+```
+EBAY_ENV=production
+EBAY_PRODUCTION_APP_ID
+EBAY_PRODUCTION_CERT_ID
+EBAY_PRODUCTION_REFRESH_TOKEN
+```
+
+Trading `GetOrders` authenticates with the OAuth token alone, so `EBAY_DEV_ID`
+is not needed for this path. Copy the whole file anyway. It is the same effort
+and the other scripts want the policy IDs.
+
+`EBAY_PRODUCTION_REFRESH_TOKEN` is the value that matters most. eBay user
+refresh tokens last about 18 months, so it will outlive the trip. Access tokens
+are minted from it at runtime and last two hours, which is handled automatically.
+
+**Transfer it through a password manager or an encrypted note.** Not email, not
+chat, not a screenshot in the camera roll. Do not paste it into a Claude
+conversation, and never commit it.
+
+---
+
+## 1. Set up the Mac
+
+macOS ships with `python3`. Check it is 3.8 or newer:
+
+```sh
+python3 --version
+```
+
+Clone and install. A virtualenv keeps this off your partner's system Python:
+
+```sh
+git clone <repo-url> wavebreak8
+cd wavebreak8
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+```
+
+That installs `requests` and `python-dotenv`. That is the entire dependency set
+for fulfillment and for every read-only audit.
+
+Now put `.env` in the repo root. Then:
+
+```sh
+python3 preflight.py
+```
+
+`preflight.py` is read-only and checks the whole chain in dependency order:
+python version, packages, `.env` presence, the four credentials (reporting only
+SET or MISSING, never values), both registry files, the fulfillment coverage
+join, token minting, and one real `GetOrders` call. It prints READY or lists
+what failed. Fix the first failure and re-run, since they cascade.
+
+Seeing READY means `order_prep.py` will work.
+
+---
+
+## 2. Daily order flow
+
+Unchanged from the Windows workflow:
+
+```sh
+python3 order_prep.py <buyer-username-or-name>
+```
+
+It resolves the buyer's unshipped order into a prep plan: which AliExpress items
+to order, which exact variant to pick on each PDP, and the ship-to address to
+enter at checkout. It is read-only and orders nothing.
+
+Then the cart step, and the standing rule holds everywhere: **stop at cart, owner
+pays.** Claude never pays.
+
+### Driving the cart
+
+On Windows this ran through Chrome MCP logged into AliExpress. To keep that on
+the Mac you need Claude Code CLI plus a Chrome MCP server configured, and you
+must log into AliExpress in that browser once, with the top-nav flag set to US.
+
+If you skip Chrome MCP, `order_prep.py` still prints everything needed and you
+add to cart by hand. Slower per order, but nothing breaks, and it removes a
+setup dependency from a borrowed machine.
+
+Either way, force US shipping context. AliExpress defaults to IL on this account
+and prices differ:
+
+```
+https://www.aliexpress.us/item/<id>.html?shipTo=US
+```
+
+---
+
+## 3. What does NOT work on macOS
+
+**Image and video composition.** All 20 `compose_*_images.py` scripts and the
+video pipeline hardcode `C:/Windows/Fonts/...` font paths and will fail on a
+Mac. They also need `pillow`, `numpy`, `imageio` and `imageio-ffmpeg`, which
+`requirements.txt` deliberately omits.
+
+This does not affect fulfillment. It only matters if you need to rebuild a
+gallery or a video mid-trip. If that comes up, the font loader needs a
+cross-platform fix first. It is a small change, roughly one shared helper that
+resolves a font by name per platform, but it has to be made before those scripts
+will run at all.
+
+**Anything requiring the browser for supplier liveness.** Same as always: a
+plain fetch of an AliExpress PDP returns an SPA shell that looks identical for a
+live item, a dead item, and a redirect. Liveness needs a rendered page. See
+`supplier_audit.py`, which covers the offline half only.
+
+---
+
+## 4. Note on using a borrowed machine
+
+You are putting production credentials for a live seller account on someone
+else's laptop. Worth being deliberate about:
+
+- Keep everything inside the repo directory and the virtualenv.
+- `.env` is gitignored, so a stray `git add .` will not commit it. Do not
+  override that.
+- When the trip ends, delete the clone, including `.env`. If you would rather
+  not think about it later, rotate the refresh token when you get home. That
+  invalidates whatever remains on the machine.
