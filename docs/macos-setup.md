@@ -98,20 +98,51 @@ pays.** Claude never pays.
 
 ### Driving the cart
 
-On Windows this ran through Chrome MCP logged into AliExpress. To keep that on
-the Mac you need Claude Code CLI plus a Chrome MCP server configured, and you
-must log into AliExpress in that browser once, with the top-nav flag set to US.
+On Windows this ran through Chrome MCP logged into AliExpress as "liron".
 
-If you skip Chrome MCP, `order_prep.py` still prints everything needed and you
-add to cart by hand. Slower per order, but nothing breaks, and it removes a
-setup dependency from a borrowed machine.
+**Two things do not travel with the clone, and neither is recoverable from git.**
 
-Either way, force US shipping context. AliExpress defaults to IL on this account
+1. **The MCP configuration.** It lives in the Claude client config on the
+   machine, not in this repo. Nothing in the repo records which browser MCP
+   server was used, so there is no exact package name to reproduce here. Pick
+   one when you install Claude Code on the Mac and configure it there.
+2. **The AliExpress session.** `scrape.py` keeps a persistent browser profile at
+   `.ae_profile/`, which is gitignored. A fresh clone has no logged-in session
+   and no captcha trust. You will log in again on the Mac.
+
+**Expect bot friction on the first run.** AliExpress is actively hostile to
+automated browsers, and `scrape.py` is built around that: persistent profile,
+pinned user agent, US cookies injected, `--disable-blink-features=Automation
+Controlled`, and an explicit reCAPTCHA wait that asks you to solve it by hand
+once so the profile is trusted afterward. Whatever browser Claude drives will
+meet the same defenses. Budget for solving a captcha the first time, and prefer
+a setup that persists its profile between runs, otherwise you re-solve every
+session.
+
+So: log in once, solve anything it shows you, and confirm the top-nav flag reads
+US before the first cart.
+
+Force US shipping context every time. AliExpress defaults to IL on this account
 and prices differ:
 
 ```
 https://www.aliexpress.us/item/<id>.html?shipTo=US
 ```
+
+The standing rule is unchanged and does not relax because the browser is
+automated: **stop at cart, owner pays.**
+
+### If the browser route stalls mid-trip
+
+`order_prep.py` is pure API and does not depend on any of the above. It prints
+the supplier URLs, the exact variant to pick, and the ship-to address, so you
+can always cart by hand. Slower per order, but it is a real fallback rather than
+a dead end, and it is worth knowing that before you are relying on it.
+
+Note that `scrape.py` additionally needs `playwright` plus a browser download
+(`python3 -m pip install playwright && python3 -m playwright install chromium`).
+That is only for scraping supplier PDPs when building or repairing a listing.
+Fulfillment never calls it.
 
 ---
 

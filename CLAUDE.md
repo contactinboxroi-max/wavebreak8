@@ -549,7 +549,12 @@ the fulfillment-coverage join, token mint, one live GetOrders). Run it FIRST on 
 so a fresh clone cannot bring it and there is no copy on GitHub.** It must be hand-carried off the
 Windows box. **What does NOT travel: all 20 `compose_*_images.py` + the video pipeline hardcode
 `C:/Windows/Fonts/...` and will not run on macOS.** That blocks gallery/video rebuilds, not
-fulfillment. Full detail -> `docs/macos-setup.md`. Chrome MCP logged into AliExpress as
+fulfillment. **The browser side does not travel either: the Chrome MCP config lives in the CLIENT
+config (nothing in this repo records which server it was), and the AliExpress session lives in the
+gitignored `.ae_profile/`. Both are set up fresh on the Mac, and the first cart run should expect a
+reCAPTCHA to solve by hand** (scrape.py's persistent-profile + pinned-UA + US-cookie hardening
+exists precisely because AliExpress fights automated browsers). Full detail ->
+`docs/macos-setup.md`. Chrome MCP logged into AliExpress as
 "liron", USD. AliExpress ship-to defaults to IL - force US via `www.aliexpress.us/item/<id>.html?
 shipTo=US` and verify US context. Core scripts: `verify.py` (drift), `order_prep.py` (fulfillment),
 `video_audit.py` (GetItem per tracked listing, the ONLY proof a listing carries a video; re-queries
