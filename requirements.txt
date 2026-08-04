@@ -1,0 +1,9 @@
+# wavebreak8 runtime dependencies.
+# Install: pip install -r requirements.txt
+python-dotenv
+requests
+Pillow
+numpy
+imageio
+imageio-ffmpeg
+playwright
