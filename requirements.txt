@@ -1,0 +1,18 @@
+# Python deps for the wavebreak8 store scripts.
+# Install: pip install -r requirements.txt
+# (firebase/functions has its own separate requirements.txt for Cloud Functions.)
+
+# eBay API calls + .env config
+requests
+python-dotenv
+
+# Image composition (compose_*_images.py, hero/value panels)
+pillow
+
+# Video composition (compose_video.py: Ken-Burns, showcase, stills)
+numpy
+imageio
+imageio-ffmpeg
+
+# Supplier scraping (scrape.py drives a persistent-profile browser)
+playwright
