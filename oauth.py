@@ -20,6 +20,7 @@ Two steps:
 Sandbox only unless EBAY_ENV=production. Secrets stay in .env.
 """
 
+import os
 import sys
 import base64
 from pathlib import Path
@@ -28,7 +29,15 @@ from urllib.parse import quote, urlparse, parse_qs, unquote
 from dotenv import dotenv_values
 
 ENV_PATH = Path(__file__).with_name(".env")
-CFG = {**dotenv_values(ENV_PATH)}
+# Same layering as list.py: process environment first, .env on top where it
+# sets a non-empty value. A cloud session has no .env at all, so without the
+# environment fallback the consent flow could not even read the App ID.
+# NOTE: `exchange` still WRITES the new refresh token into .env. If the
+# credentials came from environment variables rather than a file, that write
+# is not what the next session will read, so update the environment variable
+# too. It prints a reminder to that effect.
+CFG = {k: v for k, v in os.environ.items()}
+CFG.update({k: v for k, v in dotenv_values(ENV_PATH).items() if v not in (None, "")})
 
 AUTH_HOSTS = {
     "sandbox":    "https://auth.sandbox.ebay.com",
@@ -106,8 +115,16 @@ def refresh_key():
 
 
 def write_refresh_token(token):
-    """Replace the env-appropriate refresh-token line in .env, preserving the rest."""
+    """Replace the env-appropriate refresh-token line in .env, preserving the rest.
+
+    Returns True if it wrote a file. In a cloud session there is no .env (it is
+    gitignored and the container is a fresh clone), so there is nothing to
+    write and the caller must tell the owner to update the environment
+    variable instead. Crashing here would strand a freshly minted token.
+    """
     key = refresh_key()
+    if not ENV_PATH.exists():
+        return False
     lines = ENV_PATH.read_text(encoding="utf-8").splitlines()
     out, done = [], False
     for ln in lines:
@@ -119,6 +136,7 @@ def write_refresh_token(token):
     if not done:
         out.append(f"{key}={token}")
     ENV_PATH.write_text("\n".join(out) + "\n", encoding="utf-8")
+    return True
 
 
 def exchange(code):
@@ -144,8 +162,26 @@ def exchange(code):
     access = body.get("access_token")
     if not refresh:
         sys.exit(f"No refresh_token in response: {list(body)}")
-    write_refresh_token(refresh)
-    print(f"OK. refresh_token len={len(refresh)} written to .env")
+    wrote = write_refresh_token(refresh)
+    if wrote:
+        print(f"OK. refresh_token len={len(refresh)} written to .env")
+        print(f"    If this machine ALSO gets credentials from environment")
+        print(f"    variables, update {refresh_key()} there too, or the next")
+        print(f"    session will keep redeeming the old token.")
+    else:
+        # No .env to write. Printing the token would put it in the session
+        # transcript, which is exactly what a rotation is meant to get away
+        # from, so write it somewhere only the owner reads.
+        out = Path(__file__).with_name(".refresh_token.new")
+        out.write_text(refresh + "\n", encoding="utf-8")
+        try:
+            out.chmod(0o600)
+        except OSError:
+            pass
+        print(f"OK. refresh_token len={len(refresh)} (no .env on this machine)")
+        print(f"    Written to {out.name} (gitignored, mode 600), NOT printed here.")
+        print(f"    Copy it into the {refresh_key()} environment variable,")
+        print(f"    then delete that file. It is NOT read automatically.")
     print(f"    access_token len={len(access or '')} (valid ~{body.get('expires_in')}s)")
     print(f"    refresh valid ~{body.get('refresh_token_expires_in')}s")
 
