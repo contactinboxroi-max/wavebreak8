@@ -74,7 +74,7 @@ def check_drift():
             return f"PRICING    {FAIL}: verify.py produced no output", False, False
         if "IN SYNC" in out:
             return "PRICING    in sync with live eBay", False, True
-        bad = [l for l in out.splitlines() if "DRIFT" in l or "MISMATCH" in l]
+        bad = [ln for ln in out.splitlines() if "DRIFT" in ln or "MISMATCH" in ln]
         return (f"PRICING    ACTION: {len(bad)} drift row(s)", True, True)
     except (Exception, SystemExit) as e:
         return f"PRICING    {FAIL}: {type(e).__name__}: {e}", False, False

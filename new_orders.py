@@ -26,12 +26,10 @@ Handling time is TARGET_DAYS=2 (handling_time_apply.py), so an order older
 than that is already eating into the dispatch window and is flagged LATE RISK.
 Late shipment rate is currently 0.00% (0/8) and worth keeping there.
 """
-import re
 import sys
 from datetime import datetime, timezone
 
 import list as L
-import active_listings as A
 import order_prep as OP
 
 HANDLING_DAYS = 2
