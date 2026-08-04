@@ -3,6 +3,13 @@
 Persistent context for Claude. Read first every session.
 
 ## New-session bootstrap
+0. `python store_status.py` = the ONE command for "how is my store" (unshipped orders + pricing
+   drift + buyer messages, three lines). Built for operating from a phone or tablet. Exit 0 = all
+   clear, 10 = needs attention, **1 = could NOT be determined, which is NOT a clean bill of
+   health.** Use it as the first read; the detailed scripts below are the follow-up.
+   `python new_orders.py` = the store-wide unshipped-order check on its own (same exit codes).
+   Nothing else in this repo answers "is anything unshipped RIGHT NOW": order_prep.py needs a named
+   buyer and sales_report.py only tallies history.
 1. This file = auto-loaded (hot: rules, live-listing IDs, reorder BOMs, order flow, nav map).
 2. `listings.json` = SINGLE SOURCE OF TRUTH for live per-listing state (itemId/offerIds/price/
    landed/fees/promotedPct). Trust prices HERE, not this file's prose (prose drifts).
@@ -372,6 +379,15 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   Gallery is a NEW 6-image EPS set, NOT reused from v3: layer 3 physically changed from a pink card
   pouch to a black PVC waist pack, so every v3 frame showing that pouch was a "not as described"
   liability. Bag photo prints "6L"; `stamp_size()` overlays the size each appearance stands in for.
+  **FULFILLMENT FOR THIS KIT WAS BROKEN UNTIL 2026-08-04 and nothing flagged it.**
+  `order_prep.pick_tier()` matched only on Package Option, and the SKU fallback its own comment
+  promised was never implemented, so it returned None. v4 is the first Capacity-axis multi-var and
+  postdates that code: an order for it could NOT be resolved to a bag size at all. Now matches on
+  SKU first (longest-first, so `6l` cannot match inside another label), then falls back to a single
+  unambiguous variation axis for blank-SKU pre-rehab orders. `parse_order` also keeps EVERY
+  variation axis instead of just Color and Package Option, which is what hid Capacity downstream.
+  Verified all 3 tiers resolve both ways and the 24L plan builds at $10.05. **Any future kit on a
+  NEW axis should be order-tested the same way before it can sell.**
   v5 idea: add Colour as a second axis (bag ships R/Y/L/O/G).
 - **Dive Navigation Kit** 158112804122 - cat 1300. single-SKU 3-piece. SKU `KIT-dive-nav-kit`, offer
   214653726011. THINNEST margin (16.8% @12%). Reorder: compass 3256807881346615 (Wristband Compass)
@@ -567,6 +583,55 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
    ship-to = buyer address. **STOP at cart. Do NOT pay.**
 - Match on username OR ship-to name; UNSHIPPED orders only; pre-rehab orders have blank SKU ->
   resolver maps by itemId + variation specifics. (Sell Fulfillment API 403 -> uses Trading GetOrders.)
+
+## Running from a CLOUD session, not just the Windows box (added 2026-08-04)
+**Credentials now come from EITHER `.env` OR real environment variables.** `list.py` and `oauth.py`
+built config from `dotenv_values()` alone, so they could only ever see a file on disk. A cloud
+session has no `.env` (gitignored, fresh clone every time), so configuring the credentials as
+environment variables would have changed NOTHING: every script still exited "Missing EBAY_APP_ID".
+Config is now `os.environ` with `.env` layered on top, so the Windows box is unaffected. Blank
+entries in `.env` are skipped rather than blanking a real environment variable.
+PROVEN 2026-08-04 with `.env` moved away entirely: `verify.py` ran against live production off
+environment variables alone and reported IN SYNC.
+**Set these on the environment (EBAY_ENV=production means the PRODUCTION keys win, the plain
+sandbox ones are dead weight):** `EBAY_ENV`, `EBAY_PRODUCTION_APP_ID`, `_CERT_ID`, `_DEV_ID`,
+`_REFRESH_TOKEN`, `_MERCHANT_LOCATION_KEY`, `_FULFILLMENT_POLICY_ID`, `_PAYMENT_POLICY_ID`,
+`_RETURN_POLICY_ID` (plus `_RUNAME` to rotate). The `.env` has CRLF endings, so watch for a
+trailing `\r` when pasting.
+**`.claude/hooks/session-start.sh` rebuilds the toolchain on every web session** (deps from
+`requirements.txt`, ffmpeg, font aliases). It no-ops off `CLAUDE_CODE_REMOTE`, is idempotent, and
+deliberately does NOT provision secrets.
+**FONT TRAP: the compose scripts ask Pillow for Windows font files by name** (arialbd.ttf,
+segoeuib.ttf, arial.ttf, impact.ttf). On Linux none resolve and `load_font()` silently falls
+through to `ImageFont.load_default()`, a bitmap face: "wavebreak8" rendered **57px wide instead of
+272px** at 48pt. Every composed image and video frame would be visibly wrecked with no error. The
+hook symlinks those names onto Liberation Sans (metric-compatible with Arial) so the scripts stay
+byte-identical across both machines. If images ever look wrong on a new machine, check fonts FIRST.
+**What a cloud session CAN do:** everything eBay-API (verify, coverage, analytics, listing
+create/revise, promoted, volume pricing, aspects, titles, video attach, EPS upload, order
+planning), plus image and video composition.
+**What it CANNOT do, and authorization does not change it:** anything needing a rendered browser.
+There is no Chrome MCP in a web session, and chromium's HTTPS is blocked by the egress gateway
+(tested 2026-08-04: explicit proxy, --no-sandbox, cleared bypass list, forced env; the proxy logged
+ZERO CONNECT attempts while curl reached AliExpress fine). So AliExpress carting, Terapeak, and the
+seller-standards dashboard stay on the Windows box or the native mobile apps.
+**SUPPLIER LIVENESS IS STILL BROWSER-ONLY, re-verified 2026-08-04 from the other direction.** An
+HTTP-redirect check does NOT work: the known-DEAD neck-fan supplier 3256811604169448 returns 200,
+the SAME item id, and a near-identical page length. Content parsing does not work either: dead and
+healthy PDPs are indistinguishable in raw HTML (no title, no sku data, same markers) because the
+shell carries nothing without JS. Do not re-attempt a fetch-based liveness checker.
+
+## Two "Seller-Hub-only" flows that are actually APIs (found 2026-08-04)
+Both were assumed to need a browser. Neither had ever been tested.
+- **Trading `GetMyMessages` WORKS** (Ack Success). Buyer mail is readable from any device, no extra
+  scope. **Query it with `ReturnHeaders`.** Asking for `ReturnMessages` without explicit MessageIDs
+  returns NOTHING, which reads as an empty mailbox rather than a wrong query, the same
+  failed-read-wearing-a-clean-result costume as the "0 aspects" alarm. Filter eBay's own notices:
+  at audit, 18 of 18 messages were from eBay and none from a buyer.
+- **Negotiation API is reachable**: `GET /sell/negotiation/v1/find_eligible_items` returns **204**,
+  not 403. So send-offer-to-watchers has a real API path and does not structurally require the
+  Seller Hub modal. 204 = no eligible items, consistent with pro-dive being the only watched
+  listing and multi-variation listings being ineligible. NOT yet wired into `watchers_prep.py`.
 
 ## Environment (essentials; full detail in docs/building-kits.md)
 Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into AliExpress as
