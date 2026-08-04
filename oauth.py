@@ -20,6 +20,7 @@ Two steps:
 Sandbox only unless EBAY_ENV=production. Secrets stay in .env.
 """
 
+import os
 import sys
 import base64
 from pathlib import Path
@@ -28,7 +29,12 @@ from urllib.parse import quote, urlparse, parse_qs, unquote
 from dotenv import dotenv_values
 
 ENV_PATH = Path(__file__).with_name(".env")
-CFG = {**dotenv_values(ENV_PATH)}
+# Real process env vars win over .env file values (e.g. secrets set via the
+# remote environment's config), same precedence python-dotenv's load_dotenv
+# uses by default. Lets credentials live as environment variables with no
+# .env file at all, which is how this repo is meant to be provisioned on
+# Claude Code on the web (see CLAUDE.md: never paste secrets in chat).
+CFG = {**dotenv_values(ENV_PATH), **os.environ}
 
 AUTH_HOSTS = {
     "sandbox":    "https://auth.sandbox.ebay.com",

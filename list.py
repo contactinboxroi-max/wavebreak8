@@ -24,6 +24,7 @@ Usage:
 import argparse
 import base64
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -32,7 +33,12 @@ from dotenv import dotenv_values
 
 # ---------- env / config ----------
 
-CFG = {**dotenv_values(Path(__file__).with_name(".env"))}
+# Real process env vars win over .env file values (e.g. secrets set via the
+# remote environment's config), same precedence python-dotenv's load_dotenv
+# uses by default. Lets credentials live as environment variables with no
+# .env file at all, which is how this repo is meant to be provisioned on
+# Claude Code on the web (see CLAUDE.md: never paste secrets in chat).
+CFG = {**dotenv_values(Path(__file__).with_name(".env")), **os.environ}
 
 HOSTS = {
     "sandbox":    "https://api.sandbox.ebay.com",
