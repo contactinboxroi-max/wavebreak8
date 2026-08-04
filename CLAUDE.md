@@ -135,12 +135,44 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   Use periods, commas, or parentheses.
 - **Rehab account -> listing velocity SLOW.** No bulk-publish, no automated product selection, no
   mass-revise. One listing at a time, deliberate.
-- **Owner performs ALL irreversible actions**: publish/republish live listings, purchases/reorders,
-  buyer message replies, accepting terms. Claude asks first, waits. (Auto-mode classifier also blocks
-  live PUT/publish as owner-only even after chat "go" -> owner runs `--commit`.)
+- **ACCEPTING TERMS stays owner-only, no exception.** Nothing below authorizes Claude to accept
+  eBay/AliExpress/Firebase terms-of-service or policy changes on the owner's behalf. Surface the
+  prompt, wait.
+- **EXPANDED AUTONOMY, added 2026-08-04 (owner-authorized, time-boxed through ~2026-09-15, scoped
+  to this remote device, superseding the old blanket "owner performs ALL irreversible actions"
+  line): Claude MAY execute publish/republish, purchases/reorders, and buyer message replies
+  directly** - runs the `--commit` step itself, no more separate owner-run step for these three.
+  Accepting terms (above) is the one category deliberately left out of this expansion. Nothing here
+  loosens the check that made the 2026-07-28 growth-send exception safe: Claude still shows the
+  specifics and waits for an explicit go EVERY time; one approval covers ONE action, never a
+  standing pre-authorization for a later one just because an earlier one was approved.
+  Guardrails, ALL required, for each of the three:
+  1. **Publish/republish** - the rehab velocity cap above still governs (one listing at a time, max
+     2-3 store-wide owner-facing actions/day - this cap is now SHARED across publish + the growth
+     sends below, not a separate allowance each). Show the listing, price, margin, and exactly what
+     changed before asking for the go.
+  2. **Purchases/reorders** - show the exact cart (components, per-unit cost, whether the components
+     pool under the ship-to-country free-ship threshold per fulfillment.json), which buyer/order it
+     fulfills, and total spend, before asking for the go. Per-listing pooling notes still apply
+     (e.g. scuba-gear-bag, surf-changing-mat are PLANNED-not-cart-verified) - reconfirm live at
+     checkout, never assume the planned total holds. STOP at cart if anything drifts from plan.
+  3. **Buyer message replies** - show the buyer, their message, and the drafted reply before asking
+     for the go. Never claim anything not already true of the listing (same honesty bar as
+     everywhere else in this file, e.g. ski-kit's "do NOT add the word padded").
+  If any guardrail cannot be evaluated (missing landed cost, unclear cart total, an unverifiable
+  claim), STOP and hand off, same as the growth-send rule below.
+  **CONDITIONAL ON THE DEVICE ACTUALLY HAVING THE MEANS TO EXECUTE, AND THE OLD EXTERNAL BLOCK MAY
+  STILL FIRE.** As of 2026-08-04 this remote session has neither eBay credentials (`.env`) nor a
+  browser-automation tool with a logged-in AliExpress/eBay session (checked: no Chrome/Playwright
+  MCP tool present in this session). Separately, the old rule referenced an "auto-mode classifier"
+  that blocks live PUT/publish as owner-only even after a chat go; this file cannot confirm from
+  inside the repo whether that external block still applies. Until credentials + browser access
+  exist here AND a `--commit` is confirmed to actually go through, Claude states the blocker per
+  action rather than silently falling back to the old owner-runs-it pattern.
 - **EXCEPTION, added 2026-07-28 (owner-authorized): Claude MAY drive two growth sends** -
-  send-offer-to-watchers (`watchers_prep.py`) and feedback requests (`feedback_prep.py`). Nothing
-  else moved: purchases, publishes, buyer replies and terms stay owner-only. Guardrails, ALL required:
+  send-offer-to-watchers (`watchers_prep.py`) and feedback requests (`feedback_prep.py`). These
+  guardrails are ADDITIONAL to (not replaced by) the expansion above, and still govern only these
+  two actions specifically. Guardrails, ALL required:
   1. **6% net-margin hard floor** (was 8%, lowered 2026-07-28 so pro-dive could take an 8% offer;
      6% still blocks the depths that actually destroy a listing - see the pro-dive table in
      docs/marketing/growth_sop.md). Before any offer, compute post-discount net per variation tier
