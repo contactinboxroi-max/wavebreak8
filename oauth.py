@@ -39,9 +39,19 @@ API_HOSTS = {
     "production": "https://api.ebay.com",
 }
 # sell.inventory -> create/publish listings; sell.account -> create business policies
+# ALL scopes this project uses. Keep this list COMPLETE: a consent URL grants
+# exactly what it asks for, so re-consenting with a short list silently
+# DOWNGRADES the refresh token and breaks the scripts that need the missing
+# scopes. sell.marketing and sell.analytics.readonly were granted later via
+# marketing_scope_grant.py / analytics_scope_grant.py and were missing here
+# until 2026-08-04; a rotation done against the old list would have killed
+# promoted_apply.py, volume_pricing_apply.py and analytics_report.py at once.
+# Adding a scope anywhere else in this repo means adding it here too.
 SCOPES = [
     "https://api.ebay.com/oauth/api_scope/sell.inventory",
     "https://api.ebay.com/oauth/api_scope/sell.account",
+    "https://api.ebay.com/oauth/api_scope/sell.marketing",
+    "https://api.ebay.com/oauth/api_scope/sell.analytics.readonly",
 ]
 
 
