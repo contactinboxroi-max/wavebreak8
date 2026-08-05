@@ -273,14 +273,24 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
      everywhere else in this file, e.g. ski-kit's "do NOT add the word padded").
   If any guardrail cannot be evaluated (missing landed cost, unclear cart total, an unverifiable
   claim), STOP and hand off, same as the growth-send rule below.
-  **CONDITIONAL ON THE DEVICE ACTUALLY HAVING THE MEANS TO EXECUTE, AND THE OLD EXTERNAL BLOCK MAY
-  STILL FIRE.** As of 2026-08-04 this remote session has neither eBay credentials (`.env`) nor a
-  browser-automation tool with a logged-in AliExpress/eBay session (checked: no Chrome/Playwright
-  MCP tool present in this session). Separately, the old rule referenced an "auto-mode classifier"
-  that blocks live PUT/publish as owner-only even after a chat go; this file cannot confirm from
-  inside the repo whether that external block still applies. Until credentials + browser access
-  exist here AND a `--commit` is confirmed to actually go through, Claude states the blocker per
-  action rather than silently falling back to the old owner-runs-it pattern.
+  **CONDITIONAL ON THE DEVICE ACTUALLY HAVING THE MEANS TO EXECUTE, AND THE BLOCKER NOW DIFFERS
+  PER ACTION (updated 2026-08-05, the old blanket "no credentials, no browser" is out of date).**
+  - **CREDENTIALS WORK IN A CLOUD SESSION NOW.** The 2026-08-04 note said this session had none.
+    It has them via `EBAY_..._B64` (see the cloud-session section). `store_status.py` runs green
+    against live production from here. **But only READ calls have ever been made from a cloud
+    session. No write, PUT or `--commit` has been attempted**, so whether the "auto-mode
+    classifier" still blocks live writes is STILL unconfirmed, exactly as it was. Do not read
+    working credentials as proof a `--commit` will land. Find out by trying ONE, with the
+    per-action confirm, and record the result here.
+  - **eBay-API actions are therefore reachable from here** (publish/republish, buyer message
+    replies via `AddMemberMessageRTQ`), subject to that unproven-write caveat.
+  - **AliExpress purchases/reorders are NOT, and no authorization changes it.** Carting needs a
+    rendered browser and there is none that can reach the network here (chromium is installed but
+    every navigation resets; measured 2026-08-05, details in the cloud-session section). A landed
+    cost or cart total cannot be confirmed from a cloud session at all, which trips guardrail 2's
+    own "if any guardrail cannot be evaluated, STOP and hand off".
+  Claude states the blocker per action rather than silently falling back to the old owner-runs-it
+  pattern.
 - **EXCEPTION, added 2026-07-28 (owner-authorized): Claude MAY drive two growth sends** -
   send-offer-to-watchers (`watchers_prep.py`) and feedback requests (`feedback_prep.py`). These
   guardrails are ADDITIONAL to (not replaced by) the expansion above, and still govern only these
@@ -808,11 +818,35 @@ byte-identical across both machines. If images ever look wrong on a new machine,
 **What a cloud session CAN do:** everything eBay-API (verify, coverage, analytics, listing
 create/revise, promoted, volume pricing, aspects, titles, video attach, EPS upload, order
 planning), plus image and video composition.
+**PLUS TWO THINGS THIS SECTION USED TO DENY, MEASURED 2026-08-05:**
+- **LIVE eBay LISTING PAGES ARE READABLE via the WebFetch tool.** Proven on snorkel-care
+  158086617150: returned the real title, $23.95, condition New, and the $22.75 / $21.56 volume
+  tiers, i.e. the buyer-facing page as a shopper sees it. **Plain `curl` to ebay.com does NOT
+  work (403 bot page), so use WebFetch, not requests.** This is the only route here to what a
+  listing LOOKS like rather than what the API says about it.
+- **LANE SCOUTING ON THE ACTIVE SIDE NEEDS NO BROWSER AT ALL.** Browse `item_summary/search` ran
+  live from a cloud session (`snorkel anti fog kit` -> 96 listings, 76 distinct sellers). See the
+  Browse section above, INCLUDING its title-filter warning: the raw median on that scan was $41.62
+  over a $8.50-$188.00 range, which is exactly the contaminated number that section says never to
+  quote. Terapeak SOLD is still browser-only, so this remains half of a paired search.
 **What it CANNOT do, and authorization does not change it:** anything needing a rendered browser.
-There is no Chrome MCP in a web session, and chromium's HTTPS is blocked by the egress gateway
-(tested 2026-08-04: explicit proxy, --no-sandbox, cleared bypass list, forced env; the proxy logged
-ZERO CONNECT attempts while curl reached AliExpress fine). So AliExpress carting, Terapeak, and the
+So AliExpress carting, supplier landed-cost and variant confirmation, Terapeak, and the
 seller-standards dashboard stay on the Windows box or the native mobile apps.
+**THE REASON WAS RESTATED 2026-08-05 BECAUSE THE OLD ONE WAS WRONG IN ITS DETAILS.** It said "there
+is no Chrome MCP in a web session" and left the impression no browser exists. **Chromium and
+Playwright ARE installed** (`/opt/pw-browsers/chromium`, `PLAYWRIGHT_BROWSERS_PATH` preset, python
+playwright importable; do NOT run `playwright install`). They are simply unusable: a Playwright
+launch through the egress proxy gets **`ERR_CONNECTION_RESET` on AliExpress AND on example.com**,
+while `curl` to example.com from the same container returns 200. **So it is chromium networking
+that is broken, not AliExpress blocking us**, and no amount of user-agent or cookie work will fix
+it. The 2026-08-04 symptom (proxy logged ZERO CONNECT) and this one differ, so do not expect a
+specific error; expect it not to work. Tried and failed: explicit `proxy=` server, `--no-sandbox`,
+`--ignore-certificate-errors`, `ignore_https_errors`, desktop UA.
+**ALIEXPRESS IS UNREACHABLE BY EVERY NON-BROWSER ROUTE TOO, re-confirmed 2026-08-05 across three:**
+`curl` to the `.us` PDP dies in an infinite cookie-sync redirect loop (50 redirects, ends at
+`login.aliexpress.us/sync_cookie_write.htm`); WebFetch on `.us` gets the same 302 into
+`login.aliexpress.com/sync_cookie_read.htm`; WebFetch on `.com` gets a 503. The WebFetch route that
+works fine for eBay does NOT rescue AliExpress. Do not re-attempt these three.
 **SUPPLIER LIVENESS IS STILL BROWSER-ONLY, re-verified 2026-08-04 from the other direction.** An
 HTTP-redirect check does NOT work: the known-DEAD neck-fan supplier 3256811604169448 returns 200,
 the SAME item id, and a near-identical page length. Content parsing does not work either: dead and
