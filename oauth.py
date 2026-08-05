@@ -28,6 +28,8 @@ from urllib.parse import quote, urlparse, parse_qs, unquote
 
 from dotenv import dotenv_values
 
+import list as L
+
 ENV_PATH = Path(__file__).with_name(".env")
 # Same layering as list.py: process environment first, .env on top where it
 # sets a non-empty value. A cloud session has no .env at all, so without the
@@ -38,6 +40,12 @@ ENV_PATH = Path(__file__).with_name(".env")
 # too. It prints a reminder to that effect.
 CFG = {k: v for k, v in os.environ.items()}
 CFG.update({k: v for k, v in dotenv_values(ENV_PATH).items() if v not in (None, "")})
+# EBAY_*_B64 support, via list.py's helper rather than a second copy. This file is the
+# ROTATION tool, so it is exactly the script you reach for when a token needs replacing,
+# and it could not read a _B64 token until now. Divergence here would be worse than in
+# most places: oauth.py deciding a token is missing while every other script sees it is
+# how you end up minting a replacement for a credential that was fine.
+L._expand_b64(CFG)
 
 AUTH_HOSTS = {
     "sandbox":    "https://auth.sandbox.ebay.com",

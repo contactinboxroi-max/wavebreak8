@@ -768,7 +768,15 @@ the parser still eaten the comment, it would have been 6 (`"v^1.1`). **Whenever 
 value, REPLACE it from source first. Quoting a truncated value is a no-op that looks like a fix.**
 It failed again after a clean full repaste, cause unidentified, at which point fighting the parser
 stopped being worth it.
-**So `list.py::_expand_b64()` decodes any `<NAME>_B64` at config load.** base64's alphabet is
+**So `list.py::_expand_b64()` decodes any `EBAY_*_B64` at config load, and `oauth.py` calls the
+SAME helper rather than keeping a second copy** (it builds its own CFG, so it was blind to `_B64`
+until 2026-08-05; it is the ROTATION tool, so a token it thinks is missing while every other
+script sees it is how you mint a replacement for a credential that was fine).
+**THE `EBAY_` PREFIX IS LOAD-BEARING, NOT TIDINESS.** `cfg` starts as the WHOLE process
+environment, so an unscoped version hard-exits every script in this repo over some unrelated
+program's `FOO_B64`. The first version written here was unscoped; the cloud session implemented
+the same function independently the same day, scoped it, and that is the version that survived.
+base64's alphabet is
 `A-Za-z0-9+/=`, which contains no `#`, no quote and no whitespace, so there is nothing left for
 ANY `.env`-style parser to mangle. A raw non-empty `<NAME>` ALWAYS wins, so this is a fallback for
 environments that cannot carry the value, never an override, and the Windows `.env` path is

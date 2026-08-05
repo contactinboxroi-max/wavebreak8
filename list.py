@@ -70,6 +70,11 @@ def _expand_b64(cfg):
     whitespace, which means there is nothing left for ANY .env-style parser to mangle.
 
     Rules, deliberately narrow:
+      * SCOPED TO EBAY_* ON PURPOSE. cfg starts as the WHOLE process environment, so an
+        unrelated tool's FOO_B64 must never be able to hard-exit every script in this
+        repo. Caught by the cloud session's independent implementation of this same
+        function on 2026-08-05; the first version here was unscoped and would have taken
+        the store offline over some other program's environment variable.
       * <NAME> already set to a non-empty value ALWAYS wins. The encoded form is a
         fallback for environments that cannot carry the raw value, never an override.
       * A _B64 that does not decode is a hard exit, not a skip. A silently ignored
@@ -78,7 +83,7 @@ def _expand_b64(cfg):
       * The decoded value is stripped, because a trailing newline survives base64 and
         would be sent to eBay verbatim.
     """
-    for k in [k for k in cfg if k.endswith("_B64")]:
+    for k in [k for k in cfg if k.endswith("_B64") and k.startswith("EBAY_")]:
         base = k[: -len("_B64")]
         if (cfg.get(base) or "").strip():
             continue
