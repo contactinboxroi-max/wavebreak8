@@ -1,0 +1,68 @@
+{
+  "experiment": "promoted bid 12% -> 25%, matched arms",
+  "why": "Aug-4 read 2026-08-03: distribution is the binding constraint, not conversion. Neck fan accident implied ~45% lift from 12%.",
+  "readAfter": "30 days. analytics_report.py --all --days 30",
+  "startedOn": "2026-08-03",
+  "lastAction": {
+    "action": "set 5 listing(s) to 25.0%",
+    "on": "2026-08-03"
+  },
+  "testArm": {
+    "scuba-mesh-gear-bag-kit": {
+      "itemId": "158125441569",
+      "baselineImprPerDay": 7.2
+    },
+    "surf-changing-mat-kit": {
+      "itemId": "158128630249",
+      "baselineImprPerDay": 3.2
+    },
+    "swim-buoy-kit": {
+      "itemId": "158124328784",
+      "baselineImprPerDay": 2.0
+    },
+    "snorkel-care-kit": {
+      "itemId": "158086617150",
+      "baselineImprPerDay": 1.9
+    },
+    "cruise-kit": {
+      "itemId": "158117343063",
+      "baselineImprPerDay": 1.7
+    }
+  },
+  "controlArm": {
+    "kayak-deck-bag-kit": {
+      "itemId": "158124606956",
+      "baselineImprPerDay": 6.0
+    },
+    "dive-light-kit": {
+      "itemId": "158124480574",
+      "baselineImprPerDay": 3.6
+    },
+    "family-bundle": {
+      "itemId": "158092139802",
+      "baselineImprPerDay": 1.8
+    },
+    "pool-swim-kit": {
+      "itemId": "158119731817",
+      "baselineImprPerDay": 1.8
+    },
+    "kids-snorkel-set": {
+      "itemId": "158091394019",
+      "baselineImprPerDay": 1.4
+    }
+  },
+  "excluded": {
+    "fishing-tool-kit": "1 day old, 15.0 impr/day is launch boost, would dominate either arm",
+    "beach-dry-set-v4": "1 day old, 8.0 impr/day is launch boost, would dominate either arm",
+    "ski-snowboard-travel-kit": "seasonal, parked until ~October, traffic unrelated to bid",
+    "pro-dive-kit": "10.3% margin, -2.7% at 25%; also the only listing with a sale",
+    "dive-nav-kit": "14.7% margin -> 1.7% at 25%"
+  },
+  "pulled": {
+    "adventure-drybag-kit": {
+      "itemId": "158121294734",
+      "baselineImprPerDay": 2.4,
+      "why": "corrected fee model 2026-08-03: 12.2% at a 25% bid, only 2.2pp over MIN_MARGIN. It was selected into the arm on the old 13.5% model that read 14.3%."
+    }
+  }
+}

@@ -3,9 +3,16 @@
 
 WHY: baseline traffic (2026-07-21) shows the 4 non-Pro-Dive listings near-invisible
 in eBay search (Beach 1 impr, Kids 6, Care 8, Family 14). Titles are the primary
-surfacing lever. Pro Dive (196 impr) is DELIBERATELY excluded here: it's the only
-listing with a live conversion window (depth-pass guarantee just added) and a title
-change forces a search re-index -> brief rank dip that would confound the Aug-4 read.
+surfacing lever.
+
+PRO DIVE WAS DELIBERATELY EXCLUDED UNTIL 2026-08-03, AND THAT HOLD IS NOW OVER.
+The stated reason was: it is the only listing with a live conversion window, and a
+title change forces a search re-index -> brief rank dip that would confound the
+Aug-4 read. The Aug-4 read was pulled forward and run on 2026-08-03. Pro Dive's
+"conversion window" turned out to be 559 impressions / 31 views / 1 transaction in
+30 days, and the whole store produced 189 views and that single sale. There is no
+CVR window left to confound, so the re-index dip now costs nothing that was not
+already zero. Target `prodive` added.
 
 Title lives:
   - multi-variation listing -> inventory_item_group.title  (kids, family)
@@ -25,11 +32,41 @@ Usage:
 import argparse
 import json
 import sys
+from pathlib import Path
 
 import list as L
 
 # target -> how to reach it. New SEO titles all <= 80 chars (eBay cap).
 TARGETS = {
+    # Added 2026-08-03 once the Aug-4 hold expired (see module docstring).
+    #
+    # READ THE LIVE TITLE, NOT listings.json. The first draft of this entry was written against
+    # the listings.json `title` field and its rationale was WRONG as a result. listings.json
+    # records "Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Pro Dive Kit";
+    # the inventory group AND Trading GetItem both return the line below. The registry field is
+    # stale. verify.py did not diff titles at the time, so it reported IN SYNC the same day.
+    #
+    # LIVE (76): "Complete Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog + Mesh Bag"
+    # NEW  (75): "Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Kit"
+    #
+    # Three changes:
+    #   + "Adult" leads. It is the qualifier buyers type to separate an adult set from a kids
+    #     set, and this store sells BOTH (kids-snorkel-set 158091394019), so the two listings
+    #     currently compete for the same undifferentiated query.
+    #   - "Complete" drops, and this is an HONESTY fix as much as a keyword one. Four of this
+    #     listing's eight variations are the MASK-ONLY tier (v01-v04). A title that opens
+    #     "Complete Snorkel Set" over a listing where half the buyable options are not a
+    #     complete set is the same overclaim pattern the ski kit's "unpadded" copy and
+    #     fishing_tool_kit_apply.guard_copy() exist to prevent.
+    #   - "+" drops, "Kit" appends. "+" is not a search term; "kit" is.
+    #
+    # THE TRADEOFF, STATED: this surrenders the query "complete snorkel set". That is a real
+    # cost and it is accepted, because the adult/kids axis is the primary buyer-intent split in
+    # this category and "complete" cannot be claimed honestly across all eight variations.
+    "prodive": {
+        "kind": "group", "key": "dive-mask-and-snorkel-set-with-grp", "itemId": "157159947957",
+        "title": "Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Kit",
+    },
     "kids": {
         "kind": "group", "key": "kids-snorkel-set-grp", "itemId": "158091394019",
         "title": "Kids Snorkel Set Diving Mask Dry Snorkel Anti-Fog Boys Girls Youth Swim Goggles",
@@ -42,14 +79,19 @@ TARGETS = {
         "kind": "item", "sku": "KIT-snorkel-care-kit", "itemId": "158086617150",
         "title": "Snorkel Care Kit Anti-Fog Spray Silicone Mouthpiece Strap Keeper Diving Gear",
     },
-    # Repointed 2026-07-30. Was aimed at the v1 6L kit (KIT-beach-dry-kit / 158098978138),
-    # which was ENDED and replaced by Beach Dry Set v3. The v1 inventory record still
-    # resolves on GET, so the stale target looked healthy and would have edited a dead
-    # listing. Title below is what is already live on v3 -> runs as "No change needed"
-    # until someone deliberately rewrites it.
+    # THE SAME STALE-TARGET TRAP HAS NOW BITTEN THIS ENTRY TWICE. Repointed 2026-07-30 from
+    # v1 (KIT-beach-dry-kit / 158098978138) to v3, and repointed AGAIN 2026-08-03 from v3
+    # (KIT-beach3-set / 158106701694) to v4, because v3 was ENDED on 2026-08-02 and replaced.
+    # Both times the dead SKU still resolved on GET, so the stale target looked perfectly
+    # healthy and would have silently edited an ENDED listing. An inventory record outliving
+    # its listing is the same class of failure as the dead AliExpress link that still renders.
+    # v4 is a MULTI-VARIATION group (Capacity 6L/12L/24L), so kind flipped item -> group.
+    # Title below is what is already live -> runs as "No change needed" until someone
+    # deliberately rewrites it. RESOLVE THIS FROM listings.json instead of hardcoding if this
+    # entry ever goes stale a third time.
     "beach": {
-        "kind": "item", "sku": "KIT-beach3-set", "itemId": "158106701694",
-        "title": "Waterproof Beach Dry Set 12L Bag + Floating Phone Pouch + Cash Card Pouch Kayak",
+        "kind": "group", "key": "beach-dry-set-v4-grp", "itemId": "158144213253",
+        "title": "Waterproof Beach Dry Set Roll-Top Bag + Floating Phone Pouch + Waist Pack Kayak",
     },
     # Winter-season keyword shift (2026-07-30). Drops "Bags" + "2-20L" (redundant with
     # "5 Nesting" and "20L"), buys room for Ski + Snowboard. Same product, same ItemID.
@@ -103,6 +145,40 @@ def drop_bad_weight(t, rec):
         print(f"  (dropped invalid packageWeightAndSize weight={wv} to avoid 25709)")
 
 
+def sync_registry(item_id, new):
+    """Write the new title back into listings.json.
+
+    THIS IS WHY IT EXISTS. Every title this script has ever changed left listings.json
+    holding the OLD string, because the write-back was never implemented. Measured
+    2026-08-03 by diffing all 16 registry titles against Trading GetItem: 5 of 16 were
+    stale, and they were exactly the ones edited here (care, kids, family, drybag) plus
+    pro-dive. verify.py reported "IN SYNC. No drift." on the same day because it diffed
+    prices and offers and did NOT diff titles. So the registry was wrong about a field for
+    two weeks with every guard in the repo reporting green. verify.py now diffs titles too
+    (fixed 2026-08-03), so a future miss here gets caught, but do not lean on that: the
+    write-back is the fix and the diff is only the alarm.
+
+    CLAUDE.md says listings.json is the SINGLE SOURCE OF TRUTH for live per-listing
+    state. A field nothing writes back to and nothing verifies is not a source of truth,
+    it is a stale comment that happens to be valid JSON. Never trust the `title` field
+    over Trading GetItem; GetItem is authoritative for the LISTING.
+    """
+    p = Path(__file__).parent / "listings.json"
+    d = json.loads(p.read_text(encoding="utf-8"))
+    hit = False
+    for row in d["listings"]:
+        if str(row.get("itemId")) == str(item_id):
+            if row.get("title") != new:
+                print(f"  listings.json title: {row.get('title')!r} -> {new!r}")
+            row["title"] = new
+            hit = True
+    if not hit:
+        print(f"  WARN ItemID {item_id} not in listings.json, registry NOT updated.")
+        return
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("  listings.json updated.")
+
+
 def read_title(t, rec):
     if t["kind"] == "group":
         return rec.get("title") or ""
@@ -154,6 +230,7 @@ def main():
     print(f"  live title: {live}")
     print("  MATCH exact:", live == new)
     if live == new:
+        sync_registry(t["itemId"], live)
         print(f"\nDONE. New title live on ItemID {t['itemId']}.")
         print("Inventory edit keeps same ItemID -> Promoted enrollment intact. Verify in "
               "Seller Hub; if a NEW ItemID was minted, re-add to Promoted Listings @ 4%.")

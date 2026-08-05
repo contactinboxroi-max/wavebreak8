@@ -1,16 +1,16 @@
 {
   "_note": "SINGLE SOURCE OF TRUTH for live listing state (itemId, offerIds, intended price, confirmed landed cost). verify.py diffs this against LIVE eBay and flags drift. When you reprice/relist, edit HERE, push live, then run verify.py. Do NOT re-copy prices into CLAUDE.md prose - point at this file.",
   "feesModel": {
-    "fvfPct": 0.135,
+    "fvfPct": 0.1554,
     "fvfFixed": 0.4,
     "promotedPct": 0.04,
-    "_note": "eBay final value fee 13.5% + $0.40/order; promoted rate is 4% by default, overridden per-listing via promotedPct (elevated early to buy visibility while ranking builds)."
+    "_note": "fvfPct is an EFFECTIVE rate charged on PRICE, NOT eBay's headline 13.5%. MEASURED 2026-08-03 from Sell Finances (apiz.ebay.com) across 55 orders / $1139.56. Three things fold into it: (1) eBay charges FVF on a TAX-INCLUSIVE basis, and buyer sales tax averaged 5.04% of price here; (2) INTERNATIONAL_FEE at 1.19% of basis hit 49 of 55 line items because the seller is not US-based; (3) the real FVF rate measured 13.60%, not 13.5%. Split on PRICE: FVF 14.29% + INTERNATIONAL_FEE 1.25% = 15.54%. fvfFixed 0.40 is the >$10 tier ($0.30 at or below $10). Promoted is billed separately on top, per-listing via promotedPct. `python verify.py` re-measures this against live Finances and flags drift. CAVEAT: those 55 orders are mostly pre-rehab $9.97 singles and none of the 16 current kits has sold, so re-measure once kit orders land."
   },
   "listings": [
     {
       "key": "pro-dive-kit",
       "itemId": "157159947957",
-      "title": "Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Pro Dive Kit",
+      "title": "Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Kit",
       "groupKey": "dive-mask-and-snorkel-set-with-grp",
       "tiers": [
         {
@@ -53,7 +53,7 @@
     {
       "key": "snorkel-care-kit",
       "itemId": "158086617150",
-      "title": "Snorkel Care Kit",
+      "title": "Snorkel Care Kit Anti-Fog Spray Silicone Mouthpiece Strap Keeper Diving Gear",
       "groupKey": "",
       "tiers": [
         {
@@ -68,12 +68,12 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.25
     },
     {
       "key": "kids-snorkel-set",
       "itemId": "158091394019",
-      "title": "Kids Snorkel Set Diving Mask Dry Snorkel Anti-Fog Swim Goggles Tube 4 Colors",
+      "title": "Kids Snorkel Set Diving Mask Dry Snorkel Anti-Fog Boys Girls Youth Swim Goggles",
       "groupKey": "kids-snorkel-set-grp",
       "tiers": [
         {
@@ -99,7 +99,7 @@
     {
       "key": "family-bundle",
       "itemId": "158092139802",
-      "title": "Family Snorkel Set Bundle Adult + Kids Diving Mask Dry Snorkel GoPro Mount",
+      "title": "Family Snorkel Set Bundle Adult Kids 2 Pack Diving Mask Dry Snorkel GoPro Mount",
       "groupKey": "family-snorkel-bundle-grp",
       "_note": "v2 LIVE 2026-07-17. Multi-variation (Adult Color x Kids Color), 5 curated combos. Replaced v1 single-SKU 158092018890 (ended). SKU prefix KIT-fam2-.",
       "tiers": [
@@ -208,7 +208,7 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.25
     },
     {
       "key": "pool-swim-kit",
@@ -234,7 +234,7 @@
     {
       "key": "adventure-drybag-kit",
       "itemId": "158121294734",
-      "title": "Waterproof Dry Bag Set 20L + 5 Nesting Bags 2-20L Floating Phone Pouch Kayak",
+      "title": "Waterproof Dry Bag Set 20L + 5 Nesting Floating Phone Pouch Kayak Ski Snowboard",
       "groupKey": "",
       "_note": "LIVE 2026-07-26 (offer 216897180011). NEW single-SKU 3-piece OUTDOOR dry-bag SYSTEM: heavy-duty 20L roll-top main bag + 5PC nesting dry bag set (2/5/10/15/20L) + IPX8 floating phone pouch. Category 87089 (reused proven leaf from Beach Dry Set v3, not gated). DISTINCT from Beach (outdoor kayak/fishing/camping vs beach/valuables) - do NOT cannibalize Beach's live traffic + Aug-4 CVR window. Landed 16.13 (BOM subtotal $15.00 US-ship Choice: bag $8.95 + nested $4.06 + pouch $1.99, clears $10 free ship ONE cart, + ~7.5% tax). Net $9.54 / 27.3% @12% promoted, ~35% @4% mature. 5 EPS imgs (hero+value+3 raw). Built by adventure_drybag_kit_apply.py. Main bag = Blue (matches photo). Color aspect Multicolor. Video NOT built (own-composed stills only per moderation lesson - supplier footage gets stripped). Reconfirm to-the-cent landed at first order.",
       "tiers": [
@@ -271,7 +271,7 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.25
     },
     {
       "key": "dive-light-kit",
@@ -334,7 +334,7 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.25
     },
     {
       "key": "surf-changing-mat-kit",
@@ -355,7 +355,7 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.25
     },
     {
       "key": "ski-snowboard-travel-kit",

@@ -42,8 +42,13 @@ DEFAULT_MIN_WATCHERS = 3
 DEFAULT_STALE_DAYS = 7
 ORDER_LOOKBACK = 30  # days of orders to scan for "recent sale"
 
-FVF_PCT = 0.135      # eBay final value fee
-FIXED_FEE = 0.40     # per-order fixed fee
+# Fee model comes from listings.json, NEVER a constant here. These were hardcoded at
+# 0.135 / 0.40 until 2026-08-03, when Sell Finances showed the real effective rate on
+# price is 15.54% (tax-inclusive FVF basis + INTERNATIONAL_FEE, both unmodelled). That
+# made every depth this script printed roughly 2 percentage points too generous, and
+# this is the script that enforces the CLAUDE.md offers-to-buyers margin floor, so the
+# stale number was authorizing discounts the store could not afford. Read the registry.
+FVF_PCT, FIXED_FEE = L.fees_model()
 MARGIN_FLOOR = 0.06  # CLAUDE.md hard floor: no tier may land under this post-discount
 
 # Max offer % per listing - SOURCE: docs/marketing/growth_sop.md section 1.

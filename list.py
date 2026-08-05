@@ -74,6 +74,32 @@ def base_url():
     return HOSTS[e]
 
 
+def fees_model():
+    """Return (fvfPct, fvfFixed) from listings.json feesModel. NEVER hardcode these.
+
+    WHY THIS EXISTS. Three scripts hardcoded 0.135 + 0.40 instead of reading the
+    registry, so when the model was corrected to 0.1554 on 2026-08-03 the registry
+    edit alone would have been cosmetic and every one of them would have kept
+    computing margins 2 percentage points too generously. watchers_prep.py was the
+    dangerous one: it evaluates the CLAUDE.md 6% offers-to-buyers floor, so a stale
+    constant there authorizes discounts the store cannot actually afford.
+
+    fvfPct is an EFFECTIVE rate on PRICE, not eBay's headline 13.5%. It folds in the
+    tax-inclusive FVF basis and the INTERNATIONAL_FEE. Full derivation and the
+    measurement caveats live in the feesModel `_note`. `python verify.py` re-measures
+    it against Sell Finances and flags drift.
+
+    Hard-exits rather than defaulting. A silent fallback to a wrong number is the
+    exact failure this function was written to end.
+    """
+    p = Path(__file__).with_name("listings.json")
+    try:
+        m = json.loads(p.read_text(encoding="utf-8"))["feesModel"]
+        return float(m["fvfPct"]), float(m["fvfFixed"])
+    except (OSError, ValueError, KeyError, TypeError) as e:
+        sys.exit(f"Cannot read feesModel from {p}: {e}. Refusing to guess a fee rate.")
+
+
 # ---------- SKU / payload builders (pure, no network) ----------
 
 def make_sku(kit, override=None):
