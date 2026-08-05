@@ -18,7 +18,8 @@ marketing_scope_grant.py first (owner OAuth re-consent).
 
 SAFE BY DEFAULT: dry-run prints the exact POST body + any existing promotions, writes
 nothing. Live create only with --commit, then GET-verifies by listing promotions.
-Owner runs --commit (auto-classifier blocks live writes as owner-only).
+--commit needs an explicit per-action go. Since 2026-08-05 it can be RUN from a cloud session
+too (settings commit 045591b lifted the auto-mode classifier block); the confirm still stands.
 
 NOTE ON SCHEMA: body follows eBay Marketing createItemPromotion for VOLUME_DISCOUNT.
 If a field is rejected, the --commit response prints the full 400 detail -> adjust and

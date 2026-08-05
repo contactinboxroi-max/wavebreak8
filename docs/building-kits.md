@@ -5,8 +5,11 @@ Also READ docs/ebay-api.md (error codes + category validation).
 
 ## Apply-script pattern
 All `*_apply.py` scripts: dry-run default / `--stage` / `--commit`, with built-in GET-verify.
-Owner runs `--commit` (auto-mode classifier blocks live PUT/publish as owner-only even after chat
-"go"; matches rehab velocity rule). One listing at a time.
+`--commit` requires an explicit per-action "go" and the rehab velocity rule: one listing at a time.
+**It no longer has to be the owner at a Windows box.** The auto-mode classifier blocked live
+PUT/publish from a cloud session until 2026-08-05, when settings commit 045591b lifted it (proven
+on a promoted-bid round trip; see CLAUDE.md). Only the bid endpoint has actually been exercised,
+so treat the first `--commit` on any other endpoint as unproven and dry-run it first.
 
 ## Key scripts (all in root, inter-import by bare name, run from root)
 - `list.py` (import L) - core eBay API: `mint_access_token()`, `api(method,path,token,body)`.
