@@ -3,10 +3,17 @@
 and print the buyers to nudge plus a ready-to-paste message.
 
 READ-ONLY. Talks to eBay Trading GetOrders + GetFeedback only. Writes nothing,
-sends nothing. The actual "Request feedback" click + buyer message is OWNER-only
-(project rule: sending buyer messages is an owner action; automated buyer
-messaging on a rehab account is exactly what trips a velocity flag). This tool
-just tells you WHO to request and hands you the copy.
+sends nothing. This tool tells you WHO to request and hands you the copy.
+
+THE LAST STEP CANNOT BE AUTOMATED, and that is eBay's limit, not a policy
+choice here. Checked 2026-08-04: Trading answers ErrorCode 2 "Unsupported API
+call" for both RequestFeedback and SendFeedbackReminder, the same answer an
+invented verb gets, while GetFeedback succeeds and LeaveFeedback returns a
+validation error (10009) proving a real verb behind it. There is no REST
+feedback API either. So "Request feedback" is a Seller Hub click, full stop.
+Unlike offers-to-watchers, which looked browser-bound and turned out to have a
+complete API (see watchers_send.py), this one really is browser-bound.
+Do not go looking for it again.
 
     python feedback_prep.py                 # default window
     python feedback_prep.py --ship-min 10   # loosen "likely delivered" cutoff

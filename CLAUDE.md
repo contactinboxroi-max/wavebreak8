@@ -621,8 +621,23 @@ the SAME item id, and a near-identical page length. Content parsing does not wor
 healthy PDPs are indistinguishable in raw HTML (no title, no sku data, same markers) because the
 shell carries nothing without JS. Do not re-attempt a fetch-based liveness checker.
 
+## FEEDBACK REQUESTS HAVE NO API. Settled 2026-08-04, do not re-investigate.
+Trading returns **ErrorCode 2 "Unsupported API call"** for both `RequestFeedback` and
+`SendFeedbackReminder`, which is the same answer a made-up verb gets. Controls in the same run:
+`GetFeedback` -> Ack Success, `LeaveFeedback` -> 10009 "No <CommentText> exists", a VALIDATION
+error that proves a real verb behind it. So Seller Hub's "Request feedback" button is UI-only and
+`feedback_prep.py` stays a detector whose last step is an owner click. There is no REST feedback
+API in the Sell suite either. **This is the one growth action that genuinely cannot leave the
+browser**, unlike offers-to-watchers (now `watchers_send.py`) which turned out to have a full API.
+
 ## Two "Seller-Hub-only" flows that are actually APIs (found 2026-08-04)
 Both were assumed to need a browser. Neither had ever been tested.
+- **Buyer message REPLIES are API-capable**: `AddMemberMessageRTQ` returns **17454 "Message body or
+  subject is invalid"** on an empty body, a validation error, so the verb exists and this token is
+  authorized. Combined with GetMyMessages below, the whole read-and-reply loop can run from any
+  device with no Seller Hub. NOT yet wired into a script, and a reply is still a per-action-confirm
+  category. `AddMemberMessageAAQToPartner` (initiating rather than replying) returned a generic
+  10007 and is UNRESOLVED, so do not assume initiating works.
 - **Trading `GetMyMessages` WORKS** (Ack Success). Buyer mail is readable from any device, no extra
   scope. **Query it with `ReturnHeaders`.** Asking for `ReturnMessages` without explicit MessageIDs
   returns NOTHING, which reads as an empty mailbox rather than a wrong query, the same
