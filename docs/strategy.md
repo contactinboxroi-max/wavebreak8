@@ -13,7 +13,11 @@ what parked/done work exists.
   (dropship, buyer pays first), fragile rehab acct (go slow, no inventory risk), no brand (bundle =
   the moat, escapes commodity price-compare ceiling).
 - **Path-3 (graduate one winner to US-ship) = SPEC'D + PARKED.** GATE: no purchase before Aug-4 CVR
-  data. Take ONE proven SKU, self-hold, US-ship fast for a convenience premium + trip-deadline
+  data. **GATE STILL UNMET as of 2026-08-03, and not for a timing reason.** The read was pulled
+  forward and run that day: 15 of 16 kits produced 4 VIEWS COMBINED in 30 days, so there is no CVR
+  to gate on and there will not be one at this traffic level. Path-3 needs a "proven CVR" SKU and
+  the store currently cannot prove CVR on anything except pro-dive. Do NOT spend the ~$388 bulk
+  pre-buy against an unmeasured CVR. See "THE AUG-4 READ, PULLED FORWARD" below. Take ONE proven SKU, self-hold, US-ship fast for a convenience premium + trip-deadline
   buyers. SKU criteria (ALL): proven CVR + >=25% margin + single-SKU + small/light. Qualify: Beach
   26.9%, Snorkel Care 28.4%, Kids 35.7%, Cruise 28.1%. FAIL: Dive Nav 16.8%, Pro Mask 14%. Phase A
   = bulk pre-buy 25-30 units (~$388 @ risk), self-ship US; KILL <15/30 in 60d, WIN >25/30 in 45d ->
@@ -386,6 +390,146 @@ the ~$6-8 substitute loss as its contingency.
 **Both ends AUTO-REMOVED their promoted ads** (campaign 20 -> 18 with no script run). Confirms the
 same behaviour seen on the ENDED Beach v3. Do NOT pair `unpromote.py` with an end.
 
+## THE AUG-4 READ, PULLED FORWARD AND RUN 2026-08-03 (supersedes v2 for numbers, not for lessons)
+
+Owner asked to advance the Aug-4 conversion read to now. `python verify.py` first: **IN SYNC, no
+drift**, all 32 offers matched. Then `python analytics_report.py --all --days 30`, window
+20260703..20260802, all 18 active.
+
+**THE GATE CANNOT FIRE. There is no conversion to read.** Store-wide 30d = **189 views, 1
+transaction**, and the transaction is the SAME pro-dive sale the 07-28 window already counted. No
+new sale in 5 days. 153 of the 189 views belong to the two untracked legacy singles. All 16 tracked
+kits together = 36 views, 31 of them pro-dive. **The other 15 kits produced 4 views between them.**
+Any CVR computed on that is noise. Path-3's "no purchase before Aug-4 CVR data" gate is therefore
+still UNMET, and it was never going to be met on this date.
+
+**What the data DOES support, and it is worse than 'no data yet'.** Ages run 1 to 18 days, so raw
+impressions mislead. Normalised to impressions per day and sorted by AGE, the shape is DECAY:
+
+| age band | listings | impr/day |
+|----------|----------|----------|
+| 1d       | fishing 15.0, beach-v4 8.0 | 8-15 |
+| 3-7d     | scuba 7.2, kayak 6.0, dive-light 3.6, surf 3.2, adventure 2.4, ski 2.3, buoy 2.0 | 2-7 |
+| 8-10d    | dive-nav 4.7, cruise 1.7, pool-swim 1.8 | 1.7-4.7 |
+| 17-18d   | snorkel-care 1.9, family 1.8, kids 1.4 | **1.4-1.9** |
+| mature   | neck fan (500d) 28.8, pro-dive (389d) 18.6, sunglasses (387d) 5.6 | 5.6-28.8 |
+
+That is eBay's new-listing boost bleeding off toward a floor near **1.5 impressions/day**. v2
+re-scoped this check to "did impressions start climbing". **They did not. They started high and
+fell.** At 1.5 impr/day and pro-dive's ~5.5% impression-to-view rate, a settled kit earns roughly
+2.5 views per month. No conversion rate rescues that. **The store's problem is DISTRIBUTION, not
+conversion**, and every plan gated on "Aug-4 CVR" was gated on a number this store does not
+generate.
+
+**Do not overstate it either. The honest caveats:**
+- No kit is past 18 days. The 1.5/day floor is inferred from THREE listings.
+- pro-dive at 389d runs 18.6/day, so a listing CAN climb out once it has sales history. The floor
+  may be a cold-start artifact rather than a ceiling. The exit is a sale, which is circular.
+- fishing at 15.0/day is ONE day old. That is launch boost, not a trend. Do not quote it as one.
+- The v2 lesson still holds and is not contradicted: this is cold start, not proof the lanes are
+  dead. What is new is that cold start does not appear to END on its own inside 18 days.
+
+**Second finding: the neck fan lost 31% of its impressions in 5 days.** 1253 -> **865**. Sunglasses
+226 -> 169. Both mature listings that should be flat. The neck fan's ad was removed 07-29, silently
+re-promoted, and removed again 08-02, so this window is mostly UNPROMOTED where the prior window was
+mostly promoted. Implied lift from 12% Promoted General: **~45%**. TREAT AS A HYPOTHESIS, NOT A
+MEASUREMENT: the windows overlap, the days differ, and the sunglasses fell too while staying
+promoted. It is still the only natural experiment the store has produced, and it is the cheapest
+lever visible in this data. Worth a clean test.
+
+**Cosmetic bug in analytics_report.py, do not chase it mid-read:** the `CTR%` / `CVR%` columns print
+eBay's raw metric value under a `%` header. Pro-dive shows `0.03` where 31 views / 559 impressions
+is 5.5%. It reconciles neither as a percent nor as a fraction. Ignore both columns at this volume
+and read VIEWS / IMPR / TXN directly.
+
+## Acting on the Aug-4 read (2026-08-03). Both changes COMMITTED LIVE by owner the same day.
+
+STATUS: both landed and GET-verified. Pro Dive title live, MATCH exact. All five test-arm bids read
+back 25.0. `video_audit.py` after the title PUT still reads 15 of 16 (pro-dive video intact).
+`verify.py` IN SYNC. **A/B clock starts 2026-08-03, readout due ~2026-09-02.**
+
+**The commit run surfaced a THIRD stale-registry instance, and this one appeared within minutes.**
+`promoted_bid_ab.py` shipped without a write-back, so the moment the test arm went live at 25% the
+registry still said `promotedPct: 0.12` on all five. `verify.py` then printed those five at "12%"
+with a net computed at 12%, and printed **"IN SYNC. No drift."** underneath. The overstatement was
+13 percentage points of margin on five listings. Fixed the same way as the title bug
+(`sync_registry()` called after GET-verify passes) and the five values corrected; verify.py now
+prints 15.4 / 15.1 / 14.3 / 15.6 / 18.5, matching the A/B table exactly.
+
+**Three instances in one day is a pattern, not three bugs.** Titles stale on 5 of 16, promotedPct
+stale on 5 of 5, and title_apply's `beach` target pointing at an ENDED listing for the second time.
+The shared cause: **listings.json is treated as the source of truth for fields that no script writes
+back to and no check verifies.** verify.py diffs PRICE only, so everything else can rot behind a
+green "IN SYNC". Recorded at the top of CLAUDE.md. The real fix (a verify.py that diffs title and
+bid against Trading GetItem and the campaign ad GET) is NOT done and is the open item.
+
+### Original staging notes, kept for the reasoning
+
+### 1. Pro Dive title. The parked hold expired.
+strategy.md "Parked" held the Pro Dive title rewrite because "a re-index dip would confound
+the only live CVR window". That window resolved to 31 views and 1 sale in 30 days, so there is
+nothing left to confound. Target `prodive` added to title_apply.py. Dry-run clean.
+
+LIVE (76): `Complete Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog + Mesh Bag`
+NEW  (75): `Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Kit`
+
+"Adult" leads because the store sells an adult set AND a kids set (158091394019) and the two
+currently compete for the same undifferentiated query. **"Complete" drops as an HONESTY fix,
+not just a keyword one:** four of this listing's eight variations are the MASK-ONLY tier, so
+opening with "Complete Snorkel Set" overclaims on half the buyable options, which is the exact
+pattern the ski kit's unpadded copy and `fishing_tool_kit_apply.guard_copy()` exist to stop.
+**The tradeoff, stated: this surrenders the query "complete snorkel set".** Accepted, because
+adult-vs-kids is the primary buyer-intent split in this category.
+
+### 2. Promoted bid A/B, 12% -> 25%, matched arms, read at 30 days.
+NEW SCRIPT `promoted_bid_ab.py`. `promoted_apply.py` could NOT do this: it is ADD-ONLY and
+skips already-advertised listings, so with all 16 kits enrolled it has nothing left to do for
+any of them. Bid changes need `bulk_update_ads_bid_by_listing_id`.
+
+| arm | listings | baseline impr/day |
+|---|---|---|
+| TEST @ 25% | scuba-mesh-gear 7.2, adventure-drybag 2.4, swim-buoy 2.0, snorkel-care 1.9, cruise 1.7 | **15.2** |
+| CONTROL @ 12% | kayak-deck 6.0, dive-light 3.6, family-bundle 1.8, pool-swim 1.8, kids-snorkel 1.4 | **14.6** |
+
+30d baseline 456 vs 438. A 45% lift reads as 661 vs 438, which resolves. **A single-listing
+test does NOT resolve** (1.9 impr/day x 14d = 27 impressions; 45% of 27 is noise), which is the
+whole reason for arms. **The CONTROL arm exists because both cohorts are still decaying off
+launch boost**, so a test-arm number means nothing without a matched group falling beside it.
+
+Test-arm margin at 25% (promoted is a percentage of price, so +13pp of bid costs ~13pp of
+margin): scuba 31.5 -> 18.5, adventure 27.3 -> 14.3, buoy 28.6 -> 15.6, care 28.4 -> 15.4,
+cruise 28.2 -> 15.2. All clear the script's 10% refusal floor.
+
+Excluded and why: **fishing + beach-v4 are 1 day old** at 15.0 and 8.0 impr/day on pure launch
+boost, which decays over the exact test window and would dominate either arm. **ski** is
+seasonally parked. **pro-dive (12.3%) goes negative at 25%** and is also the only listing with a
+sale. **dive-nav 16.8 -> 3.8.** Note margin only disqualifies the TEST arm, since a control does
+not move, which is why family/pool sit in control.
+
+**Five bids move at once. Said out loud rather than assumed:** a bid change is not a listing
+revise, so the rehab one-at-a-time velocity rule does not formally cover it, and the experiment
+does not resolve at n=1. Fully reversible via `--revert --commit`. State + baseline in
+`product data/promoted_bid_ab.json`.
+
+### Registry bug found while doing the above: listings.json titles were stale on 5 of 16.
+`title_apply.py` has NEVER written back to listings.json. Diffing all 16 registry titles
+against Trading GetItem found 5 stale, and they were exactly the ones this script has edited
+(care, kids, family, drybag) plus pro-dive. **`verify.py` reported "IN SYNC. No drift." the same
+day, because it diffs prices and offers and does NOT diff titles.** So the registry held a wrong
+value for weeks with every guard in the repo green.
+
+CLAUDE.md calls listings.json the single source of truth for live per-listing state. **A field
+that nothing writes back to and nothing verifies is not a source of truth, it is a stale comment
+that happens to be valid JSON.** All 5 synced from live GetItem, and `title_apply.sync_registry()`
+now writes back after its GET-verify passes. **verify.py still does not diff titles: that gap is
+open.** Never trust listings.json `title` over Trading GetItem.
+
+Same class of trap, third instance, also fixed today: title_apply's `beach` target still pointed
+at the ENDED v3 (`KIT-beach3-set` / 158106701694), having been repointed off the ENDED v1 on
+07-30. The dead SKU still resolves on GET, so the stale target looked healthy and would have
+silently edited an ended listing. Repointed to the v4 group. **An inventory record outliving its
+listing is the same failure shape as a dead AliExpress link that still renders.**
+
 ## Traffic reality check v2 (2026-07-29, SUPERSEDES v1 below)
 Run `python analytics_report.py --all --days 30`. The `--all` flag is new and it matters: the
 report used to take its listing_ids from listings.json, so **the store's largest traffic source was
@@ -643,9 +787,12 @@ Only Pro Dive has real volume. CVR meaningless until ~100+ views/listing. Sales 
 converter = Pro Dive Mask tier (2 units, old).
 
 ## Parked (revisit after Aug-4)
-- **Pro Dive title-SEO** HOLD: new title `Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount
-  Anti-Fog Mesh Bag Kit` (75) ready but a re-index dip would confound the only live CVR window.
-  Apply after Aug-4. (Other 4 low-traffic titles already rewritten + live 2026-07-21.)
+- **Pro Dive title-SEO** ~~HOLD~~ **RELEASED 2026-08-03, staged as `title_apply.py prodive`,
+  dry-run clean, awaiting owner --commit.** The hold reason ("a re-index dip would confound the
+  only live CVR window") died when the Aug-4 read was pulled forward: that window was 31 views
+  and 1 sale in 30 days. See "Acting on the Aug-4 read" above for the title diff and the
+  honesty argument for dropping "Complete". (Other 4 low-traffic titles already rewritten +
+  live 2026-07-21.)
 - **Beach photo gap**: reviewed, NO gap (best-covered listing). Revisit only if Aug-4 shows Beach
   traffic-no-conversion.
 - **Cruise cart-tax test**: DONE 2026-07-26. US-ship (owner cart had 10 real items -> used checkbox

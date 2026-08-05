@@ -2,8 +2,28 @@
   "title": "Swim Training Kit (working name)",
   "type": "bundle",
   "scoutDate": "2026-08-03",
-  "verdict": "AMBER - PENDING SOLD DATA. Do NOT build yet.",
-  "verdictNote": "Survived a 12-lane ACTIVE-listing scout as the best of two survivors. ACTIVE data sizes COMPETITION and ASKING price and says NOTHING about demand. The Terapeak SOLD half of the paired search (docs/strategy.md 'Paired-search lane sizing') has NOT been run because Chrome MCP was down on 2026-08-03. A lane is not green until the SOLD read agrees.",
+  "verdict": "RED - DEAD ON SOLD DATA. Do NOT build. Killed 2026-08-03.",
+  "verdictNote": "Survived a 12-lane ACTIVE scout, then died on the Terapeak SOLD half of the paired search the same day Chrome MCP came back. ACTIVE said 65 listings / 55 sellers / $35.33 median, which reads as a real lane. It was 55 sellers ASKING, not buyers buying. THIS IS THE CASE THE PAIRED-SEARCH RULE EXISTS FOR: an ACTIVE-only read would have shipped this kit.",
+
+  "soldGate": {
+    "source": "Terapeak SOLD, EBAY-US, dayRange=CUSTOM 2026-05-05 to 2026-08-03. Rendered date axis read back as 'May 4, 2026 - Aug 2, 2026' on ALL THREE queries, so the dayRange trap did not fire.",
+    "queries": [
+      {"q": "swim training kit", "headline": "$157.08 avg sold", "sellers": 19, "sellThrough": "9.43%",
+       "headlineIsGarbage": "The $157.08 is Oura ring SIZING kits and Garmin watch ACCESSORY kits matching on the word 'kit'. Never quote a Terapeak headline without reading the rows.",
+       "relevantUnits90d": 4,
+       "relevantRows": ["snorkeling set $17.99 x1", "Aqua Jogger belt/dumbbell/footwear $49.99 x1", "Ferok resistance band + hand paddles dryland $50.00 x1", "swim paddles + pull buoy + kickboard $39.01 x1"]},
+      {"q": "swim hand paddles", "headline": "$22.91 avg sold", "sellers": 87, "sellThrough": "7.80%", "freeShip": "57%",
+       "volumeMovers": "$5.11 x11, $11.86 x10, $10.49 x6, $13.67 x5, $8.99 x3. Only the $23.98 Strokemakers (x4) clears our $24.99 floor.",
+       "contamination": "Title Nine / Trina Turk 'paddle board swim shorts' apparel."},
+      {"q": "swim paddles set", "headline": "$35.71 avg sold", "sellers": 16, "sellThrough": "6.43%", "rawUnits": 24,
+       "breakdown": {"junk": "6 units. 3 doll lots (American Girl $95 + $46, Barbie $10.99), fishing lures $8, girls 4T swim lot $18, baby float vest $33.98.",
+                     "waterAerobics": "12 units, and this is where the volume is. WaterGear Aquaflex 'water fan dumbbell' $39.99 x9 plus three siblings at $52.99 / $45 / $35. DIFFERENT PERSONA (pool exercise class, not lap swimmer) and a branded SINGLE product, not a bundle.",
+                     "dryland": "2 units. Resistance bands + paddles $50 and $14.19.",
+                     "trueSwimTechnique": "4 units. Aquasphere Ergoflex set $15, Water Gear 85300 single $9, 2 sets yellow paddles $25, and paddles + pull buoy + kickboard $39.01 x1."}}
+    ],
+    "conclusion": "The bundle form moves ONE unit per 90 days, and it is the SAME $39.01 listing in both bundle queries. Volume in this lane is either a branded water-aerobics dumbbell at $39.99 or BARE paddles at $5-14. Nobody buys the technique-kit framing. Kill reason 2 (margin floor) compounded by a bundle premium that exists only in asking prices.",
+    "whatWouldChangeThis": "Nothing cheap. The only real demand adjacent to this lane is AQUA FITNESS (water fan dumbbells / aqua jogger belts), which is a different persona, a branded lane, and not a bundle job. Re-scouting it means starting from the bare hero, not from this kit."
+  },
 
   "job": "Drill technique. Distinct from the live pool-swim-kit 158119731817, whose job is 'kit to go to the pool' (goggles + cap + ear/nose plugs + mesh bag). Same persona, different job, which the lane kill taxonomy rates as adjacent and therefore fine. Cross-sells to an existing listing rather than competing with it.",
   "cannibalizationCheck": "PASS vs pool-swim-kit. Do NOT include a mesh bag: that is the one component both kits would share and it is what would turn adjacency into overlap.",
@@ -36,6 +56,7 @@
     "COMPETITION is higher than any lane this store has shipped: 55 sellers in the filtered bundle form, against 19 (kayak deck), 26 (swim buoy) and 36 (scuba bag) for the lanes actually chosen."
   ],
 
+  "openGatesNote": "MOOT. Gate 1 (Terapeak SOLD) killed the lane, so gates 2-4 were never run. Kept below because they are the correct gate ORDER for the next candidate: demand first, BOM second, category third, images fourth. Running the SOLD gate first is what stopped this one costing a BOM cart-test and a gallery build.",
   "openGates": [
     "TERAPEAK SOLD, paired: 'swim hand paddles' bare hero AND 'swim training kit' bundle form, same explicit custom window, and READ THE RENDERED DATE AXIS BACK (the dayRange trap silently serves ~30d). Not seasonal, so a recent window is valid.",
     "ALIEXPRESS BOM: rendered page, www.aliexpress.us/item/<id>.html?shipTo=US, VERIFY the US context, confirm the exact variant exists, and cart-test whether the three pool past $10.",
@@ -46,7 +67,15 @@
   "runnerUp": {
     "lane": "SUP / paddleboard",
     "measured": {"bareHero": {"q": "paddle board leash", "median": 18.65, "sellers": 278}, "bundle": {"q": "sup accessories set", "kept": 89, "median": 32.99, "p25": 26.85, "sellers": 79}, "bundlePremium": 14.34},
-    "whyNotFirst": "The comps sitting nearest our price point are REPLACEMENT FINS and PUMP ADAPTER SETS, and both are compatibility parts: fin boxes come in US-box, slide-in and snap-lock, and valve adapters split Halkey-Roberts vs Boston. A kit whose value depends on a compatibility claim is the wrong risk on a rehab account, and it is BOM-integrity kill reason 3. A leash-plus-pouch kit that dodges fins entirely is the only version worth scouting, and that version is thinner."
+    "whyNotFirst": "The comps sitting nearest our price point are REPLACEMENT FINS and PUMP ADAPTER SETS, and both are compatibility parts: fin boxes come in US-box, slide-in and snap-lock, and valve adapters split Halkey-Roberts vs Boston. A kit whose value depends on a compatibility claim is the wrong risk on a rehab account, and it is BOM-integrity kill reason 3. A leash-plus-pouch kit that dodges fins entirely is the only version worth scouting, and that version is thinner.",
+    "soldGate": {
+      "verdict": "RED - DEAD. Killed 2026-08-03 alongside the primary.",
+      "source": "Terapeak SOLD 'sup accessories set', EBAY-US, same custom window, axis read back as 'May 4, 2026 - Aug 2, 2026'.",
+      "caveat": "A Condition=New filter was carried over from a locked filter on this query and was NOT applied to the three swim queries. Recorded because it makes this read narrower than the others, not because it changes the verdict.",
+      "result": "4 sellers, 6 units, 2.67% sell-through, $34.40 avg, range $27.95-$49.95.",
+      "rows": "FIVE of the six units are 'Replacement Fins for Inflatable Paddle Board' ($33.32 x2, $30.45 x2, $28.93 x1). The sixth is a kayak roof-rack J-bar at $49.95.",
+      "conclusion": "The lane's ENTIRE sold volume is the compatibility part it was already provisionally killed on. Zero units of a leash-plus-pouch framing, so the one version that dodged kill reason 3 has no demand at all. ACTIVE showed 89 filtered bundle listings against 6 sold units in 90 days, which is the widest ask-to-buy gap measured in this scout."
+    }
   },
 
   "killed": [

@@ -1,0 +1,103 @@
+{
+  "title": "Aqua Fitness Kit (working name)",
+  "type": "bundle",
+  "scoutDate": "2026-08-03",
+  "verdict": "AMBER, LEANING KILL. Demand REAL, freight FINE, margin FINE, PRODUCT QUALITY is the blocker. Owner decision required.",
+  "verdictNote": "First lane in 24 scouted across two rounds to pass BOTH halves of the paired search, and the demand read held up under inspection. It then failed on something none of the earlier gates would have caught. Do NOT build without resolving the sample question below.",
+
+  "bomGate": {
+    "date": "2026-08-03",
+    "method": "Rendered AliExpress reads under www.aliexpress.us/item/<id>.html?shipTo=US, US context confirmed (USD, logged in as liron). Final URL matched the requested id on every item, so no redirect rot.",
+    "freightVerdict": "PASSES. Kill reason 1 is ELIMINATED and the pre-read worry was WRONG. EVA foam dumbbells were assumed bulky; they are not. Item 3256810183565192 declares package 27 x 15 x 5 cm at 0.123 kg for a PAIR, and is Choice with free shipping over $10. Record this: the freight fear was a guess, the measurement disproved it.",
+    "candidates": [
+      {"id": "3256810183565192", "price": 9.41, "ship": "Choice, free over $10", "stock": 18, "seller": "Camping,Hiking 100 Store 94.9%",
+       "pack": "27 x 15 x 5 cm, 0.123 kg, 2pcs",
+       "problem": "7 sold, only 2 reviews, and one of the two reads 'Small & flimsy don't think will be any use'. Rating tags include 'flimsy construction'."},
+      {"id": "3256809100073966", "price": 9.93, "ship": "Choice, free over $10", "stock": "ONLY 2 LEFT", "seller": "YoloFish Store 90.5%",
+       "problem": "160 sold and 4.4 looks like the best social proof in the lane, but stock cannot sustain a listing and the spec sheet is copy-paste garbage ('Type: Electroplate', 'Training Site: BACK' on a foam dumbbell), which means the listing content cannot be trusted."},
+      {"id": "3256805637739820", "price": 12.80, "ship": "$4.20, NOT Choice", "stock": 990, "seller": "Erra's Outdoor Equipment Store 93.7%",
+       "pack": "0.13 kg, 270 mm",
+       "problem": "Best depth and best sales (318 sold, 4.5) but NOT Choice, so $17.00 landed for the hero alone. AND 0.13 kg matches the PAIR weight of 3256810183565192, so this is very likely ONE dumbbell at $17.00 landed, not two. Unresolved."}
+    ],
+    "sizeFinding": "ALL candidates are the same physical class, roughly 0.12-0.13 kg and 270 mm. There is no substantial-foam option at this price tier. The product available to us is small.",
+    "marginVerdict": "PASSES AT $34.99, FAILS AT $29.99. At $34.99 with 12% promoted: fees 25.5% = $8.92 plus $0.40 = $9.32, net before COGS $25.67. BOM of dumbbell pair $9.41 + webbed neoprene gloves ~$3.50 + mesh bag $2.73 = ~$15.64, which clears the $10 US free-ship threshold, so net $10.03 = 28.7%. At $29.99 the same BOM yields 21.5%, below what the recent kits hold. $34.99 also sits inside the band where 18 of 25 sold units landed, so the price is supportable by the demand data.",
+    "blockingVerdict": "PRODUCT QUALITY / HONESTY. The eBay comps moving at $30-59 are Sportneer, THERABAND, Sunlite and Aqua Jogger, real fitness brands with substantial product. Our BOM is a 123-gram foam pair whose only substantive first-hand review says it is useless. Listing that at $34.99 alongside those comps implies a parity that does not exist. That is the same overclaim pattern the ski kit's 'unpadded sleeve' copy and fishing_tool_kit_apply.py's guard_copy() were built to prevent. On an account at 83.3% feedback, one quality-driven return plus a negative costs more than the sale wins.",
+    "whatWouldResolveIt": "Buying ONE sample pair for roughly $10 to $15 and judging it in hand. 'Small & flimsy' is a single review from a single buyer and may be wrong, but it cannot be verified or dismissed from a PDP. A purchase is OWNER-ONLY. This is the only clean way to turn this lane green or dead.",
+    "ifItSurvivesSample": "Kit would be dumbbell pair + webbed neoprene gloves + mesh bag at $34.99, positioned honestly as a COMPACT / BEGINNER / travel aqua set, never as an equivalent to branded pool-class equipment, and never with a rehabilitation, therapy, low-impact-medical or joint claim."
+  },
+
+  "howItGotHere": "Round 1 scouted 12 water/outdoor lanes: 9 died on ACTIVE, and the 2 that survived ACTIVE (swim training, SUP) then died on Terapeak SOLD. Round 2 scouted 12 lanes deliberately further from the store's existing 16: 9 died on ACTIVE, 3 survived. This lane was seeded specifically BECAUSE the swim-training SOLD read accidentally measured it: a WaterGear Aquaflex water-fan dumbbell moved 9 units at $39.99 in the same 90d window while the swim-technique bundle moved 1.",
+
+  "measured": {
+    "active": {
+      "source": "Browse item_summary/search, ACTIVE FIXED_PRICE NEW, EBAY_US, 2026-08-03, title-filtered",
+      "bareHero": {"q": "aqua fitness dumbbells", "total": 589, "kept": 382, "p25": 29.34, "median": 32.99, "sellers": 300},
+      "bundle": {"q": "water aerobics kit", "total": 55, "kept": 52, "p25": 38.48, "median": 55.55, "sellers": 34},
+      "bundlePremium": 22.55,
+      "competitionNote": "55 active bundle listings / 34 sellers is the LOWEST competition of anything scouted in either round. Compare the lanes actually shipped: kayak deck 19, swim buoy 26, scuba bag 36, and the swim-training lane we rejected at 55 sellers."
+    },
+    "sold": {
+      "source": "Terapeak SOLD, EBAY-US, dayRange=CUSTOM 2026-05-05 to 2026-08-03. Rendered date axis read back as 'May 4, 2026 - Aug 2, 2026' on both queries. Condition filter confirmed CLEAR (a locked New filter had contaminated the earlier SUP read).",
+      "bundle": {
+        "q": "water aerobics set", "headline": "$23.47 avg", "sellers": 19, "sellThrough": "2.64%",
+        "junk": "9 units, ALL DVDs (You Pick DVD lots x6, Aquajogger workout DVDs x3). They drag the headline avg down and inflate the sell-through denominator, so both published numbers understate the lane.",
+        "relevantUnits90d": 25,
+        "inOurBand": "18 of 25 units sold between $25 and $45.",
+        "topRows": ["EVA aquatic cuffs / float ring weight set $24.29 x6", "Aqua Fitness 6-Piece Set $31.99 x3 (damaged box)", "water dumbbells set $12.55 x2", "$59.00 / $50.00 / $43.99 / $43.88 / $40.99 / $40.52 four-piece and combo sets x1 each"],
+        "whyThisMatters": "The lane's NATIVE product format is already a multi-piece set (6-piece, 4-piece, combo). Buyers here buy the bundle framing without being taught it. That is the exact thing swim training and SUP failed."
+      },
+      "bareHero": {
+        "q": "aqua dumbbells", "headline": "$22.54 avg", "sellers": 27, "sellThrough": "2.82%",
+        "unitWeightedAvg": 19.80,
+        "volumeMovers": "$12.95 x13, $13.49 x12, $13.49 x11, $39.99 x9 (WaterGear water-fan paddle, a different product), $16.46 x5, $24.31 x5, $46.99 x4, $20.08 x4. Mass of volume sits $12.24-$16.46.",
+        "note": "~73 units across the top rows, so the HERO lane is roughly 3x the bundle lane by volume. That is normal and not disqualifying. We do not need to beat the hero, we need the bundle to clear our floor, and it does."
+      },
+      "soldSidePremium": "Bundle in-band units average roughly $33 against a $19.80 unit-weighted hero, so about +$13 measured on SOLD, not on asking prices. Swim training and SUP both had a healthy ACTIVE premium and no SOLD premium at all. This is the only lane of 24 where both agree."
+    }
+  },
+
+  "risks": [
+    "FREIGHT TRAP, kill reason 1, AND THIS IS THE GATE THAT DECIDES THE LANE. EVA foam dumbbells and barbells are BULKY and nearly weightless, which is the worst possible shape for volumetric pricing. A 4-to-6 piece foam set could blow through any free-ship threshold or land above the whole margin. NOTHING about this lane should be built before a rendered US-ship-to AliExpress read confirms a landed cost. Recoverable in principle (a smaller-piece kit, or a kit built around denser components) but the obvious version of this product is the risky one.",
+    "A TOP-VOLUME LISTING WAS REMOVED FOR A POLICY VIOLATION. Item 318296203714, 11 units at $13.49, the third-biggest seller in the bare-hero read. The reason is not visible from Terapeak. Find out what it was before entering the lane. On an account at 83.3% feedback and mid-rehab, walking into whatever tripped that is not an acceptable unknown. Most likely candidates are a VeRO/brand complaint or a prohibited health claim.",
+    "BRAND DENSITY is higher than any lane this store has entered. Aqua Jogger, WaterGear, Speedo, THERABAND, Sportneer all appear in the sold rows. Our kits are unbranded. In snorkel and beach that was fine because the lanes are generic; here we would be the no-name option against recognised fitness brands.",
+    "MEDICAL / REHAB CLAIM ADJACENCY. Water aerobics overlaps aquatic therapy and low-impact rehab. 'Low impact', 'joint friendly', 'physical therapy' are all claims we cannot make and must not imply. Same discipline as the ski kit's unpadded-sleeve honesty and the fishing kit's piece-count guard.",
+    "PERSONA IS NOT THIS STORE'S. Water aerobics is a pool-class / older-adult / low-impact fitness buyer. The store is snorkel, dive, beach, travel. ZERO cross-sell with the existing 16 listings, no shared BOM, a new category leaf, a new audience. Every prior kit cross-linked to something. This one would stand alone."
+  ],
+
+  "openGates": [
+    "ALIEXPRESS BOM under US ship-to, RENDERED page, www.aliexpress.us/item/<id>.html?shipTo=US. This is gate 1 and it is the freight question. Get a real landed cost for a 3-to-4 piece foam set including shipping, and confirm whether the parts pool past the $10 US free-ship threshold. If landed exceeds roughly $18 at a $29.99 price the lane is dead on margin.",
+    "POLICY-VIOLATION FORENSICS on item 318296203714 before anything else is built.",
+    "CATEGORY LEAF via GetItem-tally on live comps, the only method that works on this account. Expect a Sporting Goods > Fitness leaf, NOT any Swimming leaf. Confirm, do not assume.",
+    "IMAGE INTEGRITY per the audit rule that forced fishing-tool-kit to a 100% own-composed gallery.",
+    "PRICE POINT: 18 of 25 relevant units cleared $25-45, so a $29.99 to $34.99 launch is supportable. Set it after the BOM, not before."
+  ],
+
+  "otherRound2Survivors": [
+    {"lane": "BOAT CLEANING", "active": {"hero": 29.95, "bundle": 64.73, "premium": 34.78, "bundleTotal": 747, "sellers": 276},
+     "status": "KILLED 2026-08-03 on Terapeak SOLD.",
+     "activePremiumWasAnArtifactOfOurOwnBadFilter": "The $34.78 premium was manufactured by MY filter, not by the lane. The EXCLUDE list for this lane was ['engine','oil filter','spark plug'] and it caught neither the Yamaha jet-pump repair parts nor the ATV winches, both of which are expensive and both of which inflated the bundle median. THE FILTER IS ONLY AS GOOD AS THE JUNK YOU ANTICIPATED, and a premium computed over unanticipated junk is a plausible wrong number.",
+     "sold": "$55.53 headline avg, 56 sellers, 6.92% sell-through, and the query is dominated by ~83 units of Yamaha 'Clean Out Plug Repair Kit' (a COMPATIBILITY part for AR SX 230/240/242, 2000-2016) plus ~25 units of ATV winches. Neither is boat cleaning.",
+     "realCleaningUnits": "~27 in 90d, splitting into chemicals ABOVE our band (Meguiar oxidation kit $51.73 x6, Bling Sauce 4-packs $76.77 and $74.54, Boat Juice 7-piece $139.46, Salty Captain bucket $279.32) and drill brushes BELOW our floor ($14.49 x2, $11.87, $39.99).",
+     "killReason": "IN THE $25-45 BAND: 2 UNITS IN 90 DAYS (Boat Bling $33.49, RENOVO $44.44). The band is empty. Margin floor, same as round 1's nine. The liquids shipping restriction was real but did not even need to be invoked.",
+     "alsoNoted": "A second policy-violation removal appeared here (item 226136186228, $79.88, 4 units), after one in the aqua-fitness hero read. Two lanes, two removals. Pattern worth understanding before entering either."},
+    {"lane": "UNDERWATER PHOTO", "active": {"hero": 35.98, "bundle": 50.83, "premium": 14.85, "bundleTotal": 363, "sellers": 198},
+     "status": "SOLD gate NOT run.",
+     "concern": "WEAK PRIOR. The comps nearest our price are GoPro Hero 8 / Hero 11 housings, i.e. COMPATIBILITY parts. That is BOM-integrity kill reason 3, the identical failure that took SUP replacement fins. Do not spend a window here before the other two."}
+  ],
+
+  "round2Killed": [
+    {"lane": "Dog water safety", "reason": "hero median $20.00 below the $24.99 floor", "note": "bundle form only 104 listings, so the lane is thin as well as cheap"},
+    {"lane": "Waterproof phone", "reason": "hero median $15.21 below floor"},
+    {"lane": "Sun protection", "reason": "hero median $8.97 below floor; 16128 active hero listings"},
+    {"lane": "Cooler accessories", "reason": "NEGATIVE premium -$13.80"},
+    {"lane": "Kayak fishing rig", "reason": "hero median $24.45, just below floor"},
+    {"lane": "Hiking hydration", "reason": "NEGATIVE premium -$1.70 AND hero median $20.16"},
+    {"lane": "Beach games", "reason": "commodity, 5324 active bundle listings"},
+    {"lane": "Car trunk organiser", "reason": "hero median $18.99 below floor; 23219 active hero listings"},
+    {"lane": "Camp hammock", "reason": "hero median $21.61 below floor"}
+  ],
+
+  "methodNote": "Round 2 encoded the rule that came out of round 1: ACTIVE data can only KILL a lane, never green-light one. The three auto-kills applied to ACTIVE (negative premium, commodity listing count, hero median under the price floor) are all NEGATIVE evidence. Anything surviving them is still only AMBER and still has to face Terapeak SOLD. Round 1's swim-training lane is the proof: ACTIVE showed 65 listings / 55 sellers / $35.33 median and SOLD showed ONE bundle unit in 90 days.",
+
+  "listed": false
+}
