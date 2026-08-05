@@ -3,6 +3,13 @@
 Persistent context for Claude. Read first every session.
 
 ## New-session bootstrap
+0. `python store_status.py` = the ONE command for "how is my store" (unshipped orders + pricing
+   drift + buyer messages, three lines). Built for operating from a phone or tablet. Exit 0 = all
+   clear, 10 = needs attention, **1 = could NOT be determined, which is NOT a clean bill of
+   health.** Use it as the first read; the detailed scripts below are the follow-up.
+   `python new_orders.py` = the store-wide unshipped-order check on its own (same exit codes).
+   Nothing else in this repo answers "is anything unshipped RIGHT NOW": order_prep.py needs a named
+   buyer and sales_report.py only tallies history.
 1. This file = auto-loaded (hot: rules, live-listing IDs, reorder BOMs, order flow, nav map).
 2. `listings.json` = SINGLE SOURCE OF TRUTH for live per-listing state (itemId/offerIds/price/
    landed/fees/promotedPct). Trust prices HERE, not this file's prose (prose drifts).
@@ -240,12 +247,44 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   Use periods, commas, or parentheses.
 - **Rehab account -> listing velocity SLOW.** No bulk-publish, no automated product selection, no
   mass-revise. One listing at a time, deliberate.
-- **Owner performs ALL irreversible actions**: publish/republish live listings, purchases/reorders,
-  buyer message replies, accepting terms. Claude asks first, waits. (Auto-mode classifier also blocks
-  live PUT/publish as owner-only even after chat "go" -> owner runs `--commit`.)
+- **ACCEPTING TERMS stays owner-only, no exception.** Nothing below authorizes Claude to accept
+  eBay/AliExpress/Firebase terms-of-service or policy changes on the owner's behalf. Surface the
+  prompt, wait.
+- **EXPANDED AUTONOMY, added 2026-08-04 (owner-authorized, time-boxed through ~2026-09-15, scoped
+  to this remote device, superseding the old blanket "owner performs ALL irreversible actions"
+  line): Claude MAY execute publish/republish, purchases/reorders, and buyer message replies
+  directly** - runs the `--commit` step itself, no more separate owner-run step for these three.
+  Accepting terms (above) is the one category deliberately left out of this expansion. Nothing here
+  loosens the check that made the 2026-07-28 growth-send exception safe: Claude still shows the
+  specifics and waits for an explicit go EVERY time; one approval covers ONE action, never a
+  standing pre-authorization for a later one just because an earlier one was approved.
+  Guardrails, ALL required, for each of the three:
+  1. **Publish/republish** - the rehab velocity cap above still governs (one listing at a time, max
+     2-3 store-wide owner-facing actions/day - this cap is now SHARED across publish + the growth
+     sends below, not a separate allowance each). Show the listing, price, margin, and exactly what
+     changed before asking for the go.
+  2. **Purchases/reorders** - show the exact cart (components, per-unit cost, whether the components
+     pool under the ship-to-country free-ship threshold per fulfillment.json), which buyer/order it
+     fulfills, and total spend, before asking for the go. Per-listing pooling notes still apply
+     (e.g. scuba-gear-bag, surf-changing-mat are PLANNED-not-cart-verified) - reconfirm live at
+     checkout, never assume the planned total holds. STOP at cart if anything drifts from plan.
+  3. **Buyer message replies** - show the buyer, their message, and the drafted reply before asking
+     for the go. Never claim anything not already true of the listing (same honesty bar as
+     everywhere else in this file, e.g. ski-kit's "do NOT add the word padded").
+  If any guardrail cannot be evaluated (missing landed cost, unclear cart total, an unverifiable
+  claim), STOP and hand off, same as the growth-send rule below.
+  **CONDITIONAL ON THE DEVICE ACTUALLY HAVING THE MEANS TO EXECUTE, AND THE OLD EXTERNAL BLOCK MAY
+  STILL FIRE.** As of 2026-08-04 this remote session has neither eBay credentials (`.env`) nor a
+  browser-automation tool with a logged-in AliExpress/eBay session (checked: no Chrome/Playwright
+  MCP tool present in this session). Separately, the old rule referenced an "auto-mode classifier"
+  that blocks live PUT/publish as owner-only even after a chat go; this file cannot confirm from
+  inside the repo whether that external block still applies. Until credentials + browser access
+  exist here AND a `--commit` is confirmed to actually go through, Claude states the blocker per
+  action rather than silently falling back to the old owner-runs-it pattern.
 - **EXCEPTION, added 2026-07-28 (owner-authorized): Claude MAY drive two growth sends** -
-  send-offer-to-watchers (`watchers_prep.py`) and feedback requests (`feedback_prep.py`). Nothing
-  else moved: purchases, publishes, buyer replies and terms stay owner-only. Guardrails, ALL required:
+  send-offer-to-watchers (`watchers_prep.py`) and feedback requests (`feedback_prep.py`). These
+  guardrails are ADDITIONAL to (not replaced by) the expansion above, and still govern only these
+  two actions specifically. Guardrails, ALL required:
   1. **6% net-margin hard floor** (was 8%, lowered 2026-07-28 so pro-dive could take an 8% offer;
      6% still blocks the depths that actually destroy a listing - see the pro-dive table in
      docs/marketing/growth_sop.md). Before any offer, compute post-discount net per variation tier
@@ -496,6 +535,15 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   Gallery is a NEW 6-image EPS set, NOT reused from v3: layer 3 physically changed from a pink card
   pouch to a black PVC waist pack, so every v3 frame showing that pouch was a "not as described"
   liability. Bag photo prints "6L"; `stamp_size()` overlays the size each appearance stands in for.
+  **FULFILLMENT FOR THIS KIT WAS BROKEN UNTIL 2026-08-04 and nothing flagged it.**
+  `order_prep.pick_tier()` matched only on Package Option, and the SKU fallback its own comment
+  promised was never implemented, so it returned None. v4 is the first Capacity-axis multi-var and
+  postdates that code: an order for it could NOT be resolved to a bag size at all. Now matches on
+  SKU first (longest-first, so `6l` cannot match inside another label), then falls back to a single
+  unambiguous variation axis for blank-SKU pre-rehab orders. `parse_order` also keeps EVERY
+  variation axis instead of just Color and Package Option, which is what hid Capacity downstream.
+  Verified all 3 tiers resolve both ways and the 24L plan builds at $10.05. **Any future kit on a
+  NEW axis should be order-tested the same way before it can sell.**
   v5 idea: add Colour as a second axis (bag ships R/Y/L/O/G).
 - **Dive Navigation Kit** 158112804122 - cat 1300. single-SKU 3-piece. SKU `KIT-dive-nav-kit`, offer
   214653726011. THINNEST margin (16.8% @12%). Reorder: compass 3256807881346615 (Wristband Compass)
@@ -692,6 +740,98 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
 - Match on username OR ship-to name; UNSHIPPED orders only; pre-rehab orders have blank SKU ->
   resolver maps by itemId + variation specifics. (Sell Fulfillment API 403 -> uses Trading GetOrders.)
 
+## Running from a CLOUD session, not just the Windows box (added 2026-08-04)
+**Credentials now come from EITHER `.env` OR real environment variables.** `list.py` and `oauth.py`
+built config from `dotenv_values()` alone, so they could only ever see a file on disk. A cloud
+session has no `.env` (gitignored, fresh clone every time), so configuring the credentials as
+environment variables would have changed NOTHING: every script still exited "Missing EBAY_APP_ID".
+Config is now `os.environ` with `.env` layered on top, so the Windows box is unaffected. Blank
+entries in `.env` are skipped rather than blanking a real environment variable.
+PROVEN 2026-08-04 with `.env` moved away entirely: `verify.py` ran against live production off
+environment variables alone and reported IN SYNC.
+**Set these on the environment (EBAY_ENV=production means the PRODUCTION keys win, the plain
+sandbox ones are dead weight):** `EBAY_ENV`, `EBAY_PRODUCTION_APP_ID`, `_CERT_ID`, `_DEV_ID`,
+`_REFRESH_TOKEN`, `_MERCHANT_LOCATION_KEY`, `_FULFILLMENT_POLICY_ID`, `_PAYMENT_POLICY_ID`,
+`_RETURN_POLICY_ID` (plus `_RUNAME` to rotate).
+**QUOTE THE REFRESH TOKEN. This is the one that WILL bite.** An eBay refresh token looks like
+`v^1.1#i^1#p^3#...` and carries SIX `#` characters. Environment variables are parsed as `.env`
+format, where an unquoted `#` starts a comment and the rest of the line is DROPPED, so an
+unquoted token is stored as `v^1.1`, 5 chars of 96, and eBay answers
+`Token refresh failed 400: invalid_grant`. That error reads like an expired or revoked token and
+sends you hunting in the wrong place. Wrap BOTH refresh tokens in double quotes; matching quotes
+are stripped and never become part of the value. No other key in this project contains a `#`.
+Cost this a full round trip on 2026-08-05, made worse because the "paste the whole file" advice
+was tested by sourcing the file in bash, where a mid-value `#` is NOT a comment. Bash is not the
+same parser. Test the parser you are actually using.
+CRLF endings are harmless by contrast: `cfg()` strips every value.
+**`.claude/hooks/session-start.sh` rebuilds the toolchain on every web session** (deps from
+`requirements.txt`, ffmpeg, font aliases). It no-ops off `CLAUDE_CODE_REMOTE`, is idempotent, and
+deliberately does NOT provision secrets.
+**FONT TRAP: the compose scripts ask Pillow for Windows font files by name** (arialbd.ttf,
+segoeuib.ttf, arial.ttf, impact.ttf). On Linux none resolve and `load_font()` silently falls
+through to `ImageFont.load_default()`, a bitmap face: "wavebreak8" rendered **57px wide instead of
+272px** at 48pt. Every composed image and video frame would be visibly wrecked with no error. The
+hook symlinks those names onto Liberation Sans (metric-compatible with Arial) so the scripts stay
+byte-identical across both machines. If images ever look wrong on a new machine, check fonts FIRST.
+**What a cloud session CAN do:** everything eBay-API (verify, coverage, analytics, listing
+create/revise, promoted, volume pricing, aspects, titles, video attach, EPS upload, order
+planning), plus image and video composition.
+**What it CANNOT do, and authorization does not change it:** anything needing a rendered browser.
+There is no Chrome MCP in a web session, and chromium's HTTPS is blocked by the egress gateway
+(tested 2026-08-04: explicit proxy, --no-sandbox, cleared bypass list, forced env; the proxy logged
+ZERO CONNECT attempts while curl reached AliExpress fine). So AliExpress carting, Terapeak, and the
+seller-standards dashboard stay on the Windows box or the native mobile apps.
+**SUPPLIER LIVENESS IS STILL BROWSER-ONLY, re-verified 2026-08-04 from the other direction.** An
+HTTP-redirect check does NOT work: the known-DEAD neck-fan supplier 3256811604169448 returns 200,
+the SAME item id, and a near-identical page length. Content parsing does not work either: dead and
+healthy PDPs are indistinguishable in raw HTML (no title, no sku data, same markers) because the
+shell carries nothing without JS. Do not re-attempt a fetch-based liveness checker.
+
+## FEEDBACK REQUESTS HAVE NO API. Settled 2026-08-04, do not re-investigate.
+Trading returns **ErrorCode 2 "Unsupported API call"** for both `RequestFeedback` and
+`SendFeedbackReminder`, which is the same answer a made-up verb gets. Controls in the same run:
+`GetFeedback` -> Ack Success, `LeaveFeedback` -> 10009 "No <CommentText> exists", a VALIDATION
+error that proves a real verb behind it. So Seller Hub's "Request feedback" button is UI-only and
+`feedback_prep.py` stays a detector whose last step is an owner click. There is no REST feedback
+API in the Sell suite either. **This is the one growth action that genuinely cannot leave the
+browser**, unlike offers-to-watchers (now `watchers_send.py`) which turned out to have a full API.
+
+## Two "Seller-Hub-only" flows that are actually APIs (found 2026-08-04)
+Both were assumed to need a browser. Neither had ever been tested.
+- **Buyer message REPLIES are API-capable**: `AddMemberMessageRTQ` returns **17454 "Message body or
+  subject is invalid"** on an empty body, a validation error, so the verb exists and this token is
+  authorized. Combined with GetMyMessages below, the whole read-and-reply loop can run from any
+  device with no Seller Hub. NOT yet wired into a script, and a reply is still a per-action-confirm
+  category. `AddMemberMessageAAQToPartner` (initiating rather than replying) returned a generic
+  10007 and is UNRESOLVED, so do not assume initiating works.
+- **Trading `GetMyMessages` WORKS** (Ack Success). Buyer mail is readable from any device, no extra
+  scope. **Query it with `ReturnHeaders`.** Asking for `ReturnMessages` without explicit MessageIDs
+  returns NOTHING, which reads as an empty mailbox rather than a wrong query, the same
+  failed-read-wearing-a-clean-result costume as the "0 aspects" alarm. Filter eBay's own notices:
+  at audit, 18 of 18 messages were from eBay and none from a buyer.
+- **Negotiation API is reachable AND NOW WIRED UP** (`watchers_send.py`, 2026-08-04).
+  `GET /sell/negotiation/v1/find_eligible_items` returns **204** (= no eligible items), not 403.
+  **The SEND is authorized on the CURRENT token, no `sell.negotiation` scope needed**: POSTing
+  `send_offer_to_interested_buyers` with a fake listingId returns **400 API_NEGOTIATION "Invalid
+  value for listingId"**, a field-level validation error, which only happens AFTER authorization
+  (a missing scope is 403). That probe also confirmed the accepted body: `offeredItems[]`
+  (listingId / discountPercentage / quantity) + `message` + `allowCounterOffer` + `offerDuration`.
+  **The API path is SAFER than the modal, not just more portable.** The Seller Hub modal ships
+  with "Send automated offer" CHECKED, turning one approved send into a 7-day standing auto-offer
+  rule that a per-send confirm does not cover. This endpoint has no such field: one call, one
+  offer, nothing to forget to untick.
+  **`watchers_send.py` is dry-run by default and refuses in five separate ways**: an unresolvable
+  or ambiguous positional is a hard exit (never a fallback to some other listing, per the
+  unpromote.py near-miss), a listing with no OFFER_CAP entry is refused rather than given an
+  invented cap, a `--pct` over the price cap is refused, a `--pct` that puts ANY tier under the 6%
+  floor is refused with the offending tiers printed, and anything eBay does not list as eligible is
+  refused even when our own margin maths is happy (eligibility is eBay's call, not ours).
+  Verified the refusals fire BEFORE any POST, including under `--commit`.
+  **THE SEND ITSELF HAS NEVER RETURNED A 200: there is nothing eligible to send against right now
+  (0 eligible, pro-dive is the only watched listing at 15 watchers and is multi-variation).** So
+  the happy path is proven for auth and schema but NOT end to end. Expect to debug the first real
+  send, and do not treat it as battle-tested.
+
 ## Environment (essentials; full detail in docs/building-kits.md)
 Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into AliExpress as
 "liron", USD. AliExpress ship-to defaults to IL - force US via `www.aliexpress.us/item/<id>.html?
@@ -708,6 +848,29 @@ Send-Offer-to-watchers). Since 2026-07-28 Claude MAY drive the send for
 these two under the guardrails in CRITICAL rules (6% net-margin floor, per-send chat confirm,
 cadence cap, eligibility check). watchers_prep REWRITTEN 2026-07-28: marks multi-variation
 listings BLOCKED (eBay refuses offers on them) and prints a margin-checked depth instead of the
-bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable. Three CCR
-remote reminder routines (reminder-only, nudge owner to run the above): feedback daily 8am,
-cross-link inject daily 9am, watchers Sunday 8am. Full script inventory -> docs/building-kits.md.
+bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable. **CCR ROUTINES, rebuilt 2026-08-05. All four now RUN the detectors** in a fresh session with
+push + email, instead of nudging the owner to go to the Windows box. Each stops before any write
+and asks for the per-action confirm, and each reports a missing credential as a missing credential
+rather than as a healthy store.
+- `wavebreak8-unshipped-order-check` trig_01AMZJBHW1RR2JvPxhU38KyR, daily 04:10 UTC.
+  `new_orders.py`, then `order_prep.py` per buyer on exit 10. Stops at the plan (purchase).
+- `wavebreak8-feedback-request` trig_011vmunzmXPAbe23emMCD3B7, daily 05:10 UTC. `feedback_prep.py`.
+  Ends in a Seller Hub click because there is NO feedback API (settled, see above).
+- `wavebreak8-watchers-offer` trig_01PAcznLyPhcu3cUwpqG8W3N, Sunday 05:10 UTC. `watchers_prep.py`
+  then `watchers_send.py <key>` DRY RUN. Never runs --commit itself.
+- `wavebreak8-crosslink-inject` trig_01A5FiuH1cSSB7xJhv5nixnB, daily 06:10 UTC.
+  `cross_links_audit.py` (live descriptions, not the stale table), then a `cross_links_apply.py`
+  dry run for ONE listing. Never runs --commit itself.
+**THE THREE OLD REMINDER ROUTINES ARE STILL LIVE AND MUST BE DELETED BY THE OWNER IN THE claude.ai
+ROUTINES UI**: `wavebreak8-feedback-request-reminder` trig_011axXL1t5F4EcbAfnE9mztu,
+`wavebreak8-crosslink-daily-reminder` trig_01M8moiVEjpiKQ6hcV7tgQWp,
+`wavebreak8-watchers-offer-reminder` trig_01LHf9y37adGdDsAxpU2qEea. They were created via the HTTP
+API, and an agent can neither delete nor disable a routine it did not create, so Claude CANNOT
+clean these up. **MOVED THE NEW ONES TO :10 ON 2026-08-05 so the pairs are tellable apart.** The old ones still
+fire on the hour; ours fire ten minutes later, so in each pair the LATER message is the real run.
+The owner tried to delete the old three from the claude.ai routines UI and they did not disappear,
+which suggests http_api-created routines may not be reachable there at all. Do not send the owner
+back to that UI without a better lead. They are HARMLESS regardless: their tool allowlist is
+["Read"] / ["Read","Grep"], no Bash and no network, so the worst they can do is print a stale
+nudge. The crosslink one is the actively misleading one: it reads the stale
+Injected? table that still names the ENDED beach-dry-set-v3. Full script inventory -> docs/building-kits.md.

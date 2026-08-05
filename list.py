@@ -24,6 +24,7 @@ Usage:
 import argparse
 import base64
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -32,7 +33,28 @@ from dotenv import dotenv_values
 
 # ---------- env / config ----------
 
-CFG = {**dotenv_values(Path(__file__).with_name(".env"))}
+def _load_cfg(path):
+    """Config from the process environment, then .env layered on top.
+
+    Why both: on the Windows box the credentials live in .env. In a cloud
+    session there IS no .env (it is gitignored, and the container is
+    rebuilt from a fresh clone every time), so the only way to supply
+    credentials is real environment variables. Reading dotenv_values()
+    alone meant every script died with "Missing EBAY_APP_ID" in any
+    environment that had the credentials configured properly but no file.
+
+    .env wins where it sets a NON-EMPTY value, so the local machine keeps
+    behaving exactly as before. Blank entries in .env (EBAY_OAUTH_TOKEN=)
+    are skipped rather than blanking out a real environment variable.
+    """
+    cfg = {k: v for k, v in os.environ.items()}
+    for k, v in dotenv_values(path).items():
+        if v not in (None, ""):
+            cfg[k] = v
+    return cfg
+
+
+CFG = _load_cfg(Path(__file__).with_name(".env"))
 
 HOSTS = {
     "sandbox":    "https://api.sandbox.ebay.com",

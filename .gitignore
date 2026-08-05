@@ -22,3 +22,6 @@ kit images/*.mp4
 kit images/_*
 _fb.xml
 .wrangler/
+
+# freshly minted token awaiting manual copy into env vars (oauth.py)
+.refresh_token.new

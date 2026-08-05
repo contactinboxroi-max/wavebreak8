@@ -60,6 +60,10 @@ def parse_order(o):
             "qty": int(tagval("QuantityPurchased", tr) or "1"),
             "color": var.get("Color", ""),
             "packageOption": var.get("Package Option", ""),
+            # Keep EVERY variation axis, lowercased. Pulling out only Color and
+            # Package Option threw away Capacity, which is the whole axis on
+            # beach-dry-set-v4, so the order looked variation-less downstream.
+            "variation": {k.lower(): v for k, v in var.items()},
             "shipped": bool(tagval("ShippedTime", tr)),
         })
     return {
@@ -81,7 +85,32 @@ def pick_tier(product, line):
             return t
         if ("complete" in opt or "set" in opt) and "complete" in lbl:
             return t
-    # fallback: match SKU against listings.json tier skus
+
+    # SKU fallback. This was promised by a comment here and never implemented,
+    # so it silently returned None for any multi-tier listing whose axis is not
+    # "Package Option". beach-dry-set-v4 (Capacity 6L/12L/24L, live 2026-08-02)
+    # is exactly that shape: it postdates the Package-Option matching above, and
+    # an order for it could not be resolved to a bag size at all.
+    # fulfillment.json writes the SKU into each tier label ("... SKU KIT-beach4-24l"),
+    # and the eBay transaction carries the SKU, so match on that.
+    # Longest-first, otherwise "KIT-beach4-6l" could match inside another label.
+    sku = (line.get("sku") or "").strip().lower()
+    if sku:
+        for t in sorted(tiers, key=lambda t: -len(t["tier"])):
+            if sku in t["tier"].lower():
+                return t
+
+    # Last resort: a single variation axis whose value appears in the tier label
+    # (Capacity "24L" -> the tier that says 24L). Only trusted when it matches
+    # exactly one tier, since a loose substring across tiers is a guess, and
+    # guessing the wrong size ships the wrong product.
+    for axis in ("capacity", "size", "color"):
+        val = (line.get("variation") or {}).get(axis, "").strip().lower()
+        if not val:
+            continue
+        hits = [t for t in tiers if val in t["tier"].lower()]
+        if len(hits) == 1:
+            return hits[0]
     return None
 
 
