@@ -596,8 +596,18 @@ environment variables alone and reported IN SYNC.
 **Set these on the environment (EBAY_ENV=production means the PRODUCTION keys win, the plain
 sandbox ones are dead weight):** `EBAY_ENV`, `EBAY_PRODUCTION_APP_ID`, `_CERT_ID`, `_DEV_ID`,
 `_REFRESH_TOKEN`, `_MERCHANT_LOCATION_KEY`, `_FULFILLMENT_POLICY_ID`, `_PAYMENT_POLICY_ID`,
-`_RETURN_POLICY_ID` (plus `_RUNAME` to rotate). The `.env` has CRLF endings, so watch for a
-trailing `\r` when pasting.
+`_RETURN_POLICY_ID` (plus `_RUNAME` to rotate).
+**QUOTE THE REFRESH TOKEN. This is the one that WILL bite.** An eBay refresh token looks like
+`v^1.1#i^1#p^3#...` and carries SIX `#` characters. Environment variables are parsed as `.env`
+format, where an unquoted `#` starts a comment and the rest of the line is DROPPED, so an
+unquoted token is stored as `v^1.1`, 5 chars of 96, and eBay answers
+`Token refresh failed 400: invalid_grant`. That error reads like an expired or revoked token and
+sends you hunting in the wrong place. Wrap BOTH refresh tokens in double quotes; matching quotes
+are stripped and never become part of the value. No other key in this project contains a `#`.
+Cost this a full round trip on 2026-08-05, made worse because the "paste the whole file" advice
+was tested by sourcing the file in bash, where a mid-value `#` is NOT a comment. Bash is not the
+same parser. Test the parser you are actually using.
+CRLF endings are harmless by contrast: `cfg()` strips every value.
 **`.claude/hooks/session-start.sh` rebuilds the toolchain on every web session** (deps from
 `requirements.txt`, ffmpeg, font aliases). It no-ops off `CLAUDE_CODE_REMOTE`, is idempotent, and
 deliberately does NOT provision secrets.
