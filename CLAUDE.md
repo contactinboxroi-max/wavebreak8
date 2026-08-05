@@ -681,6 +681,14 @@ Send-Offer-to-watchers). Since 2026-07-28 Claude MAY drive the send for
 these two under the guardrails in CRITICAL rules (6% net-margin floor, per-send chat confirm,
 cadence cap, eligibility check). watchers_prep REWRITTEN 2026-07-28: marks multi-variation
 listings BLOCKED (eBay refuses offers on them) and prints a margin-checked depth instead of the
-bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable. Three CCR
-remote reminder routines (reminder-only, nudge owner to run the above): feedback daily 8am,
-cross-link inject daily 9am, watchers Sunday 8am. Full script inventory -> docs/building-kits.md.
+bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable. FOUR CCR remote routines.
+Three are REMINDER-ONLY and were written when credentials could not reach a cloud session, so their
+prompts still say the detectors "can only run on the owner's own machine": feedback daily 8am,
+cross-link inject daily 9am, watchers Sunday 8am. **That premise is now obsolete** (see the cloud
+session section above); they are worth rewriting to actually RUN the detectors once credentials are
+confirmed in a cold session. The fourth, `wavebreak8-unshipped-order-check`
+(trig_01AMZJBHW1RR2JvPxhU38KyR, daily 04:00 UTC, fresh session, push + email), really does run:
+`new_orders.py`, then `order_prep.py` per buyer on exit 10, and it STOPS at the plan because
+placing the order is a purchase. **It is currently DISABLED on purpose**, parked until the
+environment variables are confirmed to reach a cold session, so it does not report a missing
+credential every morning. Re-enable it once `store_status.py` comes back clean from a NEW session. Full script inventory -> docs/building-kits.md.
