@@ -628,10 +628,28 @@ Both were assumed to need a browser. Neither had ever been tested.
   returns NOTHING, which reads as an empty mailbox rather than a wrong query, the same
   failed-read-wearing-a-clean-result costume as the "0 aspects" alarm. Filter eBay's own notices:
   at audit, 18 of 18 messages were from eBay and none from a buyer.
-- **Negotiation API is reachable**: `GET /sell/negotiation/v1/find_eligible_items` returns **204**,
-  not 403. So send-offer-to-watchers has a real API path and does not structurally require the
-  Seller Hub modal. 204 = no eligible items, consistent with pro-dive being the only watched
-  listing and multi-variation listings being ineligible. NOT yet wired into `watchers_prep.py`.
+- **Negotiation API is reachable AND NOW WIRED UP** (`watchers_send.py`, 2026-08-04).
+  `GET /sell/negotiation/v1/find_eligible_items` returns **204** (= no eligible items), not 403.
+  **The SEND is authorized on the CURRENT token, no `sell.negotiation` scope needed**: POSTing
+  `send_offer_to_interested_buyers` with a fake listingId returns **400 API_NEGOTIATION "Invalid
+  value for listingId"**, a field-level validation error, which only happens AFTER authorization
+  (a missing scope is 403). That probe also confirmed the accepted body: `offeredItems[]`
+  (listingId / discountPercentage / quantity) + `message` + `allowCounterOffer` + `offerDuration`.
+  **The API path is SAFER than the modal, not just more portable.** The Seller Hub modal ships
+  with "Send automated offer" CHECKED, turning one approved send into a 7-day standing auto-offer
+  rule that a per-send confirm does not cover. This endpoint has no such field: one call, one
+  offer, nothing to forget to untick.
+  **`watchers_send.py` is dry-run by default and refuses in five separate ways**: an unresolvable
+  or ambiguous positional is a hard exit (never a fallback to some other listing, per the
+  unpromote.py near-miss), a listing with no OFFER_CAP entry is refused rather than given an
+  invented cap, a `--pct` over the price cap is refused, a `--pct` that puts ANY tier under the 6%
+  floor is refused with the offending tiers printed, and anything eBay does not list as eligible is
+  refused even when our own margin maths is happy (eligibility is eBay's call, not ours).
+  Verified the refusals fire BEFORE any POST, including under `--commit`.
+  **THE SEND ITSELF HAS NEVER RETURNED A 200: there is nothing eligible to send against right now
+  (0 eligible, pro-dive is the only watched listing at 15 watchers and is multi-variation).** So
+  the happy path is proven for auth and schema but NOT end to end. Expect to debug the first real
+  send, and do not treat it as battle-tested.
 
 ## Environment (essentials; full detail in docs/building-kits.md)
 Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into AliExpress as
