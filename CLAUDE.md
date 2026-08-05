@@ -681,14 +681,25 @@ Send-Offer-to-watchers). Since 2026-07-28 Claude MAY drive the send for
 these two under the guardrails in CRITICAL rules (6% net-margin floor, per-send chat confirm,
 cadence cap, eligibility check). watchers_prep REWRITTEN 2026-07-28: marks multi-variation
 listings BLOCKED (eBay refuses offers on them) and prints a margin-checked depth instead of the
-bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable. FOUR CCR remote routines.
-Three are REMINDER-ONLY and were written when credentials could not reach a cloud session, so their
-prompts still say the detectors "can only run on the owner's own machine": feedback daily 8am,
-cross-link inject daily 9am, watchers Sunday 8am. **That premise is now obsolete** (see the cloud
-session section above); they are worth rewriting to actually RUN the detectors once credentials are
-confirmed in a cold session. The fourth, `wavebreak8-unshipped-order-check`
-(trig_01AMZJBHW1RR2JvPxhU38KyR, daily 04:00 UTC, fresh session, push + email), really does run:
-`new_orders.py`, then `order_prep.py` per buyer on exit 10, and it STOPS at the plan because
-placing the order is a purchase. **It is currently DISABLED on purpose**, parked until the
-environment variables are confirmed to reach a cold session, so it does not report a missing
-credential every morning. Re-enable it once `store_status.py` comes back clean from a NEW session. Full script inventory -> docs/building-kits.md.
+bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable. **CCR ROUTINES, rebuilt 2026-08-05. All four now RUN the detectors** in a fresh session with
+push + email, instead of nudging the owner to go to the Windows box. Each stops before any write
+and asks for the per-action confirm, and each reports a missing credential as a missing credential
+rather than as a healthy store.
+- `wavebreak8-unshipped-order-check` trig_01AMZJBHW1RR2JvPxhU38KyR, daily 04:00 UTC.
+  `new_orders.py`, then `order_prep.py` per buyer on exit 10. Stops at the plan (purchase).
+- `wavebreak8-feedback-request` trig_011vmunzmXPAbe23emMCD3B7, daily 05:00 UTC. `feedback_prep.py`.
+  Ends in a Seller Hub click because there is NO feedback API (settled, see above).
+- `wavebreak8-watchers-offer` trig_01PAcznLyPhcu3cUwpqG8W3N, Sunday 05:00 UTC. `watchers_prep.py`
+  then `watchers_send.py <key>` DRY RUN. Never runs --commit itself.
+- `wavebreak8-crosslink-inject` trig_01A5FiuH1cSSB7xJhv5nixnB, daily 06:00 UTC.
+  `cross_links_audit.py` (live descriptions, not the stale table), then a `cross_links_apply.py`
+  dry run for ONE listing. Never runs --commit itself.
+**THE THREE OLD REMINDER ROUTINES ARE STILL LIVE AND MUST BE DELETED BY THE OWNER IN THE claude.ai
+ROUTINES UI**: `wavebreak8-feedback-request-reminder` trig_011axXL1t5F4EcbAfnE9mztu,
+`wavebreak8-crosslink-daily-reminder` trig_01M8moiVEjpiKQ6hcV7tgQWp,
+`wavebreak8-watchers-offer-reminder` trig_01LHf9y37adGdDsAxpU2qEea. They were created via the HTTP
+API, and an agent can neither delete nor disable a routine it did not create, so Claude CANNOT
+clean these up. **They share the exact same cron slots as the new ones, so until they are removed
+every slot fires twice**, once really running and once repeating the obsolete "can only run on the
+owner's own machine" line. The crosslink one is the actively misleading one: it reads the stale
+Injected? table that still names the ENDED beach-dry-set-v3. Full script inventory -> docs/building-kits.md.
