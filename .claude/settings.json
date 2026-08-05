@@ -1,4 +1,15 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash"
+    ]
+  },
+  "autoMode": {
+    "allow": [
+      "$defaults",
+      "Running this repository's eBay apply scripts with --commit against the live production store (verify.py, list.py, promoted_apply.py, unpromote.py, promoted_bid_ab.py, volume_pricing_apply.py, title_apply.py, aspects_apply.py, video_attach.py, video_upload.py, watchers_send.py, end_untracked.py and the per-kit *_apply.py builders). The owner is the sole operator of the wavebreak8 eBay store, owns the account and the funds involved, and has explicitly authorized these writes from this device."
+    ]
+  },
   "hooks": {
     "SessionStart": [
       {
