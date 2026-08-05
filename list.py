@@ -51,7 +51,46 @@ def _load_cfg(path):
     for k, v in dotenv_values(path).items():
         if v not in (None, ""):
             cfg[k] = v
+    _expand_b64(cfg)
     return cfg
+
+
+def _expand_b64(cfg):
+    """Let any credential be supplied base64-encoded as <NAME>_B64.
+
+    WHY THIS EXISTS, and it is not convenience. An eBay refresh token looks like
+    `v^1.1#i^1#p^3#...` and carries six '#' characters. Claude Code's cloud
+    environment-variable box parses in .env format, where an unquoted '#' starts a
+    comment, so the stored value was silently truncated to `v^1.1`, 5 characters of 96.
+    eBay then answers `400: invalid_grant`, which reads exactly like an expired or
+    revoked token rather than a delivery failure, and cost a full debugging session.
+
+    Quoting is the documented fix and it did not stick in that UI. So stop fighting the
+    parser: base64's alphabet is A-Za-z0-9+/= and contains no '#', no quote and no
+    whitespace, which means there is nothing left for ANY .env-style parser to mangle.
+
+    Rules, deliberately narrow:
+      * <NAME> already set to a non-empty value ALWAYS wins. The encoded form is a
+        fallback for environments that cannot carry the raw value, never an override.
+      * A _B64 that does not decode is a hard exit, not a skip. A silently ignored
+        credential reproduces the exact failure mode this function exists to end: a
+        missing token wearing the costume of a wrong one.
+      * The decoded value is stripped, because a trailing newline survives base64 and
+        would be sent to eBay verbatim.
+    """
+    for k in [k for k in cfg if k.endswith("_B64")]:
+        base = k[: -len("_B64")]
+        if (cfg.get(base) or "").strip():
+            continue
+        raw = (cfg.get(k) or "").strip()
+        if not raw:
+            continue
+        try:
+            cfg[base] = base64.b64decode(raw, validate=True).decode("utf-8").strip()
+        except Exception as e:
+            sys.exit(f"{k} is set but does not decode as base64 utf-8: {e}. "
+                     f"Refusing to continue with {base} unset, because a skipped "
+                     f"credential looks identical to a wrong one.")
 
 
 CFG = _load_cfg(Path(__file__).with_name(".env"))

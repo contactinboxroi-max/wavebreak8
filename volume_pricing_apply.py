@@ -123,8 +123,13 @@ def wanted_ids(verbose=True):
     """
     d = json.loads(Path(__file__).with_name("listings.json").read_text(encoding="utf-8"))
     fees = d.get("feesModel") or {}
-    fvf_pct = float(fees.get("fvfPct", 0.135))
-    fvf_fixed = float(fees.get("fvfFixed", 0.40))
+    # Via L.fees_model(), NOT fees.get("fvfPct", 0.135). The defaulted version read the
+    # registry correctly today and would have kept working, which is exactly what made it
+    # dangerous: the fallback 0.135 was 2.0 points too generous and would have applied
+    # silently the moment feesModel went missing or got renamed. fees_model() hard-exits
+    # instead. This function decides which listings get enrolled in volume pricing, so a
+    # too-generous rate here enrols kits whose deepest tier does not actually clear.
+    fvf_pct, fvf_fixed = L.fees_model()
     default_promo = float(fees.get("promotedPct", 0.04))
 
     ids, skipped = [], []

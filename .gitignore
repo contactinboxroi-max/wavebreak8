@@ -1,4 +1,4 @@
-# secrets — never commit
+# secrets, never commit
 .env
 *.env
 !.env.example
@@ -25,3 +25,6 @@ _fb.xml
 
 # freshly minted token awaiting manual copy into env vars (oauth.py)
 .refresh_token.new
+
+# base64 credential lines awaiting manual paste into the cloud env var box
+.cloud_env.txt
