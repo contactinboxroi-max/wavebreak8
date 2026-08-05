@@ -753,16 +753,40 @@ environment variables alone and reported IN SYNC.
 sandbox ones are dead weight):** `EBAY_ENV`, `EBAY_PRODUCTION_APP_ID`, `_CERT_ID`, `_DEV_ID`,
 `_REFRESH_TOKEN`, `_MERCHANT_LOCATION_KEY`, `_FULFILLMENT_POLICY_ID`, `_PAYMENT_POLICY_ID`,
 `_RETURN_POLICY_ID` (plus `_RUNAME` to rotate).
-**QUOTE THE REFRESH TOKEN. This is the one that WILL bite.** An eBay refresh token looks like
-`v^1.1#i^1#p^3#...` and carries SIX `#` characters. Environment variables are parsed as `.env`
-format, where an unquoted `#` starts a comment and the rest of the line is DROPPED, so an
-unquoted token is stored as `v^1.1`, 5 chars of 96, and eBay answers
+**SUPPLY BOTH REFRESH TOKENS AS `<NAME>_B64`, NOT RAW, AND NOT QUOTED.** An eBay refresh token
+looks like `v^1.1#i^1#p^3#...` and carries SIX `#` characters. The cloud env var box is parsed as
+`.env` format, where an unquoted `#` starts a comment and the rest of the line is DROPPED, so a
+raw token is stored as `v^1.1`, 5 chars of 96, and eBay answers
 `Token refresh failed 400: invalid_grant`. That error reads like an expired or revoked token and
-sends you hunting in the wrong place. Wrap BOTH refresh tokens in double quotes; matching quotes
-are stripped and never become part of the value. No other key in this project contains a `#`.
-Cost this a full round trip on 2026-08-05, made worse because the "paste the whole file" advice
-was tested by sourcing the file in bash, where a mid-value `#` is NOT a comment. Bash is not the
-same parser. Test the parser you are actually using.
+sends you hunting in the wrong place. No other key in this project contains a `#`.
+**THIS PARAGRAPH USED TO SAY "WRAP IT IN DOUBLE QUOTES" AND THAT DID NOT WORK.** Quoting is the
+textbook fix and it is not wrong about the format, but it failed twice on 2026-08-05, and the
+second failure is the instructive one: the box already held the TRUNCATED `v^1.1` from the first
+bad paste, so adding quotes around what was there preserved 5 characters perfectly. The tell was
+that the stored value came back 5 chars with NO leading `"`. Had the full value been pasted and
+the parser still eaten the comment, it would have been 6 (`"v^1.1`). **Whenever you re-quote a
+value, REPLACE it from source first. Quoting a truncated value is a no-op that looks like a fix.**
+It failed again after a clean full repaste, cause unidentified, at which point fighting the parser
+stopped being worth it.
+**So `list.py::_expand_b64()` decodes any `<NAME>_B64` at config load.** base64's alphabet is
+`A-Za-z0-9+/=`, which contains no `#`, no quote and no whitespace, so there is nothing left for
+ANY `.env`-style parser to mangle. A raw non-empty `<NAME>` ALWAYS wins, so this is a fallback for
+environments that cannot carry the value, never an override, and the Windows `.env` path is
+untouched. A malformed `_B64` HARD-EXITS rather than being skipped, because a silently ignored
+credential looks identical to a wrong one, which is the entire failure this episode was.
+Generate the lines locally (they are secrets, so they go to the terminal and nowhere else):
+`python -c "import base64;from dotenv import dotenv_values;d=dotenv_values('.env');[print(n+'_B64='+base64.b64encode(d[n].strip().encode()).decode()) for n in ('EBAY_REFRESH_TOKEN','EBAY_PRODUCTION_REFRESH_TOKEN')]"`
+**Do NOT write those lines to a file in the repo, even base64. Encoding is not encryption.** The
+env var box itself warns "These are visible to anyone using this environment", and that warning is
+correct: the credentials in it are readable, and base64 does not change that by one bit. It is
+accepted here ONLY because the account is single-user, so the blast radius equals the Anthropic
+login. **Rotate the refresh token via `oauth.py` after any change**, and if this environment ever
+gains a second user, the eBay credentials come out of it the same day.
+Also note the diagnosis trap: the first "paste the whole file" advice was tested by sourcing the
+file in bash, where a mid-value `#` is NOT a comment, so it looked fine and still failed. Bash is
+not the same parser. Test the parser you are actually using, which here means re-running
+`store_status.py` in a NEW cloud session (env vars are copied once at session start, so a running
+session keeps the values it started with).
 CRLF endings are harmless by contrast: `cfg()` strips every value.
 **`.claude/hooks/session-start.sh` rebuilds the toolchain on every web session** (deps from
 `requirements.txt`, ffmpeg, font aliases). It no-ops off `CLAUDE_CODE_REMOTE`, is idempotent, and
