@@ -100,6 +100,13 @@ def live_bids(token):
             for a in (r.get("ads") or []) if a.get("listingId")}
 
 
+def group_err(body):
+    """errorId out of a failed inventory_item_group GET, for the FLAKY/DRIFT row."""
+    if isinstance(body, dict):
+        return (body.get("errors") or [{}])[0].get("errorId") or "?"
+    return "?"
+
+
 def fees(price, m, promoted_pct=None):
     pp = m["promotedPct"] if promoted_pct is None else promoted_pct
     return round(m["fvfPct"] * price + m["fvfFixed"] + pp * price, 2)
@@ -391,6 +398,12 @@ def check_groups(state, token, seen, quiet):
     EXTRA-SKUS is reported but NOT counted as drift: a variation live on eBay that the
     registry does not track is worth seeing, but it is the coverage_audit.py direction of
     problem, not a wrong-value-in-the-registry problem.
+
+    THE GROUP GET RE-QUERIES ONCE ON FAILURE, for the same reason check_titles and
+    check_bids do. A read that fails says nothing about the registry, and counting one as
+    DRIFT is how a healthy store gets reported as broken. One transient failure now prints
+    FLAKY and does not count; a failure that survives the second read still counts, because
+    a check that cannot see its resource is BLIND, not green.
     """
     rows, drift = [], 0
     for lst in state["listings"]:
@@ -410,10 +423,27 @@ def check_groups(state, token, seen, quiet):
             continue
         ok, grp = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{gk}", token)
         if not ok:
-            err = (grp.get("errors") or [{}])[0].get("errorId") if isinstance(grp, dict) else "?"
-            rows.append((lst["key"], gk, f"GET-FAIL {err}", "DRIFT"))
-            drift += 1
-            continue
+            # RE-QUERY ONCE, same as check_titles and check_bids. A failed READ is not
+            # evidence of a wrong REGISTRY, and this branch used to count one as DRIFT
+            # outright. The Inventory API throws transient errors on random resources on
+            # this account (audit_specifics.py retries the same 25001 for the same
+            # reason), so a single hiccup on any of the 4 grouped listings made
+            # store_status.py print "NEEDS ATTENTION" with the store perfectly in sync.
+            # That is the flap this file's own docstrings call worse than being wrong:
+            # the first false DRIFT teaches everyone to re-run until green.
+            err = group_err(grp)
+            ok, grp = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{gk}", token)
+            if ok:
+                if not quiet:
+                    rows.append((lst["key"], gk, f"FLAKY GET-FAIL {err} then OK", "FLAKY"))
+            else:
+                # Survived the re-query, so stay LOUD. Two failed reads mean this check
+                # is BLIND to the group, which is not the same thing as green. Never let
+                # an unreadable resource print as a clean one.
+                rows.append((lst["key"], gk,
+                             f"GET-FAIL {err} then {group_err(grp)}", "DRIFT"))
+                drift += 1
+                continue
         live = set(grp.get("variantSKUs") or [])
         missing = sorted(tier_skus - live)
         extra = sorted(live - tier_skus)
