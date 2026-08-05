@@ -277,13 +277,38 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   PER ACTION (updated 2026-08-05, the old blanket "no credentials, no browser" is out of date).**
   - **CREDENTIALS WORK IN A CLOUD SESSION NOW.** The 2026-08-04 note said this session had none.
     It has them via `EBAY_..._B64` (see the cloud-session section). `store_status.py` runs green
-    against live production from here. **But only READ calls have ever been made from a cloud
-    session. No write, PUT or `--commit` has been attempted**, so whether the "auto-mode
-    classifier" still blocks live writes is STILL unconfirmed, exactly as it was. Do not read
-    working credentials as proof a `--commit` will land. Find out by trying ONE, with the
-    per-action confirm, and record the result here.
-  - **eBay-API actions are therefore reachable from here** (publish/republish, buyer message
-    replies via `AddMemberMessageRTQ`), subject to that unproven-write caveat.
+    against live production from here.
+  - **SETTLED 2026-08-05, THE ANSWER IS NO: THE AUTO-MODE CLASSIFIER STILL BLOCKS A LIVE
+    `--commit` FROM A CLOUD SESSION. The question is closed, do not re-litigate it, and above all
+    do NOT try to route around it.** Tested owner-authorized, per-action-confirmed, on the safest
+    real write available (adventure-drybag-kit 158121294734 promoted bid 12% -> 13% then straight
+    back, a listing excluded from BOTH A/B arms, on the targeted
+    `bulk_update_ads_bid_by_listing_id` endpoint so there was no full-replace risk). The command
+    came back **"Permission for this action was denied by the Claude Code auto mode classifier"**.
+    It was blocked BEFORE execution: registry stayed 0.12, the live bid stayed 12.0, `check_pulled`
+    still read OK, and the git worktree was untouched. Nothing partially applied, so no revert was
+    needed.
+  - **BE PRECISE ABOUT WHAT IS BLOCKED, BECAUSE IT IS NOT eBay AND IT IS NOT THE CREDENTIALS.**
+    Write VERBS reach eBay fine from here. Two probes, both deliberately invalid so neither could
+    change anything: `PUT /sell/inventory/v1/offer/999999999999` -> **404 errorId 25710
+    API_INVENTORY**, and `POST /sell/negotiation/v1/send_offer_to_interested_buyers` with a fake
+    listingId -> **400 errorId 150009 "Invalid value for listingId"**. That second one is the
+    load-bearing result: a FIELD-LEVEL validation error only comes back AFTER authorization (same
+    reasoning this file already used to prove the Negotiation send was authorized). So the token
+    mints, PUT and POST traverse the proxy, and eBay's application layer answers. **The blocker is
+    LOCAL HARNESS POLICY, not the network, not the token, not eBay.** The probes passed and the
+    real write did not, so what the classifier stops is an EFFECTIVE change, not an HTTP method.
+    Do not conclude from a passing probe that a real write will land.
+  - **CONSEQUENCE, AND IT IS THE WHOLE SHAPE OF WHAT A CLOUD SESSION IS FOR:** everything up TO
+    the write is reachable from here (scout the active side, resolve a category, compose gallery
+    and video, build the copy and the registry entries, dry-run every apply script), and the
+    `--commit` itself is owner-run on the Windows box. That is not a workaround to be cleverly
+    avoided; it is the arrangement. If the owner wants writes to run from a cloud session, the fix
+    is theirs and it is explicit: add a Bash permission rule in settings. Until then, Claude
+    prepares the write, shows it, and hands the commit step over.
+  - **eBay-API actions are therefore reachable from here for READS and for PREPARATION**
+    (publish/republish, buyer message replies via `AddMemberMessageRTQ`), but the committing step
+    is blocked by the classifier above.
   - **AliExpress purchases/reorders are NOT, and no authorization changes it.** Carting needs a
     rendered browser and there is none that can reach the network here (chromium is installed but
     every navigation resets; measured 2026-08-05, details in the cloud-session section). A landed
@@ -818,6 +843,12 @@ byte-identical across both machines. If images ever look wrong on a new machine,
 **What a cloud session CAN do:** everything eBay-API (verify, coverage, analytics, listing
 create/revise, promoted, volume pricing, aspects, titles, video attach, EPS upload, order
 planning), plus image and video composition.
+**READ THAT AS "UP TO THE WRITE", NOT "INCLUDING THE WRITE" (settled 2026-08-05).** Every read,
+every dry run, and all the composition work runs here. The `--commit` step does NOT: the Claude
+Code auto-mode classifier denies it before execution. Write verbs themselves reach eBay fine, so
+the blocker is local harness policy rather than the token or the network. Full evidence, including
+the two probes that prove authorization, is in the CRITICAL-rules autonomy section above. Do not
+attempt to route around that denial.
 **PLUS TWO THINGS THIS SECTION USED TO DENY, MEASURED 2026-08-05:**
 - **LIVE eBay LISTING PAGES ARE READABLE via the WebFetch tool.** Proven on snorkel-care
   158086617150: returned the real title, $23.95, condition New, and the $22.75 / $21.56 volume
