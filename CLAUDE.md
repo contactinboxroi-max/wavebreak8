@@ -779,6 +779,20 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   the failures that matter. **Liveness needs a RENDERED page** (Chrome MCP: navigate to
   `aliexpress.us/item/<id>.html?shipTo=US`, then compare the FINAL `location.href` id against the
   requested one and confirm the variant you actually buy still exists).
+  **`supplier_check.py` = the LIVE half, written 2026-08-06, and it is UNPROVEN AGAINST A REAL
+  PAGE.** Pluggable backend: `--backend stub` (fixtures, proves the LOGIC only) and
+  `--backend browserless` (hosted chromium over CDP, because chromium in a cloud container cannot
+  reach the network at all). It classifies ALIVE / DEAD / **UNREADABLE**, and the third one is the
+  point: a render with no title is a FAILED READ, never an absent product, which is the
+  "0 aspects" costume all over again. Canonicalises before comparing ids so a legacy 1005 link is
+  not a false alarm, calls a redirect-to-a-different-id DEAD (the neck fan shape), and can fail a
+  product whose required VARIANT vanished (Beach v3's pink pouch). **`--selftest` is the gate: it
+  must call the dead neck fan 3256811604169448 DEAD and the pro-dive base 3256804453967780 ALIVE.
+  It passes on the stub, which proves nothing about a supplier.** The dead-page fixture encodes an
+  ASSUMPTION (that a dead PDP renders an unavailable marker) that no rendered read has ever
+  confirmed here. If the LIVE selftest fails, do NOT edit the fixtures to match: that deletes the
+  only signal the checker does not work. Needs `BROWSERLESS_WS_URL` + `BROWSERLESS_TOKEN`, and
+  hard-exits without them rather than degrading to fixtures.
 - **AliExpress serves one listing under two ids: `us_id = global_id + 2**51`.** A `1005...` link
   redirecting to a `3256...` page therefore looks like the neck-fan failure and is NOT one.
   CANONICALISE BEFORE PANICKING (`supplier_audit.canon()`). Verified 2026-08-02 on all 7 legacy

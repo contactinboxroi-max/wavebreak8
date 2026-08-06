@@ -1,0 +1,59 @@
+{
+  "_note": "FIXTURES FOR supplier_check.py --backend stub. These exercise the CLASSIFIER offline. They are NOT evidence about any supplier. READ THIS BEFORE TRUSTING A GREEN STUB RUN: the dead-product fixture encodes an ASSUMPTION, namely that a dead AliExpress PDP renders an unavailable marker in its body text. That has never been measured, because chromium in this container cannot reach the network and no rendered read of a dead PDP has ever been captured here. If the assumption is wrong, the LIVE acceptance test fails, which is exactly what it is for. Do not 'fix' a failing live selftest by editing these fixtures to match: that would delete the only signal that the checker does not work.",
+  "_ids": "Keys are CANONICAL ids (supplier_audit.canon), i.e. the 3256... form AliExpress actually serves.",
+
+  "3256811604169448": {
+    "_case": "KNOWN DEAD. Neck fan supplier, confirmed dead 2026-07-29. Over plain HTTP it returns 200, the SAME id, and a near-identical page length, which is why every fetch-based checker passes it.",
+    "finalId": "3256811604169448",
+    "title": null,
+    "price": null,
+    "variants": [],
+    "text": "AliExpress Sorry, this item is no longer available. Item unavailable. Browse similar items."
+  },
+
+  "3256804453967780": {
+    "_case": "KNOWN LIVE. Pro-dive base. Title CHANGED to 'Low Volume Diving Mask...' in the 2026-08-02 rendered audit, which looked alarming and was fine: identity held and all 8 colour variants were still present.",
+    "finalId": "3256804453967780",
+    "title": "Low Volume Diving Mask Snorkel Set Anti Fog Tempered Glass",
+    "price": 28.98,
+    "variants": ["Black Set Mount", "White Set Mount", "Blue Set Mount", "Yellow Set Mount",
+                 "Black Mask Mount", "White Mask Mount", "Blue Mask Mount", "Yellow Mask Mount"],
+    "text": "Low Volume Diving Mask Snorkel Set $28.98 Free Shipping Add to Cart 4.8 stars"
+  },
+
+  "3256806677515929": {
+    "_case": "LIVE, and the store's biggest concentration risk: the floating pouch sits in SIX kits, so one death here breaks six listings at once. Recorded under both id forms historically, now normalised.",
+    "finalId": "3256806677515929",
+    "title": "Waterproof Floating Phone Pouch Dry Bag",
+    "price": 2.15,
+    "variants": ["Black", "Blue", "Green"],
+    "text": "Waterproof Floating Phone Pouch $2.15 Add to Cart"
+  },
+
+  "3256811467458989": {
+    "_case": "DEAD BY REDIRECT. Beach v3's floating pouch, which went dead under US ship-to between 2026-07-22 and 2026-08-02. Models the neck fan shape: the page loads, but it is a DIFFERENT product.",
+    "finalId": "3256899999999999",
+    "title": "Some Other Pouch Entirely",
+    "price": 4.99,
+    "variants": ["Black"],
+    "text": "Some Other Pouch Entirely $4.99 Add to Cart"
+  },
+
+  "3256811824788746": {
+    "_case": "ALIVE BUT VARIANT GONE. Beach v3's cash/card pouch lost Pink, the photographed variant, and went $3.32 -> $7.12. Product healthy, kit unfulfillable as photographed. Check with --variant Pink to see the classifier catch it.",
+    "finalId": "3256811824788746",
+    "title": "Waterproof Cash and Card Pouch",
+    "price": 7.12,
+    "variants": ["Black", "Blue", "Grey"],
+    "text": "Waterproof Cash and Card Pouch $7.12 Add to Cart"
+  },
+
+  "3256809762426441": {
+    "_case": "UNREADABLE. Models a render that returned a bare shell (no title). Must classify as UNREADABLE, never DEAD: the 'read failure wearing the costume of a finding' shape that produced the false 0-aspects alarm.",
+    "finalId": "3256809762426441",
+    "title": null,
+    "price": null,
+    "variants": [],
+    "text": "AliExpress"
+  }
+}
