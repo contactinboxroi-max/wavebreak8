@@ -278,9 +278,9 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   - **CREDENTIALS WORK IN A CLOUD SESSION NOW.** The 2026-08-04 note said this session had none.
     It has them via `EBAY_..._B64` (see the cloud-session section). `store_status.py` runs green
     against live production from here.
-  - **A LIVE `--commit` NOW RUNS FROM A CLOUD SESSION. Re-tested and PASSED 2026-08-05, after the
-    settings change; this REVERSES the "settled, the answer is no" note written earlier the same
-    day.** That earlier note was correct when written and is now obsolete: it predated commit
+  - **A LIVE `--commit` NOW RUNS FROM A CLOUD SESSION. Re-tested and PASSED 2026-08-12, after the
+    settings change; this REVERSES the "SETTLED 2026-08-05, the answer is no" note above it.**
+    That earlier note was correct when written and is now obsolete: it predated commit
     **045591b**, which added `permissions.allow = ["Bash"]` plus an `autoMode.allow` prose entry
     naming this repo's `--commit` scripts as owner-authorized. The note itself said the fix was the
     owner's and was "add a Bash permission rule in settings". The owner did exactly that, so the
@@ -779,7 +779,7 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   the failures that matter. **Liveness needs a RENDERED page** (Chrome MCP: navigate to
   `aliexpress.us/item/<id>.html?shipTo=US`, then compare the FINAL `location.href` id against the
   requested one and confirm the variant you actually buy still exists).
-  **`supplier_check.py` = the LIVE half, written 2026-08-06, and it is UNPROVEN AGAINST A REAL
+  **`supplier_check.py` = the LIVE half, written 2026-08-12, and it is UNPROVEN AGAINST A REAL
   PAGE.** Pluggable backend: `--backend stub` (fixtures, proves the LOGIC only) and
   `--backend browserless` (hosted chromium over CDP, because chromium in a cloud container cannot
   reach the network at all). It classifies ALIVE / DEAD / **UNREADABLE**, and the third one is the
@@ -882,7 +882,7 @@ byte-identical across both machines. If images ever look wrong on a new machine,
 **What a cloud session CAN do:** everything eBay-API (verify, coverage, analytics, listing
 create/revise, promoted, volume pricing, aspects, titles, video attach, EPS upload, order
 planning), plus image and video composition.
-**INCLUDING THE WRITE, as of 2026-08-05.** Every read, every dry run, all the composition work AND
+**INCLUDING THE WRITE, as of 2026-08-12.** Every read, every dry run, all the composition work AND
 the `--commit` step run here. This line previously said "up to the write, NOT including the write"
 and that is now WRONG: it described the state before commit **045591b** added the `permissions`
 and `autoMode` blocks to `.claude/settings.json`. Proven by a live 12% -> 13% -> 12% promoted-bid

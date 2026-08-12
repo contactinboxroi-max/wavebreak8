@@ -32,7 +32,7 @@ BACKENDS
                      credential exists, and keeps the acceptance test runnable offline.
   BrowserlessBackend a hosted chromium driven over CDP. Chromium in THIS container cannot
                      reach the network at all (ERR_CONNECTION_RESET even on example.com
-                     while curl gets 200, re-measured 2026-08-06), so the browser has to
+                     while curl gets 200, re-measured 2026-08-12), so the browser has to
                      live somewhere else.
 
 THREE RULES THE CLASSIFIER OBEYS, EACH PAID FOR BY A REAL INCIDENT
