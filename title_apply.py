@@ -99,6 +99,44 @@ TARGETS = {
         "kind": "item", "sku": "KIT-adv-drybag", "itemId": "158121294734",
         "title": "Waterproof Dry Bag Set 20L + 5 Nesting Floating Phone Pouch Kayak Ski Snowboard",
     },
+    # Added 2026-08-12 off the click-through scout (ctr_scout.py). This listing is the
+    # store's worst impression-to-click offender: 86 impressions and ZERO views in the
+    # 30d window ending 08-11, against a store-wide kit rate near 3% and the untracked
+    # neck fan's 16%.
+    #
+    # PRICE IS NOT THE PROBLEM AND WAS CHECKED FIRST. Lane median is $38.92 across 100
+    # filtered comps (324 active); we ask $34.99, which is 0.90x median with 41% of the
+    # lane cheaper than us. Repricing a listing that is already under the median would
+    # spend margin on the wrong lever.
+    #
+    # THE TITLE IS THE PROBLEM, in two specific ways the scout measured:
+    #   1. SPELLING. 18 of the top 25 comps write "Duffle". We wrote "Duffel". eBay
+    #      tokenises these as different strings, so we were absent from the dominant
+    #      spelling of our own product category.
+    #   2. SIZE. Every top-ranked comp leads with a size word (XXL, Large, Extra Large,
+    #      60L, 82L). We carried none. This is the SAME lesson Beach v3 -> v4 paid for:
+    #      size is the axis buyers actually type.
+    # Also folds "Snorkel" -> "Snorkeling" (12/25) and "Dive" -> "Diving" (8/25).
+    #
+    # TWO HIGH-FREQUENCY TOKENS WERE DELIBERATELY REFUSED, and this is the honesty bar
+    # this file already enforces elsewhere (the ski kit's "padded", fishing's piece count):
+    #   - "XXL" (8/25). Our bag is 70x28x28cm per fulfillment.json, i.e. roughly 43L
+    #     cylindrical to 55L rectangular. A 60L comp in this same lane calls ITSELF XXL,
+    #     so ours is very likely smaller and the claim would be an overclaim against lane
+    #     norms. "Large" is the supplier's own descriptor and is defensible.
+    #   - "shoulder"/"strap" (5/25). NOTHING in our records documents a shoulder strap on
+    #     this bag. Adding it would be inventing a spec, which is exactly the failure mode
+    #     that costs a return plus a negative on an account at 83.3% feedback.
+    # No litre figure is stated either, because the bag's shape is not documented and the
+    # honest range spans 43L to 55L.
+    #
+    # COST, STATED: drops "Floating" from the pouch for length. The pouch's floating
+    # property stays in the description and the gallery; it is not a search term buyers
+    # lead with in THIS lane, which is a bag lane.
+    "scuba": {
+        "kind": "item", "sku": "KIT-scuba-gear-bag", "itemId": "158125441569",
+        "title": "Large Mesh Scuba Diving Duffle Bag Snorkeling Gear + Phone Pouch + Anti-Fog Kit",
+    },
 }
 
 
