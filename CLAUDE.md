@@ -178,6 +178,24 @@ time is worse than one known-approximate stamp.
 days`, inclusive both ends). `--days 7` is an 8-day window. Harmless for ranking, but dividing by
 N overstates the per-day rate.
 
+## THE OWNER WORKS FROM AN iPAD AND A PHONE. THERE IS NO "WINDOWS BOX". (2026-08-16)
+Confirmed by the owner on 2026-08-16, in answer to a direct question. **This invalidates a
+standing assumption written all through this repo**, which says the environment is "Windows.
+Python + Pillow + ffmpeg. Chrome MCP logged into AliExpress as 'liron'" and routes dozens of
+instructions through an "owner runs it locally" step. That machine is not in use.
+**WHAT THIS BREAKS:** anything requiring a desktop OS. playwright, `scrape.py`,
+`supplier_check.py --backend local`, and every "render the page in Chrome MCP" instruction.
+Do NOT tell the owner to run any of those. It is not a matter of setup; iOS cannot run them.
+**WHAT SAVES IT:** `--commit` now runs from a cloud session (proven twice on 2026-08-16), so the
+write path no longer needs a local machine at all. And a phone browser renders AliExpress fine,
+so the owner CAN check suppliers by hand: `supplier_check.py --checklist --top 4` prints the
+sheet, and blast-radius ordering means 4 taps cover 10 of the 16 kits.
+**WHAT IS GENUINELY LOST:** Terapeak SOLD data and any bulk rendered audit. Automating the
+rendered check needs a hosted browser (browserless), which is therefore NOT an optional
+convenience here, it is the only automated route.
+**Before recommending ANY action, ask whether it needs a desktop.** The repo's prose will
+happily send you the wrong way.
+
 ## Account standing (measured 2026-08-02, do not re-guess it)
 **Seller level = ABOVE STANDARD** (past evaluation, current period, AND "if evaluated today"), read
 off `sellerstandards.ebay.com/dashboard?region=US` via Chrome MCP. Transaction defect rate 0.00%
@@ -818,10 +836,12 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   `aliexpress.us/item/<id>.html?shipTo=US`, then compare the FINAL `location.href` id against the
   requested one and confirm the variant you actually buy still exists).
   **`supplier_check.py` = the LIVE half, written 2026-08-12, and it is UNPROVEN AGAINST A REAL
-  PAGE.** Three backends: `--backend stub` (fixtures, proves the LOGIC only),
-  **`--backend local` (THE ONE TO USE: persistent-profile chromium on the WINDOWS BOX, no signup,
-  no token, no third party, residential IP)**, and `--backend browserless` (hosted chromium, only
-  needed to run the check FROM a cloud session, where chromium cannot reach the network at all).
+  PAGE.** Modes: **`--checklist` (THE ONE THIS OWNER CAN ACTUALLY RUN: prints a manual check
+  sheet with canonical URLs, needs no backend, no credential and no desktop, so it works from
+  the iPad)**, `--backend stub` (fixtures, proves the LOGIC only), `--backend local`
+  (persistent-profile chromium, REQUIRES A DESKTOP OS, so it is dead code for this owner until
+  one exists), and `--backend browserless` (hosted chromium; the ONLY route to an AUTOMATED
+  check for an iPad-only owner).
   **The local backend imports scrape.py rather than reimplementing it** and inherits the warm
   captcha profile, the US ship-to cookies and the webdriver masking that file already solved.
   It also uses `scrape.has_captcha`, so a captcha wall is reported as a FAILED READ instead of

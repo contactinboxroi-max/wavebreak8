@@ -411,6 +411,49 @@ def by_blast_radius():
     return sorted(agg.items(), key=lambda kv: (-len(kv[1]["kits"]), kv[0]))
 
 
+def checklist(top=0):
+    """Print a MANUAL check sheet. No backend, no credential, no desktop required.
+
+    WHY THIS EXISTS: the owner of this store works from an iPad and a phone. Every
+    "render the page in Chrome" instruction in this repo, and the LocalBackend above,
+    silently assume a desktop OS that playwright can drive. Neither is reachable from
+    iOS. Without this, an iPad-only owner has NO route to the one check that catches
+    the failure class that has broken this store twice.
+
+    A phone browser renders AliExpress perfectly well. The bottleneck was never the
+    rendering, it was doing 36 of them by hand. Blast-radius ordering fixes that: the
+    top 4 products cover 13 of the kit-slots, so ten minutes of tapping retires most of
+    the risk. That is a far better answer than a perfect automated check nobody can run.
+    """
+    rows = by_blast_radius()
+    if top:
+        rows = rows[:top]
+    covered = sorted({k for _, e in rows for k in e["kits"]})
+    print("MANUAL SUPPLIER CHECK SHEET")
+    print("Open each link on any phone/tablet browser. Three things to confirm:\n")
+    print("  1. DID THE URL CHANGE? If the address bar ends in a DIFFERENT item number")
+    print("     than the one shown here, the product is DEAD. That is the neck-fan")
+    print("     failure: the page loads fine, it is simply a different product now.")
+    print("  2. IS THE NAMED VARIANT STILL THERE? A live product whose variant vanished")
+    print("     is still unfulfillable. That is what broke Beach v3's pink pouch.")
+    print("  3. DOES THE PRICE STILL MATCH? Note it if it moved; margins are computed")
+    print("     off these.")
+    print("\nAnything unavailable, sold out, or refusing to load = report it, do NOT")
+    print("assume it is fine. An unread page is an unknown, never a pass.\n")
+    print(f"{len(rows)} product(s), highest blast radius first. "
+          f"Covers {len(covered)} kit(s).\n")
+    for i, (cid, e) in enumerate(rows, 1):
+        n = len(e["kits"])
+        costs = sorted(c for c in e["costs"] if c is not None)
+        print(f"{i}. {e['name'][:60]}")
+        print(f"   AT RISK: {n} kit{'s' if n > 1 else ''} -> {sorted(e['kits'])}")
+        print(f"   RECORDED COST: {costs}")
+        print(f"   EXPECT ITEM ID: {cid}")
+        print(f"   https://www.aliexpress.us/item/{cid}.html?shipTo=US")
+        print()
+    print("Ship-to MUST read US. This account defaults to Israel and the prices differ.")
+
+
 def selftest(backend):
     """Acceptance test: the backend MUST separate the known-dead from the known-live.
 
@@ -451,7 +494,14 @@ def main():
     ap.add_argument("--variant", help="require this variant label to still exist")
     ap.add_argument("--all", action="store_true",
                     help="check every component in fulfillment.json")
+    ap.add_argument("--checklist", action="store_true",
+                    help="print a MANUAL check sheet (no backend, works from a phone)")
     args = ap.parse_args()
+
+    # Needs no backend at all, so it runs before any credential or browser is touched.
+    if args.checklist:
+        checklist(args.top)
+        return 0
 
     if args.backend == "stub":
         backend = StubBackend()
