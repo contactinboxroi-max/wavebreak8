@@ -499,11 +499,30 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
   (do this BEFORE, gotchas prevent account damage) + `docs/building-kits.md` (scripts + pattern).
+  **A NEW kit STARTS FROM `_templates/` (added 2026-08-16), never from a copy of the last kit's
+  builder.** `cp _templates/kit_apply.py <kit>_kit_apply.py` + `cp _templates/kit.json "product
+  data/kits/<kit>.json"`; both HARD-EXIT while any `REPLACE-ME` remains. Copying the previous
+  instance is how 21 kit specs ended up behind 16 live kits, and it silently carries that kit's
+  `guard_copy()` bans onto a kit they were never written for. Read `_templates/CONTEXT.md` first.
 - Building/revising a listing video -> READ `docs/video.md`.
 - Strategy / store / promo decision, the Aug-4 conversion read, or "what's parked/done" -> READ
   `docs/strategy.md`.
 - Prices / net / landed per listing -> `listings.json` (never trust prose). Reorder detail ->
   `fulfillment.json`.
+- "What IS this file/entity" or "what else moves if I change it" -> `docs/map/` (system map of this
+  repo, built 2026-08-16). `docs/map/CLAUDE.md` routes; `docs/map/effects/CONTEXT.md` is the
+  change-impact index; `docs/map/objects/_index.md` lists 19 nouns. It CITES this tree and never
+  restates it, so where a card and the code disagree, the code wins and the card is stale. Read
+  `docs/map/CONTEXT.md` before trusting any card: it carries the live/leftover/ghost marks, and a
+  third of this repo is code that runs fine and must never be run (the desktop-only branch).
+- Structuring a folder, a repo or a body of notes so a later agent can walk it ("ICM this", "map
+  this repo", "what would a change hit") -> `Skill(icm-architect)`, vendored from
+  github.com/RinDig/icm-architect, files byte-identical to upstream. READ
+  `.claude/skills/icm-architect/VENDOR.md` first: it records the pinned commit and the two local
+  gotchas (the upstream prose uses em dashes, which does NOT relax this file's no-em-dash rule for
+  anything Claude writes, and `assets/templates/CLAUDE.md` is a blank starter, NOT instructions for
+  this store). Methodology only: no credentials, no network, no script, no path to the live
+  listings, so it neither extends nor touches the `--commit` autonomy rules above.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
 All **16** tracked kits are promoted, but **NOT at a uniform rate since 2026-08-03**: 5 sit at 25%
