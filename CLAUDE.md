@@ -862,7 +862,16 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   products all PASS the IDENTITY check.** Floating pouch 3256806677515929 (6 kits), anti-fog
   3256808266481523 (3), pro-dive base 3256804453967780 (2), kids set 3256807148383180 (2). No
   redirect to a different product, so the neck-fan failure mode is retired across 10 of 16 kits.
-  **PRICE AND VARIANT ARE STILL UNVERIFIED, and the reason is a NEW trap worth knowing:** the
+  Identity was confirmed TWICE: once on the JP storefront and again after the region fix with all
+  four holding at `aliexpress.us` (the kids-set link came back carrying `jpn2usa4itemAdapt`, the
+  reverse adaptation, which is how we know the region change actually took).
+  **PRICE AND VARIANT WERE DELIBERATELY NOT CHECKED. The audit was STOPPED here on purpose, not
+  abandoned.** Rationale: identity is the half that makes a kit unfulfillable and it passed, while
+  price drift only affects margin accuracy, and the 2026-08-02 audit already found several
+  components reading CHEAPER than recorded, so the drift is more likely in our favour. Resume with
+  `supplier_check.py --checklist --top 4` and confirm Black (pouch), 20ml (anti-fog), the four
+  "Set Mount" colours (pro-dive base) and codes G/YY/R/L (kids set).
+  **The NEW trap that surfaced on the first attempt is worth knowing regardless:** the
   `www.aliexpress.us` links redirected the phone to **`ja.aliexpress.com`** with
   `gatewayAdapt=usa2jpn4itemAdapt`, i.e. the JAPANESE storefront quoting JPY with Japanese
   shipping. Item IDs were unaffected (which is why identity still held), but any price read
