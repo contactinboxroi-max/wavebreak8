@@ -161,6 +161,23 @@ Persistent context for Claude. Read first every session.
 7. `python audit_specifics.py` = item-aspect coverage, Inventory-API sourced. See the aspect trap
    below before trusting ANY aspect number, including this script's own older output.
 
+## THE CONTAINER CLOCK LIES. Verify the date externally before stamping one. (2026-08-16)
+A cloud session's clock jumped TWICE inside one session: it read **2026-08-05**, then
+**2026-08-12**, then **2026-08-16**, and git recorded commits under the wrong ones. `date`,
+`datetime.now()` and the harness `currentDate` all agreed with each other while all being wrong,
+so cross-checking them proves nothing. **The cheap external authority is an HTTP `Date` header:**
+`curl -sSI https://api.ebay.com | grep -i ^date` (example.com agrees). Do that before writing a
+date into this file, a commit message, or any registry.
+**IT IS NOT COSMETIC.** `analytics_report.py` derives its window from `date.today()`, so a wrong
+clock silently shifts every traffic window, and this file's whole method is dated evidence: the
+A/B readout (~09-02), the seller evaluation, and the autonomy time-box are all date-driven. Dates
+stamped earlier in that session as "2026-08-12" may be off by up to 4 days; they were written in
+good faith off the then-current reading and are NOT re-litigated here, because guessing a second
+time is worse than one known-approximate stamp.
+**SEPARATE, MINOR, AND REAL: `analytics_report.py --days N` returns N+1 days** (`start = end -
+days`, inclusive both ends). `--days 7` is an 8-day window. Harmless for ranking, but dividing by
+N overstates the per-day rate.
+
 ## Account standing (measured 2026-08-02, do not re-guess it)
 **Seller level = ABOVE STANDARD** (past evaluation, current period, AND "if evaluated today"), read
 off `sellerstandards.ebay.com/dashboard?region=US` via Chrome MCP. Transaction defect rate 0.00%
@@ -332,8 +349,16 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
     text and stop; do not look for another route.
   - **eBay-API actions are therefore reachable from here END TO END** (publish/republish, promoted
     and volume-pricing changes, titles, aspects, video attach, buyer message replies via
-    `AddMemberMessageRTQ`), subject to the per-endpoint caveat above: only the bid endpoint has
-    actually been exercised, so treat the first commit on any other endpoint as unproven.
+    `AddMemberMessageRTQ`), subject to the per-endpoint caveat above.
+    **TWO endpoints are now proven from a cloud session, not one.** (1) the promoted bid endpoint
+    `bulk_update_ads_bid_by_listing_id`, and (2) a **FULL-REPLACE PUT to an inventory item**, via
+    `title_apply.py scuba --commit` on 2026-08-16 (PUT 200, Trading GetItem confirmed the new
+    title on the LISTING, ad 4303306508014 unchanged at 25%, campaign still 17, video_audit still
+    15/16, verify.py IN SYNC). That second one matters more than the first: it is a full replace,
+    the shape that can silently drop fields. **The `video_guard` FIRED on it and injected
+    a7d5864a19f0a62aae31608fffffd82f**, and the video survived. Still UNPROVEN from here: a PUT to
+    an inventory item GROUP, and publish/republish. Treat the first commit on each as unproven and
+    dry-run it.
   - **AliExpress purchases/reorders are NOT, and no authorization changes it.** Carting needs a
     rendered browser and there is none that can reach the network here (chromium is installed but
     every navigation resets; measured 2026-08-05, details in the cloud-session section). A landed
@@ -674,7 +699,20 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   kayak_deck_bag_branded.mp4 = HYBRID (reused Cruise floating-pouch demo clip + Ken-Burns deck-bag
   stills). Motion beat may strip ~24h -> falls back to stills. ATTACH via Seller Hub (staged videoId
   in video_ids.json). v2 idea: bag color x size multi-var once proven.
-- **Scuba Mesh Gear Bag Kit** 158125441569 - cat **29576** (Scuba & Snorkeling > Gear Bags, GetItem-
+- **Scuba Mesh Gear Bag Kit** 158125441569 - **TITLE REWRITTEN LIVE 2026-08-16** to "Large Mesh
+  Scuba Diving Duffle Bag Snorkeling Gear + Phone Pouch + Anti-Fog Kit" (was "Scuba Snorkel Dive
+  Gear Mesh Bag Duffel + ..."). **THIS WAS THE STORE'S WORST IMPRESSION-TO-CLICK OFFENDER**: 86
+  impressions / 0 views over 30d, 32 / 0 in the week to 08-15. `ctr_scout.py` measured the cause and
+  it was NOT price (we ask 0.90x the lane median with 41% of 100 filtered comps cheaper, so
+  repricing would have spent margin on the wrong lever). Two title faults: **18 of the top 25 comps
+  spell it "Duffle" and we wrote "Duffel"** (different search token, so we were absent from the
+  dominant spelling of our own category), and **every ranked comp leads with a SIZE word while we
+  carried none** - the same lesson Beach v3 -> v4 already paid for. **"XXL" and "shoulder strap"
+  were REFUSED though both are high-frequency**: a 60L comp in this lane calls itself XXL and ours
+  is 70x28x28cm (43L cylindrical to 55L rectangular) so the claim would overclaim, and NOTHING in
+  our records documents a shoulder strap. No litre figure either, shape undocumented. Do not add
+  any of the three later. Re-read traffic ~2026-09-15 before judging the rewrite; a title change
+  forces a re-index dip first. cat **29576** (Scuba & Snorkeling > Gear Bags, GetItem-
   confirmed on 5 comps, published clean = NOT gated). single-SKU 3-piece SCUBA/SNORKEL GEAR-HAUL
   bundle, LIVE 2026-07-27 (offer 217747245011). SKU `KIT-scuba-gear-bag`. Guarantee "Dive-Ready".
   DATA-DECIDED over broad Terapeak scout (36 sellers, avg sold $34.70, 43% free-ship); scout winner
