@@ -141,6 +141,112 @@ class StubBackend(Backend):
         )
 
 
+class LocalBackend(Backend):
+    """Local persistent-profile chromium. THE CHEAPEST WAY TO CLOSE THE LIVENESS GAP.
+
+    Runs on a machine whose chromium can actually reach the network (the Windows box),
+    which browserless was only ever a workaround for. It needs NO signup, NO token, NO
+    third party seeing our pages, and it runs from a residential IP with a warm,
+    logged-in profile, so it trips far less anti-bot than a datacenter browser would.
+
+    EVERYTHING HARD HERE WAS ALREADY SOLVED BY scrape.py AND IS IMPORTED, NOT REWRITTEN:
+    the persistent profile that stays captcha-warm between runs, the US ship-to cookies
+    (AliExpress defaults to IL for this account and prices differ), the
+    AutomationControlled and navigator.webdriver masking, and crucially `has_captcha`
+    and `product_ready`.
+
+    `has_captcha` closes a real hole in this module's first draft. A captcha wall renders
+    a page with no product title, which the classifier would otherwise read as "no title
+    -> UNREADABLE" by luck rather than by knowing. Now it is explicit: a captcha is a
+    FAILED READ, never a dead product. That is rule 1, and getting it right by accident
+    is not getting it right.
+
+    Run HEADED the first time so the captcha can be solved by hand once; the profile is
+    trusted afterwards and `--headless` works. Same discipline scrape.py documents.
+    """
+    name = "local"
+
+    def __init__(self, ship_to="US", headless=False, timeout_ms=45000):
+        import scrape
+        from playwright.sync_api import sync_playwright
+        self._scrape = scrape
+        self.ship_to = ship_to
+        self.timeout_ms = timeout_ms
+        self._pw = sync_playwright().start()
+        self._ctx = self._pw.chromium.launch_persistent_context(
+            scrape.PROFILE_DIR, headless=headless, user_agent=scrape.UA,
+            locale="en-US", viewport={"width": 1366, "height": 900},
+            args=["--disable-blink-features=AutomationControlled"],
+        )
+        self._ctx.add_cookies(scrape.US_COOKIES)
+        self._ctx.add_init_script(
+            "Object.defineProperty(navigator,'webdriver',{get:()=>undefined});")
+
+    def close(self):
+        try:
+            self._ctx.close()
+        finally:
+            self._pw.stop()
+
+    def fetch(self, product_id):
+        cid = canon(product_id)
+        url = f"https://www.aliexpress.us/item/{cid}.html?shipTo={self.ship_to}"
+        page = self._ctx.new_page()
+        try:
+            page.goto(url, timeout=self.timeout_ms, wait_until="domcontentloaded")
+            # Wait for the product body, not a fixed sleep: a slow hydrate and a dead
+            # page look identical at DOMContentLoaded.
+            for _ in range(30):
+                if self._scrape.product_ready(page) or self._scrape.has_captcha(page):
+                    break
+                page.wait_for_timeout(500)
+            if self._scrape.has_captcha(page):
+                return PageRead(product_id, error="CAPTCHA wall. Re-run headed and solve "
+                                                 "it once; the profile stays warm.")
+            final = page.url
+            m = re.search(r"/item/(\d+)", final)
+            text = page.inner_text("body")[:20000]
+            title = None
+            for sel in ("meta[property='og:title']", "[data-pl='product-title']",
+                        "[class*='title--wrap'] h1", "h1"):
+                try:
+                    el = page.query_selector(sel)
+                    if el:
+                        cand = (el.get_attribute("content") if sel.startswith("meta")
+                                else el.inner_text())
+                        cand = (cand or "").strip()
+                        # scrape.py notes the site logo occupies <h1>, so a bare "AliExpress"
+                        # is the logo, not a product, and must not count as a title.
+                        if cand and cand.lower() not in ("aliexpress", "aliexpress.com"):
+                            title = cand
+                            break
+                except Exception:
+                    continue
+            price = None
+            pm = re.search(r"\$\s?([0-9][0-9,]*(?:\.[0-9]{2})?)", text)
+            if pm:
+                price = float(pm.group(1).replace(",", ""))
+            variants = []
+            for el in page.query_selector_all("[class*='sku-item--title'] span, "
+                                              "[class*='sku-item--image'] img, "
+                                              "[data-sku-col], .sku-property-text"):
+                try:
+                    t = (el.get_attribute("alt") or el.inner_text() or "").strip()
+                    if t and t not in variants:
+                        variants.append(t)
+                except Exception:
+                    continue
+            return PageRead(product_id, m.group(1) if m else None, title, price,
+                            variants, text)
+        except Exception as e:
+            return PageRead(product_id, error=f"{type(e).__name__}: {str(e)[:160]}")
+        finally:
+            try:
+                page.close()
+            except Exception:
+                pass
+
+
 class BrowserlessBackend(Backend):
     """Hosted chromium over CDP.
 
@@ -289,6 +395,22 @@ def components():
                            c.get("cost"), c.get("note") or "")
 
 
+def by_blast_radius():
+    """Distinct products, MOST-SHARED FIRST, with the kits each one would take down.
+
+    36 components are not 36 equal risks and checking them in registry order buries the
+    dangerous ones. The floating pouch alone sits in SIX kits: one death there breaks six
+    listings, while a single-use part breaks one. If a run has to be cut short, or a
+    captcha burns the budget, the first rows are the ones worth having.
+    """
+    agg = {}
+    for kit, tier, name, cid, cost, note in components():
+        e = agg.setdefault(cid, {"kits": set(), "name": name, "costs": set()})
+        e["kits"].add(kit)
+        e["costs"].add(cost)
+    return sorted(agg.items(), key=lambda kv: (-len(kv[1]["kits"]), kv[0]))
+
+
 def selftest(backend):
     """Acceptance test: the backend MUST separate the known-dead from the known-live.
 
@@ -317,7 +439,12 @@ def selftest(backend):
 
 def main():
     ap = argparse.ArgumentParser(description="Live AliExpress supplier checks")
-    ap.add_argument("--backend", choices=["stub", "browserless"], default="stub")
+    ap.add_argument("--backend", choices=["stub", "local", "browserless"], default="stub")
+    ap.add_argument("--headless", action="store_true",
+                    help="local backend only. Use ONLY after the profile is captcha-warm; "
+                         "run headed once first.")
+    ap.add_argument("--top", type=int, default=0,
+                    help="with --all, check only the N highest blast-radius products")
     ap.add_argument("--selftest", action="store_true",
                     help="run the dead-vs-live acceptance test and exit")
     ap.add_argument("--id", help="check a single product id")
@@ -326,7 +453,12 @@ def main():
                     help="check every component in fulfillment.json")
     args = ap.parse_args()
 
-    backend = StubBackend() if args.backend == "stub" else BrowserlessBackend()
+    if args.backend == "stub":
+        backend = StubBackend()
+    elif args.backend == "local":
+        backend = LocalBackend(headless=args.headless)
+    else:
+        backend = BrowserlessBackend()
     if args.backend == "stub" and not args.selftest:
         print("NOTE: stub backend. Proves the LOGIC, never the PRODUCT. Use "
               "--backend browserless for a real answer.\n")
@@ -338,20 +470,42 @@ def main():
             print(f"{v.product_id}  {v.status}\n  {v.reason}")
             return 0 if v.ok else 10
         if args.all:
-            rows = list(components())
-            print(f"Checking {len(rows)} components from fulfillment.json\n")
-            bad = []
-            for kit, tier, name, cid, cost, note in rows:
+            rows = by_blast_radius()
+            if args.top:
+                rows = rows[:args.top]
+            print(f"Checking {len(rows)} DISTINCT products, highest blast radius first "
+                  f"(backend={backend.name})\n")
+            bad, unreadable = [], []
+            for cid, e in rows:
                 v = check(backend, cid)
-                if not v.ok:
-                    bad.append((kit, name, cid, v))
-                print(f"  {v.status:<10} {cid:<20} {kit}/{tier}  {(name or '')[:40]}")
-                if not v.ok:
+                n = len(e["kits"])
+                print(f"  {v.status:<10} {cid:<20} {n} kit{'s' if n > 1 else ''}  "
+                      f"{(e['name'] or '')[:44]}")
+                if v.status == DEAD:
+                    bad.append((cid, e, v))
                     print(f"      {v.reason}")
-            print(f"\n{len(bad)} of {len(rows)} need attention.")
-            for kit, name, cid, v in bad:
-                print(f"  {v.status:<10} {kit}  {name}  {cid}")
-            return 10 if bad else 0
+                    print(f"      BREAKS: {sorted(e['kits'])}")
+                elif v.status == UNREADABLE:
+                    unreadable.append((cid, e, v))
+                    print(f"      {v.reason}")
+
+            print(f"\n{'='*74}")
+            if bad:
+                print(f"DEAD: {len(bad)} product(s). Every kit listed is unfulfillable as "
+                      f"documented until its BOM is repaired.")
+                for cid, e, v in bad:
+                    print(f"  {cid}  {e['name'][:40]}  -> {sorted(e['kits'])}")
+            else:
+                print("No DEAD products.")
+            if unreadable:
+                # Loudly NOT a clean bill of health. This is the whole point of the third
+                # verdict: an unread product is an unknown, and silence would make it look
+                # checked.
+                print(f"\nUNREADABLE: {len(unreadable)} product(s) were NOT checked. This is "
+                      f"NOT a pass.\n  Re-run these before treating the audit as complete.")
+                for cid, e, v in unreadable:
+                    print(f"  {cid}  {e['name'][:40]}")
+            return 10 if (bad or unreadable) else 0
         ap.print_help()
         return 0
     finally:

@@ -818,9 +818,16 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   `aliexpress.us/item/<id>.html?shipTo=US`, then compare the FINAL `location.href` id against the
   requested one and confirm the variant you actually buy still exists).
   **`supplier_check.py` = the LIVE half, written 2026-08-12, and it is UNPROVEN AGAINST A REAL
-  PAGE.** Pluggable backend: `--backend stub` (fixtures, proves the LOGIC only) and
-  `--backend browserless` (hosted chromium over CDP, because chromium in a cloud container cannot
-  reach the network at all). It classifies ALIVE / DEAD / **UNREADABLE**, and the third one is the
+  PAGE.** Three backends: `--backend stub` (fixtures, proves the LOGIC only),
+  **`--backend local` (THE ONE TO USE: persistent-profile chromium on the WINDOWS BOX, no signup,
+  no token, no third party, residential IP)**, and `--backend browserless` (hosted chromium, only
+  needed to run the check FROM a cloud session, where chromium cannot reach the network at all).
+  **The local backend imports scrape.py rather than reimplementing it** and inherits the warm
+  captcha profile, the US ship-to cookies and the webdriver masking that file already solved.
+  It also uses `scrape.has_captcha`, so a captcha wall is reported as a FAILED READ instead of
+  passing as "no title". Run HEADED once to solve the captcha, then `--headless` works.
+  `--all` walks products by BLAST RADIUS (most-shared first: the floating pouch is in SIX kits,
+  anti-fog in 3), `--top N` cuts it short, and UNREADABLE rows are printed as "NOT a pass". It classifies ALIVE / DEAD / **UNREADABLE**, and the third one is the
   point: a render with no title is a FAILED READ, never an absent product, which is the
   "0 aspects" costume all over again. Canonicalises before comparing ids so a legacy 1005 link is
   not a false alarm, calls a redirect-to-a-different-id DEAD (the neck fan shape), and can fail a
