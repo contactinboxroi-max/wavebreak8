@@ -191,8 +191,22 @@ write path no longer needs a local machine at all. And a phone browser renders A
 so the owner CAN check suppliers by hand: `supplier_check.py --checklist --top 4` prints the
 sheet, and blast-radius ordering means 4 taps cover 10 of the 16 kits.
 **WHAT IS GENUINELY LOST:** Terapeak SOLD data and any bulk rendered audit. Automating the
-rendered check needs a hosted browser (browserless), which is therefore NOT an optional
-convenience here, it is the only automated route.
+rendered check needs a hosted browser (browserless), which is the only automated route.
+**BROWSERLESS WAS CONSIDERED AND DECLINED BY THE OWNER 2026-08-16. Do NOT re-propose it before
+the revisit trigger below.** It was pushed hard earlier that day, partly before the iPad-only
+fact was known, and the case did not survive contact with it. Against: the manual
+`--checklist` path is PROVEN (the owner ran the top 4 from a phone the same day and all
+passed), it needs no subscription, and a datacenter IP is precisely what AliExpress anti-bot
+targets, so the automated version might simply get captcha'd. The manual check succeeded
+BECAUSE it was a residential phone with a normal session, which is the opposite of a hosted
+browser on every axis. Beating that needs residential proxying (Bright Data class), which costs
+more again. Paying a subscription and burning sessions on captchas to avoid ~10 minutes of
+tapping a few times a year is a bad trade AT ZERO SALES.
+**REVISIT TRIGGER, and it is specific: after the ~2026-09-02 A/B readout, IF orders start
+landing.** The whole calculus flips then, because a broken BOM stops being hypothetical and
+becomes a cancelled order plus a defect on an account that cannot afford one. `BrowserlessBackend`
+is deliberately LEFT IN `supplier_check.py`, working and unused, so the revisit is a config
+change rather than a rebuild.
 **Before recommending ANY action, ask whether it needs a desktop.** The repo's prose will
 happily send you the wrong way.
 
@@ -840,8 +854,9 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   sheet with canonical URLs, needs no backend, no credential and no desktop, so it works from
   the iPad)**, `--backend stub` (fixtures, proves the LOGIC only), `--backend local`
   (persistent-profile chromium, REQUIRES A DESKTOP OS, so it is dead code for this owner until
-  one exists), and `--backend browserless` (hosted chromium; the ONLY route to an AUTOMATED
-  check for an iPad-only owner).
+  one exists), and `--backend browserless` (hosted chromium; the only route to an AUTOMATED
+  check for an iPad-only owner, **CONSIDERED AND DECLINED 2026-08-16, see the iPad section for
+  the rationale and the revisit trigger**).
   **The local backend imports scrape.py rather than reimplementing it** and inherits the warm
   captcha profile, the US ship-to cookies and the webdriver masking that file already solved.
   It also uses `scrape.has_captcha`, so a captcha wall is reported as a FAILED READ instead of
