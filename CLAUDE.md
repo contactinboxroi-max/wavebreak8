@@ -504,6 +504,14 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `docs/strategy.md`.
 - Prices / net / landed per listing -> `listings.json` (never trust prose). Reorder detail ->
   `fulfillment.json`.
+- Structuring a folder, a repo or a body of notes so a later agent can walk it ("ICM this", "map
+  this repo", "what would a change hit") -> `Skill(icm-architect)`, vendored from
+  github.com/RinDig/icm-architect, files byte-identical to upstream. READ
+  `.claude/skills/icm-architect/VENDOR.md` first: it records the pinned commit and the two local
+  gotchas (the upstream prose uses em dashes, which does NOT relax this file's no-em-dash rule for
+  anything Claude writes, and `assets/templates/CLAUDE.md` is a blank starter, NOT instructions for
+  this store). Methodology only: no credentials, no network, no script, no path to the live
+  listings, so it neither extends nor touches the `--commit` autonomy rules above.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
 All **16** tracked kits are promoted, but **NOT at a uniform rate since 2026-08-03**: 5 sit at 25%
