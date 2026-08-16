@@ -451,7 +451,15 @@ def checklist(top=0):
         print(f"   EXPECT ITEM ID: {cid}")
         print(f"   https://www.aliexpress.us/item/{cid}.html?shipTo=US")
         print()
-    print("Ship-to MUST read US. This account defaults to Israel and the prices differ.")
+    print("SHIP-TO MUST READ US, AND THE LINK ALONE DOES NOT GUARANTEE IT.")
+    print("Measured 2026-08-16: these exact aliexpress.us links redirected a phone to")
+    print("ja.aliexpress.com with gatewayAdapt=usa2jpn4itemAdapt, the JAPANESE storefront,")
+    print("quoting JPY with Japanese shipping. The item IDs were UNAFFECTED, so the")
+    print("identity check still held, but every PRICE read there was meaningless for our")
+    print("margins. Set region=United States and currency=USD in AliExpress's own settings,")
+    print("then confirm the domain stays aliexpress.us and prices read in dollars.")
+    print("A price checked on the wrong storefront is worse than no price, because it")
+    print("looks exactly like a real reading.")
 
 
 def check_pasted(urls):

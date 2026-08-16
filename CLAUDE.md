@@ -858,6 +858,18 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   confirmed here. If the LIVE selftest fails, do NOT edit the fixtures to match: that deletes the
   only signal the checker does not work. Needs `BROWSERLESS_WS_URL` + `BROWSERLESS_TOKEN`, and
   hard-exits without them rather than degrading to fixtures.
+- **PARTIAL LIVE AUDIT 2026-08-16 (owner, by hand from a phone): the 4 highest-blast-radius
+  products all PASS the IDENTITY check.** Floating pouch 3256806677515929 (6 kits), anti-fog
+  3256808266481523 (3), pro-dive base 3256804453967780 (2), kids set 3256807148383180 (2). No
+  redirect to a different product, so the neck-fan failure mode is retired across 10 of 16 kits.
+  **PRICE AND VARIANT ARE STILL UNVERIFIED, and the reason is a NEW trap worth knowing:** the
+  `www.aliexpress.us` links redirected the phone to **`ja.aliexpress.com`** with
+  `gatewayAdapt=usa2jpn4itemAdapt`, i.e. the JAPANESE storefront quoting JPY with Japanese
+  shipping. Item IDs were unaffected (which is why identity still held), but any price read
+  there is meaningless for our margins. **The link carrying `?shipTo=US` does NOT guarantee a US
+  storefront.** Set region=United States and currency=USD in AliExpress's own settings and
+  confirm the domain stays `aliexpress.us`. A price from the wrong storefront is worse than no
+  price because it looks exactly like a real reading.
 - **AliExpress serves one listing under two ids: `us_id = global_id + 2**51`.** A `1005...` link
   redirecting to a `3256...` page therefore looks like the neck-fan failure and is NOT one.
   CANONICALISE BEFORE PANICKING (`supplier_audit.canon()`). Verified 2026-08-02 on all 7 legacy
