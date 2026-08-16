@@ -42,6 +42,12 @@ Citations: `list.py:179`, `list.py:191`, `list.py:209`.
 - **Does not hit:** the live listing, `listings.json`, margins, or `verify.py`. This is the most
   inert registry in the repo.
 
+## How a new one is made
+
+`cp _templates/kit.json "product data/kits/<kit>.json"`, then fill every `REPLACE-ME`. Before
+2026-08-16 there was no stamp and a new spec was made by copying a previous kit's, which is how the
+count drifted to 21 behind 16.
+
 ## Surfaces
 
 | Surface | Role |

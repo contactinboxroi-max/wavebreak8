@@ -1,0 +1,39 @@
+# product data: the build-time shelf
+
+One job: hold what a listing was BUILT from, plus two pieces of live state that had nowhere else to
+go. Nothing here is authoritative about a live listing. `listings.json` is.
+
+## What is in here
+
+| Path | Role | Universe | Read by |
+|---|---|---|---|
+| `kits/` (21 files) | the full research and build record per kit: persona, lane evidence, price ladder, components, copy, and the ready-to-paste registry blocks | leftover after publish | the matching `*_kit_apply.py`, at build time only |
+| `video_ids.json` | staged videoId per kit, plus style | **live** | `video_guard.py` on EVERY guarded PUT, `video_attach.py`, `video_audit.py` |
+| `promoted_bid_ab.json` | A/B baseline and `lastAction` | **live** | `promoted_bid_ab.py` |
+| `supplier_check_fixtures.json` | stub fixtures for `supplier_check.py --selftest` | test only | `supplier_check.py` |
+| `candidates/` (10 files) | pre-rehab scouting notes on products considered | **no readers** | nothing |
+| `components/` (5 files) | pre-rehab per-component notes | **no readers** | nothing |
+
+## The trap
+
+**This folder mixes factory and product, and two of its files are not build-time at all.**
+`video_ids.json` and `promoted_bid_ab.json` describe the store as it is right now. They live here
+for historical reasons and are easy to mistake for the inert build records around them.
+`video_ids.json` is the higher-stakes of the two: `video_guard.py` injects from it into any
+full-replace PUT to an inventory item or group, so a wrong id here can be written onto a live
+listing by a script that has nothing to do with video.
+
+`candidates/` and `components/` were checked on 2026-08-16 and **nothing in the repo reads either**.
+They are kept as the record of what was considered and rejected. Do not wire anything to them
+without deciding they are truth first.
+
+## Human check
+
+Before trusting a number from `kits/*.json`, confirm it against `listings.json`. A kit spec records
+what was PLANNED. `verify.py` is what knows what is live. The two diverge the moment a price changes,
+and nothing reconciles them.
+
+## See
+
+- Card: `../docs/map/objects/registries/kit-json.md`
+- Live truth: `../listings.json`

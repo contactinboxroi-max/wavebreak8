@@ -499,6 +499,11 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
   (do this BEFORE, gotchas prevent account damage) + `docs/building-kits.md` (scripts + pattern).
+  **A NEW kit STARTS FROM `_templates/` (added 2026-08-16), never from a copy of the last kit's
+  builder.** `cp _templates/kit_apply.py <kit>_kit_apply.py` + `cp _templates/kit.json "product
+  data/kits/<kit>.json"`; both HARD-EXIT while any `REPLACE-ME` remains. Copying the previous
+  instance is how 21 kit specs ended up behind 16 live kits, and it silently carries that kit's
+  `guard_copy()` bans onto a kit they were never written for. Read `_templates/CONTEXT.md` first.
 - Building/revising a listing video -> READ `docs/video.md`.
 - Strategy / store / promo decision, the Aug-4 conversion read, or "what's parked/done" -> READ
   `docs/strategy.md`.
