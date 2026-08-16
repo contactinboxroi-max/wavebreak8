@@ -504,6 +504,12 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   `docs/strategy.md`.
 - Prices / net / landed per listing -> `listings.json` (never trust prose). Reorder detail ->
   `fulfillment.json`.
+- "What IS this file/entity" or "what else moves if I change it" -> `docs/map/` (system map of this
+  repo, built 2026-08-16). `docs/map/CLAUDE.md` routes; `docs/map/effects/CONTEXT.md` is the
+  change-impact index; `docs/map/objects/_index.md` lists 19 nouns. It CITES this tree and never
+  restates it, so where a card and the code disagree, the code wins and the card is stale. Read
+  `docs/map/CONTEXT.md` before trusting any card: it carries the live/leftover/ghost marks, and a
+  third of this repo is code that runs fine and must never be run (the desktop-only branch).
 - Structuring a folder, a repo or a body of notes so a later agent can walk it ("ICM this", "map
   this repo", "what would a change hit") -> `Skill(icm-architect)`, vendored from
   github.com/RinDig/icm-architect, files byte-identical to upstream. READ
