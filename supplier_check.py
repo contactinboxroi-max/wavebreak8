@@ -454,6 +454,44 @@ def checklist(top=0):
     print("Ship-to MUST read US. This account defaults to Israel and the prices differ.")
 
 
+def check_pasted(urls):
+    """Verify links COPIED FROM A PHONE against what the registry expects.
+
+    WHY: the manual sheet's first check is "did the item id in the address bar change",
+    and iPhone Safari collapses the URL to the bare domain, so the one check that catches
+    the neck-fan failure is the one the device hides. Share -> Copy Link always yields the
+    real final URL, so the owner pastes links back and the comparison happens HERE instead
+    of in their head. Mechanical beats squinting at a truncated address bar.
+
+    Canonicalises both sides, so a legacy 1005 link that legitimately lands on its 3256
+    form is NOT reported as a redirect.
+    """
+    expected = {cid: e for cid, e in by_blast_radius()}
+    print("PASTED-LINK CHECK\n")
+    bad = 0
+    for u in urls:
+        m = re.search(r"/item/(\d+)", u)
+        if not m:
+            print(f"  ?  could not find an item id in: {u[:70]}")
+            bad += 1
+            continue
+        got = canon(m.group(1))
+        e = expected.get(got)
+        if e:
+            n = len(e["kits"])
+            print(f"  OK    {got}  matches registry  ({n} kit{'s' if n > 1 else ''}: "
+                  f"{e['name'][:38]})")
+        else:
+            # The id is real but is not one we track. On a link copied FROM one of our
+            # own checklist pages that means the page redirected, i.e. the neck-fan death.
+            print(f"  DEAD  {got}  is NOT a product this registry tracks.")
+            print(f"        If you copied this from a checklist link, the page redirected "
+                  f"and that product is gone.")
+            bad += 1
+    print(f"\n{bad} problem(s).")
+    return 10 if bad else 0
+
+
 def selftest(backend):
     """Acceptance test: the backend MUST separate the known-dead from the known-live.
 
@@ -496,12 +534,17 @@ def main():
                     help="check every component in fulfillment.json")
     ap.add_argument("--checklist", action="store_true",
                     help="print a MANUAL check sheet (no backend, works from a phone)")
+    ap.add_argument("--pasted", nargs="+", metavar="URL",
+                    help="verify links copied from a phone against the registry")
     args = ap.parse_args()
 
     # Needs no backend at all, so it runs before any credential or browser is touched.
     if args.checklist:
         checklist(args.top)
         return 0
+
+    if args.pasted:
+        return check_pasted(args.pasted)
 
     if args.backend == "stub":
         backend = StubBackend()
