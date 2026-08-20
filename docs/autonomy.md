@@ -1,0 +1,239 @@
+# Running wavebreak8 unattended
+
+Built 2026-08-20. Arms itself on **2026-09-19**, when the owner is back at a desktop.
+
+Read this before changing anything under `autonomy.py`, `write_gate.py`, `autopilot.py`,
+`learn.py`, `selfcheck.py` or `product data/autonomy/`.
+
+---
+
+## The one idea
+
+The owner asked for the store to run without per-action permission, everything except
+purchasing. The obvious reading is "delete the confirmation step". That reading is wrong, and
+understanding why is the whole design.
+
+Go and read the guardrails in `CLAUDE.md`. Almost none of them are permission checks:
+
+> "compute post-discount net per variation tier ... if ANY tier lands under the floor, DO NOT SEND"
+> "max 2-3 store-wide owner-facing actions/day"
+> "never claim anything not already true of the listing"
+
+Those are **arithmetic and honesty checks that happened to be performed during the conversation
+where permission was asked**. The human was not the safety mechanism. The human was the
+*execution environment* for the safety mechanism. Remove them and the checks do not become
+permissive, they stop running, and every write still looks fine on the way out.
+
+So the confirmation step was not deleted. It was decomposed and each piece rehomed:
+
+| The old confirm did | Now done by |
+|---|---|
+| ran the margin and honesty maths | `autonomy.authorize()`, in code, refusing rather than asking |
+| let the owner see before and after | `journal.jsonl`, append-only, with a reversal command per action |
+| capped how fast things changed | budgets counted off the ledger, not off anyone's memory |
+| noticed when something was not working | `learn.py` scoring outcomes, and a circuit breaker |
+
+---
+
+## What runs unattended, and what never will
+
+`python autonomy.py` prints the live version of this table. The file is the authority; this is
+the explanation.
+
+**Autonomous.** `PRICING` `PROMO` `COPY` `LISTING` `MEDIA` `FULFILMENT` `MESSAGE` `GROWTH`.
+Each has a daily cap and an undo path.
+
+**Owner-only, and no setting in the file unlocks them:**
+
+- **PURCHASE.** The owner excluded it. It is also structurally impossible: the rule is that
+  nothing without an undo path runs unattended, and money leaving a bank has none. Fulfilment
+  runs right up to a filled cart and stops.
+- **TERMS.** `CLAUDE.md`: "ACCEPTING TERMS stays owner-only, no exception." Accepting a contract
+  on someone's behalf is not a capability question, so no amount of capability answers it.
+- **CREDENTIAL.** Rotating the refresh token locks the owner out if it goes wrong, and cannot be
+  undone from inside this repo.
+- **ACCOUNT.** Return, payment and fulfilment policies and the store subscription are contractual
+  and financial commitments, not merchandising.
+
+### Undo is three-valued, not a boolean
+
+Getting this wrong broke the first draft of `autonomy.py`.
+
+| Value | Meaning | Example |
+|---|---|---|
+| `command` | a literal shell command puts it back, and it is recorded | a price change |
+| `correction` | cannot be undone, but a follow-up can correct it, and the damage is bounded by a check that runs BEFORE the act | a buyer reply, a watcher offer |
+| `none` | nothing walks it back | a payment |
+
+A boolean either bans buyer replies outright (they genuinely cannot be unsent) or pretends a
+payment can be walked back. Both are wrong.
+
+---
+
+## The gate cannot be forgotten
+
+`autonomy.authorize()` is only a gate if something calls it. A policy that 100-odd scripts must
+each remember to consult is a convention, and this repo has watched conventions rot twice in the
+same shape: `title_apply.py` and `promoted_bid_ab.py` both shipped without their registry
+write-back, so `listings.json` was quietly wrong for weeks.
+
+So the gate hooks where the writes physically leave, in `list.api()`, next to `video_guard` and
+for the same reason: one edit covers every script that routes through it.
+
+**It is inert unless unattended.** With `WAVEBREAK_UNATTENDED` unset, `api()` behaves exactly as
+it did before the gate existed, so the owner at a keyboard is never blocked and the 100 existing
+scripts carry no regression risk. Armed, a mutating call with no declared authorized context
+raises rather than proceeding.
+
+**It fails closed**, which is the opposite of the video guard sitting one line below it. That one
+is wrapped so it can never break a call, because the worst it prevents is a re-attachable video.
+This one refuses the write if it cannot run, because an unattended write whose checks did not
+execute is precisely the write that must not go out.
+
+```python
+with write_gate.acting("PRICING", "cruise-kit",
+                       action="price 29.99 -> 28.99",
+                       reason="21 days of views with no sales",
+                       reversal="python reprice_apply.py cruise --price 29.99 --commit",
+                       margin_after=0.19, price_change_pct=-0.033,
+                       metric="cvr", window_days=21, play="PRICING/step-down"):
+    ...
+```
+
+A subprocess gets a **grant**: one class, one key, 15 minutes, expiring on its own. Not a blanket
+"the parent said so".
+
+---
+
+## The floors
+
+| Floor | Value | Why not the CLAUDE.md number |
+|---|---|---|
+| net margin, autonomous | **12%** | the 6% offers floor was set for a human making one considered decision with the reasoning written down. Unattended, the failure is not one bad offer, it is a slow drift toward the floor nobody is reading. |
+| net margin, watcher offers | 6% | unchanged, that is `CLAUDE.md`'s floor for this specific action |
+| single price step | 10% | move in stages so each step stays measurable |
+| cumulative drift from baseline | 20% | more than that is a strategy change, not a tweak |
+| absolute price | $9.99 | the fixed-fee tier changes underneath it |
+| store-wide proactive actions | 3/day | the rehab velocity rule. `FULFILMENT` and `MESSAGE` are exempt because they are reactive, and throttling a reply to a buyer who already paid is its own defect risk |
+
+For `PRICING`, `PROMO` and `GROWTH` the margin is **required**, not optional. A caller that omits
+it is refused. An optional check is one a caller can skip by forgetting.
+
+**Consequence worth knowing:** pro-dive sits at 10.3% and 11.9%, already under the floor. Money
+actions on it are refused until its margin improves. That is correct (the agent should not thin
+the thinnest listing further) and it means the real lever there is landed cost, not price.
+
+### Honesty bans are per listing, not store-wide
+
+The first version banned "lanyard" everywhere because the fishing kit ships none. `selfcheck.py`
+immediately flagged the live dive-nav and cruise titles, both of which ship a lanyard and say so
+truthfully. That is the aspect trap `CLAUDE.md` already documents: a store-wide diff manufactures
+false positives. A ban is a fact about one product's bill of materials, not about English.
+
+`autonomy.bans_for(key)` returns the global bans plus that listing's own.
+
+---
+
+## The loop that makes it improve
+
+```
+autopilot   picks a play, snapshots the metric, acts, journals the bet
+(wait)      the outcome window passes
+learn       re-measures the SAME metric with the SAME function, scores it
+lessons     the play's weight moves, autopilot ranks differently tomorrow
+autonomy    three losses in a row and the circuit breaker halts everything
+```
+
+Four rules keep it honest:
+
+1. **The baseline is captured before the action.** A baseline chosen after the result is known is
+   a rationalisation. No baseline means `unmeasurable`, not a generous score.
+2. **A failed measurement is not a result.** An API outage leaves the action in the queue. It is
+   never booked as a loss, because a loss trips the breaker and halting the store over an outage
+   is absurd.
+3. **Under n=3 a play cannot move its own weight.** This store makes a handful of data points a
+   month. A loop that swung on n=1 would learn noise, confidently.
+4. **Confidence never exceeds `moderate`.** No sample this store can reach soon justifies more.
+
+### What it is actually learning about
+
+Measured 2026-08-20: 16 kits, 1424 impressions, 26 views, **zero transactions** over 30 days.
+
+So every verdict is a **traffic** verdict. That is a real but partial proxy, and calling a traffic
+win a profit win is the same error as reading Browse ACTIVE listings as demand. `lessons.json`
+says so in its own text.
+
+### Memory, so it stops re-litigating
+
+Two mechanisms, both essential once nobody is watching:
+
+- **`decisions.json`** holds standing decisions with a review date. The ski kit has no video *on
+  purpose*; without this, a missing-video rule nags about it daily until someone gives in. Every
+  entry needs a `review_on` or an explicit `null`, because a suppression with no expiry lets a
+  decision made under one set of facts govern a different set later.
+- **Cooldown.** Nothing is retried on a listing until the previous attempt has been scored.
+  Without it the agent retitles on Monday, sees no lift on Tuesday, retitles again, and the
+  outcome window never closes while each change forces a fresh re-index dip.
+
+### Patterns beat enumeration
+
+When four or more listings share a symptom, autopilot raises **one** systemic candidate above the
+individual ones. On the first live run, 6 of 16 listings had impressions and zero views. Emitted
+as 6 separate "rewrite this title" jobs that reads like 6 copywriting faults, and an agent would
+dutifully burn a fortnight of velocity budget testing the wrong theory. Six at once is evidence
+about the store, not about six titles.
+
+---
+
+## Operating it
+
+```
+python autonomy.py                  # the policy, in words
+python autonomy.py --preflight      # are the gates green
+python autonomy.py --stop "reason"  # kill switch, survives restarts
+python autonomy.py --resume
+
+python autopilot.py                 # dry run, full plan, changes nothing
+python autopilot.py --commit        # execute what it may
+python autopilot.py --explain       # include settled and cooling candidates
+
+python learn.py                     # score matured actions, update lessons
+python journal.py --tail 30         # what happened
+python journal.py --undo <id>       # print the reversal command
+python selfcheck.py                 # audit the governance itself
+```
+
+**Preflight blocks on registry drift.** `listings.json` is the input to every margin
+calculation here, so if it disagrees with live eBay the floors are being evaluated against
+fiction. A `verify.py` that cannot run counts as a blocker, not a pass.
+
+**The kill switch is a file** (`product data/autonomy/STOP`), so it survives a crash and a new
+session. `WAVEBREAK_AUTOPILOT=off` does the same from the environment.
+
+---
+
+## What is not wired, stated plainly
+
+- **AliExpress carting and address fill** need a rendered browser. That works on the desktop from
+  2026-09-19 and has never worked from a cloud session (chromium is installed but its networking
+  is broken through the egress proxy, and every non-browser route to AliExpress is dead). Until
+  then `FULFILMENT` produces the plan and stops.
+- **Title and copy generation** is an `AGENT` work order, not a script. Generating a title from
+  lane research is a decision, not a transform. Autopilot emits the diagnosis, the evidence and
+  the constraints; the agent writes the copy and commits through the same gate.
+- **Feedback requests** have no API at all (settled 2026-08-04, `ErrorCode 2`). That one genuinely
+  ends in a Seller Hub click.
+- **The `GROWTH` send has never returned a 200.** Auth and schema are proven; nothing has been
+  eligible. Expect to debug the first real send.
+
+---
+
+## If you change this
+
+`selfcheck.py` enforces the invariants: every class has a cap and an undo path, the four
+owner-only classes stay owner-only, every play has a metric and a window, every committed action
+carries a reversal, the gate is still wired into `list.api()`, and every spine module has a
+selftest that passes. Run it. It exits 10 on a failure.
+
+It will not fix anything it finds. A tool that silently repairs its own governance is a tool whose
+governance means nothing.

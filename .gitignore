@@ -28,3 +28,6 @@ _fb.xml
 
 # base64 credential lines awaiting manual paste into the cloud env var box
 .cloud_env.txt
+
+# autonomy: ephemeral machine-local clock cache (journal + lessons + decisions ARE committed)
+product data/autonomy/clock_cache.json

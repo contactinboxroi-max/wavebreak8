@@ -158,6 +158,11 @@ Persistent context for Claude. Read first every session.
    ~4x all 14 kits combined). Read the AGE column before concluding anything: 13 of 14 kits are
    0-13 days old, so their low traffic is cold start, NOT a dead lane. See docs/strategy.md
    "Traffic reality check v2".
+7b. `python autopilot.py` = "what does the store need today", ranked, with the reasoning and the
+   evidence per candidate. Dry run by default and safe to run any time. It is the READ that
+   replaces picking scripts by hand: preflight, live traffic, candidates, work orders.
+   `python selfcheck.py` = the repo auditing its own governance (exits 10 on a failure).
+   `python journal.py --tail 20` = what the agent has actually done. See UNATTENDED OPERATION below.
 7. `python audit_specifics.py` = item-aspect coverage, Inventory-API sourced. See the aspect trap
    below before trusting ANY aspect number, including this script's own older output.
 
@@ -299,6 +304,15 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 - **ACCEPTING TERMS stays owner-only, no exception.** Nothing below authorizes Claude to accept
   eBay/AliExpress/Firebase terms-of-service or policy changes on the owner's behalf. Surface the
   prompt, wait.
+- **SUPERSEDED IN PART FROM 2026-09-19 BY THE "UNATTENDED OPERATION" SECTION BELOW, AND READ BOTH
+  RATHER THAN EITHER ALONE.** The per-action confirm described in the next bullet is what
+  `autonomy.py` replaces, and it replaces it with CODE that runs the same maths and refuses, not
+  with nothing. **UNTIL 2026-09-19 THE BULLET BELOW IS STILL IN FORCE EXACTLY AS WRITTEN**
+  (`autonomy.mode()` returns SUPERVISED and every autonomous commit is refused with that reason).
+  Two things the new section does NOT change, ever: accepting terms stays owner-only, and
+  purchases stay owner-only, the second now structurally rather than by convention. The guardrail
+  REASONING in the bullet below is the source the coded floors were derived from, so it is kept
+  in full rather than trimmed.
 - **EXPANDED AUTONOMY, added 2026-08-04 (owner-authorized, time-boxed through ~2026-09-15, scoped
   to this remote device, superseding the old blanket "owner performs ALL irreversible actions"
   line): Claude MAY execute publish/republish, purchases/reorders, and buyer message replies
@@ -496,7 +510,75 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   resolved against listings.json and an unresolvable argument is a hard exit, never a fallback to
   the default. The default applies ONLY when no target argument is given at all.
 
+## UNATTENDED OPERATION. Built 2026-08-20, ARMS ITSELF 2026-09-19. Read `docs/autonomy.md`.
+The owner asked for the store to run without per-action permission, everything except purchasing,
+from the day they are back at a desktop. **The obvious reading of that request is wrong and the
+whole design turns on why.**
+**GO AND RE-READ THE GUARDRAILS ABOVE. ALMOST NONE OF THEM ARE PERMISSION CHECKS.** "compute
+post-discount net per variation tier ... if ANY tier lands under the floor, DO NOT SEND". "max 2-3
+store-wide owner-facing actions/day". "never claim anything not already true of the listing".
+Those are ARITHMETIC and HONESTY checks that happened to be performed during the conversation
+where permission was asked. The human was not the safety mechanism, the human was the EXECUTION
+ENVIRONMENT for the safety mechanism. Delete the confirm and the checks do not become permissive,
+**they stop running, and every write still looks fine on the way out.**
+So the confirm was DECOMPOSED, not deleted. Maths -> `autonomy.py`, which refuses instead of
+asking. Visibility -> `product data/autonomy/journal.jsonl`, append-only, a literal reversal
+command per action. Pacing -> budgets counted off that ledger, not off anyone's memory. "Is this
+working" -> `learn.py` plus a circuit breaker.
+**THE FOUR OWNER-ONLY CLASSES, AND NO SETTING UNLOCKS THEM.** `PURCHASE` (the owner excluded it,
+and it is structurally impossible anyway: nothing without an undo path runs unattended and money
+out of a bank has none). `TERMS` (unchanged from the rule above, no exception, ever). `CREDENTIAL`
+(rotating the refresh token locks the owner out and cannot be undone from here). `ACCOUNT`
+(return/payment/fulfilment policy and the store subscription are contractual, not merchandising).
+Fulfilment runs right up to a filled cart and STOPS.
+**THE GATE HOOKS IN `list.api()`, next to video_guard and for the same reason**: one edit covers
+every script that routes through it, instead of 100 that each have to remember. It is INERT unless
+`WAVEBREAK_UNATTENDED` is set, so the owner at a keyboard is never blocked and the existing scripts
+carry zero regression risk. Armed, it FAILS CLOSED, which is the opposite of the video guard one
+line below it: that one can never break a call because the worst it prevents is a re-attachable
+video, this one refuses the write because an unattended write whose checks did not run is exactly
+the write that must not go out.
+**THE AUTONOMOUS MARGIN FLOOR IS 12%, NOT THE 6% ABOVE.** The 6% was set for a human making one
+considered decision about one listing with the reasoning written down; it still governs watcher
+offers specifically. Unattended, the failure is not one bad offer, it is a slow drift toward the
+floor that nobody is reading. **CONSEQUENCE: pro-dive is at 10.3% and 11.9% and is therefore
+FROZEN for money actions.** That is correct, and it means the lever there is landed cost, not price.
+For `PRICING`/`PROMO`/`GROWTH` the margin is REQUIRED, not optional: omitting it is a refusal,
+because an optional check is one a caller can skip by forgetting.
+**HONESTY BANS ARE PER LISTING. A STORE-WIDE BAN LIST IS THE ASPECT TRAP AGAIN.** The first version
+banned "lanyard" everywhere because the FISHING kit ships none, and `selfcheck.py` immediately
+flagged the live dive-nav and cruise titles, both of which ship a lanyard and say so truthfully. A
+ban is a fact about ONE product's bill of materials, not about English. `autonomy.bans_for(key)`.
+**TWO MEMORIES, BOTH ESSENTIAL ONCE NOBODY IS WATCHING.** `journal.jsonl` remembers what HAPPENED.
+`product data/autonomy/decisions.json` remembers what was DECIDED, which leaves no trace in any
+data the agent reads: the ski kit has no video ON PURPOSE, so a missing-video rule nags daily until
+someone builds one nobody wanted. Every suppression needs a `review_on` date or an explicit null,
+because a suppression with no expiry lets a decision made under one set of facts govern a different
+set later. **Plus COOLDOWN: nothing is retried on a listing until the previous attempt has been
+scored**, or the agent retitles Monday, sees no lift Tuesday, retitles again, and the outcome window
+never closes while each change forces a fresh re-index dip.
+**A SHARED SYMPTOM IS ONE FINDING, NOT N.** First live run: 6 of 16 listings had impressions and
+ZERO views. Emitted as 6 separate retitle jobs that reads like 6 copywriting faults and would burn a
+fortnight of velocity budget testing the wrong theory. Six at once is evidence about the STORE
+(gallery style, price position, category), so autopilot raises one systemic candidate above the
+individuals and demotes rather than deletes them.
+**WHAT THE LOOP IS ACTUALLY LEARNING ABOUT, AND DO NOT OVERSTATE IT.** Measured 2026-08-20: 16 kits,
+1424 impressions, 26 views, **ZERO transactions** over 30 days. So every verdict is a TRAFFIC
+verdict. A traffic win is a real but partial proxy and quoting one as a sales result is the same
+error as reading Browse ACTIVE listings as demand. Under n=3 a play cannot move its own weight at
+all, and confidence is capped at "moderate" because no sample this store can reach soon justifies
+more.
+Commands: `python autonomy.py` (the policy in words), `--preflight`, `--stop "reason"` / `--resume`
+(kill switch, a FILE so it survives a crash), `python autopilot.py` (dry run) / `--commit`,
+`python learn.py`, `python journal.py --tail 30` / `--undo <id>`, `python selfcheck.py`.
+**PREFLIGHT BLOCKS ON REGISTRY DRIFT**, and a verify.py that cannot run counts as a blocker rather
+than a pass: listings.json feeds every margin here, so drift means the floors are being evaluated
+against fiction.
+
 ## Navigation map (READ the target file BEFORE the matching work)
+- ANYTHING about running the store unattended (the policy, the write gate, the ledger, the
+  learning loop, what is owner-only, why a thing was refused) -> READ `docs/autonomy.md` FIRST.
+  Do not change a cap, a floor or a class disposition without it.
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
   (do this BEFORE, gotchas prevent account damage) + `docs/building-kits.md` (scripts + pattern).
   **A NEW kit STARTS FROM `_templates/` (added 2026-08-16), never from a copy of the last kit's
