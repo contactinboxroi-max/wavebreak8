@@ -579,6 +579,11 @@ against fiction.
 - ANYTHING about running the store unattended (the policy, the write gate, the ledger, the
   learning loop, what is owner-only, why a thing was refused) -> READ `docs/autonomy.md` FIRST.
   Do not change a cap, a floor or a class disposition without it.
+- WHAT the store is, who it is for, what it will and will not claim, or any "should we sell /
+  enter / kill this" question -> READ `docs/identity.md`. Written 2026-08-20 because the store had
+  16 per-listing personas and NO store-level identity, so every decision was re-argued from
+  scratch. It carries the audience, the enforced values and 7 decision rules that settle most of
+  those arguments without re-deriving them.
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
   (do this BEFORE, gotchas prevent account damage) + `docs/building-kits.md` (scripts + pattern).
   **A NEW kit STARTS FROM `_templates/` (added 2026-08-16), never from a copy of the last kit's

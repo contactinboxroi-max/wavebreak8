@@ -475,6 +475,20 @@ def preflight(check_drift=True):
     out.append(f"  loss streak    {streak} (halts at {LOSS_STREAK_HALT})")
     ok = ok and streak < LOSS_STREAK_HALT
 
+    # THE CREDENTIAL IS THE WHOLE SYSTEM'S SINGLE POINT OF FAILURE, and its remedy is
+    # OWNER-ONLY by design, so it needs the longest possible warning. It does not BLOCK
+    # a run: a token with 30 days left works perfectly today, and refusing to operate
+    # would be an outage we caused ourselves. It escalates loudly instead.
+    try:
+        import cred_health
+        lvl, left, msg = cred_health.status()
+        out.append(f"  credential     {lvl}: {msg[:88]}")
+        if lvl == cred_health.CRITICAL:
+            out.append("                 ACT NOW. Rotation is owner-only and every script "
+                       "in this repo stops when it expires.")
+    except Exception as e:
+        out.append(f"  credential     COULD NOT CHECK ({type(e).__name__}). Not a pass.")
+
     out.append(f"  mode           {mode()}")
 
     spent = {c: journal.spent_today(c) for c in CLASSES if CLASSES[c]["disposition"] == AUTO}

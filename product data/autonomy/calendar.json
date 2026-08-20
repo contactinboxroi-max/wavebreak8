@@ -1,0 +1,59 @@
+{
+  "_note": "DATED OBLIGATIONS. Things that come due on a DATE rather than in response to a number moving. autopilot reads this every run and raises anything due as a candidate. WHY IT EXISTS: the rest of the system is reactive, driven by traffic and orders, so a commitment like 'read the A/B at 30 days' is invisible to it. That obligation lived only in CLAUDE.md prose and in whoever remembered it. Prose does not fire. An unattended agent needs its diary in a file it actually reads. Each entry: due (YYYY-MM-DD), what, why, then (the concrete next step), and repeat_days for recurring ones (null = one-shot). A fired one-shot should be marked done rather than deleted, so the record of what was owed survives.",
+  "obligations": [
+    {
+      "id": "promoted-ab-readout",
+      "due": "2026-09-02",
+      "what": "Read out the 12% vs 25% promoted-bid A/B",
+      "why": "Started 2026-08-03, designed for a 30-day read. Five listings are burning a 25% bid against five at 12%. Leaving it running past its readout spends margin to learn nothing new, and the test arm nets 12.2-16.5% against 25.2-29.4% for the control.",
+      "then": "python analytics_report.py --all --days 30, compare arms on impressions/day and any sales, then promoted_bid_ab.py --revert --commit if the test arm did not earn its bid.",
+      "repeat_days": null,
+      "done": false
+    },
+    {
+      "id": "scuba-title-reread",
+      "due": "2026-09-15",
+      "what": "Re-read scuba-mesh-gear-bag-kit traffic after the 2026-08-16 title rewrite",
+      "why": "The rewrite fixed a real defect (Duffle spelling, missing size word) on the store's worst impression-to-click offender. A title change forces a re-index dip, so it could not be judged before now. This is the only measurement of whether that class of fix works, and the suppression in decisions.json lifts on the same date.",
+      "then": "python metrics.py --key scuba-mesh-gear-bag-kit --days 30, compare against 86 impressions / 0 views over the 30d to 2026-08-16.",
+      "repeat_days": null,
+      "done": false
+    },
+    {
+      "id": "seller-standards-check",
+      "due": "2026-09-20",
+      "what": "Re-read the seller dashboard after the 2026-08-20 evaluation",
+      "why": "Seller level drives Best Match placement. It was Above Standard at the 2026-08-02 read with a next evaluation of 2026-08-20, and nothing in this repo watches it. Feedback percent had already drifted 85.7% -> 83.3% without anyone noticing.",
+      "then": "sellerstandards.ebay.com/dashboard?region=US in a browser. GetSellerDashboard is Akamai-blocked on this account, so the dashboard host is the only route.",
+      "repeat_days": 90,
+      "done": false
+    },
+    {
+      "id": "supplier-identity-recheck",
+      "due": "2026-11-16",
+      "what": "Re-run the supplier identity check on the top blast-radius products",
+      "why": "Supplier link rot is a documented recurring failure here and it ALWAYS fails silently: the page still loads. The neck fan and the Beach v3 BOM both died this way. Last checked by hand 2026-08-16, 4 products covering 10 of 16 kits, all passing on identity.",
+      "then": "python supplier_check.py --checklist --top 4, run from a phone browser. Confirm region United States and currency USD first: the .us links redirected to the Japanese storefront last time.",
+      "repeat_days": 90,
+      "done": false
+    },
+    {
+      "id": "fee-model-remeasure",
+      "due": "2026-10-01",
+      "what": "Re-measure the fee model once kit orders have landed",
+      "why": "fvfPct 0.1554 was measured across 55 orders that were mostly pre-rehab $9.97 singles, and NONE of the 16 current kits had sold. It is not evidence about the categories the store now sells in. The tax component is a property of the BUYER's state, so a shift in where buyers live moves it without anything being wrong.",
+      "then": "python verify.py reads live Sell Finances and flags fee drift. Re-derive fvfPct if the measured share of price has moved.",
+      "repeat_days": 120,
+      "done": false
+    },
+    {
+      "id": "credential-rotation-review",
+      "due": "2026-11-01",
+      "what": "Check the refresh-token expiry runway",
+      "why": "Token expiry is the system's only total-stop failure and its remedy is OWNER-ONLY. The mint date of the current token is UNRECORDED, so remaining life is unmeasurable until someone records it or rotates.",
+      "then": "python cred_health.py. If it still reads UNKNOWN, either record the real mint date or rotate via oauth.py to start the clock.",
+      "repeat_days": 180,
+      "done": false
+    }
+  ]
+}

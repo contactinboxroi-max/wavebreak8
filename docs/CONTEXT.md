@@ -6,6 +6,7 @@ goes wrong. The root `CLAUDE.md` navigation map routes here and stays the entry 
 | File | Read it before |
 |---|---|
 | `autonomy.md` | changing anything about unattended operation: the policy, the gate, the loop, the ledger |
+| `identity.md` | deciding what to sell, entering or killing a lane, writing copy, or settling any "should we" argument. Carries the audience, the values and 7 decision rules |
 | `ebay-api.md` | building, repricing or republishing a listing, or decoding ANY eBay error code |
 | `building-kits.md` | building a kit. Also the full script inventory |
 | `video.md` | building or attaching a listing video |

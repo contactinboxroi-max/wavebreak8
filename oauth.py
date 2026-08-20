@@ -193,6 +193,25 @@ def exchange(code):
     print(f"    access_token len={len(access or '')} (valid ~{body.get('expires_in')}s)")
     print(f"    refresh valid ~{body.get('refresh_token_expires_in')}s")
 
+    # RECORD THE MINT DATE. This is the ONLY moment it can be captured: a later refresh
+    # grant does NOT return refresh_token_expires_in (measured against production
+    # 2026-08-20), so a token's remaining life is unrecoverable once this call is over.
+    # Without this write, cred_health.py can only ever report UNKNOWN, and the system's
+    # single total-stop failure stays invisible until the day it happens.
+    # This is CLAUDE.md's own rule applied to a credential: name the writer and the
+    # checker. oauth.py writes. cred_health.py checks. autonomy.preflight surfaces it.
+    try:
+        import cred_health
+        rec = cred_health.record_mint(
+            note=f"Minted by oauth.py. eBay reported refresh_token_expires_in="
+                 f"{body.get('refresh_token_expires_in')}s at mint time.")
+        print(f"    mint date recorded: expires {rec['expires_on']} "
+              f"(cred_health.py watches it)")
+    except Exception as e:
+        print(f"    WARN could not record the mint date ({type(e).__name__}: {e}). "
+              f"Run `python cred_health.py --record {__import__('datetime').date.today()}` "
+              f"by hand, or expiry monitoring stays blind.")
+
 
 def main():
     if len(sys.argv) < 2 or sys.argv[1] not in ("url", "exchange"):

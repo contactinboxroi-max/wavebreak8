@@ -38,6 +38,7 @@ be refused even if a rule here asked for them. It stops at the cart on fulfilmen
 """
 import argparse
 import contextlib
+import datetime as dt
 import io
 import json
 import os
@@ -157,6 +158,16 @@ def gather(days=30):
 # ------------------------------------------------------ memory: decisions, cooldowns
 
 DECISIONS = HERE / "product data" / "autonomy" / "decisions.json"
+CALENDAR = HERE / "product data" / "autonomy" / "calendar.json"
+
+
+def _calendar():
+    """Dated obligations. A missing or broken file yields nothing, never an exception:
+    an unreadable diary must not take the whole run down with it."""
+    try:
+        return json.loads(CALENDAR.read_text(encoding="utf-8")).get("obligations") or []
+    except (OSError, ValueError):
+        return []
 
 
 def decisions():
@@ -334,6 +345,28 @@ def propose(state):
                               else "no margin data"),
                     note="Cutting here would breach the autonomous margin floor. The "
                          "real lever is a cheaper BOM, which needs a supplier check."))
+
+    # 4b. Dated obligations. Everything else in this file is REACTIVE: it watches numbers
+    #     move and responds. A commitment like "read the A/B at 30 days" is invisible to
+    #     that, because no number changes when it comes due. It lived in CLAUDE.md prose
+    #     and in whoever remembered it, and prose does not fire. An unattended agent
+    #     needs its diary in a file it reads.
+    today, _ = clock.today_str()
+    for ob in _calendar():
+        if ob.get("done") or not ob.get("due") or not today or today < ob["due"]:
+            continue
+        overdue = (dt.date.fromisoformat(today) - dt.date.fromisoformat(ob["due"])).days
+        out.append(cand(
+            "COPY", None, None, f"CALENDAR/{ob.get('id')}",
+            ob.get("what", "a dated obligation is due"),
+            (f"due {ob['due']}" + (f", {overdue} days overdue" if overdue > 0 else "")
+             + ". " + ob.get("why", "")),
+            # Overdue obligations climb, so a forgotten one becomes impossible to ignore
+            # rather than sitting quietly below the daily noise forever.
+            min(95, 62 + overdue), AGENT,
+            reversal="reading and deciding writes nothing by itself",
+            note=ob.get("then"),
+            evidence=f"obligation {ob.get('id')} due {ob['due']}"))
 
     # 5. Missing video.
     try:
