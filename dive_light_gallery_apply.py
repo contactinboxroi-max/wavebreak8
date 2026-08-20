@@ -110,10 +110,67 @@ def get_item(token):
     return body
 
 
+def sanitize_for_put(body):
+    """Strip fields the GET returns but the PUT refuses. Returns (body, [notes]).
+
+    THE ECHO-THE-GET ASSUMPTION IS NOT SAFE, AND THIS IS THE PROOF. Every full-replace
+    script here reads the live resource and writes it back, on the reasonable theory that
+    what eBay just told us must be acceptable to eBay. It is not. This item's GET returns
+
+        packageWeightAndSize.weight = {"value": 0.0, "unit": "POUND"}
+
+    and PUTting that exact value back earns errorId 25709 "Invalid value for weight.value".
+    A weight was never set on this kit, so eBay reports the unset state as 0.0 and then
+    rejects 0.0 as out of range. The first publish attempt died here with the images
+    already uploaded to EPS.
+
+    A zero weight carries no information, so dropping the key loses nothing real. A weight
+    that is actually set is left alone. Same family as the video guard: a general repair
+    applied at the point every body passes through, not a per-script patch.
+    """
+    notes = []
+    pk = body.get("packageWeightAndSize")
+    if isinstance(pk, dict):
+        w = pk.get("weight")
+        if isinstance(w, dict) and not float(w.get("value") or 0):
+            pk.pop("weight", None)
+            notes.append("dropped packageWeightAndSize.weight (was 0.0, which eBay "
+                         "returns on GET and rejects on PUT with 25709)")
+        if not pk:
+            body.pop("packageWeightAndSize", None)
+            notes.append("dropped an empty packageWeightAndSize")
+    return body, notes
+
+
 def main():
     ap = argparse.ArgumentParser(description="Publish the widened dive-light gallery")
     ap.add_argument("--commit", action="store_true", help="upload + PUT live (else dry run)")
+    ap.add_argument("--revert", action="store_true",
+                    help="restore the 4-frame gallery from the saved snapshot")
     a = ap.parse_args()
+
+    if a.revert:
+        snap = json.loads((HERE / "product data" / "autonomy" /
+                           "dive_light_gallery_before.json").read_text(encoding="utf-8"))
+        old = snap["imageUrls"]
+        print(f"REVERT to the {len(old)} frames captured {snap['captured']}")
+        for i, u in enumerate(old, 1):
+            print(f"  {i}. {u[:78]}")
+        if not a.commit:
+            print("\nDRY RUN. Add --commit to actually restore.")
+            return 0
+        token = L.mint_access_token()
+        body = get_item(token)
+        body.setdefault("product", {})["imageUrls"] = old
+        body, notes = sanitize_for_put(body)
+        for n in notes:
+            print(f"  {n}")
+        ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item/{SKU}", token, body)
+        if not ok:
+            sys.exit("revert PUT rejected. Listing unchanged.")
+        back = (get_item(token).get("product") or {}).get("imageUrls") or []
+        print(f"verify: {len(back)} imageUrls ({'MATCH' if back == old else 'MISMATCH'})")
+        return 0
 
     missing = [f for f in NEW_FRAMES if f and not (IMG / f).exists()]
     if missing:
@@ -160,6 +217,9 @@ def main():
     prod = body.setdefault("product", {})
     before = list(prod.get("imageUrls") or [])
     prod["imageUrls"] = urls
+    body, notes = sanitize_for_put(body)
+    for n in notes:
+        print(f"  {n}")
     ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item/{SKU}", token, body)
     if not ok:
         sys.exit("PUT rejected. Images are on EPS but the listing is UNCHANGED.")
