@@ -745,7 +745,20 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   HYBRID (reused Cruise floating-pouch demo clip + Ken-Burns real buoy + whistle photos), ATTACH via
   Seller Hub. Motion clip may strip ~24h -> fall back to showcase. v2 idea: buoy color x size
   multi-var once proven.
-- **Dive Light Safety Set** 158124480574 - cat **29575** (Scuba & Snorkeling > Lights, GetItem-
+- **Dive Light Safety Set** 158124480574 - **TITLE REWRITTEN LIVE 2026-08-27** to "Underwater
+  Scuba Diving Flashlight IP68 100M Waterproof Dive Torch + LED Strobe" (was "Scuba Diving
+  Flashlight Kit IP68 100M Rechargeable Dive Torch + Safety Strobe"). PUT 200, Trading GetItem
+  confirms it on the LISTING, video a7d3368f19f0a49f3e911f18ffff863d survived, verify.py IN SYNC.
+  Driven by the 08-27 ctr_scout read: this listing does NOT appear in the first 100 Browse results
+  of a 447-competitor lane, yet took 102 impressions and ZERO views in 30d, so those impressions
+  are paid placement rather than organic presence. Added **Underwater** (23/25 top comps carry it,
+  we carried none), **Waterproof** (14/25, restates the IP68 already claimed) and **LED** (14/25).
+  **LED IS ATTACHED TO THE STROBE ON PURPOSE AND MUST STAY THERE**: the component record documents
+  a "water-activated clip-on LED marker strobe" and documents NO emitter type for the torch, so
+  "LED Dive Torch" would be an assumption wearing the costume of a spec. Dropped to fit the 80-char
+  cap: "Rechargeable" (true, still in aspects + description, the one real loss), "Kit", "Safety".
+  Bare "light" (13/25) is knowingly left on the table. **Re-read traffic ~2026-09-27**, a title
+  change forces a re-index dip first. cat **29575** (Scuba & Snorkeling > Lights, GetItem-
   confirmed on 4 live comps). single-SKU 2-piece DIVE LIGHT kit, LIVE 2026-07-27 (offer
   217583260011). SKU `KIT-dive-light`. Guarantee "Bright-Dive". DATA-DECIDED (Terapeak diving-
   flashlight lane, $30.08 avg sold, 56 sellers, 75% free-ship 90d). Persona = safety-minded rec
