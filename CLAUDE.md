@@ -466,8 +466,13 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   therefore stay NAMED in `PULLED`, `--pull` walks them back, and `check_pulled()` re-reads the
   live bid every run and prints STRANDED until eBay agrees. A normal run REFUSES while anything is
   stranded. Owner: `python promoted_bid_ab.py --pull --commit`.
-  **THE A/B WAS READ 2026-08-27 AT DAY 24 OF 30 AND THE VERDICT IS REVERT, PENDING THE OWNER'S
-  PER-ACTION GO** (nothing has been reverted yet, the bids are still live at 25%). Test 243
+  **THE A/B WAS READ 2026-08-27 AT DAY 24 OF 30, VERDICT REVERT, AND THE REVERT IS DONE.**
+  Owner gave the go the same day; `promoted_bid_ab.py --revert --commit` POSTed 200, all 5
+  per-listing 200, GET-VERIFY read 12.0 match=True on all 5, `listings.json` promotedPct 0.25 ->
+  0.12 x5, `verify.py` **IN SYNC** and NOT flaky, campaign re-counted live at **17 ads, every one
+  at 12.0%**. Neck fan 156815585795 re-checked in the same call and is still absent from the
+  campaign, so the deliberate unpromoted exception held this time. **ALL 16 KITS ARE BACK ON A
+  UNIFORM 12% BID**, which retires the "read the arm before quoting a margin" warning. Test 243
   impressions vs control 190 over the exact test window; baseline-adjusted lift **+16.7%, z=+1.60,
   which is NOT distinguishable from noise**. The column that is not ambiguous: the test arm
   produced **ZERO views and zero sales**, control produced 3 views and zero sales. So 13 points of
