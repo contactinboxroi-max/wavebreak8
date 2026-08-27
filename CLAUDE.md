@@ -158,6 +158,13 @@ Persistent context for Claude. Read first every session.
    ~4x all 14 kits combined). Read the AGE column before concluding anything: 13 of 14 kits are
    0-13 days old, so their low traffic is cold start, NOT a dead lane. See docs/strategy.md
    "Traffic reality check v2".
+7b. `python ctr_scout.py --all` = **why impressions do not become clicks.** Browse-sourced, no
+   browser, runs fully from a cloud session. Covers all 16 kits as of 2026-08-27 (was 4) and now
+   reports **LANE SIZE** and **OUR BEST MATCH RANK**, the two numbers that split "nobody is
+   searching" from "we are not on the page" from "we are on the page and not clicked". Read the
+   DROPPED% before quoting any median: family-bundle drops 57% and cruise 60%, so those two
+   medians rest on 6 and 4 rows and cannot carry a repricing decision. ACTIVE side only, so it is
+   competition and asking price, NEVER demand.
 7. `python audit_specifics.py` = item-aspect coverage, Inventory-API sourced. See the aspect trap
    below before trusting ANY aspect number, including this script's own older output.
 
@@ -459,8 +466,19 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   therefore stay NAMED in `PULLED`, `--pull` walks them back, and `check_pulled()` re-reads the
   live bid every run and prints STRANDED until eBay agrees. A normal run REFUSES while anything is
   stranded. Owner: `python promoted_bid_ab.py --pull --commit`.
+  **THE A/B WAS READ 2026-08-27 AT DAY 24 OF 30 AND THE VERDICT IS REVERT, PENDING THE OWNER'S
+  PER-ACTION GO** (nothing has been reverted yet, the bids are still live at 25%). Test 243
+  impressions vs control 190 over the exact test window; baseline-adjusted lift **+16.7%, z=+1.60,
+  which is NOT distinguishable from noise**. The column that is not ambiguous: the test arm
+  produced **ZERO views and zero sales**, control produced 3 views and zero sales. So 13 points of
+  margin on 5 listings bought at most ~17% more impressions and no clicks. **Buying impressions is
+  now a TESTED AND FAILED lever on this store. Do not re-propose a bid increase as growth.** The
+  Aug-4 "distribution is the constraint" diagnosis is falsified with it: the real constraint is
+  ORGANIC RANK (5 kits do not appear in the first 100 Browse results of their own lane, and the
+  listings that rank organically get clicked at 3.2-7.1% while the paid-only ones get 0.67%).
+  Full readout + the 16-lane rank table in docs/strategy.md "THE 08-27 READ".
   Details + baseline in `product data/promoted_bid_ab.json`,
-  readout due ~2026-09-02, revert via `promoted_bid_ab.py --revert --commit`.
+  revert via `promoted_bid_ab.py --revert --commit`.
   **`promoted_apply.py` CANNOT change a bid. It is ADD-ONLY** and skips already-advertised
   listings, so with all 16 enrolled it has nothing left to do for any of them. Bid changes go
   through `promoted_bid_ab.py` (`bulk_update_ads_bid_by_listing_id`).

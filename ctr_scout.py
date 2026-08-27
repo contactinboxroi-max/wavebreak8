@@ -47,12 +47,43 @@ STOP = set("""a an the and or for with to of in on at by from is are this that i
 new set kit pcs pc piece x 1 2 3 4 5 6 7 8 9 10 free ship shipping us usa""".split())
 
 # lane -> query, category, MUST contain (any of each group), MUST NOT contain.
+#
+# Every lane below was PROBED live before being written here (2026-08-27): the query was
+# run against Browse and the first rows read back, so no lane ships with a guessed filter.
+# The original four-lane version shipped `snorkel-care-kit` with a six-term query that
+# returned total=0, which prints as "nothing survived the filter" and reads like a filter
+# bug rather than a query that was simply too narrow to match anything. Shortening the
+# query to four terms returns 99. KEEP QUERIES SHORT. Browse ANDs the terms.
 LANES = {
-    "scuba-mesh-gear-bag-kit": {
-        "q": "scuba dive gear mesh duffel bag",
-        "cat": "29576",
-        "must": [("bag", "duffel", "duffle", "backpack", "sack", "tote")],
-        "must_not": ("wetsuit", "regulator", "bcd", "fin only", "tank"),
+    "pro-dive-kit": {
+        "q": "adult snorkel set dry snorkel mask",
+        "cat": "71161",
+        "must": [("snorkel",), ("mask", "set", "gear")],
+        "must_not": ("kids", "child", "junior", "youth", "boys", "girls", "full face"),
+    },
+    "snorkel-care-kit": {
+        "q": "snorkel mask anti fog spray",
+        "cat": None,
+        "must": [("anti-fog", "anti fog", "antifog", "defog")],
+        "must_not": ("full face", "camera"),
+    },
+    "kids-snorkel-set": {
+        "q": "kids snorkel set mask youth",
+        "cat": "71161",
+        "must": [("snorkel",), ("kid", "kids", "youth", "junior", "boy", "girl", "child")],
+        "must_not": ("full face",),
+    },
+    "family-bundle": {
+        "q": "family snorkel set 2 pack",
+        "cat": "71161",
+        "must": [("snorkel",), ("family", "2 pack", "2-pack", "combo", "adult", "couple")],
+        "must_not": ("full face",),
+    },
+    "beach-dry-set-v4": {
+        "q": "waterproof dry bag phone pouch beach",
+        "cat": "87089",
+        "must": [("dry bag", "drybag", "dry sack", "waist pack", "fanny pack", "pouch")],
+        "must_not": ("motorcycle", "backpack cover"),
     },
     "dive-nav-kit": {
         "q": "scuba diving compass wrist navigation slate",
@@ -60,17 +91,70 @@ LANES = {
         "must": [("compass", "slate", "navigation", "nav")],
         "must_not": ("watch", "computer", "gopro", "camera"),
     },
+    "cruise-kit": {
+        "q": "cruise travel essentials accessories",
+        "cat": "93839",
+        "must": [("cruise",)],
+        # The flask/rum-runner smuggling kits dominate this query and are a different
+        # product entirely. They are the junk this lane's filter exists to drop.
+        "must_not": ("flask", "rum", "liquor", "alcohol", "booze"),
+    },
+    "pool-swim-kit": {
+        "q": "swim goggles cap ear plugs set",
+        "cat": "74051",
+        "must": [("goggle", "goggles"), ("cap", "ear plug", "earplug", "nose clip")],
+        "must_not": ("prescription", "full face"),
+    },
+    "adventure-drybag-kit": {
+        "q": "dry bag 20l kayak waterproof set",
+        "cat": "87089",
+        "must": [("dry bag", "drybag", "dry sack")],
+        "must_not": ("motorcycle",),
+    },
+    "swim-buoy-kit": {
+        "q": "open water swim buoy tow float",
+        "cat": "79801",
+        "must": [("buoy", "tow float", "swim float")],
+        "must_not": ("noodle", "ring toy"),
+    },
     "dive-light-kit": {
         "q": "scuba diving flashlight underwater dive torch",
         "cat": "29575",
         "must": [("light", "torch", "flashlight", "lamp")],
         "must_not": ("bike", "headlamp only", "keychain"),
     },
-    "snorkel-care-kit": {
-        "q": "snorkel mask anti fog defog cleaning kit",
+    "kayak-deck-bag-kit": {
+        "q": "kayak deck bag mesh storage",
+        "cat": "87089",
+        "must": [("deck", "kayak", "sup", "paddleboard", "paddle board"),
+                 ("bag", "storage", "organizer", "net")],
+        "must_not": ("seat", "paddle leash"),
+    },
+    "scuba-mesh-gear-bag-kit": {
+        "q": "scuba dive gear mesh duffel bag",
+        "cat": "29576",
+        "must": [("bag", "duffel", "duffle", "backpack", "sack", "tote")],
+        "must_not": ("wetsuit", "regulator", "bcd", "fin only", "tank"),
+    },
+    "surf-changing-mat-kit": {
+        "q": "wetsuit changing mat waterproof bag",
         "cat": None,
-        "must": [("anti-fog", "anti fog", "defog", "antifog", "cleaner", "care")],
-        "must_not": ("full face", "camera"),
+        # Without the baby exclusions this query fills with nappy changing mats, which
+        # is the same contamination CLAUDE.md's title-filter warning describes.
+        "must": [("changing mat", "change mat", "changing bag", "wetsuit")],
+        "must_not": ("baby", "diaper", "nappy", "infant"),
+    },
+    "ski-snowboard-travel-kit": {
+        "q": "ski bag snowboard travel case",
+        "cat": "21229",
+        "must": [("ski", "snowboard"), ("bag", "case", "sleeve", "cover")],
+        "must_not": ("boot", "glove", "helmet", "goggle", "wax"),
+    },
+    "fishing-tool-kit": {
+        "q": "fishing pliers lip gripper scissors",
+        "cat": "179997",
+        "must": [("plier", "pliers", "gripper", "scissors")],
+        "must_not": ("rod", "reel", "lure"),
     },
 }
 
@@ -117,8 +201,36 @@ def search(tok, q, cat=None, limit=100):
                 ship = float(c)
                 break
         out.append({"title": it.get("title", ""), "total": float(p) + ship,
-                    "seller": (it.get("seller") or {}).get("username", "")})
+                    "seller": (it.get("seller") or {}).get("username", ""),
+                    "itemId": it.get("itemId", "")})
     return d.get("total"), out
+
+
+def our_rank(rows, item_id):
+    """Position of OUR listing in Best Match order, or None if it is not in the page.
+
+    THIS IS THE NUMBER THAT SPLITS THE TWO DIAGNOSES, and until 2026-08-27 nothing in
+    this repo measured it. CLAUDE.md's invisibility rule says impressions-near-zero is a
+    DISTRIBUTION problem and impressions-healthy-views-near-zero is a TITLE or THUMBNAIL
+    problem. Rank tells you which side you are on for a given lane:
+
+      ranked high + impressions low   -> the LANE is small. Nothing about the tile is
+                                         wrong; there is simply nobody searching.
+      ranked high + impressions fine  -> we are being SHOWN and not clicked. Tile problem,
+        + views near zero                and the levers are title, price and thumbnail.
+      not ranked in the first 100     -> we are not being shown for this query at all.
+                                         Distribution. Title terms or category.
+
+    Browse Best Match is NOT identical to what a signed-in buyer sees (no personalisation,
+    no promoted placements), so treat this as the organic skeleton of the page, not a
+    screenshot of it.
+    """
+    want = str(item_id)
+    for i, r in enumerate(rows, 1):
+        parts = str(r.get("itemId", "")).split("|")
+        if len(parts) > 1 and parts[1] == want:
+            return i
+    return None
 
 
 def keep(title, must, must_not):
@@ -163,6 +275,22 @@ def scout(tok, key, show=8):
         print("nothing survived the filter. Widen the lane or check must/must_not.")
         return
 
+    # Lane size. Few active competitors cuts BOTH ways and the optimistic reading is the
+    # wrong one: little competition also means a small shelf, so a good rank buys few
+    # impressions. dive-nav-kit is the worked example. It ranks #2 of a SEVEN listing
+    # lane, is the cheapest row in it, and still took 86 impressions and 1 view in 30
+    # days. No title or price edit fixes that; the lane is the problem.
+    if total is not None and total < 25:
+        print(f"  ** SMALL LANE: only {total} active competitors nationwide. Good rank "
+              f"here is cheap and buys little. Suspect the LANE before the tile. **")
+
+    rank = our_rank(raw, row["itemId"])
+    if rank:
+        print(f"  OUR BEST MATCH RANK: #{rank} of {len(raw)} fetched")
+    else:
+        print(f"  OUR BEST MATCH RANK: NOT in the first {len(raw)}. We are not being "
+              f"shown for this query, which is DISTRIBUTION, not a tile problem.")
+
     prices = sorted(r["total"] for r in kept)
     med = st.median(prices)
     cheaper = sum(1 for p in prices if p < mine)
@@ -196,9 +324,12 @@ def scout(tok, key, show=8):
 def main():
     ap = argparse.ArgumentParser(description="Why impressions do not become clicks")
     ap.add_argument("keys", nargs="*", default=["scuba-mesh-gear-bag-kit", "dive-nav-kit"])
+    ap.add_argument("--all", action="store_true",
+                    help="every lane in LANES, which is now every tracked kit")
     args = ap.parse_args()
+    keys = list(LANES) if args.all else args.keys
     tok = token()
-    for k in args.keys:
+    for k in keys:
         scout(tok, k)
     print(f"\n{'='*78}")
     print("ACTIVE-SIDE ONLY. This is competition and asking price, never demand.")
