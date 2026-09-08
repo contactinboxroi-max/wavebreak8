@@ -39,7 +39,9 @@ Browse category-suggestion path 403. That is a statement about category lookup o
    hard-exit while any `REPLACE-ME` remains. Copying the last builder instead is how 21 kit
    specs ended up behind 16 live kits, and it carries the previous kit's copy guard forward
    onto a kit it was never written for.
-4. Compose the gallery (`compose_*_images.py`), then EPS-host it.
+4. Compose the gallery (`compose_*_images.py`), then EPS-host it via `eps_upload.py`
+   (`eps_upload.py:26` mirrors a URL into EPS; `:39` drives it). Variation listings reject a mix
+   of self-hosted and EPS URLs at publish, so every image ends on EPS.
 5. Fill `guard_copy()` for THIS kit before the first dry run. An empty guard is a decision.
 6. `<kit>_kit_apply.py` builds inventory item, group if variations, and offer
    (`list.py:191`, `:209`).

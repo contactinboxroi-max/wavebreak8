@@ -32,10 +32,14 @@ Both are full replace, so `video_attach.py` GETs the live resource, adds one key
 
 ## Steps
 
-1. `video_upload.py <job> --stage`.
-2. `video_attach.py <job>` dry run (`video_attach.py:65`, `:127`).
-3. `--commit`.
-4. `video_audit.py`. **This is the only proof.** A 204 is not proof, and neither is the media API.
+1. Compose the video if none is staged: `compose_video.py <mode> <job>` builds an MP4 from kit
+   images. Modes: `showcase` (`compose_video.py:617`), `stills` (`:430`), `hybrid` (`:678`, which
+   also routes `build_multiclip` at `:887` for clip-based jobs), `supplier`, `split`, `colors`.
+   `video_upload.py:172` tells you which mode a job needs when the MP4 is missing.
+2. `video_upload.py <job> --stage`.
+3. `video_attach.py <job>` dry run (`video_attach.py:65`, `:127`).
+4. `--commit`.
+5. `video_audit.py`. **This is the only proof.** A 204 is not proof, and neither is the media API.
 
 ## If you change this
 
@@ -50,6 +54,7 @@ is the strip-safe default.
 
 | Surface | Role |
 |---|---|
+| `compose_video.py` | build |
 | `video_upload.py`, `video_attach.py` | write |
 | `video_audit.py` | the only proof |
 | `video_guard.py` | protects unrelated PUTs |

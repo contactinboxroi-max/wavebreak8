@@ -6,8 +6,10 @@ One card per thing you might need to change. Three clusters, grouped by how an e
   where it rots when nothing writes back.
 - **`ebay-entities/`** what eBay owns. You do not edit these files; you edit them through an API,
   and the card says which one is authoritative for which field.
-- **`spine/`** the shared code path. 74 of 106 root scripts import `list.py`, so a change here is
-  never local.
+- **`spine/`** the shared code path. 74 of 106 root scripts import `list.py` and 25+ import
+  `active_listings.py` (`active_listings.py:25`), so a change here is never local. `list.py` is
+  the REST library, `active_listings.py` the Trading-XML library; `video_guard.py` hooks the REST
+  path, and `credentials.md` covers how every script authenticates.
 
 ## Reading
 

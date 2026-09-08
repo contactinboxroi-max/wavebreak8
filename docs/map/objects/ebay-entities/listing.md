@@ -61,6 +61,8 @@ Citations: `verify.py:78`, `verify.py:94`, `verify.py:199`, `verify.py:115`, `ve
 |---|---|
 | buyers | read |
 | `verify.py`, `coverage_audit.py`, `video_audit.py` | read |
+| `analytics_report.py` (`analytics_report.py:144`) | read, traffic per listing |
+| `ctr_scout.py` (`ctr_scout.py:144`) | read, why impressions do not click |
 | `*_apply.py` | write |
 
 ## See

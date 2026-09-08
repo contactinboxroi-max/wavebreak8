@@ -53,6 +53,7 @@ count drifted to 21 behind 16.
 | Surface | Role |
 |---|---|
 | `*_kit_apply.py` | read at build time |
+| `eps_upload.py` (`eps_upload.py:26`) | writes `epsGroupImageUrls` / `epsImageUrl` back after EPS hosting |
 | everything else | none |
 
 ## See

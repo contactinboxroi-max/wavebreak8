@@ -16,6 +16,8 @@ An index, not an explanation. The waterfalls live on the cards. If this page and
 | a **supplier component** | `objects/registries/fulfillment-json.md`, then `processes/fulfil-order.md`. Check blast radius first: the floating pouch is in six kits. |
 | **adding a listing** | `processes/publish-kit.md`, then `enroll-promo.md`, then `attach-video.md`, then `coverage_audit.py` |
 | **ending a listing** | `objects/ebay-entities/ad-and-campaign.md` (ending auto-removes the ad; do NOT run `unpromote.py`), `objects/ebay-entities/volume-promotion.md` (prune ENDED), then `coverage_audit.py` |
+| **ending an UNTRACKED listing** | `processes/verify-drift.md` (the untracked direction), `end_untracked.py` (`end_untracked.py:116`) |
+| **reading traffic / why no clicks** | `objects/ebay-entities/listing.md`, `analytics_report.py` (`analytics_report.py:144`), `ctr_scout.py` (`ctr_scout.py:144`) |
 | **anything in `list.py`** | `objects/spine/list-py.md`. 74 scripts import it. |
 | **credentials** | `objects/spine/credentials.md`, `processes/auth.md` |
 | **a new variation axis** | `objects/ebay-entities/sku.md`, `objects/ebay-entities/order.md`, `processes/fulfil-order.md`. Order-test it before it can sell. |

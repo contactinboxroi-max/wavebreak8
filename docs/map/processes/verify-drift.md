@@ -44,7 +44,8 @@ Price and `listingStatus` ride free on the offer GET the price loop already make
 - **Hits:** the store's only automated safety net.
 - **Does not hit:** untracked listings. `verify.py` iterates `listings.json`, so it structurally
   cannot see a listing that is not in it. `coverage_audit.py` is the other direction and found 8
-  untracked listings once.
+  untracked listings once. If one must go, `end_untracked.py` (`end_untracked.py:116`) is the
+  commit side and auto-removes the ad, so do NOT run `unpromote.py` as part of an end.
 
 **Do not tighten the landed check to equality.** It would print 11 false drift rows today, because
 `cost` in `fulfillment.json` means three different things.

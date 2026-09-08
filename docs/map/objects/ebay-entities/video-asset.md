@@ -42,6 +42,7 @@ Citations: `video_attach.py:58`, `video_attach.py:102`, `video_guard.py:71`.
 
 | Surface | Role |
 |---|---|
+| `compose_video.py` (`compose_video.py:617`, `:430`, `:678`) | build (showcase / stills / hybrid) |
 | `video_upload.py` | stage |
 | `video_attach.py` | attach |
 | `video_audit.py` | the only proof |
