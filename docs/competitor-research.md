@@ -220,3 +220,118 @@ Three, all independent of the research, all needing a decision:
    wins and the registry needs syncing.
 3. **Feedback is 81.8% over 23 feedbacks**, down from the 83.3% recorded on 2026-08-02 and
    the 85.7% still quoted across ~15 files.
+
+---
+
+# Store-level follow-up, same day
+
+`seller_profile.py` answers the question the listing-level work could not: what do the
+STORES that sell have in common, and where does wavebreak8 sit. It samples each seller's
+OWN catalogue (Sporting Goods, cat 888) rather than only the listings that landed in our
+lanes, scores each store on the share of its sampled listings that have ever sold, and
+compares the top third against the bottom third. wavebreak8 is measured through the exact
+same path.
+
+**Scope, and it is narrower than the question usually asked.** The census is 690 sellers
+from 16 lanes in water sports and adjacent; catalogue samples are drawn from cat 888. This
+is evidence about **sporting goods sellers on eBay US**, not about successful eBay stores
+in general. The catalogue sample is Best Match inside each store, so absolute levels are
+flattered, identically for every store including ours, so the comparison holds.
+
+## What separates the top third from the bottom third
+
+60 competitor stores, 10 listings sampled each.
+
+| store-level input | top third | bottom third | wavebreak8 |
+|---|---|---|---|
+| listings that ever sold | 90% | 20% | **0%** |
+| catalogue size (cat 888) | 1,534 | 350 | **15** |
+| lifetime feedback count | 6,284 | 1,198 | **23** |
+| median listing age | 124d | 41d | 50d |
+| branded, not generic | 55% | 0% | 10% |
+| median price | $43.12 | $35.70 | $34.99 |
+
+Everything that separates is **accumulated**: catalogue, feedback history, listing age.
+None of it is crafted per listing.
+
+Note the price row against the listing-level finding in section 3 above, which said the
+listings that sell are CHEAPER ($24.63 vs $35.00). Both are true and they are not in
+conflict. **Within a lane, the listings that sell sit at or below the lane median. Across
+a store, the operations that work carry higher price points.** Being expensive relative to
+your own lane is what loses; selling cheap products as a business model is a different and
+worse problem.
+
+## What does not separate, and is therefore not a lever
+
+Identical across both thirds, and we already match every one of them: promoted listings
+(100%), returns accepted (100%), item specifics (14 vs 14), gallery images (8 vs 7),
+revisions per month (3.45 vs 3.38), top rated flag (0% vs 0%).
+
+The top-rated row contradicts the 5.5x separation measured at listing level in section 3.
+Ten-listing store samples are underpowered for a rare flag, so treat neither number as
+settled. What survives both readings is that top-rated status is not something a script
+produces.
+
+## Where we actually stand, against the whole distribution
+
+This is the part that matters, and it is worse than "below average".
+
+| input | ours | market min | market median | market max | competitors worse than us |
+|---|---|---|---|---|---|
+| delivery estimate | 51d | 3d | 5.25d | 37d | **0 of 60** |
+| feedback percent | 81.8% | 98.1% | 99.7% | 100% | **0 of 60** |
+| lifetime feedback count | 23 | 64 | 1,681 | 152,503 | **0 of 60** |
+| catalogue size | 15 | 14 | 535 | 18,009 | 1 of 60 |
+
+**On three of the four we are outside the entire observed distribution of surviving
+sellers, not at the bottom of it.** Not one of 60 competitor stores has feedback below
+98.1%. Not one is slower than 37 days.
+
+## Delivery: a band, not a gradient
+
+| delivery band | stores | median share of listings that ever sold |
+|---|---|---|
+| 0 to 5 days | 26 | 55% |
+| 5 to 10 days | 26 | 65% |
+| 10 to 20 days | 6 | 65% |
+| 20 to 40 days | 2 | 20% |
+| 40+ days | 0 | wavebreak8 sits here alone, at 51 |
+
+Anything inside 20 days performs the same. Past 20 it falls off. **So the target is not
+3 day delivery, which we cannot reach. It is getting under roughly 20 days**, which is a
+different and much cheaper problem than matching a US warehouse.
+
+## Being outside the US is not the disqualifier
+
+9 of the 60 stores are mostly non-US and they are not dead: median 40% of listings ever
+sold, against 70% for the US stores. Lower, and a real business.
+
+| store | sold share | delivery | catalogue | feedback |
+|---|---|---|---|---|
+| cozyhomeshop | 90% | 19d | 1,702 | 412 |
+| nourhurshid | 70% | 16d | 2,974 | 2,847 |
+| mederice_28 | 60% | 13d | 2,101 | 138 |
+| wasith_stores | 50% | 7d | 989 | 283 |
+| gardensupplies_online17 | 40% | 14d | 1,294 | 16,149 |
+| etermaesuly | 30% | 37d | 7,484 | 1,769 |
+| dvdv01 | 30% | 13d | 586 | 2,676 |
+| svish_store | 10% | 7d | 1,034 | 391 |
+| leosportry | 10% | 26d | 5,972 | 1,343 |
+
+The successful ones ship in 13 to 19 days and carry 586 to 2,974 listings. The two slowest,
+at 26 and 37 days, are the two weakest. With n=9 that is suggestive rather than
+established, but **none of the nine is anywhere near 51 days**, and every one of them clears
+98% feedback.
+
+**So the model is viable from Israel. The current configuration of it is not.** The three
+things that put us outside the distribution are delivery time, feedback percent and
+catalogue size, and none of the three is a listing-craft problem.
+
+## A defect worth recording about this script
+
+The first version inferred our standing from the sign of (top third minus bottom third).
+Where the two thirds agree, that sign is noise, and it printed "at or above the top third"
+for a store writing 1,464 character descriptions against a market writing 7,900. Fixed: a
+spread under 15% is reported as NOT A SEPARATOR and no standing is claimed. **A comparison
+that manufactures a direction out of noise is the same failure class as the aspect audit
+manufacturing false positives from category-specific names.**
