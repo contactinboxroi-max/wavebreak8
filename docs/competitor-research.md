@@ -116,10 +116,18 @@ sets handling to **2 days**. The window comes from the shipping service
 `EconomyShippingFromOutsideUS`, whose transit estimate eBay renders directly in search
 results, next to our thumbnail, beside a competitor's "arrives Sep 19".
 
-Traffic for the 30 days to 2026-09-14, all 16 kits plus 2 untracked: **1238 impressions,
-22 views, 0 transactions.** That is a 1.8% click rate on delivered impressions. The kits
-are now 44 to 61 days old, so the "cold start" explanation standing in CLAUDE.md has
-expired.
+Traffic for the 30 days to 2026-09-14, all 16 kits plus 2 untracked, as `analytics_report.py`
+reported it: 1238 impressions, 22 views, 0 transactions.
+
+**CORRECTED 2026-09-15, same day, by the session that pulled the Promoted Listings report:
+that 1238 is the ORGANIC HALF ONLY. `analytics_report.py` does not count promoted
+impressions at all.** The PL report adds **3219 ad impressions** over the identical window,
+so real store exposure was about **4457 impressions, 12 ad clicks, 0 sales**. Every figure
+in this section was drawn on roughly a quarter of the store's real exposure.
+
+The correction strengthens the conclusion rather than weakening it: 4457 impressions
+producing zero sales is a worse click problem than 1238 producing zero, not a better one.
+The kits are now 44 to 61 days old, so the "cold start" explanation has expired either way.
 
 Impressions are being delivered. The click is being lost at the moment the buyer compares
 a 52 day estimate against 7, from an 81.8% feedback seller against 99.7%.
@@ -206,7 +214,12 @@ listings than on the listings that outsell us.
 
 ## 8. Operational findings surfaced while measuring
 
-Three, all independent of the research, all needing a decision:
+**ALL THREE WERE CLOSED ON master THE SAME DAY** by a parallel session (PR #5). They are kept
+here as the record of what this measurement run saw, not as open items. The first one's CAUSE
+was identified by that session and it is more important than the symptom: see the note under
+item 1.
+
+Three, all independent of the research:
 
 1. **The promoted bid A/B is dead and its readout is void.** All five test arm listings
    read a live bid of 12.0% against a registry of 25.0%. `verify.py` flags 5 DRIFT rows.
@@ -214,12 +227,24 @@ Three, all independent of the research, all needing a decision:
    documented for the neck fan, now on a second target, which makes it a pattern rather
    than an incident. The experiment due to read out on 2026-09-02 never ran a test arm for
    an unknown part of its window. Given section 3, do not restart it.
+   **CAUSE FOUND by the parallel session, and it is bigger than the A/B:** the adIds were
+   UNCHANGED, so a bid was edited in place rather than an ad re-enrolled; the campaign is
+   `adRateStrategy: FIXED` so eBay did no dynamic re-bidding; and no script here did it (both
+   bid paths call `sync_registry`, which never ran). The owner believes a SECOND AGENT has
+   write access to this store. **So the lesson is not about promoted bids: something outside
+   this repo writes to the store and does not write back to listings.json.** The same visit
+   also rewrote the dive-light title in item 2. The A/B is now closed as INCONCLUSIVE and all
+   17 ads read a uniform 12%.
 2. **dive-light-kit's title drifted.** Registry says "Scuba Diving Flashlight Kit IP68 100M
    Rechargeable Dive Torch + Safety Strobe"; live reads "Underwater Scuba Diving Flashlight
    IP68 100M Waterproof Dive Torch + LED Strobe". Trading GetItem is authoritative, so live
    wins and the registry needs syncing.
-3. **Feedback is 81.8% over 23 feedbacks**, down from the 83.3% recorded on 2026-08-02 and
-   the 85.7% still quoted across ~15 files.
+3. **Browse reports our feedback percentage as 81.8% today.** CLAUDE.md records 83.3% as of
+   2026-08-02 and ~15 files still quote 85.7%. **Do NOT read this as a measured drift.** The
+   Browse `seller.feedbackPercentage` field and whatever produced 83.3% may not share a
+   denominator (neither 83.3% nor 81.8% is an integer fraction of 23), so comparing them is
+   not sound. What IS sound is the cross-seller comparison in the store-level section below,
+   because all 61 stores there are read from the same Browse field.
 
 ---
 
@@ -335,3 +360,50 @@ for a store writing 1,464 character descriptions against a market writing 7,900.
 spread under 15% is reported as NOT A SEPARATOR and no standing is claimed. **A comparison
 that manufactures a direction out of noise is the same failure class as the aspect audit
 manufacturing false positives from category-specific names.**
+
+---
+
+# Reconciling this with the Promoted Listings finding (2026-09-15)
+
+A parallel session pulled the first ad performance report this store has ever run and
+landed a competing explanation for the same zero-click problem. Both sets of numbers are
+real and they operate at different levels. The reconciliation matters, because acting on
+the wrong one is expensive.
+
+**What the PL report shows:** over 2026-08-15 to 09-14, 3219 ad impressions and 12 clicks.
+The split is the finding: pro-dive took **11 clicks on 576 ad impressions (1.91%)** and the
+**other 15 kits took 1 click on 2643 (0.04%)**. A factor of 50, inside one store.
+
+**What this research shows:** the store sits outside the entire observed distribution of 60
+surviving competitors on delivery estimate (51 days against a market maximum of 37) and on
+feedback percentage (81.8% against a market minimum of 98.1%).
+
+## The test that separates them
+
+**Delivery estimate and feedback percentage are STORE-LEVEL CONSTANTS. pro-dive carries the
+same 51 day estimate and the same 81.8% badge as the 15 kits that do not click, and it
+clicks 50 times better.** So neither can explain the internal spread. Whatever separates
+pro-dive from the rest is a per-listing property, and the parallel session's candidate, the
+composed banner at gallery position 0, is exactly that shape.
+
+The inverse also holds. The image hypothesis explains the spread WITHIN the store. It does
+not explain why the store as a whole sits outside the market's range, because every one of
+the 60 competitors runs its own images and none of them is at 51 days or 81.8%.
+
+## So the two findings are not rivals, they are stacked
+
+1. **Per listing**, the primary image plausibly decides whether an impression becomes a
+   click. Testable now, cheaply, and the test is already built and waiting on a permission.
+2. **Per store**, delivery time and feedback percentage decide whether the store competes
+   at all. pro-dive's 1.91% ad CTR is a respectable number that still produced zero sales
+   in this window, which is what a click-then-leave pattern looks like.
+
+Fixing only the images would move the store from "nobody clicks" to "people click and then
+see a November delivery date". Fixing only delivery would leave 15 of 16 listings still
+unclicked. The image work is cheaper and faster, so doing it first is right; it is not a
+substitute for the other.
+
+**One number to stop quoting.** Any traffic conclusion in this repo drawn before 2026-09-15
+used `analytics_report.py` alone and therefore saw about a quarter of real exposure. That
+includes the impression figures in section 5 of this document, corrected in place, and the
+lane baselines in `product data/promoted_bid_ab.json`.
