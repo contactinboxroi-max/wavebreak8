@@ -4,8 +4,8 @@
   "readAfter": "30 days. analytics_report.py --all --days 30",
   "startedOn": "2026-08-03",
   "lastAction": {
-    "action": "set 1 listing(s) to 12.0%",
-    "on": "2026-08-05"
+    "action": "test closed as inconclusive, registry synced to live 12.0%",
+    "on": "2026-09-15"
   },
   "testArm": {
     "scuba-mesh-gear-bag-kit": {
@@ -64,5 +64,45 @@
       "baselineImprPerDay": 2.4,
       "why": "corrected fee model 2026-08-03: 12.2% at a 25% bid, only 2.2pp over MIN_MARGIN. It was selected into the arm on the old 13.5% model that read 14.3%."
     }
+  },
+  "closed": {
+    "on": "2026-09-15",
+    "verdict": "INCONCLUSIVE, NOT SALVAGEABLE. Do not cite this test as evidence either way.",
+    "whatHappened": "All 5 test-arm ads read 12.0% live on 2026-09-15 while listings.json still said 25%. Same adIds as recorded, so the bid was changed IN PLACE, not a re-enrol. Ruled out: campaign fundingStrategy is adRateStrategy=FIXED so eBay does no dynamic re-bidding; no script in this repo did it (both bid paths call sync_registry and the registry was never updated; lastAction was still 2026-08-05). Owner believes a different agent (possibly deepseek) made the change and does not recall when. So the exposure window is UNDEFINED.",
+    "weeklyImpressionsPerDay": {
+      "_note": "arm totals / days. baseline at start: test 16.0, control 14.6, ratio 1.10",
+      "2026-08-03..08-09": {
+        "test": 16.57,
+        "control": 10.57,
+        "ratio": 1.57
+      },
+      "2026-08-10..08-16": {
+        "test": 8.86,
+        "control": 7.71,
+        "ratio": 1.15
+      },
+      "2026-08-17..08-23": {
+        "test": 7.0,
+        "control": 5.29,
+        "ratio": 1.32
+      },
+      "2026-08-24..08-30": {
+        "test": 3.86,
+        "control": 5.71,
+        "ratio": 0.68
+      },
+      "2026-08-31..09-06": {
+        "test": 5.86,
+        "control": 6.14,
+        "ratio": 0.95
+      },
+      "2026-09-07..09-13": {
+        "test": 6.57,
+        "control": 5.57,
+        "ratio": 1.18
+      }
+    },
+    "whyNotSalvageable": "Two independent reasons, either one is fatal. (1) The bids reverted on an unknown date, so there is no defined period during which the test arm was actually at 25%. (2) The counts are 2 to 7 impressions per listing per day; week-to-week swings of 50% are expected noise at that size, which is exactly what the table shows after week 1. And there is nothing downstream to measure: the test arm produced 0 views and 0 sales over the whole period.",
+    "lessonThatStands": "A second agent with write access to this store does NOT write back to listings.json. verify.py caught it because promotedPct is now a checked field. Had this happened before 2026-08-03 it would have rotted silently and every margin on 5 listings would have read 13 points optimistic."
   }
 }
