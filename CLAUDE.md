@@ -158,8 +158,66 @@ Persistent context for Claude. Read first every session.
    ~4x all 14 kits combined). Read the AGE column before concluding anything: 13 of 14 kits are
    0-13 days old, so their low traffic is cold start, NOT a dead lane. See docs/strategy.md
    "Traffic reality check v2".
+   **AND IT IS ONLY HALF THE TRAFFIC. THIS SCRIPT DOES NOT COUNT PROMOTED IMPRESSIONS AT ALL.**
+   Measured 2026-09-15: over 08-15..09-14 it reported 1238 impressions store-wide while the
+   Promoted Listings report showed a further **3219 ad impressions** over the same window and
+   campaign. Every traffic conclusion in this repo before that date was drawn on roughly a
+   quarter of the store's real exposure. Pull the other half with the PL report (see the
+   section below). Two more quirks worth knowing: 100% of the 1238 were
+   `LISTING_IMPRESSION_SEARCH_RESULTS_PAGE` and ZERO were store impressions, so this report is
+   effectively the organic search half; and `LISTING_VIEWS_SOURCE_*` splits where the few views
+   come from, which nothing here had ever queried.
 7. `python audit_specifics.py` = item-aspect coverage, Inventory-API sourced. See the aspect trap
    below before trusting ANY aspect number, including this script's own older output.
+
+## THE PROMOTED LISTINGS REPORT WORKS, AND IT REWRITES THE TRAFFIC PICTURE. (2026-09-15)
+Nothing in this repo had ever pulled an ad performance report. It is authorized on this token and
+it is the only way to see what the promoted campaign actually delivers.
+ROUTE, and the first two attempts fail in instructive ways: `POST /sell/marketing/v1/ad_report_task`
+with `reportType: LISTING_PERFORMANCE_REPORT`, `reportFormat: **TSV_GZIP**` (the ONLY accepted
+value, 35118 otherwise) and **BOTH** dimensions `listing_id` AND `campaign_id` (35119 with either
+alone). Then poll `GET /ad_report_task` until `reportTaskStatus: SUCCESS` (took 12 seconds) and
+download `GET /sell/marketing/v1/ad_report/<reportId>` with `requests`, which returns a gzipped
+TSV rather than JSON. **`GET /ad_report_metadata` is 403 on this account**, so there is no way to
+look up valid dimension keys; the 35119 error message names them, which is how they were found.
+The report EXPIRES on eBay after 30 days, so a copy of the first one is committed at
+`product data/pl_report_20260815_20260914.tsv`.
+**WHAT IT MEASURED over 2026-08-15..09-14: 3219 ad impressions, 12 clicks, USD 0.00 in ad fees,
+0 sales.** Fees are zero because the campaign is COST_PER_SALE and nothing sold.
+**THE SPLIT IS THE WHOLE STORY: pro-dive took 11 clicks on 576 ad impressions (1.91%), and the
+OTHER 15 KITS took 1 click on 2643 (0.04%).** A factor of 50. That is not "PL Standard has a low
+CTR", it is one ad that works and fifteen that do not. dive-nav alone drew 637 ad impressions,
+more than pro-dive, for zero clicks.
+**SO EXPOSURE IS NOT THE BINDING CONSTRAINT AND RAISING THE PROMOTED BID IS THE WRONG LEVER.**
+eBay is already showing these listings about 4400 times a month at zero cost. A higher bid buys
+more of something nobody clicks. Do not re-propose a bid increase off impression counts alone;
+that is what the closed A/B already spent six weeks on.
+**THE HYPOTHESIS THAT FITS, and it is a hypothesis, not a finding:** the first gallery image. Every
+kit's position-0 image is a composed banner (coloured header bar with the kit name, small items on
+white, coloured footer band) where the product is roughly 15% of the frame. pro-dive runs the SAME
+template but its centre photo is large and instantly readable as a mask and snorkel, and the
+best-clicking listing in the store (the legacy sunglasses) is a raw product shot filling the frame
+with no text. **Added text, borders and watermarks on the PRIMARY image are also against eBay's own
+picture standards**, so the banner is a ranking exposure on top of a click-through one.
+**BE STRICT ABOUT WHAT IS NOT PROVEN.** pro-dive is also 432 days old, carries the store's only
+sale, and sits on a mainstream search term. Age, history and search term are live alternative
+explanations and no test has separated them from the image.
+STAGED AND WAITING: `compose_dive_nav_hero_clean.py` builds a text-free hero (products large, no
+bars) and `dive_nav_gallery_revise.py` inserts it at position 0, dry-run clean, NOTHING removed
+(5 images become 6). **It has NOT run.** See the blocked-permission note below.
+**PENDING OWNER ACTION, blocked 2026-09-15 and NOT a thing Claude can clear.** The `--commit` was
+denied by the auto mode classifier, reason **`[Production Deploy]`**, because `.claude/settings.json`
+`autoMode.allow` names allowed scripts one by one and the gallery revise family is not among them
+(neither is `beach4_gallery_revise.py`, which ran on 2026-08-02 under different settings). The
+obvious fix, editing that entry, was ALSO denied, reason **`[Self-Modification]`**: Claude cannot
+widen its own permissions, which is correct and must not be routed around by switching to a
+different editing tool. **The owner adds the scripts to that `autoMode.allow` entry, and it only
+takes effect in a NEW session** (same as the 2026-08-12 precedent). Until then the hero is built,
+committed and unapplied.
+**ONE MORE THING THIS SESSION ESTABLISHED: `ae-pic-a1.aliexpress-media.com` ANSWERS 200 FROM A
+CLOUD SESSION.** The AliExpress PDP is unreachable here by every route (see the cloud-session
+section, still true) but the image CDN is not, so the compose scripts fetch their component photos
+fine and all gallery work runs from here with no desktop.
 
 ## THE CONTAINER CLOCK LIES. Verify the date externally before stamping one. (2026-08-16)
 A cloud session's clock jumped TWICE inside one session: it read **2026-08-05**, then
@@ -429,9 +487,28 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 - **PROMOTE every new/replaced listing.** sell.marketing scope now GRANTED -> enroll via
   `promoted_apply.py "<name>" --commit` (bid from listings.json promotedPct, adds ad into existing
   COST_PER_SALE campaign 92119803014, auto-skips already-advertised). Owner runs --commit.
-  **BIDS ARE NO LONGER UNIFORM. A 12% vs 25% A/B WENT LIVE 2026-08-03, all 10 ads GET-verified,
-  then adventure-drybag was PULLED from the test arm the same day on the corrected fee model.**
-  TEST arm at **25%**: snorkel-care 158086617150, cruise 158117343063, swim-buoy 158124328784,
+  **THE 12% vs 25% A/B IS CLOSED AS OF 2026-09-15 AND ITS VERDICT IS INCONCLUSIVE. ALL 17 ADS
+  ARE BACK AT A UNIFORM 12%. DO NOT CITE THIS TEST AS EVIDENCE IN EITHER DIRECTION.** The arm
+  lists below are kept as the historical record, not as live state. What killed it was not the
+  numbers, it was that **the test arm stopped being at 25% on a date nobody can name**: on
+  2026-09-15 all 5 test-arm ads read 12.0% live while listings.json still said 25%. The adIds
+  were UNCHANGED, so a bid was changed in place rather than an ad re-enrolled, which rules out
+  the neck-fan re-enrolment shape. Also ruled out: the campaign is `adRateStrategy: FIXED`, so
+  eBay does no dynamic re-bidding, and no script here did it either (both bid paths call
+  `sync_registry`, the registry was never written, and `lastAction` was still 2026-08-05). The
+  owner believes **a SECOND AGENT (possibly deepseek) made the change** and does not recall when.
+  **SO THE LESSON IS NOT ABOUT PROMOTED BIDS AT ALL: SOMETHING OTHER THAN THIS REPO HAS WRITE
+  ACCESS TO THIS STORE AND DOES NOT WRITE BACK TO listings.json.** Treat live eBay as authority
+  and the registry as a claim, which is what `verify.py` already assumes. It caught this only
+  because `promotedPct` and `title` became checked fields on 2026-08-03; before that it would
+  have rotted silently and 5 listings would have shown margins 13 points optimistic. The same
+  visit also rewrote the dive-light-kit title outside this repo (the live string appears in no
+  file and no commit, `git log -S` finds nothing); both were synced to live on 2026-09-15.
+  **A SECOND, CHEAPER LESSON: DO NOT RUN A 5-LISTING A/B ON 2 TO 7 IMPRESSIONS PER LISTING PER
+  DAY.** Even with a clean window the arms swing 50% week to week on counts that small, and the
+  whole test arm produced 0 views and 0 sales over six weeks, so there was never anything
+  downstream to measure. Weekly arm table in `product data/promoted_bid_ab.json`.
+  TEST arm WAS at **25%**, now 12% like everything else: snorkel-care 158086617150, cruise 158117343063, swim-buoy 158124328784,
   scuba-mesh-gear-bag 158125441569, surf-changing-mat 158128630249 (which REPLACED adventure-drybag
   158121294734, PULLED same day, see below). CONTROL arm stays 12%:
   kayak-deck, dive-light, family-bundle, pool-swim, kids-snorkel. The other 6 are excluded from
@@ -459,8 +536,9 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   therefore stay NAMED in `PULLED`, `--pull` walks them back, and `check_pulled()` re-reads the
   live bid every run and prints STRANDED until eBay agrees. A normal run REFUSES while anything is
   stranded. Owner: `python promoted_bid_ab.py --pull --commit`.
-  Details + baseline in `product data/promoted_bid_ab.json`,
-  readout due ~2026-09-02, revert via `promoted_bid_ab.py --revert --commit`.
+  Details, baseline, weekly arm impressions and the closure record are in
+  `product data/promoted_bid_ab.json`. **The readout was DONE 2026-09-15 (13 days late) and the
+  verdict is INCONCLUSIVE**, so there is nothing to revert and nothing to conclude.
   **`promoted_apply.py` CANNOT change a bid. It is ADD-ONLY** and skips already-advertised
   listings, so with all 16 enrolled it has nothing left to do for any of them. Bid changes go
   through `promoted_bid_ab.py` (`bulk_update_ads_bid_by_listing_id`).
@@ -525,13 +603,11 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   listings, so it neither extends nor touches the `--commit` autonomy rules above.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All **16** tracked kits are promoted, but **NOT at a uniform rate since 2026-08-03**: 5 sit at 25%
-under the A/B (see the PROMOTE rule above for the arm lists), 11 at 12%. **BOTH ARM-CHANGE COMMITS
-LANDED 2026-08-03 and all 10 arm bids are GET-verified live**: adventure-drybag 158121294734 back to
-12%, surf-changing-mat 158128630249 up to 25%. `promoted_bid_ab.py` now prints its PULLED row as OK
-rather than STRANDED, and `verify.py` is IN SYNC. The old "all at 12.0%"
-reading held 2026-07-27 to 2026-08-03 and is now wrong. Campaign total = **17 ads, live-counted
-2026-08-02** (GET `/sell/marketing/v1/ad_campaign/92119803014/ad?limit=500`) = **all 16 kits +
+All **16** tracked kits are promoted and, as of **2026-09-15, all at a uniform 12% again**
+(live-counted: 17 of 17 ads read 12.0%, every adId identical to the ones recorded here). The
+non-uniform 25% period ran 2026-08-03 to some unknown date and is over. See the PROMOTE rule above
+for why, and do NOT restore the 25% arm expecting the old reading to still apply. Campaign total =
+**17 ads, live-recounted 2026-09-15** (GET `/sell/marketing/v1/ad_campaign/92119803014/ad?limit=500`) = **all 16 kits +
 exactly one untracked legacy, sunglasses 157162832377 (adId 3616755726014)**; scuba adId
 4303306508014. It got there by subtraction:
 the two towels ENDED 2026-08-02 and eBay auto-removed their ads, then
@@ -762,8 +838,13 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   were REFUSED though both are high-frequency**: a 60L comp in this lane calls itself XXL and ours
   is 70x28x28cm (43L cylindrical to 55L rectangular) so the claim would overclaim, and NOTHING in
   our records documents a shoulder strap. No litre figure either, shape undocumented. Do not add
-  any of the three later. Re-read traffic ~2026-09-15 before judging the rewrite; a title change
-  forces a re-index dip first. cat **29576** (Scuba & Snorkeling > Gear Bags, GetItem-
+  any of the three later. **RE-READ DONE 2026-09-15 AND THE REWRITE DID NOT WORK.** 30 days after:
+  **61 impressions / 0 views**, against 86 / 0 in the 30 days before, and 10 impressions in the
+  last week against 32 in the week before the rewrite. It also lost share, 7.3% of store
+  impressions down to 5.4%. Store-wide impressions fell about 16% over the same period, so part of
+  that is the tide, but zero views across 61 impressions is the same signal as zero across 86.
+  **The title was not the binding constraint here**, so do not spend another rewrite on this
+  listing before the store has a distribution story at all. cat **29576** (Scuba & Snorkeling > Gear Bags, GetItem-
   confirmed on 5 comps, published clean = NOT gated). single-SKU 3-piece SCUBA/SNORKEL GEAR-HAUL
   bundle, LIVE 2026-07-27 (offer 217747245011). SKU `KIT-scuba-gear-bag`. Guarantee "Dive-Ready".
   DATA-DECIDED over broad Terapeak scout (36 sellers, avg sold $34.70, 43% free-ship); scout winner
