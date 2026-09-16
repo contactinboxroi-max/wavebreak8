@@ -176,9 +176,24 @@ def main():
         print(f"sku      {skus[0]}  (read from the live listing, not listings.json)")
 
     if already == video_id:
-        print("\nGetItem already reports this exact video on the listing. Nothing to do.")
-        return
-    if already:
+        # "On the listing" is NOT the same as "on the record", and that gap is exactly what
+        # cost 7 videos on 2026-09-16. A Seller-Hub attach puts the video on the LISTING only;
+        # the next re-publish rebuilds from the INVENTORY record and drops it. So a listing-level
+        # hit is not a reason to skip a record-level write. Read the record and decide on THAT.
+        rec = requests.get(res_url, headers={"Authorization": f"Bearer {token}",
+                                             "Content-Language": "en-US",
+                                             "Accept": "application/json"}, timeout=30)
+        on_record = []
+        if rec.status_code < 300:
+            body_now = rec.json()
+            on_record = (body_now.get("videoIds") if group_key
+                         else (body_now.get("product") or {}).get("videoIds")) or []
+        if video_id in on_record:
+            print("\nAlready on the listing AND on the inventory record. Durable. Nothing to do.")
+            return
+        print("\nOn the LISTING but NOT on the inventory record, so it is NOT durable: the next "
+              "re-publish would drop it. Writing it to the record.")
+    elif already:
         print(f"\n!! listing currently carries a DIFFERENT video {already}. "
               f"Attaching would replace it. Aborting; decide deliberately.")
         return

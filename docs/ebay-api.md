@@ -33,7 +33,13 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
 - **25005** two meanings: (a) offer categoryId does not support multi-variation (1300 "Other Scuba
   & Snorkeling" does NOT; use 71161 "Snorkels & Sets"); (b) categoryId is a PARENT not a listable
   leaf (e.g. 33697 Travel Accessories).
-- **25019** = category is a real leaf but GATED ("account not approved for this high-risk category")
+- **25019** TWO meanings, read the `parameters` not the message. (a) **Item location in a country
+  different from the seller's registered address is REFUSED**, parameter text "forward-deployed
+  item in a country different from your registered address ... export policy". Measured
+  2026-09-16 trying to declare a CN ship-from on an IL-registered account. Not workaroundable.
+  **AND THE REJECTED PUT STILL WROTE THE OFFER RECORD**: 25019 is a publish-time refusal, so the
+  Inventory side took the change. Re-GET after any 4xx on an offer PUT. (b) category is a real
+  leaf but GATED ("account not approved for this high-risk category")
   for the rehab acct (e.g. 169271 ID & Document Holders).
 - **25002** = generic "user error". THREE distinct failures wear this one id, so read the `message`,
   not the id. Surfaces ONE PER publish attempt. Patch via PUT inventory_item; the offer stays
