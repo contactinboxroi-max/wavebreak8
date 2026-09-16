@@ -289,6 +289,60 @@ The delivery lever that IS left is the shipping service, and it has now been spe
 **THIS RUN ALSO DROPPED 7 VIDEOS.** An offer PUT re-publishes the listing. See the video section
 below, which is now the proven account of that failure rather than a hypothetical one.
 
+## THE FEEDBACK BADGE IS ABOUT TO COLLAPSE ON ITS OWN. THERE IS A DEADLINE. (2026-09-16)
+Measured with Trading `GetFeedback` (`DetailLevel ReturnAll`, 200/page), which nothing here had
+ever read for DATES. 29 feedbacks lifetime, **27 positive and exactly 2 negative**, and the whole
+81.8% is those two:
+- **2026-01-16 Negative "Order cancelled by seller without reason"**
+- **2026-04-27 Negative "Never got it"**
+Both are FULFILMENT failures, not product or copy failures. The second one is a delivery-window
+failure on a listing that was promising 28 to 55 days, which is the thing fixed earlier today.
+**THE TRAP IS THE POSITIVES, NOT THE NEGATIVES.** eBay scores the badge on a rolling 12 months.
+The current window holds 12 feedbacks, 10 positive and 2 negative, **and EIGHT of those ten
+positives are from 2025-11-27 to 2025-12-30.** They age out between roughly 2026-11-27 and
+2026-12-30. The negatives age out LATER, 2027-01-16 and 2027-04-27.
+So with no new sales, the window in early January 2027 is **2 positives against 2 negatives,
+about 50%**, and it gets there without anything going wrong. The badge does not recover by
+waiting. **It decays by waiting, and the decay starts in roughly 70 days.**
+(eBay prints 81.8% where a plain 365-day count gives 83.3%, so the exact boundary differs a
+little. The direction and the rough size are not in doubt: 8 of the 10 supporting positives
+expire this winter.)
+**WHAT FOLLOWS, and it is the only real deadline this store has.** Feedback percent is
+buyer-visible and drives CONVERSION, and `docs/competitor-research.md` measured 0 of 60 surviving
+competitors below 98.1%. At n=12 each new positive moves the badge about 1.5 points, so a handful
+of clean sales repairs it fast and zero sales breaks it. Every strategic option below is
+therefore time-boxed by this, not by preference.
+**DO NOT propose buying feedback, feedback groups, or any incentivised-review scheme.** On an
+account with 2 negatives for cancellation and non-delivery, a policy hit is terminal.
+
+## WHAT TO DO WITH ALL OF IT. Decision rule, set 2026-09-16 BEFORE the data arrives.
+The findings stack: a **$313/month ceiling** at perfect execution across all 16 lanes
+(docs/competitor-research.md section 6), **5 of 16 lanes dead on measurement**, every
+listing-craft lever measured flat or inverse, and now a feedback badge that decays from about
+83% toward about 50% this winter unless sales land.
+**THE ONE THING THAT CHANGED TODAY IS THE ONLY UNTESTED VARIABLE LEFT: delivery.** Every prior
+conclusion in this repo that "the kits do not click" was drawn while the listing told the buyer
+it would arrive in November. That is now 13 to 33 days. Nothing else about the store has ever
+moved this far in buyer-facing terms.
+**SO: CHANGE NOTHING ELSE UNTIL 2026-10-16.** No kit 17, no more title rewrites, no more gallery
+work, no promoted-bid change (promotion is table stakes, 75.9% of never-sold competitor listings
+are promoted too). Adding a variable now makes the read unattributable, which is exactly what
+killed the promoted A/B.
+**ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers
+both live tests, because the dive-nav image change landed the same day. The baseline to beat is
+hard: **the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 09-14.**
+- **Clicks appear** (the 14 kits move off 0.00%) -> delivery was the binding constraint. Push for
+  first sales and spend the feedback window on clean fulfilment, because each one is worth about
+  1.5 points of badge.
+- **Still zero clicks** on ~4,400 impressions, with delivery fixed, one title fixed and one image
+  fixed -> it is not the listings. It is the lanes, and the $313 ceiling says do NOT rebuild
+  inside them. That is the stop-or-pivot signal, and it should be called rather than re-litigated
+  with a seventeenth cosmetic change.
+**BE HONEST ABOUT THE WEAK POINT OF THIS PLAN:** 30 days at the current tide is roughly 4,400
+impressions, which can detect a large CTR change and cannot detect a small one. That is
+acceptable only because a small one does not matter at this store's scale. Do not upgrade an
+ambiguous read into a positive one.
+
 ## THE CONTAINER CLOCK LIES. Verify the date externally before stamping one. (2026-08-16)
 A cloud session's clock jumped TWICE inside one session: it read **2026-08-05**, then
 **2026-08-12**, then **2026-08-16**, and git recorded commits under the wrong ones. `date`,
