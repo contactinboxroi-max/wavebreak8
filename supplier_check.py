@@ -141,6 +141,57 @@ class StubBackend(Backend):
         )
 
 
+def _proxy_ca_spki(path="/root/.ccr/agent-proxy-ca.crt"):
+    """SPKI pin for the agent proxy's CA, or None when there is no such proxy.
+
+    WHY THIS EXISTS, and it reverses a standing claim in CLAUDE.md. That file said
+    AliExpress was unreachable from a cloud session by every route and told you not to
+    re-attempt, on the strength of an `ERR_CONNECTION_RESET` measured 2026-08-04 that
+    hit example.com too. Re-measured 2026-09-16 and the error is now
+    **ERR_CERT_AUTHORITY_INVALID**, which is a completely different failure: the
+    connection IS made and chromium simply does not trust the agent proxy's CA. The
+    proxy re-terminates TLS, the system trust store and the NSS store are both set up
+    for it, and Playwright's bundled chromium reads NEITHER because it ships without
+    NSS cert integration.
+    **THIS PINS ONE KNOWN CERTIFICATE. IT IS NOT `--ignore-certificate-errors`.** That
+    flag would disable verification for every host, which the environment forbids and
+    which would be the wrong trade anyway. `--ignore-certificate-errors-spki-list`
+    accepts exactly the one key we can name, so every other certificate is still
+    verified normally.
+    Returns None off this environment, so the desktop path is untouched.
+    """
+    p = Path(path)
+    if not p.exists():
+        return None
+    try:
+        import base64 as _b64
+        import hashlib
+        import subprocess
+        der = subprocess.run(
+            ["openssl", "x509", "-in", str(p), "-pubkey", "-noout"],
+            capture_output=True, check=True).stdout
+        der = subprocess.run(["openssl", "pkey", "-pubin", "-outform", "der"],
+                             input=der, capture_output=True, check=True).stdout
+        return _b64.b64encode(hashlib.sha256(der).digest()).decode()
+    except Exception:
+        return None
+
+
+def _chromium_exe():
+    """Playwright's chromium, when its own resolver cannot find it.
+
+    The cloud image presets PLAYWRIGHT_BROWSERS_PATH and ships the browser, but
+    `p.chromium.launch()` still reports it missing and tells you to run
+    `playwright install`, which this environment explicitly says not to do. Point at
+    the binary instead. Returns None when the default resolver is fine.
+    """
+    for pat in ("chromium-*/chrome-linux/chrome", "chromium/chrome-linux/chrome"):
+        hits = sorted(Path("/opt/pw-browsers").glob(pat))
+        if hits:
+            return str(hits[-1])
+    return None
+
+
 class LocalBackend(Backend):
     """Local persistent-profile chromium. THE CHEAPEST WAY TO CLOSE THE LIVENESS GAP.
 
@@ -173,10 +224,20 @@ class LocalBackend(Backend):
         self.ship_to = ship_to
         self.timeout_ms = timeout_ms
         self._pw = sync_playwright().start()
+        args = ["--disable-blink-features=AutomationControlled"]
+        spki = _proxy_ca_spki()
+        if spki:
+            # Behind the agent proxy. Pin its CA only; see _proxy_ca_spki.
+            args += [f"--ignore-certificate-errors-spki-list={spki}",
+                     "--no-sandbox", "--disable-dev-shm-usage"]
+        kw = {}
+        exe = _chromium_exe()
+        if exe:
+            kw["executable_path"] = exe
         self._ctx = self._pw.chromium.launch_persistent_context(
             scrape.PROFILE_DIR, headless=headless, user_agent=scrape.UA,
             locale="en-US", viewport={"width": 1366, "height": 900},
-            args=["--disable-blink-features=AutomationControlled"],
+            args=args, **kw,
         )
         self._ctx.add_cookies(scrape.US_COOKIES)
         self._ctx.add_init_script(

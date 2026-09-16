@@ -1300,6 +1300,39 @@ that is broken, not AliExpress blocking us**, and no amount of user-agent or coo
 it. The 2026-08-04 symptom (proxy logged ZERO CONNECT) and this one differ, so do not expect a
 specific error; expect it not to work. Tried and failed: explicit `proxy=` server, `--no-sandbox`,
 `--ignore-certificate-errors`, `ignore_https_errors`, desktop UA.
+**THE CHROMIUM HALF OF THIS IS OBSOLETE AS OF 2026-09-16. CHROMIUM NETWORKING WORKS AND
+ALIEXPRESS IS REACHABLE. THE BLOCKER IS NOW A CAPTCHA, WHICH IS A DIFFERENT PROBLEM.**
+The `ERR_CONNECTION_RESET` above was real when measured and is gone. Today the same launch
+returns **`ERR_CERT_AUTHORITY_INVALID`**, on example.com AND on AliExpress, which is the
+opposite diagnosis: the connection IS made and chromium does not trust the **agent proxy's
+CA**. The proxy re-terminates TLS; the system trust store and the browser NSS store are both
+set up for it; **Playwright's bundled chromium reads NEITHER, because it ships without NSS
+cert integration.** Two other things the old note got wrong by implication: Playwright's own
+resolver reports the browser missing even though the image ships it (point `executable_path`
+at `/opt/pw-browsers/chromium-*/chrome-linux/chrome`, and do NOT run `playwright install`),
+and `curl` to example.com worked all along precisely because it DOES read the CA env vars.
+FIXED in `supplier_check.py` by `_proxy_ca_spki()` + `_chromium_exe()`, which pin **that one
+certificate** via `--ignore-certificate-errors-spki-list`. **That is not
+`--ignore-certificate-errors`**: every other host is still verified, and the environment
+forbids disabling verification outright. Both helpers return None off this environment, so
+the desktop path is untouched.
+**WHAT IS STILL BLOCKED, AND IT IS THE REAL WALL: ALIEXPRESS SERVES A CAPTCHA TO THIS
+DATACENTER IP.** The final URL is `/_____tmd_____/punish?x5secdata=...` with two live
+recaptcha iframes. `scrape.has_captcha` detects it correctly, so `supplier_check.py` reports
+**UNREADABLE**, never a verdict. **THE LIVE `--selftest` FAILS ON BOTH CASES AND THE FIXTURES
+WERE NOT TOUCHED**, per the standing rule that editing them deletes the only signal the
+checker does not work.
+**BEWARE THE SHAPE OF THE FALSE POSITIVE, IT WAS BRIEFLY BELIEVED HERE.** The punish page
+returns **HTTP 200 with ~95KB of content**, so a raw `goto` looks like a triumphant success.
+It is a captcha wall wearing a clean result, the same costume as the "0 aspects" alarm. Read
+the FINAL URL and run `has_captcha`; never a status code alone.
+**THE WALL IS PROBABILISTIC, NOT ABSOLUTE**: on a 6-product run, the floating pouch
+3256806677515929 came back ALIVE with a real scraped title while the other 5 hit the wall.
+So retries with backoff are worth running, and a single UNREADABLE is not proof of anything.
+**This does NOT reopen the browserless decision.** The owner declined it 2026-08-16 partly
+because a datacenter IP is what AliExpress anti-bot targets, and that prediction has now been
+confirmed from our own container. A hosted browser has the same IP problem; beating it needs
+residential proxying, which is the more expensive tier the same note already weighed.
 **ALIEXPRESS IS UNREACHABLE BY EVERY NON-BROWSER ROUTE TOO, re-confirmed 2026-08-05 across three:**
 `curl` to the `.us` PDP dies in an infinite cookie-sync redirect loop (50 redirects, ends at
 `login.aliexpress.us/sync_cookie_write.htm`); WebFetch on `.us` gets the same 302 into
