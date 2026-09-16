@@ -1,0 +1,42 @@
+{
+ "measured": "2026-09-16",
+ "perLane": 12,
+ "lanes": [
+  {
+   "lane": "headlamp",
+   "active": 18757,
+   "kept": 100,
+   "dropped": 0,
+   "sellers": 82,
+   "sampled": 12,
+   "soldShare": 100.0,
+   "bestPerMo": 114.5,
+   "medSold": 24.1,
+   "medPrice": 10.72
+  },
+  {
+   "lane": "dry-bag-single",
+   "active": 3490,
+   "kept": 99,
+   "dropped": 1,
+   "sellers": 80,
+   "sampled": 12,
+   "soldShare": 91.7,
+   "bestPerMo": 7.5,
+   "medSold": 1.2,
+   "medPrice": 19.97
+  },
+  {
+   "lane": "swim-goggles",
+   "active": 4846,
+   "kept": 100,
+   "dropped": 0,
+   "sellers": 80,
+   "sampled": 12,
+   "soldShare": 75.0,
+   "bestPerMo": 55.0,
+   "medSold": 3.6,
+   "medPrice": 10.22
+  }
+ ]
+}
