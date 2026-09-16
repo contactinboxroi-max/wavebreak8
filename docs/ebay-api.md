@@ -19,8 +19,11 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
   `PUT /sell/inventory/v1/inventory_item/<sku>` fires it, even when weight is untouched and only
   the title changes. Every write path needs the drop guard, not just aspect enrichment.
   Have it: `seo_enrich_aspects.py` (`_drop_bad_weight`), `title_apply.py` (`drop_bad_weight`,
-  added after this exact 400 on KIT-adv-drybag), `dive_nav_gallery_revise.py` (imports
-  title_apply's). Safe because all kits are FLAT_RATE free ship, so the block is not needed.
+  added after this exact 400 on KIT-adv-drybag), `dive_nav_gallery_revise.py` and
+  `video_attach.py` (both import title_apply's). **GROUPS ARE IMMUNE: an inventory item GROUP
+  carries no weight**, which is why `video_attach.py` ran clean on the group path for a year and
+  then failed on all five of its first real single-SKU sends (2026-09-16).
+  Safe because all kits are FLAT_RATE free ship, so the block is not needed.
   Check any NEW apply script before its first --commit. **THAT LAST SENTENCE WAS IGNORED ONCE
   AND COST A FAILED COMMIT (2026-09-16, KIT-dive-nav-kit).** The script was dry-run clean for a
   day because its dry run returns BEFORE the PUT body is built, so the 0.0 weight was never in

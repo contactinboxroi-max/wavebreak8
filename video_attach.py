@@ -215,6 +215,14 @@ def main():
         prior = prod.get("videoIds")
         prod["videoIds"] = [video_id]
         body["product"] = prod
+        # 25709. The item GET hands back packageWeightAndSize weight 0.0 POUND (bulk-migration
+        # residue on 65 of 79 inventory items) and the PUT then refuses the value it just
+        # served, though only videoIds changed here. Groups carry no weight, which is why the
+        # group path never hit this and the item path failed on all 5 of its first real sends
+        # (2026-09-16). Safe to drop: every kit is FLAT_RATE free ship, so the block is unused.
+        # Reuses title_apply's guard rather than adding yet another copy.
+        from title_apply import drop_bad_weight
+        drop_bad_weight({"kind": "item"}, body)
         field = "product.videoIds"
         carried = (f"{', '.join(k for k in body if k != 'product')}, "
                    f"product.{{{', '.join(k for k in prod if k != 'videoIds')}}}")

@@ -241,6 +241,37 @@ CLOUD SESSION.** The AliExpress PDP is unreachable here by every route (see the 
 section, still true) but the image CDN is not, so the compose scripts fetch their component photos
 fine and all gallery work runs from here with no desktop.
 
+## DELIVERY ESTIMATE CUT FROM 28-55 DAYS TO 13-33, STORE-WIDE. (2026-09-16)
+`docs/competitor-research.md` measured the store as sitting **outside the entire observed
+distribution of 60 surviving competitors** on delivery estimate: 0 of 60 was slower than us. It
+also found delivery is a **BAND, NOT A GRADIENT**: everything inside 20 days performs the same, so
+the target was never 7 days.
+**WHAT WAS ACTUALLY WRONG, and it took four reads to find.** (1) eBay does NOT render the static
+service table: `EconomyShippingFromOutsideUS` is listed 11-23 days and rendered **28-55**, roughly
+2.4x, because the declared item location is **Rosh Haayin, IL** and eBay models IL to US transit
+while the goods actually leave China. (2) **14 of the 16 listings carried NO explicit fulfillment
+policy at all** and fell through to an account default. (3) All four policies on the account were
+Economy or US-domestic USPS. (4) **The store's only real order in 12 months (2026-07-04) shipped
+on `StandardShippingFromOutsideUS`**, so the faster service was in use once and was replaced by
+Economy at some point nobody recorded.
+FIXED: new policy **424678066022 "WB8 Intl Standard"** (`StandardShippingFromOutsideUS`, handling
+still 2 days, still free shipping), applied to **all 32 offers across all 16 listings**. Rendered
+estimate went **28-55 -> 13-33 days** on every listing that Browse reports shipping for (12 of 16;
+the other 4 are multi-variation, where the item endpoint returns no shippingOptions, and were
+confirmed offer-side instead). Price, margin and shipping cost all unchanged, verify.py IN SYNC.
+**WHY 13-33 IS NOT AN OVERCLAIM, and check this reasoning before widening it.** The service table
+says 5-10 days, which WOULD be an overclaim against AliExpress Choice. eBay does not promise the
+table: it applied the same IL-origin inflation and rendered 13-33, a window that comfortably
+contains real Choice transit. **The test was run on ONE listing first and read live before the
+other 15 went out**, precisely so a literal 5-10 day promise could be caught and reverted. Do the
+same on any future service change: the table value is not what the buyer sees.
+**STILL TRUE AND STILL UNFIXED: the item location says Israel and nothing ships from Israel.**
+Correcting it to the real China origin would likely cut the estimate again, but it needs a
+supplier ship-from address we do not have, and a fabricated one on a rehab account is worse than
+the inaccuracy it replaces. Owner decision, not a script.
+**THIS RUN ALSO DROPPED 7 VIDEOS.** An offer PUT re-publishes the listing. See the video section
+below, which is now the proven account of that failure rather than a hypothetical one.
+
 ## THE CONTAINER CLOCK LIES. Verify the date externally before stamping one. (2026-08-16)
 A cloud session's clock jumped TWICE inside one session: it read **2026-08-05**, then
 **2026-08-12**, then **2026-08-16**, and git recorded commits under the wrong ones. `date`,
@@ -675,10 +706,32 @@ into any PUT to an inventory item or group. That covers all 37 scripts routing t
 one edit; video_attach.py and aspects_apply.py use requests directly and already handle it. The
 guard never overwrites a DIFFERENT video already in the body (that is a decision, not a repair), no-ops
 on unknown SKUs so pre-publish creates are untouched, and is wrapped so it can never fail a call.
-**BE HONEST ABOUT ITS STATUS: THE DROP IS STILL UNPROVEN.** No run here has been caught removing a
-video, and the one time it looked that way (adventure-drybag) the cause was a GetItem flake. This is
-cheap insurance on an asymmetric bet, not a fix for a confirmed bug. Do not cite it as evidence a
-drop happened.
+**THE DROP IS NOW PROVEN, 2026-09-16. THIS PARAGRAPH USED TO SAY IT WAS UNPROVEN AND THAT IS
+OBSOLETE.** Seven videos were dropped off seven live listings in one run, and the mechanism is
+exact: **a full-replace PUT to an OFFER re-publishes the listing, and the re-publish rebuilds it
+from the INVENTORY record.** A video attached through Seller Hub lives only on the LISTING, never
+on the inventory item, so the rebuild has nothing to restore and the video is gone.
+**video_guard DID NOT FIRE, and it was never going to: it hooks PUTs to an inventory ITEM or
+GROUP, and an OFFER is neither.** That is the real gap this episode found.
+THE EVIDENCE IS THE SPLIT, and it is clean. 32 offers were PUT in one run. Every listing whose
+inventory record ALREADY carried `videoIds` kept its video (scuba and dive-nav, both written by a
+video_guard injection on an earlier full replace; beach-v4-grp, API-set; pro-dive-grp, guard-set).
+Every listing whose video existed only on the listing lost it: kids, family, pool-swim, swim-buoy,
+kayak-deck, surf-changing-mat, fishing-tool. 15 of 16 fell to **8 of 16**.
+**ALL SEVEN WERE RESTORED THE SAME RUN** with `video_attach.py <key> --commit`, and restored
+BETTER than they were: the videoId now lives on the inventory record, so the next re-publish
+rebuilds it instead of dropping it. Back to 15 of 16, verify.py IN SYNC.
+**SO THE REAL RULE IS NOT ABOUT video_guard AT ALL: A SELLER-HUB-ATTACHED VIDEO IS NOT DURABLE.**
+It survives only until something re-publishes the listing. Any video worth keeping belongs on the
+inventory item or group, which is what `video_attach.py` writes. Before ANY offer PUT, check
+`video_audit.py` and pre-attach through the Inventory API anything that reads as carried on the
+listing but absent from the record.
+**TWO THINGS THIS ALSO PROVED, both previously listed as unproven from a cloud session.** (1) A
+PUT to an inventory item GROUP works from here (kids + family, 204 each). (2) The single-SKU
+`product.videoIds` path works (200 on all five), which had been written and dry-run-clean but had
+never sent a PUT. **Its first five real sends ALL failed on 25709** `weight.value`, the same
+bulk-migration residue documented in docs/ebay-api.md; groups carry no weight, which is why only
+the item path hit it. `video_attach.py` now calls `title_apply.drop_bad_weight` on the item path.
 **IT FIRED ON A REAL PUT FOR THE FIRST TIME 2026-08-03**, during
 `title_apply.py prodive --commit`: the GET of `dive-mask-and-snorkel-set-with-grp` came back with NO
 `videoIds`, so the guard injected a05b418919f0a61e2e472bdbffffe534 into the full-replace body.
