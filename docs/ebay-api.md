@@ -19,8 +19,12 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
   `PUT /sell/inventory/v1/inventory_item/<sku>` fires it, even when weight is untouched and only
   the title changes. Every write path needs the drop guard, not just aspect enrichment.
   Have it: `seo_enrich_aspects.py` (`_drop_bad_weight`), `title_apply.py` (`drop_bad_weight`,
-  added after this exact 400 on KIT-adv-drybag). Safe because all kits are FLAT_RATE free ship,
-  so the block is not needed. Check any NEW apply script before its first --commit.
+  added after this exact 400 on KIT-adv-drybag), `dive_nav_gallery_revise.py` (imports
+  title_apply's). Safe because all kits are FLAT_RATE free ship, so the block is not needed.
+  Check any NEW apply script before its first --commit. **THAT LAST SENTENCE WAS IGNORED ONCE
+  AND COST A FAILED COMMIT (2026-09-16, KIT-dive-nav-kit).** The script was dry-run clean for a
+  day because its dry run returns BEFORE the PUT body is built, so the 0.0 weight was never in
+  anything that got inspected. A dry run that stops short of the body is not a check for this.
 - **25004** "invalid quantity" often a misleading symptom of a variation-axis value mismatch on
   live sync, NOT a real qty=0.
 - **25005** two meanings: (a) offer categoryId does not support multi-variation (1300 "Other Scuba

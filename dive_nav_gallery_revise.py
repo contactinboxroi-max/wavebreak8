@@ -39,6 +39,7 @@ import list as L
 import video_guard
 from pro_complete_images_apply import upload_local
 from active_listings import trading, tag
+from title_apply import drop_bad_weight
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -95,6 +96,15 @@ def main():
     prod = dict(body.get("product") or {})
     prod["imageUrls"] = gallery
     body["product"] = prod
+
+    # 25709. The GET hands back packageWeightAndSize weight 0.0 POUND (bulk-migration
+    # residue on 65 of 79 inventory items, this SKU among them) and the PUT then REFUSES
+    # the value it just served, even though this script changes only imageUrls. The first
+    # --commit on 2026-09-16 died here. docs/ebay-api.md says to check every new apply
+    # script for this before its first commit; this one was not. Dropping it is safe: the
+    # kit is FLAT_RATE free ship, so the block is unused. Reuses title_apply's guard rather
+    # than adding a third copy. Single-SKU listing, so the target is always an item.
+    drop_bad_weight({"kind": "item"}, body)
 
     # video_guard runs inside L.api, but a video that silently fails to be carried is the
     # one failure this listing is exposed to, so prove the injection instead of trusting it.
