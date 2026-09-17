@@ -133,6 +133,45 @@ TARGETS = {
     # COST, STATED: drops "Floating" from the pouch for length. The pouch's floating
     # property stays in the description and the gallery; it is not a search term buyers
     # lead with in THIS lane, which is a bag lane.
+    # Added 2026-08-27 off the ctr_scout --all read (docs/strategy.md "THE 08-27 READ").
+    #
+    # dive-light-kit is one of FIVE kits that do not appear in the first 100 Browse results of
+    # their own lane (447 active competitors), while still taking 102 impressions and ZERO views
+    # in 30 days. Those impressions are promoted placement, not organic presence, which is the
+    # store-wide pattern that read established.
+    #
+    # LIVE (77): "Scuba Diving Flashlight Kit IP68 100M Rechargeable Dive Torch + Safety Strobe"
+    # NEW  (79): "Underwater Scuba Diving Flashlight IP68 100M Waterproof Dive Torch + LED Strobe"
+    #
+    # THREE TOKENS ADDED, AND EVERY ONE IS ALREADY TRUE OF THE PRODUCT. Nothing here is a new
+    # spec claim, which is the bar the ski kit's "unpadded" copy and fishing_tool_kit_apply's
+    # guard_copy() set. Frequency is out of the 25 top-ranked comps in this lane:
+    #   + "Underwater"   23/25. The single most common word in the lane and we carried none of
+    #                    it. A 100M-rated dive torch is underwater equipment by definition.
+    #   + "Waterproof"   14/25. Restates the IP68 rating already in the title and in the aspects.
+    #   + "LED"          14/25. **DELIBERATELY ATTACHED TO THE STROBE, NOT THE KIT.** The
+    #                    component record documents the strobe as a "water-activated clip-on LED
+    #                    marker strobe". It documents NO emitter type for the torch. Nearly every
+    #                    dive torch on earth is an LED, but "nearly every" is an assumption, not
+    #                    a record, so "LED Strobe" is the honest placement and a bare "LED Dive
+    #                    Torch" would not be. Do not move the word left later.
+    #
+    # THE TRADEOFF, STATED: "Rechargeable", "Kit" and "Safety" drop to stay under eBay's 80-char
+    # cap. "Rechargeable" is the one that costs something real, since it is true (18650, battery
+    # included) and it is a filter buyers care about. It survives in the aspects and the
+    # description. It went rather than "Flashlight" because "Flashlight" is what the ranked comps
+    # in this lane actually title themselves, and rather than "IP68 100M" because that pair is
+    # this listing's whole moat against the fake-300000LM junk it sits beside.
+    #
+    # ONE MISSING TOKEN IS LEFT ON THE TABLE: bare "light" (13/25). Fitting it means dropping
+    # "Flashlight" or "Diving", which costs more than it buys.
+    #
+    # Re-read traffic ~2026-09-27 before judging this. A title change forces a re-index dip
+    # first, exactly as the scuba rewrite's note says.
+    "divelight": {
+        "kind": "item", "sku": "KIT-dive-light", "itemId": "158124480574",
+        "title": "Underwater Scuba Diving Flashlight IP68 100M Waterproof Dive Torch + LED Strobe",
+    },
     "scuba": {
         "kind": "item", "sku": "KIT-scuba-gear-bag", "itemId": "158125441569",
         "title": "Large Mesh Scuba Diving Duffle Bag Snorkeling Gear + Phone Pouch + Anti-Fog Kit",

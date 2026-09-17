@@ -209,11 +209,13 @@ it DID NOT SURVIVE: pro-dive carries the SAME banner treatment and ranks #15 of 
 impressions, six times any other listing, so the style is not disqualifying by itself. What
 separated the listings in that read was image COUNT (pro-dive 14 pictures, dive-light 4,
 scuba-mesh 6, against lane medians of 11-12), and placement was checked and ruled out as well.
-`appearance_audit.py` is the reusable half of that work and is also only on that branch.
+`appearance_audit.py` is the reusable half of that work and is now ON MASTER (taken 2026-09-17), so
+the read can be re-run here rather than re-derived.
 **THIS DOES NOT SETTLE IT AND DOES NOT CANCEL THE 09-16 TEST.** It says the banner is one
 hypothesis among at least two, and that image count was never measured store-wide on master. If
-the 10-16 read moves CTR, read that branch before rolling the treatment onto the other 14 kits,
-and treat image count as a competing explanation rather than assuming the banner is the answer.
+the 10-16 read moves CTR, run `appearance_audit.py` (now on master) before rolling the treatment
+onto the other 14 kits, and treat image count as a competing explanation rather than assuming the
+banner is the answer.
 **APPLIED LIVE 2026-09-16 by `dive_nav_gallery_revise.py --commit`.** The text-free hero
 (`compose_dive_nav_hero_clean.py`, products large, no bars, no text) is now position 0 on
 158112804122. PUT 200, stored gallery read back **AS SENT at 6 images**, GetItem's first
@@ -688,15 +690,28 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   points optimistic. Checked 2026-09-17: the same shape recurs on
   `claude/autonomous-shop-management-s1nadu`, which published a live dive-light gallery change and
   was also never merged (see that listing's block).
-  **BOTH BRANCHES ARE STILL UNMERGED AS OF 2026-09-17 AND THAT IS A DECISION THE OWNER HAS NOT
-  MADE. DO NOT MERGE EITHER ONE WITHOUT ASKING.** Their live writes are already reconciled, so
-  leaving them changes nothing about the store today; what is unresolved is whether their CONTENT
-  should land. `claude/business-growth-strategy-vjvjm8` carries the A/B early read, the revert and
-  the title rewrite. `claude/autonomous-shop-management-s1nadu` carries a live-published
-  dive-light gallery widening (4 frames to 8) plus an autonomy framework (`selfcheck.py`,
-  `write_gate.py`, `product data/autonomy/`) whose own commit says it would run the store
-  unattended from **2026-09-19**. That last one is a POLICY decision about autonomy, not a code
-  review, so it belongs to the owner and is not a merge that any agent should make on its own.
+  **NEITHER BRANCH IS MERGED, BUT THEIR ADDITIVE CONTENT LANDED ON MASTER ON 2026-09-17** after the
+  owner gave the go ("fix and merge"). **The shape of that was a PARTIAL TAKE, not a `git merge`,
+  and that was deliberate: both branches forked from `d6eba8b` on 2026-08-16 and both carry a STALE
+  `CLAUDE.md`** (506 and 563 diff lines against master), so a real merge would have conflicted and
+  regressed this file, which governs everything else. TAKEN, byte-exact from the branches:
+  `ctr_scout.py` (+153, now `--all` over every tracked kit with LANE SIZE and best-match RANK),
+  `docs/strategy.md` (+131, the 08-27 read), `title_apply.py` (+39, documents the live dive-light
+  title change), and from the autonomy branch `appearance_audit.py`,
+  `compose_dive_light_gallery.py`, `dive_light_gallery_apply.py` plus the 6 published gallery
+  frames in `kit images/`. Three of those scripts import only `list`, `active_listings`, `requests`
+  and `PIL`, which is what made them separable. DROPPED ON PURPOSE: both branches' `CLAUDE.md`
+  hunks, branch B's `product data/promoted_bid_ab.json` (master carries the LATER 09-15 closure)
+  and branch B's `listings.json` (already byte-identical to master).
+  **STILL OPEN, AND STILL A DECISION THE OWNER HAS NOT MADE: the autonomy stack itself.** About
+  3,600 lines (`autonomy.py`, `autopilot.py`, `selfcheck.py`, `write_gate.py`, `journal.py`,
+  `learn.py`, `metrics.py`, `clock.py`, `cred_health.py`), plus `product data/autonomy/`,
+  `docs/autonomy.md`, five `docs/map/` cards, and `docs/identity.md` and `docs/CONTEXT.md` (both
+  cite `autonomy.NEVER_CLAIM_BY_LISTING` or `selfcheck.py`, so they travel WITH the stack, not
+  alone). Its own commit says it would run the store unattended from **2026-09-19, which is two
+  days after this line was written and past the owner's own autonomy time-box that expired around
+  2026-09-15.** That is a POLICY decision about autonomy, not a code review, so it belongs to the
+  owner and is not a merge that any agent should make on its own.
   **WHAT THE VERDICT IS, STATED HONESTLY.** "INCONCLUSIVE" is right about what this test can
   carry and was wrong about why: not an undefined exposure window, but 24 days on a base so thin
   the arms swing 50% week to week. 13 points of margin on five listings bought at most about 17%
@@ -782,6 +797,14 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 - Building/revising a listing video -> READ `docs/video.md`.
 - Strategy / store / promo decision, the Aug-4 conversion read, or "what's parked/done" -> READ
   `docs/strategy.md`.
+- "Why do impressions not become clicks", or "why are we not on the page" -> `python ctr_scout.py
+  --all` (Browse-sourced, no browser, runs from a cloud session, covers every tracked kit since
+  2026-08-27, and prints LANE SIZE, OUR BEST MATCH RANK and the junk-filter DROPPED%). "Are we
+  shaped like the sellers already winning the lane" -> `python appearance_audit.py` (image count,
+  title length, price position against the filtered lane median, free shipping, returns, feedback).
+  **Both are ACTIVE-side reads: competition and asking price, NEVER demand**, and both print their
+  DROPPED% because a contaminated median looks perfectly plausible. Read `appearance_audit.py`'s own
+  docstring for what it cannot see: whether the photography is any good is not in an API.
 - Prices / net / landed per listing -> `listings.json` (never trust prose). Reorder detail ->
   `fulfillment.json`.
 - "What IS this file/entity" or "what else moves if I change it" -> `docs/map/` (system map of this

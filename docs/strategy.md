@@ -779,6 +779,137 @@ Why so few impressions, ranked:
 The trap is circular: no sales -> no feedback and no velocity -> no ranking -> no impressions ->
 no sales. Adding kit #16 does not break it. Neither does polishing kit #14.
 
+## THE 08-27 READ: the bid A/B is answered, and it falsifies the Aug-4 diagnosis
+
+Date externally confirmed (`curl -sSI https://api.ebay.com`), container clock agreed for once.
+Session state first: `store_status.py` = nothing unshipped, no buyer mail; `verify.py` =
+**IN SYNC on all eight fields**. So every number below is read against a registry that agrees
+with live eBay.
+
+### 1. The store sold nothing in 30 days, and 1 unit in 90
+
+`sales_report.py`: **1 order in the window 2026-05-29..2026-08-27**, pro-dive Mask Only at
+$29.99. `analytics_report.py --all --days 30` (20260727..20260826): **1,637 impressions ->
+36 views -> 0 transactions** store-wide.
+
+### 2. The promoted-bid A/B: +16.7%, not significant, and ZERO views in the paid arm
+
+Read at day 24 of 30 (window 20260803..20260826, exactly the test period). It is called early
+because six more days cannot change the shape: the outcome metric is zero in both arms.
+
+| arm | baseline | expected 24d | actual | vs baseline | views | sales |
+|---|---|---|---|---|---|---|
+| TEST @25% | 16.0/d | 384 | **243** | 0.633 | **0** | 0 |
+| CONTROL @12% | 14.6/d | 350 | **190** | 0.542 | 3 | 0 |
+
+Baseline arm ratio 1.096, observed 1.279, so the **implied lift is +16.7%**. As a share test
+that is z = +1.60 (p ~ 0.11), and impressions are bursty rather than independent, so the true
+interval is wider still. **Call it "not distinguishable from noise", never "+16.7% lift".**
+
+**VERDICT: REVERT.** Not because the lift is unproven, but because of the column that is not
+ambiguous. Doubling the bid bought at most ~17% more impressions and **zero clicks**, for
+13 percentage points of margin on five listings (they run 13.1-16.5% today against 22.8-34.8%
+for control). The neck-fan-implied ~45% lift did not appear.
+
+**The deeper casualty is the hypothesis.** The Aug-4 read concluded "the store's problem is
+DISTRIBUTION, not conversion" and the store acted on it by BUYING more impressions. The
+experiment ran a clean 24 days and the extra impressions produced nothing. **Buying
+impressions is now a tested and failed lever on this store.** Do not re-propose a bid increase
+as a growth action.
+
+### 3. WHY it failed: we buy impressions in lanes where we have no organic rank
+
+`ctr_scout.py` was extended this session from 4 lanes to all 16 and taught to report two
+numbers nothing in this repo had ever measured: **lane size** and **our Best Match rank**.
+That second one is what splits the diagnosis, and it lands hard.
+
+| kit | lane size | our rank | 30d impr | 30d views |
+|---|---|---|---|---|
+| pro-dive | 266 | **#2** | 592 | 19 |
+| kids-snorkel | 46 | #3 | 37 | 1 |
+| dive-nav | **7** | #2 | 86 | 1 |
+| family-bundle | **14** | #2 | 33 | 1 |
+| kayak-deck | **16** | #2 | 86 | 2 |
+| swim-buoy | **20** | #4 | 64 | 0 |
+| cruise | **10** | not ranked | 44 | 0 |
+| surf-changing-mat | 52 | #32 | 62 | 0 |
+| pool-swim | 72 | #29 | 15 | 0 |
+| snorkel-care | 99 | #40 | 43 | 0 |
+| beach-dry-v4 | 120 | #97 | 48 | 1 |
+| scuba-mesh-gear | 302 | **not in first 100** | 123 | 0 |
+| fishing-tool | 351 | **not in first 100** | 81 | 0 |
+| ski-travel | 390 | **not in first 100** | 29 | 0 |
+| dive-light | 447 | **not in first 100** | 102 | 0 |
+| adventure-drybag | 920 | **not in first 100** | 36 | 0 |
+
+Browse returns our own listings fine (11 of 16 are found), so a "not in first 100" is a real
+absence, not a lookup failure. That is the method validating itself.
+
+**The impression-to-view rate falls out of the rank column and nothing else:**
+
+- 15 kits ex pro-dive: 889 impressions -> **6 views = 0.67%**
+- pro-dive (organic #2 of 266): 592 -> 19 = **3.2%**
+- the two untracked legacy singles: 156 -> 11 = **7.1%**
+
+Same account, same seller standing, same feedback badge, and the sunglasses is promoted at
+the same 12% the control arm runs, so promotion status is matched. **The listings that rank
+organically get clicked; the ones that only appear because we paid do not.** That is the whole
+gap, and it explains the A/B: a higher bid buys more of the placement that was already not
+working.
+
+**CORRECTED DIAGNOSIS: the binding constraint is ORGANIC RANK, and promoted spend has been
+masking its absence.** Best Match is driven mostly by sales velocity, and the store has one
+sale in 90 days, so this is a cold-start loop: no sales -> no rank -> only paid impressions ->
+no clicks -> no sales. The Aug-4 note already saw the circularity ("the exit is a sale") but
+mis-named the lever.
+
+### 4. Five kits are in lanes too small to ever deliver traffic
+
+dive-nav (**7** active competitors nationwide), cruise (10), family-bundle (14), kayak-deck
+(16), swim-buoy (20). dive-nav is the worked example and it is unanswerable: it ranks **#2 of
+7**, it is the **cheapest listing in its lane** at 0.50x median, and it took 86 impressions and
+1 view in 30 days. There is no title, price or photo edit that fixes it. Nobody is searching.
+
+**This is a scouting-method defect, not bad luck.** Lanes were sized on Terapeak SOLD (demand)
+and never on active-competitor count, which Browse returns free in the same call. A lane with
+7 listings in it is not an uncontested opportunity, it is an empty shelf. `ctr_scout.py` now
+prints a SMALL LANE warning under 25 and says which way to read it.
+
+**ADD ACTIVE-LANE SIZE TO THE SCOUT GATE before any future kit is built.**
+
+### 5. Where the tile really is the problem, and what is honestly fixable
+
+Only for listings that DO rank. For the five that rank nowhere, a title edit is the lever that
+gets them onto the page at all:
+
+- **dive-light-kit** is the cheapest high-confidence fix in the store. It carries none of
+  **"Underwater" (23/25 ranked comps), "LED" (14/25), "Waterproof" (14/25)** and all three are
+  literally true of the product. No overclaim, no new spec. It is also **1.45x the lane median
+  with 69% of comps cheaper**, which is a separate and harder problem.
+- **scuba-mesh-gear-bag** still does not rank after the 08-16 title rewrite (123 impr, 0 views).
+  **8 of the 8 top-ranked comps carry a capacity figure** (60L, XXL, 82L, 100L, 100L, XXL, 100L)
+  and we carry none. CLAUDE.md correctly refused "XXL" and "100L" as overclaims. It did not
+  consider the conservative floor: 70x28x28cm computes to **43L cylindrical / 55L rectangular**,
+  so **"40L" under-claims on both readings** and is defensible. PROPOSAL ONLY, needs owner sign
+  off against the honesty bar.
+- **fishing-tool** sits at $24.99 against a top-ranked "Beyond Fishing **5-Pc** Tool Kit" at
+  exactly $24.99. The honest 4-piece scoping is right and stays, but it is being priced against
+  padded piece counts. Expect the honesty tax; do not respond by padding the count.
+
+### 6. Filter-quality caveats, because the medians above are not all equally good
+
+`family-bundle` dropped **57%** of its rows as junk and its median rests on **6** listings;
+`cruise-kit` dropped **60%** and rests on **4**. Those two price readings are weak and should
+not carry a repricing decision. Every other lane dropped 0-16%. This is why the script prints
+the drop count: read it before quoting the median.
+
+### 7. What this does NOT say
+
+Browse is ACTIVE-side only. It is competition and asking price, never demand. Nothing here
+green-lights or kills a lane on sales volume; Terapeak SOLD is still the other half and still
+needs a browser. And rank is Browse Best Match without personalisation or promoted slots, so
+it is the organic skeleton of the results page, not a screenshot of what a buyer sees.
+
 ## Conversion watch
 Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->
 `analytics_report.py --days 14`. Baseline (14d to 2026-07-21, PRE-maturity, noisy): Pro Dive
