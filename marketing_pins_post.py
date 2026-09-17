@@ -32,6 +32,18 @@ Setup (owner, one time):
        - CREATING pins needs `pins:write`, which means either "Upgrade access" on that same app
          page, or a standard OAuth flow that requests `pins:write`. Nothing in this repo can
          obtain it.
+       - **MEASURED 2026-09-17 WITH THE REAL TOKEN, SO DO NOT RE-DERIVE IT.** The token in
+         `.env` authenticates and READS FINE (`GET /v5/boards` returns 200 and six board names),
+         and it CANNOT WRITE. A POST to `/v5/pins` with an empty body answers **401**, not 403,
+         with: `Missing: ['boards:write', 'pins:write']`.
+         **THE STATUS CODE IS THE TRAP: 401 NORMALLY MEANS A BAD CREDENTIAL, AND HERE IT MEANS
+         AN INSUFFICIENT SCOPE.** Read the BODY, which names the missing scopes, rather than the
+         number. Re-pasting the token cannot fix a 401 that is really a scope refusal, and this
+         repo has already paid for that exact mistake once with `EBAY_*_B64`.
+         The same 401 means the two missing boards CANNOT be created from here either, because
+         that needs `boards:write`. They are 2 taps in the Pinterest UI, or nothing.
+         So the whole channel is gated on ONE owner action: "Upgrade access" on app 1594926, or
+         an OAuth flow requesting `pins:write` and `boards:write`.
        - WHEN `--commit` REFUSES, READ THE SCOPE OFF THE TOKEN RATHER THAN RE-PASTING THE TOKEN.
          The trial token was never going to write, and re-pasting it looks like a fix while
          changing nothing. This is the same shape as the EBAY_*_B64 quoting episode in the root
@@ -71,14 +83,20 @@ PIN_API = "https://api.pinterest.com/v5"
 
 # Pinterest board name -> board_id. Owner fills after creating boards (run --list-boards to get ids).
 # Board names must match marketing_pins.COPY[*]["board"]. Empty id = that board's pins are SKIPPED.
+# FILLED 2026-09-17 from a live GET /boards on account hugiliron (business Wavebreak8), which
+# returned exactly 6 boards for 7 names here. The two EMPTY ones below were never created on
+# Pinterest, so their kits (ski, fishing) are SKIPPED in silence until someone creates the boards
+# and pastes the ids. "Quick Saves" also came back and is deliberately NOT mapped: it is
+# Pinterest's own default bucket and filing store pins into it would be untidy, not useful.
 BOARDS = {
-    "Snorkel and Dive Gear": "",
-    "Family Beach and Pool": "",
-    "Dry Bags and Water Carry": "",
-    "Cruise and Travel": "",
-    "Swim Training": "",
+    "Snorkel and Dive Gear": "1124774144377249358",
+    "Family Beach and Pool": "1124774144377249359",
+    "Dry Bags and Water Carry": "1124774144377249360",
+    "Cruise and Travel": "1124774144377249362",
+    "Swim Training": "1124774144377249364",
     # Added 2026-09-17 when the pin sheet was completed. These two did not exist before, because
     # the ski and fishing kits had no COPY entry at all and were being skipped in silence.
+    # Still NOT created on Pinterest as of 2026-09-17, so these stay empty and their pins skip.
     "Snow Travel and Gear": "",
     "Fishing and Angling": "",
 }
