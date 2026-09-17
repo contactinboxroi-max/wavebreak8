@@ -19,8 +19,11 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
   `PUT /sell/inventory/v1/inventory_item/<sku>` fires it, even when weight is untouched and only
   the title changes. Every write path needs the drop guard, not just aspect enrichment.
   Have it: `seo_enrich_aspects.py` (`_drop_bad_weight`), `title_apply.py` (`drop_bad_weight`,
-  added after this exact 400 on KIT-adv-drybag), `dive_nav_gallery_revise.py` (imports
-  title_apply's). Safe because all kits are FLAT_RATE free ship, so the block is not needed.
+  added after this exact 400 on KIT-adv-drybag), `dive_nav_gallery_revise.py` and
+  `video_attach.py` (both import title_apply's). **GROUPS ARE IMMUNE: an inventory item GROUP
+  carries no weight**, which is why `video_attach.py` ran clean on the group path for a year and
+  then failed on all five of its first real single-SKU sends (2026-09-16).
+  Safe because all kits are FLAT_RATE free ship, so the block is not needed.
   Check any NEW apply script before its first --commit. **THAT LAST SENTENCE WAS IGNORED ONCE
   AND COST A FAILED COMMIT (2026-09-16, KIT-dive-nav-kit).** The script was dry-run clean for a
   day because its dry run returns BEFORE the PUT body is built, so the 0.0 weight was never in
@@ -30,7 +33,13 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
 - **25005** two meanings: (a) offer categoryId does not support multi-variation (1300 "Other Scuba
   & Snorkeling" does NOT; use 71161 "Snorkels & Sets"); (b) categoryId is a PARENT not a listable
   leaf (e.g. 33697 Travel Accessories).
-- **25019** = category is a real leaf but GATED ("account not approved for this high-risk category")
+- **25019** TWO meanings, read the `parameters` not the message. (a) **Item location in a country
+  different from the seller's registered address is REFUSED**, parameter text "forward-deployed
+  item in a country different from your registered address ... export policy". Measured
+  2026-09-16 trying to declare a CN ship-from on an IL-registered account. Not workaroundable.
+  **AND THE REJECTED PUT STILL WROTE THE OFFER RECORD**: 25019 is a publish-time refusal, so the
+  Inventory side took the change. Re-GET after any 4xx on an offer PUT. (b) category is a real
+  leaf but GATED ("account not approved for this high-risk category")
   for the rehab acct (e.g. 169271 ID & Document Holders).
 - **25002** = generic "user error". THREE distinct failures wear this one id, so read the `message`,
   not the id. Surfaces ONE PER publish attempt. Patch via PUT inventory_item; the offer stays

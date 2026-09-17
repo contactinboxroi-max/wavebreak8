@@ -241,6 +241,147 @@ CLOUD SESSION.** The AliExpress PDP is unreachable here by every route (see the 
 section, still true) but the image CDN is not, so the compose scripts fetch their component photos
 fine and all gallery work runs from here with no desktop.
 
+## DELIVERY ESTIMATE CUT FROM 28-55 DAYS TO 13-33, STORE-WIDE. (2026-09-16)
+`docs/competitor-research.md` measured the store as sitting **outside the entire observed
+distribution of 60 surviving competitors** on delivery estimate: 0 of 60 was slower than us. It
+also found delivery is a **BAND, NOT A GRADIENT**: everything inside 20 days performs the same, so
+the target was never 7 days.
+**WHAT WAS ACTUALLY WRONG, and it took four reads to find.** (1) eBay does NOT render the static
+service table: `EconomyShippingFromOutsideUS` is listed 11-23 days and rendered **28-55**, roughly
+2.4x, because the declared item location is **Rosh Haayin, IL** and eBay models IL to US transit
+while the goods actually leave China. (2) **14 of the 16 listings carried NO explicit fulfillment
+policy at all** and fell through to an account default. (3) All four policies on the account were
+Economy or US-domestic USPS. (4) **The store's only real order in 12 months (2026-07-04) shipped
+on `StandardShippingFromOutsideUS`**, so the faster service was in use once and was replaced by
+Economy at some point nobody recorded.
+FIXED: new policy **424678066022 "WB8 Intl Standard"** (`StandardShippingFromOutsideUS`, handling
+still 2 days, still free shipping), applied to **all 32 offers across all 16 listings**. Rendered
+estimate went **28-55 -> 13-33 days** on every listing that Browse reports shipping for (12 of 16;
+the other 4 are multi-variation, where the item endpoint returns no shippingOptions, and were
+confirmed offer-side instead). Price, margin and shipping cost all unchanged, verify.py IN SYNC.
+**WHY 13-33 IS NOT AN OVERCLAIM, and check this reasoning before widening it.** The service table
+says 5-10 days, which WOULD be an overclaim against AliExpress Choice. eBay does not promise the
+table: it applied the same IL-origin inflation and rendered 13-33, a window that comfortably
+contains real Choice transit. **The test was run on ONE listing first and read live before the
+other 15 went out**, precisely so a literal 5-10 day promise could be caught and reverted. Do the
+same on any future service change: the table value is not what the buyer sees.
+**THE ITEM LOCATION CANNOT BE CHANGED TO CHINA. eBay REFUSES IT. SETTLED 2026-09-16, DO NOT
+RE-ATTEMPT.** The item location says Rosh Haayin, IL while nothing ships from Israel, and
+correcting it to the real China origin looked like the next lever. It is not available:
+`PUT` an offer with a CN `merchantLocationKey` and eBay answers **25019** "Cannot revise
+listing", with the parameter spelling out why: *"It appears you are listing a forward-deployed
+item in a country different from your registered address. These items cannot be listed
+according to our export policy."* So a seller registered in Israel may not declare stock in
+China, full stop. This is a platform rule, not a judgment call, and no address or wording gets
+around it.
+Two mechanical notes from that attempt, both worth keeping:
+- **A country-only location is REJECTED (25802).** The minimum accepted address is country plus
+  EITHER city or postalCode, so declaring a China origin would have required naming a city or
+  postcode nobody here can verify. Moot now, but it is the shape of the trap: the API forces a
+  specific claim where only a general one is true.
+- **THE 400 DID NOT MEAN NOTHING CHANGED.** The PUT was rejected, yet a follow-up GET showed the
+  offer holding `merchantLocationKey: CN_SUPPLIER`, because 25019 is a PUBLISH-time refusal and
+  the Inventory-side record took the write anyway. The location had already been deleted as
+  cleanup by then, so the offer briefly pointed at a resource that no longer existed. Restored
+  to `WB8IL1` and re-verified live. **Never treat a 4xx on an offer PUT as "nothing happened".
+  Re-GET and look.**
+The delivery lever that IS left is the shipping service, and it has now been spent.
+**THIS RUN ALSO DROPPED 7 VIDEOS.** An offer PUT re-publishes the listing. See the video section
+below, which is now the proven account of that failure rather than a hypothetical one.
+
+## THE FEEDBACK BADGE IS ABOUT TO COLLAPSE ON ITS OWN. THERE IS A DEADLINE. (2026-09-16)
+Measured with Trading `GetFeedback` (`DetailLevel ReturnAll`, 200/page), which nothing here had
+ever read for DATES. 29 feedbacks lifetime, **27 positive and exactly 2 negative**, and the whole
+81.8% is those two:
+- **2026-01-16 Negative "Order cancelled by seller without reason"**
+- **2026-04-27 Negative "Never got it"**
+Both are FULFILMENT failures, not product or copy failures. The second one is a delivery-window
+failure on a listing that was promising 28 to 55 days, which is the thing fixed earlier today.
+**THE TRAP IS THE POSITIVES, NOT THE NEGATIVES.** eBay scores the badge on a rolling 12 months.
+The current window holds 12 feedbacks, 10 positive and 2 negative, **and EIGHT of those ten
+positives are from 2025-11-27 to 2025-12-30.** They age out between roughly 2026-11-27 and
+2026-12-30. The negatives age out LATER, 2027-01-16 and 2027-04-27.
+So with no new sales, the window in early January 2027 is **2 positives against 2 negatives,
+about 50%**, and it gets there without anything going wrong. The badge does not recover by
+waiting. **It decays by waiting, and the decay starts in roughly 70 days.**
+(eBay prints 81.8% where a plain 365-day count gives 83.3%, so the exact boundary differs a
+little. The direction and the rough size are not in doubt: 8 of the 10 supporting positives
+expire this winter.)
+**WHAT FOLLOWS, and it is the only real deadline this store has.** Feedback percent is
+buyer-visible and drives CONVERSION, and `docs/competitor-research.md` measured 0 of 60 surviving
+competitors below 98.1%. At n=12 each new positive moves the badge about 1.5 points, so a handful
+of clean sales repairs it fast and zero sales breaks it. Every strategic option below is
+therefore time-boxed by this, not by preference.
+**DO NOT propose buying feedback, feedback groups, or any incentivised-review scheme.** On an
+account with 2 negatives for cancellation and non-delivery, a policy hit is terminal.
+
+## THE BUNDLE THESIS FAILED ITS FIRST DIRECT TEST. (2026-09-16, `lane_screen.py`)
+This store's founding strategy is "differentiate via bundle kits, not single items". It had
+never been tested against a measured alternative. It has now, and it lost.
+`lane_screen.py` screened **40 candidate lanes we do not sell in, PLUS all 16 we do, through
+the identical code path**, ranking each on the share of its Best-Match head that has ever sold
+a unit (`estimatedSoldQuantity`, normalised per 30 days by listing age). The baseline is what
+makes it readable: **median soldShare candidates 66.7% against ours 26.7%**, and median
+best-listing-per-month **7.5 against 1.3**. Our 26.7% independently reproduces the 26% the
+competitor research measured by a different route, which is the cross-check that says the
+method is reading the same thing.
+**THE DAMNING PART IS THE PAIRED COMPARISON, because it holds the product family constant:**
+```
+  single product lane        vs   our bundle lane in the same family
+  dry-bag-single      86.7%       adventure-drybag-kit      40.0%
+  dry-bag-single      86.7%       beach-dry-set-v4          33.3%
+  snorkel-mask-single 86.7%       pro-dive-kit              33.3%
+  fishing-pliers     100.0%       fishing-tool-kit          40.0%
+  snorkel-gear-bag    66.7%       scuba-mesh-gear-bag-kit   40.0%
+  swim-goggles        80.0%       pool-swim-kit              6.7%
+```
+Six for six, the SINGLE PRODUCT lane outsells the bundle lane we built beside it. That
+corroborates the competitor research's "the winners are mostly single products, not curated
+bundles" with our own measurement rather than someone else's.
+**SELLER COUNT IS THE TELL WE ALREADY HAD AND NEVER READ.** Our dead lanes are THIN:
+family-bundle 5 sellers, surf-changing-mat 5, dive-nav 11, kids-snorkel 12, swim-buoy 16, all
+at 0 to 18% soldShare. The candidate lanes mostly carry 54 to 93. A bundle is by construction
+a narrower query than its parts, so bundling manufactured the thin lane it then failed in.
+`ctr_scout.py` saw this on dive-nav (11 active listings, we rank #2, we are cheapest, zero
+clicks) and it reads as a general property now, not one bad lane.
+**THE PRICE GATE IS THE CATCH AND IT IS REAL.** The highest-demand lanes are CHEAP, and this
+account's cost structure punishes cheap: 15.54% effective fees + $0.40 fixed + 12% promoted.
+luggage-scale (100% soldShare) has a $10.99 lane median, which leaves **$7.56 for goods and
+profit**; swim-cap leaves $5.39. So demand does not equal buildable, and every candidate still
+needs a BOM at a margin, which is still a rendered-cart question this container cannot answer.
+**WHAT THIS DOES NOT SAY.** It is an ACTIVE-side read of the Best-Match head, so absolute
+levels are flattered, identically for both sets. `estimatedSoldQuantity` is eBay's estimate.
+n=15 per lane makes the aggregate solid and ANY SINGLE ROW noisy, so do not pick a lane off one
+row. Full table in `product data/lane_screen.json`.
+
+## WHAT TO DO WITH ALL OF IT. Decision rule, set 2026-09-16 BEFORE the data arrives.
+The findings stack: a **$313/month ceiling** at perfect execution across all 16 lanes
+(docs/competitor-research.md section 6), **5 of 16 lanes dead on measurement**, every
+listing-craft lever measured flat or inverse, and now a feedback badge that decays from about
+83% toward about 50% this winter unless sales land.
+**THE ONE THING THAT CHANGED TODAY IS THE ONLY UNTESTED VARIABLE LEFT: delivery.** Every prior
+conclusion in this repo that "the kits do not click" was drawn while the listing told the buyer
+it would arrive in November. That is now 13 to 33 days. Nothing else about the store has ever
+moved this far in buyer-facing terms.
+**SO: CHANGE NOTHING ELSE UNTIL 2026-10-16.** No kit 17, no more title rewrites, no more gallery
+work, no promoted-bid change (promotion is table stakes, 75.9% of never-sold competitor listings
+are promoted too). Adding a variable now makes the read unattributable, which is exactly what
+killed the promoted A/B.
+**ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers
+both live tests, because the dive-nav image change landed the same day. The baseline to beat is
+hard: **the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 09-14.**
+- **Clicks appear** (the 14 kits move off 0.00%) -> delivery was the binding constraint. Push for
+  first sales and spend the feedback window on clean fulfilment, because each one is worth about
+  1.5 points of badge.
+- **Still zero clicks** on ~4,400 impressions, with delivery fixed, one title fixed and one image
+  fixed -> it is not the listings. It is the lanes, and the $313 ceiling says do NOT rebuild
+  inside them. That is the stop-or-pivot signal, and it should be called rather than re-litigated
+  with a seventeenth cosmetic change.
+**BE HONEST ABOUT THE WEAK POINT OF THIS PLAN:** 30 days at the current tide is roughly 4,400
+impressions, which can detect a large CTR change and cannot detect a small one. That is
+acceptable only because a small one does not matter at this store's scale. Do not upgrade an
+ambiguous read into a positive one.
+
 ## THE CONTAINER CLOCK LIES. Verify the date externally before stamping one. (2026-08-16)
 A cloud session's clock jumped TWICE inside one session: it read **2026-08-05**, then
 **2026-08-12**, then **2026-08-16**, and git recorded commits under the wrong ones. `date`,
@@ -675,10 +816,32 @@ into any PUT to an inventory item or group. That covers all 37 scripts routing t
 one edit; video_attach.py and aspects_apply.py use requests directly and already handle it. The
 guard never overwrites a DIFFERENT video already in the body (that is a decision, not a repair), no-ops
 on unknown SKUs so pre-publish creates are untouched, and is wrapped so it can never fail a call.
-**BE HONEST ABOUT ITS STATUS: THE DROP IS STILL UNPROVEN.** No run here has been caught removing a
-video, and the one time it looked that way (adventure-drybag) the cause was a GetItem flake. This is
-cheap insurance on an asymmetric bet, not a fix for a confirmed bug. Do not cite it as evidence a
-drop happened.
+**THE DROP IS NOW PROVEN, 2026-09-16. THIS PARAGRAPH USED TO SAY IT WAS UNPROVEN AND THAT IS
+OBSOLETE.** Seven videos were dropped off seven live listings in one run, and the mechanism is
+exact: **a full-replace PUT to an OFFER re-publishes the listing, and the re-publish rebuilds it
+from the INVENTORY record.** A video attached through Seller Hub lives only on the LISTING, never
+on the inventory item, so the rebuild has nothing to restore and the video is gone.
+**video_guard DID NOT FIRE, and it was never going to: it hooks PUTs to an inventory ITEM or
+GROUP, and an OFFER is neither.** That is the real gap this episode found.
+THE EVIDENCE IS THE SPLIT, and it is clean. 32 offers were PUT in one run. Every listing whose
+inventory record ALREADY carried `videoIds` kept its video (scuba and dive-nav, both written by a
+video_guard injection on an earlier full replace; beach-v4-grp, API-set; pro-dive-grp, guard-set).
+Every listing whose video existed only on the listing lost it: kids, family, pool-swim, swim-buoy,
+kayak-deck, surf-changing-mat, fishing-tool. 15 of 16 fell to **8 of 16**.
+**ALL SEVEN WERE RESTORED THE SAME RUN** with `video_attach.py <key> --commit`, and restored
+BETTER than they were: the videoId now lives on the inventory record, so the next re-publish
+rebuilds it instead of dropping it. Back to 15 of 16, verify.py IN SYNC.
+**SO THE REAL RULE IS NOT ABOUT video_guard AT ALL: A SELLER-HUB-ATTACHED VIDEO IS NOT DURABLE.**
+It survives only until something re-publishes the listing. Any video worth keeping belongs on the
+inventory item or group, which is what `video_attach.py` writes. Before ANY offer PUT, check
+`video_audit.py` and pre-attach through the Inventory API anything that reads as carried on the
+listing but absent from the record.
+**TWO THINGS THIS ALSO PROVED, both previously listed as unproven from a cloud session.** (1) A
+PUT to an inventory item GROUP works from here (kids + family, 204 each). (2) The single-SKU
+`product.videoIds` path works (200 on all five), which had been written and dry-run-clean but had
+never sent a PUT. **Its first five real sends ALL failed on 25709** `weight.value`, the same
+bulk-migration residue documented in docs/ebay-api.md; groups carry no weight, which is why only
+the item path hit it. `video_attach.py` now calls `title_apply.drop_bad_weight` on the item path.
 **IT FIRED ON A REAL PUT FOR THE FIRST TIME 2026-08-03**, during
 `title_apply.py prodive --commit`: the GET of `dive-mask-and-snorkel-set-with-grp` came back with NO
 `videoIds`, so the guard injected a05b418919f0a61e2e472bdbffffe534 into the full-replace body.
@@ -1137,6 +1300,39 @@ that is broken, not AliExpress blocking us**, and no amount of user-agent or coo
 it. The 2026-08-04 symptom (proxy logged ZERO CONNECT) and this one differ, so do not expect a
 specific error; expect it not to work. Tried and failed: explicit `proxy=` server, `--no-sandbox`,
 `--ignore-certificate-errors`, `ignore_https_errors`, desktop UA.
+**THE CHROMIUM HALF OF THIS IS OBSOLETE AS OF 2026-09-16. CHROMIUM NETWORKING WORKS AND
+ALIEXPRESS IS REACHABLE. THE BLOCKER IS NOW A CAPTCHA, WHICH IS A DIFFERENT PROBLEM.**
+The `ERR_CONNECTION_RESET` above was real when measured and is gone. Today the same launch
+returns **`ERR_CERT_AUTHORITY_INVALID`**, on example.com AND on AliExpress, which is the
+opposite diagnosis: the connection IS made and chromium does not trust the **agent proxy's
+CA**. The proxy re-terminates TLS; the system trust store and the browser NSS store are both
+set up for it; **Playwright's bundled chromium reads NEITHER, because it ships without NSS
+cert integration.** Two other things the old note got wrong by implication: Playwright's own
+resolver reports the browser missing even though the image ships it (point `executable_path`
+at `/opt/pw-browsers/chromium-*/chrome-linux/chrome`, and do NOT run `playwright install`),
+and `curl` to example.com worked all along precisely because it DOES read the CA env vars.
+FIXED in `supplier_check.py` by `_proxy_ca_spki()` + `_chromium_exe()`, which pin **that one
+certificate** via `--ignore-certificate-errors-spki-list`. **That is not
+`--ignore-certificate-errors`**: every other host is still verified, and the environment
+forbids disabling verification outright. Both helpers return None off this environment, so
+the desktop path is untouched.
+**WHAT IS STILL BLOCKED, AND IT IS THE REAL WALL: ALIEXPRESS SERVES A CAPTCHA TO THIS
+DATACENTER IP.** The final URL is `/_____tmd_____/punish?x5secdata=...` with two live
+recaptcha iframes. `scrape.has_captcha` detects it correctly, so `supplier_check.py` reports
+**UNREADABLE**, never a verdict. **THE LIVE `--selftest` FAILS ON BOTH CASES AND THE FIXTURES
+WERE NOT TOUCHED**, per the standing rule that editing them deletes the only signal the
+checker does not work.
+**BEWARE THE SHAPE OF THE FALSE POSITIVE, IT WAS BRIEFLY BELIEVED HERE.** The punish page
+returns **HTTP 200 with ~95KB of content**, so a raw `goto` looks like a triumphant success.
+It is a captcha wall wearing a clean result, the same costume as the "0 aspects" alarm. Read
+the FINAL URL and run `has_captcha`; never a status code alone.
+**THE WALL IS PROBABILISTIC, NOT ABSOLUTE**: on a 6-product run, the floating pouch
+3256806677515929 came back ALIVE with a real scraped title while the other 5 hit the wall.
+So retries with backoff are worth running, and a single UNREADABLE is not proof of anything.
+**This does NOT reopen the browserless decision.** The owner declined it 2026-08-16 partly
+because a datacenter IP is what AliExpress anti-bot targets, and that prediction has now been
+confirmed from our own container. A hosted browser has the same IP problem; beating it needs
+residential proxying, which is the more expensive tier the same note already weighed.
 **ALIEXPRESS IS UNREACHABLE BY EVERY NON-BROWSER ROUTE TOO, re-confirmed 2026-08-05 across three:**
 `curl` to the `.us` PDP dies in an infinite cookie-sync redirect loop (50 redirects, ends at
 `login.aliexpress.us/sync_cookie_write.htm`); WebFetch on `.us` gets the same 302 into
