@@ -910,6 +910,72 @@ green-lights or kills a lane on sales volume; Terapeak SOLD is still the other h
 needs a browser. And rank is Browse Best Match without personalisation or promoted slots, so
 it is the organic skeleton of the results page, not a screenshot of what a buyer sees.
 
+## THE LANE GATE, AND WHAT IT DID TO THE SHORTLIST (2026-09-17)
+
+`lane_screen.py` now prints a PRICE GATE under its demand table: what is left for GOODS at the
+lane median once fees and a 20% net margin are taken out. The fee rate comes from
+`list.fees_model()`, never a constant written into the script.
+
+**THE TWO AXES DISAGREE, AND THAT IS THE POINT.** Demand alone green-lights lanes that cannot pay
+for a product. Three examples from the 40-lane screen, all of which rank HIGH on demand:
+
+| lane | soldShare | best/mo | median | goods budget | gate |
+|---|---|---|---|---|---|
+| luggage-scale | 100% | 31.1 | $10.99 | $5.37 | tight |
+| swim-goggles | 80% | 21.8 | $9.99 | $4.84 | FAIL |
+| swim-cap | 66.7% | 24.8 | $7.99 | $3.79 | FAIL |
+
+So demand does not equal buildable, which is the catch the 09-16 note predicted and this is the
+arithmetic for it.
+
+**THE SHORTLIST. Sorted by what a component may land for, at a demand level worth having.**
+`best/mo` is the lane leader's units per month, and ours top out at 9.7 with a median near 1.5.
+
+| lane | soldShare | best/mo | median | goods budget | on-theme |
+|---|---|---|---|---|---|
+| headlamp | 73.3% | **114.5** | $18.31 | $9.21 | camp / dive |
+| life-vest | 80.0% | 30.0 | $38.97 | $20.04 | water |
+| phone-pouch-single | 73.3% | 19.2 | $16.99 | $8.51 | **we already buy it** |
+| trekking-poles | 66.7% | 23.1 | $39.99 | $20.58 | hike |
+| kayak-seat | 66.7% | 7.9 | $45.99 | $23.73 | kayak |
+| fishing-pliers | **100%** | 10.0 | $17.99 | $9.04 | **we already buy it** |
+| dry-bag-single | 86.7% | 7.5 | $24.29 | $12.34 | **we already buy it** |
+
+**THE CHEAPEST TEST OF THE PIVOT IS TO SELL A COMPONENT WE ALREADY SOURCE, AS A SINGLE.**
+Three of the seven lanes above are for parts already in `fulfillment.json`, bought today at a
+landed cost far under the budget:
+
+- `phone-pouch-single`, the floating pouch `3256806677515929`, landed **$2.15** (about $4.14 alone
+  with AliExpress flat ship) against an $8.51 budget. At the $16.99 lane median, net after fees is
+  **$11.91**, so roughly **$9.76 net at 57%** pooled, or **$7.77 at 45.7%** if it pays its own
+  ship. Every kit in the store runs 22% to 35%.
+- `fishing-pliers`, pliers `3256809319525846` at **$4.10** landed against a 100% soldShare lane.
+- `dry-bag-single`, the roll-top bag `3256805854917781` against an 86.7% lane.
+
+That is a pivot a listing can be built for with **zero new supplier risk**: no new BOM, no new
+liveness question, no new variant to confirm at cart time.
+
+**AND IT CORROBORATES THE SINGLE-BEATS-BUNDLE FINDING A THIRD TIME, independently.** Which is
+worth stating because the paired comparison in the 09-16 note held the product family constant and
+still came out six for six:
+
+| single lane | soldShare | our bundle lane, same family | soldShare |
+|---|---|---|---|
+| fishing-pliers | 100% | fishing-tool-kit | 40% |
+| dry-bag-single | 86.7% | adventure-drybag-kit / beach-dry-set-v4 | 40% / 33.3% |
+| phone-pouch-single | 73.3% | (it is a component of SIX of our kits) | n/a |
+
+**WHAT THIS DOES NOT DO, AND IT IS IMPORTANT: THE PIVOT DOES NOT BREAK THE COLD START.** A new
+single listing starts at zero sales velocity exactly like a new kit does, and section 3 of the
+08-27 read established that Best Match is driven mostly by velocity. So this raises the CEILING
+(a $313/month catalogue becomes something that can carry a business) and it lowers the sourcing
+risk, but a new listing still has to earn its first click the same way. Lane choice is necessary
+and not sufficient, which is why the plan pairs it with off-eBay traffic rather than instead of it.
+
+Also honest: the median is the ASKING price at the head of the lane. A listing with no history may
+have to price under it, which eats the goods budget. And `estimatedSoldQuantity` is eBay's
+estimate, so the demand column is a comparison between lanes read identically, never a market size.
+
 ## Conversion watch
 Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->
 `analytics_report.py --days 14`. Baseline (14d to 2026-07-21, PRE-maturity, noisy): Pro Dive

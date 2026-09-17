@@ -45,7 +45,19 @@ from pathlib import Path
 
 import competitor_scout as CS
 
+import list as L
+
 HERE = Path(__file__).parent
+
+# THE PRICE GATE. soldShare answers "do people buy here". This answers "could we make money
+# here", and the two DISAGREE OFTEN, because the highest-demand lanes are the cheapest and this
+# account's cost structure punishes cheap. Measured 2026-09-17: luggage-scale has a 100%
+# soldShare and a $10.99 median, which leaves $5.37 for goods while keeping a 20% net margin,
+# and swim-cap leaves $3.79. Neither is buildable.
+PROMO_FOR_GATE = 0.12   # every ad has run at a uniform 12% since 2026-09-15
+KEEP_MARGIN = 0.20      # the net margin the goods budget is computed AFTER
+GOODS_PASS = 8.00       # above this, a real product fits with room
+GOODS_TIGHT = 5.00      # between the two, it needs a very cheap component
 
 # Candidate lanes we do NOT currently sell in. Deliberately mixes SINGLE PRODUCTS with
 # kit-shaped lanes, because the competitor research found the winners in our existing
@@ -171,6 +183,20 @@ def screen_lane(tok, key, spec, n):
                 medPrice=round(st.median([p for p in prices if p]), 2))
 
 
+def price_gate(med_price, fvf_pct, fvf_fixed, promo_pct=PROMO_FOR_GATE,
+               keep_margin=KEEP_MARGIN):
+    """What is left for GOODS after fees, at the lane's median asking price.
+
+    Returns (net_after_fees, goods_budget). The budget is what remains once the fees AND a
+    keep_margin net margin are taken out of the median price, so it is the most a component
+    can land for and still leave that margin. Fees come from list.fees_model(), never a
+    constant written here, because CLAUDE.md forbids a new script hardcoding a fee rate and
+    the effective rate is 0.1554 rather than eBay's headline 13.5%.
+    """
+    net = med_price * (1 - fvf_pct - promo_pct) - fvf_fixed
+    return net, net - keep_margin * med_price
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--lanes", nargs="*", default=list(CANDIDATES))
@@ -214,13 +240,29 @@ def main():
     for r in out:
         print(f"{r['lane']:26}{r['soldShare']:>7}{r['bestPerMo']:>9}{r['medSold']:>8}"
               f"{r['sellers']:>9}{r['medPrice']:>10}")
+
+    # THE SECOND HALF OF THE DECISION, and the half that kills most high-demand lanes. Sorted by
+    # goods budget rather than by demand, because the shortlist is "demand AND buildable".
+    fvf_pct, fvf_fixed = L.fees_model()
+    print(f"\nPRICE GATE at the lane median. Fees {fvf_pct:.4f} on price + ${fvf_fixed:.2f} "
+          f"+ {PROMO_FOR_GATE:.0%} promoted; GOODS$ is what is left after keeping a "
+          f"{KEEP_MARGIN:.0%} net margin.")
+    print(f"{'LANE':26}{'SOLD%':>7}{'MEDPRICE':>10}{'NET$':>8}{'GOODS$':>9}  GATE")
+    for r in sorted(out, key=lambda r: -price_gate(r["medPrice"], fvf_pct, fvf_fixed)[1]):
+        net, budget = price_gate(r["medPrice"], fvf_pct, fvf_fixed)
+        verdict = "PASS" if budget >= GOODS_PASS else ("tight" if budget >= GOODS_TIGHT else "FAIL")
+        print(f"{r['lane']:26}{r['soldShare']:>7}{r['medPrice']:>10.2f}{net:>8.2f}"
+              f"{budget:>9.2f}  {verdict}")
+
     path = HERE / a.json
     path.write_text(json.dumps(
         {"measured": dt.date.today().isoformat(), "perLane": a.per_lane, "lanes": out},
         indent=1), encoding="utf-8")
     print(f"\nwrote {path}")
-    print("ACTIVE-SIDE SOLD ESTIMATES. A high soldShare says people buy here. It says nothing")
-    print("about whether we can source it at a margin, which is still a BOM question.")
+    print("ACTIVE-SIDE SOLD ESTIMATES. A high soldShare says people buy here.")
+    print("THE GATE IS THE FIRST HALF OF THE MONEY QUESTION, NOT THE ANSWER. It says what a")
+    print("component may land for at the lane median while keeping the margin. Whether a real")
+    print("supplier fits inside that budget is still a rendered-cart BOM question.")
 
 
 if __name__ == "__main__":
