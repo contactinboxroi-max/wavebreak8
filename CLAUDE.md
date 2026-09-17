@@ -798,6 +798,22 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   anything Claude writes, and `assets/templates/CLAUDE.md` is a blank starter, NOT instructions for
   this store). Methodology only: no credentials, no network, no script, no path to the live
   listings, so it neither extends nor touches the `--commit` autonomy rules above.
+- Writing or reviewing ANY code here, or "is this over-engineered" / "what can we delete" / "audit
+  this codebase" -> `Skill(ponytail)`, vendored from github.com/DietrichGebert/ponytail at v4.10.0,
+  files byte-identical to upstream. A lazy-senior-dev ladder: does this need to exist at all, is it
+  already in this tree, stdlib, native platform feature, installed dependency, one line, and only
+  then the minimum code. Three sibling skills: `ponytail-review` (one diff), `ponytail-audit` (whole
+  tree, one-shot report, applies nothing), `ponytail-debt` (harvests `ponytail:` deferral comments
+  into a ledger). READ `.claude/skills/ponytail/VENDOR.md` first. **PRECEDENCE: this file and its
+  safety guards win every time.** The ladder never shortens a dry-run, a `guard_copy()` ban, the 6%
+  offers floor, a per-action confirm, or a verifier, and ponytail's own "When NOT to be lazy" section
+  agrees. Upstream's hooks are deliberately NOT installed (that would mean editing
+  `.claude/settings.json`, which holds the `--commit` authorization), so persistence and the
+  lite/full/ultra modes are absent, and the advertised ~54%-less-code figure was measured WITH them.
+  Do not quote it as a promise. Methodology only, same no-credentials/no-network/no-write-path
+  profile as `icm-architect`.
+- What third-party agent tooling is vendored here, what it may touch, and what was considered and
+  declined (`MiroFish`, `free-claude-code`) -> READ `docs/vendor.md`.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
 All **16** tracked kits are promoted and, as of **2026-09-15, all at a uniform 12% again**
