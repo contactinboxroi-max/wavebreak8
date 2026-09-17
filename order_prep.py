@@ -78,13 +78,22 @@ def pick_tier(product, line):
     tiers = product["tiers"]
     if len(tiers) == 1:
         return tiers[0]
-    opt = (line["packageOption"] or "").lower()
-    for t in tiers:
-        lbl = t["tier"].lower()
-        if "mask only" in opt and "mask only" in lbl:
-            return t
-        if ("complete" in opt or "set" in opt) and "complete" in lbl:
-            return t
+
+    # PACKAGE OPTION, matched against the tier label instead of a hardcoded vocabulary.
+    # The previous version tested for the literal string "mask only" in BOTH the option and the
+    # label, but the live value of that variation is "Mask + Mount Only", so the Mask tier of the
+    # store's ONLY listing with real organic traffic (pro-dive, Best Match #2 of 266) resolved to
+    # None: an order for it could not be turned into components at all, and it failed as a printed
+    # warning rather than as an error. Measured 2026-09-17 by order_path_audit.py, which now walks
+    # every listing x every live variation and is the standing check for this.
+    # Containment is the whole test because the label declares the option it serves (see
+    # pro-dive's two tiers in fulfillment.json). A future rename then surfaces as an audit
+    # failure rather than as a silent None.
+    opt = (line["packageOption"] or "").strip().lower()
+    if opt:
+        for t in tiers:
+            if opt in t["tier"].lower():
+                return t
 
     # SKU fallback. This was promised by a comment here and never implemented,
     # so it silently returned None for any multi-tier listing whose axis is not

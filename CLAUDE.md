@@ -864,7 +864,9 @@ has actually done. `python autonomy.py` = the whole policy in human words, plus 
   OPERATION section above. **It is SUPERVISED, and its activation date is a holding date, not an
   authorization.**
 - Prices / net / landed per listing -> `listings.json` (never trust prose). Reorder detail ->
-  `fulfillment.json`.
+  `fulfillment.json`. **"Could we actually ship what we sold" -> `python order_path_audit.py`**
+  (every live variation pushed through the real resolver, exit 1 on any problem). `fulfillment.json`
+  answers what the components ARE; only the audit answers whether an order resolves to them.
 - "What IS this file/entity" or "what else moves if I change it" -> `docs/map/` (system map of this
   repo, built 2026-08-16). `docs/map/CLAUDE.md` routes; `docs/map/effects/CONTEXT.md` is the
   change-impact index; `docs/map/objects/_index.md` lists 19 nouns. It CITES this tree and never
@@ -1341,6 +1343,31 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
    ship-to = buyer address. **STOP at cart. Do NOT pay.**
 - Match on username OR ship-to name; UNSHIPPED orders only; pre-rehab orders have blank SKU ->
   resolver maps by itemId + variation specifics. (Sell Fulfillment API 403 -> uses Trading GetOrders.)
+- **RUN `python order_path_audit.py` BEFORE ANYTHING ELSE THAT DEPENDS ON AN ORDER RESOLVING.**
+  It synthesizes the order line every LIVE variation would produce, from the variation values
+  eBay actually publishes, and pushes it through the real resolver: the `fulfillment.json`
+  lookup, `pick_tier`, and `resolve_variant` per component. Read-only, exit 1 on any problem.
+  It checks three things a "did it resolve" test would miss: that the itemId has a fulfillment
+  entry at all (a miss is UNFULFILLABLE, not "no plan"), that the resolved tier is the one that
+  SERVES that SKU and not merely some tier, and that the blank-SKU fallback agrees with the SKU
+  path rather than guessing a second answer.
+  **The item/group split bites here too.** On a multi-variation listing the variation AXES live
+  on the per-SKU inventory item, NOT on the group (the group returns zero variants), so reading
+  the group finds nothing and reading a made-up colour tests nothing.
+  **It cannot see whether the supplier page is still alive or still carries the variant.** That
+  is `supplier_check.py --checklist`, and the pair together is the whole fulfilment question.
+  **FOUND BY IT ON 2026-09-17, and it had been broken for weeks: `pick_tier` matched the Package
+  Option against a HARDCODED phrase.** It tested for the literal "mask only" in both the option
+  and the fulfillment tier label, while the LIVE value of that variation is "Mask + Mount Only",
+  so the Mask tier of pro-dive, the store's ONLY listing with real organic traffic and its only
+  tier that has ever converted, returned None. An order for it could not be turned into
+  components at all, and it failed as a printed warning instead of an error. Two fixes, and the
+  second is the one that generalizes: the option matcher now tests containment of the live value
+  in the tier label, so a future rename surfaces as an audit failure rather than a silent None;
+  and pro-dive's tier labels now carry their FULL SKUs, because `pick_tier`'s SKU fallback
+  matches on the label text and the old label said "SKUs v01-v04", which no SKU can ever match.
+  **THE CONVENTION IS LOAD-BEARING: a `fulfillment.json` tier label must name the full SKU of
+  every variation it serves.** beach-dry-set-v4 and family-bundle already do; pro-dive did not.
 
 ## Running from a CLOUD session, not just the Windows box (added 2026-08-04)
 **Credentials now come from EITHER `.env` OR real environment variables.** `list.py` and `oauth.py`
