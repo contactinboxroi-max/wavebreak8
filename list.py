@@ -254,6 +254,24 @@ def mint_access_token():
 def api(method, path, token, body=None):
     import requests
 
+    # AUTONOMY WRITE GATE. Hooked here for the same reason video_guard is: this is where
+    # the writes physically leave, so one edit covers every script that routes through
+    # api() instead of 100 that each have to remember. See write_gate.py.
+    #
+    # INERT UNLESS UNATTENDED. The env check is first and costs nothing, so with a human
+    # at the keyboard this function behaves byte-for-byte as it did before the gate
+    # existed. That is deliberate: a feature for a future date must not add regression
+    # risk to a live store today.
+    #
+    # AND IT FAILS CLOSED, WHICH IS THE OPPOSITE OF THE VIDEO GUARD ONE LINE BELOW. That
+    # one is wrapped so it can never break a call, because the worst it prevents is a
+    # re-attachable video. This one refuses the write if it cannot run, because an
+    # unattended write whose margin and copy checks did not execute is precisely the
+    # write that must not go out.
+    if os.environ.get("WAVEBREAK_UNATTENDED", "").lower() in ("1", "true", "yes", "on"):
+        import write_gate
+        write_gate.check_call(method, path)
+
     # VIDEO GUARD. A PUT to an inventory item or group is a FULL REPLACE, and videoIds does
     # not dependably round-trip on GET, so the usual GET-then-PUT echo can omit a video the
     # listing actually carries. Hooking in here covers all 37 scripts that route through

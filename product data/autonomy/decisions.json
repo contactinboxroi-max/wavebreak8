@@ -1,0 +1,90 @@
+{
+ "_note": "STANDING DECISIONS THE AGENT MUST NOT RE-LITIGATE. Autopilot checks this before proposing anything, and a suppressed candidate is dropped with its reason shown rather than silently hidden. WHY THIS FILE EXISTS: without it an unattended agent re-proposes every decision that was already made and lost, forever, because a decision leaves no trace in the data it reads. The ski kit has no video ON PURPOSE, so a rule that flags missing videos will nag about it every single day until someone gives in and builds one nobody wanted. A memory of what was decided is as load-bearing as a memory of what happened. EVERY ENTRY NEEDS A review_on DATE OR review_on null FOR NEVER. A suppression with no expiry is how a decision made under one set of facts silently governs a different set two months later. When review_on passes, the suppression lifts and the candidate comes back for a fresh look, which is the point: this file freezes decisions, it does not freeze thinking. Sourced from CLAUDE.md on 2026-08-20.",
+ "suppress": [
+  {
+   "key": "ski-snowboard-travel-kit",
+   "plays": [
+    "MEDIA/attach-video"
+   ],
+   "reason": "No video is DELIBERATE. The kit is seasonal (lane data window is Nov-Feb) and parked on purpose. Building a video for a listing nobody is searching for yet spends effort at the worst possible time.",
+   "review_on": "2026-10-15",
+   "source": "CLAUDE.md live-listings, ski kit block"
+  },
+  {
+   "key": "ski-snowboard-travel-kit",
+   "plays": [
+    "COPY/retitle-for-ctr",
+    "COPY/keyword-reach",
+    "PRICING/step-down",
+    "PROMO/bid-up"
+   ],
+   "reason": "SEASONAL. CLAUDE.md: near-zero traffic until ~October is EXPECTED, not failure. Do NOT reprice, re-title or end it on any read before ~November. Acting on its traffic now would be reading a winter product through a summer window.",
+   "review_on": "2026-11-01",
+   "source": "CLAUDE.md live-listings, ski kit block"
+  },
+  {
+   "key": "scuba-mesh-gear-bag-kit",
+   "plays": [
+    "COPY/retitle-for-ctr",
+    "COPY/keyword-reach"
+   ],
+   "reason": "Title was rewritten live on 2026-08-16 to fix exactly this symptom (Duffle spelling plus a leading size word). A title change forces an eBay re-index dip, so its traffic cannot be judged yet. CLAUDE.md sets the re-read at ~2026-09-15. Retitling again now would destroy the only measurement of the change already made.",
+   "review_on": "2026-09-15",
+   "source": "CLAUDE.md live-listings, scuba block"
+  },
+  {
+   "key": "156815585795",
+   "plays": [
+    "PROMO/bid-up"
+   ],
+   "reason": "Neck fan is LIVE but UNPROMOTED on purpose. Its supplier link is dead, so promoted placement exists only to raise the odds of a sale that cannot be shipped. It has silently re-promoted itself once already (new ad 4312569263014 on 2026-08-02).",
+   "review_on": null,
+   "source": "CLAUDE.md coverage_audit section"
+  },
+  {
+   "key": "fishing-tool-kit",
+   "plays": [
+    "PRICING/step-down"
+   ],
+   "reason": "$24.99 is an agreed FLOOR, not a starting point. The no-pool downside is 22.0% and CLAUDE.md says do NOT reprice below it.",
+   "review_on": null,
+   "source": "CLAUDE.md live-listings, fishing block"
+  },
+  {
+   "key": "dive-light-kit",
+   "plays": [
+    "MEDIA/attach-video",
+    "MEDIA/widen-gallery",
+    "COPY/retitle-for-ctr",
+    "COPY/keyword-reach",
+    "PRICING/step-down"
+   ],
+   "reason": "Gallery was widened 4 -> 8 frames on 2026-08-20 and the lead frame changed. That is the measurement in flight. Touching the title, price or images again before it matures confounds the only test of whether image count is what separates this listing from pro-dive, and each change forces a fresh eBay re-index dip on top.",
+   "review_on": "2026-09-19",
+   "source": "journal bc02c48070dd, baseline 79 impressions / 0 views over the 30d to 2026-08-19"
+  }
+ ],
+ "never_touch_copy": {
+  "_note": "Per-listing phrases that are correct as written and must survive any rewrite. These are the honesty positions the store's moat is built on, and an agent optimizing for CTR is exactly the thing that would quietly sand them off.",
+  "ski-snowboard-travel-kit": [
+   "unpadded",
+   "do not add the word padded"
+  ],
+  "fishing-tool-kit": [
+   "4 real tools",
+   "no sheath",
+   "no lanyard"
+  ],
+  "scuba-mesh-gear-bag-kit": [
+   "mesh",
+   "no shoulder strap claim",
+   "no litre figure"
+  ],
+  "kayak-deck-bag-kit": [
+   "bag is MESH, the pouch is the waterproof piece"
+  ],
+  "surf-changing-mat-kit": [
+   "waterproof-LINED, not submersible"
+  ]
+ }
+}

@@ -712,6 +712,15 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   days after this line was written and past the owner's own autonomy time-box that expired around
   2026-09-15.** That is a POLICY decision about autonomy, not a code review, so it belongs to the
   owner and is not a merge that any agent should make on its own.
+  **RESOLVED LATER THE SAME DAY, AND IN THE DEFERRED DIRECTION.** The owner gave the go to take the
+  code in but DEFER the arming, so the stack is now on master with `autonomy.ACTIVATION` moved
+  2026-09-19 -> **2026-10-17** and `mode()` reading SUPERVISED. See the UNATTENDED OPERATION section
+  above, which is now the authority on the status. Two things came out of the take worth keeping:
+  the activation date was hardcoded as a literal in the self-tests of three modules, so moving it
+  silently turned every AUTONOMOUS-path assertion into a SUPERVISED one and `autopilot.py` failed on
+  a cooldown window; they now DERIVE from `autonomy.ACTIVATION`. And the branch's copy of
+  `docs/map/objects/_index.md` was a month stale, having silently dropped the `active-listings-py`
+  card, which is why the index is REGENERATED from the cards rather than taken from a branch.
   **WHAT THE VERDICT IS, STATED HONESTLY.** "INCONCLUSIVE" is right about what this test can
   carry and was wrong about why: not an undefined exposure window, but 24 days on a base so thin
   the arms swing 50% week to week. 13 points of margin on five listings bought at most about 17%
@@ -786,6 +795,49 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   resolved against listings.json and an unresolvable argument is a hard exit, never a fallback to
   the default. The default applies ONLY when no target argument is given at all.
 
+## UNATTENDED OPERATION. Built 2026-08-20, LANDED 2026-09-17, SUPERVISED AND DEFERRED. Read `docs/autonomy.md`.
+**STATUS FIRST, BECAUSE THE REST OF THIS SECTION READS LIKE A LIVE GRANT AND IS NOT ONE.** The
+stack was taken off its unmerged branch on 2026-09-17 so the work would not be lost. Its own commit
+armed it for **2026-09-19**, and the owner DEFERRED that. `autonomy.ACTIVATION` now reads
+**2026-10-17**, the first day after the 2026-10-16 readout. **THAT DATE IS A HOLDING DATE, NOT AN
+AUTHORIZATION.** Arming it is a standing pre-authorization, which the rules above otherwise refuse
+("one approval covers ONE action, never a standing pre-authorization"), so **MOVING THAT LINE IS AN
+OWNER DECISION, not a maintenance edit.** `python autonomy.py --preflight` prints the live mode and
+currently reads `mode SUPERVISED`, 30 days out.
+**WHAT IT REPLACES, AND WHY THAT IS A DECOMPOSITION RATHER THAN A REMOVAL.** Almost none of the
+guardrails above are permission checks. "compute post-discount net per tier and if ANY tier is under
+the floor, DO NOT SEND", "max 2-3 store-wide actions/day", and "never claim anything not already
+true of the listing" are ARITHMETIC and HONESTY checks that happened to be performed in the
+conversation where permission was asked for. The human was not the safety mechanism, the human was
+the EXECUTION ENVIRONMENT for it. Delete the confirm and the checks do not become permissive, **they
+stop running, and every write still looks fine on the way out.** So the confirm was DECOMPOSED:
+maths into `autonomy.py`, which refuses instead of asking; visibility into
+`product data/autonomy/journal.jsonl`, append-only with a literal reversal command per action;
+pacing into budgets counted off that ledger; and "is this working" into `learn.py` plus a circuit
+breaker.
+**FOUR OWNER-ONLY CLASSES, AND NO SETTING UNLOCKS THEM.** `PURCHASE` (nothing without an undo path
+runs unattended, and money out of a bank has none), `TERMS` (unchanged, no exception, ever),
+`CREDENTIAL` (rotating the refresh token locks the owner out), `ACCOUNT` (return, payment and
+fulfilment policy are contractual, not merchandising). Fulfilment runs up to a filled cart and
+STOPS.
+**THE GATE HOOKS `list.api()`**, beside `video_guard.py` and for the same reason: one edit covers
+every script that routes through it. It is INERT unless `WAVEBREAK_UNATTENDED` is set, so a human at
+a keyboard is never blocked and today's scripts carry zero regression risk. Armed, it FAILS CLOSED,
+the opposite of the video guard: that one can never break a call because the worst it prevents is a
+re-attachable video, while this one refuses the write, because an unattended write whose checks did
+not run is exactly the write that must not go out.
+**THE AUTONOMOUS MARGIN FLOOR IS 12%, NOT THE 6% ABOVE.** The 6% was set for a human making one
+considered decision about one listing, and it still governs watcher offers specifically.
+**TOOLS:** `python autopilot.py` = "what does the store need today", ranked with the evidence per
+candidate, dry run by default. `python selfcheck.py` = the repo auditing its own governance, exits
+10 on a failure. **It is NOT side-effect free: every run APPENDS a note to
+`product data/autonomy/journal.jsonl`, the append-only evidence ledger.** Measured on 2026-09-17:
+three verification runs left three identical entries in it, which had to be reverted before
+committing. The ledger is evidence, so do not run selfcheck in a loop and do not commit its noise
+as if it were a record of something the agent did. `python journal.py --tail 20` = what the agent
+has actually done. `python autonomy.py` = the whole policy in human words, plus `--preflight` and
+`--stop "reason"`.
+
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
   (do this BEFORE, gotchas prevent account damage) + `docs/building-kits.md` (scripts + pattern).
@@ -805,6 +857,12 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   **Both are ACTIVE-side reads: competition and asking price, NEVER demand**, and both print their
   DROPPED% because a contaminated median looks perfectly plausible. Read `appearance_audit.py`'s own
   docstring for what it cannot see: whether the photography is any good is not in an API.
+- "What does the store need today", "what has the agent actually done", or "is this repo's own
+  governance sound" -> `python autopilot.py` (ranked candidates with the evidence, dry run by
+  default), `python journal.py --tail 20`, `python selfcheck.py` (exits 10 on a governance
+  failure). Anything about running unattended -> READ `docs/autonomy.md` plus the UNATTENDED
+  OPERATION section above. **It is SUPERVISED, and its activation date is a holding date, not an
+  authorization.**
 - Prices / net / landed per listing -> `listings.json` (never trust prose). Reorder detail ->
   `fulfillment.json`.
 - "What IS this file/entity" or "what else moves if I change it" -> `docs/map/` (system map of this
