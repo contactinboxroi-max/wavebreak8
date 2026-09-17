@@ -896,7 +896,14 @@ has actually done. `python autonomy.py` = the whole policy in human words, plus 
   Do not quote it as a promise. Methodology only, same no-credentials/no-network/no-write-path
   profile as `icm-architect`.
 - What third-party agent tooling is vendored here, what it may touch, and what was considered and
-  declined (`MiroFish`, `free-claude-code`) -> READ `docs/vendor.md`.
+  declined (`MiroFish`, 49 of marketingskills' 50 skills, `free-claude-code`) -> READ `docs/vendor.md`.
+- Planning or proposing ANY test, or "how long should we run this", or "was that result real" ->
+  `Skill(ab-testing)`, vendored from github.com/coreyhaines31/marketingskills (ONE skill of fifty,
+  see `docs/vendor.md`), files byte-identical to upstream. **Use it BEFORE a test runs, not after it
+  fails.** Its `references/sample-size-guide.md` is the arithmetic behind this file's own prose rule
+  "DO NOT RUN A 5-LISTING A/B ON 2 TO 7 IMPRESSIONS PER LISTING PER DAY", and it is the reason the
+  promoted-bid A/B could never have answered its question. **It authorizes nothing**: the rehab
+  velocity cap, the per-action confirm and the fee floors all still bind.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
 All **16** tracked kits are promoted and, as of **2026-09-15, all at a uniform 12% again**

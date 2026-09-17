@@ -14,18 +14,21 @@ is: markdown only (no runtime), no credentials, no network call, and no path to 
 |---|---|---|---|---|
 | `icm-architect` | github.com/RinDig/icm-architect | `e16cafe6` (2026-08-25) | MIT | folder structure and markdown contracts only |
 | `ponytail`, `ponytail-review`, `ponytail-audit`, `ponytail-debt` | github.com/DietrichGebert/ponytail | `e3ba2aa6` (v4.10.0, 2026-09-14) | MIT | code shape and code review only |
+| `ab-testing` | github.com/coreyhaines31/marketingskills | `5b2c0007` (2026-09-05) | MIT | test DESIGN only, and it authorizes nothing |
 
-**Neither set can reach the live store.** Both are methodology. Neither has credentials, network
-access, a script, or a write path. Neither extends the `--commit` autonomy rules in the root
-`CLAUDE.md`.
+**No set can reach the live store.** All three are methodology. None has credentials, network
+access, a script, or a write path. None extends the `--commit` autonomy rules in the root
+`CLAUDE.md`. The `ab-testing` skill is the one that sounds closest to an authorization and is
+not one: it teaches how to design a test, and the rehab velocity cap, the per-action confirm and
+the fee floors still bind exactly as written.
 
 Each set has a `VENDOR.md` beside it carrying the full record: what was copied, what was deliberately
 left out and why, the precedence rule, and the refresh procedure. The table above is a routing aid.
 The `VENDOR.md` is the authority.
 
-**Both sets keep upstream bytes untouched**, which means they contain em dashes that this repo's root
-`CLAUDE.md` forbids in output. That is intentional. They are vendored input, not output. The rule
-still binds everything Claude writes, including anything generated with their help.
+**All three sets keep upstream bytes untouched**, which means they contain em dashes that this repo's
+root `CLAUDE.md` forbids in output. That is intentional. They are vendored input, not output. The
+rule still binds everything Claude writes, including anything generated with their help.
 
 ## Considered and declined
 
@@ -57,6 +60,45 @@ better: `docs/map/` (19 nouns and a change-impact index, built 2026-08-16 with `
 **Revisit if all three hold:** the $313/month ceiling in `docs/competitor-research.md` has been
 cleared and there is spare budget; a lane decision genuinely turns on a forward-looking question no
 measured read can answer; and the owner has made the AGPL call explicitly. All three, not any one.
+
+### `coreyhaines31/marketingskills`: ONE skill taken, FORTY-NINE declined (2026-09-17)
+
+A general marketing-skills library: 50 skills, 2.2 MB of markdown, MIT. `ab-testing` was taken
+(see the Installed table, and its `VENDOR.md` for why). The other 49 are declined, and this is the
+record, because "we installed one of fifty" is exactly the note that invites someone to finish the
+job later.
+
+**The library has ZERO marketplace coverage, and that was measured rather than assumed.** A search
+across the whole repository for Pinterest, eBay, Etsy and marketplace found nothing outside its own
+plugin manifest. Its 50 skills target websites, SaaS, B2B and brand social: `cold-email`, `revops`,
+`paywalls`, `signup`, `onboarding`, `aso`, `attribution`, `churn-prevention`, `sales-enablement`,
+`site-architecture`, `programmatic-seo`. This store is a 16-listing eBay catalogue with no website.
+
+**The adjacent-looking skills are the levers this repo has ALREADY measured as flat or inverse.**
+That is the part worth keeping, because `seo-audit`, `ai-seo`, `copywriting` and `schema` look
+relevant to a store whose stated problem is invisibility, and they are not:
+
+- `seo-audit` and `ai-seo` optimize for Google and for LLM answers. eBay search is Best Match,
+  driven mostly by sales velocity, which `docs/strategy.md` section 3 established by measurement.
+  Applying website SEO to an eBay listing answers a closed question with the wrong mechanism.
+- `copywriting` and `copy-editing` are landing-page and hero-section craft. This repo has its own
+  copy machinery with a hard honesty bar (`guard_copy()` bans, the honesty gate in `autonomy.py`),
+  and it measured title tokens as flat. Generic copy advice would work against that bar.
+- `cro` is landing pages, forms, pricing pages and signup flows. There is no funnel here to
+  optimize. The analogue is the eBay listing page, already covered by `appearance_audit.py`.
+- `pricing` is SaaS tiers, freemium and per-seat. This store prices against a lane median under a
+  15.54% effective fee model, which is a different discipline entirely.
+- `analytics` is GA4, GTM and UTM. This store's analytics are eBay's own reports, already wired
+  into `analytics_report.py` and the Promoted Listings pull.
+- `social` covers LinkedIn, X, Instagram, TikTok and Facebook. **Pinterest is not in its platform
+  list**, and the store's off-eBay play is Pinterest pins built by `marketing_pins.py`.
+
+**Revisit if:** the store acquires a website or a DTC channel, which would make `seo-audit`,
+`analytics` and `cro` about that property instead of about the listings. Also revisit `image` if
+gallery work ever moves to generated imagery; today every frame is own-composed with Pillow
+deliberately, and the image question here was measured as image COUNT rather than image craft.
+Do NOT vendor the set to "have it available": 50 auto-discovered skill descriptions would enter
+every session's context, in a repo whose method is keeping the surface small.
 
 ### `Alishahryar1/free-claude-code` (declined 2026-09-17)
 
