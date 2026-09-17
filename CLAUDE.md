@@ -202,6 +202,18 @@ picture standards**, so the banner is a ranking exposure on top of a click-throu
 **BE STRICT ABOUT WHAT IS NOT PROVEN.** pro-dive is also 432 days old, carries the store's only
 sale, and sits on a mainstream search term. Age, history and search term are live alternative
 explanations and no test has separated them from the image.
+**ONE CONTROL ALREADY EXISTS AND IT IS ON AN UNMERGED BRANCH, SO THIS SECTION WAS WRITTEN WITHOUT
+IT.** Measured 2026-08-20 in `claude/autonomous-shop-management-s1nadu` (commit `191cc06`), the
+banner reading was tested against its own control and the "the banner is disqualifying" version of
+it DID NOT SURVIVE: pro-dive carries the SAME banner treatment and ranks #15 of 2350 with 602
+impressions, six times any other listing, so the style is not disqualifying by itself. What
+separated the listings in that read was image COUNT (pro-dive 14 pictures, dive-light 4,
+scuba-mesh 6, against lane medians of 11-12), and placement was checked and ruled out as well.
+`appearance_audit.py` is the reusable half of that work and is also only on that branch.
+**THIS DOES NOT SETTLE IT AND DOES NOT CANCEL THE 09-16 TEST.** It says the banner is one
+hypothesis among at least two, and that image count was never measured store-wide on master. If
+the 10-16 read moves CTR, read that branch before rolling the treatment onto the other 14 kits,
+and treat image count as a competing explanation rather than assuming the banner is the answer.
 **APPLIED LIVE 2026-09-16 by `dive_nav_gallery_revise.py --commit`.** The text-free hero
 (`compose_dive_nav_hero_clean.py`, products large, no bars, no text) is now position 0 on
 158112804122. PUT 200, stored gallery read back **AS SENT at 6 images**, GetItem's first
