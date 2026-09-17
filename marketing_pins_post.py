@@ -19,9 +19,33 @@ the catalog instead of re-posting. State: docs/marketing/pinterest_posted.json.
 
 Setup (owner, one time):
   1. Create a Pinterest BUSINESS account + the boards named in marketing_pins.COPY[*]["board"].
-  2. Create a Pinterest app, generate an access token with boards:read + pins:write scope.
-  3. Put it in .env as PINTEREST_ACCESS_TOKEN=... (NEVER paste tokens in chat).
+     SEVEN boards are needed as of 2026-09-17, and two of them are new: "Snow Travel and Gear"
+     (ski kit) and "Fishing and Angling" (fishing kit).
+  2. Create a Pinterest app and get a token that ACTUALLY CARRIES pins:write.
+     **THE "Generate Access Tokens" BUTTON ON THE APP PAGE DOES NOT GIVE YOU ONE, AND THIS IS
+     THE TRAP.** Measured 2026-09-17 on app 1594926 ("Wavebreak8 Marketing1"): that button mints
+     a TRIAL token, the page states "Trial access active", and the scopes it carries are
+     pins:read, boards:read, user_accounts:read, ads:read and catalogs:read. There is NO
+     pins:write in it, so it can read everything we need and write nothing.
+       - It is still worth having: `boards:read` is exactly what `--list-boards` needs, and that
+         is the step that fills BOARDS below. Run that first with whatever token you have.
+       - CREATING pins needs `pins:write`, which means either "Upgrade access" on that same app
+         page, or a standard OAuth flow that requests `pins:write`. Nothing in this repo can
+         obtain it.
+       - WHEN `--commit` REFUSES, READ THE SCOPE OFF THE TOKEN RATHER THAN RE-PASTING THE TOKEN.
+         The trial token was never going to write, and re-pasting it looks like a fix while
+         changing nothing. This is the same shape as the EBAY_*_B64 quoting episode in the root
+         CLAUDE.md, where re-quoting an already-truncated value preserved the truncation
+         perfectly.
+       - To find out whether a token can write, post ONE pin (`--commit --max 1`). It either
+         creates the pin we wanted or fails cleanly; `pin_api` prints the 4xx body and the
+         listing is left un-posted and un-recorded for a retry, so nothing is corrupted. There
+         is deliberately NO separate scope-probe mode, because that attempt IS the probe.
+  3. Put it in .env as PINTEREST_ACCESS_TOKEN=... (NEVER paste tokens in chat). In a cloud
+     session there is no .env, so set it as an ENVIRONMENT VARIABLE instead; env vars are read
+     once at session start, so that needs a NEW session to take effect.
   4. Fill BOARDS below with each board's id (GET /v5/boards lists them - run with --list-boards).
+     An unfilled board means that board's pins are SKIPPED with a printed reason, never guessed.
 
 SAFE BY DEFAULT:
     python marketing_pins_post.py                 # dry-run: prints the pins it WOULD post, no network write
@@ -53,6 +77,10 @@ BOARDS = {
     "Dry Bags and Water Carry": "",
     "Cruise and Travel": "",
     "Swim Training": "",
+    # Added 2026-09-17 when the pin sheet was completed. These two did not exist before, because
+    # the ski and fishing kits had no COPY entry at all and were being skipped in silence.
+    "Snow Travel and Gear": "",
+    "Fishing and Angling": "",
 }
 
 
@@ -98,11 +126,33 @@ def save_state(state):
     STATE.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
 
 
-def primary_image(sku, ebay_token):
-    """First EPS image URL from the listing's inventory_item (public, Pinterest-usable)."""
+def primary_image(sku, ebay_token, group_key=""):
+    """First EPS image URL for this listing (public, Pinterest-usable).
+
+    THE PER-SKU ITEM IS NOT AUTHORITATIVE FOR IMAGES ON EVERY LISTING. Measured 2026-09-17:
+    15 of 16 listings carry imageUrls on the item, but family-bundle carries ZERO there and
+    NINE on its inventory item GROUP. Reading the item alone returned None for it, so that
+    pin would have skipped forever reporting "no primary image found", which reads like a
+    missing photo rather than a wrong read. This is the same item/group split the root
+    CLAUDE.md already documents for ASPECTS: on a multi-variation listing, the shared
+    material lives on the GROUP and the item carries only the variation axis.
+    """
     ok, it = L.api("GET", f"/sell/inventory/v1/inventory_item/{sku}", ebay_token)
-    imgs = it.get("product", {}).get("imageUrls", []) if ok else []
-    return imgs[0] if imgs else None
+    imgs = (it.get("product") or {}).get("imageUrls") or [] if ok else []
+    if imgs:
+        return imgs[0]
+    if group_key:
+        gok, g = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{group_key}", ebay_token)
+        if gok:
+            gimgs = g.get("imageUrls") or []
+            if not gimgs:
+                for v in (g.get("variants") or []):
+                    if v.get("imageUrls"):
+                        gimgs = v["imageUrls"]
+                        break
+            if gimgs:
+                return gimgs[0]
+    return None
 
 
 def build_pin(board_id, image_url, hook, desc, tags, link):

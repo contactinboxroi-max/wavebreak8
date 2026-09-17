@@ -11,7 +11,7 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 | 2 | snorkel-care-kit | Snorkel Care Kit: Anti-Fog + Mouthpiece + Strap Keeper | Snorkel and Dive Gear | https://www.ebay.com/itm/158086617150 |
 | 3 | kids-snorkel-set | Kids Snorkel Set: Anti-Fog Mask, Dry Snorkel, 4 Colors | Family Beach and Pool | https://www.ebay.com/itm/158091394019 |
 | 4 | family-bundle | Family Snorkel Bundle: Adult + Kids Masks with GoPro Mount | Family Beach and Pool | https://www.ebay.com/itm/158092139802 |
-| 5 | beach-dry-set-v3 | Beach Dry Set: 12L Dry Bag + Floating Phone Pouch + Card Pouch | Dry Bags and Water Carry | https://www.ebay.com/itm/158106701694 |
+| 5 | beach-dry-set-v4 | Beach Dry Set: Roll-Top Dry Bag + Floating Pouch + Waist Pack | Dry Bags and Water Carry | https://www.ebay.com/itm/158144213253 |
 | 6 | dive-nav-kit | Scuba Navigation Kit: Wrist Compass + Slate + Coil Lanyard | Snorkel and Dive Gear | https://www.ebay.com/itm/158112804122 |
 | 7 | cruise-kit | Cruise Essentials Kit: Floating Pouch, Cabin Hooks, RFID Wallet | Cruise and Travel | https://www.ebay.com/itm/158117343063 |
 | 8 | pool-swim-kit | Swim Training Kit: Anti-Fog Goggles, Cap, Ear Plugs, Nose Clip | Swim Training | https://www.ebay.com/itm/158119731817 |
@@ -19,7 +19,10 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 | 10 | swim-buoy-kit | Open Water Swim Buoy: Hi-Vis Tow Float + Phone Pouch + Whistle | Swim Training | https://www.ebay.com/itm/158124328784 |
 | 11 | dive-light-kit | Scuba Dive Light Kit: IP68 100M Torch + Backup Safety Strobe | Snorkel and Dive Gear | https://www.ebay.com/itm/158124480574 |
 | 12 | kayak-deck-bag-kit | Kayak Deck Bag: Bungee-Mount Mesh Storage + Floating Phone Pouch | Dry Bags and Water Carry | https://www.ebay.com/itm/158124606956 |
-| 13 | scuba-mesh-gear-bag-kit | Scuba Gear Bag: Mesh Dive Duffel + Floating Phone Pouch + Anti-Fog | Snorkel and Dive Gear | https://www.ebay.com/itm/158125441569 |
+| 13 | scuba-mesh-gear-bag-kit | Scuba Gear Bag Kit: Mesh Dive Duffle + Phone Pouch + Anti-Fog | Snorkel and Dive Gear | https://www.ebay.com/itm/158125441569 |
+| 14 | surf-changing-mat-kit | Surf Changing Mat: Waterproof-Lined 70cm Mat + Carry Bag | Dry Bags and Water Carry | https://www.ebay.com/itm/158128630249 |
+| 15 | ski-snowboard-travel-kit | Ski and Snowboard Travel Bag: Unpadded Polyester Sleeve | Snow Travel and Gear | https://www.ebay.com/itm/158137955003 |
+| 16 | fishing-tool-kit | Fishing Tool Kit: 4 Real Tools, No Padded Piece Count | Fishing and Angling | https://www.ebay.com/itm/158144109700 |
 
 ---
 
@@ -53,11 +56,11 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 - **Description:** One bundle for the whole family: matched adult and kids snorkel sets with anti-fog masks, dry snorkels and a GoPro mount. Pick your color combo and hit the water together.
 - **Tags:** #familysnorkeling #familytravel #snorkelset #beachvacation #oceanadventure
 
-### Beach Dry Set: 12L Dry Bag + Floating Phone Pouch + Card Pouch
-- **Listing:** beach-dry-set-v3 (item 158106701694, $27.99)
+### Beach Dry Set: Roll-Top Dry Bag + Floating Pouch + Waist Pack
+- **Listing:** beach-dry-set-v4 (item 158144213253, $23.99)
 - **Board:** Dry Bags and Water Carry
-- **Link:** https://www.ebay.com/itm/158106701694
-- **Description:** Keep the sand and surf out of your stuff. A 12L roll-top dry bag, a floating waterproof phone pouch and a cash and card pouch. Beach, boat and kayak ready.
+- **Link:** https://www.ebay.com/itm/158144213253
+- **Description:** Keep the sand and surf out of your stuff. A roll-top dry bag in 6L, 12L or 24L, a floating waterproof phone pouch and a PVC waist pack for the small stuff. Pick your size at checkout.
 - **Tags:** #drybag #beachessentials #waterproof #kayaking #boatlife #beachday
 
 ### Scuba Navigation Kit: Wrist Compass + Slate + Coil Lanyard
@@ -109,17 +112,50 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 - **Description:** Keep gear on deck and your phone dry. A bungee-mount mesh deck bag that fits any kayak or SUP, plus a floating waterproof phone pouch. Snacks, keys and sunglasses within reach.
 - **Tags:** #kayaking #paddleboarding #sup #kayakfishing #paddling #watersports
 
-### Scuba Gear Bag: Mesh Dive Duffel + Floating Phone Pouch + Anti-Fog
+### Scuba Gear Bag Kit: Mesh Dive Duffle + Phone Pouch + Anti-Fog
 - **Listing:** scuba-mesh-gear-bag-kit (item 158125441569, $34.99)
 - **Board:** Snorkel and Dive Gear
 - **Link:** https://www.ebay.com/itm/158125441569
-- **Description:** Haul all your gear, keep your phone dry. A big mesh dive duffel that drains and quick-dries wet fins, mask, snorkel and wetsuit, plus a floating waterproof phone pouch and a bottle of mask anti-fog. One bag, car to boat to shore.
-- **Tags:** #scubadiving #snorkeling #divegear #gearbag #freediving #divebag
+- **Description:** Haul all your wet gear in one drains-and-dries mesh duffle, keep your phone dry in a floating pouch, and defog your mask for the first descent. Scuba, snorkel and freedive ready.
+- **Tags:** #scubadiving #divegear #gearbag #snorkeling #diving #scuba
+
+### Surf Changing Mat: Waterproof-Lined 70cm Mat + Carry Bag
+- **Listing:** surf-changing-mat-kit (item 158128630249, $24.99)
+- **Board:** Dry Bags and Water Carry
+- **Link:** https://www.ebay.com/itm/158128630249
+- **Description:** Change out of a wetsuit without sand or a wet car seat. A 70cm waterproof-LINED mat to stand on, a drawstring bag that holds the dripping suit, and a floating phone pouch. Surf, open water and dive days.
+- **Tags:** #surfing #openwaterswimming #wetsuit #surflife #beachday #wildswimming
+
+### Ski and Snowboard Travel Bag: Unpadded Polyester Sleeve
+- **Listing:** ski-snowboard-travel-kit (item 158137955003, $39.99)
+- **Board:** Snow Travel and Gear
+- **Link:** https://www.ebay.com/itm/158137955003
+- **Description:** Move your skis or board from car to mountain. An unpadded polyester travel sleeve with straps to cinch it down. We say unpadded because it is: this carries your gear, it does not armour it.
+- **Tags:** #skitravel #snowboarding #skitrip #wintertravel #snowsports #skigear
+
+### Fishing Tool Kit: 4 Real Tools, No Padded Piece Count
+- **Listing:** fishing-tool-kit (item 158144109700, $24.99)
+- **Board:** Fishing and Angling
+- **Link:** https://www.ebay.com/itm/158144109700
+- **Description:** The hand-tool layer your tackle box is missing: stainless corrosion-resistant pliers, a fish gripper, braid scissors and a zinger. Four real tools. No padded piece count, no sheath and no lanyard promised.
+- **Tags:** #fishing #angling #fishinggear #tacklebox #fishingtools #bankfishing
 
 ## Notes
-- Draft listings have copy staged here but NO live URL until published. Skip posting
-  those until they go live. (scuba-mesh-gear-bag-kit went live 2026-07-27.)
+- EVERY live listing must have a COPY entry. The generator SKIPS a listing that has none,
+  silently, so the printed pin count is the check: it must equal the number of live
+  listings. THREE kits were missing from this sheet until 2026-09-17 for exactly that
+  reason, and one of its rows pointed at an ENDED listing.
 - Rotate boards so no single board floods. Re-pin evergreen seasonal kits ahead of season
   (cruise + pool swim into winter; snorkel + beach into spring/summer).
-- When a Pinterest account is connected, marketing_pins_post.py can push these via API on a
-  schedule (owner approves the cadence first).
+- TWO BOARDS ARE NEW AND MUST EXIST BEFORE THOSE PINS CAN POST: "Snow Travel and Gear"
+  (ski kit) and "Fishing and Angling" (fishing kit). An empty board_id in the BOARDS dict
+  of marketing_pins_post.py means that board's pins are SKIPPED, not failed.
+- HONESTY BAR APPLIES TO PIN COPY EXACTLY AS IT DOES TO THE LISTINGS. The ski sleeve is
+  unpadded and this copy says so. The fishing kit is 4 pieces with no sheath and no
+  lanyard. Do not soften either to make a better hook.
+- READ BEFORE POSTING, about the 2026-10-16 read: a pin visitor lands on the listing page
+  and COUNTS AS A VIEW. The read's primary metric is CTR (search impressions to clicks),
+  which Pinterest does not touch, but VIEWS AND SALES become joint between the delivery
+  change and this channel. Record the first post date so the split can be bounded.
+- marketing_pins_post.py pushes these via the Pinterest API once an account is connected
+  (owner approves the cadence first). It is dry-run by default.

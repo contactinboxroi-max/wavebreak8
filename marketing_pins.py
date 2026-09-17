@@ -52,9 +52,13 @@ COPY = {
         "tags": ["#familysnorkeling", "#familytravel", "#snorkelset", "#beachvacation", "#oceanadventure"],
         "board": "Family Beach and Pool",
     },
-    "beach-dry-set-v3": {
-        "hook": "Beach Dry Set: 12L Dry Bag + Floating Phone Pouch + Card Pouch",
-        "desc": "Keep the sand and surf out of your stuff. A 12L roll-top dry bag, a floating waterproof phone pouch and a cash and card pouch. Beach, boat and kayak ready.",
+    # v3 ENDED 2026-08-02 and its entry was REPLACED by v4 rather than kept, so a dead
+    # listing's copy cannot be posted by mistake. v3 died on a broken BOM (floating pouch
+    # DEAD under US ship-to, cash/card pouch lost the photographed Pink and went $3.32 to
+    # $7.12), which is the same silent-rot class as the neck fan.
+    "beach-dry-set-v4": {
+        "hook": "Beach Dry Set: Roll-Top Dry Bag + Floating Pouch + Waist Pack",
+        "desc": "Keep the sand and surf out of your stuff. A roll-top dry bag in 6L, 12L or 24L, a floating waterproof phone pouch and a PVC waist pack for the small stuff. Pick your size at checkout.",
         "tags": ["#drybag", "#beachessentials", "#waterproof", "#kayaking", "#boatlife", "#beachday"],
         "board": "Dry Bags and Water Carry",
     },
@@ -100,12 +104,38 @@ COPY = {
         "tags": ["#kayaking", "#paddleboarding", "#sup", "#kayakfishing", "#paddling", "#watersports"],
         "board": "Dry Bags and Water Carry",
     },
-    # scuba-mesh-gear-bag-kit added here when it goes live (draft as of 2026-07-27).
     "scuba-mesh-gear-bag-kit": {
         "hook": "Scuba Gear Bag Kit: Mesh Dive Duffle + Phone Pouch + Anti-Fog",
         "desc": "Haul all your wet gear in one drains-and-dries mesh duffle, keep your phone dry in a floating pouch, and defog your mask for the first descent. Scuba, snorkel and freedive ready.",
         "tags": ["#scubadiving", "#divegear", "#gearbag", "#snorkeling", "#diving", "#scuba"],
         "board": "Snorkel and Dive Gear",
+    },
+    # THE THREE BELOW WERE MISSING UNTIL 2026-09-17, and the generator SKIPS a listing with no
+    # COPY entry SILENTLY, so the sheet looked complete while three live kits were absent from it.
+    # The count printed on every run is the check: it must equal the number of live listings.
+    "surf-changing-mat-kit": {
+        "hook": "Surf Changing Mat: Waterproof-Lined 70cm Mat + Carry Bag",
+        "desc": "Change out of a wetsuit without sand or a wet car seat. A 70cm waterproof-LINED mat to stand on, a drawstring bag that holds the dripping suit, and a floating phone pouch. Surf, open water and dive days.",
+        "tags": ["#surfing", "#openwaterswimming", "#wetsuit", "#surflife", "#beachday", "#wildswimming"],
+        "board": "Dry Bags and Water Carry",
+    },
+    # HONESTY BAR, and it is the whole product here: the bag is an UNPADDED polyester sleeve and
+    # the listing says so on its hero image and in bullet 1. DO NOT add "padded" to this copy,
+    # and do not imply airline-grade protection. Same bar as the listing's own guard_copy().
+    "ski-snowboard-travel-kit": {
+        "hook": "Ski and Snowboard Travel Bag: Unpadded Polyester Sleeve",
+        "desc": "Move your skis or board from car to mountain. An unpadded polyester travel sleeve with straps to cinch it down. We say unpadded because it is: this carries your gear, it does not armour it.",
+        "tags": ["#skitravel", "#snowboarding", "#skitrip", "#wintertravel", "#snowsports", "#skigear"],
+        "board": "Snow Travel and Gear",
+    },
+    # HONESTY BAR: the piece count is FOUR and must never grow. No sheath, no lanyard, and never
+    # "rustproof". fishing_tool_kit_apply.py carries a guard_copy() that hard-fails the build if
+    # any of those appear, and this copy has to clear the same line.
+    "fishing-tool-kit": {
+        "hook": "Fishing Tool Kit: 4 Real Tools, No Padded Piece Count",
+        "desc": "The hand-tool layer your tackle box is missing: stainless corrosion-resistant pliers, a fish gripper, braid scissors and a zinger. Four real tools. No padded piece count, no sheath and no lanyard promised.",
+        "tags": ["#fishing", "#angling", "#fishinggear", "#tacklebox", "#fishingtools", "#bankfishing"],
+        "board": "Fishing and Angling",
     },
 }
 
@@ -152,12 +182,24 @@ def main():
         ]
     lines += [
         "## Notes",
-        "- Draft listings (e.g. scuba-mesh-gear-bag-kit) have copy staged here but NO live URL",
-        "  until published. Skip posting those until they go live.",
+        "- EVERY live listing must have a COPY entry. The generator SKIPS a listing that has none,",
+        "  silently, so the printed pin count is the check: it must equal the number of live",
+        "  listings. THREE kits were missing from this sheet until 2026-09-17 for exactly that",
+        "  reason, and one of its rows pointed at an ENDED listing.",
         "- Rotate boards so no single board floods. Re-pin evergreen seasonal kits ahead of season",
         "  (cruise + pool swim into winter; snorkel + beach into spring/summer).",
-        "- When a Pinterest account is connected, marketing_pins_post.py can push these via API on a",
-        "  schedule (owner approves the cadence first).",
+        "- TWO BOARDS ARE NEW AND MUST EXIST BEFORE THOSE PINS CAN POST: \"Snow Travel and Gear\"",
+        "  (ski kit) and \"Fishing and Angling\" (fishing kit). An empty board_id in the BOARDS dict",
+        "  of marketing_pins_post.py means that board's pins are SKIPPED, not failed.",
+        "- HONESTY BAR APPLIES TO PIN COPY EXACTLY AS IT DOES TO THE LISTINGS. The ski sleeve is",
+        "  unpadded and this copy says so. The fishing kit is 4 pieces with no sheath and no",
+        "  lanyard. Do not soften either to make a better hook.",
+        "- READ BEFORE POSTING, about the 2026-10-16 read: a pin visitor lands on the listing page",
+        "  and COUNTS AS A VIEW. The read's primary metric is CTR (search impressions to clicks),",
+        "  which Pinterest does not touch, but VIEWS AND SALES become joint between the delivery",
+        "  change and this channel. Record the first post date so the split can be bounded.",
+        "- marketing_pins_post.py pushes these via the Pinterest API once an account is connected",
+        "  (owner approves the cadence first). It is dry-run by default.",
     ]
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"wrote {OUT}  ({sum(1 for l in live if l['key'] in COPY)} pins)")
