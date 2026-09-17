@@ -413,37 +413,62 @@ time is worse than one known-approximate stamp.
 days`, inclusive both ends). `--days 7` is an 8-day window. Harmless for ranking, but dividing by
 N overstates the per-day rate.
 
-## THE OWNER WORKS FROM AN iPAD AND A PHONE. THERE IS NO "WINDOWS BOX". (2026-08-16)
-Confirmed by the owner on 2026-08-16, in answer to a direct question. **This invalidates a
-standing assumption written all through this repo**, which says the environment is "Windows.
-Python + Pillow + ffmpeg. Chrome MCP logged into AliExpress as 'liron'" and routes dozens of
-instructions through an "owner runs it locally" step. That machine is not in use.
-**WHAT THIS BREAKS:** anything requiring a desktop OS. playwright, `scrape.py`,
-`supplier_check.py --backend local`, and every "render the page in Chrome MCP" instruction.
-Do NOT tell the owner to run any of those. It is not a matter of setup; iOS cannot run them.
-**WHAT SAVES IT:** `--commit` now runs from a cloud session (proven twice on 2026-08-16), so the
-write path no longer needs a local machine at all. And a phone browser renders AliExpress fine,
-so the owner CAN check suppliers by hand: `supplier_check.py --checklist --top 4` prints the
-sheet, and blast-radius ordering means 4 taps cover 10 of the 16 kits.
-**WHAT IS GENUINELY LOST:** Terapeak SOLD data and any bulk rendered audit. Automating the
-rendered check needs a hosted browser (browserless), which is the only automated route.
-**BROWSERLESS WAS CONSIDERED AND DECLINED BY THE OWNER 2026-08-16. Do NOT re-propose it before
-the revisit trigger below.** It was pushed hard earlier that day, partly before the iPad-only
-fact was known, and the case did not survive contact with it. Against: the manual
-`--checklist` path is PROVEN (the owner ran the top 4 from a phone the same day and all
-passed), it needs no subscription, and a datacenter IP is precisely what AliExpress anti-bot
-targets, so the automated version might simply get captcha'd. The manual check succeeded
-BECAUSE it was a residential phone with a normal session, which is the opposite of a hosted
-browser on every axis. Beating that needs residential proxying (Bright Data class), which costs
-more again. Paying a subscription and burning sessions on captchas to avoid ~10 minutes of
-tapping a few times a year is a bad trade AT ZERO SALES.
-**REVISIT TRIGGER, and it is specific: after the ~2026-09-02 A/B readout, IF orders start
-landing.** The whole calculus flips then, because a broken BOM stops being hypothetical and
-becomes a cancelled order plus a defect on an account that cannot afford one. `BrowserlessBackend`
-is deliberately LEFT IN `supplier_check.py`, working and unused, so the revisit is a config
-change rather than a rebuild.
-**Before recommending ANY action, ask whether it needs a desktop.** The repo's prose will
-happily send you the wrong way.
+## THE DEFAULT IS STILL AN iPAD AND A PHONE, BUT A DESKTOP WITH SUPPLIER ACCESS EXISTS NOW. (updated 2026-09-17)
+**THIS SECTION HAS BEEN WRONG IN BOTH DIRECTIONS, SO READ THE DATE ON EVERY CLAIM HERE.** Until
+2026-08-16 the repo assumed a Windows box ("Python + Pillow + ffmpeg, Chrome MCP logged into
+AliExpress as liron") and routed dozens of instructions through an "owner runs it locally" step.
+On 2026-08-16 the owner confirmed that machine was NOT in use and the answer was iPad plus phone.
+**On 2026-09-17 the owner reported having access to a computer WITH SUPPLIER ACCESS, and that from
+2026-09-18 they will be working from a desktop.** So the desktop-only paths are back on the table,
+and WHICH of them actually work is an OPEN QUESTION rather than a settled no.
+**WHAT IS PROBABLY POSSIBLE NOW. Treat each as PROBABLE, NOT PROVEN, until it has been run once:**
+- `supplier_check.py --backend local`, the LIVE half of the supplier audit. **It has never been
+  proven against a real page**; `--selftest` passes only on the stub. Needs playwright, one HEADED
+  run to solve the captcha, then `--headless` works. Its local backend imports `scrape.py` rather
+  than reimplementing it, so it inherits the warm captcha profile and the US ship-to cookies.
+- **Terapeak SOLD.** This is the half the repo has called missing since 2026-07-31: Browse
+  `item_summary/search` is ACTIVE-side, so it measures COMPETITION and ASKING price and says
+  NOTHING about demand. Every lane conclusion here is half-blind without it, which is exactly why
+  `lane_screen.py` ranks on eBay's `estimatedSoldQuantity` instead and why that is labelled a proxy.
+- **Cart-confirmed landed costs.** `fulfillment.json` still carries PLANNED-not-cart-verified notes
+  for scuba-gear-bag and surf-changing-mat pooling.
+**THE FIRST DESKTOP SESSION, IN THIS ORDER, BECAUSE EACH STEP CAN INVALIDATE THE NEXT:**
+1. **Run `supplier_check.py --selftest` against the LIVE site first, from the desktop.** It is
+   currently KNOWN TO FAIL from a cloud IP, on the captcha wall, and what nobody knows is whether
+   it passes from a residential one. That answer decides whether the automated audit is usable at
+   all, and it is one command. **If it fails, change NOTHING**: the standing rule above is that
+   editing the fixtures until it passes deletes the only signal that the checker does not work.
+2. **Then `supplier_check.py --all`**, which walks products by blast radius. This closes the half
+   the 2026-08-16 phone audit deliberately SKIPPED: identity passed for the top 4, and price and
+   variant were never checked. The floating pouch is in six kits, so it goes first, and Black is
+   the variant to confirm.
+3. **Then Terapeak, from the work list in `docs/strategy.md`** ("WHAT TO TAKE TO TERAPEAK",
+   added 2026-09-17). Seven shortlisted lanes, each with the single question that decides it, plus
+   the instruction to re-run the price gate against the SOLD median rather than the asking median.
+   **This is the step that decides whether the lane pivot is real**, which is why no listing gets
+   spec'd before it runs.
+4. **Cart-confirmed landed costs** for scuba-gear-bag and surf-changing-mat, the two pooling notes
+   still marked PLANNED. Lowest priority of the four: they correct margins on listings that already
+   exist rather than unlock a decision.
+**WHY THIS ORDER: step 1 can fail outright, step 3 can kill lanes, and anything spec'd before
+either is work done against a proxy.** The owner also said on 2026-09-17 that they do not want to
+hunt suppliers or read shipping prices by hand, which this order respects: step 2 is automated and
+step 4 is two carts.
+**WHAT IS STILL TRUE AND MUST NOT BE FORGOTTEN: the CLOUD SESSION cannot do any of the above.** Its
+chromium reaches AliExpress now (the proxy CA was the blocker, and `supplier_check.py` pins it), but
+the datacenter IP gets a CAPTCHA wall, so a rendered read from here returns UNREADABLE. The work
+therefore SPLITS: eBay-API and repo work runs from the cloud session, and anything needing a
+rendered supplier page, a cart, or Terapeak runs on the desktop. **Say which one a task needs.**
+**THE OLD DEFAULT STILL APPLIES WHEN THERE IS NO DESKTOP HANDY, and that path is PROVEN:**
+`supplier_check.py --checklist --top 4` prints a sheet the owner ran from a phone on 2026-08-16,
+and blast-radius ordering means 4 checks cover 10 of the 16 kits.
+**BROWSERLESS: the decision stands and now needs no revisit.** It was declined 2026-08-16 as a way
+to give an iPad-only owner an automated rendered check. A desktop with supplier access fills that
+gap directly, at no subscription and from a residential IP, which was the argument against
+browserless in the first place. `BrowserlessBackend` stays in `supplier_check.py`, working and
+unused, and the standing "do NOT re-propose it" instruction is UNCHANGED.
+**Before recommending ANY action, ask which environment it needs.** The repo's prose will happily
+send you the wrong way, and it has now done so twice, once in each direction.
 
 ## Account standing (measured 2026-08-02, do not re-guess it)
 **Seller level = ABOVE STANDARD** (past evaluation, current period, AND "if evaluated today"), read

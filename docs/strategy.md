@@ -976,6 +976,51 @@ Also honest: the median is the ASKING price at the head of the lane. A listing w
 have to price under it, which eats the goods budget. And `estimatedSoldQuantity` is eBay's
 estimate, so the demand column is a comparison between lanes read identically, never a market size.
 
+## WHAT TO TAKE TO TERAPEAK, AND WHY NOTHING ABOVE MAY GREEN-LIGHT A BUILD (2026-09-17)
+
+**THE SHORTLIST ABOVE RESTS ON A PROXY, AND THE PROXY IS NOT DEMAND.** `estimatedSoldQuantity`
+is eBay's own ESTIMATE, read off the ACTIVE side and normalised by listing age. It ranks lanes.
+It does not prove anybody buys. This repo has said since 2026-07-31 that Terapeak SOLD is the
+other half of the paired search and that an ACTIVE-only read CANNOT green-light a lane. Nothing
+in the gate changes that, so the seven lanes are a **WORK LIST FOR TERAPEAK, not build
+candidates**, and no listing gets spec'd off them until this runs.
+
+**THE DESKTOP EXISTS NOW, WHICH IS WHAT UNBLOCKS THIS.** `CLAUDE.md` records that from
+2026-09-18 the owner works from a desktop with supplier access, so the browser-only half of this
+repo is back on the table. Read "Paired-search lane sizing" above for the method before opening
+windows.
+
+**THREE THINGS TO BRING BACK PER LANE, IN THIS ORDER:**
+
+1. **Record whether the PROXY survives.** For the lane leader specifically: what did that exact
+   listing actually sell on SOLD over 90 days. `headlamp` claims 114.5 units/month, which is
+   eight times anything in our catalogue, and one listing's estimate can inflate a whole lane
+   head. That number is the single most load-bearing claim in the screen.
+2. **Re-run the price gate against the SOLD median, not the asking median.** The gate above uses
+   the median ASKING price at the lane head, and SOLD prices are normally lower. A lane that
+   passes at an asking median of $17.99 can fail at a sold median of $13. The gate is arithmetic
+   and `lane_screen.price_gate()` already takes a price, so hand it the sold median.
+3. **A seller-count sanity read.** Several shortlisted lanes carry 73 to 93 distinct sellers in
+   a 15-listing sample, which is a crowded head. That is not a kill, but it is the difference
+   between "uncontested opportunity" and "we will be the 94th listing", and it belongs in the
+   decision rather than in a surprise later.
+
+**THE WORK LIST, in the order a killed lane should kill the ones behind it:**
+
+| lane | what the proxy claims | the question that decides it |
+|---|---|---|
+| headlamp | 73.3% sold, **114.5 units/mo**, budget $9.21 | Is 114/mo real on SOLD? Highest claimed demand in the screen and the cheapest to falsify. |
+| life-vest | 80%, 30 units/mo, median $38.97, budget $20.04 | The best combination of demand and budget. Does the sold median hold near $38.97, and does a US-shippable vest land under $20? |
+| phone-pouch-single | 73.3%, 19.2 units/mo, median $16.99, budget $8.51 | **We already buy the part at $2.15**, so the only question is whether singles sell. If this lane is real, it is the cheapest pivot in the store. |
+| trekking-poles | 66.7%, 23.1 units/mo, median $39.99, budget $20.58 | Poles are long, so check freight traps per seller before the price. |
+| kayak-seat | 66.7%, 7.9 units/mo, median $45.99, budget $23.73 | Fattest budget in the screen; lowest units. Does sold volume justify it at that price? |
+| fishing-pliers | **100%**, 10 units/mo, median $17.99, budget $9.04 | Corroborates single-beats-bundle against our own fishing-tool-kit at 40%. We already buy pliers at $4.10. |
+| dry-bag-single | 86.7%, 7.5 units/mo, median $24.29, budget $12.34 | Same family as two of our kit lanes that scored 40% and 33.3%. Confirms or denies the pattern a third time. |
+
+**DO NOT** build, spec, or price a listing off the proxy table alone. The screen's own docstring
+says it "says nothing about whether we can source it at a margin", and the honest status of all
+seven rows is: ranked on a proxy, awaiting the half of the search that measures demand.
+
 ## Conversion watch
 Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->
 `analytics_report.py --days 14`. Baseline (14d to 2026-07-21, PRE-maturity, noisy): Pro Dive
