@@ -650,23 +650,45 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 - **PROMOTE every new/replaced listing.** sell.marketing scope now GRANTED -> enroll via
   `promoted_apply.py "<name>" --commit` (bid from listings.json promotedPct, adds ad into existing
   COST_PER_SALE campaign 92119803014, auto-skips already-advertised). Owner runs --commit.
-  **THE 12% vs 25% A/B IS CLOSED AS OF 2026-09-15 AND ITS VERDICT IS INCONCLUSIVE. ALL 17 ADS
-  ARE BACK AT A UNIFORM 12%. DO NOT CITE THIS TEST AS EVIDENCE IN EITHER DIRECTION.** The arm
-  lists below are kept as the historical record, not as live state. What killed it was not the
-  numbers, it was that **the test arm stopped being at 25% on a date nobody can name**: on
-  2026-09-15 all 5 test-arm ads read 12.0% live while listings.json still said 25%. The adIds
-  were UNCHANGED, so a bid was changed in place rather than an ad re-enrolled, which rules out
-  the neck-fan re-enrolment shape. Also ruled out: the campaign is `adRateStrategy: FIXED`, so
-  eBay does no dynamic re-bidding, and no script here did it either (both bid paths call
-  `sync_registry`, the registry was never written, and `lastAction` was still 2026-08-05). The
-  owner believes **a SECOND AGENT (possibly deepseek) made the change** and does not recall when.
-  **SO THE LESSON IS NOT ABOUT PROMOTED BIDS AT ALL: SOMETHING OTHER THAN THIS REPO HAS WRITE
-  ACCESS TO THIS STORE AND DOES NOT WRITE BACK TO listings.json.** Treat live eBay as authority
-  and the registry as a claim, which is what `verify.py` already assumes. It caught this only
-  because `promotedPct` and `title` became checked fields on 2026-08-03; before that it would
-  have rotted silently and 5 listings would have shown margins 13 points optimistic. The same
-  visit also rewrote the dive-light-kit title outside this repo (the live string appears in no
-  file and no commit, `git log -S` finds nothing); both were synced to live on 2026-09-15.
+  **THE 12% vs 25% A/B IS CLOSED. ALL 17 ADS ARE BACK AT A UNIFORM 12%. DO NOT RE-RUN IT.** The
+  arm lists below are kept as the historical record, not as live state.
+  **THE CAUSE WAS IDENTIFIED 2026-09-17 AND IT WAS NOT AN OUTSIDE AGENT.** The 2026-09-15 note
+  here blamed "a SECOND AGENT (possibly deepseek)" with an undefined date, and said the dive-light
+  title "appears in no file and no commit" (`git log -S` finds nothing). Both were wrong, and the
+  reason is the whole lesson: **the agent was this repo's own tooling on a branch that was never
+  merged, so master could not see it.** It is `claude/business-growth-strategy-vjvjm8` (session
+  01QXmGusbaKVoUthgjXybykh), all three actions on **2026-08-27**:
+  - `a738b3f` read the A/B EARLY, at day 24 of 30: TEST @25% 243 impressions / 0 views against 384
+    expected on its 16.0/day baseline; CONTROL @12% 190 / 3 against 350 expected on 14.6/day.
+    Baseline-adjusted lift **+16.7%, z=+1.60**, not distinguishable from noise. The unambiguous
+    column was views. Verdict REVERT, pending the owner's per-action go.
+  - `acd6060` EXECUTED it: `POST bulk_update_ads_bid_by_listing_id` -> 200, GET-VERIFY 12.0
+    match=True on all five, `listings.json` 0.25 -> 0.12 **on that branch only**. That is the
+    in-place bid change, same adIds, that master later read as an unexplained revert.
+  - `371140d` rewrote the dive-light title to "Underwater Scuba Diving Flashlight IP68 100M
+    Waterproof Dive Torch + LED Strobe", which is what the live listing still reads.
+  **THE DURABLE LESSON IS ABOUT BRANCHES, NOT BIDS: an unmerged branch that runs `--commit` writes
+  to live eBay while master's registry keeps the old value, and from master that is
+  indistinguishable from an outside agent. A BRANCH IS NOT A RECORD UNTIL IT IS MERGED.** Live
+  eBay stays authority and `listings.json` stays a claim, which is what `verify.py` already
+  assumes. It caught this only because `promotedPct` and `title` became checked fields on
+  2026-08-03; before that it would have rotted silently and 5 listings would have shown margins 13
+  points optimistic. Checked 2026-09-17: the same shape recurs on
+  `claude/autonomous-shop-management-s1nadu`, which published a live dive-light gallery change and
+  was also never merged (see that listing's block).
+  **BOTH BRANCHES ARE STILL UNMERGED AS OF 2026-09-17 AND THAT IS A DECISION THE OWNER HAS NOT
+  MADE. DO NOT MERGE EITHER ONE WITHOUT ASKING.** Their live writes are already reconciled, so
+  leaving them changes nothing about the store today; what is unresolved is whether their CONTENT
+  should land. `claude/business-growth-strategy-vjvjm8` carries the A/B early read, the revert and
+  the title rewrite. `claude/autonomous-shop-management-s1nadu` carries a live-published
+  dive-light gallery widening (4 frames to 8) plus an autonomy framework (`selfcheck.py`,
+  `write_gate.py`, `product data/autonomy/`) whose own commit says it would run the store
+  unattended from **2026-09-19**. That last one is a POLICY decision about autonomy, not a code
+  review, so it belongs to the owner and is not a merge that any agent should make on its own.
+  **WHAT THE VERDICT IS, STATED HONESTLY.** "INCONCLUSIVE" is right about what this test can
+  carry and was wrong about why: not an undefined exposure window, but 24 days on a base so thin
+  the arms swing 50% week to week. 13 points of margin on five listings bought at most about 17%
+  more impressions and no clicks, so there is still **nothing here to cite in either direction**.
   **A SECOND, CHEAPER LESSON: DO NOT RUN A 5-LISTING A/B ON 2 TO 7 IMPRESSIONS PER LISTING PER
   DAY.** Even with a clean window the arms swing 50% week to week on counts that small, and the
   whole test arm produced 0 views and 0 sales over six weeks, so there was never anything
@@ -997,6 +1019,17 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   runParams WITHOUT gallery-click (video URL in page source). Motion beat may strip ~24h -> falls
   back to strobe still. ATTACH via Seller Hub (staged videoId in video_ids.json). v2 idea:
   color/lumen multi-var once proven.
+  **TWO LIVE CHANGES ON THIS LISTING CAME FROM UNMERGED BRANCHES, AND MASTER HAD NO RECORD OF
+  EITHER. Both confirmed live 2026-09-17.** (1) The gallery was widened from **4 frames to 8** and
+  published on 2026-08-20 by `claude/autonomous-shop-management-s1nadu` (`1ceda17`, with `5f80f39`
+  composing it), with a new search thumbnail, so this is the store's widest gallery. (2) The title
+  was rewritten on 2026-08-27 by `claude/business-growth-strategy-vjvjm8` (`371140d`) and still
+  reads "Underwater Scuba Diving Flashlight IP68 100M Waterproof Dive Torch + LED Strobe". **Both
+  changes are LIVE and both match what those branches intended, so the reconciliation is already
+  done: only the RECORD was missing, not the change.** This listing is the second instance of the
+  pattern described in the PROMOTE section above, and with the promoted-bid revert it is why that
+  section now says a branch is not a record until it is merged. Neither branch is merged; see that
+  section before touching either.
 - **Kayak Deck Bag Kit** 158124606956 - cat **87089** (reused proven Beach/Adventure leaf, not
   gated). single-SKU 2-piece KAYAK/SUP DECK bundle, LIVE 2026-07-27 (offer 217606946011). SKU
   `KIT-kayak-deck-bag`. Guarantee "Deck-Ready". DATA-DECIDED over 7 candidates on Terapeak (19
