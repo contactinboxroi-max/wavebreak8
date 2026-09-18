@@ -697,6 +697,29 @@
           "cartRule": "ONE pooled Choice cart, all four components Choice, four DIFFERENT sellers (cross-seller pooling has precedent: Cruise Essentials, cart-tax verified 2026-07-26). Subtotal $10.78 clears the $10 US free-ship threshold by only $0.78 -> FREE ship (landed ~$11.59 w/ tax). If any component drops out or drifts and the subtotal falls under $10, accept ~$1.99 flat ship (landed ~$12.73, still 27.6%) or add a tiny 4th-seller Choice filler. Ship-to = eBay buyer address. STOP at cart, owner pays. RECONFIRM pooling + free-ship at first order."
         }
       ]
+    },
+    {
+      "itemId": "158306856637",
+      "title": "Kayak Seat ($39.99) - green strap-on seat with adjustable backrest + storage bag",
+      "groupKey": "",
+      "_note": "Single item, LIVE 2026-09-18 (offer 269565438011). FIRST listing built from a MEASURED lane and the first SINGLE PRODUCT rather than a bundle. No cart pooling is needed for the margin to work: $17.98 at US ship-to with free shipping reported, and the no-ship case is already priced in the kit ladder. STOP at cart if the price is not $17.98.",
+      "tiers": [
+        {
+          "tier": "SINGLE SEAT ($39.99, offer 269565438011, SKU KIT-kayak-seat)",
+          "sku": "KIT-kayak-seat",
+          "components": [
+            {
+              "name": "Kayak seat with adjustable backrest and storage bag (Green)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806944049999.html?shipTo=US",
+              "cost": 17.98,
+              "isChoice": false,
+              "variantPick": "Green",
+              "note": "362 orders at read. PDP-read $17.98 and the search card agreed, which is the ONE case in that run where the card was accurate (two trekking-pole cards read $9.28/$9.55 against pages of $37.10/$14.03). RECONFIRM the variant swatches at cart: the 2026-09-18 re-read hit the AliExpress captcha wall three times, so the Grey/Green pick rides on the earlier same-day read. STOP at cart if Green is not offered or the price is not $17.98."
+            }
+          ],
+          "cartRule": "ONE item, no pooling requirement. Free shipping reported at read time. If a ship charge appears (+~$1.99) treat it as $19.97 landed and 21.5% margin, which is still above the floor."
+        }
+      ]
     }
   ]
 }

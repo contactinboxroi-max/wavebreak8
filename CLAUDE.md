@@ -126,9 +126,10 @@ Persistent context for Claude. Read first every session.
    untracked pre-rehab Path-1 singles 2026-07-29 (22 active vs 14 tracked), none sourceable, 7 of 8
    with zero sales in 270d. **4 ENDED 2026-07-29** via `end_untracked.py --commit`, **2 more
    (the towels 156814109229 + 157166964484) ENDED 2026-08-02** -> now
-   **18 active / 16 tracked / 2 untracked**, the 2 being sunglasses + neck fan, 16 watchers between
-   them. The towels went at 85 and 113 impressions per 30d, which BEAT most kits, but on 0 sales in
-   384 and 499 days with no supplier map that impression count is not worth the INR risk.
+   **19 active / 17 tracked / 2 untracked** (the kayak seat 158306856637 published 2026-09-18
+   added one to each side; re-counted that day), the 2 being sunglasses + neck fan, 16 watchers
+   between them. The towels went at 85 and 113 impressions per 30d, which BEAT most kits, but on 0
+   sales in 384 and 499 days with no supplier map that impression count is not worth the INR risk.
    NECK FAN 156815585795 RESOLVED 2026-07-29: supplier link is DEAD (the old AliExpress URL
    silently redirects to a DIFFERENT fan, so it looks alive), listing photos are scraped images of
    that exact unit, and confirmed substitutes run ~$18-19 landed against a $15.99 price. Owner
@@ -991,16 +992,18 @@ has actually done. `python autonomy.py` = the whole policy in human words, plus 
   velocity cap, the per-action confirm and the fee floors all still bind.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All **16** tracked kits are promoted and, as of **2026-09-15, all at a uniform 12% again**
-(live-counted: 17 of 17 ads read 12.0%, every adId identical to the ones recorded here). The
+All **17** tracked kits are promoted and, as of **2026-09-18, all at a uniform 12%**
+(live-counted 2026-09-15: 17 of 17 ads read 12.0%, every adId identical to the ones recorded
+here; the 18th ad, kayak seat 4402179419014, was created at 12% on 2026-09-18). The
 non-uniform 25% period ran 2026-08-03 to some unknown date and is over. See the PROMOTE rule above
 for why, and do NOT restore the 25% arm expecting the old reading to still apply. Campaign total =
-**17 ads, live-recounted 2026-09-15** (GET `/sell/marketing/v1/ad_campaign/92119803014/ad?limit=500`) = **all 16 kits +
-exactly one untracked legacy, sunglasses 157162832377 (adId 3616755726014)**; scuba adId
+**18 ads** (17 kits + exactly one untracked legacy, sunglasses 157162832377 adId 3616755726014;
+last full recount 2026-09-15 gave 17 and kayak seat 158306856637 was added 2026-09-18); scuba adId
 4303306508014. It got there by subtraction:
 the two towels ENDED 2026-08-02 and eBay auto-removed their ads, then
 `unpromote.py 156815585795 --commit` removed the neck fan's re-promoted ad 4312569263014.
-Newest kit ads: fishing 158144109700 = 4312243283014 (2026-08-01), beach v4 158144213253 =
+Newest kit ads: kayak seat 158306856637 = 4402179419014 (2026-09-18), fishing 158144109700 =
+4312243283014 (2026-08-01), beach v4 158144213253 =
 4312039647014 (2026-08-02), ski 158137955003 = 4309795401014 (2026-07-31).
 **Count the ads live before quoting a total here.** This line has drifted every time a listing
 ended, because ending removes an ad without any script in this repo running.
@@ -1010,7 +1013,12 @@ beach-dry-set-v4 158144213253 is fully enrolled as of 2026-08-02: promoted (adId
 that day PUT 17 ids, returned 200, and eBay stored 16, silently discarding the newly published v4.
 The retry succeeded once the ENDED v3 was pruned from the same body, so the cause was that stale id
 or publish-time indexing lag (v4 was minutes old); it was NOT the listing being inactive and NOT a
-competing promotion, both checked and eliminated. volume_pricing_apply.py now diffs SENT against
+competing promotion, both checked and eliminated. **RECURRED 2026-09-18 with the kayak seat and
+SETTLES THE QUESTION: three consecutive runs each returned 200 and each stored 16 of 17, and the
+fourth run MINUTES LATER stored 17/17 with no body change at all. So it is publish-time indexing
+lag, confirmed, and the fix is to re-run rather than to debug. The script's own verify line is
+what makes this safe: without it, three 200s would have read as success and the listing would
+have sat outside volume pricing indefinitely.** volume_pricing_apply.py now diffs SENT against
 STORED and prints "eBay SILENTLY DROPPED" when they differ. Always read that verify line.
 **VIDEO STATE, live-audited 2026-08-02 by `python video_audit.py`: 15 of 16 carry video.** Run that
 script, never trust prose or video_ids.json alone. The only one without is ski-snowboard-travel-kit
@@ -1352,6 +1360,21 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   clears the $10 US free-ship threshold by only **$0.78** across four sellers, so RECONFIRM pooling
   at first cart. Landed ~$11.59. Video fishing_tool_branded.mp4 = own-photo SHOWCASE (strip-safe).
   PENDING owner: Promoted @ 12% + volume pricing + video attach. v2 idea: pliers colour multi-var.
+- **Kayak Seat** 158306856637 - cat **87089** (reused proven leaf, GetItem-tallied 25 comps: 23
+  agree). **THE FIRST LISTING BUILT FROM A MEASURED LANE, AND THE FIRST SINGLE PRODUCT.** LIVE
+  2026-09-18, offer 269565438011, single-SKU `KIT-kayak-seat`, $39.99, landed $17.98, net $10.60 /
+  26.5% @12%. Built by `kayak_seat_kit_apply.py`; record in `product data/kits/kayak_seat.json`.
+  Lane evidence: Terapeak SOLD (`sold_scout.py`) 90d to 2026-09-18, 99 units across 27 listings,
+  sold median $44.99, goods budget $23.20 -> PASS. Supplier 3256806944049999, PDP-read $17.98 with
+  362 orders, variants Grey / Green. **HOLD $39.99 OR ABOVE**: $34.99 is 19.9% (AMBER) and the
+  no-pool case is 21.5%. Reorder = ONE item, no pooling needed, free shipping reported; RECONFIRM
+  the Green variant at cart (the 2026-09-18 re-read hit the captcha wall three times, so the pick
+  rides on the earlier same-day read and the cart stays authority). Gallery = 4 own-composed EPS
+  PNGs from two WHOLE supplier frames, hero carries NO text; the other four frames were rejected
+  by colour classification (busy scenes, a likely logo mark, two unverifiable lifestyle shots).
+  Promoted adId 4402179419014 @ 12%; volume pricing 17/17 enrolled. NO VIDEO, deliberate for v1.
+  **NO Material aspect, on purpose**: nothing documents one and an invented spec claim is the
+  failure this repo keeps paying for. v2 idea: colour multi-var (Grey/Green already exist).
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress

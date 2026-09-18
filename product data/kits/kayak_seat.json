@@ -3,8 +3,8 @@
 
   "key": "kayak-seat-kit",
   "sku": "KIT-kayak-seat",
-  "status": "STAGED",
-  "_stagedNote": "STAGED 2026-09-18: EPS uploads 4/4, inventory item PUT 204, offer 269565438011 created UNPUBLISHED, GET-verified images 4/4 ORDER OK, price 39.99, cat 87089. Publish is the single irreversible step and awaits the per-action confirm. Re-run --stage freely: the offer path diffs first and skips a no-op PUT, because eBay rejects a no-op offer PUT with a misleading 25002.",
+  "status": "LIVE",
+  "_stagedNote": "LIVE 2026-09-18: ItemID 158306856637, offer 269565438011. Published after ONE transient 25002 ('System error ... try again later'): a plain retry, no body change, returned 200. eBay renamed 'Country/Region of Manufacture' to 'Country of Origin' on publish (warning 25402). Enrolled: promoted adId 4402179419014 @ 12%, volume pricing 17/17. verify.py IN SYNC, coverage_audit 19 active / 17 tracked, order_path_audit all clear. NO VIDEO, deliberate for v1.",
   "categoryId": "87089",
   "_categoryNote": "GetItem-tallied 25 live 'kayak seat' comps 2026-09-18 via _probe_cat.py: 23 agree on 87089, 1 on 36122, 1 on 87090. 87089 = Sporting Goods > Water Sports > Kayaking, Canoeing & Rafting > Accessories. The store ALREADY publishes FOUR live listings in this exact leaf (beach-dry-set-v4, adventure-drybag-kit, kayak-deck-bag-kit, surf-changing-mat-kit), so gating is a non-issue and the leaf is proven. The aspect-name tally came back nearly empty on the top comps (they fill no specifics at all); the broader sample showed only custom names ('Select Color'/'Select Size') in 13 of 25. Our ASPECTS therefore follow the store's OWN proven set for this leaf, which already publishes clean four times over.",
   "buildStructure": "Single-SKU: one inventory item, one offer, no group. No new variation axis, so order_prep resolves the order from the SKU alone.",
@@ -84,7 +84,7 @@
       "_note": "Pre-written BEFORE publishing, per the template. itemId and offers are PENDING-PUBLISH and must be filled from the --commit output.",
       "listingsJsonEntry": {
         "key": "kayak-seat-kit",
-        "itemId": "PENDING-PUBLISH",
+        "itemId": "158306856637",
         "title": "Kayak Seat Universal Paddle Board SUP Adjustable Backrest Storage Bag Non-Slip",
         "groupKey": "",
         "_groupKeyNote": "Empty string asserts the listing really is single-SKU.",
@@ -100,7 +100,7 @@
         "promotedPct": 0.12
       },
       "fulfillmentJsonBlock": {
-        "itemId": "PENDING-PUBLISH",
+        "itemId": "158306856637",
         "title": "Kayak Seat ($39.99) - green strap-on seat with adjustable backrest + storage bag",
         "groupKey": "",
         "_note": "Single item, no cart pooling needed to make the margin work: $17.98 at US ship-to with free shipping reported. If the cart shows a ship charge (+~$1.99) the landing is $19.97 and the margin is still 21.5%. STOP at cart if the price differs from $17.98 by more than the ship charge.",
@@ -125,7 +125,7 @@
     },
 
     "openSteps": [
-      "Fill itemId into both readyBlocks after --commit (offer 269565438011 is already recorded).",
+      "APPLIED: itemId 158306856637 + offer 269565438011 are in listings.json and fulfillment.json; promoted adId 4402179419014; volume pricing 17/17.",
       "Confirm the Green variant's swatch at cart (or from a desktop read when the wall lifts) before the first order ships.",
       "Promote @ 12% (promoted_apply.py) and add to volume pricing after the live itemId exists.",
       "Run verify.py + coverage_audit.py after the registry entries land."
@@ -143,7 +143,7 @@
 
   "_caveat": "THIS IS A SMALL LANE and it must not be presented otherwise. The addressable universal-seat segment is about 16 units/month at a ~$40 median; winning a third of it is ~5 units/month, roughly $53/month. One listing does not make daily sales. The case for building it is that it is the first lane chosen on MEASURED demand and a VERIFIED cost, and that five more like it are now cheap to evaluate because lane_screen.py, sold_scout.py and supplier_search.py all run unattended.",
 
-  "listed": false,
-  "liveItemId": null,
-  "liveOfferId": null
+  "listed": true,
+  "liveItemId": "158306856637",
+  "liveOfferId": "269565438011"
 }

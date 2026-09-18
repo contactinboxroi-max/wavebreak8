@@ -44,6 +44,12 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
 - **25002** = generic "user error". THREE distinct failures wear this one id, so read the `message`,
   not the id. Surfaces ONE PER publish attempt. Patch via PUT inventory_item; the offer stays
   UNPUBLISHED between tries, so retries are account-safe.
+  **0. TRANSIENT, AND IT IS THE FIRST THING TO RULE OUT: "System error. Unable to process your
+  request. Please try again later." with NO `parameters` list. Hit 2026-09-18 publishing
+  KIT-kayak-seat: the identical retry, no body change, returned **200**. So the cheap move on any
+  25002 whose message says "try again later" is a plain retry BEFORE hunting aspects, because
+  this variant carries no field name to hunt with. It is the same shape as the campaign-ad GET
+  lag: a 4xx/5xx that does not mean the thing you think it means.**
   1. **Required item-specific missing.** The original meaning. Add the aspect, retry.
   2. **Aspect over its maxValues cap.** "Sport/Activity should contain only one value. Remove the
      extra values and try again." Hit 2026-07-31 on cat 21229 with
