@@ -138,6 +138,25 @@ COPY = {
         "tags": ["#fishing", "#angling", "#fishinggear", "#tacklebox", "#fishingtools", "#bankfishing"],
         "board": "Fishing and Angling",
     },
+    # HONESTY BAR, same as the listing's own guard_copy(): the seat is NOT "padded" (the lane's
+    # top comps use that word and the supplier title does not) and it is NOT "waterproof" (it is
+    # a seat). It ships BLACK. The single-vs-pair line is the listing's whole honesty position
+    # because the lane's top comp is a 2-pack, so it belongs here too.
+    "kayak-seat-kit": {
+        "hook": "Kayak Seat with Adjustable Backrest + Storage Bag",
+        "desc": "Back support for a longer paddle. An adjustable backrest that straps to the deck you already have, a non-slip base, and a storage bag for a phone and keys. One seat, not a two-pack. Fits kayaks, canoes, paddle boards and rowboats.",
+        "tags": ["#kayaking", "#kayakfishing", "#paddleboarding", "#sup", "#kayakseat", "#kayakgear"],
+        "board": "Dry Bags and Water Carry",
+    },
+    # HONESTY BAR, same as fishing_pliers_apply.py's guard_copy(): the claim is "corrosion
+    # resistant", NEVER rustproof, and no steel grade is named because nothing documents one.
+    # Black ships; the same tool also comes in red and blue.
+    "fishing-pliers": {
+        "hook": "Stainless Fishing Pliers: Split Ring, Hook Remover, Braid Cutter",
+        "desc": "One pocket tool for the three jobs your hands should not do: opening a split ring, backing a hook out, and cutting braid that clippers only chew. Stainless and corrosion resistant. Rinse it after saltwater and it keeps going.",
+        "tags": ["#fishing", "#angling", "#fishinggear", "#fishingtools", "#bassfishing", "#saltwaterfishing"],
+        "board": "Fishing and Angling",
+    },
 }
 
 

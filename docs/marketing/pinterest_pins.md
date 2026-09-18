@@ -23,6 +23,8 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 | 14 | surf-changing-mat-kit | Surf Changing Mat: Waterproof-Lined 70cm Mat + Carry Bag | Dry Bags and Water Carry | https://www.ebay.com/itm/158128630249 |
 | 15 | ski-snowboard-travel-kit | Ski and Snowboard Travel Bag: Unpadded Polyester Sleeve | Snow Travel and Gear | https://www.ebay.com/itm/158137955003 |
 | 16 | fishing-tool-kit | Fishing Tool Kit: 4 Real Tools, No Padded Piece Count | Fishing and Angling | https://www.ebay.com/itm/158144109700 |
+| 17 | kayak-seat-kit | Kayak Seat with Adjustable Backrest + Storage Bag | Dry Bags and Water Carry | https://www.ebay.com/itm/158306856637 |
+| 18 | fishing-pliers | Stainless Fishing Pliers: Split Ring, Hook Remover, Braid Cutter | Fishing and Angling | https://www.ebay.com/itm/158307060803 |
 
 ---
 
@@ -139,6 +141,20 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 - **Link:** https://www.ebay.com/itm/158144109700
 - **Description:** The hand-tool layer your tackle box is missing: stainless corrosion-resistant pliers, a fish gripper, braid scissors and a zinger. Four real tools. No padded piece count, no sheath and no lanyard promised.
 - **Tags:** #fishing #angling #fishinggear #tacklebox #fishingtools #bankfishing
+
+### Kayak Seat with Adjustable Backrest + Storage Bag
+- **Listing:** kayak-seat-kit (item 158306856637, $39.99)
+- **Board:** Dry Bags and Water Carry
+- **Link:** https://www.ebay.com/itm/158306856637
+- **Description:** Back support for a longer paddle. An adjustable backrest that straps to the deck you already have, a non-slip base, and a storage bag for a phone and keys. One seat, not a two-pack. Fits kayaks, canoes, paddle boards and rowboats.
+- **Tags:** #kayaking #kayakfishing #paddleboarding #sup #kayakseat #kayakgear
+
+### Stainless Fishing Pliers: Split Ring, Hook Remover, Braid Cutter
+- **Listing:** fishing-pliers (item 158307060803, $14.99)
+- **Board:** Fishing and Angling
+- **Link:** https://www.ebay.com/itm/158307060803
+- **Description:** One pocket tool for the three jobs your hands should not do: opening a split ring, backing a hook out, and cutting braid that clippers only chew. Stainless and corrosion resistant. Rinse it after saltwater and it keeps going.
+- **Tags:** #fishing #angling #fishinggear #fishingtools #bassfishing #saltwaterfishing
 
 ## Notes
 - EVERY live listing must have a COPY entry. The generator SKIPS a listing that has none,
