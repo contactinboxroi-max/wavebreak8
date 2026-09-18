@@ -265,13 +265,19 @@ def signin_mode():
         page.wait_for_timeout(3000)
         print(f"  loaded: {page.url}")
         print("\nSIGN IN TO PINTEREST IN THE WINDOW THAT JUST OPENED.")
-        print("  *** USE THE EMAIL AND PASSWORD FIELDS. DO NOT CLICK 'Continue with Google'. ***")
-        print("  Google refuses OAuth from any automated browser: it answers 'This browser or app")
-        print("  may not be secure'. That is Google-side detection, it is not fixable by masking")
-        print("  the user agent, and it is not a fault in this script. Pinterest's OWN form has")
-        print("  an email field and a password field on the same page and does not do this.")
-        print("  If you normally sign in WITH Google and never set a Pinterest password, use")
-        print("  'Forgot password' once to set one. That is the only way in from here.")
+        print("  *** READ THIS BEFORE CLICKING ANYTHING. ***")
+        print("  - DO NOT use 'Continue with Google'. Google refuses OAuth from any automated")
+        print("    browser with 'This browser or app may not be secure'. That is Google-side")
+        print("    detection, it is not fixable by masking the user agent, and this script will")
+        print("    not attempt to defeat it.")
+        print("  - IF PINTEREST SAYS 'Your account is connected to Google', the email and")
+        print("    password fields will NOT work either, because Pinterest is demanding the")
+        print("    Google button. Measured 2026-09-19 on the owner's account.")
+        print("    THE FIX IS ONE SETTING, done in YOUR OWN browser where you are already")
+        print("    signed in:  Pinterest -> Settings -> Security -> create a password.")
+        print("    Then the email/password fields here work and this script can post.")
+        print("    If Pinterest does not offer that, post pins BY HAND from")
+        print("    docs/marketing/pinterest_pins.md: the copy is written and ready to paste.")
         print("This script does not ask for or store your password.")
         print("Waiting up to 5 minutes. The URL prints as it changes.\n")
 
@@ -281,17 +287,27 @@ def signin_mode():
             url = page.url or ""
             if i % 3 == 0:
                 print(f"  [{i * 5:>3}s] {url[:80]}")
-            # FAIL FAST on the Google block. Waiting five minutes for a page that cannot ever
-            # succeed is the silent-stall shape this function was just fixed for.
+            # FAIL FAST on the two dead ends, because waiting five minutes for a page that can
+            # never succeed is the silent-stall shape this function was already fixed for once.
             try:
-                body = (page.inner_text("body") or "")[:400].lower()
+                body = (page.inner_text("body") or "")[:600].lower()
             except Exception:
                 body = ""
             if "may not be secure" in body or "couldn't sign you in" in body:
-                print("\nGOOGLE REFUSED THE SIGN-IN (its 'browser may not be secure' block).")
-                print("Nothing was changed. Go back to the Pinterest tab and use the EMAIL and")
-                print("PASSWORD fields instead of the Google button.")
+                print("\nGOOGLE REFUSED THE SIGN-IN ('browser may not be secure').")
+                print("Nothing was changed. Do NOT retry the Google button. Set a Pinterest")
+                print("password in your own browser (Settings -> Security), then re-run this.")
                 dump_controls(page, "signin", "googleblock")
+                ctx.close()
+                return
+            if "connected to google" in body:
+                print("\nPINTEREST REQUIRES THE GOOGLE BUTTON FOR THIS ACCOUNT, so the email and")
+                print("password fields cannot work. Nothing was changed, and there is no way")
+                print("around it from here.")
+                print("FIX: in your own browser, signed in as you already are, go to")
+                print("  Pinterest -> Settings -> Security -> create a password.")
+                print("Then re-run this script and log in with email + password.")
+                dump_controls(page, "signin", "googleconnected")
                 ctx.close()
                 return
             if "pinterest.com" not in url:

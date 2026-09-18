@@ -253,6 +253,34 @@ app. Three things to know before relying on it:
   and the images resolve. A human can publish those in ten minutes. Use the script only if the
   manual posting is the thing you want to avoid.
 
+### THE UI PATH IS BLOCKED ON A GOOGLE DEADLOCK, AND IT IS NOT A CODE PROBLEM (2026-09-19)
+
+**Measured, after three attempts to sign in, each failing one step further along:**
+1. `--signin` opened a BLANK window, because the first version of the function never navigated.
+   FIXED: it goes straight to the login URL and prints the URL as it changes.
+2. The Google button answers **"This browser or app may not be secure."** That is Google-side
+   detection of an automated browser, during the OAuth handshake, before Pinterest is involved.
+   **Not fixable by masking the user agent, and deliberately defeating a security control is not
+   something an agent should attempt.**
+3. The email and password fields do not help either: Pinterest answers
+   **"Your account is connected to Google - use the Google button to log in."** So for a
+   Google-connected account the only button Pinterest will accept is the one Google refuses.
+
+**THAT IS A DEADLOCK WITH NO AGENT-SIDE FIX, so do not spend another session on the automation.**
+Two legitimate ways out, in order of cost:
+- **Set a Pinterest password.** In the OWNER's own browser, already signed in:
+  Pinterest -> Settings -> Security -> create a password. Then the email/password fields work and
+  `pinterest_pins_ui.py` can post. This uses the account's own settings; it defeats nothing.
+- **Post 2 to 3 pins by hand.** Ten minutes, no code, and it answers the question the automation
+  cannot: whether a pin from an eBay listing draws ANY traffic. `marketing_pins.py` now emits a
+  "POST THESE THREE FIRST" block at the top of `pinterest_pins.md` with the copy ready to paste,
+  precisely so this path is as short as possible.
+
+**DO NOT** point Playwright at the owner's personal Chrome profile to inherit its session. Chrome
+holds a lock while running, and newer Chrome encrypts cookies with app-bound encryption so a
+copied profile usually will not decrypt anyway. The profile also contains the owner's unrelated
+personal browsing, which an automation tool has no business reading.
+
 ### Owner setup, DONE 2026-09-18
 
 1. ~~Create the two missing boards.~~ **DONE.** "Snow Travel and Gear" (id 1124774144377465215) and

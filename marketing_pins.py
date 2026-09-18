@@ -210,6 +210,37 @@ def main():
         url = f"https://www.ebay.com/itm/{lst['itemId']}"
         lines.append(f"| {i} | {key} | {c['hook']} | {c['board']} | {url} |")
 
+    lines += ["", "---", "", "## POST THESE THREE FIRST (copy-paste, about ten minutes)", ""]
+    lines += [
+        "**WHY THESE THREE, AND WHY BY HAND.** The API path is blocked on Pinterest app review,",
+        "and the UI-automation path is blocked because this account is GOOGLE-CONNECTED: Pinterest",
+        "demands the Google button, and Google refuses OAuth from any automated browser. That is a",
+        "deadlock with no agent-side fix. Posting three by hand costs ten minutes and answers the",
+        "question no amount of plumbing can: **does a pin from an eBay listing draw any traffic at",
+        "all.** These three were chosen because pro-dive is the store's only listing with real",
+        "traffic, and the two new listings are the ones that most need exposure.",
+        "",
+        "1. Open https://www.pinterest.com/pin-builder/",
+        "2. Paste the Destination URL. Pinterest pulls the listing image automatically.",
+        "3. Pick the board from the list below, paste the Description and Tags, publish.",
+        "",
+    ]
+    first = [k for k in ("pro-dive-kit", "kayak-seat-kit", "fishing-pliers") if k in COPY]
+    for n, key in enumerate(first, 1):
+        lst = next((x for x in live if x["key"] == key), None)
+        if not lst:
+            continue
+        c = COPY[key]
+        url = f"https://www.ebay.com/itm/{lst['itemId']}"
+        lines += [
+            f"### Pin {n}: {c['hook']}",
+            f"- **Board:** {c['board']}",
+            f"- **Destination URL:** {url}",
+            f"- **Description:** {c['desc']}",
+            f"- **Tags:** {' '.join(c['tags'])}",
+            "",
+        ]
+
     lines += ["", "---", "", "## Full pin copy (ready to paste)", ""]
     for lst in live:
         key = lst["key"]

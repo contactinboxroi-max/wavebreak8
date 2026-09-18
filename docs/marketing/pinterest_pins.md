@@ -28,6 +28,41 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 
 ---
 
+## POST THESE THREE FIRST (copy-paste, about ten minutes)
+
+**WHY THESE THREE, AND WHY BY HAND.** The API path is blocked on Pinterest app review,
+and the UI-automation path is blocked because this account is GOOGLE-CONNECTED: Pinterest
+demands the Google button, and Google refuses OAuth from any automated browser. That is a
+deadlock with no agent-side fix. Posting three by hand costs ten minutes and answers the
+question no amount of plumbing can: **does a pin from an eBay listing draw any traffic at
+all.** These three were chosen because pro-dive is the store's only listing with real
+traffic, and the two new listings are the ones that most need exposure.
+
+1. Open https://www.pinterest.com/pin-builder/
+2. Paste the Destination URL. Pinterest pulls the listing image automatically.
+3. Pick the board from the list below, paste the Description and Tags, publish.
+
+### Pin 1: Adult Snorkel Set with GoPro Mount + Anti-Fog Dive Mask
+- **Board:** Snorkel and Dive Gear
+- **Destination URL:** https://www.ebay.com/itm/157159947957
+- **Description:** Complete snorkel and dive kit: anti-fog tempered mask, dry-top snorkel, GoPro mount and a mesh carry bag. Everything you need for reef days and clear underwater video.
+- **Tags:** #snorkeling #scubadiving #snorkelset #divemask #gopro #oceanlife
+
+### Pin 2: Kayak Seat with Adjustable Backrest + Storage Bag
+- **Board:** Dry Bags and Water Carry
+- **Destination URL:** https://www.ebay.com/itm/158306856637
+- **Description:** Back support for a longer paddle. An adjustable backrest that straps to the deck you already have, a non-slip base, and a storage bag for a phone and keys. One seat, not a two-pack. Fits kayaks, canoes, paddle boards and rowboats.
+- **Tags:** #kayaking #kayakfishing #paddleboarding #sup #kayakseat #kayakgear
+
+### Pin 3: Stainless Fishing Pliers: Split Ring, Hook Remover, Braid Cutter
+- **Board:** Fishing and Angling
+- **Destination URL:** https://www.ebay.com/itm/158307060803
+- **Description:** One pocket tool for the three jobs your hands should not do: opening a split ring, backing a hook out, and cutting braid that clippers only chew. Stainless and corrosion resistant. Rinse it after saltwater and it keeps going.
+- **Tags:** #fishing #angling #fishinggear #fishingtools #bassfishing #saltwaterfishing
+
+
+---
+
 ## Full pin copy (ready to paste)
 
 ### Adult Snorkel Set with GoPro Mount + Anti-Fog Dive Mask
