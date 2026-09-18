@@ -1222,11 +1222,21 @@ than a Terapeak session.
    colour-profiling the eight swatch images and matching them to the frames: N01 is near-black
    (#1c1b1f) and matches the hero frame (#19181b); N02 and N03 match the blue and red frames. A
    three-way cross-check, not a guess. Cart confirms N01.
-3. **HEADLAMP. CANDIDATES EXIST, UNVERIFIED.** The biggest measured lane (~208 units/mo), budget
-   $6.16 at the recorded $12.51 sold median. AliExpress cards show $3.03 to $4.27 at 5,000 to
-   50,000 orders, but EVERY one of those rows is SUSPECT-flagged (the cheapest variant of a
-   multi-variant listing, not the headlamp), and the clean mid-band sits at $6.55 to $6.68, OVER
-   budget. **Do not spec it off the card: it needs a PDP read**, and the same wall blocks it.
+3. **HEADLAMP. THE LANE IS BUILDABLE AND THE FRAMES ARE THE OPEN ITEM.** The biggest measured
+   lane (~208 units/mo, 623 units/90d) against a $6.16 goods budget. It had been parked as
+   "do not spec off the card" because every cheap row was SUSPECT-flagged, and that caution was
+   RIGHT about the flag and WRONG about the prices: with the profile captcha-warm, three page
+   reads came back **$3.00, $4.28 and $2.67**, all inside the budget and all within a cent of
+   their cards. At the $12.51 sold median the margins are **45.3% at $3.00** and **35.0% at
+   $4.28**, the best in any lane measured so far, and the variants are real (a black 1PC option,
+   and 18650-with-battery tiers that justify a higher price point).
+   **WHAT IS NOT SETTLED: the gallery.** All three suppliers' frames are lifestyle-heavy (white
+   fractions of 0 to 63%, against the 82% the pliers supplier gave on four frames), so a hero
+   needs either more supplier shopping or a designed composition. That is the only thing between
+   this lane and a build, and it is a sourcing question, not a price one.
+   **THE LANE'S WEAK POINT IS THE SAMPLE, NOT THE DEMAND**: only **8 rows survived the title
+   filter** (the filter is what removes car headlight assemblies), so 208 units/mo rests on a
+   thin read. Treat the ordering of lanes as solid and this lane's absolute size as approximate.
 
 **THE FOUR DEPENDENCIES THAT DECIDE THE TIMELINE, and none of them is a listing:**
 - **Rank takes weeks.** A new listing earns velocity; 4 to 8 weeks before a capture rate means
