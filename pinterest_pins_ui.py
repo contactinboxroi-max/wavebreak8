@@ -47,6 +47,10 @@ ROOT = Path(__file__).parent
 LISTINGS = ROOT / "listings.json"
 PROFILE = ROOT / "product data" / "pinterest_profile"
 PIN_BUILDER = "https://www.pinterest.com/pin-builder/"
+# Go STRAIGHT to the login form. The homepage works too, but it puts a "Log in" button between
+# the owner and the thing they were asked to do, and a step that can be missed is a step that
+# gets missed.
+LOGIN_URL = "https://www.pinterest.com/login/"
 
 
 def build_pin_builder_url(image_url, desc, link, board_id=None):
@@ -218,13 +222,22 @@ def post_one(page, key, c, lst, image_url, link, board_id=""):
 
 
 def signin_mode():
-    """Open a HEADED window, wait for the owner to sign in, then prove it worked.
+    """Open a HEADED window AT THE PINTEREST LOGIN PAGE, wait for the owner to sign in, prove it.
 
     WHY A DEDICATED MODE: the script uses its OWN persistent profile
     (`product data/pinterest_profile`), so signing into Pinterest in a normal browser does
     NOTHING for it. Measured 2026-09-19: the owner signed in on their own browser and this
     profile still read SIGNED OUT, which is a genuinely confusing failure because everything
     LOOKS done. One headed run here fixes it permanently, because the profile is reused.
+
+    *** THE FIRST VERSION OF THIS FUNCTION OPENED A BLANK PAGE AND THE OWNER SAT LOOKING AT IT. ***
+    It created the context, printed "sign in in that window", and then polled for a URL
+    containing pinterest.com WITHOUT EVER NAVIGATING. A fresh persistent context sits on
+    `about:blank`, so the poll skipped every iteration for the full 5 minutes and the window
+    stayed blank. The lesson is the same one this repo keeps relearning: an empty page and a
+    page that has not loaded look identical, and a script that opens a window and does nothing
+    is indistinguishable from one that is waiting. So the navigation is now EXPLICIT and the
+    URL is PRINTED every few seconds, which is what makes a stall visible instead of silent.
 
     It then dumps the pin-builder DOM, so the selectors can be fixed from evidence in the same
     sitting rather than in a second round trip.
@@ -237,28 +250,55 @@ def signin_mode():
     with sync_playwright() as p:
         ctx = p.chromium.launch_persistent_context(str(PROFILE), headless=False)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        print("A browser window is open. SIGN IN TO PINTEREST IN THAT WINDOW.")
+
+        # NAVIGATE FIRST. Without this the window is about:blank and every check below is
+        # meaningless. Straight to the login URL so the form is in front of the owner rather
+        # than a homepage whose "Log in" button has to be found.
+        print("Opening Pinterest...")
+        try:
+            page.goto(LOGIN_URL, wait_until="domcontentloaded", timeout=60000)
+        except Exception as exc:  # noqa: BLE001
+            print(f"Could not load {LOGIN_URL} ({type(exc).__name__}). Check the network,")
+            print("then re-run. Nothing was changed.")
+            ctx.close()
+            return
+        page.wait_for_timeout(3000)
+        print(f"  loaded: {page.url}")
+        print("\nSIGN IN TO PINTEREST IN THE WINDOW THAT JUST OPENED.")
         print("This script does not ask for or store your password.")
-        print("Waiting up to 5 minutes for the session to appear...\n")
+        print("Waiting up to 5 minutes. You will see the URL printed as it changes.\n")
+
         signed_in = False
-        for _ in range(60):
+        for i in range(60):
             page.wait_for_timeout(5000)
-            if "pinterest.com" not in (page.url or ""):
+            url = page.url or ""
+            if i % 3 == 0:
+                print(f"  [{i * 5:>3}s] {url[:80]}")
+            if "pinterest.com" not in url:
                 continue
             if not is_signed_out(page):
                 signed_in = True
                 break
+
         if not signed_in:
-            print("STILL SIGNED OUT after 5 minutes. Nothing was changed. Re-run when ready.")
+            print("\nSTILL SIGNED OUT after 5 minutes. Nothing was changed.")
+            print(f"  last url: {page.url}")
+            print("If the window shows a signed-in Pinterest, the detection is wrong and the DOM")
+            print("dump below is how to fix it:")
+            dump_controls(page, "signin", "timeout")
             ctx.close()
             return
-        print("SIGNED IN. The profile is now warm and later runs can be --headless.\n")
+
+        print("\nSIGNED IN. The profile is now warm and later runs can be --headless.\n")
         # Dump the builder DOM now, while a session exists, so the board selector can be fixed
         # from evidence rather than guessed at.
         print("Dumping the pin-builder DOM so selectors can be fixed from evidence...")
-        page.goto(PIN_BUILDER, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(6000)
-        dump_controls(page, "signin", "pinbuilder")
+        try:
+            page.goto(PIN_BUILDER, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(6000)
+            dump_controls(page, "signin", "pinbuilder")
+        except Exception as exc:  # noqa: BLE001
+            print(f"  builder dump skipped ({type(exc).__name__})")
         print("\nNext:  python pinterest_pins_ui.py --commit --max 1")
         print("Then VERIFY BY HAND that the pin exists on the board. A UI flow reporting")
         print("success is not proof a pin exists.")
