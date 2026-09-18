@@ -268,13 +268,25 @@ app. Three things to know before relying on it:
 
 **THAT IS A DEADLOCK WITH NO AGENT-SIDE FIX, so do not spend another session on the automation.**
 Two legitimate ways out, in order of cost:
-- **Set a Pinterest password.** In the OWNER's own browser, already signed in:
-  Pinterest -> Settings -> Security -> create a password. Then the email/password fields work and
-  `pinterest_pins_ui.py` can post. This uses the account's own settings; it defeats nothing.
+- **UNCHECK ONE CHECKBOX, and this is the actual fix (found 2026-09-19 from the owner's own
+  Settings screenshot).** In the OWNER's browser, already signed in:
+  **Pinterest -> Settings -> Security -> Login options -> UNCHECK "Use your Google account to log
+  in".** That checkbox is what makes Pinterest demand the Google button; the account had no
+  password because Google was the only login method. Unchecking it restores the email + password
+  fields and Pinterest prompts to set a password. It is a normal, reversible account setting and
+  it defeats nothing. **The earlier note in this section said "create a password" without naming
+  the checkbox, which sent the owner hunting; the checkbox is the thing to change.**
 - **Post 2 to 3 pins by hand.** Ten minutes, no code, and it answers the question the automation
   cannot: whether a pin from an eBay listing draws ANY traffic. `marketing_pins.py` now emits a
   "POST THESE THREE FIRST" block at the top of `pinterest_pins.md` with the copy ready to paste,
   precisely so this path is as short as possible.
+
+**ALSO VISIBLE ON THAT SETTINGS PAGE, AND RELEVANT TO THE API PATH:** Settings -> Security ->
+"Apps logins" lists **Wavebreak8 Marketing** and **Wavebreak8 Marketing1** as approved apps. Those
+are the Pinterest API apps behind the Trial-access 403, so the app side is already authorized; it
+is the ACCESS TIER that is missing, not the consent. "Connected devices -> Show sessions" lists
+logged-in devices and is NOT where a browser session lives: the script needs its own profile
+session, which is what `--signin` creates.
 
 **DO NOT** point Playwright at the owner's personal Chrome profile to inherit its session. Chrome
 holds a lock while running, and newer Chrome encrypts cookies with app-bound encryption so a
