@@ -586,10 +586,20 @@ def cmd_lanes(headless, only=None):
 
 
 def cmd_one(query, headless):
+    """Read ONE lane. Also PERSISTS it, which the first version did not.
+
+    WHY THE SAVE MATTERS: `--lanes` wrote every result to product data/sold_scout.json, but this
+    single-query path only printed. Measured 2026-09-19: three lanes (pool float, camping hammock,
+    full face snorkel mask) were read, printed, and LOST, so the numbers existed only in a
+    terminal scrollback. Re-running to recover them costs a session and can return a DIFFERENT
+    page, which is the same reasoning supplier_search.py uses for saving its cards. A measurement
+    that is not persisted is not a measurement, it is a conversation.
+    """
     from playwright.sync_api import sync_playwright
     lane = next((l for l in LANES if query.lower() in l["q"].lower()), None)
     must_any = lane["must_any"] if lane else None
     must_not = lane["must_not"] if lane else ()
+    best = None
     with sync_playwright() as p:
         ctx = open_ctx(p, headless)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
@@ -601,6 +611,7 @@ def cmd_one(query, headless):
         for name, url in routes(query):
             r = read_route(page, name, url, must_any=must_any, must_not=must_not)
             if r["rows"]:
+                best = dict(r, route=name)
                 print("\n  Top rows by units sold:")
                 for row in sorted(r["rows"], key=lambda x: -(x["total_sold"] or 0))[:12]:
                     print(f"    {row['total_sold'] or 0:>5} sold  ${row['avg_sold_price']:>8.2f}  "
@@ -611,6 +622,29 @@ def cmd_one(query, headless):
                         print(f"    ${row['avg_sold_price']:>8.2f}  {row['title'][:62]}")
                 break
         ctx.close()
+
+    # Persist under the QUERY, so a lane read here is indistinguishable from one read by --lanes
+    # and cmd_gate() can price it. Replace any earlier read of the same query rather than
+    # appending: a stale second row for one lane would make the gate read whichever came first.
+    prior = []
+    if OUT.exists():
+        try:
+            prior = json.loads(OUT.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            prior = []
+    rec = {"lane": query, "claim": (lane or {}).get("claim", "(ad hoc query, no proxy claim)"),
+           "ts": int(time.time()),
+           "route": best["route"] if best else None,
+           "window": best["date_axis"] if best else None,
+           "rows": best["rows"] if best else [],
+           "dropped_count": len(best["dropped"]) if best else 0,
+           "summary": summarize(best["rows"]) if best else None,
+           "note": "" if best else "no route returned sold rows"}
+    prior = [x for x in prior if x.get("lane") != query] + [rec]
+    OUT.write_text(json.dumps(prior, indent=2) + "\n", encoding="utf-8")
+    print(f"\nwrote {OUT}")
+    if not best:
+        print("NO ROUTE RETURNED SOLD ROWS. That is a FAILED READ, not an empty lane.")
 
 
 def cmd_gate():

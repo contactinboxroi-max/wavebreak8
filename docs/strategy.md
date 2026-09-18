@@ -1303,6 +1303,53 @@ form), (b) three `L.api()` calls that treated the `(ok, resp)` tuple as a bare d
 scanned raw HTML, so a banned word split by markup (`rust<b>proof</b>`) would sail straight
 through the guard that exists to stop exactly that. All three are fixed in the template.
 
+## THE MEASURED LANE LANDSCAPE, COMPLETE (2026-09-19)
+
+Every lane below has now been read on Terapeak SOLD (Last 90 days), which is the demand half, and
+priced with the same gate (fees 0.1554 + $0.40 + 12% promoted, keeping a 20% net margin).
+
+| lane | units/90d | units/mo | sold median | goods budget | gate |
+|---|---|---|---|---|---|
+| headlamp | 623 | 207.7 | $11.55 | $5.66 | tight |
+| waterproof phone pouch | 406 | 135.3 | $8.77 | $4.20 | **FAIL** |
+| life vest | 354 | 118.0 | $23.55 | $11.95 | PASS, killed on compliance |
+| trekking poles | 295 | 98.3 | $22.98 | $11.66 | PASS, dead on landed cost |
+| fishing pliers | 268 | 89.3 | $14.90 | $7.42 | tight, **BUILT** |
+| **camping hammock** | **241** | **80.3** | **$25.84** | **$13.16** | **PASS** |
+| **full face snorkel mask** | **172** | **57.3** | **$22.59** | **$11.45** | **PASS, on-theme** |
+| kayak seat | 99 | 33.0 | $44.99 | $23.20 | PASS, **BUILT** |
+| dry bag | 84 | 28.0 | $9.89 | $4.79 | **FAIL** |
+| pool float | 42 | 14.0 | $33.24 | $17.04 | PASS, smallest |
+
+**THE TWO NEW ROWS ARE THE FINDING, AND THEY ARE BOTH BIGGER THAN THE LISTING I BUILT.** Camping
+hammock (80.3/mo) is 2.4x the kayak seat and full face snorkel mask (57.3/mo) is 1.7x it, and
+both clear the gate. Neither was on the 7-lane work list, because that list came from the ACTIVE
+side proxy and this is the first time either was priced on real sold data. **So the pipeline is
+NOT exhausted: it was exhausted on the PROXY, and the sold side has lanes the proxy never
+ranked.**
+
+**TWO HONEST CAVEATS BEFORE EITHER IS BUILT.**
+1. **FULL FACE SNORKEL MASK IS A SAFETY-QUESTIONABLE CATEGORY AND THE STORE ALREADY EXCLUDES
+   IT.** Every one of the store's own snorkel lanes carries `must_not: ("full face", ...)`, which
+   is a deliberate positioning choice: the pro-dive kit is about conventional masks. Full-face
+   masks also carry a real dead-air-space and CO2 concern that is discussed in the diving press,
+   so selling one on an account with 2 negatives is the same CLASS of risk as the USCG life vest,
+   even though no certification claim is involved. **This is a judgement call for the owner, not
+   a build decision for an agent.** The lane is real and priced; whether the store wants to sell
+   it is a positioning and risk question.
+2. **CAMPING HAMMOCK IS OFF-NICHE.** The store is water sports plus two adjacent lanes (ski,
+   fishing). A hammock is camping. The tagline "outdoor gear that just works" stretches to cover
+   it, and the lane is the biggest buildable one measured, but it is a deliberate widening rather
+   than a natural fit. Worth noting rather than glossing: the competitor research already found
+   the winners in our existing lanes are single branded products, and a hammock is a single
+   product, so the SHAPE is right even if the theme is new.
+
+**WHAT THIS CHANGES.** The listing pipeline has at least two measured, gate-passing candidates
+waiting, one of them 2.4x the size of the last build. Combined with the exposure finding (the
+store gets ~1,176 impressions a month total and a typical listing gets ~36), the constraint is
+still TRAFFIC rather than candidate supply: more listings add impressions slowly, and off-eBay
+(Pinterest) is the only lever with the right order of magnitude.
+
 ## Conversion watch
 Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->
 `analytics_report.py --days 14`. Baseline (14d to 2026-07-21, PRE-maturity, noisy): Pro Dive
