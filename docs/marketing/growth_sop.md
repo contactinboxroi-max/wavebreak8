@@ -288,6 +288,49 @@ is the ACCESS TIER that is missing, not the consent. "Connected devices -> Show 
 logged-in devices and is NOT where a browser session lives: the script needs its own profile
 session, which is what `--signin` creates.
 
+### POSTING WORKS, AND EVERY LESSON IT COST (2026-09-19)
+
+**STATE: 6 pins live across 4 boards, all linking to live wavebreak8 listings, all carrying
+Pinterest's own `utm_source=Pinterest` tag so traffic is attributable in the eBay analytics
+report.** `python pinterest_audit.py` is the authority on what exists; the posted-state file is a
+claim.
+
+**THE FLOW THAT WORKS, and it is TWO STEPS because one is not enough:**
+1. Upload the 2:3 image (`compose_pin_images.py` builds it) rather than passing a media URL.
+2. Fill title, destination link and description EXPLICITLY, each read back to confirm it stuck.
+3. Click the board ROW to SELECT it, and verify the builder's header actually changed.
+4. Click Publish.
+5. READ THE PIN BACK to confirm the board AND the destination.
+
+**SIX WRONG CONCLUSIONS, ALL THE SAME SHAPE.** Every one was an absence or a coincidence standing
+in for evidence. This is the most useful record in this section:
+1. Login tested `"/login" in url`; the signed-out page is the BARE homepage. A login wall passed
+   as a healthy session.
+2. Its replacement tested for the ABSENCE of anonymous markers and called a demonstrably
+   signed-in profile signed out.
+3. The board picker was declared "accepted from the URL" because selectors matched nothing.
+4. There is no "Publish" BUTTON; the control is a DIV whose text reads Publish.
+5. `force=True` reported a successful click and SAVED NOTHING. A false success indistinguishable
+   from a real one. JS click is now tried BEFORE force for exactly this reason.
+6. **"board_id selects the board" was a COINCIDENCE.** The builder was showing the LAST BOARD
+   USED. Passing the Cruise board id opened the builder on "Dry Bags and Water Carry".
+
+**THE TWO DEFECTS THIS PRODUCED, both still live and both needing an owner decision:**
+- **ORPHAN `1124774075719156653`**: image only, no destination, no title. Publishing empty because
+  `url` is the MEDIA SOURCE param on this builder, so uploading a file overrides it and takes
+  `description` with it. It can never convert and only occupies board space.
+- **MISPLACED `1124774075719157287`**: the cruise-kit pin published to "Dry Bags and Water Carry"
+  instead of "Cruise and Travel", while the log said the right board. The link works, so it still
+  drives traffic to the right listing; it is just filed wrong.
+
+**DO NOT DELETE A PIN WITHOUT ASKING.** Removal is public and irreversible, and it is not in the
+owner's authorized-action list. Surface it, offer it, wait.
+
+**AND DO NOT TRUST ANY STATE FILE THIS SCRIPT WROTE.** A machine crash mid-session truncated
+`pinterest_posted.json` so a LIVE pin read as `pinId: null`. The file is now rebuilt by reading the
+boards with `pinterest_audit.py`, which is the same rule as `verify.py` diffing listings.json
+against live eBay and `video_audit.py` refusing to believe the registry about a video.
+
 **DO NOT** point Playwright at the owner's personal Chrome profile to inherit its session. Chrome
 holds a lock while running, and newer Chrome encrypts cookies with app-bound encryption so a
 copied profile usually will not decrypt anyway. The profile also contains the owner's unrelated

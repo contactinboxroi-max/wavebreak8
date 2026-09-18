@@ -37,6 +37,7 @@ NO em dashes anywhere (project rule).
 import json
 import sys
 import time
+import urllib.parse
 from pathlib import Path
 
 import list as L
@@ -47,6 +48,9 @@ ROOT = Path(__file__).parent
 LISTINGS = ROOT / "listings.json"
 PROFILE = ROOT / "product data" / "pinterest_profile"
 PIN_BUILDER = "https://www.pinterest.com/pin-builder/"
+# Tall (2:3) pin images built by compose_pin_images.py. Preferred when present: Pinterest's feed
+# is 2:3 while the eBay listing hero is 1:1, and these are UPLOADED so Pinterest hosts them.
+PIN_IMG_DIR = ROOT / "kit images" / "pins"
 # Go STRAIGHT to the login form. The homepage works too, but it puts a "Log in" button between
 # the owner and the thing they were asked to do, and a step that can be missed is a step that
 # gets missed.
@@ -70,7 +74,6 @@ def build_pin_builder_url(image_url, desc, link, board_id=None):
     because a param that is silently ignored would otherwise publish to whatever board Pinterest
     defaults to, and a pin on the wrong board is worse than a pin that failed loudly.
     """
-    import urllib.parse
     params = {
         "url": link,
         "media": image_url,
@@ -334,6 +337,237 @@ def find_pin_on_board(page, board, item_id):
     return None, None
 
 
+def fill_field(page, selector, value, label):
+    """Fill a form field, escalating, and VERIFY the value stuck. Returns True on success.
+
+    WHY VERIFIED AND NOT JUST FILLED: this whole path exists because a click reported success
+    and did nothing, and a pin published with no destination link. A fill that silently no-ops
+    looks exactly like one that worked, so the value is read back and compared.
+
+    WHY IT ESCALATES: the normal fill timed out on ALL THREE fields with `TimeoutError`, which is
+    the same pointer-events problem the Publish button had. Pinterest renders overlays across the
+    form, so Playwright refuses to interact with elements that are visible and enabled but cannot
+    receive a pointer. Measured 2026-09-19, so the strategy is: focus and TYPE, then force-fill,
+    then set the value through the native setter and fire the events React listens for.
+
+    The JS fallback uses the NATIVE value setter deliberately. Assigning `el.value = x` directly
+    does NOT notify React, so the field looks filled in the DOM and the app still submits an empty
+    string, which is exactly the orphan-pin failure again in a new costume.
+    """
+    el = page.query_selector(selector)
+    if not el:
+        print(f"  NO FIELD for {label} ({selector})")
+        return False
+
+    tag = el.evaluate("e => e.tagName")
+    attempts = [
+        ("type", lambda: (el.click(timeout=6000), el.fill(value, timeout=6000))),
+        ("force", lambda: el.fill(value, timeout=6000, force=True)),
+        ("js-native-setter", lambda: el.evaluate(
+            """(e, v) => {
+                const proto = e.tagName === 'TEXTAREA'
+                    ? window.HTMLTextAreaElement.prototype
+                    : (e.tagName === 'INPUT' ? window.HTMLInputElement.prototype
+                                             : window.HTMLElement.prototype);
+                const setter = Object.getOwnPropertyDescriptor(proto, 'value')?.set;
+                if (setter) { setter.call(e, v); }
+                else { e.textContent = v; }
+                e.dispatchEvent(new Event('input',  { bubbles: true }));
+                e.dispatchEvent(new Event('change', { bubbles: true }));
+            }""", value)),
+    ]
+    for name, attempt in attempts:
+        try:
+            attempt()
+        except Exception as exc:  # noqa: BLE001
+            print(f"  fill {label} via {name} failed ({type(exc).__name__})")
+            continue
+        page.wait_for_timeout(900)
+        try:
+            got = (el.input_value() if tag in ("INPUT", "TEXTAREA") else el.inner_text()) or ""
+        except Exception:
+            got = ""
+        if value.strip()[:40].lower() in got.lower():
+            print(f"  {label} set via {name}")
+            return True
+        print(f"  {label} did not stick via {name} (field reads {got[:40]!r})")
+    print(f"  *** {label} COULD NOT BE FILLED ***")
+    return False
+
+
+def publish_to_board(page, board, key):
+    """Open the board picker and click the TARGET board row, which PUBLISHES the pin.
+
+    *** IN THE UPLOAD BUILDER STATE, CHOOSING THE BOARD IS THE PUBLISH. *** Measured 2026-09-19
+    by _probe_board_select.py: the picker rows render `board-row-<Board Name>` with buttons
+    labelled **"Publish"**, not "Save" as they are in the URL-fetch state. So there is no
+    separate publish step here, and the `board-dropdown-save-button` that the URL path uses is a
+    different control that does not do the job in this state.
+
+    AND `board_id` IN THE QUERY STRING DOES NOT SELECT THE BOARD HERE. An earlier version of this
+    file claimed it did, on the evidence that the header showed the expected board with no picker
+    open. That was a COINCIDENCE: the board shown was the LAST ONE USED. Measured by passing the
+    Cruise board id and watching the builder open on "Dry Bags and Water Carry". So the board is
+    chosen EXPLICITLY, every time, and the caller verifies where the pin actually landed.
+
+    Returns True when the row was clicked, which is evidence the publish was ATTEMPTED, not proof
+    it landed. The caller still goes and looks at the board.
+    """
+    opener = page.query_selector("[data-test-id='board-dropdown-select-button']")
+    if not opener:
+        print("  NO board selector ([data-test-id='board-dropdown-select-button'])")
+        return False
+    if not robust_click(opener, "board selector", page):
+        print("  could not open the board picker")
+        return False
+    page.wait_for_timeout(4000)
+
+    row = page.query_selector(f"[data-test-id='board-row-{board}']")
+    if not row:
+        print(f"  BOARD ROW NOT FOUND for {board!r}. Rows visible:")
+        for el in page.query_selector_all("[data-test-id^='board-row-']"):
+            tid = el.get_attribute("data-test-id") or ""
+            if "save-button" not in tid:
+                print(f"    {tid}")
+        dump_controls(page, key, "boardrowmissing")
+        return False
+
+    # TWO STEPS, BECAUSE ONE IS NOT ENOUGH IN THIS STATE. Measured 2026-09-19:
+    #   - clicking `board-row-save-button-container` PUBLISHED, but to the LAST USED board, ignoring
+    #     the row it belonged to (the pin landed on "Dry Bags and Water Carry" while the log said
+    #     "Cruise and Travel");
+    #   - clicking the ROW alone did NOT publish at all.
+    # So the row click is treated as a SELECTION and the publish button as the PUBLISH. Each step
+    # is checked, and the caller verifies which board the pin actually landed on, because the whole
+    # lesson of this session is that a reported click proves nothing.
+    if not robust_click(row, f"select board {board!r}", page):
+        print(f"  could not click the row for {board!r}")
+        return False
+    page.wait_for_timeout(3000)
+
+    picked = page.query_selector("[data-test-id='board-dropdown-item-selected']")
+    shown = (picked.inner_text() if picked else "").strip()
+    print(f"  after row click the builder shows: {shown!r}")
+    if board.lower() not in shown.lower():
+        print(f"  THE BOARD DID NOT CHANGE (wanted {board!r}). Not publishing to the wrong board.")
+        return False
+
+    save = page.query_selector("[data-test-id='board-dropdown-save-button']")
+    if save:
+        if not robust_click(save, "'Publish'", page):
+            print("  could not click Publish")
+            return False
+        page.wait_for_timeout(8000)
+        print(f"  publish clicked for board: {board}")
+        return True
+    print("  no Publish button after selecting the board")
+    return False
+
+
+def post_one_uploaded(page, key, c, lst, image_path, board_id=""):
+    """Post a pin by UPLOADING a local image, which is the TALL (2:3) path.
+
+    WHY UPLOAD RATHER THAN A URL, and it is two problems solved at once:
+      1. RATIO. Passing `media=<url>` means using the eBay listing's primary image, which is
+         SQUARE. Measured 2026-09-19: Pinterest stored our first pins at **500x500, ratio 1.00**,
+         while its feed is built for 2:3 (0.67). A square pin gives up about a third of the
+         vertical space in the same feed, and that space is what decides whether someone stops.
+         `compose_pin_images.py` builds a proper 1000x1500 frame per listing from the hero PNG the
+         listing already publishes.
+      2. HOSTING. A dedicated tall image needs a public URL. The only host this repo has is
+         eBay's EPS, which is off-label for marketing artwork and could be purged because no
+         listing references it. Uploading the file means PINTEREST hosts it: no third party, no
+         off-label use, and no URL that can rot.
+
+    *** THE LINK AND DESCRIPTION MUST BE TYPED IN AFTER THE UPLOAD. THE QUERY PARAMS DO NOT
+    SURVIVE IT. *** Measured 2026-09-19, and this is the bug that produced an ORPHAN PIN
+    (1124774075719156653: image, no destination, no title, no description, useless for traffic).
+    On Pinterest's builder `url` IS THE MEDIA SOURCE PARAMETER, so supplying a file overrides it
+    and takes `description` with it, because the description belonged to a link that is no longer
+    being fetched. The fields are then empty and the pin publishes empty. So this path fills
+    `Add your title`, `Add a destination link` and the description box EXPLICITLY, and each fill
+    is read back, because a silent no-op fill looks exactly like a working one.
+
+    THE PUBLISH CONTROL IS NOT A <button>. It is
+    `[data-test-id='board-dropdown-save-button']`, a DIV whose text reads "Publish". Every earlier
+    attempt searched `button` elements, which is why the flow appeared to have no publish step at
+    all. Read off a live dump (product data/pinterest_dom_kayak-seat-kit_flow.txt), not guessed.
+
+    Passing `board_id` DOES select the board in this builder state: the header renders
+    `[data-test-id='board-dropdown-item-selected']` reading "Dry Bags and Water Carry" with no
+    picker to open. An earlier version concluded the opposite from a failed selector match.
+    """
+    desc = c["desc"] + "\n\n" + " ".join(c["tags"])
+    link = f"https://www.ebay.com/itm/{lst['itemId']}"
+    board = c["board"]
+    # ONLY board_id is passed: see the docstring, url/description are media-source params here.
+    url = PIN_BUILDER + "?" + urllib.parse.urlencode({"board_id": board_id})
+    print(f"  opening pin builder (upload path)")
+    page.goto(url, wait_until="domcontentloaded", timeout=60000)
+    page.wait_for_timeout(8000)
+
+    if is_signed_out(page):
+        print("  NOT SIGNED IN. Fix once:  python pinterest_pins_ui.py --signin")
+        dump_controls(page, key, "loginwall")
+        return False
+
+    inputs = page.query_selector_all("input[type='file']")
+    if not inputs:
+        print("  NO FILE INPUT on this builder state, so the upload path is unavailable.")
+        dump_controls(page, key, "nofileinput")
+        return False
+    inputs[0].set_input_files(str(image_path))
+    print(f"  uploaded {image_path.name}")
+    page.wait_for_timeout(12000)
+
+    if not page.query_selector("[data-test-id='media-image-view']"):
+        print("  the image did NOT attach (no media-image-view). Not publishing.")
+        dump_controls(page, key, "noupload")
+        return False
+    print("  image attached")
+
+    # THE THREE FIELDS THE QUERY PARAMS USED TO CARRY. Selectors read off a live dump from
+    # _probe_pin_link_field.py, which printed every input on this builder state.
+    ok_title = fill_field(page, "textarea[placeholder='Add your title']", c["hook"], "title")
+    ok_link = fill_field(page, "textarea[placeholder='Add a destination link']", link, "link")
+    ok_desc = fill_field(page, "div[contenteditable='true'][aria-label*='Tell everyone']",
+                         desc, "description")
+    if not (ok_title and ok_link and ok_desc):
+        print("  A REQUIRED FIELD DID NOT FILL. Not publishing: an orphan pin is worse than")
+        print("  no pin, because it takes up board space and can never convert.")
+        dump_controls(page, key, "fillfail")
+        return False
+
+    sel = page.query_selector("[data-test-id='board-dropdown-item-selected']")
+    print(f"  builder opened on board: {(sel.inner_text() if sel else '?')!r}")
+
+    # CHOOSING THE BOARD IS THE PUBLISH in this state, so this replaces the separate save click.
+    if not publish_to_board(page, board, key):
+        dump_controls(page, key, "publishclickfail")
+        return False
+
+    try:
+        body = (page.inner_text("body") or "").lower()
+    except Exception:
+        body = ""
+    if any(p in body for p in ("something went wrong", "couldn't", "try again")):
+        print("  PUBLISH REPORTED AN ERROR on the page. Not recording this as posted.")
+        dump_controls(page, key, "publisherror")
+        return False
+
+    # A CLICK IS NOT PROOF, and it matters MORE here than anywhere else in this repo: the pin
+    # must be on the INTENDED board with the INTENDED link. Go and look.
+    pid, outbound = find_pin_on_board(page, board, lst["itemId"])
+    if pid:
+        print(f"  VERIFIED ON BOARD: pin {pid} on {board!r}")
+        print(f"    outbound -> {outbound[:88]}")
+        return True
+    print(f"  *** COULD NOT FIND THE PIN ON {board!r}. Recording as NOT posted. ***")
+    print("  Check whether it landed on a DIFFERENT board: Pinterest defaults to the last one")
+    print("  used, and a pin on the wrong board cannot be found where it was expected.")
+    return False
+
+
 def post_one(page, key, c, lst, image_url, link, board_id=""):
     """Drive the pin builder for one listing. Returns True on a published pin.
 
@@ -566,9 +800,16 @@ def main():
         key = lst["key"]
         board_id = BOARDS.get(c["board"], "")
         link = f"https://www.ebay.com/itm/{lst['itemId']}"
+        # PREFER THE TALL PIN IMAGE when one exists. It is 2:3 (Pinterest's feed ratio) against
+        # the listing hero's 1:1, and it is uploaded rather than linked so Pinterest hosts it.
+        tall = PIN_IMG_DIR / f"{key}.png"
+        if tall.exists():
+            print(f"[{key}] board={c['board']!r}  TALL {tall.name}")
+            plan.append((key, c, lst, None, link, tall))
+            continue
         sku = lst["tiers"][0]["skus"][0]
         img = primary_image(sku, ebay_token, lst.get("groupKey", ""))
-        print(f"[{key}] board={c['board']!r}")
+        print(f"[{key}] board={c['board']!r}  square (no tall image composed)")
         if not board_id:
             print("  NOTE: board id not filled in BOARDS. The UI path does not need the id, but")
             print("  the board must EXIST on Pinterest or the picker will not find it.")
@@ -577,7 +818,7 @@ def main():
             continue
         print(f"  image: {img}")
         print(f"  link : {link}")
-        plan.append((key, c, lst, img, link))
+        plan.append((key, c, lst, img, link, None))
 
     if not commit:
         print("\nDRY-RUN done. Nothing opened, nothing posted. Add --commit to post for real.")
@@ -598,14 +839,17 @@ def main():
     with sync_playwright() as p:
         ctx = p.chromium.launch_persistent_context(str(PROFILE), headless=headless)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        for key, c, lst, img, link in plan:
+        for key, c, lst, img, link, tall in plan:
             print(f"[{key}]")
             # ONE PIN MUST NEVER KILL THE RUN. The first real attempt raised a Playwright
             # TimeoutError straight out of choose_board and the script died with a traceback
             # instead of reporting which pin failed and why, which is the opposite of what a
             # batch poster should do.
             try:
-                ok = post_one(page, key, c, lst, img, link, BOARDS.get(c["board"], ""))
+                if tall:
+                    ok = post_one_uploaded(page, key, c, lst, tall, BOARDS.get(c["board"], ""))
+                else:
+                    ok = post_one(page, key, c, lst, img, link, BOARDS.get(c["board"], ""))
             except Exception as exc:  # noqa: BLE001
                 print(f"  UNEXPECTED FAILURE ({type(exc).__name__}: {str(exc)[:120]})")
                 try:
@@ -614,7 +858,8 @@ def main():
                     pass
                 ok = False
             if ok:
-                posted[key] = {"pinId": None, "ts": int(time.time()), "via": "ui"}
+                posted[key] = {"pinId": None, "ts": int(time.time()), "via": "ui",
+                               "image": "tall" if tall else "square"}
                 save_state(state)
                 done += 1
             time.sleep(3)

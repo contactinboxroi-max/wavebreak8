@@ -160,6 +160,46 @@ actually the binding constraint, which today it is not. Do NOT vendor the set to
 available": 12 playbooks and 14 transcripts would enter every session's context in a repo whose
 method is keeping the surface small.
 
+### `bradtraversy/design-resources-for-developers` (declined 2026-09-19)
+
+A curated link list of web-development design resources: CSS frameworks, methodologies and
+animations, React/Vue/Angular/Svelte/React-Native UI libraries, UI kits and design systems,
+icons, icon fonts, logos, favicons, HTML templates, fonts, colour tools, stock photos and video,
+vectors, mockups, image compression, browser extensions and online design tools. Roughly 900
+links across 30 sections.
+
+**Declined because about 85 percent of it is for building WEBSITES AND APPS, and this store has
+no web property.** It is an eBay storefront plus a Pinterest presence. There is nothing to style,
+nothing to lay out, and no front end to build.
+
+**The 15 percent that looks relevant is the part that is actively wrong for this store.** Stock
+photos and AI-generated imagery are the tempting sections, and they collide with a standing rule:
+raw supplier frames already carry a not-as-described risk because they show other sellers'
+branding, and a stock photo of a kayak seat we do not ship is that same defect with none of the
+upside. This account sits at 81.8 percent with two negatives already, both fulfilment failures,
+and a wrong-product complaint is precisely what it cannot absorb.
+
+There is a second, sharper reason against decorative imagery: **the store's image hypothesis is
+under test until 2026-10-16.** The dive-nav hero change (clean product, no text) is being read
+against its own baseline, and adding backgrounds or stock elements to composed frames would
+confound the one image experiment this store has.
+
+**And the deeper reason is that listing craft is not the constraint.** `docs/competitor-research.md`
+and the Aug-4 read measured titles, aspects and promoted bids all flat; the binding constraint
+measured 2026-09-19 is EXPOSURE, at about 1,176 impressions a month store-wide and roughly 36 per
+listing. A resource list that makes listings prettier addresses a variable the data says does not
+move. Same category as the 25 percent bid A/B: real effort against the wrong lever.
+
+**The genuinely useful finding came from CHECKING it, not from the list itself.** It prompted a
+measurement that did matter: our Pinterest pins were stored at **500x500 (ratio 1.00)** while
+Pinterest's feed is built for **2:3 (0.67)**, so every pin was giving up about a third of its
+vertical space. That is now fixed with `compose_pin_images.py`, which builds a 1000x1500 frame per
+listing from the hero PNG the listing already publishes, using the Pillow pipeline already in the
+repo. No external resource was needed, which is the point.
+
+**Revisit if:** the store ever gets a real website, or if a lane is chosen that genuinely cannot be
+photographed from supplier frames. Neither is true today.
+
 ## Adding a new vendored set
 
 1. Prefer a set that is markdown only. If it ships runtime code, hooks or a plugin manifest, vendor
