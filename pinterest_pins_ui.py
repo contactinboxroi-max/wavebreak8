@@ -51,6 +51,10 @@ PIN_BUILDER = "https://www.pinterest.com/pin-builder/"
 # the owner and the thing they were asked to do, and a step that can be missed is a step that
 # gets missed.
 LOGIN_URL = "https://www.pinterest.com/login/"
+# The account's own handle. Used as a POSITIVE signed-in marker by is_signed_out: it cannot
+# render on an anonymous page, so its presence proves a live session. Set from the account, not
+# guessed.
+ACCOUNT_HANDLE = "@hugiliron"
 
 
 def build_pin_builder_url(image_url, desc, link, board_id=None):
@@ -110,61 +114,224 @@ def dump_controls(page, key, tag):
     print(f"  DOM dumped to {out}")
 
 
-def find_board_option(page, board):
-    """Click the board by NORMALISED text, not an exact string.
+def robust_click(el, label, page):
+    """Click an element, escalating through three strategies, and SAY which one worked.
 
-    `get_by_text(board, exact=True)` was the first version and it is brittle in two ways that
-    both look like "the board does not exist": Pinterest may render the name with different
-    spacing or capitalisation, and the option may sit inside a larger element whose text is not
-    an exact match. Normalising (casefold, collapse whitespace, strip punctuation) removes the
-    first class of failure entirely.
+    WHY THIS EXISTS: the first attempt to save a pin failed with
+      `ElementHandle.click: Timeout 10000ms exceeded` and the log explained why:
+      "subtree intercepts pointer events". Pinterest renders an overlay (a tooltip or the
+      picker's own scrim) across the row, so a normal click is refused as un-clickable even
+      though the element is visible, enabled and stable. That is a pointer-events problem, not
+      a selector problem, and it is invisible in a DOM dump because the element LOOKS fine.
+
+    So the strategies escalate, and the last one bypasses hit-testing entirely. Each attempt is
+    printed, because "clicked it somehow" is not evidence that the intended control was clicked.
     """
-    want = "".join(ch for ch in board.lower() if ch.isalnum() or ch == " ").split()
-
-    def norm(s):
-        return "".join(ch for ch in (s or "").lower() if ch.isalnum() or ch == " ").split()
-
-    for sel in ("[role='option']", "[role='menuitem']", "div[role='button']", "button", "a"):
-        for el in page.query_selector_all(sel):
-            try:
-                if norm(el.inner_text()) == want:
-                    el.click(timeout=5000)
-                    return True
-            except Exception:
-                continue
+    for name, attempt in (
+        ("normal", lambda: el.click(timeout=8000)),
+        # JS CLICK BEFORE FORCE, deliberately. force=True bypasses hit-testing and therefore
+        # reports success while clicking whatever overlay is on top: measured 2026-09-19, a
+        # force click on the board row printed "clicked ... via force" and saved NOTHING. A
+        # false success is worse than a failure, so the strategy that dispatches the event at
+        # the element comes first.
+        ("js", lambda: el.evaluate("e => e.click()")),
+        ("force", lambda: el.click(timeout=8000, force=True)),
+    ):
+        try:
+            attempt()
+            page.wait_for_timeout(1200)
+            print(f"  clicked {label} via {name}")
+            return True
+        except Exception as exc:  # noqa: BLE001
+            print(f"  click {label} via {name} failed ({type(exc).__name__})")
     return False
 
 
-def is_signed_out(page):
+def choose_board(page, board):
+    """Select the board and SAVE the pin. Returns True when a save was clicked.
+
+    READ OFF THE REAL DOM, NOT GUESSED. `_probe_pin_builder.py` dumped the live builder on
+    2026-09-19 and it contradicts three things this script originally assumed:
+
+      1. THERE IS NO "Publish" BUTTON. The builder renders `Save` (one per draft stage, plus one
+         per board row) and a `Next`. The original code looked for a button named "Publish" and
+         timed out on a button that does not exist on this page.
+      2. `board_id` IN THE URL DOES NOT SELECT THE BOARD. The picker flyout was still open and
+         still reading "Choose a board" with all 7 boards listed. The old code printed "board_id
+         was accepted from the URL" because its selectors matched nothing, which is an
+         ABSENCE-based conclusion: "I could not find the picker" was reported as "there is no
+         picker". Same costume as the login check that called a live session signed out.
+      3. THE BOARD ROWS ARE ADDRESSABLE BY NAME: `[data-test-id='board-row-<Board Name>']`, each
+         containing a `board-row-save-button-container`. So the board can be chosen EXACTLY, with
+         no text-matching heuristics at all.
+
+    So the flow is: open the picker if it is closed, click the named board row, which saves the
+    pin to that board.
+    """
+    # The flyout may already be open (it was on the measured run). Only click to open if closed.
+    if not page.query_selector("[data-test-id='board-picker-flyout']"):
+        opened = False
+        for sel in ("[data-test-id='board-dropdown-select-button']",
+                    "[data-test-id='choose-board-button']"):
+            el = page.query_selector(sel)
+            if el:
+                el.click(timeout=8000)
+                page.wait_for_timeout(2500)
+                opened = True
+                break
+        if not opened:
+            # Last resort: the control that currently reads "Choose a board".
+            for el in page.query_selector_all("div[role='button'], button, [role='combobox']"):
+                try:
+                    if "choose a board" in (el.inner_text() or "").lower():
+                        el.click(timeout=6000)
+                        page.wait_for_timeout(2500)
+                        opened = True
+                        break
+                except Exception:
+                    continue
+        if not opened:
+            print("  could not OPEN the board picker (no flyout and no control found)")
+            return False
+
+    # The board row, addressed EXACTLY by its data-test-id. No fuzzy text matching needed.
+    row = page.query_selector(f"[data-test-id='board-row-{board}']")
+    if not row:
+        # Fall back to matching a row's text, for the case where the id carries different
+        # punctuation from the board name.
+        want = "".join(ch for ch in board.lower() if ch.isalnum())
+        for el in page.query_selector_all("[data-test-id^='board-row-']"):
+            tid = (el.get_attribute("data-test-id") or "").lower()
+            if want in "".join(ch for ch in tid if ch.isalnum()):
+                row = el
+                break
+    if not row:
+        print(f"  BOARD ROW NOT FOUND for {board!r}. Boards visible:")
+        for el in page.query_selector_all("[data-test-id^='board-row-']")[:12]:
+            print(f"    {(el.get_attribute('data-test-id') or '')}")
+        return False
+
+    # THE ROW ITSELF IS THE SAVE CONTROL, AND IT MUST BE A JS CLICK.
+    #
+    # Measured 2026-09-19 by _probe_save.py, which tried strategies in order and reported after
+    # EACH one whether the picker closed. Three findings, all of which contradict a reasonable
+    # guess:
+    #   - Clicking `board-row-save-button-container` did nothing, even though its label says Save.
+    #   - `force=True` REPORTED SUCCESS AND SAVED NOTHING. That is the dangerous one: force
+    #     bypasses hit-testing, so it "clicks" coordinates where an overlay actually sits, and
+    #     Playwright reports no error. A false positive that looks exactly like a real click.
+    #   - Clicking the ROW via JS closed the picker with no errors, and the pin was then found on
+    #     the board with the correct eBay destination. That is the strategy.
+    # JS click is right here because it dispatches the event straight at the element, which is
+    # what you need when an overlay intercepts the pointer.
+    if not robust_click(row, f"board row {board!r}", page):
+        print("  could not click the board row")
+        return False
+    page.wait_for_timeout(6000)
+    print(f"  save clicked for board: {board}")
+    return True
+
+
+def is_signed_out(page, settle_ms=8000):
     """True when Pinterest is showing an ANONYMOUS page, however clean it looks.
 
-    THIS FUNCTION EXISTS BECAUSE THE FIRST VERSION OF THE CHECK WAS WRONG, and it was wrong in
-    exactly the way this repo keeps paying for. It tested `"/login" in page.url`, and the actual
-    signed-out state measured 2026-09-19 is a redirect to the bare homepage
-    `https://www.pinterest.com/` with NO /login in the path at all. So the check passed a login
-    wall as a good session, the script went on to look for a board picker that could not exist,
-    and the failure surfaced as a misleading TimeoutError on a button click.
+    *** THIS FUNCTION HAS BEEN WRONG TWICE, AND BOTH TIMES THE SAME WAY. ***
+    v1 tested `"/login" in page.url`, and the real signed-out state is a redirect to the BARE
+    homepage, so it passed a login wall as a healthy session and the failure surfaced later as a
+    misleading TimeoutError on a button that was not there.
+    v2 (this one's first form) tested for the ABSENCE of anonymous markers. Measured 2026-09-19:
+    that returned SIGNED OUT on a profile that was demonstrably SIGNED IN, whose header read
+    "Business Hub | Wavebreak8 | @hugiliron". The owner was told to sign in again for a session
+    that already worked.
 
-    The reliable signal is the ANONYMOUS MARKUP, read off a real dump (see
-    product data/pinterest_dom_pro-dive-kit_publishfail.txt): `unauth-header`,
-    `simple-login-button`, `simple-signup-button`, `fullPageSignupModal`, and a header offering
-    "Join Pinterest for free". A signed-in page has none of those.
+    THE LESSON IS THE ONE THIS REPO KEEPS RELEARNING: an ABSENCE-based check cannot tell "this is
+    not here" from "this has not loaded yet", which is the same costume as the "0 aspects" alarm
+    and the captcha page that returns 200. So the check is now POSITIVE-FIRST: it looks for
+    evidence the owner IS signed in, and only calls it signed out when that evidence is missing
+    AND the anonymous markers are actually present.
 
-    NEVER infer a session from the URL alone, and never from the absence of an error.
+    It also WAITS for the page to settle. Pinterest renders an anonymous shell first and swaps in
+    the real session client-side, so a check that fires on first paint reads the shell.
     """
     url = (page.url or "").lower()
     if "/login" in url or "signup" in url:
         return True
+
+    # Positive markers, in order of reliability. The username text is the strongest: it only
+    # renders for an authenticated account.
+    for _ in range(max(1, settle_ms // 2000)):
+        try:
+            if page.query_selector("[data-test-id='header-avatar']"):
+                return False
+            body = (page.inner_text("body") or "")
+            low = body.lower()
+            if "business hub" in low or "homefeed" in low:
+                return False
+            # The account's own handle. Cheap, and it cannot appear on an anonymous page.
+            if (ACCOUNT_HANDLE and ACCOUNT_HANDLE in low):
+                return False
+        except Exception:
+            pass
+        page.wait_for_timeout(2000)
+
     try:
-        if page.query_selector("[data-test-id='unauth-header']"):
-            return True
-        if page.query_selector("[data-test-id='simple-login-button']"):
-            return True
-        if page.query_selector("[data-test-id='fullPageSignupModal']"):
-            return True
+        anon = bool(page.query_selector("[data-test-id='unauth-header']")
+                    or page.query_selector("[data-test-id='simple-login-button']"))
     except Exception:
-        return False
-    return False
+        anon = False
+    # Only NOW is an anonymous marker meaningful: the page had time to hydrate and no positive
+    # marker ever appeared.
+    return anon
+
+
+def board_slug(name):
+    """'Snorkel and Dive Gear' -> 'snorkel-and-dive-gear', for the board URL.
+
+    THE PROFILE HANDLE IS `hugiliron`, NOT `wavebreak8`. Measured 2026-09-19: /wavebreak8/<id>/
+    redirects to ?show_error=true ("We can't find that idea"), because Wavebreak8 is the DISPLAY
+    name while hugiliron is the account handle. A verification step that reads the wrong profile
+    reports "no pin found" for a pin that exists, which is the false-negative shape this repo
+    keeps hitting.
+    """
+    import re
+    s = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    return s
+
+
+def find_pin_on_board(page, board, item_id):
+    """Open the board and return (pinId, outbound_url) for the pin pointing at item_id.
+
+    THIS IS THE HONEST VERIFICATION STEP, and it exists because the save click is NOT proof.
+    Measured 2026-09-19: `force=True` on the board row printed "clicked ... via force" and saved
+    NOTHING, and an earlier version recorded a pin as posted on the strength of a click alone.
+    The only evidence that counts is the pin existing on the board with the right destination, so
+    the script now goes and looks, the same way verify.py diffs listings.json against live eBay
+    rather than trusting the last write.
+
+    Returns (None, None) when the pin is not there, so the caller can record the FAILURE rather
+    than a hopeful success.
+    """
+    page.goto(f"https://www.pinterest.com/{ACCOUNT_HANDLE.strip('@')}/{board_slug(board)}/",
+              wait_until="domcontentloaded", timeout=60000)
+    page.wait_for_timeout(7000)
+    for a in page.query_selector_all("a[href*='/pin/']"):
+        href = a.get_attribute("href") or ""
+        if "/pin/" not in href or "analytics" in href:
+            continue
+        pid = href.split("/pin/")[-1].strip("/")
+        if not pid.isdigit():
+            continue
+        # Open the pin and read its outbound link.
+        page.goto(f"https://www.pinterest.com/pin/{pid}/",
+                  wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(5000)
+        for out in page.query_selector_all("a[href]"):
+            h = out.get_attribute("href") or ""
+            if item_id in h:
+                return pid, h
+        page.go_back(wait_until="domcontentloaded")
+        page.wait_for_timeout(3000)
+    return None, None
 
 
 def post_one(page, key, c, lst, image_url, link, board_id=""):
@@ -187,38 +354,47 @@ def post_one(page, key, c, lst, image_url, link, board_id=""):
         dump_controls(page, key, "loginwall")
         return False
 
-    # The board picker. A miss is reported WITH EVIDENCE rather than swallowed.
-    try:
-        # If the URL carried a board_id and Pinterest honoured it, the picker is already gone.
-        already = page.locator("[data-test-id='board-dropdown-select-button']").first
-        if already.count() == 0:
-            already = page.get_by_role("button", name="Choose a board").first
-        has_picker = already.count() > 0
-        if not has_picker and board_id:
-            print(f"  board_id was accepted from the URL, no picker to click")
-        else:
-            already.click(timeout=8000)
-            page.wait_for_timeout(1500)
-            if not find_board_option(page, board):
-                raise RuntimeError(f"no option matched {board!r}")
-            page.wait_for_timeout(1000)
-            print(f"  board selected: {board}")
-    except Exception as e:  # noqa: BLE001
-        print(f"  BOARD PICK FAILED ({type(e).__name__}: {e}). Not publishing this pin.")
+    # Board selection SAVES the pin. There is no separate Publish step on this page.
+    if not choose_board(page, board):
         dump_controls(page, key, "boardfail")
-        print("  Read that file before changing a selector. The builder is open and pre-filled,")
-        print("  so the pin can also be finished by hand from this window.")
+        print("  The builder is open and pre-filled, so the pin can also be finished by hand")
+        print("  from this window. Read the dump before changing a selector.")
         return False
 
+    # CONFIRM THE SAVE ACTUALLY LANDED. Clicking Save and seeing no error is NOT proof: this
+    # repo has already been burned by a 200 that stored nothing (volume pricing dropped a newly
+    # published id on three consecutive 200s). So check that the picker closed and no error
+    # banner is showing.
+    page.wait_for_timeout(2000)
+    still_open = bool(page.query_selector("[data-test-id='board-picker-flyout']"))
     try:
-        page.get_by_role("button", name="Publish").first.click(timeout=8000)
-        page.wait_for_timeout(5000)
-        print("  clicked Publish")
-        return True
-    except Exception as e:  # noqa: BLE001
-        print(f"  PUBLISH CLICK FAILED ({type(e).__name__}). Check the browser window.")
-        dump_controls(page, key, "publishfail")
+        body = (page.inner_text("body") or "").lower()
+    except Exception:
+        body = ""
+    err = any(p in body for p in ("something went wrong", "couldn't save", "try again",
+                                  "error saving"))
+    if err:
+        print("  SAVE REPORTED AN ERROR on the page. Not recording this as posted.")
+        dump_controls(page, key, "saveerror")
         return False
+    if still_open:
+        print("  board picker is STILL OPEN after the save click, so the pin may not have")
+        print("  saved. Not recording this as posted. Dumping the DOM.")
+        dump_controls(page, key, "stillopen")
+        return False
+    print("  save confirmed: picker closed, no error banner")
+
+    # AND NOW THE PART THAT ACTUALLY COUNTS. The picker closing is good evidence the click
+    # landed, but it is still the page's UI agreeing with us. Go and look at the board.
+    pid, outbound = find_pin_on_board(page, board, lst["itemId"])
+    if pid:
+        print(f"  VERIFIED ON BOARD: pin {pid}")
+        print(f"    outbound -> {outbound[:88]}")
+        return True
+    print("  *** COULD NOT FIND THE PIN ON THE BOARD. Recording this as NOT posted. ***")
+    print("  The save click landed and the picker closed, and the pin is still not there, so")
+    print("  the click was not the save. Check the board by hand before retrying.")
+    return False
 
 
 def signin_mode():
@@ -424,7 +600,20 @@ def main():
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         for key, c, lst, img, link in plan:
             print(f"[{key}]")
-            if post_one(page, key, c, lst, img, link, BOARDS.get(c["board"], "")):
+            # ONE PIN MUST NEVER KILL THE RUN. The first real attempt raised a Playwright
+            # TimeoutError straight out of choose_board and the script died with a traceback
+            # instead of reporting which pin failed and why, which is the opposite of what a
+            # batch poster should do.
+            try:
+                ok = post_one(page, key, c, lst, img, link, BOARDS.get(c["board"], ""))
+            except Exception as exc:  # noqa: BLE001
+                print(f"  UNEXPECTED FAILURE ({type(exc).__name__}: {str(exc)[:120]})")
+                try:
+                    dump_controls(page, key, "unexpected")
+                except Exception:
+                    pass
+                ok = False
+            if ok:
                 posted[key] = {"pinId": None, "ts": int(time.time()), "via": "ui"}
                 save_state(state)
                 done += 1

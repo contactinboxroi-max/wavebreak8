@@ -1,0 +1,31 @@
+{
+  "posted": {
+    "pro-dive-kit": {
+      "pinId": "1124774075719154924",
+      "ts": 1789771502,
+      "via": "ui",
+      "board": "Snorkel and Dive Gear",
+      "verified": "pin page opened; outbound https://www.ebay.com/itm/157159947957?utm_source=Pinterest"
+    },
+    "snorkel-care-kit": {
+      "pinId": "1124774075719155231",
+      "ts": 1789771545,
+      "via": "ui",
+      "board": "Snorkel and Dive Gear",
+      "verified": "outbound https://www.ebay.com/itm/158086617150?utm_source=Pinterest"
+    },
+    "kids-snorkel-set": {
+      "pinId": "1124774075719155288",
+      "ts": 1789771579,
+      "via": "ui",
+      "board": "Family Beach and Pool",
+      "verified": "outbound https://www.ebay.com/itm/158091394019?utm_source=Pinterest"
+    },
+    "kayak-seat-kit": {
+      "pinId": null,
+      "ts": 1789771743,
+      "via": "ui"
+    }
+  },
+  "_note": "Pins posted through the Pinterest WEB UI (pinterest_pins_ui.py). The pinId and verified fields were filled from reading each pin page, not from the script's own save click: a UI flow reporting success is not proof a pin exists. Board URL format is /hugiliron/<board-slug>/ (the profile handle is hugiliron, NOT wavebreak8, which is only the display name)."
+}
