@@ -1021,6 +1021,68 @@ windows.
 says it "says nothing about whether we can source it at a margin", and the honest status of all
 seven rows is: ranked on a proxy, awaiting the half of the search that measures demand.
 
+## THE TERAPEAK HALF IS DONE, AND IT KILLS THE TWO CHEAPEST PIVOTS (2026-09-18)
+
+**The work list above has now been run, and it was run AUTOMATICALLY.** `sold_scout.py` reads
+eBay's sold data with no manual session. Three routes were tried; two are dead:
+
+1. `buy/marketplace_insights` API: **403**. Buy APIs are Limited Release, PARTNER-ONLY, behind
+   signed contracts. Not a self-serve toggle. Re-confirmed with a PASSING control call, so the
+   refusal is authorization rather than a malformed request.
+2. eBay's public sold search (LH_Sold=1) anonymously: **bot-blocked**. ebay.co.uk serves
+   "Error Page", ebay.com redirects to `/splashui/captcha`.
+3. **Seller Hub Product Research from a SIGNED-IN profile: WORKS.** The real sold table
+   (Avg sold price, Total sold, Date last sold) with the window reading **"Last 90 days"**, so
+   the dayRange trap did not fire on this route.
+
+`python sold_scout.py --login` once, then `--lanes` reads all seven. Read-only, writes nothing.
+
+### Every proxy claim was HIGH, by 1.2x to 2.5x, and two lanes FAIL
+
+Gate: fees `fvfPct 0.1554` + $0.40, promo 12%, keep-margin 20%. PASS at goods budget >= $8,
+tight at >= $5. Goods budget is what is left for the component.
+
+| lane | sold median | claimed median | goods budget | verdict |
+|---|---|---|---|---|
+| kayak seat | $44.99 | $45.99 | $23.20 | **PASS** |
+| life vest | $23.55 | $38.97 | $11.95 | **PASS** |
+| trekking poles | $22.99 | $39.99 | $11.66 | **PASS** |
+| fishing pliers | $14.90 | $17.99 | $7.42 | tight |
+| headlamp | $12.51 | (none) | $6.16 | tight |
+| dry bag | $9.89 | $24.29 | $4.79 | **FAIL** |
+| waterproof phone pouch | $8.79 | $16.99 | $4.21 | **FAIL** |
+
+**THE TWO FAILURES ARE THE CHEAPEST PIVOTS IN THE STORE, AND THAT IS THE HEADLINE.** The section
+above called the floating pouch and the dry bag the cheapest tests precisely because we already
+buy the parts. On the SOLD median their goods budget is **$4.21 and $4.79**, which does not cover
+the component plus fees. The pouch lands at $2.15 and the bag at $5.08 (Beach v4's 24L figure),
+so the pouch is marginal and the bag is out. **The easy pivot is priced out, and it took the sold
+median to see it: both lanes passed comfortably on the asking median.**
+
+**The headlamp claim of 114.5 units/mo does not survive either.** The top real listing moved
+**131 units in 90 days, about 44/month**, so the proxy overstated the lane leader by 2.6x. That
+was the single most load-bearing number in the screen, and it was the cheapest to falsify, which
+is exactly why it was put first.
+
+### The title filter is load bearing, not cosmetic, and both of these were live
+
+- **"dry bag" returns CAT FOOD.** 47 of 50 rows were Purina Kit & Kaboodle, Meow Mix, Great Value
+  dry milk and a bedding set, because the query matches "dry" and "bag" as separate tokens. Their
+  median is the price of cat food, and it looks entirely plausible.
+- **"headlamp" returns CAR HEADLIGHT ASSEMBLIES.** The first pass produced a median of **$68.82**,
+  which was Chevy Silverado and Honda Civic parts at $58.27 and $88.67. The real headlamps in the
+  same read were $4.40 and $10.59. Corrected, the lane median is **$12.51**, a 5.5x difference.
+  **Car makes must be matched BARE ("nissan", not "for nissan"): the latter missed "Pair
+  Headlights For 2013-2015 Nissan Altima Sedan", which survived the filter.**
+
+Every drop is counted and printed, so the filter can be judged rather than trusted.
+
+### What this does NOT say
+
+The sample is the first page of one query, about 50 rows before filtering. It prices a lane. It
+does not prove a supplier fits inside the budget, which is still a rendered cart. And the sold
+median is the median of listings that SOLD, so it says nothing about how many tried and failed.
+
 ## Conversion watch
 Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->
 `analytics_report.py --days 14`. Baseline (14d to 2026-07-21, PRE-maturity, noisy): Pro Dive
