@@ -36,6 +36,11 @@ _fb.xml
 # in that file's docstring, so the dump itself adds nothing to a commit.
 product data/pinterest_dom_*.txt
 
+# Scratch file for multi-line git commit messages. PowerShell mangles a long -m string
+# (a $ or a quote silently truncates it, which is how one commit landed with a half message),
+# so messages are written to this file and passed with -F. Never commit it.
+.commitmsg.tmp
+
 # freshly minted token awaiting manual copy into env vars (oauth.py)
 .refresh_token.new
 
