@@ -31,6 +31,11 @@ kit images/_*
 _fb.xml
 .wrangler/
 
+# Pinterest DOM dumps: REGENERABLE DIAGNOSTICS from pinterest_pins_ui.py, not evidence.
+# The FINDINGS they produced (the anonymous-markup markers is_signed_out() checks) are recorded
+# in that file's docstring, so the dump itself adds nothing to a commit.
+product data/pinterest_dom_*.txt
+
 # freshly minted token awaiting manual copy into env vars (oauth.py)
 .refresh_token.new
 
