@@ -120,6 +120,46 @@ already spends paragraphs on credential handling.
 reasons. That is an environment decision taken outside this repo and on the owner's own machine. If
 it happens, it does not become repo content.
 
+### `antonio-clicktoclose/hormozi-claude-code-brain` (declined as a vendored set, cited as a reference, 2026-09-18)
+
+A repackaging of Alex Hormozi's $100M material: 12 playbooks, 14 course transcripts, 5 prompt
+templates, a copywriting framework file, and runtime hooks under `.agents/`, `.claude/` and
+`.codex/`. About 730 KB, 183 stars.
+
+**Declined as a vendored set for three independent reasons, any one sufficient.**
+
+1. **No license.** The GitHub API returns `"license": null` and there is no LICENSE file, so
+   default copyright applies.
+2. **The content is copyrighted.** The playbook files carry an explicit notice: "Copyright (c) 2025
+   by Alex Hormozi. All rights reserved. No part of this publication may be reproduced,
+   distributed, or transmitted in any form or by any means... without the prior written permission
+   of the publisher." The transcripts are a paid course. Copying either into this repo is
+   redistribution, not integration.
+3. **It ships runtime.** Hooks in three harness folders, which step 1 above says to leave behind or
+   decline the set. Installing them would also mean editing `.claude/settings.json`, which step 6
+   forbids.
+
+**What was taken instead: a citation, not a copy.** `docs/marketing/hormozi-frameworks.md` maps
+three of the twelve frameworks onto problems this store has already measured by other means. It
+copies no upstream text. Framework names and the general shape of an idea are not copyrightable;
+the expression is, so every sentence there is written for this store.
+
+**Why only three of twelve.** The other nine assume sales calls, an email list, a subscription, a
+service price you control, or a lead-gen system. This store has none of those and a measured
+$313/month ceiling. Its binding problem is that nobody sees the listings, which is a hook problem
+and a proof problem. Adding the rest would repeat the error recorded above for the 49 declined
+`marketingskills`.
+
+**The one part that was genuinely useful and is now in the root `CLAUDE.md`:** the upstream
+clear-writing standard, rewritten in this repo's own words as the "Clear writing standard" section.
+The upstream version pipes drafts through `.agents/hooks/plain_language.py`; that hook was
+deliberately not vendored.
+
+**Revisit if:** the store acquires a sales channel where a hook, an offer or a proof stack is
+actually the binding constraint, which today it is not. Do NOT vendor the set to "have it
+available": 12 playbooks and 14 transcripts would enter every session's context in a repo whose
+method is keeping the surface small.
+
 ## Adding a new vendored set
 
 1. Prefer a set that is markdown only. If it ships runtime code, hooks or a plugin manifest, vendor

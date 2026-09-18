@@ -973,6 +973,15 @@ has actually done. `python autonomy.py` = the whole policy in human words, plus 
   profile as `icm-architect`.
 - What third-party agent tooling is vendored here, what it may touch, and what was considered and
   declined (`MiroFish`, 49 of marketingskills' 50 skills, `free-claude-code`) -> READ `docs/vendor.md`.
+- "Why do the listings not get clicked", or "is the hero image the problem", or "what raises the
+  feedback badge" -> READ `docs/marketing/hormozi-frameworks.md` (added 2026-09-18). Three Hormozi
+  frameworks mapped onto problems this store ALREADY measured: the hook (the primary image plus the
+  title, which is the same hypothesis the 2026-09-16 dive-nav hero test is running), the value
+  equation (which independently predicts the feedback deadline), and the proof checklist (whose
+  "Raw > Processed" dimension is a second arrival at the image reading). **It is a source of
+  HYPOTHESES, never evidence, and it authorizes nothing.** It copies no upstream text, because the
+  playbooks are all-rights-reserved; see `docs/vendor.md` for the decline record. **It is explicitly
+  NOT an exception to the CHANGE NOTHING UNTIL 2026-10-16 freeze**, and it says so itself.
 - Planning or proposing ANY test, or "how long should we run this", or "was that result real" ->
   `Skill(ab-testing)`, vendored from github.com/coreyhaines31/marketingskills (ONE skill of fifty,
   see `docs/vendor.md`), files byte-identical to upstream. **Use it BEFORE a test runs, not after it
