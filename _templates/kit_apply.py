@@ -172,20 +172,20 @@ def build_offer():
         "categoryId": CATEGORY,
         "listingDescription": DESC_HTML,
         "pricingSummary": {"price": {"value": PRICE, "currency": "USD"}},
-        "merchantLocationKey": L.cfg("MERCHANT_LOCATION_KEY", required=True),
+        "merchantLocationKey": L.cfg("EBAY_MERCHANT_LOCATION_KEY", required=True),
         "listingPolicies": {
-            "fulfillmentPolicyId": L.cfg("FULFILLMENT_POLICY_ID", required=True),
-            "paymentPolicyId": L.cfg("PAYMENT_POLICY_ID", required=True),
-            "returnPolicyId": L.cfg("RETURN_POLICY_ID", required=True),
+            "fulfillmentPolicyId": L.cfg("EBAY_FULFILLMENT_POLICY_ID", required=True),
+            "paymentPolicyId": L.cfg("EBAY_PAYMENT_POLICY_ID", required=True),
+            "returnPolicyId": L.cfg("EBAY_RETURN_POLICY_ID", required=True),
         },
     }
 
 
 def existing_offer_id(sku, token):
-    r = L.api("GET", f"/sell/inventory/v1/offer?sku={sku}", token)
-    if not isinstance(r, dict):
+    ok, resp = L.api("GET", f"/sell/inventory/v1/offer?sku={sku}", token)
+    if not ok:
         return None
-    for o in r.get("offers", []):
+    for o in resp.get("offers", []):
         if o.get("sku") == sku:
             return o.get("offerId")
     return None
@@ -236,17 +236,26 @@ def main():
     token = L.mint_access_token()
     gallery = [upload_local(path, slug, token) for path, slug in GALLERY_FILES]
 
-    L.api("PUT", f"/sell/inventory/v1/inventory_item/{SKU}", token, build_inventory_item(gallery))
+    # L.api returns (ok, resp), NOT a bare dict. Treating it as a dict makes existing_offer_id
+    # always return None and crashes offer creation, which is why these three calls read the
+    # tuple: 20 live builders in this repo use this form and it is the one that works.
+    ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item/{SKU}", token,
+                  build_inventory_item(gallery))
+    if not ok:
+        sys.exit("Stopped: inventory item PUT failed.")
     offer_id = existing_offer_id(SKU, token)
     if offer_id:
-        L.api("PUT", f"/sell/inventory/v1/offer/{offer_id}", token, build_offer())
+        ok, _ = L.api("PUT", f"/sell/inventory/v1/offer/{offer_id}", token, build_offer())
     else:
-        offer_id = (L.api("POST", "/sell/inventory/v1/offer", token, build_offer()) or {}).get("offerId")
+        ok, resp = L.api("POST", "/sell/inventory/v1/offer", token, build_offer())
+        offer_id = resp.get("offerId") if ok else None
+    if not ok or not offer_id:
+        sys.exit("Stopped: offer create/update failed.")
     print(f"OFFER  {offer_id}")
 
     if commit:
-        published = L.api("POST", f"/sell/inventory/v1/offer/{offer_id}/publish", token, {})
-        item_id = (published or {}).get("listingId")
+        ok, published = L.api("POST", f"/sell/inventory/v1/offer/{offer_id}/publish", token, {})
+        item_id = published.get("listingId") if ok else None
         print(f"LIVE   ItemID {item_id}")
         print(f"""
 NOT DONE YET. A published listing that is not enrolled and not in the registry is invisible to

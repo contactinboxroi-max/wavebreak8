@@ -1,0 +1,149 @@
+{
+  "_note": "Build record for the KAYAK SEAT, the first listing built from a measured lane rather than from a kit idea, and the first SINGLE PRODUCT rather than a bundle. Every number here is dated and traceable; do not soften the caveats, they are why the decisions hold.",
+
+  "key": "kayak-seat-kit",
+  "sku": "KIT-kayak-seat",
+  "status": "STAGED",
+  "_stagedNote": "STAGED 2026-09-18: EPS uploads 4/4, inventory item PUT 204, offer 269565438011 created UNPUBLISHED, GET-verified images 4/4 ORDER OK, price 39.99, cat 87089. Publish is the single irreversible step and awaits the per-action confirm. Re-run --stage freely: the offer path diffs first and skips a no-op PUT, because eBay rejects a no-op offer PUT with a misleading 25002.",
+  "categoryId": "87089",
+  "_categoryNote": "GetItem-tallied 25 live 'kayak seat' comps 2026-09-18 via _probe_cat.py: 23 agree on 87089, 1 on 36122, 1 on 87090. 87089 = Sporting Goods > Water Sports > Kayaking, Canoeing & Rafting > Accessories. The store ALREADY publishes FOUR live listings in this exact leaf (beach-dry-set-v4, adventure-drybag-kit, kayak-deck-bag-kit, surf-changing-mat-kit), so gating is a non-issue and the leaf is proven. The aspect-name tally came back nearly empty on the top comps (they fill no specifics at all); the broader sample showed only custom names ('Select Color'/'Select Size') in 13 of 25. Our ASPECTS therefore follow the store's OWN proven set for this leaf, which already publishes clean four times over.",
+  "buildStructure": "Single-SKU: one inventory item, one offer, no group. No new variation axis, so order_prep resolves the order from the SKU alone.",
+
+  "persona": {
+    "who": "A recreational kayaker, canoeist or SUP paddler who wants back support for a longer paddle and a place for a phone and keys that is not the hull floor. Buys on price against the branded seat comps and does not need a mount or a frame.",
+    "derivedFrom": "Terapeak SOLD via sold_scout.py, 2026-09-18, Last 90 days, signed-in profile: 99 units across 27 listings, sold median $44.99. The lane head is branded (Uimoso appears three times in the top 10) and much of the wider lane is brand-specific REPLACEMENT parts for Pelican/Lifetime/Hobie/VEOVR boats, which a universal seat does not compete with. Filtering to universal seats leaves roughly 16 units/month at a ~$40 median.",
+    "painPoints": ["No back support on a sit-on-top or a stock canoe bench", "Phone, keys and snack end up loose in the hull", "Branded seats cost $45 to $95 for the same job", "Stock seat bolts and frames are a fit problem"],
+    "buyingTriggers": ["A long paddle planned", "A cheap stock seat that hurts after an hour", "Wants the storage without buying a second item"],
+    "listingImplications": {
+      "hero": "ONE clean product photo, no text: the green seat fills the frame. The store's best-clicking listing is a raw product shot, and text or borders on the PRIMARY image are against eBay's own picture standards.",
+      "color": "Green, as pictured. The two composed product frames both show the green colorway. Variant names (Grey / Green) come from the 2026-09-18 PDP read; a re-read this session hit the AliExpress captcha wall three times, so the CART is the authority at order time and the pick is printed by order_prep.",
+      "copy": "Lead with 'kayak seat' and carry universal / paddle board / SUP / backrest / storage bag. Do NOT claim padded, waterproof or heavy duty: none is documented. Say ONE seat, not a two-pack, because the lane's top comp is a 2-pack.",
+      "aspects": "Names follow the store's own 87089 set. Values are documented only: Green from the variant list and the photos; Adjustable / Storage Bag Included / Non-Slip from the supplier title."
+    }
+  },
+
+  "plannedPrice": "39.99",
+  "priceLadder": {
+    "_note": "Fee model from listings.json feesModel (0.1554 effective + $0.40 fixed) plus 12% promoted. Computed by kayak_seat_kit_apply.margin_line, never by hand.",
+    "39.99_pool": {"landed": 17.98, "feePct": 0.2754, "profit": 10.60, "margin": 0.265, "promo": 0.12},
+    "39.99_nopool": {"landed": 19.97, "feePct": 0.2754, "profit": 8.61, "margin": 0.215, "promo": 0.12},
+    "34.99_pool": {"landed": 17.98, "feePct": 0.2754, "profit": 6.97, "margin": 0.199, "promo": 0.12},
+    "44.99_pool": {"landed": 17.98, "feePct": 0.2754, "profit": 14.22, "margin": 0.316, "promo": 0.12}
+  },
+  "_priceNote": "HOLD $39.99 OR ABOVE. $34.99 is 19.9% (AMBER) and sits under the 20% keep margin the lane gate was computed against. The no-pool case (+$1.99 if the single-item cart misses free ship) is 21.5%, still above the floor.",
+
+  "landedTotalEst": 17.98,
+  "_landedNote": "US ship-to, USD, read 2026-09-18. The search card read $17.98 and the product page read $17.98, which is the ONE case in that run where the card was accurate; two trekking-pole cards read $9.28/$9.55 against pages of $37.10/$14.03. Free shipping reported on the page. If a cart ever shows a ship charge, the landing is $19.97 and the ladder above already prices it.",
+
+  "score": {
+    "price": 39.99,
+    "landed": 17.98,
+    "feePct": 0.2754,
+    "profit": 10.6,
+    "margin": 0.265,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN at $39.99 and above. AMBER at $34.99. The builder warns rather than exits on anything else.",
+    "flags": ["reconfirm variant at cart", "captcha wall blocked this session's PDP re-read"]
+  },
+
+  "components": [
+    {
+      "name": "Kayak seat with adjustable backrest and storage bag",
+      "role": "MAIN - the entire product",
+      "supplierItem": "3256806944049999",
+      "supplierUrl": "https://www.aliexpress.us/item/3256806944049999.html?shipTo=US",
+      "isChoice": false,
+      "trust": "362 orders at read time. Title: 'Kayak Paddle Board Seat Adjustable Stand Up Backrest Seat with Storage Bag Non-Slip Backrest Seat for Rowboats Fishing Canoeing'. Identity holds: no redirect, same item id.",
+      "variantPick": "Green (as pictured in the two composed product frames). RECONFIRM the variant names and the $17.98 price at cart time: the 2026-09-18 re-read hit the captcha wall three times and variant swatch images were never obtained.",
+      "priceUsdTaxIn": 17.98,
+      "_priceNote": "Read 2026-09-18 under US ship-to, USD. Free shipping reported on the page; the search card did not carry a free-ship marker, so treat +$1.99 as the no-pool case rather than as evidence of a fee.",
+      "_blastRadius": "One kit. Nothing else in the store uses this component, so a supplier failure is a one-listing failure.",
+      "images": [
+        "_seat_5.jpg (used: hero, clean single product on white)",
+        "_seat_4.jpg (used: contents, seat + storage bag on white)",
+        "_seat_0.jpg _seat_1.jpg _seat_2.jpg _seat_3.jpg (NOT used: two busy scenes, a likely logo mark, two unverifiable lifestyle frames)"
+      ]
+    }
+  ],
+
+  "listingCopy": {
+    "title": "Kayak Seat Universal Paddle Board SUP Adjustable Backrest Storage Bag Non-Slip",
+    "titleLen": 78,
+    "guaranteeBrand": "30 day guarantee (no invented brand: the store's guarantee set is defined by the existing kits and a new brand here is a branding decision, not a build step)",
+    "angle": "The unbranded version of a $45 to $95 seat: adjustable backrest, non-slip base, storage bag included, one seat at $39.99.",
+    "_honestyNote": "BANNED: padded (the lane's top comps use it, the supplier title does not), waterproof, heavy duty, fits all/every, any weight or load capacity, a 2-pack claim. REQUIRED: 'one kayak seat', so the single-vs-pair fact cannot be edited out. The guard fails the build on any of them."
+  },
+
+  "buildPlan": {
+    "images": "compose_kayak_seat_images.py -> 4 EPS PNGs. Hero carries NO text (eBay picture standards + the store's best-clicking listing is a raw product shot). Secondary frames carry the captions, the benefits and the single-seat honesty line.",
+    "video": "None for v1. A still-gallery launch is deliberate: video is a re-attachable asset and nothing about this lane needs it yet.",
+    "weight": "Omitted on purpose. The fulfillment policy is FLAT_RATE free ship, and sending packageWeightAndSize against it returns 25101; an absent weight also avoids the 25709 trap, which comes from a weight that is PRESENT and 0.0.",
+    "publish": "Dry run, then --stage and GET-verify the draft (images in ORDER, price, category, status), then --commit after the per-action confirm.",
+
+    "readyBlocks": {
+      "_note": "Pre-written BEFORE publishing, per the template. itemId and offers are PENDING-PUBLISH and must be filled from the --commit output.",
+      "listingsJsonEntry": {
+        "key": "kayak-seat-kit",
+        "itemId": "PENDING-PUBLISH",
+        "title": "Kayak Seat Universal Paddle Board SUP Adjustable Backrest Storage Bag Non-Slip",
+        "groupKey": "",
+        "_groupKeyNote": "Empty string asserts the listing really is single-SKU.",
+        "tiers": [
+          {
+            "tier": "Single Seat",
+            "price": "39.99",
+            "landed": 17.98,
+            "skus": ["KIT-kayak-seat"],
+            "offers": ["269565438011"]
+          }
+        ],
+        "promotedPct": 0.12
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "PENDING-PUBLISH",
+        "title": "Kayak Seat ($39.99) - green strap-on seat with adjustable backrest + storage bag",
+        "groupKey": "",
+        "_note": "Single item, no cart pooling needed to make the margin work: $17.98 at US ship-to with free shipping reported. If the cart shows a ship charge (+~$1.99) the landing is $19.97 and the margin is still 21.5%. STOP at cart if the price differs from $17.98 by more than the ship charge.",
+        "tiers": [
+          {
+            "tier": "SINGLE SEAT ($39.99, offer 269565438011, SKU KIT-kayak-seat)",
+            "sku": "KIT-kayak-seat",
+            "components": [
+              {
+                "name": "Kayak seat with adjustable backrest and storage bag (Green)",
+                "supplierUrl": "https://www.aliexpress.us/item/3256806944049999.html?shipTo=US",
+                "cost": 17.98,
+                "isChoice": false,
+                "variantPick": "Green",
+                "note": "362 orders at read. ReconFirm the variant swatches and the price at cart: this session's PDP re-read was captcha-walled, so the pick rides on the 2026-09-18 read. STOP at cart if the variant list does not carry Green or the price is not $17.98."
+              }
+            ],
+            "cartRule": "ONE item, no pooling requirement. Free shipping reported. If charged, think of it as $19.97 landed, margin 21.5%."
+          }
+        ]
+      }
+    },
+
+    "openSteps": [
+      "Fill itemId into both readyBlocks after --commit (offer 269565438011 is already recorded).",
+      "Confirm the Green variant's swatch at cart (or from a desktop read when the wall lifts) before the first order ships.",
+      "Promote @ 12% (promoted_apply.py) and add to volume pricing after the live itemId exists.",
+      "Run verify.py + coverage_audit.py after the registry entries land."
+    ]
+  },
+
+  "laneEvidence": {
+    "window": "Terapeak SOLD, Last 90 days, read 2026-09-18 via sold_scout.py route A (Seller Hub Product Research, signed-in profile). ACTIVE-side numbers from lane_screen.py 2026-09-16.",
+    "scouted": [
+      {"query": "kayak seat", "soldShare": 66.7, "bestPerMo": 7.9, "soldMedian": 44.99, "units90d": 99, "sellers": 74, "verdict": "PASS the price gate at a $23.20 goods budget on the SOLD median"}
+    ],
+    "_filterNote": "sold_scout dropped rows by a declared title filter and printed the count; the kayak-seat sample came back with 27 rows and no junk class to exclude, unlike 'dry bag' which returned CAT FOOD and 'headlamp' which returned car headlight assemblies.",
+    "methodNote": "The ACTIVE-side proxy claimed 7.9 units/mo for the best listing and $45.99 median; the SOLD read gave $44.99 and 99 units/90d across the sample. That is the closest proxy match of the seven lanes measured, and it is still a proxy: the sold table prices the lane, not our future share of it."
+  },
+
+  "_caveat": "THIS IS A SMALL LANE and it must not be presented otherwise. The addressable universal-seat segment is about 16 units/month at a ~$40 median; winning a third of it is ~5 units/month, roughly $53/month. One listing does not make daily sales. The case for building it is that it is the first lane chosen on MEASURED demand and a VERIFIED cost, and that five more like it are now cheap to evaluate because lane_screen.py, sold_scout.py and supplier_search.py all run unattended.",
+
+  "listed": false,
+  "liveItemId": null,
+  "liveOfferId": null
+}

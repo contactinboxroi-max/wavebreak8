@@ -1151,6 +1151,88 @@ is the first lane in this store chosen on MEASURED demand and a VERIFIED cost ra
 and that a second and third lane are now cheap to evaluate because `sold_scout.py` and
 `supplier_search.py` both run unattended.
 
+## WHAT DAILY PROFITABLE SALES WOULD TAKE, AND THE FIRST MOVE (2026-09-18)
+
+**THE TARGET IN UNITS FIRST, BECAUSE "DAILY SALES" IS A UNIT COUNT AND NOT A MOOD.** One sale a
+day is ~30 units/month. At the net these lanes actually produce ($5 to $11 a unit) that is
+**$150 to $330 a month net**. That is the bar, stated in the same units as every number below.
+
+**THE CURRENT 16 LANES CANNOT GET THERE, AND THAT IS MEASURED, NOT A GUESS.**
+`docs/competitor-research.md` section 6 put the ceiling at **$313/month / 37.4 units IF WE BECAME
+THE #1 SELLING LISTING IN ALL 16 LANES SIMULTANEOUSLY**, against ~$63/month at the median of the
+cohort that sells at all. So "daily sales" is roughly the whole catalogue's PERFECT-EXECUTION
+ceiling, and it needs the realistic output to roughly quintuple. That is a portfolio change, not
+an optimisation, and it is the reason the freeze says do not rebuild inside these lanes.
+
+**THE NEW LANES HAVE REAL DEMAND, AND IT IS NOW MEASURED RATHER THAN PROXIED.** Terapeak SOLD
+(`sold_scout.py`, 2026-09-18, Last 90 days), summing the sampled lane HEAD per lane:
+
+| lane | units/90d in sample | units/month | sold median |
+|---|---|---|---|
+| headlamp | 623 | ~208 | $11.55 ($12.51 on the work-list filter) |
+| waterproof phone pouch | 406 | ~135 | $8.77 |
+| life vest | 354 | ~118 | $23.55 |
+| trekking poles | 295 | ~98 | $22.98 |
+| fishing pliers | 268 | ~89 | $14.90 |
+| kayak seat | 99 | ~33 | $44.99 |
+| dry bag | 84 (3 rows only) | ~28 | $9.89 |
+
+**THE CONSTRAINT IS NOT DEMAND. IT IS CAPTURE, AND CAPTURE IS THE ONE COLUMN NOBODY HAS MEASURED.**
+Every listing we have converts at or near zero, and the cohort median that sells AT ALL is ~7
+units/mo. A NEW listing starts below that, because Best Match is velocity-driven and the listing
+has no velocity. **So the planning number is 3 to 6 units/month per listing in its first quarter,
+and that is an ASSUMPTION stamped as one.** It is load-bearing for everything below.
+
+**THE ARITHMETIC THAT FOLLOWS:** 30 units/month at $8 to $11 net needs **5 to 8 listings running in
+measured lanes**. Their survival rate is known and ugly: of 7 shortlisted lanes, 2 died on the price
+gate (dry bag, phone pouch), 2 died on real landed cost or compliance (trekking poles, life vest),
+2 are tight (pliers, headlamp) and 1 is built (kayak seat). **Roughly 1 in 3 to 4 candidates
+reaches a build**, and the pipeline is what makes that rate affordable: `lane_screen.py`,
+`sold_scout.py` and `supplier_search.py` all run unattended, so a candidate costs minutes rather
+than a Terapeak session.
+
+**WHAT WAS BUILT THE SAME DAY, with the honest state of each:**
+1. **KAYAK SEAT (listing 1). BUILT, DRY-RUN CLEAN, stage and publish pending the per-action
+   confirm.** Files: `kayak_seat_kit_apply.py`, `compose_kayak_seat_images.py`,
+   `product data/kits/kayak_seat.json`. $39.99, landed $17.98, net $10.60 / 26.5% at 12%. Single
+   product, cat **87089**, a PROVEN leaf (four live listings already publish there), registry
+   blocks pre-written into the kit json. Read the json, not prose.
+2. **FISHING PLIERS. SPECABLE WITHOUT NEW SOURCING.** 100% soldShare and ~89 units/mo measured,
+   goods budget $7.42 at the $14.90 sold median, and **we already buy the part at $4.10**
+   (3256809319525846, in the fishing kit). At $14.99 that is net $6.36, 42%. A supplier search the
+   same day found NO better fit (best alternatives $5.03 to $5.96, and every cheap row under $5 is
+   a SUSPECT cheapest-variant price). Next build.
+3. **HEADLAMP. CANDIDATES EXIST, UNVERIFIED.** The biggest measured lane (~208 units/mo), budget
+   $6.16 at the recorded $12.51 sold median. AliExpress cards show $3.03 to $4.27 at 5,000 to
+   50,000 orders, but EVERY one of those rows is SUSPECT-flagged (the cheapest variant of a
+   multi-variant listing, not the headlamp), and the clean mid-band sits at $6.55 to $6.68, OVER
+   budget. **Do not spec it off the card: it needs a PDP read.**
+
+**THE FOUR DEPENDENCIES THAT DECIDE THE TIMELINE, and none of them is a listing:**
+- **Rank takes weeks.** A new listing earns velocity; 4 to 8 weeks before a capture rate means
+  anything at all.
+- **The feedback badge decays toward ~50% by January without new sales** (CLAUDE.md, measured
+  2026-09-16). Each clean sale is worth about 1.5 points at the current n. Sales repair it;
+  waiting breaks it.
+- **The 2026-10-16 read** (delivery fix + dive-nav image) decides whether the EXISTING catalogue
+  can convert. It does NOT gate the lane builds: a new lane does not touch the tested listings.
+- **Off-eBay traffic is parked** on Pinterest's own app review (a live POST returns 403 code 29;
+  trial apps may only create Sandbox pins). Owner action, not a code change. Until it clears,
+  every click has to be earned from eBay search.
+
+**WHAT IS NOT CLAIMED HERE.** The capture rate (3 to 6 units/mo per listing), the 5 to 8 listing
+count and the timeline are arithmetic on an assumption, not measurements. Nothing has sold yet.
+The first honest read is 30 days after the first listing is live, and it reads CLICKS AND UNITS,
+not impressions.
+
+**TWO TEMPLATE DEFECTS FIXED WHILE BUILDING THE FIRST LISTING, because the next five builds would
+all have hit them.** `_templates/kit_apply.py` had never been run end to end. It carried
+(a) `L.cfg("FULFILLMENT_POLICY_ID")` with no `EBAY_` prefix, which `list.cfg()` can NEVER resolve,
+because it only env-scopes keys that begin with `EBAY_` (all 20 live builders use the prefixed
+form), and (b) three `L.api()` calls that treated the `(ok, resp)` tuple as a bare dict, which
+makes `existing_offer_id` always return None and crashes offer creation. Both are fixed in the
+template, and the kayak seat builder uses the proven forms.
+
 ## Conversion watch
 Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->
 `analytics_report.py --days 14`. Baseline (14d to 2026-07-21, PRE-maturity, noisy): Pro Dive
