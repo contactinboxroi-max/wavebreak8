@@ -3,8 +3,8 @@
 
   "key": "fishing-pliers",
   "sku": "KIT-fishing-pliers",
-  "status": "STAGED-VERIFIED",
-  "_stagedNote": "STAGED 2026-09-18: EPS uploads 4/4, inventory item PUT 204, offer 269588429011 created UNPUBLISHED, GET-verified images 4/4 ORDER OK, price 14.99, cat 179997. LANDED IS NOW PAGE-VERIFIED (see _landedNote) so --commit is unlocked. Publish is the irreversible step and still awaits the per-action confirm.",
+  "status": "LIVE",
+  "_stagedNote": "LIVE 2026-09-18: ItemID 158307060803, offer 269588429011. Published on the FIRST attempt, 200, no 25002. Enrolled: promoted adId 4402104234014 @ 12%. verify.py IN SYNC, coverage_audit 20 active / 18 tracked, order_path_audit all clear (18 listings / 34 variations). Volume pricing: eBay dropped the id on the first two PUTs (the documented publish-indexing lag) and needs a re-run.",
   "categoryId": "179997",
   "_categoryNote": "GetItem-tallied 20 live 'fishing pliers stainless split ring' comps 2026-09-18 via _probe_cat.py: 19 agree on 179997 (Sporting Goods > Fishing > Fishing Equipment > Pliers & Hook Removers), 1 is in 179976 (Terminal Tackle > Swivels & Snaps). The store ALREADY publishes fishing-tool-kit in 179997 and it published clean on the first commit, so the leaf is proven and not gated. Aspect names the lane uses are MPN / Size / Model / Color, and only 5 of 20 comps carry Variations.",
   "buildStructure": "Single-SKU: one inventory item, one offer, no group.",
@@ -85,7 +85,7 @@
       "_note": "Pre-written BEFORE publishing. itemId and offers are PENDING-PUBLISH.",
       "listingsJsonEntry": {
         "key": "fishing-pliers",
-        "itemId": "PENDING-PUBLISH",
+        "itemId": "158307060803",
         "title": "Fishing Pliers Stainless Steel Split Ring Hook Remover Line Cutter Braid Tool",
         "groupKey": "",
         "tiers": [
@@ -100,7 +100,7 @@
         "promotedPct": 0.12
       },
       "fulfillmentJsonBlock": {
-        "itemId": "PENDING-PUBLISH",
+        "itemId": "158307060803",
         "title": "Fishing Pliers ($14.99) - stainless split ring / hook remover / braid cutter",
         "groupKey": "",
         "_note": "Single item, no pooling needed: $6.66 with FREE SHIPPING verified on the page 2026-09-18. If a cart ever adds the ~$1.99 flat ship the margin falls to 12.1%, so that is a STOP-at-cart condition rather than a price change to absorb.",
@@ -125,9 +125,9 @@
     },
 
     "openSteps": [
-      "APPLIED: offer 269588429011 staged and GET-verified; landed page-verified at $6.66 with free shipping; variant resolved to N01.",
-      "Publish (--commit), then fill itemId into both readyBlocks.",
-      "Promote @ 12%, volume pricing, verify.py, coverage_audit.py, order_path_audit.py."
+      "APPLIED: itemId 158307060803 + offer 269588429011 are in listings.json and fulfillment.json; promoted adId 4402104234014.",
+      "RE-RUN volume_pricing_apply.py until the verify line says all wanted listings enrolled (publish-indexing lag).",
+      "Optional: attach a video later; v1 ships with no video on purpose."
     ]
   },
 
@@ -142,7 +142,7 @@
 
   "_caveat": "RESOLVED 2026-09-18: the landed cost is page-verified ($6.66, free shipping) and the variant is resolved to N01 by swatch colour-matching. The card-vs-page gap is worth keeping as evidence: $3.44 against $6.66, a 1.9x miss, on the same day trekking poles missed by 4x. Two things remain unmeasured and neither blocks publish: the seller rating, and whether the per-variant price differs from the page's default.",
 
-  "listed": false,
-  "liveItemId": null,
-  "liveOfferId": null
+  "listed": true,
+  "liveItemId": "158307060803",
+  "liveOfferId": "269588429011"
 }

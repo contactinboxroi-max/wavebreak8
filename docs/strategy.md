@@ -1201,12 +1201,13 @@ than a Terapeak session.
    promoted adId 4402179419014 @ 12%, volume pricing 17/17. `verify.py` **IN SYNC**,
    coverage_audit 19 active / 17 tracked / 2 untracked (the known sunglasses + neck fan),
    `order_path_audit.py` all clear.
-2. **FISHING PLIERS (listing 2). STAGED AND VERIFIED, PUBLISH AWAITS THE GO.** Files:
+2. **FISHING PLIERS (listing 2). LIVE 2026-09-18, ItemID 158307060803.** Files:
    `fishing_pliers_apply.py`, `compose_pliers_images.py`,
-   `product data/kits/fishing_pliers.json`. Offer **269588429011**, UNPUBLISHED, 4/4 images
-   GET-verified, $14.99, cat **179997** (the leaf fishing-tool-kit already publishes in).
-   100% soldShare and 268 units/90d, the strongest lane signal in the screen. Net **$3.80 /
-   25.4%** at the verified cost, which is inside this store's normal range.
+   `product data/kits/fishing_pliers.json`. $14.99, cat **179997** (the leaf fishing-tool-kit
+   already publishes in). 100% soldShare and 268 units/90d, the strongest lane signal in the
+   screen. Net **$3.80 / 25.4%** at the verified cost. Published on the FIRST attempt, 200, no
+   25002. Promoted adId 4402104234014 @ 12%; `verify.py` **IN SYNC**, coverage 20 active / 18
+   tracked, `order_path_audit.py` all clear (18 listings / 34 variations).
    **THE CARD PRICE WAS WRONG BY 1.9x AND THE MECHANISM IS NOW KNOWN.** The search card read
    **$3.44**; the product page reads **$6.66** with **free shipping**, and the page's own promo
    figure is **$3.33**. So the card was quoting a **NEW-USER DISCOUNT**, not the price anyone

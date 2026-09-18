@@ -126,8 +126,9 @@ Persistent context for Claude. Read first every session.
    untracked pre-rehab Path-1 singles 2026-07-29 (22 active vs 14 tracked), none sourceable, 7 of 8
    with zero sales in 270d. **4 ENDED 2026-07-29** via `end_untracked.py --commit`, **2 more
    (the towels 156814109229 + 157166964484) ENDED 2026-08-02** -> now
-   **19 active / 17 tracked / 2 untracked** (the kayak seat 158306856637 published 2026-09-18
-   added one to each side; re-counted that day), the 2 being sunglasses + neck fan, 16 watchers
+   **20 active / 18 tracked / 2 untracked** (the kayak seat 158306856637 and the fishing pliers
+   158307060803 both published 2026-09-18, adding one to each side each; re-counted that day),
+   the 2 being sunglasses + neck fan, 16 watchers
    between them. The towels went at 85 and 113 impressions per 30d, which BEAT most kits, but on 0
    sales in 384 and 499 days with no supplier map that impression count is not worth the INR risk.
    NECK FAN 156815585795 RESOLVED 2026-07-29: supplier link is DEAD (the old AliExpress URL
@@ -992,17 +993,18 @@ has actually done. `python autonomy.py` = the whole policy in human words, plus 
   velocity cap, the per-action confirm and the fee floors all still bind.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All **17** tracked kits are promoted and, as of **2026-09-18, all at a uniform 12%**
+All **18** tracked kits are promoted and, as of **2026-09-18, all at a uniform 12%**
 (live-counted 2026-09-15: 17 of 17 ads read 12.0%, every adId identical to the ones recorded
-here; the 18th ad, kayak seat 4402179419014, was created at 12% on 2026-09-18). The
-non-uniform 25% period ran 2026-08-03 to some unknown date and is over. See the PROMOTE rule above
-for why, and do NOT restore the 25% arm expecting the old reading to still apply. Campaign total =
-**18 ads** (17 kits + exactly one untracked legacy, sunglasses 157162832377 adId 3616755726014;
-last full recount 2026-09-15 gave 17 and kayak seat 158306856637 was added 2026-09-18); scuba adId
-4303306508014. It got there by subtraction:
-the two towels ENDED 2026-08-02 and eBay auto-removed their ads, then
-`unpromote.py 156815585795 --commit` removed the neck fan's re-promoted ad 4312569263014.
-Newest kit ads: kayak seat 158306856637 = 4402179419014 (2026-09-18), fishing 158144109700 =
+here; kayak seat 4402179419014 and fishing pliers 4402104234014 were both created at 12% on
+2026-09-18). The non-uniform 25% period ran 2026-08-03 to some unknown date and is over. See the
+PROMOTE rule above for why, and do NOT restore the 25% arm expecting the old reading to still
+apply. Campaign total = **19 ads** (18 kits + exactly one untracked legacy, sunglasses
+157162832377 adId 3616755726014; last full recount 2026-09-15 gave 17, then kayak seat
+158306856637 and fishing pliers 158307060803 were added 2026-09-18); scuba adId 4303306508014.
+It got there by subtraction: the two towels ENDED 2026-08-02 and eBay auto-removed their ads,
+then `unpromote.py 156815585795 --commit` removed the neck fan's re-promoted ad 4312569263014.
+Newest kit ads: fishing pliers 158307060803 = 4402104234014 (2026-09-18), kayak seat
+158306856637 = 4402179419014 (2026-09-18), fishing 158144109700 =
 4312243283014 (2026-08-01), beach v4 158144213253 =
 4312039647014 (2026-08-02), ski 158137955003 = 4309795401014 (2026-07-31).
 **Count the ads live before quoting a total here.** This line has drifted every time a listing
@@ -1375,17 +1377,20 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   Promoted adId 4402179419014 @ 12%; volume pricing 17/17 enrolled. NO VIDEO, deliberate for v1.
   **NO Material aspect, on purpose**: nothing documents one and an invented spec claim is the
   failure this repo keeps paying for. v2 idea: colour multi-var (Grey/Green already exist).
-- **Fishing Pliers** (SINGLE, **STAGED 2026-09-18, NOT YET LIVE**) - offer **269588429011**,
-  $14.99, cat 179997, SKU `KIT-fishing-pliers`. Files: `fishing_pliers_apply.py`,
-  `compose_pliers_images.py`, `product data/kits/fishing_pliers.json`. **READ THAT JSON BEFORE
-  PUBLISHING OR REPRICING.** Lane: 100% soldShare, 268 units/90d, sold median $14.90.
-  Supplier 3256812556642215, page-verified **$6.66 + FREE SHIPPING**, 2000 orders, variant **N01**
-  (the colour codes are N01-N08 and N01 is black, resolved by swatch colour-matching). Net $3.80 /
-  25.4%. **THE SEARCH CARD READ $3.44 AND THE PAGE READS $6.66: the card was quoting a NEW-USER
+- **Fishing Pliers** (SINGLE, **LIVE 2026-09-18**) - **ItemID 158307060803**, offer
+  **269588429011**, $14.99, cat 179997, SKU `KIT-fishing-pliers`. Files:
+  `fishing_pliers_apply.py`, `compose_pliers_images.py`,
+  `product data/kits/fishing_pliers.json`. **READ THAT JSON BEFORE REPRICING.** Lane: 100%
+  soldShare, 268 units/90d, sold median $14.90. Supplier 3256812556642215, page-verified
+  **$6.66 + FREE SHIPPING** (delivery Sep 26 - Oct 1, 82.8% within 12 days), 2000 orders,
+  Choice, variant **N01** (the colour codes are N01-N08 and N01 is black, resolved by swatch
+  colour-matching against the hero frame). Net $3.80 / 25.4%. Promoted adId 4402104234014 @ 12%.
+  **THE SEARCH CARD READ $3.44 AND THE PAGE READS $6.66: the card was quoting a NEW-USER
   DISCOUNT (the page's own promo figure is $3.33).** That is the mechanism behind the whole
   "card can be 4x below the page" trap, so assume a card price is the promo floor until a page
   read says otherwise. The builder REFUSED `--commit` while the cost was unverified, which is why
-  this was caught at build time.
+  this was caught at build time. **IF A CART ADDS THE ~$1.99 FLAT SHIP the margin falls to
+  12.1%, under the floor: STOP at cart rather than absorbing it.**
   **DELIVERY SPEED IS NOW A PER-SUPPLIER FACT WORTH READING.** pliers ship Sep 26 - Oct 1
   ("82.8% within 12 days"), inside our 13-33 day estimate. **The kayak seat ships Oct 23 - 31,
   i.e. 35-43 days, OUTSIDE it** - watch that on its first order.

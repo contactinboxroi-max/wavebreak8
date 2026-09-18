@@ -720,6 +720,29 @@
           "cartRule": "ONE item, no pooling requirement. Free shipping reported at read time. If a ship charge appears (+~$1.99) treat it as $19.97 landed and 21.5% margin, which is still above the floor."
         }
       ]
+    },
+    {
+      "itemId": "158307060803",
+      "title": "Fishing Pliers ($14.99) - stainless split ring / hook remover / braid line cutter",
+      "groupKey": "",
+      "_note": "Single item, LIVE 2026-09-18 (offer 269588429011). PAGE-VERIFIED $6.66 with FREE SHIPPING, US ship-to, 2000 orders, Choice. No pooling needed. A ship charge on this item drops the margin to 12.1%, so it is a STOP-at-cart condition.",
+      "tiers": [
+        {
+          "tier": "SINGLE PLIER ($14.99, offer 269588429011, SKU KIT-fishing-pliers)",
+          "sku": "KIT-fishing-pliers",
+          "components": [
+            {
+              "name": "Stainless steel fishing pliers (Black, variant N01)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html?shipTo=US",
+              "cost": 6.66,
+              "isChoice": true,
+              "variantPick": "N01",
+              "note": "PAGE-VERIFIED $6.66 and FREE SHIPPING 2026-09-18 (delivery Sep 26 - Oct 1, 82.8% within 12 days). 2000 orders, Choice. Variants are coded N01-N08, NOT named by colour: N01 is the black one, resolved by colour-profiling all eight swatch images against the frames the listing uses (N01 swatch #1c1b1f vs hero frame #19181b; N02/N03 match the blue and red frames). STOP at cart if N01 is missing or a ship charge appears."
+            }
+          ],
+          "cartRule": "ONE item. Free shipping verified on the page. If the cart adds ~$1.99 flat ship the margin falls to 12.1%, UNDER the floor: STOP at cart and report rather than absorbing it."
+        }
+      ]
     }
   ]
 }
