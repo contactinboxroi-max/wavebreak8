@@ -1201,26 +1201,27 @@ than a Terapeak session.
    promoted adId 4402179419014 @ 12%, volume pricing 17/17. `verify.py` **IN SYNC**,
    coverage_audit 19 active / 17 tracked / 2 untracked (the known sunglasses + neck fan),
    `order_path_audit.py` all clear.
-2. **FISHING PLIERS (listing 2). STAGED, and PUBLISH IS BLOCKED ON ONE READ.** Files:
+2. **FISHING PLIERS (listing 2). STAGED AND VERIFIED, PUBLISH AWAITS THE GO.** Files:
    `fishing_pliers_apply.py`, `compose_pliers_images.py`,
    `product data/kits/fishing_pliers.json`. Offer **269588429011**, UNPUBLISHED, 4/4 images
    GET-verified, $14.99, cat **179997** (the leaf fishing-tool-kit already publishes in).
-   100% soldShare and 268 units/90d, the strongest lane signal in the screen. $14.99 sits at the
-   $14.90 SOLD median; net $7.02 / 46.8% if the card price holds, $3.58 / 23.9% at 2x it.
-   **THE BLOCKER IS THE LANDED COST AND IT IS NOT A FORMALITY: $3.44 is a SEARCH CARD price.**
-   The product page could not be read, because the AliExpress anti-bot wall answered every
-   attempt on 2026-09-18. The repo measured the SAME DAY that a card can read 4x below the page
-   (trekking poles: $9.28 card, $37.10 page), and a wrong number and a right one look identical
-   in a table. So the builder **REFUSES `--commit` while `landedVerified` is false** rather than
-   letting an unverified cost go live. One command resolves it:
-   `python _probe_supplier_raw.py 3256812556642215` from a captcha-warm profile (or the page,
-   from the desktop), then set `landedTotalEst` + `landedVerified` true.
+   100% soldShare and 268 units/90d, the strongest lane signal in the screen. Net **$3.80 /
+   25.4%** at the verified cost, which is inside this store's normal range.
+   **THE CARD PRICE WAS WRONG BY 1.9x AND THE MECHANISM IS NOW KNOWN.** The search card read
+   **$3.44**; the product page reads **$6.66** with **free shipping**, and the page's own promo
+   figure is **$3.33**. So the card was quoting a **NEW-USER DISCOUNT**, not the price anyone
+   pays. That is the second card miss in two days (trekking poles were 4x) and it explains the
+   first: assume a card price is the promotional floor until a page read says otherwise.
+   **THE BUILDER REFUSED `--commit` WHILE `landedVerified` WAS FALSE**, so the wrong number could
+   not go live; that guard is why this was caught at build time rather than at the first order.
    **SUPPLIER CHOSEN ON FRAMES, NOT PRICE.** The plier the store already buys ($4.10, verified)
    only appears alone inside a 5-across colourway strip whose black unit is 132x323 px native, so
    its hero would be a 3x-plus upscale. This supplier has three clean single-product studio
-   frames on white and 2000 orders, the highest in the lane. **COLOUR IS ALSO UNREAD**: the
-   variant list was never fetched, so Black is inferred from the hero frame and the cart must
-   confirm it.
+   frames on white and 2000 orders, the highest in the lane.
+   **THE VARIANTS ARE CODED N01-N08, NOT NAMED BY COLOUR.** The pick was resolved by
+   colour-profiling the eight swatch images and matching them to the frames: N01 is near-black
+   (#1c1b1f) and matches the hero frame (#19181b); N02 and N03 match the blue and red frames. A
+   three-way cross-check, not a guess. Cart confirms N01.
 3. **HEADLAMP. CANDIDATES EXIST, UNVERIFIED.** The biggest measured lane (~208 units/mo), budget
    $6.16 at the recorded $12.51 sold median. AliExpress cards show $3.03 to $4.27 at 5,000 to
    50,000 orders, but EVERY one of those rows is SUSPECT-flagged (the cheapest variant of a
@@ -1243,13 +1244,26 @@ count and the timeline are arithmetic on an assumption, not measurements. Nothin
 The first honest read is 30 days after the first listing is live, and it reads CLICKS AND UNITS,
 not impressions.
 
-**ONE OPERATIONAL BLOCKER NOW SITS IN FRONT OF EVERY NEW-LANE BUILD, AND IT IS ONE ACTION TO
-CLEAR: THE ALIEXPRESS CAPTCHA WALL.** Every rendered supplier read on 2026-09-18 returned
-UNREADABLE, including on a residential Windows box, which says the stored `.ae_profile` is cold
-rather than the IP being blocked. `scrape.py` and `supplier_check.py` both document the fix: one
-HEADED run to solve the captcha once, after which the profile stays warm and `--headless` works.
-Until that happens, no new supplier's price or variant list can be verified from here, and the
-pliers listing stays staged.
+**ONE OPERATIONAL BLOCKER STOOD IN FRONT OF EVERY NEW-LANE BUILD, AND IT IS NOW CLEARED.** Every
+rendered supplier read on 2026-09-18 returned UNREADABLE, including on a residential Windows box,
+which said the stored `.ae_profile` was cold rather than the IP being blocked. **One HEADED run of
+`scrape.py` solved the captcha, and every read after it came back clean and headless**, including
+the two that had been failing all session (the pliers price and the kayak seat's variant list).
+So the fix is 30 seconds of owner time and it unblocks every future lane: **when supplier reads
+start returning UNREADABLE, run one headed `scrape.py`, not five headless retries.**
+
+**AND THE READ FOUND SOMETHING THAT MATTERS BEYOND PRICE: DELIVERY SPEED VARIES ENORMOUSLY
+BETWEEN SUPPLIERS, AND IT IS NOW MEASURABLE PER ITEM.**
+- pliers 3256812556642215: **Sep 26 - Oct 1**, "82.8% within 12 days" - comfortably inside the
+  store's 13-33 day estimate.
+- kayak seat 3256806944049999: **Oct 23 - 31** from a 2026-09-18 read, i.e. **35 to 43 days**,
+  which is OUTSIDE the 13-33 day estimate every listing now carries.
+The store cut its delivery promise to 13-33 days on 2026-09-16 specifically because it had been
+promising 28-55 while shipping faster than that. A supplier that takes 35-43 days puts the
+estimate back out of step in the other direction, and on an account with a non-delivery negative
+already that is a defect risk rather than a rounding error. **WATCH IT ON THE FIRST KAYAK SEAT
+ORDER**: if goods genuinely take that long, the listing either needs a longer handling/estimate or
+a faster supplier, and that decision should be made from the delivered parcel, not from the quote.
 
 **TWO TEMPLATE DEFECTS FIXED WHILE BUILDING, because every future build would have hit both.**
 `_templates/kit_apply.py` had never been run end to end. It carried (a)

@@ -3,8 +3,8 @@
 
   "key": "fishing-pliers",
   "sku": "KIT-fishing-pliers",
-  "status": "STAGED",
-  "_stagedNote": "STAGED 2026-09-18: EPS uploads 4/4, inventory item PUT 204, offer 269588429011 created UNPUBLISHED, GET-verified images 4/4 ORDER OK, price 14.99, cat 179997. PUBLISH IS BLOCKED by the builder while landedVerified is false, and that is deliberate: the landed cost is a search card price and the product page could not be read (AliExpress anti-bot wall, every attempt on 2026-09-18). Staging is account-safe (the offer stays unpublished and buyer-invisible); publishing is the irreversible step and it is the one that must not run on an unverified number.",
+  "status": "STAGED-VERIFIED",
+  "_stagedNote": "STAGED 2026-09-18: EPS uploads 4/4, inventory item PUT 204, offer 269588429011 created UNPUBLISHED, GET-verified images 4/4 ORDER OK, price 14.99, cat 179997. LANDED IS NOW PAGE-VERIFIED (see _landedNote) so --commit is unlocked. Publish is the irreversible step and still awaits the per-action confirm.",
   "categoryId": "179997",
   "_categoryNote": "GetItem-tallied 20 live 'fishing pliers stainless split ring' comps 2026-09-18 via _probe_cat.py: 19 agree on 179997 (Sporting Goods > Fishing > Fishing Equipment > Pliers & Hook Removers), 1 is in 179976 (Terminal Tackle > Swivels & Snaps). The store ALREADY publishes fishing-tool-kit in 179997 and it published clean on the first commit, so the leaf is proven and not gated. Aspect names the lane uses are MPN / Size / Model / Color, and only 5 of 20 comps carry Variations.",
   "buildStructure": "Single-SKU: one inventory item, one offer, no group.",
@@ -25,26 +25,25 @@
   "plannedPrice": "14.99",
   "priceLadder": {
     "_note": "Fee model from listings.json feesModel (0.1554 effective + $0.40 fixed) plus 12% promoted. Computed by fishing_pliers_apply.margin_line, never by hand.",
-    "14.99_at_card": {"landed": 3.44, "feePct": 0.2754, "profit": 7.02, "margin": 0.468, "promo": 0.12},
-    "14.99_at_2x_card": {"landed": 6.88, "feePct": 0.2754, "profit": 3.58, "margin": 0.239, "promo": 0.12},
-    "14.99_at_budget": {"landed": 7.42, "feePct": 0.2754, "profit": 3.04, "margin": 0.203, "promo": 0.12},
-    "14.99_no_pool": {"landed": 5.43, "feePct": 0.2754, "profit": 5.03, "margin": 0.336, "promo": 0.12}
+    "14.99_verified": {"landed": 6.66, "feePct": 0.2754, "profit": 3.8, "margin": 0.254, "promo": 0.12},
+    "16.99_verified": {"landed": 6.66, "feePct": 0.2754, "profit": 5.25, "margin": 0.309, "promo": 0.12},
+    "14.99_if_ship_charged": {"landed": 8.65, "feePct": 0.2754, "profit": 1.81, "margin": 0.121, "promo": 0.12}
   },
-  "_priceNote": "$14.99 sits at the lane's $14.90 SOLD median, under the $17.99 and $21.99 branded comps, and it is chosen for HEADROOM rather than for maximum margin: it still clears the 20% floor if the real landed cost comes in at 2x the card. DO NOT REPRICE UP off the card number, and do not price it as though the card were verified.",
+  "_priceNote": "$14.99 sits at the lane's $14.90 SOLD median and under the $17.99 and $21.99 branded comps. Net $3.80 / 25.4% at the verified $6.66 with free shipping, which is inside this store's normal range (ski 24.9%, dive-nav 14.7%, pool-swim 13.7%). The third ladder row is the WATCH CASE, not a scenario to plan on: if the cart ever charges the ~$1.99 flat ship the margin falls to 12.1%, under the floor, so a ship charge on this item is a STOP-at-cart condition, not a price change to absorb.",
 
-  "landedTotalEst": 3.44,
-  "landedVerified": false,
-  "_landedNote": "*** THIS IS A CARD PRICE, NOT A PAGE READ, AND THE BUILDER REFUSES --commit WHILE landedVerified IS FALSE. *** supplier_search.py read $3.44 on the search card (2000 orders) and the product PAGE COULD NOT BE READ: the AliExpress anti-bot wall answered every attempt on 2026-09-18, which is the same wall that blocked the kayak seat's variant re-read. That matters because the repo measured the SAME DAY that a card can read 4x below the page (BISINNA trekking poles: $9.28 card against $37.10 page). RESOLVE IT ONE OF TWO WAYS: (1) run `python _probe_supplier_raw.py 3256812556642215` from a session whose AliExpress profile is captcha-warm and read the real price and variant list, then set landedTotalEst and landedVerified true; or (2) read it on the product page from the desktop. Until then the listing may be STAGED but not published.",
+  "landedTotalEst": 6.66,
+  "landedVerified": true,
+  "_landedNote": "PAGE-VERIFIED 2026-09-18, US ship-to: $6.66 and **FREE SHIPPING** (delivery Sep 26 - Oct 1, 82.8% within 12 days). The search CARD said $3.44 and it was WRONG by 1.9x, which is the documented trap firing on a real build: the page's own 'promo' figure is $3.33, i.e. the card was quoting a new-user discount, not the price. That is the second time in two days a card read far below its page (trekking poles were 4x). Do NOT price or reprice this listing off the card column. The builder refused --commit until this read landed, and that guard is what stopped a 46.8%-margin listing being published on a number that would have been wrong.",
 
   "score": {
     "price": 14.99,
-    "landed": 3.44,
+    "landed": 6.66,
     "feePct": 0.2754,
-    "profit": 7.42,
-    "margin": 0.495,
-    "verdict": "PENDING-VERIFY",
-    "_verdictNote": "NOT GREEN ON PURPOSE. The margin is computed off an UNVERIFIED cost, so it must not read as a green light. It becomes GREEN once landedVerified is true and the ladder is recomputed.",
-    "flags": ["landed cost is a card price", "colour variant list unread", "AliExpress captcha wall on 2026-09-18"]
+    "profit": 3.8,
+    "margin": 0.254,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN at the VERIFIED landed cost. It read PENDING-VERIFY while the cost was a card price, deliberately, so an unverified number could not look like a green light.",
+    "flags": ["delivery Sep 26 - Oct 1, inside our 13-33 day estimate", "colour codes are N01-N08, not colour names"]
   },
 
   "components": [
@@ -54,10 +53,10 @@
       "supplierItem": "3256812556642215",
       "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html?shipTo=US",
       "isChoice": false,
-      "trust": "2000 orders at read time, the highest in the lane by a wide margin (next was 500). Title: 'Fishing Pliers Grip Fishing Tackle Gear Hook Recover Cutter Line Split Ring Fishing Accessories Use Tongs Mult'. Seller rating NOT read (captcha wall).",
-      "variantPick": "Black. UNCONFIRMED: the variant list was never read, so the pick is inferred from the gallery frame this listing uses as its hero. STOP at cart if black is not offered.",
-      "priceUsdTaxIn": 3.44,
-      "_priceNote": "CARD price 2026-09-18, US ship-to. NOT page-verified. See _landedNote.",
+      "trust": "2000 orders at read time, the highest in the lane by a wide margin (next was 500). Choice item, so it pools toward free shipping. Title: 'Fishing Pliers Grip Fishing Tackle Gear Hook Recover Cutter Line Split Ring Fishing Accessories Use Tongs Multifunction Scissors'. Seller rating NOT read.",
+      "variantPick": "N01. THE VARIANTS ARE CODED N01-N08, NOT NAMED BY COLOUR, so the pick was resolved by colour-profiling the eight swatch images and matching them against the frames this listing uses: N01's swatch is #1c1b1f (27%), the same near-black as the hero frame (#19181b); N02 #2d4065 and N03 #b14a3d match the blue and red frames to within a few points each. That is a three-way cross-check, not a guess. STOP at cart if N01 is not offered.",
+      "priceUsdTaxIn": 6.66,
+      "_priceNote": "PAGE-VERIFIED $6.66 with free shipping, US ship-to, 2026-09-18. The card said $3.44; see _landedNote.",
       "_blastRadius": "One listing. This supplier is NOT used by any kit, so a supplier failure is a one-listing failure.",
       "images": [
         "_palt1_1.jpg (used: hero and the zoomed detail frame - black colorway, single product on white)",
@@ -93,7 +92,7 @@
           {
             "tier": "Single Plier",
             "price": "14.99",
-            "landed": 3.44,
+            "landed": 6.66,
             "skus": ["KIT-fishing-pliers"],
             "offers": ["269588429011"]
           }
@@ -104,19 +103,19 @@
         "itemId": "PENDING-PUBLISH",
         "title": "Fishing Pliers ($14.99) - stainless split ring / hook remover / braid cutter",
         "groupKey": "",
-        "_note": "Single item, no pooling needed. LANDED IS A CARD PRICE AND MUST BE CONFIRMED AT CART BEFORE THE FIRST ORDER SHIPS.",
+        "_note": "Single item, no pooling needed: $6.66 with FREE SHIPPING verified on the page 2026-09-18. If a cart ever adds the ~$1.99 flat ship the margin falls to 12.1%, so that is a STOP-at-cart condition rather than a price change to absorb.",
         "tiers": [
           {
             "tier": "SINGLE PLIER ($14.99, offer 269588429011, SKU KIT-fishing-pliers)",
             "sku": "KIT-fishing-pliers",
             "components": [
               {
-                "name": "Stainless steel fishing pliers (Black)",
+                "name": "Stainless steel fishing pliers (Black, variant N01)",
                 "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html?shipTo=US",
-                "cost": 3.44,
-                "isChoice": false,
-                "variantPick": "Black",
-                "note": "CARD-READ ONLY, NOT PAGE-VERIFIED. 2000 orders. The AliExpress captcha wall blocked the page read on 2026-09-18. STOP at cart: confirm the price AND that black is offered, and record the real cost here before the order is paid."
+                "cost": 6.66,
+                "isChoice": true,
+                "variantPick": "N01",
+                "note": "PAGE-VERIFIED $6.66 and FREE SHIPPING (delivery Sep 26 - Oct 1). 2000 orders, Choice. Variants are coded N01-N08; N01 is the black one, resolved by swatch colour-match against the hero frame. STOP at cart if N01 is missing or a ship charge appears."
               }
             ],
             "cartRule": "ONE item. The card reported no shipping charge; treat +$1.99 as the no-pool case (landed $5.43, 33.6%). STOP at cart if the price is materially above the card."
@@ -126,9 +125,9 @@
     },
 
     "openSteps": [
-      "RESOLVE THE LANDED COST (page read or cart), then set landedTotalEst + landedVerified true.",
-      "Confirm black is an offered variant.",
-      "After publish: fill itemId/offerId, promote @ 12%, volume pricing, verify.py, coverage_audit.py."
+      "APPLIED: offer 269588429011 staged and GET-verified; landed page-verified at $6.66 with free shipping; variant resolved to N01.",
+      "Publish (--commit), then fill itemId into both readyBlocks.",
+      "Promote @ 12%, volume pricing, verify.py, coverage_audit.py, order_path_audit.py."
     ]
   },
 
@@ -141,7 +140,7 @@
     "methodNote": "The lane's paired comparison is the whole reason this is a single: fishing-pliers scored 100.0% soldShare against our own fishing-tool-kit at 40.0%, which is the single-beats-bundle pattern the competitor research found and the lane screen reproduced six for six."
   },
 
-  "_caveat": "Two things are NOT established. (1) The landed cost is a card price and the page read is blocked. (2) The colour variant list was never read, so 'Black' is inferred from the photo. Neither is a reason not to BUILD; both are reasons not to PUBLISH until they are resolved, which is why the builder refuses --commit.",
+  "_caveat": "RESOLVED 2026-09-18: the landed cost is page-verified ($6.66, free shipping) and the variant is resolved to N01 by swatch colour-matching. The card-vs-page gap is worth keeping as evidence: $3.44 against $6.66, a 1.9x miss, on the same day trekking poles missed by 4x. Two things remain unmeasured and neither blocks publish: the seller rating, and whether the per-variant price differs from the page's default.",
 
   "listed": false,
   "liveItemId": null,

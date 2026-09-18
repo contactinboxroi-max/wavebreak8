@@ -1375,6 +1375,20 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   Promoted adId 4402179419014 @ 12%; volume pricing 17/17 enrolled. NO VIDEO, deliberate for v1.
   **NO Material aspect, on purpose**: nothing documents one and an invented spec claim is the
   failure this repo keeps paying for. v2 idea: colour multi-var (Grey/Green already exist).
+- **Fishing Pliers** (SINGLE, **STAGED 2026-09-18, NOT YET LIVE**) - offer **269588429011**,
+  $14.99, cat 179997, SKU `KIT-fishing-pliers`. Files: `fishing_pliers_apply.py`,
+  `compose_pliers_images.py`, `product data/kits/fishing_pliers.json`. **READ THAT JSON BEFORE
+  PUBLISHING OR REPRICING.** Lane: 100% soldShare, 268 units/90d, sold median $14.90.
+  Supplier 3256812556642215, page-verified **$6.66 + FREE SHIPPING**, 2000 orders, variant **N01**
+  (the colour codes are N01-N08 and N01 is black, resolved by swatch colour-matching). Net $3.80 /
+  25.4%. **THE SEARCH CARD READ $3.44 AND THE PAGE READS $6.66: the card was quoting a NEW-USER
+  DISCOUNT (the page's own promo figure is $3.33).** That is the mechanism behind the whole
+  "card can be 4x below the page" trap, so assume a card price is the promo floor until a page
+  read says otherwise. The builder REFUSED `--commit` while the cost was unverified, which is why
+  this was caught at build time.
+  **DELIVERY SPEED IS NOW A PER-SUPPLIER FACT WORTH READING.** pliers ship Sep 26 - Oct 1
+  ("82.8% within 12 days"), inside our 13-33 day estimate. **The kayak seat ships Oct 23 - 31,
+  i.e. 35-43 days, OUTSIDE it** - watch that on its first order.
 
 ## Fulfillment / reorder (buyer purchases)
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress

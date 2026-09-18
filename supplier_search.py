@@ -21,6 +21,12 @@ against their product pages on the same run:
   - BISINNA 3256808875304084: card said **$9.28**, product page said **$37.10**.
   - Naturehike 3256807506806248: card said **$9.55**, product page said **$14.03**, and its
     variants show the price is for 1PCS, with the 2PCS options priced above it.
+**AND THE MECHANISM IS NOW KNOWN, which is what makes the trap predictable instead of just
+repeated.** On 2026-09-18 the fishing pliers card read **$3.44** against a page price of
+**$6.66**, and the page's own promo figure was **$3.33**. So the card was quoting a
+**NEW-USER DISCOUNT**, not the price anyone will pay. Any card row that looks too cheap is a
+discount or a variant, and the page will say which. **Assume a card price is the promotional
+floor until a page read says otherwise.**
 So a card price can be a first-order discount, a different variant, or a single unit of a pair.
 The lane it was measured against had a goods budget of $11.66, and on the CARD price both looked
 buildable while on the PAGE neither was. **Use this tool to find CANDIDATES and to rank them.
@@ -30,6 +36,13 @@ Then read the product page, and confirm at a cart.** It is a shortlist generator
     trusted without checking: a wrong number and a right one look identical in the table.
 
 SAFE BY DEFAULT. Read-only, no account, no cart, no purchase.
+
+**THE PAGE READ IS NOW ONE COMMAND AND IT IS CHEAP.** `_probe_supplier_raw.py <id>` prints the
+rendered title, price and variant list, and `_probe_shipping.py <id>` prints the shipping line
+(which this tool does NOT report: it emits `free_ship: false, ship_cost: null` for items whose
+page says FREE SHIPPING, so "not mentioned" and "not charged" look identical here). Both need
+the profile captcha-warm, which is one HEADED run of `scrape.py`. Measured 2026-09-18: after
+that one solve, every later read came back clean and headless.
 
 USAGE
     python supplier_search.py "kayak seat" --budget 20.58
