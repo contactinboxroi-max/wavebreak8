@@ -1083,6 +1083,74 @@ The sample is the first page of one query, about 50 rows before filtering. It pr
 does not prove a supplier fits inside the budget, which is still a rendered cart. And the sold
 median is the median of listings that SOLD, so it says nothing about how many tried and failed.
 
+## LANE PICK: KAYAK SEAT, AND THE OTHER TWO DIE ON REAL LANDED COST (2026-09-18)
+
+The three lanes that passed the gate were pushed through `supplier_search.py`, which searches
+AliExpress with US ship-to sorted by orders, then the candidates were read on their PRODUCT PAGES.
+
+**THE CARD PRICE IS NOT THE LANDED COST. A CARD READ 4x BELOW THE PAGE, ON THE SAME RUN.**
+
+| lane | goods budget | card price (cheapest) | PRODUCT PAGE price | verdict |
+|---|---|---|---|---|
+| kayak seat | $20.58 | $17.98 (362 orders) | **$17.98** | **FITS** |
+| trekking poles | $11.66 | $9.28 (BISINNA, 353 orders) | **$37.10** | **DEAD** |
+| trekking poles | $11.66 | $9.55 (Naturehike, 500 orders) | **$14.03**, and that is the 1PCS variant | **DEAD** |
+
+**So trekking poles, which had the best-looking supplier table, is DEAD on real landed cost.**
+Both of its cheap candidates were card artefacts: a first-order discount, a different variant, or
+a single pole where the lane sells pairs. Its own budget is $11.66 and neither page fits inside
+it. The kayak seat card, by contrast, matched its page exactly at $17.98. **That a right number
+and a wrong one look identical in the table is exactly why the page read is mandatory.**
+
+### The pick: KAYAK SEAT
+
+Supplier **3256806944049999**, PDP-verified, **$17.98**, free shipping reported, **362 orders**,
+variants **Grey / Green**. Title: "Kayak Paddle Board Seat Adjustable Stand Up Backrest Seat with
+Storage Bag Non-Slip Backrest Seat for Rowboats Fishing Canoeing". Identity holds, no redirect.
+
+**At $39.99: net $28.58, profit $10.60, margin 26.5% at 12% promoted, which is GREEN.**
+At $34.99 it is 19.9% (AMBER). At the $44.99 lane median it is 31.6%. **Hold $39.99 or above.**
+
+Why it wins on more than the budget:
+- **On-theme.** The store already sells `kayak-deck-bag-kit` 158124606956, and the persona (kayak
+  and SUP paddler) is the same buyer.
+- **No sizing risk.** Universal fit, so no fit-return class. The repo has chosen on this axis
+  before (the swim buoy is one-size for the same reason).
+- **No compliance claim.** Unlike the life-vest lane, nothing here needs a certification we do not
+  have.
+- **Two colours available**, so a v2 colour axis exists without new sourcing.
+
+### Why the other two died
+
+**Trekking poles: real landed cost above the budget.** See the table. It was also the one lane of
+the three with no adjacency to a water-sports store, and this repo has warned since the work list
+was written that poles are long and a freight trap.
+
+**Life vest: the lane is BRANDED and CERTIFIED, and the volume proxy was 4x optimistic.**
+- Every top row is a brand: Speedo appears **12 times**, plus Sea-Doo, Yamaha, Hyperlite, Body
+  Glove, JETPILOT, Onyx. Most are explicitly **USCG Approved** or Coast Guard Type II.
+- The proxy claimed a 30 units/mo leader. Measured: **22 units/90d, about 7.3/mo, a ratio of
+  0.24.** It is the worst proxy miss of the seven lanes.
+- **The compliance problem is the real kill.** A generic imported vest cannot honestly be called a
+  USCG-approved life jacket, and that is the exact claim this lane's buyers are shopping for. On
+  an account at 83.3% feedback with 2 negatives already for cancellation and non-delivery, an
+  overclaimed safety device is the wrong risk to take. Same bar as the ski kit's "do not add the
+  word padded".
+
+### The honest caveat on the pick
+
+**This is a SMALL lane.** 99 units in 90 days across 27 listings, about **1.1/day**, and the
+addressable part is smaller still: much of the lane is brand-specific REPLACEMENT parts and riser
+sets for Pelican, Lifetime, Hobie and VEOVR kayaks, which a universal seat does not compete with.
+Filtering to universal padded seats leaves roughly **16 units/month at a ~$40 median**.
+
+So winning a third of the addressable segment is about 5 units/month, or roughly **$53/month**.
+**That is not "sales daily", and it should not be presented as if it were.** It is one lane that
+passes a gate, has a verified supplier, and can actually ship. The case for building it is that it
+is the first lane in this store chosen on MEASURED demand and a VERIFIED cost rather than a proxy,
+and that a second and third lane are now cheap to evaluate because `sold_scout.py` and
+`supplier_search.py` both run unattended.
+
 ## Conversion watch
 Scheduled task `wavebreak8-conversion-check` fires once **2026-08-04 09:00 (+03:00)**: verify.py ->
 `analytics_report.py --days 14`. Baseline (14d to 2026-07-21, PRE-maturity, noisy): Pro Dive
