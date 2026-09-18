@@ -25,6 +25,7 @@ AFTER PUBLISH the listing is not done. See the checklist main() prints. A kit th
 not enrolled and not in listings.json is invisible to every check in this repo.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -123,8 +124,13 @@ def guard_copy():
     This is a real guard, not decoration, and it is the reason this store can say what it says.
     The account sits at 83.3% feedback: one overclaim-driven return plus a negative costs more
     than the sales the overclaim wins.
+
+    TAGS ARE STRIPPED BEFORE SCANNING, and that is not cosmetic: the copy is HTML, so a banned
+    word split by markup ("rust<b>proof</b>") would otherwise sail straight through the guard,
+    and a required line with a tag inside it would read as missing.
     """
-    blob = (TITLE + " " + DESC_HTML).lower()
+    blob = re.sub(r"<[^>]+>", " ", TITLE + " " + DESC_HTML).lower()
+    blob = re.sub(r"\s+", " ", blob)
     for negated in NEGATED_FORMS:
         blob = blob.replace(negated.lower(), "")
     for word in BANNED_PHRASES:
