@@ -265,8 +265,15 @@ def signin_mode():
         page.wait_for_timeout(3000)
         print(f"  loaded: {page.url}")
         print("\nSIGN IN TO PINTEREST IN THE WINDOW THAT JUST OPENED.")
+        print("  *** USE THE EMAIL AND PASSWORD FIELDS. DO NOT CLICK 'Continue with Google'. ***")
+        print("  Google refuses OAuth from any automated browser: it answers 'This browser or app")
+        print("  may not be secure'. That is Google-side detection, it is not fixable by masking")
+        print("  the user agent, and it is not a fault in this script. Pinterest's OWN form has")
+        print("  an email field and a password field on the same page and does not do this.")
+        print("  If you normally sign in WITH Google and never set a Pinterest password, use")
+        print("  'Forgot password' once to set one. That is the only way in from here.")
         print("This script does not ask for or store your password.")
-        print("Waiting up to 5 minutes. You will see the URL printed as it changes.\n")
+        print("Waiting up to 5 minutes. The URL prints as it changes.\n")
 
         signed_in = False
         for i in range(60):
@@ -274,6 +281,19 @@ def signin_mode():
             url = page.url or ""
             if i % 3 == 0:
                 print(f"  [{i * 5:>3}s] {url[:80]}")
+            # FAIL FAST on the Google block. Waiting five minutes for a page that cannot ever
+            # succeed is the silent-stall shape this function was just fixed for.
+            try:
+                body = (page.inner_text("body") or "")[:400].lower()
+            except Exception:
+                body = ""
+            if "may not be secure" in body or "couldn't sign you in" in body:
+                print("\nGOOGLE REFUSED THE SIGN-IN (its 'browser may not be secure' block).")
+                print("Nothing was changed. Go back to the Pinterest tab and use the EMAIL and")
+                print("PASSWORD fields instead of the Google button.")
+                dump_controls(page, "signin", "googleblock")
+                ctx.close()
+                return
             if "pinterest.com" not in url:
                 continue
             if not is_signed_out(page):
