@@ -820,6 +820,57 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   resolved against listings.json and an unresolvable argument is a hard exit, never a fallback to
   the default. The default applies ONLY when no target argument is given at all.
 
+## Clear writing standard (applies to OUTPUT, not to this repo's evidence files)
+**SCOPE FIRST, BECAUSE THE SCOPE IS THE WHOLE POINT.** This governs what Claude WRITES: chat
+replies, buyer messages, listing copy, drafts, commit messages, docs it authors. **It does NOT
+govern this repo's existing evidence files.** `CLAUDE.md`, `docs/strategy.md`,
+`docs/competitor-research.md` and the rest are deliberately dense, dated and repetitive, because
+each repetition is a measured finding and each caveat is a guard against a mistake already made
+once. **Do NOT "simplify" them, do NOT shorten them for readability, and do NOT treat a long
+paragraph as a style violation.** Cutting a caveat to make a sentence shorter deletes evidence,
+which is the opposite of the goal. If a file is hard to read, that is a known cost, not a defect.
+**PRECEDENCE: this section is a style rule and it loses to every safety rule above it.** It never
+shortens a dry-run, a `guard_copy()` ban, the honesty bar, a per-action confirm, a verifier, or
+the no-em-dash rule. It never makes a spec claim vaguer or friendlier than the truth. On an
+account with 2 negatives for cancellation and non-delivery, a clearer sentence that overclaims is
+worse than a clumsy one that does not.
+
+The rules, in priority order:
+1. **Preserve the exact meaning.** Accuracy beats readability every time. If the two conflict,
+   keep the meaning and accept the longer sentence.
+2. **Lead with the answer, the decision, or the next action.** Do not build up to it.
+3. **One main idea per sentence. Keep most sentences short.** Split anything that carries two.
+4. **Prefer active voice, and name who does the thing.** "Run `verify.py` first", not "it is
+   recommended that verification be performed".
+5. **Cut filler, adverbs, vague qualifiers and repeated ideas.** Delete "very", "really",
+   "basically", "just", "in order to", "it is important to note that".
+6. **Cut stock AI phrasing and fake enthusiasm.** No "I'd be happy to", no "Great question", no
+   "Let's dive in", no "In today's fast-paced world". Start with the substance.
+7. **Use contractions where they sound natural.** "Do not" reads stiff in a buyer message.
+8. **Prefer specific facts, names, dates and numbers** over generalities. This repo runs on dated
+   evidence, so a date is usually the clearest thing in the sentence.
+9. **State risks, limits, assumptions and open questions plainly.** Do not bury a caveat to make
+   a paragraph flow better. A caveat that reads awkwardly is still doing its job.
+10. **Explain an unfamiliar term the first time it appears**, in plain words, then use it normally.
+11. **No em dashes or en dashes.** Already a CRITICAL rule above; repeated here because it is the
+    one style rule that applies to EVERY output without exception.
+
+**Reading level, as a guide and not a gate:** aim for grade 9 or lower in normal explanations and
+internal writing, and grade 8 or lower for buyer-facing copy, emails and social posts. **Accuracy
+outranks a lower score.** Do not flatten a sentence to hit a number.
+
+**NEVER simplify these, at any reading level:** direct quotes, numbers, dates, prices, margins,
+fee percentages, evidence, legal wording, code, commands, file paths, links, SKU and item IDs, and
+required technical terms. Explain a technical term in plain language beside it rather than
+replacing it. A rounded number or a paraphrased quote is a factual error wearing a readability
+costume, which is the same failure shape as the "0 aspects" alarm and the captcha page that
+returns 200.
+
+**Buyer-facing copy is where this matters most and where it is most constrained.** Clearer is
+better, but the honesty bar still binds: ski-kit still may not say "padded", fishing-tool-kit
+still ships 4 pieces and not 6, and no listing claims a material or a spec that no record
+documents. Write the clearest TRUE sentence, never the clearest sentence.
+
 ## UNATTENDED OPERATION. Built 2026-08-20, LANDED 2026-09-17, SUPERVISED AND DEFERRED. Read `docs/autonomy.md`.
 **STATUS FIRST, BECAUSE THE REST OF THIS SECTION READS LIKE A LIVE GRANT AND IS NOT ONE.** The
 stack was taken off its unmerged branch on 2026-09-17 so the work would not be lost. Its own commit
