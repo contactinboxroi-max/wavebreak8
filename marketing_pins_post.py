@@ -26,38 +26,44 @@ Setup (owner, one time):
      THE TRAP.** Measured 2026-09-17 on app 1594926 ("Wavebreak8 Marketing1"): that button mints
      a TRIAL token, the page states "Trial access active", and the scopes it carries are
      pins:read, boards:read, user_accounts:read, ads:read and catalogs:read. There is NO
-     pins:write in it, so it can read everything we need and write nothing.
-       - It is still worth having: `boards:read` is exactly what `--list-boards` needs, and that
-         is the step that fills BOARDS below. Run that first with whatever token you have.
-       - CREATING pins needs `pins:write`, which means either "Upgrade access" on that same app
-         page, or a standard OAuth flow that requests `pins:write`. Nothing in this repo can
-         obtain it.
-       - **MEASURED 2026-09-17 WITH THE REAL TOKEN, SO DO NOT RE-DERIVE IT.** The token in
-         `.env` authenticates and READS FINE (`GET /v5/boards` returns 200 and six board names),
-         and it CANNOT WRITE. A POST to `/v5/pins` with an empty body answers **401**, not 403,
-         with: `Missing: ['boards:write', 'pins:write']`.
-         **THE STATUS CODE IS THE TRAP: 401 NORMALLY MEANS A BAD CREDENTIAL, AND HERE IT MEANS
-         AN INSUFFICIENT SCOPE.** Read the BODY, which names the missing scopes, rather than the
-         number. Re-pasting the token cannot fix a 401 that is really a scope refusal, and this
-         repo has already paid for that exact mistake once with `EBAY_*_B64`.
-         The same 401 means the two missing boards CANNOT be created from here either, because
-         that needs `boards:write`. They are 2 taps in the Pinterest UI, or nothing.
-         So the whole channel is gated on ONE owner action: "Upgrade access" on app 1594926, or
-         an OAuth flow requesting `pins:write` and `boards:write`.
-       - WHEN `--commit` REFUSES, READ THE SCOPE OFF THE TOKEN RATHER THAN RE-PASTING THE TOKEN.
-         The trial token was never going to write, and re-pasting it looks like a fix while
-         changing nothing. This is the same shape as the EBAY_*_B64 quoting episode in the root
-         CLAUDE.md, where re-quoting an already-truncated value preserved the truncation
-         perfectly.
-       - To find out whether a token can write, post ONE pin (`--commit --max 1`). It either
-         creates the pin we wanted or fails cleanly; `pin_api` prints the 4xx body and the
-         listing is left un-posted and un-recorded for a retry, so nothing is corrupted. There
-         is deliberately NO separate scope-probe mode, because that attempt IS the probe.
+     pins:write in it.
+     **FIXED 2026-09-18 BY AN OAUTH FLOW, and it was NOT an app-tier problem.** The OAuth
+     authorization-code flow (pinterest_scope_grant.py url --serve) returned
+     `GRANTED SCOPES: boards:read boards:write pins:read pins:write user_accounts:read`,
+     i.e. the app WAS entitled to write all along and the token button was the only limit.
+     The exchange also returns a CONTINUOUS REFRESH TOKEN (60 day, refreshable indefinitely),
+     so this is a one-time authorization, not a weekly chore.
+       - It superseded the trial token as a READ token too: the trial token EXPIRES after 24h
+         and by 2026-09-18 it was answering `401 Authentication failed.` on a plain board GET.
+         A trial token is not a durable read credential either. For reading boards, use whatever
+         token is current.
+       - **THE STATUS CODE WAS A TRAP IN BOTH DIRECTIONS AND THIS IS WORTH KEEPING.** With the
+         trial token, a POST to /v5/pins answered **401**, not 403, with
+         `Missing: ['boards:write', 'pins:write']`, and 401 normally means a bad credential.
+         With the good OAuth token and the write scopes PRESENT, the same POST answers **403**
+         with code 29, and the reason is not scopes at all but ACCESS TIER (see below).
+         So read the BODY, never the number.
   3. Put it in .env as PINTEREST_ACCESS_TOKEN=... (NEVER paste tokens in chat). In a cloud
      session there is no .env, so set it as an ENVIRONMENT VARIABLE instead; env vars are read
      once at session start, so that needs a NEW session to take effect.
   4. Fill BOARDS below with each board's id (GET /v5/boards lists them - run with --list-boards).
      An unfilled board means that board's pins are SKIPPED with a printed reason, never guessed.
+
+**THE REMAINING BLOCKER IS ACCESS TIER, NOT SCOPE. MEASURED 2026-09-18, DO NOT RE-DERIVE IT.**
+With pins:write and boards:write both GRANTED, a live `--commit --max 1` returned:
+    403  {"code":29,"message":"Apps with Trial access may not create Pins in production
+          https://api.pinterest.com - use API Sandbox https://api-sandbox.pinterest.com instead."}
+Per Pinterest's access-tiers doc: Pins and Boards created with Trial access are **visible only to
+their creator** as Sandbox entities. So the API can be exercised, and it cannot publish anything
+the public can see. No token, scope or header change fixes this; it is an app-level tier.
+  - TO GO LIVE, the app needs STANDARD access. The upgrade is on My apps > the app > Upgrade,
+    and it requires: Trial already approved; a VIDEO RECORDING of the app completing an action
+    through the OAuth flow (a screen recording of a terminal run IS accepted); and a publicly
+    reachable privacy policy on a domain associated with the app. Reviews are periodic.
+  - UNTIL THEN, real public pins come from `pinterest_pins_ui.py`, which drives the web UI and
+    needs no API at all. It is UNPROVEN and needs a desktop, but it is the only path that puts a
+    public pin on a board today.
+  - DO NOT "test" the tier by loosening scopes or re-running OAuth. It was measured once.
 
 SAFE BY DEFAULT:
     python marketing_pins_post.py                 # dry-run: prints the pins it WOULD post, no network write
@@ -74,6 +80,7 @@ import time
 from pathlib import Path
 
 import list as L
+import pinterest_auth
 from marketing_pins import COPY
 
 ROOT = Path(__file__).parent
@@ -83,30 +90,32 @@ PIN_API = "https://api.pinterest.com/v5"
 
 # Pinterest board name -> board_id. Owner fills after creating boards (run --list-boards to get ids).
 # Board names must match marketing_pins.COPY[*]["board"]. Empty id = that board's pins are SKIPPED.
-# FILLED 2026-09-17 from a live GET /boards on account hugiliron (business Wavebreak8), which
-# returned exactly 6 boards for 7 names here. The two EMPTY ones below were never created on
-# Pinterest, so their kits (ski, fishing) are SKIPPED in silence until someone creates the boards
-# and pastes the ids. "Quick Saves" also came back and is deliberately NOT mapped: it is
-# Pinterest's own default bucket and filing store pins into it would be untidy, not useful.
+# ALL SEVEN FILLED 2026-09-18 from a live GET /boards, which returned 8 boards for 7 names here.
+# "Quick Saves" came back and is deliberately NOT mapped: it is Pinterest's own default bucket and
+# filing store pins into it would be untidy, not useful.
 BOARDS = {
     "Snorkel and Dive Gear": "1124774144377249358",
     "Family Beach and Pool": "1124774144377249359",
     "Dry Bags and Water Carry": "1124774144377249360",
     "Cruise and Travel": "1124774144377249362",
     "Swim Training": "1124774144377249364",
-    # Added 2026-09-17 when the pin sheet was completed. These two did not exist before, because
-    # the ski and fishing kits had no COPY entry at all and were being skipped in silence.
-    # Still NOT created on Pinterest as of 2026-09-17, so these stay empty and their pins skip.
-    "Snow Travel and Gear": "",
-    "Fishing and Angling": "",
+    # Created by the owner 2026-09-18. They were EMPTY STRINGS until then, which made the ski and
+    # fishing pins SKIP IN SILENCE rather than fail, the same costume as the missing-COPY skip
+    # that hid three kits from the pin sheet until 2026-09-17. A filled id means those two pins
+    # are now real candidates.
+    "Snow Travel and Gear": "1124774144377465215",
+    "Fishing and Angling": "1124774144377465217",
 }
 
 
 def pin_token():
-    tok = L.cfg("PINTEREST_ACCESS_TOKEN")
-    if not tok:
-        sys.exit("No PINTEREST_ACCESS_TOKEN in .env. See setup notes at top of this file.")
-    return tok
+    """A usable Pinterest token, refreshing first if it is expired or nearly so.
+
+    An OAuth access token lasts 30 days, so a channel that reads .env directly goes silently
+    dead once a month. pinterest_auth refreshes from the continuous refresh token and writes the
+    rolled pair back, so this is correct every run without anyone remembering a rotation.
+    """
+    return pinterest_auth.access_token()
 
 
 def pin_api(method, path, token, body=None):
@@ -231,7 +240,11 @@ def main():
         board_id = BOARDS.get(c["board"], "")
         link = f"https://www.ebay.com/itm/{lst['itemId']}"
         sku = lst["tiers"][0]["skus"][0]
-        img = primary_image(sku, ebay_token)
+        # PASS groupKey. Without it, family-bundle resolves no image and skips FOREVER with
+        # "no primary image found", which reads like a missing photo rather than a wrong read.
+        # Measured 2026-09-17: 15 of 16 listings carry imageUrls on the item, and family-bundle
+        # carries ZERO there and NINE on its inventory item GROUP.
+        img = primary_image(sku, ebay_token, lst.get("groupKey", ""))
         print(f"[{key}] board={c['board']!r} id={board_id or 'MISSING'}")
         if not board_id:
             print("  SKIP: board id not filled in BOARDS. Run --list-boards.")
@@ -254,6 +267,25 @@ def main():
             print(f"  POSTED pinId={resp.get('id')}")
             time.sleep(2)  # gentle spacing between API posts
         else:
+            # Explain the two failures that actually happen, because both look like a generic
+            # 4xx and neither is fixed by re-running or by touching the token.
+            if resp.get("code") == 29:
+                print("  BLOCKED ON ACCESS TIER, NOT ON SCOPES.")
+                print("  The app has pins:write, and an app on TRIAL access may only create")
+                print("  Sandbox pins, visible to the creator alone. Real public pins need")
+                print("  STANDARD access (My apps > the app > Upgrade, needs a demo video of the")
+                print("  OAuth flow and a public privacy policy).")
+                print("  Use the web-UI fallback for public pins today:")
+                print("      python pinterest_pins_ui.py --commit --max 1")
+                print("  Not retrying: a tier refusal does not change between runs.")
+                return
+            missing = []
+            msg = str(resp.get("message", ""))
+            if "Missing:" in msg:
+                missing = [s.strip(" []'\"") for s in msg.split("Missing:")[1].split(",")]
+            if missing:
+                print(f"  SCOPE REFUSAL. The token lacks: {', '.join(missing)}")
+                print("  Re-authorize with: python pinterest_scope_grant.py url --serve")
             print("  FAILED - left un-posted, will retry next run.")
 
     if commit:

@@ -10,6 +10,14 @@ __pycache__/
 # playwright profile
 .ae_profile/
 
+# browser profiles holding live session cookies (Pinterest login). NEVER commit these: a saved
+# profile is a credential, and base64 or file permissions do not change that.
+product data/pinterest_profile/
+
+# eBay Seller Hub profile. Holds `ebaysid`, the live eBay session cookie, so this is a full
+# account credential, not just cache. Committing it would hand over the store.
+product data/ebay_profile/
+
 # scratch
 _probe_*.py
 _cand_*.jpg

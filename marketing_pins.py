@@ -18,6 +18,7 @@ once the owner connects an account and approves a cadence. NO em dashes anywhere
     python marketing_pins.py
 """
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -140,8 +141,38 @@ COPY = {
 }
 
 
+def check_coverage(live):
+    """Hard-fail on a live listing with no COPY entry, and on a COPY key that is not live.
+
+    WHY THIS EXISTS: the generator used to SKIP a listing with no COPY entry SILENTLY, so the
+    sheet looked complete while three live kits were absent from it (found 2026-09-17). A
+    printed count nobody checks is not a check. This makes the gap an error instead.
+
+    The reverse direction matters too: a COPY key with no live listing is a pin that would
+    point at an ENDED item (the beach-dry-set-v3 shape), so it is reported as well.
+    """
+    live_keys = {x["key"] for x in live}
+    missing = sorted(live_keys - set(COPY))
+    stale = sorted(set(COPY) - live_keys)
+    if missing:
+        print("ERROR: live listing(s) with NO COPY entry, so their pins cannot be generated:")
+        for k in missing:
+            print(f"  {k}")
+        print("Add a COPY entry for each (hook / desc / tags / board), then re-run.")
+    if stale:
+        print("ERROR: COPY key(s) that are NOT live listings, so their pins would point at a "
+              "dead item:")
+        for k in stale:
+            print(f"  {k}")
+        print("Remove or rename each, then re-run.")
+    if missing or stale:
+        sys.exit(1)
+
+
 def main():
     data = json.loads(LISTINGS.read_text(encoding="utf-8"))
+    live = [x for x in data["listings"]]
+    check_coverage(live)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     lines = [
         "# Pinterest pin specs - wavebreak8",
@@ -154,21 +185,16 @@ def main():
         "| # | Listing | Pin title (hook) | Board | Destination URL |",
         "|---|---------|------------------|-------|-----------------|",
     ]
-    live = [x for x in data["listings"]]
     for i, lst in enumerate(live, 1):
         key = lst["key"]
-        c = COPY.get(key)
-        if not c:
-            continue
+        c = COPY[key]
         url = f"https://www.ebay.com/itm/{lst['itemId']}"
         lines.append(f"| {i} | {key} | {c['hook']} | {c['board']} | {url} |")
 
     lines += ["", "---", "", "## Full pin copy (ready to paste)", ""]
     for lst in live:
         key = lst["key"]
-        c = COPY.get(key)
-        if not c:
-            continue
+        c = COPY[key]
         url = f"https://www.ebay.com/itm/{lst['itemId']}"
         price = lst["tiers"][0]["price"]
         lines += [
@@ -202,7 +228,7 @@ def main():
         "  (owner approves the cadence first). It is dry-run by default.",
     ]
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"wrote {OUT}  ({sum(1 for l in live if l['key'] in COPY)} pins)")
+    print(f"wrote {OUT}  ({len(live)} pins, one per live listing)")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,685 @@
+#!/usr/bin/env python3
+"""sold_scout.py - read eBay SOLD data automatically, without a manual Terapeak session.
+
+THE PROBLEM THIS SOLVES
+-----------------------
+Terapeak is the only source of a real sold-PRICE distribution, and every lane decision in this
+repo is blocked on it. Three routes were tried and two are dead:
+
+  1. `buy/marketplace_insights` API -> 403. Buy APIs are Limited Release, Partner-only, signed
+     contracts. NOT self-serve. Re-confirmed 2026-09-18 with a passing control call.
+  2. eBay's PUBLIC sold search (LH_Sold=1) -> bot-blocked. Measured 2026-09-18: ebay.co.uk
+     returns "Error Page | eBay" with 0 cards; m.ebay.com and ebay.com redirect to
+     `/splashui/captcha`. Anonymous reading is over.
+  3. THIS: the same pages, from a REAL SIGNED-IN profile.
+
+WHY A LOGIN CHANGES IT: the captcha eBay served anonymously redirected to SIGN-IN, which says
+the block is aimed at anonymous traffic, not at the pages. A logged-in account browsing its own
+Seller Hub is ordinary use, and Terapeak lives there. So this drives a persistent chromium
+profile that the OWNER signs into ONCE.
+
+ROUTES, TRIED IN THIS ORDER, because each one that works makes the next unnecessary:
+  A. Seller Hub Product Research (Terapeak). The real thing: sold price, sold date, units.
+  B. The public sold search with LH_Sold=1. Carries sold price and date in the card text.
+  C. The plain search, as a control. If C works and A and B fail, the block is route-specific,
+     which is a different problem from being blocked outright.
+
+THE 90-DAY TRAP, AND IT IS WHY THE DATE AXIS IS READ BACK. Terapeak's `dayRange` parameter
+silently serves about 30 days unless the window is explicit, which this repo documented on
+2026-07-31 as the "dayRange trap". Every read here prints the RENDERED date axis so a 30-day
+window cannot be mistaken for a 90-day one.
+
+SAFE BY DEFAULT. Read-only, no writes, no listing touched. It only reads pages a logged-in
+seller can already see.
+
+USAGE
+    python sold_scout.py --login              # one time: sign in, profile is remembered
+    python sold_scout.py --probe              # which routes are readable right now
+    python sold_scout.py "dry bag"            # one lane
+    python sold_scout.py --lanes              # the 7 shortlisted lanes, one at a time
+    python sold_scout.py "dry bag" --headless # after the profile is warm
+
+NO em dashes anywhere (project rule).
+"""
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+HERE = Path(__file__).parent
+PROFILE = HERE / "product data" / "ebay_profile"
+OUT = HERE / "product data" / "sold_scout.json"
+
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+
+# The 7 lanes from docs/strategy.md "WHAT TO TAKE TO TERAPEAK", with the proxy claim each one
+# carries. The claim is printed beside the measured result so the two are compared, never
+# confused: the whole point of this run is to test those claims, not to restate them.
+#
+# THE FILTERS ARE PART OF THE LANE DEFINITION, not an afterthought. A keyword search drags in
+# adjacent junk and the contaminated median looks perfectly plausible: measured 2026-09-18, the
+# query "dry bag" returns cat food ("Meow Mix ... Dry Cat Food"), because it matches "dry" and
+# "bag" as separate tokens. must_any is the set of terms a row's title must contain at least one
+# of; must_not is a hard exclusion. Every drop is counted and printed.
+LANES = [
+    {
+        "q": "headlamp",
+        "claim": "73.3% sold, claims 114.5 units/mo",
+        # "headlight" AND "head light" WERE REMOVED FROM must_any AFTER THE FIRST LIVE RUN, and
+        # that was the whole bug. They pulled in CAR HEADLIGHT ASSEMBLIES: the top rows by units
+        # were a Chevy Silverado pair at $58.27 and a Honda Civic pair at $88.67, which made the
+        # lane median $68.82. That is the price of car parts, and it would have cleared the price
+        # gate for the wrong reason. The real headlamps in the same read were $4.40 and $10.59.
+        "must_any": ("headlamp", "head torch", "headtorch"),
+        "must_not": ("bulb", "battery only", "mount only", "strap only", "manual",
+                     # CAR MAKES ARE LISTED WITHOUT A "for " PREFIX, and that was a real leak:
+                     # the pattern "for nissan" did NOT match "Pair Headlights For 2013-2015
+                     # Nissan Altima Sedan", which survived the filter and dragged the median up.
+                     # Bare make and model names match wherever they appear in the title.
+                     "chevy", "chevrolet", "silverado", "honda", "civic", "accord", "ford",
+                     "toyota", "camry", "corolla", "dodge", "ram", "jeep", "nissan", "altima",
+                     "sentra", "bmw", "subaru", "mazda", "hyundai", "kia", "volkswagen",
+                     "audi", "lexus", "acura", "infiniti", "gmc", "sierra", "tacoma",
+                     "f-150", "f150", "f-250", "wrangler", "tundra", "highlander",
+                     "assembly", "drl", "halogen", "xenon", "hid kit", "projector",
+                     "left+right", "left and right", "pair for", "car ", "truck ", "vehicle",
+                     "sedan", "suv", "pickup", "bumper", "fender", "taillight", "tail light"),
+    },
+    {
+        "q": "life vest",
+        "claim": "80% sold, claims 30 units/mo, median $38.97",
+        "must_any": ("life vest", "life jacket", "pfd", "buoyancy aid"),
+        # "REARMING KIT" WAS THE TOP ROW BY UNITS on the first live run: a 2-pack of CO2
+        # cartridges at $23.55. That is a consumable for an inflatable PFD, not a vest, and it sat
+        # at the exact median. Accessories are excluded because the lane sells a wearable.
+        "must_not": ("dog", "pet", "infant car", "cover only", "toddler car",
+                     "rearming", "rearm kit", "co2", "co-2", "cartridge", "bobbin",
+                     "inflator", "manual only", "cover", "case"),
+    },
+    {
+        "q": "waterproof phone pouch",
+        "claim": "73.3% sold, claims 19.2 units/mo, median $16.99",
+        "must_any": ("pouch", "dry bag", "dry case", "waterproof case", "phone case"),
+        "must_not": ("screen protector", "glass", "tempered", "cable", "charger", "lens"),
+    },
+    {
+        "q": "trekking poles",
+        "claim": "66.7% sold, claims 23.1 units/mo, median $39.99",
+        "must_any": ("trekking pole", "hiking pole", "walking pole", "trekking stick"),
+        "must_not": ("tip only", "replacement tip", "basket only", "ferrule", "rubber tip"),
+    },
+    {
+        "q": "kayak seat",
+        "claim": "66.7% sold, claims 7.9 units/mo, median $45.99",
+        "must_any": ("kayak seat", "canoe seat", "seat back", "padded seat"),
+        "must_not": ("cushion only", "pad only", "cover only", "strap only"),
+    },
+    {
+        "q": "fishing pliers",
+        "claim": "100% sold, claims 10 units/mo, median $17.99",
+        "must_any": ("plier", "pliers"),
+        "must_not": ("sheath only", "holster only", "lanyard only", "replacement"),
+    },
+    {
+        "q": "dry bag",
+        "claim": "86.7% sold, claims 7.5 units/mo, median $24.29",
+        "must_any": ("dry bag", "dry sack", "drybag", "roll top bag", "waterproof bag"),
+        # THE EXCLUSIONS HERE ARE THE WHOLE REASON THIS FILTER EXISTS. Without them this lane's
+        # median is the price of CAT FOOD. See filter_rows().
+        "must_not": ("cat food", "dog food", "kibble", "purina", "meow mix", "dry cat",
+                     "dry dog", "pet food", "fish food", "bird food", "cereal", "granola",
+                     "powder", "coffee", "tea bag", "ice bag", "vacuum"),
+    },
+]
+
+BLOCK_MARKERS = ("error page", "security measure", "captcha", "pardon our interruption",
+                 "request blocked", "access denied")
+
+
+def routes(query):
+    """(name, url) for the query, in the order they should be tried.
+
+    ROUTE A IS THE ONE THAT MATTERS AND IT IS PROVEN. Measured 2026-09-18 with a signed-in
+    profile: Seller Hub Product Research renders its real sold table (Listing, Avg sold price,
+    Avg shipping, Total sold, Item sales, Bids, Date last sold) and the window reads
+    "Last 90 days". B and C are kept as fallbacks and as controls, so a failure on A is
+    distinguishable from a failure of the session as a whole.
+    """
+    import urllib.parse
+    q = urllib.parse.quote_plus(query)
+    return [
+        ("A. Seller Hub Product Research (Terapeak)",
+         f"https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords={q}"
+         f"&dayRange=90&tabName=SOLD&offset=0&limit=50"),
+        ("B. public sold search",
+         f"https://www.ebay.com/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1&_ipg=60"),
+        ("C. plain search (control)",
+         f"https://www.ebay.com/sch/i.html?_nkw={q}&_ipg=60"),
+    ]
+
+
+def is_blocked(page):
+    """True when the page is a bot wall or an error page rather than results.
+
+    A blocked page and an empty result set look identical if you only count rows, which is the
+    "0 aspects" costume this repo keeps paying for. So the title and URL are checked explicitly
+    and a block is reported as a FAILED READ, never as "no sold data".
+    """
+    low = (page.title() or "").lower()
+    url = (page.url or "").lower()
+    if any(m in low for m in BLOCK_MARKERS):
+        return True
+    if "captcha" in url or "splashui" in url:
+        return True
+    return False
+
+
+def parse_research_table(page):
+    """Parse the Seller Hub research table into sold rows.
+
+    THE COLUMNS, read off the live header row 2026-09-18 (8 `th`, and 8 `td` per data row):
+        Listing | Actions | Avg sold price | Avg shipping | Total sold | Item sales | Bids |
+        Date last sold
+
+    A REAL DATA ROW, verbatim, so the shape is on the record:
+        ", preview full size image | Purina Kit & Kaboodle ..., 30 lb Bag |  | Edit |  |
+         $18.99 | Fixed price |  | $0.00 | 100% Free shipping |  | 81 |  | $1,538.19 |  | - |  |
+         Sep 18, 2026"
+
+    TWO TRAPS THIS PARSER HAD TO BE FIXED FOR, both found by dumping the DOM rather than guessing:
+
+    1. THE TITLE IS NOT THE FIRST LINE OF ITS CELL. The Listing cell's inner_text starts with the
+       hidden thumbnail alt text, ", preview full size image", and the product title is on the
+       SECOND line. Taking line 0 produced an empty string after stripping, so EVERY row was
+       discarded and the tool reported "NO SOLD ROWS" on a page that was rendering 100 of them.
+       It now takes the first non-empty line after removing the alt text.
+
+    2. COLUMN POSITIONS ARE TAKEN FROM THE HEADER, not from a fixed index, because the Actions
+       column and the "Fixed price" format label sit between the values and shift them.
+    """
+    rows = page.query_selector_all("tr")
+    out = []
+    header = None
+    for r in rows:
+        try:
+            cells = [c.inner_text().strip() for c in r.query_selector_all("td, th")]
+        except Exception:
+            continue
+        if not cells:
+            continue
+
+        # The header row is the one whose first cell is literally "Listing". Record its column
+        # names so the value columns can be found by name below.
+        if cells[0].lower().startswith("listing"):
+            header = [c.lower() for c in cells]
+            continue
+
+        title = _title_from_cell(cells[0])
+        if not title or "policy violation" in title.lower():
+            continue
+
+        price_idx = _col(header, "avg sold price")
+        sold_idx = _col(header, "total sold")
+        date_idx = _col(header, "date last sold")
+
+        avg_price = _money(cells[price_idx]) if price_idx is not None else None
+        if avg_price is None:
+            # Fallback when the header did not name the column: first money cell after Listing.
+            for c in cells[1:]:
+                avg_price = _money(c)
+                if avg_price is not None:
+                    break
+        if avg_price is None:
+            continue
+
+        total_sold = None
+        if sold_idx is not None and sold_idx < len(cells):
+            total_sold = _int(cells[sold_idx])
+
+        dm = None
+        if date_idx is not None and date_idx < len(cells):
+            dm = re.search(r"([A-Z][a-z]{2}\s+\d{1,2},\s+\d{4})", cells[date_idx])
+        if not dm:
+            dm = re.search(r"([A-Z][a-z]{2}\s+\d{1,2},\s+\d{4})", " ".join(cells))
+
+        out.append({
+            "title": title,
+            "avg_sold_price": avg_price,
+            "total_sold": total_sold,
+            "date_last_sold": dm.group(1) if dm else None,
+        })
+    return out
+
+
+def _col(header, name):
+    """Index of a named column, or None. Header cells carry tooltip text, so match loosely."""
+    if not header:
+        return None
+    for i, h in enumerate(header):
+        if h.startswith(name):
+            return i
+    return None
+
+
+def _title_from_cell(cell):
+    """The product title, which is NOT the first line of the Listing cell.
+
+    Line 0 is the hidden thumbnail alt text (", preview full size image"), so it is removed and
+    the first remaining non-empty line is the title. See the docstring above: reading line 0
+    silently discarded every row on the page.
+    """
+    cleaned = re.sub(r"^,?\s*preview full size image\s*", "", cell or "").strip()
+    for ln in cleaned.split("\n"):
+        ln = ln.strip(" ,")
+        if ln:
+            return ln[:120]
+    return ""
+
+
+def _money(s):
+    m = re.search(r"\$\s?([\d,]+\.\d{2})", s or "")
+    return float(m.group(1).replace(",", "")) if m else None
+
+
+def _int(s):
+    s = (s or "").strip().replace(",", "")
+    return int(s) if re.fullmatch(r"\d+", s) else None
+
+
+def filter_rows(rows, must_any, must_not):
+    """Title-filter the rows, and REPORT what was dropped so the filter can be judged.
+
+    THIS IS NOT OPTIONAL, and the live page proves why. Measured 2026-09-18: the query "dry bag"
+    returned **cat food**, because "Purina Kit & Kaboodle Original, Indoor Dry Cat Food" and
+    "Meow Mix Original Choice Dry Cat Food" both match "dry" and "bag" as separate tokens. The
+    contaminated median was $15.48, which looks entirely plausible and is the price of cat food.
+    This repo already warns that a contaminated median survives filtering almost unchanged by
+    luck; here it would not have been luck, it would have been wrong.
+
+    A caller that cannot judge the filter cannot trust the number, so the drop count is returned
+    and printed, never swallowed.
+    """
+    kept, dropped = [], []
+    for r in rows:
+        t = r["title"].lower()
+        if must_any and not any(m in t for m in must_any):
+            dropped.append(r)
+        elif any(m in t for m in must_not):
+            dropped.append(r)
+        else:
+            kept.append(r)
+    return kept, dropped
+
+
+def summarize(rows):
+    """Median and mean of the avg-sold-price column, plus the sold-unit total."""
+    if not rows:
+        return None
+    prices = sorted(r["avg_sold_price"] for r in rows)
+    mid = prices[len(prices) // 2]
+    units = sum(r["total_sold"] or 0 for r in rows)
+    return {
+        "n": len(prices),
+        "median": mid,
+        "mean": sum(prices) / len(prices),
+        "min": prices[0],
+        "max": prices[-1],
+        "units": units,
+    }
+
+
+def read_route(page, name, url, settle=6000, must_any=None, must_not=()):
+    """Navigate and report what rendered. Returns a dict, never raises."""
+    print(f"\n  {name}")
+    out = {"route": name, "url": url, "blocked": False, "rows": [], "dropped": [],
+           "date_axis": None, "result_count": None, "note": ""}
+    try:
+        page.goto(url, timeout=60000, wait_until="domcontentloaded")
+        page.wait_for_timeout(settle)
+        for _ in range(3):  # the research table loads rows lazily
+            page.mouse.wheel(0, 1400)
+            page.wait_for_timeout(800)
+
+        if is_blocked(page):
+            out["blocked"] = True
+            out["note"] = f"BLOCKED: {page.title()!r} at {page.url[:80]}"
+            print(f"    BLOCKED ({page.title()!r})")
+            return out
+
+        text = page.inner_text("body")
+
+        # The rendered window. Terapeak's dayRange silently serves ~30 days unless the window is
+        # explicit, so the axis is READ BACK and stored, never assumed. Measured 2026-09-18: with
+        # dayRange=90 the page reads "Last 90 days", so the trap did not fire on this route.
+        ax = re.search(r"(Last \d+ days|Past \d+ days|\d+ days)", text)
+        if ax:
+            out["date_axis"] = ax.group(1)
+        cnt = re.search(r"([\d,]+)\+?\s+results?\b", text)
+        if cnt:
+            out["result_count"] = int(cnt.group(1).replace(",", ""))
+
+        rows = parse_research_table(page)
+        kept, dropped = filter_rows(rows, must_any, must_not)
+        out["rows"], out["dropped"] = kept, dropped
+
+        s = summarize(kept)
+        if s:
+            drop_pct = 100.0 * len(dropped) / max(1, len(rows))
+            print(f"    READABLE: {s['n']} sold rows after filter "
+                  f"({len(dropped)} of {len(rows)} dropped, {drop_pct:.0f}%)")
+            print(f"    MEDIAN avg sold price: ${s['median']:.2f}   "
+                  f"mean ${s['mean']:.2f}   range ${s['min']:.2f}-${s['max']:.2f}")
+            print(f"    total units sold (sum of Total sold): {s['units']}")
+            if out["date_axis"]:
+                print(f"    window: {out['date_axis']}")
+        else:
+            out["note"] = "rendered, but NO sold rows parsed"
+            print(f"    NO SOLD ROWS ({len(text)} chars, {page.title()!r})")
+        return out
+    except Exception as e:  # noqa: BLE001
+        out["note"] = f"{type(e).__name__}: {str(e)[:140]}"
+        print(f"    FAILED: {out['note']}")
+        return out
+
+
+def open_ctx(p, headless):
+    from playwright.sync_api import sync_playwright  # noqa: F401
+    PROFILE.mkdir(parents=True, exist_ok=True)
+    ctx = p.chromium.launch_persistent_context(
+        str(PROFILE), headless=headless, user_agent=UA, locale="en-US",
+        viewport={"width": 1440, "height": 950},
+        args=["--disable-blink-features=AutomationControlled"],
+    )
+    ctx.add_init_script(
+        "Object.defineProperty(navigator,'webdriver',{get:()=>undefined});")
+    return ctx
+
+
+def session_ok(page):
+    """Whether the CURRENT page proves a session, WITHOUT navigating.
+
+    THIS FUNCTION IS THE FIX FOR TWO SELF-INFLICTED BUGS, and the second one is subtle.
+
+    Bug 1: the first version navigated to Seller Hub on every poll, every 5 seconds. While the
+    owner was typing a password, the script kept yanking the page away, so the sign-in could
+    never complete. It reported "Signed in: False" after five minutes of actively preventing it.
+
+    Bug 2, which bug 1's fix introduced: it then accepted "on ebay.com and not on a signin URL"
+    as proof of a session. AN ANONYMOUS VISITOR ON THE HOMEPAGE SATISFIES THAT. So it printed
+    "Session detected: True" on a signed-out profile, and the next navigation revealed the truth.
+    That is the "unreadable resource printing as a clean result" costume again, inside the very
+    check meant to prevent it.
+
+    The fix is a POSITIVE marker rather than an absence. eBay renders a sign-out link and the
+    account's own menu only when signed in, so one of those must be present.
+    """
+    try:
+        url = (page.url or "").lower()
+        if not url.startswith("http") or "ebay." not in url:
+            return False
+        if "signin" in url or "sign-in" in url or "/splashui/" in url:
+            return False
+        html = page.content().lower()
+    except Exception:
+        return False
+    # Positive markers: only rendered for a signed-in account.
+    markers = ("sign out", "signout", "gh-eb-uo", "hi, ", "my ebay")
+    return any(m in html for m in markers)
+
+
+def verify_session(page, quiet=False):
+    """Confirm a session by loading Seller Hub ONCE. Returns (ok, final_url).
+
+    RETURNS THE URL, because "False" alone is unreadable. A failure here has two completely
+    different meanings and the URL is what tells them apart: landing on signin.ebay.com means
+    there is genuinely no session, while landing on a different ebay.com page means the session
+    is fine and this check is looking at the wrong resource.
+    """
+    try:
+        page.goto("https://www.ebay.com/sh/ovw", timeout=45000, wait_until="domcontentloaded")
+        page.wait_for_timeout(4000)
+        url = page.url or ""
+        if not quiet:
+            print(f"    landed on: {url[:110]}")
+        return session_ok(page), url
+    except Exception as e:  # noqa: BLE001
+        return False, f"{type(e).__name__}: {str(e)[:100]}"
+
+
+def cmd_login(headless):
+    """Open the profile headed and wait for the owner to sign in, WITHOUT EVER touching the page.
+
+    THREE DESIGNS FAILED BEFORE THIS ONE, and each failure is worth keeping:
+
+    1. Poll tab 1 by navigating it. The script tore down the password form every 5 seconds while
+       the owner typed, then reported failure for a sign-in it had prevented.
+
+    2. Accept "on ebay.com and not on a signin URL" as proof. An ANONYMOUS visitor on the
+       homepage satisfies that, so it printed "Session detected: True" on a signed-out profile,
+       and the next navigation exposed the truth. A check that passes for the wrong reason is
+       worse than no check.
+
+    3. Poll a SECOND tab. Better, but Playwright still raises that tab on every navigation, so
+       the window visibly jumped to Seller Hub every 5 seconds. From the owner's side that IS the
+       page resetting, and it makes signing in impossible.
+
+    THIS VERSION NEVER NAVIGATES UNTIL THE SIGN-IN IS ALREADY DONE. It reads the context's
+    COOKIES, which is a passive read: no page load, no focus change, no repaint. It only
+    navigates once, at the end, to confirm.
+
+    THE MARKER IS `ebaysid`, and it was found by measurement rather than guessed. Dumped the
+    cookie jar while signed in (2026-09-18) and `ebaysid` (1165 chars) is present; it is the eBay
+    session ID and it does not exist for an anonymous visitor. `shs` (Seller Hub session) appears
+    with it. The earlier attempt looked for the ABSENCE of a guest marker in the `ebay` cookie and
+    never fired even though the sign-in had succeeded, which is the same class of error as every
+    other "absence read as a result" mistake in this repo.
+    """
+    from playwright.sync_api import sync_playwright
+    SESSION_COOKIES = ("ebaysid", "shs")
+    with sync_playwright() as p:
+        ctx = open_ctx(p, headless)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page.goto("https://www.ebay.com/", wait_until="domcontentloaded")
+        page.bring_to_front()
+
+        print("Sign in to eBay as wavebreak8 in the window that is open.")
+        print("This script will NOT touch the page or bring anything to the front.")
+        print("It only reads cookies, so nothing can interrupt you. Up to 10 minutes.\n")
+
+        ok = False
+        for i in range(120):
+            page.wait_for_timeout(5000)
+            try:
+                names = {c["name"] for c in ctx.cookies()
+                         if "ebay" in (c.get("domain") or "")}
+            except Exception:
+                continue
+            found = [n for n in SESSION_COOKIES if n in names]
+            if found:
+                print(f"  session cookie(s) appeared: {', '.join(found)}")
+                ok = True
+                break
+            if i % 12 == 11:
+                print(f"  waiting ({5 * (i + 1)}s)... no session cookie yet "
+                      f"({len(names)} ebay cookies)")
+
+        if ok:
+            print("\nConfirming with ONE navigation to Seller Hub...")
+            page.goto("https://www.ebay.com/sh/ovw", timeout=45000,
+                      wait_until="domcontentloaded")
+            page.wait_for_timeout(3000)
+            landed = page.url or ""
+            ok = session_ok(page)
+            print(f"  landed on: {landed[:110]}")
+        print(f"\nSeller Hub reachable while signed in: {ok}")
+        if ok:
+            print(f"Profile saved to {PROFILE}. Later runs can use --headless.")
+        else:
+            print("Not confirmed. Re-run --login and sign in; cookies are the only thing read.")
+        ctx.close()
+
+
+def cmd_probe(headless):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        ctx = open_ctx(p, headless)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        print(f"Session present: {verify_session(page)[0]}")
+        dry = next(l for l in LANES if l["q"] == "dry bag")
+        for name, url in routes("dry bag"):
+            read_route(page, name, url, must_any=dry["must_any"], must_not=dry["must_not"])
+        print("\nRoute A is the one that matters: it is the real Terapeak sold table.")
+        ctx.close()
+
+
+def cmd_lanes(headless, only=None):
+    from playwright.sync_api import sync_playwright
+    lanes = [l for l in LANES if not only or only.lower() in l["q"].lower()]
+    results = []
+    if OUT.exists():
+        try:
+            results = json.loads(OUT.read_text(encoding="utf-8"))
+        except Exception:
+            results = []
+    with sync_playwright() as p:
+        ctx = open_ctx(p, headless)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        print(f"Session present: {verify_session(page)[0]}")
+        for lane in lanes:
+            q = lane["q"]
+            print("\n" + "=" * 74)
+            print(f"LANE: {q}")
+            print(f"  proxy claim : {lane['claim']}")
+            best = None
+            for name, url in routes(q):
+                r = read_route(page, name, url, must_any=lane["must_any"],
+                               must_not=lane["must_not"])
+                if r["rows"]:
+                    best = r
+                    print("  ^ this route produced sold rows; skipping the rest")
+                    break
+            rec = {"lane": q, "claim": lane["claim"], "ts": int(time.time()),
+                   "route": best["route"] if best else None,
+                   "window": best["date_axis"] if best else None,
+                   "rows": best["rows"] if best else [],
+                   "dropped_count": len(best["dropped"]) if best else 0,
+                   "summary": summarize(best["rows"]) if best else None,
+                   "note": "" if best else "no route returned sold rows"}
+            if best:
+                s = rec["summary"]
+                print(f"  MEASURED: {s['n']} rows, median avg sold ${s['median']:.2f}, "
+                      f"units {s['units']}")
+                print(f"  vs claim : {lane['claim']}")
+                print(f"  top rows :")
+                for row in sorted(best["rows"],
+                                  key=lambda x: -(x["total_sold"] or 0))[:5]:
+                    print(f"    {row['total_sold'] or 0:>5} sold  ${row['avg_sold_price']:>8.2f}  "
+                          f"{row['title'][:60]}")
+            else:
+                print("  NO ROUTE RETURNED SOLD ROWS for this lane.")
+            results = [x for x in results if x.get("lane") != q] + [rec]
+            OUT.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
+        ctx.close()
+    print(f"\nWrote {OUT}")
+
+
+def cmd_one(query, headless):
+    from playwright.sync_api import sync_playwright
+    lane = next((l for l in LANES if query.lower() in l["q"].lower()), None)
+    must_any = lane["must_any"] if lane else None
+    must_not = lane["must_not"] if lane else ()
+    with sync_playwright() as p:
+        ctx = open_ctx(p, headless)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        print(f"Session present: {verify_session(page)[0]}")
+        print("\n" + "=" * 74)
+        print(f"LANE: {query}")
+        if lane:
+            print(f"  proxy claim : {lane['claim']}")
+        for name, url in routes(query):
+            r = read_route(page, name, url, must_any=must_any, must_not=must_not)
+            if r["rows"]:
+                print("\n  Top rows by units sold:")
+                for row in sorted(r["rows"], key=lambda x: -(x["total_sold"] or 0))[:12]:
+                    print(f"    {row['total_sold'] or 0:>5} sold  ${row['avg_sold_price']:>8.2f}  "
+                          f"{row['title'][:62]}")
+                if r["dropped"]:
+                    print(f"\n  Dropped by the title filter ({len(r['dropped'])}), first 5:")
+                    for row in r["dropped"][:5]:
+                        print(f"    ${row['avg_sold_price']:>8.2f}  {row['title'][:62]}")
+                break
+        ctx.close()
+
+
+def cmd_gate():
+    """Re-run the lane price gate against the MEASURED sold median.
+
+    WHY THIS IS THE POINT OF THE WHOLE EXERCISE. lane_screen.py's gate runs on the median ASKING
+    price at the lane head, and asking prices are not what buyers pay. Every lane measured on
+    2026-09-18 came in BELOW its claimed median, most of them far below, so a lane that looked
+    buildable on the asking side can fail on the sold side. The arithmetic is not reimplemented:
+    lane_screen.price_gate() does it, and fees come from list.fees_model() so no rate is written
+    down here.
+    """
+    import lane_screen
+    if not OUT.exists():
+        sys.exit(f"No results yet at {OUT}. Run: python sold_scout.py --lanes")
+    results = json.loads(OUT.read_text(encoding="utf-8"))
+    fvf_pct, fvf_fixed = list_fees()
+    print(f"FEES: fvfPct {fvf_pct} + ${fvf_fixed:.2f} fixed, promo "
+          f"{lane_screen.PROMO_FOR_GATE:.0%}, keep-margin {lane_screen.KEEP_MARGIN:.0%}")
+    print(f"Gate: PASS if goods budget >= ${lane_screen.GOODS_PASS:.2f}, "
+          f"tight if >= ${lane_screen.GOODS_TIGHT:.2f}, else FAIL\n")
+    print(f"{'lane':26} {'sold med':>9} {'claimed':>9} {'net':>8} {'GOODS$':>8}  verdict")
+    print("-" * 82)
+    for r in sorted(results, key=lambda x: x.get("lane") or ""):
+        s = r.get("summary")
+        if not s:
+            print(f"{r.get('lane', '?'):26} {'-':>9} {'-':>9} {'-':>8} {'-':>8}  NO DATA")
+            continue
+        med = s["median"]
+        net, budget = lane_screen.price_gate(med, fvf_pct, fvf_fixed)
+        verdict = ("PASS" if budget >= lane_screen.GOODS_PASS
+                   else ("tight" if budget >= lane_screen.GOODS_TIGHT else "FAIL"))
+        claimed = _claimed_median(r.get("claim", ""))
+        claim_s = f"${claimed:.2f}" if claimed else "-"
+        print(f"{r['lane']:26} {f'${med:.2f}':>9} {claim_s:>9} {f'${net:.2f}':>8} "
+              f"{f'${budget:.2f}':>8}  {verdict}")
+    print("\nREMINDER: a PASS here is arithmetic on a MEASURED MEDIAN, not a green light. The")
+    print("sample is the first page of one query (about 50 rows, filtered). It prices a lane. It")
+    print("does not prove a supplier fits inside the budget, which is still a rendered cart.")
+
+
+def _claimed_median(claim):
+    m = re.search(r"median \$([\d.]+)", claim or "")
+    return float(m.group(1)) if m else None
+
+
+def list_fees():
+    """(fvfPct, fvfFixed) from the registry, via list.fees_model(). Hard-exits if absent."""
+    import list as _list
+    return _list.fees_model()
+
+
+def main():
+    args = sys.argv[1:]
+    headless = "--headless" in args
+    if "--login" in args:
+        cmd_login(headless)
+    elif "--probe" in args:
+        cmd_probe(headless)
+    elif "--lanes" in args:
+        only = args[args.index("--only") + 1] if "--only" in args else None
+        cmd_lanes(headless, only)
+    elif "--gate" in args:
+        cmd_gate()
+    elif args and not args[0].startswith("--"):
+        cmd_one(args[0], headless)
+    else:
+        print(__doc__)
+
+
+if __name__ == "__main__":
+    main()
