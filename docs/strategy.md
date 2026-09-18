@@ -1223,18 +1223,27 @@ than a Terapeak session.
    colour-profiling the eight swatch images and matching them to the frames: N01 is near-black
    (#1c1b1f) and matches the hero frame (#19181b); N02 and N03 match the blue and red frames. A
    three-way cross-check, not a guess. Cart confirms N01.
-3. **HEADLAMP. THE LANE IS BUILDABLE AND THE FRAMES ARE THE OPEN ITEM.** The biggest measured
+3. **HEADLAMP. PRICE AND VARIANTS VERIFIED, GALLERY IS THE OPEN ITEM.** The biggest measured
    lane (~208 units/mo, 623 units/90d) against a $6.16 goods budget. It had been parked as
    "do not spec off the card" because every cheap row was SUSPECT-flagged, and that caution was
    RIGHT about the flag and WRONG about the prices: with the profile captcha-warm, three page
    reads came back **$3.00, $4.28 and $2.67**, all inside the budget and all within a cent of
-   their cards. At the $12.51 sold median the margins are **45.3% at $3.00** and **35.0% at
-   $4.28**, the best in any lane measured so far, and the variants are real (a black 1PC option,
-   and 18650-with-battery tiers that justify a higher price point).
-   **WHAT IS NOT SETTLED: the gallery.** All three suppliers' frames are lifestyle-heavy (white
-   fractions of 0 to 63%, against the 82% the pliers supplier gave on four frames), so a hero
-   needs either more supplier shopping or a designed composition. That is the only thing between
-   this lane and a build, and it is a sourcing question, not a price one.
+   their cards. At the $12.51 sold median that is **45.3% at $3.00** and **35.0% at $4.28**, the
+   best margins in any lane measured so far.
+   **THE VARIANT LISTS ARE READABLE AND ONE IS CLEAN.** The $3.00 supplier
+   (3256811863396471, 50,000 orders) names its variants in plain words, including
+   `sensor-black-1PC`, so it is pinnable at order time. The $4.28 supplier's ten variants are
+   ambiguous ("Original sensor", "No sensor battery", "with 18650 battery") and would need a cart
+   to pin.
+   **WHAT BLOCKS THE BUILD IS THE HERO IMAGE, AND IT IS NOT A FORMALITY.** Six candidates were
+   ranked by frame white-fraction (`_probe_frames.py`): the best any of them offers is ONE frame
+   at 87% white, on a supplier whose page price is $7.74, OVER the budget. The cheap suppliers
+   top out at 53 to 63%, and mapping their whitest frames shows why: they are dark lifestyle
+   shots, a product-plus-swatch-strip composite, or an infographic with text. A crop could yield
+   something usable, but **the store's image hypothesis is the one thing currently under test**
+   (the dive-nav hero runs to 2026-10-16), so launching a listing with a compromised hero would
+   both risk a bad listing and muddy that read. **The right next move is more supplier shopping
+   on frames, not a rushed build**; `_probe_frames.py` makes that a one-command screen now.
    **THE LANE'S WEAK POINT IS THE SAMPLE, NOT THE DEMAND**: only **8 rows survived the title
    filter** (the filter is what removes car headlight assemblies), so 208 units/mo rests on a
    thin read. Treat the ordering of lanes as solid and this lane's absolute size as approximate.
@@ -1254,6 +1263,15 @@ than a Terapeak session.
 count and the timeline are arithmetic on an assumption, not measurements. Nothing has sold yet.
 The first honest read is 30 days after the first listing is live, and it reads CLICKS AND UNITS,
 not impressions.
+
+**BOTH NEW LISTINGS WERE CHECKED AS A BUYER SEES THEM, not just through the API.** Fetched live
+2026-09-18: kayak seat 158306856637 renders at $39.99 with 2 available, 4 pictures, the full
+aspect set and "Free shipping and returns"; fishing pliers 158307060803 renders at $14.99 with 3
+available, 4 pictures, its aspects and the same shipping line. **Both show "SAVE UP TO 10% WHEN
+YOU BUY MORE"**, so the volume-pricing enrolment is visibly working, which is the one enrolment
+whose confirmation the API could not give (eBay dropped the id on the first two PUTs and only
+accepted it on the third). Reading the buyer-facing page is the only check that sees the whole
+listing as one object rather than as five API resources that each look fine.
 
 **ONE OPERATIONAL BLOCKER STOOD IN FRONT OF EVERY NEW-LANE BUILD, AND IT IS NOW CLEARED.** Every
 rendered supplier read on 2026-09-18 returned UNREADABLE, including on a residential Windows box,
