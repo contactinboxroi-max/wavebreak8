@@ -44,7 +44,7 @@ import argparse
 import json
 import re
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import list as L
@@ -317,9 +317,46 @@ def verify(group_key, skus, item_id, gallery, token):
               "Re-read in a few minutes before concluding anything.)")
 
 
-def do_reskin(key, images, commit):
+def already_done(key):
+    """The snapshot for this listing IF a write already landed, else None.
+
+    THIS IS THE GUARD THAT MAKES A HIGH CAP SAFE, AND IT WAS MISSING UNTIL 2026-09-19.
+    The `completed` flag was being WRITTEN and never CHECKED, so it only fed `--status`. A loop
+    could therefore re-skin the same listing indefinitely, and each pass would do two bad things:
+    re-upload and re-PUT images that were already correct, and OVERWRITE the restore snapshot with
+    the post-reskin gallery, which silently destroys the ability to get back to the ORIGINAL.
+
+    With this check, the blast radius of a runaway loop stops being "however many the cap allows"
+    and becomes "each listing once". That is what lets the daily cap be a plain ceiling on the
+    WORK rather than the only thing standing between a bug and the catalogue.
+    """
+    p = RESTORE_DIR / f"{key}.json"
+    if not p.exists():
+        return None
+    try:
+        snap = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return snap if snap.get("completed") else None
+
+
+def do_reskin(key, images, commit, force=False):
     group_key, skus, item_id = target(key)
     token = L.mint_access_token()
+
+    # GUARD 0: refuse to re-skin a listing that already has a completed re-skin.
+    # Placed FIRST, before any read or upload, so a refused re-run costs nothing at all.
+    done = already_done(key)
+    if done and not force:
+        sys.exit(
+            f"\n{key} was ALREADY re-skinned on {done.get('completedOn')}, and its restore "
+            f"snapshot holds the ORIGINAL gallery.\n"
+            f"  Re-running would overwrite that snapshot with the CURRENT gallery, which "
+            f"destroys the only way back to the original.\n"
+            f"  To re-skin it on purpose: --force (a timestamped snapshot is kept, so the "
+            f"original still survives).\n"
+            f"  To undo instead: python reskin_apply.py {key} --restore --commit"
+        )
 
     grp, items, gallery, mirrors, swatches = live_gallery(group_key, skus, token)
     print(f"\n{key}   itemId {item_id}   group {group_key or '(single-SKU)'}")
@@ -388,7 +425,17 @@ def do_reskin(key, images, commit):
     # the PUT (which happened on the first real attempt) leaves a snapshot behind and --status
     # then reports the listing as TOUCHED when nothing changed. A status line that overstates
     # progress is worse than no status line, because it is read as fact.
+    #
+    # ON A FORCED RE-RUN the existing snapshot is KEPT under a timestamped name first, because
+    # it holds the ORIGINAL gallery and overwriting it would destroy the only record of what the
+    # listing looked like before any of this. A forced re-skin that loses the original is a
+    # forced re-skin you cannot undo.
     RESTORE_DIR.mkdir(parents=True, exist_ok=True)
+    if force and restore_path.exists():
+        stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+        keep = RESTORE_DIR / f"{key}.{stamp}.json"
+        keep.write_text(restore_path.read_text(encoding="utf-8"), encoding="utf-8")
+        print(f"\nkept the previous snapshot as {keep.name} (it holds the ORIGINAL gallery)")
     snapshot = {"key": key, "groupKey": group_key, "skus": skus, "itemId": item_id,
                 "gallery": gallery, "savedOn": date.today().isoformat(), "completed": False}
     restore_path.write_text(json.dumps(snapshot, indent=1), encoding="utf-8")
@@ -449,7 +496,15 @@ def do_restore(key, commit):
         if not apply_gallery(group_key, skus, items, grp, saved["gallery"], mirrors, token):
             return
         verify(group_key, skus, item_id, saved["gallery"], token)
-    print("\nRestored.")
+
+    # CLEAR the completed flag. The listing is back to its original state, so it is legitimately
+    # re-skinnable again, and leaving the flag set would make the idempotency guard refuse a
+    # re-skin that is now perfectly valid. The snapshot itself is kept, because it is still the
+    # record of what the listing looked like before any of this.
+    saved["completed"] = False
+    saved["restoredOn"] = date.today().isoformat()
+    path.write_text(json.dumps(saved, indent=1), encoding="utf-8")
+    print("\nRestored. The snapshot is kept, and this listing can be re-skinned again.")
 
 
 def status():
@@ -495,6 +550,10 @@ def main():
     ap.add_argument("key", nargs="?", help="listing key from listings.json")
     ap.add_argument("--images", nargs="+", help="new PNGs, in gallery order from position 0")
     ap.add_argument("--restore", action="store_true", help="put the saved gallery back")
+    ap.add_argument("--force", action="store_true",
+                    help="re-skin a listing that already has a completed re-skin. Keeps the "
+                         "previous snapshot under a timestamped name, so the ORIGINAL gallery "
+                         "still survives")
     ap.add_argument("--commit", action="store_true", help="actually write")
     ap.add_argument("--status", action="store_true", help="what is done, what is left")
     a = ap.parse_args()
@@ -507,7 +566,7 @@ def main():
     if a.restore:
         do_restore(a.key, a.commit)
     else:
-        do_reskin(a.key, a.images, a.commit)
+        do_reskin(a.key, a.images, a.commit, force=a.force)
 
 
 if __name__ == "__main__":

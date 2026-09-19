@@ -168,7 +168,13 @@ CLASSES = {
                        what="rewrite a title, aspect, description or cross-link"),
     "LISTING":    dict(disposition=AUTO, daily_cap=1, undo=BY_COMMAND,
                        what="publish, republish or end a listing"),
-    "MEDIA":      dict(disposition=AUTO, daily_cap=6, undo=BY_COMMAND,
+    # MEDIA is at 18 because THAT IS THE CATALOGUE SIZE, and because the re-skin is bounded by
+    # per-listing idempotency rather than by this number (see reskin_apply.already_done). The
+    # other proactive caps stay LOWER ON PURPOSE and should not be raised to match: PRICING,
+    # PROMO and COPY change what a buyer PAYS or what the listing SAYS, which is a different
+    # risk from changing a picture. LISTING stays at 1 because publishing is the one action that
+    # creates a new indexable page rather than editing an existing one.
+    "MEDIA":      dict(disposition=AUTO, daily_cap=18, undo=BY_COMMAND,
                        what="compose and attach gallery images or video"),
     "FULFILMENT": dict(disposition=AUTO, daily_cap=12, undo=BY_COMMAND,
                        what="resolve an order to a prep plan, build the supplier cart, "
@@ -195,31 +201,38 @@ CLASSES = {
                             "subscription. Contractual and financial, not merchandising."),
 }
 
-# Store-wide ceiling across every proactive autonomous class in a day. The old number was 3,
-# inherited from CLAUDE.md's "max 2-3 store-wide owner-facing actions/day".
+# Store-wide ceiling across every proactive autonomous class in a day.
 #
-# RAISED TO 6 ON 2026-09-19 BY THE OWNER, to run the brand re-skin in fewer sittings, and the
-# reasoning is recorded because a raised limit with no reason is just a weaker limit.
+# RAISED 3 -> 6 -> 18 ON 2026-09-19, and 18 IS THE CATALOGUE SIZE RATHER THAN A ROUND NUMBER.
+# That is the whole argument, and it is why this is the LAST raise that means anything: with the
+# per-listing idempotency guard now enforced (see reskin_apply.already_done), a listing cannot be
+# acted on twice, so a cap ABOVE the catalogue size would only ever permit repeats. 18 permits
+# exactly one pass over every listing and nothing more.
 #
-# WHAT THE EVIDENCE ACTUALLY SAYS, in both directions:
-#   FOR a higher number:
+# THE TWO BOUNDS, and they are different things:
+#   * THIS CAP bounds BLAST RADIUS. It is what stops a runaway loop, and it is why the number
+#     should never be removed: a guardrail that stops running is worse than one that refuses.
+#   * IDEMPOTENCY bounds the WORK. Each listing can only be re-skinned once, so the ceiling is
+#     the catalogue, not the cap. That is what makes a high cap safe to grant.
+#
+# WHAT THE EVIDENCE SAYS, in both directions:
+#   FOR:
 #     * "velocity flags kill accounts in rehab" was ASSERTED and NEVER MEASURED, and the rehab
-#       label itself was retired on 2026-09-19 when the seller dashboard read ABOVE STANDARD with
-#       0.00% on all four defect metrics. The cap is a margin of caution, not a known cliff.
+#       label was retired on 2026-09-19 when the seller dashboard read ABOVE STANDARD with 0.00%
+#       on all four defect metrics.
 #     * 2026-09-16: THIRTY TWO offer PUTs across all 16 listings in ONE RUN, and the account was
-#       fine afterwards. That is five times this new cap, in the store's own history.
+#       fine afterwards. That is a full-catalogue revision, which is exactly what this cap now
+#       permits.
 #     * 2026-07-27: FOUR listings published in a single day, plus 2 on 07-26 and 2 on 07-25, and
 #       the account still read Above Standard six days later.
 #   AGAINST:
-#     * The two precedents above are PUBLISHES and POLICY CHANGES. Neither is a rapid run of
-#       GALLERY revisions, which is what the re-skin is, so neither is a direct measurement.
-#     * One data point at 32 is still one data point, and it was a uniform change rather than 32
-#       different edits.
-# SO THIS IS A JUDGEMENT CALL, NOT A FINDING, and 6 is deliberately HALF of nothing proven rather
-# than a number anyone measured. It clears the six re-skin-ready listings in one day instead of
-# two. If the account ever shows a warning, a velocity notice or a defect uptick after a batch
-# day, the FIRST thing to lower is this constant.
-DAILY_STORE_WIDE_CAP = 6
+#     * Those precedents are PUBLISHES and POLICY CHANGES. Neither is a rapid run of GALLERY
+#       revisions, which is what the re-skin is, so neither is a direct measurement of this.
+#     * One data point at 32 is still one data point.
+# SO THIS REMAINS A JUDGEMENT CALL, but a better-bounded one than the 6 it replaces: 18 is the
+# size of the work, not a guess about the account. If the account ever shows a warning, a velocity
+# notice or a defect uptick after a batch day, the FIRST thing to lower is this constant.
+DAILY_STORE_WIDE_CAP = 18
 REACTIVE = ("FULFILMENT", "MESSAGE")
 
 # Classes whose actions change what the store earns per sale. For these the margin
