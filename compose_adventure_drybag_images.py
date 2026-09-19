@@ -17,19 +17,23 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
+import brand as B
+
+# The active palette. ONE constant in brand.py re-skins every script that uses
+# these roles, which is why they are lookups rather than tuples now.
+V = B.ACTIVE
+
 OUT_DIR = Path(__file__).with_name("kit images")
 OUT_DIR.mkdir(exist_ok=True)
 
 W = H = 1600
-TEAL = (14, 165, 233)
-DEEP = (2, 132, 199)
-INK = (17, 24, 39)
-YELLOW = (250, 204, 21)
-GREY = (107, 114, 128)
-RED = (220, 38, 38)
-GREEN = (16, 185, 129)
-
-# real component photos (alicdn) - honest to the kit
+TEAL = B.col("deep", V)
+DEEP = B.col("deep", V)
+INK = B.col("ink", V)
+YELLOW = B.col("gold", V)
+GREY = B.col("ink_soft", V)
+RED = B.col("deep", V)
+GREEN = B.col("good", V)
 SRC = {
     "bag":    "https://ae01.alicdn.com/kf/Sb466ec0d5c16485e96b79f8ad1e9bfcbR.jpg",   # rugged 20L roll-top
     "nested": "https://ae01.alicdn.com/kf/Sab04e7d11fa34905be63dfca450ad021v.jpg",   # 5PC nested set 2-20L
@@ -38,8 +42,17 @@ SRC = {
 
 
 def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
+    """Brand faces, resolved by the brand loader.
 
+    MIGRATED 2026-09-19. The old version asked for `C:/Windows/Fonts/<name>`, which on Linux
+    does not exist, so Pillow silently fell back to a bitmap face and every title rendered at
+    roughly a fifth of the intended width with no error. brand.load() fails loud instead, and
+    the display face ships in the repo so both machines render the same width.
+    """
+    low = name.lower()
+    if "impact" in low or "ariblk" in low or "black" in low:
+        return B.display(size)
+    return B.text(size, bold=("bd" in low or "bold" in low))
 
 def fetch(url):
     r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})

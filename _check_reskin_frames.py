@@ -82,14 +82,25 @@ def main():
                 print(f"    !! {label} still present at {n / len(px):.1%}")
 
         # Contrast of the bands, if this frame has one.
+        #
+        # IT CHECKS BOTH WHITE AND INK AND PASSES IF EITHER WORKS. The first version assumed
+        # white text on every band and reported "gold band FAILS at 2.15:1" on two correct
+        # frames whose gold bands carry INK text at 8.26:1. That is the second false positive
+        # this checker has produced, and a checker that cries wolf gets ignored, which is
+        # worse than not having one. It cannot tell which colour was drawn without reading the
+        # script, so it reports both and fails only when NEITHER is readable.
         for name, role in (("deep band", "deep"), ("gold band", "gold")):
             rgb = B.rgb(B.col(role, V))
-            if counts.get(rgb, 0) / len(px) > 0.02:
-                ratio = contrast((255, 255, 255), rgb)
-                verdict = "PASS" if ratio >= 4.5 else "FAIL"
-                print(f"    {name}: white text on it is {ratio:.2f}:1  {verdict}")
-                if ratio < 4.5:
-                    problems.append(f"{f.name}: {name} contrast {ratio:.2f} fails")
+            if counts.get(rgb, 0) / len(px) <= 0.02:
+                continue
+            on_white = contrast((255, 255, 255), rgb)
+            on_ink = contrast(B.rgb(B.col("ink", V)), rgb)
+            best, which = max((on_white, "white"), (on_ink, "ink"))
+            verdict = "PASS" if best >= 4.5 else "FAIL"
+            print(f"    {name}: white {on_white:5.2f}:1   ink {on_ink:5.2f}:1   "
+                  f"-> use {which}, {verdict}")
+            if best < 4.5:
+                problems.append(f"{f.name}: {name} is unreadable with either white or ink")
         print()
 
     if problems:
