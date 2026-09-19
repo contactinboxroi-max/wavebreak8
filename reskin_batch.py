@@ -55,6 +55,7 @@ IMG = HERE / "kit images"
 # whose frames are actually `adv_drybag_*`, so the checker found no files and the batch reported a
 # failure with an empty reason. A prefix that has to be right should be written down, not guessed.
 BATCH = {
+    # --- the six that were ready from the start ---
     "adventure-drybag-kit": ("compose_adventure_drybag_images.py", "adv_drybag",
                              ["adv_drybag_hero.png", "adv_drybag_value.png"]),
     "kids-snorkel-set": ("compose_kids_images.py", "kids",
@@ -67,16 +68,48 @@ BATCH = {
                       ["pool_swim_hero.png", "pool_swim_value.png"]),
     "swim-buoy-kit": ("compose_swim_buoy_images.py", "swim_buoy",
                       ["swim_buoy_hero.png", "swim_buoy_value.png"]),
+    # --- unblocked 2026-09-19 when the raw supplier frames arrived ---
+    # Every one of these had its frame COUNT and ORDER checked against the live gallery by
+    # _plan_frames.py, which RUNS each compose script and diffs the directory. That is the only
+    # reliable way to know what a script writes: fishing-tool-kit saves six frames but only two
+    # through literal save() calls, so reading the source reported it as writing two.
+    "snorkel-care-kit": ("compose_care_images.py", "care",
+                         ["care_hero.png"]),
+    "beach-dry-set-v4": ("compose_beach_v4_images.py", "beach4",
+                         ["beach4_hero.png", "beach4_workflow.png", "beach4_sizes.png"]),
+    "fishing-tool-kit": ("compose_fishing_tool_images.py", "fishing_tool",
+                         ["fishing_tool_hero.png", "fishing_tool_value.png",
+                          "fishing_tool_c1_pliers.png", "fishing_tool_c2_gripper.png",
+                          "fishing_tool_c3_scissors.png", "fishing_tool_c4_zinger.png"]),
+    "kayak-deck-bag-kit": ("compose_kayak_deck_bag_images.py", "kayak_deck_bag",
+                           ["kayak_deck_bag_hero.png", "kayak_deck_bag_value.png"]),
+    "scuba-mesh-gear-bag-kit": ("compose_scuba_gear_bag_images.py", "scuba_gear_bag",
+                                ["scuba_gear_bag_hero.png", "scuba_gear_bag_value.png"]),
+    "ski-snowboard-travel-kit": ("compose_ski_travel_images.py", "ski_travel",
+                                 ["ski_travel_hero.png", "ski_travel_value.png"]),
+    "surf-changing-mat-kit": ("compose_surf_changing_mat_images.py", "surf_changing_mat",
+                              ["surf_changing_mat_hero.png", "surf_changing_mat_value.png"]),
 }
 
 # Excluded with the reason, so a future run does not quietly add them back.
 NEEDS_A_HUMAN = {
-    "pro-dive-kit": "its 8 variations carry TWO different galleries (Mask tier 6, Complete tier "
-                    "8) switched by Package Option, so the re-skin must write different frames "
-                    "to different tiers.",
-    "dive-nav-kit": "position 0 is FROZEN until 2026-10-16 as the live hero test, and its live "
-                    "gallery carries THREE composed frames against a script that writes two, so "
-                    "the frame set is not fully accounted for.",
+    "pro-dive-kit": "NO group gallery, and its 8 variations carry TWO DIFFERENT galleries: "
+                    "v01-v04 (Mask + Mount tier) share 6 urls, v05-v08 (Complete tier) share 8, "
+                    "and the LIVE listing's 14 is the union with the Complete tier first. So "
+                    "Package Option selects the gallery, and a re-skin has to write the KIT "
+                    "frames to one tier and the MASK frames to the other rather than one "
+                    "gallery to everything. It is the store's most important listing, so it "
+                    "gets its own pass.",
+    "dive-nav-kit": "position 0 is FROZEN until 2026-10-16 as the live hero test, and its "
+                    "gallery has THREE composed positions against a 2-frame script. The third "
+                    "is dive_nav_hero_clean.png from compose_dive_nav_hero_clean.py, which is "
+                    "the test asset itself. Re-skinning it would destroy the measurement.",
+    "dive-light-kit": "EIGHT composed positions from TWO scripts: compose_dive_light_images "
+                      "(hero, value) and compose_dive_light_gallery (dl_g1..dl_g6). The "
+                      "published order interleaves them rather than concatenating, so a batch "
+                      "entry cannot be a straight list without reading "
+                      "dive_light_gallery_apply.py's ordering, which is where position 1 is "
+                      "the search thumbnail and it is a real product photo.",
 }
 
 

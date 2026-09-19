@@ -83,14 +83,18 @@ RESKIN_PLAN = {
     # moment the owner raised the cap, which is the same failure the autonomy self-test just had.
     "rate_per_day": None,   # filled below from autonomy.DAILY_STORE_WIDE_CAP
     "ready": [
-        "adventure-drybag-kit",    # single-SKU, simplest shape
-        "kids-snorkel-set",        # group-driven, items hold colour swatches
-        "family-bundle",           # group-driven, items empty
+        # EVERY ENTRY HERE HAS BEEN COUNT-CHECKED against its live gallery by _plan_frames.py.
+        # Simple single-SKU shapes first, then the group-driven ones, then the bigger galleries.
         "cruise-kit",
         "pool-swim-kit",
         "swim-buoy-kit",
-        "dive-nav-kit",            # position 0 FROZEN, other frames only
-        "pro-dive-kit",            # LAST: needs tier-aware handling, see below
+        "kayak-deck-bag-kit",
+        "scuba-mesh-gear-bag-kit",
+        "ski-snowboard-travel-kit",
+        "surf-changing-mat-kit",
+        "snorkel-care-kit",
+        "beach-dry-set-v4",
+        "fishing-tool-kit",
     ],
     "needs_work": {
         "pro-dive-kit": "NO group gallery, and its 8 items carry TWO DIFFERENT galleries: "
@@ -100,20 +104,18 @@ RESKIN_PLAN = {
                         "KIT frames to one tier and the MASK frames to the other rather than "
                         "one gallery to everything. The runner REFUSES it rather than guessing. "
                         "It is the store's most important listing, so it gets its own pass.",
+        "dive-nav-kit": "position 0 is FROZEN until 2026-10-16 as the live hero test, and the "
+                        "third composed position is the test asset itself "
+                        "(dive_nav_hero_clean.png). Re-skinning it would destroy the "
+                        "measurement the store has been running since 2026-09-16.",
+        "dive-light-kit": "EIGHT composed positions from TWO scripts, and the published order "
+                          "INTERLEAVES them rather than concatenating: position 1 is the search "
+                          "thumbnail and it is a real product photo, not the banner panel. "
+                          "Needs its own ordered list rather than a straight one.",
     },
-    "blocked": [
-        "snorkel-care-kit",
-        "beach-dry-set-v4",
-        "dive-light-kit",
-        "fishing-tool-kit",
-        "kayak-deck-bag-kit",
-        "scuba-mesh-gear-bag-kit",
-        "ski-snowboard-travel-kit",
-        "surf-changing-mat-kit",
-    ],
-    "blocked_reason": "the compose script needs raw supplier frames under kit images/_* that are "
-                      "gitignored and were never committed, so they exist only on the owner's "
-                      "machine. Copying those 28 files here unblocks all 8.",
+    "blocked": [],   # cleared 2026-09-19: the raw supplier frames were recovered
+    "blocked_reason": "none. The 28 missing raw frames were copied in from the owner's other "
+                      "checkout on 2026-09-19, and all 21 compose scripts now run.",
 }
 
 # The schedule derives its own rate from the policy, so a cap change cannot leave the two
