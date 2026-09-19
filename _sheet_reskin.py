@@ -18,14 +18,30 @@ HERE = Path(__file__).parent
 IMG = HERE / "kit images"
 OUT = HERE / "brand" / "render"
 
-FRAMES = ["hero", "value", "contents", "fit"]
+
+def frames_for(stem):
+    """Which frames this listing has, discovered from the BACKUPS rather than hardcoded.
+
+    THE FIRST VERSION HARDCODED ["hero", "value", "contents", "fit"], which is the kayak
+    seat's set. The pliers have [hero, value, detail, colors], so the sheet reported two
+    frames missing and crashed trying to draw the notice as multiline text. A sheet that
+    only works for the listing it was written against is not a reusable tool.
+    """
+    out = []
+    for p in sorted(IMG.glob(f"_backup_{stem}_*.png")):
+        out.append(p.stem[len(f"_backup_{stem}_"):])
+    return out
 
 
 def main():
     stem = sys.argv[1] if len(sys.argv) > 1 else "kayak_seat"
+    frames = frames_for(stem)
+    if not frames:
+        sys.exit(f"no backups found for {stem}. Nothing to compare against.")
+
     cell = 340
     pad = 22
-    cols = len(FRAMES)
+    cols = len(frames)
     W = pad * (cols + 1) + cell * cols
     H = 150 + (cell + 52) * 2 + 40
     sheet = Image.new("RGB", (W, H), "#141A21").convert("RGBA")
@@ -41,26 +57,26 @@ def main():
         y = 120 + row * (cell + 52)
         B.draw_text(d, pad, y, label, B.display(28),
                     B.rgb(B.col("gold")) + (255,), -0.6)
-        for i, frame in enumerate(FRAMES):
+        for i, frame in enumerate(frames):
             p = IMG / f"{prefix}{stem}_{frame}.png"
             x = pad + i * (cell + pad)
             if not p.exists():
                 missing.append(p.name)
-                B.draw_text(d, x, y + 40, f"missing\n{p.name}", B.text(18),
-                            (200, 100, 100, 255))
+                B.draw_text(d, x, y + 40, "missing", B.text(20), (200, 100, 100, 255))
+                B.draw_text(d, x, y + 68, p.name, B.text(15), (200, 100, 100, 255))
                 continue
             sheet.paste(Image.open(p).resize((cell, cell), Image.LANCZOS).convert("RGB"),
                         (x, y + 40))
             B.draw_text(d, x, y + cell + 46, frame, B.text(20), (199, 217, 230, 255))
 
-    sheet.convert("RGB").save(OUT / "RESKIN_before_after.png")
-    print(f"wrote {OUT / 'RESKIN_before_after.png'}  {sheet.size}")
+    sheet.convert("RGB").save(OUT / f"RESKIN_{stem}.png")
+    print(f"wrote {OUT / f'RESKIN_{stem}.png'}  {sheet.size}")
     if missing:
         print(f"missing frames: {missing}")
 
     # State the measurable differences rather than only showing them.
     print("\nwhat changed:")
-    for frame in FRAMES:
+    for frame in frames:
         old = IMG / f"_backup_{stem}_{frame}.png"
         new = IMG / f"{stem}_{frame}.png"
         if not (old.exists() and new.exists()):
