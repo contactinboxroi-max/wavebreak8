@@ -93,13 +93,32 @@ def main():
     keeper_raw = Image.open(IMG_DIR / "_care_c4.jpg").convert("RGB")
     mp_raw = Image.open(IMG_DIR / "_mp1.jpg").convert("RGB")
 
-    # keeper: drop the zoom-inset circles on the right -> just the double ring
-    kw, kh = keeper_raw.size
-    keeper = keeper_raw.crop((0, 0, int(kw * 0.56), kh))
+    # CROPS MADE CONDITIONAL, 2026-09-19. The originals these were calibrated against were
+    # multi-item shots: a mouthpiece PAIR side by side, and a keeper frame with zoom-inset
+    # circles on the right. Both were replaced with SINGLE-product photos recovered from
+    # `Aliexpress suppliers/Photos/Snorkel Care Kit/` (01_keeper, 02_antifog,
+    # 03_mouthpiece_blue), because the originals were never committed and are gone.
+    #
+    # THE CROPS CANNOT SIMPLY BE DELETED. Applying the old pair-crop to a single centred
+    # mouthpiece took the left 3 to 55 percent and produced a fragment, which is a
+    # not-as-described risk rather than a cosmetic one. So the crop is applied ONLY when the
+    # source still looks like a pair, which is decided by aspect ratio: the pair shot was far
+    # wider than tall, and a single product shot is close to square.
+    #
+    # IF THE ORIGINAL FILES ARE EVER RESTORED, this reverts on its own, because the restored
+    # pair would trip the ratio test again.
+    mp_w, mp_h = mp_raw.size
+    if mp_w / mp_h > 1.6:                      # the old pair layout
+        mouth = mp_raw.crop((int(mp_w * 0.03), int(mp_h * 0.30),
+                             int(mp_w * 0.55), int(mp_h * 0.92)))
+    else:                                      # a single mouthpiece: use it whole
+        mouth = mp_raw
 
-    # mouthpiece: crop the BLUE one (front-left), tight, card border hides the rest
-    mw, mh = mp_raw.size
-    mouth = mp_raw.crop((int(mw * 0.03), int(mh * 0.30), int(mw * 0.55), int(mh * 0.92)))
+    kw, kh = keeper_raw.size
+    if kw / kh > 1.6:                          # the old frame with zoom-insets on the right
+        keeper = keeper_raw.crop((0, 0, int(kw * 0.56), kh))
+    else:                                      # a single keeper: use it whole
+        keeper = keeper_raw
 
     c = Image.new("RGB", (W, H), "white")
     d = ImageDraw.Draw(c)
