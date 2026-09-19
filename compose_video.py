@@ -15,6 +15,12 @@ import sys
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+import brand as B
+
+# The active palette. ONE constant in brand.py re-skins every script that uses
+# these roles, which is why they are lookups rather than tuples now.
+V = B.ACTIVE
 import imageio.v2 as imageio
 
 SIZE = 1080

@@ -125,7 +125,17 @@ def main():
     ap.add_argument("--commit", action="store_true")
     a = ap.parse_args()
 
-    targets = sorted(p for p in HERE.glob("compose_*images*.py")
+    # GLOB WIDENED 2026-09-19. THE FIRST VERSION WAS `compose_*images*.py` AND IT MISSED THREE
+    # SCRIPTS, because their names do not contain "images":
+    #   compose_dive_light_gallery.py    six of dive-light's eight gallery frames
+    #   compose_dive_nav_hero_clean.py   the dive-nav test asset
+    #   compose_video.py                 EVERY listing video and its end card
+    # So "19 files migrated" was true and the migration was still INCOMPLETE, which is the same
+    # shape as a green verify that checks the wrong fields: the number was right about the scope
+    # it looked at and silent about the scope it did not. A filename convention is not a
+    # guarantee of coverage, so this now matches every compose script and lets the idempotency
+    # check skip the ones already done.
+    targets = sorted(p for p in HERE.glob("compose_*.py")
                      if "brand" not in p.name and "pin" not in p.name)
     print(f"{len(targets)} compose script(s) to check\n")
     changed = 0

@@ -51,17 +51,23 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+import brand as B
+
+# The active palette. ONE constant in brand.py re-skins every script that uses
+# these roles, which is why they are lookups rather than tuples now.
+V = B.ACTIVE
+
 HERE = Path(__file__).parent
 OUT = HERE / "kit images"
 ITEM_ID = "158124480574"
 
 W = H = 1600
-NAVY = (12, 74, 110)
-TEAL = (14, 165, 233)
-INK = (17, 24, 39)
-GREY = (107, 114, 128)
-GREEN = (16, 185, 129)
-WHITE = (255, 255, 255)
+NAVY = B.col("deep", V)
+TEAL = B.col("deep", V)
+INK = B.col("ink", V)
+GREY = B.col("ink_soft", V)
+GREEN = B.col("good", V)
+WHITE = B.col("surface", V)
 
 MAX_UPSCALE = 2.5
 
@@ -74,17 +80,17 @@ CLAIMS = [
 
 
 def font(name, size):
-    """Bare name first. The old compose scripts hardcode C:/Windows/Fonts/<name>, which
-    raises on Linux, and CLAUDE.md's font trap warns that a silent fallback to the bitmap
-    default renders 'wavebreak8' 57px wide instead of 272px. Fail loudly instead."""
-    for cand in (name, f"C:/Windows/Fonts/{name}"):
-        try:
-            return ImageFont.truetype(cand, size)
-        except OSError:
-            continue
-    raise OSError(f"font {name} not found. On Linux the session-start hook symlinks the "
-                  f"Windows names onto Liberation Sans; check it ran.")
+    """Brand faces, resolved by the brand loader.
 
+    MIGRATED 2026-09-19. The old version asked for `C:/Windows/Fonts/<name>`, which on Linux
+    does not exist, so Pillow silently fell back to a bitmap face and every title rendered at
+    roughly a fifth of the intended width with no error. brand.load() fails loud instead, and
+    the display face ships in the repo so both machines render the same width.
+    """
+    low = name.lower()
+    if "impact" in low or "ariblk" in low or "black" in low:
+        return B.display(size)
+    return B.text(size, bold=("bd" in low or "bold" in low))
 
 def live_pictures():
     """The listing's current gallery, fetched from eBay. Sourcing from the LIVE listing

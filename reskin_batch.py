@@ -89,6 +89,20 @@ BATCH = {
                                  ["ski_travel_hero.png", "ski_travel_value.png"]),
     "surf-changing-mat-kit": ("compose_surf_changing_mat_images.py", "surf_changing_mat",
                               ["surf_changing_mat_hero.png", "surf_changing_mat_value.png"]),
+    # --- dive-light: EIGHT frames from TWO scripts, and the order is NOT a plain concatenation.
+    # Read off dive_light_gallery_apply.py, which is what published them on 2026-08-20.
+    # Positions 1 and 7 reuse the two older panels rather than a dl_g* frame, because the
+    # widening kept them. Getting this order wrong would put the banner panel back in the
+    # SEARCH THUMBNAIL slot, which is the exact regression that widening was meant to fix.
+    "dive-light-kit": ("compose_dive_light_frames.py", "dive_light",
+                       ["dl_g1_torch_underwater.png",    # 0  lead, real torch underwater
+                        "dive_light_hero.png",           # 1  the banner panel, kept
+                        "dl_g2_contents.png",            # 2  what is in the box
+                        "dl_g3_spec.png",                # 3  honest spec
+                        "dl_g6_torch_white.png",         # 4  torch on white
+                        "dl_g4_strobe.png",              # 5  strobe clean
+                        "dl_g5_strobe_lit.png",          # 6  strobe lit
+                        "dive_light_value.png"]),        # 7  the value panel, kept
 }
 
 # Excluded with the reason, so a future run does not quietly add them back.
@@ -104,12 +118,6 @@ NEEDS_A_HUMAN = {
                     "gallery has THREE composed positions against a 2-frame script. The third "
                     "is dive_nav_hero_clean.png from compose_dive_nav_hero_clean.py, which is "
                     "the test asset itself. Re-skinning it would destroy the measurement.",
-    "dive-light-kit": "EIGHT composed positions from TWO scripts: compose_dive_light_images "
-                      "(hero, value) and compose_dive_light_gallery (dl_g1..dl_g6). The "
-                      "published order interleaves them rather than concatenating, so a batch "
-                      "entry cannot be a straight list without reading "
-                      "dive_light_gallery_apply.py's ordering, which is where position 1 is "
-                      "the search thumbnail and it is a real product photo.",
 }
 
 

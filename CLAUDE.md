@@ -582,8 +582,15 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   **THE DISCIPLINE IS KEPT FOR REASONS THAT ARE MEASURED RATHER THAN INHERITED:** 56 items sold
   lifetime is a SMALL account, so the same percentage change in behaviour is more visible here than
   on a large one; feedback has now drifted **85.7% -> 83.3% -> 81.8%** across three reads; and both
-  lifetime negatives were FULFILMENT failures rather than policy ones. So the cap stays at 3/day.
-  **What changed is the reason, not the number.**
+  lifetime negatives were FULFILMENT failures rather than policy ones.
+  **THE NUMBER MOVED ON 2026-09-19, from 3/day to 6/day to 18/day, and 18 IS THE CATALOGUE SIZE
+  rather than a round number.** That is why it is the LAST raise that means anything: with
+  per-listing idempotency enforced, a listing cannot be acted on twice, so a cap ABOVE the
+  catalogue would only ever permit repeats. **The two bounds are different things and both now
+  exist:** the cap bounds BLAST RADIUS, which is why it must never be removed (a guardrail that
+  stops running is worse than one that refuses), and idempotency bounds the WORK. `MEDIA` moved
+  with it; **`PRICING`, `PROMO`, `COPY` and `LISTING` stay LOWER ON PURPOSE** because they change
+  what a buyer PAYS or what the listing SAYS, which is a different risk from changing a picture.
   **"VELOCITY FLAGS KILL THE ACCOUNT" IS NO LONGER CLAIMED.** That was asserted, never measured.
   The strongest counter-evidence is this store's own July build-out: **FOUR listings published on
   2026-07-27 alone**, plus two on 07-26 and two on 07-25, and the account still read ABOVE STANDARD
@@ -716,9 +723,11 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   2. **Per-action chat confirm.** Show item, depth, resulting buyer price per tier, and net+margin
      per tier. Wait for an explicit go. This is Claude's own baseline and does NOT generalize: one
      approval covers ONE send, never a standing pre-authorization for later ones.
-  3. **Cadence.** Max 2-3 listings per day, never all at once. See the corrected reason in the
+  3. **Cadence.** Max 2-3 listings per day, never all at once. See the corrected reasoning in the
      CRITICAL rules above: this is a deliberate margin of caution on a SMALL account, not a cliff
-     the account has been observed to punish.
+     the account has been observed to punish. **For MEDIA specifically the ceiling is now 18/day
+     (the catalogue size) because per-listing idempotency bounds the work; this 2-3 figure still
+     governs anything that changes what a buyer PAYS or what the listing SAYS.**
   4. **Detector-sourced only.** Only listings the detector flagged as ripe. No freelancing a send
      because a listing "feels" slow.
   5. **ELIGIBILITY FIRST.** eBay Offers to Buyers does NOT support multi-variation listings

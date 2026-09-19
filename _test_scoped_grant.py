@@ -21,6 +21,19 @@ from datetime import date
 
 import autonomy as A
 
+def refused_for_supervision(reason):
+    """True when the refusal is BECAUSE the store is supervised, as opposed to any other reason.
+
+    IT LOOKS FOR THE REFUSAL PHRASE, NOT THE WORD. The first version tested
+    `"SUPERVISED" not in reason`, and that broke the moment the grant worked: the SUCCESS message
+    reads "allowed by scoped grant ... while SUPERVISED", so a correct implementation failed a
+    test designed to detect a broken one. `autonomy.authorize`'s refusal says "SUPERVISED until
+    <date>", which is what this matches. A test that fails on correct code is worse than no test,
+    because it teaches you to ignore a red line.
+    """
+    return "SUPERVISED until" in reason
+
+
 FAIL = []
 
 
@@ -52,7 +65,7 @@ def main():
         check("reason names the grant", "scoped grant" in d.reason, True)
     else:
         check("MEDIA got past SUPERVISED (refused later, by the cap)",
-              "SUPERVISED" not in d.reason, True)
+              not refused_for_supervision(d.reason), True)
     print(f"        reason: {d.reason}")
 
     print("\n2. every OTHER class is still refused (the important one)")
@@ -73,14 +86,15 @@ def main():
     A.SCOPED_GRANTS["reskin-2026-09"]["expires"] = date(2020, 1, 1)
     d = A.authorize("MEDIA", "kayak-seat-kit", action="x", reversal="x",
                     journal_refusal=False)
-    check("expired grant refuses MEDIA", d.ok, False)
+    check("expired grant refuses MEDIA for supervision",
+          refused_for_supervision(d.reason), True)
     A.SCOPED_GRANTS["reskin-2026-09"]["expires"] = real
     d = A.authorize("MEDIA", "kayak-seat-kit", action="x", reversal="x",
                     journal_refusal=False)
     # Expired must mean SUPERVISED refuses it. Restored must mean it is NOT refused for being
     # supervised. Both are budget-independent, which the earlier "allowed" assertion was not.
     check("restored grant gets MEDIA past SUPERVISED again",
-          "SUPERVISED" not in d.reason, True)
+          not refused_for_supervision(d.reason), True)
 
     print("\n5. a granted action still gets every other check")
     # THE HONESTY GATE IS TESTED DIRECTLY, BECAUSE authorize() CANNOT REACH IT TODAY.

@@ -95,6 +95,7 @@ RESKIN_PLAN = {
         "snorkel-care-kit",
         "beach-dry-set-v4",
         "fishing-tool-kit",
+        "dive-light-kit",
     ],
     "needs_work": {
         "pro-dive-kit": "NO group gallery, and its 8 items carry TWO DIFFERENT galleries: "
@@ -108,10 +109,13 @@ RESKIN_PLAN = {
                         "third composed position is the test asset itself "
                         "(dive_nav_hero_clean.png). Re-skinning it would destroy the "
                         "measurement the store has been running since 2026-09-16.",
-        "dive-light-kit": "EIGHT composed positions from TWO scripts, and the published order "
-                          "INTERLEAVES them rather than concatenating: position 1 is the search "
-                          "thumbnail and it is a real product photo, not the banner panel. "
-                          "Needs its own ordered list rather than a straight one.",
+        "dive-light-kit": "RESOLVED 2026-09-19. It needed an ORDERED list, not a straight one: "
+                          "its eight frames come from TWO scripts and the published order "
+                          "INTERLEAVES them, with position 1 a real product photo rather than "
+                          "a banner panel. See reskin_batch.BATCH for the order. Its second "
+                          "script, compose_dive_light_gallery.py, was ALSO missed by the "
+                          "compose migration because its name does not contain 'images', so "
+                          "six of the eight frames were still old-palette.",
     },
     "blocked": [],   # cleared 2026-09-19: the raw supplier frames were recovered
     "blocked_reason": "none. The 28 missing raw frames were copied in from the owner's other "
