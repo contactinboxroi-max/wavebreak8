@@ -1,157 +1,113 @@
 #!/usr/bin/env python3
-"""compose_brand_images.py - wavebreak8 seller-profile brand assets.
+"""compose_brand_images.py - the wavebreak8 PROFILE ART.
 
-Brand voice: beach / water / outdoor, curated & ready-to-go, warm and inviting,
-"grab it and get out there". So the mark is a golden-hour ocean horizon: warm sky
--> brand-teal sea gradient, a soft sun, layered translucent wave bands for real
-depth, and an auto-fit wordmark with a soft shadow so it reads on any crop.
+There are only two profile surfaces on this account, and the reason is measured rather
+than assumed:
 
-  brand_avatar.png    - 800x800 profile photo (circle-safe: art kept inside center disc)
-  brand_billboard.png  - 1600x400 store banner
+  brand/avatar.png   800x800   the eBay profile photo AND the Pinterest avatar
+  brand/cover.png    800x450   the Pinterest profile cover
+
+WHY THE BILLBOARD IS GONE. This script used to write brand_billboard.png at 1600x400 as a
+"store banner". On 2026-09-19 Trading GetStore returned Ack Failure, ErrorCode **13003**
+"User must have a store subscription". There is no storefront, no billboard and no store
+logo on this account, so NOTHING could ever have uploaded that file, and the repo had no
+apply script for it either. Producing an asset with no destination is how a brand folder
+fills up with files that look authoritative and are inert. The same art at the cover ratio
+is what a profile can actually use. If a Store subscription is ever added, the billboard is
+this art at 1600x400 and one extra call to B.horizon().
+
+The old subtitle line also carried an EM DASH, which this repo bans in every output
+including code. It is gone; the promise line replaces it.
+
+Art direction: a golden-hour ocean horizon, sky to sea gradient, a soft sun, layered
+translucent wave bands for depth, and the wordmark with a gold underline. Everything comes
+from brand.py, so the palette is ONE constant and the display face is the one shipped in
+the repo rather than whatever the host OS happens to have.
+
+The avatar is CIRCLE-SAFE: eBay renders a profile photo as a circle in some placements, so
+the wordmark and its underline are kept inside the centre disc.
 
     python compose_brand_images.py
+    python compose_brand_images.py B      # render the other palette
 """
-import math
+import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import ImageDraw
 
-OUT = Path(__file__).with_name("brand")
+import brand as B
+
+OUT = B.HERE / "brand"
 OUT.mkdir(exist_ok=True)
 
-# palette
-SKY = (255, 224, 178)      # warm golden-hour haze (top)
-SKY2 = (125, 211, 252)     # light sky blue
-TEAL = (14, 165, 233)      # brand teal
-SEA = (3, 105, 161)        # mid sea
-DEEP = (7, 51, 84)         # deep sea (bottom)
-SUN = (255, 247, 214)
-SUN_GLOW = (255, 214, 120)
-FOAM = (255, 255, 255)
-INK_SHADOW = (4, 34, 54)
+# Layered wave bands, per surface. (base_y, amplitude, frequency, phase, role, alpha)
+AVATAR_WAVES = [
+    (500, 26, 2.0, 0.4, "teal", 150),
+    (545, 30, 1.6, 2.1, "sea", 170),
+    (515, 14, 3.0, 1.0, "on_dark", 55),
+    (600, 34, 1.3, 3.4, "deep", 200),
+    (585, 12, 3.4, 0.2, "on_dark", 45),
+]
+COVER_WAVES = [
+    (280, 18, 2.2, 0.3, "teal", 150),
+    (320, 22, 1.7, 2.0, "sea", 170),
+    (295, 9, 3.4, 1.0, "on_dark", 55),
+    (370, 24, 1.4, 3.2, "deep", 200),
+]
 
 
-def font(name, size):
-    return ImageFont.truetype(f"C:/Windows/Fonts/{name}", size)
+def avatar(variant):
+    """800x800 profile photo. Circle-safe: art kept inside the centre disc."""
+    w, h = B.SURFACES["avatar"]
+    img = B.horizon(w, h, variant, sun_at=(0.5, 0.30), sun_r=78)
+    img = B.add_waves(img, AVATAR_WAVES, variant)
+    # 74% of the width keeps the mark clear of a circular crop on the diagonal.
+    size = B.fit_size(B.WORDMARK, B.DISPLAY_FONT, w * 0.74, 150)
+    _, top, _, _ = B.display(size).getbbox(B.WORDMARK)
+    return B.wordmark(img, w / 2, h * 0.40 - top * 0.35, size=size,
+                      align="center", underline=True, variant=variant)
 
 
-def fit_font(text, fname, maxw, start):
-    s = start
-    while s > 10:
-        f = font(fname, s)
-        if ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(text, font=f) <= maxw:
-            return f
-        s -= 2
-    return font(fname, 10)
+def cover(variant):
+    """800x450 Pinterest profile cover: the wordmark plus the store promise."""
+    w, h = B.SURFACES["pin_cover"]
+    img = B.horizon(w, h, variant, sun_at=(0.86, 0.34), sun_r=44)
+    img = B.add_waves(img, COVER_WAVES, variant)
+    size = B.fit_size(B.WORDMARK, B.DISPLAY_FONT, w * 0.52, 120)
+    img = B.wordmark(img, w * 0.07, h * 0.20, size=size, variant=variant)
+    fnt, _, tracking = B.role("subtitle")
+    B.draw_text(ImageDraw.Draw(img), w * 0.07 + 4, h * 0.20 + size * 1.02,
+                B.PROMISE, fnt, B.rgba("#E9F6FF", 255), tracking)
+    return img
 
 
-def lerp(a, b, t):
-    return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
+def main():
+    variant = (sys.argv[1] if len(sys.argv) > 1 else B.ACTIVE).upper()
+    if variant not in B.PALETTES:
+        sys.exit(f"unknown palette {variant!r}; expected one of {sorted(B.PALETTES)}")
+    # The ACTIVE palette owns the canonical filenames, because those are the ones the
+    # owner uploads. A non-active palette is a COMPARISON render, so it goes to render/
+    # with a suffix rather than sitting beside the real asset. Two reasons, and the first
+    # was a bug: both palettes once wrote to avatar.png, so rendering B silently replaced
+    # A. The second is that brand/ must contain ONLY files that have a destination.
+    if variant == B.ACTIVE:
+        out_dir, suffix = OUT, ""
+    else:
+        out_dir, suffix = OUT / "render", f"_{variant}"
+        out_dir.mkdir(exist_ok=True)
 
+    print(B.describe(variant))
+    print()
+    for name, fn in (("avatar", avatar), ("cover", cover)):
+        img = fn(variant)
+        path = out_dir / f"{name}{suffix}.png"
+        img.convert("RGB").save(path)
+        print(f"  {path.name:16} {img.size}  {path.stat().st_size // 1024} KB")
 
-def gradient(w, h, stops):
-    img = Image.new("RGB", (w, h))
-    d = ImageDraw.Draw(img)
-    for y in range(h):
-        t = y / (h - 1)
-        col = stops[-1][1]
-        for i in range(len(stops) - 1):
-            p0, c0 = stops[i]
-            p1, c1 = stops[i + 1]
-            if p0 <= t <= p1:
-                col = lerp(c0, c1, (t - p0) / (p1 - p0) if p1 > p0 else 0)
-                break
-        d.line([(0, y), (w, y)], fill=col)
-    return img.convert("RGBA")
-
-
-def add_sun(base, cx, cy, r):
-    W, H = base.size
-    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(glow).ellipse([cx - r * 3, cy - r * 3, cx + r * 3, cy + r * 3],
-                                 fill=SUN_GLOW + (170,))
-    glow = glow.filter(ImageFilter.GaussianBlur(r * 1.15))
-    base = Image.alpha_composite(base, glow)
-    disc = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(disc).ellipse([cx - r, cy - r, cx + r, cy + r], fill=SUN + (255,))
-    disc = disc.filter(ImageFilter.GaussianBlur(3))
-    return Image.alpha_composite(base, disc)
-
-
-def wave_band(W, H, base_y, amp, freq, phase, color):
-    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    pts = [(x, base_y + math.sin(x / W * math.pi * 2 * freq + phase) * amp)
-           for x in range(0, W + 1, 3)]
-    pts += [(W, H), (0, H)]
-    ImageDraw.Draw(layer).polygon(pts, fill=color)
-    return layer
-
-
-def add_waves(base, bands):
-    for base_y, amp, freq, phase, color in bands:
-        base = Image.alpha_composite(base, wave_band(*base.size, base_y, amp, freq, phase, color))
-    return base
-
-
-def text_shadow(base, xy, text, fnt, fill=(255, 255, 255, 255), off=(0, 7), blur=10, alpha=150):
-    W, H = base.size
-    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).text((xy[0] + off[0], xy[1] + off[1]), text, font=fnt,
-                            fill=INK_SHADOW + (alpha,))
-    sh = sh.filter(ImageFilter.GaussianBlur(blur))
-    base = Image.alpha_composite(base, sh)
-    ImageDraw.Draw(base).text(xy, text, font=fnt, fill=fill)
-    return base
-
-
-def avatar():
-    S = 800
-    c = gradient(S, S, [(0.0, SKY), (0.22, SKY2), (0.5, TEAL), (0.75, SEA), (1.0, DEEP)])
-    c = add_sun(c, S * 0.5, S * 0.30, 78)
-    c = add_waves(c, [
-        (500, 26, 2.0, 0.4, TEAL + (150,)),
-        (545, 30, 1.6, 2.1, SEA + (170,)),
-        (515, 14, 3.0, 1.0, FOAM + (55,)),      # foam highlight
-        (600, 34, 1.3, 3.4, DEEP + (200,)),
-        (585, 12, 3.4, 0.2, FOAM + (45,)),
-    ])
-    # wordmark, auto-fit inside circle-safe width
-    d = ImageDraw.Draw(c)
-    f = fit_font("wavebreak8", "ariblk.ttf", S * 0.74, 150)
-    w = d.textlength("wavebreak8", font=f)
-    asc, desc = f.getmetrics()
-    y = S * 0.40
-    c = text_shadow(c, ((S - w) / 2, y), "wavebreak8", f)
-    # thin accent underline in gold
-    d = ImageDraw.Draw(c)
-    uy = y + asc + 10
-    d.line([((S - w) / 2 + 6, uy), ((S + w) / 2 - 6, uy)], fill=SUN_GLOW + (255,), width=8)
-    c.convert("RGB").save(OUT / "brand_avatar.png")
-
-
-def billboard():
-    W, H = 1600, 400
-    c = gradient(W, H, [(0.0, SKY), (0.28, SKY2), (0.55, TEAL), (0.8, SEA), (1.0, DEEP)])
-    c = add_sun(c, W * 0.86, H * 0.34, 66)
-    c = add_waves(c, [
-        (250, 20, 2.2, 0.3, TEAL + (150,)),
-        (285, 24, 1.7, 2.0, SEA + (170,)),
-        (262, 10, 3.4, 1.0, FOAM + (55,)),
-        (330, 26, 1.4, 3.2, DEEP + (200,)),
-    ])
-    f = fit_font("wavebreak8", "ariblk.ttf", W * 0.52, 132)
-    x = W * 0.05
-    y = H * 0.20
-    c = text_shadow(c, (x, y), "wavebreak8", f)
-    d = ImageDraw.Draw(c)
-    asc, desc = f.getmetrics()
-    ty = y + asc + 6
-    d.text((x + 4, ty), "beach  ·  water  ·  outdoor  —  ready-to-go gear",
-           font=font("arialbd.ttf", 40), fill=(233, 246, 255, 255))
-    c.convert("RGB").save(OUT / "brand_billboard.png")
+    print(f"\nwrote to {out_dir}")
+    print("Upload by hand: avatar.png is the eBay profile photo AND the Pinterest avatar,")
+    print("cover.png is the Pinterest cover. There is no API for either one.")
 
 
 if __name__ == "__main__":
-    avatar()
-    billboard()
-    print(f"wrote {OUT/'brand_avatar.png'}, {OUT/'brand_billboard.png'}")
+    main()

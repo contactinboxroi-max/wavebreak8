@@ -1,0 +1,60 @@
+{
+  "_note": "PRE-REGISTERED EXPERIMENTS. Every entry names its hypothesis, its arms, its ONE variable, its primary metric and the date it gets read BEFORE any data arrives. WHY THE DISCIPLINE: the promoted-bid A/B (product data/promoted_bid_ab.json) was read 24 days late and its verdict had to be INCONCLUSIVE, because a 5-listing split at 2 to 7 impressions per listing per day swings 50% week to week. Nothing in the record says what would have counted as a win, so nothing could be concluded from it afterwards. A test whose success condition is written down afterwards is not a test. THIS FILE IS THE ONE THAT WRITES THE CONDITION DOWN FIRST. Read by _read_experiments.py.",
+  "_power_rule": "A test is only registered here if the surface has PER-ITEM metrics. eBay has no per-image metrics at all, so no eBay design test can be registered, at any sample size. That is a capability limit, not a traffic limit, and it does not improve with volume.",
+
+  "experiments": [
+    {
+      "id": "pin-layout-2026-09",
+      "status": "REGISTERED",
+      "surface": "pinterest",
+      "registeredOn": "2026-09-19",
+      "readAfter": "2026-10-17",
+      "question": "Which of the eight pin layouts earns the most SAVES per impression?",
+      "hypothesis": "Because pin layouts differ in how much they explain before the click, we believe the layouts that state a PRICE will out-save the ones that do not, for cold feed traffic. We will know this is true when the priced styles beat the unpriced ones on saves per impression.",
+      "one_variable": "LAYOUT ONLY. Hook, price, product, board, palette and destination are identical across all eight for a given listing.",
+      "arms": ["P3a", "P3b", "P3c", "P3d", "P8a", "P8b", "P8c", "P8d"],
+      "arm_families": {
+        "P3": "no bands at all, hierarchy from type and rules",
+        "P8": "coloured head and foot bands"
+      },
+      "controls": ["P3a", "P8a"],
+      "primary_metric": "saves per impression",
+      "secondary_metrics": ["outbound clicks per impression", "impressions"],
+      "guardrail": "outbound clicks per pin must not fall below the pre-test rate",
+      "per_listing_design": "Every style is posted for every listing in the set, so the comparison is WITHIN a listing. Between-listing traffic differences therefore cannot produce a false winner.",
+      "listing_set": ["pro-dive-kit", "snorkel-care-kit", "kids-snorkel-set", "beach-dry-set-v4", "cruise-kit", "kayak-seat-kit"],
+      "read_note": "DIRECTIONAL ONLY. At this account's traffic an eight-arm test cannot reach significance on any realistic effect size. See docs/brand-testing.md section 2 for the arithmetic. Treat the result as a tie-breaker between designs that are already close, never as proof.",
+      "kill_condition": "If total impressions across the set are under 500 at the read date, report NOT ENOUGH EXPOSURE and extend rather than naming a winner. A winner chosen on 40 impressions is noise wearing a result's clothes.",
+      "results": null
+    },
+    {
+      "id": "palette-2026-09",
+      "status": "CLOSED_BY_EYE",
+      "surface": "pinterest",
+      "registeredOn": null,
+      "readAfter": null,
+      "question": "Which palette should the store use?",
+      "outcome": "Sea glass (palette C) chosen 2026-09-19 from six colour directions, by eye, on brand_directions.py C_colour.png. NOT tested.",
+      "why_not_tested": "The owner saw the six side by side and picked. Running a test would have cost six weeks to answer a question that a single look settled, and the answer would have been weaker evidence than the look, because a palette preference at this traffic is not measurable. Both earlier palettes stay implemented in brand.py, so a future swap is one constant.",
+      "results": null
+    }
+  ],
+
+  "not_testable": {
+    "_note": "Surfaces where a test is IMPOSSIBLE rather than merely expensive. Recording these stops the same proposal coming back.",
+    "ebay_hero_image": "eBay exposes NO per-image metrics. There is no impression or click data attributable to gallery position 0, so a hero-image test has no metric to read. The 2026-09-16 dive-nav hero test works around this by reading the LISTING's ad impressions and clicks, which is a different and much noisier quantity: it cannot separate the hero image from the title, the price or the season.",
+    "ebay_listing_ctr": "Needs roughly 6000 impressions per arm to detect a 50% lift at a 1% baseline (see .claude/skills/ab-testing/references/sample-size-guide.md). The WHOLE STORE does about 4400 impressions a month, so a 9/9 listing split gives about 2200 per arm. Underpowered by a factor of three BEFORE any allowance for the arms being different products.",
+    "ebay_conversion": "One sale in twelve months. No test of anything conversion-related is readable at this volume.",
+    "niche_selection": "A lane cannot be A/B tested, because the store cannot drive traffic into a lane to measure it. Lane questions are answered by MEASUREMENT (lane_screen.py, sold_scout.py, Terapeak) not by experiment, and the price gate is decided by arithmetic."
+  },
+
+  "the_rule": {
+    "_note": "What to do INSTEAD when a question is not testable. This is the part that stops untestable questions being answered by opinion.",
+    "1_measure_dont_test": "If a question is about a MARKET, measure the market. lane_screen.py reads the active side, sold_scout.py and Terapeak read the sold side. Neither is an experiment and neither needs one.",
+    "2_arithmetic_not_opinion": "If a question is about MARGIN or COST, compute it. verify.py and list.fees_model() answer those exactly. No test can beat arithmetic.",
+    "3_pick_by_eye_and_revisit": "If a question is about TASTE, look at the options side by side and pick, then write down what was picked and why so it is not re-argued. Every design decision in this brand system was made this way.",
+    "4_test_only_where_metrics_exist": "Test only where the surface reports PER-ITEM metrics. Today that is Pinterest and nothing else.",
+    "5_write_the_condition_first": "Any test that does run gets its hypothesis, arms, primary metric and read date recorded here BEFORE the data arrives.",
+    "6_one_variable": "A test changes ONE thing. The promoted-bid A/B is the cautionary case in the other direction: its arms were selected on a fee model that was then found to be wrong, so the test measured a bid change on a margin basis that had moved underneath it."
+  }
+}

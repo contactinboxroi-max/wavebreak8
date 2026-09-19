@@ -115,6 +115,17 @@ def cmd_url(auto, serve):
             cmd_exchange(code)
             return
         print("\nAutomatic capture did not get a code. Falling back to manual.")
+    # WARN LOUDLY, because this is the exact trap that was hit on 2026-09-19: running plain
+    # `url` prints a consent link whose redirect points at localhost, but NOTHING is listening
+    # on that port, so the browser lands on ERR_CONNECTION_REFUSED and it reads like the
+    # authorization failed. It did not fail. The code IS in the address bar of that error page,
+    # and the redirect_uri on the app is fine. Adding --serve avoids the whole thing, so say so
+    # rather than letting the owner discover it from an error page.
+    print("\nNOTE: with no --serve flag nothing is listening on the redirect port, so the")
+    print("browser will land on a 'cannot reach this site' error. That is NOT a failure:")
+    print("the ?code= value is still in the address bar of that page. Either copy it from")
+    print("there, or re-run with --serve to have the code captured automatically:")
+    print("    python pinterest_scope_grant.py url --serve")
     print("\nAfter giving access, Pinterest redirects to your redirect URI with ?code=... in the")
     print("address bar. Copy the FULL code value, then run:")
     print('    python pinterest_scope_grant.py exchange "<code>"')

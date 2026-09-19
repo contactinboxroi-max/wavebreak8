@@ -383,6 +383,12 @@ moved this far in buyer-facing terms.
 work, no promoted-bid change (promotion is table stakes, 75.9% of never-sold competitor listings
 are promoted too). Adding a variable now makes the read unattributable, which is exactly what
 killed the promoted A/B.
+**AMENDED 2026-09-19: THE OWNER OVERRODE THE FREEZE for the brand re-skin**, and the cost was
+stated and accepted. The readout on 2026-10-16 therefore carries **delivery + brand together**, so
+it cannot separate them, and a pivot verdict also writes off the re-skin work. ONE GUARD SURVIVES
+THE OVERRIDE AND IS NOT NEGOTIABLE: **dive-nav 158112804122 position 0 does not change before
+2026-10-16**, because it is the live hero-image test (baseline 637 ad impressions / 0 clicks).
+Everything else about that listing can be re-skinned. See `docs/brand.md` section 10.
 **ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers
 both live tests, because the dive-nav image change landed the same day. The baseline to beat is
 hard: **the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 09-14.**
@@ -935,6 +941,31 @@ has actually done. `python autonomy.py` = the whole policy in human words, plus 
   **Both are ACTIVE-side reads: competition and asking price, NEVER demand**, and both print their
   DROPPED% because a contaminated median looks perfectly plausible. Read `appearance_audit.py`'s own
   docstring for what it cannot see: whether the photography is any good is not in an API.
+- "How should this LOOK", brand colours, fonts, image layout, the store promise, or "which file
+  owns the brand" -> READ `docs/brand.md` (the design system) plus `brand.py` (the tokens).
+  `python brand.py` prints the active system, so a render can say which one made it. Colour is a
+  ROLE lookup (`brand.col("deep")`), never a raw hex in a compose script, and a palette swap is
+  the one constant `brand.ACTIVE`. **Three settled facts live in there and all are measured:**
+  (1) the account has **NO eBay Store** (`GetStore` -> ErrorCode 13003), so there is no billboard,
+  no store logo and no storefront page, and the profile PHOTO is the only eBay profile surface;
+  (2) **white text on brand teal FAILS** (2.49:1 on the active palette C), which is what most
+  pre-2026-09-19 hero images do, so text bands use `deep` (12.01:1) instead; (3) the display face
+  ships IN THE REPO (`brand/fonts/`) because asking Pillow for a Windows font by name silently
+  renders a different, non-condensed face on Linux.
+  **Chosen 2026-09-19:** palette **C "Sea glass"**, font **Anton**, promise **"The layer around
+  your gear"**, wordmark **lowercase with the gold rule**, hero = `brand.hero_clean()` for
+  position 0 and `brand.hero_branded()` for positions 1+. Rendered for confirmation in
+  `brand/render/LOCKED.png`. Palette A and B stay implemented, so a swap is one line.
+- "Should we test this", "was that result real", "what can we actually measure", or "test the
+  design / niche / listing / promise" -> READ `docs/brand-testing.md` plus
+  `product data/brand_ab.json`, and run `python _read_experiments.py` for what is due.
+  **The short version, and it exists to stop a repeat of the promoted-bid A/B:** only THREE
+  things can happen to a question. It can be TESTED (needs per-item metrics, which today means
+  Pinterest and nothing else), MEASURED (lane and sold data, read not tested), or it is a
+  JUDGMENT call (taste, picked by eye and written down). **eBay listing design is NOT testable
+  at any sample size, because eBay exposes no per-image metrics** - that is a capability limit,
+  not a traffic limit. The arithmetic, and the kill condition every registered test needs, are
+  in that doc.
 - "What does the store need today", "what has the agent actually done", or "is this repo's own
   governance sound" -> `python autopilot.py` (ranked candidates with the evidence, dry run by
   default), `python journal.py --tail 20`, `python selfcheck.py` (exits 10 on a governance
