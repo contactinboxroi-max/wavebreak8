@@ -94,6 +94,52 @@ STATE_FILE = DIR / "state.json"
 
 ACTIVATION = dt.date(2026, 10, 17)  # deferred from 2026-09-19 on 2026-09-17, owner decision
 
+# ---------------------------------------------------------------- scoped grants
+# A SCOPED GRANT is a narrow, dated, class-scoped exception to SUPERVISED mode. It exists
+# because "arm the whole store" and "confirm every single action" are not the only two
+# options, and on 2026-09-19 the owner asked for the middle one: run the brand re-skin
+# without a per-listing confirm, and leave everything else supervised.
+#
+# WHAT IT DOES NOT DO, AND THIS IS THE WHOLE POINT: it does not skip a single check.
+# Margin, copy honesty, velocity, the daily caps, the price floors and the drift limits all
+# still run, and a refusal on any of them still refuses. It bypasses exactly ONE thing: the
+# requirement that a human confirm THIS action before it goes out.
+#
+# WHY IT IS A TABLE RATHER THAN A FLAG. A flag is invisible and permanent. A table is
+# greppable, it has to name what it covers, and it EXPIRES, so it cannot quietly become the
+# new normal. Anything granted here should be deletable in one line once the work is done.
+#
+# The alternative the owner rejected: moving ACTIVATION to today would have armed pricing,
+# promos, copy and listings store-wide at the same moment, to get a media job done. Smaller
+# thing to be wrong about.
+SCOPED_GRANTS = {
+    "reskin-2026-09": dict(
+        cls="MEDIA",
+        granted_on=dt.date(2026, 9, 19),
+        expires=dt.date(2026, 10, 16),
+        reason="Owner authorized the wavebreak8 brand re-skin to run without a per-listing "
+               "confirm. MEDIA only: prices, promos, titles, descriptions and growth sends "
+               "still want their own explicit go.",
+    ),
+}
+
+
+def scoped_grant(cls):
+    """(name, grant) for the live scoped grant covering this class, else None.
+
+    Expiry is read against clock.today(), which is EXTERNALLY verified where it can be, so a
+    container clock that jumps forward cannot silently extend a grant. A grant with no clock
+    reading is treated as NOT live, which fails closed.
+    """
+    day, _ = clock.today()
+    if day is None:
+        return None
+    for name, g in SCOPED_GRANTS.items():
+        if g["cls"] == cls and day <= g["expires"]:
+            return name, g
+    return None
+
+
 SUPERVISED = "SUPERVISED"
 AUTONOMOUS = "AUTONOMOUS"
 HALTED = "HALTED"
@@ -382,9 +428,15 @@ def authorize(cls, key, action, reversal=None, correction=None, margin_after=Non
                   f"clear with `python autonomy.py --resume`.")
 
     m = mode()
+    scoped = None
     if m == SUPERVISED:
-        return no(f"SUPERVISED until {ACTIVATION.isoformat()}. The proposal is journalled; "
-                  f"the commit still wants an explicit human go.")
+        # A scoped grant is the ONLY way past this branch, and it is narrow on purpose:
+        # one class, one date range, named in SCOPED_GRANTS. Everything below this line
+        # still runs, so a granted class gets every check and only loses the human confirm.
+        scoped = scoped_grant(cls)
+        if not scoped:
+            return no(f"SUPERVISED until {ACTIVATION.isoformat()}. The proposal is "
+                      f"journalled; the commit still wants an explicit human go.")
 
     # An action nobody can walk back is never autonomous. This is the rule that makes
     # PURCHASE structurally impossible to authorize rather than merely disallowed.
@@ -452,6 +504,12 @@ def authorize(cls, key, action, reversal=None, correction=None, margin_after=Non
         return no("eBay does not list this as eligible. Eligibility is eBay's call, not "
                   "ours, however good our own maths looks.")
 
+    if scoped:
+        name, g = scoped
+        return Decision(True,
+                        f"allowed by scoped grant {name!r} while {m} ({cls} only, "
+                        f"expires {g['expires'].isoformat()}). Every other class still "
+                        f"wants an explicit go.", m, cls, key)
     return Decision(True, f"allowed under {m} mode", m, cls, key)
 
 

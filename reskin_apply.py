@@ -1,0 +1,363 @@
+#!/usr/bin/env python3
+"""reskin_apply.py - replace a listing's COMPOSED gallery frames with the brand system.
+
+WHAT IT DOES. Takes a listing key and a list of new PNGs, uploads them to EPS, and swaps
+them into the gallery at positions 0 and up, keeping any frames you do not replace. Handles
+both single-SKU and multi-variation listings from listings.json, so one runner covers all 18
+rather than 18 near-copies of beach4_gallery_revise.py.
+
+WHY IT IS A RUNNER AND NOT 18 SCRIPTS. beach4_gallery_revise.py proved the shape, and copying
+it 18 times is how this repo ended up with 26 compose scripts holding three different palettes.
+One runner means one place where the guards live, and a guard in one place is a guard.
+
+THE FOUR GUARDS, and each one exists because something already went wrong without it:
+
+  1. VIDEO. An offer PUT re-publishes the listing and rebuilds it from the INVENTORY record.
+     A video attached through Seller Hub lives only on the listing, so the rebuild has nothing
+     to restore and the video is gone. That cost SEVEN videos on 2026-09-16. This runner
+     asserts videoIds survives into the group body and refuses to write if it does not.
+
+  2. THE DIVE-NAV FREEZE. dive-nav 158112804122 position 0 is the live hero-image test with a
+     637 impression / 0 click baseline and a 2026-10-16 readout. Changing it now would destroy
+     the test. The runner refuses that ONE position on that ONE listing before that date.
+
+  3. WEIGHT. The GET hands back `packageWeightAndSize` weight 0.0 POUND on 65 of 79 inventory
+     items, and the PUT then refuses the value it just served (error 25709), though this script
+     only changes imageUrls. Reuses title_apply.drop_bad_weight rather than adding a third copy.
+
+  4. DRIFT. The live gallery must be what the registry implies. If something outside this repo
+     changed it, the runner refuses rather than guessing which positions are ours to replace.
+
+REVERSAL IS REAL, NOT A CLAIM. Before the first PUT the runner writes the old gallery to
+`product data/reskin_restore/<key>.json`. MEDIA is `undo=command`, so the gate requires a
+literal reversal command, and `--restore` is that command.
+
+SAFE BY DEFAULT:
+    python reskin_apply.py kayak-seat-kit --images a.png b.png      # dry run
+    python reskin_apply.py kayak-seat-kit --images a.png b.png --commit
+    python reskin_apply.py kayak-seat-kit --restore --commit        # put the old gallery back
+    python reskin_apply.py --status                                 # what is done, what is left
+
+NO em dashes anywhere (project rule).
+"""
+import argparse
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+import list as L
+import write_gate
+from active_listings import trading, tag
+from pro_complete_images_apply import upload_local
+from title_apply import drop_bad_weight
+
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except (AttributeError, OSError):
+    pass
+
+HERE = Path(__file__).parent
+REGISTRY = HERE / "listings.json"
+RESTORE_DIR = HERE / "product data" / "reskin_restore"
+
+# The one listing with a position-0 freeze, and why. See CLAUDE.md and docs/brand.md.
+FROZEN_POS0 = {"dive-nav-kit": date(2026, 10, 16)}
+
+
+def load_registry():
+    data = json.loads(REGISTRY.read_text(encoding="utf-8"))
+    return {x["key"]: x for x in data["listings"]}
+
+
+def target(key):
+    """(group_key or None, [skus], item_id) for a listing, from the registry.
+
+    The registry is the source of truth for structure, so a listing added later works here
+    without editing this file.
+    """
+    reg = load_registry()
+    if key not in reg:
+        sys.exit(f"unknown listing key {key!r}. Known: {', '.join(sorted(reg))}")
+    row = reg[key]
+    skus = []
+    for tier in row.get("tiers") or []:
+        for s in tier.get("skus") or []:
+            if s not in skus:
+                skus.append(s)
+    if not skus:
+        sys.exit(f"{key} has no SKUs in listings.json. Refusing to guess.")
+    return (row.get("groupKey") or None), skus, str(row["itemId"])
+
+
+def get(path, token):
+    ok, resp = L.api("GET", path, token)
+    if not ok:
+        sys.exit(f"GET {path} failed. Refusing to PUT a body I did not read first: a full "
+                 f"replace built from guesses erases the listing.")
+    return resp
+
+
+def live_gallery(group_key, skus, token):
+    """The current gallery, and where it came from. Refuses if the resources disagree."""
+    if group_key:
+        grp = get(f"/sell/inventory/v1/inventory_item_group/{group_key}", token)
+        gallery = grp.get("imageUrls") or []
+        items = {sku: get(f"/sell/inventory/v1/inventory_item/{sku}", token) for sku in skus}
+        for sku, it in items.items():
+            got = (it.get("product") or {}).get("imageUrls") or []
+            if got != gallery:
+                sys.exit(f"{sku} carries a DIFFERENT gallery from the group "
+                         f"({len(got)} vs {len(gallery)} urls). They publish identical. "
+                         f"Refusing to write until that is understood.")
+        return grp, items, gallery
+    items = {sku: get(f"/sell/inventory/v1/inventory_item/{sku}", token) for sku in skus}
+    # Tuples, not lists: a set of lists is unhashable, which is the bug this line had first.
+    seen = {}
+    for sku, it in items.items():
+        key = tuple((it.get("product") or {}).get("imageUrls") or [])
+        seen.setdefault(key, []).append(sku)
+    if len(seen) > 1:
+        sys.exit(f"the SKUs of this single-variation listing carry DIFFERENT galleries "
+                 f"({ {k: v for k, v in seen.items()} }). Refusing to write until that is "
+                 f"understood.")
+    return None, items, list(next(iter(seen))) if seen else []
+
+
+def apply_gallery(group_key, skus, items, grp, gallery, token):
+    """Write the gallery everywhere it lives. Returns True on success."""
+    if group_key:
+        body = {k: v for k, v in grp.items() if k != "inventoryItemGroupKey"}
+        body["imageUrls"] = gallery
+        if grp.get("videoIds") and body.get("videoIds") != grp["videoIds"]:
+            sys.exit("videoIds did not survive into the group body. Aborting rather than "
+                     "risk detaching the video. This is the 2026-09-16 failure.")
+        ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item_group/{group_key}", token, body)
+        print(f"  {'OK  ' if ok else 'FAIL'} group {group_key}")
+        if not ok:
+            sys.exit("Group PUT rejected. Items NOT touched, listing unchanged.")
+
+    for sku in skus:
+        body = {k: v for k, v in items[sku].items() if k != "sku"}
+        prod = dict(body.get("product") or {})
+        prod["imageUrls"] = gallery
+        body["product"] = prod
+        # Signature is (t, rec) and it MUTATES rec in place, returning None. The first version
+        # of this line called it as a one-argument transform and assigned the result, which
+        # raised TypeError BEFORE any write. The failure was safe (the listing was untouched)
+        # but it cost an EPS upload, and it is the second time in this repo that this exact
+        # helper's shape has been guessed rather than read. Same call as
+        # dive_nav_gallery_revise.py:107 and video_attach.py:240.
+        drop_bad_weight({"kind": "item"}, body)
+        ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item/{sku}", token, body)
+        print(f"  {'OK  ' if ok else 'FAIL'} item {sku}")
+        if not ok:
+            print("  Item PUT rejected. The group may already be updated, so the gallery "
+                  "could be MIXED. Re-run to converge before doing anything else.")
+            return False
+    return True
+
+
+def verify(group_key, skus, item_id, gallery, token):
+    """A 2xx is not proof. Re-read the resource, and ask Trading about the LISTING.
+
+    THE TAG IS `PictureURL`, NOT `GalleryURL`. The first version of this function asked for
+    GalleryURL, which does not exist in a GetItem response, so it found nothing and printed
+    "not yet (eBay re-renders lazily)" on a change that had ALREADY LANDED. That is a false
+    negative in the verifier itself, which is the worst place for one: it invites a re-run of
+    something that already succeeded. Measured 2026-09-19 by reading the raw response.
+    """
+    if group_key:
+        back = get(f"/sell/inventory/v1/inventory_item_group/{group_key}", token)
+        stored = back.get("imageUrls") or []
+        print(f"  group stored {'AS SENT' if stored == gallery else 'DIFFERENT FROM SENT'}")
+    else:
+        back = get(f"/sell/inventory/v1/inventory_item/{skus[0]}", token)
+        stored = (back.get("product") or {}).get("imageUrls") or []
+        print(f"  item stored {'AS SENT' if stored == gallery else 'DIFFERENT FROM SENT'}")
+
+    xml = trading("GetItem", token, f"<ItemID>{item_id}</ItemID>"
+                                    f"<DetailLevel>ReturnAll</DetailLevel>")
+    vid = tag(xml, "VideoID")
+    live = re.findall(r"<PictureURL>(.*?)</PictureURL>", xml)
+    matched = sum(1 for u in gallery if u in live)
+    print(f"  GetItem video: {vid or '(none)'}")
+    print(f"  GetItem gallery: {matched} of {len(gallery)} of ours are on the LISTING")
+    if matched < len(gallery):
+        print("    (eBay re-renders lazily, so a partial read right after a write is normal. "
+              "Re-read in a few minutes before concluding anything.)")
+
+
+def do_reskin(key, images, commit):
+    group_key, skus, item_id = target(key)
+    token = L.mint_access_token()
+
+    grp, items, gallery = live_gallery(group_key, skus, token)
+    print(f"\n{key}   itemId {item_id}   group {group_key or '(single-SKU)'}")
+    print(f"live gallery: {len(gallery)} frame(s)")
+
+    # GUARD 2: the dive-nav freeze.
+    freeze = FROZEN_POS0.get(key)
+    if freeze and date.today() < freeze:
+        sys.exit(f"\n{key} position 0 is FROZEN until {freeze} (the live hero-image test, "
+                 f"637 impressions / 0 clicks baseline). Re-skin positions 1+ only, or wait.")
+
+    if not images:
+        print("\nNo --images given, so nothing would change. This is the dry run of the "
+              "READ half only. Pass the new PNGs to plan a real change.")
+        return
+
+    for p in images:
+        if not Path(p).exists():
+            sys.exit(f"missing image {p}")
+
+    n = len(images)
+    if n > len(gallery):
+        sys.exit(f"{n} replacement images but the live gallery is only {len(gallery)}. "
+                 f"A gallery can grow, but do that deliberately rather than by accident.")
+
+    print(f"\nreplacing positions 0-{n - 1} with {n} new frame(s), keeping "
+          f"{len(gallery) - n}:")
+    for i, u in enumerate(gallery):
+        mark = "REPLACE" if i < n else "keep   "
+        new = Path(images[i]).name if i < n else ""
+        print(f"  [{i}] {mark} {new or u[:64]}")
+
+    restore_path = RESTORE_DIR / f"{key}.json"
+    reversal = f"python reskin_apply.py {key} --restore --commit"
+
+    if not commit:
+        print(f"\nDRY RUN. Nothing sent.")
+        print(f"  would EPS-upload {n} PNG(s)")
+        print(f"  would PUT {'1 group + ' if group_key else ''}{len(skus)} inventory item(s), "
+              f"each a FULL REPLACE echoing the live record with imageUrls swapped")
+        print(f"  would write the old gallery to {restore_path.relative_to(HERE)} first, so "
+              f"`{reversal}` is a real undo")
+        print(f"\nRe-run with --commit. A grant covers this: MEDIA, expires 2026-10-16.")
+        return
+
+    # Record the OLD gallery BEFORE any write, so the reversal command has something to
+    # restore. Writing it after the PUT would leave a window with no way back.
+    #
+    # `completed` is False until a write actually lands. WITHOUT IT, a run that fails before
+    # the PUT (which happened on the first real attempt) leaves a snapshot behind and --status
+    # then reports the listing as TOUCHED when nothing changed. A status line that overstates
+    # progress is worse than no status line, because it is read as fact.
+    RESTORE_DIR.mkdir(parents=True, exist_ok=True)
+    snapshot = {"key": key, "groupKey": group_key, "skus": skus, "itemId": item_id,
+                "gallery": gallery, "savedOn": date.today().isoformat(), "completed": False}
+    restore_path.write_text(json.dumps(snapshot, indent=1), encoding="utf-8")
+    print(f"\nold gallery saved to {restore_path.relative_to(HERE)}")
+
+    with write_gate.acting("MEDIA", key,
+                           action=f"replace gallery positions 0-{n - 1}",
+                           reason="brand re-skin to the sea glass system",
+                           reversal=reversal,
+                           play="MEDIA/reskin"):
+        print("\nEPS upload:")
+        new_urls = []
+        for p in images:
+            name = f"reskin-{key}-{Path(p).stem}"[:64]
+            url = upload_local(Path(p), name, token)
+            print(f"  OK  {Path(p).name:<34} -> {url}")
+            new_urls.append(url)
+
+        final = new_urls + gallery[n:]
+        print("\nwriting:")
+        if not apply_gallery(group_key, skus, items, grp, final, token):
+            return
+
+        print("\nverify:")
+        verify(group_key, skus, item_id, final, token)
+
+    # Only now is this listing genuinely re-skinned. Recorded so --status cannot claim
+    # progress that did not happen.
+    snapshot["completed"] = True
+    snapshot["completedOn"] = date.today().isoformat()
+    restore_path.write_text(json.dumps(snapshot, indent=1), encoding="utf-8")
+
+    print(f"\nDone. Undo with: {reversal}")
+    print("Then run verify.py: a gallery change touches no price or offer, so it must stay "
+          "IN SYNC.")
+
+
+def do_restore(key, commit):
+    path = RESTORE_DIR / f"{key}.json"
+    if not path.exists():
+        sys.exit(f"no saved gallery for {key}. Nothing to restore.")
+    saved = json.loads(path.read_text(encoding="utf-8"))
+    group_key, skus, item_id = target(key)
+    token = L.mint_access_token()
+
+    print(f"\nRESTORE {key}")
+    print(f"  saved {saved['savedOn']}, {len(saved['gallery'])} frame(s)")
+    if not commit:
+        print("\nDRY RUN. Add --commit to put the saved gallery back.")
+        return
+
+    grp, items, _ = live_gallery(group_key, skus, token)
+    with write_gate.acting("MEDIA", key,
+                           action="restore the pre-reskin gallery",
+                           reason="reversal of the brand re-skin",
+                           reversal=f"python reskin_apply.py {key} --commit",
+                           play="MEDIA/reskin"):
+        if not apply_gallery(group_key, skus, items, grp, saved["gallery"], token):
+            return
+        verify(group_key, skus, item_id, saved["gallery"], token)
+    print("\nRestored.")
+
+
+def status():
+    """Three honest states: done, snapshot-only (a run failed before writing), not started."""
+    done, partial = [], []
+    if RESTORE_DIR.exists():
+        for p in sorted(RESTORE_DIR.glob("*.json")):
+            try:
+                snap = json.loads(p.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                partial.append(p.stem)
+                continue
+            (done if snap.get("completed") else partial).append(p.stem)
+
+    reg = load_registry()
+    print("RE-SKIN STATUS\n")
+    print(f"  {len(done)} listing(s) re-skinned (a write landed):")
+    for k in done:
+        print(f"    {k}")
+    if partial:
+        print(f"\n  {len(partial)} listing(s) have a SNAPSHOT ONLY, meaning a run stopped "
+              f"before writing. Nothing changed on eBay:")
+        for k in partial:
+            print(f"    {k}")
+    left = [k for k in sorted(reg) if k not in done and k not in partial]
+    print(f"\n  {len(left)} listing(s) not yet started:")
+    for k in left:
+        note = "  <- position 0 FROZEN" if k in FROZEN_POS0 else ""
+        print(f"    {k}{note}")
+    print(f"\n  MEDIA cap is 3/day and the store-wide cap is 3/day, so 18 listings take at "
+          f"least 6 days. That is the rehab velocity rule, not a limitation of this script.")
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Replace a listing's composed gallery frames")
+    ap.add_argument("key", nargs="?", help="listing key from listings.json")
+    ap.add_argument("--images", nargs="+", help="new PNGs, in gallery order from position 0")
+    ap.add_argument("--restore", action="store_true", help="put the saved gallery back")
+    ap.add_argument("--commit", action="store_true", help="actually write")
+    ap.add_argument("--status", action="store_true", help="what is done, what is left")
+    a = ap.parse_args()
+
+    if a.status:
+        status()
+        return
+    if not a.key:
+        ap.error("pass a listing key, or --status")
+    if a.restore:
+        do_restore(a.key, a.commit)
+    else:
+        do_reskin(a.key, a.images, a.commit)
+
+
+if __name__ == "__main__":
+    main()

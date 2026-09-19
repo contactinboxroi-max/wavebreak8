@@ -575,6 +575,15 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   loosens the check that made the 2026-07-28 growth-send exception safe: Claude still shows the
   specifics and waits for an explicit go EVERY time; one approval covers ONE action, never a
   standing pre-authorization for a later one just because an earlier one was approved.
+  **ONE SCOPED EXCEPTION, ADDED 2026-09-19 (owner-authorized): the BRAND RE-SKIN runs without a
+  per-listing confirm.** The owner asked to re-skin 18 listings without answering 18 times, and
+  chose the NARROW version over arming the whole store. It is implemented as
+  `autonomy.SCOPED_GRANTS["reskin-2026-09"]`: **MEDIA only**, expires **2026-10-16**, and it
+  bypasses exactly ONE thing, the human confirm. **Every other check still runs on a granted
+  action** and a refusal on any of them still refuses, which `_test_scoped_grant.py` asserts.
+  Prices, promos, titles, descriptions, growth sends, purchases and terms are UNCHANGED and still
+  want their own explicit go, and `autonomy.ACTIVATION` is NOT moved, so the store stays
+  SUPERVISED outside MEDIA. Deleting that one dict entry closes the exception.
   Guardrails, ALL required, for each of the three:
   1. **Publish/republish** - the rehab velocity cap above still governs (one listing at a time, max
      2-3 store-wide owner-facing actions/day - this cap is now SHARED across publish + the growth
@@ -888,6 +897,13 @@ AUTHORIZATION.** Arming it is a standing pre-authorization, which the rules abov
 ("one approval covers ONE action, never a standing pre-authorization"), so **MOVING THAT LINE IS AN
 OWNER DECISION, not a maintenance edit.** `python autonomy.py --preflight` prints the live mode and
 currently reads `mode SUPERVISED`, 30 days out.
+**THE OWNER CHOSE THE MIDDLE PATH ON 2026-09-19, AND IT IS NOT THE DATE MOVING.** Asked to re-skin
+18 listings without 18 confirms, the owner picked a **scoped grant** over arming the store:
+`autonomy.SCOPED_GRANTS["reskin-2026-09"]` lets **MEDIA** through while everything else stays
+SUPERVISED. **That is deliberately NOT the same as moving ACTIVATION**, which would have armed
+pricing, promos, copy and listings at the same moment to get a media job done. The grant is dated,
+greppable and one line to delete, and it does not skip a single check: margin, honesty, velocity
+and the caps all still run on a granted action, asserted by `_test_scoped_grant.py`.
 **WHAT IT REPLACES, AND WHY THAT IS A DECOMPOSITION RATHER THAN A REMOVAL.** Almost none of the
 guardrails above are permission checks. "compute post-discount net per tier and if ANY tier is under
 the floor, DO NOT SEND", "max 2-3 store-wide actions/day", and "never claim anything not already
