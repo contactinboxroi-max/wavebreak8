@@ -79,7 +79,9 @@ FROZEN_POS0 = {"dive-nav-kit": date(2026, 10, 16)}
 # counts committed attempts rather than successes. That is deliberate: a crashed run cannot
 # forget what it already spent.
 RESKIN_PLAN = {
-    "rate_per_day": 3,
+    # READ FROM THE POLICY, NOT WRITTEN DOWN TWICE. This said 3 and would have gone stale the
+    # moment the owner raised the cap, which is the same failure the autonomy self-test just had.
+    "rate_per_day": None,   # filled below from autonomy.DAILY_STORE_WIDE_CAP
     "ready": [
         "adventure-drybag-kit",    # single-SKU, simplest shape
         "kids-snorkel-set",        # group-driven, items hold colour swatches
@@ -113,6 +115,15 @@ RESKIN_PLAN = {
                       "gitignored and were never committed, so they exist only on the owner's "
                       "machine. Copying those 28 files here unblocks all 8.",
 }
+
+# The schedule derives its own rate from the policy, so a cap change cannot leave the two
+# disagreeing. Imported lazily because autonomy pulls in clock and journal, which read the
+# environment, and this module is also imported by read-only probes that should stay light.
+try:
+    import autonomy as _autonomy
+    RESKIN_PLAN["rate_per_day"] = _autonomy.DAILY_STORE_WIDE_CAP
+except Exception:                                        # noqa: BLE001
+    RESKIN_PLAN["rate_per_day"] = 3                       # conservative fallback, never higher
 
 
 def plan(start=None):

@@ -168,7 +168,7 @@ CLASSES = {
                        what="rewrite a title, aspect, description or cross-link"),
     "LISTING":    dict(disposition=AUTO, daily_cap=1, undo=BY_COMMAND,
                        what="publish, republish or end a listing"),
-    "MEDIA":      dict(disposition=AUTO, daily_cap=3, undo=BY_COMMAND,
+    "MEDIA":      dict(disposition=AUTO, daily_cap=6, undo=BY_COMMAND,
                        what="compose and attach gallery images or video"),
     "FULFILMENT": dict(disposition=AUTO, daily_cap=12, undo=BY_COMMAND,
                        what="resolve an order to a prep plan, build the supplier cart, "
@@ -195,12 +195,31 @@ CLASSES = {
                             "subscription. Contractual and financial, not merchandising."),
 }
 
-# Store-wide ceiling across every proactive autonomous class in a day. CLAUDE.md's
-# rehab rule is "max 2-3 store-wide owner-facing actions/day", which exists because
-# listing velocity flags kill accounts in rehab. FULFILMENT and MESSAGE are exempt:
-# they are REACTIVE (a buyer already bought, a buyer already wrote) and throttling
-# them just makes the store look negligent, which is its own defect risk.
-DAILY_STORE_WIDE_CAP = 3
+# Store-wide ceiling across every proactive autonomous class in a day. The old number was 3,
+# inherited from CLAUDE.md's "max 2-3 store-wide owner-facing actions/day".
+#
+# RAISED TO 6 ON 2026-09-19 BY THE OWNER, to run the brand re-skin in fewer sittings, and the
+# reasoning is recorded because a raised limit with no reason is just a weaker limit.
+#
+# WHAT THE EVIDENCE ACTUALLY SAYS, in both directions:
+#   FOR a higher number:
+#     * "velocity flags kill accounts in rehab" was ASSERTED and NEVER MEASURED, and the rehab
+#       label itself was retired on 2026-09-19 when the seller dashboard read ABOVE STANDARD with
+#       0.00% on all four defect metrics. The cap is a margin of caution, not a known cliff.
+#     * 2026-09-16: THIRTY TWO offer PUTs across all 16 listings in ONE RUN, and the account was
+#       fine afterwards. That is five times this new cap, in the store's own history.
+#     * 2026-07-27: FOUR listings published in a single day, plus 2 on 07-26 and 2 on 07-25, and
+#       the account still read Above Standard six days later.
+#   AGAINST:
+#     * The two precedents above are PUBLISHES and POLICY CHANGES. Neither is a rapid run of
+#       GALLERY revisions, which is what the re-skin is, so neither is a direct measurement.
+#     * One data point at 32 is still one data point, and it was a uniform change rather than 32
+#       different edits.
+# SO THIS IS A JUDGEMENT CALL, NOT A FINDING, and 6 is deliberately HALF of nothing proven rather
+# than a number anyone measured. It clears the six re-skin-ready listings in one day instead of
+# two. If the account ever shows a warning, a velocity notice or a defect uptick after a batch
+# day, the FIRST thing to lower is this constant.
+DAILY_STORE_WIDE_CAP = 6
 REACTIVE = ("FULFILMENT", "MESSAGE")
 
 # Classes whose actions change what the store earns per sale. For these the margin
@@ -733,11 +752,23 @@ def selftest():
             ok = False
         os.environ["WAVEBREAK_FAKE_TODAY"] = (ACTIVATION + dt.timedelta(days=1)).isoformat()
 
-        # Velocity. PRICING cap is 2, store-wide cap is 3.
-        for i in range(2):
+        # Velocity. THE ASSERTIONS ARE AGAINST THE CONSTANTS, NOT AGAINST LITERAL NUMBERS.
+        # The first version hardcoded "the third call is refused" and "record one more and the
+        # store-wide cap bites", which was correct at a cap of 3 and went stale the moment the
+        # owner raised it to 6 on 2026-09-19. A self-test that fails when a POLICY changes is
+        # testing the policy rather than the mechanism, which is not its job. Now it fills to
+        # whatever the cap actually is, so it keeps working at any number and still proves the
+        # cap bites.
+        for i in range(CLASSES["PRICING"]["daily_cap"]):
             journal.record("PRICING", f"k{i}", "x", "r", "u")
-        check("daily class cap refuses the third", authorize("PRICING", "k", **good), False)
-        journal.record("COPY", "k", "x", "r", "u")
+        check("daily class cap refuses the next one", authorize("PRICING", "k", **good), False)
+
+        # Top the store-wide count up to its own limit with a different class, then check that
+        # yet another class is refused.
+        already = sum(journal.spent_today(c) for c in CLASSES
+                      if c not in REACTIVE and CLASSES[c]["disposition"] == AUTO)
+        for i in range(DAILY_STORE_WIDE_CAP - already):
+            journal.record("COPY", f"c{i}", "x", "r", "u")
         check("store-wide cap refuses a different class too",
               authorize("PROMO", "k", **good), False)
         check("reactive class exempt from the store-wide cap",

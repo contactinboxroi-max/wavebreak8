@@ -18,7 +18,10 @@ import autonomy
 import journal
 
 PROACTIVE = ("PRICING", "PROMO", "COPY", "LISTING", "MEDIA")
-CAP = 3
+# READ FROM THE POLICY, never hardcoded. This said 3 and reported the store at 3/3 a full three
+# slots before the gate would actually refuse, which is a report that contradicts the thing it is
+# supposed to be reporting on.
+CAP = autonomy.DAILY_STORE_WIDE_CAP
 
 
 def main():

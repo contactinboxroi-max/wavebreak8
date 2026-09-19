@@ -22,6 +22,10 @@ product data/ebay_profile/
 _probe_*.py
 _cand_*.jpg
 
+# scheduled-run output. Machine-local and append-only, so it would grow without bound in git and
+# it is not evidence of anything: the journal is the record, this is just stdout.
+reskin_daily.log
+
 # personal Claude Code settings (machine-local, not shared)
 .claude/settings.local.json
 
