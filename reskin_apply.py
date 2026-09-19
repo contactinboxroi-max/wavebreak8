@@ -44,7 +44,7 @@ import argparse
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import list as L
@@ -64,6 +64,90 @@ RESTORE_DIR = HERE / "product data" / "reskin_restore"
 
 # The one listing with a position-0 freeze, and why. See CLAUDE.md and docs/brand.md.
 FROZEN_POS0 = {"dive-nav-kit": date(2026, 10, 16)}
+
+# ---------------------------------------------------------------- the plan
+# THE ORDER, and it is HIGHEST-TRAFFIC FIRST rather than newest-first. pro-dive leads because it
+# is the store's ONLY listing with real organic traffic and its only sale, so if the new look
+# helps anywhere it helps there first, and it is the one listing whose behaviour is actually
+# measurable. The rest follow by lane. Everything after `ready` is BLOCKED rather than pending:
+# those 8 compose scripts need raw supplier frames that are gitignored and were never committed,
+# so they cannot run on a machine that does not have them. See _render_all_compose.py, which
+# reports exactly which scripts work and which do not.
+#
+# PACING IS NOT A SUGGESTION. The store-wide cap is 3 proactive actions/day and MEDIA is one of
+# them, so 3 listings a day is the ceiling, and a FAILED run consumes a slot because the journal
+# counts committed attempts rather than successes. That is deliberate: a crashed run cannot
+# forget what it already spent.
+RESKIN_PLAN = {
+    "rate_per_day": 3,
+    "ready": [
+        "adventure-drybag-kit",    # single-SKU, simplest shape
+        "kids-snorkel-set",        # group-driven, items hold colour swatches
+        "family-bundle",           # group-driven, items empty
+        "cruise-kit",
+        "pool-swim-kit",
+        "swim-buoy-kit",
+        "dive-nav-kit",            # position 0 FROZEN, other frames only
+        "pro-dive-kit",            # LAST: needs tier-aware handling, see below
+    ],
+    "needs_work": {
+        "pro-dive-kit": "NO group gallery, and its 8 items carry TWO DIFFERENT galleries: "
+                        "v01-v04 (Mask + Mount tier) share 6 urls, v05-v08 (Complete tier) share "
+                        "8, and the LIVE listing's 14 is the union with the Complete tier first. "
+                        "So Package Option selects the gallery, and a re-skin has to write the "
+                        "KIT frames to one tier and the MASK frames to the other rather than "
+                        "one gallery to everything. The runner REFUSES it rather than guessing. "
+                        "It is the store's most important listing, so it gets its own pass.",
+    },
+    "blocked": [
+        "snorkel-care-kit",
+        "beach-dry-set-v4",
+        "dive-light-kit",
+        "fishing-tool-kit",
+        "kayak-deck-bag-kit",
+        "scuba-mesh-gear-bag-kit",
+        "ski-snowboard-travel-kit",
+        "surf-changing-mat-kit",
+    ],
+    "blocked_reason": "the compose script needs raw supplier frames under kit images/_* that are "
+                      "gitignored and were never committed, so they exist only on the owner's "
+                      "machine. Copying those 28 files here unblocks all 8.",
+}
+
+
+def plan(start=None):
+    """The schedule as dated batches, honest about what is already done AND about today.
+
+    STARTING TODAY IS ONLY CORRECT IF TODAY HAS BUDGET LEFT. The first version always started
+    at today, so it showed a batch due on a day whose cap was already spent, which is a schedule
+    that cannot be followed. It now checks the journal and rolls to tomorrow when today is full.
+    """
+    if start is None:
+        import journal
+        spent = sum(journal.spent_today(c) for c in
+                    ("PRICING", "PROMO", "COPY", "LISTING", "MEDIA"))
+        start = date.today() if spent < RESKIN_PLAN["rate_per_day"] else date.today() + timedelta(days=1)
+
+    done = []
+    if RESTORE_DIR.exists():
+        for p in sorted(RESTORE_DIR.glob("*.json")):
+            try:
+                if json.loads(p.read_text(encoding="utf-8")).get("completed"):
+                    done.append(p.stem)
+            except (OSError, ValueError):
+                pass
+
+    day = 0
+    batch, batches = [], []
+    remaining = [k for k in RESKIN_PLAN["ready"] if k not in done]
+    for k in remaining:
+        batch.append(k)
+        if len(batch) == RESKIN_PLAN["rate_per_day"]:
+            batches.append((start + timedelta(days=day), batch))
+            batch, day = [], day + 1
+    if batch:
+        batches.append((start + timedelta(days=day), batch))
+    return batches, done
 
 
 def load_registry():
@@ -100,34 +184,65 @@ def get(path, token):
 
 
 def live_gallery(group_key, skus, token):
-    """The current gallery, and where it came from. Refuses if the resources disagree."""
-    if group_key:
-        grp = get(f"/sell/inventory/v1/inventory_item_group/{group_key}", token)
-        gallery = grp.get("imageUrls") or []
-        items = {sku: get(f"/sell/inventory/v1/inventory_item/{sku}", token) for sku in skus}
-        for sku, it in items.items():
-            got = (it.get("product") or {}).get("imageUrls") or []
-            if got != gallery:
-                sys.exit(f"{sku} carries a DIFFERENT gallery from the group "
-                         f"({len(got)} vs {len(gallery)} urls). They publish identical. "
-                         f"Refusing to write until that is understood.")
-        return grp, items, gallery
+    """Read the gallery, and work out WHERE it lives. Returns (grp, items, gallery, mirrors, swatches).
+
+    THERE ARE THREE REAL STRUCTURES AND THE FIRST VERSION OF THIS FUNCTION KNEW ONLY ONE.
+    It assumed the group and every item carry the SAME imageUrls, because that is how
+    beach-dry-set-v4 is built. Probing all 8 ready listings on 2026-09-19 found:
+
+      single-SKU (cruise, pool-swim, swim-buoy, dive-nav, adv-drybag)  item carries it
+      GROUP-DRIVEN, items empty (family-bundle)                        group 9, items 0
+      GROUP-DRIVEN, items hold SWATCHES (kids-snorkel-set)             group 8, items 1 each
+      ITEMS-DRIVEN, group empty (pro-dive)                             group 0, items 8 each
+      MIRRORED (beach-dry-set-v4)                                      group 6, items 6, identical
+
+    THE KIDS CASE IS WHY THIS MATTERS RATHER THAN BEING PEDANTRY. Its 1-url items are the
+    per-COLOUR picker swatches: `compose_kids_images.py` says in as many words that the colour
+    picker comes from each SKU's own photo while the GROUP gallery drives the search thumbnail.
+    Overwriting those items with the full 8-image gallery would give every colour the same
+    swatch, which is a visible defect on a listing where colour IS the variation. The guard
+    refused the write before that happened, which is what it is for.
+
+    THE RULE, and it is one line: **an item whose gallery EQUALS the group's is a MIRROR and gets
+    written; an item whose gallery DIFFERS is something else (a swatch) and is LEFT ALONE.**
+    """
+    grp = get(f"/sell/inventory/v1/inventory_item_group/{group_key}", token) if group_key else None
     items = {sku: get(f"/sell/inventory/v1/inventory_item/{sku}", token) for sku in skus}
-    # Tuples, not lists: a set of lists is unhashable, which is the bug this line had first.
-    seen = {}
-    for sku, it in items.items():
-        key = tuple((it.get("product") or {}).get("imageUrls") or [])
-        seen.setdefault(key, []).append(sku)
-    if len(seen) > 1:
-        sys.exit(f"the SKUs of this single-variation listing carry DIFFERENT galleries "
-                 f"({ {k: v for k, v in seen.items()} }). Refusing to write until that is "
-                 f"understood.")
-    return None, items, list(next(iter(seen))) if seen else []
+
+    def urls_of(it):
+        return (it.get("product") or {}).get("imageUrls") or []
+
+    group_urls = (grp.get("imageUrls") or []) if grp else []
+    per_item = {sku: urls_of(it) for sku, it in items.items()}
+
+    if group_urls:
+        gallery = group_urls
+        mirrors = [sku for sku, u in per_item.items() if u == group_urls]
+        swatches = [sku for sku, u in per_item.items() if u != group_urls]
+    else:
+        # No group gallery. Either a single-SKU listing or an items-driven one. Every item must
+        # agree, because there is nothing else for them to differ FROM.
+        distinct = {tuple(u) for u in per_item.values()}
+        if len(distinct) > 1:
+            sys.exit(f"no group gallery, and the items carry {len(distinct)} DIFFERENT galleries. "
+                     f"Refusing to guess which is the listing's. Inspect with "
+                     f"_probe_gallery_placement.py first.")
+        gallery = next(iter(distinct), ())
+        gallery = list(gallery)
+        mirrors = list(per_item)
+        swatches = []
+
+    return grp, items, gallery, mirrors, swatches
 
 
-def apply_gallery(group_key, skus, items, grp, gallery, token):
-    """Write the gallery everywhere it lives. Returns True on success."""
-    if group_key:
+def apply_gallery(group_key, skus, items, grp, gallery, mirrors, token):
+    """Write the gallery to the group (if it drives it) and to every MIRRORING item.
+
+    Items that differ from the group are deliberately not touched. See live_gallery's docstring
+    for why: on kids-snorkel-set those are the per-colour swatches, and overwriting them is a
+    visible defect rather than a cosmetic one.
+    """
+    if group_key and grp is not None and (grp.get("imageUrls") or []):
         body = {k: v for k, v in grp.items() if k != "inventoryItemGroupKey"}
         body["imageUrls"] = gallery
         if grp.get("videoIds") and body.get("videoIds") != grp["videoIds"]:
@@ -138,7 +253,7 @@ def apply_gallery(group_key, skus, items, grp, gallery, token):
         if not ok:
             sys.exit("Group PUT rejected. Items NOT touched, listing unchanged.")
 
-    for sku in skus:
+    for sku in mirrors:
         body = {k: v for k, v in items[sku].items() if k != "sku"}
         prod = dict(body.get("product") or {})
         prod["imageUrls"] = gallery
@@ -193,9 +308,25 @@ def do_reskin(key, images, commit):
     group_key, skus, item_id = target(key)
     token = L.mint_access_token()
 
-    grp, items, gallery = live_gallery(group_key, skus, token)
+    grp, items, gallery, mirrors, swatches = live_gallery(group_key, skus, token)
     print(f"\n{key}   itemId {item_id}   group {group_key or '(single-SKU)'}")
     print(f"live gallery: {len(gallery)} frame(s)")
+    if swatches:
+        # TWO DIFFERENT REASONS AN ITEM IS LEFT ALONE, and conflating them was wrong. An item
+        # carrying a DIFFERENT image is a per-colour swatch (kids-snorkel-set). An item carrying
+        # NO images is simply empty, with the group holding the gallery (family-bundle). Both
+        # are left untouched, but they are not the same fact and the message should not claim
+        # they are.
+        empty = [s for s in swatches if not ((items[s].get("product") or {})
+                                             .get("imageUrls") or [])]
+        differ = [s for s in swatches if s not in empty]
+        if differ:
+            print(f"  {len(differ)} item(s) carry their OWN image and are LEFT ALONE "
+                  f"(per-colour swatches): {', '.join(differ)}")
+        if empty:
+            print(f"  {len(empty)} item(s) carry NO image and are LEFT ALONE (the group holds "
+                  f"the gallery): {', '.join(empty)}")
+    print(f"  will write: {'group + ' if (group_key and gallery) else ''}{len(mirrors)} item(s)")
 
     # GUARD 2: the dive-nav freeze.
     freeze = FROZEN_POS0.get(key)
@@ -265,7 +396,7 @@ def do_reskin(key, images, commit):
 
         final = new_urls + gallery[n:]
         print("\nwriting:")
-        if not apply_gallery(group_key, skus, items, grp, final, token):
+        if not apply_gallery(group_key, skus, items, grp, final, mirrors, token):
             return
 
         print("\nverify:")
@@ -296,13 +427,13 @@ def do_restore(key, commit):
         print("\nDRY RUN. Add --commit to put the saved gallery back.")
         return
 
-    grp, items, _ = live_gallery(group_key, skus, token)
+    grp, items, _old, mirrors, _sw = live_gallery(group_key, skus, token)
     with write_gate.acting("MEDIA", key,
                            action="restore the pre-reskin gallery",
                            reason="reversal of the brand re-skin",
                            reversal=f"python reskin_apply.py {key} --commit",
                            play="MEDIA/reskin"):
-        if not apply_gallery(group_key, skus, items, grp, saved["gallery"], token):
+        if not apply_gallery(group_key, skus, items, grp, saved["gallery"], mirrors, token):
             return
         verify(group_key, skus, item_id, saved["gallery"], token)
     print("\nRestored.")
@@ -310,7 +441,8 @@ def do_restore(key, commit):
 
 def status():
     """Three honest states: done, snapshot-only (a run failed before writing), not started."""
-    done, partial = [], []
+    batches, done = plan()
+    partial = []
     if RESTORE_DIR.exists():
         for p in sorted(RESTORE_DIR.glob("*.json")):
             try:
@@ -318,25 +450,31 @@ def status():
             except (OSError, ValueError):
                 partial.append(p.stem)
                 continue
-            (done if snap.get("completed") else partial).append(p.stem)
+            if not snap.get("completed"):
+                partial.append(p.stem)
 
-    reg = load_registry()
     print("RE-SKIN STATUS\n")
-    print(f"  {len(done)} listing(s) re-skinned (a write landed):")
-    for k in done:
-        print(f"    {k}")
+    print(f"  {len(done)} re-skinned (a write landed): {', '.join(done) or 'none'}")
     if partial:
-        print(f"\n  {len(partial)} listing(s) have a SNAPSHOT ONLY, meaning a run stopped "
-              f"before writing. Nothing changed on eBay:")
-        for k in partial:
-            print(f"    {k}")
-    left = [k for k in sorted(reg) if k not in done and k not in partial]
-    print(f"\n  {len(left)} listing(s) not yet started:")
-    for k in left:
-        note = "  <- position 0 FROZEN" if k in FROZEN_POS0 else ""
-        print(f"    {k}{note}")
-    print(f"\n  MEDIA cap is 3/day and the store-wide cap is 3/day, so 18 listings take at "
-          f"least 6 days. That is the rehab velocity rule, not a limitation of this script.")
+        print(f"  {len(partial)} SNAPSHOT ONLY, meaning a run stopped before writing. "
+              f"Nothing changed on eBay: {', '.join(partial)}")
+
+    print(f"\n  SCHEDULE, {RESKIN_PLAN['rate_per_day']}/day (the store-wide cap):")
+    if not batches:
+        print("    nothing left in the ready list")
+    for when, keys in batches:
+        print(f"    {when.isoformat()}   {', '.join(keys)}")
+
+    print(f"\n  {len(RESKIN_PLAN['blocked'])} BLOCKED, cannot run on this machine:")
+    for k in RESKIN_PLAN["blocked"]:
+        print(f"    {k}")
+    print(f"\n  {RESKIN_PLAN['blocked_reason']}")
+    for k, why in RESKIN_PLAN.get("needs_work", {}).items():
+        print(f"\n  NEEDS WORK before it can run: {k}")
+        print(f"    {why}")
+    print(f"\n  dive-nav-kit position 0 is FROZEN until {FROZEN_POS0['dive-nav-kit']}: "
+          f"re-skin its other frames only.")
+    print(f"  Run one with: python reskin_apply.py <key> --images <pngs> [--commit]")
 
 
 def main():

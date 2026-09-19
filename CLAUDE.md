@@ -490,11 +490,20 @@ is the only route.
 **SELLER LEVEL AND FEEDBACK PERCENT ARE DIFFERENT THINGS AND ONLY ONE OF THEM AFFECTS SEARCH.**
 Feedback % is buyer-visible and hurts CONVERSION (a shopper reads the badge); seller level drives
 search placement. Above Standard with a mediocre badge is exactly this account's shape.
-**FEEDBACK HAS DRIFTED DOWN: it is 83.3% over 23 feedbacks, NOT the 85.7% written all over this
-repo.** The 85.7% figure is stale and appears in ~15 scripts and docs as risk framing. It was left
-in place deliberately: the CONCLUSION those comments draw (be honest in copy, never take an
-avoidable defect) is unchanged and in fact slightly stronger at 83.3%, so rewriting them is churn.
-When quoting a live number, quote 83.3% and re-measure.
+**FEEDBACK HAS DRIFTED DOWN TWICE SINCE THIS SECTION WAS FIRST WRITTEN, so it is a TREND and not a
+one-off correction: 85.7% in the scripts, 83.3% at the 2026-08-02 measurement, and 81.8% on
+2026-09-19** (live profile read: 23 feedbacks, 56 items sold, 2 followers). The direction of travel
+is the reason the velocity cap is KEPT after the "rehab" label was retired above. The stale 85.7%
+figure still appears in ~15 scripts and docs as risk framing, deliberately: the CONCLUSION those
+comments draw (be honest in copy, never take an avoidable defect) is unchanged and in fact stronger
+at 81.8%, so rewriting them is churn. **Quote 81.8% and re-measure rather than quoting any of the
+three from memory.**
+**AN OBLIGATION ON THIS IS DUE 2026-09-20 AND IT IS ALREADY IN THE CALENDAR.** Entry
+`seller-standards-check` in `product data/autonomy/calendar.json`, repeating every 90 days. The
+2026-08-20 evaluation has PASSED and nobody has read it, so the 2026-08-02 numbers above are the
+latest evidence this repo holds. `GetSellerDashboard` is Akamai-blocked here, so it needs a browser
+on `sellerstandards.ebay.com/dashboard?region=US`. **Until that is read, every statement about this
+account's standing is two evaluations out of date, including the ABOVE STANDARD claim.**
 
 ## Browse `item_summary/search` WORKS here (corrected 2026-08-03)
 This repo said "Browse + Taxonomy 403" and that was too broad. It is true for the CATEGORY
@@ -562,8 +571,26 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 ## CRITICAL rules (safety, always inline)
 - **NO em dashes.** Never in ANY output: chat, drafts, listings, buyer replies, code, commits.
   Use periods, commas, or parentheses.
-- **Rehab account -> listing velocity SLOW.** No bulk-publish, no automated product selection, no
-  mass-revise. One listing at a time, deliberate.
+- **VELOCITY STAYS SLOW, AND THE REASON WAS CORRECTED 2026-09-19.** No bulk-publish, no
+  automated product selection, no mass-revise. One listing at a time, deliberate. **The label
+  "rehab account" is NOT supported by eBay's own measure and is retired here.** Read 2026-08-02
+  off `sellerstandards.ebay.com/dashboard`: **ABOVE STANDARD** on the past evaluation, the current
+  period AND "if evaluated today", with **0.00%** on transaction defects, late shipment, cases
+  closed without seller resolution AND return rate. That is a recovered account by the only
+  measure eBay exposes, and "rehab" had been doing a lot of work as a justification across ~83
+  files without ever being re-measured.
+  **THE DISCIPLINE IS KEPT FOR REASONS THAT ARE MEASURED RATHER THAN INHERITED:** 56 items sold
+  lifetime is a SMALL account, so the same percentage change in behaviour is more visible here than
+  on a large one; feedback has now drifted **85.7% -> 83.3% -> 81.8%** across three reads; and both
+  lifetime negatives were FULFILMENT failures rather than policy ones. So the cap stays at 3/day.
+  **What changed is the reason, not the number.**
+  **"VELOCITY FLAGS KILL THE ACCOUNT" IS NO LONGER CLAIMED.** That was asserted, never measured.
+  The strongest counter-evidence is this store's own July build-out: **FOUR listings published on
+  2026-07-27 alone**, plus two on 07-26 and two on 07-25, and the account still read ABOVE STANDARD
+  with zero defects six days later. **Do not quote that as permission.** It does not prove 4/day is
+  safe, and creating a listing is not the same act as revising a live one. What it does mean is
+  that the cap is a deliberate margin of caution rather than a known cliff, and it must be
+  described that way rather than as a rule the account has been observed to punish.
 - **ACCEPTING TERMS stays owner-only, no exception.** Nothing below authorizes Claude to accept
   eBay/AliExpress/Firebase terms-of-service or policy changes on the owner's behalf. Surface the
   prompt, wait.
@@ -689,7 +716,9 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   2. **Per-action chat confirm.** Show item, depth, resulting buyer price per tier, and net+margin
      per tier. Wait for an explicit go. This is Claude's own baseline and does NOT generalize: one
      approval covers ONE send, never a standing pre-authorization for later ones.
-  3. **Rehab cadence.** Max 2-3 listings per day, never all at once. Velocity flags kill the account.
+  3. **Cadence.** Max 2-3 listings per day, never all at once. See the corrected reason in the
+     CRITICAL rules above: this is a deliberate margin of caution on a SMALL account, not a cliff
+     the account has been observed to punish.
   4. **Detector-sourced only.** Only listings the detector flagged as ripe. No freelancing a send
      because a listing "feels" slow.
   5. **ELIGIBILITY FIRST.** eBay Offers to Buyers does NOT support multi-variation listings

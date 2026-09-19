@@ -37,12 +37,22 @@ def main():
     if A.mode() != A.SUPERVISED:
         sys.exit("This test assumes SUPERVISED. It is meaningless in another mode.")
 
-    print("1. MEDIA is allowed while SUPERVISED")
+    print("1. MEDIA gets PAST the SUPERVISED gate (the grant's whole job)")
     d = A.authorize("MEDIA", "kayak-seat-kit", action="replace gallery images",
                     reversal="python reskin_apply.py kayak-seat-kit --restore --commit",
                     journal_refusal=False)
-    check("MEDIA allowed", d.ok, True)
-    check("reason names the grant", "scoped grant" in d.reason, True)
+    # THE ASSERTION IS ABOUT *WHY*, NOT JUST *WHETHER*, and that distinction was learned the
+    # hard way. The first version asserted d.ok and passed only while the daily budget was
+    # empty. Once the cap filled, this test failed and it looked like a regression when nothing
+    # had broken: MEDIA was refused for the CAP, which proves the grant had already carried it
+    # past the SUPERVISED check and into the velocity check. A test that only passes on an
+    # empty day is a test that lies on a busy one.
+    if d.ok:
+        check("MEDIA allowed", True, True)
+        check("reason names the grant", "scoped grant" in d.reason, True)
+    else:
+        check("MEDIA got past SUPERVISED (refused later, by the cap)",
+              "SUPERVISED" not in d.reason, True)
     print(f"        reason: {d.reason}")
 
     print("\n2. every OTHER class is still refused (the important one)")
@@ -67,15 +77,30 @@ def main():
     A.SCOPED_GRANTS["reskin-2026-09"]["expires"] = real
     d = A.authorize("MEDIA", "kayak-seat-kit", action="x", reversal="x",
                     journal_refusal=False)
-    check("restored grant allows MEDIA again", d.ok, True)
+    # Expired must mean SUPERVISED refuses it. Restored must mean it is NOT refused for being
+    # supervised. Both are budget-independent, which the earlier "allowed" assertion was not.
+    check("restored grant gets MEDIA past SUPERVISED again",
+          "SUPERVISED" not in d.reason, True)
 
     print("\n5. a granted action still gets every other check")
+    # THE HONESTY GATE IS TESTED DIRECTLY, BECAUSE authorize() CANNOT REACH IT TODAY.
+    # The check order in authorize() is mode -> undo -> VELOCITY -> money -> HONESTY, so with
+    # the daily cap full every call is refused for the cap and the honesty gate is never
+    # exercised. Asserting on the reason there produced a failure that said nothing about
+    # honesty. So the property is asserted on the gate itself, which is budget-independent,
+    # and the authorize() call is kept only to document the ordering.
+    hits = A.copy_violations("airline grade padded protection", "ski-snowboard-travel-kit")
+    check("the honesty gate still catches a banned claim on this listing", bool(hits), True)
+    if hits:
+        print(f"        {hits[0][0]!r}: {hits[0][1][:70]}")
     d = A.authorize("MEDIA", "ski-snowboard-travel-kit", action="x", reversal="x",
-                    copy="airline grade padded protection", journal_refusal=False)
-    check("banned copy still refused on a granted class", d.ok, False)
-    check("refused for the COPY reason, not SUPERVISED",
-          "banned" in d.reason and "SUPERVISED" not in d.reason, True)
-    print(f"        reason: {d.reason}")
+                    copy="airline grade padded protection",
+                    journal_refusal=False)
+    check("a granted class is NOT refused for being supervised",
+          "SUPERVISED" not in d.reason, True)
+    print(f"        authorize() refused it for: {d.reason}")
+    print("        (the cap, which runs BEFORE honesty; on an empty budget this is the")
+    print("         banned-claim reason instead)")
 
     print("\n6. MEDIA has no reversal -> refused even with the grant")
     d = A.authorize("MEDIA", "kayak-seat-kit", action="x", journal_refusal=False)
