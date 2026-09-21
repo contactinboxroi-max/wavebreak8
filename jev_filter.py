@@ -35,9 +35,12 @@ much of a lane reading rests on guesses. It does not drop them: dropping about a
 lane would shrink the lane-size figure, which is a number this repo reads for its own sake.
 
 INERT WITHOUT EITHER HALF. No `TYPESAFE_API_KEY` or no `typesafe-sdk` and every function here
-returns None, silently. `pip install typesafe-sdk` is deliberately NOT in requirements.txt, so
-a fresh session has to install it by hand before this runs at all. That is the point: this is
-still pilot tooling, and a lane scan must work identically without it.
+returns None, silently. `typesafe-sdk` is deliberately NOT in requirements.txt and must not
+become a dependency of this repo, because Jev failed one of its three bars and a lane scan has
+to work identically without it. It is installed best-effort by `.claude/hooks/session-start.sh`
+step 4, only when the key is set, in a branch that can never fail the hook. So it is normally
+present without anyone doing anything, and its absence is still a normal skip rather than a
+fault.
 
 COSTS ABOUT A CENT PER FULL SCAN. Jev bills input tokens only, $0.042/Mtok, and batching 10
 titles per call measures ~174 input tokens per title. `ctr_scout.py --all` is 16 lanes of up

@@ -981,9 +981,20 @@ has actually done. `python autonomy.py` = the whole policy in human words, plus 
 The keyword filter still picks the rows. Read `jev_filter.py` before changing that.
 Jev is TypeSafe AI's `system_one` decision model (`jev-latest`, $0.042/Mtok on INPUT tokens
 only, docs.typesafe.ai/models). The owner signed up and set `TYPESAFE_API_KEY` themselves,
-which is the owner-only terms step the CRITICAL rules require. `pip install typesafe-sdk` is
-deliberately NOT in requirements.txt, so it does not survive to a fresh session and must be
-installed by hand; every entry point here returns None without it, silently.
+which is the owner-only terms step the CRITICAL rules require.
+**`typesafe-sdk` IS NOT A DEPENDENCY AND MUST NOT BECOME ONE, BUT IT IS NO LONGER A MANUAL
+STEP EITHER.** It stays out of `requirements.txt` on purpose: Jev failed one of its three
+preregistered bars, so nothing here may depend on it, and every entry point in
+`jev_filter.py` returns None without it. It is installed BEST-EFFORT by
+`.claude/hooks/session-start.sh` step 4, and only when `TYPESAFE_API_KEY` is set, because
+without the key an install is pure waste. **That step can never fail the hook** (`set -e` is
+on and the branch always exits 0): a dead pip must not cost the font aliases above it, since
+a missing font silently wrecks every composed image with no error, which is a far worse
+failure than losing a pilot. The hook prints `jev: ready | installed | not configured |
+UNAVAILABLE`, so which of the four happened is visible at session start rather than guessed.
+**The reason this is a hook and not a requirement: "install it by hand each session" is a step
+nobody performs**, and the whole point of the second opinion is that its disagreement log
+accumulates without anyone remembering anything.
 **THE FIRST INTEGRATION WAS IN THE WRONG PLACE AND WAS DELETED THE SAME DAY.** `jev_shadow.py`
 shadow-classified verify.py's promoted-bid FLAKY branch. That branch fires a handful of times a
 year, so its log would have gained a line a quarter and there would never have been enough of

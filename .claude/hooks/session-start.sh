@@ -40,7 +40,33 @@ if [ -d "$LIB" ]; then
   fc-cache -f "$FONTDIR" >/dev/null 2>&1 || true
 fi
 
+# 4. typesafe-sdk, for the Jev second opinion in ctr_scout.py. DELIBERATELY NOT IN
+# requirements.txt: Jev is a pilot that failed one of its three preregistered bars, so
+# nothing in this repo may depend on it, and every entry point in jev_filter.py returns
+# None without it. But "install it by hand each session" is a step nobody performs, and
+# the whole point of the second opinion is that its disagreement log accumulates on its
+# own. So: installed here where it CAN be, never required anywhere.
+#
+# ONLY WHEN THE KEY IS PRESENT. No TYPESAFE_API_KEY means Jev cannot run whatever is
+# installed, so the install would be pure waste.
+#
+# NEVER FAILS THE HOOK. `set -e` is on and this is the last thing that should ever take
+# down the toolchain: if this pip call dies (no network, package pulled, pip wedged), the
+# font aliases above still have to hold, because a missing font silently wrecks every
+# composed image with no error, which is a far worse failure than losing a pilot.
+JEV="not configured"
+if [ -n "${TYPESAFE_API_KEY:-}" ]; then
+  if python3 -c "import typesafe_sdk" >/dev/null 2>&1; then
+    JEV="ready"
+  elif python3 -m pip install --quiet --disable-pip-version-check typesafe-sdk >/dev/null 2>&1 \
+       && python3 -c "import typesafe_sdk" >/dev/null 2>&1; then
+    JEV="installed"
+  else
+    JEV="UNAVAILABLE (ctr_scout runs fine, the Jev second opinion is skipped)"
+  fi
+fi
+
 # NOTE: this hook deliberately does NOT provision .env. eBay and Cloudflare
 # credentials are secrets and belong in the environment's configured
 # environment variables, never in a committed script.
-echo "wavebreak8 toolchain ready (python deps, ffmpeg, font aliases)."
+echo "wavebreak8 toolchain ready (python deps, ffmpeg, font aliases). jev: $JEV"
