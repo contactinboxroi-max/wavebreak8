@@ -574,6 +574,32 @@ Consequences:
 
 ## Neck fan re-sourcing attempt (2026-07-29) - BLOCKED, owner decision needed
 
+**CORRECTED 2026-09-21/22. THE SECTION BELOW IS KEPT AS THE DATED RECORD, BUT ITS CENTRAL
+FACTUAL CLAIM IS WRONG AND TWO OF ITS NUMBERS ARE SUPERSEDED. Read this box first.**
+
+**1. POINT 1 BELOW IS AN ARITHMETIC MISTAKE, AND IT IS THE ONE THIS REPO ALREADY WARNS ABOUT.**
+It says the old-format URL "silently redirects the old-format URL to an unrelated fan
+(`1005011790484200`)". That id is not unrelated: **`1005011790484200 + 2**51 = 3256811604169448`
+EXACTLY**, so it is the SAME ITEM in its legacy id form, which is the alias rule this file
+documents further down. There was never a redirect to a different product. Both forms were
+re-read 2026-09-21 and both serve the same live page: real title, 130 reviews, 4.0 stars,
+2,000+ sold. **So the original supplier is NOT dead and never was.**
+
+**2. THE PRICES IN POINT 3 ARE IL-CONTEXT AND THE SUBSTITUTE QUESTION IS MOOT.** They were read
+on `he.aliexpress.com` in ILS because ship-to could not be forced off IL that session. Re-read
+SIGNED IN under US ship-to, the ORIGINAL supplier reads **$7.13** ("50% off $14.26"), and free
+ship needs $10, so ~$1.99 flat ship gives **~$9.12 landed before tax** against a $15.99 price
+whose net BEFORE goods is $13.11. That is roughly **$4 net, not the $6-8 loss** quoted below.
+**The $19.11 / $18.28 substitutes were never the relevant comparison.**
+
+**3. WHAT IS ACTUALLY STILL OPEN IS THE VARIANT, NOT THE SUPPLIER.** The supplier's options are
+**OPAQUE NUMERIC CODES (1,2,3,4,5, plus "3000mAh")** while our listing photos show a WHITE fan,
+so **which code is the white unit is UNRESOLVED** and must be settled by swatch before any
+purchase. The 50% is a promo that can end, and a PAGE price is still not a cart. **Do NOT re-open
+"find a supplier".** The listing stays live and unpromoted, and the 2026-10-16 freeze holds.
+
+---
+
 Acting on the line above, the neck fan was taken to AliExpress to be sourced into fulfillment.json.
 It could not be. What was found:
 
@@ -628,11 +654,15 @@ B keeps the impressions and keeps the risk. Two things follow from that, one don
 
 **DONE: order_prep.py now hands over a contingency instead of a shrug.** `KNOWN_UNSOURCEABLE` in
 order_prep.py carries 156815585795. If an order lands, the prep run prints the plan: buy the
-closest bladeless 3-speed neckband fan and SHIP IT, expect roughly $6-8 out of pocket (substitutes
-confirmed at ~$18-19 landed against a $15.99 sale), message the buyer if the unit differs visibly,
-and do not blow the 2-day handling time. Rationale: eating $8 beats a seller-cancel defect on an
-85.7% account. The generic "no fulfillment map" warning was too quiet to rely on for a listing we
-deliberately left exposed.
+closest bladeless 3-speed neckband fan and SHIP IT, message the buyer if the unit differs visibly,
+and do not blow the 2-day handling time. Rationale: eating the loss beats a seller-cancel defect
+on an 85.7% account. The generic "no fulfillment map" warning was too quiet to rely on for a
+listing we deliberately left exposed.
+**UPDATED 2026-09-22: the contingency still says buy-and-ship, because the variant is unresolved
+and the listing photos are of one specific unit. What changed is the EXPECTED COST.** The original
+supplier is alive at ~$9.12 landed, so the loss is roughly $4 rather than the $6-8 this paragraph
+used to quote, and the "substitutes confirmed at ~$18-19" comparison is withdrawn. See the
+correction box at the head of the re-sourcing section.
 
 **OPEN: the listing is still PROMOTED at 12%.** Ad 3392772440014 in campaign 92119803014, live and
 confirmed 2026-07-29. Under B this is the one thing that does not add up. Promoted General is
@@ -662,6 +692,20 @@ the suppression theory on it.
 
 **Superseded the "UNKNOWN" verdict below.** Full rendered audit done 2026-08-02: **all 37 links,
 36 distinct products after canonicalising, ZERO dead, ZERO sold out, zero wrong-product redirects.**
+
+**AND THAT ZERO-DEAD RESULT IS NOW SUPERSEDED IN TURN. Re-run 2026-09-21, SIGNED IN, 38 distinct
+products: TWO DEAD.** The RFID wallet `3256806851912377` (stored as legacy `1005007038227129`)
+breaks the **Cruise Essentials Kit**, and the IPX8 pouch `3256809762426441` breaks the **Adventure
+Dry Bag Kit**. Both are flagged in `fulfillment.json` and **neither has a replacement sourced yet**.
+So the 2026-08-02 read was accurate on the day and is not a standing fact: **this class of failure
+appears between audits, silently, and 51 days was long enough for two to land.** The lesson is the
+same one the neck fan and Beach v3 already taught, which is why this gets re-run rather than cited.
+**Two details from that run worth keeping.** The audit has to be SIGNED IN or the prices are noise:
+signed out, every product shows a $1.09 new-shopper promo, and the "real" figure the checker used to
+read was the struck-through "was" price, which overstated the six-kit floating pouch at $4.96
+against an actual $2.38. And the checker's marker list was missing the phrase AliExpress actually
+uses for a vanished page, "can not be found", so a DEAD product reported as UNREADABLE and read as
+"try again" rather than "this kit cannot ship". Both are fixed.
 
 But the class risk is confirmed by two independent instances, and both failed SILENTLY because the
 page still loads:

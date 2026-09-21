@@ -378,7 +378,7 @@
               "note": "Pick BLACK. Clip-on reel for cruise card at gangway scan-out."
             }
           ],
-          "note": "Order ALL 5 as ONE Choice cart. Free ship needs subtotal >$10 (US threshold, confirmed 2026-07-26 cart-tax test; earlier $12 was IL-context, irrelevant). Test cart US-ship: subtotal $11.84 (pouch 2.15 + hooks 3.04 + RFID 2.96 + lanyard dark-blue 1.60 + badge 2.09) -> Shipping FREE, est total $11.67 pre-tax. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$13). LOW STOCK at test: RFID 'Only 1 left', lanyard dark blue 'Only 2 left' - reconfirm at order-time. Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
+          "note": "**BROKEN AS WRITTEN, 2026-09-21: the RFID wallet component below is DEAD, so this 5-item cart CANNOT BE BUILT. The subtotal arithmetic here is kept only as the record of what the cart cost when it worked.** Order ALL 5 as ONE Choice cart. Free ship needs subtotal >$10 (US threshold, confirmed 2026-07-26 cart-tax test; earlier $12 was IL-context, irrelevant). Test cart US-ship: subtotal $11.84 (pouch 2.15 + hooks 3.04 + RFID 2.96 + lanyard dark-blue 1.60 + badge 2.09) -> Shipping FREE, est total $11.67 pre-tax. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$13). LOW STOCK at test: lanyard dark blue 'Only 2 left' - reconfirm at order-time. Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
         }
       ]
     },
@@ -455,7 +455,7 @@
               "note": "**DEAD, MEASURED 2026-09-21 BY supplier_check.py --all. The page renders 'Sorry, the page you requested can not be found:(' so this component CANNOT BE BOUGHT and the Adventure Dry Bag kit is unfulfillable as documented. Read twice, consistent. NOTE: this death was reported as UNREADABLE on the first pass because the marker list held 'page not found' and the site writes 'can not be found'; both markers are now in supplier_check.DEAD_MARKERS.** Pick Black. $1.99 US-ship. Backup if it thins out: TOPK IPX8 pouch (~$4.59, 4000+ sold). Reconfirm swatch + stock at order-time."
             }
           ],
-          "note": "Order ALL 3 as ONE Choice cart. Subtotal $15.00 > $10 US free-ship -> Shipping FREE. Tax added at checkout (~7.5% -> landed ~$16.13). Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
+          "note": "**BROKEN AS WRITTEN, 2026-09-21: the IPX8 pouch component below is DEAD, so this 3-item cart CANNOT BE BUILT as documented. The subtotal arithmetic here is kept only as the record of what the cart cost when it worked. The pouch's own note names a backup (TOPK, ~$4.59) that has NOT been verified or priced in.** Order ALL 3 as ONE Choice cart. Subtotal $15.00 > $10 US free-ship -> Shipping FREE. Tax added at checkout (~7.5% -> landed ~$16.13). Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
         }
       ]
     },

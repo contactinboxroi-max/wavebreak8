@@ -380,8 +380,10 @@ class LocalBackend(Backend):
                 except Exception:
                     continue
             # AliExpress floats a big new-shopper promo over the real price. Measured
-            # 2026-09-21: the neck fan page showed $1.09 against a real $19.03, and "New
-            # shoppers save $17.94".
+            # 2026-09-21: signed OUT the neck fan page showed $1.09, with "New shoppers save
+            # $17.94". Do not quote $19.03 as that page's real price: it is the `--original`
+            # node, i.e. the STRUCK-THROUGH "was" price, and the paragraph below explains why
+            # that distinction cost a false alarm. Signed in, the same page reads $7.13.
             # THE PRICE WE PAY IS `--current`. Evidence is the DOM, not the class names:
             # signed in, `current` renders at 36px and `original` at 16px STRUCK THROUGH,
             # on the pouch, the neck fan and the kayak seat alike. So `original` is the

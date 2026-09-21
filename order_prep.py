@@ -16,6 +16,7 @@ Flow: you say "get x's order ready to ship" -> run this -> Claude drives AliExpr
 import json
 import re
 import sys
+import textwrap
 from pathlib import Path
 
 import list as L
@@ -191,6 +192,12 @@ def build_plan(order, fjson):
                         "variant": resolve_variant(c.get("note", ""), ln["color"]),
                         "cost": c.get("cost"),
                         "qty": ln["qty"],
+                        # CARRIED THROUGH SO IT CAN BE PRINTED. Without this the note was a
+                        # field no code read, so a component flagged DEAD in fulfillment.json
+                        # (measured 2026-09-21 on the Cruise RFID wallet and the Adventure
+                        # IPX8 pouch) reached the operator as a normal-looking order line and
+                        # only failed at the cart. A flag nobody sees is prose.
+                        "note": c.get("note", ""),
                     })
         plan_lines.append({"line": ln, "tier": tier_label, "components": comps})
     return plan_lines
@@ -245,6 +252,10 @@ def main():
                     print(f"    order: {c['name']}")
                     print(f"           {c['supplierUrl']}")
                     print(f"           PICK: {c['variant']}   x{c['qty']}   (~${c['cost']} landed)")
+                    if c.get("note"):
+                        print(textwrap.fill(c["note"], width=88,
+                                            initial_indent="           note: ",
+                                            subsequent_indent="                 "))
         if want_json:
             print("\n  JSON:")
             print(json.dumps({"order": o["orderId"], "ship": s, "plan": plan},

@@ -139,7 +139,7 @@ Persistent context for Claude. Read first every session.
    COST_PER_SALE costs nothing but exists to raise the odds of a sale that cannot be shipped.
    If it sells, `order_prep.py` KNOWN_UNSOURCEABLE prints the contingency: ship the closest
    substitute at a ~$6-8 loss rather than take a seller-cancel defect on an 85.7% account.
-   **CORRECTED 2026-09-21: THE SUPPLIER IS NOT DEAD. THE PRICE IS THE PROBLEM.** The 2026-07-29
+   **CORRECTED 2026-09-21: THE SUPPLIER IS NOT DEAD.** The 2026-07-29
    verdict above does not reproduce. Both the canonical id 3256811604169448 and its legacy 1005
    form 1005011790484200 (which canonicalises to that SAME id, no redirect) serve a LIVE page:
    real title, 130 reviews, 4.0 stars, 2,000+ sold, and a 6-image gallery showing the same white
@@ -467,15 +467,16 @@ and WHICH of them actually work is an OPEN QUESTION rather than a settled no.
 - **Cart-confirmed landed costs.** `fulfillment.json` still carries PLANNED-not-cart-verified notes
   for scuba-gear-bag and surf-changing-mat pooling.
 **THE FIRST DESKTOP SESSION, IN THIS ORDER, BECAUSE EACH STEP CAN INVALIDATE THE NEXT:**
-1. **Run `supplier_check.py --selftest` against the LIVE site first, from the desktop.** It is
-   currently KNOWN TO FAIL from a cloud IP, on the captcha wall, and what nobody knows is whether
-   it passes from a residential one. That answer decides whether the automated audit is usable at
-   all, and it is one command. **If it fails, change NOTHING**: the standing rule above is that
-   editing the fixtures until it passes deletes the only signal that the checker does not work.
-2. **Then `supplier_check.py --all`**, which walks products by blast radius. This closes the half
-   the 2026-08-16 phone audit deliberately SKIPPED: identity passed for the top 4, and price and
-   variant were never checked. The floating pouch is in six kits, so it goes first, and Black is
-   the variant to confirm.
+1. ~~Run `supplier_check.py --selftest` against the LIVE site first, from the desktop.~~ **DONE
+   2026-09-21. IT PASSED, after the DEAD case was re-pointed off the stale neck fan, and the
+   live selftest now exits 0 on both backends.** The captcha wall IS probabilistic from a
+   residential IP too: the first, cold-profile run returned UNREADABLE on both cases, and the
+   second read cleanly. One wasted run is expected, not a fault.
+2. ~~Then `supplier_check.py --all`.~~ **DONE 2026-09-21, signed in, 38 products: 2 DEAD, 0
+   UNREADABLE.** It found the RFID wallet and the IPX8 pouch, both recorded in `fulfillment.json`
+   and neither yet replaced. **The variant half is still NOT covered**: `--all` checks liveness
+   and price, while the exact variant to buy needs `--variant <label>`, which confirms the label
+   EXISTS but does not switch the price to that variant's. See the fulfillment section.
 3. **Then Terapeak, from the work list in `docs/strategy.md`** ("WHAT TO TAKE TO TERAPEAK",
    added 2026-09-17). Seven shortlisted lanes, each with the single question that decides it, plus
    the instruction to re-run the price gate against the SOLD median rather than the asking median.
@@ -1636,17 +1637,19 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   OFFLINE half (identity, duplicate ids, cost drift, shared-part blast radius). It deliberately does
   NOT check liveness: a plain fetch against an AliExpress PDP returns an SPA shell that looks
   identical for a healthy item, a dead item and a redirect, so a fetch-based checker passes exactly
-  the failures that matter. **Liveness needs a RENDERED page** (Chrome MCP: navigate to
-  `aliexpress.us/item/<id>.html?shipTo=US`, then compare the FINAL `location.href` id against the
-  requested one and confirm the variant you actually buy still exists).
-  **`supplier_check.py` = the LIVE half, written 2026-08-12, and it is UNPROVEN AGAINST A REAL
-  PAGE.** Modes: **`--checklist` (THE ONE THIS OWNER CAN ACTUALLY RUN: prints a manual check
-  sheet with canonical URLs, needs no backend, no credential and no desktop, so it works from
-  the iPad)**, `--backend stub` (fixtures, proves the LOGIC only), `--backend local`
-  (persistent-profile chromium, REQUIRES A DESKTOP OS, so it is dead code for this owner until
-  one exists), and `--backend browserless` (hosted chromium; the only route to an AUTOMATED
-  check for an iPad-only owner, **CONSIDERED AND DECLINED 2026-08-16, see the iPad section for
-  the rationale and the revisit trigger**).
+  the failures that matter. **Liveness needs a RENDERED page, and there is now an automated route:
+  `python supplier_check.py --all --backend local` from the desktop.** The manual fallback is
+  Chrome MCP: navigate to `aliexpress.us/item/<id>.html?shipTo=US`, then compare the FINAL
+  `location.href` id against the requested one and confirm the variant you actually buy still
+  exists. **Sign in first, or the price it reports is the $1.09 new-shopper promo.**
+  **`supplier_check.py` = the LIVE half, and AS OF 2026-09-21 IT IS PROVEN AGAINST REAL PAGES.**
+  Modes: **`--checklist` (the manual check sheet with canonical URLs; needs no backend, no
+  credential and no desktop, so it still works from the iPad)**, `--backend stub` (fixtures,
+  proves the LOGIC only), **`--backend local` (persistent-profile chromium. THIS IS THE WORKING
+  PATH: it ran a full 38-product live audit from the desktop on 2026-09-21, and the earlier
+  "dead code until a desktop exists" note is obsolete)**, and `--backend browserless` (hosted
+  chromium; **CONSIDERED AND DECLINED 2026-08-16, see the iPad section for the rationale and the
+  revisit trigger**).
   **The local backend imports scrape.py rather than reimplementing it** and inherits the warm
   captcha profile, the US ship-to cookies and the webdriver masking that file already solved.
   It also uses `scrape.has_captcha`, so a captcha wall is reported as a FAILED READ instead of
@@ -1656,13 +1659,17 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   point: a render with no title is a FAILED READ, never an absent product, which is the
   "0 aspects" costume all over again. Canonicalises before comparing ids so a legacy 1005 link is
   not a false alarm, calls a redirect-to-a-different-id DEAD (the neck fan shape), and can fail a
-  product whose required VARIANT vanished (Beach v3's pink pouch). **`--selftest` is the gate: it
-  must call the dead neck fan 3256811604169448 DEAD and the pro-dive base 3256804453967780 ALIVE.
-  It passes on the stub, which proves nothing about a supplier.** The dead-page fixture encodes an
-  ASSUMPTION (that a dead PDP renders an unavailable marker) that no rendered read has ever
-  confirmed here. If the LIVE selftest fails, do NOT edit the fixtures to match: that deletes the
-  only signal the checker does not work. Needs `BROWSERLESS_WS_URL` + `BROWSERLESS_TOKEN`, and
-  hard-exits without them rather than degrading to fixtures.
+  product whose required VARIANT vanished (Beach v3's pink pouch). **`--selftest` is the gate, and
+  AS OF 2026-09-21 IT PASSES ON THE LIVE BACKEND AND THE STUB, exit 0.** Its DEAD case is now
+  **Beach v3's pouch 3256811467458989** ("Sorry, this item's currently unavailable in your
+  location"), NOT the neck fan. The neck fan was the old case and went STALE rather than
+  failing: it is measurably ALIVE, so the test was asserting something FALSE, and re-pointing a
+  false assertion is not the forbidden move. **The forbidden move is editing
+  `product data/supplier_check_fixtures.json` until a broken checker passes, and that file is
+  UNTOUCHED.** The fixture's long-unmeasured ASSUMPTION, that a dead PDP renders an unavailable
+  marker, is now CONFIRMED by a rendered read. The pouch case is SHIP-TO specific and could come
+  back; if it flips to ALIVE, suspect the CASE before the backend. Needs `BROWSERLESS_WS_URL` +
+  `BROWSERLESS_TOKEN`, and hard-exits without them rather than degrading to fixtures.
 - **PARTIAL LIVE AUDIT 2026-08-16 (owner, by hand from a phone): the 4 highest-blast-radius
   products all PASS the IDENTITY check.** Floating pouch 3256806677515929 (6 kits), anti-fog
   3256808266481523 (3), pro-dive base 3256804453967780 (2), kids set 3256807148383180 (2). No
@@ -1670,6 +1677,12 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   Identity was confirmed TWICE: once on the JP storefront and again after the region fix with all
   four holding at `aliexpress.us` (the kids-set link came back carrying `jpn2usa4itemAdapt`, the
   reverse adaptation, which is how we know the region change actually took).
+  **SUPERSEDED 2026-09-21: the PRICE half is now closed by `supplier_check.py --all` run signed
+  in, which reads the price we pay and covered all 38 products.** The VARIANT half is still open
+  for the same 4, because `--variant <label>` only confirms the label EXISTS and does not switch
+  the price to that variant's. The `--checklist --top 4` sheet below still works and is still the
+  phone-friendly route: confirm Black (pouch), 20ml (anti-fog), the four "Set Mount" colours
+  (pro-dive base) and codes G/YY/R/L (kids set).
   **PRICE AND VARIANT WERE DELIBERATELY NOT CHECKED. The audit was STOPPED here on purpose, not
   abandoned.** Rationale: identity is the half that makes a kit unfulfillable and it passed, while
   price drift only affects margin accuracy, and the 2026-08-02 audit already found several
@@ -1688,6 +1701,20 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   redirecting to a `3256...` page therefore looks like the neck-fan failure and is NOT one.
   CANONICALISE BEFORE PANICKING (`supplier_audit.canon()`). Verified 2026-08-02 on all 7 legacy
   1005 links; every one hit the predicted id with the same product.
+- **FULL RENDERED AUDIT 2026-09-21: 38 distinct products, TWO DEAD, and it was run signed in.**
+  **This SUPERSEDES the "ZERO dead" result below**, which was true on 2026-08-02 and is not true
+  now. Found: **RFID wallet 3256806851912377 -> Cruise Essentials Kit 158117343063** ("this item
+  is no longer available!") and **IPX8 pouch 3256809762426441 -> Adventure Dry Bag Kit
+  158121294734** ("the page you requested can not be found"). Both are recorded in
+  `fulfillment.json`, and **NEITHER HAS A REPLACEMENT SOURCED**; the IPX8 pouch's own note names
+  a backup (TOPK, ~$4.59). `order_path_audit.py` still exits 0, because it checks that an order
+  RESOLVES, not that the supplier is alive, which is the split that tool's own footer states.
+  **THE TWO ARE COMPLEMENTARY HALVES AND BOTH MUST PASS BEFORE AN ORDER IS REAL.**
+  **Sign in first or the prices are noise.** The audit was run signed in as liron (USD), and the
+  checker now reads the price we PAY (`price-default--current`) rather than the struck-through
+  "was" price. See the price note in the fulfillment section for why that distinction cost a
+  false six-kit alarm. **It checks ITEM price, NEVER LANDED price**: shipping depends on cart
+  pooling and tax only appears at checkout, so the cart remains the authority.
 - **FULL RENDERED AUDIT 2026-08-02: all 37 links checked, 36 distinct products, ZERO dead, ZERO
   sold out, zero wrong-product redirects.** Pro-dive base 3256804453967780 CHANGED TITLE (now reads
   "Low Volume Diving Mask...") which looks alarming but is fine: identity holds and all 8 Mask
@@ -1849,9 +1876,12 @@ the desktop path is untouched.
 **WHAT IS STILL BLOCKED, AND IT IS THE REAL WALL: ALIEXPRESS SERVES A CAPTCHA TO THIS
 DATACENTER IP.** The final URL is `/_____tmd_____/punish?x5secdata=...` with two live
 recaptcha iframes. `scrape.has_captcha` detects it correctly, so `supplier_check.py` reports
-**UNREADABLE**, never a verdict. **THE LIVE `--selftest` FAILS ON BOTH CASES AND THE FIXTURES
-WERE NOT TOUCHED**, per the standing rule that editing them deletes the only signal the
-checker does not work.
+**UNREADABLE**, never a verdict. **THE LIVE `--selftest` FAILED ON BOTH CASES FROM A CLOUD IP,
+AND THE FIXTURES WERE NOT TOUCHED**, per the standing rule that editing them deletes the only
+signal the checker does not work. **SUPERSEDED 2026-09-21: from the DESKTOP, after the DEAD case
+was re-pointed off the stale neck fan, the live selftest PASSES and a full 38-product audit ran.**
+The cloud-IP failure is real and unchanged; what changed is that the desktop is now the working
+path.**
 **BEWARE THE SHAPE OF THE FALSE POSITIVE, IT WAS BRIEFLY BELIEVED HERE.** The punish page
 returns **HTTP 200 with ~95KB of content**, so a raw `goto` looks like a triumphant success.
 It is a captcha wall wearing a clean result, the same costume as the "0 aspects" alarm. Read
