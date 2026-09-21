@@ -69,6 +69,33 @@ PROBE = {
         "must": [("sup", "paddle board", "paddleboard", "kayak")],
         "must_not": ("billiard", "pool cue", "aiming"),
     },
+    # Confirmation-set probes. Same authoring standard as the two above: a scout's honest
+    # first pass, written WITHOUT looking at what either filter says about these rows.
+    "beach-accessories-set": {
+        "q": "beach accessories set", "cat": None,
+        "must": [("beach", "sand", "umbrella", "towel", "cooler")],
+        "must_not": ("bikini", "swimsuit", "dress", "sandal"),
+    },
+    "tackle-accessories-kit": {
+        "q": "fishing tackle accessories kit", "cat": None,
+        "must": [("tackle", "fishing", "lure", "hook", "swivel", "rig")],
+        "must_not": ("rod only", "reel only", "clothing", "boot"),
+    },
+    "travel-essentials-kit": {
+        "q": "travel essentials kit", "cat": None,
+        "must": [("travel", "passport", "toiletry", "organizer", "adapter", "pillow")],
+        "must_not": ("baby", "pet", "dog"),
+    },
+    "pool-accessories-set": {
+        "q": "pool accessories set", "cat": None,
+        "must": [("pool", "swim", "float", "skimmer")],
+        "must_not": ("billiard", "cue", "table"),
+    },
+    "camping-gear-set": {
+        "q": "camping gear set", "cat": None,
+        "must": [("camp", "tent", "hik", "outdoor")],
+        "must_not": ("toy", "doll", "kids play"),
+    },
 }
 
 # WHY THIS LANE SET, MEASURED 2026-09-21 RATHER THAN CHOSEN BY TASTE. A first run over ten
@@ -82,6 +109,21 @@ PROBE = {
 # the precise ones are carried to check the filters are not agreeing on a shared mistake.
 LANES = ["swim-training-kit", "sup-accessories-set",       # vague, high dispute
          "luggage-scale", "neck-pillow", "surf-changing-mat-kit"]  # precise, low dispute
+
+# CONFIRMATION SET, added 2026-09-21 after the V2 re-score. V2's 91% is IN-SAMPLE: the labels
+# that exposed the accessories fault are the labels that scored the fix. These lanes have
+# never been scored, so V2's question was not tuned against them, and they are the only clean
+# read available. Two are vague and ACCESSORIES-shaped on purpose, because that is exactly
+# what V2 changed and therefore what most needs testing somewhere it cannot have been fitted.
+# packing-cubes is the precise control: if V2 has quietly become loose, a tidy lane is where
+# that shows up as junk kept.
+# The first attempt at this set drew all 40 disputed rows from ONE lane, because
+# tackle-accessories-kit and packing-cubes returned zero disagreements: both filters keep
+# essentially everything a precise query returns. A confirmation carried by a single lane
+# would repeat the thin-base mistake this whole exercise exists to avoid, so three more vague
+# lanes were added until the disputes came from several.
+CONFIRM = ["beach-accessories-set", "travel-essentials-kit", "pool-accessories-set",
+           "camping-gear-set", "tackle-accessories-kit", "packing-cubes"]
 
 BATCH = 10           # titles per Jev call; 10 measured at 174 input tokens/title.
 DISPUTE_BUDGET = 70  # TOTAL disputed rows carried, sampled across lanes. 70 is set by power,
@@ -177,7 +219,7 @@ def jev_verdicts(lane, query, rows, criteria=CRITERIA):
     return out
 
 
-def build(lanes, limit):
+def build(lanes, limit, dispute_budget=DISPUTE_BUDGET, agree_sample=AGREE_SAMPLE, prefix=""):
     tok = CS.token()
     sheet, key, agreed = [], [], []
     for lane in lanes:
@@ -216,22 +258,24 @@ def build(lanes, limit):
     # representative sample, not a longer afternoon. Disputed rows are where the winner is
     # decided; agreed rows exist only to catch both filters being wrong the same way.
     rng = random.Random(SEED)
-    disputed = rng.sample(sheet, min(DISPUTE_BUDGET, len(sheet)))
-    sheet = disputed + rng.sample(agreed, min(AGREE_SAMPLE, len(agreed)))
+    disputed = rng.sample(sheet, min(dispute_budget, len(sheet)))
+    sheet = disputed + rng.sample(agreed, min(agree_sample, len(agreed)))
 
     # GROUPED BY LANE, SHUFFLED WITHIN IT. Judging "is this row in the lane" means holding one
     # search query in mind, and a globally shuffled sheet makes the labeller re-load the lane
     # on every row. Blindness is preserved by the within-lane shuffle: disputed and agreed rows
     # interleave, so no row's position hints at whether the filters argued about it.
     rng.shuffle(sheet)
-    sheet.sort(key=lambda r: LANES.index(r["lane"]))
+    order = {k: i for i, k in enumerate(lanes)}
+    sheet.sort(key=lambda r: order[r["lane"]])
     print(f"\n{len(disputed)} disputed + {len(sheet) - len(disputed)} agreed "
           f"= {len(sheet)} to label")
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "sheet.json").write_text(json.dumps(sheet, indent=1), encoding="utf-8")
-    (OUT / "key.json").write_text(json.dumps(key, indent=1), encoding="utf-8")
-    print(f"\nsheet {len(sheet)} rows -> {OUT / 'sheet.json'}")
-    print(f"key   {len(key)} rows -> {OUT / 'key.json'}  (do NOT read before labelling)")
+    sf, kf = OUT / f"{prefix}sheet.json", OUT / f"{prefix}key.json"
+    sf.write_text(json.dumps(sheet, indent=1), encoding="utf-8")
+    kf.write_text(json.dumps(key, indent=1), encoding="utf-8")
+    print(f"\nsheet {len(sheet)} rows -> {sf}")
+    print(f"key   {len(key)} rows -> {kf}  (do NOT read before labelling)")
 
 
 def rescore(src, dst, criteria=CRITERIA):
@@ -266,8 +310,15 @@ if __name__ == "__main__":
     ap.add_argument("--rescore", metavar="KEY",
                     help="re-ask Jev about an existing key's rows instead of searching")
     ap.add_argument("--out", default=str(OUT / "key_v2.json"))
+    ap.add_argument("--confirm", action="store_true",
+                    help="build the fresh-lane confirmation sheet (CONFIRM lanes, c_ prefix)")
+    ap.add_argument("--dispute-budget", type=int, default=DISPUTE_BUDGET)
+    ap.add_argument("--agree-sample", type=int, default=AGREE_SAMPLE)
+    ap.add_argument("--prefix", default="")
     a = ap.parse_args()
     if a.rescore:
         rescore(a.rescore, a.out)
+    elif a.confirm:
+        build(CONFIRM, a.limit, 40, 15, "c_")
     else:
-        build(a.lanes, a.limit)
+        build(a.lanes, a.limit, a.dispute_budget, a.agree_sample, a.prefix)
