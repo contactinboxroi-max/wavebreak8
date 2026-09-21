@@ -193,6 +193,21 @@ def row_id(lane, item_id, title):
     return h[:10]
 
 
+def ebay_url(item_id):
+    """A real listing link from a Browse itemId ("v1|<legacyId>|<epid>"). ctr_scout.our_rank
+    already relies on this same split, so it is not a new assumption."""
+    parts = str(item_id).split("|")
+    return f"https://www.ebay.com/itm/{parts[1] if len(parts) > 1 else item_id}"
+
+
+def google_url(title):
+    """Fallback ONLY, for a row whose itemId this repo never captured (every round before
+    2026-09-21 did not store it, see the CLAUDE.md note). Round 3 onward always has a real
+    itemId, so this path should stay cold going forward."""
+    import urllib.parse
+    return "https://www.google.com/search?q=" + urllib.parse.quote(title)
+
+
 def jev_verdicts(lane, query, rows, criteria=CRITERIA):
     """Batched Choice call, BATCH titles per request. Returns {row_id: (choice, confidence)}.
 
@@ -254,15 +269,18 @@ def build(lanes, limit, dispute_budget=DISPUTE_BUDGET, agree_sample=AGREE_SAMPLE
             (agree if kw_keep == jv_keep else disagree).append(r)
             key.append({
                 "rid": rid, "lane": lane, "title": r["title"], "price_total": r["total"],
+                "itemId": r["itemId"], "url": ebay_url(r["itemId"]),
                 "keyword": "keep" if kw_keep else "junk",
                 "jev": jv[rid][0], "jev_confidence": jv[rid][1],
                 "disputed": kw_keep != jv_keep,
             })
 
         sheet.extend({"rid": r["rid"], "lane": lane, "query": sp["q"], "title": r["title"],
-                      "price_total": r["total"]} for r in disagree)
+                      "price_total": r["total"], "url": ebay_url(r["itemId"])}
+                     for r in disagree)
         agreed.extend({"rid": r["rid"], "lane": lane, "query": sp["q"], "title": r["title"],
-                       "price_total": r["total"]} for r in agree)
+                       "price_total": r["total"], "url": ebay_url(r["itemId"])}
+                      for r in agree)
         print(f"{'':24s} {'':9s} disagree {len(disagree):3d} of {len(rows)}")
 
     # BOTH pools are sampled ONCE across every lane, never per lane. Sampling per lane made
