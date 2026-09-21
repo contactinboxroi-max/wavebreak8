@@ -976,6 +976,37 @@ as if it were a record of something the agent did. `python journal.py --tail 20`
 has actually done. `python autonomy.py` = the whole policy in human words, plus `--preflight` and
 `--stop "reason"`.
 
+## THE JEV PILOT WENT LIVE 2026-09-21: TYPESAFE_API_KEY IS SET AND THE SHADOW CLASSIFIER REACHES THE REAL API.
+`jev_shadow.py` (added 2026-09-21) shadow-classifies verify.py's promoted-bid FLAKY cases against
+TypeSafe AI's Jev (`system_one`, model `jev-latest`) and was built INERT: it needs the owner to sign
+up for TypeSafe and set `TYPESAFE_API_KEY` themselves, because accepting a third party's terms of
+service is an owner-only action per the CRITICAL rules above and cannot be done from here. **The key
+is now set in this environment**, so that precondition is met and the pilot was tested for real for
+the first time.
+`pip install typesafe-sdk` is still NOT in requirements.txt, unchanged from the original design (a
+pilot dependency should not ride the session-start hook onto every session), so it does not survive
+to a fresh session and must be installed by hand before `jev_shadow` can do anything but log a skip.
+**Read the source before trusting it with a live key**: the PyPI wheel (35KB, versions 0.5.7-0.7.0)
+is a thin typed HTTP client with sensitive-header redaction, posts only the four numbers
+`classify_bid_flaky` is given plus a fixed English sentence of context, and defaults to
+`https://api.typesafe.ai`. Nothing else in this repo talks to it.
+A synthetic connectivity smoke test (`classify_bid_flaky("SMOKE-TEST-not-a-real-listing", 12.0,
+25.0, 12.0)`, shaped to match the documented 2026-08-03 ad-GET lag exactly: registry 12.0, a stale
+first read at the pre-write value 25.0, a second read back at 12.0) round-tripped successfully. Jev
+answered **flaky, confidence 0.97** (probabilities flaky 0.99 / drift 0.01), agreeing with the
+heuristic on the one shape this repo already has evidence for.
+**THAT TEST ENTRY WAS DELETED, NOT COMMITTED.** It was a connectivity check, not a real
+`check_bids()` FLAKY event, and the whole point of `jev_shadow_log.jsonl` is to be a true count of
+real reachability plus real verdicts, the same reasoning that made the accidental `selfcheck.py`
+journal duplicates something to revert before committing rather than keep. So
+`product data/jev_shadow_log.jsonl` does not exist yet. Its first line will be the first REAL
+promoted-bid FLAKY case verify.py hits in a session that also has both the key and the package
+installed. Until then there is still nothing to compare the heuristic against.
+**STILL UNCHANGED FROM THE ORIGINAL DESIGN, AND NOT UP FOR DEBATE UNTIL A LOG EXISTS:** shadow-only,
+never scores `drift` or the exit code, no track record here yet, so nothing in this section
+authorizes letting Jev's answer change a verdict. Read `jev_shadow.py`'s own module docstring before
+touching any of it.
+
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
   (do this BEFORE, gotchas prevent account damage) + `docs/building-kits.md` (scripts + pattern).
