@@ -478,11 +478,23 @@ unused, and the standing "do NOT re-propose it" instruction is UNCHANGED.
 **Before recommending ANY action, ask which environment it needs.** The repo's prose will happily
 send you the wrong way, and it has now done so twice, once in each direction.
 
-## Account standing (measured 2026-08-02, do not re-guess it)
-**Seller level = ABOVE STANDARD** (past evaluation, current period, AND "if evaluated today"), read
-off `sellerstandards.ebay.com/dashboard?region=US` via Chrome MCP. Transaction defect rate 0.00%
-(0/15), late shipment 0.00% (0/8), cases closed without seller resolution 0.00% (0/15), return rate
-0.00% (0/15). 15 transactions / $339.67. Next evaluation **2026-08-20**.
+## Account standing (measured 2026-09-21, do not re-guess it)
+**Seller level = ABOVE STANDARD, and the 2026-08-20 evaluation has now been READ rather than
+assumed.** Read off `sellerstandards.ebay.com/dashboard?region=US` in a signed-in browser. Past
+evaluation Above Standard **as of 2026-08-20**; current period Above Standard **as of 2026-09-20**;
+"if we evaluated you today" Above Standard, **next evaluation 2026-10-20**. Transaction defect rate
+0.00% (0/14), late shipment 0.00% (0/8), cases closed without seller resolution 0.00% (0/14),
+return rate 0.00% (0/14), 14 transactions / $314.68. Transaction period Oct 01, 2025 - Sep 30, 2026.
+**THE 2026-08-02 READ WAS TWO EVALUATIONS STALE AND THIS ONE IS CURRENT.** The 2026-08-20
+evaluation ran and kept the level. **The dashboard's transaction count went DOWN, 15 / $339.67 ->
+14 / $314.68**, and nothing in this repo can say which line aged out of the window; it is recorded
+so it is not re-litigated later. The denominators behind three of the four metrics moved 15 -> 14
+with every numerator still 0, so the level is unaffected. **One metric is visible here that had
+never been recorded: "Tracking uploaded on time and validated" reads 0 of 1 transactions.** It is
+NOT one of the four seller-level metrics and does not touch the Above Standard level, but it IS a
+Top Rated Seller gate, so this account would not qualify on tracking today. Do not conflate the
+two: Above Standard is the level, Top Rated is a separate programme the dashboard advertises
+underneath the metrics.
 **So there is NO Best Match demotion on this account and low impressions are NOT a standing
 penalty.** Do not resurrect that hypothesis without re-reading the dashboard. `GetSellerDashboard`
 is Akamai-blocked here (HTML, Ack=None) like the other blocked Trading calls, so the dashboard host
@@ -498,12 +510,16 @@ figure still appears in ~15 scripts and docs as risk framing, deliberately: the 
 comments draw (be honest in copy, never take an avoidable defect) is unchanged and in fact stronger
 at 81.8%, so rewriting them is churn. **Quote 81.8% and re-measure rather than quoting any of the
 three from memory.**
-**AN OBLIGATION ON THIS IS DUE 2026-09-20 AND IT IS ALREADY IN THE CALENDAR.** Entry
-`seller-standards-check` in `product data/autonomy/calendar.json`, repeating every 90 days. The
-2026-08-20 evaluation has PASSED and nobody has read it, so the 2026-08-02 numbers above are the
-latest evidence this repo holds. `GetSellerDashboard` is Akamai-blocked here, so it needs a browser
-on `sellerstandards.ebay.com/dashboard?region=US`. **Until that is read, every statement about this
-account's standing is two evaluations out of date, including the ABOVE STANDARD claim.**
+**THE 2026-09-20 OBLIGATION IS PAID, READ 2026-09-21, ONE DAY LATE.** Entry
+`seller-standards-check` in `product data/autonomy/calendar.json` repeats every 90 days and its
+`due` now reads **2026-12-19**. eBay re-evaluates monthly on the 20th, so one 90-day cycle reads
+about three evaluations at once; that is the existing cadence, not a new decision.
+`GetSellerDashboard` is Akamai-blocked here, so this needs a browser on
+`sellerstandards.ebay.com/dashboard?region=US`, AND it needs a SIGNED-IN profile. **The first
+attempt this session landed on eBay's hCaptcha wall instead** (`/splashui/captcha`, page title
+"Security Measure"), which is why the read was late: a bot wall renders as a normal-looking page,
+so check the URL before concluding a dashboard is empty. **The level claim above is now ONE
+evaluation old, not two.**
 
 ## Browse `item_summary/search` WORKS here (corrected 2026-08-03)
 This repo said "Browse + Taxonomy 403" and that was too broad. It is true for the CATEGORY
@@ -573,10 +589,11 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   Use periods, commas, or parentheses.
 - **VELOCITY STAYS SLOW, AND THE REASON WAS CORRECTED 2026-09-19.** No bulk-publish, no
   automated product selection, no mass-revise. One listing at a time, deliberate. **The label
-  "rehab account" is NOT supported by eBay's own measure and is retired here.** Read 2026-08-02
-  off `sellerstandards.ebay.com/dashboard`: **ABOVE STANDARD** on the past evaluation, the current
-  period AND "if evaluated today", with **0.00%** on transaction defects, late shipment, cases
-  closed without seller resolution AND return rate. That is a recovered account by the only
+  "rehab account" is NOT supported by eBay's own measure and is retired here.** Re-read
+  2026-09-21 off `sellerstandards.ebay.com/dashboard`: **ABOVE STANDARD** on the past evaluation
+  (stamped 2026-08-20), the current period (stamped 2026-09-20) AND "if evaluated today", with
+  **0.00%** on transaction defects, late shipment, cases closed without seller resolution AND
+  return rate. That is a recovered account by the only
   measure eBay exposes, and "rehab" had been doing a lot of work as a justification across ~83
   files without ever being re-measured.
   **THE DISCIPLINE IS KEPT FOR REASONS THAT ARE MEASURED RATHER THAN INHERITED:** 56 items sold

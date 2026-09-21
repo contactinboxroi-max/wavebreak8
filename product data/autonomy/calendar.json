@@ -21,10 +21,11 @@
   },
   {
    "id": "seller-standards-check",
-   "due": "2026-09-20",
-   "what": "Re-read the seller dashboard after the 2026-08-20 evaluation",
-   "why": "Seller level drives Best Match placement. It was Above Standard at the 2026-08-02 read with a next evaluation of 2026-08-20, and nothing in this repo watches it. Feedback percent had already drifted 85.7% -> 83.3% without anyone noticing.",
-   "then": "sellerstandards.ebay.com/dashboard?region=US in a browser. GetSellerDashboard is Akamai-blocked on this account, so the dashboard host is the only route.",
+   "due": "2026-12-19",
+   "last_read": "2026-09-21",
+   "what": "Re-read the seller dashboard",
+   "why": "Seller level drives Best Match placement and nothing in this repo watches it, while feedback percent had already drifted 85.7% -> 83.3% without anyone noticing. Read 2026-09-21: still Above Standard on the past evaluation (2026-08-20), the current period (2026-09-20) and 'if evaluated today', 0.00% on all four defect metrics, next evaluation 2026-10-20. eBay re-evaluates monthly on the 20th, so a 90-day cycle reads about three evaluations at once. The seller level is the STABLE half of this account; the feedback badge is the moving one.",
+   "then": "sellerstandards.ebay.com/dashboard?region=US in a SIGNED-IN browser. GetSellerDashboard is Akamai-blocked on this account, so the dashboard host is the only route. An unsigned browser lands on the hCaptcha wall at /splashui/captcha, which renders as a normal page.",
    "repeat_days": 90,
    "done": false
   },
