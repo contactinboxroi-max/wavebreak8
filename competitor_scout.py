@@ -45,7 +45,6 @@ adjacent junk, and this script prints how many rows the filter dropped so the fi
 be judged rather than trusted.
 """
 import argparse
-import base64
 import collections
 import datetime as dt
 import json
@@ -131,17 +130,8 @@ LANES = {
 
 
 def token():
-    """client_credentials, NOT the user token. Browse needs an application token."""
-    app = L.cfg("EBAY_APP_ID", required=True)
-    cert = L.cfg("EBAY_CERT_ID", required=True)
-    basic = base64.b64encode(f"{app}:{cert}".encode()).decode()
-    r = requests.post(f"{L.base_url()}/identity/v1/oauth2/token",
-                      headers={"Authorization": f"Basic {basic}",
-                               "Content-Type": "application/x-www-form-urlencoded"},
-                      data={"grant_type": "client_credentials",
-                            "scope": "https://api.ebay.com/oauth/api_scope"}, timeout=30)
-    r.raise_for_status()
-    return r.json()["access_token"]
+    """Application token for Browse. Delegates, so there is ONE mint rather than six."""
+    return L.app_token()
 
 
 def _hdr(tok):

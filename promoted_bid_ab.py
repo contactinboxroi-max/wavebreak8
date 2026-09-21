@@ -361,6 +361,8 @@ def main():
     ap.add_argument("--pull", action="store_true",
                     help="put PULLED listings back to 12% (withdraw from the test arm)")
     ap.add_argument("--baseline", action="store_true", help="write the pre-test snapshot only")
+    ap.add_argument("--reopen-closed-test", action="store_true",
+                    help="REQUIRED to apply the test arm. The A/B is CLOSED; see CLAUDE.md.")
     args = ap.parse_args()
 
     if L.env_name() != "production":
@@ -402,6 +404,26 @@ def main():
     if stranded:
         sys.exit(f"\nREFUSED. {stranded} is PULLED but still above {BASE_BID}% live. "
                  "Finish the pull first: python promoted_bid_ab.py --pull --commit")
+
+    # THE TEST IS CLOSED, SO THIS REFUSES RATHER THAN WARNS. A bare `--commit` with no
+    # flags still applied TEST_BID to five listings, which means a closed experiment could
+    # be re-armed by a command someone runs from muscle memory: 13 points of bid on five
+    # listings, silently, with nothing downstream expecting it. The A/B was read out
+    # 2026-09-15 and came back INCONCLUSIVE, CLAUDE.md says DO NOT RE-RUN IT, and all 17
+    # ads are back at a uniform 12%.
+    # --revert and --pull are deliberately NOT gated. Both walk listings DOWN to BASE_BID,
+    # which is the direction that cannot overspend, and --pull is the documented repair for
+    # a stranded listing.
+    if args.commit and not args.revert and not args.reopen_closed_test:
+        sys.exit(
+            f"\nREFUSED. Applying the test arm ({TEST_BID}%) would re-open a CLOSED "
+            "experiment.\n"
+            "The promoted-bid A/B was read out on 2026-09-15 and returned INCONCLUSIVE.\n"
+            "  look, no write:    python promoted_bid_ab.py\n"
+            "  repair a pull:     python promoted_bid_ab.py --pull --commit\n"
+            "  lower the arm:     python promoted_bid_ab.py --revert --commit\n"
+            "  genuinely re-run:  add --reopen-closed-test, and update CLAUDE.md first."
+        )
 
     bid = BASE_BID if args.revert else TEST_BID
     if not args.revert and fails:

@@ -57,19 +57,8 @@ LANES = {
 
 
 def browse_token():
-    """client_credentials only. Browse item_summary/search needs no user OAuth."""
-    import base64
-    import requests
-    app, cert = L.cfg("EBAY_APP_ID"), L.cfg("EBAY_CERT_ID")
-    b = base64.b64encode(f"{app}:{cert}".encode()).decode()
-    r = requests.post("https://api.ebay.com/identity/v1/oauth2/token",
-                      headers={"Authorization": f"Basic {b}",
-                               "Content-Type": "application/x-www-form-urlencoded"},
-                      data={"grant_type": "client_credentials",
-                            "scope": "https://api.ebay.com/oauth/api_scope"}, timeout=30)
-    if r.status_code != 200:
-        sys.exit(f"client_credentials token failed {r.status_code}: {r.text[:200]}")
-    return r.json()["access_token"]
+    """Application token for Browse. Delegates, so there is ONE mint rather than six."""
+    return L.app_token()
 
 
 def search(tok, q, limit=100):

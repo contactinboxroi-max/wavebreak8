@@ -251,6 +251,35 @@ def mint_access_token():
     return r.json()["access_token"]
 
 
+def app_token():
+    """APPLICATION token (client_credentials). Browse needs this, NOT the user token.
+
+    Passing the user token to Browse returns 403, which reads exactly like the Akamai
+    blocks documented elsewhere in this repo and sends you hunting a permissions problem
+    that does not exist.
+
+    Kept here rather than in each caller because the same twelve lines had been
+    copy-pasted into six scripts. That is not just untidy: it meant a fix to one copy
+    would never reach the other five, and three of the six were scratch probes nobody
+    would think to update.
+    """
+    import requests
+    app = cfg("EBAY_APP_ID", required=True)
+    cert = cfg("EBAY_CERT_ID", required=True)
+    basic = base64.b64encode(f"{app}:{cert}".encode()).decode()
+    r = requests.post(
+        f"{base_url()}/identity/v1/oauth2/token",
+        headers={"Authorization": f"Basic {basic}",
+                 "Content-Type": "application/x-www-form-urlencoded"},
+        data={"grant_type": "client_credentials",
+              "scope": "https://api.ebay.com/oauth/api_scope"},
+        timeout=30,
+    )
+    if r.status_code != 200:
+        sys.exit(f"client_credentials token failed {r.status_code}: {r.text[:200]}")
+    return r.json()["access_token"]
+
+
 def api(method, path, token, body=None):
     import requests
 

@@ -28,7 +28,6 @@ lane declares MUST-have and MUST-NOT-have terms, and the script PRINTS how many 
 filter dropped, so the filter itself can be judged rather than trusted.
 """
 import argparse
-import base64
 import collections
 import json
 import re
@@ -161,22 +160,8 @@ LANES = {
 
 
 def token():
-    """client_credentials, NOT the user token.
-
-    Browse needs an application token. Passing the user token returns 403, which reads
-    exactly like the Akamai blocks this repo documents elsewhere and sends you hunting a
-    permissions problem that does not exist.
-    """
-    app = L.cfg("EBAY_APP_ID", required=True)
-    cert = L.cfg("EBAY_CERT_ID", required=True)
-    basic = base64.b64encode(f"{app}:{cert}".encode()).decode()
-    r = requests.post(f"{L.base_url()}/identity/v1/oauth2/token",
-                      headers={"Authorization": f"Basic {basic}",
-                               "Content-Type": "application/x-www-form-urlencoded"},
-                      data={"grant_type": "client_credentials",
-                            "scope": "https://api.ebay.com/oauth/api_scope"}, timeout=30)
-    r.raise_for_status()
-    return r.json()["access_token"]
+    """Application token for Browse. Delegates, so there is ONE mint rather than six."""
+    return L.app_token()
 
 
 def search(tok, q, cat=None, limit=100):

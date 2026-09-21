@@ -37,7 +37,13 @@ GREEN = B.col("good", V)
 SRC = {
     "bag":    "https://ae01.alicdn.com/kf/Sb466ec0d5c16485e96b79f8ad1e9bfcbR.jpg",   # rugged 20L roll-top
     "nested": "https://ae01.alicdn.com/kf/Sab04e7d11fa34905be63dfca450ad021v.jpg",   # 5PC nested set 2-20L
-    "pouch":  "https://ae01.alicdn.com/kf/S2198115c82b443828a175c1496ac21c1c.jpg",   # IPX8 floating phone pouch
+    # REPLACED 2026-09-22. The original pouch supplier 3256809762426441 went DEAD (renders
+    # "can not be found"), so this points at the live replacement 3256811891315035 instead.
+    # **THE PUBLISHED GALLERY WAS BUILT FROM THE OLD URL AND HAS NOT BEEN REPUBLISHED.** The
+    # recipe is correct and the live frame is not, which is a pending state rather than a
+    # finished one: re-render this script, EPS-upload, and PUT before treating the live
+    # adventure hero as showing what ships. See fulfillment.json for the swap record.
+    "pouch":  "https://ae-pic-a1.aliexpress-media.com/kf/S83818ad803d645fdbb1304dcba6ee7fdB.jpg",   # IPX8 floating phone pouch
 }
 
 

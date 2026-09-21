@@ -766,8 +766,11 @@ def main():
     else:
         backend = BrowserlessBackend()
     if args.backend == "stub" and not args.selftest:
-        print("NOTE: stub backend. Proves the LOGIC, never the PRODUCT. Use "
-              "--backend browserless for a real answer.\n")
+        print("NOTE: stub backend. Proves the LOGIC, never the PRODUCT. For a real answer "
+              "use --backend local, which is the PROVEN path (a 38-product live audit ran "
+              "on it 2026-09-21). browserless is DECLINED by the owner, so this note used "
+              "to point at the one backend that must not be used. See "
+              "docs/map/processes/CONTEXT.md.\n")
     try:
         if args.selftest:
             return selftest(backend)
