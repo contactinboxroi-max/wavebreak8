@@ -96,6 +96,18 @@ PROBE = {
         "must": [("camp", "tent", "hik", "outdoor")],
         "must_not": ("toy", "doll", "kids play"),
     },
+    # ROUND 3, added 2026-09-21. Every probe above tests the same failure shape: a keyword
+    # filter with real exclusions beats Jev on a query where one word means two different
+    # ACTIVITIES (pool = swimming or billiards). This one tests the opposite direction: a
+    # naive first-pass filter with NO exclusions, on a query where the modifier word is too
+    # generic and the noun ("belt") is a huge unrelated retail category on its own. "beach
+    # belt" returns pages of Tommy Bahama and generic fashion belts, zero dive/beach gear.
+    # `must=("belt",)` alone KEEPS all of it; the question is whether Jev, given only the
+    # lane name, correctly rejects fashion belts a keyword match cannot tell apart.
+    "beach-belt": {
+        "q": "beach belt", "cat": None,
+        "must": [("belt",)], "must_not": (),
+    },
 }
 
 # WHY THIS LANE SET, MEASURED 2026-09-21 RATHER THAN CHOSEN BY TASTE. A first run over ten
