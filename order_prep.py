@@ -142,15 +142,23 @@ def resolve_variant(note, color):
 # prep run must hand over the contingency plan instead of just a shrug.
 KNOWN_UNSOURCEABLE = {
     "156815585795": (
-        "USB Neck Fan. Original AliExpress supplier 3256811604169448 is DEAD "
-        "(page not found; the old URL silently redirects to a DIFFERENT fan). "
-        "Listing photos are scraped images of that exact unit, so a substitute "
-        "risks an INAD case. CONTINGENCY: buy the closest bladeless 3-speed "
-        "neckband fan available and SHIP IT. Confirmed substitutes ran ~$18-19 "
-        "landed against a $15.99 sale price, so expect to lose roughly $6-8 on "
-        "the order. Take that loss over a seller-cancel: a cancel is a defect on "
-        "a rehab account already sitting at 85.7%. Message the buyer first if the "
-        "unit differs visibly. Do NOT let it sit past the 2-day handling time."
+        "USB Neck Fan. CORRECTED 2026-09-22: the supplier 3256811604169448 is NOT dead, and it "
+        "is NOT expensive. Both the canonical id and its legacy 1005 form serve the same live "
+        "page (real title, 130 reviews, 2,000+ sold), so the 2026-07-29 'DEAD' verdict no "
+        "longer holds, and the $19.03 that replaced it was a LOGGED-OUT read of the "
+        "STRUCK-THROUGH 'was' price. Signed in it reads $7.13, and with ~$1.99 flat ship (free "
+        "ship needs $10) that is ~$9.12 landed before tax, against a $15.99 price whose net "
+        "BEFORE goods is $13.11. That is roughly $4 net, NOT a $6-8 loss. WHAT IS STILL "
+        "MISSING IS A FULFILLMENT MAP, and the blocker to writing one is the VARIANT: the "
+        "supplier's options are OPAQUE NUMERIC CODES (1,2,3,4,5, plus '3000mAh') while our "
+        "listing photos show a WHITE fan, so which code is the white unit is UNRESOLVED. "
+        "Settle it by swatch before buying anything. "
+        "CONTINGENCY IF AN ORDER LANDS FIRST: buy the closest VISUALLY matching "
+        "neckband fan and SHIP IT. Listing photos are scraped images of that exact unit, "
+        "so a substitute risks an INAD case, and an INAD is worse than the loss. Take the "
+        "loss over a seller-cancel: a cancel is a defect, and both lifetime negatives on "
+        "this account were FULFILMENT failures. Message the buyer first if the unit "
+        "differs visibly. Do NOT let it sit past the 2-day handling time."
     ),
 }
 

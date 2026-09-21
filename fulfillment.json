@@ -361,7 +361,7 @@
               "supplierUrl": "https://www.aliexpress.us/item/1005007038227129.html",
               "cost": 2.94,
               "isChoice": true,
-              "note": "Either variant OK: default ($2.96 US, 07-26) or $2.39 grid; both keep cart >$10 US free-ship threshold. NOTE 'Only 1 left' at 07-26 test - reconfirm stock at order-time. RFID + waterproof."
+              "note": "**DEAD, MEASURED 2026-09-21 BY supplier_check.py --all. The page renders 'Sorry, this item is no longer available!' under US ship-to, so this component CANNOT BE BOUGHT and the Cruise kit is unfulfillable as documented. Read twice, consistent. NO REPLACEMENT SOURCED YET: find one by rendered search before the next order, or the order dies at cart. The URL and cost below are left as recorded, NOT as a claim they are usable.** Pick any variant: default ($2.96 US, 07-26) or $2.39 grid; both keep cart >$10 US free-ship threshold. NOTE 'Only 1 left' at 07-26 test. RFID + waterproof."
             },
             {
               "name": "Cruise lanyard with waterproof ID card holder",
@@ -452,7 +452,7 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256809762426441.html",
               "cost": 1.99,
               "isChoice": true,
-              "note": "Pick Black. $1.99 US-ship. Backup if it thins out: TOPK IPX8 pouch (~$4.59, 4000+ sold). Reconfirm swatch + stock at order-time."
+              "note": "**DEAD, MEASURED 2026-09-21 BY supplier_check.py --all. The page renders 'Sorry, the page you requested can not be found:(' so this component CANNOT BE BOUGHT and the Adventure Dry Bag kit is unfulfillable as documented. Read twice, consistent. NOTE: this death was reported as UNREADABLE on the first pass because the marker list held 'page not found' and the site writes 'can not be found'; both markers are now in supplier_check.DEAD_MARKERS.** Pick Black. $1.99 US-ship. Backup if it thins out: TOPK IPX8 pouch (~$4.59, 4000+ sold). Reconfirm swatch + stock at order-time."
             }
           ],
           "note": "Order ALL 3 as ONE Choice cart. Subtotal $15.00 > $10 US free-ship -> Shipping FREE. Tax added at checkout (~7.5% -> landed ~$16.13). Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."

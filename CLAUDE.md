@@ -139,6 +139,32 @@ Persistent context for Claude. Read first every session.
    COST_PER_SALE costs nothing but exists to raise the odds of a sale that cannot be shipped.
    If it sells, `order_prep.py` KNOWN_UNSOURCEABLE prints the contingency: ship the closest
    substitute at a ~$6-8 loss rather than take a seller-cancel defect on an 85.7% account.
+   **CORRECTED 2026-09-21: THE SUPPLIER IS NOT DEAD. THE PRICE IS THE PROBLEM.** The 2026-07-29
+   verdict above does not reproduce. Both the canonical id 3256811604169448 and its legacy 1005
+   form 1005011790484200 (which canonicalises to that SAME id, no redirect) serve a LIVE page:
+   real title, 130 reviews, 4.0 stars, 2,000+ sold, and a 6-image gallery showing the same white
+   twin-head neckband fan with a digital display that our listing's 9 photos show. Measured with
+   perceptual hashes: NONE of the six current supplier photos is any of ours, so the photos are
+   different shots, and a different shot of the same product is not a substitution.
+   **THE PRICE, CORRECTED 2026-09-22, AND IT IS NOT $19.03.** Signed in as liron the page reads
+   **$7.13** ("50% off $14.26"), and free shipping needs $10, so add ~$1.99 flat ship ->
+   **~$9.12 landed before tax**. Against a $15.99 price whose net BEFORE goods is $13.11 that is
+   roughly **$4 net, NOT the $6-8 LOSS the contingency below assumes.**
+   **THE $19.03 WAS WRONG TWICE OVER AND MUST NOT BE QUOTED.** It was a LOGGED-OUT read, AND it
+   came from the `price-default--original` node, which is the STRUCK-THROUGH "was" price. The
+   price we pay is `price-default--current` (rendered 36px against 16px struck-through), proven
+   on the DOM 2026-09-21 across the pouch, this fan and the kayak seat. Logged out, `current`
+   collapses to a **$1.09** new-shopper bait on every product, so **a price read without a
+   sign-in state is meaningless.** The profile is now signed in.
+   **BLOCKERS BEFORE ACTING, AND THEY ARE REAL:** the supplier's options are OPAQUE NUMERIC
+   CODES (1,2,3,4,5, plus "3000mAh") while our listing photos show a WHITE fan, so **which code
+   is the white unit is UNRESOLVED** and must be settled by swatch before any purchase. The 50%
+   is a promo that can end. And this is a PAGE price, so a CART is still the authority.
+   **SO DO NOT RE-OPEN "find a supplier": the supplier is found, alive and cheap; the open
+   questions are the VARIANT and the CART.**
+   `supplier_check.py`'s acceptance test was re-pointed at Beach v3's pouch the same day, because
+   a DEAD case that is measurably ALIVE is a false assertion rather than a safety net, and the
+   FIXTURES were deliberately left untouched.
    **THE UNPROMOTED EXCEPTION IS NOT SELF-ENFORCING. It silently reverted once.** On 2026-08-02 the
    neck fan was found promoted again at 12% under a NEW ad id **4312569263014** (the deliberate
    removal on 2026-07-29 killed 3392772440014, a different id, so this was a fresh enrol, not a

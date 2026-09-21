@@ -20,8 +20,9 @@ so the rendering source can change without the logic changing.
 THE FAILURE CLASS THIS CATCHES
 ------------------------------
 Supplier link rot, which fails SILENTLY and has bitten this store twice:
-  1. The neck fan: the old URL quietly redirects to a DIFFERENT fan, so the page loads
-     fine and nothing flags it. The listing is now unfulfillable.
+  1. The neck fan: recorded 2026-07-29 as "the old URL quietly redirects to a DIFFERENT
+     fan". RE-READ 2026-09-21 AND NOT REPRODUCED: both the canonical id and its legacy 1005
+     form serve the same live page. See KNOWN_DEAD for what that means for the test.
   2. Beach v3's BOM broke in TWO places in 11 days: the floating pouch went dead under US
      ship-to, and the cash pouch lost the photographed colour and doubled in price.
 Both were found by a human eventually. Neither was found by a script.
@@ -42,7 +43,8 @@ THREE RULES THE CLASSIFIER OBEYS, EACH PAID FOR BY A REAL INCIDENT
    a read failure wearing the costume of a real finding is the single most expensive bug
    shape in this repo. A render that yields no title is a FAILED READ, not an absent
    product.
-2. A REDIRECT TO A DIFFERENT PRODUCT IS DEATH, not a pass. That is literally the neck fan.
+2. A REDIRECT TO A DIFFERENT PRODUCT IS DEATH, not a pass. Recorded on the neck fan in
+   2026-07-29, though the 2026-09-21 re-read could not reproduce it there.
    But canonicalise FIRST: AliExpress serves one listing under two ids
    (us_id = global_id + 2**51), so a 1005... link landing on a 3256... page is CORRECT and
    must not raise. supplier_audit.canon() is reused rather than reimplemented.
@@ -66,23 +68,49 @@ FIXTURES = HERE / "product data" / "supplier_check_fixtures.json"
 
 # Acceptance pair. A backend that cannot separate these two is not fit to ship, because
 # every cheap checker already passes the dead one.
-KNOWN_DEAD = "3256811604169448"   # neck fan supplier, confirmed dead 2026-07-29
+#
+# THE DEAD CASE CHANGED 2026-09-21, because it went STALE rather than to make a red test go
+# green. The neck fan 3256811604169448 was the old case and is now measurably ALIVE: both the
+# canonical id and its legacy 1005 form (1005011790484200) serve the SAME id, with a real
+# title, 130 reviews and 2,000+ sold. So ALIVE was the CORRECT verdict and the test was
+# asserting something false. Re-pointing a false assertion is not the forbidden move; the
+# forbidden move is editing product data/supplier_check_fixtures.json until a broken checker
+# passes, and that file is UNTOUCHED.
+# The replacement is dead in the way this checker can actually SEE: a rendered title, plus
+# "Sorry, this item's currently unavailable in your location."
+# CAVEAT: that death is SHIP-TO specific, so it could come back. If this case ever flips to
+# ALIVE, suspect the CASE before the backend, and re-point it at a fresh dead product.
+KNOWN_DEAD = "3256811467458989"   # Beach v3 pouch, unavailable under US ship-to
 KNOWN_LIVE = "3256804453967780"   # pro-dive base, confirmed live in the 2026-08-02 audit
 
 ALIVE, DEAD, UNREADABLE = "ALIVE", "DEAD", "UNREADABLE"
 
 # Rendered-page markers. Deliberately checked against RENDERED text, never raw HTML: the
 # shell contains none of these either way, which is the whole reason a fetch cannot decide.
+#
+# "can not be found" / "cannot be found" were ADDED 2026-09-21 after a MISS. AliExpress
+# renders "Sorry, the page you requested can not be found:(" for a dead item page, and the
+# list held only "page not found", which does NOT match it (different words, and the site
+# spells it with a space). The result was a DEAD product reported as UNREADABLE, i.e. a
+# false negative that reads as "try again" instead of "this kit cannot ship". Found on
+# 3256809762426441, a component of the Adventure Dry Bag Kit.
+# Keep these as SUBSTRINGS of what the site actually writes, and re-read the live page before
+# adding one: a marker invented from memory is how a checker passes the wrong things.
 DEAD_MARKERS = (
     "item unavailable", "no longer available", "product not found",
     "this item is no longer", "sold out", "item removed",
     "currently unavailable", "page not found",
+    "can not be found", "cannot be found",
 )
 
 
 @dataclass
 class PageRead:
-    """What a backend returns. `error` set means the READ failed, not that the item died."""
+    """What a backend returns. `error` set means the READ failed, not that the item died.
+
+    `signed_in` is part of what a page returned, not decoration: SIGNED OUT, no price on
+    the page is the price we pay. See the note in LocalBackend.fetch.
+    """
     requested_id: str
     final_id: str | None = None
     title: str | None = None
@@ -90,6 +118,7 @@ class PageRead:
     variants: list = field(default_factory=list)
     text: str = ""
     error: str | None = None
+    signed_in: bool | None = None
 
 
 @dataclass
@@ -192,6 +221,53 @@ def _chromium_exe():
     return None
 
 
+def _price_from_text(s):
+    """First $ amount in a string, or None.
+
+    ONLY ever applied to the price NODE's own text, never to the whole page body. Applied to
+    a body it cannot tell a new-shopper promo from a real price, or a product's price from a
+    recommendation carousel's, which is how a dead page once reported $4.99.
+    """
+    m = re.search(r"\$\s?([0-9][0-9,]*(?:\.[0-9]{2})?)", s or "")
+    return float(m.group(1).replace(",", "")) if m else None
+
+
+# Header text that means the page is rendering to a signed-out visitor. Kept narrow and
+# checked against the PRODUCT header, never the login form, because a previous guess of
+# this shape matched "Sign in with Google" and closed a window mid-login.
+SIGNED_OUT_MARKERS = ("sign in / register", "sign in/register")
+
+
+# The cookie that carries sign-in state, and why it is the marker rather than page text.
+# Measured 2026-09-21: a PRODUCT page's rendered body is only ~2100 chars and contains
+# NEITHER the account name NOR a "Sign in" link, so text matching there returned None every
+# time and the signed-out price warning never fired where it mattered. The HOMEPAGE does
+# expose it ("Hi, liron" at char 227 of 30128), but loading the homepage to read one word on
+# every check is waste, and a backend that cannot reach one would silently lose the signal.
+# The cookie is the state: `xman_us_f` carries `x_user=<region>|<name>|...` signed in, and an
+# EMPTY x_user signed out. Do not "fix" this by looking harder at product-page text.
+SIGNIN_COOKIE = "xman_us_f"
+SIGNIN_FIELD = re.compile(r"x_user=([^&]*)")
+
+
+def _looks_signed_in(text):
+    """True/False, or None when the sign-in state cannot be read. TEXT FALLBACK ONLY.
+
+    Unreliable on a product page by construction, which is why LocalBackend reads the cookie
+    jar first and only falls back here. Used to LABEL a price, never to decide whether a
+    product is alive: a signed-out read still proves liveness, it just cannot be quoted as
+    our cost.
+    """
+    head = (text or "")[:1200].lower()
+    if not head.strip():
+        return None
+    if any(mk in head for mk in SIGNED_OUT_MARKERS):
+        return False
+    if "hi," in head[:400] or "account" in head[:400]:
+        return True
+    return None
+
+
 class LocalBackend(Backend):
     """Local persistent-profile chromium. THE CHEAPEST WAY TO CLOSE THE LIVENESS GAP.
 
@@ -249,6 +325,26 @@ class LocalBackend(Backend):
         finally:
             self._pw.stop()
 
+    def signed_in(self):
+        """True/False/None from the cookie jar. See SIGNIN_COOKIE for why not page text.
+
+        Read per check rather than cached once, so a session that expires mid-run is caught
+        instead of being stamped onto every later price. It is a local cookie read, no
+        network, so the cost is nil.
+        """
+        try:
+            jar = {c["name"]: c["value"]
+                   for c in self._ctx.cookies("https://www.aliexpress.us/")}
+        except Exception:
+            return None
+        raw = jar.get(SIGNIN_COOKIE)
+        if raw is None:
+            return None
+        m = SIGNIN_FIELD.search(raw)
+        if m is None:
+            return None
+        return bool(m.group(1).strip())
+
     def fetch(self, product_id):
         cid = canon(product_id)
         url = f"https://www.aliexpress.us/item/{cid}.html?shipTo={self.ship_to}"
@@ -283,10 +379,42 @@ class LocalBackend(Backend):
                             break
                 except Exception:
                     continue
+            # AliExpress floats a big new-shopper promo over the real price. Measured
+            # 2026-09-21: the neck fan page showed $1.09 against a real $19.03, and "New
+            # shoppers save $17.94".
+            # THE PRICE WE PAY IS `--current`. Evidence is the DOM, not the class names:
+            # signed in, `current` renders at 36px and `original` at 16px STRUCK THROUGH,
+            # on the pouch, the neck fan and the kayak seat alike. So `original` is the
+            # inflated "was" price. scrape.py prefers `original` and calls that "the real
+            # price"; that is a CONSERVATIVE OVER-ESTIMATE, not what we pay, and reading it
+            # here overstated the pouch at $4.96 against a real $2.38, which nearly became a
+            # false six-kit alarm. Both nodes are still tried, current first.
+            # SIGNED OUT, NEITHER NODE IS OUR PRICE: `current` collapses to the $1.09
+            # new-shopper bait and `original` to a different inflated reference. Hence
+            # `signed_in`, which is reported rather than silently trusted.
+            # NO BODY-TEXT FALLBACK HERE, ON PURPOSE. There used to be one, and on a DEAD
+            # page it returned the price of a RECOMMENDATION, not the product: the "can not
+            # be found" page rendered "FONKEN Full View Waterproof Case ... $4.99" from the
+            # "More to love" carousel, and the fallback reported 4.99 as OUR item's price.
+            # A number scraped from a carousel is worse than no number, because it looks
+            # exactly like a reading. The DOM selectors are the authority; if they are
+            # absent, the read is degraded and price stays None.
             price = None
-            pm = re.search(r"\$\s?([0-9][0-9,]*(?:\.[0-9]{2})?)", text)
-            if pm:
-                price = float(pm.group(1).replace(",", ""))
+            for sel in ("[class*='price-default--current' i]",
+                        "[class*='price-default--original' i]"):
+                try:
+                    el = page.query_selector(sel)
+                    if el:
+                        price = _price_from_text(el.inner_text())
+                except Exception:
+                    pass
+                if price is not None:
+                    break
+            # Cookie first: authoritative, and the only thing that works on a PDP. The text
+            # fallback stays for backends that can only hand back a string.
+            signed_in = self.signed_in()
+            if signed_in is None:
+                signed_in = _looks_signed_in(text)
             variants = []
             for el in page.query_selector_all("[class*='sku-item--title'] span, "
                                               "[class*='sku-item--image'] img, "
@@ -298,7 +426,7 @@ class LocalBackend(Backend):
                 except Exception:
                     continue
             return PageRead(product_id, m.group(1) if m else None, title, price,
-                            variants, text)
+                            variants, text, signed_in=signed_in)
         except Exception as e:
             return PageRead(product_id, error=f"{type(e).__name__}: {str(e)[:160]}")
         finally:
@@ -392,7 +520,16 @@ class BrowserlessBackend(Backend):
 
 
 def classify(read: PageRead, want_variant: str | None = None) -> Verdict:
-    """PageRead -> Verdict. See the three rules in the module docstring."""
+    """PageRead -> Verdict. See the three rules in the module docstring.
+
+    KNOWN LIMIT, structural rather than a bug: this only sees a death the PAGE ADMITS. It
+    cannot see a SUBSTITUTION, where the seller keeps the id, keeps the category and keeps a
+    title rendering, and swaps the product underneath. Measured 2026-09-21 on the dead pouch:
+    a dead page renders BOTH a title and a price ("PVC Transparent Waterproof Phone Pouch",
+    $1.33), so a title is not evidence of life and the absence of a marker is not proof of it
+    either. Catching a substitution needs the page's photos compared against ours, which
+    nothing here does.
+    """
     pid = read.requested_id
     if read.error:
         return Verdict(pid, UNREADABLE, f"read failed: {read.error}", read)
@@ -423,6 +560,11 @@ def classify(read: PageRead, want_variant: str | None = None) -> Verdict:
                            f"product alive but required variant {want_variant!r} is gone "
                            f"(saw {read.variants[:8]})", read, missing_variant=want_variant)
 
+    if read.signed_in is False:
+        return Verdict(pid, ALIVE,
+                       f"title + price present ({read.price}). WARNING: the page rendered "
+                       f"SIGNED OUT, so that price is the new-shopper promo and NOT what "
+                       f"we pay. Sign in and re-read before quoting it.", read)
     return Verdict(pid, ALIVE, f"title + price present ({read.price})", read)
 
 
@@ -565,11 +707,11 @@ def selftest(backend):
     """Acceptance test: the backend MUST separate the known-dead from the known-live.
 
     Deliberately not a unit test of internals. It asserts the one property that makes this
-    module worth running, and it is the property every cheap checker fails: an HTTP fetch
-    calls the dead neck fan a healthy 200.
+    module worth running, and it is the property every cheap checker fails: a plain HTTP
+    fetch returns 200 for a dead product and a live one alike.
     """
     print(f"ACCEPTANCE TEST (backend={backend.name})")
-    cases = [(KNOWN_DEAD, DEAD, "neck fan, confirmed dead 2026-07-29"),
+    cases = [(KNOWN_DEAD, DEAD, "Beach v3 pouch, unavailable under US ship-to"),
              (KNOWN_LIVE, ALIVE, "pro-dive base, confirmed live 2026-08-02")]
     bad = 0
     for pid, want, why in cases:
