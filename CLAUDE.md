@@ -1039,9 +1039,41 @@ SECOND OPINION line, and appends only the DISAGREEING rows to
 turns it off. The owner chose "keep the keyword filter, replace it gradually and accordingly",
 and this is the gradual part: evidence accumulates at zero labelling cost, so a later session
 can score a real sample instead of re-deriving the question.
+**ROUND 3 (`beach-belt`, 49 rows) PRODUCED ONE LARGE FINDING AND ONE DESIGN FAULT, AND THE FAULT
+IS MINE, NOT JEV'S. IT IS NOT FOLDED INTO THE RUNNING SCORE.** Rounds 1 and 2 stand as written.
+**THE LANE WAS DEGENERATE AND THE LABELS SAY SO: 1 keep, 39 junk, 9 unclear.** "beach belt" is
+not a lane this store could ever sell into, because every row is clothing, so "is this in lane"
+had no stable meaning. **18% unclear, against 4.5% in round 1 and 13% in round 2**, is the owner
+correctly reporting an ill-posed question rather than hesitating. Condition 3's median there is
+computed off a single keep row and is meaningless; its "PASS" is not a result.
+**THE REAL FINDING IS THE LARGEST EFFECT THIS PILOT HAS MEASURED.** On disputed rows Jev went
+**28 of 28 and keywords 0 of 28** (p<0.0001), and across the whole 100-row lane the naive filter
+kept **100 of 100**. It kept drive belts for Hamilton BEACH bread machines, a floral romper, a
+Tiger Woods golf belt and a Lululemon belt bag. **A first-pass `must=("belt",)` with no
+exclusions is not a weak filter, it is no filter**, which is worth knowing before anyone ships
+another lane spec off a single must-term.
+**THE CALIBRATION "FAILURE" THERE IS AN ARTEFACT AND MUST NOT BE QUOTED AS A CALIBRATION
+RESULT.** The gap inverted (-0.223) because Jev's confident-wrong rows are Tommy Bahama and
+Vineyard Vines braided beach belts at 0.99, 0.98 and 0.94. Those are confidently CORRECT answers
+to the question Jev was asked ("would a shopper searching 'beach belt' want this") and wrong only
+against store context it was never given. Same root cause as the billiards lane, opposite
+direction.
+**THE LESSON THAT GENERALISES AND UNDERCUTS AN ASSUMPTION IN OUR OWN METHOD: AGREEMENT BETWEEN
+THE TWO FILTERS IS NOT A SAFETY SIGNAL.** The owner overruled the AGREED rows on **11 of 12
+(8% correct)**, against 95% in round 1 and 100% in round 2. `jev_score.py`'s condition 3 falls
+back to the shared verdict on unlabelled rows; its docstring already states that assumption
+openly and already says a low rate "would mean both filters share a blind spot, which is worse
+news than either losing", so the script called this case correctly and needs NO change. The
+fallback holds where the two filters fail independently and collapses where they share a blind
+spot, which is exactly the case where it would matter.
+**SO THE RULE FOR PICKING THE NEXT PROBE LANE: it must be a lane someone could plausibly sell
+into.** Otherwise "in lane" means nothing, and the labels measure the labeller's guess at the
+premise instead of the filters. A query that returns 100% one unrelated category is not a hard
+lane, it is a missing lane, and it cannot be scored.
 **DO NOT promote Jev to the decider on the strength of the numbers above.** It failed a bar it
 was given in advance. Re-run `jev_label_sheet.py --confirm` on fresh lanes and score with
-`jev_score.py` if you want to revisit it.
+`jev_score.py` if you want to revisit it, and pick those lanes by the rule in the paragraph
+above rather than by how interesting the ambiguity looks.
 
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
