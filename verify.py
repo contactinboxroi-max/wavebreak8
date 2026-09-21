@@ -68,7 +68,6 @@ import re
 import sys
 from pathlib import Path
 
-import jev_shadow
 import list as L
 from active_listings import trading, tag
 
@@ -163,12 +162,12 @@ def check_bids(state, token, quiet):
     REAL drift get waved through. Two disagreeing reads print FLAKY and do NOT count as
     drift; a mismatch that survives the second read is real.
 
-    PILOT, added 2026-09-21: every FLAKY case here also gets shadow-classified by Jev
-    (jev_shadow.classify_bid_flaky), logged to product data/jev_shadow_log.jsonl and printed
-    as a SHADOW row. It is inert (no key set) until the owner signs up for TypeSafe AI
-    themselves; see jev_shadow.py for why that step cannot be done from here. The SHADOW row
-    never counts toward `drift` and never changes the FLAKY verdict above it. See
-    jev_shadow.py's module docstring before touching this.
+    A Jev shadow classifier was wired in here on 2026-09-21 and REMOVED the same day. It was
+    sound in shape (log a second opinion, never let it change a verdict) and wrong in place:
+    this branch fires a handful of times a year, so its log would have gained a line a quarter
+    and there would never have been enough of it to check the heuristic against. Jev moved to
+    the lane junk-title filter, which makes hundreds of calls per scan. See jev_label_sheet.py.
+    DO NOT re-add a second opinion here without first answering how many times it will run.
     """
     rows, drift = [], 0
     bids = live_bids(token)
@@ -190,12 +189,6 @@ def check_bids(state, token, quiet):
                 if live2 is not None and want != "-" and float(live2) == float(want):
                     if not quiet:
                         rows.append((lst["key"], want, f"{live} then {live2}", "FLAKY"))
-                    # PILOT (2026-09-21): shadow-classify only, never scored. See
-                    # jev_shadow.py and check_bids()'s own docstring above.
-                    verdict = jev_shadow.classify_bid_flaky(lst["key"], want, live, live2)
-                    if verdict is not None and not quiet:
-                        choice, conf = verdict
-                        rows.append((lst["key"], "-", f"jev:{choice} ({conf:.2f})", "SHADOW"))
                     continue
                 live = live2
         if live is None:
