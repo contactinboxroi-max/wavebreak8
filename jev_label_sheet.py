@@ -90,12 +90,34 @@ DISPUTE_BUDGET = 70  # TOTAL disputed rows carried, sampled across lanes. 70 is 
 AGREE_SAMPLE = 40    # TOTAL agreed rows carried, sampled across all lanes, not per lane.
 SEED = 8             # fixed so a re-run reproduces the same sheet.
 
-CRITERIA = {
+# V1, the question the 2026-09-21 labelling run was scored on. Kept because the committed key
+# was produced with it and a scored question is evidence, not a draft.
+CRITERIA_V1 = {
     "keep": "A genuine competitor in this lane: the kind of product a shopper typing this "
             "search query is actually looking for.",
     "junk": "Something else the keyword query dragged in: a different product category, an "
             "accessory for an unrelated item, clothing, or a loosely related theme.",
 }
+
+# V2, ONE CHANGE, MADE FOR A DIAGNOSED REASON AND NOT BY TUNING. Scored against the owner's
+# labels, V1 went 11 of 22 on sup-accessories-set, and every single error there was the same
+# one: it dropped a kayak or SUP ACCESSORY (valve adapters, a nozzle kit, a safety flag) as
+# junk, where the owner counts parts as in-lane. V1's junk criterion literally said "an
+# accessory for an unrelated item", and the qualifier did not hold. So the question, not the
+# model, was under-specified: it never said whether a part for the thing named in the query
+# competes with us. V2 says so, in both directions.
+# BE HONEST ABOUT WHAT A V2 SCORE IS. It is measured on the same labels that revealed the
+# fault, so it is IN-SAMPLE. It can show the fix works; it cannot re-prove the result.
+CRITERIA_V2 = {
+    "keep": "A shopper running this exact search could plausibly buy this instead of, or "
+            "alongside, the products this lane sells. Parts, accessories, spares and add-ons "
+            "FOR the item named in the query DO count as in lane.",
+    "junk": "A different product the query dragged in: another category entirely (clothing, "
+            "jewellery, decorations, food), gear for an unrelated activity, or a listing "
+            "connected to the query by nothing but a shared word.",
+}
+
+CRITERIA = CRITERIA_V2
 
 
 def spec(key):
@@ -117,7 +139,7 @@ def row_id(lane, item_id, title):
     return h[:10]
 
 
-def jev_verdicts(lane, query, rows):
+def jev_verdicts(lane, query, rows, criteria=CRITERIA):
     """Batched Choice call, BATCH titles per request. Returns {row_id: (choice, confidence)}.
 
     Jev is given the SEARCH QUERY as the definition of the lane and nothing else. That is
@@ -144,7 +166,7 @@ def jev_verdicts(lane, query, rows):
                         "genuine competitor in that lane, or adjacent junk the keyword query "
                         "dragged in? Judge only the title at that key."
                     ),
-                    criteria=CRITERIA,
+                    criteria=criteria,
                 )
                 for k in keys
             },
@@ -212,9 +234,40 @@ def build(lanes, limit):
     print(f"key   {len(key)} rows -> {OUT / 'key.json'}  (do NOT read before labelling)")
 
 
+def rescore(src, dst, criteria=CRITERIA):
+    """Re-ask Jev about the rows ALREADY IN a key, writing a new key with the same rids.
+
+    IT MUST NOT RE-SEARCH eBAY. Browse returns a different result set every run, so a fresh
+    search would produce fresh rids and the owner's labels would join to nothing. Re-using the
+    committed rows also holds the keyword arm fixed, so the only thing that moved between two
+    keys is the question Jev was asked.
+    """
+    rows = json.loads(Path(src).read_text(encoding="utf-8"))
+    out = []
+    for lane in dict.fromkeys(r["lane"] for r in rows):
+        sub = [r for r in rows if r["lane"] == lane]
+        query = spec(lane)[0]["q"]
+        jv = jev_verdicts(lane, query, sub, criteria)
+        for r in sub:
+            n = dict(r)
+            n["jev"], n["jev_confidence"] = jv[r["rid"]]
+            n["disputed"] = (n["keyword"] == "keep") != (n["jev"] == "keep")
+            out.append(n)
+        moved = sum(1 for r in sub if jv[r["rid"]][0] != r["jev"])
+        print(f"{lane:24s} {len(sub):3d} rows, Jev changed its mind on {moved}")
+    Path(dst).write_text(json.dumps(out, indent=1), encoding="utf-8")
+    print(f"\n{len(out)} rows -> {dst}")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--lanes", nargs="*", default=LANES)
     ap.add_argument("--limit", type=int, default=100)
+    ap.add_argument("--rescore", metavar="KEY",
+                    help="re-ask Jev about an existing key's rows instead of searching")
+    ap.add_argument("--out", default=str(OUT / "key_v2.json"))
     a = ap.parse_args()
-    build(a.lanes, a.limit)
+    if a.rescore:
+        rescore(a.rescore, a.out)
+    else:
+        build(a.lanes, a.limit)

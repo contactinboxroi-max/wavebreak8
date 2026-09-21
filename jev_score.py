@@ -61,9 +61,36 @@ def load_labels(d):
     return out
 
 
-def main(labels_dir):
+def accuracy(rows, labels, field):
+    """Share of clear-labelled rows where `field`'s verdict matches the owner."""
+    clear = [r for r in rows if labels.get(r["rid"]) not in (None, "unclear")]
+    ok = sum(labels[r["rid"]] == r[field] for r in clear)
+    return ok, len(clear)
+
+
+def compare(key, other, labels, v1_disputed):
+    """Side-by-side on the FIXED labelled set, so two questions are comparable.
+
+    Condition 1 was defined on "rows the two filters disagree about", and that set MOVES when
+    Jev's question changes, so it cannot be the yardstick twice. The labelled rows are fixed,
+    so accuracy over them is the comparable measure, reported both over everything labelled
+    and over the original disputed rows.
+    """
+    print("\nRE-SCORE  (same rows, same labels, reworded question)")
+    print(f"  {'':22s} {'all labelled':>14s} {'v1-disputed only':>18s}")
+    for name, rows, field in (("keywords", key, "keyword"),
+                              ("Jev v1", other, "jev"),
+                              ("Jev v2", key, "jev")):
+        a, an = accuracy(list(rows.values()), labels, field)
+        d = [r for r in rows.values() if r["rid"] in v1_disputed]
+        b, bn = accuracy(d, labels, field)
+        print(f"  {name:22s} {a:3d}/{an:3d} ({a / an:4.0%}) "
+              f"{b:5d}/{bn:3d} ({b / bn:4.0%})" if an and bn else f"  {name}: no rows")
+
+
+def main(labels_dir, key_path, vs_path):
     labels = load_labels(labels_dir)
-    key = {r["rid"]: r for r in json.loads((EVAL / "key.json").read_text(encoding="utf-8"))}
+    key = {r["rid"]: r for r in json.loads(Path(key_path).read_text(encoding="utf-8"))}
     lanes = list(dict.fromkeys(r["lane"] for r in key.values()))
 
     scored = [key[rid] for rid in labels if rid in key]
@@ -149,8 +176,15 @@ def main(labels_dir):
     print(f"  lanes won: Jev {wins['jev']}, keywords {wins['keyword']}, tied {wins['tie']}")
     print(f"  VERDICT: {'PASS' if wins['jev'] > wins['keyword'] else 'FAIL'}")
 
+    if vs_path:
+        other = {r["rid"]: r for r in json.loads(Path(vs_path).read_text(encoding="utf-8"))}
+        compare(key, other, labels, {r["rid"] for r in other.values() if r["disputed"]})
+
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("labels_dir", help="directory of label JSON files exported from the sheet")
-    main(ap.parse_args().labels_dir)
+    ap.add_argument("--key", default=str(EVAL / "key.json"), help="the key to score")
+    ap.add_argument("--vs", help="an earlier key to compare against on the same labels")
+    a = ap.parse_args()
+    main(a.labels_dir, a.key, a.vs)
