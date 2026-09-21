@@ -976,36 +976,61 @@ as if it were a record of something the agent did. `python journal.py --tail 20`
 has actually done. `python autonomy.py` = the whole policy in human words, plus `--preflight` and
 `--stop "reason"`.
 
-## THE JEV PILOT WENT LIVE 2026-09-21: TYPESAFE_API_KEY IS SET AND THE SHADOW CLASSIFIER REACHES THE REAL API.
-`jev_shadow.py` (added 2026-09-21) shadow-classifies verify.py's promoted-bid FLAKY cases against
-TypeSafe AI's Jev (`system_one`, model `jev-latest`) and was built INERT: it needs the owner to sign
-up for TypeSafe and set `TYPESAFE_API_KEY` themselves, because accepting a third party's terms of
-service is an owner-only action per the CRITICAL rules above and cannot be done from here. **The key
-is now set in this environment**, so that precondition is met and the pilot was tested for real for
-the first time.
-`pip install typesafe-sdk` is still NOT in requirements.txt, unchanged from the original design (a
-pilot dependency should not ride the session-start hook onto every session), so it does not survive
-to a fresh session and must be installed by hand before `jev_shadow` can do anything but log a skip.
-**Read the source before trusting it with a live key**: the PyPI wheel (35KB, versions 0.5.7-0.7.0)
-is a thin typed HTTP client with sensitive-header redaction, posts only the four numbers
-`classify_bid_flaky` is given plus a fixed English sentence of context, and defaults to
-`https://api.typesafe.ai`. Nothing else in this repo talks to it.
-A synthetic connectivity smoke test (`classify_bid_flaky("SMOKE-TEST-not-a-real-listing", 12.0,
-25.0, 12.0)`, shaped to match the documented 2026-08-03 ad-GET lag exactly: registry 12.0, a stale
-first read at the pre-write value 25.0, a second read back at 12.0) round-tripped successfully. Jev
-answered **flaky, confidence 0.97** (probabilities flaky 0.99 / drift 0.01), agreeing with the
-heuristic on the one shape this repo already has evidence for.
-**THAT TEST ENTRY WAS DELETED, NOT COMMITTED.** It was a connectivity check, not a real
-`check_bids()` FLAKY event, and the whole point of `jev_shadow_log.jsonl` is to be a true count of
-real reachability plus real verdicts, the same reasoning that made the accidental `selfcheck.py`
-journal duplicates something to revert before committing rather than keep. So
-`product data/jev_shadow_log.jsonl` does not exist yet. Its first line will be the first REAL
-promoted-bid FLAKY case verify.py hits in a session that also has both the key and the package
-installed. Until then there is still nothing to compare the heuristic against.
-**STILL UNCHANGED FROM THE ORIGINAL DESIGN, AND NOT UP FOR DEBATE UNTIL A LOG EXISTS:** shadow-only,
-never scores `drift` or the exit code, no track record here yet, so nothing in this section
-authorizes letting Jev's answer change a verdict. Read `jev_shadow.py`'s own module docstring before
-touching any of it.
+## JEV: MEASURED AGAINST THE KEYWORD FILTER, AND IT DID NOT GRADUATE. (2026-09-21)
+**STATUS: Jev runs inside `ctr_scout.py` as a LOGGED SECOND OPINION and decides nothing.**
+The keyword filter still picks the rows. Read `jev_filter.py` before changing that.
+Jev is TypeSafe AI's `system_one` decision model (`jev-latest`, $0.042/Mtok on INPUT tokens
+only, docs.typesafe.ai/models). The owner signed up and set `TYPESAFE_API_KEY` themselves,
+which is the owner-only terms step the CRITICAL rules require. `pip install typesafe-sdk` is
+deliberately NOT in requirements.txt, so it does not survive to a fresh session and must be
+installed by hand; every entry point here returns None without it, silently.
+**THE FIRST INTEGRATION WAS IN THE WRONG PLACE AND WAS DELETED THE SAME DAY.** `jev_shadow.py`
+shadow-classified verify.py's promoted-bid FLAKY branch. That branch fires a handful of times a
+year, so its log would have gained a line a quarter and there would never have been enough of
+it to check the heuristic against. Sound shape, wrong place. **THE RULE IT COST: before wiring
+a second opinion anywhere, answer how many times it will run.** The junk-title filter makes
+hundreds of calls per scan, which is why Jev moved there.
+**THE WIN CONDITIONS WERE WRITTEN BEFORE ANY LABELS EXISTED** (`jev_score.py`), precisely
+because the promoted-bid A/B was read after the fact and produced "INCONCLUSIVE". Owner-labelled
+blind sheets, built by `jev_label_sheet.py`; fixtures in `product data/jev_eval/`.
+**ROUND 1, 110 labelled rows, 5 lanes: passed all three.** Disputed rows Jev 48/65 (74%) against
+keywords 17/65, p=0.0001. Calibration gap +0.320. Lane median closer on 3 of 5.
+**A QUESTION FAULT WAS FIXED ONCE, AND THAT MADE ROUND 1 IN-SAMPLE.** Every Jev error on
+sup-accessories-set was dropping a kayak or SUP ACCESSORY as junk, and the V1 junk criterion
+literally read "an accessory for an unrelated item". V2 says parts and add-ons FOR the item
+named in the query DO count. Re-scored on the same labels: 82% -> 91%. **That 91% is IN-SAMPLE
+and is not an estimate of anything.**
+**ROUND 2, 55 rows, 6 FRESH lanes, the clean read: TWO OF THREE.** Disputed rows Jev 25/35
+(71%) against keywords 10/35, p=0.0083, PASS. Calibration gap +0.425, PASS. **Lane median
+FAILED: closer on 2 lanes, further on 2, tied on 2, where the bar was "closer in most".** The
+preregistered rule was all three or nothing, so it did not graduate, and the rule is worth more
+than the result.
+**THE LANE IT LOST IS THE MOST USEFUL THING HERE AND IT IS NOT A FAULT IN JEV.** On `pool
+accessories set` Jev went 3 of 11 and keywords went 8 of 11, because the query drags in
+BILLIARDS gear (pool tables, cue sets, ball sets) and Jev kept it. Read literally that is
+correct English: "pool accessories" really can mean billiards. Keywords won because a human had
+written `must_not: ("billiard", "cue", "table")`, which encodes what Jev cannot infer from a
+query string, namely that THIS store sells swimming gear. **So the two are not rivals doing one
+job: the keyword lists carry store context and disambiguate the query, and Jev carries
+open-ended judgment inside whatever that leaves.** That is a HYPOTHESIS off one lane. Test it on
+a fresh labelled lane, never by re-tuning against the rows that produced it.
+**THE PROPERTY THAT HELD ACROSS BOTH ROUNDS IS THE CONFIDENCE ORDERING.** Mean confidence where
+Jev was right vs wrong: 0.81 vs 0.49 in round 1, 0.75 vs 0.33 in round 2, with the
+owner's "unclear" rows landing in between both times. On the billiards lane 6 of 8 errors sat
+under 0.50. A 0.50 floor flagged 22% of round-1 rows and left 98.8% accuracy above the line.
+**ERROR DIRECTION, which matters more than accuracy for a lane median:** round 1 Jev kept junk
+0 times and dropped 19 real rows; round 2 it kept junk 7 (nearly all billiards) and dropped 3.
+Keywords kept junk 18 and 22. Keeping junk is what contaminates a median and makes a dead lane
+look alive, so Jev is still much better on that axis, but "never" did not survive.
+**WHAT RUNS NOW.** `ctr_scout.py` calls `jev_filter.second_opinion()` on every lane, prints one
+SECOND OPINION line, and appends only the DISAGREEING rows to
+`product data/jev_eval/second_opinion.jsonl`. About a cent for a full `--all` scan. `--no-jev`
+turns it off. The owner chose "keep the keyword filter, replace it gradually and accordingly",
+and this is the gradual part: evidence accumulates at zero labelling cost, so a later session
+can score a real sample instead of re-deriving the question.
+**DO NOT promote Jev to the decider on the strength of the numbers above.** It failed a bar it
+was given in advance. Re-run `jev_label_sheet.py --confirm` on fresh lanes and score with
+`jev_score.py` if you want to revisit it.
 
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`

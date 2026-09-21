@@ -37,6 +37,7 @@ from pathlib import Path
 
 import requests
 
+import jev_filter
 import list as L
 
 HERE = Path(__file__).parent
@@ -253,7 +254,7 @@ def our_row(key):
     return r[0]
 
 
-def scout(tok, key, show=8):
+def scout(tok, key, show=8, use_jev=True):
     lane = LANES.get(key)
     if not lane:
         raise SystemExit(f"no lane defined for {key}. Add one to LANES.")
@@ -264,6 +265,11 @@ def scout(tok, key, show=8):
     total, raw = search(tok, lane["q"], lane["cat"])
     kept = [r for r in raw if keep(r["title"], lane["must"], lane["must_not"])]
     dropped = len(raw) - len(kept)
+    # SECOND OPINION ONLY. `kept` is already decided above and jev_filter never touches it.
+    # Jev failed one of its three preregistered win conditions out of sample, so it logs
+    # disagreements instead of filtering. Read jev_filter.py before changing that.
+    kw_keep = {r["title"]: keep(r["title"], lane["must"], lane["must_not"]) for r in raw}
+    jev = jev_filter.second_opinion(key, lane["q"], raw, kw_keep) if use_jev else None
 
     print(f"\n{'='*78}\n{key}   our price ${mine:.2f}   itemId {row['itemId']}")
     print(f"OUR TITLE: {my_title}")
@@ -271,6 +277,9 @@ def scout(tok, key, show=8):
     print(f"active matching lane (eBay total): {total}")
     print(f"fetched {len(raw)}, kept {len(kept)}, DROPPED {dropped} as junk "
           f"({100*dropped//max(len(raw),1)}%)")
+    jev_line = jev_filter.line(jev)
+    if jev_line:
+        print(f"  {jev_line}")
     if not kept:
         print("nothing survived the filter. Widen the lane or check must/must_not.")
         return
@@ -326,11 +335,13 @@ def main():
     ap.add_argument("keys", nargs="*", default=["scuba-mesh-gear-bag-kit", "dive-nav-kit"])
     ap.add_argument("--all", action="store_true",
                     help="every lane in LANES, which is now every tracked kit")
+    ap.add_argument("--no-jev", action="store_true",
+                    help="skip the Jev second opinion (it never changes the filter anyway)")
     args = ap.parse_args()
     keys = list(LANES) if args.all else args.keys
     tok = token()
     for k in keys:
-        scout(tok, k)
+        scout(tok, k, use_jev=not args.no_jev)
     print(f"\n{'='*78}")
     print("ACTIVE-SIDE ONLY. This is competition and asking price, never demand.")
     print("A title change is cheap and reversible; a price change is neither. Read the")
