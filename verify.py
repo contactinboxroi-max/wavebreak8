@@ -68,6 +68,7 @@ import re
 import sys
 from pathlib import Path
 
+import jev_shadow
 import list as L
 from active_listings import trading, tag
 
@@ -161,6 +162,13 @@ def check_bids(state, token, quiet):
     DRIFT teaches everyone to re-run until it goes green, and that habit is what would let a
     REAL drift get waved through. Two disagreeing reads print FLAKY and do NOT count as
     drift; a mismatch that survives the second read is real.
+
+    PILOT, added 2026-09-21: every FLAKY case here also gets shadow-classified by Jev
+    (jev_shadow.classify_bid_flaky), logged to product data/jev_shadow_log.jsonl and printed
+    as a SHADOW row. It is inert (no key set) until the owner signs up for TypeSafe AI
+    themselves; see jev_shadow.py for why that step cannot be done from here. The SHADOW row
+    never counts toward `drift` and never changes the FLAKY verdict above it. See
+    jev_shadow.py's module docstring before touching this.
     """
     rows, drift = [], 0
     bids = live_bids(token)
@@ -182,6 +190,12 @@ def check_bids(state, token, quiet):
                 if live2 is not None and want != "-" and float(live2) == float(want):
                     if not quiet:
                         rows.append((lst["key"], want, f"{live} then {live2}", "FLAKY"))
+                    # PILOT (2026-09-21): shadow-classify only, never scored. See
+                    # jev_shadow.py and check_bids()'s own docstring above.
+                    verdict = jev_shadow.classify_bid_flaky(lst["key"], want, live, live2)
+                    if verdict is not None and not quiet:
+                        choice, conf = verdict
+                        rows.append((lst["key"], "-", f"jev:{choice} ({conf:.2f})", "SHADOW"))
                     continue
                 live = live2
         if live is None:
