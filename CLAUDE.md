@@ -1248,14 +1248,16 @@ above rather than by how interesting the ambiguity looks.
   velocity cap, the per-action confirm and the fee floors all still bind.
 
 ## Live listings (prices/landed/net = listings.json; reorder detail = fulfillment.json)
-All **18** tracked kits are promoted and, as of **2026-09-18, all at a uniform 12%**
+All **17** tracked kits are promoted and, as of **2026-09-18, all at a uniform 12%**
 (live-counted 2026-09-15: 17 of 17 ads read 12.0%, every adId identical to the ones recorded
-here; kayak seat 4402179419014 and fishing pliers 4402104234014 were both created at 12% on
-2026-09-18). The non-uniform 25% period ran 2026-08-03 to some unknown date and is over. See the
+here; fishing pliers 4402104234014 was created at 12% on 2026-09-18. The kayak seat's ad
+4402179419014 is GONE: that listing ENDED 2026-09-22 and eBay auto-removed its ad, the same
+behaviour the towels showed on 2026-08-02, so do NOT run unpromote.py as part of an end). The non-uniform 25% period ran 2026-08-03 to some unknown date and is over. See the
 PROMOTE rule above for why, and do NOT restore the 25% arm expecting the old reading to still
-apply. Campaign total = **19 ads** (18 kits + exactly one untracked legacy, sunglasses
-157162832377 adId 3616755726014; last full recount 2026-09-15 gave 17, then kayak seat
-158306856637 and fishing pliers 158307060803 were added 2026-09-18); scuba adId 4303306508014.
+apply. Campaign total = **18 ads**, live-counted 2026-09-22 (17 kits + exactly one untracked
+legacy, sunglasses 157162832377 adId 3616755726014; 17 at the 2026-09-15 recount, +2 when the
+kayak seat and fishing pliers were added 2026-09-18, -1 when the kayak seat ENDED 2026-09-22);
+scuba adId 4303306508014.
 It got there by subtraction: the two towels ENDED 2026-08-02 and eBay auto-removed their ads,
 then `unpromote.py 156815585795 --commit` removed the neck fan's re-promoted ad 4312569263014.
 Newest kit ads: fishing pliers 158307060803 = 4402104234014 (2026-09-18), kayak seat
@@ -1617,21 +1619,39 @@ videoIds + style in product data/video_ids.json. Attach programmatically via `vi
   clears the $10 US free-ship threshold by only **$0.78** across four sellers, so RECONFIRM pooling
   at first cart. Landed ~$11.59. Video fishing_tool_branded.mp4 = own-photo SHOWCASE (strip-safe).
   PENDING owner: Promoted @ 12% + volume pricing + video attach. v2 idea: pliers colour multi-var.
-- **Kayak Seat** 158306856637 - cat **87089** (reused proven leaf, GetItem-tallied 25 comps: 23
-  agree). **THE FIRST LISTING BUILT FROM A MEASURED LANE, AND THE FIRST SINGLE PRODUCT.** LIVE
-  2026-09-18, offer 269565438011, single-SKU `KIT-kayak-seat`, $39.99, landed $17.98, net $10.60 /
-  26.5% @12%. Built by `kayak_seat_kit_apply.py`; record in `product data/kits/kayak_seat.json`.
-  Lane evidence: Terapeak SOLD (`sold_scout.py`) 90d to 2026-09-18, 99 units across 27 listings,
-  sold median $44.99, goods budget $23.20 -> PASS. Supplier 3256806944049999, PDP-read $17.98 with
-  362 orders, variants Grey / Green. **HOLD $39.99 OR ABOVE**: $34.99 is 19.9% (AMBER) and the
-  no-pool case is 21.5%. Reorder = ONE item, no pooling needed, free shipping reported; RECONFIRM
-  the Green variant at cart (the 2026-09-18 re-read hit the captcha wall three times, so the pick
-  rides on the earlier same-day read and the cart stays authority). Gallery = 4 own-composed EPS
-  PNGs from two WHOLE supplier frames, hero carries NO text; the other four frames were rejected
-  by colour classification (busy scenes, a likely logo mark, two unverifiable lifestyle shots).
-  Promoted adId 4402179419014 @ 12%; volume pricing 17/17 enrolled. NO VIDEO, deliberate for v1.
-  **NO Material aspect, on purpose**: nothing documents one and an invented spec claim is the
-  failure this repo keeps paying for. v2 idea: colour multi-var (Grey/Green already exist).
+- **Kayak Seat** 158306856637 - **ENDED 2026-09-22T10:35:45Z by `end_listing.py`, NEVER SOLD
+  (QuantitySold 0), 0 watchers lost, 4 days live.** Removed from listings.json (17 tracked, was
+  18) because verify.py iterates it and an ended entry reads as drift; **KEPT in fulfillment.json
+  and `product data/kits/kayak_seat.json`, both marked ENDED**, because those are the record of
+  how it was built and what a rebuild would need. Its ad went with it (campaign 19 -> 18,
+  live-counted 2026-09-22, no `unpromote.py` run) and the volume promo pruned the ended id
+  (18 -> 17, verified RUNNING). It was the FIRST listing built from a measured lane and the first
+  SINGLE PRODUCT, published 2026-09-18 at $39.99 on a recorded landed of $17.98.
+  **IT IS KEPT HERE BECAUSE IT IS THE MOST EXPENSIVE RESEARCH THIS STORE HAS BOUGHT AND THE
+  LESSON IS NOT ABOUT KAYAK SEATS.** Two defects, measured rather than assumed, and independent:
+  **(1) A SINGLE PDP READ SHOWS ONLY THE DEFAULT VARIANT'S PRICE.** The recorded $17.98 was an
+  EXPIRED PROMO on a variant we were not selling. Clicking each swatch reads Green **$32.70** and
+  Grey $26.47, so at $39.99 the advertised variant LOST **$4.12 per sale (-10.3%)** and Grey
+  netted 5.3%, under the 12% floor. `_probe_variant_price.py` now clicks a named variant and
+  reads ITS price. **Read the variant you will actually buy, and treat a promo price as a price
+  that ends.** Same family as `price-default--current` vs `--original` and the logged-out $1.09
+  bait: a price read without the right context is not a cheap reading, it is a wrong one that
+  looks fine.
+  **(2) DELIVERY WOULD HAVE KILLED IT AT ANY MARGIN.** The page reads **Nov 06 - 14 (45-53
+  days)** with NO "Fast delivery" tag, where known-good store suppliers read Sep 28 - Oct 3 WITH
+  it, against the 13-33 days our listings render. On an account whose only two lifetime negatives
+  are "cancelled by seller" and "never got it", with the badge at 81.8% and decaying, that is
+  disqualifying on its own. **Check the supplier's delivery window against the rendered estimate
+  BEFORE pricing, not after.**
+  **THE LANE EVIDENCE IS STILL GOOD AND IS NOT WHAT FAILED.** Terapeak SOLD (`sold_scout.py`) 90d
+  to 2026-09-18: 99 units across 27 listings, sold median $44.99, goods budget $23.20 -> PASS.
+  The lane passed; the BOM did not. Rebuilding was rejected ON EVIDENCE, not preference: black
+  seats WITHOUT a storage bag are genuinely viable ($16.14 = 31%, $18.54 = 23%, $19.62 = 22%,
+  delivering Sep 29 - Oct 13), but this listing advertised green WITH a bag in its title and all
+  4 gallery frames, and green with a bag costs $51.70-$61.82. **Re-sourcing would change what the
+  buyer receives, which is a listing REBUILD rather than a supplier swap**, and the freeze exists
+  so the delivery read stays clean. If rebuilt, it is a NEW listing with an honest black-no-bag
+  title and gallery, and the price gate re-run against the real variant price.
 - **Fishing Pliers** (SINGLE, **LIVE 2026-09-18**) - **ItemID 158307060803**, offer
   **269588429011**, $14.99, cat 179997, SKU `KIT-fishing-pliers`. Files:
   `fishing_pliers_apply.py`, `compose_pliers_images.py`,
@@ -1985,6 +2005,10 @@ shipTo=US` and verify US context. Core scripts: `verify.py` (price/status/title/
 any miss because GetItem flaked once and produced a false detach report),
 `video_attach.py` (attach a staged library video to a live listing via Inventory-API videoIds,
 dry-run by default, owner runs --commit; PROVEN 2026-08-02), `dashboard.py` (localhost:8000),
+**`end_listing.py`** (end ONE TRACKED listing: dry-run by default, re-reads state live and
+refuses a listing that is not Active, then prints the registry cleanup the end requires.
+`end_untracked.py` is its sibling for listings NOT in listings.json and does NOT do that
+cleanup, because its targets have none to do),
 `promoted_apply.py` / `unpromote.py` (add / remove ONE listing's ad
 in campaign 92119803014, both dry-run by default, owner runs --commit). Growth detectors (run locally, read-only themselves):
 `feedback_prep.py` (orders ripe for a feedback request), `watchers_prep.py` (listings ripe for
