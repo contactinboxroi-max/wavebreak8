@@ -59,9 +59,9 @@
     "COPY/keyword-reach",
     "PRICING/step-down"
    ],
-   "reason": "Gallery was widened 4 -> 8 frames on 2026-08-20 and the lead frame changed. That is the measurement in flight. Touching the title, price or images again before it matures confounds the only test of whether image count is what separates this listing from pro-dive, and each change forces a fresh eBay re-index dip on top.",
-   "review_on": "2026-09-19",
-   "source": "journal bc02c48070dd, baseline 79 impressions / 0 views over the 30d to 2026-08-19"
+   "reason": "RE-DECIDED 2026-09-22, and the reason CHANGED rather than the date being nudged. The measurement is no longer in flight: the 4 -> 8 frame widening read out FLAT on 2026-09-22 (64 impressions / 0 views / 0.00% CTR over the 30d to 2026-09-21, against 79 / 0 at baseline), so the original reason has expired. The suppression STAYS because a DIFFERENT and stronger reason now covers it: CLAUDE.md's CHANGE NOTHING ELSE UNTIL 2026-10-16 freeze, which protects the delivery plus brand readout. A second image change here would make that readout unattributable, which is what killed the promoted A/B. The date is the day after the pivot readout so the verdict gets called first. On that date this entry is re-decided against the pivot verdict, not renewed by default. FLAT is also NOT a licence to widen galleries elsewhere: 64 impressions can only rule out a large effect, n=1, and MEDIA/widen-gallery carries confidence none in lessons.json.",
+   "review_on": "2026-10-17",
+   "source": "journal bc02c48070dd, baseline 79 impressions / 0 views over the 30d to 2026-08-19; readout in calendar.json dive-light-gallery-readout, outcome FLAT 2026-09-22"
   }
  ],
  "never_touch_copy": {

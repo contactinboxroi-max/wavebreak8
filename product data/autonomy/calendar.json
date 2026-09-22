@@ -67,7 +67,9 @@
    "why": "The store's first deliberate test of image count as the CTR lever. Baseline was 79 impressions and 0 views over the 30d to 2026-08-19. If CTR moves here, the same fix applies to swim-buoy, surf-changing-mat, kayak-deck and fishing-tool, all of which sit below their lane median on images. If it does not, image count is not the constraint and the theory should be dropped rather than rolled out.",
    "then": "python learn.py scores it automatically from journal bc02c48070dd. Cross-check with python metrics.py --key dive-light-kit --days 30.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-09-22",
+   "outcome": "PAID 2026-09-22, 3 days late. Verdict FLAT: 64 impressions / 0 views / 0.00% CTR over the 30d to 2026-09-21, against the 79 impressions / 0 views baseline over the 30d to 2026-08-19. learn.py scored it FLAT (moved less than the 0.02 noise floor) and wrote MEDIA/widen-gallery n=1 W0 L0 F1, confidence none, to lessons.json. metrics.py --key dive-light-kit --days 30 agrees. PER THIS ENTRY'S OWN WHY, THE THEORY IS DROPPED RATHER THAN ROLLED OUT: do NOT widen the gallery on swim-buoy, surf-changing-mat, kayak-deck or fishing-tool on the strength of image count. Read the weak point honestly: 64 impressions cannot detect a small CTR change, and views were 0 on both sides, so this is evidence against a LARGE effect and says nothing about a small one. It is also a single listing, n=1, which is why the play carries confidence none."
   },
   {
    "id": "pivot-readout-2026-10-16",
