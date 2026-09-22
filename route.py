@@ -255,6 +255,13 @@ if __name__ == "__main__":
         # nothing about whether a model answers, which is the same "a passing probe does not
         # predict a real write" rule this repo learned on the classifier. Free rung only, so
         # a smoke test can never spend.
+        #
+        # NOT INTO THE REAL LOG, same as --selftest. A smoke run is not a record of routing
+        # work, and a keyless one leaves a row that reads like a failed real call. That log
+        # is the only evidence this router produces, so a test must not write to it.
+        import tempfile
+        LOG = Path(tempfile.mkdtemp()) / "route_log.jsonl"
+        globals()["LOG"] = LOG
         text, meta = ask("bulk", "Reply with exactly the word: ok")
         print(f"rung={meta['rung']} model={meta['model']} {meta['ms']}ms "
               f"${meta['cost']:.6f}\nanswer: {(text or '').strip()[:60]!r}")
