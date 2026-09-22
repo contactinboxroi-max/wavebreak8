@@ -69,3 +69,22 @@ what the listing carries. It caught up within minutes: the next Browse read rend
 `Standard Shipping from outside US`, **2026-10-06 to 2026-10-26**, matching dive-light's window. Journal 433d5300a510, reversal `--revert --commit`.
 **THE DEFAULT IS STILL OPEN:** the config value above still names 417882274022, so the next
 template-built listing will need the same script until the owner changes it.
+
+## THE NEXT DELIVERY LEVER, IF THERE IS ONE: EXPEDITED, AND ONLY WITH US STOCK. (2026-09-22)
+eBay's own service table, read live off Trading `GeteBayDetails` (ShippingServiceDetails):
+```
+  EconomyShippingFromOutsideUS    table 11-23 days   rendered on our listings 28-55
+  StandardShippingFromOutsideUS   table  5-10 days   rendered on our listings 13-33 (live now)
+  ExpeditedShippingFromOutsideUS  table  1-4 days    rendered: NEVER TRIED, unknown
+  ExpressShippingFromOutsideUS    table  4-7 days    ValidForSellingFlow false
+```
+**Do not guess the Expedited render off the other two.** The inflation is not a clean ratio
+(11-23 -> 28-55, 5-10 -> 13-33). The only way to know is one listing, read live, the same way the
+Standard change was tested before the other 15 went out.
+**THE HONESTY PROBLEM IS THE WHOLE QUESTION.** Known-good Choice suppliers deliver in roughly 10
+to 15 days. Any render shorter than that would promise faster than China ships, and late
+delivery is how this account got its "never got it" negative. So Expedited is only honest paired
+with a supplier that ships FROM US STOCK. `docs/lanes.md` (2026-09-22 deep read) found the selling
+listings in six candidate lanes deliver in a median 3 to 6 days, almost all from the US, which is
+why this is the lever worth testing and not a cosmetic one. Untested: US-warehouse unit cost for
+any BOM here, and whether eBay renders Expedited from an IL location at all like the table says.
