@@ -154,6 +154,64 @@ CANDIDATES = {
 }
 
 
+def tracked_keys():
+    """The live catalogue, in registry order. listings.json is the source of truth for
+    what the store sells; a lane dict never is."""
+    return [x["key"] for x in json.loads(
+        (HERE / "listings.json").read_text(encoding="utf-8"))["listings"]]
+
+
+def baseline_lanes():
+    """Our lanes for --baseline, refusing rather than screening a partial catalogue.
+
+    --baseline exists to give a candidate's soldShare a reference point read the SAME
+    way. A baseline silently missing a listing is therefore worse than no baseline,
+    because the comparison still prints and still looks complete. That is the failure
+    this repo keeps paying for: a failed read wearing a clean result.
+
+    It happened here. competitor_scout.LANES is where our lane specs live, and it went
+    4 days without fishing-pliers, so --baseline was screening 16 of 17 and saying
+    nothing. ctr_scout had the identical gap and was fixed the same way.
+
+    NOTE the specs come from competitor_scout, NOT ctr_scout. The two files carry
+    SEPARATE, DRIFTED definitions of the same 16 lanes (13 of 16 differ, some on cat
+    and must_not). They are deliberately not merged here: the recorded baseline in
+    `product data/lane_screen.json` was measured against THESE specs, so quietly
+    swapping them would invalidate that record rather than improve it.
+    """
+    tracked = tracked_keys()
+    missing = [k for k in tracked if k not in CS.LANES]
+    if missing:
+        raise SystemExit(
+            "REFUSING --baseline: {} tracked listing(s) have no lane in "
+            "competitor_scout.LANES:\n  {}\n"
+            "A baseline that is missing a listing still prints and still looks\n"
+            "complete, so this refuses instead. Add a lane per key there (q / cat /\n"
+            "must / must_not) and re-run.".format(
+                len(missing), "\n  ".join(missing)))
+    return tracked
+
+
+def check_candidates(tracked):
+    """CANDIDATES is defined as lanes we do NOT sell in. Say so when that goes stale.
+
+    A key that is now a live listing breaks the script's one comparison: it would be
+    screened twice, once as a candidate and once as OURS, and counted on both sides of
+    the candidates-against-ours read that is this script's headline. fishing-pliers did
+    exactly that once it went live on 2026-09-18.
+
+    A NOTE rather than a refusal, because which side such a lane belongs on is a
+    judgment call about the research question, not something a script should decide.
+    """
+    live = [k for k in CANDIDATES if k in tracked]
+    if live:
+        print("NOTE: {} CANDIDATE lane(s) are now LIVE tracked listings: {}.\n"
+              "      CANDIDATES means lanes we do NOT sell in. With --baseline these\n"
+              "      are screened on BOTH sides of the comparison. Drop them from\n"
+              "      CANDIDATES, or read the pair knowing they are double-counted."
+              .format(len(live), ", ".join(live)))
+
+
 def screen_lane(tok, key, spec, n):
     total, rows = CS.search(tok, q=spec["q"], cat=spec["cat"], limit=100)
     if not rows:
@@ -203,19 +261,23 @@ def main():
     ap.add_argument("--per-lane", type=int, default=15)
     ap.add_argument("--json", default="product data/lane_screen.json")
     ap.add_argument("--baseline", action="store_true",
-                    help="ALSO screen the 16 lanes we already sell in, through this exact "
+                    help="ALSO screen every lane we already sell in, through this exact "
                          "code path. Without it a candidate's soldShare has no reference "
                          "point read the same way, and a number with no baseline is how "
                          "this repo has talked itself into a lane before.")
     a = ap.parse_args()
 
-    tok = CS.token()
+    # Resolve the roster BEFORE minting a token, so a refusal spends no API call.
     pool = dict(CANDIDATES)
     lanes = list(a.lanes)
     if a.baseline:
-        for k, v in CS.LANES.items():
-            pool[f"OURS:{k}"] = v
+        tracked = baseline_lanes()
+        check_candidates(tracked)
+        for k in tracked:
+            pool[f"OURS:{k}"] = CS.LANES[k]
             lanes.append(f"OURS:{k}")
+
+    tok = CS.token()
 
     out = []
     for key in lanes:

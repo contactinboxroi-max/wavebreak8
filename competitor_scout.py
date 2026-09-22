@@ -126,6 +126,14 @@ LANES = {
         "q": "fishing pliers lip gripper line scissors kit", "cat": "179997",
         "must": [("plier", "gripper", "scissor", "cutter")],
         "must_not": ("rod", "reel", "lure", "bait", "tackle box only")},
+    # The SINGLE pliers, live 2026-09-18, NOT the 4-piece kit above. Same leaf 179997,
+    # different shelf: the kit query pulls multi-tool sets, which is what this listing
+    # competes against rather than what it sits among. Spec copied from the lane's own
+    # CANDIDATES entry in lane_screen.py, which is what it was screened and built on.
+    "fishing-pliers": {
+        "q": "fishing pliers stainless split ring", "cat": "179997",
+        "must": [("plier",)],
+        "must_not": ("electrical", "jewelry")},
 }
 
 
