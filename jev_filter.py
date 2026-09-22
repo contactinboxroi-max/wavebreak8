@@ -34,7 +34,15 @@ on the billiards lane 6 of its 8 errors were below 0.50. So the count of shaky r
 much of a lane reading rests on guesses. It does not drop them: dropping about a fifth of a
 lane would shrink the lane-size figure, which is a number this repo reads for its own sake.
 
-INERT WITHOUT EITHER HALF. No `TYPESAFE_API_KEY` or no `typesafe-sdk` and every function here
+ROUTED SINCE 2026-09-22, AND JEV IS STILL FIRST. `second_opinion` goes through
+`route.choose`, which tries Jev, then an OpenRouter free model, then a cheap paid one. Jev
+leads because it is the only rung MEASURED on this exact job; the fallbacks exist so the
+disagreement log keeps accumulating when Jev is unreachable, which used to mean the second
+opinion was simply skipped. EVERY LOGGED ROW NOW CARRIES `provider`. Do not score a sample
+without grouping on it: rows from a free model are not evidence about Jev, and pooling them
+would answer a different question than the one jev_score.py asks.
+
+INERT WITHOUT EITHER HALF. No `TYPESAFE_API_KEY` or no `typesafe-sdk` and Jev's own path here
 returns None, silently. `typesafe-sdk` is deliberately NOT in requirements.txt and must not
 become a dependency of this repo, because Jev failed one of its three bars and a lane scan has
 to work identically without it. It is installed best-effort by `.claude/hooks/session-start.sh`
@@ -123,7 +131,8 @@ def second_opinion(lane, query, rows, kw_keep):
     Nothing here is returned to the caller as a decision, and the caller must not treat it as
     one: this function's entire output is a printed summary and an append to the log.
     """
-    verdicts = classify(lane, query, [r["title"] for r in rows])
+    import route
+    verdicts, provider = route.choose(lane, query, [r["title"] for r in rows])
     if verdicts is None:
         return None
     disagree, shaky = [], 0
@@ -139,10 +148,10 @@ def second_opinion(lane, query, rows, kw_keep):
                 "ts": datetime.now(timezone.utc).isoformat(), "lane": lane, "query": query,
                 "title": r["title"], "price_total": r.get("total"),
                 "keyword": "keep" if kw_keep.get(r["title"]) else "junk",
-                "jev": choice, "jev_confidence": conf,
+                "jev": choice, "jev_confidence": conf, "provider": provider,
             })
     _append(disagree)
-    return {"n": len(verdicts), "disagree": len(disagree), "shaky": shaky,
+    return {"n": len(verdicts), "disagree": len(disagree), "shaky": shaky, "provider": provider,
             "jev_keep": sum(1 for c, _ in verdicts.values() if c == "keep")}
 
 
@@ -164,6 +173,6 @@ def line(summary):
     if not summary or not summary["n"]:
         return None
     s = summary
-    return (f"SECOND OPINION (Jev, logged not applied): agrees on "
+    return (f"SECOND OPINION ({s.get('provider') or '?'}, logged not applied): agrees on "
             f"{s['n'] - s['disagree']}/{s['n']}, disputes {s['disagree']}, "
             f"{s['shaky']} rows under {SHAKY:.2f} confidence")
