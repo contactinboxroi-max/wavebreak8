@@ -611,6 +611,27 @@ nothing here may depend on it, and `typesafe-sdk` stays out of requirements.txt.
   HYPOTHESES, never evidence, and it authorizes nothing.** It copies no upstream text, because the
   playbooks are all-rights-reserved; see `docs/vendor.md` for the decline record. **It is explicitly
   NOT an exception to the CHANGE NOTHING UNTIL 2026-10-16 freeze**, and it says so itself.
+- **LEAN ON `route.py` WHERE IT FITS. Owner instruction, 2026-09-22, and it is a standing
+  default rather than a one-off.** It was added because on 2026-09-22 Claude used the router
+  ZERO times across a long session while reading the file twice, having filed it as plumbing
+  that SCRIPTS call. `route.py`'s own second sentence names its fourth destination as
+  "CLAUDE, the agent reading this file", so it was written for the agent and was read past.
+  **THE TRIGGER, so this is a rule and not a mood:** a task that CLASSIFIES, FILTERS,
+  EXTRACTS or SUMMARISES over many items, where you can STATE what a correct answer looks
+  like. That last clause is the gate, not a nicety: `route.ask(..., check=)` is the only part
+  of the router that optimises QUALITY rather than price, and without it you have a price
+  optimiser and should say so.
+  **SAY WHICH WAY YOU WENT, OUT LOUD, EITHER WAY.** "This is a router job, sending it" or
+  "keeping this because X". A silent decision not to delegate is how the whole system went
+  unused for a session. The reverse also counts: on 2026-09-22 the lane-spec comparison
+  deliberately used the keyword filter for BOTH spec sets and left Jev out, because the
+  comparison had to hold the filter constant, and that correct call went unstated.
+  **DO NOT ROUTE `copy` OR `money`.** The router already REFUSES both, raising rather than
+  answering, because buyer-facing words and anything touching price or margin are not a $0
+  model's call. Do not route around that refusal by picking a rung by hand.
+  **THE LOG IS THE EVIDENCE AND IT IS THE ONLY EVIDENCE.** Every call appends to
+  `product data/route_log.jsonl`. If a session claims it leaned on the router, that file
+  says whether it did. Cap is `route.DAILY_CAP` ($1/day), summed off the log before the call.
 - "Which model should answer this", or adding ANY new LLM call to this repo -> `python route.py`
   (prints the live ladder, the keys it can see and today's paid spend) and READ `route.py`.
   Task class picks the rung, cheapest first: `bulk` and `junk-filter` start FREE, `reason`

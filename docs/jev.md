@@ -98,3 +98,40 @@ lane, it is a missing lane, and it cannot be scored.
 was given in advance. Re-run `jev_label_sheet.py --confirm` on fresh lanes and score with
 `jev_score.py` if you want to revisit it, and pick those lanes by the rule in the paragraph
 above rather than by how interesting the ambiguity looks.
+
+## FIRST AGENT-INITIATED ROUTER CALL, and it argues against the task I picked. (2026-09-22)
+
+**`route.py` had never been called by the AGENT, only by `ctr_scout.py`.** The owner's
+standing instruction ("lean on it where it fits") is in the CLAUDE.md navigation map. This
+is the first exercise of the path, recorded because the result is not the one that was
+expected and because the file's own rule is that a passing probe proves only itself.
+
+**THE TASK, deliberately a real one rather than a demo:** the exact job done BY HAND during
+the CLAUDE.md restructure the same day. Classify all 23 section headings as RULE (must stay
+in the always-loaded file), MAP (routing or identity) or FINDING (dated evidence). A `check=`
+was passed requiring a verdict for every heading from the valid set, which is the only part
+of the router that optimises quality rather than price.
+
+**RESULT: `reason` -> `cheap` answered first try, deepseek/deepseek-v4-flash-0731, 203
+seconds, $0.0038. It agreed with the hand classification on 15 of 23.**
+
+**READ THE DISAGREEMENTS BEFORE CONCLUDING THE MODEL WAS WRONG, BECAUSE THE TEST WAS
+PARTLY UNFAIR.** Seven of the eight were "me FINDING, model MAP", and in the actual
+restructure those same sections were SPLIT: a routing pointer stayed hot and the evidence
+moved to a shelf. The model saw only a heading while the hand label described the body, so
+it was answering a narrower question than it was scored against. On the two genuine ones it
+has a real case: "Account standing (**do not re-guess it**)" and "FEEDBACK REQUESTS HAVE NO
+API. **Settled, do not re-investigate**" both carry an imperative in the heading, and the
+model called them RULE for that reason.
+
+**THE CONCLUSION IS ABOUT THE TASK, NOT THE MODEL. This was a poor router candidate and the
+right move was to consider it and decline OUT LOUD.** 15 of 23 is nowhere near good enough
+for a job whose failure mode is relocating a safety rule, and 203 seconds for 23 short
+lines is slow enough that the hand pass was also faster. The earlier self-criticism stands
+in a corrected form: the fault was never asking the question, not failing to delegate.
+
+**WHAT IT DOES ESTABLISH, and it is worth the four-tenths of a cent:** the agent-initiated
+path WORKS end to end. `ask()` returned, `check=` passed, the row landed in
+`product data/route_log.jsonl` with rung, served model, latency and real cost from
+OpenRouter's own usage figure. Spend for the day reached $0.0146 of the $1.00 cap. The
+first real use of this path is now behind us rather than ahead.
