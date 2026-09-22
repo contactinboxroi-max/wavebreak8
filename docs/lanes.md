@@ -81,3 +81,53 @@ net margin, `lane_screen.price_gate`):
 estimate, Best Match flatters levels, 40 rows is still a sample, and nothing here prices a BOM.
 Rows with no ship estimate (multi-variation) are left out of the ship-days median, not counted
 as fast. Full rows in `product data/lane_deep.json`.
+
+## US-STOCK SUPPLIER SEARCH, FIRST PASS. (2026-09-22, `supplier_search.py --ship-from US`)
+Why: the deep read above found the selling listings deliver in a median 3 to 6 days from US
+stock. So the search is for AliExpress listings that ship FROM a US warehouse, which would make a
+short delivery promise honest (see `docs/delivery.md`, Expedited section).
+**Run from a cloud session and it worked for SEARCH pages** (13 searches, no CAPTCHA). Product
+pages still hit the CAPTCHA wall from here (5 of 5), so no delivery date and no real price was
+read. Signed out, so every price is either the new-shopper bait or the struck-through "was" price.
+```
+  lane                 budget  on-topic US  selling  units sold  FITS  CHECK  over
+  dry-bag-single        10.09        5          2         70      1      2     2
+  trekking-poles        16.91       27         13        242      1      4    22
+  kayak-seat            23.97       48         25        794      0      1    47
+  snorkel-mask-single    7.99       21         14         76      0      0    21
+  headlamp               6.20       56         32      42294      0      4    52
+  pool-float            18.80       30         18       1263      0      8    22
+  packing-cubes          8.67       26         17        689      0     11    15
+  landing-net            8.96        7          5         62      0      1     6
+  phone-pouch-single     8.51       57         13        762      1     27    29
+  camping-hammock       14.28       48         26       4298      1     12    35
+  water-shoes            9.04       32         31        899      0      4    28
+  cooler-bag            13.23       39         22       3503      0      9    30
+  sup-pump              25.56       13         10        825      0      0    13
+```
+(Budgets: the first five at the lane's SELLING price from the deep read, the other eight at the
+2026-09-16 screen median. "on-topic" = the same keyword filter as the eBay side, which is loose:
+phone cases pass as phone pouches, climbing buckles as hammocks.)
+**THE FINDING: US-WAREHOUSE SUPPLY EXISTS BUT IS THIN AND MOSTLY TOO DEAR.** In most lanes the
+majority of on-topic US listings are `over` even at the bait price. Kayak seat is boat seats,
+snorkel mask is mini scuba tanks, headlamp is branded Sofirn at $16 to $30 bait against a $6.20
+budget, SUP pump is all over. Sold counts on US listings are mostly tens, not thousands.
+**THE SHORTLIST, picked by eye from the CHECK/FITS rows (off-topic rows dropped).** Each needs a
+SIGNED-IN desktop read of: the "Ships from: United States" option selected, the exact variant we
+would sell, that variant's price and shipping, and the delivery date.
+```
+  lane             id                 sold  bait-was        note
+  dry-bag-single   3256807973542906     51  6.41-12.82      "PVC Bag With Phone Touch Dry Bag 5L 2L"
+  trekking-poles   3256812679592472     20  11.35-22.70     same title as the next, likely 1 pole vs pair
+  trekking-poles   3256812168091417     20  4.13-23.56
+  camping-hammock  3256812713054149     10  6.56-12.16      FITS even at the "was" price
+  water-shoes      3256812679604406    147  5.50-33.38      sizes: a multi-variation listing
+  water-shoes      3256811807683616     29  7.73-27.72
+  packing-cubes    3256811912214100     20  5.19-40.76      7/8/9 pc set
+  pool-float       3256812050059317      6  15.44-48.73     XL with canopy
+  headlamp         3256812781549956    142  1.28-18.67      budget only 6.20, price-war lane
+```
+**WHAT THIS DOES NOT SAY.** No real price, no delivery date, no stock depth per variant. A US
+warehouse listing can still carry a slow variant, and the kayak seat showed a default-variant
+price can be an expired promo. Rows and full card data in `product data/supplier_search.json`
+(entries with `"ship_from": "US"`).
