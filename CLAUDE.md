@@ -920,6 +920,22 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
   the default. The default applies ONLY when no target argument is given at all.
 
 ## Clear writing standard (applies to OUTPUT, not to this repo's evidence files)
+**WHO THE OWNER IS, AND IT CHANGES THE DEFAULT (added 2026-09-22, owner-confirmed).** The
+owner has NO TECHNICAL BACKGROUND. They read every reply and they decide off it, so a reply
+they cannot parse is a failed reply no matter how correct it is. **LEAD WITH THE PLAIN
+ANSWER, THEN THE DETAIL.** Name a script, an ID or an endpoint only where it is the thing
+being discussed, and say in a few plain words what it does the first time it appears.
+**THIS IS A STANDING DEFAULT, NOT A MODE TO BE SWITCHED ON WHEN ASKED.** It was added
+because the owner kept having to ask, session after session, for an answer to be explained
+as if to a 10-year-old. That request is not a preference they forgot to mention, it is
+evidence that the previous reply did not land, and it does not survive into the next
+session unless it is written here. **The pull in the other direction is real and it is
+this file's own doing:** the sections above are deliberately dense, and a session that has
+just read them will write like them unless it decides not to. Decide not to.
+**IT NEVER TRADES AWAY ACCURACY.** Rule 1 below still wins, and a number, a date, a price
+or a caveat is never rounded, dropped or softened to read more easily. Plain words about
+the real finding, never simple words about a simpler finding.
+
 **SCOPE FIRST, BECAUSE THE SCOPE IS THE WHOLE POINT.** This governs what Claude WRITES: chat
 replies, buyer messages, listing copy, drafts, commit messages, docs it authors. **It does NOT
 govern this repo's existing evidence files.** `CLAUDE.md`, `docs/strategy.md`,
