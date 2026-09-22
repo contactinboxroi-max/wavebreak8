@@ -65,6 +65,7 @@ title, 12% bid, sku unchanged). The listing carries no video, so none could drop
 **BROWSE LAGGED THE WRITE:** straight after the commit, the Browse item endpoint still rendered
 Economy, 2026-10-21 to 2026-11-18, while GetItem already read Standard. So a Browse read taken
 right after a shipping change is not a failure signal. Re-read it later, and trust GetItem for
-what the listing carries. Journal 433d5300a510, reversal `--revert --commit`.
+what the listing carries. It caught up within minutes: the next Browse read rendered
+`Standard Shipping from outside US`, **2026-10-06 to 2026-10-26**, matching dive-light's window. Journal 433d5300a510, reversal `--revert --commit`.
 **THE DEFAULT IS STILL OPEN:** the config value above still names 417882274022, so the next
 template-built listing will need the same script until the owner changes it.
