@@ -1214,16 +1214,31 @@ above rather than by how interesting the ambiguity looks.
   NOT an exception to the CHANGE NOTHING UNTIL 2026-10-16 freeze**, and it says so itself.
 - "Which model should answer this", or adding ANY new LLM call to this repo -> `python route.py`
   (prints the live ladder, the keys it can see and today's paid spend) and READ `route.py`.
-  Task class picks the rung, cheapest first: `bulk` and `junk-filter` start on a FREE model,
-  `reason` starts on a paid one at $0.03/Mtok, and **`copy` and `money` route to `claude`, which
-  RAISES rather than answering**, because buyer-facing words and anything touching price or
-  margin are not a $0 model's call. Jev stays FIRST on `junk-filter`, the one job it was
-  measured on. **Never call a provider directly from a new script**, same rule as
-  `list.fees_model()`: a hardcoded model id and a hardcoded price both rot silently. Cost comes
-  off OpenRouter's own `usage.cost`, spend is capped at `route.DAILY_CAP` ($1/day) and refused
-  rather than degraded, and every call appends rung, model, latency and cost to
-  `product data/route_log.jsonl`. **That log is the only thing here that can ever say whether a
-  cheap rung was good enough. Nothing scores quality today.**
+  Task class picks the rung, cheapest first: `bulk` and `junk-filter` start FREE, `reason`
+  starts on a cheap paid band, and **`copy` and `money` route to `claude`, which RAISES rather
+  than answering**, because buyer-facing words and anything touching price or margin are not a
+  $0 model's call. Jev stays FIRST on `junk-filter`, the one job it was measured on.
+  **ALMOST NO MODEL ID IS HARDCODED, ON PURPOSE.** A rung is `openrouter/free` or
+  `openrouter/auto` plus a `cost_tier` band, so OpenRouter picks the model from ~30 task types
+  ranked by the trailing-7-day spend of its whole user base, and a deprecated free model is
+  their problem rather than a rotting list here. **The first version of this file DID hardcode
+  three free model ids and hand-sorted its own price tiers, and that was wrong twice over:** a
+  list nothing verifies rots (the listings.json lesson), and it ranked tiers on INPUT price
+  while `~deepseek/deepseek-v4-flash-latest` is $0.03/Mtok in and **$1.00 out**. Do not
+  re-introduce a named model without a reason the market signal cannot serve; `model=` exists
+  for that case.
+  **PASS `check=` WHENEVER YOU CAN STATE WHAT A CORRECT ANSWER LOOKS LIKE.** It is the only
+  part of this router that optimises QUALITY rather than price: a rung whose answer fails the
+  check is treated as a failure and the ladder climbs. Without it you have a price optimiser,
+  so say so rather than claiming the routing is smart. `route.choose()` is the worked example,
+  rejecting any verdict set that does not cover every title.
+  Two ceilings, and they differ: `provider.max_price` REFUSES a request server-side, and
+  `route.DAILY_CAP` ($1/day) is summed off the log before the call. Neither degrades quietly,
+  same reasoning as `list.fees_model()`. Cost comes off OpenRouter's own `usage.cost`, never a
+  price table here. Every call appends rung, the model actually SERVED, latency and cost to
+  `product data/route_log.jsonl`, **including rejected answers, which are the rows that say a
+  band is too cheap. That log is still the only thing that can score a rung. Nothing here
+  measures quality on its own.**
 - Planning or proposing ANY test, or "how long should we run this", or "was that result real" ->
   `Skill(ab-testing)`, vendored from github.com/coreyhaines31/marketingskills (ONE skill of fifty,
   see `docs/vendor.md`), files byte-identical to upstream. **Use it BEFORE a test runs, not after it
