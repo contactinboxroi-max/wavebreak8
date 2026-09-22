@@ -79,6 +79,17 @@
    "then": "Clicks appear (the 14 kits move off 0.00% CTR) -> delivery was the binding constraint; push for first sales and spend the feedback window on clean fulfilment, each one being worth about 1.5 points of badge. Still zero clicks on ~4,400 impressions with delivery, one title and one image all fixed -> it is not the listings, it is the lanes, and the $313/month ceiling says do NOT rebuild inside them. CALL IT rather than re-litigating with a seventeenth cosmetic change. Judge on CTR, not raw counts: the store-wide impression tide fell about 16% over the last comparable period.",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "pro-dive-price-cut-readout",
+   "due": "2026-10-16",
+   "what": "Read out the pro-dive watcher price cut (Mask + Mount Only 39.99 -> 36.99, Complete 57.99 -> 54.99, live 2026-09-22)",
+   "why": "pro-dive 157159947957 had 16 watchers and no sale since 2026-07-04. Send Offers refuses multi-variation listings, so a price drop of at least 5% was the only channel to them (eBay's watcher price-drop alert: community-reported threshold, not in eBay's help pages, unverified on a multi-variation listing, and buyers can opt out). Baseline, captured before the change: 392 impressions / 6 views / 0 transactions over the 24d to 2026-09-21. Owner go 2026-09-22, a SECOND override of the 2026-09-16 freeze; pro-dive is in neither live test, so the 14-kit readout stays attributable. One sale proves nothing statistically: this is a cheap bet, not a test.",
+   "then": "python learn.py scores it from journal 32a9f5ecd0c3 (metric txn). Cross-check with python sales_report.py and the watch count in python watchers_prep.py. DECISION RULE, set before the data: a pro-dive sale landed -> KEEP the price through the feedback window and fulfil it clean. No sale -> REVERT with python pro_dive_reprice_apply.py --revert --commit (owner go first), because the mask tier was already at the lane median and the cut costs about $2.18 per future sale for nothing.",
+   "repeat_days": null,
+   "done": false,
+   "last_read": null,
+   "outcome": null
   }
  ]
 }
