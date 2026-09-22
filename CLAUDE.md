@@ -74,6 +74,14 @@ it cannot separate them, and a pivot verdict also writes off the re-skin work. O
 THE OVERRIDE AND IS NOT NEGOTIABLE: **dive-nav 158112804122 position 0 does not change before
 2026-10-16**, because it is the live hero-image test (baseline 637 ad impressions / 0 clicks).
 Everything else about that listing can be re-skinned. See `docs/brand.md` section 10.
+**AMENDED AGAIN 2026-09-22: A SECOND OWNER OVERRIDE, pro-dive PRICE ONLY.** Mask + Mount Only
+39.99 -> **36.99**, Complete 57.99 -> **54.99**, all 8 offers, by `pro_dive_reprice_apply.py`
+(GET-verified, listing re-read 8/8, verify.py IN SYNC, video intact). Why: 16 watchers, no sale
+since 2026-07-04, and Send Offers refuses multi-variation listings, so a drop of at least 5% is
+the only channel to them (watcher price-drop alert, community-reported, unverified on a
+multi-variation listing). **pro-dive is in NEITHER live test**, so the 14-kit read stays clean.
+Margins are 7.0% / 6.9%, under the 12% autonomous floor on purpose: an attended owner call.
+Readout and the pre-set keep/revert rule: `calendar.json` `pro-dive-price-cut-readout`.
 **ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers
 both live tests, because the dive-nav image change landed the same day. The baseline to beat is
 hard: **the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 09-14.**

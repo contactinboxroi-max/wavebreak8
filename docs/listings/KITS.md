@@ -6,6 +6,9 @@
   919011/917011/922011. Only listing with real traffic + a CVR window. Reorder: base 3256804453967780
   ("<Color> Set Mount" full / "<Color> Mask Mount" mask) + antifog 3256808266481523 + mesh
   3256809198370250 (order 4+).
+  **REPRICED 2026-09-22 (owner go): Mask + Mount Only 39.99 -> 36.99, Complete 57.99 -> 54.99**,
+  to fire eBay's watcher price-drop alert at 16 watchers. Undo: `python pro_dive_reprice_apply.py
+  --revert --commit`. Keep/revert rule is in calendar.json `pro-dive-price-cut-readout`.
 - **Snorkel Care Kit** 158086617150 - single-SKU, Green. SKU `KIT-snorkel-care-kit`, offer
   208951241011. Style = template for composite images. Reorder: keeper + antifog + mouthpiece
   (fulfillment.json). Cart <$10 -> pays ship.
