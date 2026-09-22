@@ -37,7 +37,10 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
-SKIP_DIRS = {".git", "__pycache__", ".claude", "node_modules", "firebase", "brand"}
+# .ae_profile is the gitignored chromium profile for the supplier checks. Its internals are
+# Chrome's own bookkeeping (Crashpad, component_crx_cache, and 60 more), so warning that they
+# lack a CONTEXT.md is noise, and noise in a governance report trains people to ignore it.
+SKIP_DIRS = {".git", "__pycache__", ".claude", "node_modules", "firebase", "brand", ".ae_profile"}
 
 OK, WARN, FAIL = "ok", "WARN", "FAIL"
 
@@ -243,6 +246,33 @@ def check_folders_have_contracts(f):
         f.add(OK, "contracts", "every populated folder carries a contract")
 
 
+def _run_map_checker(f, label, args):
+    """Run one of the map's own checkers. Both are read-only under --check."""
+    try:
+        r = subprocess.run([sys.executable, *args], cwd=HERE, capture_output=True,
+                           text=True, timeout=60)
+    except (OSError, subprocess.SubprocessError) as e:
+        f.add(FAIL, "routing", f"{label} could not run: {type(e).__name__}: {e}",
+              f"python {' '.join(args)}")
+        return
+    lines = (r.stdout or r.stderr).strip().splitlines()
+    last = lines[-1][:220] if lines else "(no output)"
+    if r.returncode:
+        f.add(FAIL, "routing", f"{label}: {last}", f"python {' '.join(args)}")
+    else:
+        f.add(OK, "routing", f"{label}: {last}")
+
+
+def check_routing_layer(f):
+    """docs/map is a registry whose fields are citations, so it gets the same writer-and-
+    checker rule as every other registry here. Until 2026-09-22 nothing checked it, and
+    the rot was real: counts a month out of date, a card saying the store was ARMED when
+    `autonomy.ACTIVATION` says SUPERVISED, and path:line citations pointing at whatever
+    line had moved into that number."""
+    _run_map_checker(f, "map twins", ["docs/map/_meta/gen-twins.py", "--check"])
+    _run_map_checker(f, "map index", ["docs/map/_meta/gen-index.py", "--check"])
+
+
 def check_new_modules_have_selftests(f):
     """Any module in the autonomy spine must be able to prove it still works."""
     spine = ["clock.py", "journal.py", "autonomy.py", "write_gate.py", "metrics.py",
@@ -323,6 +353,7 @@ CHECKS = [
     check_honesty_claims_absent_from_live_copy,
     check_decisions_are_fresh,
     check_folders_have_contracts,
+    check_routing_layer,
     check_new_modules_have_selftests,
     check_journal_integrity,
 ]

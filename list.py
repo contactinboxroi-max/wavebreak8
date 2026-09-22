@@ -324,9 +324,10 @@ def api(method, path, token, body=None):
 
     # VIDEO GUARD. A PUT to an inventory item or group is a FULL REPLACE, and videoIds does
     # not dependably round-trip on GET, so the usual GET-then-PUT echo can omit a video the
-    # listing actually carries. Hooking in here covers all 37 scripts that route through
-    # api() with one edit instead of 37 divergent patches. It is never allowed to break a
-    # call: a guard that can fail a publish is worse than the drop it prevents. See
+    # listing actually carries. Hooking in here covers all 66 scripts that route through
+    # api() with one edit instead of 66 divergent patches (re-counted 2026-09-22). It is
+    # never allowed to break a call: a guard that can fail a publish is worse than the drop
+    # it prevents. See
     # video_guard.py for why this is insurance against an UNPROVEN failure, not a fix for an
     # observed one.
     if str(method).upper() == "PUT" and body is not None:

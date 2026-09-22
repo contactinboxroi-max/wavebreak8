@@ -1,7 +1,7 @@
 # processes: the movements
 
-Eight verbs. Only movements that actually run. This shelf is deliberately short: the repo has 106
-scripts and eight things it does.
+Eight verbs. Only movements that actually run. This shelf is deliberately short: the repo has 173
+tracked root scripts (re-counted 2026-09-22) and eight things it does.
 
 | Verb | Card | Universe |
 |---|---|---|
@@ -18,26 +18,29 @@ Eight rather than the usual five or six, and the eighth is honest rather than ti
 is half ghost and the card says which half. The cross-link routine earned its verb because it runs
 every day on a schedule, not because it is complex.
 
-## The ghost branch
+## The ghost branch, and the half of it that was retracted
 
-A whole working, tested branch of this repo cannot run for this owner. It is not broken. The root
-`CLAUDE.md` established on 2026-08-16 that the owner works from an iPad and a phone, and that the
-"Windows box" the prose assumes throughout is not in use.
+Built 2026-08-16, when the root `CLAUDE.md` said the owner worked from an iPad and a phone and the
+"Windows box" the prose assumes throughout was not in use. That ghosted a working, tested,
+desktop-only branch of this repo. **RETRACTED IN PART ON 2026-09-17: the owner has a computer with
+supplier access and works from a desktop.** Read `ghost` as "unproven for this owner", not
+"impossible", and check the root `CLAUDE.md` environment section before refusing anything.
 
-| Ghost | Why |
+| Was ghost | Status on 2026-09-22 |
 |---|---|
-| `dashboard.py`, `Start Dashboard.bat` | binds `127.0.0.1:8000` (`dashboard.py:318`) and the `.bat` is Windows-only |
-| `firebase/`, `notifications_setup.py` | the push-webhook dashboard behind it |
-| `scrape.py`, `pipeline.py` | Playwright (`scrape.py:49`); chromium networking is broken in a cloud session and iOS cannot run it at all |
-| `supplier_check.py --backend local` | imports `scrape.py`, so same blocker |
-| `supplier_check.py --backend browserless` | works, but considered and DECLINED by the owner on 2026-08-16 |
-| `inventory.json` | one vestigial reader, see its card |
+| `supplier_check.py --backend local` | **LIVE PATH, PROVEN.** A 38-product audit ran from the desktop, signed in, on 2026-09-21, and `--selftest` exits 0 on this backend and on the stub. It imports `scrape.py`, which is why it needs the desktop. |
+| `scrape.py`, `pipeline.py` | Run from the desktop (Playwright, `scrape.py:49`). From a CLOUD session the wall is a CAPTCHA on a datacenter IP, not a broken connection; `scrape.has_captcha` detects it, so a check reports UNREADABLE rather than a verdict. |
+| `supplier_check.py --backend browserless` | Still DECLINED by the owner on 2026-08-16, and NOT reopened: a hosted browser has the same datacenter-IP problem. Do not propose it. |
+| `dashboard.py`, `Start Dashboard.bat`, `firebase/`, `notifications_setup.py` | Still unproven. Binds `127.0.0.1:8000` (`dashboard.py:318`) and nothing here has ever asked for it. |
+| `inventory.json` | Still vestigial: one reader, see its card. |
 
-**Do not propose any of these to the owner.** Before recommending an action, ask whether it needs a
-desktop. The repo's prose will happily send you the wrong way.
+**Before recommending an action, ask which machine it needs.** eBay-API and repo work runs from a
+cloud session; a rendered supplier page, a cart, Terapeak and the seller-standards dashboard need
+the desktop. The repo's prose will happily send you the wrong way, and it has done so in both
+directions.
 
-What survives: `supplier_check.py --checklist` prints a manual sheet that works from a phone, and
-blast-radius ordering means four taps cover 10 of the 16 kits.
+What also survives: `supplier_check.py --checklist` prints a manual sheet that works from a phone,
+and blast-radius ordering means the top four taps cover most of the kits.
 
 ## Leftover, not ghost
 

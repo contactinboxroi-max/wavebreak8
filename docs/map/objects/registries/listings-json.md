@@ -9,8 +9,9 @@ entity: listings.json
 
 # listings.json
 
-The per-listing registry. 16 rows, one per tracked kit, plus a store-wide `feesModel`. It is the
-declared single source of truth for live listing state, and 44 of 106 root scripts read it.
+The per-listing registry. One row per tracked kit, plus a store-wide `feesModel`. It is the
+declared single source of truth for live listing state, and 60 tracked root scripts read it
+(re-counted 2026-09-22).
 
 ## Why this shape
 

@@ -55,7 +55,8 @@ Declined for two independent reasons. Either alone is sufficient.
    the next read be attributable.
 
 Its other selling point, a knowledge graph over your own material, is already done here offline and
-better: `docs/map/` (19 nouns and a change-impact index, built 2026-08-16 with `icm-architect`).
+better: `docs/map/` (24 nouns and a change-impact index, built 2026-08-16 with `icm-architect`,
+re-counted 2026-09-22).
 
 **Revisit if all three hold:** the $313/month ceiling in `docs/competitor-research.md` has been
 cleared and there is spare budget; a lane decision genuinely turns on a forward-looking question no

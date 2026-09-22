@@ -24,9 +24,9 @@ None". KIT-adv-drybag is a Seller Hub attach and DOES read its videoId back. Rou
 is inconsistent and cannot be used to infer how a video was attached, nor whether one exists.
 
 WHERE IT HOOKS IN. list.api() calls this on every PUT to an inventory item or item group, so
-all 37 scripts that route through it are covered by one edit rather than 37 divergent
-patches. The two scripts that use requests directly (video_attach.py, aspects_apply.py)
-already handle videoIds themselves.
+all 66 scripts that route through it are covered by one edit rather than 66 divergent
+patches (re-counted 2026-09-22). The two scripts that use requests directly (video_attach.py,
+aspects_apply.py) already handle videoIds themselves.
 
 SOURCE OF TRUTH is product data/video_ids.json joined to listings.json on itemId, never on
 key: video_ids keys are short (beach_v4) and listings.json keys are long (beach-dry-set-v4),

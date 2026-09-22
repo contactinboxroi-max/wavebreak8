@@ -18,7 +18,7 @@ An index, not an explanation. The waterfalls live on the cards. If this page and
 | **ending a listing** | `objects/ebay-entities/ad-and-campaign.md` (ending auto-removes the ad; do NOT run `unpromote.py`), `objects/ebay-entities/volume-promotion.md` (prune ENDED), then `coverage_audit.py` |
 | **ending an UNTRACKED listing** | `processes/verify-drift.md` (the untracked direction), `end_untracked.py` (`end_untracked.py:116`) |
 | **reading traffic / why no clicks** | `objects/ebay-entities/listing.md`, `analytics_report.py` (`analytics_report.py:144`), `ctr_scout.py` (`ctr_scout.py:144`) |
-| **anything in `list.py`** | `objects/spine/list-py.md`. 74 scripts import it. |
+| **anything in `list.py`** | `objects/spine/list-py.md`. 97 tracked root scripts import it (re-counted 2026-09-22). |
 | **credentials** | `objects/spine/credentials.md`, `processes/auth.md` |
 | **a new variation axis** | `objects/ebay-entities/sku.md`, `objects/ebay-entities/order.md`, `processes/fulfil-order.md`. Order-test it before it can sell. |
 
@@ -34,8 +34,9 @@ Not a full list. These are the ones where the obvious next move is the wrong one
    Read the verify line the script prints.
 3. **A green check only covers what it looked at.** `verify.py` said "IN SYNC. No drift." through a
    wrong title on 5 of 16 listings and a 13-point-optimistic margin. Read the banner's scope line.
-4. **Ask whether the action needs a desktop.** A third of this repo cannot run for this owner. See
-   `processes/CONTEXT.md`, the ghost branch.
+4. **Ask which machine the action needs.** A cloud session runs everything eBay-API, but a
+   rendered supplier page, a cart, Terapeak and the seller-standards dashboard need the desktop,
+   which the owner has had since 2026-09-17. See `processes/CONTEXT.md`.
 
 ## What is deliberately not indexed here
 

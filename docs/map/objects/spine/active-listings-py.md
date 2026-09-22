@@ -9,10 +9,10 @@ entity: active_listings.py
 
 # active_listings.py
 
-The Trading-API half of the shared code path. Imported by **25+ root scripts** and growing
-(`store_status.py:86`, `order_prep.py`, `verify.py`, `video_audit.py`, `coverage_audit.py` all use
-it). If `list.py` is the REST library, this is the XML-SOAP library: it wraps the calls that have
-no REST equivalent.
+The Trading-API half of the shared code path. Imported by **31 tracked root scripts** and growing
+(re-counted 2026-09-22; `store_status.py:86`, `order_prep.py`, `verify.py`, `video_audit.py`,
+`coverage_audit.py` all use it). If `list.py` is the REST library, this is the XML-SOAP library: it
+wraps the calls that have no REST equivalent.
 
 ## Why this shape
 
@@ -26,7 +26,7 @@ Two jobs, both small, both on the path of almost every Trading call:
   (`eps_upload.py:33`, `store_status.py`).
 
 The script also lists ACTIVE listings via `GetMyeBaySelling` when run directly (`active_listings.py:49`
-`main`), but that is the original migration tool use, not why the other 25 scripts import it.
+`main`), but that is the original migration tool use, not why the other 30 scripts import it.
 
 ## Shape
 
@@ -56,7 +56,7 @@ Citations: `active_listings.py:25`, `active_listings.py:44`, `active_listings.py
 
 | Surface | Role |
 |---|---|
-| 25+ root scripts | import |
+| 31 tracked root scripts | import |
 | `list.py` | provides the token it mints |
 
 ## See

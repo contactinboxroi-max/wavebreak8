@@ -3,14 +3,17 @@ type: object
 cluster: spine
 universe: live
 status: verified
-verified: 2026-08-20
+verified: 2026-09-22
 entity: autonomy.py
 ---
 
 # autonomy-policy
 
 The decision about what the agent may do with nobody watching. One module, twelve action classes,
-eight of them autonomous and four structurally owner-only. Armed 2026-09-19; SUPERVISED before it.
+eight of them autonomous and four structurally owner-only. **`autonomy.ACTIVATION` reads
+2026-10-17, and that date is a HOLDING date, not an authorization** (deferred from 2026-09-19 on
+2026-09-17, owner decision). The store is SUPERVISED; `python autonomy.py --preflight` prints the
+live mode.
 
 ## Why this shape
 
@@ -40,9 +43,10 @@ saying "lanyard", which both kits truthfully ship. Same trap the aspect audit al
 store-wide diff manufactures false positives. `bans_for(key)` merges global bans with that
 listing's own.
 
-Citations: `autonomy.py:111` (CLASSES), `autonomy.py:347` (authorize), `autonomy.py:224`
-(bans_for), `autonomy.py:455` (preflight), `autonomy.py:159` (MONEY_CLASSES),
-`autonomy.py:171` (MIN_MARGIN_OFFER), `write_gate.py:144`, `list.py:254`.
+Citations: `autonomy.py:162` (CLASSES), `autonomy.py:430` (authorize), `autonomy.py:307`
+(bans_for), `autonomy.py:550` (preflight), `autonomy.py:242` (MONEY_CLASSES),
+`autonomy.py:254` (MIN_MARGIN_OFFER), `autonomy.py:95` (ACTIVATION), `autonomy.py:115`
+(SCOPED_GRANTS), `write_gate.py:144`, `list.py:283`.
 
 ## Shape
 

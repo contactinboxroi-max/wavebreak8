@@ -9,7 +9,8 @@ produces: ["../objects/registries/journal-jsonl.md", "../objects/registries/less
 
 # run-unattended
 
-One cycle of the store operating itself. SUPERVISED until 2026-09-19, AUTONOMOUS after.
+One cycle of the store operating itself. **SUPERVISED.** `autonomy.ACTIVATION` reads 2026-10-17
+(read from the module on 2026-09-22) and that date is a HOLDING date, not an authorization.
 
 ## Input → Movement → Output
 

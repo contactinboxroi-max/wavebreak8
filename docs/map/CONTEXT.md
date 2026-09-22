@@ -14,11 +14,13 @@ because roughly a third of this repo is code that runs fine and should never be 
 | `leftover` | Still present, no longer the main path. Usually a one-shot that already ran, or a superseded version. | Touch only if that path is in scope. Do not delete on sight: several are the only record of how a live listing was built. |
 | `ghost` | Filed but not wired for this owner. | Do NOT implement against these, and do not propose them to the owner. |
 
-**The ghost branch here is unusual and worth stating plainly.** The root `CLAUDE.md` established
-on 2026-08-16 that the owner works from an iPad and a phone and that the "Windows box" this repo's
-prose assumes is not in use. That retroactively ghosted a working, tested, desktop-only branch of
-the codebase. Nothing is broken. It simply cannot run for this owner. See `processes/CONTEXT.md`
-and the individual cards for which ones.
+**The ghost branch here is unusual and worth stating plainly.** It was built 2026-08-16, when the
+root `CLAUDE.md` said the owner worked from an iPad and a phone and the "Windows box" this repo's
+prose assumes was not in use, which retroactively ghosted a working, tested, desktop-only branch
+of the codebase. **The desktop half of that was RETRACTED on 2026-09-17: the owner has a computer
+with supplier access and works from a desktop.** So read `ghost` as "unproven for this owner", not
+"impossible", and check the root `CLAUDE.md` environment section before refusing anything.
+`processes/CONTEXT.md` carries the per-item status.
 
 ## Name collisions, stated once
 

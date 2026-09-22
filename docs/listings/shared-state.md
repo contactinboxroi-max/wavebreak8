@@ -57,8 +57,9 @@ Only Trading GetItem speaks to the LISTING. A 204 is not proof either. Read the 
 **THE RISK THAT FOLLOWS: an echo-the-GET full replace can omit a videoIds the listing really has,
 and a full replace erases anything absent from the body.** GUARDED CENTRALLY as of 2026-08-02 by
 `video_guard.py`, hooked into `list.api()`, which injects the staged videoId from video_ids.json
-into any PUT to an inventory item or group. That covers all 37 scripts routing through `api()` in
-one edit; video_attach.py and aspects_apply.py use requests directly and already handle it. The
+into any PUT to an inventory item or group. That covers all 66 scripts routing through `api()` in
+one edit (re-counted 2026-09-22); video_attach.py and aspects_apply.py use requests directly and
+already handle it. The
 guard never overwrites a DIFFERENT video already in the body (that is a decision, not a repair), no-ops
 on unknown SKUs so pre-publish creates are untouched, and is wrapped so it can never fail a call.
 **THE DROP IS NOW PROVEN, 2026-09-16. THIS PARAGRAPH USED TO SAY IT WAS UNPROVEN AND THAT IS

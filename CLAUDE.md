@@ -574,10 +574,11 @@ nothing here may depend on it, and `typesafe-sdk` stays out of requirements.txt.
   answers what the components ARE; only the audit answers whether an order resolves to them.
 - "What IS this file/entity" or "what else moves if I change it" -> `docs/map/` (system map of this
   repo, built 2026-08-16). `docs/map/CLAUDE.md` routes; `docs/map/effects/CONTEXT.md` is the
-  change-impact index; `docs/map/objects/_index.md` lists 19 nouns. It CITES this tree and never
-  restates it, so where a card and the code disagree, the code wins and the card is stale. Read
-  `docs/map/CONTEXT.md` before trusting any card: it carries the live/leftover/ghost marks, and a
-  third of this repo is code that runs fine and must never be run (the desktop-only branch).
+  change-impact index; `docs/map/objects/_index.md` lists 24 nouns (re-counted 2026-09-22). It
+  CITES this tree and never restates it, so where a card and the code disagree, the code wins and
+  the card is stale. Read `docs/map/CONTEXT.md` before trusting any card: it carries the
+  live/leftover/ghost marks, and the ghost half of that was CORRECTED 2026-09-17 when the desktop
+  came back, so read `ghost` as "unproven for this owner" rather than "cannot run".
 - Structuring a folder, a repo or a body of notes so a later agent can walk it ("ICM this", "map
   this repo", "what would a change hit") -> `Skill(icm-architect)`, vendored from
   github.com/RinDig/icm-architect, files byte-identical to upstream. READ

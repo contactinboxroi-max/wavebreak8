@@ -4,18 +4,27 @@
 Also acts as the map's CHECKER, which is the point. The root CLAUDE.md's hardest-won lesson is
 that a registry field with no writer and no checker rots silently for weeks. A card shelf is a
 registry. So this script refuses to print `verified` for a card whose body carries no `path:line`
-citation, and prints CLAIM-NO-CITE instead. Run it after editing any card.
+citation, and prints CLAIM-NO-CITE instead. It also resolves every citation it can (the file
+exists, and is at least that long) and prints DANGLING for the ones that do not.
+
+What it CANNOT check is whether a line still MEANS what the card says. The card's `verified` date
+is that claim, and a card whose citations have moved needs a re-read, not a rebuild.
+
+    python _meta/gen-index.py           # rebuild, and check every claim
+    python _meta/gen-index.py --check   # check only, write nothing
 
 Exit 0 = index rebuilt and every claim is backed. Exit 1 = rebuilt, but something claims more
 than it cites.
 """
 import re
+import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+REPO = ROOT.parent.parent
 OBJECTS = ROOT / "objects"
-CITE = re.compile(r"`[^`\n]+\.(py|json|md|sh|html|bat):\d+`")
+CITE = re.compile(r"`([^`\n]+?\.(?:py|json|md|sh|html|bat)):(\d+)`")
 
 
 def frontmatter(text):
@@ -32,8 +41,43 @@ def frontmatter(text):
     return out
 
 
-def main():
-    rows, problems = [], []
+def dangling_citations(text):
+    """Every `path:line` must resolve. A citation to a missing file is a dead route.
+
+    Catches the cheap rot: a renamed or deleted target. It cannot catch a line number that
+    still exists but no longer holds the symbol the card names.
+    """
+    out = []
+    for target, line in CITE.findall(text):
+        path = REPO / target
+        if not path.exists():
+            out.append(f"{target}:{line} (no such file)")
+        elif len(path.read_text(encoding="utf-8", errors="replace").splitlines()) < int(line):
+            out.append(f"{target}:{line} (file is shorter than that)")
+    return out
+
+
+def tracked_root_scripts():
+    """Tracked root .py files. The counts quoted in the docs are of TRACKED files; the
+    gitignored `_probe_*.py` scratch files are not part of the repo."""
+    try:
+        out = subprocess.run(["git", "ls-files", "*.py"], cwd=REPO,
+                             capture_output=True, text=True, timeout=20)
+    except (OSError, subprocess.SubprocessError):
+        return []
+    if out.returncode != 0:
+        return []
+    return [f for f in out.stdout.splitlines() if "/" not in f]
+
+
+def importers(module, scripts):
+    pat = re.compile(rf"^\s*(?:import {module}\b|from {module} import)", re.M)
+    return sum(1 for f in scripts
+               if pat.search((REPO / f).read_text(encoding="utf-8", errors="replace")))
+
+
+def main(argv):
+    rows, problems, dangling = [], [], []
     for card in sorted(OBJECTS.rglob("*.md")):
         if card.name in ("_index.md", "CONTEXT.md"):
             continue
@@ -43,11 +87,15 @@ def main():
         body = text.split("\n---", 1)[-1]
         if status == "verified" and not CITE.search(body):
             status = "CLAIM-NO-CITE"
-            problems.append(card.relative_to(ROOT))
+            problems.append(card.relative_to(OBJECTS).as_posix())
+        dangling += [f"{card.relative_to(OBJECTS).as_posix()}: {d}"
+                     for d in dangling_citations(text)]
         rows.append((
             fm.get("cluster", "?"),
             card.stem,
-            str(card.relative_to(OBJECTS)),
+            # as_posix, not str(): str() yields backslashes on Windows, and a markdown
+            # link with backslashes does not resolve. That broke this index on 2026-09-22.
+            card.relative_to(OBJECTS).as_posix(),
             fm.get("universe", "?"),
             status,
             fm.get("entity", ""),
@@ -67,17 +115,31 @@ def main():
         ent = f"`{entity}`" if entity else ""
         lines.append(f"| {cluster} | {stem} | [{rel}]({rel}) | {universe} | {status} | {ent} |")
     lines.append("")
-    (OBJECTS / "_index.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-
-    print(f"wrote {OBJECTS / '_index.md'} ({len(rows)} cards)")
-    if problems:
-        print("\nCLAIM-NO-CITE (frontmatter says verified, body has no path:line):")
-        for p in problems:
-            print(f"  {p}")
+    if "--check" in argv:
+        print(f"CHECK ONLY, nothing written: {OBJECTS / '_index.md'} ({len(rows)} cards)")
+    else:
+        (OBJECTS / "_index.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print(f"wrote {OBJECTS / '_index.md'} ({len(rows)} cards)")
+    scripts = tracked_root_scripts()
+    if scripts:
+        # Printed so the counts quoted in the catalog can be re-checked in one command
+        # instead of hand-counted, which is how they went stale.
+        print(f"tree now: {len(scripts)} tracked root .py, "
+              f"{importers('list', scripts)} import list.py, "
+              f"{importers('active_listings', scripts)} import active_listings.py")
+    for label, items in (
+        ("CLAIM-NO-CITE (frontmatter says verified, body has no path:line)", problems),
+        ("DANGLING CITATION (names a file that is missing or shorter than the line)", dangling),
+    ):
+        if items:
+            print(f"\n{label}:")
+            for p in items:
+                print(f"  {p}")
+    if problems or dangling:
         return 1
-    print("every verified card carries a citation.")
+    print("every verified card carries a citation, and every citation resolves.")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))

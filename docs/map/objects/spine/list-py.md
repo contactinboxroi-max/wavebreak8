@@ -3,14 +3,15 @@ type: object
 cluster: spine
 universe: live
 status: verified
-verified: 2026-08-16
+verified: 2026-09-22
 entity: list.py
 ---
 
 # list.py
 
-349 lines, imported by **74 of 106** root scripts. Config, credentials, token minting, the HTTP
-call, the fee model, and the payload builders. Nothing in this repo is more connected.
+418 lines, imported by **97 of 173** tracked root scripts (re-counted 2026-09-22; the three counts
+are printed by `python _meta/gen-index.py`). Config, credentials, token minting, the HTTP call, the
+fee model, and the payload builders. Nothing in this repo is more connected.
 
 ## Why this shape
 
@@ -21,8 +22,9 @@ chokepoint could fix:
   **hard-exits rather than defaulting**. Three scripts had hardcoded `0.135`, so correcting the
   registry alone would have been cosmetic. A silent fallback to a wrong rate is the exact failure
   this function ends.
-- **`api()` (`list.py:254`)** is the one HTTP path, which is what let the video guard cover all 37
-  API-touching scripts in a single edit (`list.py:266`).
+- **`api()` (`list.py:283`)** is the one HTTP path, which is what let the video guard cover every
+  caller in a single edit (`list.py:286`, where the autonomy write gate now hooks too). 66 tracked
+  root scripts call it (re-counted 2026-09-22).
 - **`_expand_b64()` (`list.py:58`)** decodes any `EBAY_*_B64` env var. See `credentials.md` for why
   base64 and not quoting.
 - **`cfg` (`list.py:120`)** reads `os.environ` with `.env` layered on top, so a cloud session with
@@ -44,7 +46,7 @@ chokepoint could fix:
 
 ## If you change this
 
-- **Hits:** 74 scripts. `api()` in particular is on the path of every write the store makes, so a
+- **Hits:** 97 scripts. `api()` in particular is on the path of every write the store makes, so a
   regression here is a store-wide regression. The fee accessor reaches every margin, every floor,
   and the offers-to-buyers guard.
 - **Does not hit:** `scrape.py`, `compose_*.py`, and the image and video composition scripts, which
@@ -54,7 +56,7 @@ chokepoint could fix:
 
 | Surface | Role |
 |---|---|
-| 74 root scripts | import |
+| 97 tracked root scripts | import |
 | `video_guard.py` | hooked into `api()` |
 
 ## See
