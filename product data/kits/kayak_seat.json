@@ -24,7 +24,7 @@
 
   "plannedPrice": "39.99",
   "priceLadder": {
-    "_note": "Fee model from listings.json feesModel (0.1554 effective + $0.40 fixed) plus 12% promoted. Computed by kayak_seat_kit_apply.margin_line, never by hand.",
+    "_note": "Fee model from listings.json feesModel (0.1554 effective + $0.40 fixed) plus 12% promoted. Computed by kayak_seat_kit_apply.margin_line, never by hand. **THE POOL/NO-POOL SPLIT IS MOOT AS OF 2026-09-22: the supplier price moved far enough that no combination of these is viable. Kept as the record of what was true on 2026-09-18.**",
     "39.99_pool": {"landed": 17.98, "feePct": 0.2754, "profit": 10.60, "margin": 0.265, "promo": 0.12},
     "39.99_nopool": {"landed": 19.97, "feePct": 0.2754, "profit": 8.61, "margin": 0.215, "promo": 0.12},
     "34.99_pool": {"landed": 17.98, "feePct": 0.2754, "profit": 6.97, "margin": 0.199, "promo": 0.12},
@@ -32,8 +32,8 @@
   },
   "_priceNote": "HOLD $39.99 OR ABOVE. $34.99 is 19.9% (AMBER) and sits under the 20% keep margin the lane gate was computed against. The no-pool case (+$1.99 if the single-item cart misses free ship) is 21.5%, still above the floor.",
 
-  "landedTotalEst": 17.98,
-  "_landedNote": "US ship-to, USD, read 2026-09-18. The search card read $17.98 and the product page read $17.98, which is the ONE case in that run where the card was accurate; two trekking-pole cards read $9.28/$9.55 against pages of $37.10/$14.03. Free shipping reported on the page. If a cart ever shows a ship charge, the landing is $19.97 and the ladder above already prices it.",
+  "landedTotalEst": 32.7,
+  "_landedNote": "**SUPERSEDED 2026-09-22. The 2026-09-18 read of $17.98 was real at the time and is now an expired promo; the same page reads $32.70 for the Green variant and $26.47 for Grey. The paragraph below is kept as the record of what was measured then, NOT as a current cost.** US ship-to, USD, read 2026-09-18. The search card read $17.98 and the product page read $17.98, which is the ONE case in that run where the card was accurate; two trekking-pole cards read $9.28/$9.55 against pages of $37.10/$14.03. Free shipping reported on the page. If a cart ever shows a ship charge, the landing is $19.97 and the ladder above already prices it. DELIVERY IS A SECOND, INDEPENDENT DEFECT: the page now reads Nov 06 - 14 (45-53 days) with NO 'Fast delivery' tag, where known-good store suppliers read Sep 28 - Oct 3 WITH the tag. Our listings render a 13-33 day estimate, so this supplier would miss it and produce late-shipment defects.",
 
   "score": {
     "price": 39.99,
@@ -54,9 +54,9 @@
       "supplierUrl": "https://www.aliexpress.us/item/3256806944049999.html?shipTo=US",
       "isChoice": false,
       "trust": "362 orders at read time. Title: 'Kayak Paddle Board Seat Adjustable Stand Up Backrest Seat with Storage Bag Non-Slip Backrest Seat for Rowboats Fishing Canoeing'. Identity holds: no redirect, same item id.",
-      "variantPick": "Green (as pictured in the two composed product frames). RECONFIRM the variant names and the $17.98 price at cart time: the 2026-09-18 re-read hit the captcha wall three times and variant swatch images were never obtained.",
-      "priceUsdTaxIn": 17.98,
-      "_priceNote": "Read 2026-09-18 under US ship-to, USD. Free shipping reported on the page; the search card did not carry a free-ship marker, so treat +$1.99 as the no-pool case rather than as evidence of a fee.",
+      "variantPick": "Green (as pictured in the two composed product frames). **RE-MEASURED 2026-09-22 BY CLICKING EACH SWATCH: Green is $32.70 and Grey is $26.47. The $17.98 below is an EXPIRED PROMO and must not be quoted.** A bare page read shows only the DEFAULT variant's price, which is why the change went unnoticed; see _probe_variant_price.py.",
+      "priceUsdTaxIn": 32.7,
+      "_priceNote": "**CORRECTED 2026-09-22. Was 17.98, which is no longer buyable at any variant.** Read by selecting each swatch on the rendered page: Green $32.70, Grey $26.47. At the $39.99 asking price Green nets -$4.12 (NEGATIVE) and Grey nets $2.11 (5.3%).",
       "_blastRadius": "One kit. Nothing else in the store uses this component, so a supplier failure is a one-listing failure.",
       "images": [
         "_seat_5.jpg (used: hero, clean single product on white)",
