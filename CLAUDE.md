@@ -635,10 +635,15 @@ nothing here may depend on it, and `typesafe-sdk` stays out of requirements.txt.
   says whether it did. Cap is `route.DAILY_CAP` ($1/day), summed off the log before the call.
 - "Which model should answer this", or adding ANY new LLM call to this repo -> `python route.py`
   (prints the live ladder, the keys it can see and today's paid spend) and READ `route.py`.
-  Task class picks the rung, cheapest first: `bulk` and `junk-filter` start FREE, `reason`
-  starts on a cheap paid band, and **`copy` and `money` route to `claude`, which RAISES rather
-  than answering**, because buyer-facing words and anything touching price or margin are not a
-  $0 model's call. Jev stays FIRST on `junk-filter`, the one job it was measured on.
+  Task class picks the rung, cheapest first: `bulk` starts FREE, `reason` starts on a cheap
+  paid band, and **`copy` and `money` route to `claude`, which RAISES rather than answering**,
+  because buyer-facing words and anything touching price or margin are not a $0 model's call.
+  Jev stays FIRST on `junk-filter`, the one job it was measured on.
+  **`junk-filter` NO LONGER USES THE FREE RUNG. DROPPED 2026-09-22 ON MEASUREMENT, and do not
+  re-add it without new evidence.** Across 5 free attempts it passed the validator ONCE, and
+  the 4 failures burned 215s of wall clock before the paid rung ran anyway. The same 5 calls
+  cost $0.0146 paid, against a $1/day cap that needs about 340 calls to reach, so the free rung
+  was buying a one-cent saving with minutes of waiting. Rows: `product data/route_log.jsonl`.
   **ALMOST NO MODEL ID IS HARDCODED, ON PURPOSE.** A rung is `openrouter/free` or
   `openrouter/auto` plus a `cost_tier` band, so OpenRouter picks the model from ~30 task types
   ranked by the trailing-7-day spend of its whole user base, and a deprecated free model is

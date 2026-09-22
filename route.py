@@ -66,7 +66,12 @@ import list as L
 
 LOG = Path(__file__).with_name("product data") / "route_log.jsonl"
 API = "https://openrouter.ai/api/v1/chat/completions"
-TIMEOUT = 90
+# (connect, read) seconds. THIS IS NOT A LATENCY BOUND, and reading it as one is how this
+# file gets blamed for a session that appears hung: requests applies the read timeout to
+# the GAP BETWEEN BYTES, so a model that thinks for minutes or dribbles a token at a time
+# never trips it. Measured 2026-09-22: one free call took 153s and one `reason` call took
+# 203s, both far past the old flat 90. A caller that needs a deadline must impose its own.
+TIMEOUT = (10, 90)
 DAILY_CAP = 1.00     # USD of PAID spend per day, across every caller.
 
 # A rung is a slug plus the settings that pin its cost band, NOT a list of model ids.
@@ -83,7 +88,12 @@ LADDERS = {
     # High volume, low stakes, a wrong row is noise in an aggregate.
     "bulk":        ("free", "cheap"),
     # The ctr_scout junk filter. Jev first: the only rung MEASURED on this exact job.
-    "junk-filter": ("jev", "free", "cheap"),
+    # FREE WAS DROPPED HERE 2026-09-22, ON MEASUREMENT. Do not re-add it without new
+    # evidence. Across 5 free attempts it passed the validator ONCE, and the 4 failures
+    # burned 215s of wall clock before the paid rung ran anyway. The same 5 calls cost
+    # $0.0146 paid, against a $1/day cap that needs about 340 calls to reach, so the free
+    # rung was buying a one-cent saving with minutes of waiting. Rows: route_log.jsonl.
+    "junk-filter": ("jev", "cheap"),
     # Needs to actually reason. Still nothing a buyer reads.
     "reason":      ("cheap", "quality"),
     # Buyer-facing words. The honesty bar in CLAUDE.md is not enforceable by a $0 model.
@@ -234,11 +244,17 @@ def choose(lane, query, titles):
 
 
 def _parse(text, titles):
-    """Verdicts for EVERY title, or None. None is what makes `check` reject a rung."""
+    """Verdicts for EVERY title, or None. None is what makes `check` reject a rung.
+
+    The index guard is `0 <= i < len(titles)`, not `i < len(titles)`. A NEGATIVE key is
+    valid Python indexing, so the one-sided version read `-1` as the LAST title and let
+    `-5` raise IndexError straight out of `ask()`. A check that crashes the ladder is the
+    opposite of a check that rejects a rung, which is the entire job of this function.
+    """
     try:
         raw = json.loads(text[text.index("{"):text.rindex("}") + 1])
         out = {titles[int(k)]: (v["choice"], float(v.get("confidence", 0.0)))
-               for k, v in raw.items() if int(k) < len(titles)}
+               for k, v in raw.items() if 0 <= int(k) < len(titles)}
     except (ValueError, KeyError, TypeError, AttributeError):
         return None
     if len(out) != len(set(titles)):
@@ -316,6 +332,8 @@ def _selftest():
                   '"1":{"choice":"junk","confidence":0.8}}', titles) is not None
     assert _parse('{"0":{"choice":"keep","confidence":0.9}}', titles) is None, \
         "a partial answer must be rejected, not silently shrink the lane"
+    assert _parse('{"-5":{"choice":"keep"},"0":{"choice":"junk"}}', titles) is None, \
+        "an out-of-range key must be rejected, not crash the ladder"
     assert _parse('{"0":{"choice":"maybe"},"1":{"choice":"junk"}}', titles) is None
     assert _parse("not json", titles) is None
     print("route selftest OK")
