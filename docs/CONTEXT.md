@@ -13,6 +13,16 @@ goes wrong. The root `CLAUDE.md` navigation map routes here and stays the entry 
 | `strategy.md` | a store, promo or lane decision, and for what is parked or done |
 | `competitor-research.md` | sizing the store's ceiling, or asking what the surviving competitors do differently |
 | `vendor.md` | what third-party agent tooling is vendored here, what it may touch, and what was considered and declined |
+| `checks.md` | running or trusting any check: the session commands, the corrected fee model, and the trap behind each verifier |
+| `listings/` | anything about a specific live listing. Start at `listings/CONTEXT.md` |
+| `fulfillment.md` | sourcing, carts, supplier liveness and the audits |
+| `environments.md` | deciding WHICH machine a task needs (cloud, desktop, phone) and what each can reach |
+| `account-standing.md` | the seller level, the defect metrics and the feedback badge deadline |
+| `traffic.md` | impressions, the ad report, and why exposure is not the constraint |
+| `delivery.md` | the shipping estimate and the item-location rule |
+| `lanes.md` | whether the bundle thesis holds |
+| `lane-spec-drift.md` | **quoting ANY lane number.** The two scouts disagree, median overlap 22.5% |
+| `jev.md` | the second-opinion model pilot |
 | `map/` | "what IS this thing" and "what else moves if I change it". Start at `map/CONTEXT.md` |
 | `marketing/` | growth sends, cross-links, pins |
 

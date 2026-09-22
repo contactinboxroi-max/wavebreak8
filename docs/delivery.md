@@ -1,0 +1,49 @@
+<!-- Moved out of the root CLAUDE.md on 2026-09-22 by the ICM restructure, VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## DELIVERY ESTIMATE CUT FROM 28-55 DAYS TO 13-33, STORE-WIDE. (2026-09-16)
+`docs/competitor-research.md` measured the store as sitting **outside the entire observed
+distribution of 60 surviving competitors** on delivery estimate: 0 of 60 was slower than us. It
+also found delivery is a **BAND, NOT A GRADIENT**: everything inside 20 days performs the same, so
+the target was never 7 days.
+**WHAT WAS ACTUALLY WRONG, and it took four reads to find.** (1) eBay does NOT render the static
+service table: `EconomyShippingFromOutsideUS` is listed 11-23 days and rendered **28-55**, roughly
+2.4x, because the declared item location is **Rosh Haayin, IL** and eBay models IL to US transit
+while the goods actually leave China. (2) **14 of the 16 listings carried NO explicit fulfillment
+policy at all** and fell through to an account default. (3) All four policies on the account were
+Economy or US-domestic USPS. (4) **The store's only real order in 12 months (2026-07-04) shipped
+on `StandardShippingFromOutsideUS`**, so the faster service was in use once and was replaced by
+Economy at some point nobody recorded.
+FIXED: new policy **424678066022 "WB8 Intl Standard"** (`StandardShippingFromOutsideUS`, handling
+still 2 days, still free shipping), applied to **all 32 offers across all 16 listings**. Rendered
+estimate went **28-55 -> 13-33 days** on every listing that Browse reports shipping for (12 of 16;
+the other 4 are multi-variation, where the item endpoint returns no shippingOptions, and were
+confirmed offer-side instead). Price, margin and shipping cost all unchanged, verify.py IN SYNC.
+**WHY 13-33 IS NOT AN OVERCLAIM, and check this reasoning before widening it.** The service table
+says 5-10 days, which WOULD be an overclaim against AliExpress Choice. eBay does not promise the
+table: it applied the same IL-origin inflation and rendered 13-33, a window that comfortably
+contains real Choice transit. **The test was run on ONE listing first and read live before the
+other 15 went out**, precisely so a literal 5-10 day promise could be caught and reverted. Do the
+same on any future service change: the table value is not what the buyer sees.
+**THE ITEM LOCATION CANNOT BE CHANGED TO CHINA. eBay REFUSES IT. SETTLED 2026-09-16, DO NOT
+RE-ATTEMPT.** The item location says Rosh Haayin, IL while nothing ships from Israel, and
+correcting it to the real China origin looked like the next lever. It is not available:
+`PUT` an offer with a CN `merchantLocationKey` and eBay answers **25019** "Cannot revise
+listing", with the parameter spelling out why: *"It appears you are listing a forward-deployed
+item in a country different from your registered address. These items cannot be listed
+according to our export policy."* So a seller registered in Israel may not declare stock in
+China, full stop. This is a platform rule, not a judgment call, and no address or wording gets
+around it.
+Two mechanical notes from that attempt, both worth keeping:
+- **A country-only location is REJECTED (25802).** The minimum accepted address is country plus
+  EITHER city or postalCode, so declaring a China origin would have required naming a city or
+  postcode nobody here can verify. Moot now, but it is the shape of the trap: the API forces a
+  specific claim where only a general one is true.
+- **THE 400 DID NOT MEAN NOTHING CHANGED.** The PUT was rejected, yet a follow-up GET showed the
+  offer holding `merchantLocationKey: CN_SUPPLIER`, because 25019 is a PUBLISH-time refusal and
+  the Inventory-side record took the write anyway. The location had already been deleted as
+  cleanup by then, so the offer briefly pointed at a resource that no longer existed. Restored
+  to `WB8IL1` and re-verified live. **Never treat a 4xx on an offer PUT as "nothing happened".
+  Re-GET and look.**
+The delivery lever that IS left is the shipping service, and it has now been spent.
+**THIS RUN ALSO DROPPED 7 VIDEOS.** An offer PUT re-publishes the listing. See the video section
+below, which is now the proven account of that failure rather than a hypothetical one.
