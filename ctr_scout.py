@@ -156,6 +156,18 @@ LANES = {
         "must": [("plier", "pliers", "gripper", "scissors")],
         "must_not": ("rod", "reel", "lure"),
     },
+    # The SINGLE pliers, not the 4-piece kit above. Same leaf 179997, deliberately
+    # a DIFFERENT lane: "fishing pliers lip gripper scissors" pulls multi-tool kits,
+    # which is the set this listing competes AGAINST rather than the set it sits in.
+    # Query, must and must_not are taken byte-for-byte from lane_screen.py, so the
+    # scout reads the same lane the listing was screened and built against (1155
+    # active, 3% dropped, 100% soldShare, sold median $17.99 on 2026-09-18).
+    "fishing-pliers": {
+        "q": "fishing pliers stainless split ring",
+        "cat": "179997",
+        "must": [("plier",)],
+        "must_not": ("electrical", "jewelry"),
+    },
 }
 
 
