@@ -316,6 +316,17 @@ def main():
         print(f"{r['lane']:26}{r['soldShare']:>7}{r['medPrice']:>10.2f}{net:>8.2f}"
               f"{budget:>9.2f}  {verdict}")
 
+    # REFUSE to write an empty result over the record. Every lane returning NO READ is
+    # a failed RUN (bad token, eBay down, a stubbed call in a test), not a measurement
+    # that every lane is dead, and the old code overwrote lane_screen.json either way.
+    # That is this repo's standing failure shape, a failed read wearing a clean result,
+    # and here it destroys evidence rather than merely misreporting it.
+    if not out:
+        raise SystemExit(
+            "NOT WRITING {}: every lane returned NO READ, so this run measured nothing.\n"
+            "The existing record is left untouched. Check the token and the network, "
+            "then re-run.".format(a.json))
+
     path = HERE / a.json
     path.write_text(json.dumps(
         {"measured": dt.date.today().isoformat(), "perLane": a.per_lane, "lanes": out},

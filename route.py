@@ -203,8 +203,21 @@ def choose(lane, query, titles):
     reads for its own sake.
     """
     import jev_filter
+    t0 = time.monotonic()
     verdicts = jev_filter.classify(lane, query, titles)
     if verdicts is not None:
+        # LOGGED HERE because ask() cannot: it skips the jev rung by design, and this
+        # returns before reaching it. So the rung that WINS every junk-filter call was
+        # the one rung absent from the log, and this file says that log is the only
+        # thing that can score a rung. 18 lanes of Jev calls on 2026-09-22 left it at
+        # 9 rows and the router looked unused.
+        # cost is None, not 0.0: Jev bills per input token and nothing here meters it,
+        # and a 0.0 would quietly understate spend rather than admit it is unknown.
+        # spent_today() already coalesces None, so the cap is unaffected.
+        _append({"ts": _now(), "task": "junk-filter", "rung": "jev", "model": "jev-latest",
+                 "ms": round((time.monotonic() - t0) * 1000), "cost": None,
+                 "chars": sum(len(t) for t in titles), "rejected": False,
+                 "tried": [], "metered": False})
         return verdicts, "jev"
     prompt = (f"A shopper searched eBay for '{query}'. For each numbered title, answer "
               f"'keep' if a shopper running that exact search could plausibly buy it "

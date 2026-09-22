@@ -60,7 +60,13 @@ import list as L
 HERE = Path(__file__).parent
 
 # lane -> query, category, MUST contain (any of each group), MUST NOT contain.
-# The first four are carried over verbatim from ctr_scout.py, which already tuned them.
+# THESE ARE NOT ctr_scout.py's SPECS AND MUST NOT BE ASSUMED TO MATCH. They started as a
+# copy and DRIFTED: measured 2026-09-22, 13 of the 16 shared lanes differ, some on `cat`
+# (cruise-kit is 93839 there and None here; surf-changing-mat-kit is the reverse) and
+# some on must_not. So the two files can read DIFFERENT shelves under the same lane name.
+# Deliberately not merged: `product data/lane_screen.json` was measured against THIS set,
+# so swapping in the other would invalidate that record rather than improve it. Deciding
+# which set is right needs a re-measure, and that is an open question, not a tidy-up.
 LANES = {
     "pro-dive-kit": {
         "q": "snorkel set diving mask dry snorkel gopro mount", "cat": "71161",
