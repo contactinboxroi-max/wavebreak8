@@ -8,7 +8,9 @@
    "why": "Started 2026-08-03, designed for a 30-day read. Five listings are burning a 25% bid against five at 12%. Leaving it running past its readout spends margin to learn nothing new, and the test arm nets 12.2-16.5% against 25.2-29.4% for the control.",
    "then": "python analytics_report.py --all --days 30, compare arms on impressions/day and any sales, then promoted_bid_ab.py --revert --commit if the test arm did not earn its bid.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-09-15",
+   "outcome": "PAID 2026-09-15, 13 days late. Verdict INCONCLUSIVE: 24 days on 2 to 7 impressions per listing per day, arms swinging 50% week to week, 0 views and 0 sales in the test arm. All 17 ads are back at a uniform 12%. Closure record in product data/promoted_bid_ab.json. MARKED DONE 2026-09-22: the work was done on time-ish and the box was never ticked, so this read as 20 days overdue while the answer was already written up."
   },
   {
    "id": "scuba-title-reread",
@@ -17,7 +19,9 @@
    "why": "The rewrite fixed a real defect (Duffle spelling, missing size word) on the store's worst impression-to-click offender. A title change forces a re-index dip, so it could not be judged before now. This is the only measurement of whether that class of fix works, and the suppression in decisions.json lifts on the same date.",
    "then": "python metrics.py --key scuba-mesh-gear-bag-kit --days 30, compare against 86 impressions / 0 views over the 30d to 2026-08-16.",
    "repeat_days": null,
-   "done": false
+   "done": true,
+   "last_read": "2026-09-15",
+   "outcome": "PAID 2026-09-15. The rewrite DID NOT WORK: 61 impressions / 0 views over the 30d after, against 86 / 0 over the 30d before, and share of store impressions fell 7.3% -> 5.4%. Recorded on the listing's own block. MARKED DONE 2026-09-22, same reason as above."
   },
   {
    "id": "seller-standards-check",
@@ -62,6 +66,15 @@
    "what": "Read out the dive-light gallery widening (4 -> 8 frames)",
    "why": "The store's first deliberate test of image count as the CTR lever. Baseline was 79 impressions and 0 views over the 30d to 2026-08-19. If CTR moves here, the same fix applies to swim-buoy, surf-changing-mat, kayak-deck and fishing-tool, all of which sit below their lane median on images. If it does not, image count is not the constraint and the theory should be dropped rather than rolled out.",
    "then": "python learn.py scores it automatically from journal bc02c48070dd. Cross-check with python metrics.py --key dive-light-kit --days 30.",
+   "repeat_days": null,
+   "done": false
+  },
+  {
+   "id": "pivot-readout-2026-10-16",
+   "due": "2026-10-16",
+   "what": "THE STOP-OR-PIVOT READOUT. Pull the Promoted Listings report and analytics_report.py --all --days 30, and call the verdict.",
+   "why": "This is the single decision the 2026-09-16 freeze exists to protect, and until 2026-09-22 it was NOT IN THIS FILE. It lived only in CLAUDE.md prose, which is the exact failure this file's own opening note describes: prose does not fire. One pull answers BOTH live tests, because the dive-nav hero image landed the same day as the delivery fix. Baseline to beat, hard: the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 2026-09-14, and dive-nav alone took 637 ad impressions for 0 clicks. The readout also carries the brand re-skin, which the owner added on 2026-09-19 knowing it cannot be separated from delivery.",
+   "then": "Clicks appear (the 14 kits move off 0.00% CTR) -> delivery was the binding constraint; push for first sales and spend the feedback window on clean fulfilment, each one being worth about 1.5 points of badge. Still zero clicks on ~4,400 impressions with delivery, one title and one image all fixed -> it is not the listings, it is the lanes, and the $313/month ceiling says do NOT rebuild inside them. CALL IT rather than re-litigating with a seventeenth cosmetic change. Judge on CTR, not raw counts: the store-wide impression tide fell about 16% over the last comparable period.",
    "repeat_days": null,
    "done": false
   }

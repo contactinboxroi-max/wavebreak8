@@ -1,0 +1,70 @@
+<!-- Moved out of the root CLAUDE.md on 2026-09-22 by the ICM restructure, VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## THE FEEDBACK BADGE IS ABOUT TO COLLAPSE ON ITS OWN. THERE IS A DEADLINE. (2026-09-16)
+Measured with Trading `GetFeedback` (`DetailLevel ReturnAll`, 200/page), which nothing here had
+ever read for DATES. 29 feedbacks lifetime, **27 positive and exactly 2 negative**, and the whole
+81.8% is those two:
+- **2026-01-16 Negative "Order cancelled by seller without reason"**
+- **2026-04-27 Negative "Never got it"**
+Both are FULFILMENT failures, not product or copy failures. The second one is a delivery-window
+failure on a listing that was promising 28 to 55 days, which is the thing fixed earlier today.
+**THE TRAP IS THE POSITIVES, NOT THE NEGATIVES.** eBay scores the badge on a rolling 12 months.
+The current window holds 12 feedbacks, 10 positive and 2 negative, **and EIGHT of those ten
+positives are from 2025-11-27 to 2025-12-30.** They age out between roughly 2026-11-27 and
+2026-12-30. The negatives age out LATER, 2027-01-16 and 2027-04-27.
+So with no new sales, the window in early January 2027 is **2 positives against 2 negatives,
+about 50%**, and it gets there without anything going wrong. The badge does not recover by
+waiting. **It decays by waiting, and the decay starts in roughly 70 days.**
+(eBay prints 81.8% where a plain 365-day count gives 83.3%, so the exact boundary differs a
+little. The direction and the rough size are not in doubt: 8 of the 10 supporting positives
+expire this winter.)
+**WHAT FOLLOWS, and it is the only real deadline this store has.** Feedback percent is
+buyer-visible and drives CONVERSION, and `docs/competitor-research.md` measured 0 of 60 surviving
+competitors below 98.1%. At n=12 each new positive moves the badge about 1.5 points, so a handful
+of clean sales repairs it fast and zero sales breaks it. Every strategic option below is
+therefore time-boxed by this, not by preference.
+**DO NOT propose buying feedback, feedback groups, or any incentivised-review scheme.** On an
+account with 2 negatives for cancellation and non-delivery, a policy hit is terminal.
+
+## Account standing (measured 2026-09-21, do not re-guess it)
+**Seller level = ABOVE STANDARD, and the 2026-08-20 evaluation has now been READ rather than
+assumed.** Read off `sellerstandards.ebay.com/dashboard?region=US` in a signed-in browser. Past
+evaluation Above Standard **as of 2026-08-20**; current period Above Standard **as of 2026-09-20**;
+"if we evaluated you today" Above Standard, **next evaluation 2026-10-20**. Transaction defect rate
+0.00% (0/14), late shipment 0.00% (0/8), cases closed without seller resolution 0.00% (0/14),
+return rate 0.00% (0/14), 14 transactions / $314.68. Transaction period Oct 01, 2025 - Sep 30, 2026.
+**THE 2026-08-02 READ WAS TWO EVALUATIONS STALE AND THIS ONE IS CURRENT.** The 2026-08-20
+evaluation ran and kept the level. **The dashboard's transaction count went DOWN, 15 / $339.67 ->
+14 / $314.68**, and nothing in this repo can say which line aged out of the window; it is recorded
+so it is not re-litigated later. The denominators behind three of the four metrics moved 15 -> 14
+with every numerator still 0, so the level is unaffected. **One metric is visible here that had
+never been recorded: "Tracking uploaded on time and validated" reads 0 of 1 transactions.** It is
+NOT one of the four seller-level metrics and does not touch the Above Standard level, but it IS a
+Top Rated Seller gate, so this account would not qualify on tracking today. Do not conflate the
+two: Above Standard is the level, Top Rated is a separate programme the dashboard advertises
+underneath the metrics.
+**So there is NO Best Match demotion on this account and low impressions are NOT a standing
+penalty.** Do not resurrect that hypothesis without re-reading the dashboard. `GetSellerDashboard`
+is Akamai-blocked here (HTML, Ack=None) like the other blocked Trading calls, so the dashboard host
+is the only route.
+**SELLER LEVEL AND FEEDBACK PERCENT ARE DIFFERENT THINGS AND ONLY ONE OF THEM AFFECTS SEARCH.**
+Feedback % is buyer-visible and hurts CONVERSION (a shopper reads the badge); seller level drives
+search placement. Above Standard with a mediocre badge is exactly this account's shape.
+**FEEDBACK HAS DRIFTED DOWN TWICE SINCE THIS SECTION WAS FIRST WRITTEN, so it is a TREND and not a
+one-off correction: 85.7% in the scripts, 83.3% at the 2026-08-02 measurement, and 81.8% on
+2026-09-19** (live profile read: 23 feedbacks, 56 items sold, 2 followers). The direction of travel
+is the reason the velocity cap is KEPT after the "rehab" label was retired above. The stale 85.7%
+figure still appears in ~15 scripts and docs as risk framing, deliberately: the CONCLUSION those
+comments draw (be honest in copy, never take an avoidable defect) is unchanged and in fact stronger
+at 81.8%, so rewriting them is churn. **Quote 81.8% and re-measure rather than quoting any of the
+three from memory.**
+**THE 2026-09-20 OBLIGATION IS PAID, READ 2026-09-21, ONE DAY LATE.** Entry
+`seller-standards-check` in `product data/autonomy/calendar.json` repeats every 90 days and its
+`due` now reads **2026-12-19**. eBay re-evaluates monthly on the 20th, so one 90-day cycle reads
+about three evaluations at once; that is the existing cadence, not a new decision.
+`GetSellerDashboard` is Akamai-blocked here, so this needs a browser on
+`sellerstandards.ebay.com/dashboard?region=US`, AND it needs a SIGNED-IN profile. **The first
+attempt this session landed on eBay's hCaptcha wall instead** (`/splashui/captcha`, page title
+"Security Measure"), which is why the read was late: a bot wall renders as a normal-looking page,
+so check the URL before concluding a dashboard is empty. **The level claim above is now ONE
+evaluation old, not two.**

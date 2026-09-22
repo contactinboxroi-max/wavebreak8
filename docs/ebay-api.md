@@ -118,3 +118,109 @@ Cruise-kit odyssey (2026-07-25): 33697 (parent, 25005) -> 169271 (leaf but 25019
   "Category lookup: GetItem-tallying is THE method on this account".
 - Token scopes: sell.inventory + sell.account + sell.analytics.readonly (+ sell.marketing after
   the grant flow).
+
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-22 by the ICM restructure, VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## Browse `item_summary/search` WORKS here (corrected 2026-08-03)
+This repo said "Browse + Taxonomy 403" and that was too broad. It is true for the CATEGORY
+suggestion path. **`GET /buy/browse/v1/item_summary/search` is NOT blocked** and needs only a
+`client_credentials` token (no user OAuth, no extra scope). `_compedge.py` has quietly used it all
+along. Proven again 2026-08-03 across 24 keyword scans while Chrome MCP was down.
+**So a lane scout no longer hard-depends on the browser.** Filters that work:
+`buyingOptions:{FIXED_PRICE},conditions:{NEW}`, `limit` caps at 200, page with `offset`.
+Read `total`, the price distribution, and the distinct `seller.username` count.
+**KNOW WHAT IT CANNOT TELL YOU. Browse returns ACTIVE listings, so it measures COMPETITION and
+ASKING price. It says NOTHING about demand.** Terapeak SOLD is the other half of the paired search
+(docs/strategy.md "Paired-search lane sizing") and still needs Chrome. An ACTIVE-only read can rank
+which lane deserves a Terapeak window. It cannot green-light a lane, and treating it as demand is
+the same error as judging a winter product on a July window.
+**ALWAYS FILTER THE TITLES BEFORE TAKING A MEDIAN.** Keyword search drags in adjacent junk and the
+contaminated median looks perfectly plausible. On the 2026-08-03 scout, `swim training kit` pulled
+gym tracksuits and kids float vests and `sup accessories set` pulled billiard aiming trainers;
+113 of 178 results were junk, and the raw median ($35.61) survived filtering almost unchanged
+($35.33) purely by luck. Print how many rows the filter dropped so the filter itself can be judged.
+
+## The aspect trap (learned 2026-08-02, cost one false store-wide alarm)
+**Trading `GetItem` does NOT project Inventory-API aspects into `<ItemSpecifics>`.** On an
+Inventory-API listing the element is absent entirely, so a GetItem-based audit prints "0 aspects"
+for all 16 listings and reads like a catastrophe. It is a projection gap. Same family as the
+`videoIds` trap and the GetItem video flake: **GetItem is authoritative for the LISTING, and silent
+about anything the Inventory API owns.** Aspects live on `product.aspects` of the INVENTORY ITEM.
+**Second half of the trap: on a MULTI-VARIATION listing the aspects are SPLIT across two
+resources.** The per-SKU inventory item carries only the variation axes (Capacity, Color) and the
+inventory item GROUP carries every shared descriptive aspect. Reading only the SKU reported 1-2
+aspects on three healthy listings and nearly produced a second false alarm inside an hour.
+`audit_specifics.py` was rewritten to merge item + group, resolve targets from listings.json (the
+old version hardcoded 7 ItemIDs, one of them the ENDED Beach v3), and drop the
+`GetCategorySpecifics` diff (Akamai-blocked here, so there is no authoritative recommended list on
+this account; it compares against the store's own common set instead).
+**It also RETRIES once on the transient `25001` "A system error has occurred" that the Inventory
+API throws on random single SKUs.** Two consecutive runs hit it on two different SKUs, and before
+the retry a failed read rendered as "0 aspects", which is a read failure wearing the costume of a
+real gap. Never let an unreadable resource print as an empty one.
+LIVE RESULT: all 16 carry 8 to 12 aspects. **Nothing needs filling. All four flagged "gaps" were
+non-gaps** once each was checked against live data one at a time:
+- pool-swim-kit "missing Sport/Activity" -> it has carried `Sport = ['Swimming']` since launch.
+  **Cat 74051 names the aspect `Sport`; the outdoor cats name it `Sport/Activity`.** Alias, not gap.
+- fishing-tool-kit "missing Sport/Activity" -> **cat 179997 does not use that aspect at all.**
+  GetItem-tallied all 3 known live comps: Brand / Type / Color / Material are the common names
+  there and the listing already carries all four.
+- family-bundle "missing Color" -> carries Adult Color + Kids Color on purpose.
+- beach-dry-set-v4 + dive-light-kit "missing Material" -> the only arguably real ones (87089 comps
+  do use Material) but the VALUE is undocumented. Neither listing states a material anywhere in its
+  copy and the component registry records none; only the beach waist pack is documented as PVC.
+  Filling them means INVENTING a spec claim on a not-overclaiming account. **Left empty on purpose.**
+**THE LESSON: aspect NAMES are category-specific, so a store-wide diff MANUFACTURES false
+positives. Never fill an aspect because the audit flagged it.** GetItem-tally live comps in that
+exact leaf to confirm the category uses the name, then confirm the value is documented rather than
+assumed. `audit_specifics.py` now folds known aliases and prints its gap list as questions, not
+findings. `aspects_apply.py` exists as the safe filler (dry-run default, resolves from
+listings.json, refuses unresolvable names) but ships with an **empty PLAN** and all five listings
+in BLOCKED with the reason. **It INJECTS the videoId from video_ids.json rather than echoing the
+GET**, because a Seller-Hub-set videoId is invisible to the GET and a full replace would drop it.
+
+## FEEDBACK REQUESTS HAVE NO API. Settled 2026-08-04, do not re-investigate.
+Trading returns **ErrorCode 2 "Unsupported API call"** for both `RequestFeedback` and
+`SendFeedbackReminder`, which is the same answer a made-up verb gets. Controls in the same run:
+`GetFeedback` -> Ack Success, `LeaveFeedback` -> 10009 "No <CommentText> exists", a VALIDATION
+error that proves a real verb behind it. So Seller Hub's "Request feedback" button is UI-only and
+`feedback_prep.py` stays a detector whose last step is an owner click. There is no REST feedback
+API in the Sell suite either. **This is the one growth action that genuinely cannot leave the
+browser**, unlike offers-to-watchers (now `watchers_send.py`) which turned out to have a full API.
+
+## Two "Seller-Hub-only" flows that are actually APIs (found 2026-08-04)
+Both were assumed to need a browser. Neither had ever been tested.
+- **Buyer message REPLIES are API-capable**: `AddMemberMessageRTQ` returns **17454 "Message body or
+  subject is invalid"** on an empty body, a validation error, so the verb exists and this token is
+  authorized. Combined with GetMyMessages below, the whole read-and-reply loop can run from any
+  device with no Seller Hub. NOT yet wired into a script, and a reply is still a per-action-confirm
+  category. `AddMemberMessageAAQToPartner` (initiating rather than replying) returned a generic
+  10007 and is UNRESOLVED, so do not assume initiating works.
+- **Trading `GetMyMessages` WORKS** (Ack Success). Buyer mail is readable from any device, no extra
+  scope. **Query it with `ReturnHeaders`.** Asking for `ReturnMessages` without explicit MessageIDs
+  returns NOTHING, which reads as an empty mailbox rather than a wrong query, the same
+  failed-read-wearing-a-clean-result costume as the "0 aspects" alarm. Filter eBay's own notices:
+  at audit, 18 of 18 messages were from eBay and none from a buyer.
+- **Negotiation API is reachable AND NOW WIRED UP** (`watchers_send.py`, 2026-08-04).
+  `GET /sell/negotiation/v1/find_eligible_items` returns **204** (= no eligible items), not 403.
+  **The SEND is authorized on the CURRENT token, no `sell.negotiation` scope needed**: POSTing
+  `send_offer_to_interested_buyers` with a fake listingId returns **400 API_NEGOTIATION "Invalid
+  value for listingId"**, a field-level validation error, which only happens AFTER authorization
+  (a missing scope is 403). That probe also confirmed the accepted body: `offeredItems[]`
+  (listingId / discountPercentage / quantity) + `message` + `allowCounterOffer` + `offerDuration`.
+  **The API path is SAFER than the modal, not just more portable.** The Seller Hub modal ships
+  with "Send automated offer" CHECKED, turning one approved send into a 7-day standing auto-offer
+  rule that a per-send confirm does not cover. This endpoint has no such field: one call, one
+  offer, nothing to forget to untick.
+  **`watchers_send.py` is dry-run by default and refuses in five separate ways**: an unresolvable
+  or ambiguous positional is a hard exit (never a fallback to some other listing, per the
+  unpromote.py near-miss), a listing with no OFFER_CAP entry is refused rather than given an
+  invented cap, a `--pct` over the price cap is refused, a `--pct` that puts ANY tier under the 6%
+  floor is refused with the offending tiers printed, and anything eBay does not list as eligible is
+  refused even when our own margin maths is happy (eligibility is eBay's call, not ours).
+  Verified the refusals fire BEFORE any POST, including under `--commit`.
+  **THE SEND ITSELF HAS NEVER RETURNED A 200: there is nothing eligible to send against right now
+  (0 eligible, pro-dive is the only watched listing at 15 watchers and is multi-variation).** So
+  the happy path is proven for auth and schema but NOT end to end. Expect to debug the first real
+  send, and do not treat it as battle-tested.

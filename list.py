@@ -75,8 +75,22 @@ def _expand_b64(cfg):
         repo. Caught by the cloud session's independent implementation of this same
         function on 2026-08-05; the first version here was unscoped and would have taken
         the store offline over some other program's environment variable.
-      * <NAME> already set to a non-empty value ALWAYS wins. The encoded form is a
-        fallback for environments that cannot carry the raw value, never an override.
+      * <NAME> already set to a non-empty value wins, with ONE evidence-based exception
+        below. The encoded form is a fallback for environments that cannot carry the raw
+        value, never a general override.
+      * THE EXCEPTION, added 2026-09-22 after this rule took the store offline: if the
+        raw value is a STRICT TRUNCATED PREFIX of the decoded one, the decoded one wins
+        and a warning is printed. "Non-empty" was standing in for "good", and a value
+        mangled by the parser this function exists to defeat is non-empty and bad.
+        MEASURED, not hypothetical: EBAY_PRODUCTION_REFRESH_TOKEN held `v^1.1`, 5 chars
+        of 96, while EBAY_PRODUCTION_REFRESH_TOKEN_B64 beside it held the whole token.
+        The broken value won, every user-token script in the repo died on
+        `400: invalid_grant`, and store_status.py reported UNKNOWN across all three
+        lines. The cure was already in the environment and this rule was refusing it.
+        The test is deliberately narrow so it CANNOT misfire: a healthy raw value is
+        never a strict prefix of the same credential, a different credential is not a
+        prefix either, and where no _B64 exists nothing changes. The Windows .env path
+        is untouched.
       * A _B64 that does not decode is a hard exit, not a skip. A silently ignored
         credential reproduces the exact failure mode this function exists to end: a
         missing token wearing the costume of a wrong one.
@@ -85,17 +99,24 @@ def _expand_b64(cfg):
     """
     for k in [k for k in cfg if k.endswith("_B64") and k.startswith("EBAY_")]:
         base = k[: -len("_B64")]
-        if (cfg.get(base) or "").strip():
-            continue
+        existing = (cfg.get(base) or "").strip()
         raw = (cfg.get(k) or "").strip()
         if not raw:
             continue
         try:
-            cfg[base] = base64.b64decode(raw, validate=True).decode("utf-8").strip()
+            decoded = base64.b64decode(raw, validate=True).decode("utf-8").strip()
         except Exception as e:
             sys.exit(f"{k} is set but does not decode as base64 utf-8: {e}. "
                      f"Refusing to continue with {base} unset, because a skipped "
                      f"credential looks identical to a wrong one.")
+        if existing:
+            if not (decoded.startswith(existing) and len(decoded) > len(existing)):
+                continue                      # a real raw value: unchanged, it wins
+            print(f"WARNING: {base} is set to {len(existing)} characters which are a "
+                  f"truncated prefix of the {len(decoded)}-character value in {k}. That "
+                  f"is the .env '#' truncation {k} exists to defeat, so {k} is being "
+                  f"used. Fix the environment variable at source.", file=sys.stderr)
+        cfg[base] = decoded
 
 
 CFG = _load_cfg(Path(__file__).with_name(".env"))

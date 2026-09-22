@@ -237,3 +237,56 @@ selftest that passes. Run it. It exits 10 on a failure.
 
 It will not fix anything it finds. A tool that silently repairs its own governance is a tool whose
 governance means nothing.
+
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-22 by the ICM restructure, VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## UNATTENDED OPERATION. Built 2026-08-20, LANDED 2026-09-17, SUPERVISED AND DEFERRED. Read `docs/autonomy.md`.
+**STATUS FIRST, BECAUSE THE REST OF THIS SECTION READS LIKE A LIVE GRANT AND IS NOT ONE.** The
+stack was taken off its unmerged branch on 2026-09-17 so the work would not be lost. Its own commit
+armed it for **2026-09-19**, and the owner DEFERRED that. `autonomy.ACTIVATION` now reads
+**2026-10-17**, the first day after the 2026-10-16 readout. **THAT DATE IS A HOLDING DATE, NOT AN
+AUTHORIZATION.** Arming it is a standing pre-authorization, which the rules above otherwise refuse
+("one approval covers ONE action, never a standing pre-authorization"), so **MOVING THAT LINE IS AN
+OWNER DECISION, not a maintenance edit.** `python autonomy.py --preflight` prints the live mode and
+currently reads `mode SUPERVISED`, 30 days out.
+**THE OWNER CHOSE THE MIDDLE PATH ON 2026-09-19, AND IT IS NOT THE DATE MOVING.** Asked to re-skin
+18 listings without 18 confirms, the owner picked a **scoped grant** over arming the store:
+`autonomy.SCOPED_GRANTS["reskin-2026-09"]` lets **MEDIA** through while everything else stays
+SUPERVISED. **That is deliberately NOT the same as moving ACTIVATION**, which would have armed
+pricing, promos, copy and listings at the same moment to get a media job done. The grant is dated,
+greppable and one line to delete, and it does not skip a single check: margin, honesty, velocity
+and the caps all still run on a granted action, asserted by `_test_scoped_grant.py`.
+**WHAT IT REPLACES, AND WHY THAT IS A DECOMPOSITION RATHER THAN A REMOVAL.** Almost none of the
+guardrails above are permission checks. "compute post-discount net per tier and if ANY tier is under
+the floor, DO NOT SEND", "max 2-3 store-wide actions/day", and "never claim anything not already
+true of the listing" are ARITHMETIC and HONESTY checks that happened to be performed in the
+conversation where permission was asked for. The human was not the safety mechanism, the human was
+the EXECUTION ENVIRONMENT for it. Delete the confirm and the checks do not become permissive, **they
+stop running, and every write still looks fine on the way out.** So the confirm was DECOMPOSED:
+maths into `autonomy.py`, which refuses instead of asking; visibility into
+`product data/autonomy/journal.jsonl`, append-only with a literal reversal command per action;
+pacing into budgets counted off that ledger; and "is this working" into `learn.py` plus a circuit
+breaker.
+**FOUR OWNER-ONLY CLASSES, AND NO SETTING UNLOCKS THEM.** `PURCHASE` (nothing without an undo path
+runs unattended, and money out of a bank has none), `TERMS` (unchanged, no exception, ever),
+`CREDENTIAL` (rotating the refresh token locks the owner out), `ACCOUNT` (return, payment and
+fulfilment policy are contractual, not merchandising). Fulfilment runs up to a filled cart and
+STOPS.
+**THE GATE HOOKS `list.api()`**, beside `video_guard.py` and for the same reason: one edit covers
+every script that routes through it. It is INERT unless `WAVEBREAK_UNATTENDED` is set, so a human at
+a keyboard is never blocked and today's scripts carry zero regression risk. Armed, it FAILS CLOSED,
+the opposite of the video guard: that one can never break a call because the worst it prevents is a
+re-attachable video, while this one refuses the write, because an unattended write whose checks did
+not run is exactly the write that must not go out.
+**THE AUTONOMOUS MARGIN FLOOR IS 12%, NOT THE 6% ABOVE.** The 6% was set for a human making one
+considered decision about one listing, and it still governs watcher offers specifically.
+**TOOLS:** `python autopilot.py` = "what does the store need today", ranked with the evidence per
+candidate, dry run by default. `python selfcheck.py` = the repo auditing its own governance, exits
+10 on a failure. **It is NOT side-effect free: every run APPENDS a note to
+`product data/autonomy/journal.jsonl`, the append-only evidence ledger.** Measured on 2026-09-17:
+three verification runs left three identical entries in it, which had to be reverted before
+committing. The ledger is evidence, so do not run selfcheck in a loop and do not commit its noise
+as if it were a record of something the agent did. `python journal.py --tail 20` = what the agent
+has actually done. `python autonomy.py` = the whole policy in human words, plus `--preflight` and
+`--stop "reason"`.

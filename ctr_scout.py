@@ -156,6 +156,18 @@ LANES = {
         "must": [("plier", "pliers", "gripper", "scissors")],
         "must_not": ("rod", "reel", "lure"),
     },
+    # The SINGLE pliers, not the 4-piece kit above. Same leaf 179997, deliberately
+    # a DIFFERENT lane: "fishing pliers lip gripper scissors" pulls multi-tool kits,
+    # which is the set this listing competes AGAINST rather than the set it sits in.
+    # Query, must and must_not are taken byte-for-byte from lane_screen.py, so the
+    # scout reads the same lane the listing was screened and built against (1155
+    # active, 3% dropped, 100% soldShare, sold median $17.99 on 2026-09-18).
+    "fishing-pliers": {
+        "q": "fishing pliers stainless split ring",
+        "cat": "179997",
+        "must": [("plier",)],
+        "must_not": ("electrical", "jewelry"),
+    },
 }
 
 
@@ -231,12 +243,50 @@ def words(title):
             if w not in STOP and len(w) > 2]
 
 
+def registry():
+    """The tracked listings, in registry order. ONE read path, so our_row and the
+    --all roster can never disagree about what the store sells."""
+    return json.loads((HERE / "listings.json").read_text(encoding="utf-8"))["listings"]
+
+
 def our_row(key):
-    d = json.loads((HERE / "listings.json").read_text(encoding="utf-8"))
-    r = [x for x in d["listings"] if x["key"] == key]
+    r = [x for x in registry() if x["key"] == key]
     if not r:
         raise SystemExit(f"not in listings.json: {key}")
     return r[0]
+
+
+def all_keys():
+    """The --all roster, taken from listings.json rather than from LANES.
+
+    LANES used to BE the roster, so a tracked listing with no lane entry was
+    skipped with no error and no warning: --all printed a full-looking report
+    over 16 of 17 kits and said nothing. fishing-pliers went 4 days that way.
+    That is this repo's standing failure shape, a failed read wearing a clean
+    result, the same costume as the "0 aspects" alarm and the captcha page that
+    returns 200.
+
+    So the registry decides what must be scouted and LANES is only the lookup.
+    A tracked listing with no lane is a HARD EXIT, not a warning, because a
+    warning scrolls past above a page of real output and gets read as noise.
+    The scout is read-only, so refusing costs one re-run and nothing else.
+    """
+    keys = [x["key"] for x in registry()]
+    missing = [k for k in keys if k not in LANES]
+    if missing:
+        raise SystemExit(
+            "REFUSING --all: {} tracked listing(s) have no lane in LANES:\n"
+            "  {}\n"
+            "Add a lane per key (q / cat / must / must_not), then re-run. If the\n"
+            "lane was already screened, copy its spec from lane_screen.py rather\n"
+            "than drawing a second version of the same lane.".format(
+                len(missing), "\n  ".join(missing)))
+    stale = [k for k in LANES if k not in keys]
+    if stale:
+        print("NOTE: {} lane(s) in LANES are no longer tracked and were NOT "
+              "scouted: {}. An ended listing leaves its lane behind.".format(
+                  len(stale), ", ".join(stale)))
+    return keys
 
 
 def scout(tok, key, show=8, use_jev=True):
@@ -319,11 +369,12 @@ def main():
     ap = argparse.ArgumentParser(description="Why impressions do not become clicks")
     ap.add_argument("keys", nargs="*", default=["scuba-mesh-gear-bag-kit", "dive-nav-kit"])
     ap.add_argument("--all", action="store_true",
-                    help="every lane in LANES, which is now every tracked kit")
+                    help="every tracked listing in listings.json, and REFUSES if "
+                         "any of them has no lane defined")
     ap.add_argument("--no-jev", action="store_true",
                     help="skip the Jev second opinion (it never changes the filter anyway)")
     args = ap.parse_args()
-    keys = list(LANES) if args.all else args.keys
+    keys = all_keys() if args.all else args.keys
     tok = token()
     for k in keys:
         scout(tok, k, use_jev=not args.no_jev)
