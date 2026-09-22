@@ -250,6 +250,17 @@ if __name__ == "__main__":
     import sys
     if "--selftest" in sys.argv:
         _selftest()
+    elif "--smoke" in sys.argv:
+        # The FIRST real call on a new key. --selftest proves the policy offline and says
+        # nothing about whether a model answers, which is the same "a passing probe does not
+        # predict a real write" rule this repo learned on the classifier. Free rung only, so
+        # a smoke test can never spend.
+        text, meta = ask("bulk", "Reply with exactly the word: ok")
+        print(f"rung={meta['rung']} model={meta['model']} {meta['ms']}ms "
+              f"${meta['cost']:.6f}\nanswer: {(text or '').strip()[:60]!r}")
+        if meta["tried"]:
+            print(f"fell through: {meta['tried']}")
+        sys.exit(0 if text else 1)
     else:
         print(f"OPENROUTER_API_KEY: {'set' if _key() else 'NOT SET (free/paid rungs skip)'}")
         print(f"TYPESAFE_API_KEY:   {'set' if os.environ.get('TYPESAFE_API_KEY') else 'NOT SET'}")
