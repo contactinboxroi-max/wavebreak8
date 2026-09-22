@@ -1,0 +1,9 @@
+{"ts": "2026-09-22T11:22:40.961295+00:00", "task": "junk-filter", "rung": "free", "model": "nvidia/nemotron-3.5-content-safety:free", "ms": 2007, "cost": 0.0, "chars": 8393, "rejected": true, "tried": []}
+{"ts": "2026-09-22T11:23:03.814614+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 22852, "cost": 0.00277486, "chars": 8393, "rejected": false, "tried": ["free:check-failed"]}
+{"ts": "2026-09-22T11:24:02.459139+00:00", "task": "junk-filter", "rung": "free", "model": "liquid/lfm-2.5-2.6b:free", "ms": 57399, "cost": 0.0, "chars": 8199, "rejected": true, "tried": []}
+{"ts": "2026-09-22T11:25:37.613071+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 95153, "cost": 0.003515, "chars": 8199, "rejected": false, "tried": ["free:check-failed"]}
+{"ts": "2026-09-22T11:26:02.857815+00:00", "task": "junk-filter", "rung": "free", "model": "nex-agi/nex-n2.5-mini:free", "ms": 24264, "cost": 0.0, "chars": 2041, "rejected": false, "tried": []}
+{"ts": "2026-09-22T11:28:36.596207+00:00", "task": "junk-filter", "rung": "free", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "ms": 152868, "cost": 0.0, "chars": 1292, "rejected": true, "tried": []}
+{"ts": "2026-09-22T11:29:48.601727+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 72005, "cost": 0.0021887, "chars": 1292, "rejected": false, "tried": ["free:check-failed"]}
+{"ts": "2026-09-22T11:32:16.282929+00:00", "task": "junk-filter", "rung": "free", "model": "nvidia/nemotron-3.5-content-safety:free", "ms": 2006, "cost": 0.0, "chars": 8393, "rejected": true, "tried": []}
+{"ts": "2026-09-22T11:33:37.343458+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 81060, "cost": 0.0023183, "chars": 8393, "rejected": false, "tried": ["free:check-failed"]}
