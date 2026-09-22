@@ -1212,6 +1212,18 @@ above rather than by how interesting the ambiguity looks.
   HYPOTHESES, never evidence, and it authorizes nothing.** It copies no upstream text, because the
   playbooks are all-rights-reserved; see `docs/vendor.md` for the decline record. **It is explicitly
   NOT an exception to the CHANGE NOTHING UNTIL 2026-10-16 freeze**, and it says so itself.
+- "Which model should answer this", or adding ANY new LLM call to this repo -> `python route.py`
+  (prints the live ladder, the keys it can see and today's paid spend) and READ `route.py`.
+  Task class picks the rung, cheapest first: `bulk` and `junk-filter` start on a FREE model,
+  `reason` starts on a paid one at $0.03/Mtok, and **`copy` and `money` route to `claude`, which
+  RAISES rather than answering**, because buyer-facing words and anything touching price or
+  margin are not a $0 model's call. Jev stays FIRST on `junk-filter`, the one job it was
+  measured on. **Never call a provider directly from a new script**, same rule as
+  `list.fees_model()`: a hardcoded model id and a hardcoded price both rot silently. Cost comes
+  off OpenRouter's own `usage.cost`, spend is capped at `route.DAILY_CAP` ($1/day) and refused
+  rather than degraded, and every call appends rung, model, latency and cost to
+  `product data/route_log.jsonl`. **That log is the only thing here that can ever say whether a
+  cheap rung was good enough. Nothing scores quality today.**
 - Planning or proposing ANY test, or "how long should we run this", or "was that result real" ->
   `Skill(ab-testing)`, vendored from github.com/coreyhaines31/marketingskills (ONE skill of fifty,
   see `docs/vendor.md`), files byte-identical to upstream. **Use it BEFORE a test runs, not after it
