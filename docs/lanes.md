@@ -38,3 +38,46 @@ needs a BOM at a margin, which is still a rendered-cart question this container 
 levels are flattered, identically for both sets. `estimatedSoldQuantity` is eBay's estimate.
 n=15 per lane makes the aggregate solid and ANY SINGLE ROW noisy, so do not pick a lane off one
 row. Full table in `product data/lane_screen.json`.
+
+## THE DEEPER READ, SIX LANES AT n=40. (2026-09-22, `lane_deep.py`)
+`lane_screen.py`'s shortlist re-read at **40 listings per lane instead of 15**, through the SAME
+search, detail and keyword title filter (deliberately not the router's junk-filter, so the two
+reads stay comparable). It adds the question the screen never asked: **can a slow shipper sell
+here?** Our goods leave China and the live estimate is 13-33 days, while
+`docs/competitor-research.md` measured delivery as a band that falls off past 20 days.
+```
+  lane                 sold n=15  sold n=40  best/mo  sample/mo  selling $  never-sold $  ship days  non-US (sell)  branded
+  life-vest               80.0%      70.0%     19.5      44.1     60.99       56.10          4.0      4 (4)          96.4%
+  trekking-poles          66.7%      42.5%     23.1      49.9     32.99       47.98          5        0 (0)          82.4%
+  headlamp                73.3%      92.5%    177.2     924.5     12.59       84.99          6        1 (1)          16.2%
+  kayak-seat              66.7%      55.0%     10.8      63.7     46.45       57.25          3.0      3 (0)          81.8%
+  dry-bag-single          86.7%      67.5%     10.0      38.5     19.99       29.99          6        2 (1)          44.4%
+  snorkel-mask-single     86.7%      47.5%      4.7      20.8     15.99       31.59          5        1 (1)          31.6%
+```
+(`ship days` is the median max-delivery estimate of the listings that sell. `selling $` is the
+median price of the listings that have sold, which is the price the lane actually pays.)
+**THE FINDING: THE BUYERS EXIST, AND THEY ARE BEING SERVED FROM US STOCK IN 3 TO 6 DAYS.** Only
+**11 of 240** sampled listings declare a location outside the US, and only **6 of 240** carry a
+delivery estimate over 20 days (3 of those sell). The one China-located listing that sells in
+volume is a headlamp at **15 days, 10.1/mo, $10.91**, which is INSIDE the band. So a lane change
+alone does not escape the delivery problem: in every one of these six lanes our 13-33 day
+estimate would sit outside nearly every listing that sells.
+**THE BIGGER SAMPLE LOWERED FIVE OF SIX, AS IT SHOULD** (deeper into Best Match is weaker), and
+all six still sit above our own lanes' 26.7%, which was read on the easier 15-listing head.
+**PER LANE, AT THE SELLING PRICE** (goods budget = what is left after fees, 12% promoted and a 20%
+net margin, `lane_screen.price_gate`):
+- **headlamp** is the only large lane (924.5 units/mo across 40 listings) and it is a price war:
+  sellers median $12.59, goods budget **$6.20**, sellers' median feedback count 12,001, and the
+  winners claim "25000LM" and "9900000LM", the same fake-lumen shape the dive-light lane rewarded.
+- **life-vest** sells at $60.99 (budget $31.60) but 96.4% of the sellers are BRANDED and the
+  leader is "Transport Canada Approved". A generic PFD cannot honestly carry that claim, and a
+  flotation failure is a safety claim, not a returns problem.
+- **kayak-seat**: one brand (Uimoso) holds 4 of the top 5, and all 3 non-US listings sell nothing.
+- **trekking-poles**: zero non-US listings in 40. Budget $16.91 at $32.99.
+- **dry-bag-single** and **snorkel-mask-single** are the only two where most sellers are
+  UNBRANDED (44.4% and 31.6% branded) and where we already buy the product. Budgets $10.09 and
+  $7.99, lanes small (38.5 and 20.8 units/mo across the sample).
+**WHAT THIS DOES NOT SAY.** Same limits as the screen: `estimatedSoldQuantity` is eBay's
+estimate, Best Match flatters levels, 40 rows is still a sample, and nothing here prices a BOM.
+Rows with no ship estimate (multi-variation) are left out of the ship-days median, not counted
+as fast. Full rows in `product data/lane_deep.json`.

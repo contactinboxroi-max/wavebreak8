@@ -47,3 +47,16 @@ Two mechanical notes from that attempt, both worth keeping:
 The delivery lever that IS left is the shipping service, and it has now been spent.
 **THIS RUN ALSO DROPPED 7 VIDEOS.** An offer PUT re-publishes the listing. See the video section
 below, which is now the proven account of that failure rather than a hypothetical one.
+
+## fishing-pliers WENT LIVE ON THE OLD ECONOMY POLICY. (found 2026-09-22)
+**The 2026-09-16 fix did not reach listings published after it.** fishing-pliers 158307060803,
+published 2026-09-18, carries fulfillment policy **417882274022 "WB8 Intl Free"** (Economy), and
+Browse renders it **2026-10-21 to 2026-11-18**, against 13-33 days on the rest. An offer GET on
+all 33 live offers on 2026-09-22 read **32 on 424678066022, 1 (fishing-pliers) on 417882274022**,
+so the 14-kit readout is NOT affected.
+**THE CAUSE IS A DEFAULT, SO IT WILL RECUR:** `EBAY_FULFILLMENT_POLICY_ID` in the config still
+names 417882274022, and `_templates/kit_apply.py` plus 26 other scripts read it. Every new kit
+built from the template publishes on Economy until that value is changed. Nothing checks it:
+`verify.py` does not compare the fulfillment policy. The config value is the owner's to change.
+Fixing fishing-pliers itself is an offer PUT (it re-publishes, so run `video_audit.py` after)
+and needs the owner's per-action go.
