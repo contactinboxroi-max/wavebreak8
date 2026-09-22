@@ -1146,6 +1146,14 @@ above rather than by how interesting the ambiguity looks.
 - Building/revising a listing video -> READ `docs/video.md`.
 - Strategy / store / promo decision, the Aug-4 conversion read, or "what's parked/done" -> READ
   `docs/strategy.md`.
+- **Quoting ANY lane number (size, rank, median) -> READ `docs/lane-spec-drift.md` FIRST.**
+  `ctr_scout.py` and `competitor_scout.py` define the SAME 16 lane keys and DISAGREE:
+  median overlap 22.5%, measured 2026-09-22 by `lane_spec_diff.py`. cruise-kit shares ZERO
+  listings between them (84 competitors against 9) and snorkel-care's median reads $39.99 or
+  $20.99 depending on the file, which is enough to flip a pricing call. Four lanes agree, four
+  disagree almost totally. **Name which script produced a lane number, or do not quote it.**
+  Unresolved on purpose: the fix is per-lane, not per-file, and merging would invalidate
+  `product data/lane_screen.json`, which was measured against the competitor_scout set.
 - "Why do impressions not become clicks", or "why are we not on the page" -> `python ctr_scout.py
   --all` (Browse-sourced, no browser, runs from a cloud session, covers every tracked kit since
   2026-08-27, and prints LANE SIZE, OUR BEST MATCH RANK and the junk-filter DROPPED%). "Are we

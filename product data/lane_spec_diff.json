@@ -1,0 +1,412 @@
+{
+ "lanes": [
+  {
+   "lane": "pro-dive-kit",
+   "cs": {
+    "q": "snorkel set diving mask dry snorkel gopro mount",
+    "cat": "71161",
+    "total": 365,
+    "fetched": 100,
+    "kept": 61,
+    "median": 42.54
+   },
+   "ct": {
+    "q": "adult snorkel set dry snorkel mask",
+    "cat": "71161",
+    "total": 205,
+    "fetched": 100,
+    "kept": 86,
+    "median": 42.52
+   },
+   "overlapPct": 27.8,
+   "onlyCS": 29,
+   "onlyCT": 54,
+   "shared": 32,
+   "totalRatio": 1.8
+  },
+  {
+   "lane": "snorkel-care-kit",
+   "cs": {
+    "q": "snorkel anti fog kit",
+    "cat": null,
+    "total": 122,
+    "fetched": 100,
+    "kept": 62,
+    "median": 39.99
+   },
+   "ct": {
+    "q": "snorkel mask anti fog spray",
+    "cat": null,
+    "total": 104,
+    "fetched": 100,
+    "kept": 99,
+    "median": 20.99
+   },
+   "overlapPct": 1.3,
+   "onlyCS": 60,
+   "onlyCT": 97,
+   "shared": 2,
+   "totalRatio": 1.2
+  },
+  {
+   "lane": "kids-snorkel-set",
+   "cs": {
+    "q": "kids snorkel set mask dry snorkel youth",
+    "cat": "71161",
+    "total": 11,
+    "fetched": 11,
+    "kept": 10,
+    "median": 42.48
+   },
+   "ct": {
+    "q": "kids snorkel set mask youth",
+    "cat": "71161",
+    "total": 22,
+    "fetched": 22,
+    "kept": 17,
+    "median": 39.08
+   },
+   "overlapPct": 50.0,
+   "onlyCS": 1,
+   "onlyCT": 8,
+   "shared": 9,
+   "totalRatio": 2.0
+  },
+  {
+   "lane": "family-bundle",
+   "cs": {
+    "q": "family snorkel set 2 pack adult kids mask",
+    "cat": "71161",
+    "total": 277,
+    "fetched": 100,
+    "kept": 5,
+    "median": 24.95
+   },
+   "ct": {
+    "q": "family snorkel set 2 pack",
+    "cat": "71161",
+    "total": 13,
+    "fetched": 13,
+    "kept": 6,
+    "median": 20.69
+   },
+   "overlapPct": 22.2,
+   "onlyCS": 3,
+   "onlyCT": 4,
+   "shared": 2,
+   "totalRatio": 21.3
+  },
+  {
+   "lane": "beach-dry-set-v4",
+   "cs": {
+    "q": "waterproof dry bag floating phone pouch beach set",
+    "cat": "87089",
+    "total": 89,
+    "fetched": 89,
+    "kept": 84,
+    "median": 24.98
+   },
+   "ct": {
+    "q": "waterproof dry bag phone pouch beach",
+    "cat": "87089",
+    "total": 119,
+    "fetched": 100,
+    "kept": 96,
+    "median": 22.59
+   },
+   "overlapPct": 8.4,
+   "onlyCS": 70,
+   "onlyCT": 82,
+   "shared": 14,
+   "totalRatio": 1.3
+  },
+  {
+   "lane": "dive-nav-kit",
+   "cs": {
+    "q": "scuba diving compass wrist navigation slate",
+    "cat": "1300",
+    "total": 14,
+    "fetched": 14,
+    "kept": 14,
+    "median": 48.72
+   },
+   "ct": {
+    "q": "scuba diving compass wrist navigation slate",
+    "cat": "1300",
+    "total": 14,
+    "fetched": 14,
+    "kept": 14,
+    "median": 48.72
+   },
+   "overlapPct": 100.0,
+   "onlyCS": 0,
+   "onlyCT": 0,
+   "shared": 14,
+   "totalRatio": 1.0
+  },
+  {
+   "lane": "cruise-kit",
+   "cs": {
+    "q": "cruise essentials accessories kit",
+    "cat": null,
+    "total": 84,
+    "fetched": 84,
+    "kept": 70,
+    "median": 28.32
+   },
+   "ct": {
+    "q": "cruise travel essentials accessories",
+    "cat": "93839",
+    "total": 9,
+    "fetched": 9,
+    "kept": 3,
+    "median": 29.99
+   },
+   "overlapPct": 0.0,
+   "onlyCS": 70,
+   "onlyCT": 3,
+   "shared": 0,
+   "totalRatio": 9.3
+  },
+  {
+   "lane": "pool-swim-kit",
+   "cs": {
+    "q": "swim training kit goggles cap ear plugs nose clip",
+    "cat": "74051",
+    "total": 112,
+    "fetched": 100,
+    "kept": 99,
+    "median": 24.56
+   },
+   "ct": {
+    "q": "swim goggles cap ear plugs set",
+    "cat": "74051",
+    "total": 72,
+    "fetched": 72,
+    "kept": 67,
+    "median": 24.56
+   },
+   "overlapPct": 10.7,
+   "onlyCS": 83,
+   "onlyCT": 51,
+   "shared": 16,
+   "totalRatio": 1.6
+  },
+  {
+   "lane": "adventure-drybag-kit",
+   "cs": {
+    "q": "dry bag set 20l roll top kayak waterproof",
+    "cat": "87089",
+    "total": 925,
+    "fetched": 100,
+    "kept": 100,
+    "median": 26.71
+   },
+   "ct": {
+    "q": "dry bag 20l kayak waterproof set",
+    "cat": "87089",
+    "total": 955,
+    "fetched": 100,
+    "kept": 98,
+    "median": 19.37
+   },
+   "overlapPct": 15.1,
+   "onlyCS": 74,
+   "onlyCT": 72,
+   "shared": 26,
+   "totalRatio": 1.0
+  },
+  {
+   "lane": "swim-buoy-kit",
+   "cs": {
+    "q": "open water swim buoy tow float dry bag",
+    "cat": "79801",
+    "total": 70,
+    "fetched": 70,
+    "kept": 68,
+    "median": 38.7
+   },
+   "ct": {
+    "q": "open water swim buoy tow float",
+    "cat": "79801",
+    "total": 25,
+    "fetched": 25,
+    "kept": 24,
+    "median": 27.49
+   },
+   "overlapPct": 17.9,
+   "onlyCS": 54,
+   "onlyCT": 10,
+   "shared": 14,
+   "totalRatio": 2.8
+  },
+  {
+   "lane": "dive-light-kit",
+   "cs": {
+    "q": "scuba diving flashlight underwater dive torch",
+    "cat": "29575",
+    "total": 460,
+    "fetched": 100,
+    "kept": 100,
+    "median": 27.12
+   },
+   "ct": {
+    "q": "scuba diving flashlight underwater dive torch",
+    "cat": "29575",
+    "total": 459,
+    "fetched": 100,
+    "kept": 100,
+    "median": 28.97
+   },
+   "overlapPct": 94.2,
+   "onlyCS": 3,
+   "onlyCT": 3,
+   "shared": 97,
+   "totalRatio": 1.0
+  },
+  {
+   "lane": "kayak-deck-bag-kit",
+   "cs": {
+    "q": "kayak sup deck bag mesh storage paddle board",
+    "cat": "87089",
+    "total": 36,
+    "fetched": 36,
+    "kept": 36,
+    "median": 28.27
+   },
+   "ct": {
+    "q": "kayak deck bag mesh storage",
+    "cat": "87089",
+    "total": 14,
+    "fetched": 14,
+    "kept": 13,
+    "median": 28.82
+   },
+   "overlapPct": 22.5,
+   "onlyCS": 27,
+   "onlyCT": 4,
+   "shared": 9,
+   "totalRatio": 2.6
+  },
+  {
+   "lane": "scuba-mesh-gear-bag-kit",
+   "cs": {
+    "q": "scuba dive gear mesh duffel bag",
+    "cat": "29576",
+    "total": 289,
+    "fetched": 100,
+    "kept": 100,
+    "median": 40.62
+   },
+   "ct": {
+    "q": "scuba dive gear mesh duffel bag",
+    "cat": "29576",
+    "total": 289,
+    "fetched": 100,
+    "kept": 100,
+    "median": 40.62
+   },
+   "overlapPct": 100.0,
+   "onlyCS": 0,
+   "onlyCT": 0,
+   "shared": 100,
+   "totalRatio": 1.0
+  },
+  {
+   "lane": "surf-changing-mat-kit",
+   "cs": {
+    "q": "surf wetsuit changing mat waterproof bag",
+    "cat": "87089",
+    "total": 5,
+    "fetched": 5,
+    "kept": 5,
+    "median": 22.45
+   },
+   "ct": {
+    "q": "wetsuit changing mat waterproof bag",
+    "cat": null,
+    "total": 57,
+    "fetched": 57,
+    "kept": 57,
+    "median": 35.34
+   },
+   "overlapPct": 6.9,
+   "onlyCS": 1,
+   "onlyCT": 53,
+   "shared": 4,
+   "totalRatio": 11.4
+  },
+  {
+   "lane": "ski-snowboard-travel-kit",
+   "cs": {
+    "q": "ski bag snowboard travel carry case",
+    "cat": "21229",
+    "total": 271,
+    "fetched": 100,
+    "kept": 97,
+    "median": 55.9
+   },
+   "ct": {
+    "q": "ski bag snowboard travel case",
+    "cat": "21229",
+    "total": 347,
+    "fetched": 100,
+    "kept": 93,
+    "median": 51.29
+   },
+   "overlapPct": 54.5,
+   "onlyCS": 30,
+   "onlyCT": 26,
+   "shared": 67,
+   "totalRatio": 1.3
+  },
+  {
+   "lane": "fishing-tool-kit",
+   "cs": {
+    "q": "fishing pliers lip gripper line scissors kit",
+    "cat": "179997",
+    "total": 124,
+    "fetched": 100,
+    "kept": 88,
+    "median": 35.0
+   },
+   "ct": {
+    "q": "fishing pliers lip gripper scissors",
+    "cat": "179997",
+    "total": 378,
+    "fetched": 100,
+    "kept": 100,
+    "median": 34.99
+   },
+   "overlapPct": 26.2,
+   "onlyCS": 49,
+   "onlyCT": 61,
+   "shared": 39,
+   "totalRatio": 3.0
+  },
+  {
+   "lane": "fishing-pliers",
+   "cs": {
+    "q": "fishing pliers stainless split ring",
+    "cat": "179997",
+    "total": 1181,
+    "fetched": 100,
+    "kept": 99,
+    "median": 19.16
+   },
+   "ct": {
+    "q": "fishing pliers stainless split ring",
+    "cat": "179997",
+    "total": 1177,
+    "fetched": 100,
+    "kept": 99,
+    "median": 19.16
+   },
+   "overlapPct": 92.2,
+   "onlyCS": 4,
+   "onlyCT": 4,
+   "shared": 95,
+   "totalRatio": 1.0
+  }
+ ]
+}
