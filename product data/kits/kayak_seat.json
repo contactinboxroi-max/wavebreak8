@@ -3,8 +3,9 @@
 
   "key": "kayak-seat-kit",
   "sku": "KIT-kayak-seat",
-  "status": "LIVE",
-  "_stagedNote": "LIVE 2026-09-18: ItemID 158306856637, offer 269565438011. Published after ONE transient 25002 ('System error ... try again later'): a plain retry, no body change, returned 200. eBay renamed 'Country/Region of Manufacture' to 'Country of Origin' on publish (warning 25402). Enrolled: promoted adId 4402179419014 @ 12%, volume pricing 17/17. verify.py IN SYNC, coverage_audit 19 active / 17 tracked, order_path_audit all clear. NO VIDEO, deliberate for v1.",
+  "status": "ENDED 2026-09-22",
+  "_endedNote": "**ENDED 2026-09-22, offer 269565438011 withdrawn, GetItem confirmed ListingStatus=Ended at 2026-09-22T10:35:45Z.** Cause: the supplier price nearly doubled and its delivery moved outside the store promise, so the kit was BOTH unprofitable and late. Kept as the record of how it was built. A rebuild as a black bagless seat is a post-2026-10-16 decision; see fulfillment.json for the measured options.",
+  "_stagedNote": "WAS LIVE 2026-09-18: ItemID 158306856637, offer 269565438011. Published after ONE transient 25002 ('System error ... try again later'): a plain retry, no body change, returned 200. eBay renamed 'Country/Region of Manufacture' to 'Country of Origin' on publish (warning 25402). NO VIDEO, deliberate for v1.",
   "categoryId": "87089",
   "_categoryNote": "GetItem-tallied 25 live 'kayak seat' comps 2026-09-18 via _probe_cat.py: 23 agree on 87089, 1 on 36122, 1 on 87090. 87089 = Sporting Goods > Water Sports > Kayaking, Canoeing & Rafting > Accessories. The store ALREADY publishes FOUR live listings in this exact leaf (beach-dry-set-v4, adventure-drybag-kit, kayak-deck-bag-kit, surf-changing-mat-kit), so gating is a non-issue and the leaf is proven. The aspect-name tally came back nearly empty on the top comps (they fill no specifics at all); the broader sample showed only custom names ('Select Color'/'Select Size') in 13 of 25. Our ASPECTS therefore follow the store's OWN proven set for this leaf, which already publishes clean four times over.",
   "buildStructure": "Single-SKU: one inventory item, one offer, no group. No new variation axis, so order_prep resolves the order from the SKU alone.",
