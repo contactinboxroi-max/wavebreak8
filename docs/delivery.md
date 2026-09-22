@@ -58,5 +58,13 @@ so the 14-kit readout is NOT affected.
 names 417882274022, and `_templates/kit_apply.py` plus 26 other scripts read it. Every new kit
 built from the template publishes on Economy until that value is changed. Nothing checks it:
 `verify.py` does not compare the fulfillment policy. The config value is the owner's to change.
-Fixing fishing-pliers itself is an offer PUT (it re-publishes, so run `video_audit.py` after)
-and needs the owner's per-action go.
+**FIXED THE SAME DAY, owner go:** `python shipping_policy_apply.py fishing-pliers --commit`. Offer
+PUT 204, GET-verify on 424678066022, and Trading GetItem on the LIVE listing read
+`StandardShippingFromOutsideUS`, profile "WB8 Intl Standard". verify.py IN SYNC (price 14.99,
+title, 12% bid, sku unchanged). The listing carries no video, so none could drop.
+**BROWSE LAGGED THE WRITE:** straight after the commit, the Browse item endpoint still rendered
+Economy, 2026-10-21 to 2026-11-18, while GetItem already read Standard. So a Browse read taken
+right after a shipping change is not a failure signal. Re-read it later, and trust GetItem for
+what the listing carries. Journal 433d5300a510, reversal `--revert --commit`.
+**THE DEFAULT IS STILL OPEN:** the config value above still names 417882274022, so the next
+template-built listing will need the same script until the owner changes it.
