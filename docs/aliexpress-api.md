@@ -174,3 +174,11 @@ Environment variables load at session START. This is the same rule as every othe
   CLAUDE.md is a cart rule; this is the API's per-item answer and it is not the same thing.
 - **Every price here is a CANDIDATE cost.** The cart is still authority (guardrail 2). The API
   prices look like sale prices (`offer_sale_price` is about half `sku_price`), so they may move.
+
+**STEP 5 WAS NOT DONE, AND THAT IS THE CHOSEN PATH (2026-09-23).** The token was not persisted.
+The owner could not open `.aliexpress_token.json` from their device (the GitHub app shows the
+repo, and the file is gitignored, so it is never there), and copying the token into a sendable
+file was refused by the session's own safety check ("Credential Materialization"), correctly.
+**So the next session that needs AliExpress has NO token.** Run `--check`; if ACCESS_TOKEN reads
+"not set", ask the owner to approve again (owner step 1 above, or `--auth-url`), save the new code
+as `ALIEXPRESS_AUTH_CODE`, start a fresh session, and run `--exchange`. A code is single-use.
