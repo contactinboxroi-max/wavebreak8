@@ -1,0 +1,420 @@
+#!/usr/bin/env python3
+"""aliexpress_api.py - read AliExpress product data through the official Open Platform API.
+
+WHY (2026-09-23). The US-stock shortlist in docs/lanes.md needs, per product: each variant's
+price, whether that variant ships from the US, stock, and a delivery estimate to the US. Product
+PAGES answer that only signed in and only from the desktop, because a cloud IP gets the CAPTCHA
+(5 of 5 on 2026-09-22). This API has no CAPTCHA and no website login, and the app's IP whitelist
+was left blank on purpose so a cloud session can call it (docs/aliexpress-api.md).
+
+READ-ONLY. It places no order, touches no cart and writes nothing to AliExpress or eBay. Purchases
+still STOP at cart and the owner pays (CLAUDE.md guardrail 2). An API price is a CANDIDATE cost,
+never the landed cost: the cart stays authority.
+
+WRITTEN BEFORE ANY REAL CALL, AND IT SAYS SO. The session that wrote this could not see the keys
+(environment variables load only at session start). The signing follows AliExpress's published
+IOP scheme (HMAC-SHA256 over the sorted key+value string, with the API path prefixed for /rest
+calls), and the response parsing is defensive and saves the RAW reply, because the field names
+below are expected rather than observed. First real run: read the raw file before trusting a
+parsed column. docs/aliexpress-api.md has the run order.
+
+SECRETS. Never printed, and never written to disk in plaintext. The token reply lives only
+ENCRYPTED on the vault branch (see VAULT_BRANCH), so a session needs only the App Secret.
+Order of lookup: ALIEXPRESS_ACCESS_TOKEN, the vault, a legacy .aliexpress_token.json.
+
+    python aliexpress_api.py --check                  # which settings are present, no network
+    python aliexpress_api.py --auth-url               # the link the owner opens to approve the app
+    python aliexpress_api.py --exchange               # ALIEXPRESS_AUTH_CODE -> token file + vault
+    python aliexpress_api.py --renew [--force]        # refresh if under 10 days left; the routine runs this
+    python aliexpress_api.py --product 3256807973542906
+    python aliexpress_api.py --shortlist              # the 9 US-stock candidates of 2026-09-22
+"""
+import base64
+import hashlib
+import hmac
+import json
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+import list as L
+
+HERE = Path(__file__).parent
+BASE = "https://api-sg.aliexpress.com"
+CALLBACK = "https://contactinboxroi-max.github.io/wavebreak8/callback"   # 404s on purpose
+TOKEN_FILE = HERE / ".aliexpress_token.json"                             # gitignored
+RAW_DIR = HERE / "product data" / "ae_api"
+# THE VAULT (owner go 2026-09-23): the token reply, ENCRYPTED with a key derived from
+# ALIEXPRESS_APP_SECRET, lives alone on its own branch so any session on any branch can reach it
+# and a merge can never touch it. Ciphertext only; the repo never holds a readable token.
+VAULT_BRANCH = "claude/aliexpress-token-vault"
+VAULT_NAME = "ae_token.enc"
+RENEW_DAYS = 10    # --renew refreshes when the access token has fewer days left than this
+
+# docs/lanes.md, "US-STOCK SUPPLIER SEARCH, FIRST PASS" (2026-09-22).
+SHORTLIST = {
+    "3256807973542906": "dry-bag-single",
+    "3256812679592472": "trekking-poles",
+    "3256812168091417": "trekking-poles",
+    "3256812713054149": "camping-hammock",
+    "3256812679604406": "water-shoes",
+    "3256811807683616": "water-shoes",
+    "3256811912214100": "packing-cubes",
+    "3256812050059317": "pool-float",
+    "3256812781549956": "headlamp",
+}
+
+
+PACE = 0.6  # seconds between calls; the app is rate-limited (see call())
+
+
+def keys():
+    k, s = L.cfg("ALIEXPRESS_APP_KEY"), L.cfg("ALIEXPRESS_APP_SECRET")
+    if not k or not s:
+        sys.exit("ALIEXPRESS_APP_KEY / ALIEXPRESS_APP_SECRET not visible. Environment variables load "
+                 "at session START, so a session opened before they were saved cannot see them.")
+    return k.strip(), s.strip()
+
+
+def sign(secret, api, params):
+    """IOP signature. /rest APIs prefix their path; /sync methods do not."""
+    s = (api if api.startswith("/") else "") + "".join(f"{k}{params[k]}" for k in sorted(params))
+    return hmac.new(secret.encode(), s.encode(), hashlib.sha256).hexdigest().upper()
+
+
+def call(api, params=None, session=None):
+    """One signed call. api is a /rest path ("/auth/token/create") or a /sync method name."""
+    key, secret = keys()
+    sysp = {"app_key": key, "timestamp": str(int(time.time() * 1000)), "sign_method": "sha256"}
+    if session:
+        sysp["session"] = session
+    url = f"{BASE}/rest{api}" if api.startswith("/") else f"{BASE}/sync"
+    if not api.startswith("/"):
+        sysp["method"] = api
+    app = {k: v for k, v in (params or {}).items() if v is not None}
+    for attempt in (1, 2):
+        time.sleep(PACE)
+        sysp["timestamp"] = str(int(time.time() * 1000))
+        sysp["sign"] = sign(secret, api, {k: v for k, v in {**sysp, **app}.items() if k != "sign"})
+        r = requests.post(url, params=sysp, data=app, timeout=40)
+        try:
+            reply = r.json()
+        except ValueError:
+            return {"_http": r.status_code, "_text": r.text[:500]}
+        # Observed 2026-09-23: back-to-back freight calls drew "ApiCallLimit ... this ban will
+        # last 1 seconds". One paced retry, then report it as the error it is.
+        if attempt == 1 and "ApiCallLimit" in json.dumps(reply)[:400]:
+            time.sleep(1.5)
+            continue
+        return reply
+
+
+def _keys_for_vault():
+    _, secret = keys()
+    return (hashlib.sha256(b"wavebreak8-ae-vault-enc|" + secret.encode()).digest(),
+            hashlib.sha256(b"wavebreak8-ae-vault-mac|" + secret.encode()).digest())
+
+
+def _stream(key, nonce, n):
+    out = b"".join(hmac.new(key, nonce + i.to_bytes(8, "big"), hashlib.sha256).digest()
+                   for i in range((n + 31) // 32))
+    return out[:n]
+
+
+def seal(plain):
+    """Stdlib authenticated encryption: HMAC-SHA256 in counter mode as the keystream, then
+    HMAC-SHA256 over nonce+ciphertext as the tag. The distro's `cryptography` is broken in this
+    container (missing _cffi_backend) and pip cannot replace a Debian-owned copy, so no dependency."""
+    ek, mk = _keys_for_vault()
+    nonce = os.urandom(16)
+    ct = bytes(a ^ b for a, b in zip(plain, _stream(ek, nonce, len(plain))))
+    return base64.b64encode(b"v1" + nonce + ct + hmac.new(mk, nonce + ct, hashlib.sha256).digest()).decode()
+
+
+def unseal(text):
+    ek, mk = _keys_for_vault()
+    raw = base64.b64decode(text)
+    if raw[:2] != b"v1":
+        raise ValueError("unknown vault format")
+    nonce, ct, tag = raw[2:18], raw[18:-32], raw[-32:]
+    if not hmac.compare_digest(tag, hmac.new(mk, nonce + ct, hashlib.sha256).digest()):
+        raise ValueError("vault tag mismatch: wrong ALIEXPRESS_APP_SECRET, or the file was altered")
+    return bytes(a ^ b for a, b in zip(ct, _stream(ek, nonce, len(ct))))
+
+
+def _git(*args, check=True):
+    return subprocess.run(["git", *args], cwd=HERE, capture_output=True, text=True, check=check)
+
+
+def vault_read():
+    """The token reply from the vault branch, or None. Fetches it fresh every time."""
+    if _git("fetch", "-q", "origin", VAULT_BRANCH, check=False).returncode:
+        return None
+    blob = _git("show", f"FETCH_HEAD:{VAULT_NAME}", check=False)
+    if blob.returncode:
+        return None
+    return json.loads(unseal(blob.stdout.strip()))
+
+
+def vault_write(reply, note):
+    """Commit the encrypted reply as the vault branch's only file and push it. Plumbing, so the
+    working tree and the current branch are never touched."""
+    enc = seal(json.dumps(reply).encode()) + "\n"
+    blob = subprocess.run(["git", "hash-object", "-w", "--stdin"], cwd=HERE, input=enc,
+                          capture_output=True, text=True, check=True).stdout.strip()
+    tree = subprocess.run(["git", "mktree"], cwd=HERE, input=f"100644 blob {blob}\t{VAULT_NAME}\n",
+                          capture_output=True, text=True, check=True).stdout.strip()
+    parent = ["-p", "FETCH_HEAD"] if not _git("fetch", "-q", "origin", VAULT_BRANCH,
+                                                    check=False).returncode else []
+    commit = _git("commit-tree", tree, *parent, "-m",
+                  f"AliExpress token vault: {note}\n\nEncrypted with a key derived from "
+                  "ALIEXPRESS_APP_SECRET. See docs/aliexpress-api.md.").stdout.strip()
+    push = _git("push", "-q", "origin", f"{commit}:refs/heads/{VAULT_BRANCH}", check=False)
+    if push.returncode:
+        sys.exit(f"Vault push FAILED: {push.stderr.strip()[-300:]}")
+
+
+def save(reply, note):
+    # The vault is the only store. No plaintext copy is written: a routine session on a branch
+    # whose .gitignore lacks .aliexpress_token.json found one sitting committable (2026-09-23).
+    vault_write(reply, note)
+    days = (int(reply.get("expire_time", 0)) / 1000 - time.time()) / 86400
+    print(f"Token saved and vaulted on {VAULT_BRANCH}. Access token valid {days:.1f} more days.")
+
+
+def stored():
+    """The vault first (always current); a legacy plaintext file only if the vault is unreachable."""
+    reply = vault_read()
+    if reply is None and TOKEN_FILE.exists():
+        reply = json.loads(TOKEN_FILE.read_text())
+    return reply
+
+
+def refresh(reply, note):
+    new = call("/auth/token/refresh", {"refresh_token": reply["refresh_token"]})
+    err = error_of(new)
+    if err or "access_token" not in new:
+        sys.exit(f"Token refresh FAILED: {err or 'no access_token in reply'}. "
+                 "If the refresh token expired, the owner approves again (docs/aliexpress-api.md).")
+    save(new, note)
+    return new
+
+
+def token():
+    t = L.cfg("ALIEXPRESS_ACCESS_TOKEN")
+    if t:
+        return t.strip()
+    reply = stored()
+    if not reply:
+        sys.exit("No access token and no vault. Run --exchange first (see docs/aliexpress-api.md).")
+    if int(reply.get("expire_time", 0)) / 1000 < time.time() + 86400:
+        reply = refresh(reply, "auto-refresh on use")
+    return reply["access_token"]
+
+
+def error_of(reply):
+    """The API's own error, or None. Every reply is checked, never assumed good."""
+    if "error_response" in reply:
+        e = reply["error_response"]
+        return f"{e.get('code')}: {e.get('msg')}"
+    if str(reply.get("code", "0")) not in ("0", "") and "access_token" not in reply:
+        return f"{reply.get('code')}: {reply.get('message') or reply.get('msg')}"
+    # Observed 2026-09-23: DS replies fail INSIDE the wrapper, e.g. freight.query returned
+    # result {success: false, code: 506, msg: DELIVERY_SERVICE_EXCEPTION} beside a clean
+    # top level, and product.get carries rsp_code/rsp_msg there.
+    body = next(iter(reply.values()), None) if len(reply) == 1 else None
+    if isinstance(body, dict):
+        res = body.get("result")
+        if isinstance(res, dict) and res.get("success") is False:
+            return f"{res.get('code')}: {res.get('msg')}"
+        if "rsp_code" in body and str(body["rsp_code"]) != "200":
+            return f"{body['rsp_code']}: {body.get('rsp_msg')}"
+    return None
+
+
+def find(obj, key):
+    """First value under `key` anywhere in a nested reply. The DS replies wrap lists in
+    single-key dicts (ae_item_sku_info_d_t_o and friends), so a fixed path is brittle."""
+    if isinstance(obj, dict):
+        if key in obj:
+            return obj[key]
+        for v in obj.values():
+            got = find(v, key)
+            if got is not None:
+                return got
+    elif isinstance(obj, list):
+        for v in obj:
+            got = find(v, key)
+            if got is not None:
+                return got
+    return None
+
+
+def as_list(x):
+    if isinstance(x, dict) and len(x) == 1:
+        x = next(iter(x.values()))
+    return x if isinstance(x, list) else ([x] if x else [])
+
+
+def product(pid, tok):
+    reply = call("aliexpress.ds.product.get", {"product_id": pid, "ship_to_country": "US",
+                                              "target_currency": "USD", "target_language": "en"},
+                 session=tok)
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+    (RAW_DIR / f"{pid}.product.json").write_text(json.dumps(reply, indent=1) + "\n")
+    err = error_of(reply)
+    if err:
+        return None, err
+    skus = []
+    for s in as_list(find(reply, "ae_item_sku_info_dtos")):
+        props = {p.get("sku_property_name"): (p.get("property_value_definition_name")
+                                              or p.get("sku_property_value"))
+                 for p in as_list(s.get("ae_sku_property_dtos"))}
+        ships = next((v for k, v in props.items() if k and "ship" in k.lower()), None)
+        skus.append({"sku_id": s.get("sku_id"), "price": s.get("offer_sale_price") or s.get("sku_price"),
+                     "list_price": s.get("sku_price"), "stock": s.get("sku_available_stock"),
+                     "ships_from": ships, "props": props})
+    title = find(reply, "subject")
+    return {"id": pid, "title": title, "skus": skus}, None
+
+
+def freight(pid, sku_id, tok):
+    req = {"quantity": 1, "shipToCountry": "US", "productId": pid, "selectedSkuId": sku_id,
+           "language": "en_US", "currency": "USD", "locale": "en_US"}
+    reply = call("aliexpress.ds.freight.query", {"queryDeliveryReq": json.dumps(req)}, session=tok)
+    (RAW_DIR / f"{pid}.{sku_id}.freight.json").write_text(json.dumps(reply, indent=1) + "\n")
+    err = error_of(reply)
+    if err:
+        return None, err
+    opts = []
+    # shipping_fee_cent is DOLLARS despite the name: "3.59" beside shipping_fee_format "$3.59".
+    for o in as_list(find(reply, "delivery_options")):
+        opts.append({k: o.get(k) for k in ("code", "ship_from_country", "free_shipping",
+                                            "shipping_fee_cent", "min_delivery_days",
+                                            "max_delivery_days", "delivery_date_desc")})
+    return opts, None
+
+
+def read(pids):
+    tok = token()
+    out = []
+    for pid in pids:
+        p, err = product(pid, tok)
+        if err:
+            print(f"\n{pid}  PRODUCT FAILED  {err}   (raw: product data/ae_api/{pid}.product.json)")
+            out.append({"id": pid, "error": err})
+            continue
+        us = [s for s in p["skus"] if s["ships_from"] and "united states" in str(s["ships_from"]).lower()]
+        print(f"\n{pid}  {SHORTLIST.get(pid, '')}  {(p['title'] or '')[:70]}")
+        print(f"  {len(p['skus'])} variants, {len(us)} ship from the United States")
+        for s in (us or p["skus"])[:8]:
+            opts, ferr = freight(pid, s["sku_id"], tok)
+            best = ferr or "; ".join(
+                f"{o.get('ship_from_country')} {o.get('min_delivery_days')}-{o.get('max_delivery_days')}d "
+                f"{'free' if o.get('free_shipping') else o.get('shipping_fee_cent')}"
+                for o in (opts or [])[:3])
+            print(f"   ${s['price']} (list {s['list_price']}) stock {s['stock']} "
+                  f"from {s['ships_from']}  {s['props']}")
+            print(f"      delivery: {best}")
+            s["freight"] = opts if not ferr else {"error": ferr}
+        out.append(p)
+    if set(pids) != set(SHORTLIST):   # a one-off --product read must not clobber the shortlist
+        print("\nRaw replies in product data/ae_api/. An API price is a candidate cost; the cart is still authority.")
+        return
+    path = HERE / "product data" / "us_stock_reads.json"
+    path.write_text(json.dumps({"read": time.strftime("%Y-%m-%d"), "products": out}, indent=1) + "\n")
+    print(f"\nwrote {path.relative_to(HERE)}. Raw replies in product data/ae_api/. "
+          "An API price is a candidate cost; the cart is still authority.")
+
+
+def _code_sha(code):
+    return hashlib.sha256(code.strip().encode()).hexdigest()[:16]
+
+
+def exchange():
+    """ALIEXPRESS_AUTH_CODE -> token, vaulted. Returns the reply, or None on failure."""
+    code = (L.cfg("ALIEXPRESS_AUTH_CODE") or "").strip()
+    if not code:
+        return None
+    reply = call("/auth/token/create", {"code": code})
+    err = error_of(reply)
+    if err or "access_token" not in reply:
+        print(f"Token exchange failed: {err or 'no access_token in reply'}")
+        return None
+    reply["_code_sha"] = _code_sha(code)     # so a spent code in the environment is never retried
+    save(reply, "exchange")
+    print(f"Account: {reply.get('user_nick') or reply.get('account')}")
+    return reply
+
+
+def renew(force=False):
+    """The routine's job. Observed 2026-09-23: a refresh returns a NEW 30-day access token AND a
+    new refresh token, but refresh_token_valid_time does NOT move. Each owner approval therefore
+    lasts at most 60 days, and only a fresh approval extends it. So: (1) consume a new
+    ALIEXPRESS_AUTH_CODE if the owner saved one, (2) refresh when the access token runs low,
+    (3) say plainly when the approval itself is about to end."""
+    reply = stored()
+    code = (L.cfg("ALIEXPRESS_AUTH_CODE") or "").strip()
+    if code and (not reply or reply.get("_code_sha") != _code_sha(code)):
+        print("New approval code found in the environment; exchanging it.")
+        reply = exchange() or reply
+    if not reply:
+        sys.exit("OWNER ACTION: no AliExpress approval on file. Approve the app again and save the "
+                 "code as ALIEXPRESS_AUTH_CODE (docs/aliexpress-api.md).")
+    now = time.time()
+    days = (int(reply.get("expire_time", 0)) / 1000 - now) / 86400
+    approval = (int(reply.get("refresh_token_valid_time", 0)) / 1000 - now) / 86400
+    if approval <= 0 and days <= 0:
+        sys.exit("OWNER ACTION: the AliExpress approval has EXPIRED. Approve again and save the code "
+                 "as ALIEXPRESS_AUTH_CODE (docs/aliexpress-api.md).")
+    if (force or days < RENEW_DAYS) and approval > 0:
+        reply = refresh(reply, "scheduled renew")
+        days = (int(reply.get("expire_time", 0)) / 1000 - now) / 86400
+    else:
+        print(f"Access token valid {days:.1f} more days; no refresh needed (threshold {RENEW_DAYS}).")
+    end = time.strftime("%Y-%m-%d", time.gmtime(int(reply.get("refresh_token_valid_time", 0)) / 1000))
+    if approval < 14:
+        print(f"OWNER ACTION: the AliExpress approval ends {end} ({approval:.0f} days). Approve the "
+              "app again and save the new code as ALIEXPRESS_AUTH_CODE; the next run picks it up.")
+    else:
+        print(f"Approval good until {end} ({approval:.0f} days).")
+
+
+def main():
+    a = sys.argv[1:]
+    if not a or a[0] in ("-h", "--help"):
+        print(__doc__)
+    elif a[0] == "--check":
+        for k in ("ALIEXPRESS_APP_KEY", "ALIEXPRESS_APP_SECRET", "ALIEXPRESS_AUTH_CODE",
+                  "ALIEXPRESS_ACCESS_TOKEN"):
+            v = L.cfg(k)
+            print(f"  {k:26} {'set, ' + str(len(v.strip())) + ' characters' if v else 'not set'}")
+        print(f"  token file {'present' if TOKEN_FILE.exists() else 'absent'}")
+    elif a[0] == "--auth-url":
+        key, _ = keys()
+        print(f"{BASE}/oauth/authorize?response_type=code&force_auth=true"
+              f"&redirect_uri={CALLBACK}&client_id={key}")
+    elif a[0] == "--exchange":
+        if not exchange():
+            sys.exit("Token exchange FAILED. An expired or already-used code looks like this; "
+                     "approve again for a new one (--auth-url).")
+    elif a[0] == "--vault":        # first-time seal: push the token this session already holds
+        if not TOKEN_FILE.exists():
+            sys.exit("No token file in this session to vault.")
+        save(json.loads(TOKEN_FILE.read_text()), "sealed")
+    elif a[0] == "--renew":        # what the scheduled routine runs
+        renew("--force" in a)
+    elif a[0] == "--product":
+        read(a[1:])
+    elif a[0] == "--shortlist":
+        read(list(SHORTLIST))
+    else:
+        sys.exit(f"Unknown option {a[0]}. Run with --help.")
+
+
+if __name__ == "__main__":
+    main()

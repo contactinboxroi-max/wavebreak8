@@ -38,3 +38,96 @@ needs a BOM at a margin, which is still a rendered-cart question this container 
 levels are flattered, identically for both sets. `estimatedSoldQuantity` is eBay's estimate.
 n=15 per lane makes the aggregate solid and ANY SINGLE ROW noisy, so do not pick a lane off one
 row. Full table in `product data/lane_screen.json`.
+
+## THE DEEPER READ, SIX LANES AT n=40. (2026-09-22, `lane_deep.py`)
+`lane_screen.py`'s shortlist re-read at **40 listings per lane instead of 15**, through the SAME
+search, detail and keyword title filter (deliberately not the router's junk-filter, so the two
+reads stay comparable). It adds the question the screen never asked: **can a slow shipper sell
+here?** Our goods leave China and the live estimate is 13-33 days, while
+`docs/competitor-research.md` measured delivery as a band that falls off past 20 days.
+```
+  lane                 sold n=15  sold n=40  best/mo  sample/mo  selling $  never-sold $  ship days  non-US (sell)  branded
+  life-vest               80.0%      70.0%     19.5      44.1     60.99       56.10          4.0      4 (4)          96.4%
+  trekking-poles          66.7%      42.5%     23.1      49.9     32.99       47.98          5        0 (0)          82.4%
+  headlamp                73.3%      92.5%    177.2     924.5     12.59       84.99          6        1 (1)          16.2%
+  kayak-seat              66.7%      55.0%     10.8      63.7     46.45       57.25          3.0      3 (0)          81.8%
+  dry-bag-single          86.7%      67.5%     10.0      38.5     19.99       29.99          6        2 (1)          44.4%
+  snorkel-mask-single     86.7%      47.5%      4.7      20.8     15.99       31.59          5        1 (1)          31.6%
+```
+(`ship days` is the median max-delivery estimate of the listings that sell. `selling $` is the
+median price of the listings that have sold, which is the price the lane actually pays.)
+**THE FINDING: THE BUYERS EXIST, AND THEY ARE BEING SERVED FROM US STOCK IN 3 TO 6 DAYS.** Only
+**11 of 240** sampled listings declare a location outside the US, and only **6 of 240** carry a
+delivery estimate over 20 days (3 of those sell). The one China-located listing that sells in
+volume is a headlamp at **15 days, 10.1/mo, $10.91**, which is INSIDE the band. So a lane change
+alone does not escape the delivery problem: in every one of these six lanes our 13-33 day
+estimate would sit outside nearly every listing that sells.
+**THE BIGGER SAMPLE LOWERED FIVE OF SIX, AS IT SHOULD** (deeper into Best Match is weaker), and
+all six still sit above our own lanes' 26.7%, which was read on the easier 15-listing head.
+**PER LANE, AT THE SELLING PRICE** (goods budget = what is left after fees, 12% promoted and a 20%
+net margin, `lane_screen.price_gate`):
+- **headlamp** is the only large lane (924.5 units/mo across 40 listings) and it is a price war:
+  sellers median $12.59, goods budget **$6.20**, sellers' median feedback count 12,001, and the
+  winners claim "25000LM" and "9900000LM", the same fake-lumen shape the dive-light lane rewarded.
+- **life-vest** sells at $60.99 (budget $31.60) but 96.4% of the sellers are BRANDED and the
+  leader is "Transport Canada Approved". A generic PFD cannot honestly carry that claim, and a
+  flotation failure is a safety claim, not a returns problem.
+- **kayak-seat**: one brand (Uimoso) holds 4 of the top 5, and all 3 non-US listings sell nothing.
+- **trekking-poles**: zero non-US listings in 40. Budget $16.91 at $32.99.
+- **dry-bag-single** and **snorkel-mask-single** are the only two where most sellers are
+  UNBRANDED (44.4% and 31.6% branded) and where we already buy the product. Budgets $10.09 and
+  $7.99, lanes small (38.5 and 20.8 units/mo across the sample).
+**WHAT THIS DOES NOT SAY.** Same limits as the screen: `estimatedSoldQuantity` is eBay's
+estimate, Best Match flatters levels, 40 rows is still a sample, and nothing here prices a BOM.
+Rows with no ship estimate (multi-variation) are left out of the ship-days median, not counted
+as fast. Full rows in `product data/lane_deep.json`.
+
+## US-STOCK SUPPLIER SEARCH, FIRST PASS. (2026-09-22, `supplier_search.py --ship-from US`)
+Why: the deep read above found the selling listings deliver in a median 3 to 6 days from US
+stock. So the search is for AliExpress listings that ship FROM a US warehouse, which would make a
+short delivery promise honest (see `docs/delivery.md`, Expedited section).
+**Run from a cloud session and it worked for SEARCH pages** (13 searches, no CAPTCHA). Product
+pages still hit the CAPTCHA wall from here (5 of 5), so no delivery date and no real price was
+read. Signed out, so every price is either the new-shopper bait or the struck-through "was" price.
+```
+  lane                 budget  on-topic US  selling  units sold  FITS  CHECK  over
+  dry-bag-single        10.09        5          2         70      1      2     2
+  trekking-poles        16.91       27         13        242      1      4    22
+  kayak-seat            23.97       48         25        794      0      1    47
+  snorkel-mask-single    7.99       21         14         76      0      0    21
+  headlamp               6.20       56         32      42294      0      4    52
+  pool-float            18.80       30         18       1263      0      8    22
+  packing-cubes          8.67       26         17        689      0     11    15
+  landing-net            8.96        7          5         62      0      1     6
+  phone-pouch-single     8.51       57         13        762      1     27    29
+  camping-hammock       14.28       48         26       4298      1     12    35
+  water-shoes            9.04       32         31        899      0      4    28
+  cooler-bag            13.23       39         22       3503      0      9    30
+  sup-pump              25.56       13         10        825      0      0    13
+```
+(Budgets: the first five at the lane's SELLING price from the deep read, the other eight at the
+2026-09-16 screen median. "on-topic" = the same keyword filter as the eBay side, which is loose:
+phone cases pass as phone pouches, climbing buckles as hammocks.)
+**THE FINDING: US-WAREHOUSE SUPPLY EXISTS BUT IS THIN AND MOSTLY TOO DEAR.** In most lanes the
+majority of on-topic US listings are `over` even at the bait price. Kayak seat is boat seats,
+snorkel mask is mini scuba tanks, headlamp is branded Sofirn at $16 to $30 bait against a $6.20
+budget, SUP pump is all over. Sold counts on US listings are mostly tens, not thousands.
+**THE SHORTLIST, picked by eye from the CHECK/FITS rows (off-topic rows dropped).** Each needs a
+SIGNED-IN desktop read of: the "Ships from: United States" option selected, the exact variant we
+would sell, that variant's price and shipping, and the delivery date.
+```
+  lane             id                 sold  bait-was        note
+  dry-bag-single   3256807973542906     51  6.41-12.82      "PVC Bag With Phone Touch Dry Bag 5L 2L"
+  trekking-poles   3256812679592472     20  11.35-22.70     same title as the next, likely 1 pole vs pair
+  trekking-poles   3256812168091417     20  4.13-23.56
+  camping-hammock  3256812713054149     10  6.56-12.16      FITS even at the "was" price
+  water-shoes      3256812679604406    147  5.50-33.38      sizes: a multi-variation listing
+  water-shoes      3256811807683616     29  7.73-27.72
+  packing-cubes    3256811912214100     20  5.19-40.76      7/8/9 pc set
+  pool-float       3256812050059317      6  15.44-48.73     XL with canopy
+  headlamp         3256812781549956    142  1.28-18.67      budget only 6.20, price-war lane
+```
+**WHAT THIS DOES NOT SAY.** No real price, no delivery date, no stock depth per variant. A US
+warehouse listing can still carry a slow variant, and the kayak seat showed a default-variant
+price can be an expired promo. Rows and full card data in `product data/supplier_search.json`
+(entries with `"ship_from": "US"`).

@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""shipping_policy_apply.py - move ONE listing's offers from the slow shipping policy to the fast one.
+
+WHY (2026-09-22, owner go). The 2026-09-16 delivery fix moved all 32 offers then live onto
+policy 424678066022 "WB8 Intl Standard" (StandardShippingFromOutsideUS, rendered 13-33 days).
+fishing-pliers 158307060803 was published 2026-09-18, AFTER that, and went live on the old
+417882274022 "WB8 Intl Free" (Economy, rendered 2026-10-21 to 2026-11-18), because
+EBAY_FULFILLMENT_POLICY_ID in the config still names the old one and the kit template reads it.
+Any listing built from the template will need this until that config value changes.
+See docs/delivery.md.
+
+HONESTY. 13-33 days must CONTAIN real transit, never promise faster than it. Check the
+supplier's delivery window in the kit's block in docs/listings/KITS.md before running this on a
+new listing. fishing-pliers' supplier reads "82.8% within 12 days".
+
+Same write path as pro_dive_reprice_apply.py (offer GET, change one field, PUT, re-GET). An
+offer PUT re-publishes the listing, so run video_audit.py after a commit.
+
+    python shipping_policy_apply.py fishing-pliers                     # dry run
+    python shipping_policy_apply.py fishing-pliers --commit            # LIVE
+    python shipping_policy_apply.py fishing-pliers --revert --commit   # back to Economy
+"""
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import requests
+
+import list as L
+from active_listings import trading, tag
+
+HERE = Path(__file__).parent
+FAST = "424678066022"   # WB8 Intl Standard, StandardShippingFromOutsideUS
+SLOW = "417882274022"   # WB8 Intl Free, EconomyShippingFromOutsideUS
+READ_ONLY = ("offerId", "sku", "listing", "status")   # as pro_dive_reprice_apply.py
+
+
+def policy(off):
+    return (off.get("listingPolicies") or {}).get("fulfillmentPolicyId")
+
+
+def rendered(item_id):
+    """What the BUYER sees, off Browse. Multi-variation listings return no shippingOptions."""
+    r = requests.get(f"{L.base_url()}/buy/browse/v1/item/v1%7C{item_id}%7C0",
+                     headers={"Authorization": f"Bearer {L.app_token()}",
+                              "X-EBAY-C-MARKETPLACE-ID": "EBAY_US"}, timeout=40)
+    if r.status_code != 200:
+        return None
+    for so in r.json().get("shippingOptions") or []:
+        return (so.get("shippingServiceCode"), (so.get("minEstimatedDeliveryDate") or "")[:10],
+                (so.get("maxEstimatedDeliveryDate") or "")[:10])
+    return None
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("key")
+    ap.add_argument("--commit", action="store_true")
+    ap.add_argument("--revert", action="store_true")
+    a = ap.parse_args()
+    src, dst = (FAST, SLOW) if a.revert else (SLOW, FAST)
+
+    rows = {x["key"]: x for x in json.loads((HERE / "listings.json").read_text(encoding="utf-8"))["listings"]}
+    if a.key not in rows:
+        sys.exit(f"Stopped: {a.key!r} is not in listings.json. No default target, on purpose.")
+    row = rows[a.key]
+    offers = [o for t in row["tiers"] for o in t.get("offers") or []]
+
+    token = L.mint_access_token()
+    xml = trading("GetItem", token, f"<ItemID>{row['itemId']}</ItemID>")
+    status = tag(xml, "ListingStatus")
+    print(f"\n{a.key} item {row['itemId']}  status {status}  offers {len(offers)}")
+    if status != "Active":
+        sys.exit("Stopped: listing is not Active.")
+    print(f"  buyer sees now: {rendered(row['itemId'])}")
+
+    plan = []
+    for oid in offers:
+        ok, off = L.api("GET", f"/sell/inventory/v1/offer/{oid}", token)
+        if not ok:
+            sys.exit(f"Stopped: GET offer {oid} failed.")
+        now = policy(off)
+        if now == dst:
+            print(f"    offer {oid} already on {dst}, skip")
+            continue
+        if now != src:
+            sys.exit(f"Stopped: offer {oid} is on {now}, expected {src}. Not guessing.")
+        plan.append((oid, off))
+
+    if not a.commit:
+        print(f"\nDRY RUN. Nothing sent. Would move {len(plan)} offer(s) {src} -> {dst}, "
+              f"GET-verify each, then re-read what the buyer sees.")
+        return
+
+    for oid, off in plan:
+        for k in READ_ONLY:
+            off.pop(k, None)
+        off["listingPolicies"]["fulfillmentPolicyId"] = dst
+        ok, _ = L.api("PUT", f"/sell/inventory/v1/offer/{oid}", token, off)
+        ok2, v = L.api("GET", f"/sell/inventory/v1/offer/{oid}", token)
+        got = policy(v) if ok2 else None
+        if got != dst:
+            print(f"\nFAILED on offer {oid}: PUT ok={ok}, offer now on {got}.")
+            sys.exit(f"Stopped. Undo: python shipping_policy_apply.py {a.key} "
+                     + ("--commit" if a.revert else "--revert --commit"))
+        print(f"    offer {oid} verified on {got}")
+
+    # A 2xx on the offer is not proof of what the buyer sees. Re-read the listing.
+    print(f"\n  buyer sees after: {rendered(row['itemId'])}")
+    print("Next: python verify.py and python video_audit.py")
+
+
+if __name__ == "__main__":
+    main()

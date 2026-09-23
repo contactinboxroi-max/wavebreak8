@@ -712,8 +712,9 @@ cruise-kit, IPX8 pouch -> adventure-drybag-kit). Liveness needs a RENDERED page,
 `python supplier_check.py --all --backend local` from the desktop, or `--checklist` from a
 phone. **Sign in first, or the price you read is the $1.09 new-shopper promo.**
 -> The audits, the storefront trap, the two-id canonicalisation: **`docs/fulfillment.md`**.
--> The AliExpress Open Service APP (built 2026-09-22, access NOT established, buys nothing,
-   and its callback 404s on purpose): **`docs/aliexpress-api.md`**.
+-> The AliExpress Open Service APP (built 2026-09-22, product and freight READS proven
+   2026-09-23, token expires 2026-10-23, buys nothing, and its callback 404s on purpose):
+   **`docs/aliexpress-api.md`**.
 
 - **RUN `python order_path_audit.py` BEFORE ANYTHING ELSE THAT DEPENDS ON AN ORDER RESOLVING.**
   It synthesizes the order line every LIVE variation would produce, from the variation values

@@ -53,3 +53,6 @@ product data/pinterest_dom_*.txt
 
 # autonomy: ephemeral machine-local clock cache (journal + lessons + decisions ARE committed)
 product data/autonomy/clock_cache.json
+
+# AliExpress Open Platform token reply (aliexpress_api.py --exchange). A credential: never commit.
+.aliexpress_token.json

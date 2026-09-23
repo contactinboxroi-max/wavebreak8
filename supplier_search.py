@@ -44,9 +44,25 @@ page says FREE SHIPPING, so "not mentioned" and "not charged" look identical her
 the profile captcha-warm, which is one HEADED run of `scrape.py`. Measured 2026-09-18: after
 that one solve, every later read came back clean and headless.
 
+**US STOCK, ADDED 2026-09-22.** `--ship-from US` adds AliExpress's own "Shipping from: United
+States" filter (`shipFromCountry=US`), confirmed applied on the rendered page that day. The reason
+is `docs/lanes.md`'s deep read: the listings that sell in six candidate lanes deliver in a median
+3 to 6 days, almost all from US stock, and our China-shipped 13-33 days sits outside that.
+**THE SEARCH PAGE CARRIES ITS OWN PRODUCT LIST AS JSON**, so rows now come from that when it is
+present (DOM cards remain the fallback). It gives two prices per row: `salePrice`, which signed
+OUT is the new-shopper bait (the row is flagged `new_user_promo`), and `originalPrice`, the
+struck-through "was" price. Neither is what we pay. The verdict therefore reads both: FITS only
+when even the "was" price clears the budget, `over` only when even the bait price does not, and
+`CHECK` in between, which is most rows and means "read the page signed in". **Both prices are the
+CHEAPEST VARIANT's**, so a FITS row can still fail on the variant worth buying (the kayak seat).
+Runs from a cloud session too: `_proxy_ca_spki` and `_chromium_exe` are borrowed from
+supplier_check.py and return None on the desktop, so the desktop path is unchanged. Signed out
+from a cloud IP, so every price here is bait-or-"was" until a signed-in desktop read.
+
 USAGE
     python supplier_search.py "kayak seat" --budget 20.58
     python supplier_search.py "kayak seat" --budget 20.58 --headless
+    python supplier_search.py "kayak seat" --budget 23.97 --ship-from US --headless
 
 NO em dashes anywhere (project rule).
 """
@@ -70,22 +86,31 @@ if hasattr(sys.stdout, "reconfigure"):
 SUSPECT_LOW = 5.00
 
 
-def search_url(q, ship_to="US", sort="total_tranpro_desc", page=1):
-    """AliExpress search URL, US storefront, sorted by orders."""
+def search_url(q, ship_to="US", sort="total_tranpro_desc", page=1, ship_from=None):
+    """AliExpress search URL, US storefront, sorted by orders. ship_from filters by warehouse."""
     import urllib.parse
     slug = urllib.parse.quote_plus(q).replace("+", "-")
     return (f"https://www.aliexpress.us/w/wholesale-{slug}.html"
-            f"?shipTo={ship_to}&SortType={sort}&page={page}")
+            f"?shipTo={ship_to}&SortType={sort}&page={page}"
+            + (f"&shipFromCountry={ship_from}" if ship_from else ""))
 
 
 def open_ctx(headless):
     import scrape
     from playwright.sync_api import sync_playwright
+    from supplier_check import _chromium_exe, _proxy_ca_spki
     pw = sync_playwright().start()
+    args, kw = ["--disable-blink-features=AutomationControlled"], {}
+    spki = _proxy_ca_spki()          # None off a cloud session: desktop path unchanged
+    if spki:
+        args += [f"--ignore-certificate-errors-spki-list={spki}",
+                 "--no-sandbox", "--disable-dev-shm-usage"]
+    exe = _chromium_exe()
+    if exe:
+        kw["executable_path"] = exe
     ctx = pw.chromium.launch_persistent_context(
         scrape.PROFILE_DIR, headless=headless, user_agent=scrape.UA,
-        locale="en-US", viewport={"width": 1400, "height": 950},
-        args=["--disable-blink-features=AutomationControlled"],
+        locale="en-US", viewport={"width": 1400, "height": 950}, args=args, **kw,
     )
     ctx.add_cookies(scrape.US_COOKIES)
     ctx.add_init_script(
@@ -152,6 +177,69 @@ def parse_cards(page):
     return out
 
 
+def parse_items_json(html):
+    """Rows from the product list the search page embeds as JSON. [] when it is absent.
+
+    Same keys as parse_cards so everything downstream works, plus price_original,
+    new_user_promo, ship_from and rating. price_low is the SALE price, which is the
+    new-shopper bait whenever new_user_promo is True.
+    """
+    import json
+    import urllib.parse
+    key = '"itemList":{"content":'
+    i = html.find(key)
+    if i < 0:
+        return []
+    try:
+        arr, _ = json.JSONDecoder().raw_decode(html, i + len(key))
+    except ValueError:
+        return []
+    out = []
+    for it in arr:
+        pid = it.get("productId")
+        pr = it.get("prices") or {}
+        sale = (pr.get("salePrice") or {}).get("minPrice")
+        orig = (pr.get("originalPrice") or {}).get("minPrice")
+        if not pid or sale is None:
+            continue                      # no price, no row: never default money
+        pp = (it.get("trace") or {}).get("pdpParams") or {}
+        try:
+            cdi = json.loads(urllib.parse.unquote(pp.get("pdp_cdi") or "{}"))
+        except ValueError:
+            cdi = {}
+        om = re.search(r"([\d,]+)\+?\s*sold", (it.get("trade") or {}).get("tradeDesc") or "", re.I)
+        out.append({
+            "id": pid,
+            "title": ((it.get("title") or {}).get("displayTitle") or "")[:110],
+            "price_low": float(sale),
+            "price_high": float(orig) if orig is not None else float(sale),
+            "price_original": float(orig) if orig is not None else None,
+            "new_user_promo": "new_user" in urllib.parse.unquote(pp.get("pdp_npi") or ""),
+            "ship_from": cdi.get("shipFrom"),
+            "rating": (it.get("evaluation") or {}).get("starRating"),
+            "orders": int(om.group(1).replace(",", "")) if om else None,
+            "free_ship": False,
+            "ship_cost": None,
+            "url": f"https://www.aliexpress.us/item/{pid}.html?shipTo=US",
+        })
+    return out
+
+
+def verdict(c, budget):
+    """FITS / over / CHECK / SUSPECT against a goods budget. See the docstring for why."""
+    if c["price_low"] < SUSPECT_LOW and not c.get("new_user_promo"):
+        return "SUSPECT"
+    if c.get("new_user_promo"):
+        hi = c.get("price_original")
+        if hi is not None and hi <= budget:
+            return "FITS"
+        if c["price_low"] > budget:
+            return "over"
+        return "CHECK"
+    ship = 0.0 if c["free_ship"] else (c["ship_cost"] or 0.0)
+    return "FITS" if c["price_low"] + ship <= budget else "over"
+
+
 def main():
     import scrape
     args = sys.argv[1:]
@@ -161,11 +249,12 @@ def main():
     query = args[0]
     headless = "--headless" in args
     budget = float(args[args.index("--budget") + 1]) if "--budget" in args else None
+    ship_from = args[args.index("--ship-from") + 1] if "--ship-from" in args else None
 
     pw, ctx = open_ctx(headless)
     try:
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        url = search_url(query)
+        url = search_url(query, ship_from=ship_from)
         print(f"SEARCH: {query}")
         print(f"  {url}\n")
         page.goto(url, timeout=60000, wait_until="domcontentloaded")
@@ -183,8 +272,15 @@ def main():
             print("  Re-run HEADED and solve it once; the profile stays warm.")
             return
 
-        cards = parse_cards(page)
-        print(f"  parsed {len(cards)} cards\n")
+        cards = parse_items_json(page.content())
+        source = "embedded JSON"
+        if not cards:
+            cards, source = parse_cards(page), "DOM cards"
+        print(f"  parsed {len(cards)} rows from {source}\n")
+        if ship_from:
+            off = [c["id"] for c in cards if c.get("ship_from") not in (None, ship_from)]
+            if off:
+                print(f"  NOTE {len(off)} row(s) do not report ship-from {ship_from}: {off[:5]}\n")
         if not cards:
             print("  No cards parsed. Check the selectors against the live page before")
             print("  concluding anything about supply.")
@@ -201,36 +297,35 @@ def main():
                 prior = _json.loads(out.read_text(encoding="utf-8"))
             except Exception:
                 prior = []
-        prior = [x for x in prior if x.get("query") != query]
-        prior.append({"query": query, "budget": budget, "ts": __import__("time").time(),
-                      "cards": cards})
+        prior = [x for x in prior
+                 if (x.get("query"), x.get("ship_from")) != (query, ship_from)]
+        prior.append({"query": query, "ship_from": ship_from, "budget": budget,
+                      "ts": __import__("time").time(), "cards": cards})
         import json as _json
         out.write_text(_json.dumps(prior, indent=2) + "\n", encoding="utf-8")
         print(f"  saved to {out}\n")
 
         if budget is not None:
             print(f"  BUDGET ${budget:.2f} for goods (from the lane gate, landed cost must fit)")
-            print(f"  {'price':>9} {'+ship':>7} {'total':>8} {'orders':>8}  verdict  title")
+            print(f"  {'price':>9} {'was':>8} {'orders':>8}  verdict  title")
             print("  " + "-" * 96)
         else:
             print(f"  {'price':>9} {'orders':>8}  title")
             print("  " + "-" * 96)
 
         for c in sorted(cards, key=lambda x: -(x["orders"] or 0)):
-            ship = 0.0 if c["free_ship"] else (c["ship_cost"] or 0.0)
-            total = c["price_low"] + ship
             if budget is not None:
-                if c["price_low"] < SUSPECT_LOW:
-                    ok = "SUSPECT"  # cheapest variant, not the product
-                else:
-                    ok = "FITS   " if total <= budget else "over   "
-                ship_s = "free" if c["free_ship"] else f"${ship:.2f}"
-                print(f"  ${c['price_low']:>8.2f} {ship_s:>7} ${total:>7.2f} "
-                      f"{c['orders'] or 0:>8}  {ok}  {c['title'][:52]}")
+                was = c.get("price_original")
+                was_s = f"${was:.2f}" if was is not None else "-"
+                bait = "*" if c.get("new_user_promo") else " "
+                print(f"  ${c['price_low']:>7.2f}{bait} {was_s:>8} {c['orders'] or 0:>8}  "
+                      f"{verdict(c, budget):7}  {c['title'][:52]}")
             else:
                 print(f"  ${c['price_low']:>8.2f} {c['orders'] or 0:>8}  {c['title'][:60]}")
 
-        print(f"\n  SUSPECT = under ${SUSPECT_LOW:.2f}, which is the cheapest VARIANT of a")
+        print("\n  * = new-shopper bait price (signed out). FITS needs even the 'was' price inside")
+        print("  the budget, over needs even the bait price outside it, CHECK = read it signed in.")
+        print(f"  SUSPECT = under ${SUSPECT_LOW:.2f}, which is the cheapest VARIANT of a")
         print("  multi-variant listing rather than the product the lane is about.")
         print("  NOTE: price_low is the CHEAPEST VARIANT, often the smallest size or a single")
         print("  unit rather than the one worth buying. The cart is still authority.")

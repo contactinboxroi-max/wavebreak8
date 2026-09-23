@@ -47,3 +47,44 @@ Two mechanical notes from that attempt, both worth keeping:
 The delivery lever that IS left is the shipping service, and it has now been spent.
 **THIS RUN ALSO DROPPED 7 VIDEOS.** An offer PUT re-publishes the listing. See the video section
 below, which is now the proven account of that failure rather than a hypothetical one.
+
+## fishing-pliers WENT LIVE ON THE OLD ECONOMY POLICY. (found 2026-09-22)
+**The 2026-09-16 fix did not reach listings published after it.** fishing-pliers 158307060803,
+published 2026-09-18, carries fulfillment policy **417882274022 "WB8 Intl Free"** (Economy), and
+Browse renders it **2026-10-21 to 2026-11-18**, against 13-33 days on the rest. An offer GET on
+all 33 live offers on 2026-09-22 read **32 on 424678066022, 1 (fishing-pliers) on 417882274022**,
+so the 14-kit readout is NOT affected.
+**THE CAUSE IS A DEFAULT, SO IT WILL RECUR:** `EBAY_FULFILLMENT_POLICY_ID` in the config still
+names 417882274022, and `_templates/kit_apply.py` plus 26 other scripts read it. Every new kit
+built from the template publishes on Economy until that value is changed. Nothing checks it:
+`verify.py` does not compare the fulfillment policy. The config value is the owner's to change.
+**FIXED THE SAME DAY, owner go:** `python shipping_policy_apply.py fishing-pliers --commit`. Offer
+PUT 204, GET-verify on 424678066022, and Trading GetItem on the LIVE listing read
+`StandardShippingFromOutsideUS`, profile "WB8 Intl Standard". verify.py IN SYNC (price 14.99,
+title, 12% bid, sku unchanged). The listing carries no video, so none could drop.
+**BROWSE LAGGED THE WRITE:** straight after the commit, the Browse item endpoint still rendered
+Economy, 2026-10-21 to 2026-11-18, while GetItem already read Standard. So a Browse read taken
+right after a shipping change is not a failure signal. Re-read it later, and trust GetItem for
+what the listing carries. It caught up within minutes: the next Browse read rendered
+`Standard Shipping from outside US`, **2026-10-06 to 2026-10-26**, matching dive-light's window. Journal 433d5300a510, reversal `--revert --commit`.
+**THE DEFAULT IS STILL OPEN:** the config value above still names 417882274022, so the next
+template-built listing will need the same script until the owner changes it.
+
+## THE NEXT DELIVERY LEVER, IF THERE IS ONE: EXPEDITED, AND ONLY WITH US STOCK. (2026-09-22)
+eBay's own service table, read live off Trading `GeteBayDetails` (ShippingServiceDetails):
+```
+  EconomyShippingFromOutsideUS    table 11-23 days   rendered on our listings 28-55
+  StandardShippingFromOutsideUS   table  5-10 days   rendered on our listings 13-33 (live now)
+  ExpeditedShippingFromOutsideUS  table  1-4 days    rendered: NEVER TRIED, unknown
+  ExpressShippingFromOutsideUS    table  4-7 days    ValidForSellingFlow false
+```
+**Do not guess the Expedited render off the other two.** The inflation is not a clean ratio
+(11-23 -> 28-55, 5-10 -> 13-33). The only way to know is one listing, read live, the same way the
+Standard change was tested before the other 15 went out.
+**THE HONESTY PROBLEM IS THE WHOLE QUESTION.** Known-good Choice suppliers deliver in roughly 10
+to 15 days. Any render shorter than that would promise faster than China ships, and late
+delivery is how this account got its "never got it" negative. So Expedited is only honest paired
+with a supplier that ships FROM US STOCK. `docs/lanes.md` (2026-09-22 deep read) found the selling
+listings in six candidate lanes deliver in a median 3 to 6 days, almost all from the US, which is
+why this is the lever worth testing and not a cosmetic one. Untested: US-warehouse unit cost for
+any BOM here, and whether eBay renders Expedited from an IL location at all like the table says.
