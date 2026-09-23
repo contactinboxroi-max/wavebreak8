@@ -750,6 +750,9 @@ a different product, the signed-in page): `python supplier_check.py --all --back
 the desktop, or `--checklist` from a phone. **Sign in first, or the price you read is the $1.09
 new-shopper promo.**
 -> The audits, the storefront trap, the two-id canonicalisation: **`docs/fulfillment.md`**.
+-> US suppliers, and **eBay's dropshipping policy read 2026-09-23 (buying from "another
+   retailer or marketplace" after the sale is listed as NOT ALLOWED; AliExpress is a
+   marketplace, an OWNER decision)**, plus the CJdropshipping plan: **`docs/us-suppliers.md`**.
 -> The AliExpress Open Service APP (built 2026-09-22, product and freight READS proven
    2026-09-23, token expires 2026-10-23, buys nothing, and its callback 404s on purpose):
    **`docs/aliexpress-api.md`**.
