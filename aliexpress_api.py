@@ -18,18 +18,23 @@ calls), and the response parsing is defensive and saves the RAW reply, because t
 below are expected rather than observed. First real run: read the raw file before trusting a
 parsed column. docs/aliexpress-api.md has the run order.
 
-SECRETS. Never printed. The token reply is written to .aliexpress_token.json, which is gitignored.
-Future sessions read ALIEXPRESS_ACCESS_TOKEN from the environment first.
+SECRETS. Never printed. The token reply is written to .aliexpress_token.json, which is gitignored,
+and ENCRYPTED to the vault branch (see VAULT_BRANCH), so a later session needs only the App Secret.
+Order of lookup: ALIEXPRESS_ACCESS_TOKEN, the token file, the vault.
 
     python aliexpress_api.py --check                  # which settings are present, no network
     python aliexpress_api.py --auth-url               # the link the owner opens to approve the app
-    python aliexpress_api.py --exchange               # ALIEXPRESS_AUTH_CODE -> token file
+    python aliexpress_api.py --exchange               # ALIEXPRESS_AUTH_CODE -> token file + vault
+    python aliexpress_api.py --renew [--force]        # refresh if under 10 days left; the routine runs this
     python aliexpress_api.py --product 3256807973542906
     python aliexpress_api.py --shortlist              # the 9 US-stock candidates of 2026-09-22
 """
+import base64
 import hashlib
 import hmac
 import json
+import os
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -43,6 +48,12 @@ BASE = "https://api-sg.aliexpress.com"
 CALLBACK = "https://contactinboxroi-max.github.io/wavebreak8/callback"   # 404s on purpose
 TOKEN_FILE = HERE / ".aliexpress_token.json"                             # gitignored
 RAW_DIR = HERE / "product data" / "ae_api"
+# THE VAULT (owner go 2026-09-23): the token reply, ENCRYPTED with a key derived from
+# ALIEXPRESS_APP_SECRET, lives alone on its own branch so any session on any branch can reach it
+# and a merge can never touch it. Ciphertext only; the repo never holds a readable token.
+VAULT_BRANCH = "claude/aliexpress-token-vault"
+VAULT_NAME = "ae_token.enc"
+RENEW_DAYS = 10    # --renew refreshes when the access token has fewer days left than this
 
 # docs/lanes.md, "US-STOCK SUPPLIER SEARCH, FIRST PASS" (2026-09-22).
 SHORTLIST = {
@@ -102,13 +113,107 @@ def call(api, params=None, session=None):
         return reply
 
 
+def _keys_for_vault():
+    _, secret = keys()
+    return (hashlib.sha256(b"wavebreak8-ae-vault-enc|" + secret.encode()).digest(),
+            hashlib.sha256(b"wavebreak8-ae-vault-mac|" + secret.encode()).digest())
+
+
+def _stream(key, nonce, n):
+    out = b"".join(hmac.new(key, nonce + i.to_bytes(8, "big"), hashlib.sha256).digest()
+                   for i in range((n + 31) // 32))
+    return out[:n]
+
+
+def seal(plain):
+    """Stdlib authenticated encryption: HMAC-SHA256 in counter mode as the keystream, then
+    HMAC-SHA256 over nonce+ciphertext as the tag. The distro's `cryptography` is broken in this
+    container (missing _cffi_backend) and pip cannot replace a Debian-owned copy, so no dependency."""
+    ek, mk = _keys_for_vault()
+    nonce = os.urandom(16)
+    ct = bytes(a ^ b for a, b in zip(plain, _stream(ek, nonce, len(plain))))
+    return base64.b64encode(b"v1" + nonce + ct + hmac.new(mk, nonce + ct, hashlib.sha256).digest()).decode()
+
+
+def unseal(text):
+    ek, mk = _keys_for_vault()
+    raw = base64.b64decode(text)
+    if raw[:2] != b"v1":
+        raise ValueError("unknown vault format")
+    nonce, ct, tag = raw[2:18], raw[18:-32], raw[-32:]
+    if not hmac.compare_digest(tag, hmac.new(mk, nonce + ct, hashlib.sha256).digest()):
+        raise ValueError("vault tag mismatch: wrong ALIEXPRESS_APP_SECRET, or the file was altered")
+    return bytes(a ^ b for a, b in zip(ct, _stream(ek, nonce, len(ct))))
+
+
+def _git(*args, check=True):
+    return subprocess.run(["git", *args], cwd=HERE, capture_output=True, text=True, check=check)
+
+
+def vault_read():
+    """The token reply from the vault branch, or None. Fetches it fresh every time."""
+    if _git("fetch", "-q", "origin", VAULT_BRANCH, check=False).returncode:
+        return None
+    blob = _git("show", f"FETCH_HEAD:{VAULT_NAME}", check=False)
+    if blob.returncode:
+        return None
+    return json.loads(unseal(blob.stdout.strip()))
+
+
+def vault_write(reply, note):
+    """Commit the encrypted reply as the vault branch's only file and push it. Plumbing, so the
+    working tree and the current branch are never touched."""
+    enc = seal(json.dumps(reply).encode()) + "\n"
+    blob = subprocess.run(["git", "hash-object", "-w", "--stdin"], cwd=HERE, input=enc,
+                          capture_output=True, text=True, check=True).stdout.strip()
+    tree = subprocess.run(["git", "mktree"], cwd=HERE, input=f"100644 blob {blob}\t{VAULT_NAME}\n",
+                          capture_output=True, text=True, check=True).stdout.strip()
+    parent = ["-p", "FETCH_HEAD"] if not _git("fetch", "-q", "origin", VAULT_BRANCH,
+                                                    check=False).returncode else []
+    commit = _git("commit-tree", tree, *parent, "-m",
+                  f"AliExpress token vault: {note}\n\nEncrypted with a key derived from "
+                  "ALIEXPRESS_APP_SECRET. See docs/aliexpress-api.md.").stdout.strip()
+    push = _git("push", "-q", "origin", f"{commit}:refs/heads/{VAULT_BRANCH}", check=False)
+    if push.returncode:
+        sys.exit(f"Vault push FAILED: {push.stderr.strip()[-300:]}")
+
+
+def save(reply, note):
+    TOKEN_FILE.write_text(json.dumps(reply, indent=1) + "\n")
+    vault_write(reply, note)
+    days = (int(reply.get("expire_time", 0)) / 1000 - time.time()) / 86400
+    print(f"Token saved and vaulted on {VAULT_BRANCH}. Access token valid {days:.1f} more days.")
+
+
+def stored():
+    if TOKEN_FILE.exists():
+        return json.loads(TOKEN_FILE.read_text())
+    reply = vault_read()
+    if reply:
+        TOKEN_FILE.write_text(json.dumps(reply, indent=1) + "\n")
+    return reply
+
+
+def refresh(reply, note):
+    new = call("/auth/token/refresh", {"refresh_token": reply["refresh_token"]})
+    err = error_of(new)
+    if err or "access_token" not in new:
+        sys.exit(f"Token refresh FAILED: {err or 'no access_token in reply'}. "
+                 "If the refresh token expired, the owner approves again (docs/aliexpress-api.md).")
+    save(new, note)
+    return new
+
+
 def token():
     t = L.cfg("ALIEXPRESS_ACCESS_TOKEN")
     if t:
         return t.strip()
-    if TOKEN_FILE.exists():
-        return json.loads(TOKEN_FILE.read_text())["access_token"]
-    sys.exit("No access token. Run --exchange first (see docs/aliexpress-api.md).")
+    reply = stored()
+    if not reply:
+        sys.exit("No access token and no vault. Run --exchange first (see docs/aliexpress-api.md).")
+    if int(reply.get("expire_time", 0)) / 1000 < time.time() + 86400:
+        reply = refresh(reply, "auto-refresh on use")
+    return reply["access_token"]
 
 
 def error_of(reply):
@@ -217,10 +322,66 @@ def read(pids):
             print(f"      delivery: {best}")
             s["freight"] = opts if not ferr else {"error": ferr}
         out.append(p)
+    if set(pids) != set(SHORTLIST):   # a one-off --product read must not clobber the shortlist
+        print("\nRaw replies in product data/ae_api/. An API price is a candidate cost; the cart is still authority.")
+        return
     path = HERE / "product data" / "us_stock_reads.json"
     path.write_text(json.dumps({"read": time.strftime("%Y-%m-%d"), "products": out}, indent=1) + "\n")
     print(f"\nwrote {path.relative_to(HERE)}. Raw replies in product data/ae_api/. "
           "An API price is a candidate cost; the cart is still authority.")
+
+
+def _code_sha(code):
+    return hashlib.sha256(code.strip().encode()).hexdigest()[:16]
+
+
+def exchange():
+    """ALIEXPRESS_AUTH_CODE -> token, vaulted. Returns the reply, or None on failure."""
+    code = (L.cfg("ALIEXPRESS_AUTH_CODE") or "").strip()
+    if not code:
+        return None
+    reply = call("/auth/token/create", {"code": code})
+    err = error_of(reply)
+    if err or "access_token" not in reply:
+        print(f"Token exchange failed: {err or 'no access_token in reply'}")
+        return None
+    reply["_code_sha"] = _code_sha(code)     # so a spent code in the environment is never retried
+    save(reply, "exchange")
+    print(f"Account: {reply.get('user_nick') or reply.get('account')}")
+    return reply
+
+
+def renew(force=False):
+    """The routine's job. Observed 2026-09-23: a refresh returns a NEW 30-day access token AND a
+    new refresh token, but refresh_token_valid_time does NOT move. Each owner approval therefore
+    lasts at most 60 days, and only a fresh approval extends it. So: (1) consume a new
+    ALIEXPRESS_AUTH_CODE if the owner saved one, (2) refresh when the access token runs low,
+    (3) say plainly when the approval itself is about to end."""
+    reply = stored()
+    code = (L.cfg("ALIEXPRESS_AUTH_CODE") or "").strip()
+    if code and (not reply or reply.get("_code_sha") != _code_sha(code)):
+        print("New approval code found in the environment; exchanging it.")
+        reply = exchange() or reply
+    if not reply:
+        sys.exit("OWNER ACTION: no AliExpress approval on file. Approve the app again and save the "
+                 "code as ALIEXPRESS_AUTH_CODE (docs/aliexpress-api.md).")
+    now = time.time()
+    days = (int(reply.get("expire_time", 0)) / 1000 - now) / 86400
+    approval = (int(reply.get("refresh_token_valid_time", 0)) / 1000 - now) / 86400
+    if approval <= 0 and days <= 0:
+        sys.exit("OWNER ACTION: the AliExpress approval has EXPIRED. Approve again and save the code "
+                 "as ALIEXPRESS_AUTH_CODE (docs/aliexpress-api.md).")
+    if (force or days < RENEW_DAYS) and approval > 0:
+        reply = refresh(reply, "scheduled renew")
+        days = (int(reply.get("expire_time", 0)) / 1000 - now) / 86400
+    else:
+        print(f"Access token valid {days:.1f} more days; no refresh needed (threshold {RENEW_DAYS}).")
+    end = time.strftime("%Y-%m-%d", time.gmtime(int(reply.get("refresh_token_valid_time", 0)) / 1000))
+    if approval < 14:
+        print(f"OWNER ACTION: the AliExpress approval ends {end} ({approval:.0f} days). Approve the "
+              "app again and save the new code as ALIEXPRESS_AUTH_CODE; the next run picks it up.")
+    else:
+        print(f"Approval good until {end} ({approval:.0f} days).")
 
 
 def main():
@@ -238,19 +399,15 @@ def main():
         print(f"{BASE}/oauth/authorize?response_type=code&force_auth=true"
               f"&redirect_uri={CALLBACK}&client_id={key}")
     elif a[0] == "--exchange":
-        code = (L.cfg("ALIEXPRESS_AUTH_CODE") or "").strip()
-        if not code:
-            sys.exit("ALIEXPRESS_AUTH_CODE not set.")
-        reply = call("/auth/token/create", {"code": code})
-        err = error_of(reply)
-        if err or "access_token" not in reply:
-            sys.exit(f"Token exchange FAILED: {err or 'no access_token in reply'}. "
-                     "An expired or already-used code looks like this; approve again for a new one.")
-        TOKEN_FILE.write_text(json.dumps(reply, indent=1) + "\n")
-        print(f"Token saved to {TOKEN_FILE.name} (gitignored). Account: {reply.get('user_nick') or reply.get('account')}")
-        for k in ("expire_time", "expires_in", "refresh_token_valid_time", "refresh_expires_in"):
-            if k in reply:
-                print(f"  {k}: {reply[k]}")
+        if not exchange():
+            sys.exit("Token exchange FAILED. An expired or already-used code looks like this; "
+                     "approve again for a new one (--auth-url).")
+    elif a[0] == "--vault":        # first-time seal: push the token this session already holds
+        if not TOKEN_FILE.exists():
+            sys.exit("No token file in this session to vault.")
+        save(json.loads(TOKEN_FILE.read_text()), "sealed")
+    elif a[0] == "--renew":        # what the scheduled routine runs
+        renew("--force" in a)
     elif a[0] == "--product":
         read(a[1:])
     elif a[0] == "--shortlist":
