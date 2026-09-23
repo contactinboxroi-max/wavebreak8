@@ -14,17 +14,26 @@ WHAT IT DOES, PER LANE
 1. `GET /product/list` with `countryCode=US`, one-word keywords (see KW for why), every page
    up to MAX_PAGES, then the lane's own must / must_not title filter, the same
    `competitor_scout.keep` the eBay side uses.
-2. For rows whose list price is under the goods budget: `GET /product/query` with
+2. LANE MATCH, ROUTED. The under-budget titles go to `route.ask("junk-filter", ...)` with a
+   `check` that rejects any reply missing a verdict for a title, so a cheap rung that
+   answers nine of ten climbs the ladder. The prompt is this file's, not `route.choose()`'s,
+   ON PURPOSE: choose() counts accessories FOR the searched item as a keep, which is right
+   for reading an eBay lane and wrong for a supplier, where a phone pouch that says "dry bag"
+   must be rejected. Jev is therefore not used here (ask() skips it by design, and its one
+   measured job is the eBay-side filter). Only "keep" rows get detail reads. No key or cap
+   reached -> every row is read and marked UNMATCHED, never silently kept.
+3. For rows the router kept: `GET /product/query` with
    `features=enable_inventory`, which returns stock PER VARIANT PER COUNTRY in one call.
    **The US filter is PRODUCT-level.** Measured 2026-09-23: a duffle bag it returned for
    "dry bag" had 49 variants, 5 US units in total, and the first variant read held stock in
    China only. So only a variant with US stock counts.
-3. `POST /logistic/freightCalculate` US -> US (zip 10001) for the cheapest US-stocked variant.
+4. `POST /logistic/freightCalculate` US -> US (zip 10001) for the cheapest US-stocked variant.
    **Freight QUOTES WHETHER OR NOT THE VARIANT IS IN US STOCK** (it quoted $13.23 US->US on that
-   China-only variant), which is why step 2 comes first and a quote alone proves nothing.
-4. landed = variant price + cheapest freight. net and margin as `lane_screen.price_gate`
+   China-only variant), which is why step 3 comes first and a quote alone proves nothing.
+5. landed = variant price + cheapest freight. net and margin as `lane_screen.price_gate`
    (fees from `list.fees_model()`, 12% promoted), at the lane's SELLING price where a deep read
-   measured one, else the 2026-09-16 screen median. The script prints which.
+   measured one, else the 2026-09-16 screen median. The script prints which. NOT ROUTED:
+   margin is `money`, which the router refuses by design.
 
 WHAT IT DOES NOT SAY
 --------------------
@@ -53,6 +62,7 @@ import requests
 import competitor_scout as CS
 import lane_screen as LS
 import list as L
+import route
 
 HERE = Path(__file__).parent
 BASE = "https://developers.cjdropshipping.com/api2.0/v1"
@@ -114,28 +124,45 @@ KW = {
 # (docs/lanes.md, the winter and $25+ sections). Restated here from their names; the prices
 # come from the saved rows, the specs are this file's own.
 EXTRA = {
-    "ski-goggles": dict(kw=["goggles", "ski"], must=[("goggle",)],
+    "ski-goggles": dict(q="ski goggles", kw=["goggles", "ski"], must=[("goggle",)],
                         must_not=("motorcycle", "motocross", "swim", "safety")),
-    "ski-gloves": dict(kw=["gloves", "ski"], must=[("glove",)],
+    "ski-gloves": dict(q="ski gloves", kw=["gloves", "ski"], must=[("glove",)],
                        must_not=("heated", "work glove", "garden")),
-    "ice-cleats": dict(kw=["cleats", "crampons", "spikes", "ice"],
+    "ice-cleats": dict(q="ice cleats", kw=["cleats", "crampons", "spikes", "ice"],
                        must=[("cleat", "crampon", "spike", "gripper", "traction")],
                        must_not=("golf", "football")),
-    "snowshoes": dict(kw=["snowshoes", "snowshoe"], must=[("snowshoe", "snow shoe")], must_not=()),
-    "ice-fishing-rod": dict(kw=["ice", "fishing"], must=[("ice fishing",)], must_not=()),
-    "windshield-cover": dict(kw=["windshield"],
+    "snowshoes": dict(q="snowshoes", kw=["snowshoes", "snowshoe"], must=[("snowshoe", "snow shoe")], must_not=()),
+    "ice-fishing-rod": dict(q="ice fishing rod", kw=["ice", "fishing"], must=[("ice fishing",)], must_not=()),
+    "windshield-cover": dict(q="windshield snow cover", kw=["windshield"],
                              must=[("windshield", "windscreen")], must_not=("wiper",)),
-    "snow-sled": dict(kw=["sled", "snow"], must=[("sled", "sledge", "toboggan")], must_not=("dog",)),
-    "ski-boot-bag": dict(kw=["ski", "boot"], must=[("boot bag",)], must_not=()),
-    "snow-gaiters": dict(kw=["gaiters", "gaiter"], must=[("gaiter",)],
+    "snow-sled": dict(q="snow sled", kw=["sled", "snow"], must=[("sled", "sledge", "toboggan")], must_not=("dog",)),
+    "ski-boot-bag": dict(q="ski boot bag", kw=["ski", "boot"], must=[("boot bag",)], must_not=()),
+    "snow-gaiters": dict(q="snow gaiters", kw=["gaiters", "gaiter"], must=[("gaiter",)],
                          must_not=("neck",)),
-    "ski-bag": dict(kw=["ski", "snowboard"], must=[("ski bag", "snowboard bag")],
+    "ski-bag": dict(q="ski bag", kw=["ski", "snowboard"], must=[("ski bag", "snowboard bag")],
                     must_not=()),
-    "fabric-pool-lounger": dict(kw=["lounger", "float"], must=[("lounger", "float")],
+    "fabric-pool-lounger": dict(q="fabric pool lounger", kw=["lounger", "float"], must=[("lounger", "float")],
                                 must_not=("baby",)),
-    "cooler-lunch-bag": dict(kw=["lunch"], must=[("lunch",)], must_not=()),
-    "neck-pillow-inflatable": dict(kw=["pillow", "inflatable"],
+    "cooler-lunch-bag": dict(q="cooler lunch bag", kw=["lunch"], must=[("lunch",)], must_not=()),
+    "neck-pillow-inflatable": dict(q="inflatable neck pillow", kw=["pillow", "inflatable"],
                                    must=[("pillow",)], must_not=("bed pillow",)),
+}
+# What the lane actually SELLS, where a measured trap says the query alone is not enough
+# (docs/lanes.md). Everything else is described by its eBay search query.
+SELLS = {
+    "dry-bag-single": "a roll-top waterproof dry bag or dry sack for gear (NOT a phone pouch)",
+    "phone-pouch-single": "a waterproof phone pouch or dry case for a phone",
+    "camping-hammock": "a nylon or parachute-fabric camping hammock with tree straps (NOT a "
+                       "canvas or cotton rope garden hammock, NOT a hammock stand)",
+    "neck-pillow": "a memory foam travel neck pillow",
+    "neck-pillow-inflatable": "an inflatable travel neck pillow",
+    "trekking-poles": "trekking or hiking poles",
+    "cooler-bag": "an insulated soft cooler bag or cooler tote for the beach",
+    "cooler-lunch-bag": "an insulated lunch bag",
+    "fabric-pool-lounger": "a fabric-covered inflatable pool lounger or pool float for adults",
+    "windshield-cover": "a car windshield snow and frost cover",
+    "ice-cleats": "ice cleats or traction spikes that strap over shoes",
+    "snow-gaiters": "leg gaiters for snow and hiking (NOT a neck gaiter)",
 }
 SKIP = {"life-vest": "flotation is a safety claim, excluded in every earlier screen"}
 
@@ -234,6 +261,30 @@ def us_units(variant):
                if i.get("countryCode") == "US")
 
 
+def lane_match(lane, spec, titles, batch=40):
+    """{title: (choice, confidence)} from the router, or None when no rung could answer.
+    A None is reported as UNMATCHED by the caller, never read as a pass."""
+    what = SELLS.get(lane) or f"the product an eBay shopper searching '{spec['q']}' buys"
+    out = {}
+    for i in range(0, len(titles), batch):
+        chunk = titles[i:i + batch]
+        prompt = (
+            f"We sell on eBay in a lane whose buyers want {what}. Each numbered title is a "
+            f"product a SUPPLIER could ship to us. Answer 'keep' ONLY if it IS that kind of "
+            f"product and a buyer in the lane would accept it as what they searched for. "
+            f"Answer 'junk' if it is a different product that shares a word, an accessory "
+            f"or part for it, or something for pets, cars, beauty or the home that borrows "
+            f"the name.\nReply with ONLY a JSON object mapping every number to "
+            f'{{"choice":"keep"|"junk","confidence":0.0-1.0}}.\n\n'
+            + "\n".join(f"{n}. {t}" for n, t in enumerate(chunk)))
+        text, _ = route.ask("junk-filter", prompt, json_mode=True,
+                            check=lambda t, c=chunk: route._parse(t, c) is not None)
+        if text is None:
+            return None
+        out.update(route._parse(text, chunk))
+    return out
+
+
 def screen_lane(cj, lane, spec, price, fvf_pct, fvf_fixed):
     net_at, budget = LS.price_gate(price, fvf_pct, fvf_fixed)
     seen, hits, truncated = {}, [], []
@@ -249,11 +300,21 @@ def screen_lane(cj, lane, spec, price, fvf_pct, fvf_fixed):
     cheap = sorted((p for p in hits if (low_price(p["sellPrice"]) or 1e9) <= budget),
                    key=lambda p: low_price(p["sellPrice"]))
     reads = []
+    verdicts = lane_match(lane, spec, sorted({p["productNameEn"] for p in cheap})) if cheap else {}
+    if verdicts is not None:
+        for p in cheap:
+            c, conf = verdicts[p["productNameEn"]]
+            if c == "junk":
+                reads.append(dict(pid=p["pid"], title=p["productNameEn"], listPrice=p["sellPrice"],
+                                  match="junk", matchConf=conf, verdict="NOT THE LANE (router)"))
+        cheap = [p for p in cheap if verdicts[p["productNameEn"]][0] == "keep"]
     for p in cheap[:MAX_DETAIL]:
         d = cj.detail(p["pid"])
         vs = d.get("variants") or []
         us = [v for v in vs if us_units(v) > 0]
         row = dict(pid=p["pid"], title=p["productNameEn"], listPrice=p["sellPrice"],
+                   match="keep" if verdicts is not None else "UNMATCHED",
+                   matchConf=verdicts[p["productNameEn"]][1] if verdicts else None,
                    variants=len(vs), usVariants=len(us),
                    usUnitsTotal=sum(us_units(v) for v in us))
         if not us:
@@ -281,12 +342,13 @@ def screen_lane(cj, lane, spec, price, fvf_pct, fvf_fixed):
     prices = sorted(x for x in (low_price(h["sellPrice"]) for h in hits) if x is not None)
     return dict(lane=lane, price=price, budget=round(budget, 2), searched=len(seen),
                 cheapestOnTopic=prices[:3],
-                onTopic=len(hits), underBudget=len(cheap), truncated=truncated, reads=reads,
+                onTopic=len(hits), underBudget=len(cheap) + sum(1 for r in reads if r.get("match") == "junk"),
+                routerMatched=verdicts is not None, truncated=truncated, reads=reads,
                 onTopicTitles=[f"{h['productNameEn'][:70]} ${h['sellPrice']}" for h in hits])
 
 
 def main():
-    specs = {k: dict(kw=KW[k], must=v["must"], must_not=v["must_not"])
+    specs = {k: dict(q=v["q"], kw=KW[k], must=v["must"], must_not=v["must_not"])
              for k, v in LS.CANDIDATES.items() if k in KW}
     specs.update(EXTRA)
     ap = argparse.ArgumentParser()
@@ -319,8 +381,13 @@ def main():
                 print(f"    {x['verdict']:22s} landed {x['landed']:6.2f} ({x['cost']}+{x['freight']}"
                       f" {x['carrier']} {x['days']}d)  net {x['net']:6.2f} {x['margin']:5.1f}%"
                       f"  US units {x['usUnits']}  {x['title'][:55]}")
-            else:
+            elif x.get("match") != "junk":
                 print(f"    {x['verdict']:22s} {x['title'][:70]}")
+        junk = sum(1 for x in r["reads"] if x.get("match") == "junk")
+        if junk:
+            print(f"    router rejected {junk} under-budget row(s) as not the lane")
+        if not r["routerMatched"]:
+            print("    ROUTER DID NOT ANSWER: rows above are UNMATCHED")
     doc = dict(measured=dt.date.today().isoformat(), source="CJdropshipping API /product/list countryCode=US",
                shipZip=SHIP_ZIP, feesModel=[fvf_pct, fvf_fixed], promoForGate=LS.PROMO_FOR_GATE,
                keepMargin=LS.KEEP_MARGIN, apiCalls=cj.calls, lanes=out)
