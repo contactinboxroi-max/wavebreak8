@@ -393,3 +393,39 @@ cosmetics and liquids, licensed characters, and size-run clothing.
 Net as `lane_screen.price_gate`: fees from `list.fees_model()` (15.54% + $0.40), 12% promoted.
 **STOP IF FEWER THAN 3 PASS**, and record that supply, not tooling, is the constraint.
 Not in the rule and reported only: lane size, branded share, delivery days.
+
+## WIDE SCREEN RESULT: THE RULE SAYS BUILD, NARROWLY. (2026-09-23)
+210 lanes, 832 CJ calls, 136 routed lane-match calls ($0.0959, all cheap rung, 0 check
+rejections). Rows: `product data/wide_screen.json`; the as-is re-reads:
+`product data/wide_screen_asis_20260923.json`.
+**31 PAPER PASSES IN 19 LANES BECAME 5 PRODUCTS IN 4 LANES** once each was re-read on eBay as the
+product it actually is (the pre-registered rule required that check, and it did most of the work):
+```
+  product (CJ pid)                              landed  US   typical (n selling)  margin  top seller   net at top
+  16.5 ft retractable dog leash 2097543895017168897   9.51  460  19.59 (22)           21.9%   19.99        4.57
+  solar candy cane lights, 8 pcs 1951255019580809218  10.12   62  21.46 (10)           23.4%   31.98 24-pk  12.65
+  gothic 3D printed pen holder (2 designs)            7.60   50  16.99 (11)           25.4%   14.99         2.86
+  plush throw 39x59 in, Sky Blue ONLY               9.07   20  21.49 (19)           28.4%   32.99 king   14.43
+```
+(The throw is pid 2102289074260467713, only the Sky Blue
+39x59 variant holds 20 US units, Brown 10, Dark Grey 5.)
+**WHAT FELL OUT, AND WHY, SO NOBODY RE-PROPOSES THEM:** the cheap 1080p dash cam (its top eBay
+seller lists the SAME product at $14.49, 29.1/mo), mini USB humidifiers (lane sells at $7.99 to
+$8.27), clip-on ring light, laptop stand posing as a monitor riser (7.6%), green laser level
+(12.7%, loses at the $50.99 PREXISO leader), makeup bag posing as a toiletry bag (10.3%), wall
+hook rack (13.0%), travel jewelry case (14.1%), ice scraper mitt (3 selling), women's gym duffels
+and jelly luggage tags (3 and 2 selling, no typical price), mylar blanket (the single was costed
+against multi-packs; the 5-pack nets -2.0%), plush throws at 50x60 and up (12.5% and 2.5%).
+SET ASIDE UNDER THE PRE-REGISTERED EXCLUSIONS, not failed on numbers: water filter straws
+(drinking-water safety claim) and fidget toys (a kids' toy lane that should not have been in the
+list).
+**THE VERDICT, AGAINST THE RULE AS WRITTEN: 5 products pass, the bar was 3, so the rule says BUILD.**
+**AND THE HONEST WEIGHT OF THAT PASS, NOT RE-LITIGATING IT:** two of the four lanes are seasonal
+with short windows (gothic pen holders ride Halloween, 5 weeks out; candy canes ride Christmas);
+the throw passes on ONE colour at exactly the 20-unit floor; the pen holders are 3D-printed
+designs whose originality was not checked (a VeRO, meaning brand or design-owner takedown, risk);
+the leash is the only all-year, deep-stock pass, and its lane leader sells a 26 ft leash at our
+16.5 ft price. Every typical price is one n=30 read. None of these is in the snorkel/beach niche,
+so listing any of them is an OWNER call about what this store sells. Nothing is built or listed
+from this; each still needs a costed proposal, a test order to the owner's address, and a
+per-action go (CLAUDE.md).
