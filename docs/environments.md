@@ -240,6 +240,19 @@ rather than as a healthy store.
 - `wavebreak8-crosslink-inject` trig_01A5FiuH1cSSB7xJhv5nixnB, daily 06:10 UTC.
   `cross_links_audit.py` (live descriptions, not the stale table), then a `cross_links_apply.py`
   dry run for ONE listing. Never runs --commit itself.
+- `wavebreak8 supplier check (weekly)` trig_01YHrKMyF6zDsQx4acpGbNxe, Monday 06:30 UTC (half an
+  hour after the AliExpress token renewal, which it depends on), push only. Created 2026-09-23 at
+  the owner's request. Runs `suppliers.py --live`, then commits ONLY
+  `product data/supplier_status.json` straight to master, so every session's `store_status.py`
+  SUPPLIERS line reads a fresh result without a pull request. **That direct push to master is the
+  one thing it writes, it is the reason it exists, and it was stated to the owner when created.**
+  It never sources a replacement, edits fulfillment.json, touches a listing or buys anything.
+  **CREATED THROUGH THE TOOL, SO IT STORES NO REPOSITORY** (same as the token routine's first two
+  fires): until the owner attaches `contactinboxroi-max/wavebreak8` in the routine's settings on
+  claude.ai, a run can only report "the repository is not attached". It also reports, and stops,
+  if `suppliers.py` is not on master yet. **A run that "succeeded" means the session ended
+  cleanly, not that the check ran: read its report.** First fire 2026-09-28, unobserved when
+  this line was written.
 **THE THREE OLD REMINDER ROUTINES ARE STILL LIVE AND MUST BE DELETED BY THE OWNER IN THE claude.ai
 ROUTINES UI**: `wavebreak8-feedback-request-reminder` trig_011axXL1t5F4EcbAfnE9mztu,
 `wavebreak8-crosslink-daily-reminder` trig_01M8moiVEjpiKQ6hcV7tgQWp,

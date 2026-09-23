@@ -11,6 +11,10 @@ names a dead supplier. It names this command.
     python suppliers.py --live    # re-read every part through the AliExpress API, record, print
     python suppliers.py --all     # also list the parts that are fine
 
+A WEEKLY ROUTINE RUNS --live (Mondays 06:30 UTC, trig_01YHrKMyF6zDsQx4acpGbNxe, see
+docs/environments.md) and commits the state file to master, so a fresh session reads a fresh
+result offline. If `store_status.py` says the read is stale, that routine is what stopped.
+
 EXIT CODES, same meaning as store_status.py:
     0   every part a live listing uses read ALIVE within STALE_DAYS
    10   needs attention: a DEAD part, an UNREADABLE part, or a read that is missing or stale
