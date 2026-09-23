@@ -2,10 +2,10 @@
  "_note": "WRITTEN BY suppliers.py --live, never by hand. One row per canonical AliExpress id. Read it with `python suppliers.py`. The verdict rules and what they cannot see are in that script's docstring.",
  "parts": {
   "3256802388918891": {
-   "status": "ALIVE",
-   "reason": "7 option(s)",
-   "stock": 126553,
-   "title": "1/2PCS Kayak Scuba Diving Rescue Emergency Safety Whistles Water Sports Outdoor Survival C",
+   "status": "UNREADABLE",
+   "reason": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection r",
+   "stock": null,
+   "title": "",
    "read": "2026-09-23",
    "date_source": "external",
    "via": "aliexpress_api product.get"
