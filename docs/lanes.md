@@ -369,7 +369,7 @@ pieces at the same price, which is the mess-kit shape again.
 **WHAT THIS DOES NOT SAY.** A CJ price is a candidate cost, not an order: nothing was bought, and
 "price includes shipping" rows were read off CJ's own freight quote returning $0.00. One read.
 CJ prices look repeatable (no one-per-shopper banner exists in the API), but that is unverified
-until a test order lands at the owner's address.
+until a test order lands at a US address (the owner lives in Israel).
 
 ## WIDE SCREEN, PRE-REGISTERED BEFORE IT RAN. (2026-09-23, `wide_screen.py`)
 Owner question: is it worth building our own Spocket/Doba-style system (one search across
@@ -427,5 +427,5 @@ designs whose originality was not checked (a VeRO, meaning brand or design-owner
 the leash is the only all-year, deep-stock pass, and its lane leader sells a 26 ft leash at our
 16.5 ft price. Every typical price is one n=30 read. None of these is in the snorkel/beach niche,
 so listing any of them is an OWNER call about what this store sells. Nothing is built or listed
-from this; each still needs a costed proposal, a test order to the owner's address, and a
+from this; each still needs a costed proposal, a test order to a US address (the owner lives in Israel: a US contact or a US package-forwarding address with photos), and a
 per-action go (CLAUDE.md).

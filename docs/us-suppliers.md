@@ -83,8 +83,7 @@ the only missing piece is a credential.
 `product data/lane_deep_winter_20260923.json`) through `listV2` with `countryCode=US`, price the
 winners with freight to a US address, and hold every row to the same bar as AliExpress: cost
 under `lane_screen.price_gate`, stock deep enough, the product the lane actually sells, and a
-real repeatable price. **A supplier that passes still needs a test order to the owner's own
-address before any listing**, because the delivery promise is the thing both negatives were
+real repeatable price. **A supplier that passes still needs a test order to a US address (the owner lives in Israel: a US contact or a US package-forwarding address with photos) before any listing**, because the delivery promise is the thing both negatives were
 about.
 
 **RESULT, 2026-09-23: the key works and the screen ran (`cj_screen.py`, 52 lanes). CJ's US stock
@@ -120,5 +119,5 @@ owner's phone with a checklist), not from this container, unless Spocket support
 credentials on request. Doba costs $142.67 before a single API read, so it only makes sense if
 Spocket fails and the owner still wants a second US catalogue. Whichever is read, it goes through
 the same bar as CJ: the product the lane actually sells, cost under `lane_screen.price_gate` with
-freight, US stock of at least 20 on the variant sold, and a test order to the owner's address.
+freight, US stock of at least 20 on the variant sold, and a test order to a US address (the owner lives in Israel: a US contact or a US package-forwarding address with photos).
 Wholesale2B was named in search results and NOT evaluated.

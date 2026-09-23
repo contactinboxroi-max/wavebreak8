@@ -38,7 +38,7 @@ WHAT IT DOES, PER LANE
 WHAT IT DOES NOT SAY
 --------------------
 - A CJ price is a candidate cost, not an order. Nothing here was bought. A supplier that passes
-  still needs a test order to the owner's own address before any listing (docs/us-suppliers.md).
+  still needs a test order to a US address (the owner lives in Israel: a US contact or a US package-forwarding address with photos) before any listing (docs/us-suppliers.md).
 - The title filter is loose in both directions. Every survivor still needs the "is this the
   product the lane actually sells" read (the hammock trap, docs/lanes.md).
 - One read. Stock and price move.

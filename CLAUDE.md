@@ -98,7 +98,8 @@ The owner chose to begin work on NEW products immediately rather than wait for t
 the evidence already in hand: the $313/month ceiling, bundles losing 6 of 6 paired lane tests
 (`docs/lanes.md`), the selling listings in the better lanes shipping from US stock in 3 to 6
 days, and the feedback badge that starts decaying in late November. **SCOPE, and it is narrow on
-purpose:** new work goes into SINGLE products (not kits), preferring US-warehouse supply, per the
+purpose:** new work goes into SINGLE products (not kits), preferring US-warehouse supply, **NOT limited
+to the snorkel/beach niche (owner, 2026-09-23: "It can")**, per the
 US-stock search in `docs/lanes.md`. **THE 16 CURRENT KITS STAY FROZEN** (no copy, price, gallery,
 title or bid change) so the 10-16 readout still means something, and **dive-nav 158112804122
 position 0 still does not change before 2026-10-16** (owner re-confirmed). Stated cost: new
@@ -463,7 +464,8 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 
 ## Clear writing standard (applies to OUTPUT, not to this repo's evidence files)
 **WHO THE OWNER IS, AND IT CHANGES THE DEFAULT (added 2026-09-22, owner-confirmed).** The
-owner has NO TECHNICAL BACKGROUND. They read every reply and they decide off it, so a reply
+owner has NO TECHNICAL BACKGROUND, and **lives in Israel while selling to US buyers** (so "your own
+address" is never a US delivery address). They read every reply and they decide off it, so a reply
 they cannot parse is a failed reply no matter how correct it is. **LEAD WITH THE PLAIN
 ANSWER, THEN THE DETAIL.** Name a script, an ID or an endpoint only where it is the thing
 being discussed, and say in a few plain words what it does the first time it appears.
@@ -755,6 +757,8 @@ new-shopper promo.**
    marketplace. **DECIDED 2026-09-23 BY THE OWNER: "willing to take the risk"**, so AliExpress
    stays a usable supplier; it lifts no other guardrail)**, plus CJ, Spocket and Doba:
    **`docs/us-suppliers.md`**.
+-> The SOURCING SYSTEM (find products outside the niche, watch them, draft orders), defined
+   2026-09-23 before any of it is built: **`docs/sourcing-system.md`**.
 -> The AliExpress Open Service APP (built 2026-09-22, product and freight READS proven
    2026-09-23, token expires 2026-10-23, buys nothing, and its callback 404s on purpose):
    **`docs/aliexpress-api.md`**.
