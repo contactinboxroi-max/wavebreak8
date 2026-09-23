@@ -429,3 +429,28 @@ the leash is the only all-year, deep-stock pass, and its lane leader sells a 26 
 so listing any of them is an OWNER call about what this store sells. Nothing is built or listed
 from this; each still needs a costed proposal, a test order to a US address (the owner lives in Israel: a US contact or a US package-forwarding address with photos), and a
 per-action go (CLAUDE.md).
+
+## CORRECTION, SAME DAY: SEARCHED AS THE EXACT PRODUCT, THE 5 PASSES BECOME 0 OR 1. THE RULE SAYS STOP. (2026-09-23)
+**The "BUILD" verdict above is WITHDRAWN.** `shortlist.py`'s automated as-is step (a routed search
+for the exact product, with plain must-words checked against the supplier's own title) was tested
+on known lanes and disagreed with the hand re-reads. Checked listing by listing, it was right:
+- **Retractable leash: the SAME CJ product, word-for-word the same title ("16.5FT Automatic
+  Retractable Dog Leash Pet Collar Automatic Walking Lead Free US"), is already listed on eBay by
+  many sellers at $6.99 to $11.60**, the $7.99 one selling 11.5/mo. Our landed $9.51 loses money.
+  The hand query "retractable dog leash 16 ft" priced it against heavy-duty 26 to 30 ft leashes.
+- **Solar candy canes:** 3 of 30 selling, the top seller $11.67 against $10.12 landed (net -$2.06).
+- **Both gothic pen holders:** 1 and 0 selling listings. No typical price.
+- **Plush throw 39x59 in:** 0 selling listings at that size.
+- **The one survivor, and it is weak:** the 28x39 in throw (Brown, $6.74, 20 US units) searched as
+  "throw blanket 1pc 28x39 inch": typical $15.99 over 13 selling listings, 27.8%, but its "top
+  seller" is an $84.99 listing that is almost certainly a different product, so the leader test is
+  passing on a mismatch. Count it as at most 1.
+**AGAINST THE PRE-REGISTERED RULE: at most 1 product passes, the bar was 3, so the rule says STOP,
+and records that supply, not tooling, is the constraint.** Rows:
+`product data/wide_screen_recheck_20260923.json`.
+**THE STRUCTURAL REASON, AND IT IS THE FINDING WORTH KEEPING:** a US-warehouse catalogue open to any
+dropshipper is a SHARED source. The cheapest CJ products are already on eBay under CJ's own titles,
+sold by other dropshippers at or below our landed cost, so the price floor is set by them the day we
+would list. A search by the lane's name hides this; a search by the product's own title shows it.
+**AND A METHOD LESSON:** the hand re-reads of 2026-09-23 were looser than the automated one. A
+by-eye check that reads the lane is not the same as a search for the exact item.

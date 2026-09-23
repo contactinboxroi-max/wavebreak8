@@ -49,8 +49,10 @@ HERE = Path(__file__).parent
 CATALOG = HERE / "product data" / "lanes_catalog.json"
 OUT_DIR = HERE / "product data" / "shortlist"
 SLACK = W.STAGE_B_SLACK
-PER_LANE = 2          # as-is reads per lane, best candidates first
+PER_LANE = 3          # as-is reads per lane, cheapest distinct products first
 STOP_AFTER = 4        # runs in a row with no new pass (docs/sourcing-system.md section 6)
+COLOURS = {"black", "white", "blue", "red", "green", "pink", "grey", "gray", "brown", "purple",
+           "yellow", "orange", "beige", "silver", "gold", "navy", "multicolor", "khaki"}
 
 
 def today():
@@ -78,9 +80,11 @@ def asis_query(title, option):
     text = f"{title} {option or ''}".lower()
     prompt = (
         "A supplier sells this product. Write the eBay search a shopper would type to find the "
-        "SAME product: same type, same size or pack count if the text states one. 3 to 8 words.\n"
-        "Also give 1 to 3 short words or phrases that a matching eBay title MUST contain, copied "
-        "exactly from the product text below (no new words).\n"
+        "SAME product: same type, same size or pack count if the text states one. 3 to 8 words. "
+        "Leave out colour, brand and sales words (soft, premium, new).\n"
+        "Also give 1 to 3 SHORT product-type words (1 or 2 words each, e.g. \"leash\", \"throw "
+        "blanket\") that EVERY matching eBay title must contain, copied from the product text "
+        "below. No colours, no adjectives, no sizes.\n"
         'Reply with ONLY JSON: {"query": "...", "must": ["...", "..."]}\n\n'
         f"Product: {title}\nOption being sold: {option or 'n/a'}")
 
@@ -94,6 +98,11 @@ def asis_query(title, option):
             return None
         if not all(m in text for m in must):
             return None                       # an invented must-word is a failed answer
+        # Measured on the first test run 2026-09-23: the model copied "blue" and "automatic
+        # retractable dog leash" as must-words, eBay titles rarely carry either, and the leash
+        # read a $9.73 typical price against $19.59 by hand. So must-words are short and plain.
+        if any(len(m.split()) > 2 or m in COLOURS for m in must):
+            return None
         return q, must
 
     reply, _ = route.ask("bulk", prompt, check=lambda t: parse(t) is not None, json_mode=True)
@@ -128,8 +137,11 @@ def run(lanes, max_asis):
         except RuntimeError as e:
             rows.append(dict(rec, stage=f"CJ error: {e}")); continue
         gate = LS.price_gate(ask * SLACK, fvf_pct, fvf_fixed)[0]
-        cands = sorted((r for r in b["reads"] if "landed" in r and r["landed"] < gate),
-                       key=lambda r: r["landed"])
+        cands, titles = [], set()
+        for r in sorted((r for r in b["reads"] if "landed" in r and r["landed"] < gate),
+                        key=lambda r: r["landed"]):
+            if r["title"].lower() not in titles:          # the same product listed twice
+                titles.add(r["title"].lower()); cands.append(r)
         rec.update(cjOnTopic=b["onTopic"], candidates=len(cands))
         judged = []
         for c in cands[:PER_LANE]:
@@ -141,7 +153,7 @@ def run(lanes, max_asis):
             q, must = qm
             if q not in asis_cache:
                 k = "asis:" + re.sub(r"\W+", "-", q.lower())[:60]
-                LD.CANDIDATES[k] = dict(q=q, cat=None, must=[tuple(must)], must_not=())
+                LD.CANDIDATES[k] = dict(q=q, cat=None, must=[(m,) for m in must], must_not=())
                 asis_cache[q] = LD.read_lane(etok, k, 30, use_jev=False)
                 asis_used += 1
             read = asis_cache[q]

@@ -1,5 +1,9 @@
 # The sourcing system: definition, v1 (2026-09-23)
 
+**STATUS, 2026-09-23 evening: the shortlist (steps 1 to 5) is BUILT as `shortlist.py`. Steps 6 and 7
+are NOT built, on purpose: re-checked as exact products, the wide screen's passes fell to at most 1
+against a bar of 3, so the pre-registered rule says stop (docs/lanes.md, "CORRECTION, SAME DAY").**
+
 Written before any of it is built, at the owner's request. It says what the system is for, what
 it does, what it never does, and what "done" means, so each piece can be judged against it.
 
