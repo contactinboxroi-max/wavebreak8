@@ -1,0 +1,45 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "USPS",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 10,
+      "tracking": true,
+      "shipping_fee_format": "$19.14",
+      "delivery_date_desc": "Sep. 27 - Oct. 03",
+      "company": "USPS",
+      "ship_from_country": "US",
+      "min_delivery_days": 4,
+      "shipping_fee_cent": "19.14"
+     },
+     {
+      "code": "FEDEX_GROUND_US",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 8,
+      "tracking": true,
+      "shipping_fee_format": "$43.17",
+      "delivery_date_desc": "Sep. 25 - Oct. 01",
+      "company": "FedEx Ground",
+      "ship_from_country": "US",
+      "min_delivery_days": 2,
+      "shipping_fee_cent": "43.17"
+     }
+    ]
+   }
+  },
+  "request_id": "0bb49d8517901736213318328",
+  "_trace_id_": "2140da8b17901736213292995e0d6f"
+ }
+}

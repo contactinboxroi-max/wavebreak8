@@ -1,0 +1,119 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "7.03",
+      "sku_id": "12000059283719734",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.51",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.03",
+      "sku_available_stock": 1,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Saa606f7cafce4f66bcf59b3d0f8a3a6f4.jpg;https://ae01.alicdn.com/kf/S98612201b32a46ea9c5f688f0d5a3ddab.jpg;https://ae01.alicdn.com/kf/Se9c4d6e08e6a49aa98c9a8e5eb399d089.jpg;https://ae01.alicdn.com/kf/S81987d03cad6445180bbb6b22e2021c8o.jpg;https://ae01.alicdn.com/kf/Sa215c6b6ec584b8db034d4ddf1003f55O.jpg;https://ae01.alicdn.com/kf/S4a5b449b92b042a7bd7f6599e5ce307fX.jpg;https://ae01.alicdn.com/kf/S7b01da7294064c88a2c173d12162d18d7.jpg;https://ae01.alicdn.com/kf/Sad3c592e4f6149c0af80f93dc289eb18b.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 2,
+    "package_length": 29,
+    "gross_weight": "0.15",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012768041109,
+    "sub_product_id": "{\"US\":3256812581726357}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Shoe Spikes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Experience excellent winter safety with this premium shoe spike. Built with cold-protective TPE rubber and manganese steel, it stays flexible down to -58\u00b0F. The multi-tooth design and scientific zonal fit provide superior stability, even on one foot. It stretches easily over boots (sizes 40-45), delivering essential grip on ice and snow.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa606f7cafce4f66bcf59b3d0f8a3a6f4.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S98612201b32a46ea9c5f688f0d5a3ddab.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se9c4d6e08e6a49aa98c9a8e5eb399d089.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4a5b449b92b042a7bd7f6599e5ce307fX.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S81987d03cad6445180bbb6b22e2021c8o.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa215c6b6ec584b8db034d4ddf1003f55O.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Ten-Claw Design: The design provides better grip and enhanced slip-prevention performance. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Safety Meets Style: With its smooth edges, this product delivers a sleek look without compromising on safety\u2014ensuring every touch is as smooth as it is secure. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Application \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This product is suitable for hiking boots, sports shoes, leather shoes, snow boots, etc., and can be used in outdoor environments such as snowy terrain, icy surfaces, muddy ground, and other outdoor environments. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Style: Modern \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Black \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: TPE Rubber + Manganese Steel \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable Shoe Types: Hiking Boots, Athletic Shoes, Leather Shoes, Snow Boots, etc. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Usage Scenarios: Snowy Terrain, Icy Surfaces, Muddy Ground, and other Outdoor Environments \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Low Temperature Tolerance: -50\u2103/ -58\u2109 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Type: 10 Teeth \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable Shoe Sizes: 40-45 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Size(L*W): 21.84*14.48cm/8.6*5.7in \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Size: 29*15*2cm/11.42*5.91*0.79in \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Gross Weight: 0.2kg/0.44 lbs \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Net Weight: 0.18kg/0.4 lbs \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u200c2*Shoe Spikes \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notes \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Please check the product size before ordering to make sure it fits your needs. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Please allow the slight color difference caused by the shooting light and a 1-3cm error due to manual measurement, and make sure you do not mind before you order. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7b01da7294064c88a2c173d12162d18d7.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sad3c592e4f6149c0af80f93dc289eb18b.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Shoe Spikes, Ice Crampons, Anti-slip Shoe Covers, 58 Teeth Winter Traction Cleats, Outdoor Mountaineering Snow Ice Shoe Chains, Elastic TPE, Manganese Steel, Universal 40-45 for Hiking Climbing Boots, Durable Slip-resistant Snow Grips",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200002148,
+    "product_id": 3256812581726357,
+    "detail": "<p>\r</p><p style=\"text-align:center\" align=\"center\"><span style=\"font-size:26px\">Shoe Spikes</span></p><p>Experience excellent winter safety with this premium shoe spike. Built with cold-protective TPE rubber and manganese steel, it stays flexible down to -58\u00b0F. The multi-tooth design and scientific zonal fit provide superior stability, even on one foot. It stretches easily over boots (sizes 40-45), delivering essential grip on ice and snow.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa606f7cafce4f66bcf59b3d0f8a3a6f4.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S98612201b32a46ea9c5f688f0d5a3ddab.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9c4d6e08e6a49aa98c9a8e5eb399d089.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4a5b449b92b042a7bd7f6599e5ce307fX.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S81987d03cad6445180bbb6b22e2021c8o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa215c6b6ec584b8db034d4ddf1003f55O.jpg\" slate-data-type=\"image\"/></p><br/><p><strong>Ten-Claw Design</strong>: The design provides better grip and enhanced slip-prevention performance.\r</p><br/><p><strong>\r</strong></p><p><strong>Safety Meets Style</strong>: With its smooth edges, this product delivers a sleek look without compromising on safety\u2014ensuring every touch is as smooth as it is secure.\r</p><br/><p><strong>Application\r</strong></p><p>This product is suitable for hiking boots, sports shoes, leather shoes, snow boots, etc., and can be used in outdoor environments such as snowy terrain, icy surfaces, muddy ground, and other outdoor environments.\r</p><br/><p><strong>Specifications\r</strong></p><p>Style: Modern\r</p><p>Color: Black\r</p><p>Material: TPE Rubber + Manganese Steel \r</p><p>Suitable Shoe Types: Hiking Boots, Athletic Shoes, Leather Shoes, Snow Boots, etc.\r</p><p>Usage Scenarios: Snowy Terrain, Icy Surfaces, Muddy Ground, and other Outdoor Environments \r</p><p>Low Temperature Tolerance: -50\u2103/ -58\u2109\r</p><p>Type: 10 Teeth\r</p><p>Suitable Shoe Sizes: 40-45                 \r</p><p>Product Size(L*W): 21.84*14.48cm/8.6*5.7in\r</p><p>Package Size: 29*15*2cm/11.42*5.91*0.79in\r</p><p>Gross Weight: 0.2kg/0.44 lbs\r</p><p>Net Weight: 0.18kg/0.4 lbs\r</p><br/><p><strong>Package Included</strong>\r</p><p>\u200c2*Shoe Spikes\r</p><br/><p><strong>Notes\r</strong></p><p>1. Please check the product size before ordering to make sure it fits your needs.\r</p><p>2. Please allow the slight color difference caused by the shooting light and a 1-3cm error due to manual measurement, and make sure you do not mind before you order. </p><br/><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7b01da7294064c88a2c173d12162d18d7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sad3c592e4f6149c0af80f93dc289eb18b.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200005061,
+      "attr_name": "Item Type",
+      "attr_value": "ice gripper"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "/"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "TPE Rubber + Manganese Steel"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103878540,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Rocky Crystal Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17901736724503181",
+  "_trace_id_": "2140d36117901736724491039e0ede"
+ }
+}

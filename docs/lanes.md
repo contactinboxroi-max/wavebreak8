@@ -278,3 +278,34 @@ pillow. **Needs a signed-in cart read before anything else.**
 **Cooler lunch bag: the "cooler bag" lane's $25.99 is not what a lunch bag sells for** (the
 trap again); as itself it is a dead lane. **Mess kit: thin.** 6 pieces against 12 to 13-piece
 leaders at $25.99 to $29.97, an unbranded 8-piece selling at $14.15, and stock 9.
+
+## AUTUMN AND WINTER PRODUCTS, US STOCK. (2026-09-23)
+Why: the fabric pool lounger is out of season, and the feedback badge needs sales from late
+November. **LIMIT, stated first: this session cannot read month-by-month sold history (Terapeak
+needs a browser), so "winter" means products only useful in winter, measured on what sells NOW,
+at the start of autumn.** Excluded on purpose: anything heated or battery-powered (heated gloves,
+hand warmers) and anything safety-rated (ski helmets). Ten ad-hoc lane specs (not added to
+`lane_screen.CANDIDATES`), `lane_deep.read_lane`, n=20, keyword filter, rows in
+`product data/lane_deep_winter_20260923.json`:
+```
+  lane               active  sold%  sample/mo  best/mo  selling $  branded%
+  windshield-cover    17371   80.0     65.5      22.4     11.29      31.2
+  ski-gloves          11415   50.0     32.5      13.0     11.99      50.0
+  snow-gaiters          606   50.0     29.2       7.0     13.34      10.0
+  ski-goggles          2856   60.0      8.6       2.0     21.99      41.7
+  ice-cleats            693   55.0      7.5       2.1     14.75      18.2
+  ski-boot-bag         1648   45.0      8.3       2.5     49.99      88.9
+  snow-sled            3120   40.0      8.3       4.1     30.99      87.5
+  snowshoes            2722   15.0      4.2       3.3     35.00     100.0
+  ski-bag              2591   30.0      2.3       1.0     77.42      83.3
+  ice-fishing-rod       448   10.0      4.0       2.1     47.18     100.0
+```
+**THE FINDING: every $25+ winter lane is brand-dominated (83 to 100% of sellers branded) and
+small. The unbranded winter lanes that sell are $11 to $15.** US-stock supply for the cheap ones:
+snow gaiters none; ski goggles none (only inserts and motorbike goggles); **windshield covers all
+lose on US shipping** ($4.68 to $43.17 per item, best landed $8.27 against an $11.29 sale);
+ice cleats mostly 505 or 1 in stock. The best cleat rows are 24-tooth silicone grippers,
+3256812943058835 ($4.55 + $2.99 = $7.54) and 3256812764063684 ($4.69 + $2.99), about **$2.70
+net (18%) at $14.75, SIZE L ONLY**, stock 45, which cannot serve a lane that sells by shoe size.
+**Nothing buildable.** Across three screens on 2026-09-23 (pillow, $25+, winter) about 30 US-stock
+products were read and ONE cleared cost comfortably: the fabric pool lounger, out of season.

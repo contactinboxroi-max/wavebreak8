@@ -1,0 +1,222 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000124:200000295#Black size L;200007763:201336106",
+      "offer_sale_price": "9.18",
+      "sku_id": "12000059339449979",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.72",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.18",
+      "sku_available_stock": 1,
+      "id": "200000124:200000295#Black size L;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "12.5",
+         "sku_property_name": "Shoe Size",
+         "property_value_definition_name": "Black size L",
+         "property_value_id": 200000295,
+         "sku_property_id": 200000124
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000124:200000303#Orange size L;200007763:201336106",
+      "offer_sale_price": "9.18",
+      "sku_id": "12000059339449981",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.72",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.18",
+      "sku_available_stock": 1,
+      "id": "200000124:200000303#Orange size L;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "18.5",
+         "sku_property_name": "Shoe Size",
+         "property_value_definition_name": "Orange size L",
+         "property_value_id": 200000303,
+         "sku_property_id": 200000124
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000124:200000299#Black size M;200007763:201336106",
+      "offer_sale_price": "9.18",
+      "sku_id": "12000059339449980",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.72",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.18",
+      "sku_available_stock": 1,
+      "id": "200000124:200000299#Black size M;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "14.5",
+         "sku_property_name": "Shoe Size",
+         "property_value_definition_name": "Black size M",
+         "property_value_id": 200000299,
+         "sku_property_id": 200000124
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8ae6af1d348e451cabfab1ca5ac34ec3C.jpg;https://ae01.alicdn.com/kf/Sfc70c04509734247bfc0a21b51e500afg.jpg;https://ae01.alicdn.com/kf/S291b39f3c2a947ec94d90d58d0e453e90.jpg;https://ae01.alicdn.com/kf/S551120ac7502439abf04bbbc1f8174daO.jpg;https://ae01.alicdn.com/kf/Sbb06163d77bd47bd8ae12676f33a6b1aS.jpg;https://ae01.alicdn.com/kf/S2da35699f19d474e9921e88739da93f9t.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 60,
+    "package_height": 30,
+    "package_length": 60,
+    "gross_weight": "15.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012787337879,
+    "sub_product_id": "{\"US\":3256812601023127}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scfa67bdb009045debf399d33142e86a04.jpg\",\"style\":{\"width\":1446,\"height\":1496}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S362b3bffad554f9f9e5b3593c44b0207u.jpg\",\"style\":{\"width\":1481,\"height\":1322}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc67e44699cf443e490755519af00dc588.jpg\",\"style\":{\"width\":1500,\"height\":1445}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9e25ae28693240c2bc6408d4159b5de16.jpg\",\"style\":{\"width\":1500,\"height\":1183}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1321bff75c8e43e0a278514fb984450dY.jpg\",\"style\":{\"width\":1500,\"height\":1014}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S030a187a419a42e0b58fe8b6fd9b3b44H.jpg\",\"style\":{\"width\":1500,\"height\":1143}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S19200f98277c4e8d98a0ec2c5db6b5c2w.jpg\",\"style\":{\"width\":1496,\"height\":1446}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scfa67bdb009045debf399d33142e86a04.jpg\",\"style\":{\"width\":1446,\"height\":1496}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6c2861ba6542471f9fbdec9b2355a05f9.jpg\",\"style\":{\"width\":1500,\"height\":1442}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc2b77c87363a44d49ddad83305b1ec4cE.jpg\",\"style\":{\"width\":1354,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scfa67bdb009045debf399d33142e86a04.jpg\",\"style\":{\"width\":1446,\"height\":1496}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8cca80532a2b46d0ac468cc6d5ef4d2cA.jpg\",\"style\":{\"width\":1500,\"height\":1458}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S184ee45a777641899ce77c32159973a0O.jpg\",\"style\":{\"width\":1500,\"height\":1461}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S86187051ab4c49bbb0bb2cdb9c9c617e6.jpg\",\"style\":{\"width\":1500,\"height\":1377}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S030a187a419a42e0b58fe8b6fd9b3b44H.jpg\",\"style\":{\"width\":1500,\"height\":1143}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2777bfc747cc452e8e10ddbed2fc04f3W.jpg\",\"style\":{\"width\":1500,\"height\":1460}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1321bff75c8e43e0a278514fb984450dY.jpg\",\"style\":{\"width\":1500,\"height\":1014}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S268ecbb266bd4903ae92a08add6986b0e.jpg\",\"style\":{\"width\":1500,\"height\":1189}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb3b369794f844b64bc8d23df75da847aB.jpg\",\"style\":{\"width\":1482,\"height\":1323}}}]}",
+    "subject": "NEW 18 Teeth Ice Gripper Spike Outdoor Ice Climbing Shoe Gripper 1 Pair Set",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200002148,
+    "product_id": 3256812601023127,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scfa67bdb009045debf399d33142e86a04.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S362b3bffad554f9f9e5b3593c44b0207u.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc67e44699cf443e490755519af00dc588.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9e25ae28693240c2bc6408d4159b5de16.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1321bff75c8e43e0a278514fb984450dY.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S030a187a419a42e0b58fe8b6fd9b3b44H.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S19200f98277c4e8d98a0ec2c5db6b5c2w.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scfa67bdb009045debf399d33142e86a04.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6c2861ba6542471f9fbdec9b2355a05f9.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc2b77c87363a44d49ddad83305b1ec4cE.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scfa67bdb009045debf399d33142e86a04.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8cca80532a2b46d0ac468cc6d5ef4d2cA.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S184ee45a777641899ce77c32159973a0O.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S86187051ab4c49bbb0bb2cdb9c9c617e6.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S030a187a419a42e0b58fe8b6fd9b3b44H.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2777bfc747cc452e8e10ddbed2fc04f3W.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1321bff75c8e43e0a278514fb984450dY.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S268ecbb266bd4903ae92a08add6986b0e.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb3b369794f844b64bc8d23df75da847aB.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200005061,
+      "attr_name": "Item Type",
+      "attr_value": "ice gripper"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "8z"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Unbranded"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Brand",
+      "attr_value": "Unbranded"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Manufacturing Material",
+      "attr_value": "High density stainless steel material,high hardness,good toughnes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Excellent Traction",
+      "attr_value": "Provides excellent traction on a variety of cold surfaces and ela"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Good Grip and Stability",
+      "attr_value": "Good grip enhance effect and good stability,resulting in better g"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "18 Tooth Crampons",
+      "attr_value": "The 18 tooth crampons are the most common among professional cram"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Applicability",
+      "attr_value": "In addition,it is suitable for snow mountains in winter and ski t"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105753891,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.4",
+    "store_name": "mingshi20212 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83c70d17901736616528327",
+  "_trace_id_": "212a7b8d17901736616501871e0f1d"
+ }
+}

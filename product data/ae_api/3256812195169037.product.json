@@ -1,0 +1,255 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:100014066#2-SUVL;200007763:201336106",
+      "offer_sale_price": "51.61",
+      "sku_id": "12000058229267605",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "143.35",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "51.61",
+      "sku_available_stock": 1,
+      "id": "5:100014066#2-SUVL;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "2-SUVL",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#2-SUVM;200007763:201336106",
+      "offer_sale_price": "51.61",
+      "sku_id": "12000058229267604",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "143.35",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "51.61",
+      "sku_available_stock": 1,
+      "id": "5:361386#2-SUVM;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "2-SUVM",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:4182#3-Pickup;200007763:201336106",
+      "offer_sale_price": "55.48",
+      "sku_id": "12000058229267606",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "154.11",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "55.48",
+      "sku_available_stock": 1,
+      "id": "5:4182#3-Pickup;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "3-Pickup",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#1-SedanM;200007763:201336106",
+      "offer_sale_price": "51.61",
+      "sku_id": "12000058229267601",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "143.35",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "51.61",
+      "sku_available_stock": 1,
+      "id": "5:100014064#1-SedanM;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1-SedanM",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014065#1-SedanXL;200007763:201336106",
+      "offer_sale_price": "51.61",
+      "sku_id": "12000058229267603",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "143.35",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "51.61",
+      "sku_available_stock": 1,
+      "id": "5:100014065#1-SedanXL;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1-SedanXL",
+         "property_value_id": 100014065,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#1-SedanL;200007763:201336106",
+      "offer_sale_price": "51.61",
+      "sku_id": "12000058229267602",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "143.35",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "51.61",
+      "sku_available_stock": 1,
+      "id": "5:361385#1-SedanL;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1-SedanL",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sb1beb647b83a44dc949adfcab170cbd44.jpg;https://ae01.alicdn.com/kf/S58680f06bdfd43609f6eeb924a185c05K.jpg;https://ae01.alicdn.com/kf/Sa60f1d2e36044ea7ad1f361ecb6a197fW.jpg;https://ae01.alicdn.com/kf/S2c9e8a52de234f3787cff4af7481fca3G.jpg;https://ae01.alicdn.com/kf/Sd9435d019ef44e62b086d448d90d63f2T.jpg;https://ae01.alicdn.com/kf/S015b4f3eed0647bcb2cc0dbf414c9c5fi.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "1.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012381483789,
+    "sub_product_id": "{\"US\":3256812195169037}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1beb647b83a44dc949adfcab170cbd44.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S58680f06bdfd43609f6eeb924a185c05K.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa60f1d2e36044ea7ad1f361ecb6a197fW.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2c9e8a52de234f3787cff4af7481fca3G.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9435d019ef44e62b086d448d90d63f2T.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S015b4f3eed0647bcb2cc0dbf414c9c5fi.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4b1b750d23dc4e2c9f18ad34f73d7c81D.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S237128d27ff84d508545429ee26f290cz.jpg\",\"style\":{\"width\":900,\"height\":900}}}]}",
+    "subject": "Half Car Cover Top SUV, Hail Protector Car Cover with Cotton Liner, Sunroof and Windshield Cover for Ice and Snow, All Weather",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 201346310,
+    "product_id": 3256812195169037,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1beb647b83a44dc949adfcab170cbd44.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S58680f06bdfd43609f6eeb924a185c05K.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa60f1d2e36044ea7ad1f361ecb6a197fW.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2c9e8a52de234f3787cff4af7481fca3G.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9435d019ef44e62b086d448d90d63f2T.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S015b4f3eed0647bcb2cc0dbf414c9c5fi.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4b1b750d23dc4e2c9f18ad34f73d7c81D.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S237128d27ff84d508545429ee26f290cz.jpg\" alt=\"description\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9442295690,
+      "attr_name": "Origin",
+      "attr_value": "US(Origin)"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105510667,
+    "store_name": "Novo1 Store",
+    "store_country_code": "US"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717901736009805325",
+  "_trace_id_": "212a7b8d17901736009792291e0e57"
+ }
+}
