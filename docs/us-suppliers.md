@@ -46,6 +46,14 @@ eBay enforces this is unknown and was not measured; do not guess a rate.** The r
 matters on THIS account: both lifetime negatives are fulfilment failures, and a policy action on
 top of that is the account-ending shape CLAUDE.md already warns about. **This is an OWNER
 decision about the business model, not a code change.**
+**OWNER DECISION, 2026-09-23:** asked, the owner answered "I don't know the answer regarding the
+eBay policy but I'm willing to take the 'risk'." So the AliExpress after-the-sale model continues
+as a KNOWN, ACCEPTED policy risk, and a supplier no longer has to be a "wholesale supplier" to be
+considered. What it does NOT change: it says nothing about how eBay would rule, it lifts no
+guardrail (per-action confirm, velocity cap, margin floors, honesty bar, `_templates/`), and it
+does not make delivery less important, since both lifetime negatives are fulfilment failures and
+eBay holds the seller responsible for delivery "within the time frame stated in your listing"
+whoever ships. Do not re-ask the question; do re-read eBay's page if a policy notice ever arrives.
 
 ## 3. The candidate fix: CJdropshipping (not yet verified by use)
 
@@ -87,7 +95,30 @@ freight quoted on non-US stock) and the full table: `docs/lanes.md`, "CJDROPSHIP
 WAREHOUSES". What stays open: whether CJ counts as eBay's "wholesale supplier" is still an owner
 call, and still unread.
 
-## 4. Not yet looked at
-Other US or wholesale dropship suppliers (for example Spocket, Doba, Wholesale2B) were named in
-search results and NOT evaluated. CJ goes first only because its API was confirmed reachable
-and documented; that is not a judgement that it is the best supplier.
+## 4. Spocket and Doba, looked at 2026-09-23: NEITHER CAN BE SCREENED FROM HERE YET
+Owner asked for both to be screened "the same way" as CJ. Neither can be yet, for different reasons.
+**What they are.** Both are dropshipping catalogues that sit between a store and many suppliers,
+with a stronger US focus than AliExpress. You list their products in your store; when a buyer
+orders, you pay the platform and the supplier ships to the buyer.
+- **Spocket** (spocket.co): vetted suppliers, mostly US and EU. Plans $39.99, $59.99, $99.99 and
+  $299.99 a month, 7-day free trial (pricing page, read 2026-09-23). eBay is listed on every plan
+  there, but a third-party guide says eBay needs Empire ($99.99) or Unicorn; **unresolved, read it
+  in the account before paying.** **No documented public API:** the pricing page never mentions
+  one, the help center has no API article, and the only "API" profile found is API Evangelist's
+  own stub, which says "This is not our API". Its catalogue sits behind a login (`app.spocket.co`
+  returns a 6.5 KB script shell).
+- **Doba** (doba.com): its terms describe suppliers as "authorized distributor[s]" of "wholesale
+  and bulk products" and advertise "450K+ ... U.S.-Stocked Products". It has a real Retailer API
+  (open.doba.com: catalogue search with price and quantity filters, inventory, product detail),
+  but **API access needs the Standard plan, $142.67/month ($121.27 billed annually), and then a
+  developer application with company information for review.** Limited ($28.67) and Basic
+  ($57.00) have no API. Every doba.com page answers 403 from this container.
+**BOTH NEED THE OWNER FIRST**, because creating either account accepts that company's terms, which
+CLAUDE.md keeps owner-only. Cheapest way in, if the owner wants it: the **Spocket 7-day trial**
+($0 if cancelled). A Spocket read would then be done in a signed-in browser (the desktop, or the
+owner's phone with a checklist), not from this container, unless Spocket support grants API
+credentials on request. Doba costs $142.67 before a single API read, so it only makes sense if
+Spocket fails and the owner still wants a second US catalogue. Whichever is read, it goes through
+the same bar as CJ: the product the lane actually sells, cost under `lane_screen.price_gate` with
+freight, US stock of at least 20 on the variant sold, and a test order to the owner's address.
+Wholesale2B was named in search results and NOT evaluated.
