@@ -103,17 +103,9 @@
       "Color": "FSD17-BlackGreen-2L",
       "Ships From": "United States"
      },
-     "freight": [
-      {
-       "code": "USPS",
-       "ship_from_country": "US",
-       "free_shipping": false,
-       "shipping_fee_cent": "3.59",
-       "min_delivery_days": 4,
-       "max_delivery_days": 10,
-       "delivery_date_desc": "Sep. 27 - Oct. 03"
-      }
-     ]
+     "freight": {
+      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+     }
     },
     {
      "sku_id": "12000047055416849",
@@ -136,17 +128,9 @@
       "Color": "FSD17-White-5L",
       "Ships From": "United States"
      },
-     "freight": [
-      {
-       "code": "USPS",
-       "ship_from_country": "US",
-       "free_shipping": false,
-       "shipping_fee_cent": "3.59",
-       "min_delivery_days": 4,
-       "max_delivery_days": 10,
-       "delivery_date_desc": "Sep. 27 - Oct. 03"
-      }
-     ]
+     "freight": {
+      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+     }
     },
     {
      "sku_id": "12000047055416863",
@@ -169,17 +153,9 @@
       "Color": "FSD17-Black-5L",
       "Ships From": "United States"
      },
-     "freight": [
-      {
-       "code": "USPS",
-       "ship_from_country": "US",
-       "free_shipping": false,
-       "shipping_fee_cent": "3.59",
-       "min_delivery_days": 4,
-       "max_delivery_days": 10,
-       "delivery_date_desc": "Sep. 27 - Oct. 03"
-      }
-     ]
+     "freight": {
+      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+     }
     },
     {
      "sku_id": "12000047055416861",
@@ -246,17 +222,9 @@
       "Color": "FSD17-Blue-5L",
       "Ships From": "United States"
      },
-     "freight": [
-      {
-       "code": "USPS",
-       "ship_from_country": "US",
-       "free_shipping": false,
-       "shipping_fee_cent": "3.59",
-       "min_delivery_days": 4,
-       "max_delivery_days": 10,
-       "delivery_date_desc": "Sep. 27 - Oct. 03"
-      }
-     ]
+     "freight": {
+      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+     }
     },
     {
      "sku_id": "12000047055416866",
@@ -374,7 +342,7 @@
       "Ships From": "United States"
      },
      "freight": {
-      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+      "error": "505: DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS"
      }
     },
     {
@@ -410,7 +378,7 @@
       "Ships From": "United States"
      },
      "freight": {
-      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+      "error": "505: DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS"
      }
     },
     {
@@ -423,9 +391,17 @@
       "Color": "silver",
       "Ships From": "United States"
      },
-     "freight": {
-      "error": "506: DELIVERY_SERVICE_EXCEPTION"
-     }
+     "freight": [
+      {
+       "code": "AE_US_SAVER",
+       "ship_from_country": "US",
+       "free_shipping": true,
+       "shipping_fee_cent": null,
+       "min_delivery_days": 3,
+       "max_delivery_days": 9,
+       "delivery_date_desc": "Sep. 26 - Oct. 02"
+      }
+     ]
     },
     {
      "sku_id": "12000059561553631",
@@ -465,9 +441,17 @@
       "Color": "red",
       "Ships From": "United States"
      },
-     "freight": {
-      "error": "506: DELIVERY_SERVICE_EXCEPTION"
-     }
+     "freight": [
+      {
+       "code": "AE_US_SAVER",
+       "ship_from_country": "US",
+       "free_shipping": true,
+       "shipping_fee_cent": null,
+       "min_delivery_days": 3,
+       "max_delivery_days": 9,
+       "delivery_date_desc": "Sep. 26 - Oct. 02"
+      }
+     ]
     },
     {
      "sku_id": "12000058146541229",
@@ -723,17 +707,9 @@
       "Shoe Size": "42",
       "Ships From": "United States"
      },
-     "freight": [
-      {
-       "code": "AE_US_SAVER",
-       "ship_from_country": "US",
-       "free_shipping": true,
-       "shipping_fee_cent": null,
-       "min_delivery_days": 3,
-       "max_delivery_days": 9,
-       "delivery_date_desc": "Sep. 26 - Oct. 02"
-      }
-     ]
+     "freight": {
+      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+     }
     },
     {
      "sku_id": "12000059561647215",
@@ -1116,9 +1092,17 @@
       "Shoe Size": "41",
       "Ships From": "United States"
      },
-     "freight": {
-      "error": "506: DELIVERY_SERVICE_EXCEPTION"
-     }
+     "freight": [
+      {
+       "code": "AE_US_SAVER",
+       "ship_from_country": "US",
+       "free_shipping": false,
+       "shipping_fee_cent": "2.99",
+       "min_delivery_days": 3,
+       "max_delivery_days": 9,
+       "delivery_date_desc": "Sep. 26 - Oct. 02"
+      }
+     ]
     },
     {
      "sku_id": "12000057252956044",
@@ -1132,7 +1116,7 @@
       "Ships From": "United States"
      },
      "freight": {
-      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+      "error": "505: DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS"
      }
     },
     {
@@ -1480,7 +1464,7 @@
       "Ships From": "United States"
      },
      "freight": {
-      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+      "error": "505: DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS"
      }
     },
     {
@@ -1651,7 +1635,7 @@
       "Ships From": "United States"
      },
      "freight": {
-      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+      "error": "505: DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS"
      }
     },
     {
@@ -1679,7 +1663,7 @@
       "Ships From": "United States"
      },
      "freight": {
-      "error": "506: DELIVERY_SERVICE_EXCEPTION"
+      "error": "505: DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS"
      }
     },
     {

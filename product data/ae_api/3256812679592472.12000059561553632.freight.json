@@ -1,11 +1,11 @@
 {
  "aliexpress_ds_freight_query_response": {
   "result": {
-   "msg": "DELIVERY_SERVICE_EXCEPTION",
-   "code": 506,
+   "msg": "DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS",
+   "code": 505,
    "success": false
   },
-  "request_id": "0bb4a80e17901487857597713",
-  "_trace_id_": "2151fd3a17901487857583932e0d04"
+  "request_id": "0baf053b17901573822113672",
+  "_trace_id_": "2140da8b17901573822101170e0e13"
  }
 }

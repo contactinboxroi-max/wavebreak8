@@ -160,6 +160,15 @@ Environment variables load at session START. This is the same rule as every othe
 | 3256812050059317 | pool-float | 0 of 1 | 505, despite stock 44 |
 | 3256812781549956 | headlamp | 0 of 6 | 505 x4, 506 x2 |
 
+**RE-READ 2026-09-23 ~09:58 UTC, same day, a later session. Prices, fees, delivery windows
+and stock came back IDENTICAL on every quote that landed.** What moved is only which variants
+answered: dry-bag 4 of 8 (was 8 of 8), each trekking-pole listing 3 of 5 (was 2 of 5),
+water-shoes 7 of 8, and the second water-shoe listing quoted ONE variant ($13.72, $2.99
+shipping, US 3-9 days, stock 1; the rest still 505). **505 held for a third run on
+packing-cubes, pool-float and every headlamp variant**, so read those three as not quotable to
+a bare `shipToCountry` US, not as a flake. The headlamp's real US prices ($9.32 to $23.14)
+are all over its $6.20 budget, whatever the freight does.
+
 **READ THE TABLE WITH THESE LIMITS, THEY ARE MEASURED:**
 - **506 `DELIVERY_SERVICE_EXCEPTION` DOES NOT REPRODUCE.** The hammock read 506 on both variants in
   the first run and quoted cleanly on both in the second; one trekking-pole colour went the other
