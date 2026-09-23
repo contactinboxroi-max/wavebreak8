@@ -25,3 +25,7 @@
 {"ts": "2026-09-23T09:31:17.030084+00:00", "task": "junk-filter", "rung": "jev", "model": "jev-latest", "ms": 2716, "cost": null, "chars": 7229, "rejected": false, "tried": [], "metered": false}
 {"ts": "2026-09-23T09:31:21.644577+00:00", "task": "junk-filter", "rung": "jev", "model": "jev-latest", "ms": 3595, "cost": null, "chars": 7595, "rejected": false, "tried": [], "metered": false}
 {"ts": "2026-09-23T09:31:25.422528+00:00", "task": "junk-filter", "rung": "jev", "model": "jev-latest", "ms": 2667, "cost": null, "chars": 7078, "rejected": false, "tried": [], "metered": false}
+{"ts": "2026-09-23T14:58:08.578742+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 4708, "cost": 6.685e-05, "chars": 721, "rejected": false, "tried": []}
+{"ts": "2026-09-23T14:58:20.432759+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 7921, "cost": 0.0001923, "chars": 771, "rejected": false, "tried": []}
+{"ts": "2026-09-23T14:58:35.035504+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 1809, "cost": 8.904e-05, "chars": 721, "rejected": false, "tried": []}
+{"ts": "2026-09-23T14:58:47.879412+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 11068, "cost": 0.00053872, "chars": 1132, "rejected": false, "tried": []}
