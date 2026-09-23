@@ -75,12 +75,13 @@
   },
   "adventure_drybag": {
     "itemId": "158121294734",
-    "videoId": "a7d9860219f0ab8e2f606bd3ffff787e",
+    "videoId": "ce54814f1a00ab8e4243137affffc294",
     "status": "LIVE",
     "mp4": "adventure_drybag_branded.mp4",
     "attached": true,
     "style": "stills",
-    "_note": "Own-composed Ken-Burns stills, zero VeRO. Attached at original listing 2026-07-28, still attached (GetItem-confirmed repeatedly 2026-08-02). NEVER DETACHED. On 2026-08-02 two GetItem calls returned no VideoDetails for this listing and later calls returned the video; nothing was re-attached in between, so GetItem simply omitted it. That flaky read caused a false detach report. video_audit.py now re-queries any miss before reporting it."
+    "_note": "Own-composed Ken-Burns stills, zero VeRO. Attached at original listing 2026-07-28, still attached (GetItem-confirmed repeatedly 2026-08-02). NEVER DETACHED. On 2026-08-02 two GetItem calls returned no VideoDetails for this listing and later calls returned the video; nothing was re-attached in between, so GetItem simply omitted it. That flaky read caused a false detach report. video_audit.py now re-queries any miss before reporting it.",
+    "_replaced": "2026-09-23: REPLACED a7d9860219f0ab8e2f606bd3ffff787e (July, still showed '2-20L', the 20L/15L/10L/5L/2L rows, the 25-bag photo and the dead pouch, read frame by frame off eBay's playback URL) with ce54814f1a00ab8e4243137affffc294, rebuilt by compose_video.py stills adventure_drybag from the corrected frames. Staged by video_upload.py (LIVE on the 2nd poll), attached by video_attach.py --replace <old id> (inventory item PUT 200, GetItem VideoID confirmed). Frames of the video eBay SERVES were re-read after the swap. The _note above describes the OLD video's history. Owner go 2026-09-23."
   },
   "dive_light": {
     "itemId": "158124480574",

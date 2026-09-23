@@ -88,6 +88,9 @@ HONESTY FIX.** The listing said its 5 nesting bags were 2L to 20L; the set's own
 (GET-verified, video intact, verify.py IN SYNC). **This kit IS one of the 14 in the readout**, so
 on 2026-10-16 its row carries a hero change and cannot be read with the others. It drew 41
 impressions and 0 views in the 30 days before, so the aggregate is barely touched, but name it.
+Its VIDEO still played "2-20L" (built from the July frames) and was replaced the same day, owner
+go, with ce54814f1a00ab8e4243137affffc294. **A video is a snapshot of the gallery it was built
+from: a gallery fix is unfinished until the listing's video is watched.**
 Detail: the Adventure block in `docs/listings/KITS.md`.
 **ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers
 both live tests, because the dive-nav image change landed the same day. The baseline to beat is

@@ -113,6 +113,14 @@
   `product data/adventure_size_fix_before.json`). **The ban above still binds any NEW copy.**
   **The mixed set is what the photos now promise**, so `fulfillment.json` must keep picking
   "mixed 5pcs" (navy, black, green, orange, red); a single-colour set would now be off-photo.
+  **THE VIDEO WAS STILL WRONG AFTER THAT, AND WAS REPLACED THE SAME DAY.** The July video
+  a7d9860219f0ab8e2f606bd3ffff787e was built from the July frames, so it still played "2-20L",
+  the 20L/15L/10L/5L/2L rows, the 25-bag photo and the dead pouch. "Video survived the PUT" had
+  been read as good news without anyone watching it. Rebuilt from the corrected frames and swapped:
+  **live video now ce54814f1a00ab8e4243137affffc294** (`video_attach.py --replace`, GetItem
+  confirmed, the frames eBay SERVES re-read after the swap). Journal a61024d74e63. **LESSON: a
+  video is a copy of the gallery at the moment it was built. Any gallery fix on a listing with a
+  video is unfinished until the video is checked frame by frame.**
 - **Open Water Swim Buoy Kit** 158124328784 - cat **79801** (Swimming > Inflatable Floats & Tubes,
   breadcrumb-confirmed on comparable sold listing). single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle,
   LIVE 2026-07-27 (offer 217562603011). SKU `KIT-swim-buoy`. Guarantee "Safe-Swim". DATA-DECIDED over

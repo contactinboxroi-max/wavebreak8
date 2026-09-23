@@ -22,7 +22,7 @@ TWO RESOURCES, TWO FULL REPLACES, in this order: the inventory ITEM first (galle
 OFFER (description). The offer PUT re-publishes the listing from the item record, so doing it
 second publishes both. Both bodies are echoed from a GET of the same resource; no GET, no PUT.
 Guards reused, not copied: title_apply.drop_bad_weight (25709), video_guard (the item carries
-video a7d9860219f0ab8e2f606bd3ffff787e and a full replace can drop it). The DRY RUN BUILDS BOTH
+a video, see VIDEO_ID, and a full replace can drop it). The DRY RUN BUILDS BOTH
 BODIES and runs both guards, because a dry run that stops before the body proves nothing
 (docs/ebay-api.md, the 2026-09-16 dive-nav lesson).
 
@@ -59,7 +59,9 @@ BEFORE = HERE / "product data" / "adventure_size_fix_before.json"
 SKU = "KIT-adv-drybag"
 OFFER_ID = "216897180011"
 ITEM_ID = "158121294734"
-VIDEO_ID = "a7d9860219f0ab8e2f606bd3ffff787e"
+# Was a7d9860219f0ab8e2f606bd3ffff787e until 2026-09-23, when that July video (which still showed
+# "2-20L") was replaced. The guard must protect the video that is live NOW, or --revert refuses.
+VIDEO_ID = "ce54814f1a00ab8e4243137affffc294"
 EXPECTED_LIVE_COUNT = 5
 
 # Exact live text -> replacement. Each OLD must appear exactly once or nothing is sent.
@@ -90,7 +92,7 @@ def guard_copy(desc):
         bad.append("a 2L / 5L / 10L / 15L size is back")
     if "2-20L" in desc or "size ladder" in desc:
         bad.append("'2-20L' or 'size ladder' is back")
-    if "—" in desc or "–" in desc:
+    if "\u2014" in desc or "\u2013" in desc:
         bad.append("em or en dash")
     for need in ("1.5L", "2.5L", "3.5L", "4.5L", "6L"):
         if need not in desc:

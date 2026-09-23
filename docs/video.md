@@ -192,3 +192,23 @@ and the listing reads as "nothing built" while a good video sits in the library.
   only, NOT our reorder links). No search filter for video -> open PDPs one by one.
 - IP/VeRO risk of supplier footage ACCEPTED by owner. eBay moderates video async before it renders
   on the gallery. Video is a gallery asset only -> no price/offer change, verify.py stays IN SYNC.
+
+## REPLACING A VIDEO ON A LIVE LISTING WORKS, AND IT IS A DELIBERATE STEP (2026-09-23)
+First replace on this account: adventure-drybag-kit 158121294734, July video
+a7d9860219f0ab8e2f606bd3ffff787e -> ce54814f1a00ab8e4243137affffc294. Why: the listing's copy and
+gallery had just been corrected from "2-20L" to the nesting set's real 1.5L to 6L, and the video,
+built in July from the July frames, still played the old claims. Nobody had watched it; the
+earlier checks only asked whether a video was ATTACHED.
+- **How to see what a live video shows, from a cloud session:** the Media API
+  `GET /commerce/media/v1_beta/video/<id>` returns an HLS `playUrl` on video.ebaycdn.net, and
+  `ffmpeg -i <playUrl> -vf fps=1 f_%02d.png` pulls one frame per second. Read-only.
+- `video_upload.py <job> --stage` then `video_attach.py <job> --replace <old videoId>`. Without
+  `--replace` the attach still ABORTS on a listing that carries a different video; with it, the
+  attach proceeds only if the live video is exactly the named id. Single-SKU item PUT -> 200,
+  GetItem VideoID confirmed at once.
+- The PUT returned **warning 25402** ("Seller has opted into business policies ... new policies
+  may be automatically created"). HARMLESS here: the offer's payment, return and fulfillment
+  policy ids read identical before and after, and price, quantity and category did not move.
+- **A video is a snapshot of the gallery it was built from.** Any gallery or copy fix on a
+  listing with a video is unfinished until the served video has been checked frame by frame.
+
