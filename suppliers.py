@@ -118,11 +118,19 @@ def read_live(ids):
     tok = A.token()
     state = load_state()
     for i, pid in enumerate(sorted(ids), 1):
-        try:
-            p, err = A.product(pid, tok)
-        except Exception as e:  # network, auth: a failed read, never a pass
-            p, err = None, f"{type(e).__name__}: {e}"
-        status, reason, stock = verdict(p, err)
+        # ONE retry on an UNREADABLE result, never on DEAD. The first routine run (2026-09-23)
+        # read the whistle 3256802388918891 as UNREADABLE on a ConnectionResetError, and two
+        # immediate re-reads returned ALIVE with 126,553 in stock: a network blip, not a part.
+        # A second failure still records UNREADABLE, which is still not a pass.
+        for attempt in (1, 2):
+            try:
+                p, err = A.product(pid, tok)
+            except Exception as e:  # network, auth: a failed read, never a pass
+                p, err = None, f"{type(e).__name__}: {e}"
+            status, reason, stock = verdict(p, err)
+            if status != UNREADABLE or attempt == 2:
+                break
+            time.sleep(3)
         state[pid] = {"status": status, "reason": reason, "stock": stock,
                       "title": ((p or {}).get("title") or "")[:90], "read": day,
                       "date_source": src, "via": "aliexpress_api product.get"}

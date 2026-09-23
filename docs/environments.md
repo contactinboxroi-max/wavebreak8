@@ -251,8 +251,16 @@ rather than as a healthy store.
   fires): until the owner attaches `contactinboxroi-max/wavebreak8` in the routine's settings on
   claude.ai, a run can only report "the repository is not attached". It also reports, and stops,
   if `suppliers.py` is not on master yet. **A run that "succeeded" means the session ended
-  cleanly, not that the check ran: read its report.** First fire 2026-09-28, unobserved when
-  this line was written.
+  cleanly, not that the check ran: read its report.**
+  **FIRST RUN 2026-09-23 (owner "Run now", after attaching the repo): WORKED END TO END.** It
+  read 37 parts, committed `supplier_status.json` straight to master as 2329d2a (so a push to
+  master from a routine session IS accepted here), and reported in plain words. Two things it
+  exposed, both fixed the same day: (1) the whistle 3256802388918891 read UNREADABLE on a
+  `ConnectionResetError`, and two immediate re-reads returned ALIVE with 126,553 in stock, so
+  `--live` now retries an UNREADABLE part ONCE (never a DEAD one) before recording it; (2) the
+  session's stop hook nagged about the raw replies left in `product data/ae_api/`, and the run
+  correctly refused to commit them, so the prompt now DISCARDS them after the commit and says
+  never to commit them to satisfy a hook.
 **THE THREE OLD REMINDER ROUTINES ARE STILL LIVE AND MUST BE DELETED BY THE OWNER IN THE claude.ai
 ROUTINES UI**: `wavebreak8-feedback-request-reminder` trig_011axXL1t5F4EcbAfnE9mztu,
 `wavebreak8-crosslink-daily-reminder` trig_01M8moiVEjpiKQ6hcV7tgQWp,
