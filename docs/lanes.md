@@ -144,3 +144,19 @@ lane leader is "2x Trekking Poles ..." at $22.99 with 1,369 sold. So a like-for-
 at $32.99 (`lane_screen.price_gate`, fees 15.54% + $0.40). A pair clears the gate only at about
 **$39.34** or higher. Also: the pole carries a printed brand (YILAN), which the listing would
 have to handle honestly.
+
+**CAMPING HAMMOCK 3256812713054149: PRICED OUT BY RESELLERS OF THE SAME ITEM. (2026-09-23)**
+What it is, off the API reply and the seller's 6 description photos: ONE striped canvas-cotton
+rope hammock, 240x80 cm, with a drawstring bag and two plain white ropes (the photos show no
+tree straps, although the title says "Tree Straps"). Listed as "Double / 2 Person" and "450
+lbs", on a width of 80 cm. The API's own properties contradict the description (Material =
+Nylon, Type = Hammock Straps & Belts). Store "item as described" 4.2. Package 0.637 kg.
+**It is not in the camping lane.** `lane_screen`'s camping-hammock query, re-read n=40: 0 of 40
+are canvas or cotton; the lane is nylon hammocks with tree straps, 19 of 32 unlabelled rows
+selling at a median $25.98. The $14.28 budget on the shortlist came from THAT lane.
+**Its real lane is "cotton canvas hammock"** (1,130 active, n=40, 13 selling), and it is full
+of this exact product: "2 Person Double Hammock Cotton Canvas with Tree Straps Patio Garden",
+one row even carrying "red240X80cm". Those clones sell at **$15.58 to $17.99**, the leader
+$16.99 at 18.8/mo. Our cost is $6.87 + $2.99 shipping = **$9.86**, and `price_gate` (fees
+15.54% + $0.40, 12% promoted, 20% net) needs **$19.56** to clear it: $9.56 budget at $18.99.
+So it loses on price to the sellers already moving it, before the honesty problems above.
