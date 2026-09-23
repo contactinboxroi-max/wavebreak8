@@ -1,4 +1,4 @@
-# AliExpress Open Service app. Built 2026-09-22, waiting on access.
+# AliExpress Open Service app. Built 2026-09-22, FIRST REAL CALLS LANDED 2026-09-23.
 
 **WHAT THIS IS.** An app registered on `openservice.aliexpress.com` (App Console) so this store
 can READ its own AliExpress order status and logistics tracking numbers through an API, instead
@@ -119,3 +119,58 @@ Environment variables load at session START. This is the same rule as every othe
    in the session's files and copies `access_token` into the environment as
    `ALIEXPRESS_ACCESS_TOKEN`. Never through chat. Record the token lifetime the reply states here.
 6. Record in this doc which endpoints actually answered, replacing "expected" with "observed".
+
+## RUN ORDER EXECUTED 2026-09-23 (date checked against eBay's HTTP `Date` header). OBSERVED, not expected.
+
+**Steps 1 to 4 and 6 ran. Step 5 (persist the token) is OWNER-ONLY and still open.**
+
+1. `--check`: KEY, SECRET and AUTH_CODE all read "set". ACCESS_TOKEN not set, token file absent.
+2. `--exchange`: **the code was accepted and a token came back.** This is the first proof that the
+   IOP signature is right, because `/auth/token/create` is a signed call. Lifetimes the reply
+   stated: `expires_in` **2592000** s (30 days, access token expires **2026-10-23 07:29 UTC**) and
+   `refresh_expires_in` **5184000** s (60 days, refresh token expires **2026-11-22 07:29 UTC**).
+   The code is now spent. Nothing in this repo refreshes the token yet, so after 2026-10-23 the
+   owner approves again (step 1 of the owner list) unless a refresh call is added first.
+3. `--product 3256807973542906`: **`aliexpress.ds.product.get` ANSWERED** (`rsp_code` 200, 24
+   variants) and **`aliexpress.ds.freight.query` ANSWERED** on 7 of 8 variants that run. The
+   parser's expected field names were right: `offer_sale_price`, `sku_price`,
+   `sku_available_stock`, `sku_id`, `ae_sku_property_dtos` with `sku_property_name` and
+   `property_value_definition_name`, and a "Ships From" property per variant. Three corrections
+   went into `aliexpress_api.py`:
+   - **A failed freight lookup read as a success.** DS replies fail INSIDE their wrapper
+     (`result.success: false, code: 506`) beside a clean top level, so `error_of()` passed it
+     through as an empty delivery line. It now checks `result.success` and `rsp_code`.
+   - **`shipping_fee_cent` is DOLLARS, not cents.** It reads `"3.59"` beside
+     `shipping_fee_format` `"$3.59"`. Commented in the code.
+   - **The app is rate-limited.** Back-to-back freight calls drew `ApiCallLimit` "this ban will
+     last 1 seconds" on 9 lookups in the first shortlist run. Calls are now paced 0.6 s apart with
+     one retry. The re-run drew **0** ApiCallLimit errors.
+4. `--shortlist`: all 9 products read, written to `product data/us_stock_reads.json`, raw replies
+   in `product data/ae_api/`. Up to 8 US-shipping variants per product are freight-checked.
+
+| Product | Lane | Freight quoted | What came back |
+|---|---|---|---|
+| 3256807973542906 | dry-bag-single | 8 of 8 | $6.41 (2L) / $7.88 (5L), US 4-10 days, **$3.59 shipping**, stock 0 to 2 |
+| 3256812679592472 | trekking-poles | 2 of 5 | $11.34, US 3-9 days, free, stock 93 / 99 |
+| 3256812168091417 | trekking-poles | 2 of 5 | $10.12, US 3-9 days, free, stock 96 / 99 |
+| 3256812713054149 | camping-hammock | 2 of 2 | $6.87, US 3-9 days, **$2.99 shipping**, stock 994 / 995 |
+| 3256812679604406 | water-shoes | 8 of 8 | $16.66, US 3-9 days, free, stock 1 to 8 per size |
+| 3256811807683616 | water-shoes | 0 of 8 | 505 x5, 506 x3; stock 0 on 7 of 8 |
+| 3256811912214100 | packing-cubes | 0 of 8 | 505 x7, 506 x1, **despite stock 42 to 50** |
+| 3256812050059317 | pool-float | 0 of 1 | 505, despite stock 44 |
+| 3256812781549956 | headlamp | 0 of 6 | 505 x4, 506 x2 |
+
+**READ THE TABLE WITH THESE LIMITS, THEY ARE MEASURED:**
+- **506 `DELIVERY_SERVICE_EXCEPTION` DOES NOT REPRODUCE.** The hammock read 506 on both variants in
+  the first run and quoted cleanly on both in the second; one trekking-pole colour went the other
+  way. Treat 506 as "no answer this time", never as "does not ship". Re-run before ruling out.
+- **505 `DELIVERY_NOT_AVAILABLE_TO_YOUR_ADDRESS` held across both runs on packing-cubes** and does
+  NOT track stock (42 to 50 units, still 505). The request sends only `shipToCountry` US, no
+  address. Whether a real address changes it is UNTESTED.
+- **A freight quote does not prove stock.** The dry-bag's stock-0 variants still got a US 4-10 day
+  quote. Read `sku_available_stock` beside the quote, and note that a US-warehouse stock of 1 to 8
+  per size is thin enough to sell out between the read and an order.
+- **`free_shipping: false` on the dry-bag and hammock.** The $10 Choice-cart threshold in
+  CLAUDE.md is a cart rule; this is the API's per-item answer and it is not the same thing.
+- **Every price here is a CANDIDATE cost.** The cart is still authority (guardrail 2). The API
+  prices look like sale prices (`offer_sale_price` is about half `sku_price`), so they may move.

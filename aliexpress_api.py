@@ -58,6 +58,9 @@ SHORTLIST = {
 }
 
 
+PACE = 0.6  # seconds between calls; the app is rate-limited (see call())
+
+
 def keys():
     k, s = L.cfg("ALIEXPRESS_APP_KEY"), L.cfg("ALIEXPRESS_APP_SECRET")
     if not k or not s:
@@ -82,12 +85,21 @@ def call(api, params=None, session=None):
     if not api.startswith("/"):
         sysp["method"] = api
     app = {k: v for k, v in (params or {}).items() if v is not None}
-    sysp["sign"] = sign(secret, api, {**sysp, **app})
-    r = requests.post(url, params=sysp, data=app, timeout=40)
-    try:
-        return r.json()
-    except ValueError:
-        return {"_http": r.status_code, "_text": r.text[:500]}
+    for attempt in (1, 2):
+        time.sleep(PACE)
+        sysp["timestamp"] = str(int(time.time() * 1000))
+        sysp["sign"] = sign(secret, api, {k: v for k, v in {**sysp, **app}.items() if k != "sign"})
+        r = requests.post(url, params=sysp, data=app, timeout=40)
+        try:
+            reply = r.json()
+        except ValueError:
+            return {"_http": r.status_code, "_text": r.text[:500]}
+        # Observed 2026-09-23: back-to-back freight calls drew "ApiCallLimit ... this ban will
+        # last 1 seconds". One paced retry, then report it as the error it is.
+        if attempt == 1 and "ApiCallLimit" in json.dumps(reply)[:400]:
+            time.sleep(1.5)
+            continue
+        return reply
 
 
 def token():
@@ -106,6 +118,16 @@ def error_of(reply):
         return f"{e.get('code')}: {e.get('msg')}"
     if str(reply.get("code", "0")) not in ("0", "") and "access_token" not in reply:
         return f"{reply.get('code')}: {reply.get('message') or reply.get('msg')}"
+    # Observed 2026-09-23: DS replies fail INSIDE the wrapper, e.g. freight.query returned
+    # result {success: false, code: 506, msg: DELIVERY_SERVICE_EXCEPTION} beside a clean
+    # top level, and product.get carries rsp_code/rsp_msg there.
+    body = next(iter(reply.values()), None) if len(reply) == 1 else None
+    if isinstance(body, dict):
+        res = body.get("result")
+        if isinstance(res, dict) and res.get("success") is False:
+            return f"{res.get('code')}: {res.get('msg')}"
+        if "rsp_code" in body and str(body["rsp_code"]) != "200":
+            return f"{body['rsp_code']}: {body.get('rsp_msg')}"
     return None
 
 
@@ -164,6 +186,7 @@ def freight(pid, sku_id, tok):
     if err:
         return None, err
     opts = []
+    # shipping_fee_cent is DOLLARS despite the name: "3.59" beside shipping_fee_format "$3.59".
     for o in as_list(find(reply, "delivery_options")):
         opts.append({k: o.get(k) for k in ("code", "ship_from_country", "free_shipping",
                                             "shipping_fee_cent", "min_delivery_days",
