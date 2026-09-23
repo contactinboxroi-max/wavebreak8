@@ -79,6 +79,14 @@ real repeatable price. **A supplier that passes still needs a test order to the 
 address before any listing**, because the delivery promise is the thing both negatives were
 about.
 
+**RESULT, 2026-09-23: the key works and the screen ran (`cj_screen.py`, 52 lanes). CJ's US stock
+does not solve it either.** One lead (a mesh fruit water lounger, $7.90 with US shipping included,
+3-7 days, 28.6% at the water-hammock lane's $18.92 median, about $0.38 net at the $11.98 leader), held for
+spring with the fabric pool lounger. Three API traps (word-OR search, product-level US filter,
+freight quoted on non-US stock) and the full table: `docs/lanes.md`, "CJDROPSHIPPING US
+WAREHOUSES". What stays open: whether CJ counts as eBay's "wholesale supplier" is still an owner
+call, and still unread.
+
 ## 4. Not yet looked at
 Other US or wholesale dropship suppliers (for example Spocket, Doba, Wholesale2B) were named in
 search results and NOT evaluated. CJ goes first only because its API was confirmed reachable

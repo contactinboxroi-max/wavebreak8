@@ -309,3 +309,64 @@ ice cleats mostly 505 or 1 in stock. The best cleat rows are 24-tooth silicone g
 net (18%) at $14.75, SIZE L ONLY**, stock 45, which cannot serve a lane that sells by shoe size.
 **Nothing buildable.** Across three screens on 2026-09-23 (pillow, $25+, winter) about 30 US-stock
 products were read and ONE cleared cost comfortably: the fabric pool lounger, out of season.
+
+## CJDROPSHIPPING US WAREHOUSES, EVERY LANE. (2026-09-23, `cj_screen.py`)
+Owner added `CJ_API_KEY` and asked for the lanes to be screened through CJ's US stock (the plan in
+`docs/us-suppliers.md` section 3). 52 lanes: the 39 `lane_screen` candidates (life-vest skipped,
+safety) plus the 13 ad-hoc winter and $25+ lanes. 207 CJ calls. Rows in
+`product data/cj_us_screen.json`, the eBay re-reads in `product data/lane_deep_cj_20260923.json`.
+**THREE THINGS ABOUT CJ'S API, ALL MEASURED, AND EACH ONE WOULD HAVE FAKED A PASS:**
+- **Search ORs the words, with no phrase match.** "dry bag" returns 1,904 US rows (handbags,
+  speaker stands) and none of the first 200 is a dry bag. `listV2` is worse: "headlamp" with no
+  filter at all returns 4 products against 418 on the v1 `/product/list`. So the screen searches
+  ONE word per keyword, reads every page, and the lane filter decides.
+- **The US filter is PRODUCT-level.** A duffle bag it returned had 49 variants and 5 US units in
+  total, and the first variant read was China-only. Stock is read per variant
+  (`/product/query?features=enable_inventory`) and only a US-stocked variant is costed.
+- **Freight quotes US to US on a variant with NO US stock** ($13.23 on that China-only one). A
+  quote proves nothing about where the stock is.
+**LANE MATCH WAS ROUTED** (`route.ask("junk-filter")` with a check that rejects any reply missing a
+title): 49 calls, all on the cheap rung first try, $0.0433, 0 check rejections. It threw out the
+look-alikes the keyword filter let through (phone pouches as dry bags, a manicure "hammock", pet
+goggles, car-wax "surf wax", windshield CLEANERS as windshield covers). **It is not trustworthy on
+its own, checked by hand:** it kept an insulated LUNCH tote in the beach cooler-bag lane (the trap
+already recorded above) and kept one pair of knit gloves as "ski gloves" while rejecting near-identical
+ones. Its doubtful rejections were detail-read and none changed a verdict: two waterproof winter
+gloves fail on cost (7.4%, and a loss) and the "Retro Ethnic Style Beach Towel" is a satin scarf
+("Packing list: Scarf *1"). **A search gap it did not cause:** CJ's "pouch" search never returned the
+IPX8 phone pouches, found only under "dry"; they were costed by hand below.
+**WHAT CJ'S US CATALOGUE DOES NOT HAVE, IN THIS NICHE:** no snorkel mask, no dry bag (only phone
+pouches), no trekking poles, no water shoes, no snowshoes, no snow gaiters, no headlamp under $7.50
+against a $6.20 budget, fins only at $95.92+, ice cleats from $12.90 against $7.34, swim caps from
+$15.24 against $3.79, luggage scale one row at $14.99.
+**EVERY SURVIVOR, RE-READ ON eBAY AS WHAT IT ACTUALLY IS** (`lane_deep.read_lane`, n=30, keyword
+filter, Jev second opinion off, eight ad-hoc specs not added to `lane_screen.CANDIDATES`). Net as
+`lane_screen.price_gate`, fees 15.54% + $0.40, 12% promoted:
+```
+  CJ pid               what                        landed (US days, US units)   eBay lane as-is (n=30)                  net at lane median
+  2092176188418338817  mesh fruit water lounger    7.90 incl ship (3-7, 3109)   water hammock: 50% sell, 27.4/mo, $18.92  5.41 (28.6%) PASSES
+                                                                                 leader $11.98 at 11.3/mo                  0.38 (3.2%)
+  2044695028131135489  7pc clear toiletry set      5.48 incl ship (3-5, 230)    travel bottles: 23.3%, 3.5/mo, $11.33     2.33 (20.6%) marginal
+  2506120440311613200  leaf water hammock + pump  11.25 (3-8, 201)              water hammock, as above                   2.06 (10.9%)
+  1963449469363855361  knit touchscreen gloves     5.64 incl ship (3-7, 260)    36.7%, 9.3/mo, $10.25                     1.39 (13.5%)
+  2079685974621986818  shockproof dry box         19.99 incl ship (5-7, 50)     33.3%, 8.7/mo, $30.38; leader $9.00       1.62 (5.3%)
+  1980180082790338562  copper compression socks    9.78 incl ship (3-7, 143)    73.3%, 107/mo, $13.47; leaders 5-6 PAIRS  -0.42 loss
+  1990602286773215233  IPX8 phone pouch            8.68 incl ship (3-5, 230)    37.9%, 25.7/mo, $10.95; leader $3.75      -1.15 loss
+  1962435365460275201  0.56 cu ft hard case       23.92 incl ship (1-3, 190)    46 active, 1.6/mo, 100% branded, $96.44   45.56 on paper, dead lane
+```
+Also out: the lunch tote (lane measured dead above: 10% selling, 1.1/mo), and every row with
+fewer than 20 US units on the costed variant (a 2-unit picnic bag, a 3-unit 3-pack float, a 4-unit
+rash guard, compression socks with 20 units in XXL only). BENE compression socks are branded and
+claim "20-30mmHg", which is not ours to make.
+**THE FINDING: CJ'S US WAREHOUSES DO NOT SOLVE THE SUPPLY PROBLEM EITHER.** Same shape as the three
+AliExpress screens: the US catalogue is thin in this niche, and what is cheap is usually a different
+product. **ONE lead, and it is the same season problem as the fabric pool lounger:** the mesh fruit
+water lounger clears the gate at the water-hammock lane's $18.92 median with deep stock and shipping
+included, but the 11.3/mo leader sells at $11.98, where it nets $0.38, and it is late September.
+It is folded into the existing `pool-lounger-spring-check` (2027-02-15) in `calendar.json`, not
+built. The 7pc toiletry set clears by 0.6 points in a small lane whose leaders sell 18 to 20
+pieces at the same price, which is the mess-kit shape again.
+**WHAT THIS DOES NOT SAY.** A CJ price is a candidate cost, not an order: nothing was bought, and
+"price includes shipping" rows were read off CJ's own freight quote returning $0.00. One read.
+CJ prices look repeatable (no one-per-shopper banner exists in the API), but that is unverified
+until a test order lands at the owner's address.
