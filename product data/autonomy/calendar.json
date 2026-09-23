@@ -109,6 +109,12 @@
    "then": "Owner opens https://www.aliexpress.us/item/3256812876334045.html signed in, US storefront, and reads: any 'Max. 1 pcs/shopper' or 'only 1 left', the cart total, stock. Then aliexpress_api.py --product 3256812876334045 and a lane_deep re-read of 'fabric pool float lounger'. Repeatable price near $9-10 landed and the lane still selling -> build from _templates/ as a single product, per-action confirm. Intro deal, dead listing, or lane gone -> close it in docs/lanes.md. ADDED 2026-09-23, SAME CHECK: the CJdropshipping US-warehouse mesh fruit water lounger, CJ pid 2092176188418338817 (also listed as 2092193557400797186), $7.90 with US shipping included, US 3-7 days, 3,109 US units in Lime; `python cj_screen.py --lanes pool-float` re-reads it, then a lane_deep re-read of 'inflatable water hammock pool float' (09-23: selling median $18.92, about $5.41 net (28.6%); the lane leader sells at $11.98, where it nets about $0.38). A CJ pass still needs a test order to a US address (the owner lives in Israel: a US contact or a US package-forwarding address with photos) before any listing (docs/us-suppliers.md).",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "judaica-six-lanes-read",
+   "due": "2026-09-24",
+   "what": "After 07:00 UTC (eBay search limit reset): python judaica_lanes.py dead-sea-salt challah-cover havdalah-set dreidel kippah tallit-bag, judge each against the rule in docs/lanes.md ('ISRAEL JUDAICA THROUGH A DROPSHIPPER'), using product data/ajudaica_prices_20260923.json and ajudaica_cart.py for real shipping; report to the owner in plain language",
+   "why": "Owner asked 2026-09-23 to 'check the rest of the products'; the Browse quota ran out (5,040/5,000) before these six were read. Owner also applied for the aJudaica dropship account and is waiting for a reply: when it comes, re-cost the kiddush cup (AG-avi117ln) and tallit (TA-K-60-BLU-SIL) at the real discount, and get in writing who pays US import duties."
   }
  ]
 }
