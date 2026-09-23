@@ -61,6 +61,12 @@ VIDEO_MAP = {
     "dive_nav":     {"mp4": "dive_nav_branded.mp4", "key": "dive-nav-kit",     "title": "Dive Navigation Kit"},
     "dive_light":   {"mp4": "dive_light_branded.mp4", "key": "dive-light-kit", "title": "Dive Light Kit"},
     "kayak_deck_bag": {"mp4": "kayak_deck_bag_branded.mp4", "key": "kayak-deck-bag-kit", "title": "Kayak Deck Bag Kit"},
+    # ADDED 2026-09-23 to REPLACE the July video a7d9860219f0ab8e2f606bd3ffff787e, which still
+    # showed the old "2-20L" nesting sizes after the listing's copy and gallery were corrected.
+    # Staging overwrites this key's videoId in video_ids.json; the attach is a deliberate
+    # replace (video_attach.py --replace <old id>), never an automatic one.
+    "adventure_drybag": {"mp4": "adventure_drybag_branded.mp4", "key": "adventure-drybag-kit",
+                         "title": "Adventure Dry Bag Kit"},
 }
 
 
