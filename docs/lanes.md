@@ -541,3 +541,5 @@ sizes, and aJudaica's matching vest is $20.95, so it LOSES $4.05 at 10% off; Dea
 66.7%, 11.7/mo, typical $17.97, fails the $20 bar. **The other six (Dead Sea salt, challah cover,
 havdalah set, dreidel, kippah, tallit bag) were NOT read: the Browse quota ran out (5,040 of
 5,000, HTTP 429, resets 2026-09-24T07:00Z).** Rows: `product data/israel_dropship_lanes_20260923.json`.
+
+**2026-09-23 (about 21:30 UTC): the owner APPLIED for the aJudaica dropship account; waiting for their reply.** Open question to ask them in writing: who pays US import duties (their dropship FAQ says prices exclude duties, their shipping page says US duties are "fully covered by us").
