@@ -1,30 +1,11 @@
 {
  "aliexpress_ds_freight_query_response": {
   "result": {
-   "msg": "Call succeeds",
-   "code": 200,
-   "success": true,
-   "delivery_options": {
-    "delivery_option_d_t_o": [
-     {
-      "code": "USPS",
-      "shipping_fee_currency": "USD",
-      "free_shipping": false,
-      "mayHavePFS": false,
-      "guaranteed_delivery_days": "20",
-      "max_delivery_days": 10,
-      "tracking": true,
-      "shipping_fee_format": "$3.59",
-      "delivery_date_desc": "Sep. 27 - Oct. 03",
-      "company": "USPS",
-      "ship_from_country": "US",
-      "min_delivery_days": 4,
-      "shipping_fee_cent": "3.59"
-     }
-    ]
-   }
+   "msg": "DELIVERY_SERVICE_EXCEPTION",
+   "code": 506,
+   "success": false
   },
-  "request_id": "2151e4fa17901487809975821",
-  "_trace_id_": "2151fd2c17901487809961234e0f09"
+  "request_id": "21016c2317901573769891621",
+  "_trace_id_": "21013cc017901573769876187e1005"
  }
 }

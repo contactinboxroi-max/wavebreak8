@@ -131,3 +131,70 @@ would sell, that variant's price and shipping, and the delivery date.
 warehouse listing can still carry a slow variant, and the kayak seat showed a default-variant
 price can be an expired promo. Rows and full card data in `product data/supplier_search.json`
 (entries with `"ship_from": "US"`).
+
+**TREKKING POLES: BOTH SHORTLIST IDS ARE ONE POLE, AND THE LANE SELLS PAIRS. (2026-09-23)**
+The two ids are the same YILAN-printed pole from two stores (identical image set). Evidence it
+is ONE: every per-colour photo shows one pole with one set of tips and states "WEIGHT:
+0.57lb/270g", and the API's `package_info_dto` reads gross 0.28 kg, 51x11x3 cm. The API has no
+quantity field, so this is read off the seller's own images plus weight, not a declared count.
+The eBay side, re-read the same day through `lane_deep.py`'s search and filter (n=40): 13
+titles say pair / 2x / 2 pcs (9 of them sell, median $29.99), **ZERO say single**, and the
+lane leader is "2x Trekking Poles ..." at $22.99 with 1,369 sold. So a like-for-like pair costs
+2 x $10.12 = **$20.24** against a goods budget of $11.66 at $22.99, $15.33 at $29.99 and $16.91
+at $32.99 (`lane_screen.price_gate`, fees 15.54% + $0.40). A pair clears the gate only at about
+**$39.34** or higher. Also: the pole carries a printed brand (YILAN), which the listing would
+have to handle honestly.
+
+**CAMPING HAMMOCK 3256812713054149: PRICED OUT BY RESELLERS OF THE SAME ITEM. (2026-09-23)**
+What it is, off the API reply and the seller's 6 description photos: ONE striped canvas-cotton
+rope hammock, 240x80 cm, with a drawstring bag and two plain white ropes (the photos show no
+tree straps, although the title says "Tree Straps"). Listed as "Double / 2 Person" and "450
+lbs", on a width of 80 cm. The API's own properties contradict the description (Material =
+Nylon, Type = Hammock Straps & Belts). Store "item as described" 4.2. Package 0.637 kg.
+**It is not in the camping lane.** `lane_screen`'s camping-hammock query, re-read n=40: 0 of 40
+are canvas or cotton; the lane is nylon hammocks with tree straps, 19 of 32 unlabelled rows
+selling at a median $25.98. The $14.28 budget on the shortlist came from THAT lane.
+**Its real lane is "cotton canvas hammock"** (1,130 active, n=40, 13 selling), and it is full
+of this exact product: "2 Person Double Hammock Cotton Canvas with Tree Straps Patio Garden",
+one row even carrying "red240X80cm". Those clones sell at **$15.58 to $17.99**, the leader
+$16.99 at 18.8/mo. Our cost is $6.87 + $2.99 shipping = **$9.86**, and `price_gate` (fees
+15.54% + $0.40, 12% promoted, 20% net) needs **$19.56** to clear it: $9.56 budget at $18.99.
+So it loses on price to the sellers already moving it, before the honesty problems above.
+
+## US-STOCK SEARCH, SECOND PASS: 18 MORE LANES. (2026-09-23)
+`supplier_search.py --ship-from US` on every `lane_screen` candidate not searched on 09-22
+(life-vest skipped: safety claim). 18 searches, 0 CAPTCHA. **0 rows FITS on the card; 41
+on-topic rows read CHECK**, many at the $1.09 new-shopper bait. 19 plausible ones were read
+through the AliExpress API (`aliexpress.ds.product.get` + freight, US ship-to). Result rows in
+`product data/us_stock_reads_20260923_newlanes.json`.
+```
+  passed on cost           api cost  US days  stock   what it actually is
+  neck-pillow  ...778719351   5.96    3-9     300    INFLATABLE, lane is memory foam; 0 sold, 0 reviews
+  rash-guard   ...913059876   7.13    4-10    23865  short-sleeve UPF T-shirt; store "as described" 3.8
+  beach-towel  ...804505122   4.26    3-9     19     40x80 cm gym towel, 1 sold
+  backpack-wp  ...005795807  14.59    3-9     5      90L, Amazon A+ description copied, 0 sold
+  compr-socks  ...942143069   9.25    3-10    142854 3-pair ANKLE socks, BROTHOCK brand, "20-30 mmHg"
+  swim-goggles ...598555344   4.54    3-9     1      stock 1
+```
+Over on cost: luggage scale $18.83, the other neck pillow $13.50, cooksets $14.84 / $16.95, the
+two women's rash guards ($15.46 shipping each), OutdoorMaster goggles $8.84, speaker $11.46. No
+quote (505/506): one cookset, the picnic mat, two sock listings. One glove listing: 604 "All
+SKU Unsaleable".
+**THE SAME TRAP AS THE HAMMOCK, FIVE TIMES OVER: a US-stock row that passes the price gate is
+usually a DIFFERENT PRODUCT from the lane that set the gate.** So each survivor was re-read
+against the eBay lane of what it actually is (n=30, `lane_deep` search and detail):
+- **inflatable neck pillow: 3,456 active, 24 of 30 selling, 47.1 units/mo, median selling
+  $12.99.** Cost $5.96 needs $12.12 at a 20% net (`price_gate`, 15.54% + $0.40, 12% promoted).
+  16 of 24 selling listings sit at or above that. A single at $12.99 nets about $3.05 (23.5%);
+  the 683-sold leader is $12.82. The two-pack leaders ($13.97 to $14.98) are out of reach, since
+  a two-pack costs $11.92. **THE ONE CANDIDATE THAT CLEARS EVERY CHECK RUN SO FAR**, and it is
+  thin: the supplier listing has 0 sales and 0 reviews, carries a "Feliztrip" brand property,
+  and its photos were not read (main images 403 from here, description empty), so what is in
+  the box is unconfirmed.
+- **3-pair compression ankle socks: 10 of 30 selling, 5.1 units/mo, median $16.98**, cost $9.25
+  needs $18.39. The leader is $13.86. Fails, and the "20-30 mmHg" medical claim is not ours to
+  make.
+- **microfiber gym towel: 11 of 30 selling, 10.2 units/mo**, leader a 2-pack at $9.99. Our single
+  40x80 cm at $4.26 needs $8.88. Stock 19. Fails on stock and on the 2-pack at $9.99.
+**WHAT THIS DOES NOT SAY.** API prices are candidate costs, not a cart. Every US-stock quote here
+is one read. Nothing is built before the 2026-10-16 readout.
