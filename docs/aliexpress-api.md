@@ -87,5 +87,35 @@ ship-from and delivery time, and product pages CAPTCHA from a cloud IP 5 of 5. I
 granted the dropshipping product and freight calls, that read moves off the desktop. Unproven
 until a real call lands.
 
-**NOTHING IS WIRED INTO THIS REPO YET.** There is no `aliexpress_auth.py`, no token handling and
-no entry in `requirements.txt`. This doc records an account state, not a capability.
+**WIRED 2026-09-23, NOT YET RUN WITH REAL KEYS.** `aliexpress_api.py` signs requests (IOP
+HMAC-SHA256), builds the approval link, exchanges the code for a token, and reads
+`aliexpress.ds.product.get` plus `aliexpress.ds.freight.query` for the US-stock shortlist. Every
+reply is saved RAW to `product data/ae_api/`, because the parsed field names are EXPECTED, not
+observed. Measured with a made-up key the same day: `/sync` and `/rest/auth/token/create` both
+answered `InvalidAppKey`, so the request shape reaches the app-key check. The signature itself is
+unproven until real keys sign a call. No new dependency (requests only).
+**THE OWNER SAVED THE KEYS ON 2026-09-23, AND THE SESSION THAT WAS OPEN COULD NOT SEE THEM.**
+Environment variables load at session START. This is the same rule as every other credential here.
+
+## RUN ORDER, for the first session that can see the keys
+
+**Owner, before starting that session (one restart covers all of it):**
+1. Approve the app with the store's AliExpress buying account: the console's Auth Management, or
+   `https://api-sg.aliexpress.com/oauth/authorize?response_type=code&force_auth=true&redirect_uri=https://contactinboxroi-max.github.io/wavebreak8/callback&client_id=<App Key>`
+   (that link follows AliExpress's published pattern and is unverified here). It ends on a GitHub
+   404, which is correct. Copy the text after `code=` from the address bar.
+2. Save it as the environment variable `ALIEXPRESS_AUTH_CODE`. **Never in chat.**
+3. Start the new session straight away. The code's lifetime is unverified and a code is single-use.
+
+**The session:**
+1. `python aliexpress_api.py --check`: all of KEY, SECRET and AUTH_CODE should read "set".
+2. `python aliexpress_api.py --exchange`: writes `.aliexpress_token.json` (gitignored). On an
+   expired or used code, print `--auth-url` for the owner and stop.
+3. `python aliexpress_api.py --product 3256807973542906`, then READ the raw file in
+   `product data/ae_api/` and correct the parsing to the real field names before step 4.
+4. `python aliexpress_api.py --shortlist`: the nine 2026-09-22 candidates; writes
+   `product data/us_stock_reads.json`.
+5. **Persist the token, or the next container loses it.** The owner opens `.aliexpress_token.json`
+   in the session's files and copies `access_token` into the environment as
+   `ALIEXPRESS_ACCESS_TOKEN`. Never through chat. Record the token lifetime the reply states here.
+6. Record in this doc which endpoints actually answered, replacing "expected" with "observed".
