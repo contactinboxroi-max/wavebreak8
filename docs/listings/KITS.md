@@ -99,12 +99,20 @@
   ANY NEW COPY.** Its own size chart (the supplier photo S950385e592a5492e81c1ffca2542c90b0, the
   same on both sellers) reads **1.5L (W 21cm H 19cm) / 2.5L (W 30cm D 24cm) / 3.5L (W 37cm D 24cm)
   / 4.5L (W 39.5cm D 27.5cm) / 6L (W 43cm D 33cm)**. "2L / 5L / 10L / 15L / 20L" came from the
-  supplier's TITLE, and the supplier's own chart contradicts it. The live description ("2L / 5L /
-  10L / 15L / 20L") and the hero band ("5 Nesting Bags 2-20L") still carry it. The live title
-  ("Dry Bag Set 20L + 5 Nesting") does not: its 20L is the main bag, which is true. **Fixing live copy is an OWNER decision and was NOT done:** it changes what the
-  listing SAYS, which the 2026-10-16 freeze and the per-action confirm both govern. Honest wording
-  would be "5 nesting bags, about 1.5L to 6L". Tracked in `calendar.json` as
-  `adventure-nesting-size-claim`.
+  supplier's TITLE, and the supplier's own chart contradicts it. The live title ("Dry Bag Set
+  20L + 5 Nesting") never carried it: its 20L is the main bag, which is true.
+  **FIXED LIVE 2026-09-23 by `adventure_size_fix.py --commit`, owner go, a THIRD freeze
+  override.** Description bullet now reads "5 small nesting dry bags (about 1.5L, 2.5L, 3.5L, 4.5L
+  and 6L)" and "a full size ladder" became "one big bag, five small ones". Gallery [0] hero and
+  [1] value re-rendered with the real sizes AND with the photo of the ONE mixed set of 5 that ships
+  (the old frames showed five single-colour sets, 25 bags); [3] is now the supplier's labelled size
+  chart. [2] bag and [4] pouch untouched. Item PUT 200, offer PUT 204, both GET-verified AS SENT,
+  GetItem first PictureURL is the new hero, video a7d9860219f0ab8e2f606bd3ffff787e survived,
+  `verify.py` IN SYNC, `video_audit.py` 15 of 17. Journal 6f0d9b1600f6. Undo:
+  `python adventure_size_fix.py --revert --commit` (before state saved in
+  `product data/adventure_size_fix_before.json`). **The ban above still binds any NEW copy.**
+  **The mixed set is what the photos now promise**, so `fulfillment.json` must keep picking
+  "mixed 5pcs" (navy, black, green, orange, red); a single-colour set would now be off-photo.
 - **Open Water Swim Buoy Kit** 158124328784 - cat **79801** (Swimming > Inflatable Floats & Tubes,
   breadcrumb-confirmed on comparable sold listing). single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle,
   LIVE 2026-07-27 (offer 217562603011). SKU `KIT-swim-buoy`. Guarantee "Safe-Swim". DATA-DECIDED over

@@ -111,8 +111,10 @@
     sky blue -> **3256805820950973** code L3 **$5.62**, stock 1 (backup 3256808473859930 L3, stock
     1, freight quote failed). Landed **18.64**, net **~$6.31 (18.0%)**. **Sky-blue 20L supply is 2
     units across the market**; if both are gone at order time, STOP and ask the owner.
-  - **HONESTY FLAG, OPEN:** the set's own size chart reads **1.5L / 2.5L / 3.5L / 4.5L / 6L**. The
-    listing says 2L / 5L / 10L / 15L / 20L. See the Adventure block in `docs/listings/KITS.md`.
+  - **HONESTY FLAG, FIXED LIVE THE SAME DAY:** the set's own size chart reads **1.5L / 2.5L / 3.5L
+    / 4.5L / 6L** and the listing said 2L / 5L / 10L / 15L / 20L. Owner go 2026-09-23,
+    `adventure_size_fix.py --commit`. The photos now show the one "mixed 5pcs" set, so that is the
+    variant to keep buying. See the Adventure block in `docs/listings/KITS.md`.
   **THE LESSON THAT GENERALISES: a supplier can be ALIVE and the cart still WRONG.**
   `supplier_check.py` answers "does the page exist"; only a per-variant read with the swatch photo
   answers "is the thing we cost the thing we ship". The API makes that read possible from a cloud
