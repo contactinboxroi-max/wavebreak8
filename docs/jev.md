@@ -3,6 +3,11 @@
 ## JEV: MEASURED AGAINST THE KEYWORD FILTER, AND IT DID NOT GRADUATE. (2026-09-21)
 **STATUS: Jev runs inside `ctr_scout.py` as a LOGGED SECOND OPINION and decides nothing.**
 The keyword filter still picks the rows. Read `jev_filter.py` before changing that.
+**AMENDED 2026-09-23: FIVE scripts now run it, not one.** `sold_scout.py`, `competitor_scout.py`,
+`lane_screen.py`, `lane_deep.py` and `appearance_audit.py` joined `ctr_scout.py`, each with
+`--no-jev`, each still deciding nothing. Every logged row now carries `source`; rows from before
+2026-09-23 have none and are all ctr_scout. Why it was widened, and the bar it had to pass first,
+is at the end of the WHAT RUNS NOW paragraph below.
 Jev is TypeSafe AI's `system_one` decision model (`jev-latest`, $0.042/Mtok on INPUT tokens
 only, docs.typesafe.ai/models). The owner signed up and set `TYPESAFE_API_KEY` themselves,
 which is the owner-only terms step the CRITICAL rules require.
@@ -63,6 +68,22 @@ SECOND OPINION line, and appends only the DISAGREEING rows to
 turns it off. The owner chose "keep the keyword filter, replace it gradually and accordingly",
 and this is the gradual part: evidence accumulates at zero labelling cost, so a later session
 can score a real sample instead of re-deriving the question.
+**WIDENED 2026-09-23, ON A BAR SET BEFORE THE RUN.** `sold_scout.py` went first. Bar: a verdict
+for every distinct title, and at least 5 junk flags of which at least half are really off-lane by
+hand. Replayed over the 333 saved Terapeak rows in `product data/sold_scout.json` (all already KEPT
+by the keyword filter, so only one direction is testable there): verdicts on every distinct title
+across 10 lanes, 26 junk flags, 23 judged off-lane. The 3 misses (a hammock rain fly, a
+hanging-chair hammock, a hemostat set) sat at 0.03, 0.06 and 0.34. The load-bearing case: on
+"waterproof phone pouch", 15 of 40 kept sold rows were bike bags, fanny packs and armbands that
+really do say "waterproof", "phone" and "pouch", and dropping them moves the median **$8.79 ->
+$7.49**. No keyword list catches that. Judged by one agent, not labelled by the owner, so it
+licenses LOGGING, not deciding. The four Browse-side scripts followed and were run live on one
+lane each. First live read worth keeping: `competitor_scout.py` on snorkel-care-kit (query "snorkel
+anti fog kit") disputed 41 of 75, nearly all full snorkel SETS the keyword filter keeps for saying
+"Anti-Fog", at confidence under 0.50 on 73 of 75 because the query really is ambiguous. That is a
+plausible mechanism for the $39.99 vs $20.99 snorkel-care median split in
+`docs/lane-spec-drift.md`, and it is a hypothesis, not a finding. `lane_spec_diff.py` stays
+keyword-only ON PURPOSE: it compares two spec sets and must hold the filter constant.
 **ROUND 3 (`beach-belt`, 49 rows) PRODUCED ONE LARGE FINDING AND ONE DESIGN FAULT, AND THE FAULT
 IS MINE, NOT JEV'S. IT IS NOT FOLDED INTO THE RUNNING SCORE.** Rounds 1 and 2 stand as written.
 **THE LANE WAS DEGENERATE AND THE LABELS SAY SO: 1 keep, 39 junk, 9 unclear.** "beach belt" is

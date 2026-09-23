@@ -28,6 +28,7 @@ from pathlib import Path
 import requests
 
 import competitor_scout as CS
+import jev_filter
 from lane_screen import CANDIDATES
 
 HERE = Path(__file__).parent
@@ -51,10 +52,20 @@ def detail(tok, item_id, tries=3):
     return "SKIPPED"
 
 
-def read_lane(tok, key, n):
+def read_lane(tok, key, n, use_jev=True):
     spec = CANDIDATES[key]
     total, rows = CS.search(tok, q=spec["q"], cat=spec["cat"], limit=100)
     kept = [r for r in rows if CS.keep(r.get("title") or "", spec["must"], spec["must_not"])]
+    # SECOND OPINION ONLY (2026-09-23). The filter above decides; Jev logs where it
+    # disagrees and changes nothing. Read jev_filter.py before changing that.
+    titled = [r for r in rows if r.get("title")] if use_jev else []
+    if titled:
+        jl = jev_filter.line(jev_filter.safe_second_opinion(
+            key, spec["q"], titled,
+            {r["title"]: CS.keep(r["title"], spec["must"], spec["must_not"]) for r in titled},
+            "lane_deep"))
+        if jl:
+            print(f"  {key}: {jl}")
     items, skipped = [], 0
     for r in kept[:n]:
         d = detail(tok, r["itemId"])
@@ -124,11 +135,13 @@ def main():
     ap.add_argument("lanes", nargs="+", choices=sorted(CANDIDATES))
     ap.add_argument("--per-lane", type=int, default=40)
     ap.add_argument("--json", default="product data/lane_deep.json")
+    ap.add_argument("--no-jev", action="store_true",
+                    help="skip the logged Jev second opinion on the title filter")
     a = ap.parse_args()
     tok = CS.token()
     out = []
     for key in a.lanes:
-        r = read_lane(tok, key, a.per_lane)
+        r = read_lane(tok, key, a.per_lane, use_jev=not a.no_jev)
         if not r["sampled"]:
             print(f"  {key}: NO READ (search or detail returned nothing)")
             continue

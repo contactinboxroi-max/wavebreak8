@@ -44,6 +44,7 @@ import statistics as st
 from pathlib import Path
 
 import competitor_scout as CS
+import jev_filter
 
 import list as L
 
@@ -212,11 +213,21 @@ def check_candidates(tracked):
               .format(len(live), ", ".join(live)))
 
 
-def screen_lane(tok, key, spec, n):
+def screen_lane(tok, key, spec, n, use_jev=True):
     total, rows = CS.search(tok, q=spec["q"], cat=spec["cat"], limit=100)
     if not rows:
         return None
     kept = [r for r in rows if CS.keep(r.get("title") or "", spec["must"], spec["must_not"])]
+    # SECOND OPINION ONLY (2026-09-23). The filter above decides; Jev logs where it
+    # disagrees and changes nothing. Read jev_filter.py before changing that.
+    titled = [r for r in rows if r.get("title")] if use_jev else []
+    if titled:
+        jl = jev_filter.line(jev_filter.safe_second_opinion(
+            key, spec["q"], titled,
+            {r["title"]: CS.keep(r["title"], spec["must"], spec["must_not"]) for r in titled},
+            "lane_screen"))
+        if jl:
+            print(f"  {key}: {jl}")
     dropped = len(rows) - len(kept)
     sellers = {r.get("seller") or "" for r in kept} - {""}
     sold_rates, prices, ever = [], [], 0
@@ -260,6 +271,8 @@ def main():
     ap.add_argument("--lanes", nargs="*", default=list(CANDIDATES))
     ap.add_argument("--per-lane", type=int, default=15)
     ap.add_argument("--json", default="product data/lane_screen.json")
+    ap.add_argument("--no-jev", action="store_true",
+                    help="skip the logged Jev second opinion on the title filter")
     ap.add_argument("--baseline", action="store_true",
                     help="ALSO screen every lane we already sell in, through this exact "
                          "code path. Without it a candidate's soldShare has no reference "
@@ -286,7 +299,7 @@ def main():
             print(f"  skip {key}: not a candidate lane")
             continue
         try:
-            row = screen_lane(tok, key, spec, a.per_lane)
+            row = screen_lane(tok, key, spec, a.per_lane, use_jev=not a.no_jev)
         except Exception as exc:                       # one bad lane must not kill the run
             print(f"  ERROR {key}: {exc}")
             continue

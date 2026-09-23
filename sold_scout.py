@@ -38,6 +38,7 @@ USAGE
     python sold_scout.py "dry bag"            # one lane
     python sold_scout.py --lanes              # the 7 shortlisted lanes, one at a time
     python sold_scout.py "dry bag" --headless # after the profile is warm
+    python sold_scout.py "dry bag" --no-jev   # skip the logged Jev second opinion
 
 NO em dashes anywhere (project rule).
 """
@@ -49,6 +50,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 PROFILE = HERE / "product data" / "ebay_profile"
+USE_JEV = True   # --no-jev turns the logged second opinion off; see read_route().
 OUT = HERE / "product data" / "sold_scout.json"
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -330,7 +332,7 @@ def summarize(rows):
     }
 
 
-def read_route(page, name, url, settle=6000, must_any=None, must_not=()):
+def read_route(page, name, url, settle=6000, must_any=None, must_not=(), query=None):
     """Navigate and report what rendered. Returns a dict, never raises."""
     print(f"\n  {name}")
     out = {"route": name, "url": url, "blocked": False, "rows": [], "dropped": [],
@@ -363,6 +365,20 @@ def read_route(page, name, url, settle=6000, must_any=None, must_not=()):
         rows = parse_research_table(page)
         kept, dropped = filter_rows(rows, must_any, must_not)
         out["rows"], out["dropped"] = kept, dropped
+
+        # SECOND OPINION ONLY, added 2026-09-23. `kept` is decided above and nothing below
+        # touches it. Jev logs where it disagrees with the keyword filter; read jev_filter.py
+        # for why it may not decide. The source carries the ROUTE letter because route C is
+        # the plain ACTIVE search, and its rows are not sold rows.
+        if USE_JEV and query and rows:
+            import jev_filter
+            kw_keep = {r["title"]: False for r in dropped}
+            kw_keep.update({r["title"]: True for r in kept})
+            jev = jev_filter.safe_second_opinion(query, query, rows, kw_keep,
+                                                 f"sold_scout/{name[0]}")
+            jl = jev_filter.line(jev)
+            if jl:
+                print(f"    {jl}")
 
         s = summarize(kept)
         if s:
@@ -555,7 +571,7 @@ def cmd_lanes(headless, only=None):
             best = None
             for name, url in routes(q):
                 r = read_route(page, name, url, must_any=lane["must_any"],
-                               must_not=lane["must_not"])
+                               must_not=lane["must_not"], query=q)
                 if r["rows"]:
                     best = r
                     print("  ^ this route produced sold rows; skipping the rest")
@@ -609,7 +625,8 @@ def cmd_one(query, headless):
         if lane:
             print(f"  proxy claim : {lane['claim']}")
         for name, url in routes(query):
-            r = read_route(page, name, url, must_any=must_any, must_not=must_not)
+            r = read_route(page, name, url, must_any=must_any, must_not=must_not,
+                           query=query)
             if r["rows"]:
                 best = dict(r, route=name)
                 print("\n  Top rows by units sold:")
@@ -698,7 +715,9 @@ def list_fees():
 
 
 def main():
+    global USE_JEV
     args = sys.argv[1:]
+    USE_JEV = "--no-jev" not in args
     headless = "--headless" in args
     if "--login" in args:
         cmd_login(headless)
