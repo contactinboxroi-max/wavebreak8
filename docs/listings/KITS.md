@@ -90,6 +90,21 @@
   free-ship): rugged 20L 3256811634940679 (20L Blue) + 5PC nesting set 3256811634580798 (Default) +
   IPX8 pouch 3256809762426441 (Black). NO video (own-composed stills only pending; supplier footage
   gets stripped). v2 idea: size x color multi-var once proven.
+  **THE REORDER LINE ABOVE IS SUPERSEDED, ALL THREE PARTS (2026-09-22 and 2026-09-23).** Current:
+  20L 3256805820950973 code **L3 sky blue** $5.62 + 5PC set 3256806958014542 **"mixed 5pcs"**
+  $9.23 + pouch 3256811891315035 black $2.49. Landed **18.64**, net **~$6.31 / 18.0%** at 12%,
+  NOT the $9.54 / 27.3% above, which costed the set at a single bag's price. `fulfillment.json`
+  is the authority; the why is in `docs/fulfillment.md`.
+  **HONESTY BAN, ADDED 2026-09-23: DO NOT WRITE "2-20L", "15L" OR "20L" ABOUT THE NESTING SET IN
+  ANY NEW COPY.** Its own size chart (the supplier photo S950385e592a5492e81c1ffca2542c90b0, the
+  same on both sellers) reads **1.5L (W 21cm H 19cm) / 2.5L (W 30cm D 24cm) / 3.5L (W 37cm D 24cm)
+  / 4.5L (W 39.5cm D 27.5cm) / 6L (W 43cm D 33cm)**. "2L / 5L / 10L / 15L / 20L" came from the
+  supplier's TITLE, and the supplier's own chart contradicts it. The live description ("2L / 5L /
+  10L / 15L / 20L") and the hero band ("5 Nesting Bags 2-20L") still carry it. The live title
+  ("Dry Bag Set 20L + 5 Nesting") does not: its 20L is the main bag, which is true. **Fixing live copy is an OWNER decision and was NOT done:** it changes what the
+  listing SAYS, which the 2026-10-16 freeze and the per-action confirm both govern. Honest wording
+  would be "5 nesting bags, about 1.5L to 6L". Tracked in `calendar.json` as
+  `adventure-nesting-size-claim`.
 - **Open Water Swim Buoy Kit** 158124328784 - cat **79801** (Swimming > Inflatable Floats & Tubes,
   breadcrumb-confirmed on comparable sold listing). single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle,
   LIVE 2026-07-27 (offer 217562603011). SKU `KIT-swim-buoy`. Guarantee "Safe-Swim". DATA-DECIDED over

@@ -87,6 +87,36 @@
   a backup (TOPK, ~$4.59). `order_path_audit.py` still exits 0, because it checks that an order
   RESOLVES, not that the supplier is alive, which is the split that tool's own footer states.
   **THE TWO ARE COMPLEMENTARY HALVES AND BOTH MUST PASS BEFORE AN ORDER IS REAL.**
+  **CORRECTED 2026-09-23: "NEITHER HAS A REPLACEMENT SOURCED" STOPPED BEING TRUE ON 2026-09-22.**
+  Commit 6806552 replaced both: RFID wallet -> **3256806728408611** (Pure Chic, black, whose first
+  gallery image is the same file the cruise frame already uses) and IPX8 pouch ->
+  **3256811891315035** (black; the Adventure gallery was republished to match in ac7e3ed). The
+  sentence above and the matching line in CLAUDE.md were never updated, and a session on
+  2026-09-23 repeated "no replacement found" to the owner off them.
+  **THE 2026-09-23 API RE-READ OF BOTH CARTS, and what it found beyond the two dead parts.** Every
+  component of both kits was read through `aliexpress_api.py` (product + US freight) and every
+  variant's swatch PHOTO was laid beside the listing's own photos, because the variant codes are
+  opaque and the API's colour NAMES are wrong for them (a magenta bag reads "Blue").
+  - **Cruise: all 5 alive, 6 to 13 days to the US, subtotal ~$12.53**, so the recorded 13.88 stays
+    conservative. Low stock: pouch BLACK 13 (the six-kit pouch), wallet black 12, lanyard dark
+    blue 5 (fall back to any solid colour; the listing photo shows six).
+  - **Adventure: TWO NEW PROBLEMS, NEITHER A DEAD LINK.** (1) The 5PC nesting set was costed at
+    **$4.06, which is the price of the supplier's "Only 1pc bag" variant** (its own swatch says so).
+    A real set there is **$13.46 to $14.11**. Same trap as the kayak seat: a single read shows the
+    default variant. (2) The **sky-blue 20L** bag the hero shows is out of stock and undeliverable
+    on its supplier (code L3, stock 0, freight 505). On the old suppliers the cart would have been
+    ~$22.93, landed ~$24.65, **net ~$0.30 (0.9%)** at $34.99.
+  - **RE-SOURCED, same products, different sellers:** 5PC set -> **3256806958014542** "mixed 5pcs"
+    **$9.23** (3000+ sold, 712 reviews, its gallery carries the same two photos our kit uses); 20L
+    sky blue -> **3256805820950973** code L3 **$5.62**, stock 1 (backup 3256808473859930 L3, stock
+    1, freight quote failed). Landed **18.64**, net **~$6.31 (18.0%)**. **Sky-blue 20L supply is 2
+    units across the market**; if both are gone at order time, STOP and ask the owner.
+  - **HONESTY FLAG, OPEN:** the set's own size chart reads **1.5L / 2.5L / 3.5L / 4.5L / 6L**. The
+    listing says 2L / 5L / 10L / 15L / 20L. See the Adventure block in `docs/listings/KITS.md`.
+  **THE LESSON THAT GENERALISES: a supplier can be ALIVE and the cart still WRONG.**
+  `supplier_check.py` answers "does the page exist"; only a per-variant read with the swatch photo
+  answers "is the thing we cost the thing we ship". The API makes that read possible from a cloud
+  session.
   **Sign in first or the prices are noise.** The audit was run signed in as liron (USD), and the
   checker now reads the price we PAY (`price-default--current`) rather than the struck-through
   "was" price. See the price note in the fulfillment section for why that distinction cost a

@@ -707,8 +707,13 @@ bans that exist because an overclaim on this account costs more than the sale it
 clear $10.** Under that, about $1.99 flat. Ship-to is the eBay BUYER address. **STOP at cart,
 owner pays.**
 **SUPPLIER LINK ROT IS A RECURRING FAILURE AND IT ALWAYS FAILS SILENTLY: the page still
-loads.** Two suppliers are DEAD right now with no replacement sourced (RFID wallet ->
-cruise-kit, IPX8 pouch -> adventure-drybag-kit). Liveness needs a RENDERED page, which means
+loads.** The two found DEAD on 2026-09-21 (RFID wallet -> cruise-kit, IPX8 pouch ->
+adventure-drybag-kit) were REPLACED on 2026-09-22 (commit 6806552). This line said "no
+replacement sourced" for a day after that, and a session quoted it as current: prose rots.
+**AND A DEFAULT-VARIANT PRICE HAD HIDDEN A WORSE ONE IN THE SAME CART (found 2026-09-23 via the
+AliExpress API):** the Adventure kit's 5PC set was costed at $4.06, the supplier's "Only 1pc
+bag" variant. Re-sourced, landed now 18.64 (18.0% net). Detail in `docs/fulfillment.md`.
+Liveness needs a RENDERED page, which means
 `python supplier_check.py --all --backend local` from the desktop, or `--checklist` from a
 phone. **Sign in first, or the price you read is the $1.09 new-shopper promo.**
 -> The audits, the storefront trap, the two-id canonicalisation: **`docs/fulfillment.md`**.
