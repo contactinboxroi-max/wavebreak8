@@ -1,13 +1,20 @@
 #!/usr/bin/env python3
 """compose_adventure_drybag_images.py - Adventure Dry Bag Kit marketing images.
 
-The MOAT is the SIZE LADDER, not one bag. Sell the total dry-bag SYSTEM:
-  1 heavy-duty 20L main bag (the haul) + 5 ultralight nesting bags 2-20L
-  (sort gear by size/activity) + IPX8 floating phone pouch (in the water).
+Sell the total dry-bag SYSTEM:
+  1 heavy-duty 20L main bag (the haul) + 5 small nesting bags, about 1.5L to 6L
+  (sort gear inside the main bag) + IPX8 floating phone pouch (in the water).
+
+**THE NESTING SIZES WERE CORRECTED 2026-09-23 (owner go, freeze override).** Both frames said
+"2-20L" and the value frame listed 20L / 15L / 10L / 5L / 2L rows for the set. Those numbers came
+from the supplier's TITLE; the supplier's own size chart (S950385e592a5492e81c1ffca2542c90b0)
+reads 1.5L / 2.5L / 3.5L / 4.5L / 6L. Do not put a nesting-bag size above 6L back on any frame.
+The same pass fixed two layout collisions the re-skin had introduced: the pouch photo covered the
+bottom of the nested-set photo, and the footer check mark was drawn on top of the "6".
 
 Outputs:
-  adv_drybag_hero.png  - all 3 items on white, teal header, red "6 DRY BAGS" band (thumbnail)
-  adv_drybag_value.png - size-ladder infographic (2L->20L capacities + use cases)
+  adv_drybag_hero.png  - all 3 items on white, teal header, "6 DRY BAGS" band (thumbnail)
+  adv_drybag_value.png - what is in the box: the 20L bag, the 5 real nesting sizes, the pouch
 
     python compose_adventure_drybag_images.py
 """
@@ -36,13 +43,13 @@ RED = B.col("deep", V)
 GREEN = B.col("good", V)
 SRC = {
     "bag":    "https://ae01.alicdn.com/kf/Sb466ec0d5c16485e96b79f8ad1e9bfcbR.jpg",   # rugged 20L roll-top
-    "nested": "https://ae01.alicdn.com/kf/Sab04e7d11fa34905be63dfca450ad021v.jpg",   # 5PC nested set 2-20L
+    # SWAPPED 2026-09-23. The old photo (Sab04e7d11fa34905be63dfca450ad021v) showed FIVE single-colour
+    # sets, 25 bags, while one mixed set of 5 ships. This is the supplier's own "mixed 5pcs"
+    # swatch (3256806958014542): navy, black, green, orange, red, which is exactly what ships.
+    "nested": "https://ae01.alicdn.com/kf/S4c38750fcbd04426920354091e48fd2eU.jpg",   # 5PC mixed set, 1.5L to 6L
     # REPLACED 2026-09-22. The original pouch supplier 3256809762426441 went DEAD (renders
     # "can not be found"), so this points at the live replacement 3256811891315035 instead.
-    # **THE PUBLISHED GALLERY WAS BUILT FROM THE OLD URL AND HAS NOT BEEN REPUBLISHED.** The
-    # recipe is correct and the live frame is not, which is a pending state rather than a
-    # finished one: re-render this script, EPS-upload, and PUT before treating the live
-    # adventure hero as showing what ships. See fulfillment.json for the swap record.
+    # Republished the same day by adventure_gallery_revise.py (commit ac7e3ed).
     "pouch":  "https://ae-pic-a1.aliexpress-media.com/kf/S83818ad803d645fdbb1304dcba6ee7fdB.jpg",   # IPX8 floating phone pouch
 }
 
@@ -96,7 +103,7 @@ def main():
     d = ImageDraw.Draw(c)
     d.rectangle([0, 0, W, 300], fill=TEAL)
     ctext(d, W / 2, 40, "DRY BAG KIT", font("impact.ttf", 150), "white")
-    ctext(d, W / 2, 228, "20L Bag  +  5 Nesting Bags 2-20L  +  Floating Phone Pouch",
+    ctext(d, W / 2, 228, "20L Bag  +  5 Nesting Bags 1.5-6L  +  Floating Phone Pouch",
           font("arialbd.ttf", 40), "white")
     # bag source is a 4-color array (purple/green/orange/blue); only BLUE ships,
     # so crop to the rightmost (Blue) bag - honest to the shipped item, no "4 bags" optics.
@@ -107,32 +114,41 @@ def main():
     nested = fit(imgs["nested"], 640, 600)
     paste_center(c, nested, 1120, 640)
     pouch = fit(imgs["pouch"], 380, 380)
-    paste_center(c, pouch, 1210, 1060)
+    # cy 1150, not 1060: at 1060 the pouch covered the bottom 70px of the nested-set photo.
+    paste_center(c, pouch, 1210, 1150)
     d.rectangle([0, H - 150, W, H], fill=RED)
-    check(d, 250, H - 118, 70)
-    ctext(d, W / 2 + 55, H - 122, "6 DRY BAGS + PHONE POUCH - ALL SIZES",
-          font("arialbd.ttf", 56), "white")
+    # The check is placed from the MEASURED text width. At a fixed x it landed on the "6"
+    # once the brand face (wider than Arial Bold) replaced the old one.
+    foot, ffnt = "6 DRY BAGS + FLOATING PHONE POUCH", font("arialbd.ttf", 56)
+    fw = d.textbbox((0, 0), foot, font=ffnt)[2]
+    x0 = (W - (fw + 100)) / 2
+    check(d, x0, H - 118, 70)
+    d.text((x0 + 100, H - 122), foot, font=ffnt, fill="white")
     c.save(OUT_DIR / "adv_drybag_hero.png")
 
     # ---------- VALUE (size-ladder infographic) ----------
     c = Image.new("RGB", (W, H), "white")
     d = ImageDraw.Draw(c)
-    d.rectangle([0, 0, W, 230], fill=DEEP)
-    ctext(d, W / 2, 26, "ONE KIT, EVERY SIZE", font("impact.ttf", 128), "white")
-    ctext(d, W / 2, 172, "2L to 20L - a dry bag for every job", font("arialbd.ttf", 40), "white")
+    # Band 250 with the title at 12 and the subline at 186: at 230 / 26 / 172 the subline ran
+    # into the bottom of the display face.
+    d.rectangle([0, 0, W, 250], fill=DEEP)
+    ctext(d, W / 2, 12, "ONE KIT, SIX DRY BAGS", font("impact.ttf", 128), "white")
+    ctext(d, W / 2, 186, "1 big 20L bag + 5 small bags from 1.5L to 6L", font("arialbd.ttf", 40), "white")
     nested = fit(imgs["nested"], 720, 760)
     paste_center(c, nested, 440, 700)
+    # The five nesting sizes are the supplier's own size chart, NOT its title (see docstring).
     rows = [
-        ("20L", "main haul - towel, clothes, gear"),
-        ("15L", "day pack - jacket + kit"),
-        ("10L", "food & snacks dry"),
-        ("5L",  "electronics & docs"),
-        ("2L",  "keys, cash, cards"),
+        ("20L bag", "main haul - towel, clothes, gear"),
+        ("6L",   "spare shirt & snacks"),
+        ("4.5L", "lunch & water bottle"),
+        ("3.5L", "first aid & toiletries"),
+        ("2.5L", "charger, cables, papers"),
+        ("1.5L", "keys, cash, cards"),
         ("Phone pouch", "floats - use it IN the water"),
     ]
-    fx, fy = 880, 330
+    fx, fy = 880, 320
     for i, (cap, use) in enumerate(rows):
-        y = fy + i * 138
+        y = fy + i * 126
         check(d, fx, y, 58)
         d.text((fx + 92, y - 18), cap, font=font("impact.ttf", 62), fill=DEEP)
         d.text((fx + 92, y + 52), use, font=font("arial.ttf", 36), fill=GREY)
