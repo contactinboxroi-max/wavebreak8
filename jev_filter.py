@@ -149,8 +149,14 @@ def second_opinion(lane, query, rows, kw_keep, source="ctr_scout"):
     verdicts, provider = route.choose(lane, query, [r["title"] for r in rows])
     if verdicts is None:
         return None
-    disagree, shaky = [], 0
+    disagree, shaky, seen = [], 0, set()
     for r in rows:
+        # One count per TITLE, because `n` below is per title. Counting per row let a
+        # duplicated title count twice, and family-bundle printed "agrees on -7/88"
+        # on 2026-09-23 (100 rows, 88 titles, 95 row-level disputes).
+        if r["title"] in seen:
+            continue
+        seen.add(r["title"])
         v = verdicts.get(r["title"])
         if v is None:
             continue
