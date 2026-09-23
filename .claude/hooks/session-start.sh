@@ -4,8 +4,12 @@
 # otherwise reinstalled by hand every time. Idempotent, safe to re-run.
 set -euo pipefail
 
-# Local machines (the Windows box) already have this toolchain. Web only.
+# Local machines (the desktop) already have this toolchain. Web only.
+# But the desktop is the only place a signed-in supplier page can be read, so announce any
+# queued desktop checks there (desktop_queue.py). Lists only, no browser: never blocks start.
 if [ "${CLAUDE_CODE_REMOTE:-}" != "true" ]; then
+  cd "${CLAUDE_PROJECT_DIR:-$(dirname "$0")/../..}" 2>/dev/null || exit 0
+  python desktop_queue.py --hook 2>/dev/null || python3 desktop_queue.py --hook 2>/dev/null || true
   exit 0
 fi
 

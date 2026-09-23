@@ -251,3 +251,14 @@ back to that UI without a better lead. They are HARMLESS regardless: their tool 
 ["Read"] / ["Read","Grep"], no Bash and no network, so the worst they can do is print a stale
 nudge. The crosslink one is the actively misleading one: it reads the stale
 Injected? table that still names the ENDED beach-dry-set-v3. Full script inventory -> docs/building-kits.md.
+
+## DESKTOP QUEUE: checks that fire when a desktop session opens. (2026-09-23)
+`product data/desktop_queue.json` lists supplier checks only the desktop can do (signed-in page,
+gallery images). On a LOCAL session, `.claude/hooks/session-start.sh` runs
+`desktop_queue.py --hook`, which prints what is pending and tells Claude to run
+`python desktop_queue.py --run` first. The hook itself runs no browser, so it cannot block a
+session start. `--run` is read-only, saves `page.png` plus the gallery under
+`product data/desktop_checks/<id>/`, and marks the item "read", never "done": the queued questions
+are answered by looking at what it saved. Tested from the cloud: the hook path prints, and `--run`
+reports the expected CAPTCHA and leaves the item pending. **Not yet run on the desktop itself.**
+Add an item by appending to the JSON with `"status": "pending"`.
