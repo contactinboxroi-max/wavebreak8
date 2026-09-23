@@ -370,3 +370,26 @@ pieces at the same price, which is the mess-kit shape again.
 "price includes shipping" rows were read off CJ's own freight quote returning $0.00. One read.
 CJ prices look repeatable (no one-per-shopper banner exists in the API), but that is unverified
 until a test order lands at the owner's address.
+
+## WIDE SCREEN, PRE-REGISTERED BEFORE IT RAN. (2026-09-23, `wide_screen.py`)
+Owner question: is it worth building our own Spocket/Doba-style system (one search across
+suppliers, stock and price watch, order handling)? The system is only worth building if supply
+that clears cost EXISTS, so this screen answers that first. **The rule below was written and
+committed before any result was read, so it cannot be bent to fit the answer.**
+**SCOPE:** about 200 product types OUTSIDE our snorkel/beach niche (home, kitchen, pet, car,
+tools, garden, fitness, office, phone accessories, travel, camping, winter, holiday, bathroom,
+crafts, decor, sports), each run through CJdropshipping's US stock with the same method as
+`cj_screen.py` (one-word search, lane title filter, routed lane match, per-variant US stock, US to
+US freight). Excluded on purpose: safety-rated goods, baby and kids' toys, medical claims, food,
+cosmetics and liquids, licensed characters, and size-run clothing.
+**PASS RULE. BUILD THE SYSTEM IF AT LEAST 3 PRODUCTS PASS ALL FOUR:**
+1. **20% net margin or better at the typical eBay price**, where typical = the median price of
+   listings that have SOLD in a `lane_deep` read of the product as it actually is (n=30), and
+   that read must contain at least 5 selling listings, or there is no typical price.
+2. **Still profitable (net above $0) at the top seller's price**, top seller = the listing in
+   that read with the most units per month.
+3. **In season now or soon** (all-year, autumn, winter or holiday; summer-only fails).
+4. **At least 20 units in US stock** on the variant that would be sold.
+Net as `lane_screen.price_gate`: fees from `list.fees_model()` (15.54% + $0.40), 12% promoted.
+**STOP IF FEWER THAN 3 PASS**, and record that supply, not tooling, is the constraint.
+Not in the rule and reported only: lane size, branded share, delivery days.
