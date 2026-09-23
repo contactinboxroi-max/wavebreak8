@@ -454,3 +454,26 @@ sold by other dropshippers at or below our landed cost, so the price floor is se
 would list. A search by the lane's name hides this; a search by the product's own title shows it.
 **AND A METHOD LESSON:** the hand re-reads of 2026-09-23 were looser than the automated one. A
 by-eye check that reads the lane is not the same as a search for the exact item.
+
+## ISRAEL-ORIGIN LANES, FIRST MEASUREMENT. (2026-09-23, owner in Israel, zero capital)
+Owner has no capital for stock and no specialist hobby, so the one edge left is location. Eight
+Judaica/Israel lanes, `lane_deep.read_lane` n=30 plus a 100-listing location count. The rule was
+stated to the owner BEFORE the read: 40%+ of listings sell, typical sold price $20+ (room for
+postage from Israel), at least one Israel-located seller sells, in season now or at Hanukkah.
+```
+  lane                  sold%  units/mo  selling $  IL sellers selling (units/mo)  IL share of top 100  verdict
+  tallit                 66.7     56.8      26.55    5 (4.5)                        22                   PASSES
+  kiddush cup            50.0      6.2      35.00    4 (1.4)                        14                   PASSES, small
+  olive wood jerusalem   83.3     69.0      18.99    5 (3.8)                        23                   fails $20 by $1.01
+  star of david necklace 50.0     37.9      15.99    1 (1.3)                         1                   fails price
+  mezuzah                56.7     33.0      14.99    0                               3                   fails price, no IL seller sells
+  hamsa necklace         33.3     15.8      17.44    0                               0                   fails
+  hanukkah menorah       30.0      4.9      31.14    1 (0.1)                         2                   fails sold%
+  shabbat candlesticks   23.3      1.9      54.99    2 (0.5)                        16                   fails sold%
+```
+**MEASURED:** Israel-located sellers DO sell in tallit, olive wood and kiddush cups, so US buyers
+accept shipping from Israel in those lanes; they are a minority of listings (14 to 23%) and of
+units, not dominant. **NOT MEASURED, AND GUESSED IN CHAT BEFORE THIS READ:** that Chinese-made
+copies flood these lanes (item location cannot show where a thing was made; only 1 of 800
+listings was China-located), the shop price in Israel, postage to the US, and the owner's time
+per order. One read, n=30. Rows: `product data/israel_lanes_20260923.json`.
