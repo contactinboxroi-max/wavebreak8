@@ -21,7 +21,8 @@ it to `product data/autonomy/calendar.json`, never to this file.
    credentials on purpose, so it still answers when the environment is broken. Exit 10 =
    something is overdue.
 2. **`python store_status.py`** = is the store HEALTHY (unshipped orders, pricing drift,
-   buyer mail). Exit 0 all clear, 10 needs attention, **1 = could NOT be determined, which
+   buyer mail, and since 2026-09-23 SUPPLIERS: any part a live listing uses that read dead,
+   unreadable, or not at all in 14 days). Exit 0 all clear, 10 needs attention, **1 = could NOT be determined, which
    is NOT a clean bill of health.** On 2026-09-22 this read 1 on all three lines because
    the refresh token was truncated to 5 characters of 96, and a full session's work ran on
    top of an unreadable store before anyone noticed. **Read the exit code, not the vibe.**
@@ -697,8 +698,10 @@ nothing here may depend on it, and `typesafe-sdk` stays out of requirements.txt.
 2026-09-22 (17 kits + untracked sunglasses 157162832377). This line has drifted every time a
 listing ended, because **ending a listing AUTO-REMOVES its ad** with no script running, so
 do NOT run `unpromote.py` as part of an end.
-**VIDEO: 15 of 16 carry video. Run `python video_audit.py`, never trust prose or
-video_ids.json.** A Seller-Hub-attached video is NOT durable: an offer PUT re-publishes the
+**VIDEO: how many listings carry one is `python video_audit.py`'s answer, never this file's
+or video_ids.json's** (this line read "15 of 16" for weeks and was wrong once the store reached
+17). **And a video shows the gallery it was BUILT from**, so a gallery fix is unfinished until
+the listing's video has been watched (the Adventure kit, 2026-09-23). A Seller-Hub-attached video is NOT durable: an offer PUT re-publishes the
 listing and rebuilds it from the inventory record, which dropped 7 videos in one run on
 2026-09-16. Anything worth keeping belongs on the inventory item or group via
 `video_attach.py`.
@@ -717,15 +720,20 @@ bans that exist because an overclaim on this account costs more than the sale it
 clear $10.** Under that, about $1.99 flat. Ship-to is the eBay BUYER address. **STOP at cart,
 owner pays.**
 **SUPPLIER LINK ROT IS A RECURRING FAILURE AND IT ALWAYS FAILS SILENTLY: the page still
-loads.** The two found DEAD on 2026-09-21 (RFID wallet -> cruise-kit, IPX8 pouch ->
-adventure-drybag-kit) were REPLACED on 2026-09-22 (commit 6806552). This line said "no
-replacement sourced" for a day after that, and a session quoted it as current: prose rots.
-**AND A DEFAULT-VARIANT PRICE HAD HIDDEN A WORSE ONE IN THE SAME CART (found 2026-09-23 via the
-AliExpress API):** the Adventure kit's 5PC set was costed at $4.06, the supplier's "Only 1pc
-bag" variant. Re-sourced, landed now 18.64 (18.0% net). Detail in `docs/fulfillment.md`.
-Liveness needs a RENDERED page, which means
-`python supplier_check.py --all --backend local` from the desktop, or `--checklist` from a
-phone. **Sign in first, or the price you read is the $1.09 new-shopper promo.**
+loads.** **WHICH SUPPLIERS ARE DEAD RIGHT NOW is `python suppliers.py`'s answer** (no
+credentials, prints the last recorded read; `store_status.py` carries its one-line summary),
+refreshed by **`python suppliers.py --live`**, which re-reads every part a live listing uses
+through the AliExpress API from any session, cloud included. **THIS FILE DELIBERATELY NAMES NO
+DEAD SUPPLIER.** On 2026-09-23 it still said two were dead "with no replacement sourced", a
+day after both had been replaced (commit 6806552), and a session repeated it to the owner as
+fact. The API verdict was calibrated against those same known-dead parts before it was trusted.
+**IT CHECKS THE PRODUCT, NOT THE OPTION WE BUY, AND NOT PRICE**, because fulfillment.json holds
+the variant only as prose. A live product can still hide a wrong cart: the Adventure kit's 5PC
+set had been costed at $4.06, the supplier's "Only 1pc bag" option (found 2026-09-23, detail in
+`docs/fulfillment.md`). The rendered check still covers what the API cannot see (a redirect to
+a different product, the signed-in page): `python supplier_check.py --all --backend local` from
+the desktop, or `--checklist` from a phone. **Sign in first, or the price you read is the $1.09
+new-shopper promo.**
 -> The audits, the storefront trap, the two-id canonicalisation: **`docs/fulfillment.md`**.
 -> The AliExpress Open Service APP (built 2026-09-22, product and freight READS proven
    2026-09-23, token expires 2026-10-23, buys nothing, and its callback 404s on purpose):

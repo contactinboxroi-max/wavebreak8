@@ -1,0 +1,156 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#Yellow;200007763:201336100",
+      "offer_sale_price": "3.77",
+      "sku_id": "12000050236675453",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000036722376116,
+      "sku_price": "7.85",
+      "offer_bulk_sale_price": "3.77",
+      "sku_available_stock": 5,
+      "id": "14:366#Yellow;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S3fe1406423484cd290c37d958137ca7b5.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#blue;200007763:201336100",
+      "offer_sale_price": "3.47",
+      "sku_id": "12000050236675452",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000036722376115,
+      "sku_price": "7.23",
+      "offer_bulk_sale_price": "3.47",
+      "sku_available_stock": 3,
+      "id": "14:29#blue;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S8c8e27ad987d4c6e99d820a501462559v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blue",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sd74d670243274f7f84f65db3ae766aa2L.jpg;https://ae01.alicdn.com/kf/Se29c8ac7bfd3490ba0ab9b522bb72730C.jpg;https://ae01.alicdn.com/kf/Sbc3acb0cf7714d3da70cd3d3d6e5f265H.jpg;https://ae01.alicdn.com/kf/Sf63fe25c27424a86a9e3b21e4640e8aac.jpg;https://ae01.alicdn.com/kf/Sd4b0c8f15f694d8bbbb362e11c891603b.jpg;https://ae01.alicdn.com/kf/S5146ead0b0514d779e079518545420d1u.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 3,
+    "package_length": 10,
+    "gross_weight": "0.025",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009806869302,
+    "sub_product_id": "{\"US\":3256809620554550}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\\r\\n- Fits most regulators and snorkels\\r\\n- Special design to reduce jaw fatigue\\r\\n- High quality, soft silicone, comfortable and durable\\r\\n- Great replacement for your old mouthpiece\\r\\n- Easy to install\\r\\nSpecification:\\r\\nMaterial: Silicone\\r\\nColor: Black+Yellow/Black+Blue\\r\\nOverall Size: Approx. 5.5 x 5cm / 2.17 x 1.97 inch\\r\\nMouth Outside Size: Approx. 3.7 x 2.2cm / 1.46 x 0.87 inch\\r\\nMouth Inside Size: Approx. 3 x 1.4cm / 1.18 x 0.55 inch\\r\\nPackage Includes:\\r\\n1 Piece Mouthpiece\\r\\nNote:\\r\\nPlease allow slightly difference due to manual measurement. Color maybe slightly different since different monitor. Thanks!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5f24306dc570423a884da535d36644bfU.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sefb6323dfad04febb12ea5e8bb8f2a862.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd985cb9ee66a41f5a2d677bdb15e04e0S.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7f80ee5bbc1a4b83aed3c34b31082ef3w.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S25e500ed34ed41da935df1cece48b421W.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb246410aa30a4ebb9742a554d6606071s.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "1Pc Scuba Diving Silicone Mouthpiece Tab Replacement Regulator Snorkel Black/Yellow ColorComfort Fit Mouth Piece For Men Women",
+    "evaluation_count": "88",
+    "sales_count": "208",
+    "sl_related_product_id": 1005006313297840,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100005669,
+    "product_id": 3256809620554550,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"></div><div class=\"detailmodule_dynamic\"></div><p><strong><span style=\"font-size:16px\">Description:</span></strong><br/><strong><span style=\"font-size:16px\">- Fits most regulators and snorkels</span></strong><br/><strong><span style=\"font-size:16px\">- Special design to reduce jaw fatigue</span></strong><br/><strong><span style=\"font-size:16px\">- High quality, soft silicone, comfortable and durable</span></strong><br/><strong><span style=\"font-size:16px\">- Great replacement for your old mouthpiece</span></strong><br/><strong><span style=\"font-size:16px\">- Easy to install</span></strong></p><p><br/><strong><span style=\"font-size:16px\">Specification:</span></strong><br/><strong><span style=\"font-size:16px\">Material: Silicone</span></strong><br/><strong><span style=\"font-size:16px\">Color: Black+Yellow/Black+Blue</span></strong><br/><strong><span style=\"font-size:16px\">Overall Size: Approx. 5.5 x 5cm / 2.17 x 1.97 inch</span></strong><br/><strong><span style=\"font-size:16px\">Mouth Outside Size: Approx. 3.7 x 2.2cm / 1.46 x 0.87 inch</span></strong><br/><strong><span style=\"font-size:16px\">Mouth Inside Size: Approx. 3 x 1.4cm / 1.18 x 0.55 inch</span></strong></p><p><br/><strong><span style=\"font-size:16px\">Package Includes:</span></strong><br/><strong><span style=\"font-size:16px\">1 Piece Mouthpiece</span></strong></p><p><br/><strong><span style=\"font-size:16px\">Note:</span></strong><br/><strong><span style=\"font-size:16px\">Please allow slightly difference due to manual measurement. Color maybe slightly different since different monitor. Thanks!</span></strong></p><div><br/><br/></div><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/S5f24306dc570423a884da535d36644bfU.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/Sefb6323dfad04febb12ea5e8bb8f2a862.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/Sd985cb9ee66a41f5a2d677bdb15e04e0S.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/S7f80ee5bbc1a4b83aed3c34b31082ef3w.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/S25e500ed34ed41da935df1cece48b421W.jpg\" slate-data-type=\"image\"/></p><p><img width=\"800\" src=\"https://ae01.alicdn.com/kf/Sb246410aa30a4ebb9742a554d6606071s.jpg\" slate-data-type=\"image\"/></p><div class=\"detailmodule_dynamic\"></div><div class=\"detailmodule_dynamic\"></div><div class=\"detailmodule_dynamic\"></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Silicone"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2154147317901688596114342",
+  "_trace_id_": "2101611117901688596108505e0edd"
+ }
+}

@@ -210,6 +210,8 @@ Windows. Python + Pillow + ffmpeg. eBay env = production. Chrome MCP logged into
 "liron", USD. AliExpress ship-to defaults to IL - force US via `www.aliexpress.us/item/<id>.html?
 shipTo=US` and verify US context. Core scripts: `verify.py` (price/status/title/bid/sku/groupKey/fees/landed-floor drift),
 `order_prep.py` (fulfillment),
+`suppliers.py` (which supplier parts are dead RIGHT NOW: offline from the last read, or `--live`
+through the AliExpress API from any session; added 2026-09-23 so no doc has to say it in prose),
 `video_audit.py` (GetItem per tracked listing, the ONLY proof a listing carries a video; re-queries
 any miss because GetItem flaked once and produced a false detach report),
 `video_attach.py` (attach a staged library video to a live listing via Inventory-API videoIds,
