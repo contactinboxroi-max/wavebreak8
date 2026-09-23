@@ -182,3 +182,48 @@ file was refused by the session's own safety check ("Credential Materialization"
 **So the next session that needs AliExpress has NO token.** Run `--check`; if ACCESS_TOKEN reads
 "not set", ask the owner to approve again (owner step 1 above, or `--auth-url`), save the new code
 as `ALIEXPRESS_AUTH_CODE`, start a fresh session, and run `--exchange`. A code is single-use.
+
+## SEALED 2026-09-23 (owner go): THE TOKEN VAULT AND THE WEEKLY RENEWAL. This supersedes step 5.
+
+**The token no longer needs copying by anyone.** It is ENCRYPTED with a key derived from
+`ALIEXPRESS_APP_SECRET` and kept as the only file (`ae_token.enc`) on its own branch,
+**`claude/aliexpress-token-vault`**. A separate branch, so any session on any branch can reach it
+and no merge can touch it. **Never merge that branch and never delete it.** A session looks for a
+token in this order: `ALIEXPRESS_ACCESS_TOKEN`, the local `.aliexpress_token.json`, the vault.
+Verified the same day: with the local file deleted, a real `--product` read unlocked the vault and
+answered; a one-byte change to the ciphertext is REFUSED rather than decrypted to garbage.
+**The encryption is stdlib (HMAC-SHA256 as keystream plus an HMAC tag)** because the distro's
+`cryptography` is broken in this container (`_cffi_backend` missing) and pip cannot replace a
+Debian-owned copy. Adding it to requirements.txt would break the session-start install.
+**What the lock protects and what it does not:** anyone with the repo alone sees scrambled text.
+Anyone with the repo AND the App Secret can read the store's AliExpress orders. It buys nothing.
+
+**THE HARD LIMIT, MEASURED BY A REAL REFRESH: EACH OWNER APPROVAL LASTS AT MOST 60 DAYS.** A
+refresh returned a new 30-day access token AND a new refresh token, but `refresh_token_valid_time`
+did NOT move (2026-11-22 07:29 UTC before and after). So renewing can keep access alive only up
+to the approval's own end, and **nothing automated can extend that. Only the owner approving again
+does.** Current approval ends **2026-11-22**.
+
+**`python aliexpress_api.py --renew`** does the whole job: exchanges a NEW `ALIEXPRESS_AUTH_CODE`
+if the owner saved one (a spent code is recognised by a hash stored in the vault and never
+retried), refreshes when under 10 days of access remain, re-vaults, and prints **OWNER ACTION**
+when fewer than 14 days of approval remain or it has lapsed.
+
+**THE ROUTINE: "AliExpress token renewal (weekly)", `trig_011d3fc4T2CyTJgDVWRyGUtp`, Mondays 06:00
+UTC**, a fresh session each run, push notification to the owner. It runs `--renew` and reports in
+plain words. Weekly so that a code the owner saves is picked up within 7 days. **Whether a code
+survives 7 days is UNVERIFIED**; if a run reports the exchange failed, the fallback is to start
+any session right after saving the code and ask it to run `--renew`.
+
+**THE OWNER'S WHOLE JOB, about every 60 days, when the notification says OWNER ACTION:**
+1. Open the approval link (any session prints it with `--auth-url`) and approve.
+2. Copy the text after `code=` from the address bar of the GitHub 404 page.
+3. Replace `ALIEXPRESS_AUTH_CODE` in the environment settings with it. Nothing else.
+
+**ROUTINE STATUS 2026-09-23: CREATED, NOT YET PROVEN.** Two manual fires both ended "succeeded",
+but the second was told to run `--renew --force`, which must push a new vault commit, and the
+vault branch did NOT move (still `5f59401`). A routine run "succeeding" means the session ended
+cleanly, not that the job landed. The cause is unknown from the session that built it, which
+cannot read another session's transcript. Until a routine run is seen moving the vault branch,
+**the fallback is manual: any session can run `python aliexpress_api.py --renew`**, and a normal
+read (`--product`, `--shortlist`) also refreshes on its own when under one day of access remains.
