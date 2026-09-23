@@ -1,0 +1,31 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "AE_US_SAVER",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "30",
+      "max_delivery_days": 9,
+      "tracking": true,
+      "shipping_fee_format": "$2.99",
+      "delivery_date_desc": "Sep. 26 - Oct. 02",
+      "company": "US AliExpress\u00a0Delivery-Saver",
+      "ship_from_country": "US",
+      "min_delivery_days": 3,
+      "available_stock": "33",
+      "shipping_fee_cent": "2.99"
+     }
+    ]
+   }
+  },
+  "request_id": "212e398317901727346678449",
+  "_trace_id_": "21013cc617901727346636306e10f1"
+ }
+}

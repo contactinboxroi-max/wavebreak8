@@ -1,0 +1,210 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "2.50",
+      "sku_id": "12000043710051683",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.57",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "2.50",
+      "sku_available_stock": 499,
+      "id": "200007763:201336106",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200007763:201336104",
+      "offer_sale_price": "2.46",
+      "sku_id": "12000043710051682",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.51",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "2.46",
+      "sku_available_stock": 499,
+      "id": "200007763:201336104",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "spain",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336104,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200007763:201336101",
+      "offer_sale_price": "2.46",
+      "sku_id": "12000043710051681",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.52",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "2.46",
+      "sku_available_stock": 499,
+      "id": "200007763:201336101",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Germany",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336101,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200007763:201336100",
+      "offer_sale_price": "11.05",
+      "sku_id": "12000043710051680",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.78",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "11.05",
+      "sku_available_stock": 499,
+      "id": "200007763:201336100",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200007763:201336342",
+      "offer_sale_price": "2.48",
+      "sku_id": "12000043710051684",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.55",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "2.48",
+      "sku_available_stock": 499,
+      "id": "200007763:201336342",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "france",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336342,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S07bcb7af263a46d584ae285bcce21c880.jpg;https://ae01.alicdn.com/kf/S0e76ee64403d49d88c67dc9d00dd86bc9.jpg;https://ae01.alicdn.com/kf/S31822b0886eb4a08b71d34e0fd16d922B.jpg;https://ae01.alicdn.com/kf/S82d40b8d834f4f5faa34dd0dbf53ef30q.jpg;https://ae01.alicdn.com/kf/S3c6de85ebfc147518a406e6113b12127r.jpg;https://ae01.alicdn.com/kf/S1d79d98a1c944d82a979d1b095f850da2.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 28,
+    "package_height": 8,
+    "package_length": 42,
+    "gross_weight": "0.520",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008096413865,
+    "sub_product_id": "{\"US\":3256807910099113}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Protect your car from snow and ice with our Magnetic Car Windshield Cover. Made from safe and wear-resistant materials, with a thickened snow shield. Magnetic design ensures it does not affect the normal use of the door.\\n\\nSpecification:\\nProduct Name: Magnetic Windshield Cover\\nProduct size: about 148x112x2cm/58.27x44.09x0.79 inches\\nProduct weight: 450g\\nProduct material: High-density aluminum film+PE aluminum film+water spurs cotton+composite cotton+lining\\n\\nProduct List:\\n1* Magnetic Windshield Cover\\n1* Storage Bag\\n\\nNotes: \\nDue to the lighting effects and filming angles, there is a color difference in the product, please understand.\\nDue to manual measurement, there is a tolerance in the product size.\\nThe actual product shall prevail, thank you!\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"See more product details\\n\\n1.High-quality Material: Crafted with special materials, this high-quality, safe, and wear-resistant magnetic windshield cover assures good durability and perfect protection\\n\\n2.Safe Protection: Our Magnetic Windshield Cover provides effective prevention against frost while ensuring effective heat preservation with its thickened snow shield\\n\\n3.Safe Design: Featuring a thin folding ear design that ensures the cover stays securely in place, providing sealing protection while allowing the door to function normally\\n\\n4.Convenient to Install: Featuring a magnetic design, the windshield cover facilitates convenient installation, easily fixing to your car\u2014saving time without needing extra tools\\n\\n5.Widely Used: Say goodbye to the hassle of scraping ice off your windshield with our Magnetic Windshield Cover. Widely used to protect car interiors from sun damage, it's the perfect choice for long-term protection against snow and sun\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2d2ef32c0cba4af5be015d6c32dd0e4dM.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sde7df585a2324438a1b7a94679fe0e13t.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0b562d0126224dac9e907bac65dc4fbbr.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S02589144453a4e66b4f4d39bdba8ea9aa.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8b390d22390d422faf935e420372175eh.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb6cbfe963dd64a8a8551b2afdc0530d2m.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9dfdc6f658904b4892e466d1dd48a446U.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S59e2be1ac71446dfb4df2c1d8d82912b0.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5780935a691e4c3795814f585b011574j.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se6e291f484ed40d6a83d07cfbac2509a1.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9716b41a81044efeb8cb3add42e153bbC.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2c1f5be5f7fb47cfafbfc52fa6e861f1E.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S06f34f3225414dd3a14a44687702bc49F.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S86d4fe16f7b14ce9a90521fcac0426b13.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Magnetic Car Cover For Snow Thickened Car Windshield Cover Frost Ice Windscreen Covers With Magnet Thickness Snow Protector",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 202172204,
+    "product_id": 3256807910099113,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-size:18px\">Protect your car from snow and ice with our Magnetic Car Windshield Cover. Made from safe and wear-resistant materials, with a thickened snow shield. Magnetic design ensures it does not affect the normal use of the door.<br><br><strong><span style=\"color: black;\">Specification:</span></strong><br>Product Name: Magnetic Windshield Cover<br>Product size: about 148x112x2cm/58.27x44.09x0.79 inches<br>Product weight: 450g<br>Product material: High-density aluminum film+PE aluminum film+water spurs cotton+composite cotton+lining<br><br>Product List:<br>1* Magnetic Windshield Cover<br>1* Storage Bag<br><br><strong><span style=\"color: black;\">Notes:</span></strong> <br>Due to the lighting effects and filming angles, there is a color difference in the product, please understand.<br>Due to manual measurement, there is a tolerance in the product size.<br>The actual product shall prevail, thank you!<br /><img src=\"https://ae01.alicdn.com/kf/S2d2ef32c0cba4af5be015d6c32dd0e4dM.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sde7df585a2324438a1b7a94679fe0e13t.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S0b562d0126224dac9e907bac65dc4fbbr.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S02589144453a4e66b4f4d39bdba8ea9aa.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S8b390d22390d422faf935e420372175eh.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sb6cbfe963dd64a8a8551b2afdc0530d2m.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S9dfdc6f658904b4892e466d1dd48a446U.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S59e2be1ac71446dfb4df2c1d8d82912b0.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S5780935a691e4c3795814f585b011574j.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Se6e291f484ed40d6a83d07cfbac2509a1.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S9716b41a81044efeb8cb3add42e153bbC.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S2c1f5be5f7fb47cfafbfc52fa6e861f1E.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S06f34f3225414dd3a14a44687702bc49F.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S86d4fe16f7b14ce9a90521fcac0426b13.jpg\" /><br />See more product details<br /><br><br><br><br><br><br><br><br><br><br><br><br>1.High-quality Material: Crafted with special materials, this high-quality, safe, and wear-resistant magnetic windshield cover assures good durability and perfect protection<br><br>2.Safe Protection: Our Magnetic Windshield Cover provides effective prevention against frost while ensuring effective heat preservation with its thickened snow shield<br><br>3.Safe Design: Featuring a thin folding ear design that ensures the cover stays securely in place, providing sealing protection while allowing the door to function normally<br><br>4.Convenient to Install: Featuring a magnetic design, the windshield cover facilitates convenient installation, easily fixing to your car\u2014saving time without needing extra tools<br><br>5.Widely Used: Say goodbye to the hassle of scraping ice off your windshield with our Magnetic Windshield Cover. Widely used to protect car interiors from sun damage, it's the perfect choice for long-term protection against snow and sun<br><br><br><br><br><br><br><br><br><br><br><br /></div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "suitable_for",
+      "attr_value": "adults, car owners, youth"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "usage_scenarios",
+      "attr_value": "car, vehicle"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101832766,
+    "shipping_speed_rating": "4.0",
+    "communication_rating": "4.1",
+    "store_name": "Car's Motorcycle House Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117901736463517019",
+  "_trace_id_": "2102f1cd17901736463498120e0ced"
+ }
+}

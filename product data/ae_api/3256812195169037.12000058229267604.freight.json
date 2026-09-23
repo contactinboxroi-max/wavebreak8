@@ -1,0 +1,41 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "ONTRAC_US_L2L_STD",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 6,
+      "tracking": true,
+      "delivery_date_desc": "Sep 25 - 29",
+      "company": "ONTRAC",
+      "ship_from_country": "US",
+      "min_delivery_days": 2,
+      "available_stock": "1"
+     },
+     {
+      "code": "FEDEX_US_L2L_EXP",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 8,
+      "tracking": true,
+      "delivery_date_desc": "Sep. 25 - Oct. 01",
+      "company": "FEDEX",
+      "ship_from_country": "US",
+      "min_delivery_days": 2,
+      "available_stock": "1"
+     }
+    ]
+   }
+  },
+  "request_id": "0baf053b17901736059993552",
+  "_trace_id_": "2140d36217901736059975627e0f28"
+ }
+}

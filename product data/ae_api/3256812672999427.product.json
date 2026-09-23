@@ -1,0 +1,122 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "422.45",
+      "sku_id": "12000059557166289",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "918.36",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "422.45",
+      "sku_available_stock": 20,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc88f84b69fc14f48bc6e348256b024e51.jpg;https://ae01.alicdn.com/kf/S64fb0eb4377f497aafc1cd78658dff05g.jpg;https://ae01.alicdn.com/kf/S70e6e965a69b473eb2880883c864e4a9A.jpg;https://ae01.alicdn.com/kf/Sde96595f77854ef696f0a932b92effc9E.jpg;https://ae01.alicdn.com/kf/S457e2ca574bf4f888e299cfe0fc66326N.jpg;https://ae01.alicdn.com/kf/S83204f50d84e4331b9e1caed761d90bck.jpg;https://ae01.alicdn.com/kf/Scd9815b77f3b41d48eea4e17aadf6871D.jpg;https://ae01.alicdn.com/kf/Sbafe51bcfffc4fddaadbfe892c438e2dG.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 41,
+    "package_length": 21,
+    "gross_weight": "2.8",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012859314179,
+    "sub_product_id": "{\"US\":3256812672999427}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"High-Strength Alloy Structural Steel: Constructed with high-strength alloy structural steel, these tree climbing spikes support up to 350 lbs for secure climbing. ASTM-F887 certified, they are corrosion-resistant, high-strength, and maintain their shape over time. Ideal for outdoor adventures and tree maintenance, they provide stable support for safer and more efficient climbing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comfortable Wear: Featuring a triple-layer composite microfiber padding, these climbing spurs meet U.S. climbing standards for safety. The padding is durable and breathable, with a three-layer design that distributes pressure and reduces fatigue, providing effective protection and support for easier climbing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Safe and Durable: Our climbing tree gear uses wear-resistant and weather-resistant TPU straps for the leg and ankle straps. They provide a secure, comfortable fit, enhancing safety and durability to ensure effortless climbing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sharp Spikes: The forged steel spikes are sharp and tough, easily penetrating tree bark for effortless climbing. This tree climbing spike set delivers excellent grip and stability on tree trunks, making pruning, harvesting, or exploration smooth and secure.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Adjustable Height: The adjustable frame height ranges from 13.2\\\" to 17\\\", allowing users to find the perfect fit for their height. The tree spikes for climbing ensures personalized comfort and effective climbing for various users.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product specification\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item Model NumberROPE-G-003\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Max Load Capacity350 lbs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Height Adjustment Range13.2\\\" - 17\\\" / 335.28 - 431.8 mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Weight6.17 lbs / 2.8 kg\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Dimensions8.26\\\" x 8.26\\\" x 16.14\\\" / 210 x 210 x 410 mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scd9815b77f3b41d48eea4e17aadf6871D.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S457e2ca574bf4f888e299cfe0fc66326N.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S83204f50d84e4331b9e1caed761d90bck.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sde96595f77854ef696f0a932b92effc9E.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S70e6e965a69b473eb2880883c864e4a9A.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64fb0eb4377f497aafc1cd78658dff05g.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc88f84b69fc14f48bc6e348256b024e51.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbafe51bcfffc4fddaadbfe892c438e2dG.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Tree Climbing Spikes, 1 Pair Alloy Steel Climbing Spurs, 350lbs Load Capacity Tree Climbing Gear with Straps and Spike Protectors, Arborist Equipment for Climbers, Hunting, Fruit Picking, Brown",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200143142,
+    "product_id": 3256812672999427,
+    "detail": "<div style=\"font-family:&quot;Inter Tight&quot;;font-size:medium;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(28, 28, 28);background-color:rgb(255, 255, 255);border:1px solid rgb(215, 217, 219);margin-top:28px;padding:16px;padding-bottom:16px;padding-top:16px;padding-left:16px;padding-right:16px;box-sizing:border-box\" class=\"DM_features_details\" align=\"start\"><div id=\"js-DM_FC-content\" style=\"max-height:428px;overflow:hidden\" class=\"DM_FC-content is-open vcr-show\"><ul style=\"font-family:&quot;Inter Tight&quot;;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:16px 0px 0px;padding-bottom:0px;padding-top:16px;padding-left:0px;padding-right:0px;list-style:none\" class=\"detailGuide_cont js-toggleCont\"><li style=\"font-family:&quot;Inter Tight&quot;;font-size:14px;font-weight:400;line-height:20px;color:rgba(0, 0, 0, 0.87);margin:0px 0px 8px 18px;margin-bottom:8px;margin-top:0px;margin-left:18px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><p>High-Strength Alloy Structural Steel: Constructed with high-strength alloy structural steel, these tree climbing spikes support up to 350 lbs for secure climbing. ASTM-F887 certified, they are corrosion-resistant, high-strength, and maintain their shape over time. Ideal for outdoor adventures and tree maintenance, they provide stable support for safer and more efficient climbing.</p></li><li style=\"font-family:&quot;Inter Tight&quot;;font-size:14px;font-weight:400;line-height:20px;color:rgba(0, 0, 0, 0.87);margin:0px 0px 8px 18px;margin-bottom:8px;margin-top:0px;margin-left:18px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><p>Comfortable Wear: Featuring a triple-layer composite microfiber padding, these climbing spurs meet U.S. climbing standards for safety. The padding is durable and breathable, with a three-layer design that distributes pressure and reduces fatigue, providing effective protection and support for easier climbing.</p></li><li style=\"font-family:&quot;Inter Tight&quot;;font-size:14px;font-weight:400;line-height:20px;color:rgba(0, 0, 0, 0.87);margin:0px 0px 8px 18px;margin-bottom:8px;margin-top:0px;margin-left:18px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><p>Safe and Durable: Our climbing tree gear uses wear-resistant and weather-resistant TPU straps for the leg and ankle straps. They provide a secure, comfortable fit, enhancing safety and durability to ensure effortless climbing.</p></li><li style=\"font-family:&quot;Inter Tight&quot;;font-size:14px;font-weight:400;line-height:20px;color:rgba(0, 0, 0, 0.87);margin:0px 0px 8px 18px;margin-bottom:8px;margin-top:0px;margin-left:18px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><p>Sharp Spikes: The forged steel spikes are sharp and tough, easily penetrating tree bark for effortless climbing. This tree climbing spike set delivers excellent grip and stability on tree trunks, making pruning, harvesting, or exploration smooth and secure.</p></li><li style=\"font-family:&quot;Inter Tight&quot;;font-size:14px;font-weight:400;line-height:20px;color:rgba(0, 0, 0, 0.87);margin:0px 0px 0px 18px;margin-bottom:0px;margin-top:0px;margin-left:18px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><p>Adjustable Height: The adjustable frame height ranges from 13.2&quot; to 17&quot;, allowing users to find the perfect fit for their height. The tree spikes for climbing ensures personalized comfort and effective climbing for various users.</p></li></ul></div></div><div id=\"js-DM_productSpec\" style=\"font-family:&quot;Inter Tight&quot;;font-size:medium;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(28, 28, 28);background-color:rgb(255, 255, 255);border:1px solid rgb(215, 217, 219);margin-top:8px;padding:16px;padding-bottom:16px;padding-top:16px;padding-left:16px;padding-right:16px;max-width:100%;box-sizing:border-box\" class=\"DM_product_specification\" align=\"start\"><div id=\"js-DM_PS-header\" style=\"display:flex\" class=\"DM_FD-header\"><h2 style=\"font-family:&quot;Inter Tight&quot;;font-size:14px;font-weight:700;line-height:24px;color:rgba(0, 0, 0, 0.87);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" class=\"DM_FD-title\">Product specification</h2></div><div id=\"js-DM_PS-content\" style=\"max-height:240px;overflow:hidden\" class=\"DM_FC-content vcr-show is-open\"><ul style=\"font-family:&quot;Inter Tight&quot;;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:16px 0px 0px;padding-bottom:0px;padding-top:16px;padding-left:0px;padding-right:0px;display:grid;list-style:none\" class=\"DM_PS-grid js-toggleCont\"><li style=\"font-family:&quot;Inter Tight&quot;;background-color:rgba(0, 0, 0, 0.06);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:12px 16px;padding-bottom:12px;padding-top:12px;padding-left:16px;padding-right:16px;display:flex;min-height:80px;min-width:0px;box-sizing:border-box\" class=\"DM_PS-item\"><p><span class=\"DM_PS-label\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">Item Model Number</span><span class=\"DM_PS-value\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">ROPE-G-003</span></p></li><li style=\"font-family:&quot;Inter Tight&quot;;background-color:rgba(0, 0, 0, 0.06);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:12px 16px;padding-bottom:12px;padding-top:12px;padding-left:16px;padding-right:16px;display:flex;min-height:80px;min-width:0px;box-sizing:border-box\" class=\"DM_PS-item\"><p><span class=\"DM_PS-label\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">Max Load Capacity</span><span class=\"DM_PS-value\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">350 lbs</span></p></li><li style=\"font-family:&quot;Inter Tight&quot;;background-color:rgba(0, 0, 0, 0.06);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:12px 16px;padding-bottom:12px;padding-top:12px;padding-left:16px;padding-right:16px;display:flex;min-height:80px;min-width:0px;box-sizing:border-box\" class=\"DM_PS-item\"><p><span class=\"DM_PS-label\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">Height Adjustment Range</span><span class=\"DM_PS-value\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">13.2&quot; - 17&quot; / 335.28 - 431.8 mm</span></p></li><li style=\"font-family:&quot;Inter Tight&quot;;background-color:rgba(0, 0, 0, 0.06);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:12px 16px;padding-bottom:12px;padding-top:12px;padding-left:16px;padding-right:16px;display:flex;min-height:80px;min-width:0px;box-sizing:border-box\" class=\"DM_PS-item\"><p><span class=\"DM_PS-label\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">Product Weight</span><span class=\"DM_PS-value\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">6.17 lbs / 2.8 kg</span></p></li><li style=\"font-family:&quot;Inter Tight&quot;;background-color:rgba(0, 0, 0, 0.06);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:12px 16px;padding-bottom:12px;padding-top:12px;padding-left:16px;padding-right:16px;display:flex;min-height:80px;min-width:0px;box-sizing:border-box\" class=\"DM_PS-item\"><p><span class=\"DM_PS-label\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">Product Dimensions</span><span class=\"DM_PS-value\" style=\"color:rgba(0, 0, 0, 0.87);font-size:14px\">8.26&quot; x 8.26&quot; x 16.14&quot; / 210 x 210 x 410 mm</span></p></li></ul></div></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scd9815b77f3b41d48eea4e17aadf6871D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S457e2ca574bf4f888e299cfe0fc66326N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S83204f50d84e4331b9e1caed761d90bck.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sde96595f77854ef696f0a932b92effc9E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S70e6e965a69b473eb2880883c864e4a9A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64fb0eb4377f497aafc1cd78658dff05g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc88f84b69fc14f48bc6e348256b024e51.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbafe51bcfffc4fddaadbfe892c438e2dG.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9442295690,
+      "attr_name": "Origin",
+      "attr_value": "US(Origin)"
+     },
+     {
+      "attr_name_id": 400078201,
+      "attr_value_id": 23399554847,
+      "attr_name": "Professional",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 396,
+      "attr_name": "Material",
+      "attr_value": "Leather"
+     },
+     {
+      "attr_name_id": 400087206,
+      "attr_value_id": 23399554847,
+      "attr_name": "Designedforpersonalprotectiveuse",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 202295814,
+      "attr_name": "Type",
+      "attr_value": "Wall Equipment"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105761846,
+    "store_name": "MEZOKIC2 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217901737427072657",
+  "_trace_id_": "210152bd17901737427057868e0df2"
+ }
+}

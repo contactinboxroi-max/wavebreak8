@@ -198,3 +198,114 @@ against the eBay lane of what it actually is (n=30, `lane_deep` search and detai
   40x80 cm at $4.26 needs $8.88. Stock 19. Fails on stock and on the 2-pack at $9.99.
 **WHAT THIS DOES NOT SAY.** API prices are candidate costs, not a cart. Every US-stock quote here
 is one read. Nothing is built before the 2026-10-16 readout.
+
+## COSTING THE US-STOCK SURVIVORS, AFTER THE PIVOT OVERRIDE. (2026-09-23)
+Owner asked for the top candidates costed once the pivot started (fourth freeze override,
+CLAUDE.md). Formula as `lane_screen.price_gate`: net = price x (1 - 15.54% - 12% promoted) -
+$0.40 - landed cost. Hammock, trekking poles, compression socks, gym towel and headlamp were
+already costed above and fail; packing cubes and pool float return no US quote (505).
+```
+  candidate                        landed       sell at          net     margin   verdict
+  inflatable neck pillow ...351    5.96 free    12.99 (median)   3.05    23.5%    PASSES
+  dry bag 2L (US) ...2906          6.41+3.59    19.99 (selling)  4.08    20.4%    stock 0-2
+  dry bag 5L (US) ...2906          7.88+3.59    19.99 (selling)  2.62    13.1%    stock 0-2
+  water shoes ...4406              16.66 free   17.99 (median)  -4.02    loss     fails
+  water shoes ...3616              13.72+2.99   17.99 (median)  -4.07    loss     fails
+```
+**Neck pillow re-read live through `aliexpress_api.py --product` the same afternoon: $5.96,
+free, US 3-9 days, stock 100 in each of 3 colours, identical to the morning read.** It is still
+the only candidate that clears cost, and the open questions from the second pass stand: 0 sales
+and 0 reviews at the supplier, a "Feliztrip" brand property, and photos never read, so what is
+in the box is unconfirmed. The dry bag passes on arithmetic only: stock of 0 to 2 per variant
+cannot back a listing, and its 2L/5L PVC phone-window bag was never checked against what the
+dry-bag-single lane actually sells (the hammock trap). An API price is a candidate cost; the
+cart is still authority.
+
+## INFLATABLE NECK PILLOW: THE ONE SURVIVOR FAILS AT THE CART, AND NO OTHER US SUPPLIER FITS. (2026-09-23)
+**Feliztrip 3256812778719351 (BelleBloom-uk Store) is NOT a repeatable supplier.** Owner read it
+signed in on an iPad, US storefront confirmed: cart $5.96, free shipping, total $5.96, but the
+cart itemises it as **$66.27 list minus a $60.31 discount**, beside "Max. 1 pcs/shopper", "Early
+bird deal, only 1 left" and "Almost sold out", while the API reads stock 100 per colour. So
+$5.96 is a one-per-shopper intro deal and the repeat price is unknown. **The API's
+`offer_sale_price` returned that same promo price, so an API price can be a one-off deal too.**
+The store's licence page: Yichang GaiBang Trade Store, sole proprietorship, Hubei, established
+2024-03-22, "may also engage in the reselling". Honesty notes from the six description photos:
+the title and photos say cotton, the seller's own spec says **synthetic fiber**; mouth-inflated
+TPU core, removable cover, drawstring bag, no size stated, "cervical spine" health claims we
+would not repeat, Feliztrip branding on the pillow tag and bag.
+**Replacement search, same day:** `supplier_search.py --ship-from US --budget 5.96` on
+"inflatable neck pillow", "inflatable travel pillow" and "u shaped inflatable pillow", then the
+five closest rows read through `aliexpress_api.py --product`:
+```
+  id                 what                              API price  US ship  landed   net at 12.99
+  3256813023384487   inflatable, gaming/airplane          7.34     2.99    10.33      -1.32
+  3256812799496964   U-shaped inflatable, air neck        7.05     2.99    10.04      -1.03
+  3256812746537523   hooded, velvet MEMORY FOAM          10.51     2.99    13.50      loss
+  3256812654126187   cartoon inflatable                  10.79     2.99    13.78      loss
+  3256812913334803   Naturehike press-type               13.99     505       -        no quote
+```
+**Every US-warehouse inflatable pillow found loses money at the lane's $12.99 median.** The
+$2.99 per-item US shipping alone is 23% of the sale. The cheapest landed ($10.04) breaks even
+at about $14.41 and needs about $19.90 for a 20% net, above even the $13.97-14.98 two-pack
+leaders. **The inflatable neck pillow lane is closed for US-stock supply** until a supplier
+quotes a repeatable price near $6 landed.
+
+## $25+ SINGLE PRODUCTS FROM US STOCK, FIRST SCREEN. (2026-09-23)
+Owner asked for it after the pillow closed: at $25+ a $2.99 US shipping line is a small share.
+Lanes taken from `lane_screen.json` ($25+, soldShare 50%+) and the Terapeak table in
+`docs/strategy.md`. Excluded on purpose: life vest and full-face mask (safety), kayak seat
+(already live), trekking poles (costed, fails). Hammock re-searched as NYLON with tree straps
+("parachute nylon camping hammock tree straps", "portable nylon hammock with tree straps"):
+**the cheapest real one is $21.83 against a $13.16 budget**, the cheap rows are fabric garden
+hammocks (the canvas trap again). Supplier rows read through `aliexpress_api.py --product`, then
+each survivor re-read on eBay as the product it ACTUALLY is (`lane_deep.read_lane`, n=30, keyword
+filter, three ad-hoc lane specs not added to `lane_screen.CANDIDATES`):
+```
+  supplier id        what                     landed        eBay lane as-is (n=30)            net
+  3256812876334045   fabric pool lounger      9.36 free     sells 33.3%, 14.8/mo, $42.47      see below
+  3256812997564343   12L cooler lunch bag     8.66 free     sells 10.0%, 1.1/mo, $12.14       DEAD LANE
+  3256812748712671   cooler lunch bag         9.53 free     same lane                          DEAD LANE
+  3256812933351437   6pc camping mess kit     14.84 free    sells 36.7%, 22.0/mo, $29.97      6.48 (21.6%) at 29.97
+  3256812979476031   8pc steel cookset        16.95 free    same lane                          4.61 (15.4%) at 29.97
+  others read: pool floats 19.31+2.99 / 14.07 (506) / 18.93 (505); cooler totes 15.60+2.99;
+  cookset 3256811941546809 505 on every variant
+```
+**FABRIC POOL LOUNGER is the only strong one on cost**: at $34.99 it nets about $15.59 (44.6%).
+Against it: the lane is small (best seller 3.8/mo), the sellers are BRANDED (Swimline, SwimWays,
+50% of sellers), it is **late September, the end of pool season**, and $9.36 against a $40.66
+list is the same deep-discount shape that turned out to be a one-per-shopper intro deal on the
+pillow. **Needs a signed-in cart read before anything else.**
+**Cooler lunch bag: the "cooler bag" lane's $25.99 is not what a lunch bag sells for** (the
+trap again); as itself it is a dead lane. **Mess kit: thin.** 6 pieces against 12 to 13-piece
+leaders at $25.99 to $29.97, an unbranded 8-piece selling at $14.15, and stock 9.
+
+## AUTUMN AND WINTER PRODUCTS, US STOCK. (2026-09-23)
+Why: the fabric pool lounger is out of season, and the feedback badge needs sales from late
+November. **LIMIT, stated first: this session cannot read month-by-month sold history (Terapeak
+needs a browser), so "winter" means products only useful in winter, measured on what sells NOW,
+at the start of autumn.** Excluded on purpose: anything heated or battery-powered (heated gloves,
+hand warmers) and anything safety-rated (ski helmets). Ten ad-hoc lane specs (not added to
+`lane_screen.CANDIDATES`), `lane_deep.read_lane`, n=20, keyword filter, rows in
+`product data/lane_deep_winter_20260923.json`:
+```
+  lane               active  sold%  sample/mo  best/mo  selling $  branded%
+  windshield-cover    17371   80.0     65.5      22.4     11.29      31.2
+  ski-gloves          11415   50.0     32.5      13.0     11.99      50.0
+  snow-gaiters          606   50.0     29.2       7.0     13.34      10.0
+  ski-goggles          2856   60.0      8.6       2.0     21.99      41.7
+  ice-cleats            693   55.0      7.5       2.1     14.75      18.2
+  ski-boot-bag         1648   45.0      8.3       2.5     49.99      88.9
+  snow-sled            3120   40.0      8.3       4.1     30.99      87.5
+  snowshoes            2722   15.0      4.2       3.3     35.00     100.0
+  ski-bag              2591   30.0      2.3       1.0     77.42      83.3
+  ice-fishing-rod       448   10.0      4.0       2.1     47.18     100.0
+```
+**THE FINDING: every $25+ winter lane is brand-dominated (83 to 100% of sellers branded) and
+small. The unbranded winter lanes that sell are $11 to $15.** US-stock supply for the cheap ones:
+snow gaiters none; ski goggles none (only inserts and motorbike goggles); **windshield covers all
+lose on US shipping** ($4.68 to $43.17 per item, best landed $8.27 against an $11.29 sale);
+ice cleats mostly 505 or 1 in stock. The best cleat rows are 24-tooth silicone grippers,
+3256812943058835 ($4.55 + $2.99 = $7.54) and 3256812764063684 ($4.69 + $2.99), about **$2.70
+net (18%) at $14.75, SIZE L ONLY**, stock 45, which cannot serve a lane that sells by shoe size.
+**Nothing buildable.** Across three screens on 2026-09-23 (pillow, $25+, winter) about 30 US-stock
+products were read and ONE cleared cost comfortably: the fabric pool lounger, out of season.

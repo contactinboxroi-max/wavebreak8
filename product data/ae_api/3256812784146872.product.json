@@ -1,0 +1,165 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:-2;200007763:201336106",
+      "offer_sale_price": "23.05",
+      "sku_id": "12000059933062097",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "62.30",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "23.05",
+      "sku_available_stock": 15,
+      "id": "14:-2;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Model3.17-26.gray",
+         "sku_image": "https://ae01.alicdn.com/kf/S932f41cefdfb4a158ed21f9101c795bfP.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": -2,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:-3;200007763:201336106",
+      "offer_sale_price": "23.05",
+      "sku_id": "12000059933062098",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "62.30",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "23.05",
+      "sku_available_stock": 14,
+      "id": "14:-3;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Model3.17-26.Black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa2c82a2864054c6a9486553320ffc5f6E.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": -3,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S1b4b7d2953cf4194a17d346d116d5dd6m.jpg;https://ae01.alicdn.com/kf/S95fdb50313e54406aa7f110d7ecddfbcy.jpg;https://ae01.alicdn.com/kf/Sea87d9999e7e45cc8dda48ef0f41e453u.jpg;https://ae01.alicdn.com/kf/Sa9c03868a8ce4aada52c77158500b66fl.jpg;https://ae01.alicdn.com/kf/Sa184a55912754ad7966a72f33750e31cb.jpg;https://ae01.alicdn.com/kf/S650efa8ead6349cc80d1327ba7582496t.jpg;https://ae01.alicdn.com/kf/S6d0a17c22d3a44d49f503f74874eb9a7s.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 39,
+    "package_height": 3,
+    "package_length": 48,
+    "gross_weight": "0.95",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012970461624,
+    "sub_product_id": "{\"US\":3256812784146872}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6059f21776a84f4fb6521f55b4bc4abeu.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc58db8e992b6438784735aef53d59afe1.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa184a55912754ad7966a72f33750e31cb.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1b4b7d2953cf4194a17d346d116d5dd6m.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S083fef867f5a45b785257143b836c1dd5.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S10ef2d2a41a64775a80da7d270ff0091b.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7325c65038ef4f52823121cc8fcfbaa4I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa76d6b6bbc54dfe96d8cd2756d656bdN.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d0a17c22d3a44d49f503f74874eb9a7s.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Ice Blue Roof Sunshade for Tesla Model 3 2017-2026 \u2013 Panoramic Glass Roof Sun Protection Cover, Interior Shade with Storage Bag",
+    "evaluation_count": "0",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200095158,
+    "product_id": 3256812784146872,
+    "detail": "<p>Tailored Panoramic Roof Shade for Tesla Model 3\r</p><p>\r</p><p>Designed exclusively for Tesla Model 3, this panoramic roof sunshade follows the shape of the vehicle\u2019s glass roof for a neat, secure, and vehicle-specific fit. The fitted design helps provide broad overhead coverage without cutting, trimming, or complicated modification, making it a practical interior accessory for daily driving and outdoor parking.\r</p><p>\r</p><p>Reduce Direct Sunlight from Above\r</p><p>\r</p><p>The large panoramic glass roof creates an open and spacious cabin, but it can also allow strong sunlight to enter from above. This roof sunshade helps reduce direct overhead sun exposure and limits heat buildup inside the vehicle, helping create a more comfortable cabin environment during sunny days and warm-weather parking.\r</p><p>\r</p><p>Reflective Honeycomb Surface\r</p><p>\r</p><p>A distinctive honeycomb-style reflective structure helps reflect incoming sunlight before it passes through the panoramic glass. The textured reflective surface combines practical sun-blocking performance with a clean, modern appearance that works naturally with the minimalist interior design of the Model 3.\r</p><p>\r</p><p>Designed for Broad Roof Coverage\r</p><p>\r</p><p>Rather than using a generic rectangular shade, this sunshade is shaped around the panoramic roof area of the Model 3. Its fitted profile helps cover the main glass roof section and reduce exposed areas, providing more consistent shade across the cabin while maintaining a clean installed look.\r</p><p>\r</p><p>Simple Clip-On Mounting\r</p><p>\r</p><p>No drilling, adhesive, or complicated tools are required. Position the sunshade along the panoramic roof and secure it using the included mounting clips. The clip-on installation system is designed to keep the shade properly positioned while making removal straightforward whenever you want to enjoy the open glass roof again.\r</p><p>\r</p><p>Mounting Clips Included\r</p><p>\r</p><p>The necessary clips are included with the product, so there is no need to purchase a separate mounting kit for normal installation. Simply align the shade with the roof area and use the clips to secure it in place.\r</p><p>\r</p><p>Completely Non-Electrical Design\r</p><p>\r</p><p>This panoramic sunshade requires no charging, wiring, plugs, or connection to the vehicle\u2019s electrical system. Once installed, it provides passive shade protection without adding another powered accessory to your interior.\r</p><p>\r</p><p>Convenient for Daily and Seasonal Use\r</p><p>\r</p><p>Use the sunshade during hot weather, long outdoor parking periods, daily commuting, or road trips. When additional sunlight is preferred, the shade can be removed and stored in the trunk or another suitable storage area for later use.\r</p><p>\r</p><p>A Practical Model 3 Interior Upgrade\r</p><p>\r</p><p>Whether your Model 3 is parked outside your home, at work, or under strong summer sunlight, this panoramic roof sunshade provides a simple way to reduce direct overhead sun exposure and make the cabin more comfortable. Its custom-fit shape, reflective honeycomb construction, and tool-free clip installation make it a useful addition for everyday Model 3 ownership.\r</p><p>\r</p><p>Product Information\r</p><p>\r</p><p>Compatibility: Tesla Model 3 Only\r</p><p>Installation Method: Clip-On Installation\r</p><p>Mounting Accessories: Clips Included\r</p><p>Power Required: No\r</p><p>Installation Location: Panoramic Glass Roof\r</p><p>Main Functions: Sun Blocking, Heat Reduction, Overhead Shade Protection<br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 360687,
+      "attr_name": "Material",
+      "attr_value": "Suede Fabric"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 1982837881,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Not Clothing or Textiles"
+     },
+     {
+      "attr_name_id": 200001085,
+      "attr_value_id": 200005943,
+      "attr_name": "Thickness",
+      "attr_value": "Standard"
+     },
+     {
+      "attr_name_id": 400023004,
+      "attr_value_id": 23399620951,
+      "attr_name": "Product application scenarios",
+      "attr_value": "Other"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105739773,
+    "store_name": "LCARS AutoParts Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317901735931788247",
+  "_trace_id_": "2140f89017901735931765445e0d43"
+ }
+}

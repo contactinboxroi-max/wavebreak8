@@ -1,0 +1,110 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "9.36",
+      "sku_id": "12000060131887376",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.66",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.36",
+      "sku_available_stock": 80,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S7c168ea698ac4948a7b2f5d8702db2a1y.jpeg;https://ae01.alicdn.com/kf/S36538d21ea8743c6afb34b8db3a566c9v.jpeg;https://ae01.alicdn.com/kf/S1335b5bc420c496b81cb20ee2c5594f5u.jpeg;https://ae01.alicdn.com/kf/S310844d35f534b0383742955a9e3dea1j.jpeg;https://ae01.alicdn.com/kf/S5d8178bf4fdc4ce281a94721c76d8c8a9.jpeg;https://ae01.alicdn.com/kf/Sbba530e60a684a5d8fd6d7560513447dm.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 5,
+    "package_length": 23,
+    "gross_weight": "0.85",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013062648797,
+    "sub_product_id": "{\"US\":3256812876334045}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Inflatable Pool Float - Extra Large Fabric Pool Lounger, Ultra Comfortable Inflatable Water Float for Adults, with Headrest, Suitable for Beach, Lake, and Pool Floatation, Size 68Inchx34Inch, Ideal for Summer Water Parties, Games, and Activities\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S36538d21ea8743c6afb34b8db3a566c9v.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c168ea698ac4948a7b2f5d8702db2a1y.jpeg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Inflatable Pool Float - Extra Large Fabric Pool Lounger, Ultra Comfortable Inflatable Water Float for Adults, with Headrest, Suitable for Beach, Lake, and Pool Floatation, Size 68inchx34inch , Ideal for Summer Water Parties, Games, and Activities",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100005664,
+    "product_id": 3256812876334045,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Inflatable pool float - extra large fabric pool lounger, ultra comfortable inflatable water float for adults, with headrest, suitable for beach, lake, and pool floatation, size 68inchx34inch, ideal for summer water parties, games, and activities<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S36538d21ea8743c6afb34b8db3a566c9v.jpeg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c168ea698ac4948a7b2f5d8702db2a1y.jpeg\" slate-data-type=\"image\"></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 227611301,
+      "attr_value_id": 26731559821,
+      "attr_name": "Age",
+      "attr_value": "Above 13"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200012606,
+      "attr_name": "Type",
+      "attr_value": "Square Plate"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105795627,
+    "store_name": "GreenTower Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17901726881914147",
+  "_trace_id_": "21013cc617901726881893509e10af"
+ }
+}

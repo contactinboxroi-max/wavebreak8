@@ -1,0 +1,244 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#200x70cm;200007763:201336106",
+      "offer_sale_price": "1.39",
+      "sku_id": "12000044379399597",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.96",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "1.39",
+      "sku_available_stock": 497,
+      "id": "14:10#200x70cm;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfd3c6f36a6c84b5297660164ba0abaaaV.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "200x70cm",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#200x70cm;200007763:201336100",
+      "offer_sale_price": "5.45",
+      "sku_id": "12000044379399596",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.59",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "5.45",
+      "sku_available_stock": 487,
+      "id": "14:10#200x70cm;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfd3c6f36a6c84b5297660164ba0abaaaV.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "200x70cm",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#200x100cm;200007763:201336106",
+      "offer_sale_price": "1.77",
+      "sku_id": "12000044379399599",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.76",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "1.77",
+      "sku_available_stock": 494,
+      "id": "14:29#200x100cm;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd7a28a0343e6421089c13286cd1fa4d2p.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "200x100cm",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#200x100cm;200007763:201336100",
+      "offer_sale_price": "6.17",
+      "sku_id": "12000044379399598",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.12",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "6.17",
+      "sku_available_stock": 432,
+      "id": "14:29#200x100cm;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd7a28a0343e6421089c13286cd1fa4d2p.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "200x100cm",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sf86f7f1e7b06454894049703392cb9f3B.jpg;https://ae01.alicdn.com/kf/Sd158da01b2db4eaab208020aeddf5d151.jpg;https://ae01.alicdn.com/kf/S0a58f44508494df4b6215bb2c54c02fbu.jpg;https://ae01.alicdn.com/kf/S7a767c7aab784906aca1913539dc3e9dX.jpg;https://ae01.alicdn.com/kf/S0f478ee6fc1c455ca02e92ffd97f0e0cN.jpg;https://ae01.alicdn.com/kf/Sb796eab9993e4f41ab42d694dcb237c5l.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 4,
+    "package_length": 20,
+    "gross_weight": "0.090",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008251400444,
+    "sub_product_id": "{\"US\":3256808065085692}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Car Windshield Protector Car Exterior Protection Prevent Snow Ice Sun Shade Dust Frost Freezing Snow Windshield Cover Car Cover\\n\\n\\nBullet Points:\\n1.Effortlessly Adaptable: With a double-sided design, this Windshield Cover for Ice and Snow features a silver-coated side for sun protection and heat insulation, and a black rubber side for frost and snow protection. Meet the needs of users in different scenarios, making it versatile and functional \\n2.Not Easy to Break: Expertly designed from 190T silver-plated cloth, this windshield cover boasts a smooth touch finish that provides excellent insulation against sunlight, while also providing waterproof and dustproof functionality; making maintenance a breeze, it stays immaculate even after prolonged use \\n3.Efficient Visibility Maintenance: Crafted with a waterproof coating, this Windshield Cover effectively prevents freezing and fogging, ensuring water cannot penetrate, thus maintaining a clear windshield \\n4.Easy Setup: Shield your windshield from ice and snow with ease using our Windshield Cover. Its two strong suction cups provide protection against harsh conditions. No worries about it loosening or falling off, simply attach with our Suction Cup Installation feature for secure coverage \\n5.Wide Compatibility: This windshield cover is a dependable and practical addition to your automotive accessories. Built for compatibility with most cars and vehicles including SUVs, RVs, sedans, and trucks, it keeps windprotects clear, providing excellent visibility even in inclement weather conditions \\nOur Windshield Snow Ice Cover is well-made to meet the needs of different scenarios such as SUV, RV, sedan, and truck. Equipped with two strong suction cups, it ensures water cannot penetrate into your windshield during rain or snow. Keep your car safe and save time with our enduring cover.\\nSpecifications:\\nName: Windshield Cover for Ice and Snow\\nMaterial: Silver Tape\\nProduct Size: A: about 200x70cm/78.74x27.56 inches, B: about 200x100cm/78.74x39.37 inches\\nPacking List:\\nWindshield Cover for Ice and Snow*1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0d75bc513949413ca2a82e28f6f04ce0x.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5650373075e6461aa258a0e5566921a0o.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4631b77da26c416094079fe5ee8188baS.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4568211cc16843a4966d50a5e74f9890t.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sadf0803a39054180a1f5e3f8d15555b3r.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2548242241ab43c1a90958fb2a472c1cK.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfd3c6f36a6c84b5297660164ba0abaaaV.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Car Windshield Protector Car Exterior Protection Prevent Snow Ice Sun Shade Dust Frost Freezing Snow Windshield Cover Car Cover",
+    "evaluation_count": "5",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200095158,
+    "product_id": 3256808065085692,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"title--wrap--UUHae_g\" style=\"text-align:center;box-sizing:border-box;-webkit-tap-highlight-color:transparent;outline:0px;margin:16px 0px 0px;padding:0px;\"><h1 data-pl=\"product-title\" data-tticheck=\"true\" data-spm-anchor-id=\"a2g0o.detail.0.i1.2819OzewOzewQ8\" style=\"box-sizing:border-box;-webkit-tap-highlight-color:transparent;outline:0px;color:var(--color-black);display:inline;font-size:var(--font-size-2);font-weight:var(--font-weight-bold);line-height:var(--font-lineheight-3);margin:0px;vertical-align:middle;\">Car Windshield Protector Car Exterior Protection Prevent Snow Ice Sun Shade Dust Frost Freezing Snow Windshield Cover Car Cover</h1></div><br /><p><br></p><br /><p>Bullet Points:</p>1.Effortlessly Adaptable: With a double-sided design, this Windshield Cover for Ice and Snow features a silver-coated side for sun protection and heat insulation, and a black rubber side for frost and snow protection. Meet the needs of users in different scenarios, making it versatile and functional <br>2.Not Easy to Break: Expertly designed from 190T silver-plated cloth, this windshield cover boasts a smooth touch finish that provides excellent insulation against sunlight, while also providing waterproof and dustproof functionality; making maintenance a breeze, it stays immaculate even after prolonged use <br>3.Efficient Visibility Maintenance: Crafted with a waterproof coating, this Windshield Cover effectively prevents freezing and fogging, ensuring water cannot penetrate, thus maintaining a clear windshield <br>4.Easy Setup: Shield your windshield from ice and snow with ease using our Windshield Cover. Its two strong suction cups provide protection against harsh conditions. No worries about it loosening or falling off, simply attach with our Suction Cup Installation feature for secure coverage <br>5.Wide Compatibility: This windshield cover is a dependable and practical addition to your automotive accessories. Built for compatibility with most cars and vehicles including SUVs, RVs, sedans, and trucks, it keeps windprotects clear, providing excellent visibility even in inclement weather conditions <br>Our Windshield Snow Ice Cover is well-made to meet the needs of different scenarios such as SUV, RV, sedan, and truck. Equipped with two strong suction cups, it ensures water cannot penetrate into your windshield during rain or snow. Keep your car safe and save time with our enduring cover.<br><br><br>Specifications:<br>Name: Windshield Cover for Ice and Snow<br>Material: Silver Tape<br>Product Size: A: about 200x70cm/78.74x27.56 inches, B: about 200x100cm/78.74x39.37 inches<br><br>Packing List:<br>Windshield Cover for Ice and Snow*1<br /><img src=\"https://ae01.alicdn.com/kf/S0d75bc513949413ca2a82e28f6f04ce0x.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S5650373075e6461aa258a0e5566921a0o.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S4631b77da26c416094079fe5ee8188baS.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S4568211cc16843a4966d50a5e74f9890t.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sadf0803a39054180a1f5e3f8d15555b3r.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S2548242241ab43c1a90958fb2a472c1cK.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sfd3c6f36a6c84b5297660164ba0abaaaV.jpg\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 32456611646,
+      "attr_name": "Material",
+      "attr_value": "Crystal"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 4388665,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Knit"
+     },
+     {
+      "attr_name_id": 200001085,
+      "attr_value_id": 200005668,
+      "attr_name": "Thickness",
+      "attr_value": "Fleece"
+     },
+     {
+      "attr_name_id": 400023004,
+      "attr_value_id": 3592930,
+      "attr_name": "Product application scenarios",
+      "attr_value": "Kitchen"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "suitable_for",
+      "attr_value": "Women, Men"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "usage_scenarios",
+      "attr_value": "Outdoor, Travel"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102724806,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Car Interior D Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017901735765921152",
+  "_trace_id_": "2140f88817901735765902806e0dfc"
+ }
+}

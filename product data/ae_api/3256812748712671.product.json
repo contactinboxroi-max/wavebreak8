@@ -1,0 +1,150 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193;200007763:201336106",
+      "offer_sale_price": "9.53",
+      "sku_id": "12000059822942704",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.42",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.53",
+      "sku_available_stock": 200,
+      "id": "14:193;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa010ed1c759a439a976c5158dc9cefa8H.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004890;200007763:201336106",
+      "offer_sale_price": "9.53",
+      "sku_id": "12000059822942703",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.42",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.53",
+      "sku_available_stock": 200,
+      "id": "14:200004890;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S1dd58b669fbd4233867c4316d3fae8276.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S75faa2ffe57748f8a1d0176b71efc89dj.jpg;https://ae01.alicdn.com/kf/S4407ec8b366e4a13ad174aef4aa38105F.jpg;https://ae01.alicdn.com/kf/S2fb6de26960c41cd983c06c9cf1c4a1e1.jpg;https://ae01.alicdn.com/kf/S30642e7e50b245d8a060d451fef6938bN.jpg;https://ae01.alicdn.com/kf/Sa7ae96ed3b22440da1b146a79cb288b2Q.jpg;https://ae01.alicdn.com/kf/Sdd6e4c5f4a204bdd89589410176997a24.jpg;https://ae01.alicdn.com/kf/S9f27fd0cd6424e3eaac978eba79f6d4fM.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.4",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012935027423,
+    "sub_product_id": "{\"US\":3256812748712671}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Size of Large-Capacity Gray Single-Layer Lunch Bag\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S68571298c8b9475d903fbf9797eaecc7k.jpg\",\"style\":{\"width\":1428,\"height\":1428}}},{\"type\":\"text\",\"data\":{\"content\":\"Size of Large-Capacity Black Double-Layer Lunch Bag\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S064e1a032ba24097afda1842692227dfX.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Multi-purpose\u3011\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable for weekend picnics, taking meals to work, and keeping beer cold on the beach. It can also be used as a daily casual tote bag, for both men and women.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S731cec2bce1f4b88bedc673efda14961x.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Leak-Proof & Insulated\u3011\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Thickened one-piece PEVA lining with seamless design to prevent leakage. The lining is made of thermal insulation material for long-lasting warmth or cold retention, and can also hold ice cubes.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8de618b3aeb44e45aa48f9a3e087897dv.jpg\",\"style\":{\"width\":1139,\"height\":1139}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64b3122b1da143d0b512066ef80b6ffeS.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Easy to Clean\u3011\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"The PEVA lining has a smooth surface and can be wiped clean easily. You can safely put used tableware inside without worrying about cleaning troubles.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2d70799ddf4e4c92b435a0faa05b1ae2t.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"text\",\"data\":{\"content\":\"Quality Customer Service: If you encounter any problems during use, please feel free to contact us. Your satisfaction is always our goal.\",\"style\":{}}}]}",
+    "subject": "Insulated Lunch Bag with Adjustable Shoulder Strap, Leak\u2011Proof Reusable Cooler Tote Bag, Large Capacity Thermal Food Container for Work, Picnic, Outdoor Travel",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 380610,
+    "product_id": 3256812748712671,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Size of Large-Capacity Gray Single-Layer Lunch Bag<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S68571298c8b9475d903fbf9797eaecc7k.jpg\"></p>\n\n<p>Size of Large-Capacity Black Double-Layer Lunch Bag<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S064e1a032ba24097afda1842692227dfX.jpg\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\">\u3010Multi-purpose\u3011<br>\nSuitable for weekend picnics, taking meals to work, and keeping beer cold on the beach. It can also be used as a daily casual tote bag, for both men and women.</span><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S731cec2bce1f4b88bedc673efda14961x.jpg\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\">\u3010Leak-Proof &amp; Insulated\u3011<br>\nThickened one-piece PEVA lining with seamless design to prevent leakage. The lining is made of thermal insulation material for long-lasting warmth or cold retention, and can also hold ice cubes.</span><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8de618b3aeb44e45aa48f9a3e087897dv.jpg\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64b3122b1da143d0b512066ef80b6ffeS.jpg\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\">\u3010Easy to Clean\u3011<br>\nThe PEVA lining has a smooth surface and can be wiped clean easily. You can safely put used tableware inside without worrying about cleaning troubles.</span><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2d70799ddf4e4c92b435a0faa05b1ae2t.jpg\"></p>\n\n<p><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\">Quality Customer Service: If you encounter any problems during use, please feel free to contact us. Your satisfaction is always our goal.</span></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 529,
+      "attr_name": "Material",
+      "attr_value": "CANVAS"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015189,
+      "attr_name": "CN",
+      "attr_value": "Fujian"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105481145,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.5",
+    "store_name": "MIZA Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717901727376861144",
+  "_trace_id_": "2151fce817901727376855503e1107"
+ }
+}
