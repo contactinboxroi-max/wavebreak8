@@ -220,10 +220,18 @@ any session right after saving the code and ask it to run `--renew`.
 2. Copy the text after `code=` from the address bar of the GitHub 404 page.
 3. Replace `ALIEXPRESS_AUTH_CODE` in the environment settings with it. Nothing else.
 
-**ROUTINE STATUS 2026-09-23: CREATED, NOT YET PROVEN.** Two manual fires both ended "succeeded",
-but the second was told to run `--renew --force`, which must push a new vault commit, and the
-vault branch did NOT move (still `5f59401`). A routine run "succeeding" means the session ended
-cleanly, not that the job landed. The cause is unknown from the session that built it, which
-cannot read another session's transcript. Until a routine run is seen moving the vault branch,
-**the fallback is manual: any session can run `python aliexpress_api.py --renew`**, and a normal
-read (`--product`, `--shortlist`) also refreshes on its own when under one day of access remains.
+**ROUTINE STATUS 2026-09-23: PROVEN, after one fix by the owner.** The first two test fires ran
+in sessions with NO repository attached (a routine created through the tool stores no source),
+so there was nothing to run, and both still ended "succeeded". **A routine run "succeeding" means
+the session ended cleanly, not that the job landed.** The owner attached
+`contactinboxroi-max/wavebreak8` in the routine's settings; the third fire read the vault and
+reported correctly (30 days of access, approval to 2026-11-22). A push FROM a routine session is
+still unobserved, because no refresh was due; the first real one is due around 2026-10-13, when
+under 10 days remain.
+**THE ROUTINE READS THE CODE FROM `claude/hormozi-store-constraint-ixwoz1` UNTIL IT IS MERGED**,
+because master has no `aliexpress_api.py`. Deleting that branch before a merge breaks renewal.
+
+**NO PLAINTEXT TOKEN FILE ANY MORE (fixed the same day).** The routine session found
+`.aliexpress_token.json` sitting un-ignored: `.gitignore` names it only on the hormozi branch, so
+on a master checkout the readable token was one `git add .` from being committed. The script now
+writes the token ONLY to the vault and unlocks it in memory each run.

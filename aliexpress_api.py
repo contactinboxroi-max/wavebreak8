@@ -18,9 +18,9 @@ calls), and the response parsing is defensive and saves the RAW reply, because t
 below are expected rather than observed. First real run: read the raw file before trusting a
 parsed column. docs/aliexpress-api.md has the run order.
 
-SECRETS. Never printed. The token reply is written to .aliexpress_token.json, which is gitignored,
-and ENCRYPTED to the vault branch (see VAULT_BRANCH), so a later session needs only the App Secret.
-Order of lookup: ALIEXPRESS_ACCESS_TOKEN, the token file, the vault.
+SECRETS. Never printed, and never written to disk in plaintext. The token reply lives only
+ENCRYPTED on the vault branch (see VAULT_BRANCH), so a session needs only the App Secret.
+Order of lookup: ALIEXPRESS_ACCESS_TOKEN, the vault, a legacy .aliexpress_token.json.
 
     python aliexpress_api.py --check                  # which settings are present, no network
     python aliexpress_api.py --auth-url               # the link the owner opens to approve the app
@@ -179,18 +179,18 @@ def vault_write(reply, note):
 
 
 def save(reply, note):
-    TOKEN_FILE.write_text(json.dumps(reply, indent=1) + "\n")
+    # The vault is the only store. No plaintext copy is written: a routine session on a branch
+    # whose .gitignore lacks .aliexpress_token.json found one sitting committable (2026-09-23).
     vault_write(reply, note)
     days = (int(reply.get("expire_time", 0)) / 1000 - time.time()) / 86400
     print(f"Token saved and vaulted on {VAULT_BRANCH}. Access token valid {days:.1f} more days.")
 
 
 def stored():
-    if TOKEN_FILE.exists():
-        return json.loads(TOKEN_FILE.read_text())
+    """The vault first (always current); a legacy plaintext file only if the vault is unreachable."""
     reply = vault_read()
-    if reply:
-        TOKEN_FILE.write_text(json.dumps(reply, indent=1) + "\n")
+    if reply is None and TOKEN_FILE.exists():
+        reply = json.loads(TOKEN_FILE.read_text())
     return reply
 
 
