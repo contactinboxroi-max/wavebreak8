@@ -477,3 +477,32 @@ units, not dominant. **NOT MEASURED, AND GUESSED IN CHAT BEFORE THIS READ:** tha
 copies flood these lanes (item location cannot show where a thing was made; only 1 of 800
 listings was China-located), the shop price in Israel, postage to the US, and the owner's time
 per order. One read, n=30. Rows: `product data/israel_lanes_20260923.json`.
+
+## ISRAEL-ORIGIN LANES, COSTED (2026-09-23, same day, owner asked Claude to do the research)
+**VERDICT: at Israeli SHOP prices, neither tallit nor kiddush cup makes money. Only a wholesale
+price from a maker could change that, and nobody has asked one yet.**
+**1. The "tallit" lane read above is mostly NOT an Israeli product.** Its top sellers are Messianic
+(Christian) polyester prayer shawls at $18.88 to $28.95 shipped from the US. That is where the
+$26.55 typical and most of the 56.8 units/mo come from.
+**2. What Israel-located sellers actually sell (Browse, 300 listings per query, sold/age per listing,
+rows in `product data/israel_sellers_sold_20260923.json`):** 64 tallit listings, 54 kiddush cup.
+Adult kosher acrylic tallits at $80.52 to $85.49 free shipping sell about **0.16 to 0.42 per
+listing per month**. The best Israel tallit listing is a Messianic shawl at $25.99, 2.28/mo.
+Kiddush cups $61 to $83: 0.24 to 0.46/mo per listing. Small, slow lanes.
+**3. Shop price in Israel (web, not a signed-in quote):** Talitania acrylic tallit sizes 50/55/60
+at **₪260 + ₪30 delivery** (zap.co.il offer 22703773); ₪160 at one shop per a search snippet, page
+unreachable from here, so unverified. Silver-plated kiddush cup with saucer ₪243
+(mishkan-hatchelet). Wool tallits ₪299 to ₪543.
+**4. Postage to the US, Israel Post tariff booklet dated 01.01.2025 (2026 rates may be higher;
+the calculator is captcha-gated).** USA is group 1. Airmail, NO tracking, at the counter:
+250-500g ₪44, 500-750g ₪56, 750-1,000g ₪67. ECO-POST private customers (tracked, 5 to 7 business
+days): 251-500g ₪74, 501-750g ₪87, 751-1,000g ₪101 (₪5 less if prepared at home). Tallit weight
+NOT measured.
+**5. The arithmetic, fees from `list.fees_model()` (15.54% + $0.40), no promotion, ₪3.0097/$:**
+an $84.18 tallit nets $70.70. Minus tracked postage 500-750g ($28.91) and the ₪160 tallit
+($53.16) = **-$11.37**. Untracked postage instead = -$1.07. With 12% promotion, $10.10 worse.
+For 20% profit the tallit must cost at most **₪75 (tracked) or ₪106 (untracked)**. Kiddush cup:
+the shop price alone ($80.74) exceeds the eBay price. Messianic shawl at $25.99: $6.93 left
+after untracked postage, before buying the shawl.
+**Tracking matters here:** both lifetime negatives are cancellation and non-delivery, so untracked
+airmail is not a real option on this account.
