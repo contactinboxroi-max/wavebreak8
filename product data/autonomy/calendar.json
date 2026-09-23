@@ -100,6 +100,15 @@
    "repeat_days": null,
    "done": true,
    "outcome": "DONE EARLY, 2026-09-23. Owner gave the go the same day as a third freeze override. adventure_size_fix.py --commit: description and gallery [0] [1] [3] corrected, both PUTs GET-verified AS SENT, video intact, verify.py IN SYNC, journal 6f0d9b1600f6. Undo: python adventure_size_fix.py --revert --commit. The listing VIDEO still showed 2-20L; replaced the same day with ce54814f1a00ab8e4243137affffc294 (video_attach.py --replace, GetItem-confirmed, served frames re-read), journal a61024d74e63."
+  },
+  {
+   "id": "pool-lounger-spring-check",
+   "due": "2027-02-15",
+   "what": "Spring check on the fabric pool lounger, AliExpress 3256812876334045 (US warehouse): owner reads it signed in at a cart, then re-read the eBay lane",
+   "why": "The one product from the 2026-09-23 US-stock screens that cleared cost comfortably: $9.36 landed, free US shipping, US 3-9 days, stock 80, against eBay listings selling at a median $42.47 (lane_deep, n=30, 'fabric pool float lounger'); about $15.59 net (44.6%) at $34.99. HELD, not built, because it was late September, the end of pool season. Open risks at the time: $9.36 against a $40.66 list is the same shape that turned out to be a one-per-shopper intro deal on the Feliztrip pillow; the lane is small (best seller 3.8/mo) and led by brands (Swimline, SwimWays). Owner chose to hold it for spring on 2026-09-23. Detail: docs/lanes.md, '$25+ SINGLE PRODUCTS FROM US STOCK'.",
+   "then": "Owner opens https://www.aliexpress.us/item/3256812876334045.html signed in, US storefront, and reads: any 'Max. 1 pcs/shopper' or 'only 1 left', the cart total, stock. Then aliexpress_api.py --product 3256812876334045 and a lane_deep re-read of 'fabric pool float lounger'. Repeatable price near $9-10 landed and the lane still selling -> build from _templates/ as a single product, per-action confirm. Intro deal, dead listing, or lane gone -> close it in docs/lanes.md.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
