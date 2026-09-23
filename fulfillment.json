@@ -347,7 +347,7 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256806677515929.html",
               "cost": 2.18,
               "isChoice": true,
-              "note": "Pick BLACK. Keeps phone dry + floats if dropped overboard."
+              "note": "Pick BLACK. Keeps phone dry + floats if dropped overboard. **API re-read 2026-09-23: BLACK is $2.41 with only 13 in stock** (white and blue ~$3.23, ~1000 each). This pouch sits in SIX kits, so black stock is the store's biggest single-part risk. If black runs out, the Adventure kit's pouch 3256811891315035 is a live black airbag pouch with a lanyard ($2.49, 887 in stock), but it is an equivalent design, not the one photographed, so a swap is an owner call."
             },
             {
               "name": "Magnetic cruise hooks, heavy-duty, 3pc",
@@ -368,7 +368,7 @@
               "supplierUrl": "https://www.aliexpress.us/item/1005004373438103.html",
               "cost": 2.18,
               "isChoice": true,
-              "note": "Pick solid dark color (dark blue used in 07-26 test, $1.60, 'Only 2 left'). Neck lanyard + waterproof sleeve for cruise card/room key."
+              "note": "Pick solid dark color (dark blue used in 07-26 test, $1.60, 'Only 2 left'). Neck lanyard + waterproof sleeve for cruise card/room key. **API re-read 2026-09-23: dark blue $1.63, stock 5, and its US freight quote FAILED (506).** The listing's lanyard photo shows six colours, so any solid colour matches it: fall back to blue $1.57 (stock 469) or orange / yellow / green (475 to 491). Avoid 'pink', which is photographed RED and has 1 left."
             },
             {
               "name": "Black retractable badge reel set w/ lobster clasp + waterproof holder",
@@ -378,7 +378,7 @@
               "note": "Pick BLACK. Clip-on reel for cruise card at gangway scan-out."
             }
           ],
-          "note": "**REPAIRED 2026-09-22: the dead RFID wallet has been replaced with a live one, so this cart CAN be built again. It could NOT between 2026-09-21 and 2026-09-22.** Order ALL 5 as ONE Choice cart. Free ship needs subtotal >$10 (US threshold, confirmed 2026-07-26 cart-tax test; earlier $12 was IL-context, irrelevant). Planned cart US-ship: subtotal $12.57 (pouch 2.18 + hooks 3.06 + RFID 3.32 + lanyard 2.18 + badge 1.83) -> clears the threshold by $2.57, so shipping should be FREE. The replacement wallet is $0.38 more than the dead one, so the margin is $0.38 thinner, not broken. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$13.88). LOW STOCK at the 07-26 test: lanyard dark blue 'Only 2 left' - reconfirm at order-time. Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
+          "note": "**REPAIRED 2026-09-22: the dead RFID wallet has been replaced with a live one, so this cart CAN be built again. It could NOT between 2026-09-21 and 2026-09-22.** Order ALL 5 as ONE Choice cart. Free ship needs subtotal >$10 (US threshold, confirmed 2026-07-26 cart-tax test; earlier $12 was IL-context, irrelevant). Planned cart US-ship: subtotal $12.57 (pouch 2.18 + hooks 3.06 + RFID 3.32 + lanyard 2.18 + badge 1.83) -> clears the threshold by $2.57, so shipping should be FREE. The replacement wallet is $0.38 more than the dead one, so the margin is $0.38 thinner, not broken. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$13.88). LOW STOCK at the 07-26 test: lanyard dark blue 'Only 2 left' - reconfirm at order-time. Ship-to = eBay buyer address (dropship). STOP at cart, owner pays. **API re-read 2026-09-23, all 5 parts alive and quoting US delivery in 6 to 13 days:** pouch black $2.41 (stock 13), hooks 3pc black '3pcs-D16-hei' $3.12 (58), RFID wallet black $3.31 (12), lanyard blue $1.57 (469; dark blue 5 left, freight quote failed), badge reel $2.12 (49). Subtotal ~$12.53, still over $10, landed ~$13.47, so the recorded $13.88 stays conservative. Wallet and pouch stock are both low."
         }
       ]
     },
@@ -435,27 +435,27 @@
           "components": [
             {
               "name": "Heavy-duty roll-top dry bag 20L",
-              "supplierUrl": "https://www.aliexpress.us/item/3256811634940679.html",
-              "cost": 8.95,
+              "supplierUrl": "https://www.aliexpress.us/item/3256805820950973.html",
+              "cost": 5.62,
               "isChoice": true,
-              "note": "Pick 20L, color BLUE (matches listing photo). $8.95 US-ship variant-confirmed. Listing offers 5/10/20/40/70L; take 20L. Reconfirm swatch + stock at order-time."
+              "note": "**RE-SOURCED 2026-09-23. THE PREVIOUS SUPPLIER 3256811634940679 CAN NO LONGER SUPPLY THE BAG THE LISTING SHOWS.** Read through the AliExpress API (`aliexpress_api.py`, product + freight, US ship-to) and by laying every variant's swatch photo beside the listing's own photos. The listing's hero shows a SKY-BLUE 20L bag. On the old supplier that is variant code **L3**, and it read **stock 0, freight 505 DELIVERY_NOT_AVAILABLE**. Its codes are opaque (L/Z/O/G = colour family, the digit = size), and the API's 'Color' names are WRONG for them (Z3 is magenta but reads 'Blue'), so the swatch PHOTO is the only reliable key; each swatch prints its size. THIS supplier (Perfect-Sports Store, 700+ sold, 4.6 stars, 108 reviews) sells the SAME bag (same photos, same 'FeelNature Outdoors' logo, same code scheme). **Pick L3 = sky blue 20L, $5.62, stock 1 on 2026-09-23, CAINIAO_FULFILLMENT_STD 6-11 days, $1.99 alone (the same method and fee as the known-Choice parts, so it should pool free over $10; Choice status itself is NOT in the API, the cart confirms it).** BACKUP: 3256808473859930 variant L3, sky blue 20L, $5.27, stock 1, but its US freight quote FAILED (506 DELIVERY_SERVICE_EXCEPTION), so it is unproven. **SKY-BLUE 20L SUPPLY IS THIN: 2 units found across the market, and the listing's quantity is 2.** If both are gone at order time, STOP and ask the owner: other colours of the same 20L bag are in stock ($6.09 to $6.60), but the hero shows sky blue, so shipping another colour is an owner call (message the buyer first), never a silent swap. The old $8.95 figure is superseded; no 20L variant on any of these listings costs that today."
             },
             {
               "name": "5PC nesting dry bag set (2/5/10/15/20L)",
-              "supplierUrl": "https://www.aliexpress.us/item/3256811634580798.html",
-              "cost": 4.06,
+              "supplierUrl": "https://www.aliexpress.us/item/3256806958014542.html",
+              "cost": 9.23,
               "isChoice": true,
-              "note": "Pick Default 5PC set (assorted colors). $4.06 US-ship. 4.5 star, 107+ sold. Reconfirm in-stock at order-time."
+              "note": "**RE-SOURCED 2026-09-23, AND THE OLD COST WAS WRONG BY 3.4x.** The recorded $4.06 was the price of the old supplier's cheapest variant, **'BS', whose own swatch photo reads 'Only 1pc bag'**. A real 5-piece set on that listing (3256811634580798) costs **$13.46 to $14.11** (assorted 'C' $13.84, stock 11). Same trap as the kayak seat: a single read shows the DEFAULT variant's price. So this kit had been costed with one bag where the buyer is promised five. THIS supplier (Outdoor-Sporting Store, 3000+ sold, 4.6 stars, 712 reviews) sells the IDENTICAL set: its gallery carries the same two photos our listing uses (the five single-colour sets, and the assorted set with the size chart). **Pick 'mixed 5pcs' (one each: navy, black, green, orange, red), $9.23, stock 12, CAINIAO_FULFILLMENT_STD 6-10 days.** Its own 'only 1pc' variant exists here too ($3.65): DO NOT pick it. BACKUPS: HOMEFISH 3256807891116211 'mixed 5pcs' $11.25 (stock 5); the old supplier's 'C' $13.84. **HONESTY FLAG, OPEN, OWNER DECISION:** both suppliers' own size chart reads **1.5L (W 21cm H 19cm) / 2.5L (W 30cm D 24cm) / 3.5L (W 37cm D 24cm) / 4.5L (W 39.5cm D 27.5cm) / 6L (W 43cm D 33cm)**. The listing says **2L / 5L / 10L / 15L / 20L**, copied from the supplier's TITLE. See docs/listings/KITS.md."
             },
             {
               "name": "IPX8 floating waterproof phone pouch w/ lanyard",
               "supplierUrl": "https://www.aliexpress.us/item/3256811891315035.html",
-              "cost": 2.55,
+              "cost": 2.49,
               "isChoice": true,
-              "note": "**REPLACED 2026-09-22. THE PREVIOUS SUPPLIER 3256809762426441 IS DEAD AND MUST NOT BE RE-ORDERED.** Re-confirmed live on 2026-09-22 with `supplier_check.py --backend local --id 3256809762426441` -> DEAD, 'page says can not be found'. The 2026-09-21 finding stands; nothing here reverses it. THIS REPLACEMENT was read on a RENDERED PDP the same day: title 'Floating Waterproof Phone Pouch with Soft Lanyard, IPX8 Transparent Touch Screen Case Airbag for Swimming Diving Beach', **$2.55**, classifier ALIVE, variants Pink / WHITE / Blue / black. **Pick BLACK.** Free shipping over $10, so it still pools with the other two components in ONE cart. TWO CAVEATS, both real: (1) this is a PAGE read, so the CART is still the authority on price and shipping; (2) the composed gallery frame still shows the OLD pouch's photo, which is an equivalent design but not an identical one. Every claim the listing copy makes about this part (IPX8, floats, clear touch-through window, lanyard) still holds for the replacement. Reconfirm swatch + stock at order-time."
+              "note": "**REPLACED 2026-09-22. THE PREVIOUS SUPPLIER 3256809762426441 IS DEAD AND MUST NOT BE RE-ORDERED.** Re-confirmed live on 2026-09-22 with `supplier_check.py --backend local --id 3256809762426441` -> DEAD, 'page says can not be found'. The 2026-09-21 finding stands; nothing here reverses it. THIS REPLACEMENT was read on a RENDERED PDP the same day: title 'Floating Waterproof Phone Pouch with Soft Lanyard, IPX8 Transparent Touch Screen Case Airbag for Swimming Diving Beach', **$2.55**, classifier ALIVE, variants Pink / WHITE / Blue / black. **Pick BLACK.** Free shipping over $10, so it still pools with the other two components in ONE cart. TWO CAVEATS, both real: (1) this is a PAGE read, so the CART is still the authority on price and shipping; (2) the composed gallery frame still shows the OLD pouch's photo, which is an equivalent design but not an identical one. Every claim the listing copy makes about this part (IPX8, floats, clear touch-through window, lanyard) still holds for the replacement. Reconfirm swatch + stock at order-time. **API re-read 2026-09-23:** black $2.49, stock 887, CAINIAO_FULFILLMENT_STD 7-12 days, alive (Shop1105222693 Store, 23 sold, 4.0 stars, 4 reviews: a thin record, so re-check it at order time)."
             }
           ],
-          "note": "**REPAIRED 2026-09-22: the dead IPX8 pouch has been replaced with a live one, so this cart CAN be built again. It could NOT between 2026-09-21 and 2026-09-22.** Order ALL 3 as ONE Choice cart. Subtotal $15.56 > $10 US free-ship -> Shipping FREE. Tax added at checkout (~7.5% -> landed ~$16.73, up from $16.13 because the replacement pouch costs $0.56 more). Ship-to = eBay buyer address (dropship). STOP at cart, owner pays. The arithmetic here is a PLAN, never the authority: reconfirm to-the-cent at the cart."
+          "note": "**RE-SOURCED 2026-09-23 (20L bag and 5PC set), on top of the 2026-09-22 pouch repair.** Order ALL 3 as ONE cart. Planned subtotal **$17.34** (20L sky blue $5.62 + 5PC mixed $9.23 + pouch black $2.49) clears the $10 US free-ship threshold. + ~7.5% tax -> **landed ~$18.64**. At $34.99 and 12% promoted that nets **~$6.31 (18.0%)**, NOT the $8.22 (23.5%) the old record implied, because the old record costed the 5PC set at a single bag's price. Had nothing been re-sourced, today's cart on the old suppliers would be ~$22.93 (20L in another colour $6.60 + 5PC 'C' $13.84 + pouch $2.49) -> landed ~$24.65 -> **~$0.30 net (0.9%)**. API prices are CANDIDATE costs read signed out through the Open Platform; the cart is the authority on price, pooling and shipping. STOP at cart, owner pays. PREVIOUS NOTE (2026-09-22), kept for the record: REPAIRED 2026-09-22: the dead IPX8 pouch has been replaced with a live one, so this cart CAN be built again. Subtotal $15.56 > $10 -> free shipping, landed ~$16.73."
         }
       ]
     },

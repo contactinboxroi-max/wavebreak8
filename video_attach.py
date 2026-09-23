@@ -36,6 +36,13 @@ fix is that they all have to echo videoIds forward. Worth confirming.
 
     python video_attach.py adventure_drybag              # dry run, prints the diff
     python video_attach.py adventure_drybag --commit     # owner only
+
+REPLACING A VIDEO IS A DECISION, SO IT NEEDS THE OLD ID SPELLED OUT (added 2026-09-23).
+Without a flag, a listing that already carries a DIFFERENT video aborts. With
+`--replace <old videoId>` it proceeds only if the live listing carries EXACTLY that id, so a
+replace can never hit a video nobody named. First used to swap the Adventure kit's July video
+(it still showed the "2-20L" sizes the listing had just corrected):
+    python video_attach.py adventure_drybag --replace a7d9860219f0ab8e2f606bd3ffff787e
 """
 import argparse
 import json
@@ -129,6 +136,9 @@ def main():
     ap.add_argument("target", help="video key, itemId, videoId or listings.json key")
     ap.add_argument("--commit", action="store_true",
                     help="actually PUT. Owner runs this, never Claude.")
+    ap.add_argument("--replace", metavar="OLD_VIDEO_ID",
+                    help="allow replacing the listing's current video, but ONLY if it is "
+                         "exactly this id")
     a = ap.parse_args()
 
     key, entry, row = resolve(a.target)
@@ -193,11 +203,17 @@ def main():
             return
         print("\nOn the LISTING but NOT on the inventory record, so it is NOT durable: the next "
               "re-publish would drop it. Writing it to the record.")
+    elif already and already == a.replace:
+        print(f"\nREPLACE: listing carries {already}, which is exactly the id named by "
+              f"--replace. It will be swapped for {video_id}.")
     elif already:
+        hint = (f" --replace names {a.replace}, which is NOT the live video."
+                if a.replace else "")
         print(f"\n!! listing currently carries a DIFFERENT video {already}. "
-              f"Attaching would replace it. Aborting; decide deliberately.")
+              f"Attaching would replace it. Aborting; decide deliberately.{hint}")
         return
-    print("GetItem confirms the listing carries NO video right now.")
+    else:
+        print("GetItem confirms the listing carries NO video right now.")
 
     r = requests.get(res_url,
                      headers={"Authorization": f"Bearer {token}",

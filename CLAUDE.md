@@ -82,6 +82,16 @@ the only channel to them (watcher price-drop alert, community-reported, unverifi
 multi-variation listing). **pro-dive is in NEITHER live test**, so the 14-kit read stays clean.
 Margins are 7.0% / 6.9%, under the 12% autonomous floor on purpose: an attended owner call.
 Readout and the pre-set keep/revert rule: `calendar.json` `pro-dive-price-cut-readout`.
+**AMENDED A THIRD TIME 2026-09-23: OWNER OVERRIDE, adventure-drybag-kit 158121294734, AN
+HONESTY FIX.** The listing said its 5 nesting bags were 2L to 20L; the set's own size chart says
+1.5L to 6L. Description, gallery [0] [1] [3] corrected by `adventure_size_fix.py --commit`
+(GET-verified, video intact, verify.py IN SYNC). **This kit IS one of the 14 in the readout**, so
+on 2026-10-16 its row carries a hero change and cannot be read with the others. It drew 41
+impressions and 0 views in the 30 days before, so the aggregate is barely touched, but name it.
+Its VIDEO still played "2-20L" (built from the July frames) and was replaced the same day, owner
+go, with ce54814f1a00ab8e4243137affffc294. **A video is a snapshot of the gallery it was built
+from: a gallery fix is unfinished until the listing's video is watched.**
+Detail: the Adventure block in `docs/listings/KITS.md`.
 **ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers
 both live tests, because the dive-nav image change landed the same day. The baseline to beat is
 hard: **the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 09-14.**
@@ -707,8 +717,13 @@ bans that exist because an overclaim on this account costs more than the sale it
 clear $10.** Under that, about $1.99 flat. Ship-to is the eBay BUYER address. **STOP at cart,
 owner pays.**
 **SUPPLIER LINK ROT IS A RECURRING FAILURE AND IT ALWAYS FAILS SILENTLY: the page still
-loads.** Two suppliers are DEAD right now with no replacement sourced (RFID wallet ->
-cruise-kit, IPX8 pouch -> adventure-drybag-kit). Liveness needs a RENDERED page, which means
+loads.** The two found DEAD on 2026-09-21 (RFID wallet -> cruise-kit, IPX8 pouch ->
+adventure-drybag-kit) were REPLACED on 2026-09-22 (commit 6806552). This line said "no
+replacement sourced" for a day after that, and a session quoted it as current: prose rots.
+**AND A DEFAULT-VARIANT PRICE HAD HIDDEN A WORSE ONE IN THE SAME CART (found 2026-09-23 via the
+AliExpress API):** the Adventure kit's 5PC set was costed at $4.06, the supplier's "Only 1pc
+bag" variant. Re-sourced, landed now 18.64 (18.0% net). Detail in `docs/fulfillment.md`.
+Liveness needs a RENDERED page, which means
 `python supplier_check.py --all --backend local` from the desktop, or `--checklist` from a
 phone. **Sign in first, or the price you read is the $1.09 new-shopper promo.**
 -> The audits, the storefront trap, the two-id canonicalisation: **`docs/fulfillment.md`**.

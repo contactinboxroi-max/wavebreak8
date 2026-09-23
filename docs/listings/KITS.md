@@ -90,6 +90,37 @@
   free-ship): rugged 20L 3256811634940679 (20L Blue) + 5PC nesting set 3256811634580798 (Default) +
   IPX8 pouch 3256809762426441 (Black). NO video (own-composed stills only pending; supplier footage
   gets stripped). v2 idea: size x color multi-var once proven.
+  **THE REORDER LINE ABOVE IS SUPERSEDED, ALL THREE PARTS (2026-09-22 and 2026-09-23).** Current:
+  20L 3256805820950973 code **L3 sky blue** $5.62 + 5PC set 3256806958014542 **"mixed 5pcs"**
+  $9.23 + pouch 3256811891315035 black $2.49. Landed **18.64**, net **~$6.31 / 18.0%** at 12%,
+  NOT the $9.54 / 27.3% above, which costed the set at a single bag's price. `fulfillment.json`
+  is the authority; the why is in `docs/fulfillment.md`.
+  **HONESTY BAN, ADDED 2026-09-23: DO NOT WRITE "2-20L", "15L" OR "20L" ABOUT THE NESTING SET IN
+  ANY NEW COPY.** Its own size chart (the supplier photo S950385e592a5492e81c1ffca2542c90b0, the
+  same on both sellers) reads **1.5L (W 21cm H 19cm) / 2.5L (W 30cm D 24cm) / 3.5L (W 37cm D 24cm)
+  / 4.5L (W 39.5cm D 27.5cm) / 6L (W 43cm D 33cm)**. "2L / 5L / 10L / 15L / 20L" came from the
+  supplier's TITLE, and the supplier's own chart contradicts it. The live title ("Dry Bag Set
+  20L + 5 Nesting") never carried it: its 20L is the main bag, which is true.
+  **FIXED LIVE 2026-09-23 by `adventure_size_fix.py --commit`, owner go, a THIRD freeze
+  override.** Description bullet now reads "5 small nesting dry bags (about 1.5L, 2.5L, 3.5L, 4.5L
+  and 6L)" and "a full size ladder" became "one big bag, five small ones". Gallery [0] hero and
+  [1] value re-rendered with the real sizes AND with the photo of the ONE mixed set of 5 that ships
+  (the old frames showed five single-colour sets, 25 bags); [3] is now the supplier's labelled size
+  chart. [2] bag and [4] pouch untouched. Item PUT 200, offer PUT 204, both GET-verified AS SENT,
+  GetItem first PictureURL is the new hero, video a7d9860219f0ab8e2f606bd3ffff787e survived,
+  `verify.py` IN SYNC, `video_audit.py` 15 of 17. Journal 6f0d9b1600f6. Undo:
+  `python adventure_size_fix.py --revert --commit` (before state saved in
+  `product data/adventure_size_fix_before.json`). **The ban above still binds any NEW copy.**
+  **The mixed set is what the photos now promise**, so `fulfillment.json` must keep picking
+  "mixed 5pcs" (navy, black, green, orange, red); a single-colour set would now be off-photo.
+  **THE VIDEO WAS STILL WRONG AFTER THAT, AND WAS REPLACED THE SAME DAY.** The July video
+  a7d9860219f0ab8e2f606bd3ffff787e was built from the July frames, so it still played "2-20L",
+  the 20L/15L/10L/5L/2L rows, the 25-bag photo and the dead pouch. "Video survived the PUT" had
+  been read as good news without anyone watching it. Rebuilt from the corrected frames and swapped:
+  **live video now ce54814f1a00ab8e4243137affffc294** (`video_attach.py --replace`, GetItem
+  confirmed, the frames eBay SERVES re-read after the swap). Journal a61024d74e63. **LESSON: a
+  video is a copy of the gallery at the moment it was built. Any gallery fix on a listing with a
+  video is unfinished until the video is checked frame by frame.**
 - **Open Water Swim Buoy Kit** 158124328784 - cat **79801** (Swimming > Inflatable Floats & Tubes,
   breadcrumb-confirmed on comparable sold listing). single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle,
   LIVE 2026-07-27 (offer 217562603011). SKU `KIT-swim-buoy`. Guarantee "Safe-Swim". DATA-DECIDED over

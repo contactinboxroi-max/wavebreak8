@@ -14,18 +14,19 @@
   },
   "_priceNote": "Recommend $34.99: bundle of 7 dry bags + IPX8 pouch, buy-separately anchor ~$30+ but the 6-bag size ladder is the value story. GREEN @ 12% promoted (27.3%); dials to 35.3% at mature 4%. $29.99 floor drops under 25% at 12% promoted -> hold at $34.99.",
   "landedTotalEst": 16.13,
+  "_landedCorrection20260923": "SUPERSEDED. The live landed is 18.64 (listings.json): 20L sky blue $5.62 + 5PC mixed $9.23 + pouch $2.49 = $17.34, + ~7.5% tax. The 16.13 above, and every margin in priceLadder and score, rest on a $4.06 set cost that was a single bag's price. Kept as the 2026-07-26 build record, not as a live figure.",
   "_landedNote": "SOURCED 2026-07-26 (ship-to US / USD, Choice). Rugged 20L $8.95 (variant-confirmed) + 5PC nested set 2-20L $4.06 + IPX8 floating phone pouch $1.99 = subtotal $15.00 > $10 US free-ship threshold -> FREE Choice ship (ONE cart). + est ~7.5% US buyer-state sales tax $1.13 -> landed ~$16.13. State tax varies by buyer ship-to state. RECONFIRM exact cart total via clean US-context Choice cart at order-time (STOP before pay). Confirm all 3 items are Choice-eligible in the same cart to keep the free-ship threshold.",
   "score": {"price": 34.99, "landed": 16.13, "feePct": 0.295, "profit": 9.54, "margin": 0.273, "verdict": "GREEN", "flags": [], "note": "GREEN: profit >=5, margin >=25% (27.3% @12% promoted), price in $10-40. Soft goods, no fit/fragile risk. Two 20L bags (1 heavy-duty main + 1 in nested set) is intentional: rugged main vs ultralight organizers - framed as such."},
   "components": [
     {
       "name": "Heavy-duty roll-top dry bag (20L, shoulder strap)",
       "role": "MAIN - the tough waterproof haul bag for the boat/trail",
-      "supplierItem": "3256811634940679",
-      "supplierUrl": "https://www.aliexpress.us/item/3256811634940679.html",
+      "supplierItem": "3256805820950973",
+      "supplierUrl": "https://www.aliexpress.us/item/3256805820950973.html",
       "isChoice": true,
-      "trust": "4.5 star, Choice, kayak/rafting/camping listing (sizes 5/10/20/40/70L)",
-      "variantPick": "20L, color Blue (Blue is shown in the supplier hero photo used in our composed images -> truthful, avoids 'not as described'). Reconfirm swatch + stock at cart. 20L chosen: confirmed $8.95, day-haul size, keeps set at $34.99.",
-      "priceUsdTaxIn": 8.95,
+      "trust": "RE-SOURCED 2026-09-23: Perfect-Sports Store, 700+ sold, 4.6 stars, 108 reviews (AliExpress API). Choice status is not in the API; its shipping method and fee match the known-Choice parts. WAS 3256811634940679 (4.5 star, Choice, sizes 5/10/20/40/70L), whose sky-blue 20L (code L3) read stock 0 and 505 not deliverable on 2026-09-23.",
+      "variantPick": "L3 = SKY BLUE 20L. The codes are opaque and the API's colour names are wrong for them, so match the swatch PHOTO, which prints the size. Sky blue is what our hero shows. Stock was 1 on 2026-09-23; backup 3256808473859930 L3 (stock 1, freight quote failed). If both are gone, STOP and ask the owner (see fulfillment.json). WAS: 20L Blue at $8.95 on the old supplier.",
+      "priceUsdTaxIn": 5.62,
       "images": [
         "https://ae01.alicdn.com/kf/Sb466ec0d5c16485e96b79f8ad1e9bfcbR.jpg",
         "https://ae01.alicdn.com/kf/Sbf1b3978a1bc4512b790dd44920f2fadT.jpg"
@@ -35,17 +36,17 @@
     {
       "name": "5PC nesting dry bag set (2L / 5L / 10L / 15L / 20L)",
       "role": "ORGANIZERS - graduated ultralight bags to sort gear inside the main bag / by activity",
-      "supplierItem": "3256811634580798",
-      "supplierUrl": "https://www.aliexpress.us/item/3256811634580798.html",
+      "supplierItem": "3256806958014542",
+      "supplierUrl": "https://www.aliexpress.us/item/3256806958014542.html",
       "isChoice": true,
-      "trust": "4.5 star, 107+ sold, Choice",
-      "variantPick": "Default 5PC set (assorted colors). Reconfirm in-stock at cart.",
-      "priceUsdTaxIn": 4.06,
+      "trust": "RE-SOURCED 2026-09-23: Outdoor-Sporting Store, 3000+ sold, 4.6 stars, 712 reviews (AliExpress API); its gallery carries the same two photos this kit uses. WAS 3256811634580798 (Bling Decor Store, 132 sold, 9 reviews).",
+      "variantPick": "'mixed 5pcs' (navy, black, green, orange, red), $9.23, stock 12 on 2026-09-23. NEVER 'only 1pc'. WAS 'Default 5PC set (assorted colors)' at $4.06, and that default was the 'Only 1pc bag' variant, not a set.",
+      "priceUsdTaxIn": 9.23,
       "images": [
         "https://ae01.alicdn.com/kf/Sab04e7d11fa34905be63dfca450ad021v.jpg",
         "https://ae01.alicdn.com/kf/S950385e592a5492e81c1ffca2542c90b0.jpg"
       ],
-      "note": "THE value find - 5 roll-top bags at $4.06. Size ladder 2-20L is the moat: a single-bag shopper would not self-assemble this."
+      "note": "THE value find - 5 roll-top bags at $4.06. Size ladder 2-20L is the moat: a single-bag shopper would not self-assemble this. **CORRECTED 2026-09-23, BOTH CLAIMS IN THAT SENTENCE WERE WRONG.** (1) $4.06 was the price of a SINGLE bag (the supplier's 'Only 1pc bag' variant, its own swatch says so); a real set costs $13.46 to $14.11 there and $9.23 at the new supplier. (2) The set's own size chart (S950385e592a5492e81c1ffca2542c90b0, listed under images above) reads 1.5L (W 21cm H 19cm) / 2.5L (W 30cm D 24cm) / 3.5L (W 37cm D 24cm) / 4.5L (W 39.5cm D 27.5cm) / 6L (W 43cm D 33cm). '2-20L' came from the supplier's TITLE and the supplier's own chart contradicts it. Listing copy NOT changed: that is an owner decision, see docs/listings/KITS.md."
     },
     {
       "name": "IPX8 floating waterproof phone pouch (clear window, lanyard)",
