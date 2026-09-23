@@ -1,6 +1,11 @@
 <!-- Moved out of the root CLAUDE.md on 2026-09-22 by the ICM restructure, VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
 
 ## Fulfillment / reorder (buyer purchases)
+**CURRENT SUPPLIER STATUS IS A COMMAND, NOT THIS PAGE: `python suppliers.py`** (last recorded
+read, no credentials) and `python suppliers.py --live` (re-read every part through the
+AliExpress API). Every DEAD / ALIVE below is a DATED audit record, true on its date and not
+necessarily today. Added 2026-09-23, after this page's "NEITHER HAS A REPLACEMENT SOURCED"
+outlived the replacement by a day.
 - `fulfillment.json` (root) = single source of truth: ItemID -> tiers -> components -> AliExpress
   URL + cost + which variant to pick. `Aliexpress suppliers/Sets/<Kit>/` = clickable `.url`
   shortcuts + `REORDER NOTES.txt`. Append a block per NEW listing.

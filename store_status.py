@@ -12,8 +12,13 @@ READ-ONLY. Writes nothing, orders nothing, changes nothing.
 
 EXIT CODES so a scheduled run can branch without parsing text:
     0  nothing needs attention
-   10  something needs attention (unshipped order, drift, buyer message)
+   10  something needs attention (unshipped order, drift, buyer message, a supplier
+       that is dead or not read recently)
     1  status could NOT be determined
+
+SUPPLIERS (added 2026-09-23) is read OFFLINE from the last `suppliers.py --live` run, so this
+line costs no AliExpress call. It exists because CLAUDE.md used to carry "which suppliers are
+dead" as a sentence, and the sentence was wrong for a day before anyone noticed.
 
 Exit 1 is not a formality. A section that fails to read prints FAILED, never
 a reassuring zero. The whole repo has been bitten by reads that failed while
@@ -105,9 +110,26 @@ def check_messages():
         return f"MESSAGES   {FAIL}: {type(e).__name__}: {e}", False, False
 
 
+def check_suppliers():
+    """Dead or unread supplier parts, from the last recorded suppliers.py --live read."""
+    try:
+        import suppliers
+        res, _ = _quiet(suppliers.report)   # report() prints; keep only its (code, line)
+        if not isinstance(res, tuple):
+            return f"SUPPLIERS  {FAIL}: suppliers.report() exited early ({res})", False, False
+        rc, line = res
+        if rc == 1:
+            return f"SUPPLIERS  {FAIL}: {line[:70]}", False, False
+        if rc == 10:
+            return f"SUPPLIERS  {line}", True, True
+        return f"SUPPLIERS  {line}", False, True
+    except (Exception, SystemExit) as e:
+        return f"SUPPLIERS  {FAIL}: {type(e).__name__}: {e}", False, False
+
+
 def main():
     brief = "--brief" in sys.argv[1:]
-    rows = [check_orders(), check_drift(), check_messages()]
+    rows = [check_orders(), check_drift(), check_messages(), check_suppliers()]
 
     action = any(r[1] for r in rows)
     unknown = any(not r[2] for r in rows)

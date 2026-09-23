@@ -29,6 +29,7 @@ supplier access and works from a desktop.** Read `ghost` as "unproven for this o
 | Was ghost | Status on 2026-09-22 |
 |---|---|
 | `supplier_check.py --backend local` | **LIVE PATH, PROVEN.** A 38-product audit ran from the desktop, signed in, on 2026-09-21, and `--selftest` exits 0 on this backend and on the stub. It imports `scrape.py`, which is why it needs the desktop. |
+| `suppliers.py` / `--live` | **LIVE PATH FROM ANY SESSION, added 2026-09-23.** Product-level dead/alive through the AliExpress API, calibrated against the three parts the rendered audit had already found dead. Offline mode reads the last recorded run; `store_status.py` prints its one line. Cannot see the option we buy, a redirect, or price. |
 | `scrape.py`, `pipeline.py` | Run from the desktop (Playwright, `scrape.py:49`). From a CLOUD session the wall is a CAPTCHA on a datacenter IP, not a broken connection; `scrape.has_captcha` detects it, so a check reports UNREADABLE rather than a verdict. |
 | `supplier_check.py --backend browserless` | Still DECLINED by the owner on 2026-08-16, and NOT reopened: a hosted browser has the same datacenter-IP problem. Do not propose it. |
 | `dashboard.py`, `Start Dashboard.bat`, `firebase/`, `notifications_setup.py` | Still unproven. Binds `127.0.0.1:8000` (`dashboard.py:318`) and nothing here has ever asked for it. |
