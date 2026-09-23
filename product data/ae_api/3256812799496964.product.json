@@ -1,0 +1,319 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#Malachite green;200007763:201336106",
+      "offer_sale_price": "7.19",
+      "sku_id": "12000059984622293",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "44.90",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.19",
+      "sku_available_stock": 20,
+      "id": "14:175#Malachite green;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S551fffd204b640dfa0f5f23aabca94058.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Malachite green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173;200007763:201336106",
+      "offer_sale_price": "7.12",
+      "sku_id": "12000059984622292",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "44.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.12",
+      "sku_available_stock": 20,
+      "id": "14:173;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf8ee1be3aa9c4945801b7c011002c49cG.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052;200007763:201336106",
+      "offer_sale_price": "7.26",
+      "sku_id": "12000059984622294",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "45.37",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.26",
+      "sku_available_stock": 20,
+      "id": "14:1052;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S6d0b0bd9ce774c618036a729a60e9bbfe.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193;200007763:201336106",
+      "offer_sale_price": "7.05",
+      "sku_id": "12000059984622291",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "44.04",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.05",
+      "sku_available_stock": 20,
+      "id": "14:193;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa8547c8f4da9485a832b7df08707076bE.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S87688e476c1442caa0911802c036528fX.jpg;https://ae01.alicdn.com/kf/S0837a3ca755149d9ba514cc8d1558507D.jpg;https://ae01.alicdn.com/kf/Se9bb64bf38294eb09cd9ae93b369ad77H.jpg;https://ae01.alicdn.com/kf/S066f3119d91d4f74a9d7112d2368da2eY.jpg;https://ae01.alicdn.com/kf/Sd509e5ea4473496a93f7b6740a468babL.jpg;https://ae01.alicdn.com/kf/S7f1a2d1f87794364947c20ac7eba038eV.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 6,
+    "package_length": 15,
+    "gross_weight": "0.104",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012985811716,
+    "sub_product_id": "{\"US\":3256812799496964}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Easy to inflate and deflate the travel neck pillow manually with the built-in pump instead of by mouth, quick manual press inflation takes only about 18-30 seconds, no problem with bulky travel pillows, easy deflation.\\nVery lightweight and easy to carry, the travel pillow reduces neck strain as you don't have to worry about sagging or moving too much due to long journeys. It provides you with maximum comfort and quality sleep.\\nIt is constructed of flocking material.\\nThe length of this neck pillow is 40cm, the width is 28cm and the height is 11cm.\\nIt is suitable for office, travel, driving, nap, etc.\\nItem Name: Neck Pillow\\nMaterial: Flocking\\nFeatures: Super Soft, Comfortable, Fast Inflating, Fatigue Relief\\nSize Details:\\nSize: 40cm x 28cm x 11cm/15.75\\\" x 11.02\\\" x 4.33\\\" (Approx.)\\nNotes:\\nDue to the light and screen setting difference, the item's color may be slightly different from the pictures.\\nPlease allow slight dimension difference due to different manual measurement.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scbbcd342042b4f5a95c17e5ffb17b89fC.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb36c502c428840549e9ae12d66f7a7efK.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S579ac08d2a564f3fa75180beb83a93cdg.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcf51fad4585486a876b17038d49ac21K.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9972fa62e18f4bf091c36fa3a2c9390ez.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc4df7ac77b34133aef0804c143785e7c.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8745895dceaf4b3da430d391b08866e4N.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se1019a9a92ce45488da18d9058543d94I.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se0bd696646a9463cbd0dd02524b442c08.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc90f1ea2719e44c7836254cee2de3fb0e.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4e9ad18ba4db44468a66984aeff465fdi.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "U-Shaped Inflatable Travel Pillow Portable Air Neck Support Cushion Comfortable Sleeping Press to inflate pillow neck pillow",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 40603,
+    "product_id": 3256812799496964,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Easy to inflate and deflate the travel neck pillow manually with the built-in pump instead of by mouth, quick manual press inflation takes only about 18-30 seconds, no problem with bulky travel pillows, easy deflation. </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Very lightweight and easy to carry, the travel pillow reduces neck strain as you don't have to worry about sagging or moving too much due to long journeys. It provides you with maximum comfort and quality sleep. </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">It is constructed of flocking material. </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">The length of this neck pillow is 40cm, the width is 28cm and the height is 11cm. </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">It is suitable for office, travel, driving, nap, etc. </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Item Name: Neck Pillow </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Material: Flocking </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Features: Super Soft, Comfortable, Fast Inflating, Fatigue Relief </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Size Details: </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Size: 40cm x 28cm x 11cm/15.75\" x 11.02\" x 4.33\" (Approx.)</span></p>\n&nbsp;\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Notes: </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Due to the light and screen setting difference, the item's color may be slightly different from the pictures. </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> </span></p>\n\n<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Please allow slight dimension difference due to different manual measurement.</span></p>\n\n<p align=\"start\" style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scbbcd342042b4f5a95c17e5ffb17b89fC.jpg\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb36c502c428840549e9ae12d66f7a7efK.jpg\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S579ac08d2a564f3fa75180beb83a93cdg.jpg\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcf51fad4585486a876b17038d49ac21K.jpg\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9972fa62e18f4bf091c36fa3a2c9390ez.jpg\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc4df7ac77b34133aef0804c143785e7c.jpg\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8745895dceaf4b3da430d391b08866e4N.jpg\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se1019a9a92ce45488da18d9058543d94I.jpg\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se0bd696646a9463cbd0dd02524b442c08.jpg\"></p>\n\n<p align=\"left\" style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:left;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><img height=\"800\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc90f1ea2719e44c7836254cee2de3fb0e.jpg\" style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" width=\"800\"></p>\n&nbsp;\n\n<p align=\"start\" style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><img height=\"NaN\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4e9ad18ba4db44468a66984aeff465fdi.jpg\" style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" width=\"800\"></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200007800,
+      "attr_value_id": 201336420,
+      "attr_name": "Thread Count",
+      "attr_value": "300 TC"
+     },
+     {
+      "attr_name_id": 81,
+      "attr_value_id": 439,
+      "attr_name": "Filling",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 5228,
+      "attr_name": "Material",
+      "attr_value": "Polyester / Cotton"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200001548,
+      "attr_value_id": 200011650,
+      "attr_name": "Fabric Count",
+      "attr_value": "30"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 361903,
+      "attr_name": "Shape",
+      "attr_value": "U-Shape"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 586,
+      "attr_name": "Use",
+      "attr_value": "BODY"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 588,
+      "attr_name": "Use",
+      "attr_value": "Travel"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 456,
+      "attr_name": "Use",
+      "attr_value": "massage"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 3105,
+      "attr_name": "Use",
+      "attr_value": "Bedding"
+     },
+     {
+      "attr_name_id": 20321,
+      "attr_value_id": 537,
+      "attr_name": "Part",
+      "attr_value": "Neck"
+     },
+     {
+      "attr_name_id": 140,
+      "attr_value_id": 200008611,
+      "attr_name": "Weight",
+      "attr_value": "0-0.5 kg"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001248,
+      "attr_name": "Pattern Type",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "UXZ012"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 584,
+      "attr_name": "Feature",
+      "attr_value": "INFLATABLE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "U-Shape Pillows",
+      "attr_value": "U-Shape Automatic Inflatable Cervical Vertebr Pillow"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "U-Shape Travel Pillows",
+      "attr_value": "Inflatable Super Light Portable Neck Pillow"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Travel Pillows",
+      "attr_value": "Neck Pillow"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "push type inflatable u-shaped pillow",
+      "attr_value": "travel, outdoor, office, cervical vertebra protection"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105404483,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "dsagsg Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717901725238014164",
+  "_trace_id_": "2151fce817901725237996085e1107"
+ }
+}

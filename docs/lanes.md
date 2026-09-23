@@ -220,3 +220,32 @@ in the box is unconfirmed. The dry bag passes on arithmetic only: stock of 0 to 
 cannot back a listing, and its 2L/5L PVC phone-window bag was never checked against what the
 dry-bag-single lane actually sells (the hammock trap). An API price is a candidate cost; the
 cart is still authority.
+
+## INFLATABLE NECK PILLOW: THE ONE SURVIVOR FAILS AT THE CART, AND NO OTHER US SUPPLIER FITS. (2026-09-23)
+**Feliztrip 3256812778719351 (BelleBloom-uk Store) is NOT a repeatable supplier.** Owner read it
+signed in on an iPad, US storefront confirmed: cart $5.96, free shipping, total $5.96, but the
+cart itemises it as **$66.27 list minus a $60.31 discount**, beside "Max. 1 pcs/shopper", "Early
+bird deal, only 1 left" and "Almost sold out", while the API reads stock 100 per colour. So
+$5.96 is a one-per-shopper intro deal and the repeat price is unknown. **The API's
+`offer_sale_price` returned that same promo price, so an API price can be a one-off deal too.**
+The store's licence page: Yichang GaiBang Trade Store, sole proprietorship, Hubei, established
+2024-03-22, "may also engage in the reselling". Honesty notes from the six description photos:
+the title and photos say cotton, the seller's own spec says **synthetic fiber**; mouth-inflated
+TPU core, removable cover, drawstring bag, no size stated, "cervical spine" health claims we
+would not repeat, Feliztrip branding on the pillow tag and bag.
+**Replacement search, same day:** `supplier_search.py --ship-from US --budget 5.96` on
+"inflatable neck pillow", "inflatable travel pillow" and "u shaped inflatable pillow", then the
+five closest rows read through `aliexpress_api.py --product`:
+```
+  id                 what                              API price  US ship  landed   net at 12.99
+  3256813023384487   inflatable, gaming/airplane          7.34     2.99    10.33      -1.32
+  3256812799496964   U-shaped inflatable, air neck        7.05     2.99    10.04      -1.03
+  3256812746537523   hooded, velvet MEMORY FOAM          10.51     2.99    13.50      loss
+  3256812654126187   cartoon inflatable                  10.79     2.99    13.78      loss
+  3256812913334803   Naturehike press-type               13.99     505       -        no quote
+```
+**Every US-warehouse inflatable pillow found loses money at the lane's $12.99 median.** The
+$2.99 per-item US shipping alone is 23% of the sale. The cheapest landed ($10.04) breaks even
+at about $14.41 and needs about $19.90 for a 20% net, above even the $13.97-14.98 two-pack
+leaders. **The inflatable neck pillow lane is closed for US-stock supply** until a supplier
+quotes a repeatable price near $6 landed.
