@@ -77,5 +77,15 @@ doc's "app is live" as evidence about any endpoint.
 3. **Exchange the code for a token**, then make one small read call and record what it returns.
    Nothing here is written until that call has actually run.
 
+**THE NETWORK IS NOT A BLOCKER FROM A CLOUD SESSION, measured 2026-09-23.** An unauthenticated
+`GET https://api-sg.aliexpress.com/sync?method=aliexpress.ds.product.get` returned HTTP 200 with
+`MissingParameter` "app_key ... is not supplied", an application-layer answer, so the host is
+reachable and not CAPTCHA-walled the way product pages are. The keys are the gap: neither
+`ALIEXPRESS_APP_KEY` nor `ALIEXPRESS_APP_SECRET` was set in the environment that day.
+**WHY IT MATTERS NOW:** the 2026-09-22 US-stock shortlist (`docs/lanes.md`) needs per-variant price,
+ship-from and delivery time, and product pages CAPTCHA from a cloud IP 5 of 5. If the app is
+granted the dropshipping product and freight calls, that read moves off the desktop. Unproven
+until a real call lands.
+
 **NOTHING IS WIRED INTO THIS REPO YET.** There is no `aliexpress_auth.py`, no token handling and
 no entry in `requirements.txt`. This doc records an account state, not a capability.
