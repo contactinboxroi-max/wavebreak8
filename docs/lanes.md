@@ -506,3 +506,38 @@ the shop price alone ($80.74) exceeds the eBay price. Messianic shawl at $25.99:
 after untracked postage, before buying the shawl.
 **Tracking matters here:** both lifetime negatives are cancellation and non-delivery, so untracked
 airmail is not a real option on this account.
+
+## ISRAEL JUDAICA THROUGH A DROPSHIPPER, aJudaica.com (2026-09-23, same day, owner: "find a solution")
+**VERDICT: NOT A SOLUTION YET. Best case is a kiddush cup at 20.0% profit, IF aJudaica's
+unpublished dropship discount is at least 10%, with no promotion, on a lane where the one
+Israeli listing selling it sells about once every 3 months.** Nothing here was listed or bought.
+**Supply, read off aJudaica's own pages and a real cart (Playwright, nothing paid):** dropship
+program with no fees, blind packaging, the reseller sets the price, "approx 10%-25%" off retail
+(the actual rate is not published; it comes with an approved account, which the owner opens).
+US duties "fully covered by us". **Cart to the US, measured:** Talitnia acrylic tallit
+140x190cm (size 60, SKU TA-K-60-BLU-SIL) $56.95 + Air mail / ECO $9.90 (7-14 business days) or
+EMS $21.90; silver-plated stem kiddush cup and plate, Jerusalem design, 6.3" (SKU AG-avi117ln)
+$47.95 + $9.90 or EMS $25.90. The cart carried a holiday-delay notice. Whether "Air mail / ECO"
+carries tracking was NOT confirmed.
+**Other suppliers checked:** CJ US warehouses hold no tallit, kiddush cup, mezuzah or Judaica at
+all (one plush menorah); CJ all-warehouse has one $3.35 "Arabic scarf prayer shawl". Judaica
+Kingdom's dropship page redirects to an unrelated site (dead). Israel-Catalog blocks this
+container (Cloudflare 403). Ahuva needs a $75 minimum per drop-ship order and a tax ID.
+**Profit per sale, fees 15.54% + $0.40, no promotion (a 12% bid costs about $10 more), shipping
+$9.90:**
+```
+  item                       eBay price  at retail     10% off        25% off
+  tallit 140x190 (IL seller)   84.18      3.85 (4.6%)   9.54 (11.3%)  18.09 (21.5%)
+  tallit 140x190 (IL seller)   80.52      0.76 (0.9%)   6.45 (8.0%)   14.99 (18.6%)
+  kiddush stem + plate         82.96     11.82 (14.2%) 16.61 (20.0%)  23.81 (28.7%)
+```
+The kiddush match is by title only ("Silver Plated KIDDUSH CUP ... Goblet & Saucer Jerusalem",
+linoygift, 44 sold over about 10 years, 0.37/mo); the photos were NOT compared.
+**Demand, pre-registered rule stated before the read (40%+ sell, $20+ typical, 20% profit at
+aJudaica price less 10% plus $5.90 minimum shipping), n=30:** acrylic tallit 56.7% sold, 5.8
+units/mo, typical $34.99, led by US-shipped 24"x72" shawls; tzitzit 70.0%, 6.8/mo, $24.99, 81 of
+97 listings Israel-located, one Israeli seller (ellasvision) at $24.99 about 3.8/mo across 5
+sizes, and aJudaica's matching vest is $20.95, so it LOSES $4.05 at 10% off; Dead Sea mud mask
+66.7%, 11.7/mo, typical $17.97, fails the $20 bar. **The other six (Dead Sea salt, challah cover,
+havdalah set, dreidel, kippah, tallit bag) were NOT read: the Browse quota ran out (5,040 of
+5,000, HTTP 429, resets 2026-09-24T07:00Z).** Rows: `product data/israel_dropship_lanes_20260923.json`.
