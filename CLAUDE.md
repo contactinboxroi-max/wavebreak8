@@ -93,6 +93,21 @@ Its VIDEO still played "2-20L" (built from the July frames) and was replaced the
 go, with ce54814f1a00ab8e4243137affffc294. **A video is a snapshot of the gallery it was built
 from: a gallery fix is unfinished until the listing's video is watched.**
 Detail: the Adventure block in `docs/listings/KITS.md`.
+**AMENDED A FOURTH TIME 2026-09-23: OWNER OVERRIDE, THE PIVOT STARTS NOW, NOT ON 2026-10-16.**
+The owner chose to begin work on NEW products immediately rather than wait for the readout, on
+the evidence already in hand: the $313/month ceiling, bundles losing 6 of 6 paired lane tests
+(`docs/lanes.md`), the selling listings in the better lanes shipping from US stock in 3 to 6
+days, and the feedback badge that starts decaying in late November. **SCOPE, and it is narrow on
+purpose:** new work goes into SINGLE products (not kits), preferring US-warehouse supply, per the
+US-stock search in `docs/lanes.md`. **THE 16 CURRENT KITS STAY FROZEN** (no copy, price, gallery,
+title or bid change) so the 10-16 readout still means something, and **dive-nav 158112804122
+position 0 still does not change before 2026-10-16** (owner re-confirmed). Stated cost: new
+listings add store-level activity, and a first sale on one could lift the feedback badge the
+kits' buyers see, so the readout is slightly less clean than before. That is accepted. **The
+override lifts the freeze only. It does NOT lift the per-action confirm, the velocity cap, the
+margin floors, the honesty bar, or the `_templates/` rule for a new listing.** A new product
+still gets a costed BOM (a list of parts and what each costs) and a margin before it is proposed,
+and a US-warehouse price still needs a signed-in read before it is trusted.
 **ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers
 both live tests, because the dive-nav image change landed the same day. The baseline to beat is
 hard: **the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 09-14.**
