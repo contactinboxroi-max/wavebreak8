@@ -131,3 +131,16 @@ would sell, that variant's price and shipping, and the delivery date.
 warehouse listing can still carry a slow variant, and the kayak seat showed a default-variant
 price can be an expired promo. Rows and full card data in `product data/supplier_search.json`
 (entries with `"ship_from": "US"`).
+
+**TREKKING POLES: BOTH SHORTLIST IDS ARE ONE POLE, AND THE LANE SELLS PAIRS. (2026-09-23)**
+The two ids are the same YILAN-printed pole from two stores (identical image set). Evidence it
+is ONE: every per-colour photo shows one pole with one set of tips and states "WEIGHT:
+0.57lb/270g", and the API's `package_info_dto` reads gross 0.28 kg, 51x11x3 cm. The API has no
+quantity field, so this is read off the seller's own images plus weight, not a declared count.
+The eBay side, re-read the same day through `lane_deep.py`'s search and filter (n=40): 13
+titles say pair / 2x / 2 pcs (9 of them sell, median $29.99), **ZERO say single**, and the
+lane leader is "2x Trekking Poles ..." at $22.99 with 1,369 sold. So a like-for-like pair costs
+2 x $10.12 = **$20.24** against a goods budget of $11.66 at $22.99, $15.33 at $29.99 and $16.91
+at $32.99 (`lane_screen.price_gate`, fees 15.54% + $0.40). A pair clears the gate only at about
+**$39.34** or higher. Also: the pole carries a printed brand (YILAN), which the listing would
+have to handle honestly.
