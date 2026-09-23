@@ -1,0 +1,195 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:-2;200007763:201336106",
+      "offer_sale_price": "8.84",
+      "sku_id": "12000059234565446",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.88",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.84",
+      "sku_available_stock": 40,
+      "id": "14:-2;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Green",
+         "sku_image": "https://ae01.alicdn.com/kf/S992826d9066d4cc1b509a9fa3ad08ec3x.png",
+         "sku_property_name": "Color",
+         "property_value_id": -2,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:-3;200007763:201336106",
+      "offer_sale_price": "8.84",
+      "sku_id": "12000059234565447",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.88",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.84",
+      "sku_available_stock": 40,
+      "id": "14:-3;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa4e962057c5d4c80826dcc94a617c6ecy.png",
+         "sku_property_name": "Color",
+         "property_value_id": -3,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:-1;200007763:201336106",
+      "offer_sale_price": "8.84",
+      "sku_id": "12000059234565445",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.88",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.84",
+      "sku_available_stock": 40,
+      "id": "14:-1;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd127144b53cb460685a5a346737bbce1q.png",
+         "sku_property_name": "Color",
+         "property_value_id": -1,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sd127144b53cb460685a5a346737bbce1q.png;https://ae01.alicdn.com/kf/Sa69954a4c395420d863260d68d9f7f8ey.png;https://ae01.alicdn.com/kf/Sfb4fc5bc2a1b485ea4d5b93b233b3cbb2.png;https://ae01.alicdn.com/kf/Sba3025ed4b6c4e8b862cc82318c038c8J.png;https://ae01.alicdn.com/kf/Sd9c7f9608fa84121a7609a4a8aa6be44w.png;https://ae01.alicdn.com/kf/S38f18356b0954860ac2e70cb67f30b533.png"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 3,
+    "package_length": 25,
+    "gross_weight": "0.1",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012754456812,
+    "sub_product_id": "{\"US\":3256812568142060}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa69954a4c395420d863260d68d9f7f8ey.png\",\"style\":{\"width\":1200,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sba3025ed4b6c4e8b862cc82318c038c8J.png\",\"style\":{\"width\":1200,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfb4fc5bc2a1b485ea4d5b93b233b3cbb2.png\",\"style\":{\"width\":1200,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9c7f9608fa84121a7609a4a8aa6be44w.png\",\"style\":{\"width\":1200,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S38f18356b0954860ac2e70cb67f30b533.png\",\"style\":{\"width\":1200,\"height\":1500}}}]}",
+    "subject": "OUTDOORMASTER Swim Goggles Anti Fog UV400 No Leaking Clear Vision Wide Panoramic View Soft Silicone 3D Ergonomic   Anti-Slip Adjustable Comfort Nose Bridge Sturdy Durable Adult Men Women Pool Outdoor with Carrying Pouch",
+    "evaluation_count": "0",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001811,
+    "product_id": 3256812568142060,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa69954a4c395420d863260d68d9f7f8ey.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sba3025ed4b6c4e8b862cc82318c038c8J.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfb4fc5bc2a1b485ea4d5b93b233b3cbb2.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9c7f9608fa84121a7609a4a8aa6be44w.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S38f18356b0954860ac2e70cb67f30b533.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 227611301,
+      "attr_value_id": 26731559821,
+      "attr_name": "Age",
+      "attr_value": "Above 13"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400087206,
+      "attr_value_id": 23399554847,
+      "attr_name": "Designedforpersonalprotectiveuse",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Fisheye"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002146,
+      "attr_name": "Item Type",
+      "attr_value": "EYEWEAR"
+     },
+     {
+      "attr_name_id": 200000332,
+      "attr_value_id": 200001706,
+      "attr_name": "Sport Type",
+      "attr_value": "swim"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105567168,
+    "store_name": "MAPLEAF Oversea Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17901605373865103",
+  "_trace_id_": "21013cc017901605373854454e0d30"
+ }
+}

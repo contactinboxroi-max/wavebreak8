@@ -1,0 +1,140 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "4.26",
+      "sku_id": "12000060245028970",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.63",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.26",
+      "sku_available_stock": 19,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sad67332bba49459bb9e9c31a6ab6cb1fp.jpg;https://ae01.alicdn.com/kf/Sd2737078dab14ca695e7eca958716feeu.jpg;https://ae01.alicdn.com/kf/S87b901ab54aa4fe596e9dedb7f6f9ea2K.jpeg;https://ae01.alicdn.com/kf/Sfa04899362394b47bcf23cb2d0737576h.jpg;https://ae01.alicdn.com/kf/Sd65f17492d6842659790522682bcc973e.jpg;https://ae01.alicdn.com/kf/S6438a2feb2294d089c7c5a01dd18defa1.jpg;https://ae01.alicdn.com/kf/S331e1126eba34d6797466a4871317f5bJ.jpg;https://ae01.alicdn.com/kf/S64690e02709744ac9e91569efb8eff21g.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 15,
+    "gross_weight": "0.04",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012990819874,
+    "sub_product_id": "{\"US\":3256812804505122}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa04899362394b47bcf23cb2d0737576h.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6438a2feb2294d089c7c5a01dd18defa1.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd65f17492d6842659790522682bcc973e.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8610055d3500437a84ba399631e1726er.jpg\",\"style\":{\"width\":1728,\"height\":2304}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5791e12e338e424bb9d7ccd0b0910fd0i.png\",\"style\":{\"width\":1728,\"height\":2304}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3fa3f19a95624fc387ee718b15d222f2C.png\",\"style\":{\"width\":1728,\"height\":2304}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64690e02709744ac9e91569efb8eff21g.jpeg\",\"style\":{\"width\":1728,\"height\":2304}}}]}",
+    "subject": "Quick Dry Microfiber Towel - Ultra Absorbent, Compact & Sandproof for Gym, Beach, Travel & Swimming, Lightweight Sports Towel",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201907404,
+    "product_id": 3256812804505122,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa04899362394b47bcf23cb2d0737576h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6438a2feb2294d089c7c5a01dd18defa1.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd65f17492d6842659790522682bcc973e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8610055d3500437a84ba399631e1726er.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5791e12e338e424bb9d7ccd0b0910fd0i.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3fa3f19a95624fc387ee718b15d222f2C.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64690e02709744ac9e91569efb8eff21g.jpeg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Microfiber Fabric"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400023007,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether terry fabric",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400023004,
+      "attr_value_id": 23399620951,
+      "attr_name": "Product application scenarios",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product Name",
+      "attr_value": "sports towel.gym towel.workout towel.quick dry towel.microfiber sports towel.sports sweat towel.cooling towel.running towel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "size",
+      "attr_value": "30in*15.6in40x80cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Applicable Scenarios",
+      "attr_value": "for Gym for Workout for Running for Fitness for Sports for Travel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "weight",
+      "attr_value": "1.41oz-40g"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105739269,
+    "store_name": "YOUK Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101521417901604961157105",
+  "_trace_id_": "2140f89017901604961146900e0de7"
+ }
+}

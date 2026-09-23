@@ -160,3 +160,41 @@ one row even carrying "red240X80cm". Those clones sell at **$15.58 to $17.99**, 
 $16.99 at 18.8/mo. Our cost is $6.87 + $2.99 shipping = **$9.86**, and `price_gate` (fees
 15.54% + $0.40, 12% promoted, 20% net) needs **$19.56** to clear it: $9.56 budget at $18.99.
 So it loses on price to the sellers already moving it, before the honesty problems above.
+
+## US-STOCK SEARCH, SECOND PASS: 18 MORE LANES. (2026-09-23)
+`supplier_search.py --ship-from US` on every `lane_screen` candidate not searched on 09-22
+(life-vest skipped: safety claim). 18 searches, 0 CAPTCHA. **0 rows FITS on the card; 41
+on-topic rows read CHECK**, many at the $1.09 new-shopper bait. 19 plausible ones were read
+through the AliExpress API (`aliexpress.ds.product.get` + freight, US ship-to). Result rows in
+`product data/us_stock_reads_20260923_newlanes.json`.
+```
+  passed on cost           api cost  US days  stock   what it actually is
+  neck-pillow  ...778719351   5.96    3-9     300    INFLATABLE, lane is memory foam; 0 sold, 0 reviews
+  rash-guard   ...913059876   7.13    4-10    23865  short-sleeve UPF T-shirt; store "as described" 3.8
+  beach-towel  ...804505122   4.26    3-9     19     40x80 cm gym towel, 1 sold
+  backpack-wp  ...005795807  14.59    3-9     5      90L, Amazon A+ description copied, 0 sold
+  compr-socks  ...942143069   9.25    3-10    142854 3-pair ANKLE socks, BROTHOCK brand, "20-30 mmHg"
+  swim-goggles ...598555344   4.54    3-9     1      stock 1
+```
+Over on cost: luggage scale $18.83, the other neck pillow $13.50, cooksets $14.84 / $16.95, the
+two women's rash guards ($15.46 shipping each), OutdoorMaster goggles $8.84, speaker $11.46. No
+quote (505/506): one cookset, the picnic mat, two sock listings. One glove listing: 604 "All
+SKU Unsaleable".
+**THE SAME TRAP AS THE HAMMOCK, FIVE TIMES OVER: a US-stock row that passes the price gate is
+usually a DIFFERENT PRODUCT from the lane that set the gate.** So each survivor was re-read
+against the eBay lane of what it actually is (n=30, `lane_deep` search and detail):
+- **inflatable neck pillow: 3,456 active, 24 of 30 selling, 47.1 units/mo, median selling
+  $12.99.** Cost $5.96 needs $12.12 at a 20% net (`price_gate`, 15.54% + $0.40, 12% promoted).
+  16 of 24 selling listings sit at or above that. A single at $12.99 nets about $3.05 (23.5%);
+  the 683-sold leader is $12.82. The two-pack leaders ($13.97 to $14.98) are out of reach, since
+  a two-pack costs $11.92. **THE ONE CANDIDATE THAT CLEARS EVERY CHECK RUN SO FAR**, and it is
+  thin: the supplier listing has 0 sales and 0 reviews, carries a "Feliztrip" brand property,
+  and its photos were not read (main images 403 from here, description empty), so what is in
+  the box is unconfirmed.
+- **3-pair compression ankle socks: 10 of 30 selling, 5.1 units/mo, median $16.98**, cost $9.25
+  needs $18.39. The leader is $13.86. Fails, and the "20-30 mmHg" medical claim is not ours to
+  make.
+- **microfiber gym towel: 11 of 30 selling, 10.2 units/mo**, leader a 2-pack at $9.99. Our single
+  40x80 cm at $4.26 needs $8.88. Stock 19. Fails on stock and on the 2-pack at $9.99.
+**WHAT THIS DOES NOT SAY.** API prices are candidate costs, not a cart. Every US-stock quote here
+is one read. Nothing is built before the 2026-10-16 readout.

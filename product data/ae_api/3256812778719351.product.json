@@ -1,0 +1,258 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:691#Gray with blue;200007763:201336106",
+      "offer_sale_price": "5.96",
+      "sku_id": "12000059841433890",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "66.27",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.96",
+      "sku_available_stock": 100,
+      "id": "14:691#Gray with blue;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S76cef4b8dc844f359e7814d49450d938d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gray with blue",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black with gray;200007763:201336106",
+      "offer_sale_price": "5.96",
+      "sku_id": "12000059841433888",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "66.27",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.96",
+      "sku_available_stock": 100,
+      "id": "14:193#Black with gray;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd6a3d3cea919476db1793cbba0182a82U.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black with gray",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Gray;200007763:201336106",
+      "offer_sale_price": "5.96",
+      "sku_id": "12000059841433889",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "66.27",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.96",
+      "sku_available_stock": 100,
+      "id": "14:29#Gray;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S13c75b98096a413d817ffaed31058be7C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gray",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S375b2412e3204597a87ebad6dc982af9W.jpg",
+       "ali_member_id": 6005942765,
+       "media_id": 5000593082143,
+       "media_url": "https://video.aliexpress-media.com/play/5000593082143.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sfdbcca5469a34d51894510697048a75cQ.jpg;https://ae01.alicdn.com/kf/S31f4f69447564b23a4821ac0e7efb6d0m.jpg;https://ae01.alicdn.com/kf/Sabdd2f95aa1842f1810ef49b4b8e41444.jpg;https://ae01.alicdn.com/kf/S576c7af57fc741a6a13c9304ca48363fs.jpg;https://ae01.alicdn.com/kf/Sf7d7ddf06b37482fb2f25c71555437a6L.jpg;https://ae01.alicdn.com/kf/S9590c876baba4393b5f1fca454059f0du.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 10,
+    "package_length": 40,
+    "gross_weight": "0.6",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012965034103,
+    "sub_product_id": "{\"US\":3256812778719351}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se055d89e77384ad38e86d6d281d76adaK.jpg\",\"style\":{\"width\":791,\"height\":2050}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S16c9692af627453b930a59312701bfe2k.jpg\",\"style\":{\"width\":791,\"height\":1797}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S85a68ae86d8343bc826cfc32f7d30ad3k.jpg\",\"style\":{\"width\":791,\"height\":2134}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf51ed775ed2a4bb19e6dc57890fc931aD.jpg\",\"style\":{\"width\":791,\"height\":2138}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0acc5b5182c146d4877c5240443a9ab5q.jpg\",\"style\":{\"width\":791,\"height\":1796}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S67126c5ef06a4e9d90c4a59cfcea30edW.jpg\",\"style\":{\"width\":791,\"height\":2219}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S155946f4f7314a76b0c2d4504cb3ad0cl.jpg\",\"style\":{\"width\":791,\"height\":1967}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saf8f9ac7a6dc491d9a42427b9a8a40c4S.jpg\",\"style\":{\"width\":791,\"height\":1860}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S381ffc7a36bb4ab6969c799ff19d454aA.jpg\",\"style\":{\"width\":791,\"height\":1318}}}]}",
+    "subject": "Feliztrip portable inflatable u pillow neck support travel pillow with removable washable cotton cover and eco-friendly pillow core tr-p217",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200168145,
+    "product_id": 3256812778719351,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se055d89e77384ad38e86d6d281d76adaK.jpg\" style=\"width: 791px; height: 2050px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S16c9692af627453b930a59312701bfe2k.jpg\" style=\"width: 791px; height: 1797px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S85a68ae86d8343bc826cfc32f7d30ad3k.jpg\" style=\"width: 791px; height: 2134px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf51ed775ed2a4bb19e6dc57890fc931aD.jpg\" style=\"width: 791px; height: 2138px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0acc5b5182c146d4877c5240443a9ab5q.jpg\" style=\"width: 791px; height: 1796px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S67126c5ef06a4e9d90c4a59cfcea30edW.jpg\" style=\"width: 791px; height: 2219px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S155946f4f7314a76b0c2d4504cb3ad0cl.jpg\" style=\"width: 791px; height: 1967px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saf8f9ac7a6dc491d9a42427b9a8a40c4S.jpg\" style=\"width: 791px; height: 1860px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S381ffc7a36bb4ab6969c799ff19d454aA.jpg\" style=\"width: 791px; height: 1318px;\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 7772,
+      "attr_name": "Material",
+      "attr_value": "synthetic fiber"
+     },
+     {
+      "attr_name_id": 200253262,
+      "attr_value_id": 7772,
+      "attr_name": "Filling Material",
+      "attr_value": "synthetic fiber"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Brand",
+      "attr_value": "Feliztrip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product number",
+      "attr_value": "10087982332800"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Store",
+      "attr_value": "Miweileyou store"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item number",
+      "attr_value": "TR-P217"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Time to market",
+      "attr_value": "2025-07-22"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fabric composition",
+      "attr_value": "Cotton"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function",
+      "attr_value": "Breathable neck protector washable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Applicable people",
+      "attr_value": "Adult"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Packaging specifications",
+      "attr_value": "One pack"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Height",
+      "attr_value": "6-8cm (inclusive)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Packing list",
+      "attr_value": "Products, rainproof bags"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105790053,
+    "store_name": "BelleBloom-uk Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155f117901604147512012",
+  "_trace_id_": "21013cc017901604147491386e0d30"
+ }
+}
