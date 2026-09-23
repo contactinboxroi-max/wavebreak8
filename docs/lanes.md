@@ -198,3 +198,25 @@ against the eBay lane of what it actually is (n=30, `lane_deep` search and detai
   40x80 cm at $4.26 needs $8.88. Stock 19. Fails on stock and on the 2-pack at $9.99.
 **WHAT THIS DOES NOT SAY.** API prices are candidate costs, not a cart. Every US-stock quote here
 is one read. Nothing is built before the 2026-10-16 readout.
+
+## COSTING THE US-STOCK SURVIVORS, AFTER THE PIVOT OVERRIDE. (2026-09-23)
+Owner asked for the top candidates costed once the pivot started (fourth freeze override,
+CLAUDE.md). Formula as `lane_screen.price_gate`: net = price x (1 - 15.54% - 12% promoted) -
+$0.40 - landed cost. Hammock, trekking poles, compression socks, gym towel and headlamp were
+already costed above and fail; packing cubes and pool float return no US quote (505).
+```
+  candidate                        landed       sell at          net     margin   verdict
+  inflatable neck pillow ...351    5.96 free    12.99 (median)   3.05    23.5%    PASSES
+  dry bag 2L (US) ...2906          6.41+3.59    19.99 (selling)  4.08    20.4%    stock 0-2
+  dry bag 5L (US) ...2906          7.88+3.59    19.99 (selling)  2.62    13.1%    stock 0-2
+  water shoes ...4406              16.66 free   17.99 (median)  -4.02    loss     fails
+  water shoes ...3616              13.72+2.99   17.99 (median)  -4.07    loss     fails
+```
+**Neck pillow re-read live through `aliexpress_api.py --product` the same afternoon: $5.96,
+free, US 3-9 days, stock 100 in each of 3 colours, identical to the morning read.** It is still
+the only candidate that clears cost, and the open questions from the second pass stand: 0 sales
+and 0 reviews at the supplier, a "Feliztrip" brand property, and photos never read, so what is
+in the box is unconfirmed. The dry bag passes on arithmetic only: stock of 0 to 2 per variant
+cannot back a listing, and its 2L/5L PVC phone-window bag was never checked against what the
+dry-bag-single lane actually sells (the hammock trap). An API price is a candidate cost; the
+cart is still authority.
