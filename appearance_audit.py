@@ -37,6 +37,7 @@ import statistics
 import sys
 from pathlib import Path
 
+import jev_filter
 import list as L
 
 HERE = Path(__file__).parent
@@ -133,6 +134,8 @@ def our_listing(tok, item_id):
 def main():
     ap = argparse.ArgumentParser(description="Compare our listing surface against the lane")
     ap.add_argument("--key", default=None)
+    ap.add_argument("--no-jev", action="store_true",
+                    help="skip the logged Jev second opinion on the title filter")
     a = ap.parse_args()
 
     reg = json.loads((HERE / "listings.json").read_text(encoding="utf-8"))
@@ -155,6 +158,17 @@ def main():
             print(f"{key[:24]:<26} SEARCH FAILED: {err}")
             continue
         comps, dropped = relevant(items, must)
+        # SECOND OPINION ONLY (2026-09-23). relevant() decides; Jev logs where it disagrees
+        # and changes nothing. This filter is the loosest of the five callers (any one term,
+        # no exclusions), so it is where the disagreements say the most.
+        titled = [it for it in items if it.get("title")] if not a.no_jev else []
+        if titled:
+            kept_ids = {id(it) for it in comps}
+            jl = jev_filter.line(jev_filter.safe_second_opinion(
+                key, q, titled, {it["title"]: id(it) in kept_ids for it in titled},
+                "appearance_audit"))
+            if jl:
+                print(f"  {key}: {jl}")
         if len(comps) < 8:
             print(f"{key[:24]:<26} only {len(comps)} relevant comps, skipping")
             continue

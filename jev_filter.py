@@ -42,6 +42,20 @@ opinion was simply skipped. EVERY LOGGED ROW NOW CARRIES `provider`. Do not scor
 without grouping on it: rows from a free model are not evidence about Jev, and pooling them
 would answer a different question than the one jev_score.py asks.
 
+FIVE SCRIPTS CALL IT SINCE 2026-09-23, AND EVERY ROW CARRIES `source`. ctr_scout.py was the
+only caller until then. sold_scout.py was added first and had to pass a bar set BEFORE the run:
+replayed over the 333 saved Terapeak rows in `sold_scout.json` (all already KEPT by the keyword
+filter), Jev returned a verdict for every distinct title on all 10 lanes and flagged 26 as junk,
+of which 23 were judged off-lane by hand (bar was half). The 3 misses sat at 0.03, 0.06 and 0.34
+confidence, the same low-confidence shape as before. The case that justified it: on "waterproof
+phone pouch", 15 of 40 kept sold rows were bike bags, fanny packs and armbands that genuinely say
+"waterproof", "phone" and "pouch", and dropping them moved the median $8.79 -> $7.49. No keyword
+list catches that. competitor_scout.py, lane_screen.py, lane_deep.py and appearance_audit.py
+followed. `lane_spec_diff.py` is left out ON PURPOSE: it compares two keyword spec sets and has to
+hold the filter constant. Rows logged before 2026-09-23 carry no `source`; they are all
+ctr_scout. Group on `source` AND `provider` before scoring: the scripts search different shelves
+(docs/lane-spec-drift.md), so pooling them answers a different question.
+
 INERT WITHOUT EITHER HALF. No `TYPESAFE_API_KEY` or no `typesafe-sdk` and Jev's own path here
 returns None, silently. `typesafe-sdk` is deliberately NOT in requirements.txt and must not
 become a dependency of this repo, because Jev failed one of its three bars and a lane scan has
@@ -122,7 +136,7 @@ def classify(lane, query, titles):
         return None
 
 
-def second_opinion(lane, query, rows, kw_keep):
+def second_opinion(lane, query, rows, kw_keep, source="ctr_scout"):
     """Compare Jev against the keyword verdict. Returns a summary dict, or None on a skip.
 
     `rows` are search() rows; `kw_keep` maps title -> bool, the verdict that actually decides.
@@ -149,10 +163,22 @@ def second_opinion(lane, query, rows, kw_keep):
                 "title": r["title"], "price_total": r.get("total"),
                 "keyword": "keep" if kw_keep.get(r["title"]) else "junk",
                 "jev": choice, "jev_confidence": conf, "provider": provider,
+                "source": source,
             })
     _append(disagree)
     return {"n": len(verdicts), "disagree": len(disagree), "shaky": shaky, "provider": provider,
-            "jev_keep": sum(1 for c, _ in verdicts.values() if c == "keep")}
+            "source": source, "jev_keep": sum(1 for c, _ in verdicts.values() if c == "keep")}
+
+
+def safe_second_opinion(lane, query, rows, kw_keep, source):
+    """second_opinion() that can never break the scan it rides on. The scans it was added to
+    are slow to redo (sold_scout drives a signed-in browser), so a logged second opinion is not
+    worth losing one over. A failure prints and returns None, same as a skip."""
+    try:
+        return second_opinion(lane, query, rows, kw_keep, source=source)
+    except Exception as e:
+        print(f"  second opinion skipped ({type(e).__name__}); the scan is unaffected")
+        return None
 
 
 def _append(rows):

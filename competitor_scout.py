@@ -55,6 +55,7 @@ from pathlib import Path
 
 import requests
 
+import jev_filter
 import list as L
 
 HERE = Path(__file__).parent
@@ -251,7 +252,7 @@ def our_rows():
     return {x["key"]: x for x in d["listings"]}
 
 
-def scan_lanes(tok, keys, verbose=True):
+def scan_lanes(tok, keys, verbose=True, use_jev=True):
     """Phase 1. Returns lane -> kept rows, and a seller census across all lanes."""
     ours = our_rows()
     lanes, census = {}, collections.defaultdict(lambda: {
@@ -261,6 +262,12 @@ def scan_lanes(tok, keys, verbose=True):
         total, raw = search(tok, lane["q"], lane["cat"])
         kept = [r for r in raw if keep(r["title"], lane["must"], lane["must_not"])]
         dropped = len(raw) - len(kept)
+        # SECOND OPINION ONLY (2026-09-23). The filter above decides; Jev logs where it
+        # disagrees and changes nothing. Read jev_filter.py before changing that.
+        jev = (jev_filter.safe_second_opinion(
+            key, lane["q"], raw,
+            {r["title"]: keep(r["title"], lane["must"], lane["must_not"]) for r in raw},
+            "competitor_scout") if use_jev else None)
         mine = float(ours[key]["tiers"][0]["price"]) if key in ours else None
         lanes[key] = {"total": total, "fetched": len(raw), "kept": kept,
                       "dropped": dropped, "mine": mine}
@@ -273,6 +280,9 @@ def scan_lanes(tok, keys, verbose=True):
             pct = 100 * dropped // max(len(raw), 1)
             print(f"  {key:26} active~{str(total):>6}  kept {len(kept):>3}  "
                   f"dropped {dropped:>3} ({pct}%)  sellers {len({r['seller'] for r in kept})}")
+            jl = jev_filter.line(jev)
+            if jl:
+                print(f"    {jl}")
     return lanes, census
 
 
@@ -340,13 +350,15 @@ def main():
     ap.add_argument("--demand", type=int, default=0,
                     help="sample N Best Match listings per lane for sold velocity")
     ap.add_argument("--json", help="write the full result to this path")
+    ap.add_argument("--no-jev", action="store_true",
+                    help="skip the logged Jev second opinion on the title filter")
     args = ap.parse_args()
 
     tok = token()
     print(f"ENV {L.cfg('EBAY_ENV', 'production')}   competitor scout   "
           f"{dt.datetime.now(dt.timezone.utc):%Y-%m-%d}")
     print("\nPHASE 1  lane scan (ACTIVE listings only: competition, never demand)")
-    lanes, census = scan_lanes(tok, args.lanes)
+    lanes, census = scan_lanes(tok, args.lanes, use_jev=not args.no_jev)
 
     ranked = sorted(census.items(),
                     key=lambda kv: (len(kv[1]["lanes"]), len(kv[1]["rows"])), reverse=True)
