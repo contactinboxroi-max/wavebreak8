@@ -1,0 +1,189 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004890#2 Person Float;200007763:201336106",
+      "offer_sale_price": "24.34",
+      "sku_id": "12000057968561580",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "152.10",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "24.34",
+      "sku_available_stock": 80,
+      "id": "14:200004890#2 Person Float;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S4125fd929af146358babb8af5ca42086c.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2 Person Float",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#Green Float;200007763:201336106",
+      "offer_sale_price": "18.93",
+      "sku_id": "12000057968561579",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "118.30",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "18.93",
+      "sku_available_stock": 79,
+      "id": "14:200004889#Green Float;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S989db6c308484f918bbcb6d8db8c1f8bJ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green Float",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:201637806#Blue Float;200007763:201336106",
+      "offer_sale_price": "18.93",
+      "sku_id": "12000057968561578",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "118.30",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "18.93",
+      "sku_available_stock": 79,
+      "id": "14:201637806#Blue Float;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc63b567e034c4b3b965d1a5d3457c73aX.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue Float",
+         "property_value_id": 201637806,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb3df1f6e69f540468b0130c221f4c62a9.jpg",
+       "ali_member_id": 6004629804,
+       "media_id": 5000523122769,
+       "media_url": "https://video.aliexpress-media.com/play/5000523122769.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S9e873d54c3a24687b8b00b3df485794fG.jpg;https://ae01.alicdn.com/kf/S8af478a2b3a84568ac09fac626128d8eA.jpg;https://ae01.alicdn.com/kf/Sa57827c741d149909c7b6c0cca738587c.jpg;https://ae01.alicdn.com/kf/S9f2c3a86292f4131abb65d7139b59f500.jpg;https://ae01.alicdn.com/kf/S36bb27086a934d17a9cac8bed38d5aa2Y.jpg;https://ae01.alicdn.com/kf/Sfe42d82ccca74239a00adc214c0db7deE.jpg;https://ae01.alicdn.com/kf/Sad1ac9a32ffc4729ab350967f584633cu.jpg;https://ae01.alicdn.com/kf/Sf037945100a549b19ac3f522530b5fd82.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 33,
+    "package_height": 14,
+    "package_length": 42,
+    "gross_weight": "4.98",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012286463032,
+    "sub_product_id": "{\"US\":3256812100148280}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5f437f03ebe4ba6b72ddf62989f76ff3.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"text\",\"data\":{\"content\":\"Our single-person and double-person inflatable sun loungers offer a private sunbathing experience. Simply fill them with water to create your own refreshing sunbathing spot in your backyard or pool.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6b015d7e202d449aa3377824a9a0bff2a.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed specifically for summer sunbathing, this pool lounger features a removable headrest and a contoured inflatable base. It provides perfect support and comfort, allowing you to fully enjoy the summer sun.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S477717db9d394bc7a4a3b545b59ffa9ev.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"text\",\"data\":{\"content\":\"This versatile inflatable lounge chair features two cup holders and safety handles, making it perfect for enjoying a moment of peace and quiet at a backyard garden party or spending a leisurely afternoon by the lake.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S231642046fbc475a8c278a42a64b354bZ.jpeg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"text\",\"data\":{\"content\":\"This adult inflatable sun lounger is made from 0.3mm-thick, high-strength, UV-resistant PVC, ensuring long-lasting durability. Its sturdy construction guarantees that your portable sun lounger will remain in excellent condition for years to come, standing out among heavy-duty pool floats for its exceptional quality.Tips: Should you have any questions about the product, please feel free to contact us at any time. Our professional service team will provide you with a satisfactory solution.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S41c0321f562b455398f170f9c769cf5ag.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"text\",\"data\":{\"content\":\"Tips: Should you have any questions about the product, please feel free to contact us at any time. Our professional service team will provide you with a satisfactory solution.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Inflatable Tanning Pool Lounger Float, Pool Floats Adult with Pillow & Cup Holder, Sunbathing Bed Floatie Blow up for Summer",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200328237,
+    "product_id": 3256812100148280,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5f437f03ebe4ba6b72ddf62989f76ff3.png\" slate-data-type=\"image\"/>Our single-person and double-person inflatable sun loungers offer a private sunbathing experience. Simply fill them with water to create your own refreshing sunbathing spot in your backyard or pool.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6b015d7e202d449aa3377824a9a0bff2a.png\" slate-data-type=\"image\"/>Designed specifically for summer sunbathing, this pool lounger features a removable headrest and a contoured inflatable base. It provides perfect support and comfort, allowing you to fully enjoy the summer sun.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S477717db9d394bc7a4a3b545b59ffa9ev.png\" slate-data-type=\"image\"/>This versatile inflatable lounge chair features two cup holders and safety handles, making it perfect for enjoying a moment of peace and quiet at a backyard garden party or spending a leisurely afternoon by the lake.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S231642046fbc475a8c278a42a64b354bZ.jpeg\" slate-data-type=\"image\"/>This adult inflatable sun lounger is made from 0.3mm-thick, high-strength, UV-resistant PVC, ensuring long-lasting durability. Its sturdy construction guarantees that your portable sun lounger will remain in excellent condition for years to come, standing out among heavy-duty pool floats for its exceptional quality.Tips: Should you have any questions about the product, please feel free to contact us at any time. Our professional service team will provide you with a satisfactory solution.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S41c0321f562b455398f170f9c769cf5ag.png\" slate-data-type=\"image\"/>Tips: Should you have any questions about the product, please feel free to contact us at any time. Our professional service team will provide you with a satisfactory solution.</p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200501261,
+      "attr_value_id": 1888,
+      "attr_name": "Target Audience",
+      "attr_value": "adults"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105364011,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.7",
+    "store_name": "FURNITMAX Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517901727076747592",
+  "_trace_id_": "2151fd3a17901727076726433e0c80"
+ }
+}

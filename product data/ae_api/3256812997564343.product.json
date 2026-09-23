@@ -1,0 +1,186 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:771#BWDDCX-HEI;200007763:201336106",
+      "offer_sale_price": "8.66",
+      "sku_id": "12000060472515569",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.65",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.66",
+      "sku_available_stock": 200,
+      "id": "14:771#BWDDCX-HEI;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S4bbf855c641c4b0ea23e702152d5618e9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "BWDDCX-HEI",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#BWDDCX-CM;200007763:201336106",
+      "offer_sale_price": "8.66",
+      "sku_id": "12000060472515570",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.65",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.66",
+      "sku_available_stock": 10,
+      "id": "14:193#BWDDCX-CM;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4a73660431534e8ab1fb4da7b9d58fd7u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "BWDDCX-CM",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#BWDDCX-GZ;200007763:201336106",
+      "offer_sale_price": "8.66",
+      "sku_id": "12000060472515571",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.65",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.66",
+      "sku_available_stock": 200,
+      "id": "14:173#BWDDCX-GZ;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sda5a9a339ccc411280b7d0586e3754fbJ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "BWDDCX-GZ",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S6c1db16cc1b64ec881cd3734963aee66g.jpg;https://ae01.alicdn.com/kf/S793ce110b51f4d09839c83bf5303238aT.jpg;https://ae01.alicdn.com/kf/Sd87251c6ac4f4f999d7f129988ad536fg.jpg;https://ae01.alicdn.com/kf/S702554631d0f422c89404541cd360f5dd.jpg;https://ae01.alicdn.com/kf/S4f2996058e9a475abf48a132d2f82d8b7.jpg;https://ae01.alicdn.com/kf/S3c11a63a3e214cddace431fe9649298aT.jpg;https://ae01.alicdn.com/kf/S7ea4308596f44da79ff733a78454dce02.jpg;https://ae01.alicdn.com/kf/S4a73660431534e8ab1fb4da7b9d58fd7u.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.4",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013183879095,
+    "sub_product_id": "{\"US\":3256812997564343}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S852eb1e4a8604db889666c443b7d29fbZ.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S56137ec0676442fd8ea6bb167a8d9c3by.jpg\",\"style\":{\"width\":1489,\"height\":1422}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3e8ec30f939433d8357c6259b44ca6dZ.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9ba2d8fb1f3548f7bee339035fd8511aj.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc86b435de433425ab56973202bbe5cfeb.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff85ab97cefc4c91ac55dc77a0127c81N.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sac4ce35c4ba64dc78ae8872d32f1bc15p.jpg\",\"style\":{\"width\":1500,\"height\":1398}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3fa736d3d342441fba03aa2626eb3b83U.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1ef1294f6264bd0a34c3682e0322dc6l.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S554d80200f6c4bfcb5de837bcb3294678.jpg\",\"style\":{\"width\":1500,\"height\":1488}}}]}",
+    "subject": "12L Roomy Thermal Insulated Cooler Lunch Bag Reusable Leakproof Water\u2011Resistant Tote for Adult Picnic Beach Work Travel Camping",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 380610,
+    "product_id": 3256812997564343,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"text-align:left;margin:0;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S852eb1e4a8604db889666c443b7d29fbZ.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S56137ec0676442fd8ea6bb167a8d9c3by.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3e8ec30f939433d8357c6259b44ca6dZ.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9ba2d8fb1f3548f7bee339035fd8511aj.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc86b435de433425ab56973202bbe5cfeb.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sff85ab97cefc4c91ac55dc77a0127c81N.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sac4ce35c4ba64dc78ae8872d32f1bc15p.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3fa736d3d342441fba03aa2626eb3b83U.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1ef1294f6264bd0a34c3682e0322dc6l.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S554d80200f6c4bfcb5de837bcb3294678.jpg\"></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015189,
+      "attr_name": "CN",
+      "attr_value": "Fujian"
+     },
+     {
+      "attr_name_id": 200005985,
+      "attr_value_id": 200660004,
+      "attr_name": "Place Of Origin",
+      "attr_value": "China (mainland)"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105822698,
+    "store_name": "ARVINIO Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a640e17901727195024278",
+  "_trace_id_": "212a7b8d17901727195008312e1046"
+ }
+}

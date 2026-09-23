@@ -249,3 +249,32 @@ $2.99 per-item US shipping alone is 23% of the sale. The cheapest landed ($10.04
 at about $14.41 and needs about $19.90 for a 20% net, above even the $13.97-14.98 two-pack
 leaders. **The inflatable neck pillow lane is closed for US-stock supply** until a supplier
 quotes a repeatable price near $6 landed.
+
+## $25+ SINGLE PRODUCTS FROM US STOCK, FIRST SCREEN. (2026-09-23)
+Owner asked for it after the pillow closed: at $25+ a $2.99 US shipping line is a small share.
+Lanes taken from `lane_screen.json` ($25+, soldShare 50%+) and the Terapeak table in
+`docs/strategy.md`. Excluded on purpose: life vest and full-face mask (safety), kayak seat
+(already live), trekking poles (costed, fails). Hammock re-searched as NYLON with tree straps
+("parachute nylon camping hammock tree straps", "portable nylon hammock with tree straps"):
+**the cheapest real one is $21.83 against a $13.16 budget**, the cheap rows are fabric garden
+hammocks (the canvas trap again). Supplier rows read through `aliexpress_api.py --product`, then
+each survivor re-read on eBay as the product it ACTUALLY is (`lane_deep.read_lane`, n=30, keyword
+filter, three ad-hoc lane specs not added to `lane_screen.CANDIDATES`):
+```
+  supplier id        what                     landed        eBay lane as-is (n=30)            net
+  3256812876334045   fabric pool lounger      9.36 free     sells 33.3%, 14.8/mo, $42.47      see below
+  3256812997564343   12L cooler lunch bag     8.66 free     sells 10.0%, 1.1/mo, $12.14       DEAD LANE
+  3256812748712671   cooler lunch bag         9.53 free     same lane                          DEAD LANE
+  3256812933351437   6pc camping mess kit     14.84 free    sells 36.7%, 22.0/mo, $29.97      6.48 (21.6%) at 29.97
+  3256812979476031   8pc steel cookset        16.95 free    same lane                          4.61 (15.4%) at 29.97
+  others read: pool floats 19.31+2.99 / 14.07 (506) / 18.93 (505); cooler totes 15.60+2.99;
+  cookset 3256811941546809 505 on every variant
+```
+**FABRIC POOL LOUNGER is the only strong one on cost**: at $34.99 it nets about $15.59 (44.6%).
+Against it: the lane is small (best seller 3.8/mo), the sellers are BRANDED (Swimline, SwimWays,
+50% of sellers), it is **late September, the end of pool season**, and $9.36 against a $40.66
+list is the same deep-discount shape that turned out to be a one-per-shopper intro deal on the
+pillow. **Needs a signed-in cart read before anything else.**
+**Cooler lunch bag: the "cooler bag" lane's $25.99 is not what a lunch bag sells for** (the
+trap again); as itself it is a dead lane. **Mess kit: thin.** 6 pieces against 12 to 13-piece
+leaders at $25.99 to $29.97, an unbranded 8-piece selling at $14.15, and stock 9.
