@@ -210,3 +210,13 @@
 {"ts": "2026-09-23T19:02:48.375431+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 3028, "cost": 5.376e-05, "chars": 539, "rejected": false, "tried": []}
 {"ts": "2026-09-23T19:04:02.226004+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 4050, "cost": 5.3729e-05, "chars": 570, "rejected": false, "tried": []}
 {"ts": "2026-09-23T19:04:50.107939+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 6933, "cost": 0.000179841, "chars": 1034, "rejected": false, "tried": []}
+{"ts": "2026-09-23T19:45:12.759540+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 18478, "cost": 0.00082885, "chars": 2166, "rejected": false, "tried": []}
+{"ts": "2026-09-23T19:46:48.093430+00:00", "task": "bulk", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 88949, "cost": 0.003170402, "chars": 490, "rejected": false, "tried": ["free:ValueError"]}
+{"ts": "2026-09-23T19:50:02.537678+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 160036, "cost": 0.005903355, "chars": 5501, "rejected": false, "tried": []}
+{"ts": "2026-09-23T19:50:21.007820+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 18468, "cost": 0.0014602, "chars": 3043, "rejected": true, "tried": []}
+{"ts": "2026-09-23T19:50:21.008038+00:00", "task": "junk-filter", "rung": null, "model": null, "ms": 0, "cost": 0.0, "chars": 3043, "rejected": false, "tried": ["cheap:check-failed"]}
+{"ts": "2026-09-23T19:51:56.200002+00:00", "task": "bulk", "rung": "free", "model": "nex-agi/nex-n2.5-pro:free", "ms": 32336, "cost": 0.0, "chars": 484, "rejected": false, "tried": []}
+{"ts": "2026-09-23T19:52:24.546541+00:00", "task": "bulk", "rung": "free", "model": "nvidia/nemotron-3.5-content-safety:free", "ms": 2149, "cost": 0.0, "chars": 462, "rejected": true, "tried": []}
+{"ts": "2026-09-23T19:52:52.018017+00:00", "task": "bulk", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 27470, "cost": 0.00169302, "chars": 462, "rejected": false, "tried": ["free:check-failed"]}
+{"ts": "2026-09-23T19:53:58.664193+00:00", "task": "junk-filter", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 17373, "cost": 0.00059992, "chars": 1110, "rejected": false, "tried": []}
+{"ts": "2026-09-23T19:54:59.056247+00:00", "task": "bulk", "rung": "free", "model": "dots-studio/dots-3-note-preview:free", "ms": 32410, "cost": 0.0, "chars": 528, "rejected": false, "tried": []}

@@ -44,9 +44,9 @@ finding the first products that work, not for scale. Anything not needed for tha
 |---|---|---|
 | 1 Demand | `lane_deep.py`, `lane_screen.py` | the lane list lives inside `wide_screen.py`; needs its own file that grows |
 | 2 Supply | CJ (`cj_screen.py`); AliExpress one product at a time (`aliexpress_api.py`) | AliExpress search from the cloud; one common row shape across suppliers |
-| 3 Match | routed lane match; the by-eye re-read done by hand on 2026-09-23 | a saved re-read step, so the pack-size and size checks are not redone by hand |
+| 3 Match | routed lane match, plus the routed as-is search in `shortlist.py` (pack size and size included) | a person still reads the top seller's title against each pass |
 | 4 Score | `wide_screen.judge()` | nothing |
-| 5 Shortlist | printed table, JSON file | a short weekly report the owner can read |
+| 5 Shortlist | **`shortlist.py` (built 2026-09-23)**: steps 1 to 5, lane list in `product data/lanes_catalog.json`, reports in `product data/shortlist/` | a weekly schedule |
 | 6 Watch | `suppliers.py` (AliExpress, alive or dead only) | price and stock, and CJ |
 | 7 Orders | `new_orders.py` finds orders, `order_prep.py` resolves AliExpress parts | CJ order draft; tracking back to eBay (nothing uploads tracking today) |
 
@@ -69,9 +69,11 @@ Each piece is built just before the thing that needs it, not all at once:
 3. **Orders** (step 7), before that product's first sale.
 
 ## 8. Open questions (not guessed)
-- **Supplier trial order.** One per new supplier, not per product: it checks product quality and
-  real delivery time, which a price check cannot. The owner lives in Israel, so it goes to a US
-  address: a US contact, or a US package-forwarding service that photographs parcels. Not chosen.
+- ~~Supplier trial order.~~ **DECIDED 2026-09-23 BY THE OWNER: no trial order; "I'll take the
+  risk of testing on a buyer".** So the first real order from a new supplier IS the quality and
+  delivery test, on a live buyer, on an account whose two negatives are fulfilment failures.
+  Consequence for step 7: that first order gets watched by hand (tracking checked daily until it
+  lands), and the product's listing promises only what the supplier's own record shows.
 - **CJ order API.** Whether an order can be created through the API and left unpaid was not
   tested. Find out on a harmless test before building step 7.
 - **AliExpress search from the cloud.** Its search pages worked from here on 2026-09-22; product

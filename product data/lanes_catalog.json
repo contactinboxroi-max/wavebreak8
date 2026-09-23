@@ -1,0 +1,2546 @@
+{
+ "_note": "The shortlist's lane list (docs/sourcing-system.md step 1). Grow it by adding rows. q = eBay search, kw = one-word CJ searches, must = title must contain one of, must_not, season = all/autumn/winter/holiday/summer. exclude = a reason; the lane is skipped.",
+ "lanes": {
+  "drawer-organizer": {
+   "q": "drawer organizer tray",
+   "kw": [
+    "drawer"
+   ],
+   "must": [
+    "drawer organizer",
+    "drawer divider"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "closet-organizer": {
+   "q": "hanging closet organizer shelves",
+   "kw": [
+    "closet"
+   ],
+   "must": [
+    "closet organizer",
+    "hanging organizer",
+    "hanging shelf"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "shoe-rack": {
+   "q": "shoe rack organizer",
+   "kw": [
+    "shoe"
+   ],
+   "must": [
+    "shoe rack",
+    "shoe organizer",
+    "shoe shelf"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "over-door-hooks": {
+   "q": "over the door hooks",
+   "kw": [
+    "hooks"
+   ],
+   "must": [
+    "hook"
+   ],
+   "must_not": [
+    "fishing",
+    "crochet"
+   ],
+   "season": "all"
+  },
+  "vacuum-storage-bags": {
+   "q": "vacuum storage bags",
+   "kw": [
+    "vacuum"
+   ],
+   "must": [
+    "vacuum storage",
+    "vacuum bag",
+    "space saver"
+   ],
+   "must_not": [
+    "vacuum cleaner"
+   ],
+   "season": "all"
+  },
+  "under-bed-storage": {
+   "q": "under bed storage bag",
+   "kw": [
+    "underbed",
+    "storage"
+   ],
+   "must": [
+    "under bed",
+    "underbed"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "cable-management-box": {
+   "q": "cable management box",
+   "kw": [
+    "cable"
+   ],
+   "must": [
+    "cable management",
+    "cable organizer",
+    "cord organizer",
+    "cable box"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "adhesive-hooks": {
+   "q": "adhesive wall hooks",
+   "kw": [
+    "adhesive"
+   ],
+   "must": [
+    "hook"
+   ],
+   "must_not": [
+    "fishing"
+   ],
+   "season": "all"
+  },
+  "lazy-susan": {
+   "q": "lazy susan turntable",
+   "kw": [
+    "turntable"
+   ],
+   "must": [
+    "lazy susan",
+    "turntable"
+   ],
+   "must_not": [
+    "record"
+   ],
+   "season": "all"
+  },
+  "spice-rack": {
+   "q": "spice rack organizer",
+   "kw": [
+    "spice"
+   ],
+   "must": [
+    "spice rack",
+    "spice organizer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pantry-bins": {
+   "q": "clear pantry storage bins",
+   "kw": [
+    "bins"
+   ],
+   "must": [
+    "bin"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "jewelry-organizer": {
+   "q": "jewelry organizer box",
+   "kw": [
+    "jewelry"
+   ],
+   "must": [
+    "jewelry box",
+    "jewelry organizer",
+    "jewelry case"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "makeup-organizer": {
+   "q": "makeup organizer acrylic",
+   "kw": [
+    "makeup"
+   ],
+   "must": [
+    "makeup organizer",
+    "cosmetic organizer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "laundry-hamper": {
+   "q": "collapsible laundry hamper",
+   "kw": [
+    "hamper",
+    "laundry"
+   ],
+   "must": [
+    "hamper",
+    "laundry basket"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "towel-rack": {
+   "q": "over door towel rack",
+   "kw": [
+    "towel"
+   ],
+   "must": [
+    "towel rack",
+    "towel bar",
+    "towel holder"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "shower-caddy": {
+   "q": "shower caddy organizer",
+   "kw": [
+    "caddy",
+    "shower"
+   ],
+   "must": [
+    "shower caddy",
+    "shower shelf",
+    "shower organizer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "key-holder": {
+   "q": "wall key holder",
+   "kw": [
+    "key"
+   ],
+   "must": [
+    "key holder",
+    "key rack",
+    "key hook"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "coat-rack": {
+   "q": "wall mounted coat rack",
+   "kw": [
+    "coat"
+   ],
+   "must": [
+    "coat rack",
+    "coat hook"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "storage-basket": {
+   "q": "woven storage basket",
+   "kw": [
+    "basket"
+   ],
+   "must": [
+    "basket"
+   ],
+   "must_not": [
+    "bike",
+    "fishing",
+    "basketball"
+   ],
+   "season": "all"
+  },
+  "blackout-curtains": {
+   "q": "blackout curtains",
+   "kw": [
+    "curtain",
+    "curtains"
+   ],
+   "must": [
+    "curtain"
+   ],
+   "must_not": [
+    "shower curtain"
+   ],
+   "season": "all"
+  },
+  "shower-curtain": {
+   "q": "shower curtain liner",
+   "kw": [
+    "curtain"
+   ],
+   "must": [
+    "shower curtain"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "silicone-utensils": {
+   "q": "silicone cooking utensil set",
+   "kw": [
+    "utensil"
+   ],
+   "must": [
+    "utensil"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "knife-sharpener": {
+   "q": "kitchen knife sharpener",
+   "kw": [
+    "sharpener"
+   ],
+   "must": [
+    "sharpener"
+   ],
+   "must_not": [
+    "pencil"
+   ],
+   "season": "all"
+  },
+  "garlic-press": {
+   "q": "garlic press",
+   "kw": [
+    "garlic"
+   ],
+   "must": [
+    "garlic press",
+    "garlic crusher"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "vegetable-chopper": {
+   "q": "vegetable chopper dicer",
+   "kw": [
+    "chopper",
+    "dicer"
+   ],
+   "must": [
+    "chopper",
+    "dicer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "mandoline-slicer": {
+   "q": "mandoline slicer",
+   "kw": [
+    "mandoline",
+    "slicer"
+   ],
+   "must": [
+    "mandoline"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "food-containers": {
+   "q": "glass food storage containers",
+   "kw": [
+    "container"
+   ],
+   "must": [
+    "food storage",
+    "container"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "baking-mat": {
+   "q": "silicone baking mat",
+   "kw": [
+    "baking"
+   ],
+   "must": [
+    "baking mat"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "measuring-cups": {
+   "q": "measuring cups and spoons set",
+   "kw": [
+    "measuring"
+   ],
+   "must": [
+    "measuring cup",
+    "measuring spoon"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "kitchen-scale": {
+   "q": "digital kitchen scale",
+   "kw": [
+    "scale"
+   ],
+   "must": [
+    "kitchen scale",
+    "food scale"
+   ],
+   "must_not": [
+    "luggage",
+    "bathroom"
+   ],
+   "season": "all"
+  },
+  "milk-frother": {
+   "q": "handheld milk frother",
+   "kw": [
+    "frother"
+   ],
+   "must": [
+    "frother"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "french-press": {
+   "q": "french press coffee maker",
+   "kw": [
+    "french"
+   ],
+   "must": [
+    "french press"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "coffee-dripper": {
+   "q": "pour over coffee dripper",
+   "kw": [
+    "dripper"
+   ],
+   "must": [
+    "dripper",
+    "pour over"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "ice-cube-tray": {
+   "q": "silicone ice cube tray",
+   "kw": [
+    "ice"
+   ],
+   "must": [
+    "ice cube",
+    "ice tray",
+    "ice mold"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "oil-sprayer": {
+   "q": "oil sprayer bottle cooking",
+   "kw": [
+    "sprayer"
+   ],
+   "must": [
+    "oil sprayer",
+    "oil spray",
+    "oil dispenser"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "can-opener": {
+   "q": "manual can opener",
+   "kw": [
+    "opener"
+   ],
+   "must": [
+    "can opener"
+   ],
+   "must_not": [
+    "bottle opener"
+   ],
+   "season": "all"
+  },
+  "cutting-board": {
+   "q": "bamboo cutting board",
+   "kw": [
+    "cutting"
+   ],
+   "must": [
+    "cutting board"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "dish-rack": {
+   "q": "dish drying rack",
+   "kw": [
+    "dish"
+   ],
+   "must": [
+    "dish rack",
+    "dish drying",
+    "drying rack"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "sink-caddy": {
+   "q": "kitchen sink caddy sponge holder",
+   "kw": [
+    "sponge",
+    "sink"
+   ],
+   "must": [
+    "sponge holder",
+    "sink caddy",
+    "sink organizer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "bento-box": {
+   "q": "bento lunch box",
+   "kw": [
+    "bento"
+   ],
+   "must": [
+    "bento",
+    "lunch box"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "metal-straws": {
+   "q": "stainless steel straws",
+   "kw": [
+    "straws",
+    "straw"
+   ],
+   "must": [
+    "straw"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "air-fryer-liners": {
+   "q": "air fryer liners silicone",
+   "kw": [
+    "fryer"
+   ],
+   "must": [
+    "air fryer liner",
+    "air fryer paper",
+    "air fryer basket liner"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "oven-mitts": {
+   "q": "silicone oven mitt",
+   "kw": [
+    "mitt",
+    "mitts"
+   ],
+   "must": [
+    "oven mitt",
+    "pot holder"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "poop-bags": {
+   "q": "dog poop bags",
+   "kw": [
+    "poop"
+   ],
+   "must": [
+    "poop bag",
+    "waste bag"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pet-hair-remover": {
+   "q": "pet hair remover roller",
+   "kw": [
+    "remover"
+   ],
+   "must": [
+    "hair remover",
+    "lint roller",
+    "fur remover"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "retractable-leash": {
+   "q": "retractable dog leash",
+   "kw": [
+    "leash"
+   ],
+   "must": [
+    "leash"
+   ],
+   "must_not": [
+    "paddle",
+    "surf"
+   ],
+   "season": "all"
+  },
+  "dog-harness": {
+   "q": "no pull dog harness",
+   "kw": [
+    "harness"
+   ],
+   "must": [
+    "harness"
+   ],
+   "must_not": [
+    "safety harness",
+    "climbing"
+   ],
+   "season": "all"
+  },
+  "cat-wand": {
+   "q": "cat feather wand toy",
+   "kw": [
+    "cat"
+   ],
+   "must": [
+    "cat toy",
+    "wand",
+    "teaser"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "cat-scratcher": {
+   "q": "cardboard cat scratcher",
+   "kw": [
+    "scratcher"
+   ],
+   "must": [
+    "scratcher",
+    "scratching"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "slow-feeder": {
+   "q": "slow feeder dog bowl",
+   "kw": [
+    "bowl",
+    "feeder"
+   ],
+   "must": [
+    "slow feeder",
+    "dog bowl",
+    "pet bowl"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pet-fountain": {
+   "q": "cat water fountain",
+   "kw": [
+    "fountain"
+   ],
+   "must": [
+    "water fountain",
+    "pet fountain",
+    "cat fountain"
+   ],
+   "must_not": [
+    "garden",
+    "bird"
+   ],
+   "season": "all"
+  },
+  "dog-seat-cover": {
+   "q": "dog car seat cover",
+   "kw": [
+    "seat"
+   ],
+   "must": [
+    "seat cover"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "grooming-glove": {
+   "q": "pet grooming glove",
+   "kw": [
+    "grooming"
+   ],
+   "must": [
+    "grooming glove",
+    "deshedding glove"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "dog-rope-toy": {
+   "q": "dog chew toy rope",
+   "kw": [
+    "chew"
+   ],
+   "must": [
+    "chew toy",
+    "rope toy",
+    "dog toy"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pet-bed": {
+   "q": "calming pet bed",
+   "kw": [
+    "bed"
+   ],
+   "must": [
+    "pet bed",
+    "dog bed",
+    "cat bed"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "litter-mat": {
+   "q": "cat litter mat",
+   "kw": [
+    "litter"
+   ],
+   "must": [
+    "litter mat"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "led-dog-collar": {
+   "q": "led dog collar",
+   "kw": [
+    "collar"
+   ],
+   "must": [
+    "collar"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pet-carrier": {
+   "q": "pet carrier bag",
+   "kw": [
+    "carrier"
+   ],
+   "must": [
+    "pet carrier",
+    "cat carrier",
+    "dog carrier"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "bird-feeder": {
+   "q": "hanging bird feeder",
+   "kw": [
+    "feeder"
+   ],
+   "must": [
+    "bird feeder"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pet-nail-grinder": {
+   "q": "pet nail grinder",
+   "kw": [
+    "nail"
+   ],
+   "must": [
+    "nail grinder",
+    "nail clipper",
+    "nail trimmer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "car-phone-mount": {
+   "q": "car phone holder mount",
+   "kw": [
+    "holder"
+   ],
+   "must": [
+    "phone holder",
+    "phone mount"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "car-trash-can": {
+   "q": "car trash can",
+   "kw": [
+    "trash"
+   ],
+   "must": [
+    "car trash",
+    "car garbage",
+    "trash can"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "seat-gap-filler": {
+   "q": "car seat gap filler",
+   "kw": [
+    "gap"
+   ],
+   "must": [
+    "gap filler"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "backseat-organizer": {
+   "q": "backseat car organizer",
+   "kw": [
+    "backseat",
+    "organizer"
+   ],
+   "must": [
+    "backseat organizer",
+    "car organizer",
+    "seat back organizer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "tire-gauge": {
+   "q": "digital tire pressure gauge",
+   "kw": [
+    "gauge"
+   ],
+   "must": [
+    "tire pressure",
+    "tire gauge"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "car-vacuum": {
+   "q": "handheld car vacuum",
+   "kw": [
+    "vacuum"
+   ],
+   "must": [
+    "car vacuum",
+    "handheld vacuum"
+   ],
+   "must_not": [
+    "storage bag"
+   ],
+   "season": "all"
+  },
+  "ice-scraper": {
+   "q": "ice scraper snow brush",
+   "kw": [
+    "scraper"
+   ],
+   "must": [
+    "ice scraper",
+    "snow brush"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "steering-wheel-cover": {
+   "q": "steering wheel cover",
+   "kw": [
+    "steering"
+   ],
+   "must": [
+    "steering wheel cover"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "seat-cushion": {
+   "q": "car seat cushion memory foam",
+   "kw": [
+    "cushion"
+   ],
+   "must": [
+    "seat cushion"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "trunk-organizer": {
+   "q": "car trunk organizer",
+   "kw": [
+    "trunk"
+   ],
+   "must": [
+    "trunk organizer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "cup-holder-expander": {
+   "q": "car cup holder expander",
+   "kw": [
+    "cup"
+   ],
+   "must": [
+    "cup holder"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "dash-cam": {
+   "q": "dash cam front",
+   "kw": [
+    "dash"
+   ],
+   "must": [
+    "dash cam",
+    "dashcam"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "car-charger": {
+   "q": "usb car charger fast",
+   "kw": [
+    "charger"
+   ],
+   "must": [
+    "car charger"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "tape-measure": {
+   "q": "tape measure 25 ft",
+   "kw": [
+    "tape"
+   ],
+   "must": [
+    "tape measure"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "stud-finder": {
+   "q": "stud finder wall scanner",
+   "kw": [
+    "stud"
+   ],
+   "must": [
+    "stud finder"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "precision-screwdrivers": {
+   "q": "precision screwdriver set",
+   "kw": [
+    "screwdriver"
+   ],
+   "must": [
+    "screwdriver"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "laser-level": {
+   "q": "laser level",
+   "kw": [
+    "laser"
+   ],
+   "must": [
+    "laser level"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "magnetic-wristband": {
+   "q": "magnetic wristband tool holder",
+   "kw": [
+    "wristband"
+   ],
+   "must": [
+    "magnetic wristband"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "tool-bag": {
+   "q": "tool bag organizer",
+   "kw": [
+    "tool"
+   ],
+   "must": [
+    "tool bag",
+    "tool organizer",
+    "tool pouch"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "work-gloves": {
+   "q": "work gloves",
+   "kw": [
+    "gloves"
+   ],
+   "must": [
+    "work glove"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "socket-set": {
+   "q": "socket wrench set",
+   "kw": [
+    "socket",
+    "wrench"
+   ],
+   "must": [
+    "socket set",
+    "wrench set",
+    "ratchet"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "zip-ties": {
+   "q": "cable zip ties",
+   "kw": [
+    "ties"
+   ],
+   "must": [
+    "zip tie",
+    "cable tie"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "hex-keys": {
+   "q": "allen wrench hex key set",
+   "kw": [
+    "hex",
+    "allen"
+   ],
+   "must": [
+    "hex key",
+    "allen wrench",
+    "allen key"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "glue-gun": {
+   "q": "hot glue gun",
+   "kw": [
+    "glue"
+   ],
+   "must": [
+    "glue gun"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "multimeter": {
+   "q": "digital multimeter",
+   "kw": [
+    "multimeter"
+   ],
+   "must": [
+    "multimeter"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "magnetic-pickup": {
+   "q": "telescoping magnetic pickup tool",
+   "kw": [
+    "pickup"
+   ],
+   "must": [
+    "pickup tool",
+    "magnetic pick"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "work-knee-pads": {
+   "q": "knee pads for work",
+   "kw": [
+    "knee"
+   ],
+   "must": [
+    "knee pad"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "led-flashlight": {
+   "q": "rechargeable led flashlight",
+   "kw": [
+    "flashlight"
+   ],
+   "must": [
+    "flashlight"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "garden-kneeler": {
+   "q": "garden kneeler seat",
+   "kw": [
+    "kneeler"
+   ],
+   "must": [
+    "kneeler"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pruning-shears": {
+   "q": "pruning shears",
+   "kw": [
+    "pruning",
+    "shears"
+   ],
+   "must": [
+    "pruning shear",
+    "pruner",
+    "secateur"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "garden-gloves": {
+   "q": "gardening gloves",
+   "kw": [
+    "gardening"
+   ],
+   "must": [
+    "garden glove",
+    "gardening glove"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "plant-pots": {
+   "q": "plastic plant pots",
+   "kw": [
+    "planter",
+    "pots"
+   ],
+   "must": [
+    "plant pot",
+    "planter",
+    "flower pot"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "hose-nozzle": {
+   "q": "garden hose nozzle",
+   "kw": [
+    "nozzle"
+   ],
+   "must": [
+    "hose nozzle",
+    "spray nozzle"
+   ],
+   "must_not": [],
+   "season": "summer"
+  },
+  "solar-path-lights": {
+   "q": "solar pathway lights outdoor",
+   "kw": [
+    "solar"
+   ],
+   "must": [
+    "solar"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "leaf-bags": {
+   "q": "reusable garden leaf bags",
+   "kw": [
+    "leaf"
+   ],
+   "must": [
+    "leaf bag",
+    "garden bag",
+    "yard waste"
+   ],
+   "must_not": [],
+   "season": "autumn"
+  },
+  "grow-light": {
+   "q": "led grow light plant",
+   "kw": [
+    "grow"
+   ],
+   "must": [
+    "grow light"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "resistance-bands": {
+   "q": "resistance bands set",
+   "kw": [
+    "resistance"
+   ],
+   "must": [
+    "resistance band"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "yoga-mat": {
+   "q": "yoga mat thick",
+   "kw": [
+    "yoga"
+   ],
+   "must": [
+    "yoga mat"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "jump-rope": {
+   "q": "weighted jump rope",
+   "kw": [
+    "rope"
+   ],
+   "must": [
+    "jump rope",
+    "skipping rope"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "foam-roller": {
+   "q": "foam roller muscle",
+   "kw": [
+    "roller"
+   ],
+   "must": [
+    "foam roller"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "ab-roller": {
+   "q": "ab roller wheel",
+   "kw": [
+    "wheel"
+   ],
+   "must": [
+    "ab roller",
+    "ab wheel"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "push-up-board": {
+   "q": "push up board",
+   "kw": [
+    "push"
+   ],
+   "must": [
+    "push up"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "grip-strengthener": {
+   "q": "hand grip strengthener",
+   "kw": [
+    "grip",
+    "gripper"
+   ],
+   "must": [
+    "hand grip",
+    "grip strength",
+    "gripper"
+   ],
+   "must_not": [
+    "fish",
+    "pool"
+   ],
+   "season": "all"
+  },
+  "massage-gun": {
+   "q": "massage gun",
+   "kw": [
+    "massage"
+   ],
+   "must": [
+    "massage gun"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "gym-bag": {
+   "q": "gym duffel bag",
+   "kw": [
+    "duffel",
+    "gym"
+   ],
+   "must": [
+    "gym bag",
+    "duffel"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "motivational-bottle": {
+   "q": "motivational water bottle",
+   "kw": [
+    "bottle"
+   ],
+   "must": [
+    "water bottle"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "shaker-bottle": {
+   "q": "protein shaker bottle",
+   "kw": [
+    "shaker"
+   ],
+   "must": [
+    "shaker"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "lifting-straps": {
+   "q": "weight lifting straps",
+   "kw": [
+    "lifting"
+   ],
+   "must": [
+    "lifting strap",
+    "wrist strap"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pull-up-bar": {
+   "q": "doorway pull up bar",
+   "kw": [
+    "pull"
+   ],
+   "must": [
+    "pull up bar",
+    "pullup bar",
+    "chin up"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "ankle-weights": {
+   "q": "ankle weights",
+   "kw": [
+    "ankle"
+   ],
+   "must": [
+    "ankle weight"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "yoga-block": {
+   "q": "yoga block",
+   "kw": [
+    "yoga"
+   ],
+   "must": [
+    "yoga block"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "sweatband": {
+   "q": "sports headband sweatband",
+   "kw": [
+    "headband",
+    "sweatband"
+   ],
+   "must": [
+    "headband",
+    "sweatband"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "laptop-stand": {
+   "q": "laptop stand adjustable",
+   "kw": [
+    "laptop"
+   ],
+   "must": [
+    "laptop stand"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "monitor-riser": {
+   "q": "monitor stand riser",
+   "kw": [
+    "monitor"
+   ],
+   "must": [
+    "monitor stand",
+    "monitor riser"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "desk-organizer": {
+   "q": "desk organizer",
+   "kw": [
+    "desk"
+   ],
+   "must": [
+    "desk organizer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "desk-mat": {
+   "q": "large desk mat mouse pad",
+   "kw": [
+    "mouse"
+   ],
+   "must": [
+    "mouse pad",
+    "desk mat"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "wrist-rest": {
+   "q": "keyboard wrist rest",
+   "kw": [
+    "wrist"
+   ],
+   "must": [
+    "wrist rest"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "phone-stand": {
+   "q": "phone stand for desk",
+   "kw": [
+    "stand"
+   ],
+   "must": [
+    "phone stand",
+    "phone holder"
+   ],
+   "must_not": [
+    "car",
+    "bike"
+   ],
+   "season": "all"
+  },
+  "cable-clips": {
+   "q": "cable clips adhesive",
+   "kw": [
+    "clips"
+   ],
+   "must": [
+    "cable clip",
+    "cord clip"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "dry-erase-board": {
+   "q": "dry erase board",
+   "kw": [
+    "whiteboard"
+   ],
+   "must": [
+    "whiteboard",
+    "dry erase"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "footrest": {
+   "q": "under desk footrest",
+   "kw": [
+    "footrest"
+   ],
+   "must": [
+    "footrest",
+    "foot rest"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "lumbar-pillow": {
+   "q": "lumbar support pillow office chair",
+   "kw": [
+    "lumbar"
+   ],
+   "must": [
+    "lumbar"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "book-light": {
+   "q": "rechargeable book light",
+   "kw": [
+    "reading"
+   ],
+   "must": [
+    "book light",
+    "reading light"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "usb-hub": {
+   "q": "usb c hub",
+   "kw": [
+    "hub"
+   ],
+   "must": [
+    "usb hub",
+    "usb c hub"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "phone-ring-holder": {
+   "q": "phone ring holder",
+   "kw": [
+    "ring"
+   ],
+   "must": [
+    "ring holder",
+    "phone ring",
+    "ring stand"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "selfie-tripod": {
+   "q": "selfie stick tripod",
+   "kw": [
+    "selfie",
+    "tripod"
+   ],
+   "must": [
+    "selfie stick",
+    "tripod"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "ring-light": {
+   "q": "ring light with stand",
+   "kw": [
+    "ring"
+   ],
+   "must": [
+    "ring light"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "charging-cable": {
+   "q": "usb c cable fast charging",
+   "kw": [
+    "cable"
+   ],
+   "must": [
+    "charging cable",
+    "usb c cable",
+    "charger cable"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "wireless-charger": {
+   "q": "wireless charger pad",
+   "kw": [
+    "wireless"
+   ],
+   "must": [
+    "wireless charger",
+    "wireless charging"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "power-bank": {
+   "q": "portable power bank",
+   "kw": [
+    "power"
+   ],
+   "must": [
+    "power bank"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "earbuds": {
+   "q": "wireless earbuds bluetooth",
+   "kw": [
+    "earbuds"
+   ],
+   "must": [
+    "earbud"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "phone-lanyard": {
+   "q": "phone lanyard crossbody",
+   "kw": [
+    "lanyard"
+   ],
+   "must": [
+    "lanyard"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "tablet-stand": {
+   "q": "tablet stand holder",
+   "kw": [
+    "tablet"
+   ],
+   "must": [
+    "tablet stand",
+    "tablet holder",
+    "ipad stand"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "smart-plug": {
+   "q": "smart plug wifi",
+   "kw": [
+    "plug"
+   ],
+   "must": [
+    "smart plug"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "led-strip": {
+   "q": "led strip lights",
+   "kw": [
+    "strip"
+   ],
+   "must": [
+    "led strip",
+    "strip light"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "night-light": {
+   "q": "plug in night light",
+   "kw": [
+    "night"
+   ],
+   "must": [
+    "night light"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "fairy-lights": {
+   "q": "fairy string lights",
+   "kw": [
+    "fairy",
+    "string"
+   ],
+   "must": [
+    "fairy light",
+    "string light"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "passport-holder": {
+   "q": "passport holder wallet",
+   "kw": [
+    "passport"
+   ],
+   "must": [
+    "passport"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "luggage-tags": {
+   "q": "luggage tags",
+   "kw": [
+    "tag",
+    "tags"
+   ],
+   "must": [
+    "luggage tag"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "travel-adapter": {
+   "q": "universal travel adapter",
+   "kw": [
+    "adapter"
+   ],
+   "must": [
+    "travel adapter",
+    "universal adapter"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "hanging-toiletry-bag": {
+   "q": "hanging toiletry bag",
+   "kw": [
+    "toiletry"
+   ],
+   "must": [
+    "toiletry bag",
+    "wash bag"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "sleep-mask": {
+   "q": "sleep eye mask",
+   "kw": [
+    "sleep"
+   ],
+   "must": [
+    "sleep mask",
+    "eye mask"
+   ],
+   "must_not": [
+    "gel",
+    "facial",
+    "steam",
+    "collagen"
+   ],
+   "season": "all"
+  },
+  "rfid-wallet": {
+   "q": "rfid blocking wallet",
+   "kw": [
+    "rfid",
+    "wallet"
+   ],
+   "must": [
+    "wallet"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "money-belt": {
+   "q": "money belt travel",
+   "kw": [
+    "money"
+   ],
+   "must": [
+    "money belt",
+    "hidden wallet"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "luggage-strap": {
+   "q": "luggage strap",
+   "kw": [
+    "strap"
+   ],
+   "must": [
+    "luggage strap",
+    "luggage belt"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "shoe-bags": {
+   "q": "travel shoe bags",
+   "kw": [
+    "shoe"
+   ],
+   "must": [
+    "shoe bag"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "tech-organizer": {
+   "q": "travel electronics organizer",
+   "kw": [
+    "electronics"
+   ],
+   "must": [
+    "electronics organizer",
+    "cable organizer bag",
+    "tech organizer"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "camping-lantern": {
+   "q": "led camping lantern",
+   "kw": [
+    "lantern"
+   ],
+   "must": [
+    "lantern"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "mylar-blanket": {
+   "q": "emergency mylar blanket",
+   "kw": [
+    "emergency"
+   ],
+   "must": [
+    "emergency blanket",
+    "mylar",
+    "thermal blanket"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "paracord": {
+   "q": "paracord bracelet",
+   "kw": [
+    "paracord"
+   ],
+   "must": [
+    "paracord"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "fire-starter": {
+   "q": "ferro rod fire starter",
+   "kw": [
+    "fire"
+   ],
+   "must": [
+    "fire starter",
+    "ferro",
+    "firestarter"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "filter-straw": {
+   "q": "water filter straw",
+   "kw": [
+    "filter"
+   ],
+   "must": [
+    "water filter",
+    "filter straw"
+   ],
+   "must_not": [],
+   "season": "all",
+   "exclude": "drinking-water safety claim, set aside 2026-09-23 like life vests"
+  },
+  "camping-chair": {
+   "q": "folding camping chair",
+   "kw": [
+    "chair"
+   ],
+   "must": [
+    "camping chair",
+    "folding chair"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "sleeping-pad": {
+   "q": "inflatable sleeping pad",
+   "kw": [
+    "sleeping"
+   ],
+   "must": [
+    "sleeping pad",
+    "sleeping mat"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "carabiner": {
+   "q": "carabiner clip",
+   "kw": [
+    "carabiner"
+   ],
+   "must": [
+    "carabiner"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "tactical-backpack": {
+   "q": "tactical backpack molle",
+   "kw": [
+    "tactical"
+   ],
+   "must": [
+    "tactical backpack",
+    "molle backpack"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "binoculars": {
+   "q": "binoculars compact",
+   "kw": [
+    "binoculars"
+   ],
+   "must": [
+    "binocular"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "hiking-compass": {
+   "q": "hiking compass",
+   "kw": [
+    "compass"
+   ],
+   "must": [
+    "compass"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "hand-warmer": {
+   "q": "reusable hand warmer",
+   "kw": [
+    "warmer"
+   ],
+   "must": [
+    "hand warmer"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "rain-poncho": {
+   "q": "rain poncho reusable",
+   "kw": [
+    "poncho"
+   ],
+   "must": [
+    "poncho"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "insulated-tumbler": {
+   "q": "insulated tumbler with lid",
+   "kw": [
+    "tumbler"
+   ],
+   "must": [
+    "tumbler"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "beanie": {
+   "q": "winter beanie hat",
+   "kw": [
+    "beanie"
+   ],
+   "must": [
+    "beanie"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "neck-warmer": {
+   "q": "fleece neck warmer gaiter",
+   "kw": [
+    "neck"
+   ],
+   "must": [
+    "neck warmer",
+    "neck gaiter"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "thermal-socks": {
+   "q": "thermal socks winter",
+   "kw": [
+    "thermal"
+   ],
+   "must": [
+    "thermal sock",
+    "wool sock",
+    "warm sock"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "earmuffs": {
+   "q": "ear muffs winter",
+   "kw": [
+    "earmuffs",
+    "ear"
+   ],
+   "must": [
+    "earmuff",
+    "ear muff",
+    "ear warmer"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "draft-stopper": {
+   "q": "door draft stopper",
+   "kw": [
+    "draft"
+   ],
+   "must": [
+    "draft stopper",
+    "draft blocker",
+    "door draft"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "humidifier": {
+   "q": "cool mist humidifier",
+   "kw": [
+    "humidifier"
+   ],
+   "must": [
+    "humidifier"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "hot-water-bottle": {
+   "q": "hot water bottle with cover",
+   "kw": [
+    "hot"
+   ],
+   "must": [
+    "hot water bottle"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "wearable-blanket": {
+   "q": "wearable blanket hoodie",
+   "kw": [
+    "wearable"
+   ],
+   "must": [
+    "wearable blanket",
+    "blanket hoodie"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "fleece-throw": {
+   "q": "fleece throw blanket",
+   "kw": [
+    "throw"
+   ],
+   "must": [
+    "throw blanket",
+    "fleece blanket"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "slipper-socks": {
+   "q": "fuzzy slipper socks",
+   "kw": [
+    "fuzzy",
+    "slipper"
+   ],
+   "must": [
+    "slipper sock",
+    "fuzzy sock"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "balaclava": {
+   "q": "ski mask balaclava",
+   "kw": [
+    "balaclava"
+   ],
+   "must": [
+    "balaclava"
+   ],
+   "must_not": [],
+   "season": "winter"
+  },
+  "christmas-ornaments": {
+   "q": "christmas ball ornaments set",
+   "kw": [
+    "ornament",
+    "ornaments"
+   ],
+   "must": [
+    "ornament"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "christmas-stocking": {
+   "q": "christmas stocking",
+   "kw": [
+    "stocking"
+   ],
+   "must": [
+    "stocking"
+   ],
+   "must_not": [
+    "compression"
+   ],
+   "season": "holiday"
+  },
+  "tree-skirt": {
+   "q": "christmas tree skirt",
+   "kw": [
+    "skirt"
+   ],
+   "must": [
+    "tree skirt"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "christmas-lights": {
+   "q": "christmas lights outdoor",
+   "kw": [
+    "christmas"
+   ],
+   "must": [
+    "christmas light"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "gift-bags": {
+   "q": "christmas gift bags",
+   "kw": [
+    "gift"
+   ],
+   "must": [
+    "gift bag"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "gift-wrap-storage": {
+   "q": "gift wrap storage bag",
+   "kw": [
+    "wrapping",
+    "wrap"
+   ],
+   "must": [
+    "wrapping paper storage",
+    "gift wrap storage",
+    "wrap organizer"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "ornament-storage": {
+   "q": "ornament storage box",
+   "kw": [
+    "ornament"
+   ],
+   "must": [
+    "ornament storage"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "halloween-decor": {
+   "q": "halloween skeleton decoration",
+   "kw": [
+    "halloween",
+    "skeleton"
+   ],
+   "must": [
+    "halloween"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "halloween-lights": {
+   "q": "halloween string lights",
+   "kw": [
+    "halloween"
+   ],
+   "must": [
+    "halloween light",
+    "halloween string"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "cookie-cutters": {
+   "q": "christmas cookie cutters",
+   "kw": [
+    "cookie"
+   ],
+   "must": [
+    "cookie cutter"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "led-candles": {
+   "q": "flameless led candles",
+   "kw": [
+    "flameless",
+    "candles"
+   ],
+   "must": [
+    "flameless",
+    "led candle"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "wreath-hanger": {
+   "q": "wreath hanger door",
+   "kw": [
+    "wreath"
+   ],
+   "must": [
+    "wreath hanger"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "santa-hat": {
+   "q": "santa hat",
+   "kw": [
+    "santa"
+   ],
+   "must": [
+    "santa hat"
+   ],
+   "must_not": [],
+   "season": "holiday"
+  },
+  "toilet-brush": {
+   "q": "toilet brush holder",
+   "kw": [
+    "toilet"
+   ],
+   "must": [
+    "toilet brush"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "shower-head": {
+   "q": "high pressure shower head",
+   "kw": [
+    "shower"
+   ],
+   "must": [
+    "shower head"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "drain-catcher": {
+   "q": "drain hair catcher",
+   "kw": [
+    "drain"
+   ],
+   "must": [
+    "drain"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "bath-mat": {
+   "q": "memory foam bath mat",
+   "kw": [
+    "bath"
+   ],
+   "must": [
+    "bath mat"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "microfiber-cloths": {
+   "q": "microfiber cleaning cloths",
+   "kw": [
+    "microfiber"
+   ],
+   "must": [
+    "microfiber cloth",
+    "cleaning cloth"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "drill-brush": {
+   "q": "drill brush attachment",
+   "kw": [
+    "drill"
+   ],
+   "must": [
+    "drill brush"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "fabric-shaver": {
+   "q": "fabric shaver lint remover",
+   "kw": [
+    "lint",
+    "shaver"
+   ],
+   "must": [
+    "fabric shaver",
+    "lint remover",
+    "sweater shaver"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "squeegee": {
+   "q": "shower squeegee",
+   "kw": [
+    "squeegee"
+   ],
+   "must": [
+    "squeegee"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "toothbrush-holder": {
+   "q": "toothbrush holder wall",
+   "kw": [
+    "toothbrush"
+   ],
+   "must": [
+    "toothbrush holder"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "soap-dispenser": {
+   "q": "automatic soap dispenser",
+   "kw": [
+    "soap"
+   ],
+   "must": [
+    "soap dispenser"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "diamond-painting": {
+   "q": "diamond painting kit",
+   "kw": [
+    "diamond"
+   ],
+   "must": [
+    "diamond painting"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "sewing-kit": {
+   "q": "sewing kit",
+   "kw": [
+    "sewing"
+   ],
+   "must": [
+    "sewing kit"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "washi-tape": {
+   "q": "washi tape set",
+   "kw": [
+    "washi"
+   ],
+   "must": [
+    "washi"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "paint-brushes": {
+   "q": "paint brush set artist",
+   "kw": [
+    "brushes",
+    "brush"
+   ],
+   "must": [
+    "paint brush"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "puzzle-mat": {
+   "q": "puzzle mat roll up",
+   "kw": [
+    "puzzle"
+   ],
+   "must": [
+    "puzzle mat",
+    "puzzle board"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "fidget-toys": {
+   "q": "fidget toys pack",
+   "kw": [
+    "fidget"
+   ],
+   "must": [
+    "fidget"
+   ],
+   "must_not": [],
+   "season": "all",
+   "exclude": "kids' toy lane, excluded by the 2026-09-23 pre-registered scope"
+  },
+  "picture-frame": {
+   "q": "picture frame 8x10",
+   "kw": [
+    "frame"
+   ],
+   "must": [
+    "picture frame",
+    "photo frame"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "wall-clock": {
+   "q": "modern wall clock",
+   "kw": [
+    "clock"
+   ],
+   "must": [
+    "wall clock"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pillow-covers": {
+   "q": "throw pillow covers 18x18",
+   "kw": [
+    "pillow"
+   ],
+   "must": [
+    "pillow cover"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "artificial-plants": {
+   "q": "artificial plants indoor",
+   "kw": [
+    "artificial"
+   ],
+   "must": [
+    "artificial plant",
+    "fake plant"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "motion-light": {
+   "q": "motion sensor closet light",
+   "kw": [
+    "motion"
+   ],
+   "must": [
+    "motion sensor light",
+    "motion light"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "bike-phone-mount": {
+   "q": "bike phone mount",
+   "kw": [
+    "bike"
+   ],
+   "must": [
+    "bike phone",
+    "bicycle phone",
+    "handlebar phone"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "bike-lights": {
+   "q": "bike light set rechargeable",
+   "kw": [
+    "bike",
+    "bicycle"
+   ],
+   "must": [
+    "bike light",
+    "bicycle light"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "pickleball-paddles": {
+   "q": "pickleball paddle set",
+   "kw": [
+    "pickleball"
+   ],
+   "must": [
+    "pickleball"
+   ],
+   "must_not": [],
+   "season": "all"
+  },
+  "ball-pump": {
+   "q": "ball pump with needles",
+   "kw": [
+    "pump"
+   ],
+   "must": [
+    "ball pump"
+   ],
+   "must_not": [],
+   "season": "all"
+  }
+ }
+}

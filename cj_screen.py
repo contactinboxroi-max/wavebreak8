@@ -321,7 +321,11 @@ def screen_lane(cj, lane, spec, price, fvf_pct, fvf_fixed):
             row["verdict"] = "NO US STOCK on any variant"
             reads.append(row)
             continue
-        v = min(us, key=lambda v: v.get("variantSellPrice") or 1e9)
+        # Cheapest option that holds SHALLOW+ US units, else the cheapest US option. Measured
+        # 2026-09-23: the cheapest option of a throw had 20 units at 28x39 in, while the size
+        # the lane sells was a pricier option, so "cheapest" alone costs the wrong product.
+        deep = [x for x in us if us_units(x) >= SHALLOW]
+        v = min(deep or us, key=lambda v: v.get("variantSellPrice") or 1e9)
         f = cj.freight(v["vid"])
         row.update(vid=v["vid"], variant=v.get("variantKey"), cost=v.get("variantSellPrice"),
                    usUnits=us_units(v))
