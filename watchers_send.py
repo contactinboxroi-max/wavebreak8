@@ -101,7 +101,7 @@ def plan_for(ls, want_pct=None):
     # Re-check the REQUESTED depth against every tier, never trust the cap alone.
     bad = []
     for t in ls["tiers"]:
-        buyer, net, margin = W.net_at(t["price"], t["landed"], ls["promotedPct"],
+        buyer, net, margin = W.net_at(t["price"], t["cost"], ls["promotedPct"],
                                       want_pct / 100.0)
         if margin < W.MARGIN_FLOOR:
             bad.append((t["tier"], buyer, net, margin))
@@ -114,7 +114,7 @@ def plan_for(ls, want_pct=None):
         sys.exit(1)
     rows = []
     for t in ls["tiers"]:
-        buyer, net, margin = W.net_at(t["price"], t["landed"], ls["promotedPct"],
+        buyer, net, margin = W.net_at(t["price"], t["cost"], ls["promotedPct"],
                                       want_pct / 100.0)
         rows.append({"tier": t["tier"], "buyer": buyer, "net": net, "margin": margin})
     return want_pct, rows
@@ -176,7 +176,7 @@ def main():
     print()
 
     if pct == 0:
-        sys.exit("Depth resolves to 0%. No offer to send. The fix is landed cost.")
+        sys.exit("Depth resolves to 0%. No offer to send. The fix is cost.")
 
     if str(ls["itemId"]) not in elig_ids:
         print("NOT SENDABLE. eBay does not list this item as eligible for an offer.")

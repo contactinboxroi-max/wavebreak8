@@ -92,6 +92,14 @@ kits. The owner chose each rule in chat, from options with the trade-off stated:
    happens at the order, not when a supplier is qualified (recorded only in
    `docs/handoff-2026-09-24.md` point 4 until now; its "$1.09 neck pillow" example was the neck
    fan).
+   **Extended the same day (owner "yes, switch them"):** live listings carry `costBeforeTax`, the
+   no-loss goal and `verify.py` judge them at the same worst case, and so do the four tools that
+   approve a discount: volume pricing, offers to watchers, the 12% autonomous floor
+   (`autopilot.net_margin`) and the ad-rate test. What that changed, read 2026-09-24: volume
+   pricing also refuses dive-nav and pool-swim (kept enrolled, see `docs/listings/shared-state.md`);
+   the deepest safe watcher offer fell for pro-dive 1 to 0%, family 12 to 7%, dive-nav 5 to 4%,
+   pool-swim 5 to 2%, adventure 10 to 9%; a 25% bid (the closed 2026-08 test) now fails the 10%
+   floor on all 5 of its listings.
 **UNCHANGED:** the honesty bar, never buying feedback, `_templates/` for a new listing, the 16 kits
 frozen to 2026-10-16, dive-nav position 0, and the per-action go on purchases and tracking uploads.
 **ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers

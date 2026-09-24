@@ -204,18 +204,21 @@ def fees_basis():
         sys.exit(f"Cannot read the fee basis from {p}: {e}. Refusing to guess a fee rate.")
 
 
-def net_at_tax(price, cost, tax, ad):
-    """Net per sale when this buyer pays sales tax at `tax` (0.07 = 7%).
+def net_at_tax(price, cost, tax, ad, qty=1):
+    """Net on ONE order of `qty` units at `price` each, when this buyer pays sales tax at `tax`
+    (0.07 = 7%).
 
-    cost is the supplier's item plus shipping BEFORE sales tax. The buyer's tax is added to it
-    (AliExpress taxes the parcel by where it goes, and it goes to the buyer) and to eBay's fee
-    basis, which is price plus that tax; the ad fee is charged on the same basis. Every listing
-    here ships free, so price is the whole sale.
+    cost is the supplier's item plus shipping BEFORE sales tax, per unit. The buyer's tax is
+    added to it (AliExpress taxes the parcel by where it goes, and it goes to the buyer) and to
+    eBay's fee basis, which is the order total plus that tax; the ad fee is charged on the same
+    basis. The per-order fee is charged once per order. Every listing here ships free, so price
+    is the whole sale.
     """
     fvf, intl, small, fixed, small_max = fees_basis()
-    basis = float(price) * (1 + tax)
+    sale = float(price) * qty
+    basis = sale * (1 + tax)
     per_order = small if basis <= small_max else fixed
-    return float(price) - (fvf + intl + float(ad)) * basis - per_order - float(cost) * (1 + tax)
+    return sale - (fvf + intl + float(ad)) * basis - per_order - float(cost) * qty * (1 + tax)
 
 
 # ---------- SKU / payload builders (pure, no network) ----------

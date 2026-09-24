@@ -105,12 +105,12 @@ DEEPEST_Q = int(TIERS[-1][0])
 DEEPEST_PCT = max(int(p) for _, p in TIERS) / 100.0
 
 
-def order_net(price, landed, disc, qty, fvf_pct, fvf_fixed, promo):
-    """Net dollars on ONE order of `qty` units at `disc` off. The fixed fee is charged
-    once per ORDER, which is the whole reason a multi-unit order can beat a single sale
-    even at a thinner headline percentage."""
-    unit = price * (1 - disc)
-    return qty * unit * (1 - fvf_pct - promo) - fvf_fixed - qty * landed
+def order_net(price, cost, disc, qty, tax, promo):
+    """Net dollars on ONE order of `qty` units at `disc` off, for a buyer paying `tax`. The
+    fixed fee is charged once per ORDER, which is the whole reason a multi-unit order can beat
+    a single sale even at a thinner headline percentage. cost is before tax (costBeforeTax);
+    list.net_at_tax puts the tax on the supplier charge and on eBay's fee basis."""
+    return L.net_at_tax(price * (1 - disc), cost, tax, promo, qty)
 
 
 def wanted_ids(verbose=True):
@@ -124,13 +124,12 @@ def wanted_ids(verbose=True):
     """
     d = json.loads(Path(__file__).with_name("listings.json").read_text(encoding="utf-8"))
     fees = d.get("feesModel") or {}
-    # Via L.fees_model(), NOT fees.get("fvfPct", 0.135). The defaulted version read the
-    # registry correctly today and would have kept working, which is exactly what made it
-    # dangerous: the fallback 0.135 was 2.0 points too generous and would have applied
-    # silently the moment feesModel went missing or got renamed. fees_model() hard-exits
-    # instead. This function decides which listings get enrolled in volume pricing, so a
-    # too-generous rate here enrols kits whose deepest tier does not actually clear.
-    fvf_pct, fvf_fixed = L.fees_model()
+    # Fees via L.net_at_tax (list.fees_basis hard-exits rather than defaulting: a fallback
+    # rate once sat here 2.0 points too generous). Since 2026-09-24 (owner go) both guards are
+    # judged for a buyer at the charter's highest US tax, the worst case, because a volume
+    # discount that only works for an average buyer loses money on the rest.
+    import charter
+    tax = charter.limit("buyer_tax_ceiling")
     default_promo = float(fees.get("promotedPct", 0.04))
 
     ids, skipped = [], []
@@ -144,15 +143,19 @@ def wanted_ids(verbose=True):
             continue
         reason = None
         for t in tiers:
-            price, landed = float(t["price"]), float(t["landed"])
-            args = (fvf_pct, fvf_fixed, promo)
-            unit_net = price * (1 - DEEPEST_PCT) * (1 - fvf_pct - promo) - landed
-            deep = order_net(price, landed, DEEPEST_PCT, DEEPEST_Q, *args)
-            single = order_net(price, landed, 0.0, 1, *args)
+            price, cost = float(t["price"]), float(t["costBeforeTax"])
+            deep = order_net(price, cost, DEEPEST_PCT, DEEPEST_Q, tax, promo)
+            single = order_net(price, cost, 0.0, 1, tax, promo)
+            # Per unit WITHOUT the per-order fee, as before 2026-09-24: that fee is charged
+            # once per order, so it is not a unit's cost. Only the tax basis changed here.
+            _, _, small, fixed, small_max = L.fees_basis()
+            basis = price * (1 - DEEPEST_PCT) * DEEPEST_Q * (1 + tax)
+            unit_net = (deep + (small if basis <= small_max else fixed)) / DEEPEST_Q
             label = t.get("name") or t.get("sku") or f"${price:.2f}"
             if unit_net < MIN_UNIT_NET:
                 reason = (f"tier {label}: unit net ${unit_net:.2f} at "
-                          f"{int(DEEPEST_PCT*100)}% off, under ${MIN_UNIT_NET:.2f}")
+                          f"{int(DEEPEST_PCT*100)}% off for a buyer at the highest US tax, "
+                          f"under ${MIN_UNIT_NET:.2f}")
                 break
             if deep < single:
                 reason = (f"tier {label}: a {DEEPEST_Q}-unit order nets ${deep:.2f}, "

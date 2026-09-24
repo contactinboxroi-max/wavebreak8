@@ -43,13 +43,12 @@ DEFAULT_MIN_WATCHERS = 3
 DEFAULT_STALE_DAYS = 7
 ORDER_LOOKBACK = 30  # days of orders to scan for "recent sale"
 
-# Fee model comes from listings.json, NEVER a constant here. These were hardcoded at
-# 0.135 / 0.40 until 2026-08-03, when Sell Finances showed the real effective rate on
-# price is 15.54% (tax-inclusive FVF basis + INTERNATIONAL_FEE, both unmodelled). That
-# made every depth this script printed roughly 2 percentage points too generous, and
-# this is the script that enforces the CLAUDE.md offers-to-buyers margin floor, so the
-# stale number was authorizing discounts the store could not afford. Read the registry.
-FVF_PCT, FIXED_FEE = L.fees_model()
+# Fees come from listings.json through list.net_at_tax, NEVER a constant here. They were
+# hardcoded at 0.135 / 0.40 until 2026-08-03 and made every depth about 2 points too
+# generous; this is the script that enforces the offers-to-buyers margin floor. Since
+# 2026-09-24 (owner go) the floor is judged for a buyer at the charter's highest US tax,
+# which lands on the supplier cost (costBeforeTax) and on eBay's fee basis.
+BUYER_TAX = charter.limit("buyer_tax_ceiling")
 # CLAUDE.md hard floor: no tier may land under this post-discount. The value lives in the
 # owner's charter (limit offer_min_margin), so it has one home.
 MARGIN_FLOOR = charter.limit("offer_min_margin")
@@ -113,20 +112,19 @@ def load_listings():
             "promotedPct": float(ls.get("promotedPct", 0.0)),
             "tiers": [{"tier": t.get("tier", ""),
                        "price": float(t["price"]),
-                       "landed": float(t["landed"])} for t in ls["tiers"]],
+                       "cost": float(t["costBeforeTax"])} for t in ls["tiers"]],
         })
     return out
 
 
-def net_at(price, landed, promoted_pct, disc):
-    """Post-discount net dollars and margin for ONE tier.
+def net_at(price, cost, promoted_pct, disc):
+    """Post-discount net dollars and margin for ONE tier, for a buyer at the highest US tax.
 
     An offer discounts EVERY variation tier, not just the one you had in mind,
     so callers must run this over all tiers and take the worst.
     """
     buyer = price * (1 - disc)
-    fee_pct = FVF_PCT + promoted_pct
-    net = buyer * (1 - fee_pct) - FIXED_FEE - landed
+    net = L.net_at_tax(buyer, cost, BUYER_TAX, promoted_pct)
     return buyer, net, (net / buyer if buyer else 0.0)
 
 
@@ -135,18 +133,18 @@ def safe_max_discount(ls, price_cap):
 
     Returns (best_pct, per_tier_rows_at_best). best_pct is 0 when even a 0%
     offer cannot clear the floor, which means the listing has no discount room
-    at all and the real fix is landed cost, not a shallower offer.
+    at all and the real fix is cost, not a shallower offer.
     """
     best = 0
     for pct in range(int(price_cap * 100), -1, -1):
         d = pct / 100.0
-        if all(net_at(t["price"], t["landed"], ls["promotedPct"], d)[2] >= MARGIN_FLOOR
+        if all(net_at(t["price"], t["cost"], ls["promotedPct"], d)[2] >= MARGIN_FLOOR
                for t in ls["tiers"]):
             best = pct
             break
     rows = []
     for t in ls["tiers"]:
-        buyer, net, margin = net_at(t["price"], t["landed"], ls["promotedPct"], best / 100.0)
+        buyer, net, margin = net_at(t["price"], t["cost"], ls["promotedPct"], best / 100.0)
         rows.append({"tier": t["tier"], "buyer": round(buyer, 2),
                      "net": round(net, 2), "margin": round(margin, 4)})
     return best, rows

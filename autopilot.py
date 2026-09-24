@@ -114,17 +114,15 @@ def registry():
     return json.loads((HERE / "listings.json").read_text(encoding="utf-8"))
 
 
-def net_margin(price, landed, promoted_pct):
-    """Net and margin under the CURRENT fee model. Never hardcode the rate.
-
-    Reproduces verify.py's profit table exactly (checked against pro-dive: 57.99 /
-    35.65 / 12% -> 5.97 net, 10.3%). The rate comes from list.fees_model(), which
-    hard-exits rather than defaulting, because a silent fallback to a wrong fee rate
-    is the failure that made every margin in this repo 2 points optimistic for months.
-    """
-    fvf_pct, fvf_fixed = L.fees_model()
-    price, landed = float(price), float(landed)
-    net = price * (1 - fvf_pct) - fvf_fixed - landed - price * float(promoted_pct or 0)
+def net_margin(price, cost, promoted_pct):
+    """Net and margin for a buyer at the charter's highest US tax (the worst case, since
+    2026-09-24, owner go). cost is the tier's costBeforeTax; the tax lands on it and on
+    eBay's fee basis (list.net_at_tax). Reproduces verify.py's WORST column exactly
+    (pro-dive complete: 54.99 / 33.30 / 12% -> 0.01). Fees come from list.fees_basis(), which
+    hard-exits rather than defaulting: a silent fallback to a wrong fee rate is the failure
+    that made every margin in this repo 2 points optimistic for months."""
+    price = float(price)
+    net = L.net_at_tax(price, float(cost), charter.limit("buyer_tax_ceiling"), float(promoted_pct or 0))
     return net, (net / price if price else 0.0)
 
 
@@ -289,7 +287,7 @@ def propose(state):
         margins = []
         for tr in tiers:
             try:
-                _n, m = net_margin(tr["price"], tr["landed"], promo)
+                _n, m = net_margin(tr["price"], tr["costBeforeTax"], promo)
                 margins.append(m)
             except (KeyError, TypeError, ValueError):
                 pass
@@ -638,13 +636,13 @@ def selftest():
         print(f"  {label} {'OK' if cond else 'FAIL'}")
         ok = ok and bool(cond)
 
-    # The margin formula must reproduce verify.py's published table exactly.
-    net, m = net_margin("57.99", 35.65, 0.12)
-    want(f"margin matches verify.py for pro-dive ({net:.2f}, {m:.1%})",
-         abs(net - 5.97) < 0.01 and abs(m - 0.103) < 0.001)
-    net, m = net_margin("29.99", 10.88, 0.12)
-    want(f"margin matches verify.py for beach 24L ({net:.2f}, {m:.1%})",
-         abs(net - 10.45) < 0.01 and abs(m - 0.348) < 0.001)
+    # The margin formula must reproduce verify.py's WORST column exactly.
+    net, m = net_margin("54.99", 33.30, 0.12)
+    want(f"worst-case margin matches verify.py for pro-dive ({net:.2f}, {m:.1%})",
+         abs(net - 0.01) < 0.01)
+    net, m = net_margin("29.99", 10.05, 0.12)
+    want(f"worst-case margin matches verify.py for beach 24L ({net:.2f}, {m:.1%})",
+         abs(net - 9.03) < 0.01 and abs(m - 0.301) < 0.001)
 
     # Rules fire on the shapes they are meant to fire on.
     state = {"days": 30, "unshipped": True, "errors": [], "lessons": {"plays": {}},
@@ -654,11 +652,11 @@ def selftest():
                          "3": {"impressions": 300, "views": 40, "txn": 0}},
              "listings": [
                  {"key": "scuba", "itemId": "1", "promotedPct": 0.25,
-                  "tiers": [{"price": "34.99", "landed": 14.65}]},
+                  "tiers": [{"price": "34.99", "costBeforeTax": 13.63}]},
                  {"key": "brand-new", "itemId": "2", "promotedPct": 0.12,
-                  "tiers": [{"price": "24.99", "landed": 11.59}]},
+                  "tiers": [{"price": "24.99", "costBeforeTax": 10.78}]},
                  {"key": "looked-at", "itemId": "3", "promotedPct": 0.12,
-                  "tiers": [{"price": "39.99", "landed": 18.64}]}]}
+                  "tiers": [{"price": "39.99", "costBeforeTax": 17.34}]}]}
     cands = propose(state)
     plays = {c.play for c in cands}
     want("unshipped order outranks everything",
@@ -675,7 +673,7 @@ def selftest():
             "traffic": {str(i): {"impressions": 60, "views": 0, "txn": 0}
                         for i in range(1, 7)},
             "listings": [{"key": f"k{i}", "itemId": str(i), "promotedPct": 0.12,
-                          "tiers": [{"price": "24.99", "landed": 11.59}]}
+                          "tiers": [{"price": "24.99", "costBeforeTax": 10.78}]}
                          for i in range(1, 7)]}
     mc = propose(many)
     top = max(mc, key=lambda c: c.priority)

@@ -162,14 +162,16 @@ def net_at(row, bid_pct):
     including the numbers that decided which listings went into the 25% test arm.
 
     Worst tier is used because a multi-variation listing discounts every tier and the
-    thinnest one governs.
+    thinnest one governs. Since 2026-09-24 (owner go) each tier is also judged for a buyer at
+    the charter's highest US tax, from its costBeforeTax (list.net_at_tax): the ad is charged
+    on price plus that tax, so a higher bid costs more on exactly those buyers.
     """
-    fvf_pct, fvf_fixed = L.fees_model()
+    import charter
+    tax = charter.limit("buyer_tax_ceiling")
     worst = None
     for t in row.get("tiers") or []:
         price = float(t["price"])
-        landed = float(t["landed"])
-        net = price * (1 - fvf_pct - bid_pct) - fvf_fixed - landed
+        net = L.net_at_tax(price, float(t["costBeforeTax"]), tax, bid_pct)
         margin = net / price
         if worst is None or margin < worst[2]:
             worst = (price, net, margin, t.get("tier", ""))
