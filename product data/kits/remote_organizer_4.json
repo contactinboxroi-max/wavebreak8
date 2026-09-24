@@ -69,7 +69,7 @@
       "promo": 0.12
     }
   },
-  "_priceNote": "PROPOSAL, not approved. This exact rack sells at $5.80-6.00 (snow_cart, 1 in 34 days), $7.99 (baba_distribution, 1 in 103 days) and $13.29 (fandi_store, 0 in 135 days). $7.99 is the top of what has actually sold. Floor: do not go below $7.99 at the current landed cost, because $6.99 nets $0.99 with no ad.",
+  "_priceNote": "OWNER-APPROVED 2026-09-24: $7.99 with a 2% promoted bid, accepting 16.8% (under the 20% bar) for a chance at feedback. This exact rack sells at $5.80-6.00 (1 in 34 days), $7.99 (1 in 103 days), $13.29 (0 in 135 days). Floor: do not go below $7.99 at the current landed cost.",
   "landedTotalEst": 4.85,
   "_landedNote": "SIGNED-IN CART READ by the owner 2026-09-24, US ship-to, USD: 'White' option $2.14 SuperDeals ('Only 10 left', list $5.03) - $0.02 coupon + $1.99 shipping + $0.29 'Additional charges' (sales tax, 7.06%) = $4.40 total. Black at the same time: $2.53 - $0.03 + $1.99 + $0.32 = $4.81. The $2.14 is a limited deal, so the PLANNING landed is the normal API price: ($2.52 + $1.99) x 1.075 tax = $4.85. The White option photo in the cart is cream/ivory, confirmed.",
   "score": {
@@ -110,7 +110,7 @@
     "_honestyNote": "Ivory, never 'white'. No height (undocumented), no 'fits all remotes' (slot size undocumented), no 'stain resistant' (supplier claim, unverified). The lane mixes this rack with clear acrylic boxes and leather or bamboo caddies, so those words are banned. 'Remotes not included' is required because every supplier photo shows remotes in it."
   },
   "buildPlan": {
-    "images": "BLOCKED. Every ivory supplier frame sits on a straw mat. rembg (isnet, u2net, birefnet) left straw inside the slots and holes in the shaded plastic. Options for the owner: a lifestyle hero on the mat, a cleaned cutout by hand, or one unit photographed.",
+    "images": "compose_remote_organizer_images.py: _hero (supplier's ivory-on-mat photo, uncropped, no text), _value (4 documented facts), _in_use (rack holding makeup, 'Remotes not included' on the image). Owner chose the straw-mat photo (option a) 2026-09-24 after rembg cutouts failed.",
     "video": "None planned.",
     "weight": "0.066 kg gross (supplier package_info_dto), package 19 x 8 x 7 cm.",
     "publish": "Dry run, then --stage and GET-verify the draft, then --commit only after the owner's per-action go.",
@@ -162,8 +162,6 @@
       }
     },
     "openSteps": [
-      "Gallery (see images).",
-      "Owner go on price $7.99 and promoted rate.",
       "Per-action go before --stage and --commit."
     ]
   },

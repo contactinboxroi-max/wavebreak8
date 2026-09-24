@@ -849,3 +849,6 @@ the 300LEDS figures ($5.69 Multicolor) are probably real too. Cart, White 3x1M: 
 (7.09%) = **$5.89**. With that tax rate the 300LEDS Multicolor lands **$8.18**: $12.99 gives 18.4% no ad / 16.4% at 2%
 / 6.4% at 12%, and $9.99 loses money. The 100LEDS size needs **$9.99** to reach 21.5% with no ad (19.5% at 2%), and
 its eBay lane has NOT been read (Browse was still returning 429).
+**Owner decisions, 2026-09-24:** 300LEDS curtain DROPPED. 100LEDS curtain and the rummy set get eBay lane reads once the
+Browse limit resets. Organizer: list at $7.99, 2% promoted, supplier's straw-mat photo as the hero (build files
+`remote_organizer_apply.py`, `compose_remote_organizer_images.py`, `product data/kits/remote_organizer_4.json`).

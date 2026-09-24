@@ -8,12 +8,10 @@ nothing else (per-action confirm, velocity cap, honesty bar).
 EVIDENCE: docs/lanes.md "REMOTE-CONTROL ORGANIZER, PHOTO-MATCHED" (2026-09-24). Weak lane: this
 exact rack sells at $5.80 to $7.99 on eBay, about one sale a month across all sellers.
 
-BLOCKED ON PURPOSE UNTIL THREE THINGS CLOSE:
-  1. The GALLERY. The supplier has no ivory frame on a plain background (every ivory photo sits on
-     a straw mat) and an automatic cutout left speckles and holes. GALLERY_FILES names files that do
-     not exist yet, so a dry run stops at "Compose the gallery first".
-  2. DONE 2026-09-24: owner's signed-in cart, White $2.14 deal ($4.40 with ship and tax), $2.52 normal.
-  3. The owner's go on PRICE and PROMOTED_PCT, both PROPOSALS below.
+OWNER DECISIONS 2026-09-24: list it, $7.99, 2% promoted, and lead the gallery with the supplier's
+own straw-mat photo (option "a", composed by compose_remote_organizer_images.py). The owner's
+signed-in cart read White $2.14 on a limited deal ($4.40 with shipping and tax); planning landed is
+the normal $2.52 -> $4.85. PUBLISHING STILL NEEDS ITS OWN PER-ACTION GO.
 
 RUN ORDER
     python remote_organizer_apply.py              dry run, prints the plan, touches nothing
@@ -49,23 +47,25 @@ IMG_DIR = Path(__file__).with_name("kit images")
 
 SKU = "RC-ORG-4-IVORY"
 QTY = 2                                  # low on-hand on purpose, not a typo
-PRICE = "7.99"                           # PROPOSAL, owner has not approved. $7.99 is the top of what
-                                         # this exact rack has sold at (baba_distribution, 1 in 103d).
+PRICE = "7.99"                           # OWNER-APPROVED 2026-09-24. The top of what this exact rack
+                                         # has sold at (baba_distribution, 1 in 103d).
 CATEGORY = "159897"                      # Home & Garden > Home Organization > Storage Boxes. All 3
                                          # sellers of this exact rack use it; 15 of ~40 remote-holder
                                          # listings read 2026-09-24 did too, the most of any leaf.
-PROMOTED_PCT = 0.02                      # PROPOSAL. Owner's choice. Nets: kits json priceLadder.
+PROMOTED_PCT = 0.02                      # OWNER-APPROVED 2026-09-24. $1.34 / 16.8% at landed $4.85.
 
 TITLE = "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand"
 
-# Gallery: own-composed PNGs only. NOT COMPOSED YET, see the docstring. These files do not exist.
+# Gallery: python compose_remote_organizer_images.py
 GALLERY_FILES = [
     (IMG_DIR / "remote_organizer_hero.png", "remote-organizer-hero"),
     (IMG_DIR / "remote_organizer_value.png", "remote-organizer-value"),
+    (IMG_DIR / "remote_organizer_in_use.png", "remote-organizer-in-use"),
 ]
 
 # Every fact below is from the supplier's own record (AliExpress 1005009905982018, read
-# 2026-09-24): PP plastic, 18 cm x 7 cm from its dimension frame, 4 slots, no assembly.
+# 2026-09-24): PP plastic, 18 x 7 cm from its studio size chart (7 cm runs along the base, so it
+# is DEPTH), 4 slots, no assembly.
 # HEIGHT IS NOT DOCUMENTED, so it is not stated. Slot size is not documented, so there is no
 # "fits all remotes" claim: the photos show ordinary TV and air-conditioner remotes, nothing more.
 DESC_HTML = (
@@ -75,7 +75,7 @@ DESC_HTML = (
     "<ul>"
     "<li>Color: ivory (a soft cream shade)</li>"
     "<li>Material: PP plastic</li>"
-    "<li>Size: about 18 cm x 7 cm (7.1 x 2.8 in) footprint</li>"
+    "<li>Size: about 18 x 7 cm (7.1 x 2.8 in), length x depth</li>"
     "<li>4 compartments</li>"
     "<li>No assembly needed</li>"
     "<li>Also handy for pens, makeup or small bottles</li>"
