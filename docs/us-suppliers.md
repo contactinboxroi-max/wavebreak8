@@ -121,3 +121,6 @@ Spocket fails and the owner still wants a second US catalogue. Whichever is read
 the same bar as CJ: the product the lane actually sells, cost under `lane_screen.price_gate` with
 freight, US stock of at least 20 on the variant sold, and a first real order watched by hand (the owner chose, 2026-09-23, to test on a buyer rather than place a trial order).
 Wholesale2B was named in search results and NOT evaluated.
+**2026-09-24: Wholesale2B and TopDawg looked at (pricing pages only, catalogues need a login).** Both have a FREE
+account that shows wholesale prices; detail and plan prices in `docs/lanes.md`, "SUPPLY FIRST, TWO MORE PASSES".
+They are the cheapest next read: $0 to look, owner opens the account.

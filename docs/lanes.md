@@ -736,3 +736,35 @@ keep:** (a) look at the winner's PHOTO before costing, because titles like "2 Pa
 Sensor Lights" describe three different products; (b) read the supplier's `ae_item_properties`
 spec, not the gallery, for any claimed rating: on both lights read today the gallery said IP65 and
 the spec said ip44.
+
+## SUPPLY FIRST, TWO MORE PASSES, SAME DAY: STILL ZERO. (2026-09-24, goal "find qualified suppliers")
+**Pass A, the 177 generic winners searched on AliExpress by their own title** (`aliexpress.ds.text.search`,
+word overlap 0.35+, 50+ orders): 74 looked under budget on the search price. Hand-read, every one failed:
+pack-size traps (a single priced against a pack), options with **2 to 6 units in stock** (the common case),
+or a different product. The two that survived the variant read both failed on the PHOTO:
+- **Aluminum bike phone holder** (eBay lane n=25: 76% sell, usual $15.99; leader $17.79 at 79/mo). The leader
+  and every $15.99+ seller sell the **PROMEND** holder, which no AliExpress search returns (PROMEND's AE store
+  sells pedals). The AE holders that are cheap (iBudim C-257-C $7.07, stock 30, 4.8 stars on 1,643 reviews;
+  JOHORSE $5.26) are exactly what eBay sells at **$7.22 to $11.49** (BENGGUO print, 5 sellers). Loss.
+- **Cross pants chain** ($19.95, 291 sold): the eBay winner copies the Chrome Hearts cross-and-dagger design.
+  VeRO risk; the AE chains are a different design anyway.
+**Pass B, AliExpress best-sellers (sorted by orders) searched on eBay by title, 69 + 50 keywords, ~186 items:**
+asking prices look roomy for ~20, sold reads say otherwise. Remote-control organizer 23.3% at a $9.99 usual price
+but $2.33 a sale, 8 units/mo across the lane and a $7.50 leader; curtain lights 300 LED $5.70 + $1.99 real freight
+= $0.21 at the $11.45 usual; diamond-painting boxes, trunk nets, trellis, mop holders all under $1 net; DJI Neo 2
+case: the $8.21 option is an RC-N3 remote bag, full Fly More cases cost $28 to $45 against STARTRC's $29.50 to $42.15.
+**Rummy tile game, the trap worth recording:** the lane read "usual $26.99, two China sellers at 15 and 10 units/mo".
+**Both are ONE sale on a 2 to 3 day old listing** (sold x 30 / age). The real sales of the identical travel set
+(Stone's Store 1005008248136287, $8.70 + $1.99, 4.9 stars on 1,099 reviews) are 7 in 63 days at $12.49 and 1 at
+$26.99. `lane_deep`'s `perMo` needs an age floor before it names a "top" seller; until it has one, read `sold` and
+`ageDays` beside every top row.
+**VERDICT: AliExpress and CJ are exhausted for this bar at this store's fee load** (15.54% + $0.40 + 12% promoted
+leaves 52.5% of the price for goods and shipping before the 20%). Cheap goods sell on eBay at prices where that
+arithmetic leaves under $1; the pricier ones that clear it are either a branded item our suppliers do not carry
+or a shared item already listed cheaper.
+**THE NEXT SUPPLIERS TO READ, and why they need the owner:** TopDawg (free Start-Up plan shows wholesale prices;
+$1.50 per order on Business $34.99/mo; API only on Premier $139.99/mo; pricing page read 2026-09-24) and
+Wholesale2B (free account shows wholesale prices; eBay integration $49.99/mo per its pricing page, $37.99 per a
+third-party summary, unresolved). Both are US-stock wholesale catalogues, the shape eBay's policy names as
+ALLOWED (docs/us-suppliers.md section 2). Neither catalogue is readable from this container (TopDawg serves a
+script shell, Wholesale2B returns empty bodies). Opening either account accepts its terms: owner-only.
