@@ -93,7 +93,7 @@ def g_no_loss(goal, today):
         return BEHIND, "losing money: " + "; ".join(losing)
     if state == BEHIND:
         return BEHIND, text
-    return OK, f"every registry tier nets $0 or more; {text}"
+    return OK, f"every listing nets $0 or more a sale at the price on file; {text}"
 
 
 def pace(n, target, since, by, today):

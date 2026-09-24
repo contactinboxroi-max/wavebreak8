@@ -69,7 +69,7 @@ def check(c):
         out.append("two goals share a rank")
     for g in goals:
         gid = g.get("id", "?")
-        for f in ("id", "rank", "plain", "gauge", "source", "review_on"):
+        for f in ("id", "rank", "name", "plain", "gauge", "source", "review_on"):
             if g.get(f) in (None, ""):
                 out.append(f"goal {gid} has no {f}")
         if g.get("gauge") not in GAUGES:

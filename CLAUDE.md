@@ -9,6 +9,8 @@ word on 2026-09-24; `docs/CONTEXT.md` maps each old section name to its new home
 It is the owner's daily message and the whole start: each goal ok, behind or unknown (orders,
 delivery, buyer mail, pricing, suppliers, sales, standing), what needs a yes, what only the owner
 can do, what comes due this week, and a staleness line that should read all zeros.
+- `python inbox.py --owner` is the same reading in finished plain words: send it to the owner
+  unchanged, and add only what it cannot know.
 - If it exits 1, `python due.py` still says what is owed, with no credentials.
 - `python verify.py` before touching a live listing: one line when the registry matches live
   eBay, only the problem rows when not. `--full` adds every row and the profit table.

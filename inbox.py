@@ -11,15 +11,24 @@ The owner's job is to set goals and limits, answer this message, pay for orders 
   COMING DUE       diary items within a week. The routine does these unless one names the owner
   FRESHNESS        the staleness line, which should read all zeros
 
-A daily routine runs this, does the work the dials allow, and sends the result in plain words.
+Two views of the same reading, and the store is read once either way:
 
-    python inbox.py
+    python inbox.py            # the session start: every detail an agent acts on (card ids,
+                               # the next step of an overdue item, the staleness line)
+    python inbox.py --owner    # the same, as the finished message to the owner: plain names,
+                               # plain status words, no ids. The daily routine sends it UNCHANGED,
+                               # so no model rewrites a number (efficiency item 5, 2026-09-24).
     python inbox.py --selftest
+
+THE OWNER VIEW NEVER ROUNDS OR DROPS ANYTHING. It renames the check labels ("ORDERS" becomes
+"Orders") and a few technical words, and it keeps every number, date and caveat as the checks
+printed them. A check that could not run reads "could not check", never "on track".
 
 Exit codes as goals.py: 0 all ok, 10 something needs the owner or is stale, 1 could not read.
 """
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -48,7 +57,7 @@ def done_today(today):
         checked = [l for l in BATCH_LOG.read_text(encoding="utf-8").splitlines()
                    if l.startswith(day + " |")]
         if checked:
-            out.append(f"{len(checked)} product(s) checked for the daily batch (batch_log.md)")
+            out.append(f"Checked {len(checked)} product(s) for the daily listing batch.")
     except OSError:
         pass
     return out
@@ -70,7 +79,7 @@ def needs_owner(today, results):
     return out
 
 
-def coming_due(today):
+def coming_due(today, full=False):
     """Diary items overdue or due within SOON_DAYS, with the next step for an overdue one, and
     registered experiments whose read date is inside the window. due.py keeps the 30-day view."""
     import due as D
@@ -92,9 +101,90 @@ def coming_due(today):
         due = dt.date.fromisoformat(ob["due"])
         if due <= today + dt.timedelta(days=SOON_DAYS):
             when = "overdue" if due < today else ("today" if due == today else f"on {due}")
-            out.append(f"Due {when}: {ob['what'][:110]}"
+            out.append(f"Due {when}: {ob['what'] if full else ob['what'][:110]}"
                        + (f"\n      next: {ob.get('then', '')[:160]}" if due < today else ""))
     return out
+
+
+# ------------------------------------------------------------------ the owner's view
+
+STATE_WORDS = {G.OK: "on track", G.BEHIND: "behind", G.UNKNOWN: "could not check (NOT an all-clear)"}
+LABELS = {"ORDERS": "Orders", "DELIVERY": "Deliveries", "MESSAGES": "Buyer mail",
+          "PRICING": "Prices", "SUPPLIERS": "Suppliers"}
+WORDS = [("ACTION: ", "needs attention: "), ("COULD NOT CHECK", "could not check"),
+         ("in sync with live eBay", "match eBay"), ("ALIVE", "working")]
+KINDS = {"NEW_LISTING": "New listing", "SUPPLIER_EMAIL": "Supplier email", "PRICING": "Price change",
+         "PROMO": "Ad change", "COPY": "Wording change", "LISTING": "Listing change",
+         "MEDIA": "Photo change", "FULFILMENT": "Tracking upload", "MESSAGE": "Buyer reply",
+         "GROWTH": "Offer to watchers"}
+
+
+def plainly(words):
+    """A check's words for the owner: labels renamed, a few terms swapped, numbers untouched."""
+    parts = []
+    # Split only BETWEEN checks (before a label), never inside one check's own text.
+    for part in re.split(r"; (?=(?:%s)\b)" % "|".join(LABELS), str(words)):
+        text = re.sub(r"\b(%s)\s+" % "|".join(LABELS), lambda m: LABELS[m.group(1)] + ": ", part)
+        for a, b in WORDS:
+            text = text.replace(a, b)
+        text = text.rstrip(".")
+        parts.append(text[:1].upper() + text[1:])
+    text = ". ".join(parts)
+    return text if text.endswith(("?", "!")) else text + "."
+
+
+def first_sentence(item):
+    """A diary item for the owner: its date and WHAT, without Claude's internal how-to steps."""
+    head = item.split("\n")[0].replace("Due on ", "", 1).replace("Due ", "", 1)
+    m = re.match(r"(.+?[.?!])(\s|$)", head)
+    return m.group(1) if m else head
+
+
+def card_line(c):
+    f = c["fields"]
+    if c["kind"] == "NEW_LISTING":
+        head = (f"New listing \"{f['title']}\": price ${float(f['price']):.2f}, costs "
+                f"${float(f['landed']):.2f} delivered, {float(f['ad']):.0%} ad.")
+    else:
+        head = f"{KINDS.get(c['kind'], c['kind'])} for {c['key']}: " + ", ".join(
+            f"{k} {v}" for k, v in f.items()) + "."
+    return head + (f" {c['summary']}" if c.get("summary") else "")
+
+
+def upkeep(fresh):
+    """The staleness line in plain words. It is Claude's work, so it is short when clear."""
+    items, _line, detail = fresh
+    if not items:
+        return ["All clear."]
+    say = {"review:": "Review with you:", "not on master:": "Saved but not on the main copy yet:",
+           "re-defined:": "A rule written in two places:", "no goal:": "Diary items tied to no goal:"}
+    out = []
+    for d in detail:
+        for a, b in say.items():
+            if d.startswith(a):
+                d = b + d[len(a):]
+        out.append(d)
+    return [f"{items} thing(s) for Claude to tidy."] + out
+
+
+def render_owner(today, src, results, open_cards, done, owner, fresh, soon=()):
+    when = str(today) if src == clock.EXTERNAL else f"{today} (date not verified)"
+    out = [f"Your store today, {when}", "", "YOUR GOALS"]
+    for g, state, words in results:
+        out.append(f"{g['rank']}. {g['name']}: {STATE_WORDS[state]}. {plainly(words)}")
+    out += ["", "DONE TODAY"] + ([f"- {d}" for d in done] or ["- Nothing yet."])
+    waiting = [c for c in open_cards if c["state"] == "proposed"]
+    out += ["", "NEEDS YOUR YES (reply with the numbers, for example \"yes 1 and 3\")"]
+    out += [f"[{i}] {card_line(c)}" for i, c in enumerate(waiting, 1)] or ["Nothing today."]
+    ready = [c for c in open_cards if c["state"] == "approved"]
+    if ready:
+        out += ["", "APPROVED, NOT DONE YET"]
+        out += [f"- {card_line(c)} Approved until {c['expires']}." for c in ready]
+    out += ["", "ONLY YOU CAN DO"] + ([f"- {plainly(o)}" for o in owner] or ["- Nothing."])
+    out += ["", "CLAUDE WILL DO THIS WEEK"] + ([f"- {first_sentence(o)}" for o in soon]
+                                              or ["- Nothing due."])
+    out += ["", "UPKEEP"] + [f"- {u}" for u in upkeep(fresh)]
+    return "\n".join(out)
 
 
 def render(today, src, results, open_cards, done, owner, fresh, soon=()):
@@ -136,8 +226,9 @@ def main():
         print(f"COULD NOT READ THE CARDS: {e}")
         return 1
     owner = needs_owner(today, results)
-    print(render(today, src, results, open_cards, done_today(today), owner, fresh,
-                 coming_due(today)))
+    view = render_owner if "--owner" in sys.argv[1:] else render
+    print(view(today, src, results, open_cards, done_today(today), owner, fresh,
+               coming_due(today, full=view is render_owner)))
     if any(state == G.UNKNOWN for _, state, _ in results):
         return 1
     behind = any(state == G.BEHIND for _, state, _ in results)
@@ -172,6 +263,26 @@ def selftest():
          not any("STOP-OR-PIVOT" in o for o in needs_owner(dt.date(2026, 10, 12), results)))
     text = render(today, "test", results, [card], ["x"], owner, (0, "all zero", []))
     want("an open card is numbered for a one-line reply", "[1] NEW_LISTING org" in text)
+    plain = render_owner(today, clock.EXTERNAL, results, [dict(card, fields=dict(
+        price=7.99, landed=4.85, ad=0.02, title="Remote Organizer"))], ["x"], owner,
+        (1, "", ["not on master: some-branch"]))
+    want("the owner view names goals plainly and says behind", "1. Orders arrive safely: behind." in plain)
+    want("the owner view renames labels and keeps the number", "Orders: needs attention: 1 order waiting." in plain)
+    want("the owner view prints a card in plain words",
+         '[1] New listing "Remote Organizer": price $7.99, costs $4.85 delivered, 2% ad. nets $1.34 a sale.' in plain)
+    want("the owner view hides ids and check labels",
+         not any(w in plain for w in ("abc12345", "ORDERS", "FRESHNESS", "NEW_LISTING")))
+    want("a diary item keeps its date and first sentence only",
+         first_sentence("Due on 2026-09-28: Check the reply (a, b). If yes, run --stage.")
+         == "2026-09-28: Check the reply (a, b).")
+    want("a check's own semicolon is not split",
+         plainly("Above Standard as of 2026-09-21 (a manual read; next due 2026-12-19)")
+         == "Above Standard as of 2026-09-21 (a manual read; next due 2026-12-19).")
+    want("a question keeps its question mark", plainly("keep, change or drop?") == "Keep, change or drop?")
+    want("upkeep is plain and names what to tidy", "Saved but not on the main copy yet: some-branch" in plain)
+    want("a check that failed never reads as on track",
+         "could not check (NOT an all-clear)" in render_owner(today, "x", [(g[0], G.UNKNOWN, "ORDERS     COULD NOT CHECK: no token")], [], [], [], (0, "", []))
+         and "Orders: could not check: no token." in render_owner(today, "x", [(g[0], G.UNKNOWN, "ORDERS     COULD NOT CHECK: no token")], [], [], [], (0, "", [])))
     want("the message keeps its five sections in order",
          [s for s in ("GOALS", "DONE TODAY", "NEEDS YOUR YES", "NEEDS YOU\n", "FRESHNESS")
           if s in text] == ["GOALS", "DONE TODAY", "NEEDS YOUR YES", "NEEDS YOU\n", "FRESHNESS"])

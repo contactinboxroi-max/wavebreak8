@@ -44,8 +44,10 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
 5. **Record each pass as a card**, so the owner's yes can be checked later (since 2026-09-24):
    `python tickets.py propose NEW_LISTING <key> price=<p> landed=<l> ad=<a> title="<title>"
    --summary "<supplier id and option, delivery, stock>"`. It refuses a card under the $1.00 floor
-   and a sixth card in one day, both read from the charter. **Show up to 5 passes in ONE message**,
-   one card each, numbered as `python inbox.py` numbers them: the supplier's option photo, the
+   and a sixth card in one day, both read from the charter. **Show up to 5 passes in ONE message**:
+   since 2026-09-24 that message is `python inbox.py --owner`, sent unchanged, which already
+   numbers the cards and prints each one's title, price, cost, ad and net. Add after it, per card,
+   what it cannot know: the supplier's option photo, the
    proposed title, price, landed cost, profit at the proposed ad and at 12%, the ad %, the
    supplier link with its rating and sales, delivery estimate, stock, and the honesty bans the
    copy must keep. **Zero passes is a valid answer**: say so, and say what was checked.

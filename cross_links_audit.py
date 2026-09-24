@@ -84,6 +84,16 @@ def main():
             missing.append(lst["key"])
 
     missing.sort(key=lambda k: (k == LAST, k))
+    # The owner's freezes (charter.json) hold a listing's copy, and a cross-link block IS copy. So a
+    # frozen listing is named as held, never proposed. An unreadable charter proposes nothing.
+    import charter
+    try:
+        held = {k: charter.frozen(k, "COPY") for k in missing}
+    except charter.CharterError as e:
+        print(f"The charter could not be read ({e}). Not proposing anything.")
+        return 1
+    held = {k: fz["until"] for k, fz in held.items() if fz}
+    missing = [k for k in missing if k not in held]
 
     if only_next:
         if unknown:
@@ -100,8 +110,12 @@ def main():
         print(f"{unknown} listing(s) UNKNOWN. Exit 1: state could not be determined,")
         print("which is NOT the same as 'no block'. Do not revise off this run.")
         return 1
+    if held:
+        print(f"{len(held)} held by the owner's freeze (copy): "
+              + ", ".join(f"{k} until {u}" for k, u in held.items()))
     if not missing:
-        print("Every live listing carries a cross-link block. Nothing to do.")
+        print("Nothing to propose: every live listing carries a cross-link block"
+              + (" or is frozen." if held else "."))
         return 0
     print(f"{len(missing)} missing. Next: {missing[0]}")
     print(f"   dry-run:  python cross_links_apply.py {missing[0]}")

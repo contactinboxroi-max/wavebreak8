@@ -4,6 +4,7 @@
   {
    "id": "orders-arrive",
    "rank": 1,
+   "name": "Orders arrive safely",
    "plain": "Every order ships on time with tracking and arrives before the latest date eBay promised the buyer.",
    "gauge": "orders",
    "why": "Both lifetime negatives are fulfilment failures (a cancellation and 'Never got it'). The July 2026 order shipped with no tracking.",
@@ -14,6 +15,7 @@
   {
    "id": "no-loss",
    "rank": 2,
+   "name": "No listing loses money",
    "plain": "No live listing loses money at its registry price, and no live listing depends on a dead supplier.",
    "gauge": "no_loss",
    "why": "Supplier link rot always fails silently (the page still loads), and a margin read off a registry that has drifted from live eBay is fiction.",
@@ -24,6 +26,7 @@
   {
    "id": "feedback-runway",
    "rank": 3,
+   "name": "20 sales by 2026-11-15",
    "plain": "20 sales by 2026-11-15, counted from 2026-09-24, so new feedback lands before the badge decays. A sale on any listing counts.",
    "gauge": "sales",
    "target": 20,
@@ -37,6 +40,7 @@
   {
    "id": "standing",
    "rank": 4,
+   "name": "Seller level stays Above Standard",
    "plain": "The seller level stays Above Standard.",
    "gauge": "manual_read",
    "obligation": "seller-standards-check",
@@ -50,6 +54,7 @@
   {
    "id": "kits-readout",
    "rank": 5,
+   "name": "The kit verdict on 2026-10-16",
    "plain": "Call the stop-or-pivot verdict on the 16 kits on 2026-10-16, by the rule set in advance.",
    "gauge": "obligation",
    "obligation": "pivot-readout-2026-10-16",
