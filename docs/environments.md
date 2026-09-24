@@ -235,6 +235,12 @@ rather than as a healthy store.
   `new_orders.py`, then `order_prep.py` per buyer on exit 10. Stops at the plan (purchase).
   **Since 2026-09-24 it also runs `order_guard.py`** (bought orders: tracking and delivery) when
   that file is on master, and reports any ACTION line. It never runs `upload --commit` itself.
+- `wavebreak8 daily listing batch` trig_01FJZmi41amV4ta2hxTvmbpC, daily 09:00 UTC, push + email.
+  Created 2026-09-24 at the owner's request (CLAUDE.md FIFTH amendment). Follows
+  `docs/feedback-batch.md`: up to 5 new single products at $1.00+ profit per sale, shown as cards
+  in one message; it publishes ONLY the cards the owner approves in that session, one at a time.
+  It commits only `product data/batch_log.md` to master. Skips 2026-09-25 (the curtain/rummy
+  check-in). Same no-repository, no-connector caveat as the scorecard below.
 - `wavebreak8 weekly scorecard` trig_01AzdcFVpo1VNfWM5H7phA86, Monday 07:00 UTC, push + email.
   Created 2026-09-24 at the owner's request. Runs `scorecard.py` on master (read-only): sales,
   estimated profit, progress to 20 sales by 2026-11-15, the feedback count and its 100-day decay,
