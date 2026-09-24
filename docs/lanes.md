@@ -852,3 +852,8 @@ its eBay lane has NOT been read (Browse was still returning 429).
 **Owner decisions, 2026-09-24:** 300LEDS curtain DROPPED. 100LEDS curtain and the rummy set get eBay lane reads once the
 Browse limit resets. Organizer: list at $7.99, 2% promoted, supplier's straw-mat photo as the hero (build files
 `remote_organizer_apply.py`, `compose_remote_organizer_images.py`, `product data/kits/remote_organizer_4.json`).
+**LIVE 2026-09-24: remote organizer 158334005127** (offer 275508837011, ad 4415749245014 at 2%, $7.99, ivory). Two
+required aspects surfaced one per publish attempt in 159897: `Type` (used "Holder", as the comps do) and `Item Height`
+("See photos", because no height is documented). Volume pricing PUT returned 200 but eBay silently dropped the
+new id (not promotion-indexed minutes after publish); re-run scheduled for 2026-09-25. verify.py IN SYNC,
+order_path_audit all clear (18 listings), suppliers 38/38 ALIVE, store_status all clear.
