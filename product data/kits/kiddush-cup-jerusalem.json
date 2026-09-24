@@ -65,7 +65,7 @@
       "tracking on Air mail / ECO unconfirmed",
       "photo permission unconfirmed",
       "holiday shipping delay notice live on aJudaica cart",
-      "returns: store policy is 30 days seller-paid, and a return ships to Israel"
+      "returns: refund without return (owner decision 2026-09-24)"
     ]
   },
   "components": [
@@ -145,8 +145,7 @@
       "aJudaica answer: tracking on Air mail / ECO",
       "aJudaica answer: permission to use their photo",
       "aJudaica answer: duties, return address, processing time",
-      "order_prep.py and supplier_check.py assume AliExpress; a first aJudaica order is placed by hand from the fulfillmentJsonBlock",
-      "Decide what a return costs: the store policy is 30 days seller-paid, and this item would go back to Israel"
+      "order_prep.py and supplier_check.py assume AliExpress; a first aJudaica order is placed by hand from the fulfillmentJsonBlock"
     ]
   },
   "laneEvidence": {
@@ -165,5 +164,6 @@
   },
   "listed": false,
   "liveItemId": null,
-  "liveOfferId": null
+  "liveOfferId": null,
+  "_returnsDecision": "OWNER DECISION 2026-09-24: on a return request for this item, refund WITHOUT asking for the item back (buyer keeps it). A return to Israel would cost more than the $7.71 the sale makes. Store return policy (WB8 Returns, 30 days, seller pays) is unchanged; this is how a request is handled, case by case in Seller Hub."
 }
