@@ -575,6 +575,23 @@ def check_landed(state, quiet):
             drift += 1
         if not quiet or st != "OK":
             rows.append((label, landed, floor, f"{gap:+.2f}", (note + " " + st).strip()))
+
+    # costBeforeTax (added 2026-09-24) against the same tier's landed. Sales tax is never
+    # negative and never above the charter's buyer_tax_ceiling, so the two can only disagree
+    # by that much: landed / (1 + ceiling) <= costBeforeTax <= landed. Outside it, one of the
+    # two was edited without the other (a re-source, a reprice of a part).
+    import charter
+    ceil = charter.limit("buyer_tax_ceiling")
+    for lst in state["listings"]:
+        for t in lst["tiers"]:
+            cost, landed = t.get("costBeforeTax"), t["landed"]
+            label = f"{lst['key']} / {t['tier']} costBeforeTax"
+            ok = cost is not None and landed / (1 + ceil) - 0.02 <= cost <= landed + 0.02
+            if not ok:
+                drift += 1
+            if not quiet or not ok:
+                rows.append((label, landed, cost if cost is not None else "MISSING",
+                             f"{(cost or 0) - landed:+.2f}", "OK" if ok else "COST-MISMATCH"))
     return rows, drift
 
 
@@ -610,7 +627,9 @@ def _run():
         print(f"ENV {L.env_name()}  verify listings.json vs LIVE\n")
     drift = 0
     rows = []  # (label, expected, live, status)
-    profit = []  # (label, price, landed, net)
+    profit = []  # (label, price, landed, net, margin, promo, worst)
+    import charter
+    ceil = charter.limit("buyer_tax_ceiling")
     seen = {}  # offerId -> the offer body, reused by check_skus (costs no extra GETs)
 
     for lst in state["listings"]:
@@ -651,7 +670,11 @@ def _run():
             price = float(want)
             pp = lst.get("promotedPct", m["promotedPct"])
             net = round(price - t["landed"] - fees(price, m, pp), 2)
-            profit.append((label, want, t["landed"], net, round(100 * net / price, 1), round(100 * pp)))
+            # The same sale for a buyer at the charter's highest US tax, from the before-tax
+            # cost: that tax lands on the supplier's charge AND on eBay's fee basis.
+            worst = (round(L.net_at_tax(price, t["costBeforeTax"], ceil, pp), 2)
+                     if t.get("costBeforeTax") is not None else "-")
+            profit.append((label, want, t["landed"], net, round(100 * net / price, 1), round(100 * pp), worst))
 
     if rows:
         w = max(len(r[0]) for r in rows)
@@ -723,9 +746,11 @@ def _run():
         print(f"\nPROFIT @ intended price (fees: {_m['fvfPct'] * 100:.2f}% effective on price "
               f"+ ${_m['fvfFixed']:.2f}/order, promoted per-listing)")
         w2 = max(len(p[0]) for p in profit)
-        print(f"{'LISTING':<{w2}}  {'PRICE':>7}  {'LANDED':>7}  {'PROMO':>5}  {'NET':>7}  MARGIN")
-        for lbl, price, landed, net, marg, promo in profit:
-            print(f"{lbl:<{w2}}  {price:>7}  {landed:>7}  {promo:>4}%  {net:>7}  {marg}%")
+        print(f"WORST = net for a buyer at the highest US sales tax ({ceil:.1%}, charter "
+              f"buyer_tax_ceiling), from costBeforeTax")
+        print(f"{'LISTING':<{w2}}  {'PRICE':>7}  {'LANDED':>7}  {'PROMO':>5}  {'NET':>7}  {'MARGIN':>6}  WORST")
+        for lbl, price, landed, net, marg, promo, worst in profit:
+            print(f"{lbl:<{w2}}  {price:>7}  {landed:>7}  {promo:>4}%  {net:>7}  {marg:>5}%  {worst}")
     if fee_warn and not SHORT:
         # The FEES check above disagreed with reality, so every margin in this table is
         # computed from a fee model eBay does not use. Say it HERE, next to the numbers

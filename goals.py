@@ -65,35 +65,39 @@ def g_orders(goal, today):
     return _status_rows([S.check_orders(), S.check_deliveries(), S.check_messages()])
 
 
-def losing_tiers(listings, fee_pct, fee_fixed):
-    """Every registry tier that nets under $0 at its registry price, fees and ad included."""
+def losing_tiers(listings, tax):
+    """Every registry tier that nets under $0 at its registry price for a buyer paying `tax`
+    (the charter's buyer_tax_ceiling: the worst case), fees and ad included. The tax lands on
+    the tier's costBeforeTax AND on eBay's fee basis (list.net_at_tax). A tier with no
+    costBeforeTax raises KeyError, which the caller reads as could-not-check, never as fine."""
+    import list as L
     out = []
     for ls in listings:
         promo = float(ls.get("promotedPct") or 0)
         for t in ls.get("tiers") or []:
-            price, landed = float(t["price"]), float(t["landed"])
-            net = price * (1 - fee_pct - promo) - fee_fixed - landed
+            price = float(t["price"])
+            net = L.net_at_tax(price, float(t["costBeforeTax"]), tax, promo)
             if net < 0:
                 out.append(f"{ls['key']} ${price:.2f} nets ${net:.2f}")
     return out
 
 
 def g_no_loss(goal, today):
-    import list as L
     import store_status as S
     state, text = _status_rows([S.check_drift(), S.check_suppliers()])
     if state == UNKNOWN:
         return state, text
     try:
         reg = json.loads((HERE / "listings.json").read_text(encoding="utf-8"))["listings"]
-        losing = losing_tiers(reg, *L.fees_model())
-    except (OSError, ValueError, KeyError, TypeError, SystemExit) as e:
-        return UNKNOWN, f"could not price the registry: {e}"
+        losing = losing_tiers(reg, charter.limit("buyer_tax_ceiling"))
+    except (OSError, ValueError, KeyError, TypeError, SystemExit, charter.CharterError) as e:
+        return UNKNOWN, f"could not price the registry: {e!r}"
     if losing:
         return BEHIND, "losing money: " + "; ".join(losing)
     if state == BEHIND:
         return BEHIND, text
-    return OK, f"every listing nets $0 or more a sale at the price on file; {text}"
+    return OK, (f"every listing nets $0 or more a sale at the price on file, even for a buyer at "
+                f"the highest US tax; {text}")
 
 
 def pace(n, target, since, by, today):
@@ -282,10 +286,12 @@ def selftest():
     want("a failed check reads unknown, never ok",
          _status_rows(rows + [("C failed", False, False)])[0] == UNKNOWN)
 
-    reg = [{"key": "k", "promotedPct": 0.02, "tiers": [{"price": "7.99", "landed": 4.85},
-                                                       {"price": "7.99", "landed": 9.00}]}]
-    want("a tier under $0 is found, a profitable one is not",
-         losing_tiers(reg, 0.1554, 0.40) == ["k $7.99 nets $-2.81"])
+    reg = [{"key": "k", "promotedPct": 0.02, "tiers": [{"price": "7.99", "costBeforeTax": 4.51},
+                                                       {"price": "7.99", "costBeforeTax": 8.00}]}]
+    want("a tier under $0 at the worst-case tax is found, a profitable one is not",
+         losing_tiers(reg, 0.135) == ["k $7.99 nets $-2.92"])
+    want("with no buyer tax the same tier still loses, by less",
+         losing_tiers(reg, 0.0) == ["k $7.99 nets $-1.66"])
 
     goal = {"obligation": "pivot-readout-2026-10-16"}
     want("the readout reads ok before its date", g_obligation(goal, d(2026, 10, 1))[0] == OK)

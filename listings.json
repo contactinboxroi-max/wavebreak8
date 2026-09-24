@@ -22,6 +22,7 @@
           "tier": "Complete Pro Dive Kit",
           "price": "54.99",
           "landed": 35.65,
+          "costBeforeTax": 33.3,
           "skus": [
             "dive-mask-and-snorkel-set-with-v05",
             "dive-mask-and-snorkel-set-with-v06",
@@ -39,6 +40,7 @@
           "tier": "Mask + Mount Only",
           "price": "36.99",
           "landed": 23.81,
+          "costBeforeTax": 22.18,
           "skus": [
             "dive-mask-and-snorkel-set-with-v01",
             "dive-mask-and-snorkel-set-with-v02",
@@ -53,7 +55,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: Complete: set 28.98 - 0.58 + anti-fog 2.25 + mesh bag 2.65, free ship; Mask + Mount: 22.18, free ship (component notes, confirmed 2026-07-17)."
     },
     {
       "key": "snorkel-care-kit",
@@ -65,6 +68,7 @@
           "tier": "Single Bundle",
           "price": "23.95",
           "landed": 10.64,
+          "costBeforeTax": 10.06,
           "skus": [
             "KIT-snorkel-care-kit"
           ],
@@ -73,7 +77,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 2.13 + 2.25 + 3.69 = 8.07, under $10 so + 1.99 ship (component notes)."
     },
     {
       "key": "kids-snorkel-set",
@@ -85,6 +90,7 @@
           "tier": "By Color",
           "price": "19.99",
           "landed": 7.36,
+          "costBeforeTax": 6.88,
           "skus": [
             "kids-snorkel-v01",
             "kids-snorkel-v02",
@@ -99,7 +105,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: item 4.94 - 0.05 + 1.99 ship (component note, confirmed 2026-07-17)."
     },
     {
       "key": "family-bundle",
@@ -112,6 +119,7 @@
           "tier": "Color Combos (5)",
           "price": "64.99",
           "landed": 35.76,
+          "costBeforeTax": 33.29,
           "skus": [
             "KIT-fam2-blk-blu",
             "KIT-fam2-blu-blu",
@@ -128,7 +136,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: adult set 28.40 before tax (same supplier item as pro-dive) + kids set 4.89 before tax (same item as kids-snorkel-set), one cart over $10, free ship."
     },
     {
       "key": "beach-dry-set-v4",
@@ -141,6 +150,7 @@
           "tier": "6L",
           "price": "23.99",
           "landed": 11.09,
+          "costBeforeTax": 10.39,
           "skus": [
             "KIT-beach4-6l"
           ],
@@ -152,6 +162,7 @@
           "tier": "12L",
           "price": "26.99",
           "landed": 12.05,
+          "costBeforeTax": 11.28,
           "skus": [
             "KIT-beach4-12l"
           ],
@@ -163,6 +174,7 @@
           "tier": "24L",
           "price": "29.99",
           "landed": 10.88,
+          "costBeforeTax": 10.05,
           "skus": [
             "KIT-beach4-24l"
           ],
@@ -171,7 +183,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 3.48/4.37/5.13 + 2.06 + 2.86; 6L and 12L are under $10 so + 1.99 ship, 24L ($10.05) ships free (product note)."
     },
     {
       "key": "dive-nav-kit",
@@ -184,6 +197,7 @@
           "tier": "Single Bundle",
           "price": "34.99",
           "landed": 19.8,
+          "costBeforeTax": 18.43,
           "skus": [
             "KIT-dive-nav-kit"
           ],
@@ -192,7 +206,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 10.19 + 3.96 + 4.28, one cart over $10, free ship (product and component notes)."
     },
     {
       "key": "cruise-kit",
@@ -205,6 +220,7 @@
           "tier": "Single Bundle",
           "price": "29.99",
           "landed": 13.88,
+          "costBeforeTax": 12.57,
           "skus": [
             "KIT-cruise-kit"
           ],
@@ -213,7 +229,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: planned subtotal 12.57 of 5 parts, over $10, free ship (tier note). Pooling across sellers not yet cart-verified for the replacement wallet."
     },
     {
       "key": "pool-swim-kit",
@@ -226,6 +243,7 @@
           "tier": "Single Bundle",
           "price": "24.99",
           "landed": 14.28,
+          "costBeforeTax": 13.28,
           "skus": [
             "KIT-pool-swim-kit"
           ],
@@ -234,7 +252,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: subtotal 13.28, free ship (product note)."
     },
     {
       "key": "adventure-drybag-kit",
@@ -247,6 +266,7 @@
           "tier": "Single Bundle",
           "price": "34.99",
           "landed": 18.64,
+          "costBeforeTax": 17.34,
           "skus": [
             "KIT-adv-drybag"
           ],
@@ -255,7 +275,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: planned subtotal 17.34 (5.62 + 9.23 + 2.49), free ship (tier note, re-sourced 2026-09-23)."
     },
     {
       "key": "swim-buoy-kit",
@@ -268,6 +289,7 @@
           "tier": "Single Bundle",
           "price": "29.99",
           "landed": 13.36,
+          "costBeforeTax": 12.43,
           "skus": [
             "KIT-swim-buoy"
           ],
@@ -276,7 +298,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: subtotal 12.43, free ship (product note)."
     },
     {
       "key": "dive-light-kit",
@@ -289,6 +312,7 @@
           "tier": "Single Bundle",
           "price": "39.99",
           "landed": 18.5,
+          "costBeforeTax": 17.21,
           "skus": [
             "KIT-dive-light"
           ],
@@ -297,7 +321,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: two carts: torch 12.40 free ship; strobe 2.82 + 1.99 ship (cartRule)."
     },
     {
       "key": "kayak-deck-bag-kit",
@@ -310,6 +335,7 @@
           "tier": "Single Bundle",
           "price": "34.99",
           "landed": 16.97,
+          "costBeforeTax": 15.79,
           "skus": [
             "KIT-kayak-deck-bag"
           ],
@@ -318,7 +344,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: two carts, each under $10: 9.66 + 1.99 and 2.15 + 1.99 (cartRule)."
     },
     {
       "key": "scuba-mesh-gear-bag-kit",
@@ -331,6 +358,7 @@
           "tier": "Single Bundle",
           "price": "34.99",
           "landed": 14.65,
+          "costBeforeTax": 13.63,
           "skus": [
             "KIT-scuba-gear-bag"
           ],
@@ -339,7 +367,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: one cart 13.63, free ship IF all 3 pool (cartRule: planned, not cart-verified; an item that does not pool adds ~1.99)."
     },
     {
       "key": "surf-changing-mat-kit",
@@ -352,6 +381,7 @@
           "tier": "Single Bundle",
           "price": "24.99",
           "landed": 11.15,
+          "costBeforeTax": 10.15,
           "skus": [
             "KIT-surf-changing-mat"
           ],
@@ -360,7 +390,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: ~10.15 at the US-ship price, free ship (cartRule); if the cart lands under $10 it is 9.67 + 1.99 = 11.66."
     },
     {
       "key": "ski-snowboard-travel-kit",
@@ -373,6 +404,7 @@
           "tier": "Single Bundle",
           "price": "39.99",
           "landed": 18.64,
+          "costBeforeTax": 17.34,
           "skus": [
             "KIT-ski-travel"
           ],
@@ -381,7 +413,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: bag 15.07 + straps 2.27 pooled, free ship (cartRule); if the straps do not pool, + 1.99 = 19.33."
     },
     {
       "key": "fishing-tool-kit",
@@ -394,6 +427,7 @@
           "tier": "Single Bundle",
           "price": "24.99",
           "landed": 11.59,
+          "costBeforeTax": 10.78,
           "skus": [
             "KIT-fishing-tool-kit"
           ],
@@ -402,7 +436,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: subtotal 10.78, free ship by $0.78 (cartRule); under $10 it would add ~1.99."
     },
     {
       "key": "fishing-pliers",
@@ -415,6 +450,7 @@
           "tier": "Single Plier",
           "price": "14.99",
           "landed": 6.66,
+          "costBeforeTax": 6.66,
           "skus": [
             "KIT-fishing-pliers"
           ],
@@ -423,7 +459,8 @@
           ]
         }
       ],
-      "promotedPct": 0.12
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: item 6.66, free shipping page-verified 2026-09-18. NOTE: its `landed` 6.66 carries NO tax."
     },
     {
       "key": "remote-organizer-4",
@@ -436,6 +473,7 @@
           "tier": "Single",
           "price": "7.99",
           "landed": 4.85,
+          "costBeforeTax": 4.51,
           "skus": [
             "RC-ORG-4-IVORY"
           ],
@@ -444,7 +482,8 @@
           ]
         }
       ],
-      "promotedPct": 0.02
+      "promotedPct": 0.02,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: ivory 2.52 + 1.99 flat ship (product note)."
     }
   ]
 }
