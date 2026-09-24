@@ -10,7 +10,17 @@
       "Is a brand name ('Feliztrip' or other) printed on the pillow or the cover?",
       "Is it really inflatable (a valve in the photos), matching the eBay inflatable neck pillow lane?"
     ],
-    "status": "pending"
+    "status": "read",
+    "read": "2026-09-24",
+    "result": {
+      "by": "cloud session: aliexpress.ds.product.get and ds.freight.query under the owner's own AliExpress token; the product page itself answered a CAPTCHA wall, so no page or cart was read",
+      "price": "$5.94 on all 3 US-stock colours (list $66.09), stock 100 each; free shipping AE_US_SAVER from US, 3-8 days; $6.39 with ~7.5% tax",
+      "promo_limit": "every SKU carries buy_amount_limit_set_by_promotion 1 with limit_strategy create_order_fail (same under global id 1005012965034103, and in the 2026-09-23 raw read): $5.94 is a one-per-buyer promotion, a second unit at that price fails. The price after the promotion is not readable here.",
+      "box": "pillow, removable cotton cover, drawstring storage bag (gallery; spec packing list 'Products, rainproof bags')",
+      "brand": "FAILS the no-brand rule: 'Feliztrip' on a sewn tag on the pillow, printed on the bag, and in the spec field Brand",
+      "inflatable": "yes, a concealed air nozzle is shown in the gallery",
+      "supplier": "BelleBloom-uk Store, 0 reviews, 0 sold; spec names a different store (Miweileyou store)"
+    }
   },
   {
     "id": "1005009905982018",
