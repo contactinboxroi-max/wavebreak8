@@ -617,6 +617,25 @@ silver-plated havdalah set (23.1%, 0.5/mo). **VERDICT: aJudaica dropship does no
 product line for this store at 16.7% off and $9.90 per order.** The kiddush cup is the one
 listing that clears the numbers, on a lane selling about once a month.
 
+**THE DISCOUNT IS NOT UNIFORM, AND SHIPPING IS NOT A FLAT $9.90. Read 2026-09-24, owner's
+signed-in screenshots against logged-out public prices the same hour.**
+```
+  product                                         public   dropship   off     ECO ship
+  kiddush cup AG-avi117ln                          47.95     39.95    16.7%     9.90
+  Talitnia acrylic tallit TA-K-60-BLU-SIL          56.95     47.95    15.8%     9.90
+  Yair Emanuel challah cover YE-CMG-7              20.95     17.95    14.3%     6.40
+  Ein Gedi Dead Sea white bath salts EG-64586      7.95      5.95    25.2%     8.90
+```
+So the "16.7%" used in the re-screen above is ONE point of a 14.3% to 25.2% spread, and ECO
+shipping is priced per item (by weight, presumably; not confirmed). Neither changes a verdict:
+the tallit at $84.18 makes $12.85 (15.3%) with no ad and $2.75 with a 12% ad, under the 20% bar;
+the bath salts at the $17.49 typical price LOSE $0.48 even at 25.2% off. **The one item the
+cheaper shipping could matter for is the rhodium mezuzah necklace** ($6.95 public): at ~16% off
+and the challah cover's $6.40 shipping it would make $8.48 with no ad, $5.48 with a 12% ad, at
+$25, against sterling silver rivals at that price. Its own shipping was NOT read.
+**Rule for any later re-screen: read the signed-in price AND the cart shipping per product.
+A catalogue-wide discount or a flat shipping figure is an assumption, not a measurement.**
+
 **SHIPPING IT YOURSELF FROM ISRAEL DOES NOT BEAT $9.90. Read 2026-09-24.** Israel Post's
 official ECO Post price list (tracked, 5-7 business days, up to 2 kg, USA is group 1; the PDF
 linked from israelpost.co.il/en/international-mail/eco-post/ is stamped **1.4.2021** and says
