@@ -28,6 +28,8 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
    - **AliExpress search WITHOUT `sortBy` orders** (it hides relevant items), then the exact
      variant through `aliexpress.ds.product.get`, **the option's OWN photo** (the cheap option is
      often a different item), freight for that variant, and stock of 20+ on it (say so if less).
+     **Not a one-per-buyer promo price:** the read prints "ONE-PER-BUYER PROMO" beside one (the
+     neck pillow's $5.94, 2026-09-24). It is not the cost of the second order, so it does not pass.
    - **The supplier's spec field over its gallery** for any rating or size. Two "IP65" lights
      were ip44 in the spec. Claim only what the spec shows.
    - **Nothing that is a brand, trademark or licence** (never "Rummikub"), no weapon parts,

@@ -14,8 +14,10 @@ PER CANDIDATE (from a JSON file of {key, q, must, must_not, ae_kw, ae_must}):
      list.fees_model(). Also printed with no promotion.
 
 WHAT IT CANNOT SEE: whether the cheapest variant is the one the lane sells (pack count, size),
-whether an API price is a one-per-shopper promo (the neck pillow's was), photos and quality.
-So every row it prints is a CANDIDATE that a person still checks, variant by variant.
+photos and quality. So every row it prints is a CANDIDATE that a person still checks, variant
+by variant. A one-per-buyer promo price IS seen since 2026-09-24 (aliexpress_api.one_per_buyer):
+the row is marked and cannot pass the floor. A new-shopper price shown only on the signed-out
+page is a different thing and is still not seen.
 
     python winner_match.py "product data/winner_candidates_2026-09-24.json"
 """
@@ -75,7 +77,8 @@ def ae_cost(tok, p):
     s = min(skus, key=lambda s: float(s["price"]))
     opts, ferr = A.freight(pid, s["sku_id"], tok)
     row.update(variants=len(prod["skus"]), usVariants=len(us), sku=s["sku_id"], props=s["props"],
-               price=float(s["price"]), listPrice=s["list_price"], stock=s["stock"])
+               price=float(s["price"]), listPrice=s["list_price"], stock=s["stock"],
+               promoLimit=s["promo_limit"], onePerBuyer=A.one_per_buyer(s))
     if ferr or not opts:
         row["error"] = f"freight: {ferr or 'no option'}"
         return row
@@ -115,12 +118,15 @@ def main():
                 # The owner's rule for new single products, from the charter: $1.00 net at the
                 # proposed ad (2%). A pass here is a candidate, not a go.
                 r["netAtNewAd"] = net(typ, r["landed"], fvf, fixed, new_ad)
-                r["clearsNewFloor"] = r["netAtNewAd"] >= new_floor
+                # A one-per-buyer price is not the cost of the second order, so it cannot pass.
+                r["clearsNewFloor"] = r["netAtNewAd"] >= new_floor and not r["onePerBuyer"]
                 if top:
                     r["netAtTop"] = net(top["price"], r["landed"], fvf, fixed)
             rows.append(r)
             if "landed" in r:
-                print(f"   AE {r['pid']} {r['orders']} orders | ${r['price']}+{r['ship']} = ${r['landed']} "
+                promo = (f" ONE-PER-BUYER PROMO (limit {r['promoLimit']}), not the standing price"
+                         if r["onePerBuyer"] else "")
+                print(f"   AE {r['pid']} {r['orders']} orders | ${r['price']}{promo}+{r['ship']} = ${r['landed']} "
                       f"from {r['shipFrom']} {r['days']}d stock {r['stock']} | net@usual "
                       f"{r.get('netAtTypical')} ({r.get('marginAtTypical')}%) no-ad {r.get('netNoAd')} "
                       f"@{new_ad:.0%}ad {r.get('netAtNewAd')} "

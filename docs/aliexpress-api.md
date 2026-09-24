@@ -263,3 +263,20 @@ writes the token ONLY to the vault and unlocks it in memory each run.
   on any other shape. The first real order settles it: read that raw file and correct the parser.
 - `error_of()` does not catch this call's failure shape (`ret`, not `success`), so
   `order_guard.ae_track()` checks `ret` itself.
+
+## ONE-PER-BUYER PROMO PRICES ARE VISIBLE IN `product.get`, 2026-09-24. OBSERVED.
+- **Each SKU in `ae_item_sku_info_dtos` can carry `buy_amount_limit_set_by_promotion` and
+  `limit_strategy`.** On the inflatable neck pillow (3256812778719351, global id 1005012965034103)
+  all 3 US-stock SKUs read `offer_sale_price` 5.94, `sku_price` 66.09,
+  `buy_amount_limit_set_by_promotion` "1", `limit_strategy` "create_order_fail": the $5.94 is a
+  promotion for one unit per buyer, and an order past it fails. The 2026-09-23 raw read of the same
+  item carries the same limit. The price after the promotion is NOT in the reply.
+- **Organic prices read "999" or carry no field.** The remote organizer (1005009905982018) and the
+  curtain lights (1005009559134196) carry none, and the owner's signed-in carts matched or beat their
+  API prices. Of the 44 saved raw replies that carry the field, 36 have a limit of 1 on some SKU.
+- **So this one-per-shopper risk no longer needs a signed-in cart to catch.** `aliexpress_api.product()`
+  keeps both fields per SKU (`promo_limit`, `limit_strategy`); `one_per_buyer(sku)` is True under
+  `REPEAT_QTY` (5). `--product` prints the mark beside the price, and `winner_match.py` marks the row
+  and never lets it pass the $1.00 floor. `python aliexpress_api.py --selftest` covers the parse.
+- **Not the same thing as the signed-out new-shopper price** (the neck fan's $1.09 in
+  `supplier_check.py`). That one is shown only on the page and does not appear in this reply.

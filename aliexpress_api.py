@@ -28,6 +28,7 @@ Order of lookup: ALIEXPRESS_ACCESS_TOKEN, the vault, a legacy .aliexpress_token.
     python aliexpress_api.py --renew [--force]        # refresh if under 10 days left; the routine runs this
     python aliexpress_api.py --product 3256807973542906
     python aliexpress_api.py --shortlist              # the 9 US-stock candidates of 2026-09-22
+    python aliexpress_api.py --selftest               # offline: the one-per-buyer price mark
 """
 import base64
 import hashlib
@@ -260,12 +261,29 @@ def as_list(x):
     return x if isinstance(x, list) else ([x] if x else [])
 
 
+# A variant whose promo_limit is under this is a one-per-buyer price: repeat orders at it fail.
+# Observed 2026-09-24 on the neck pillow 3256812778719351: offer_sale_price 5.94 against
+# sku_price 66.09, buy_amount_limit_set_by_promotion "1", limit_strategy "create_order_fail".
+# Organic prices read "999" or carry no field. docs/aliexpress-api.md has the record.
+REPEAT_QTY = 5
+
+
+def one_per_buyer(sku):
+    """True when this variant's price cannot be bought again at that price."""
+    return sku.get("promo_limit") is not None and sku["promo_limit"] < REPEAT_QTY
+
+
 def product(pid, tok):
     reply = call("aliexpress.ds.product.get", {"product_id": pid, "ship_to_country": "US",
                                               "target_currency": "USD", "target_language": "en"},
                  session=tok)
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     (RAW_DIR / f"{pid}.product.json").write_text(json.dumps(reply, indent=1) + "\n")
+    return parse_product(pid, reply)
+
+
+def parse_product(pid, reply):
+    """(product dict, None) or (None, error) from one raw product.get reply."""
     err = error_of(reply)
     if err:
         return None, err
@@ -275,9 +293,12 @@ def product(pid, tok):
                                               or p.get("sku_property_value"))
                  for p in as_list(s.get("ae_sku_property_dtos"))}
         ships = next((v for k, v in props.items() if k and "ship" in k.lower()), None)
+        limit = str(s.get("buy_amount_limit_set_by_promotion") or "")
         skus.append({"sku_id": s.get("sku_id"), "price": s.get("offer_sale_price") or s.get("sku_price"),
                      "list_price": s.get("sku_price"), "stock": s.get("sku_available_stock"),
-                     "ships_from": ships, "props": props})
+                     "ships_from": ships, "props": props,
+                     "promo_limit": int(limit) if limit.isdigit() else None,
+                     "limit_strategy": s.get("limit_strategy")})
     title = find(reply, "subject")
     return {"id": pid, "title": title, "skus": skus}, None
 
@@ -317,7 +338,9 @@ def read(pids):
                 f"{o.get('ship_from_country')} {o.get('min_delivery_days')}-{o.get('max_delivery_days')}d "
                 f"{'free' if o.get('free_shipping') else o.get('shipping_fee_cent')}"
                 for o in (opts or [])[:3])
-            print(f"   ${s['price']} (list {s['list_price']}) stock {s['stock']} "
+            mark = (f" ONE-PER-BUYER PROMO (limit {s['promo_limit']}), not the standing price"
+                    if one_per_buyer(s) else "")
+            print(f"   ${s['price']}{mark} (list {s['list_price']}) stock {s['stock']} "
                   f"from {s['ships_from']}  {s['props']}")
             print(f"      delivery: {best}")
             s["freight"] = opts if not ferr else {"error": ferr}
@@ -384,10 +407,43 @@ def renew(force=False):
         print(f"Approval good until {end} ({approval:.0f} days).")
 
 
+def selftest():
+    """Offline. The fixture is inline, not a saved raw reply, because a live read overwrites those."""
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    def sku(sid, price, limit=None):
+        s = {"sku_id": sid, "offer_sale_price": price, "sku_price": "66.09", "sku_available_stock": 100,
+             "ae_sku_property_dtos": {"ae_sku_property_d_t_o": [
+                 {"sku_property_name": "Ships From", "sku_property_value": "United States"}]}}
+        if limit is not None:
+            s.update(buy_amount_limit_set_by_promotion=limit, limit_strategy="create_order_fail")
+        return s
+
+    reply = {"aliexpress_ds_product_get_response": {"rsp_code": 200, "result": {
+        "ae_item_base_info_dto": {"subject": "fixture"},
+        "ae_item_sku_info_dtos": {"ae_item_sku_info_d_t_o": [
+            sku("promo", "5.94", "1"), sku("organic", "7.10", "999"), sku("plain", "7.20")]}}}}
+    p, err = parse_product("fixture", reply)
+    by = {s["sku_id"]: s for s in (p or {}).get("skus", [])}
+    want("a clean reply parses", err is None and len(by) == 3)
+    want("limit 1 reads as one-per-buyer", by.get("promo") and one_per_buyer(by["promo"]))
+    want("its strategy is kept", by.get("promo", {}).get("limit_strategy") == "create_order_fail")
+    want("limit 999 is a standing price", by.get("organic") and not one_per_buyer(by["organic"]))
+    want("no limit field is a standing price", by.get("plain") and not one_per_buyer(by["plain"]))
+    return ok
+
+
 def main():
     a = sys.argv[1:]
     if not a or a[0] in ("-h", "--help"):
         print(__doc__)
+    elif a[0] == "--selftest":
+        sys.exit(0 if selftest() else 1)
     elif a[0] == "--check":
         for k in ("ALIEXPRESS_APP_KEY", "ALIEXPRESS_APP_SECRET", "ALIEXPRESS_AUTH_CODE",
                   "ALIEXPRESS_ACCESS_TOKEN"):
