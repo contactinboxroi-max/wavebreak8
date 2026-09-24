@@ -227,7 +227,35 @@ Send-Offer-to-watchers). Since 2026-07-28 Claude MAY drive the send for
 these two under the guardrails in CRITICAL rules (6% net-margin floor, per-send chat confirm,
 cadence cap, eligibility check). watchers_prep REWRITTEN 2026-07-28: marks multi-variation
 listings BLOCKED (eBay refuses offers on them) and prints a margin-checked depth instead of the
-bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable. **CCR ROUTINES, rebuilt 2026-08-05. All four now RUN the detectors** in a fresh session with
+bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable.
+**CCR ROUTINES, AS OF 2026-09-24 EVENING: ONE DAILY OPERATOR (efficiency item 4, owner go).** The
+live list is the routines tool's answer (`list_triggers`), never this paragraph. What was done:
+- `wavebreak8 daily operator` trig_01FJZmi41amV4ta2hxTvmbpC, daily 09:00 UTC, push + email, default
+  (strong) model. It is the old daily listing batch, updated in place, and now does the whole day
+  in ONE session and ONE message: `inbox.py`, orders (`new_orders.py`, `order_prep.py`,
+  `order_guard.py`), buyer mail drafts, `feedback_prep.py`, Sundays `watchers_prep.py`, Mondays
+  `scorecard.py`, `cross_links_audit.py`, the new-product batch (`docs/feedback-batch.md`), then
+  `inbox.py --owner` sent unchanged plus what it cannot know. It still stops before any write
+  without the owner's yes, and buys nothing.
+- PAUSED (enabled=false, reversible, prompts kept): `wavebreak8-unshipped-order-check`
+  trig_01AMZJBHW1RR2JvPxhU38KyR, `wavebreak8-feedback-request` trig_011vmunzmXPAbe23emMCD3B7,
+  `wavebreak8-crosslink-inject` trig_01A5FiuH1cSSB7xJhv5nixnB, `wavebreak8-watchers-offer`
+  trig_01PAcznLyPhcu3cUwpqG8W3N, `wavebreak8 weekly scorecard` trig_01AzdcFVpo1VNfWM5H7phA86. Their
+  duties moved into the operator. The order check moved from 04:10 to 09:00 UTC, which sits well
+  inside eBay's 2-day handling window.
+- ON THE CHEAPER MODEL `claude-haiku-4-5-20251001`: `AliExpress token renewal (weekly)`
+  trig_011d3fc4T2CyTJgDVWRyGUtp and `wavebreak8 supplier check (weekly)` trig_01YHrKMyF6zDsQx4acpGbNxe,
+  both mechanical (run one script, commit one file or push one vault, report). Unchanged times.
+- THE THREE OLD REMINDERS STILL RUN AND ONLY THE OWNER CAN PAUSE THEM. Re-tried 2026-09-24 and
+  refused: "Agents can only update routines they created ... The user can edit it themselves at"
+  a per-routine link, which is a better lead than the note below: claude.ai/code/routines/
+  trig_011axXL1t5F4EcbAfnE9mztu, trig_01M8moiVEjpiKQ6hcV7tgQWp, trig_01LHf9y37adGdDsAxpU2qEea.
+- Sessions a week: 47 before (32 of them on the default model), 24 now, 9 once the three old
+  reminders are paused. The one-off 2026-09-25 curtain check-in is not counted.
+- `cross_links_audit.py` now holds any listing the charter freezes, so the operator cannot propose
+  a copy change to a frozen kit; the paused cross-link routine had been proposing one daily.
+
+**CCR ROUTINES, rebuilt 2026-08-05. All four now RUN the detectors** in a fresh session with
 push + email, instead of nudging the owner to go to the Windows box. Each stops before any write
 and asks for the per-action confirm, and each reports a missing credential as a missing credential
 rather than as a healthy store.

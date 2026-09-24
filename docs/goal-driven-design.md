@@ -689,3 +689,21 @@ Measured the same day, at roughly 4 characters per token:
 Session start overall: about 23,000 tokens before 2026-09-24, about 1,700 now (`CLAUDE.md` plus
 the daily message). Skipped on purpose: a cache for live checks, because one start command already
 runs each check once; add it when a second caller in the same session needs one.
+
+### Efficiency items 4 and 5 (2026-09-24, owner go)
+
+- **Item 5, `inbox.py --owner`:** the same single reading of the store, rendered as the finished
+  message: plain goal names (new charter field `name`), on track / behind / could not check (NOT an
+  all-clear), check labels in plain words with every number and date kept, one plain line per card,
+  diary items as date and what. The routine sends it unchanged, so no model rewrites a number.
+- **Item 4, routines:** the daily listing batch became the daily operator (one session, one
+  message, all daily duties plus Sunday watchers and Monday scorecard); five routines paused, not
+  deleted; the two mechanical weekly jobs moved to Haiku 4.5. Sessions a week: 47 to 24, and to 9
+  once the owner pauses the three old reminders, which only the owner can do. Detail and trigger
+  ids: `docs/environments.md`, "CCR ROUTINES, AS OF 2026-09-24 EVENING".
+- **Found on the way:** the daily cross-link routine had been proposing a change to a frozen kit
+  every day. `cross_links_audit.py` now holds frozen listings back; all 9 it had left are frozen.
+- **The honest risk:** the design said to move routines over one at a time after two clean weeks.
+  They moved at once, at the owner's request. The mitigation is that nothing was deleted: each
+  paused routine turns back on in one step, and the operator reports any step that fails while
+  still doing the rest.
