@@ -32,6 +32,10 @@ lag, confirmed, and the fix is to re-run rather than to debug. The script's own 
 what makes this safe: without it, three 200s would have read as success and the listing would
 have sat outside volume pricing indefinitely.** volume_pricing_apply.py now diffs SENT against
 STORED and prints "eBay SILENTLY DROPPED" when they differ. Always read that verify line.
+**OWNER DECISION 2026-09-24: pro-dive-kit 157159947957 STAYS in volume pricing** although the guard now
+refuses it (tier $54.99 nets $0.21 per unit at 10% off, since the 2026-09-22 price cut). The script keeps it
+enrolled and prints the refusal on every run; that line is expected, not a new problem. Do not re-ask before
+the pro-dive price-cut readout on 2026-10-16.
 **VIDEO STATE, live-audited 2026-08-02 by `python video_audit.py`: 15 of 16 carry video.** Run that
 script, never trust prose or video_ids.json alone. The only one without is ski-snowboard-travel-kit
 158137955003, nothing built, deliberate (seasonal, parked).
