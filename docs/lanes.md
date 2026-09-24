@@ -597,4 +597,24 @@ a pricing one. A kosher ritual object sold on the seller's word, from a store at
 with two negatives for fulfilment, is the worst place to test that. **NET, ACROSS 44 PRODUCT TYPES:
 nothing clears the rule cleanly.**
 
+**THE REAL DISCOUNT IS 16.7%, READ 2026-09-24.** aJudaica approved the dropship account the
+same day. Signed in, the owner's screenshots show the kiddush cup (AG-avi117ln) at **$39.95**
+against the public $47.95 (re-read logged out the same hour), so 16.7% off, ONE data point, and
+whether it is uniform across the catalogue is NOT known. Cart to the US signed in: **Air mail /
+ECO 7-14 business days $9.90** (unchanged), EMS 3-8 business days **$35.90** (was $25.90), and the
+holiday-delay notice is still up. So dropship shipping is NOT cheaper than retail. Tracking on
+ECO still unconfirmed.
+**Kiddush cup at $82.96: $19.82 profit (23.9%) with no promotion, $9.86 (11.9%) at a 12% bid.**
+Its lane is thin: `silver plated kiddush cup plate jerusalem` reads 16.7% sold, 1.1 units/mo, and
+the leaders are the 44-sold match at $82.96 and an Israeli seller at $62.25 (10 sold); at $62.25
+the cup makes $2.33.
+**The leads a 16.7% re-screen raised, each re-read as an exact product type, all fail:**
+large ram's horn shofar (the lane sells $28 to $35.99 horns; aJudaica's $26.95 to $37.95 horns
+cost $32.35 to $41.51 landed, all losses); Yemenite kudu shofar (medium $134.95 lands about $122
+against $84.55 selling, XL $230 lands about $201 against $120.65; long-horn shipping not measured);
+silver-plated Shabbat candlesticks (16.7% sold, 0.5 units/mo), Yair Emanuel menorah (6.7%, 0.3/mo),
+silver-plated havdalah set (23.1%, 0.5/mo). **VERDICT: aJudaica dropship does not work as a
+product line for this store at 16.7% off and $9.90 per order.** The kiddush cup is the one
+listing that clears the numbers, on a lane selling about once a month.
+
 **2026-09-23 (about 21:30 UTC): the owner APPLIED for the aJudaica dropship account; waiting for their reply.** Open question to ask them in writing: who pays US import duties (their dropship FAQ says prices exclude duties, their shipping page says US duties are "fully covered by us").
