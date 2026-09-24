@@ -20,7 +20,7 @@ an unreadable charter refuses. `SCOPED_GRANTS` became the MEDIA dial.
 
 ## Why this shape
 
-**The guardrails it replaces were never permission checks.** Read them in `docs/rules.md` and
+**The guardrails it replaces were never permission checks.** Read them in `docs/rules/` and
 they are arithmetic and honesty checks that happened to run inside the conversation where
 permission was asked: compute the post-discount net per tier, cap the store at 2-3 actions a day,
 never claim anything not already true of the listing. The human was the execution environment for

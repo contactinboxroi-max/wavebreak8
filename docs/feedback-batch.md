@@ -10,9 +10,10 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
 
 ## Each run
 
-0. `python due.py`, then `python store_status.py`. On store_status exit 1, report it and stop.
-   Then `python inbox.py`: the goals, any card still waiting from an earlier day, and what only the
-   owner can do. Lead the report with anything it marks BEHIND or UNKNOWN.
+0. `python inbox.py` (since 2026-09-24 the one start command: store health, the goals, any card
+   still waiting from an earlier day, what only the owner can do, what comes due). On exit 1,
+   report which line could not be read, run `python due.py` for what is owed, and stop. Lead the
+   report with anything it marks BEHIND or UNKNOWN.
 1. Read `product data/batch_log.md`. **Never re-check a product already logged** unless its line
    says to re-check after a date that has passed.
 2. Candidates, in this order:

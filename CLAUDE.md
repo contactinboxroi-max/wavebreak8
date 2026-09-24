@@ -5,12 +5,13 @@ home each, because a written copy of a live fact is how this repo has gone stale
 (`docs/goal-driven-design.md` section 8). Every section this file used to hold was moved word for
 word on 2026-09-24; `docs/CONTEXT.md` maps each old section name to its new home.
 
-## Start every session. Read the exit codes: 1 means could not check, never "fine".
-1. `python due.py`: what the store owes today, from the diary. Needs no credentials.
-2. `python store_status.py`: is the store healthy (orders, delivery, pricing, mail, suppliers).
-3. `python inbox.py`: the owner's daily message. Each goal ok, behind or unknown, what needs a
-   yes, what only the owner can do, and a staleness line that should read all zeros.
-4. `python verify.py` before touching a live listing: registry against live eBay, and profit.
+## Start every session with `python inbox.py`. Exit 1 means could not check, never "fine".
+It is the owner's daily message and the whole start: each goal ok, behind or unknown (orders,
+delivery, buyer mail, pricing, suppliers, sales, standing), what needs a yes, what only the owner
+can do, what comes due this week, and a staleness line that should read all zeros.
+- If it exits 1, `python due.py` still says what is owed, with no credentials.
+- `python verify.py` before touching a live listing: one line when the registry matches live
+  eBay, only the problem rows when not. `--full` adds every row and the profit table.
 
 ## What the owner wants: `product data/autonomy/charter.json` (`python charter.py`)
 Goals in the owner's order, the limits (profit floors, pace), the freezes, and one approval dial
@@ -18,7 +19,7 @@ per kind of action: auto (runs, then reports), batch (one reply approves several
 yes each), never (owner only). A freeze beats a dial. The owner changes it in chat: show the change
 in plain words, get a yes, commit it to master the same day. History: `docs/owner-decisions.md`.
 
-## Rules for every task. Full text and evidence: `docs/rules.md`, read it before any write.
+## Rules for every task. Before any write, read `docs/rules/every-write.md` and that action's file.
 - No em dashes or en dashes in anything written: chat, listings, buyer mail, code, commits.
 - Never pay, accept terms, rotate credentials or change account policy. Those are the owner's.
 - A write to the live store needs the owner's yes unless its dial reads auto. One yes covers one

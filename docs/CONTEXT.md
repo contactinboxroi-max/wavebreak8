@@ -8,7 +8,7 @@ goes wrong. The root `CLAUDE.md` routes here and stays the entry point.
 | `autonomy.md` | changing anything about unattended operation: the policy, the gate, the loop, the ledger |
 | `goal-driven-design.md` | changing how the store is run from goals: the audit, the design, why so much went stale, and the build record. Slices 1 and 2 BUILT 2026-09-24 (charter, goals, inbox, tickets) |
 | `owner-decisions.md` | reading WHY a goal, limit, freeze or dial in the charter is what it is. The live values are in `product data/autonomy/charter.json` |
-| `rules.md` | ANY write to the live store: the full text and evidence behind each one-line rule in the root `CLAUDE.md` |
+| `rules/` | ANY write to the live store: `every-write.md`, then the one file for that action (`rules/CONTEXT.md` says which). The full text behind each one-line rule in the root `CLAUDE.md` |
 | `writing.md` | writing anything the owner or a buyer reads |
 | `navigation.md` | a task the root `CLAUDE.md` table does not name, or the warning behind a route |
 | `identity.md` | deciding what to sell, entering or killing a lane, writing copy, or settling any "should we" argument. Carries the audience, the values and 7 decision rules |
@@ -55,7 +55,7 @@ older citation such as "CLAUDE.md, Live listings" or "CLAUDE.md FIFTH amendment"
 | WHAT TO DO WITH ALL OF IT, and its FIVE amendments (2026-09-19 to 2026-09-24) | `owner-decisions.md`; live values in the charter |
 | THE CONTAINER CLOCK LIES | `environments.md` |
 | What this is | `identity.md` |
-| CRITICAL rules (velocity, terms, expanded autonomy, growth sends, PROMOTE, the A/B record) | `rules.md` |
+| CRITICAL rules (velocity, terms, expanded autonomy, growth sends, PROMOTE, the A/B record) | `rules/`, split by action on 2026-09-24; start at `rules/CONTEXT.md` |
 | Clear writing standard | `writing.md` |
 | UNATTENDED OPERATION | `autonomy.md` (SCOPED_GRANTS is now the charter's MEDIA dial) |
 | JEV | `jev.md` |

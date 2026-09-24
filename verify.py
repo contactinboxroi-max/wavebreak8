@@ -4,9 +4,15 @@
 Read-only: GETs only. Writes nothing. Run any time to catch stale state
 (price changed on eBay but not in listings.json, or vice-versa; wrong itemId; etc).
 
-    python verify.py               # every field below, plus the profit table
-    python verify.py --quiet       # only print DRIFT rows (silent when all OK)
+    python verify.py               # SHORT: one IN SYNC line, or only the drift and FLAKY rows
+    python verify.py --full        # every row of every check, plus the profit table
     python verify.py --prices-only # price only (the old behaviour), banner says so
+
+SHORT IS THE DEFAULT SINCE 2026-09-24 (efficiency item 1-3, owner go). The full run printed about
+20,000 characters, most of them one "GET ... -> 200" line per API call and a profit table nobody
+needs when nothing drifted. Short runs every check exactly as before and drops only the
+successful-call lines, the OK rows and the profit table. A failed call, a DRIFT or FLAKY row and
+the fee warning always print. `--quiet` is still accepted and means the same as the default.
 
 Exit code 0 = all in sync; 1 = at least one drift/error (usable in scripts).
 
@@ -62,7 +68,9 @@ check_landed() for why equality is impossible (the `cost` field means three diff
 things across the registry) and why a tighter check would manufacture false positives.
 The banner says "landed floor", not "landed", on purpose. Do not promote it.
 """
+import contextlib
 import html
+import io
 import json
 import re
 import sys
@@ -548,8 +556,15 @@ def check_landed(state, quiet):
     return rows, drift
 
 
+SHORT = False            # set by main(): print only what is not OK
+QUIET_OK = ("OK", "ABSORBED")
+API_OK = re.compile(r"^\s+(GET|POST|PUT|DELETE|PATCH) \S.* -> 2\d\d$")
+
+
 def table(heading, headers, rows):
     """Print rows under headers. Column widths from content, not guessed."""
+    if SHORT:
+        rows = [r for r in rows if r[-1] not in QUIET_OK]
     if not rows:
         return
     body = [[str(c) for c in r] for r in rows]
@@ -560,15 +575,17 @@ def table(heading, headers, rows):
         print("  ".join(c.ljust(w[i]) for i, c in enumerate(r)).rstrip())
 
 
-def main():
-    quiet = "--quiet" in sys.argv[1:]
+def _run():
+    """Every check. Prints its findings and returns the number of drift issues."""
+    quiet = SHORT or "--quiet" in sys.argv[1:]
     prices_only = "--prices-only" in sys.argv[1:]
     fee_warn = False
     state = json.loads(STATE.read_text(encoding="utf-8"))
     m = state["feesModel"]
     token = L.mint_access_token()
 
-    print(f"ENV {L.env_name()}  verify listings.json vs LIVE\n")
+    if not SHORT:
+        print(f"ENV {L.env_name()}  verify listings.json vs LIVE\n")
     drift = 0
     rows = []  # (label, expected, live, status)
     profit = []  # (label, price, landed, net)
@@ -673,13 +690,21 @@ def main():
     # the measured effective rate, which is the same drift-by-prose problem this whole
     # script exists to catch.
     _m = state["feesModel"]
-    print(f"\nPROFIT @ intended price (fees: {_m['fvfPct'] * 100:.2f}% effective on price "
-          f"+ ${_m['fvfFixed']:.2f}/order, promoted per-listing)")
-    w2 = max(len(p[0]) for p in profit)
-    print(f"{'LISTING':<{w2}}  {'PRICE':>7}  {'LANDED':>7}  {'PROMO':>5}  {'NET':>7}  MARGIN")
-    for lbl, price, landed, net, marg, promo in profit:
-        print(f"{lbl:<{w2}}  {price:>7}  {landed:>7}  {promo:>4}%  {net:>7}  {marg}%")
-    if fee_warn:
+    if SHORT:
+        # The table is left out, the caveat is not.
+        if fee_warn:
+            print("\nMARGINS FROM THE FEE MODEL ARE OPTIMISTIC: the FEES check found feesModel "
+                  "understates what eBay charges. Do not quote margins or clear the 6% offers "
+                  "floor against them. `python verify.py --full` shows the table.")
+        profit = []
+    else:
+        print(f"\nPROFIT @ intended price (fees: {_m['fvfPct'] * 100:.2f}% effective on price "
+              f"+ ${_m['fvfFixed']:.2f}/order, promoted per-listing)")
+        w2 = max(len(p[0]) for p in profit)
+        print(f"{'LISTING':<{w2}}  {'PRICE':>7}  {'LANDED':>7}  {'PROMO':>5}  {'NET':>7}  MARGIN")
+        for lbl, price, landed, net, marg, promo in profit:
+            print(f"{lbl:<{w2}}  {price:>7}  {landed:>7}  {promo:>4}%  {net:>7}  {marg}%")
+    if fee_warn and not SHORT:
         # The FEES check above disagreed with reality, so every margin in this table is
         # computed from a fee model eBay does not use. Say it HERE, next to the numbers
         # people actually read, not only in a table further up that is easy to scroll past.
@@ -692,9 +717,51 @@ def main():
     # title and promotedPct rot go undetected under an "IN SYNC" banner.
     scope = ("price" if prices_only else
              "price + status + title + bid + sku + groupKey + fees + landed floor")
+    scope = f"{L.env_name()}: {scope}"
     print(f"\n{'DRIFT: ' + str(drift) + ' issue(s).' if drift else 'IN SYNC (' + scope + '). No drift.'}")
+    return drift
+
+
+def main():
+    global SHORT
+    SHORT = "--full" not in sys.argv[1:]
+    if not SHORT:
+        sys.exit(1 if _run() else 0)
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        drift = _run()
+    keep, blank = [], True
+    for line in buf.getvalue().splitlines():
+        if API_OK.match(line) or line.endswith("(quiet mode)."):
+            continue
+        if not line.strip():
+            if blank:
+                continue
+            blank = True
+        else:
+            blank = False
+        keep.append(line)
+    print("\n".join(keep).strip("\n"))
     sys.exit(1 if drift else 0)
 
 
+def selftest():
+    """Offline: the short-mode filter keeps every line that matters and drops the noise."""
+    global SHORT
+    assert API_OK.match("  GET /sell/inventory/v1/offer/1 -> 200")
+    assert not API_OK.match("  GET /sell/inventory/v1/offer/1 -> 404"), "a failed call must print"
+    buf = io.StringIO()
+    SHORT = True
+    with contextlib.redirect_stdout(buf):
+        table("T", ["A", "STATUS"], [("x", "OK"), ("y", "ABSORBED")])
+    assert buf.getvalue() == "", "an all-OK table prints nothing in short mode"
+    with contextlib.redirect_stdout(buf):
+        table("T", ["A", "STATUS"], [("x", "OK"), ("y", "DRIFT"), ("z", "FLAKY")])
+    out = buf.getvalue()
+    assert "y" in out and "z" in out and "x  " not in out, out
+    SHORT = False
+    print("verify selftest OK")
+
+
 if __name__ == "__main__":
-    main()
+    selftest() if "--selftest" in sys.argv else main()

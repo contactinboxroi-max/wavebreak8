@@ -87,7 +87,7 @@
   "offer_min_margin": {
    "value": 0.06,
    "plain": "An offer to watchers may not take any variation tier under this net margin after the discount.",
-   "source": "docs/rules.md growth-send exception, 2026-07-28 (lowered from 8%)",
+   "source": "docs/rules/growth-send.md, the growth-send exception, 2026-07-28 (lowered from 8%)",
    "review_on": "2026-12-31"
   }
  },
@@ -127,18 +127,18 @@
   }
  ],
  "dials": {
-  "PRICING": {"dial": "ask", "plain": "Change a live listing's price or volume-pricing tiers.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
-  "PROMO": {"dial": "ask", "plain": "Change a promoted bid, or enrol or remove an ad.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
-  "COPY": {"dial": "ask", "plain": "Rewrite a live title, aspect, description or cross-link.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
-  "LISTING": {"dial": "ask", "plain": "End, republish or change the policy on a live listing.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
+  "PRICING": {"dial": "ask", "plain": "Change a live listing's price or volume-pricing tiers.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-10-17"},
+  "PROMO": {"dial": "ask", "plain": "Change a promoted bid, or enrol or remove an ad.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-10-17"},
+  "COPY": {"dial": "ask", "plain": "Rewrite a live title, aspect, description or cross-link.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-10-17"},
+  "LISTING": {"dial": "ask", "plain": "End, republish or change the policy on a live listing.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-10-17"},
   "NEW_LISTING": {"dial": "batch", "plain": "Publish a NEW listing from a card the owner approved. One reply may approve several cards; each is published one at a time. The yes covers exactly what the card showed.", "source": "docs/owner-decisions.md FIFTH amendment rule 2, 2026-09-24", "review_on": "2026-11-15"},
   "MEDIA": {"dial": "auto", "until": "2026-10-16", "plain": "Compose and attach gallery images or video, without a per-listing yes. Every other check still runs, and the kits freeze still wins.", "source": "owner, 2026-09-19, the brand re-skin (was autonomy.SCOPED_GRANTS['reskin-2026-09'])", "review_on": "2026-10-16"},
   "FULFILMENT": {"dial": "ask", "plain": "Upload tracking to eBay. Order prep and delivery checks are reads and always run.", "source": "docs/owner-decisions.md FIFTH amendment: per-action go on purchases and tracking uploads", "review_on": "2026-10-17"},
-  "MESSAGE": {"dial": "ask", "plain": "Reply to a buyer.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
-  "GROWTH": {"dial": "ask", "plain": "Send an offer to watchers.", "source": "docs/rules.md growth-send exception, 2026-07-28", "review_on": "2026-10-17"},
+  "MESSAGE": {"dial": "ask", "plain": "Reply to a buyer.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-10-17"},
+  "GROWTH": {"dial": "ask", "plain": "Send an offer to watchers.", "source": "docs/rules/growth-send.md, 2026-07-28", "review_on": "2026-10-17"},
   "SUPPLIER_EMAIL": {"dial": "batch", "plain": "Email suppliers asking for prices and terms, after the owner OKs the supplier list AND the email text. Never accepts terms, signs up or pays.", "source": "docs/owner-decisions.md FIFTH amendment rule 3, 2026-09-24", "review_on": "2026-11-15"},
-  "PURCHASE": {"dial": "never", "plain": "Pay for anything.", "source": "docs/rules.md and autonomy.py, owner-only with no exception", "review_on": null},
-  "TERMS": {"dial": "never", "plain": "Accept eBay, AliExpress or other terms or policy changes.", "source": "docs/rules.md, owner-only with no exception", "review_on": null},
+  "PURCHASE": {"dial": "never", "plain": "Pay for anything.", "source": "docs/rules/every-write.md and autonomy.py, owner-only with no exception", "review_on": null},
+  "TERMS": {"dial": "never", "plain": "Accept eBay, AliExpress or other terms or policy changes.", "source": "docs/rules/every-write.md, owner-only with no exception", "review_on": null},
   "CREDENTIAL": {"dial": "never", "plain": "Rotate or replace an API credential.", "source": "autonomy.py, owner-only", "review_on": null},
   "ACCOUNT": {"dial": "never", "plain": "Change return, payment or fulfilment policy or the store subscription.", "source": "autonomy.py, owner-only", "review_on": null}
  }

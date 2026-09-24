@@ -71,14 +71,29 @@ def needs_owner(today, results):
 
 
 def coming_due(today):
+    """Diary items overdue or due within SOON_DAYS, with the next step for an overdue one, and
+    registered experiments whose read date is inside the window. due.py keeps the 30-day view."""
+    import due as D
     out = []
+    for e in D.experiments():
+        if str(e.get("status", "")).upper() != "REGISTERED":
+            continue
+        try:
+            read = dt.date.fromisoformat(e.get("readAfter"))
+        except (TypeError, ValueError):
+            out.append(f"Experiment {e.get('id', '?')} has no readable date: check it by hand.")
+            continue
+        if read <= today + dt.timedelta(days=SOON_DAYS):
+            out.append(f"Experiment {e.get('id', '?')} reads after {read}: "
+                       f"python _read_experiments.py")
     for ob in sorted((G._calendar() or {}).values(), key=lambda o: o.get("due", "")):
         if ob.get("done"):
             continue
         due = dt.date.fromisoformat(ob["due"])
         if due <= today + dt.timedelta(days=SOON_DAYS):
             when = "overdue" if due < today else ("today" if due == today else f"on {due}")
-            out.append(f"Due {when}: {ob['what'][:110]}")
+            out.append(f"Due {when}: {ob['what'][:110]}"
+                       + (f"\n      next: {ob.get('then', '')[:160]}" if due < today else ""))
     return out
 
 
@@ -148,6 +163,11 @@ def selftest():
          any("Paying the cart is yours only" in o for o in owner))
     want("the pivot readout shows up once it is within a week",
          any("STOP-OR-PIVOT" in o for o in coming_due(dt.date(2026, 10, 12))))
+    later = coming_due(dt.date(2026, 10, 12))
+    want("a registered experiment shows up in its week",
+         any(o.startswith("Experiment pin-layout-2026-09") for o in later))
+    want("an overdue item carries its next step",
+         any("next:" in o for o in coming_due(dt.date(2026, 10, 20))))
     want("a diary item is not listed as the owner's job",
          not any("STOP-OR-PIVOT" in o for o in needs_owner(dt.date(2026, 10, 12), results)))
     text = render(today, "test", results, [card], ["x"], owner, (0, "all zero", []))

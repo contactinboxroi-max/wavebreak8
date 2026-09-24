@@ -675,3 +675,17 @@ said a branch was unmerged when it was fully on master (marked corrected, not de
 on master, and none of this is on master yet. Once it is, the routine's step 4 becomes: "Read
 CLAUDE.md, run `python inbox.py`, then follow `docs/feedback-batch.md` exactly." The other
 routines keep their prompts until the daily one has run cleanly for two weeks (section 12).
+
+### Efficiency items 1 to 3 (2026-09-24, owner go)
+
+Measured the same day, at roughly 4 characters per token:
+
+| Item | Before | After |
+|---|---|---|
+| 1. `docs/rules.md` split by action into `docs/rules/` (13 line ranges moved verbatim, each verified; the ranges cover the old file exactly once, in order) | a publish read ~7,150 tokens of rules | ~2,340 (`CONTEXT.md` + `every-write.md` + `publish.md`); a buyer reply ~2,020 |
+| 2. `verify.py` short by default; `--full` gives the old output | 20,570 characters in sync | 101 characters (one line); a planted wrong price and wrong title printed exactly those 2 rows, exit 1 |
+| 3. `inbox.py` is the one start command; buyer mail joined the orders goal, experiments and overdue next steps joined COMING DUE; `due.py` stays as the no-credential fallback | due + store_status + inbox: ~130 s, every live check run twice | inbox alone: 68 s, each check once, ~470 tokens of output |
+
+Session start overall: about 23,000 tokens before 2026-09-24, about 1,700 now (`CLAUDE.md` plus
+the daily message). Skipped on purpose: a cache for live checks, because one start command already
+runs each check once; add it when a second caller in the same session needs one.

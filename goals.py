@@ -59,8 +59,10 @@ def _status_rows(rows):
 # ------------------------------------------------------------------------- gauges
 
 def g_orders(goal, today):
+    """Orders to buy, bought orders in transit, and buyers waiting on a reply. With no_loss this
+    covers every line of store_status.py, which is what lets inbox.py be the one start command."""
     import store_status as S
-    return _status_rows([S.check_orders(), S.check_deliveries()])
+    return _status_rows([S.check_orders(), S.check_deliveries(), S.check_messages()])
 
 
 def losing_tiers(listings, fee_pct, fee_fixed):
