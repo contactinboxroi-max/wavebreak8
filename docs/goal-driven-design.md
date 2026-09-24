@@ -1,10 +1,15 @@
 # Goal-driven operation: audit and proposed design
 
-**STATUS: PROPOSAL, 2026-09-24 (date checked against an HTTP Date header). Nothing here is built
-yet, and nothing here changes what the owner has authorized.** The owner asked for three things:
-audit the codebase, design a way to run the store from goals and limits instead of from
-workflows, and show the plan before building it. This file is that plan. It waits for the
-owner's go.
+**STATUS: PROPOSAL, REVISION 2, 2026-09-24 (date checked against an HTTP Date header). Nothing
+here is built, and the owner said "Don't build yet".** The owner asked for three things: audit
+the codebase, design a way to run the store from goals and limits instead of from workflows,
+and show the plan before building it.
+
+**Revision 2, same day.** The owner then asked what keeps the new system from going stale, why
+so much went stale before, and how we know this design is the best one (with a review through
+the work of Jake Van Clief and Alex Hormozi). Sections 8 to 12 answer that. **Section 12
+replaces the plan in section 5 and drops the play engine in section 3.4.** The owner confirmed
+the goal order in section 3.2.
 
 ---
 
@@ -241,6 +246,10 @@ planner will say that, and replace the guess with a measured rate once sales lan
 
 ### 3.4 Plays
 
+**SUPERSEDED BY SECTION 12 (revision 2).** A play engine puts strategy into code, and strategy in
+code is what went stale in `autopilot.py` after the 2026-09-23 pivot. The table below stays as the
+list of work each goal needs; section 12 says who chooses among it.
+
 A play is a small Python function, the same shape as the rules inside `autopilot.propose()`
 today: when a condition is true, propose this work, for this goal, as this kind of action,
 measured this way. No new rule language.
@@ -316,6 +325,8 @@ environment, not of the code:
 
 ## 5. Execution plan
 
+**SUPERSEDED BY SECTION 12 (revision 2).** Kept as the record of the first proposal.
+
 Each phase is small, ends with a check, and can be undone by reverting its commit. **Phases 1 to 3
 change no live listing and no approval.** They only change how work is chosen and how the owner is
 asked.
@@ -375,10 +386,255 @@ asked.
 ## 7. Decisions the owner needs to make
 
 1. **Direction.** Build the charter, goal-driven planner, inbox and dials as described?
-2. **Goals and their order.** Proposed: orders arrive, then no listing loses money, then 20 sales
-   by 2026-11-15, then seller standing, then the kits readout. Add, drop or reorder.
+2. ~~**Goals and their order.**~~ **CONFIRMED BY THE OWNER, 2026-09-24:** orders arrive, then no
+   listing loses money, then 20 sales by 2026-11-15, then seller standing, then the kits readout.
 3. **Dials instead of one arming date.** Replace the single 2026-10-17 on/off date with the
    per-action dials, all starting at today's settings? Nothing would become more autonomous until
    the owner turns a dial.
 4. **Start.** Phases 1 to 3 change nothing live. Go ahead with them now, one phase per session,
    with a check-in after each?
+
+---
+
+# REVISION 2 (2026-09-24): staleness, alternatives, and an outside review
+
+## 8. Why so much went stale
+
+This repo has written down its own staleness cases as it found them. Collected in one place, they
+fall into five causes.
+
+| What went stale | Found | Cause |
+|---|---|---|
+| `listings.json` titles wrong on 5 of 16 listings | 2026-08-03 | A. hand copy of a live fact |
+| `promotedPct` wrong within minutes of a bid change | 2026-08-03 | B. the script did the work but not the write-back |
+| Every margin in prose 2.0 points too high (fee model assumed, never measured) | 2026-08-03 | A |
+| `volume_pricing_apply.py` hardcoded its listing list, so new kits were never enrolled | 2026-08-02 | C. same fact in two places |
+| Live bid and title changes made on branches nobody merged, which master read as an "outside agent" | 2026-09-17 | B |
+| The same activation date hardcoded in three self-tests | 2026-09-17 | C |
+| `docs/map` index a month out of date | 2026-09-17 | A |
+| Two of three "overdue" obligations were already done; nobody ticked the box | 2026-09-22 | B |
+| The 2026-10-16 readout, the most important date, was missing from the diary | 2026-09-22 | D. a decision kept as prose |
+| "rehab account" used as a reason in about 83 files, never re-measured | 2026-09-19 | E. no expiry |
+| `route.py` hardcoded three free model names | 2026-09-22 | A |
+| The same 16 lanes defined differently in two scripts (22.5% median overlap) | 2026-09-22 | C |
+| `CLAUDE.md` named two suppliers as dead a day after both were replaced | 2026-09-23 | A |
+| `CLAUDE.md`'s video count ("15 of 16") and ad count | weeks | A |
+| **Found in this audit:** the planner still works only on the kits, a day after the pivot | 2026-09-24 | D |
+| **Found in this audit:** the $1.00 floor is in no code; `shortlist.py` still uses 20% | 2026-09-24 | D |
+| **Found in this audit:** `docs/aliexpress-api.md` says the token routine must read an unmerged branch and that `.gitignore` lacks the token file. Both stopped being true once that branch merged | 2026-09-24 | A |
+| **Found in this audit:** the handoff note says its branch "is not merged"; it is | 2026-09-24 | A |
+
+**The five causes:**
+
+- **A. Hand copies of live facts.** Someone writes down what is true today (a title, a count, a
+  supplier's status). The world changes and the copy does not. This is most of the table.
+- **B. Two-step bookkeeping.** Doing the work and recording it are separate steps, and the second
+  one gets skipped: the write-back, the tick in the diary, the merge to master.
+- **C. One fact in several places.** One copy gets updated and the others do not. Today there are
+  seven different profit floors in the code and the rules live in `CLAUDE.md`, `autonomy.py` and
+  individual scripts at once.
+- **D. Decisions kept as prose.** Prose does not run. An owner decision written as a paragraph
+  changes nothing until a session reads it and applies it by hand, and one session in five
+  missing it is enough.
+- **E. No expiry.** A claim with no re-check date stays "true" forever.
+
+**The driver underneath all five.** Every session starts with no memory, so each one writes down
+what it learned for the next. Writing is cheap and feels safe. Nothing's job is to re-check or
+delete. So text piles up faster than anyone can keep it true: `CLAUDE.md` is 826 lines and the
+2026-10-16 freeze alone has five amendments.
+
+**The cure is already proven here, piecemeal.** Every fix that held was the same move: **replace
+a written copy with a command that works it out fresh.** `due.py` replaced a pinned list,
+`suppliers.py` replaced the dead-supplier sentence, `video_audit.py` replaced the video count,
+`verify.py` checks the registry against live eBay, the map index is regenerated by script, and
+volume pricing now computes its listing set from `listings.json`. Section 9 applies that move
+everywhere.
+
+## 9. What keeps the new system from going stale
+
+Nine rules. Each one names the check that enforces it, because a rule with no check is prose, and
+prose is cause D.
+
+1. **The charter holds decisions, never facts.** Goals, limits and dials only. Every "where are
+   we" number is worked out when it is read. *Check:* the charter has no field for a measured
+   value.
+2. **One home per rule.** Every floor, cap, freeze and goal lives only in the charter; scripts
+   read it from there. `CLAUDE.md` points at `python goals.py`, the way it already points at
+   `due.py`. *Check:* `selfcheck.py` fails if a profit floor or cap is defined as a number
+   anywhere else.
+3. **Everything expires.** Every goal, limit and dial carries a review date. On that date the
+   daily message asks "keep, change or drop?". Nothing continues silently and nothing disappears
+   silently. *Check:* `selfcheck.py` fails on an entry with no review date.
+4. **The doer writes the record.** No manual ticks. The action that does the work closes its own
+   diary item (a journal entry carrying the obligation's id), the gate uses up the approval
+   ticket, the publish script writes `listings.json`. *Check:* a diary item cannot be marked done
+   without a journal entry that names it.
+5. **Could not read means "unknown", never an old number.** A goal whose gauge fails shows
+   UNKNOWN and the age of its last good read. *Check:* self-test on a failed read.
+6. **Strategy changes reach the machinery the same day.** Work is tied to a goal. Retire a goal
+   and its work stops being proposed. This is exactly what failed after the 2026-09-23 pivot.
+   *Check:* every candidate the planner shows names a live goal.
+7. **Only master counts.** Charter changes and records land on master the same day. The daily
+   routine reads master only. *Check:* the daily message lists any branch holding work not on
+   master.
+8. **Staleness is a number in the daily message.** One line: expired entries, UNKNOWN gauges,
+   unmerged branches, duplicated rules. It should read 0, the same way `store_status.py` should
+   exit 0.
+9. **Deleting is a scheduled step.** The weekly review lists any work type that produced nothing
+   in 4 weeks, and any doc line that names something no longer true, and proposes removing it.
+
+**What can still go stale, stated plainly.** These rules shrink the problem; they cannot remove
+it. A gauge's definition can drift (the lane-spec problem is exactly that). eBay and AliExpress
+change their behaviour without notice. And any judgment written into a playbook can age. The
+weekly review is where those surface, and it depends on someone reading it.
+
+## 10. Is this the best design?
+
+**I do not know that it is, and the first proposal did not compare alternatives. That was a gap.**
+No one can prove a design is best before it runs. What can be done is: compare it with the real
+alternatives, check which of its parts have already worked in this repo, and set in advance the
+result that would prove it wrong.
+
+| Option | What it is | Build cost | Main risk |
+|---|---|---|---|
+| A. Keep as is | fixed routines, prose rules, the owner picks the work | none | the staleness in section 8 continues; the owner stays the router |
+| B. Folders only (Van Clief's method) | a plain-text charter, a short `CLAUDE.md`, one daily routine where Claude reads the charter and decides; scripts only for mechanical work | lowest | rules are applied by an agent reading prose each day, which is cause D |
+| C. Revision 1 (sections 3 to 5) | JSON charter, planner code with a play engine, tickets, inbox | about 3 sessions | the play engine puts strategy into code, which is what went stale in `autopilot.py` |
+| D. Fully autonomous agent | a model decides and acts | medium | breaks the owner-only rules and cannot be audited. Rejected |
+| **E. Hybrid (recommended)** | B's shape for choosing the work, code only where "prose does not fire" has been proven | about 2 sessions | depends on the daily agent choosing well; mitigated by the gate, the tickets and the weekly review |
+
+**Evidence from this repo about which parts hold:**
+
+- **Commands that work state out fresh have held** (`due.py`, `verify.py`, `suppliers.py`). Keep
+  them and add `goals.py`.
+- **Checks that run as code have caught what prose missed.** `verify.py` caught the live bid and
+  title changes made on unmerged branches (2026-09-17), and `video_guard` fired on a full-replace
+  write and kept a video that would otherwise have been dropped (2026-08-16). The store has never
+  run unattended, so the gate itself is proven only by its self-tests. Still, limits belong in
+  code rather than in prose.
+- **Prose rules have failed repeatedly** (section 8, cause D). So no limit may live only in prose.
+- **Strategy written into code went stale.** `autopilot.py`'s rules were built for the kits and
+  never updated for the pivot. So the choice of WHICH work to do should not be hardcoded. That is
+  the case against revision 1's play engine.
+
+**How we would know, set before building.** Measured for 4 weeks after the switch:
+
+1. **Owner routing:** how often the owner has to say which task to run next. Should fall to near 0.
+2. **Staleness line:** should reach 0 and stay there.
+3. **Sourcing volume:** products checked and cards shown per week (from `batch_log.md`) must NOT
+   drop while this is built. This is the Hormozi test in section 11.
+4. **Rule-breaking proposals:** today 5 of the planner's 6 shown candidates touched frozen kits.
+   Should be 0.
+
+**Kill condition:** if the daily message is not used, or sourcing volume drops, for 2 weeks in a
+row, revert to the routines and keep only `goals.py` and the freshness line.
+
+## 11. What Jake Van Clief and Alex Hormozi would say
+
+**This section is inference from their published work, not their words about this store.** The
+sources are listed at the end of this section. Where a source is a secondary summary, it says so.
+
+### Jake Van Clief (Interpretable Context Methodology)
+
+His method, in brief: one agent reading the right plain-text files at the right moment replaces a
+multi-agent framework; the entry file routes and holds no content (the vendored skill targets under
+about 60 lines); one home per fact; status is worked out from what exists, and indexes are rebuilt
+by script; human attention is "heavy at the start", "light through the middle", "heavy again at
+the end". His paper names where it fits poorly: "Workflows that require complex branching logic
+based on AI decisions mid-pipeline are awkward in ICM."
+
+**Where he would agree:**
+- The charter is what he calls productionizing your opinion: "you need to productionize your
+  opinion not just your process."
+- Owner at the start (goals) and at the end (approvals), machine in the middle: his exact shape.
+- One home per fact and generated status are his invariants 8 and 9.
+
+**Where he would push back:**
+- **Revision 1's play engine is infrastructure** where "plain files win over more infrastructure".
+  He would let the agent choose the work from a written playbook and keep scripts for the
+  mechanical steps.
+- **`CLAUDE.md` at 826 lines is the biggest staleness engine in the repo.** It is an entry file
+  carrying content, and his method says an entry file routes and never holds content.
+- **His ladder:** chat, then a saved prompt, then folders plus one agent. "Only climb when the rung
+  below is genuinely automated and repeating." The daily sourcing batch repeats daily, so it earns
+  structure. The one-off kits readout does not need code.
+
+**The caveat on his evidence:** his paper reports observations from 33 practitioners through
+conversation, and says no "controlled comparison has been conducted". It is a strong,
+well-argued method, not a proven one. The same is true of this design.
+
+### Alex Hormozi
+
+Frameworks used: the $100M Scaling Roadmap (10 stages, from Improvise to Capitalize, and the
+warning that solving the wrong problem too early hurts); supply against demand ("businesses are
+either constrained by their supply or their demand, but never both at once", from a summary of his
+podcast episode 899); the theory of constraints (fix the one thing limiting growth); and from
+*$100M Leads*, "volume negates luck" and More, Better, New (most businesses first need MORE of what
+works). Several of these are read through secondary summaries.
+
+**His first question would be: what is the constraint?** It is demand. 1 sale in the last 89
+days, nothing waiting to ship, 38 of 38 supplier parts alive. The store has capacity and too few
+buyers. By his supply-or-demand rule, operations work is not the constraint. **This design is
+operations work.** It reorganises how the store runs. It does not put a single new product in
+front of a buyer.
+
+**His second point would be the stage.** The sourcing notes place the store at stage 0,
+Improvise, where the job is "get something people actually want". Building systems belongs to a
+much later stage (Productize, stage 5). A goal-driven operating system is a later-stage tool in
+an early-stage business.
+
+**His third point would be the clock.** 52 days to 2026-11-15, and each session spent building
+this is a session not spent finding and listing products.
+
+**Where he would agree:** the owner should work on the constraint and hand off the routine work.
+Today the owner spends time acting as the router. The cheapest part of this design that frees
+that time is the one-message inbox with batch approvals. And a system that runs the daily
+sourcing batch every day, reliably, is "volume" pointed at the constraint.
+
+**So his test for this design is one question:** does it put more products in front of buyers
+per week? Anything that does not should wait. That is measure 3 in section 10.
+
+### Sources (read 2026-09-24)
+
+- Van Clief and McDermott, "Interpretable Context Methodology: Folder Structure as Agentic
+  Architecture", arXiv:2603.16021: https://arxiv.org/abs/2603.16021 and
+  https://arxiv.org/html/2603.16021v2 (limits, practitioner evidence)
+- Van Clief, "The Machine Is Smart", Clief Notes, 2026-06-14:
+  https://jakevanclief.substack.com/p/the-machine-is-smart
+- The vendored skill: `.claude/skills/icm-architect/SKILL.md` (invariants, the ladder, the ~60-line
+  entry file)
+- Hormozi, $100M Scaling Roadmap stage list: https://www.acquisition.com/training/improvise; stage
+  summaries (secondary): https://ahmeedbakare.com/blog/stages-of-business-growth/
+- Hormozi, supply against demand, The Game episode 899 (secondary summary):
+  https://www.shortform.com/podcast/episode/the-game-w-alex-hormozi-2025-06-03-episode-summary-supply-vs-demand-stop-focusing-on-the-wrong-problems-ep-899
+- Hormozi, theory of constraints: https://www.acquisition.com/alexhormoziandtheoryofconstraints
+  (page reachable, content not readable by fetch)
+- Hormozi, *$100M Leads*, More Better New (secondary summary):
+  https://www.gregfaxon.com/blog/100m-leads-summary
+
+## 12. Revised recommendation (replaces section 5)
+
+**Option E, built in the smallest slices, with the demand work protected.**
+
+Keep from revision 1: the charter (decisions only, per section 9), `goals.py`, limits enforced in
+the existing gate, the daily message with single-use tickets, and the freshness line. **Drop:**
+the play engine. The daily routine's agent reads `goals.py` and a short written playbook per goal
+(what to do when that goal is behind), and chooses the work. The gate still refuses anything that
+breaks a limit, whoever chose it.
+
+**Order, and what each step must not cost:**
+
+1. **Slice 1 (one session):** the charter, `goals.py`, the freshness line; the $1.00 floor and the
+   freeze moved into code (read from the charter by `autonomy.py`, `autopilot.py` and
+   `shortlist.py`); the two stale doc lines from section 8 corrected. **Not built until the owner
+   says go, and not in a session that replaces a sourcing batch.**
+2. **Slice 2 (one session):** the daily message and single-use tickets. The daily listing batch
+   becomes the first user of it.
+3. **Slice 3 (owner's go):** point the daily routine at the charter and the playbooks. Other
+   routines move over one at a time, only after 2 clean weeks.
+4. **Separate owner decision:** move the owner decisions out of `CLAUDE.md` into the charter,
+   **VERBATIM, never shortened**, leaving a pointer, as the 2026-09-22 restructure did. It is a
+   separate decision because `CLAUDE.md` itself says not to shorten it for readability. This is
+   relocation for one home per fact, not simplification, but that call belongs to the owner.
+
+**Success measures and the kill condition are in section 10, set before building.**
