@@ -776,3 +776,5 @@ AliExpress store asks **$84.12** for the DM9 that eBay sells at $69; unbranded A
 days, 10+ sold): the standout, a dash-cam GPS mount at 343 sold in 140 days, is **`vantrue_official_store`**, the
 brand itself; the rest are brand batteries (DJI, Energizer), Pokemon, a HOND-A emblem, and Japanese brand tools.
 Nothing a supplier we can reach would sell us.
+**CJ all-warehouse (China included), same near-misses, 2026-09-24:** 3-head solar light $19.88, 300 LED solar curtain
+$8.36, no rummy set, no aluminum bike holder, remote-control caddies $37.99+. All dearer than AliExpress. Closed.
