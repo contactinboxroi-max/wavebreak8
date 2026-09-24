@@ -32,6 +32,9 @@ in plain words, get a yes, commit it to master the same day. History: `docs/owne
 - Quote prices and margins from `verify.py` and `listings.json`, never from prose.
 - A new fact gets a command that works it out, not a sentence. A new registry field needs a
   writer and a checker. A branch is not a record until it is on master.
+- Send work that classifies, filters, extracts or summarises many items to `route.py` when you
+  can state what a correct answer looks like (`check=`), and say out loud which way you went.
+  Never route copy or money. The log is `product data/route_log.jsonl`.
 
 ## Writing for the owner. Full standard: `docs/writing.md`.
 The owner has no technical background and lives in Israel, selling to US buyers. Lead with the
