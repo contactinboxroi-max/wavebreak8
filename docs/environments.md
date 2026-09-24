@@ -230,8 +230,10 @@ listings BLOCKED (eBay refuses offers on them) and prints a margin-checked depth
 bare price cap. Current state: 1 watched listing (pro-dive), 0 sendable.
 **CCR ROUTINES, AS OF 2026-09-24 EVENING: ONE DAILY OPERATOR (efficiency item 4, owner go).** The
 live list is the routines tool's answer (`list_triggers`), never this paragraph. What was done:
-- `wavebreak8 daily operator` trig_01FJZmi41amV4ta2hxTvmbpC, daily 09:00 UTC, push + email, default
-  (strong) model. It is the old daily listing batch, updated in place, and now does the whole day
+- `wavebreak8 daily operator` trig_01TM3ttuNw46bpuQhgo41Gqp, daily 08:49 UTC, push + email, default
+  (strong) model. RECREATED 2026-09-24 the same evening: the first one (trig_01FJZmi41amV4ta2hxTvmbpC,
+  the old daily listing batch updated in place) was deleted by mistake with the old reminders. It
+  does the whole day
   in ONE session and ONE message: `inbox.py`, orders (`new_orders.py`, `order_prep.py`,
   `order_guard.py`), buyer mail drafts, `feedback_prep.py`, Sundays `watchers_prep.py`, Mondays
   `scorecard.py`, `cross_links_audit.py`, the new-product batch (`docs/feedback-batch.md`), then
