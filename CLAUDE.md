@@ -109,6 +109,26 @@ override lifts the freeze only. It does NOT lift the per-action confirm, the vel
 margin floors, the honesty bar, or the `_templates/` rule for a new listing.** A new product
 still gets a costed BOM (a list of parts and what each costs) and a margin before it is proposed,
 and a US-warehouse price still needs a signed-in read before it is trusted.
+**AMENDED A FIFTH TIME 2026-09-24: OWNER DECISIONS FOR "FEEDBACK PRODUCTS".** These are NEW single
+products listed mainly to win sales and feedback before the badge decays. They are not the 16 frozen
+kits. The owner chose each rule in chat, from options with the trade-off stated:
+1. **PROFIT FLOOR: at least $1.00 net per sale**, at the price that actually sells. Fees come from
+   `list.fees_model()`, the promoted bid is included, and landed cost includes ~7.5% sales tax
+   (`winner_match.SALES_TAX`). For these products only, this replaces the 20% bar. Why: the 20% bar let
+   1 of about 400 products through on 2026-09-24. And about 20 sales are needed by mid-November,
+   because only about half of buyers leave feedback (29 feedbacks on 56 items sold).
+2. **PACE: A DAILY BATCH OF UP TO 5 NEW LISTINGS.** Claude shows each listing in one message: main
+   photo, title, price, landed cost, profit, supplier, delivery and stock. The owner's single reply
+   approves the ones it names, and Claude then publishes them ONE AT A TIME. **This replaces the 2 to
+   3 a day cap and the per-listing confirm for NEW LISTINGS ONLY.** The go covers exactly what was
+   shown; any later change (price, title, supplier) needs a new go. Price, promoted-bid and copy
+   changes to LIVE listings keep their per-action confirm and their lower caps. `autonomy.py`'s
+   LISTING cap (1/day) governs the unarmed autopilot and is deliberately NOT changed.
+3. **SUPPLIER EMAILS: CLAUDE SENDS THEM after the owner OKs the supplier list AND the email text.**
+   The OK covers that list and that text only, and Claude tracks the replies. An email may ask for
+   prices and terms. It never accepts terms, signs up, or pays; TERMS and PURCHASE stay owner-only.
+**UNCHANGED:** the honesty bar, never buying feedback, `_templates/` for a new listing, the 16 kits
+frozen to 2026-10-16, dive-nav position 0, and the per-action go on purchases and tracking uploads.
 **ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers
 both live tests, because the dive-nav image change landed the same day. The baseline to beat is
 hard: **the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 09-14.**
@@ -158,7 +178,9 @@ items preferred for free ship). Strategy: differentiate via **bundle kits**, not
 - **NO em dashes.** Never in ANY output: chat, drafts, listings, buyer replies, code, commits.
   Use periods, commas, or parentheses.
 - **VELOCITY STAYS SLOW, AND THE REASON WAS CORRECTED 2026-09-19.** No bulk-publish, no
-  automated product selection, no mass-revise. One listing at a time, deliberate. **The label
+  automated product selection, no mass-revise. One listing at a time, deliberate. **(New
+  feedback-product listings: an owner-approved daily batch of up to 5, published one at a time,
+  per the FIFTH amendment, 2026-09-24.)** **The label
   "rehab account" is NOT supported by eBay's own measure and is retired here.** Re-read
   2026-09-21 off `sellerstandards.ebay.com/dashboard`: **ABOVE STANDARD** on the past evaluation
   (stamped 2026-08-20), the current period (stamped 2026-09-20) AND "if evaluated today", with

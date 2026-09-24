@@ -235,6 +235,12 @@ rather than as a healthy store.
   `new_orders.py`, then `order_prep.py` per buyer on exit 10. Stops at the plan (purchase).
   **Since 2026-09-24 it also runs `order_guard.py`** (bought orders: tracking and delivery) when
   that file is on master, and reports any ACTION line. It never runs `upload --commit` itself.
+- `wavebreak8 weekly scorecard` trig_01AzdcFVpo1VNfWM5H7phA86, Monday 07:00 UTC, push + email.
+  Created 2026-09-24 at the owner's request. Runs `scorecard.py` on master (read-only): sales,
+  estimated profit, progress to 20 sales by 2026-11-15, the feedback count and its 100-day decay,
+  and new listings with no sale in 30 days (proposed for ending, never ended by the routine).
+  Created through the tool, so it stores NO repository and NO connectors: if a run reports the
+  repository is not attached, the owner attaches `contactinboxroi-max/wavebreak8` in its settings.
 - `wavebreak8-feedback-request` trig_011vmunzmXPAbe23emMCD3B7, daily 05:10 UTC. `feedback_prep.py`.
   Ends in a Seller Hub click because there is NO feedback API (settled, see above).
 - `wavebreak8-watchers-offer` trig_01PAcznLyPhcu3cUwpqG8W3N, Sunday 05:10 UTC. `watchers_prep.py`
