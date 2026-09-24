@@ -20,7 +20,7 @@ it to `product data/autonomy/calendar.json`, never to this file.
 1. **`python due.py`** = what the store OWES today, derived fresh from the diary. Needs NO
    credentials on purpose, so it still answers when the environment is broken. Exit 10 =
    something is overdue.
-2. **`python store_status.py`** = is the store HEALTHY (unshipped orders, pricing drift,
+2. **`python store_status.py`** = is the store HEALTHY (unshipped orders, bought orders' DELIVERY, pricing drift,
    buyer mail, and since 2026-09-23 SUPPLIERS: any part a live listing uses that read dead,
    unreadable, or not at all in 14 days). Exit 0 all clear, 10 needs attention, **1 = could NOT be determined, which
    is NOT a clean bill of health.** On 2026-09-22 this read 1 on all three lines because
@@ -762,6 +762,12 @@ new-shopper promo.**
 -> The AliExpress Open Service APP (built 2026-09-22, product and freight READS proven
    2026-09-23, token expires 2026-10-23, buys nothing, and its callback 404s on purpose):
    **`docs/aliexpress-api.md`**.
+-> AFTER AN ORDER IS BOUGHT: **`python order_guard.py`** (added 2026-09-24). `link` ties the eBay
+   order to its AliExpress order(s), `upload` puts the tracking on eBay (dry run by default; the
+   `--commit` is a per-action go and is UNPROVEN, see its docstring), and the daily check flags
+   ship-by risk, stalled parcels, and anything near or past the latest delivery date eBay promised.
+   **Commit `product data/order_links.json` to master right after a `link`**, or the daily routine
+   cannot see it. The July 2026 order shipped with no tracking; this is the check that stops a repeat.
 
 - **RUN `python order_path_audit.py` BEFORE ANYTHING ELSE THAT DEPENDS ON AN ORDER RESOLVING.**
   It synthesizes the order line every LIVE variation would produce, from the variation values

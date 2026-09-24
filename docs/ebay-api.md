@@ -190,6 +190,15 @@ error that proves a real verb behind it. So Seller Hub's "Request feedback" butt
 API in the Sell suite either. **This is the one growth action that genuinely cannot leave the
 browser**, unlike offers-to-watchers (now `watchers_send.py`) which turned out to have a full API.
 
+## Tracking upload (Trading `CompleteSale`), 2026-09-24: UNPROVEN, and why
+`order_guard.py upload` builds a `CompleteSale` with one `ShipmentTrackingDetails` per parcel.
+A probe with a made-up OrderID (the method that proved the Negotiation send) was **refused by the
+cloud session's own auto-mode safety check** ("Modify Shared Resources") before it reached eBay,
+so there is no eBay answer on record, not even a validation error. The first real upload, on a
+real order with the owner's go, is the first test. `upload` GET-verifies by re-reading the order.
+Also unproven: whether eBay recognises AliExpress's carrier name (e.g. Cainiao), which the
+"validated" half of "tracking uploaded on time and validated" depends on.
+
 ## Two "Seller-Hub-only" flows that are actually APIs (found 2026-08-04)
 Both were assumed to need a browser. Neither had ever been tested.
 - **Buyer message REPLIES are API-capable**: `AddMemberMessageRTQ` returns **17454 "Message body or

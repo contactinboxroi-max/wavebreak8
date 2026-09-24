@@ -56,3 +56,6 @@ product data/autonomy/clock_cache.json
 
 # AliExpress Open Platform token reply (aliexpress_api.py --exchange). A credential: never commit.
 .aliexpress_token.json
+
+# order_guard.py tracking replies. They can carry the buyer's town, so they stay local.
+product data/ae_api/*.tracking.json

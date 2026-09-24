@@ -20,6 +20,10 @@ SUPPLIERS (added 2026-09-23) is read OFFLINE from the last `suppliers.py --live`
 line costs no AliExpress call. It exists because CLAUDE.md used to carry "which suppliers are
 dead" as a sentence, and the sentence was wrong for a day before anyone noticed.
 
+DELIVERY (added 2026-09-24) is `order_guard.py`: orders already bought, their tracking and
+their delivery against the latest date eBay promised the buyer. It calls AliExpress only for a
+LINKED order still in flight, and saves that raw reply locally (gitignored), nothing else.
+
 Exit 1 is not a formality. A section that fails to read prints FAILED, never
 a reassuring zero. The whole repo has been bitten by reads that failed while
 wearing the costume of a clean result (GetItem's phantom missing video, the
@@ -69,6 +73,21 @@ def check_orders():
         return "ORDERS     nothing unshipped", False, True
     except (Exception, SystemExit) as e:
         return f"ORDERS     {FAIL}: {type(e).__name__}: {e}", False, False
+
+
+def check_deliveries():
+    """Bought orders: tracking onto eBay, then delivery against eBay's promised date."""
+    try:
+        import order_guard as G
+        rc, out = _quiet(G.check)
+        first = (out.strip().splitlines() or ["no output"])[0]
+        if rc == 1:
+            return f"DELIVERY   {FAIL}: {first[:60]}", False, False
+        if rc == 10:
+            return f"DELIVERY   ACTION: {first}", True, True
+        return f"DELIVERY   {first}", False, True
+    except (Exception, SystemExit) as e:
+        return f"DELIVERY   {FAIL}: {type(e).__name__}: {e}", False, False
 
 
 def check_drift():
@@ -129,7 +148,8 @@ def check_suppliers():
 
 def main():
     brief = "--brief" in sys.argv[1:]
-    rows = [check_orders(), check_drift(), check_messages(), check_suppliers()]
+    rows = [check_orders(), check_deliveries(), check_drift(), check_messages(),
+            check_suppliers()]
 
     action = any(r[1] for r in rows)
     unknown = any(not r[2] for r in rows)

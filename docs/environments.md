@@ -233,6 +233,8 @@ and asks for the per-action confirm, and each reports a missing credential as a 
 rather than as a healthy store.
 - `wavebreak8-unshipped-order-check` trig_01AMZJBHW1RR2JvPxhU38KyR, daily 04:10 UTC.
   `new_orders.py`, then `order_prep.py` per buyer on exit 10. Stops at the plan (purchase).
+  **Since 2026-09-24 it also runs `order_guard.py`** (bought orders: tracking and delivery) when
+  that file is on master, and reports any ACTION line. It never runs `upload --commit` itself.
 - `wavebreak8-feedback-request` trig_011vmunzmXPAbe23emMCD3B7, daily 05:10 UTC. `feedback_prep.py`.
   Ends in a Seller Hub click because there is NO feedback API (settled, see above).
 - `wavebreak8-watchers-offer` trig_01PAcznLyPhcu3cUwpqG8W3N, Sunday 05:10 UTC. `watchers_prep.py`

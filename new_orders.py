@@ -103,6 +103,8 @@ def main():
 
     print("order_prep.py turns any of these into an AliExpress prep plan.")
     print("Placing the order is a PURCHASE: show the cart and confirm before paying.")
+    print("After paying: python order_guard.py link <eBay order> <AliExpress order>, so its")
+    print("tracking reaches eBay and its delivery is watched.")
     return 10
 
 

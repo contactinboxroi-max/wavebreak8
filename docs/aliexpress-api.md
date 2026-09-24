@@ -244,3 +244,17 @@ because master has no `aliexpress_api.py`. Deleting that branch before a merge b
 `.aliexpress_token.json` sitting un-ignored: `.gitignore` names it only on the hormozi branch, so
 on a master checkout the readable token was one `git add .` from being committed. The script now
 writes the token ONLY to the vault and unlocks it in memory each run.
+
+## ORDER TRACKING READ, 2026-09-24 (`order_guard.py`). OBSERVED, on a made-up order number.
+- **`aliexpress.ds.order.tracking.get` IS PERMITTED.** With `ae_order_id` 8000000000000000 it
+  answered `result.ret false, code 1001, "TRACKING DATA NOT FOUND"`, an application answer that
+  only comes back after the permission check. This is the call `order_guard.py` uses.
+- **`aliexpress.trade.ds.order.get` IS NOT PERMITTED:** `code 15, isv.insufficient-permission`.
+  So this app can read a parcel's tracking but not the order itself (status, items, amount).
+- **A real tracking reply has never been read.** No real AliExpress order number is on record in
+  this repo. `order_guard.py` expects `tracking_detail_line_list` with `logistics_no`,
+  `carrier_name` and `detail_node_list`, which is EXPECTED, not observed; it saves every reply to
+  `product data/ae_api/<id>.tracking.json` (gitignored, it can carry the buyer's town) and stops
+  on any other shape. The first real order settles it: read that raw file and correct the parser.
+- `error_of()` does not catch this call's failure shape (`ret`, not `success`), so
+  `order_guard.ae_track()` checks `ret` itself.
