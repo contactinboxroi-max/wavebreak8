@@ -280,3 +280,6 @@ writes the token ONLY to the vault and unlocks it in memory each run.
   and never lets it pass the $1.00 floor. `python aliexpress_api.py --selftest` covers the parse.
 - **Not the same thing as the signed-out new-shopper price** (the neck fan's $1.09 in
   `supplier_check.py`). That one is shown only on the page and does not appear in this reply.
+- **Live parts, read 2026-09-24:** all 38 parts that live listings use (`suppliers.parts()`) read
+  cleanly, and **none** carries a one-per-buyer price on any option. `suppliers.py` still checks
+  liveness only, not price; add the mark there if a live part ever shows one.
