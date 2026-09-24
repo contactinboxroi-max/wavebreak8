@@ -241,6 +241,19 @@ def main():
         print("\nDRY-RUN. Nothing sent. Re-run with --stage, then --commit after the confirm.")
         return
 
+    # THE OWNER'S YES, CHECKED BEFORE ANYTHING GOES LIVE (added 2026-09-24). --commit needs an
+    # approved, unused card whose price, title, landed cost and ad match this build exactly
+    # (tickets.py). A changed number matches nothing and stops here. --stage (a draft) needs none.
+    card = None
+    if commit:
+        import tickets
+        try:
+            card = tickets.check("NEW_LISTING", KIT_KEY, price=PRICE, landed=landed,
+                                 ad=PROMOTED_PCT, title=TITLE)
+        except tickets.TicketError as e:
+            sys.exit(f"Stopped before any write: {e}")
+        print(f"TICKET card {card['id']}, approved {card['approved']} ({card.get('quote')!r})")
+
     # EPS-host every local PNG. ALL-EPS by construction: mixing self-hosted alicdn urls with EPS
     # urls is what 25014s a single-SKU listing.
     # upload_local lives in pro_complete_images_apply.py rather than in list.py. That is a wart
@@ -315,6 +328,9 @@ def main():
         ok, published = L.api("POST", f"/sell/inventory/v1/offer/{offer_id}/publish", token, {})
         item_id = published.get("listingId") if ok else None
         print(f"LIVE   ItemID {item_id}")
+        if item_id:
+            import tickets
+            tickets.redeem(card["id"])      # one yes, one publish
         if not item_id:
             # Before 2026-09-24 the template fell through to the checklist below on a refused
             # publish, printing "LIVE ItemID None" and then "NOT DONE YET ... Do all five".

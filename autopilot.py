@@ -48,6 +48,7 @@ from collections import namedtuple
 from pathlib import Path
 
 import autonomy
+import charter
 import clock
 import journal
 import learn
@@ -62,17 +63,30 @@ SCRIPT, AGENT, BLOCKED = "SCRIPT", "AGENT", "BLOCKED"
 Candidate = namedtuple("Candidate", [
     "cls", "key", "item_id", "play", "action", "reason", "priority", "metric",
     "window_days", "executor", "command", "reversal", "correction", "margin_after",
-    "evidence", "note"])
+    "evidence", "note", "goal"])
+
+
+def goal_for(cls, play):
+    """Which goal in the owner's charter a candidate serves. Every candidate names one, so
+    that retiring a goal retires its work (docs/goal-driven-design.md section 9, rule 6).
+    Listing-traffic plays serve the sales goal, because a sale on any listing counts."""
+    if cls == "FULFILMENT":
+        return "orders-arrive"
+    if play == "PRICING/blocked-thin":
+        return "no-loss"
+    if play == "COPY/systemic-ctr":
+        return "kits-readout"     # the 2026-10-16 readout IS this investigation
+    return "feedback-runway"
 
 
 def cand(cls, key, item_id, play, action, reason, priority, executor,
          metric=None, window_days=None, command=None, reversal=None, correction=None,
-         margin_after=None, evidence=None, note=None):
+         margin_after=None, evidence=None, note=None, goal=None):
     if window_days is None and metric:
         window_days = metrics.DEFAULT_WINDOWS.get(metric, 30)
     return Candidate(cls, key, item_id, play, action, reason, priority, metric,
                      window_days, executor, command, reversal, correction,
-                     margin_after, evidence, note)
+                     margin_after, evidence, note, goal or goal_for(cls, play))
 
 
 # ------------------------------------------------------------------- reading state
@@ -236,6 +250,12 @@ SYSTEMIC_N = 4
 def propose(state):
     """Turn the state into candidate actions. Pure: reads state, returns a list."""
     out = []
+    # The owner's floor, from the charter. Unreadable -> no money play can clear it (fails
+    # closed): the candidates below then come out as BLOCKED rather than as price cuts.
+    try:
+        floor = charter.limit("autonomous_min_margin")
+    except charter.CharterError:
+        floor = 1.0
     traffic = state.get("traffic") or {}
     ages = state.get("ages") or {}
     days = state.get("days", 30)
@@ -296,7 +316,7 @@ def propose(state):
 
         # 3. Barely surfaced at all, and old enough that cold start is not the reason.
         elif impr < 20 and age is not None and age >= 21:
-            if worst is not None and worst >= autonomy.MIN_MARGIN_AUTONOMOUS + 0.03:
+            if worst is not None and worst >= floor + 0.03:
                 out.append(cand(
                     "PROMO", key, iid, "PROMO/bid-up",
                     "raise the promoted bid one step to buy visibility",
@@ -325,7 +345,7 @@ def propose(state):
 
         # 4. People look and nobody buys. Price or trust, once the sample is real.
         if views >= 15 and txn == 0:
-            if worst is not None and worst - 0.05 >= autonomy.MIN_MARGIN_AUTONOMOUS:
+            if worst is not None and worst - 0.05 >= floor:
                 out.append(cand(
                     "PRICING", key, iid, "PRICING/step-down",
                     "cut price one step (max 10%)",
@@ -365,7 +385,7 @@ def propose(state):
             # rather than sitting quietly below the daily noise forever.
             min(95, 62 + overdue), AGENT,
             reversal="reading and deciding writes nothing by itself",
-            note=ob.get("then"),
+            note=ob.get("then"), goal=ob.get("goal") or "none",
             evidence=f"obligation {ob.get('id')} due {ob['due']}"))
 
     # 5. Missing video.
@@ -436,10 +456,16 @@ def _systemic(cands, state):
 
 
 def rank(cands, lessons):
-    """priority x learned weight, highest first."""
-    def score(c):
-        return c.priority * learn.weight_for(c.play, lessons)
-    return sorted(cands, key=score, reverse=True)
+    """The owner's goal order first, then priority x learned weight, highest first. A
+    candidate whose goal is not in the charter sorts last and says so."""
+    try:
+        order = {g["id"]: g["rank"] for g in charter.goals()}
+    except charter.CharterError:
+        order = {}
+
+    def key(c):
+        return (order.get(c.goal, 99), -c.priority * learn.weight_for(c.play, lessons))
+    return sorted(cands, key=key)
 
 
 # --------------------------------------------------------------------- execution
@@ -454,6 +480,14 @@ def execute(c, commit, days):
     cool, why = in_cooldown(c.key, c.play)
     if cool:
         return "COOLDOWN", why
+    # The owner's freeze. Checked here so a frozen listing drops out of the plan quietly,
+    # and checked again inside autonomy.authorize, which is where it is enforced.
+    try:
+        fz = charter.frozen(c.key, c.cls)
+    except charter.CharterError as e:
+        return "REFUSED", f"the charter could not be read ({e})"
+    if fz:
+        return "FROZEN", f"frozen until {fz['until']} by the owner ({fz['id']})"
 
     # A blocked executor is a fact about this ENVIRONMENT, not about permission, so it
     # is reported before the policy check. Otherwise "we cannot do this here" hides
@@ -514,6 +548,7 @@ def execute(c, commit, days):
 def render(c, status, detail):
     lines = [f"  [{status:^10}] {c.priority:>3}  {c.cls:<11}{c.key or '-'}",
              f"               {c.action}",
+             f"               goal: {c.goal}",
              f"               why: {c.reason}"]
     if c.evidence:
         lines.append(f"               evidence: {c.evidence}")
@@ -566,7 +601,7 @@ def run(commit=False, limit=3, explain=False, days=30):
         # SETTLED and COOLDOWN are the system remembering, not the system failing.
         # Printing them in full every run trains the reader to skim, so they are
         # summarised unless --explain asks for the reasoning.
-        if status in ("SETTLED", "COOLDOWN") and not explain:
+        if status in ("SETTLED", "COOLDOWN", "FROZEN") and not explain:
             quiet.append(c)
             continue
         print(render(c, status, detail))
@@ -575,12 +610,13 @@ def run(commit=False, limit=3, explain=False, days=30):
 
     if quiet:
         print(f"\n  {len(quiet)} candidate(s) not shown "
-              f"(already decided, still being measured, or over the run limit). "
+              f"(already decided, frozen by the owner, still being measured, or over the run "
+              f"limit). "
               f"Use --explain to see them and why.")
 
     orders = [c for c in cands
               if c.executor == AGENT and results.get(id(c), ("",))[0] not in
-              ("SETTLED", "COOLDOWN")]
+              ("SETTLED", "COOLDOWN", "FROZEN")]
     if orders:
         print(f"\nWORK ORDERS FOR THIS SESSION ({len(orders)})")
         print("  These need judgment, not a script. Do them in order, and commit each "
@@ -697,6 +733,22 @@ def selftest():
         want("cooldown clears once the window closes", not gone)
         want("no rule in this file ever produces PURCHASE, TERMS, CREDENTIAL or ACCOUNT",
              not ({c.cls for c in cands} & {"PURCHASE", "TERMS", "CREDENTIAL", "ACCOUNT"}))
+
+        # The owner's charter: goals and freezes.
+        live = {g["id"] for g in charter.goals()}
+        want("every candidate names a goal in the charter",
+             all(c.goal in live for c in cands + mc))
+        order = rank([cand("COPY", "x", "1", "COPY/retitle-for-ctr", "a", "r", 90, AGENT),
+                      cand("FULFILMENT", None, None, "FULFILMENT/prep-order", "b", "r", 10, AGENT,
+                           reversal="read-only")], {"plays": {}})
+        want("the owner's goal order beats raw priority", order[0].cls == "FULFILMENT")
+        os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-10-01"
+        st, why = execute(cand("COPY", "cruise-kit", "1", "COPY/retitle-for-ctr", "retitle",
+                               "r", 70, AGENT, reversal="u"), False, 30)
+        want("a frozen kit drops out of the plan as FROZEN", st == "FROZEN")
+        st, _ = execute(cand("COPY", "remote-organizer-4", "1", "COPY/retitle-for-ctr",
+                             "retitle", "r", 70, AGENT, reversal="u"), False, 30)
+        want("a listing outside the freeze is not marked FROZEN", st != "FROZEN")
         for k in ("WAVEBREAK_JOURNAL", "WAVEBREAK_FAKE_TODAY"):
             os.environ.pop(k, None)
     return ok

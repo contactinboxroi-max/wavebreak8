@@ -58,6 +58,10 @@ EXTERNAL date reading (see clock.py), because a container clock that jumps forwa
 a documented fact in this repo and "the agent went live 4 days early because the VM
 guessed" is a bad way to find out.
 
+SINCE 2026-09-24 CROSSING ACTIVATION ARMS NOTHING BY ITSELF. Each class runs unattended only
+when its dial in the owner's charter (product data/autonomy/charter.json) reads 'auto', and a
+freeze in the charter beats any dial. See "approval dials" below.
+
 HOW A CALLER USES IT:
 
     import autonomy
@@ -84,6 +88,7 @@ import sys
 from collections import namedtuple
 from pathlib import Path
 
+import charter
 import clock
 import journal
 
@@ -94,50 +99,45 @@ STATE_FILE = DIR / "state.json"
 
 ACTIVATION = dt.date(2026, 10, 17)  # deferred from 2026-09-19 on 2026-09-17, owner decision
 
-# ---------------------------------------------------------------- scoped grants
-# A SCOPED GRANT is a narrow, dated, class-scoped exception to SUPERVISED mode. It exists
-# because "arm the whole store" and "confirm every single action" are not the only two
-# options, and on 2026-09-19 the owner asked for the middle one: run the brand re-skin
-# without a per-listing confirm, and leave everything else supervised.
+# ---------------------------------------------------------------- approval dials
+# WHAT MAY RUN WITHOUT A PER-ACTION YES IS THE OWNER'S CALL, AND IT LIVES IN THE CHARTER
+# (`product data/autonomy/charter.json`, read through charter.py), ONE DIAL PER KIND OF ACTION:
+# auto, batch, ask or never. Only 'auto' lets authorize() through; the rest want the owner.
 #
-# WHAT IT DOES NOT DO, AND THIS IS THE WHOLE POINT: it does not skip a single check.
-# Margin, copy honesty, velocity, the daily caps, the price floors and the drift limits all
-# still run, and a refusal on any of them still refuses. It bypasses exactly ONE thing: the
-# requirement that a human confirm THIS action before it goes out.
+# THIS REPLACED `SCOPED_GRANTS` ON 2026-09-24. The one grant it held (the brand re-skin, MEDIA
+# only, owner 2026-09-19, expiring 2026-10-16) is now the MEDIA dial: 'auto' with an `until`
+# date. The reasoning that made the grant safe carries over unchanged, because a dial is the
+# same thing with a name the owner can read:
+#   - it skips exactly ONE thing, the human confirm. Margin, honesty, velocity, the caps and
+#     the price floors all still run on an 'auto' action, and a refusal on any of them refuses;
+#   - it is dated, so it cannot quietly become the new normal;
+#   - it is one line in one file, so closing it is one edit.
 #
-# WHY IT IS A TABLE RATHER THAN A FLAG. A flag is invisible and permanent. A table is
-# greppable, it has to name what it covers, and it EXPIRES, so it cannot quietly become the
-# new normal. Anything granted here should be deletable in one line once the work is done.
+# AND IT CHANGES WHAT HAPPENS ON ACTIVATION, ON PURPOSE. Before the dials, crossing ACTIVATION
+# armed all eight autonomous classes at once. Now crossing it only lets an OPEN-ENDED 'auto'
+# dial (one with no `until`) take effect; a class whose dial reads 'ask' stays supervised
+# after ACTIVATION exactly as before it. Nothing becomes more autonomous until the owner turns
+# a dial. Owner go on docs/goal-driven-design.md, 2026-09-24.
 #
-# The alternative the owner rejected: moving ACTIVATION to today would have armed pricing,
-# promos, copy and listings store-wide at the same moment, to get a media job done. Smaller
-# thing to be wrong about.
-SCOPED_GRANTS = {
-    "reskin-2026-09": dict(
-        cls="MEDIA",
-        granted_on=dt.date(2026, 9, 19),
-        expires=dt.date(2026, 10, 16),
-        reason="Owner authorized the wavebreak8 brand re-skin to run without a per-listing "
-               "confirm. MEDIA only: prices, promos, titles, descriptions and growth sends "
-               "still want their own explicit go.",
-    ),
-}
+# A FREEZE BEATS A DIAL. A listing the charter freezes is refused for the frozen kinds of
+# action whatever its dial says (the 16 kits until 2026-10-16).
 
 
-def scoped_grant(cls):
-    """(name, grant) for the live scoped grant covering this class, else None.
-
-    Expiry is read against clock.today(), which is EXTERNALLY verified where it can be, so a
-    container clock that jumps forward cannot silently extend a grant. A grant with no clock
-    reading is treated as NOT live, which fails closed.
-    """
-    day, _ = clock.today()
-    if day is None:
-        return None
-    for name, g in SCOPED_GRANTS.items():
-        if g["cls"] == cls and day <= g["expires"]:
-            return name, g
-    return None
+def dial_allows(cls, m):
+    """(ok, reason). Whether the charter lets this class run without a per-action yes."""
+    value, entry = charter.dial(cls)
+    until = (entry or {}).get("until")
+    held = f"SUPERVISED until {ACTIVATION.isoformat()}. " if m == SUPERVISED else ""
+    if value != "auto":
+        ended = (f"its 'auto' ended {until}, so it " if until and (entry or {}).get("dial") == "auto"
+                 else "")
+        return False, (f"{held}The charter dial for {cls} reads '{value}': {ended}needs the "
+                       f"owner's yes. The proposal is journalled; only an 'auto' dial runs "
+                       f"without one.")
+    if m == SUPERVISED and not until:
+        return False, (f"{held}The {cls} dial is an open-ended 'auto', which takes effect only "
+                       f"after that date. A dated 'auto' (with an until) works before it.")
+    return True, f"charter dial {cls}=auto" + (f" until {until}" if until else "")
 
 
 SUPERVISED = "SUPERVISED"
@@ -244,14 +244,12 @@ MONEY_CLASSES = ("PRICING", "PROMO", "GROWTH")
 
 # ---------------------------------------------------------------------- the floors
 
-# A modelled net margin below this is refused for any autonomous action touching
-# money. Deliberately ABOVE the 6% offers-to-buyers floor in CLAUDE.md: that floor was
-# set for a human making one considered decision about one listing with the reasoning
-# written down. An unattended agent repricing on a schedule needs more headroom,
-# because the failure mode is not one bad offer, it is a slow drift toward the floor
-# that nobody is reading.
-MIN_MARGIN_AUTONOMOUS = 0.12
-MIN_MARGIN_OFFER = 0.06          # CLAUDE.md's floor, for GROWTH sends specifically
+# THE TWO MARGIN FLOORS LIVE IN THE CHARTER (limits autonomous_min_margin = 12% and
+# offer_min_margin = 6%), read at call time by authorize(), since 2026-09-24. The reasoning is
+# unchanged: the autonomous floor sits deliberately ABOVE the 6% offers floor, because that one
+# was set for a human making one considered decision about one listing with the reasoning
+# written down. An unattended agent repricing on a schedule needs more headroom, because the
+# failure mode is not one bad offer, it is a slow drift toward the floor that nobody is reading.
 
 # One price step, and total drift from the registry baseline before a human is wanted.
 MAX_PRICE_STEP_PCT = 0.10
@@ -459,16 +457,21 @@ def authorize(cls, key, action, reversal=None, correction=None, margin_after=Non
                   f"and wants a human read. Review `python journal.py --tail 30`, then "
                   f"clear with `python autonomy.py --resume`.")
 
-    m = mode()
-    scoped = None
-    if m == SUPERVISED:
-        # A scoped grant is the ONLY way past this branch, and it is narrow on purpose:
-        # one class, one date range, named in SCOPED_GRANTS. Everything below this line
-        # still runs, so a granted class gets every check and only loses the human confirm.
-        scoped = scoped_grant(cls)
-        if not scoped:
-            return no(f"SUPERVISED until {ACTIVATION.isoformat()}. The proposal is "
-                      f"journalled; the commit still wants an explicit human go.")
+    # The owner's charter: a freeze first (it beats any dial), then the dial for this class.
+    # An unreadable charter REFUSES. Guessing a limit is how a check quietly stops running.
+    try:
+        fz = charter.frozen(key, cls)
+        if fz:
+            return no(f"FROZEN until {fz['until']} by the owner ({fz['id']}): {fz['plain']}")
+        m = mode()
+        allowed, dial_note = dial_allows(cls, m)
+        if not allowed:
+            return no(dial_note)
+        floor = charter.limit("offer_min_margin" if is_offer else "autonomous_min_margin")
+    except charter.CharterError as e:
+        return no(f"the charter could not be read ({e}). Refusing rather than guessing a limit.")
+    # Everything below still runs on an 'auto' action: the dial skips the human confirm and
+    # nothing else.
 
     # An action nobody can walk back is never autonomous. This is the rule that makes
     # PURCHASE structurally impossible to authorize rather than merely disallowed.
@@ -505,7 +508,6 @@ def authorize(cls, key, action, reversal=None, correction=None, margin_after=Non
                   f"and checked. Refusing to act without it rather than assuming it is "
                   f"fine.")
 
-    floor = MIN_MARGIN_OFFER if is_offer else MIN_MARGIN_AUTONOMOUS
     if margin_after is not None and margin_after < floor:
         return no(f"modelled net margin {margin_after:.1%} is under the "
                   f"{'offers' if is_offer else 'autonomous'} floor of {floor:.0%}")
@@ -536,13 +538,8 @@ def authorize(cls, key, action, reversal=None, correction=None, margin_after=Non
         return no("eBay does not list this as eligible. Eligibility is eBay's call, not "
                   "ours, however good our own maths looks.")
 
-    if scoped:
-        name, g = scoped
-        return Decision(True,
-                        f"allowed by scoped grant {name!r} while {m} ({cls} only, "
-                        f"expires {g['expires'].isoformat()}). Every other class still "
-                        f"wants an explicit go.", m, cls, key)
-    return Decision(True, f"allowed under {m} mode", m, cls, key)
+    return Decision(True, f"allowed by the {dial_note} while {m}. Every class whose dial "
+                          f"is not 'auto' still wants the owner's yes.", m, cls, key)
 
 
 # ---------------------------------------------------------------------- preflight
@@ -634,13 +631,15 @@ def describe():
              f"  today   {day} ({src})",
              f"  mode    {m}"]
     if m == SUPERVISED and day:
-        lines.append(f"          autonomous from {ACTIVATION.isoformat()} "
-                     f"({(ACTIVATION - day).days} days)")
-    lines += ["", "  AUTONOMOUS (runs unattended, refuses rather than asks)"]
+        lines.append(f"          open-ended 'auto' dials take effect from "
+                     f"{ACTIVATION.isoformat()} ({(ACTIVATION - day).days} days)")
+    lines += ["", "  CAPABLE OF RUNNING UNATTENDED. Whether each one may is its charter dial "
+                  "(python charter.py)"]
     for c, s in CLASSES.items():
         if s["disposition"] == AUTO:
-            lines.append(f"    {c:<11} cap {s['daily_cap']}/day  undo by {s['undo']:<10} "
-                         f"{s['what']}")
+            ok, _ = dial_allows(c, m)
+            lines.append(f"    {c:<11} {'RUNS' if ok else 'wants a yes':<12} cap "
+                         f"{s['daily_cap']}/day  undo by {s['undo']:<10} {s['what']}")
     lines += ["", "  OWNER-ONLY (no setting in this file unlocks these)"]
     for c, s in CLASSES.items():
         if s["disposition"] == OWNER_ONLY:
@@ -648,8 +647,9 @@ def describe():
     lines += ["",
               f"  store-wide proactive cap   {DAILY_STORE_WIDE_CAP}/day "
               f"(reactive classes {', '.join(REACTIVE)} exempt)",
-              f"  net margin floor           {MIN_MARGIN_AUTONOMOUS:.0%} "
-              f"({MIN_MARGIN_OFFER:.0%} for watcher offers)",
+              f"  net margin floor           "
+              f"{charter.limit('autonomous_min_margin'):.0%} "
+              f"({charter.limit('offer_min_margin'):.0%} for watcher offers), from the charter",
               f"  price step / total drift   {MAX_PRICE_STEP_PCT:.0%} / "
               f"{MAX_PRICE_DRIFT_PCT:.0%}, absolute floor ${PRICE_FLOOR_ABS}",
               f"  banned claims              {len(NEVER_CLAIM_GLOBAL)} global + "
@@ -700,6 +700,41 @@ def selftest():
             ok = False
         else:
             print("  cached activation survives an offline day OK")
+
+        # THE DIALS, AGAINST THE REAL CHARTER. Crossing ACTIVATION no longer arms a class
+        # whose dial reads 'ask'. This is the property the owner approved on 2026-09-24:
+        # nothing becomes more autonomous until the owner turns a dial.
+        good = dict(action="x", reversal="python undo.py", margin_after=0.28)
+        d = authorize("PRICING", "k", **good)
+        check("an 'ask' dial still refuses after ACTIVATION", d, False)
+        if "dial" not in d.reason:
+            print(f"  FAIL: wrong reason for the ask dial: {d.reason}")
+            ok = False
+        os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-10-01"
+        check("a frozen kit is refused for COPY inside the freeze",
+              authorize("COPY", "cruise-kit", action="x", reversal="u"), False)
+        d = authorize("FULFILMENT", "cruise-kit", **good)
+        if "FROZEN" in d.reason:
+            print(f"  FAIL: the kit freeze leaked into FULFILMENT: {d.reason}")
+            ok = False
+        else:
+            print("  the kit freeze does not touch FULFILMENT OK")
+        os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-09-20"
+        check("the dated MEDIA dial runs while SUPERVISED",
+              authorize("MEDIA", "remote-organizer-4", action="x", reversal="u"), True)
+        check("the MEDIA dial still loses to the kit freeze",
+              authorize("MEDIA", "dive-nav-kit", action="x", reversal="u"), False)
+        os.environ["WAVEBREAK_FAKE_TODAY"] = (ACTIVATION + dt.timedelta(days=1)).isoformat()
+        check("the MEDIA dial is closed after its until date",
+              authorize("MEDIA", "remote-organizer-4", action="x", reversal="u"), False)
+        (Path(td) / "broken.json").write_text("{", encoding="utf-8")
+        os.environ["WAVEBREAK_CHARTER"] = str(Path(td) / "broken.json")
+        check("an unreadable charter refuses (fails closed)",
+              authorize("MEDIA", "remote-organizer-4", action="x", reversal="u"), False)
+
+        # Everything below tests the MECHANISM, so it runs on a copy of the charter with every
+        # non-'never' dial turned to auto. Testing today's settings is the charter's own job.
+        charter.test_copy(td)
 
         good = dict(action="x", reversal="python undo.py", margin_after=0.28)
         check("plain pricing action allowed", authorize("PRICING", "k", **good), True)
@@ -793,7 +828,7 @@ def selftest():
         check("circuit breaker halts even a reactive class",
               authorize("FULFILMENT", "k", **good), False)
 
-        for k in ("WAVEBREAK_JOURNAL", "WAVEBREAK_FAKE_TODAY"):
+        for k in ("WAVEBREAK_JOURNAL", "WAVEBREAK_FAKE_TODAY", "WAVEBREAK_CHARTER"):
             os.environ.pop(k, None)
     return ok
 

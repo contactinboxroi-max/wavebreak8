@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""_test_scoped_grant.py - prove the scoped grant lets MEDIA through and NOTHING else.
+"""_test_scoped_grant.py - prove the MEDIA dial lets MEDIA through and NOTHING else.
+
+SINCE 2026-09-24 THE "SCOPED GRANT" IS THE MEDIA DIAL IN THE OWNER'S CHARTER ('auto' until
+2026-10-16), replacing autonomy.SCOPED_GRANTS. The file keeps its name so its history reads on.
 
 THE ASSERTIONS THAT MATTER, and the second is the one that would catch a mistake:
 
@@ -16,10 +19,14 @@ THE ASSERTIONS THAT MATTER, and the second is the one that would catch a mistake
 
     python _test_scoped_grant.py
 """
+import json
+import os
 import sys
-from datetime import date
+import tempfile
+from pathlib import Path
 
 import autonomy as A
+import charter
 
 def refused_for_supervision(reason):
     """True when the refusal is BECAUSE the store is supervised, as opposed to any other reason.
@@ -62,7 +69,7 @@ def main():
     # empty day is a test that lies on a busy one.
     if d.ok:
         check("MEDIA allowed", True, True)
-        check("reason names the grant", "scoped grant" in d.reason, True)
+        check("reason names the MEDIA dial", "charter dial MEDIA=auto" in d.reason, True)
     else:
         check("MEDIA got past SUPERVISED (refused later, by the cap)",
               not refused_for_supervision(d.reason), True)
@@ -82,13 +89,16 @@ def main():
         check(f"{cls} says OWNER-ONLY", "OWNER-ONLY" in d.reason, True)
 
     print("\n4. the expiry actually closes the door")
-    real = A.SCOPED_GRANTS["reskin-2026-09"]["expires"]
-    A.SCOPED_GRANTS["reskin-2026-09"]["expires"] = date(2020, 1, 1)
-    d = A.authorize("MEDIA", "kayak-seat-kit", action="x", reversal="x",
-                    journal_refusal=False)
-    check("expired grant refuses MEDIA for supervision",
-          refused_for_supervision(d.reason), True)
-    A.SCOPED_GRANTS["reskin-2026-09"]["expires"] = real
+    with tempfile.TemporaryDirectory() as td:
+        c = json.loads(charter.PATH.read_text(encoding="utf-8"))
+        c["dials"]["MEDIA"]["until"] = "2020-01-01"
+        (Path(td) / "c.json").write_text(json.dumps(c), encoding="utf-8")
+        os.environ["WAVEBREAK_CHARTER"] = str(Path(td) / "c.json")
+        d = A.authorize("MEDIA", "kayak-seat-kit", action="x", reversal="x",
+                        journal_refusal=False)
+        check("expired dial refuses MEDIA for supervision",
+              refused_for_supervision(d.reason), True)
+        os.environ.pop("WAVEBREAK_CHARTER")
     d = A.authorize("MEDIA", "kayak-seat-kit", action="x", reversal="x",
                     journal_refusal=False)
     # Expired must mean SUPERVISED refuses it. Restored must mean it is NOT refused for being
@@ -113,8 +123,8 @@ def main():
     check("a granted class is NOT refused for being supervised",
           "SUPERVISED" not in d.reason, True)
     print(f"        authorize() refused it for: {d.reason}")
-    print("        (the cap, which runs BEFORE honesty; on an empty budget this is the")
-    print("         banned-claim reason instead)")
+    print("        (the kit freeze until 2026-10-16, which runs first; after it, the cap on a")
+    print("         full day, or the banned-claim reason on an empty one)")
 
     print("\n6. MEDIA has no reversal -> refused even with the grant")
     d = A.authorize("MEDIA", "kayak-seat-kit", action="x", journal_refusal=False)

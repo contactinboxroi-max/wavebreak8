@@ -1,0 +1,309 @@
+#!/usr/bin/env python3
+"""goals.py - where the store stands against each goal in the owner's charter. READ-ONLY.
+
+The charter (product data/autonomy/charter.json) holds WHAT the owner wants. This works out
+WHERE WE ARE, fresh, every run, from the same checks the rest of the repo already trusts
+(store_status.py, verify.py, suppliers.py, scorecard.py, the calendar). It keeps no copy of any
+number, because a written copy of a live fact is how this repo has gone stale most often
+(docs/goal-driven-design.md section 8).
+
+Each goal reads one of:
+    ok       met, or on pace
+    behind   not met and not on pace, or something needs doing now
+    unknown  could not be read. NEVER a clean bill of health, and never an old number.
+
+Then one FRESHNESS line, which should read all zeros:
+    charter entries due for review, gauges that could not read, recent branches holding work
+    that master does not have, rules re-defined outside the charter, open diary items tied to
+    no goal.
+
+    python goals.py            # every goal, then the freshness line
+    python goals.py --selftest
+
+Exit 0 all ok, 10 something is behind or stale, 1 something could not be read.
+"""
+import datetime as dt
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import charter
+import clock
+
+HERE = Path(__file__).parent
+CALENDAR = HERE / "product data" / "autonomy" / "calendar.json"
+
+OK, BEHIND, UNKNOWN = "ok", "behind", "unknown"
+RECENT_BRANCH_DAYS = 14
+
+
+def _calendar():
+    try:
+        return {o["id"]: o for o in json.loads(CALENDAR.read_text(encoding="utf-8"))["obligations"]}
+    except (OSError, ValueError, KeyError):
+        return None
+
+
+def _status_rows(rows):
+    """store_status rows are (line, needs_action, ok). Fold them into one gauge reading."""
+    failed = [line for line, _, ok in rows if not ok]
+    if failed:
+        return UNKNOWN, "; ".join(failed)
+    acting = [line for line, needs, _ in rows if needs]
+    if acting:
+        return BEHIND, "; ".join(acting)
+    return OK, "; ".join(line for line, _, _ in rows)
+
+
+# ------------------------------------------------------------------------- gauges
+
+def g_orders(goal, today):
+    import store_status as S
+    return _status_rows([S.check_orders(), S.check_deliveries()])
+
+
+def losing_tiers(listings, fee_pct, fee_fixed):
+    """Every registry tier that nets under $0 at its registry price, fees and ad included."""
+    out = []
+    for ls in listings:
+        promo = float(ls.get("promotedPct") or 0)
+        for t in ls.get("tiers") or []:
+            price, landed = float(t["price"]), float(t["landed"])
+            net = price * (1 - fee_pct - promo) - fee_fixed - landed
+            if net < 0:
+                out.append(f"{ls['key']} ${price:.2f} nets ${net:.2f}")
+    return out
+
+
+def g_no_loss(goal, today):
+    import list as L
+    import store_status as S
+    state, text = _status_rows([S.check_drift(), S.check_suppliers()])
+    if state == UNKNOWN:
+        return state, text
+    try:
+        reg = json.loads((HERE / "listings.json").read_text(encoding="utf-8"))["listings"]
+        losing = losing_tiers(reg, *L.fees_model())
+    except (OSError, ValueError, KeyError, TypeError, SystemExit) as e:
+        return UNKNOWN, f"could not price the registry: {e}"
+    if losing:
+        return BEHIND, "losing money: " + "; ".join(losing)
+    if state == BEHIND:
+        return BEHIND, text
+    return OK, f"every registry tier nets $0 or more; {text}"
+
+
+def pace(n, target, since, by, today):
+    """(state, words) for a count goal with a deadline, on a straight line from `since`."""
+    left = max(target - n, 0)
+    days_left = (by - today).days
+    if n >= target:
+        return OK, f"met: {n} of {target}"
+    if days_left < 0:
+        return BEHIND, f"missed: {n} of {target} by {by}"
+    expected = target * max((today - since).days, 0) / max((by - since).days, 1)
+    per_week = left / max(days_left, 1) * 7
+    words = (f"{n} of {target}, {days_left} days left to {by}, "
+             f"need about {per_week:.1f} a week")
+    return (OK, f"on pace: {words}") if n >= expected else (BEHIND, f"behind pace: {words}")
+
+
+def g_sales(goal, today):
+    import list as L
+    import scorecard as SC
+    try:
+        now = dt.datetime.now(dt.timezone.utc)
+        sold = SC.sales(L.mint_access_token(), now)
+    except (Exception, SystemExit) as e:
+        return UNKNOWN, f"could not read eBay orders ({type(e).__name__}: {str(e)[:80]})"
+    since = dt.date.fromisoformat(goal["since"])
+    n = len({s["order"] for s in sold if s["at"].date() >= since})
+    return pace(n, goal["target"], since, dt.date.fromisoformat(goal["by"]), today)
+
+
+def g_manual_read(goal, today):
+    cal = _calendar()
+    ob = (cal or {}).get(goal["obligation"])
+    if not ob:
+        return UNKNOWN, f"diary item {goal['obligation']} not found"
+    last, result = ob.get("last_read"), ob.get("last_result")
+    if not (last and result):
+        return UNKNOWN, "never recorded"
+    age = (today - dt.date.fromisoformat(last)).days
+    if age > goal["max_age_days"]:
+        return UNKNOWN, f"last read {last}, {age} days ago: too old to trust"
+    if result != goal["target"]:
+        return BEHIND, f"read {result!r} on {last}, target {goal['target']!r}"
+    return OK, f"{result} as of {last} (a manual read; next due {ob.get('due')})"
+
+
+def g_obligation(goal, today):
+    cal = _calendar()
+    ob = (cal or {}).get(goal["obligation"])
+    if not ob:
+        return UNKNOWN, f"diary item {goal['obligation']} not found"
+    if ob.get("done"):
+        return OK, f"done {ob.get('last_read')}: {(ob.get('outcome') or '')[:90]}"
+    due = dt.date.fromisoformat(ob["due"])
+    if due > today:
+        return OK, f"due {due}, in {(due - today).days} days"
+    late = (today - due).days
+    return BEHIND, f"due {due}" + (f", {late} days overdue" if late else ", due today")
+
+
+GAUGES = {"orders": g_orders, "no_loss": g_no_loss, "sales": g_sales,
+          "manual_read": g_manual_read, "obligation": g_obligation}
+
+
+def read(today=None):
+    """[(goal, state, words)] in the owner's order. A gauge that raises reads UNKNOWN."""
+    if today is None:
+        today, _ = clock.today()
+    out = []
+    for g in charter.goals():
+        try:
+            state, words = GAUGES[g["gauge"]](g, today)
+        except Exception as e:
+            state, words = UNKNOWN, f"gauge failed: {type(e).__name__}: {e}"
+        out.append((g, state, words))
+    return out
+
+
+# ----------------------------------------------------------------------- freshness
+
+def _git(*args):
+    return subprocess.run(["git", *args], cwd=HERE, capture_output=True, text=True,
+                          timeout=30).stdout.strip()
+
+
+def recent_unmerged(today, days=RECENT_BRANCH_DAYS):
+    """Branches touched in the last `days` that hold commits master does not. None when this
+    clone cannot tell (shallow, no remote refs): unknown, never an empty all-clear."""
+    try:
+        if _git("rev-parse", "--is-shallow-repository") != "false":
+            return None
+        refs = _git("for-each-ref", "--format=%(refname:short) %(committerdate:short)",
+                    "refs/remotes/origin").splitlines()
+        if not any(r.startswith("origin/master ") for r in refs):
+            return None
+        cutoff = today - dt.timedelta(days=days)
+        out = []
+        for line in refs:
+            ref, day = line.rsplit(" ", 1)
+            if ref in ("origin/master", "origin/HEAD", "origin") or dt.date.fromisoformat(day) < cutoff:
+                continue
+            # A branch that shares no history with master is storage by construction (the
+            # AliExpress token vault is one), not work waiting to merge.
+            if not _git("merge-base", "origin/master", ref):
+                continue
+            if int(_git("rev-list", "--count", f"origin/master..{ref}") or 0):
+                out.append(ref.replace("origin/", ""))
+        return out
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return None
+
+
+def freshness(results, today):
+    """(items, words). items counts things that are stale; words is the one-line summary."""
+    due = charter.due_for_review(today)
+    unknown = [g["id"] for g, state, _ in results if state == UNKNOWN]
+    branches = recent_unmerged(today)
+    dup = charter.duplicates()
+    cal = _calendar() or {}
+    live = {g["id"] for g in charter.goals()}
+    untied = [i for i, o in cal.items() if not o.get("done") and o.get("goal") not in live]
+    parts = [f"{len(due)} charter entr{'y' if len(due) == 1 else 'ies'} due for review",
+             f"{len(unknown)} unknown",
+             (f"{len(branches)} recent branch(es) not on master" if branches is not None
+              else "branches not checked here (shallow clone)"),
+             f"{len(dup)} rule(s) re-defined outside the charter",
+             f"{len(untied)} open diary item(s) tied to no goal"]
+    detail = []
+    if due:
+        detail.append("review: " + ", ".join(f"{s} {i} ({d})" for s, i, d in due))
+    if branches:
+        detail.append("not on master: " + ", ".join(branches))
+    if dup:
+        detail.append("re-defined: " + ", ".join(f"{f} {n}" for f, n in dup))
+    if untied:
+        detail.append("no goal: " + ", ".join(untied))
+    items = len(due) + len(unknown) + len(branches or []) + len(dup) + len(untied)
+    return items, "; ".join(parts), detail
+
+
+def main():
+    if "--selftest" in sys.argv[1:]:
+        return 0 if selftest() else 1
+    today, src = clock.today()
+    try:
+        results = read(today)
+    except charter.CharterError as e:
+        print(f"GOALS COULD NOT BE READ: {e}")
+        return 1
+    print(f"GOALS  {today} ({src})\n")
+    for g, state, words in results:
+        print(f"  {g['rank']}. [{state.upper():^7}] {g['plain']}")
+        print(f"               {words}")
+        if state != OK and g.get("playbook"):
+            print(f"               what to do: {g['playbook']}")
+    items, line, detail = freshness(results, today)
+    print(f"\nFRESHNESS  {line}")
+    for d in detail:
+        print(f"           {d}")
+    if any(state == UNKNOWN for _, state, _ in results):
+        return 1
+    return 10 if items or any(state == BEHIND for _, state, _ in results) else 0
+
+
+def selftest():
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    d = dt.date
+    want("day one with no sales is on pace", pace(0, 20, d(2026, 9, 24), d(2026, 11, 15),
+                                                   d(2026, 9, 24))[0] == OK)
+    st, words = pace(0, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 10, 10))
+    want(f"no sales by 2026-10-10 is behind ({words})", st == BEHIND)
+    want("20 sales is met", pace(20, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 10, 1))[0] == OK)
+    want("short after the deadline is missed",
+         pace(3, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 11, 20))[1].startswith("missed"))
+    want("a weekly need of about 2.7 on day one",
+         "2.7 a week" in pace(0, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 9, 24))[1])
+
+    rows = [("A line", False, True), ("B line", True, True)]
+    want("a needed action reads behind", _status_rows(rows)[0] == BEHIND)
+    want("a failed check reads unknown, never ok",
+         _status_rows(rows + [("C failed", False, False)])[0] == UNKNOWN)
+
+    reg = [{"key": "k", "promotedPct": 0.02, "tiers": [{"price": "7.99", "landed": 4.85},
+                                                       {"price": "7.99", "landed": 9.00}]}]
+    want("a tier under $0 is found, a profitable one is not",
+         losing_tiers(reg, 0.1554, 0.40) == ["k $7.99 nets $-2.81"])
+
+    goal = {"obligation": "pivot-readout-2026-10-16"}
+    want("the readout reads ok before its date", g_obligation(goal, d(2026, 10, 1))[0] == OK)
+    want("the readout reads behind after its date", g_obligation(goal, d(2026, 10, 20))[0] == BEHIND)
+    std = {"obligation": "seller-standards-check", "target": "Above Standard", "max_age_days": 95}
+    want("a fresh manual read is ok", g_manual_read(std, d(2026, 9, 24))[0] == OK)
+    want("a manual read older than its limit is unknown, not ok",
+         g_manual_read(std, d(2027, 3, 1))[0] == UNKNOWN)
+
+    saved = dict(GAUGES)     # stub every gauge, so this test never touches the network
+    GAUGES.update({k: (lambda g, t: (OK, "stub")) for k in GAUGES})
+    GAUGES["orders"] = lambda g, t: 1 / 0
+    try:
+        res = read(d(2026, 9, 24))
+        want("a gauge that raises reads unknown", res[0][1] == UNKNOWN)
+        want("the other gauges still read", all(r[1] == OK for r in res[1:]))
+    finally:
+        GAUGES.update(saved)
+    return ok
+
+
+if __name__ == "__main__":
+    sys.exit(main())

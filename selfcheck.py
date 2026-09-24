@@ -96,6 +96,45 @@ def check_policy_integrity(f):
     f.add(OK, "policy", f"{len(autonomy.CLASSES)} classes, all with cap and undo path")
 
 
+def check_charter(f):
+    """The owner's charter (product data/autonomy/charter.json): it loads under its own rules,
+    the four owner-only kinds stay 'never', every action class has a dial, no rule the charter
+    owns is re-defined in code, every freeze names a live registry listing, and every goal that
+    reads a diary item finds it. docs/goal-driven-design.md section 9 is why each exists."""
+    import autonomy
+    import charter
+    try:
+        c = charter.load()
+    except charter.CharterError as e:
+        f.add(FAIL, "charter", str(e)[:200], "fix product data/autonomy/charter.json")
+        return
+    missing = [k for k in autonomy.CLASSES if k not in c["dials"]]
+    if missing:
+        f.add(FAIL, "charter", f"action class(es) with no dial: {', '.join(missing)}",
+              "add a dial; an unknown kind reads 'ask', but say so explicitly")
+    dup = charter.duplicates()
+    if dup:
+        f.add(FAIL, "charter", "rule re-defined outside the charter: "
+              + ", ".join(f"{a} {b}" for a, b in dup), "read it with charter.limit() instead")
+    keys = {l.get("key") for l in json.loads(_read("listings.json") or "{}").get("listings", [])}
+    ghosts = sorted({k for fz in c.get("freezes") or [] for k in fz["keys"] if k not in keys})
+    if ghosts:
+        f.add(WARN, "charter", f"freeze names listing(s) not in listings.json: {', '.join(ghosts)}",
+              "a listing ended or was renamed; update the freeze")
+    cal = {o.get("id") for o in json.loads(
+        _read("product data/autonomy/calendar.json") or "{}").get("obligations", [])}
+    lost = [g["id"] for g in c["goals"] if g.get("obligation") and g["obligation"] not in cal]
+    if lost:
+        f.add(FAIL, "charter", f"goal(s) point at a diary item that does not exist: {', '.join(lost)}",
+              "the gauge would read unknown forever")
+    due = charter.due_for_review()
+    if due:
+        f.add(WARN, "charter", "due for the owner's review: "
+              + ", ".join(f"{a} {b} ({d})" for a, b, d in due), "ask the owner: keep, change or drop?")
+    f.add(OK, "charter", f"{len(c['goals'])} goals, {len(c['limits'])} limits, "
+          f"{len(c.get('freezes') or [])} freezes, {len(c['dials'])} dials")
+
+
 def check_plays_are_learnable(f):
     """A play with no metric can never be scored, so it can never be improved on.
 
@@ -276,7 +315,8 @@ def check_routing_layer(f):
 def check_new_modules_have_selftests(f):
     """Any module in the autonomy spine must be able to prove it still works."""
     spine = ["clock.py", "journal.py", "autonomy.py", "write_gate.py", "metrics.py",
-             "learn.py", "autopilot.py", "selfcheck.py"]
+             "learn.py", "autopilot.py", "selfcheck.py", "charter.py", "goals.py",
+             "tickets.py", "inbox.py"]
     for name in spine:
         src = _read(name)
         if not src:
@@ -328,7 +368,8 @@ def check_spine_selftests_pass(f, run=True):
     if not run:
         return
     spine = ["clock.py", "journal.py", "autonomy.py", "write_gate.py", "metrics.py",
-             "learn.py", "autopilot.py", "selfcheck.py"]
+             "learn.py", "autopilot.py", "selfcheck.py", "charter.py", "goals.py",
+             "tickets.py", "inbox.py"]
     for name in spine:
         try:
             r = subprocess.run([sys.executable, str(HERE / name), "--selftest"],
@@ -347,6 +388,7 @@ def check_spine_selftests_pass(f, run=True):
 
 CHECKS = [
     check_policy_integrity,
+    check_charter,
     check_gate_is_wired,
     check_plays_are_learnable,
     check_registry_fields_have_a_checker,
@@ -417,6 +459,23 @@ def selftest():
     f3 = Findings()
     check_policy_integrity(f3)
     want("passes again once restored", not f3.failed())
+
+    # A charter that unlocks an owner-only kind must be caught.
+    import os
+    import tempfile
+    import charter
+    with tempfile.TemporaryDirectory() as td:
+        c = json.loads(charter.PATH.read_text(encoding="utf-8"))
+        c["dials"]["TERMS"]["dial"] = "auto"
+        (Path(td) / "c.json").write_text(json.dumps(c), encoding="utf-8")
+        os.environ["WAVEBREAK_CHARTER"] = str(Path(td) / "c.json")
+        f5 = Findings()
+        check_charter(f5)
+        os.environ.pop("WAVEBREAK_CHARTER")
+    want("catches the charter unlocking TERMS", bool(f5.failed()))
+    f6 = Findings()
+    check_charter(f6)
+    want("the real charter passes", not f6.failed())
 
     f4 = Findings()
     check_honesty_claims_absent_from_live_copy(f4)

@@ -28,12 +28,15 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+import charter
 import list as L
 import active_listings as A
 import order_prep as OP
 
-GOAL_SALES, GOAL_DATE = 20, date(2026, 11, 15)
-PLAN_START = datetime(2026, 9, 24, tzinfo=timezone.utc)
+# The goal lives in the owner's charter (goal feedback-runway), so it has one home.
+_GOAL = charter.goal("feedback-runway")
+GOAL_SALES, GOAL_DATE = _GOAL["target"], date.fromisoformat(_GOAL["by"])  # from charter.
+PLAN_START = datetime.fromisoformat(_GOAL["since"]).replace(tzinfo=timezone.utc)  # from charter.
 NEW_SINCE = datetime(2026, 9, 23, tzinfo=timezone.utc)
 CLEANUP_DAYS = 30
 LISTINGS = Path(__file__).with_name("listings.json")

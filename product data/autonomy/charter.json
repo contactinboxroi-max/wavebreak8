@@ -1,0 +1,145 @@
+{
+ "_note": "THE OWNER'S DECISIONS, AND NOTHING ELSE. Goals, limits, freezes and approval dials. This file holds no fact about the store: every 'where are we' number is worked out fresh by `python goals.py` when it is read, because a written copy of a live fact is the most common way this repo has gone stale (docs/goal-driven-design.md section 8). ONE HOME PER RULE: code reads these values through charter.py and must not restate them; selfcheck.py fails on a re-definition. EVERY ENTRY CARRIES A SOURCE AND A REVIEW DATE; on that date the daily message asks the owner to keep, change or drop it. The owner never edits this by hand: the owner says it in chat, Claude shows the change in plain words, the owner says yes, Claude commits it to master the same day. THE FOUR OWNER-ONLY KINDS (PURCHASE, TERMS, CREDENTIAL, ACCOUNT) MUST STAY 'never'; charter.py refuses to load otherwise. A FREEZE BEATS A DIAL. Created 2026-09-24.",
+ "goals": [
+  {
+   "id": "orders-arrive",
+   "rank": 1,
+   "plain": "Every order ships on time with tracking and arrives before the latest date eBay promised the buyer.",
+   "gauge": "orders",
+   "why": "Both lifetime negatives are fulfilment failures (a cancellation and 'Never got it'). The July 2026 order shipped with no tracking.",
+   "playbook": "docs/map/processes/fulfil-order.md",
+   "source": "owner, chat 2026-09-24 (goal order confirmed)",
+   "review_on": "2026-12-31"
+  },
+  {
+   "id": "no-loss",
+   "rank": 2,
+   "plain": "No live listing loses money at its registry price, and no live listing depends on a dead supplier.",
+   "gauge": "no_loss",
+   "why": "Supplier link rot always fails silently (the page still loads), and a margin read off a registry that has drifted from live eBay is fiction.",
+   "playbook": "docs/fulfillment.md",
+   "source": "owner, chat 2026-09-24 (goal order confirmed)",
+   "review_on": "2026-12-31"
+  },
+  {
+   "id": "feedback-runway",
+   "rank": 3,
+   "plain": "20 sales by 2026-11-15, counted from 2026-09-24, so new feedback lands before the badge decays. A sale on any listing counts.",
+   "gauge": "sales",
+   "target": 20,
+   "since": "2026-09-24",
+   "by": "2026-11-15",
+   "why": "8 of the 10 supporting positives age out between 2026-11-27 and 2026-12-30, and only about half of buyers leave feedback (29 feedbacks on 56 items sold).",
+   "playbook": "docs/feedback-batch.md",
+   "source": "CLAUDE.md FIFTH amendment, 2026-09-24; order confirmed by the owner 2026-09-24",
+   "review_on": "2026-11-15"
+  },
+  {
+   "id": "standing",
+   "rank": 4,
+   "plain": "The seller level stays Above Standard.",
+   "gauge": "manual_read",
+   "obligation": "seller-standards-check",
+   "target": "Above Standard",
+   "max_age_days": 95,
+   "why": "Seller level drives Best Match placement. eBay's dashboard is readable only in a signed-in browser, so this gauge is a dated manual read, never a live one.",
+   "playbook": "docs/account-standing.md",
+   "source": "owner, chat 2026-09-24 (goal order confirmed)",
+   "review_on": "2026-12-31"
+  },
+  {
+   "id": "kits-readout",
+   "rank": 5,
+   "plain": "Call the stop-or-pivot verdict on the 16 kits on 2026-10-16, by the rule set in advance.",
+   "gauge": "obligation",
+   "obligation": "pivot-readout-2026-10-16",
+   "why": "The one decision the 2026-09-16 freeze exists to protect.",
+   "playbook": "product data/autonomy/calendar.json (pivot-readout-2026-10-16, its 'then')",
+   "source": "CLAUDE.md, 2026-09-16 decision rule; owner, chat 2026-09-24 (goal order confirmed)",
+   "review_on": "2026-10-17"
+  }
+ ],
+ "limits": {
+  "new_product_min_net_usd": {
+   "value": 1.0,
+   "plain": "A new single product must make at least $1.00 net per sale at the price that actually sells, with fees from the fee model, the ad included, and landed cost including about 7.5% sales tax.",
+   "source": "CLAUDE.md FIFTH amendment rule 1, 2026-09-24",
+   "review_on": "2026-11-15"
+  },
+  "new_product_default_ad": {
+   "value": 0.02,
+   "plain": "The ad rate proposed for a new single product unless there is a reason for another. Cards show profit at this rate and at 12%.",
+   "source": "docs/feedback-batch.md, owner decision 2026-09-24",
+   "review_on": "2026-11-15"
+  },
+  "new_listings_per_day": {
+   "value": 5,
+   "plain": "At most 5 new-listing cards a day, approved in one reply, published one at a time.",
+   "source": "CLAUDE.md FIFTH amendment rule 2, 2026-09-24",
+   "review_on": "2026-11-15"
+  },
+  "autonomous_min_margin": {
+   "value": 0.12,
+   "plain": "A change made without the owner's yes that touches money must leave at least this net margin.",
+   "source": "autonomy.py MIN_MARGIN_AUTONOMOUS since 2026-08-20; moved here 2026-09-24",
+   "review_on": "2026-12-31"
+  },
+  "offer_min_margin": {
+   "value": 0.06,
+   "plain": "An offer to watchers may not take any variation tier under this net margin after the discount.",
+   "source": "CLAUDE.md growth-send exception, 2026-07-28 (lowered from 8%)",
+   "review_on": "2026-12-31"
+  }
+ },
+ "freezes": [
+  {
+   "id": "kits-2026-10-16",
+   "plain": "The 16 kits: no copy, price, gallery, title or bid change, and no end or republish, so the 2026-10-16 readout still means something.",
+   "keys": [
+    "pro-dive-kit",
+    "snorkel-care-kit",
+    "kids-snorkel-set",
+    "family-bundle",
+    "beach-dry-set-v4",
+    "dive-nav-kit",
+    "cruise-kit",
+    "pool-swim-kit",
+    "adventure-drybag-kit",
+    "swim-buoy-kit",
+    "dive-light-kit",
+    "kayak-deck-bag-kit",
+    "scuba-mesh-gear-bag-kit",
+    "surf-changing-mat-kit",
+    "ski-snowboard-travel-kit",
+    "fishing-tool-kit"
+   ],
+   "classes": ["COPY", "PRICING", "PROMO", "MEDIA", "LISTING"],
+   "until": "2026-10-16",
+   "source": "CLAUDE.md, the 2026-09-16 freeze as restated in its FOURTH amendment, 2026-09-23"
+  },
+  {
+   "id": "dive-nav-pos0",
+   "plain": "dive-nav 158112804122 gallery position 0 does not change: it is the live hero-image test (baseline 637 ad impressions, 0 clicks).",
+   "keys": ["dive-nav-kit"],
+   "classes": ["MEDIA"],
+   "until": "2026-10-16",
+   "source": "CLAUDE.md, 2026-09-19 amendment; re-confirmed by the owner 2026-09-23"
+  }
+ ],
+ "dials": {
+  "PRICING": {"dial": "ask", "plain": "Change a live listing's price or volume-pricing tiers.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
+  "PROMO": {"dial": "ask", "plain": "Change a promoted bid, or enrol or remove an ad.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
+  "COPY": {"dial": "ask", "plain": "Rewrite a live title, aspect, description or cross-link.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
+  "LISTING": {"dial": "ask", "plain": "End, republish or change the policy on a live listing.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
+  "NEW_LISTING": {"dial": "batch", "plain": "Publish a NEW listing from a card the owner approved. One reply may approve several cards; each is published one at a time. The yes covers exactly what the card showed.", "source": "CLAUDE.md FIFTH amendment rule 2, 2026-09-24", "review_on": "2026-11-15"},
+  "MEDIA": {"dial": "auto", "until": "2026-10-16", "plain": "Compose and attach gallery images or video, without a per-listing yes. Every other check still runs, and the kits freeze still wins.", "source": "owner, 2026-09-19, the brand re-skin (was autonomy.SCOPED_GRANTS['reskin-2026-09'])", "review_on": "2026-10-16"},
+  "FULFILMENT": {"dial": "ask", "plain": "Upload tracking to eBay. Order prep and delivery checks are reads and always run.", "source": "CLAUDE.md FIFTH amendment: per-action go on purchases and tracking uploads", "review_on": "2026-10-17"},
+  "MESSAGE": {"dial": "ask", "plain": "Reply to a buyer.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
+  "GROWTH": {"dial": "ask", "plain": "Send an offer to watchers.", "source": "CLAUDE.md growth-send exception, 2026-07-28", "review_on": "2026-10-17"},
+  "SUPPLIER_EMAIL": {"dial": "batch", "plain": "Email suppliers asking for prices and terms, after the owner OKs the supplier list AND the email text. Never accepts terms, signs up or pays.", "source": "CLAUDE.md FIFTH amendment rule 3, 2026-09-24", "review_on": "2026-11-15"},
+  "PURCHASE": {"dial": "never", "plain": "Pay for anything.", "source": "CLAUDE.md and autonomy.py, owner-only with no exception", "review_on": null},
+  "TERMS": {"dial": "never", "plain": "Accept eBay, AliExpress or other terms or policy changes.", "source": "CLAUDE.md, owner-only with no exception", "review_on": null},
+  "CREDENTIAL": {"dial": "never", "plain": "Rotate or replace an API credential.", "source": "autonomy.py, owner-only", "review_on": null},
+  "ACCOUNT": {"dial": "never", "plain": "Change return, payment or fulfilment policy or the store subscription.", "source": "autonomy.py, owner-only", "review_on": null}
+ }
+}

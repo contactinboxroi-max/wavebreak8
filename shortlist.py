@@ -37,6 +37,7 @@ from pathlib import Path
 
 import requests
 
+import charter
 import cj_screen as C
 import competitor_scout as CS
 import lane_deep as LD
@@ -174,6 +175,17 @@ def near_miss(j):
     return "tests" in j and not j["pass"] and sum(not ok for ok in j["tests"].values()) == 1
 
 
+def clears_new_floor(j):
+    """Fails ONLY the pre-registered 20% test, yet makes the owner's new-product floor ($1.00
+    net at the proposed ad, both from the charter). A feedback-product candidate, not a pass:
+    the 20% rule stays the rule for this shortlist."""
+    if "tests" not in j or j["pass"] or not j.get("typical"):
+        return False
+    failed = [t for t, ok in j["tests"].items() if not ok]
+    return (failed == ["20% at typical"] and
+            charter.new_product_net(j["typical"], j["landed"]) >= charter.limit("new_product_min_net_usd"))
+
+
 def report(date, date_src, rows, seen, runs):
     passes = [dict(lane=r["lane"], **j) for r in rows for j in r.get("judged", []) if j.get("pass")]
     for p in passes:
@@ -187,8 +199,9 @@ def report(date, date_src, rows, seen, runs):
         dry += 1
     dry = 0 if new else dry + 1
     misses = [dict(lane=r["lane"], **j) for r in rows for j in r.get("judged", []) if near_miss(j)]
+    feedback = [m for m in misses if clears_new_floor(m)]
     doc = dict(date=date, dateSource=date_src, lanes=len(rows), passes=passes, newPasses=len(new),
-               runsWithoutNew=dry, nearMisses=misses, rows=rows)
+               runsWithoutNew=dry, nearMisses=misses, newProductFloor=feedback, rows=rows)
 
     def line(p):
         return (f"- **{p['title'][:70]}** ({p['lane']})  \n"
@@ -213,6 +226,10 @@ def report(date, date_src, rows, seen, runs):
     md += ["", "## Near misses (failed exactly one test)", ""]
     md += [f"- {m['title'][:60]} ({m['lane']}): failed "
            f"{', '.join(t for t, ok in m['tests'].items() if not ok)}" for m in misses] or ["None."]
+    floor, ad = charter.limit("new_product_min_net_usd"), charter.limit("new_product_default_ad")
+    md += ["", f"## Fail 20% but make ${floor:.2f} a sale at a {ad:.0%} ad (feedback-product candidates)", ""]
+    md += [f"- {m['title'][:60]} ({m['lane']}): typical ${m['typical']}, landed ${m['landed']}, "
+           f"${charter.new_product_net(m['typical'], m['landed']):.2f} a sale" for m in feedback] or ["None."]
     md += ["", "## What this report cannot tell you", "",
            "- Whether the product looks good, is well made, or copies someone's design (a takedown risk).",
            "- Whether the supplier's price is a one-off deal. The first real order is the test (owner decision, 2026-09-23).",
@@ -240,5 +257,20 @@ def main():
     print(f"\n{len(doc['passes'])} pass, {doc['newPasses']} new. Report: {base.with_suffix('.md')}")
 
 
+def selftest():
+    tests = {"20% at typical": False, "profit at leader": True, "in season": True, "20+ US units": True}
+    j = dict(tests=tests, typical=9.99, landed=4.85)
+    for label, cond in (
+            ("a 20%-only miss that nets $2.99 at 2% is a feedback candidate", clears_new_floor(dict(j, **{"pass": False}))),
+            ("the same product at a $7.50 landed is not", not clears_new_floor(dict(j, landed=7.50, **{"pass": False}))),
+            ("a product failing another test too is not",
+             not clears_new_floor(dict(j, tests=dict(tests, **{"in season": False}), **{"pass": False})))):
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        if not cond:
+            return 1
+    return 0
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    sys.exit(selftest()) if "--selftest" in sys.argv else main()

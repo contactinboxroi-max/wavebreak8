@@ -47,6 +47,7 @@ import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+import charter
 import list as L
 import write_gate
 from active_listings import trading, tag
@@ -62,8 +63,9 @@ HERE = Path(__file__).parent
 REGISTRY = HERE / "listings.json"
 RESTORE_DIR = HERE / "product data" / "reskin_restore"
 
-# The one listing with a position-0 freeze, and why. See CLAUDE.md and docs/brand.md.
-FROZEN_POS0 = {"dive-nav-kit": date(2026, 10, 16)}
+# The one listing with a position-0 freeze, and why. See docs/brand.md. The date lives in the
+# owner's charter (freeze dive-nav-pos0); None once that freeze is removed.
+FROZEN_POS0 = {"dive-nav-kit": charter.freeze_until("dive-nav-pos0")}
 
 # ---------------------------------------------------------------- the plan
 # THE ORDER, and it is HIGHEST-TRAFFIC FIRST rather than newest-first. pro-dive leads because it

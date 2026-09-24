@@ -27,6 +27,7 @@ from pathlib import Path
 import aliexpress_api as A
 import competitor_scout as CS
 import lane_deep as LD
+import charter
 import list as L
 from lane_screen import CANDIDATES
 
@@ -89,6 +90,7 @@ def ae_cost(tok, p):
 def main():
     cands = json.loads(Path(sys.argv[1]).read_text())
     fvf, fixed = L.fees_model()
+    new_ad, new_floor = charter.limit("new_product_default_ad"), charter.limit("new_product_min_net_usd")
     etok, atok = CS.token(), A.token()
     out = []
     for c in cands:
@@ -110,6 +112,10 @@ def main():
                 r["netAtTypical"] = net(typ, r["landed"], fvf, fixed)
                 r["marginAtTypical"] = round(100 * r["netAtTypical"] / typ, 1)
                 r["netNoAd"] = net(typ, r["landed"], fvf, fixed, 0.0)
+                # The owner's rule for new single products, from the charter: $1.00 net at the
+                # proposed ad (2%). A pass here is a candidate, not a go.
+                r["netAtNewAd"] = net(typ, r["landed"], fvf, fixed, new_ad)
+                r["clearsNewFloor"] = r["netAtNewAd"] >= new_floor
                 if top:
                     r["netAtTop"] = net(top["price"], r["landed"], fvf, fixed)
             rows.append(r)
@@ -117,6 +123,8 @@ def main():
                 print(f"   AE {r['pid']} {r['orders']} orders | ${r['price']}+{r['ship']} = ${r['landed']} "
                       f"from {r['shipFrom']} {r['days']}d stock {r['stock']} | net@usual "
                       f"{r.get('netAtTypical')} ({r.get('marginAtTypical')}%) no-ad {r.get('netNoAd')} "
+                      f"@{new_ad:.0%}ad {r.get('netAtNewAd')} "
+                      f"(${new_floor:.2f} floor {'PASS' if r.get('clearsNewFloor') else 'FAIL'}) "
                       f"@top {r.get('netAtTop')} | {r['props']} | {r['title'][:60]}")
             else:
                 print(f"   AE {r['pid']} {r['orders']} orders ERROR {r.get('error')} | {r['title'][:60]}")

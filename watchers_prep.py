@@ -35,6 +35,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+import charter
 import list as L
 import active_listings as A
 
@@ -49,7 +50,9 @@ ORDER_LOOKBACK = 30  # days of orders to scan for "recent sale"
 # this is the script that enforces the CLAUDE.md offers-to-buyers margin floor, so the
 # stale number was authorizing discounts the store could not afford. Read the registry.
 FVF_PCT, FIXED_FEE = L.fees_model()
-MARGIN_FLOOR = 0.06  # CLAUDE.md hard floor: no tier may land under this post-discount
+# CLAUDE.md hard floor: no tier may land under this post-discount. The value lives in the
+# owner's charter (limit offer_min_margin), so it has one home.
+MARGIN_FLOOR = charter.limit("offer_min_margin")
 
 # Max offer % per listing - SOURCE: docs/marketing/growth_sop.md section 1.
 # Keep in sync if that table changes. Protects >=20% net at 12% promoted.

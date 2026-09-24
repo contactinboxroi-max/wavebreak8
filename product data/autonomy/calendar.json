@@ -1,5 +1,5 @@
 {
- "_note": "DATED OBLIGATIONS. Things that come due on a DATE rather than in response to a number moving. autopilot reads this every run and raises anything due as a candidate. WHY IT EXISTS: the rest of the system is reactive, driven by traffic and orders, so a commitment like 'read the A/B at 30 days' is invisible to it. That obligation lived only in CLAUDE.md prose and in whoever remembered it. Prose does not fire. An unattended agent needs its diary in a file it actually reads. Each entry: due (YYYY-MM-DD), what, why, then (the concrete next step), and repeat_days for recurring ones (null = one-shot). A fired one-shot should be marked done rather than deleted, so the record of what was owed survives.",
+ "_note": "DATED OBLIGATIONS. Things that come due on a DATE rather than in response to a number moving. autopilot reads this every run and raises anything due as a candidate. WHY IT EXISTS: the rest of the system is reactive, driven by traffic and orders, so a commitment like 'read the A/B at 30 days' is invisible to it. That obligation lived only in CLAUDE.md prose and in whoever remembered it. Prose does not fire. An unattended agent needs its diary in a file it actually reads. Each entry: due (YYYY-MM-DD), what, why, then (the concrete next step), and repeat_days for recurring ones (null = one-shot). A fired one-shot should be marked done rather than deleted, so the record of what was owed survives. ADDED 2026-09-24: 'goal' names the charter goal an obligation serves (charter.json); an open obligation with no goal is flagged by goals.py. 'last_result' records what a manual read found, written by whoever pays the obligation, and read by goals.py for the standing goal.",
  "obligations": [
   {
    "id": "promoted-ab-readout",
@@ -31,7 +31,9 @@
    "why": "Seller level drives Best Match placement and nothing in this repo watches it, while feedback percent had already drifted 85.7% -> 83.3% without anyone noticing. Read 2026-09-21: still Above Standard on the past evaluation (2026-08-20), the current period (2026-09-20) and 'if evaluated today', 0.00% on all four defect metrics, next evaluation 2026-10-20. eBay re-evaluates monthly on the 20th, so a 90-day cycle reads about three evaluations at once. The seller level is the STABLE half of this account; the feedback badge is the moving one.",
    "then": "sellerstandards.ebay.com/dashboard?region=US in a SIGNED-IN browser. GetSellerDashboard is Akamai-blocked on this account, so the dashboard host is the only route. An unsigned browser lands on the hCaptcha wall at /splashui/captcha, which renders as a normal page.",
    "repeat_days": 90,
-   "done": false
+   "done": false,
+   "goal": "standing",
+   "last_result": "Above Standard"
   },
   {
    "id": "supplier-identity-recheck",
@@ -40,7 +42,8 @@
    "why": "Supplier link rot is a documented recurring failure here and it ALWAYS fails silently: the page still loads. The neck fan and the Beach v3 BOM both died this way. Last checked by hand 2026-08-16, 4 products covering 10 of 16 kits, all passing on identity.",
    "then": "python supplier_check.py --checklist --top 4, run from a phone browser. Confirm region United States and currency USD first: the .us links redirected to the Japanese storefront last time.",
    "repeat_days": 90,
-   "done": false
+   "done": false,
+   "goal": "no-loss"
   },
   {
    "id": "fee-model-remeasure",
@@ -49,7 +52,8 @@
    "why": "fvfPct 0.1554 was measured across 55 orders that were mostly pre-rehab $9.97 singles, and NONE of the 16 current kits had sold. It is not evidence about the categories the store now sells in. The tax component is a property of the BUYER's state, so a shift in where buyers live moves it without anything being wrong.",
    "then": "python verify.py reads live Sell Finances and flags fee drift. Re-derive fvfPct if the measured share of price has moved.",
    "repeat_days": 120,
-   "done": false
+   "done": false,
+   "goal": "no-loss"
   },
   {
    "id": "credential-rotation-review",
@@ -58,7 +62,8 @@
    "why": "Token expiry is the system's only total-stop failure and its remedy is OWNER-ONLY. The mint date of the current token is UNRECORDED, so remaining life is unmeasurable until someone records it or rotates.",
    "then": "python cred_health.py. If it still reads UNKNOWN, either record the real mint date or rotate via oauth.py to start the clock.",
    "repeat_days": 180,
-   "done": false
+   "done": false,
+   "goal": "orders-arrive"
   },
   {
    "id": "dive-light-gallery-readout",
@@ -78,7 +83,8 @@
    "why": "This is the single decision the 2026-09-16 freeze exists to protect, and until 2026-09-22 it was NOT IN THIS FILE. It lived only in CLAUDE.md prose, which is the exact failure this file's own opening note describes: prose does not fire. One pull answers BOTH live tests, because the dive-nav hero image landed the same day as the delivery fix. Baseline to beat, hard: the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 2026-09-14, and dive-nav alone took 637 ad impressions for 0 clicks. The readout also carries the brand re-skin, which the owner added on 2026-09-19 knowing it cannot be separated from delivery. ADDED 2026-09-23: adventure-drybag-kit 158121294734 had its hero, value frame, one raw frame and description changed that day (an honesty fix on its nesting-bag sizes, owner override). Its row is therefore not comparable with the other 13; read the 14-kit aggregate with and without it. ADDED 2026-09-23 (fourth owner override): the owner started the PIVOT early. New work on single, preferably US-warehouse products begins now; the 16 current kits and dive-nav position 0 stay frozen, so this readout still runs, but it now CONFIRMS or REVERSES a pivot already under way rather than deciding whether to start one. A first sale on a new listing could lift the feedback badge the kits' buyers see; name that if the kits' CTR moves.",
    "then": "Clicks appear (the 14 kits move off 0.00% CTR) -> delivery was the binding constraint; push for first sales and spend the feedback window on clean fulfilment, each one being worth about 1.5 points of badge. Still zero clicks on ~4,400 impressions with delivery, one title and one image all fixed -> it is not the listings, it is the lanes, and the $313/month ceiling says do NOT rebuild inside them. CALL IT rather than re-litigating with a seventeenth cosmetic change. Judge on CTR, not raw counts: the store-wide impression tide fell about 16% over the last comparable period.",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "goal": "kits-readout"
   },
   {
    "id": "pro-dive-price-cut-readout",
@@ -89,7 +95,8 @@
    "repeat_days": null,
    "done": false,
    "last_read": null,
-   "outcome": null
+   "outcome": null,
+   "goal": "feedback-runway"
   },
   {
    "id": "adventure-nesting-size-claim",
@@ -108,7 +115,8 @@
    "why": "The one product from the 2026-09-23 US-stock screens that cleared cost comfortably: $9.36 landed, free US shipping, US 3-9 days, stock 80, against eBay listings selling at a median $42.47 (lane_deep, n=30, 'fabric pool float lounger'); about $15.59 net (44.6%) at $34.99. HELD, not built, because it was late September, the end of pool season. Open risks at the time: $9.36 against a $40.66 list is the same shape that turned out to be a one-per-shopper intro deal on the Feliztrip pillow; the lane is small (best seller 3.8/mo) and led by brands (Swimline, SwimWays). Owner chose to hold it for spring on 2026-09-23. Detail: docs/lanes.md, '$25+ SINGLE PRODUCTS FROM US STOCK'.",
    "then": "Owner opens https://www.aliexpress.us/item/3256812876334045.html signed in, US storefront, and reads: any 'Max. 1 pcs/shopper' or 'only 1 left', the cart total, stock. Then aliexpress_api.py --product 3256812876334045 and a lane_deep re-read of 'fabric pool float lounger'. Repeatable price near $9-10 landed and the lane still selling -> build from _templates/ as a single product, per-action confirm. Intro deal, dead listing, or lane gone -> close it in docs/lanes.md. ADDED 2026-09-23, SAME CHECK: the CJdropshipping US-warehouse mesh fruit water lounger, CJ pid 2092176188418338817 (also listed as 2092193557400797186), $7.90 with US shipping included, US 3-7 days, 3,109 US units in Lime; `python cj_screen.py --lanes pool-float` re-reads it, then a lane_deep re-read of 'inflatable water hammock pool float' (09-23: selling median $18.92, about $5.41 net (28.6%); the lane leader sells at $11.98, where it nets about $0.38). A CJ pass still needs a test order to a US address (the owner lives in Israel: a US contact or a US package-forwarding address with photos) before any listing (docs/us-suppliers.md).",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "goal": "feedback-runway"
   },
   {
    "id": "judaica-six-lanes-read",
@@ -126,7 +134,8 @@
    "why": "The kiddush cup test listing (kiddush_cup_apply.py, $79.99, 12% promoted) is built and dry-run clean, and hard-locked on --commit until aJudaica confirms tracking and photo use. Both negatives on this account are fulfilment failures, so untracked shipping is the main risk. If no reply by this date, the owner sends one follow-up.",
    "then": "python kiddush_cup_apply.py --stage",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "goal": "feedback-runway"
   },
   {
    "id": "tallit-maker-replies",
@@ -134,7 +143,8 @@
    "what": "Check Gmail (hugi.liron@gmail.com) for replies to the 2026-09-24 dealer-price email (Hebrew and English) sent to Mishkan Hatchelet (info@mishkan-hatchelet.co.il) and Ben's Tallit Shop (benstallitshop@gmail.com). Cost any quoted tallit against the $1 floor with its real shipping and report to the owner in plain words.",
    "why": "The only Israeli product the research supports is the kosher tallit (about $84 on eBay, slow). At shop prices it loses; only a maker's dealer price can change that, and nobody had asked one before 2026-09-24. Under the $1 floor it needs about 122 NIS or less with no ad (about 92 NIS at 12%) if the owner mails it by tracked Israel Post; more if the supplier ships cheaper. Detail: docs/lanes.md, 'TALLIT MAKERS ASKED'.",
    "then": "No reply from either: tell the owner, who can phone Talitnia (its website blocks automated reads) or fill Israel-Catalog's dropship form.",
-   "done": false
+   "done": false,
+   "goal": "feedback-runway"
   }
  ]
 }

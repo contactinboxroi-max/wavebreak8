@@ -229,6 +229,9 @@ def selftest():
         autonomy.STATE_FILE = Path(td) / "state.json"
         autonomy.STATE_FILE.write_text(
             json.dumps({"activated_on": autonomy.ACTIVATION.isoformat()}), encoding="utf-8")
+        # The mechanism is under test, not today's dials, so every non-'never' dial is auto.
+        import charter
+        charter.test_copy(td)
 
         def want(label, cond):
             nonlocal ok
@@ -322,7 +325,7 @@ def selftest():
         os.environ.pop("WAVEBREAK_GRANT", None)
 
         disarm()
-        for k in ("WAVEBREAK_JOURNAL", "WAVEBREAK_FAKE_TODAY"):
+        for k in ("WAVEBREAK_JOURNAL", "WAVEBREAK_FAKE_TODAY", "WAVEBREAK_CHARTER"):
             os.environ.pop(k, None)
     return ok
 

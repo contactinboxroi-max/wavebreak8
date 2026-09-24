@@ -1,0 +1,260 @@
+#!/usr/bin/env python3
+"""tickets.py - the owner's yes, as a record the code checks before it acts.
+
+THE RULE THIS ENFORCES was prose until 2026-09-24 (CLAUDE.md FIFTH amendment): "The go covers
+exactly what was shown; any later change (price, title, supplier) needs a new go." A rule a
+session must remember is cause D in docs/goal-driven-design.md section 8. So:
+
+  1. A CARD records what the owner is shown: a kind of action (a dial in the charter), the
+     listing key, the checkable FIELDS (price, title, landed, ad) and a free-text summary.
+  2. The owner's reply APPROVES named cards. Each approval expires after TICKET_DAYS.
+  3. The script that acts CHECKS for an approved, unexpired, unused card whose every field
+     matches what it is about to do, and REDEEMS it after the action lands. One yes, one action.
+     A changed price or title matches nothing and is refused.
+
+WHAT IT IS NOT. Claude records both the card and the approval, so this is a check against
+DRIFT between what the owner saw and what gets published, not a lock against Claude. The
+summary (supplier, photo, delivery) is shown but not machine-checked; only FIELDS are.
+
+A NEW_LISTING card must clear the owner's floor (charter limit new_product_min_net_usd at the
+card's ad) before it can even be proposed, and at most `new_listings_per_day` may be proposed a
+day. A kind whose dial reads 'never' cannot be carded at all.
+
+Append-only: product data/autonomy/tickets.jsonl. A card's state is worked out from its
+events, never stored, so it cannot go stale.
+
+    python tickets.py propose NEW_LISTING <key> price=7.99 landed=4.85 ad=0.02 title="..." \\
+        --summary "supplier AE 1005009905982018, ivory, 6-11 days, stock 110"
+    python tickets.py approve <card> --quote "yes 1 and 3"
+    python tickets.py void <card> --reason "owner changed their mind"
+    python tickets.py list                       # every card that is not finished
+    python tickets.py --selftest
+"""
+import datetime as dt
+import hashlib
+import json
+import os
+import sys
+from pathlib import Path
+
+import charter
+import clock
+
+HERE = Path(__file__).parent
+LEDGER = HERE / "product data" / "autonomy" / "tickets.jsonl"
+TICKET_DAYS = 3
+NEW_LISTING_FIELDS = ("price", "landed", "ad", "title")
+
+
+class TicketError(Exception):
+    """No approval covers this, or the card cannot be made. The caller must stop."""
+
+
+def _path():
+    return Path(os.environ.get("WAVEBREAK_TICKETS", LEDGER))
+
+
+def _today():
+    day, _ = clock.today()
+    if day is None:
+        raise TicketError("no date reading, so no approval can be judged current")
+    return day
+
+
+def _events():
+    p = _path()
+    if not p.exists():
+        return []
+    return [json.loads(l) for l in p.read_text(encoding="utf-8").splitlines() if l.strip()]
+
+
+def _append(e):
+    p = _path()
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with p.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps(e, sort_keys=True) + "\n")
+    return e
+
+
+def _norm(v):
+    try:
+        return round(float(v), 4)
+    except (TypeError, ValueError):
+        return str(v)
+
+
+def cards(today=None):
+    """Every card with its state worked out from its events: proposed, approved, redeemed,
+    expired or void."""
+    today = today or _today()
+    out = {}
+    for e in _events():
+        if e["type"] == "card":
+            out[e["id"]] = dict(e, state="proposed")
+        elif e.get("card") in out:
+            c = out[e["card"]]
+            if e["type"] == "approve":
+                c.update(state="approved", approved=e["date"], expires=e["expires"],
+                         quote=e.get("quote"))
+            elif e["type"] in ("redeem", "void"):
+                c["state"] = "redeemed" if e["type"] == "redeem" else "void"
+    for c in out.values():
+        if c["state"] == "approved" and dt.date.fromisoformat(c["expires"]) < today:
+            c["state"] = "expired"
+    return list(out.values())
+
+
+def propose(kind, key, fields, summary=""):
+    value, _ = charter.dial(kind)
+    if value == "never":
+        raise TicketError(f"{kind} is owner-only: its dial reads 'never' and no card can ask for it")
+    fields = {k: _norm(v) for k, v in fields.items()}
+    today = _today()
+    if kind == "NEW_LISTING":
+        missing = [f for f in NEW_LISTING_FIELDS if f not in fields]
+        if missing:
+            raise TicketError(f"a NEW_LISTING card needs {', '.join(missing)}")
+        net = charter.new_product_net(fields["price"], fields["landed"], fields["ad"])
+        floor = charter.limit("new_product_min_net_usd")
+        if net < floor:
+            raise TicketError(f"{key} nets ${net:.2f} a sale at a {fields['ad']:.0%} ad, under the "
+                              f"owner's ${floor:.2f} floor. It cannot be proposed.")
+        cap = charter.limit("new_listings_per_day")
+        n = sum(1 for c in cards(today) if c["kind"] == kind and c["date"] == today.isoformat())
+        if n >= cap:
+            raise TicketError(f"already {n} NEW_LISTING cards today; the owner's limit is {cap}")
+        summary = f"nets ${net:.2f} a sale. " + summary
+    cid = hashlib.sha1(json.dumps([kind, key, fields], sort_keys=True).encode()).hexdigest()[:8]
+    if any(c["id"] == cid and c["state"] in ("proposed", "approved") for c in cards(today)):
+        raise TicketError(f"card {cid} is already open for exactly this")
+    return _append({"type": "card", "id": cid, "kind": kind, "key": key, "fields": fields,
+                    "summary": summary, "date": today.isoformat()})
+
+
+def approve(cid, quote):
+    """Record the owner's yes on one card. `quote` is the owner's own words."""
+    today = _today()
+    c = next((c for c in cards(today) if c["id"] == cid), None)
+    if not c or c["state"] != "proposed":
+        raise TicketError(f"card {cid} is {c['state'] if c else 'unknown'}, not waiting for a yes")
+    if not str(quote or "").strip():
+        raise TicketError("an approval records the owner's own words; none were given")
+    return _append({"type": "approve", "card": cid, "quote": quote, "date": today.isoformat(),
+                    "expires": (today + dt.timedelta(days=TICKET_DAYS)).isoformat()})
+
+
+def void(cid, reason):
+    return _append({"type": "void", "card": cid, "reason": reason, "date": _today().isoformat()})
+
+
+def check(kind, key, **fields):
+    """The approved, unexpired, unused card that covers exactly this action. Raises otherwise,
+    naming what differs from the nearest card so the fix is obvious."""
+    want = {k: _norm(v) for k, v in fields.items()}
+    mine = [c for c in cards() if c["kind"] == kind and c["key"] == key]
+    for c in mine:
+        if c["state"] == "approved" and c["fields"] == want:
+            return c
+    if not mine:
+        raise TicketError(f"no card for {kind} {key}. Propose one and get the owner's yes first.")
+    near = mine[-1]
+    diff = {k: (near["fields"].get(k), want.get(k)) for k in set(near["fields"]) | set(want)
+            if near["fields"].get(k) != want.get(k)}
+    raise TicketError(f"card {near['id']} is {near['state']}"
+                      + (f"; it differs from this action: {diff} (card, now)" if diff else "")
+                      + ". A changed price, title, landed cost or ad needs a new yes.")
+
+
+def redeem(cid):
+    """Use the ticket up. Call it only after the action has landed."""
+    c = next((c for c in cards() if c["id"] == cid), None)
+    if not c or c["state"] != "approved":
+        raise TicketError(f"card {cid} is {c['state'] if c else 'unknown'}; nothing to redeem")
+    return _append({"type": "redeem", "card": cid, "date": _today().isoformat()})
+
+
+def _fmt(c):
+    f = ", ".join(f"{k} {v}" for k, v in c["fields"].items())
+    tail = f", expires {c['expires']}" if c["state"] == "approved" else ""
+    return f"  {c['id']}  {c['state']:<9} {c['kind']} {c['key']}: {f}{tail}\n      {c['summary']}"
+
+
+def selftest():
+    import tempfile
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    def raises(fn, *a, **kw):
+        try:
+            fn(*a, **kw)
+            return False
+        except TicketError:
+            return True
+
+    with tempfile.TemporaryDirectory() as td:
+        os.environ["WAVEBREAK_TICKETS"] = str(Path(td) / "t.jsonl")
+        os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-09-25"
+        good = dict(price=7.99, landed=4.85, ad=0.02, title="Remote Control Organizer 4 Slot")
+        c = propose("NEW_LISTING", "org", good, "AE 1005009905982018")
+        want("a card that clears $1.00 can be proposed", c["summary"].startswith("nets $1.34"))
+        want("a card under the $1.00 floor cannot",
+             raises(propose, "NEW_LISTING", "cheap", dict(good, landed=6.50)))
+        want("the same card twice is refused", raises(propose, "NEW_LISTING", "org", good))
+        want("PURCHASE cannot be carded", raises(propose, "PURCHASE", "cart", {"total": 9}))
+        want("an unapproved card does not cover the action",
+             raises(check, "NEW_LISTING", "org", **good))
+        want("an approval needs the owner's words", raises(approve, c["id"], ""))
+        approve(c["id"], "yes 1")
+        want("the approved card covers exactly what was shown",
+             check("NEW_LISTING", "org", **good)["id"] == c["id"])
+        want("a changed price is refused",
+             raises(check, "NEW_LISTING", "org", **dict(good, price=8.49)))
+        want("a changed title is refused",
+             raises(check, "NEW_LISTING", "org", **dict(good, title="Other")))
+        redeem(c["id"])
+        want("a redeemed ticket cannot be used again", raises(check, "NEW_LISTING", "org", **good))
+        c2 = propose("NEW_LISTING", "org2", good)
+        approve(c2["id"], "yes")
+        os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-09-29"
+        want("an approval older than 3 days has expired",
+             raises(check, "NEW_LISTING", "org2", **good))
+        for i in range(5):
+            propose("NEW_LISTING", f"k{i}", good)
+        want("a 6th NEW_LISTING card in one day is refused",
+             raises(propose, "NEW_LISTING", "k5", good))
+        for k in ("WAVEBREAK_TICKETS", "WAVEBREAK_FAKE_TODAY"):
+            os.environ.pop(k, None)
+    return ok
+
+
+def main():
+    a = sys.argv[1:]
+    if "--selftest" in a:
+        return 0 if selftest() else 1
+    opt = lambda flag: a[a.index(flag) + 1] if flag in a and a.index(flag) + 1 < len(a) else ""
+    try:
+        if a[:1] == ["propose"] and len(a) >= 3:
+            fields = dict(x.split("=", 1) for x in a[3:] if "=" in x and not x.startswith("--"))
+            print(_fmt(dict(propose(a[1], a[2], fields, opt("--summary")), state="proposed")))
+        elif a[:1] == ["approve"] and len(a) >= 2:
+            print(f"approved {a[1]}, expires {approve(a[1], opt('--quote'))['expires']}")
+        elif a[:1] == ["void"] and len(a) >= 2:
+            void(a[1], opt("--reason") or "no reason given")
+            print(f"voided {a[1]}")
+        else:
+            rows = [c for c in cards() if c["state"] in ("proposed", "approved")]
+            print(f"{len(rows)} open card(s)")
+            for c in rows:
+                print(_fmt(c))
+    except (TicketError, charter.CharterError) as e:
+        print(f"REFUSED: {e}")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

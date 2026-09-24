@@ -1,0 +1,343 @@
+#!/usr/bin/env python3
+"""charter.py - the owner's goals, limits, freezes and approval dials, read from ONE file.
+
+WHY THIS EXISTS. Until 2026-09-24 the owner's decisions lived in CLAUDE.md prose (five
+amendments to one freeze), in constants scattered across scripts, and in nothing at all (the
+$1.00 profit floor was in no code). Prose does not run, and a rule kept in three places goes
+stale in two of them. docs/goal-driven-design.md sections 8 and 9 have the evidence.
+
+So `product data/autonomy/charter.json` is the one home, and this module is the one reader.
+It REFUSES to load a charter that breaks its own rules rather than guessing:
+  - every entry names a source and a review date (review_on null only for a 'never' dial),
+  - the four owner-only kinds (PURCHASE, TERMS, CREDENTIAL, ACCOUNT) are 'never',
+  - every dial is one of auto / batch / ask / never.
+A caller that gets CharterError must refuse the action it was about to take.
+
+THE DIALS, in plain words:
+  auto   may run without a per-action yes. Every check in autonomy.py still runs.
+  batch  needs the owner's yes; one reply may approve several cards (tickets.py).
+  ask    needs the owner's yes, one card at a time.
+  never  owner-only. Nothing in this repo may do it.
+A FREEZE BEATS A DIAL: a frozen listing is refused for the frozen kinds whatever the dial says.
+
+    python charter.py               # the charter in plain words, and what is due for review
+    python charter.py --selftest
+"""
+import datetime as dt
+import json
+import os
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).parent
+PATH = HERE / "product data" / "autonomy" / "charter.json"
+
+DIALS = ("auto", "batch", "ask", "never")
+OWNER_ONLY = ("PURCHASE", "TERMS", "CREDENTIAL", "ACCOUNT")
+GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation")
+
+# Names that USED to hold a charter value in code. A literal re-definition of any of them is a
+# second home for a rule, which is cause C in docs/goal-driven-design.md section 8.
+MOVED_NAMES = ("MIN_MARGIN_AUTONOMOUS", "MIN_MARGIN_OFFER", "SCOPED_GRANTS", "MARGIN_FLOOR",
+               "GOAL_SALES", "GOAL_DATE", "PLAN_START", "FROZEN_POS0")
+
+
+class CharterError(Exception):
+    """The charter is missing, unreadable or breaks its own rules. Refuse, never guess."""
+
+
+def _path():
+    return Path(os.environ.get("WAVEBREAK_CHARTER", PATH))
+
+
+def _date(v):
+    try:
+        return dt.date.fromisoformat(str(v))
+    except ValueError:
+        return None
+
+
+def check(c):
+    """Every rule the charter must obey. Returns a list of problems; empty means sound."""
+    out = []
+    goals = c.get("goals") or []
+    if not goals:
+        out.append("no goals")
+    ranks = [g.get("rank") for g in goals]
+    if len(set(ranks)) != len(ranks):
+        out.append("two goals share a rank")
+    for g in goals:
+        gid = g.get("id", "?")
+        for f in ("id", "rank", "plain", "gauge", "source", "review_on"):
+            if g.get(f) in (None, ""):
+                out.append(f"goal {gid} has no {f}")
+        if g.get("gauge") not in GAUGES:
+            out.append(f"goal {gid} names unknown gauge {g.get('gauge')!r}")
+        if g.get("review_on") and not _date(g["review_on"]):
+            out.append(f"goal {gid} review_on is not a date")
+        need = {"sales": ("target", "since", "by"),
+                "manual_read": ("obligation", "target", "max_age_days"),
+                "obligation": ("obligation",)}.get(g.get("gauge"), ())
+        for f in need:
+            if g.get(f) in (None, ""):
+                out.append(f"goal {gid} ({g['gauge']}) needs {f}")
+    for name, lim in (c.get("limits") or {}).items():
+        if not isinstance(lim.get("value"), (int, float)):
+            out.append(f"limit {name} has no numeric value")
+        for f in ("plain", "source", "review_on"):
+            if not lim.get(f):
+                out.append(f"limit {name} has no {f}")
+        if lim.get("review_on") and not _date(lim["review_on"]):
+            out.append(f"limit {name} review_on is not a date")
+    for fz in c.get("freezes") or []:
+        for f in ("id", "plain", "keys", "classes", "until", "source"):
+            if not fz.get(f):
+                out.append(f"freeze {fz.get('id', '?')} has no {f}")
+        if fz.get("until") and not _date(fz["until"]):
+            out.append(f"freeze {fz.get('id')} until is not a date")
+    dials = c.get("dials") or {}
+    for kind, d in dials.items():
+        if d.get("dial") not in DIALS:
+            out.append(f"dial {kind} is {d.get('dial')!r}, not one of {', '.join(DIALS)}")
+        for f in ("plain", "source"):
+            if not d.get(f):
+                out.append(f"dial {kind} has no {f}")
+        if d.get("review_on") is None and d.get("dial") != "never":
+            out.append(f"dial {kind} has no review_on (only a 'never' dial may omit it)")
+        for f in ("review_on", "until"):
+            if d.get(f) and not _date(d[f]):
+                out.append(f"dial {kind} {f} is not a date")
+    for kind in OWNER_ONLY:
+        if (dials.get(kind) or {}).get("dial") != "never":
+            out.append(f"{kind} must be 'never'. It is owner-only and no setting unlocks it")
+    return out
+
+
+def load():
+    p = _path()
+    try:
+        c = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        raise CharterError(f"cannot read {p.name}: {e}")
+    problems = check(c)
+    if problems:
+        raise CharterError(f"{p.name} breaks its own rules: " + "; ".join(problems))
+    return c
+
+
+def _today(today=None):
+    if today:
+        return _date(today)
+    import clock
+    day, _ = clock.today()
+    return day
+
+
+def goals():
+    return sorted(load()["goals"], key=lambda g: g["rank"])
+
+
+def goal(gid):
+    return next((g for g in load()["goals"] if g["id"] == gid), None)
+
+
+def limit(name):
+    try:
+        return load()["limits"][name]["value"]
+    except KeyError:
+        raise CharterError(f"no limit named {name!r} in the charter")
+
+
+def dial(kind, today=None):
+    """(value, entry) for this kind of action as of today. An 'auto' dial past its `until`
+    date reads as 'ask'. An unknown kind, or an unknown date, reads as 'ask' too: the answer
+    that fails closed."""
+    d = load()["dials"].get(kind)
+    if not d:
+        return "ask", None
+    if d["dial"] == "auto" and d.get("until"):
+        day = _today(today)
+        if day is None or day > _date(d["until"]):
+            return "ask", d
+    return d["dial"], d
+
+
+def frozen(key, cls, today=None):
+    """The freeze covering this listing for this kind of action today, else None. With no
+    date reading at all, a freeze is assumed to still hold (fails closed)."""
+    day = _today(today)
+    for fz in load().get("freezes") or []:
+        if key in fz["keys"] and cls in fz["classes"]:
+            if day is None or day <= _date(fz["until"]):
+                return fz
+    return None
+
+
+def freeze_until(fid):
+    fz = next((f for f in load().get("freezes") or [] if f["id"] == fid), None)
+    return _date(fz["until"]) if fz else None
+
+
+def due_for_review(today=None):
+    """[(section, id, date)] for every entry whose review date or freeze end has come."""
+    day = _today(today)
+    if day is None:
+        return []
+    c, out = load(), []
+    for g in c["goals"]:
+        if _date(g["review_on"]) <= day:
+            out.append(("goal", g["id"], g["review_on"]))
+    for name, lim in c["limits"].items():
+        if _date(lim["review_on"]) <= day:
+            out.append(("limit", name, lim["review_on"]))
+    for fz in c.get("freezes") or []:
+        if _date(fz["until"]) < day:
+            out.append(("freeze ended", fz["id"], fz["until"]))
+    for kind, d in c["dials"].items():
+        if d.get("review_on") and _date(d["review_on"]) <= day:
+            out.append(("dial", kind, d["review_on"]))
+    return out
+
+
+def new_product_net(price, landed, ad=None):
+    """Net per sale for a new single product, with fees from the fee model and the ad
+    included. landed must already include sales tax (winner_match.SALES_TAX)."""
+    import list as L
+    fvf_pct, fvf_fixed = L.fees_model()
+    if ad is None:
+        ad = limit("new_product_default_ad")
+    return float(price) * (1 - fvf_pct - float(ad)) - fvf_fixed - float(landed)
+
+
+def duplicates(root=HERE):
+    """[(file, line)] where a name that moved into the charter is assigned again in code."""
+    # Matches `NAME = 1` and tuple forms like `A, NAME = 20, 5`, but not `NAME == x` and not a
+    # line that reads the value from the charter.
+    pat = re.compile(rf"^[\w ,]*\b({'|'.join(MOVED_NAMES)})\b[\w ,]*=(?!=)(?!.*charter\.)", re.M)
+    out = []
+    for p in sorted(Path(root).glob("*.py")):
+        if p.name == "charter.py":
+            continue
+        for m in pat.finditer(p.read_text(encoding="utf-8", errors="replace")):
+            out.append((p.name, m.group(1)))
+    return out
+
+
+def test_copy(directory, **dials):
+    """Write a copy of the real charter with every non-'never' dial set to auto (or to the
+    given overrides), point WAVEBREAK_CHARTER at it, and return its path. For selftests that
+    exercise the unattended path, so they test the mechanism rather than today's settings."""
+    c = json.loads(PATH.read_text(encoding="utf-8"))
+    for kind, d in c["dials"].items():
+        if d["dial"] != "never":
+            d["dial"] = "auto"
+            d.pop("until", None)
+    for kind, value in dials.items():
+        c["dials"].setdefault(kind, {"plain": "test", "source": "test",
+                                     "review_on": "2099-01-01"})["dial"] = value
+    p = Path(directory) / "charter.json"
+    p.write_text(json.dumps(c), encoding="utf-8")
+    os.environ["WAVEBREAK_CHARTER"] = str(p)
+    return p
+
+
+def describe(today=None):
+    c = load()
+    day = _today(today)
+    lines = [f"CHARTER  {day}", "", "GOALS, in the owner's order"]
+    for g in sorted(c["goals"], key=lambda g: g["rank"]):
+        lines.append(f"  {g['rank']}. {g['plain']}")
+    lines += ["", "LIMITS"]
+    for name, lim in c["limits"].items():
+        lines.append(f"  {name} = {lim['value']}: {lim['plain']}")
+    lines += ["", "FREEZES"]
+    for fz in c.get("freezes") or []:
+        state = "ENDED" if day and day > _date(fz["until"]) else "in force"
+        lines.append(f"  {fz['id']} until {fz['until']} ({state}): {fz['plain']}")
+    lines += ["", "APPROVAL DIALS (auto = no yes needed, batch = one reply for several, "
+                  "ask = one yes each, never = owner only)"]
+    for kind, d in c["dials"].items():
+        now, _ = dial(kind, today)
+        extra = f" until {d['until']}" if d.get("until") else ""
+        lines.append(f"  {kind:<15}{d['dial']}{extra}"
+                     + (f" (reads '{now}' today)" if now != d["dial"] else "")
+                     + f": {d['plain']}")
+    due = due_for_review(today)
+    lines += ["", f"DUE FOR REVIEW ({len(due)})"]
+    lines += [f"  {s} {i} ({d}): keep, change or drop?" for s, i, d in due] or ["  none"]
+    return "\n".join(lines)
+
+
+def selftest():
+    import tempfile
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    real = load()
+    want("the real charter loads and obeys its own rules", not check(real))
+    want("the owner's goal order holds: orders, no-loss, sales, standing, readout",
+         [g["id"] for g in goals()] == ["orders-arrive", "no-loss", "feedback-runway",
+                                        "standing", "kits-readout"])
+
+    bad = json.loads(json.dumps(real))
+    bad["dials"]["PURCHASE"]["dial"] = "auto"
+    want("PURCHASE set to auto is refused", any("PURCHASE" in p for p in check(bad)))
+    bad = json.loads(json.dumps(real))
+    bad["limits"]["new_product_min_net_usd"].pop("review_on")
+    want("a limit with no review date is refused", bool(check(bad)))
+    bad = json.loads(json.dumps(real))
+    bad["dials"]["PRICING"]["dial"] = "sometimes"
+    want("a dial outside auto/batch/ask/never is refused", bool(check(bad)))
+
+    want("a kit is frozen for COPY before 2026-10-16",
+         frozen("cruise-kit", "COPY", "2026-10-01") is not None)
+    want("the kit freeze ends after 2026-10-16",
+         frozen("cruise-kit", "COPY", "2026-10-17") is None)
+    want("a freeze does not touch FULFILMENT", frozen("cruise-kit", "FULFILMENT", "2026-10-01") is None)
+    want("a new product is not in the kit freeze", frozen("remote-organizer-4", "COPY", "2026-10-01") is None)
+
+    want("MEDIA reads auto inside its window", dial("MEDIA", "2026-10-01")[0] == "auto")
+    want("MEDIA reads ask once its window ends", dial("MEDIA", "2026-10-17")[0] == "ask")
+    want("an unknown kind reads ask", dial("NO_SUCH_KIND")[0] == "ask")
+    want("PURCHASE reads never", dial("PURCHASE")[0] == "never")
+
+    want("the remote organizer's documented $1.34 reproduces",
+         round(new_product_net(7.99, 4.85), 2) == 1.34)
+    want("no charter value is re-defined in code", not duplicates())
+
+    with tempfile.TemporaryDirectory() as td:
+        saved = os.environ.get("WAVEBREAK_CHARTER")
+        test_copy(td)
+        want("the test copy sets PRICING to auto", dial("PRICING")[0] == "auto")
+        want("the test copy keeps PURCHASE never", dial("PURCHASE")[0] == "never")
+        (Path(td) / "charter.json").write_text("{not json", encoding="utf-8")
+        try:
+            load()
+            want("a broken charter raises", False)
+        except CharterError:
+            want("a broken charter raises", True)
+        if saved is None:
+            os.environ.pop("WAVEBREAK_CHARTER", None)
+        else:
+            os.environ["WAVEBREAK_CHARTER"] = saved
+    return ok
+
+
+def main():
+    if "--selftest" in sys.argv[1:]:
+        return 0 if selftest() else 1
+    try:
+        print(describe())
+    except CharterError as e:
+        print(f"CHARTER COULD NOT LOAD: {e}")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
