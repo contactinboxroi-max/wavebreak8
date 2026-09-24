@@ -118,6 +118,15 @@
    "done": true,
    "last_read": "2026-09-24",
    "outcome": "PAID 2026-09-24 (external date). All six read, plus mezuzah-case, mezuzah-scroll and shofar added off the owner's aJudaica screenshots. NONE PASSES. Four fail demand (under 40% sold), dead-sea-salt, kippah and mezuzah-case fail the $20 price bar, and the two that pass demand (shofar, mezuzah-scroll) lose money: aJudaica's retail is above the eBay selling price, mostly US-located sellers. Detail in docs/lanes.md, rows in product data/israel_dropship_lanes_rest.json. The kiddush cup stays the only candidate, pending the real dropship discount."
+  },
+  {
+   "id": "ajudaica-reply-kiddush",
+   "due": "2026-09-28",
+   "what": "Check for aJudaica's reply to the owner's 2026-09-24 email (tracking, photo use, duties, returns, processing time, wholesale). If yes on tracking and photos, set AJUDAICA_CONFIRMED in kiddush_cup_apply.py, run --stage, GET-verify, and ask the owner for the per-action go to --commit.",
+   "why": "The kiddush cup test listing (kiddush_cup_apply.py, $79.99, 12% promoted) is built and dry-run clean, and hard-locked on --commit until aJudaica confirms tracking and photo use. Both negatives on this account are fulfilment failures, so untracked shipping is the main risk. If no reply by this date, the owner sends one follow-up.",
+   "then": "python kiddush_cup_apply.py --stage",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }
