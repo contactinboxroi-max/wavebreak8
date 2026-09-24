@@ -127,6 +127,14 @@
    "then": "python kiddush_cup_apply.py --stage",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "tallit-maker-replies",
+   "due": "2026-09-30",
+   "what": "Check Gmail (hugi.liron@gmail.com) for replies to the 2026-09-24 dealer-price email (Hebrew and English) sent to Mishkan Hatchelet (info@mishkan-hatchelet.co.il) and Ben's Tallit Shop (benstallitshop@gmail.com). Cost any quoted tallit against the $1 floor with its real shipping and report to the owner in plain words.",
+   "why": "The only Israeli product the research supports is the kosher tallit (about $84 on eBay, slow). At shop prices it loses; only a maker's dealer price can change that, and nobody had asked one before 2026-09-24. Under the $1 floor it needs about 122 NIS or less with no ad (about 92 NIS at 12%) if the owner mails it by tracked Israel Post; more if the supplier ships cheaper. Detail: docs/lanes.md, 'TALLIT MAKERS ASKED'.",
+   "then": "No reply from either: tell the owner, who can phone Talitnia (its website blocks automated reads) or fill Israel-Catalog's dropship form.",
+   "done": false
   }
  ]
 }

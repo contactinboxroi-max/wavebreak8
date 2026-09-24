@@ -857,3 +857,24 @@ required aspects surfaced one per publish attempt in 159897: `Type` (used "Holde
 ("See photos", because no height is documented). Volume pricing PUT returned 200 but eBay silently dropped the
 new id (not promotion-indexed minutes after publish); re-run scheduled for 2026-09-25. verify.py IN SYNC,
 order_path_audit all clear (18 listings), suppliers 38/38 ALIVE, store_status all clear.
+
+## TALLIT MAKERS ASKED FOR A DEALER PRICE. (2026-09-24, owner's go, CLAUDE.md FIFTH amendment)
+The costing above found that only a maker's price could make the Israeli kosher tallit work, and nobody had
+asked one. Under the owner's new $1.00-a-sale floor, an $84.18 tallit mailed by tracked Israel Post (500-750 g,
+$28.91) needs a maker's price of about **122 NIS or less with no ad, about 92 NIS at a 12% ad**; a supplier that
+ships cheaper raises that limit. **Sent from hugi.liron@gmail.com, Hebrew first with the owner-approved English
+below**, asking the dealer price for a single tallit bought after the customer orders, any minimum, direct
+tracked shipping to the US buyer with no price slip (cost and time), pickup in Israel instead, and photo rights:
+- **Mishkan Hatchelet**, Israel's largest tallit maker (Jerusalem): info@mishkan-hatchelet.co.il (read off its
+  own site).
+- **Ben's Tallit Shop** (Modi'in Illit), whose wholesale page invites dealers to ask for bulk quotes:
+  benstallitshop@gmail.com.
+**Owner-only, not emailable from here:** Talitnia (Bnei Brak), maker of the tallits Israel-located sellers
+already list; its sites answer automated reads with a verification page (curl: 50 redirects). Israel-Catalog's
+dropship program takes a web form only, and its site answers 403 here.
+**Left off, with the reason:** Galilee Silks (wholesale needs items retailing $125+, 30% off, so $87.50+ against
+an $84 lane), Gabrieli and Jerusalem Tallit (hand-woven wool, premium), Ahuva ($75 minimum per dropship order
+plus a tax ID), Judaica.com ($1,000 a year minimum), aJudaica (asked the same morning, reply due 2026-09-28).
+**Read the lane honestly before hoping:** Israel-located kosher tallits sell about 0.16 to 0.42 per listing per
+month, so a good price here is a slow product, not a route to the 20 sales the badge needs. Reply check:
+`calendar.json` `tallit-maker-replies`, 2026-09-30.
