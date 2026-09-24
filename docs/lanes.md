@@ -768,3 +768,11 @@ Wholesale2B (free account shows wholesale prices; eBay integration $49.99/mo per
 third-party summary, unresolved). Both are US-stock wholesale catalogues, the shape eBay's policy names as
 ALLOWED (docs/us-suppliers.md section 2). Neither catalogue is readable from this container (TopDawg serves a
 script shell, Wholesale2B returns empty bodies). Opening either account accepts its terms: owner-only.
+**Later the same day, three more angles, all closed:** (1) **LCD coin/PCB microscopes**: a real lane (7-inch: 86.7% sell,
+usual $69.99; Elikliv 4.3-inch 1,871 sold at $39.60 over 3.5 years), but the sellers are the brands, and TOMLOV's own
+AliExpress store asks **$84.12** for the DM9 that eBay sells at $69; unbranded AE 7-inch units are $54.89 to $56.87,
+4.3-inch $28.61+, both losses at the eBay price. (2) **Deluxe rummy sets**: US sellers at $29.95 to $33.95 sell 1 to
+2.4 a month. (3) **China-located eBay sellers with long, steady sales** (read off every lane file on disk, age 60+
+days, 10+ sold): the standout, a dash-cam GPS mount at 343 sold in 140 days, is **`vantrue_official_store`**, the
+brand itself; the rest are brand batteries (DJI, Energizer), Pokemon, a HOND-A emblem, and Japanese brand tools.
+Nothing a supplier we can reach would sell us.
