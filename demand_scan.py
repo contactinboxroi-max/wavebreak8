@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""demand_scan.py - DEMAND FIRST: which single listings are selling well on eBay right now. Read-only.
+
+Every earlier screen (lane_screen, wide_screen, cj_screen, shortlist) started from a list of
+product TYPES we chose, then asked whether eBay buys them. This one starts from eBay: it reads
+the Best-Match head of ~75 broad categories (Best Match already weights sales history) and
+reads each listing's estimatedSoldQuantity and age, so the winners surface without us naming
+them first. What comes out is a list of listings that sell, with the winning seller's price,
+ship-from country, delivery days, image count and brand. The supplier match is a later step.
+
+LIMITS, stated up front:
+  - estimatedSoldQuantity is eBay's estimate; units/month = sold x 30 / listing age in days,
+    so an old listing that sold in a burst reads as steady.
+  - Multi-variation listings (item groups) return no detail from getItem, so they are SKIPPED
+    and counted. Many real winners are multi-variation; this scan cannot see them.
+  - Best Match flatters the head. This is a sample of what sells, not a census.
+
+    python demand_scan.py                  # every category, 25 listings each
+    python demand_scan.py --per-cat 10 20635 20742
+"""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+import datetime as dt
+import json
+from pathlib import Path
+
+import competitor_scout as CS
+import lane_deep as LD
+
+HERE = Path(__file__).parent
+LO, HI = 12.0, 80.0   # price band worth reading: under $12 cannot absorb shipping, over $80 is rarely generic
+
+CATS = {
+    "20635": "kitchen tools", "20652": "kitchen storage", "20687": "bar tools", "20696": "drinkware",
+    "177009": "baking accs", "259321": "bakeware", "43502": "home organization",
+    "259338": "cleaning tools", "259345": "household supplies", "20620": "laundry",
+    "10033": "home decor", "26677": "bath", "20697": "lamps", "170090": "holiday decor",
+    "63514": "window treatments", "16086": "party supply", "159907": "home improvement",
+    "20498": "garden decor", "29521": "watering", "42154": "outdoor lighting", "75578": "bird & wildlife",
+    "149242": "outdoor cooking", "181033": "garden hand tools", "179308": "plant care",
+    "177017": "garden structures", "20742": "dog", "20737": "cat", "20754": "fish & aquarium",
+    "3244": "hand tools", "29523": "measuring tools", "130140": "tool storage",
+    "260176": "power tool accs", "34998": "auto tools & supplies", "6028": "car parts & accs",
+    "262266": "vehicle safety & security", "3270": "vehicle electronics", "15052": "portable audio",
+    "48446": "batteries & power", "185067": "smart home & surveillance", "3676": "keyboards & mice",
+    "31530": "laptop & desktop accs", "176970": "tablet accs", "182094": "computer cables",
+    "35190": "phone mounts", "123417": "phone chargers", "166030": "phone armbands",
+    "182064": "smartwatch accs", "1492": "fishing", "7294": "cycling", "15273": "fitness",
+    "16034": "camping", "36259": "winter sports", "159043": "outdoor sports", "7301": "hunting",
+    "1513": "golf", "177890": "tactical", "179767": "boxing & mma", "36447": "massage",
+    "47945": "nail care", "11854": "hair care", "25298": "office", "46534": "janitorial",
+    "11874": "restaurant", "28102": "craft supplies", "160737": "sewing", "11783": "art supplies",
+    "52357": "men's bags", "52373": "key chains", "45220": "hair accessories",
+    "163570": "handbag accs", "2996": "wallets", "15200": "camera accs", "30090": "tripods",
+    "180008": "music accs", "54968": "video game accs",
+}
+
+
+def scan(tok, cat, per_cat):
+    total, rows = CS.search(tok, cat=cat, limit=100)
+    band = [r for r in rows if LO <= r["price"] <= HI]
+    out, groups = [], 0
+    for r in band[:per_cat]:
+        d = LD.detail(tok, r["itemId"])
+        if d in (None, "SKIPPED") or not d.get("price"):
+            groups += 1          # item groups (multi-variation) and unreadable rows land here
+            continue
+        per_mo = round(d["sold"] * 30.0 / d["ageDays"], 1) if d["sold"] and d["ageDays"] else 0.0
+        out.append(dict(cat=cat, catName=CATS[cat], itemId=r["legacyId"], title=r["title"],
+                        price=d["price"], shipCost=round(r["total"] - r["price"], 2),
+                        seller=r["seller"], fbScore=r["fbScore"], fbPct=r["fbPct"],
+                        country=d["country"], shipDays=d["shipDays"], brand=d["brand"],
+                        branded=d["brand"].lower() not in LD.NO_BRAND, sold=d["sold"] or 0,
+                        ageDays=d["ageDays"], perMo=per_mo, images=d["images"],
+                        returns=d["returns"], promoted=d["promoted"]))
+    return dict(cat=cat, name=CATS[cat], active=total, head=len(rows), inBand=len(band),
+                read=len(out), skipped=groups, rows=out)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cats", nargs="*")
+    ap.add_argument("--per-cat", type=int, default=25)
+    a = ap.parse_args()
+    tok = CS.token()
+    def one(c):
+        r = scan(tok, c, a.per_cat)
+        best = max((x["perMo"] for x in r["rows"]), default=0)
+        print(f"{c:>7} {r['name']:26} read {r['read']:2} skipped {r['skipped']:2}  best {best}/mo", flush=True)
+        return r
+    with ThreadPoolExecutor(6) as pool:      # 6 categories at once
+        res = list(pool.map(one, a.cats or list(CATS)))
+    stamp = dt.date.today().isoformat()
+    out = HERE / "product data" / f"demand_scan_{stamp}.json"
+    out.write_text(json.dumps(res, indent=1), encoding="utf-8")
+    wins = sorted((x for r in res for x in r["rows"]), key=lambda x: -x["perMo"])
+    print(f"\nTOP 60 by units/month (of {sum(r['read'] for r in res)} read), saved {out.name}")
+    for x in wins[:60]:
+        print(f"{x['perMo']:7}/mo ${x['price']:6.2f} {x['country']:2} {str(x['shipDays']):>3}d "
+              f"{(x['brand'] or '-')[:12]:12} {x['catName'][:14]:14} {x['title'][:70]}")
+
+
+if __name__ == "__main__":
+    main()
