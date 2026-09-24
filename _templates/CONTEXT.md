@@ -26,8 +26,11 @@ different kit, that guard is either wrong or silently deleted.
 1. Copy both, renaming to the new kit. Do NOT edit them in place.
 2. Fill every `REPLACE-ME` in the copy. Both files **hard-exit** while any placeholder remains, so
    a half-filled template cannot reach eBay.
-3. Dry run. Then `--stage`. Then `--commit` only after the per-action confirm. Expect more than one
-   `--commit`: eBay names a missing required aspect one per publish attempt (25002), and since
+3. Dry run. Then `--stage`. Then `--commit` only after the per-action confirm. Since 2026-09-24
+   `--commit` checks for that confirm itself: it stops before any write unless an approved, unused
+   card in `tickets.py` matches this build's price, title, landed cost and ad exactly
+   (`python tickets.py propose NEW_LISTING ...`, then `approve <card> --quote "<owner's words>"`).
+   Expect more than one `--commit`: eBay names a missing required aspect one per publish attempt (25002), and since
    2026-09-24 a re-run reuses the staged gallery and skips any PUT that would not change anything.
 
 `kit_apply.py` covers the **single-SKU** shape, which is 12 of 16 live kits. For a multi-variation

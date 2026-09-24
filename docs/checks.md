@@ -195,3 +195,47 @@
    come from, which nothing here had ever queried.
 7. `python audit_specifics.py` = item-aspect coverage, Inventory-API sourced. See the aspect trap
    below before trusting ANY aspect number, including this script's own older output.
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## WHAT IS DUE TODAY. Run it, do not read a list.
+**`python due.py`**. It derives what the store owes from the diary every run, so it cannot
+go stale the way a pinned list does. **It needs NO credentials on purpose**, so it still
+answers when the environment is broken, offline, or from a phone.
+**THIS SECTION DELIBERATELY CONTAINS NO LIST.** On 2026-09-22 three of seven obligations read
+overdue and TWO OF THEM HAD ALREADY BEEN DONE, because the work happened and nobody ticked
+the box. A diary that demands finished work teaches everyone to ignore it, and sitting in
+that same list, looking identical, was one genuinely overdue item. Worse, **the 2026-10-16
+stop-or-pivot readout, the single decision the freeze exists to protect, was not in the
+diary at all**; it lived in prose, and `calendar.json`'s own note says "Prose does not fire".
+**So a dated claim written here rots. A command does not.** If something new comes due, add
+it to `product data/autonomy/calendar.json`, never to this file.
+
+## Session start. THREE COMMANDS, IN THIS ORDER.
+1. **`python due.py`** = what the store OWES today, derived fresh from the diary. Needs NO
+   credentials on purpose, so it still answers when the environment is broken. Exit 10 =
+   something is overdue.
+2. **`python store_status.py`** = is the store HEALTHY (unshipped orders, bought orders' DELIVERY, pricing drift,
+   buyer mail, and since 2026-09-23 SUPPLIERS: any part a live listing uses that read dead,
+   unreadable, or not at all in 14 days). Exit 0 all clear, 10 needs attention, **1 = could NOT be determined, which
+   is NOT a clean bill of health.** On 2026-09-22 this read 1 on all three lines because
+   the refresh token was truncated to 5 characters of 96, and a full session's work ran on
+   top of an unreadable store before anyone noticed. **Read the exit code, not the vibe.**
+3. **`python verify.py`** = diffs listings.json against LIVE eBay (price, listingStatus,
+   title, promoted bid, sku, groupKey) plus an offline landed-floor check, and prints the
+   profit table. **Read the banner's SCOPE line rather than the words "IN SYNC".**
+
+**`listings.json` is the source of truth for live per-listing state, NOT this file's prose.**
+Prose drifts. **Every margin figure written in prose anywhere in this repo is 2.0 points too
+high** (old 13.5% fee model, corrected 2026-08-03). Run verify.py for a live profit table.
+Never quote a margin from prose, and never clear the 6% offers floor against one.
+**A registry field that nothing writes back to and nothing verifies WILL rot silently.**
+Before adding a field to listings.json, name what writes it and what checks it.
+-> The full account of every check, the corrected fee model and the traps behind each one:
+   **`docs/checks.md`**. Coverage in the other direction (active listings MISSING from the
+   registry) is `python coverage_audit.py`; traffic is `python analytics_report.py --all
+   --days 30` and **--all is not optional**.
+
+-> Promoted Listings ad report, what it measured and the image hypothesis: **`docs/traffic.md`**.
+
+-> Delivery estimate 28-55 days cut to 13-33, and why the item location cannot be changed: **`docs/delivery.md`**.

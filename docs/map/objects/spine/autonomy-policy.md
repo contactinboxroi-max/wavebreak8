@@ -3,7 +3,7 @@ type: object
 cluster: spine
 universe: live
 status: verified
-verified: 2026-09-22
+verified: 2026-09-24
 entity: autonomy.py
 ---
 
@@ -13,11 +13,14 @@ The decision about what the agent may do with nobody watching. One module, twelv
 eight of them autonomous and four structurally owner-only. **`autonomy.ACTIVATION` reads
 2026-10-17, and that date is a HOLDING date, not an authorization** (deferred from 2026-09-19 on
 2026-09-17, owner decision). The store is SUPERVISED; `python autonomy.py --preflight` prints the
-live mode.
+live mode. **Since 2026-09-24 a class runs without a yes only when its dial in the owner's charter
+(`product data/autonomy/charter.json`) reads `auto`**, so crossing ACTIVATION arms nothing by
+itself; a freeze in the charter beats any dial; the margin floors are read from the charter; and
+an unreadable charter refuses. `SCOPED_GRANTS` became the MEDIA dial.
 
 ## Why this shape
 
-**The guardrails it replaces were never permission checks.** Read them in the root `CLAUDE.md` and
+**The guardrails it replaces were never permission checks.** Read them in `docs/rules.md` and
 they are arithmetic and honesty checks that happened to run inside the conversation where
 permission was asked: compute the post-discount net per tier, cap the store at 2-3 actions a day,
 never claim anything not already true of the listing. The human was the execution environment for
@@ -36,17 +39,17 @@ genuinely cannot be unsent) or pretends a payment is reversible.
 **The margin floor is 12%, not the 6% in `CLAUDE.md`.** That 6% governs one considered human
 decision about one listing with the reasoning written down. Unattended, the failure mode is not
 one bad offer, it is a slow drift toward the floor that nobody is reading. 6% still applies to
-watcher offers specifically (`autonomy.py:MIN_MARGIN_OFFER`).
+watcher offers specifically (charter limit `offer_min_margin`).
 
 **Bans are per listing.** A store-wide ban list flagged the live dive-nav and cruise titles for
 saying "lanyard", which both kits truthfully ship. Same trap the aspect audit already documents: a
 store-wide diff manufactures false positives. `bans_for(key)` merges global bans with that
 listing's own.
 
-Citations: `autonomy.py:162` (CLASSES), `autonomy.py:430` (authorize), `autonomy.py:307`
-(bans_for), `autonomy.py:550` (preflight), `autonomy.py:242` (MONEY_CLASSES),
-`autonomy.py:254` (MIN_MARGIN_OFFER), `autonomy.py:95` (ACTIVATION), `autonomy.py:115`
-(SCOPED_GRANTS), `write_gate.py:144`, `list.py:283`.
+Citations: `autonomy.py:162` (CLASSES), `autonomy.py:428` (authorize), `autonomy.py:305`
+(bans_for), `autonomy.py:547` (preflight), `autonomy.py:242` (MONEY_CLASSES),
+`autonomy.py:100` (ACTIVATION), `autonomy.py:126` (dial_allows), `charter.py:1` (the charter
+reader), `write_gate.py:144`, `list.py:323`.
 
 ## Shape
 
@@ -58,6 +61,8 @@ Citations: `autonomy.py:162` (CLASSES), `autonomy.py:430` (authorize), `autonomy
   date reading once, then it caches.
 - Kill switch is a FILE, so it survives a crash and a new container.
 - Circuit breaker halts everything after 3 measured losses in a row.
+- The charter's dials decide which classes may run without a yes (`dial_allows`); its freezes
+  refuse a frozen listing for the frozen classes before any dial is read.
 
 ## Connected to
 

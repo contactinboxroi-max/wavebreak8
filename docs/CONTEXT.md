@@ -1,12 +1,16 @@
 # docs/
 
 Reference prose. Read the one that matches the work BEFORE doing the work, not after something
-goes wrong. The root `CLAUDE.md` navigation map routes here and stays the entry point.
+goes wrong. The root `CLAUDE.md` routes here and stays the entry point.
 
 | File | Read it before |
 |---|---|
 | `autonomy.md` | changing anything about unattended operation: the policy, the gate, the loop, the ledger |
-| `goal-driven-design.md` | **PROPOSAL, 2026-09-24, not built.** Running the store from goals, limits and approval dials instead of workflows: the audit, the design and the phased plan. Waits for the owner's go |
+| `goal-driven-design.md` | changing how the store is run from goals: the audit, the design, why so much went stale, and the build record. Slices 1 and 2 BUILT 2026-09-24 (charter, goals, inbox, tickets) |
+| `owner-decisions.md` | reading WHY a goal, limit, freeze or dial in the charter is what it is. The live values are in `product data/autonomy/charter.json` |
+| `rules.md` | ANY write to the live store: the full text and evidence behind each one-line rule in the root `CLAUDE.md` |
+| `writing.md` | writing anything the owner or a buyer reads |
+| `navigation.md` | a task the root `CLAUDE.md` table does not name, or the warning behind a route |
 | `identity.md` | deciding what to sell, entering or killing a lane, writing copy, or settling any "should we" argument. Carries the audience, the values and 7 decision rules |
 | `ebay-api.md` | building, repricing or republishing a listing, or decoding ANY eBay error code |
 | `building-kits.md` | building a kit. Also the full script inventory |
@@ -37,3 +41,24 @@ is stale.
 `docs/map/` is the exception worth knowing about, because it carries explicit `live` / `leftover`
 / `ghost` marks per card, and roughly a third of this repo is code that runs fine and must never
 be run for this owner (the desktop-only branch). Read `map/CONTEXT.md` before trusting any card.
+
+## Where the old CLAUDE.md sections went (2026-09-24)
+
+The root `CLAUDE.md` became a routing file on 2026-09-24 (`goal-driven-design.md`, owner go). Every
+section moved word for word, under a "Moved out of the root CLAUDE.md on 2026-09-24" marker. An
+older citation such as "CLAUDE.md, Live listings" or "CLAUDE.md FIFTH amendment" resolves here:
+
+| Old section in CLAUDE.md | Now in |
+|---|---|
+| WHAT IS DUE TODAY; Session start | `checks.md` |
+| THE FEEDBACK BADGE DECAYS ON ITS OWN | `account-standing.md` |
+| WHAT TO DO WITH ALL OF IT, and its FIVE amendments (2026-09-19 to 2026-09-24) | `owner-decisions.md`; live values in the charter |
+| THE CONTAINER CLOCK LIES | `environments.md` |
+| What this is | `identity.md` |
+| CRITICAL rules (velocity, terms, expanded autonomy, growth sends, PROMOTE, the A/B record) | `rules.md` |
+| Clear writing standard | `writing.md` |
+| UNATTENDED OPERATION | `autonomy.md` (SCOPED_GRANTS is now the charter's MEDIA dial) |
+| JEV | `jev.md` |
+| Navigation map | `navigation.md` |
+| Live listings | `listings/shared-state.md` |
+| Fulfillment | `fulfillment.md` |

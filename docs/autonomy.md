@@ -2,6 +2,13 @@
 
 Built 2026-08-20. Arms itself on **2026-09-19**, when the owner is back at a desktop.
 
+> **STATUS, 2026-09-24. The two lines above are history.** Arming was deferred to
+> `ACTIVATION` 2026-10-17, and since 2026-09-24 crossing that date arms nothing by itself: a class
+> runs without a per-action yes only when its dial in the owner's charter
+> (`product data/autonomy/charter.json`, `python charter.py`) reads `auto`. A freeze in the
+> charter beats any dial. `SCOPED_GRANTS` was replaced by the MEDIA dial, and the margin floors
+> are read from the charter. Every check below still runs on an `auto` action.
+
 Read this before changing anything under `autonomy.py`, `write_gate.py`, `autopilot.py`,
 `learn.py`, `selfcheck.py` or `product data/autonomy/`.
 
@@ -290,3 +297,17 @@ committing. The ledger is evidence, so do not run selfcheck in a loop and do not
 as if it were a record of something the agent did. `python journal.py --tail 20` = what the agent
 has actually done. `python autonomy.py` = the whole policy in human words, plus `--preflight` and
 `--stop "reason"`.
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+<!-- Note added 2026-09-24: the block below is superseded in part. SCOPED_GRANTS was replaced by the charter's MEDIA dial, and crossing ACTIVATION no longer arms any class whose charter dial is not 'auto' (autonomy.dial_allows, python charter.py). -->
+
+## UNATTENDED OPERATION: BUILT, LANDED, AND DELIBERATELY NOT ARMED.
+`autonomy.ACTIVATION` reads **2026-10-17** and `mode()` reads **SUPERVISED**.
+**THAT DATE IS A HOLDING DATE, NOT AN AUTHORIZATION. Moving it is an OWNER decision, not a
+maintenance edit**, because arming it is a standing pre-authorization, which the CRITICAL
+rules otherwise refuse. `python autonomy.py --preflight` prints the live mode.
+ONE scoped exception is open: `SCOPED_GRANTS["reskin-2026-09"]`, **MEDIA only**, expires
+2026-10-16, and it bypasses exactly ONE thing, the human confirm. Every other check still
+runs. Deleting that dict entry closes it.
+FOUR OWNER-ONLY CLASSES THAT NO SETTING UNLOCKS: `PURCHASE`, `TERMS`, `CREDENTIAL`, `ACCOUNT`.
+-> How the confirm was decomposed, the gate, the ledger and the tools: **`docs/autonomy.md`**.

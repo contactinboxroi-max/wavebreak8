@@ -148,3 +148,11 @@ Use these to settle an argument without re-deriving the whole position.
 - `docs/strategy.md` for the lane-by-lane history and the kill taxonomy
 - `autonomy.NEVER_CLAIM_BY_LISTING` for the enforced list
 - `product data/autonomy/decisions.json` for what is currently settled and until when
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+<!-- Note added 2026-09-24: two claims in the block below were superseded before the move. The fee model (13.5% + $0.40) was corrected to an effective 15.54% on 2026-08-03 (docs/checks.md), and the bundle-kit strategy gave way to new single products on 2026-09-23 (docs/owner-decisions.md, FOURTH amendment). -->
+
+## What this is
+eBay store **wavebreak8** (snorkel / dive / beach / travel niche). Supplier = AliExpress (Choice
+items preferred for free ship). Strategy: differentiate via **bundle kits**, not single items
+(Path-2, China-ship). Fee model = FVF 13.5% + $0.40 + promoted % (per-listing).

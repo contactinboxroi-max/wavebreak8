@@ -1,0 +1,96 @@
+# The owner's standing decisions, with their history
+
+**The live values are in `product data/autonomy/charter.json`** (`python charter.py` prints them):
+the goals, the limits, the freezes and the approval dials. This file keeps the reasoning and the
+dated amendments behind them, which is evidence and is not to be shortened. When a decision here
+and the charter disagree, the charter is the live one and this text is history.
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## WHAT TO DO WITH ALL OF IT. Decision rule, set 2026-09-16 BEFORE the data arrives.
+The findings stack: a **$313/month ceiling** at perfect execution across all 16 lanes
+(docs/competitor-research.md section 6), **5 of 16 lanes dead on measurement**, every
+listing-craft lever measured flat or inverse, and now a feedback badge that decays from about
+83% toward about 50% this winter unless sales land.
+**THE ONE THING THAT CHANGED TODAY IS THE ONLY UNTESTED VARIABLE LEFT: delivery.** Every prior
+conclusion in this repo that "the kits do not click" was drawn while the listing told the buyer
+it would arrive in November. That is now 13 to 33 days. Nothing else about the store has ever
+moved this far in buyer-facing terms.
+**SO: CHANGE NOTHING ELSE UNTIL 2026-10-16.** No kit 17, no more title rewrites, no more gallery
+work, no promoted-bid change (promotion is table stakes, 75.9% of never-sold competitor listings
+are promoted too). Adding a variable now makes the read unattributable, which is exactly what
+killed the promoted A/B.
+**AMENDED 2026-09-19: THE OWNER OVERRODE THE FREEZE for the brand re-skin**, and the cost was
+stated and accepted. The readout on 2026-10-16 therefore carries **delivery + brand together**, so
+it cannot separate them, and a pivot verdict also writes off the re-skin work. ONE GUARD SURVIVES
+THE OVERRIDE AND IS NOT NEGOTIABLE: **dive-nav 158112804122 position 0 does not change before
+2026-10-16**, because it is the live hero-image test (baseline 637 ad impressions / 0 clicks).
+Everything else about that listing can be re-skinned. See `docs/brand.md` section 10.
+**AMENDED AGAIN 2026-09-22: A SECOND OWNER OVERRIDE, pro-dive PRICE ONLY.** Mask + Mount Only
+39.99 -> **36.99**, Complete 57.99 -> **54.99**, all 8 offers, by `pro_dive_reprice_apply.py`
+(GET-verified, listing re-read 8/8, verify.py IN SYNC, video intact). Why: 16 watchers, no sale
+since 2026-07-04, and Send Offers refuses multi-variation listings, so a drop of at least 5% is
+the only channel to them (watcher price-drop alert, community-reported, unverified on a
+multi-variation listing). **pro-dive is in NEITHER live test**, so the 14-kit read stays clean.
+Margins are 7.0% / 6.9%, under the 12% autonomous floor on purpose: an attended owner call.
+Readout and the pre-set keep/revert rule: `calendar.json` `pro-dive-price-cut-readout`.
+**AMENDED A THIRD TIME 2026-09-23: OWNER OVERRIDE, adventure-drybag-kit 158121294734, AN
+HONESTY FIX.** The listing said its 5 nesting bags were 2L to 20L; the set's own size chart says
+1.5L to 6L. Description, gallery [0] [1] [3] corrected by `adventure_size_fix.py --commit`
+(GET-verified, video intact, verify.py IN SYNC). **This kit IS one of the 14 in the readout**, so
+on 2026-10-16 its row carries a hero change and cannot be read with the others. It drew 41
+impressions and 0 views in the 30 days before, so the aggregate is barely touched, but name it.
+Its VIDEO still played "2-20L" (built from the July frames) and was replaced the same day, owner
+go, with ce54814f1a00ab8e4243137affffc294. **A video is a snapshot of the gallery it was built
+from: a gallery fix is unfinished until the listing's video is watched.**
+Detail: the Adventure block in `docs/listings/KITS.md`.
+**AMENDED A FOURTH TIME 2026-09-23: OWNER OVERRIDE, THE PIVOT STARTS NOW, NOT ON 2026-10-16.**
+The owner chose to begin work on NEW products immediately rather than wait for the readout, on
+the evidence already in hand: the $313/month ceiling, bundles losing 6 of 6 paired lane tests
+(`docs/lanes.md`), the selling listings in the better lanes shipping from US stock in 3 to 6
+days, and the feedback badge that starts decaying in late November. **SCOPE, and it is narrow on
+purpose:** new work goes into SINGLE products (not kits), preferring US-warehouse supply, **NOT limited
+to the snorkel/beach niche (owner, 2026-09-23: "It can")**, per the
+US-stock search in `docs/lanes.md`. **THE 16 CURRENT KITS STAY FROZEN** (no copy, price, gallery,
+title or bid change) so the 10-16 readout still means something, and **dive-nav 158112804122
+position 0 still does not change before 2026-10-16** (owner re-confirmed). Stated cost: new
+listings add store-level activity, and a first sale on one could lift the feedback badge the
+kits' buyers see, so the readout is slightly less clean than before. That is accepted. **The
+override lifts the freeze only. It does NOT lift the per-action confirm, the velocity cap, the
+margin floors, the honesty bar, or the `_templates/` rule for a new listing.** A new product
+still gets a costed BOM (a list of parts and what each costs) and a margin before it is proposed,
+and a US-warehouse price still needs a signed-in read before it is trusted.
+**AMENDED A FIFTH TIME 2026-09-24: OWNER DECISIONS FOR "FEEDBACK PRODUCTS".** These are NEW single
+products listed mainly to win sales and feedback before the badge decays. They are not the 16 frozen
+kits. The owner chose each rule in chat, from options with the trade-off stated:
+1. **PROFIT FLOOR: at least $1.00 net per sale**, at the price that actually sells. Fees come from
+   `list.fees_model()`, the promoted bid is included, and landed cost includes ~7.5% sales tax
+   (`winner_match.SALES_TAX`). For these products only, this replaces the 20% bar. Why: the 20% bar let
+   1 of about 400 products through on 2026-09-24. And about 20 sales are needed by mid-November,
+   because only about half of buyers leave feedback (29 feedbacks on 56 items sold).
+2. **PACE: A DAILY BATCH OF UP TO 5 NEW LISTINGS.** Claude shows each listing in one message: main
+   photo, title, price, landed cost, profit, supplier, delivery and stock. The owner's single reply
+   approves the ones it names, and Claude then publishes them ONE AT A TIME. **This replaces the 2 to
+   3 a day cap and the per-listing confirm for NEW LISTINGS ONLY.** The go covers exactly what was
+   shown; any later change (price, title, supplier) needs a new go. Price, promoted-bid and copy
+   changes to LIVE listings keep their per-action confirm and their lower caps. `autonomy.py`'s
+   LISTING cap (1/day) governs the unarmed autopilot and is deliberately NOT changed.
+3. **SUPPLIER EMAILS: CLAUDE SENDS THEM after the owner OKs the supplier list AND the email text.**
+   The OK covers that list and that text only, and Claude tracks the replies. An email may ask for
+   prices and terms. It never accepts terms, signs up, or pays; TERMS and PURCHASE stay owner-only.
+**UNCHANGED:** the honesty bar, never buying feedback, `_templates/` for a new listing, the 16 kits
+frozen to 2026-10-16, dive-nav position 0, and the per-action go on purchases and tracking uploads.
+**ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers
+both live tests, because the dive-nav image change landed the same day. The baseline to beat is
+hard: **the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days to 09-14.**
+- **Clicks appear** (the 14 kits move off 0.00%) -> delivery was the binding constraint. Push for
+  first sales and spend the feedback window on clean fulfilment, because each one is worth about
+  1.5 points of badge.
+- **Still zero clicks** on ~4,400 impressions, with delivery fixed, one title fixed and one image
+  fixed -> it is not the listings. It is the lanes, and the $313 ceiling says do NOT rebuild
+  inside them. That is the stop-or-pivot signal, and it should be called rather than re-litigated
+  with a seventeenth cosmetic change.
+**BE HONEST ABOUT THE WEAK POINT OF THIS PLAN:** 30 days at the current tide is roughly 4,400
+impressions, which can detect a large CTR change and cannot detect a small one. That is
+acceptable only because a small one does not matter at this store's scale. Do not upgrade an
+ambiguous read into a positive one.

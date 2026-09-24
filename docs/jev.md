@@ -156,3 +156,10 @@ path WORKS end to end. `ask()` returned, `check=` passed, the row landed in
 `product data/route_log.jsonl` with rung, served model, latency and real cost from
 OpenRouter's own usage figure. Spend for the day reached $0.0146 of the $1.00 cap. The
 first real use of this path is now behind us rather than ahead.
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## JEV runs as a LOGGED SECOND OPINION and decides nothing.
+The keyword filter still picks the rows. Jev failed one of three preregistered bars, so
+nothing here may depend on it, and `typesafe-sdk` stays out of requirements.txt.
+-> The three rounds, the win conditions and what the billiards lane proved: **`docs/jev.md`**.

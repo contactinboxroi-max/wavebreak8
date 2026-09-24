@@ -68,3 +68,16 @@ attempt this session landed on eBay's hCaptcha wall instead** (`/splashui/captch
 "Security Measure"), which is why the read was late: a bot wall renders as a normal-looking page,
 so check the URL before concluding a dashboard is empty. **The level claim above is now ONE
 evaluation old, not two.**
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## THE FEEDBACK BADGE DECAYS ON ITS OWN. THE ONLY REAL DEADLINE.
+81.8%, and it falls toward about 50% in early January 2027 with no new sales, because 8 of
+the 10 supporting positives age out between 2026-11-27 and 2026-12-30 while both negatives
+survive to 2027. At n=12 each new positive is worth about 1.5 points. **The badge does not
+recover by waiting, it decays by waiting.**
+**DO NOT propose buying feedback or any incentivised-review scheme.** On an account whose
+two negatives are for cancellation and non-delivery, a policy hit is terminal.
+-> Dates, the per-feedback record and the seller-standing measurement: **`docs/account-standing.md`**.
+
+-> The bundle thesis failing its first direct test, and the six paired lane comparisons: **`docs/lanes.md`**.

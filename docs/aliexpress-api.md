@@ -237,12 +237,17 @@ the session ended cleanly, not that the job landed.** The owner attached
 reported correctly (30 days of access, approval to 2026-11-22). A push FROM a routine session is
 still unobserved, because no refresh was due; the first real one is due around 2026-10-13, when
 under 10 days remain.
-**THE ROUTINE READS THE CODE FROM `claude/hormozi-store-constraint-ixwoz1` UNTIL IT IS MERGED**,
-because master has no `aliexpress_api.py`. Deleting that branch before a merge breaks renewal.
+~~**THE ROUTINE READS THE CODE FROM `claude/hormozi-store-constraint-ixwoz1` UNTIL IT IS MERGED**,
+because master has no `aliexpress_api.py`. Deleting that branch before a merge breaks renewal.~~
+**NO LONGER TRUE, checked 2026-09-24:** that branch is fully on master, which carries
+`aliexpress_api.py` (since 356dbaa, 2026-09-23) and names `.aliexpress_token.json` in `.gitignore`.
+The routine's own prompt already prefers master. Found by the staleness audit in
+`docs/goal-driven-design.md` section 8.
 
 **NO PLAINTEXT TOKEN FILE ANY MORE (fixed the same day).** The routine session found
-`.aliexpress_token.json` sitting un-ignored: `.gitignore` names it only on the hormozi branch, so
-on a master checkout the readable token was one `git add .` from being committed. The script now
+`.aliexpress_token.json` sitting un-ignored: `.gitignore` named it only on the hormozi branch, so
+on a master checkout the readable token was one `git add .` from being committed. (Since that
+branch merged, master's `.gitignore` names it too; checked 2026-09-24.) The script now
 writes the token ONLY to the vault and unlocks it in memory each run.
 
 ## ORDER TRACKING READ, 2026-09-24 (`order_guard.py`). OBSERVED, on a made-up order number.

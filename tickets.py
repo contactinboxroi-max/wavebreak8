@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """tickets.py - the owner's yes, as a record the code checks before it acts.
 
-THE RULE THIS ENFORCES was prose until 2026-09-24 (CLAUDE.md FIFTH amendment): "The go covers
+THE RULE THIS ENFORCES was prose until 2026-09-24 (docs/owner-decisions.md, FIFTH amendment): "The go covers
 exactly what was shown; any later change (price, title, supplier) needs a new go." A rule a
 session must remember is cause D in docs/goal-driven-design.md section 8. So:
 

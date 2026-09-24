@@ -37,7 +37,7 @@ that had nothing to do, and those are very different stores. Dry runs do NOT rec
 per candidate per run would bury the real history under thousands of "SUPERVISED until" lines.
 
 Citations: `journal.py:87` (record), `journal.py:167` (spent_today), `journal.py:178`
-(matured), `autonomy.py:347` (authorize reads the budget), `write_gate.py:196`.
+(matured), `autonomy.py:490` (authorize reads the budget), `write_gate.py:196`.
 
 ## Shape
 

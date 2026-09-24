@@ -858,7 +858,7 @@ required aspects surfaced one per publish attempt in 159897: `Type` (used "Holde
 new id (not promotion-indexed minutes after publish); re-run scheduled for 2026-09-25. verify.py IN SYNC,
 order_path_audit all clear (18 listings), suppliers 38/38 ALIVE, store_status all clear.
 
-## TALLIT MAKERS ASKED FOR A DEALER PRICE. (2026-09-24, owner's go, CLAUDE.md FIFTH amendment)
+## TALLIT MAKERS ASKED FOR A DEALER PRICE. (2026-09-24, owner's go, FIFTH amendment in docs/owner-decisions.md)
 The costing above found that only a maker's price could make the Israeli kosher tallit work, and nobody had
 asked one. Under the owner's new $1.00-a-sale floor, an $84.18 tallit mailed by tracked Israel Post (500-750 g,
 $28.91) needs a maker's price of about **122 NIS or less with no ad, about 92 NIS at a 12% ad**; a supplier that

@@ -145,3 +145,76 @@ outlived the replacement by a day.
    ship-to = buyer address. **STOP at cart. Do NOT pay.**
 - Match on username OR ship-to name; UNSHIPPED orders only; pre-rehab orders have blank SKU ->
   resolver maps by itemId + variation specifics. (Sell Fulfillment API 403 -> uses Trading GetOrders.)
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## Fulfillment. `fulfillment.json` is the source of truth for reorders.
+**Choice-cart ship rule: a SET = ONE Choice cart, and US free shipping needs the subtotal to
+clear $10.** Under that, about $1.99 flat. Ship-to is the eBay BUYER address. **STOP at cart,
+owner pays.**
+**SUPPLIER LINK ROT IS A RECURRING FAILURE AND IT ALWAYS FAILS SILENTLY: the page still
+loads.** **WHICH SUPPLIERS ARE DEAD RIGHT NOW is `python suppliers.py`'s answer** (no
+credentials, prints the last recorded read; `store_status.py` carries its one-line summary),
+refreshed by **`python suppliers.py --live`**, which re-reads every part a live listing uses
+through the AliExpress API from any session, cloud included. **THIS FILE DELIBERATELY NAMES NO
+DEAD SUPPLIER.** On 2026-09-23 it still said two were dead "with no replacement sourced", a
+day after both had been replaced (commit 6806552), and a session repeated it to the owner as
+fact. The API verdict was calibrated against those same known-dead parts before it was trusted.
+**IT CHECKS THE PRODUCT, NOT THE OPTION WE BUY, AND NOT PRICE**, because fulfillment.json holds
+the variant only as prose. A live product can still hide a wrong cart: the Adventure kit's 5PC
+set had been costed at $4.06, the supplier's "Only 1pc bag" option (found 2026-09-23, detail in
+`docs/fulfillment.md`). The rendered check still covers what the API cannot see (a redirect to
+a different product, the signed-in page): `python supplier_check.py --all --backend local` from
+the desktop, or `--checklist` from a phone. **Sign in first, or the price you read is the $1.09
+new-shopper promo.**
+-> The audits, the storefront trap, the two-id canonicalisation: **`docs/fulfillment.md`**.
+-> US suppliers, and **eBay's dropshipping policy read 2026-09-23 (buying from "another
+   retailer or marketplace" after the sale is listed as NOT ALLOWED; AliExpress is a
+   marketplace. **DECIDED 2026-09-23 BY THE OWNER: "willing to take the risk"**, so AliExpress
+   stays a usable supplier; it lifts no other guardrail)**, plus CJ, Spocket and Doba:
+   **`docs/us-suppliers.md`**.
+-> The SOURCING SYSTEM (find products outside the niche, watch them, draft orders), defined
+   2026-09-23 before any of it is built: **`docs/sourcing-system.md`**.
+-> The AliExpress Open Service APP (built 2026-09-22, product and freight READS proven
+   2026-09-23, token expires 2026-10-23, buys nothing, and its callback 404s on purpose):
+   **`docs/aliexpress-api.md`**.
+-> AFTER AN ORDER IS BOUGHT: **`python order_guard.py`** (added 2026-09-24). `link` ties the eBay
+   order to its AliExpress order(s), `upload` puts the tracking on eBay (dry run by default; the
+   `--commit` is a per-action go and is UNPROVEN, see its docstring), and the daily check flags
+   ship-by risk, stalled parcels, and anything near or past the latest delivery date eBay promised.
+   **Commit `product data/order_links.json` to master right after a `link`**, or the daily routine
+   cannot see it. The July 2026 order shipped with no tracking; this is the check that stops a repeat.
+
+- **RUN `python order_path_audit.py` BEFORE ANYTHING ELSE THAT DEPENDS ON AN ORDER RESOLVING.**
+  It synthesizes the order line every LIVE variation would produce, from the variation values
+  eBay actually publishes, and pushes it through the real resolver: the `fulfillment.json`
+  lookup, `pick_tier`, and `resolve_variant` per component. Read-only, exit 1 on any problem.
+  It checks three things a "did it resolve" test would miss: that the itemId has a fulfillment
+  entry at all (a miss is UNFULFILLABLE, not "no plan"), that the resolved tier is the one that
+  SERVES that SKU and not merely some tier, and that the blank-SKU fallback agrees with the SKU
+  path rather than guessing a second answer.
+  **The item/group split bites here too.** On a multi-variation listing the variation AXES live
+  on the per-SKU inventory item, NOT on the group (the group returns zero variants), so reading
+  the group finds nothing and reading a made-up colour tests nothing.
+  **It cannot see whether the supplier page is still alive or still carries the variant.** That
+  is `supplier_check.py --checklist`, and the pair together is the whole fulfilment question.
+  **FOUND BY IT ON 2026-09-17, and it had been broken for weeks: `pick_tier` matched the Package
+  Option against a HARDCODED phrase.** It tested for the literal "mask only" in both the option
+  and the fulfillment tier label, while the LIVE value of that variation is "Mask + Mount Only",
+  so the Mask tier of pro-dive, the store's ONLY listing with real organic traffic and its only
+  tier that has ever converted, returned None. An order for it could not be turned into
+  components at all, and it failed as a printed warning instead of an error. Two fixes, and the
+  second is the one that generalizes: the option matcher now tests containment of the live value
+  in the tier label, so a future rename surfaces as an audit failure rather than a silent None;
+  and pro-dive's tier labels now carry their FULL SKUs, because `pick_tier`'s SKU fallback
+  matches on the label text and the old label said "SKUs v01-v04", which no SKU can ever match.
+  **THE CONVENTION IS LOAD-BEARING: a `fulfillment.json` tier label must name the full SKU of
+  every variation it serves.** beach-dry-set-v4 and family-bundle already do; pro-dive did not.
+
+-> Running from a cloud session: credentials, the _B64 trap, fonts, what a cloud session can and cannot reach: **`docs/environments.md`**.
+
+-> Feedback requests have no API (settled, do not re-investigate): **`docs/ebay-api.md`**.
+
+-> Two Seller-Hub flows that are actually APIs (buyer replies, offers to watchers): **`docs/ebay-api.md`**.
+
+-> Core script inventory, the CCR routines and the environment essentials: **`docs/environments.md`**.

@@ -1,7 +1,9 @@
 # Goal-driven operation: audit and proposed design
 
-**STATUS: PROPOSAL, REVISION 2, 2026-09-24 (date checked against an HTTP Date header). Nothing
-here is built, and the owner said "Don't build yet".** The owner asked for three things: audit
+**STATUS, 2026-09-24 evening: SLICES 1 AND 2 AND THE CLAUDE.md RESTRUCTURE ARE BUILT, on branch
+`claude/intelligent-gates-v3d2mk`, owner go 2026-09-24 ("You have my go"). The build record is
+section 13. Slice 3 (the daily routine) waits for this branch to reach master.** The text below
+was written as a proposal (date checked against an HTTP Date header) and is kept as written. The owner asked for three things: audit
 the codebase, design a way to run the store from goals and limits instead of from workflows,
 and show the plan before building it.
 
@@ -638,3 +640,38 @@ breaks a limit, whoever chose it.
    relocation for one home per fact, not simplification, but that call belongs to the owner.
 
 **Success measures and the kill condition are in section 10, set before building.**
+
+## 13. Build record (2026-09-24, owner go)
+
+**What was built, and the check that proves each piece:**
+
+| Piece | What it does | Check |
+|---|---|---|
+| `product data/autonomy/charter.json` | the owner's decisions only: 5 goals in the confirmed order, 5 limits, 2 freezes, 14 dials, each with a source and a review date | `python charter.py --selftest` |
+| `charter.py` | the one reader; refuses a charter that breaks its own rules, and any owner-only kind not set to `never` | its selftest; `selfcheck.py` check `charter` |
+| `autonomy.py` | floors, freezes and dials read from the charter. `SCOPED_GRANTS` became the MEDIA dial. Crossing ACTIVATION no longer arms a class whose dial reads `ask`. An unreadable charter refuses | `python autonomy.py --selftest`, `_test_scoped_grant.py`, `_test_unattended_path.py` |
+| `goals.py` | each goal ok / behind / unknown, worked out fresh, and the staleness line | its selftest; first live run: all 5 ok |
+| `inbox.py` | the one daily message: goals, done today, cards needing a yes, owner-only jobs, coming due, staleness | its selftest |
+| `tickets.py` | the owner's yes as a single-use, exact-match, 3-day card; the $1.00 floor and 5-a-day cap at proposal | its selftest; the template's `--commit` checks and redeems it |
+| `autopilot.py` | drops frozen listings, tags every candidate with a goal, ranks by the owner's goal order | its selftest; the live dry run went from 5 frozen-kit proposals shown to 0 |
+| `watchers_prep.py`, `scorecard.py`, `reskin_apply.py`, `winner_match.py`, `shortlist.py` | read their values from the charter instead of holding copies; the two sourcing tools report the $1.00 floor | `charter.duplicates()` reads 0; `shortlist.py --selftest` |
+| `CLAUDE.md` | 826 lines to 59. It routes; every section moved word for word to its shelf (12 segments, each verified byte for byte at its destination before the old file was replaced); `docs/CONTEXT.md` maps each old section name to its new home | the walk test; every path it names exists |
+
+`python selfcheck.py` reads 0 failures, 0 warnings, 24 passing after the build.
+
+**Found and fixed on the way:** `docs/aliexpress-api.md` and `docs/handoff-2026-09-24.md` both
+said a branch was unmerged when it was fully on master (marked corrected, not deleted), and a
+`docs/map` card still pointed at a `CLAUDE.md` environment section that had moved on 2026-09-22.
+
+**What behaves differently now, stated plainly:**
+1. On 2026-10-17 the store no longer switches itself on for all eight kinds of action. Each kind
+   needs its dial turned to `auto`, by the owner.
+2. The 16 kits are refused by the gate for copy, price, promo, gallery and end/republish until
+   2026-10-16, even on the unattended MEDIA path. The re-skin that path existed for finished on
+   2026-09-19.
+3. A new listing built from `_templates/` cannot `--commit` without an approved card that matches it.
+
+**Slice 3, waiting on master.** The daily listing routine (`trig_01FJZmi41amV4ta2hxTvmbpC`) runs
+on master, and none of this is on master yet. Once it is, the routine's step 4 becomes: "Read
+CLAUDE.md, run `python inbox.py`, then follow `docs/feedback-batch.md` exactly." The other
+routines keep their prompts until the daily one has run cleanly for two weeks (section 12).

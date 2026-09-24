@@ -10,7 +10,10 @@ files are written by code and one of them is evidence.
 |---|---|---|---|
 | `journal.jsonl` | `journal.py` only, append-only | `learn.py`, `autonomy.py` budgets, `selfcheck.py` | **Never.** See below. |
 | `lessons.json` | `learn.py`, regenerated each run | `autopilot.py` ranking | No, it is overwritten |
+| `charter.json` | Claude, only after the owner's yes in chat, committed to master the same day | `charter.py`, and through it `autonomy.py`, `autopilot.py`, `goals.py`, `inbox.py`, `tickets.py`, `scorecard.py`, `watchers_prep.py` | **Only on the owner's word.** It is the owner's decisions and nothing else |
+| `tickets.jsonl` | `tickets.py` only, append-only | `tickets.py check` before a publish, `inbox.py` | **Never.** A card's state is worked out from its events |
 | `decisions.json` | a human, or an agent recording a decision | `autopilot.py` suppression | **Yes, this is the one you edit** |
+| `calendar.json` | whoever adds or pays an obligation (`goal`, `last_result` since 2026-09-24) | `due.py`, `goals.py`, `inbox.py`, `autopilot.py` | Yes. Mark a paid item done, never delete it |
 | `state.json` | `autonomy.py` on first activation | `autonomy.mode()` | No |
 | `STOP` | `autonomy.py --stop`, or `touch` | every `authorize()` call | Yes, creating or deleting it is the kill switch |
 | `clock_cache.json` | `clock.py` | `clock.py` fallback | No |
@@ -40,6 +43,14 @@ lets a decision made under one set of facts silently govern a different set two 
 
 When a suppression expires the candidate comes back for a fresh look. That is the point: this file
 freezes decisions, not thinking.
+
+## charter.json is the owner's, and nothing else lives in it
+
+Goals, limits, freezes and one approval dial per kind of action (`python charter.py` prints it in
+plain words). It holds no fact about the store, because every "where are we" number is worked out
+fresh by `goals.py`. Every entry carries a source and a review date, and `charter.py` refuses to
+load a charter whose four owner-only kinds are not `never`. Added 2026-09-24,
+`docs/goal-driven-design.md`.
 
 ## STOP
 

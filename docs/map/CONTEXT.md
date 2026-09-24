@@ -19,7 +19,7 @@ root `CLAUDE.md` said the owner worked from an iPad and a phone and the "Windows
 prose assumes was not in use, which retroactively ghosted a working, tested, desktop-only branch
 of the codebase. **The desktop half of that was RETRACTED on 2026-09-17: the owner has a computer
 with supplier access and works from a desktop.** So read `ghost` as "unproven for this owner", not
-"impossible", and check the root `CLAUDE.md` environment section before refusing anything.
+"impossible", and check `docs/environments.md` before refusing anything.
 `processes/CONTEXT.md` carries the per-item status.
 
 ## Name collisions, stated once

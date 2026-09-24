@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """scorecard.py - the weekly scorecard: is the plan working. READ-ONLY.
 
-Built 2026-09-24 for the owner's "feedback products" plan (CLAUDE.md, FIFTH amendment): list
+Built 2026-09-24 for the owner's "feedback products" plan (docs/owner-decisions.md, FIFTH amendment): list
 cheap single products at $1+ profit, get about 20 sales by mid-November, because 8 of the 10
 supporting positives age out between 2026-11-27 and 2026-12-30 and only about half of buyers
 leave feedback. One page answers: sales and estimated profit, progress to that goal, the

@@ -133,3 +133,28 @@ Ken-Burns over real per-item photos, strip-safe). NOTE: Ken-Burns shake bug fixe
 videoIds + style in product data/video_ids.json. Attach programmatically via `video_attach.py`
 (Seller Hub is now the FALLBACK, not the path). See docs/video.md. Guarantee brands: "Clear-View" (Pro Dive/Family/Care/Kids/Swim), "Stay-Dry" (Beach),
 "Smooth-Sailing" (Cruise), "Adventure-Dry" (Adventure Dry Bag), "Safe-Swim" (Swim Buoy).
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## Live listings. **17 tracked kits, all promoted at a uniform 12%.**
+**`listings.json` holds price, landed, fees and promoted bid. Never quote them from prose.**
+**COUNT THE ADS LIVE BEFORE QUOTING A TOTAL.** Campaign 92119803014 read **18 ads** on
+2026-09-22 (17 kits + untracked sunglasses 157162832377). This line has drifted every time a
+listing ended, because **ending a listing AUTO-REMOVES its ad** with no script running, so
+do NOT run `unpromote.py` as part of an end.
+**VIDEO: how many listings carry one is `python video_audit.py`'s answer, never this file's
+or video_ids.json's** (this line read "15 of 16" for weeks and was wrong once the store reached
+17). **And a video shows the gallery it was BUILT from**, so a gallery fix is unfinished until
+the listing's video has been watched (the Adventure kit, 2026-09-23). A Seller-Hub-attached video is NOT durable: an offer PUT re-publishes the
+listing and rebuilds it from the inventory record, which dropped 7 videos in one run on
+2026-09-16. Anything worth keeping belongs on the inventory item or group via
+`video_attach.py`.
+-> Shared listing state (ads, volume pricing, the full video account): **`docs/listings/shared-state.md`**
+-> The per-kit blocks (IDs, offers, categories, BOMs, guarantees, the honesty bans):
+   **`docs/listings/KITS.md`**. **Read the kit's block before touching its copy**: ski-kit may
+   never say "padded", fishing-tool-kit ships 4 pieces and never more.
+
+**THE PER-KIT BLOCKS LIVE IN `docs/listings/KITS.md`.** Every ItemID, offer id, category,
+SKU, group key, BOM, guarantee brand and honesty ban is there, unedited.
+**READ THE BLOCK FOR A LISTING BEFORE TOUCHING ITS COPY, PRICE OR GALLERY.** Several carry
+bans that exist because an overclaim on this account costs more than the sale it wins.

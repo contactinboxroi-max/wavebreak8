@@ -236,7 +236,7 @@ rather than as a healthy store.
   **Since 2026-09-24 it also runs `order_guard.py`** (bought orders: tracking and delivery) when
   that file is on master, and reports any ACTION line. It never runs `upload --commit` itself.
 - `wavebreak8 daily listing batch` trig_01FJZmi41amV4ta2hxTvmbpC, daily 09:00 UTC, push + email.
-  Created 2026-09-24 at the owner's request (CLAUDE.md FIFTH amendment). Follows
+  Created 2026-09-24 at the owner's request (docs/owner-decisions.md, FIFTH amendment). Follows
   `docs/feedback-batch.md`: up to 5 new single products at $1.00+ profit per sale, shown as cards
   in one message; it publishes ONLY the cards the owner approves in that session, one at a time.
   It commits only `product data/batch_log.md` to master. Skips 2026-09-25 (the curtain/rummy
@@ -299,3 +299,30 @@ session start. `--run` is read-only, saves `page.png` plus the gallery under
 are answered by looking at what it saved. Tested from the cloud: the hook path prints, and `--run`
 reports the expected CAPTCHA and leaves the item pending. **Not yet run on the desktop itself.**
 Add an item by appending to the JSON with `"status": "pending"`.
+
+<!-- Moved out of the root CLAUDE.md on 2026-09-24 by the second ICM restructure (docs/goal-driven-design.md, owner go 2026-09-24), VERBATIM and unedited. The entry file routes; the shelf holds the content. Nothing here was rewritten, shortened or summarised. -->
+
+## THE CONTAINER CLOCK LIES. Verify the date externally before stamping one. (2026-08-16)
+A cloud session's clock jumped TWICE inside one session: it read **2026-08-05**, then
+**2026-08-12**, then **2026-08-16**, and git recorded commits under the wrong ones. `date`,
+`datetime.now()` and the harness `currentDate` all agreed with each other while all being wrong,
+so cross-checking them proves nothing. **The cheap external authority is an HTTP `Date` header:**
+`curl -sSI https://api.ebay.com | grep -i ^date` (example.com agrees). Do that before writing a
+date into this file, a commit message, or any registry.
+**IT IS NOT COSMETIC.** `analytics_report.py` derives its window from `date.today()`, so a wrong
+clock silently shifts every traffic window, and this file's whole method is dated evidence: the
+A/B readout (~09-02), the seller evaluation, and the autonomy time-box are all date-driven. Dates
+stamped earlier in that session as "2026-08-12" may be off by up to 4 days; they were written in
+good faith off the then-current reading and are NOT re-litigated here, because guessing a second
+time is worse than one known-approximate stamp.
+**SEPARATE, MINOR, AND REAL: `analytics_report.py --days N` returns N+1 days** (`start = end -
+days`, inclusive both ends). `--days 7` is an 8-day window. Harmless for ranking, but dividing by
+N overstates the per-day rate.
+
+-> Which machine a task needs (cloud, desktop, phone) and what each one can actually reach: **`docs/environments.md`**.
+
+-> Seller level, defect metrics and the feedback trend: **`docs/account-standing.md`**.
+
+-> Browse search works here, and the title-filter warning: **`docs/ebay-api.md`**.
+
+-> The aspect trap (a GetItem audit reads 0 aspects on a healthy listing): **`docs/ebay-api.md`**.

@@ -2,7 +2,7 @@
 
 **What it is for.** About 20 sales by 2026-11-15, because 8 of the 10 supporting positives age out
 between 2026-11-27 and 2026-12-30 and only about half of buyers leave feedback (29 feedbacks on 56
-items sold). `python scorecard.py` tracks it. The rules come from CLAUDE.md's FIFTH amendment:
+items sold). `python scorecard.py` tracks it. The rules come from the FIFTH amendment (`docs/owner-decisions.md`; live values in the charter):
 **$1.00 net per sale or more, up to 5 new listings a day, the owner approves the batch in one
 reply, Claude publishes them one at a time.** Every other guardrail still binds.
 
@@ -11,6 +11,8 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
 ## Each run
 
 0. `python due.py`, then `python store_status.py`. On store_status exit 1, report it and stop.
+   Then `python inbox.py`: the goals, any card still waiting from an earlier day, and what only the
+   owner can do. Lead the report with anything it marks BEHIND or UNKNOWN.
 1. Read `product data/batch_log.md`. **Never re-check a product already logged** unless its line
    says to re-check after a date that has passed.
 2. Candidates, in this order:
@@ -38,16 +40,26 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
    Anything that cannot be evaluated does not pass.
 4. **Log every product checked**, pass or fail, one line each, in `product data/batch_log.md`:
    date, product, supplier id and option, price that sells, landed, profit, verdict and reason.
-5. **Show up to 5 passes in ONE message**, one card each: the supplier's option photo, the
+5. **Record each pass as a card**, so the owner's yes can be checked later (since 2026-09-24):
+   `python tickets.py propose NEW_LISTING <key> price=<p> landed=<l> ad=<a> title="<title>"
+   --summary "<supplier id and option, delivery, stock>"`. It refuses a card under the $1.00 floor
+   and a sixth card in one day, both read from the charter. **Show up to 5 passes in ONE message**,
+   one card each, numbered as `python inbox.py` numbers them: the supplier's option photo, the
    proposed title, price, landed cost, profit at the proposed ad and at 12%, the ad %, the
    supplier link with its rating and sales, delivery estimate, stock, and the honesty bans the
    copy must keep. **Zero passes is a valid answer**: say so, and say what was checked.
-6. Commit ONLY `product data/batch_log.md` to master and push.
-7. **Wait for the owner's reply.** It names the approved cards. Publish each ONE AT A TIME from
+6. Commit ONLY `product data/batch_log.md` and `product data/autonomy/tickets.jsonl` to master and
+   push.
+7. **Wait for the owner's reply.** It names the approved cards. Record each yes in the owner's own
+   words: `python tickets.py approve <card> --quote "<the reply>"` (commit and push the ledger).
+   Publish each ONE AT A TIME from
    `_templates/` (dry run, then `--commit`), promote at the approved ad %, register it in
    `listings.json` and `fulfillment.json`, then `volume_pricing_apply.py` (dry run first),
    `verify.py` and `order_path_audit.py`. **The go covers exactly what the card showed.** A
-   different price, title or supplier needs a new go.
+   different price, title or supplier needs a new go, and the template's `--commit` enforces it:
+   it stops before any write unless the approved card matches price, title, landed cost and ad
+   exactly, and uses the card up once the listing is live. The supplier is in the card's summary,
+   which the owner sees but the code does not check, so compare it by eye.
 
 ## Stop conditions
 - eBay Browse answers 429 (daily limit): stop reading, report what was done, and log it.

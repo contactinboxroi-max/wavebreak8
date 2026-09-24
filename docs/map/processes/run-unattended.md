@@ -42,8 +42,8 @@ about the store: gallery style, price position, category placement.
 decision, not a transform. Autopilot emits the diagnosis, the evidence and the constraints; the
 agent writes the copy and commits it through the same gate with the same floors.
 
-Citations: `autopilot.py:497` (run), `autopilot.py:225` (propose), `autopilot.py:361`
-(_systemic), `autopilot.py:116` (gather), `autonomy.py:455` (preflight).
+Citations: `autopilot.py:565` (run), `autopilot.py:250` (propose), `autopilot.py:414`
+(_systemic), `autopilot.py:131` (gather), `autonomy.py:547` (preflight).
 
 ## Steps
 

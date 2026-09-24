@@ -31,7 +31,7 @@
    "by": "2026-11-15",
    "why": "8 of the 10 supporting positives age out between 2026-11-27 and 2026-12-30, and only about half of buyers leave feedback (29 feedbacks on 56 items sold).",
    "playbook": "docs/feedback-batch.md",
-   "source": "CLAUDE.md FIFTH amendment, 2026-09-24; order confirmed by the owner 2026-09-24",
+   "source": "docs/owner-decisions.md FIFTH amendment, 2026-09-24; order confirmed by the owner 2026-09-24",
    "review_on": "2026-11-15"
   },
   {
@@ -55,7 +55,7 @@
    "obligation": "pivot-readout-2026-10-16",
    "why": "The one decision the 2026-09-16 freeze exists to protect.",
    "playbook": "product data/autonomy/calendar.json (pivot-readout-2026-10-16, its 'then')",
-   "source": "CLAUDE.md, 2026-09-16 decision rule; owner, chat 2026-09-24 (goal order confirmed)",
+   "source": "docs/owner-decisions.md, 2026-09-16 decision rule; owner, chat 2026-09-24 (goal order confirmed)",
    "review_on": "2026-10-17"
   }
  ],
@@ -63,7 +63,7 @@
   "new_product_min_net_usd": {
    "value": 1.0,
    "plain": "A new single product must make at least $1.00 net per sale at the price that actually sells, with fees from the fee model, the ad included, and landed cost including about 7.5% sales tax.",
-   "source": "CLAUDE.md FIFTH amendment rule 1, 2026-09-24",
+   "source": "docs/owner-decisions.md FIFTH amendment rule 1, 2026-09-24",
    "review_on": "2026-11-15"
   },
   "new_product_default_ad": {
@@ -75,7 +75,7 @@
   "new_listings_per_day": {
    "value": 5,
    "plain": "At most 5 new-listing cards a day, approved in one reply, published one at a time.",
-   "source": "CLAUDE.md FIFTH amendment rule 2, 2026-09-24",
+   "source": "docs/owner-decisions.md FIFTH amendment rule 2, 2026-09-24",
    "review_on": "2026-11-15"
   },
   "autonomous_min_margin": {
@@ -87,7 +87,7 @@
   "offer_min_margin": {
    "value": 0.06,
    "plain": "An offer to watchers may not take any variation tier under this net margin after the discount.",
-   "source": "CLAUDE.md growth-send exception, 2026-07-28 (lowered from 8%)",
+   "source": "docs/rules.md growth-send exception, 2026-07-28 (lowered from 8%)",
    "review_on": "2026-12-31"
   }
  },
@@ -115,7 +115,7 @@
    ],
    "classes": ["COPY", "PRICING", "PROMO", "MEDIA", "LISTING"],
    "until": "2026-10-16",
-   "source": "CLAUDE.md, the 2026-09-16 freeze as restated in its FOURTH amendment, 2026-09-23"
+   "source": "docs/owner-decisions.md, the 2026-09-16 freeze as restated in its FOURTH amendment, 2026-09-23"
   },
   {
    "id": "dive-nav-pos0",
@@ -123,22 +123,22 @@
    "keys": ["dive-nav-kit"],
    "classes": ["MEDIA"],
    "until": "2026-10-16",
-   "source": "CLAUDE.md, 2026-09-19 amendment; re-confirmed by the owner 2026-09-23"
+   "source": "docs/owner-decisions.md, 2026-09-19 amendment; re-confirmed by the owner 2026-09-23"
   }
  ],
  "dials": {
-  "PRICING": {"dial": "ask", "plain": "Change a live listing's price or volume-pricing tiers.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
-  "PROMO": {"dial": "ask", "plain": "Change a promoted bid, or enrol or remove an ad.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
-  "COPY": {"dial": "ask", "plain": "Rewrite a live title, aspect, description or cross-link.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
-  "LISTING": {"dial": "ask", "plain": "End, republish or change the policy on a live listing.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
-  "NEW_LISTING": {"dial": "batch", "plain": "Publish a NEW listing from a card the owner approved. One reply may approve several cards; each is published one at a time. The yes covers exactly what the card showed.", "source": "CLAUDE.md FIFTH amendment rule 2, 2026-09-24", "review_on": "2026-11-15"},
+  "PRICING": {"dial": "ask", "plain": "Change a live listing's price or volume-pricing tiers.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
+  "PROMO": {"dial": "ask", "plain": "Change a promoted bid, or enrol or remove an ad.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
+  "COPY": {"dial": "ask", "plain": "Rewrite a live title, aspect, description or cross-link.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
+  "LISTING": {"dial": "ask", "plain": "End, republish or change the policy on a live listing.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
+  "NEW_LISTING": {"dial": "batch", "plain": "Publish a NEW listing from a card the owner approved. One reply may approve several cards; each is published one at a time. The yes covers exactly what the card showed.", "source": "docs/owner-decisions.md FIFTH amendment rule 2, 2026-09-24", "review_on": "2026-11-15"},
   "MEDIA": {"dial": "auto", "until": "2026-10-16", "plain": "Compose and attach gallery images or video, without a per-listing yes. Every other check still runs, and the kits freeze still wins.", "source": "owner, 2026-09-19, the brand re-skin (was autonomy.SCOPED_GRANTS['reskin-2026-09'])", "review_on": "2026-10-16"},
-  "FULFILMENT": {"dial": "ask", "plain": "Upload tracking to eBay. Order prep and delivery checks are reads and always run.", "source": "CLAUDE.md FIFTH amendment: per-action go on purchases and tracking uploads", "review_on": "2026-10-17"},
-  "MESSAGE": {"dial": "ask", "plain": "Reply to a buyer.", "source": "CLAUDE.md per-action confirm", "review_on": "2026-10-17"},
-  "GROWTH": {"dial": "ask", "plain": "Send an offer to watchers.", "source": "CLAUDE.md growth-send exception, 2026-07-28", "review_on": "2026-10-17"},
-  "SUPPLIER_EMAIL": {"dial": "batch", "plain": "Email suppliers asking for prices and terms, after the owner OKs the supplier list AND the email text. Never accepts terms, signs up or pays.", "source": "CLAUDE.md FIFTH amendment rule 3, 2026-09-24", "review_on": "2026-11-15"},
-  "PURCHASE": {"dial": "never", "plain": "Pay for anything.", "source": "CLAUDE.md and autonomy.py, owner-only with no exception", "review_on": null},
-  "TERMS": {"dial": "never", "plain": "Accept eBay, AliExpress or other terms or policy changes.", "source": "CLAUDE.md, owner-only with no exception", "review_on": null},
+  "FULFILMENT": {"dial": "ask", "plain": "Upload tracking to eBay. Order prep and delivery checks are reads and always run.", "source": "docs/owner-decisions.md FIFTH amendment: per-action go on purchases and tracking uploads", "review_on": "2026-10-17"},
+  "MESSAGE": {"dial": "ask", "plain": "Reply to a buyer.", "source": "docs/rules.md, per-action confirm", "review_on": "2026-10-17"},
+  "GROWTH": {"dial": "ask", "plain": "Send an offer to watchers.", "source": "docs/rules.md growth-send exception, 2026-07-28", "review_on": "2026-10-17"},
+  "SUPPLIER_EMAIL": {"dial": "batch", "plain": "Email suppliers asking for prices and terms, after the owner OKs the supplier list AND the email text. Never accepts terms, signs up or pays.", "source": "docs/owner-decisions.md FIFTH amendment rule 3, 2026-09-24", "review_on": "2026-11-15"},
+  "PURCHASE": {"dial": "never", "plain": "Pay for anything.", "source": "docs/rules.md and autonomy.py, owner-only with no exception", "review_on": null},
+  "TERMS": {"dial": "never", "plain": "Accept eBay, AliExpress or other terms or policy changes.", "source": "docs/rules.md, owner-only with no exception", "review_on": null},
   "CREDENTIAL": {"dial": "never", "plain": "Rotate or replace an API credential.", "source": "autonomy.py, owner-only", "review_on": null},
   "ACCOUNT": {"dial": "never", "plain": "Change return, payment or fulfilment policy or the store subscription.", "source": "autonomy.py, owner-only", "review_on": null}
  }
