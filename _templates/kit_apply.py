@@ -20,6 +20,14 @@ RUN ORDER
     python <kit>_kit_apply.py              dry run, prints the plan, touches nothing
     python <kit>_kit_apply.py --stage      creates the offer as a DRAFT, not live
     python <kit>_kit_apply.py --commit     publishes LIVE, needs the per-action confirm first
+    add --reupload to either write mode to replace the staged EPS gallery instead of reusing it
+
+EXPECT MORE THAN ONE --commit. Publish is the only real validator of a category (docs/ebay-api.md,
+"Category validation"), and eBay names a missing REQUIRED aspect ONE PER ATTEMPT as a 25002. On
+2026-09-24 leaf 159897 (Storage Boxes) asked for `Type`, then `Item Height`, on two consecutive
+publishes of remote_organizer_apply.py. That is normal, not a fault: add the aspect (a value the
+supplier record or the comps support, never an invented spec), re-run, and repeat. Retries are
+account-safe because the offer stays UNPUBLISHED until a publish succeeds.
 
 AFTER PUBLISH the listing is not done. See the checklist main() prints. A kit that is published but
 not enrolled and not in listings.json is invisible to every check in this repo.
@@ -240,29 +248,78 @@ def main():
     from pro_complete_images_apply import upload_local
 
     token = L.mint_access_token()
-    gallery = [upload_local(path, slug, token) for path, slug in GALLERY_FILES]
+
+    # STAGE-THEN-COMMIT WITHOUT DUPLICATE WRITES (added 2026-09-24, from remote_organizer_apply.py).
+    # --commit runs after --stage, so the item and offer usually exist already. Reuse the staged
+    # EPS gallery rather than uploading it twice, and skip any PUT whose body already matches:
+    # eBay rejects a no-op offer PUT with a misleading 25002 "Location information not found"
+    # (docs/ebay-api.md, 25002 case 3; same pattern as ski_snowboard_travel_kit_apply.py step 4).
+    # Before this, the template re-sent the unchanged offer on every --commit after a --stage.
+    ok, cur_item = L.api("GET", f"/sell/inventory/v1/inventory_item/{SKU}", token)
+    staged = ((cur_item.get("product") or {}).get("imageUrls") or []) if ok else []
+    if len(staged) == len(GALLERY_FILES) and "--reupload" not in args:
+        gallery = staged
+        print(f"GALLERY reusing {len(staged)} staged EPS urls (pass --reupload to replace)")
+    else:
+        gallery = [upload_local(path, slug, token) for path, slug in GALLERY_FILES]
 
     # L.api returns (ok, resp), NOT a bare dict. Treating it as a dict makes existing_offer_id
-    # always return None and crashes offer creation, which is why these three calls read the
-    # tuple: 20 live builders in this repo use this form and it is the one that works.
-    ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item/{SKU}", token,
-                  build_inventory_item(gallery))
-    if not ok:
-        sys.exit("Stopped: inventory item PUT failed.")
+    # always return None and crashes offer creation, which is why these calls read the tuple:
+    # 20 live builders in this repo use this form and it is the one that works.
+    want_item = build_inventory_item(gallery)
+    # Compare QUANTITY, not the whole availability block: the GET adds allocationByFormat, so a
+    # whole-block compare never matches (it made the item PUT run on every commit of the
+    # organizer). A redundant item PUT is harmless (204), a no-op OFFER PUT is not.
+    qty = lambda item: ((item.get("availability") or {}).get("shipToLocationAvailability") or {}).get("quantity")
+    item_matches = ok and cur_item.get("condition") == want_item["condition"] \
+        and qty(cur_item) == qty(want_item) \
+        and all((cur_item.get("product") or {}).get(k) == v for k, v in want_item["product"].items())
+    if item_matches:
+        print(f"ITEM   {SKU} already matches, PUT skipped")
+    else:
+        ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item/{SKU}", token, want_item)
+        if not ok:
+            sys.exit("Stopped: inventory item PUT failed.")
     offer_id = existing_offer_id(SKU, token)
     if offer_id:
-        ok, _ = L.api("PUT", f"/sell/inventory/v1/offer/{offer_id}", token, build_offer())
+        ok, cur = L.api("GET", f"/sell/inventory/v1/offer/{offer_id}", token)
+        want = build_offer()
+        drift = {k: (cur.get(k), v) for k, v in want.items()
+                 if k != "listingPolicies" and cur.get(k) != v} if ok else {"_": ("?", "?")}
+        if ok and not drift:
+            print(f"OFFER  {offer_id} already matches, PUT skipped")
+        else:
+            for k, (h, w) in drift.items():
+                print(f"  drift {k}: live={h!r} -> want={w!r}")
+            ok, _ = L.api("PUT", f"/sell/inventory/v1/offer/{offer_id}", token, want)
     else:
         ok, resp = L.api("POST", "/sell/inventory/v1/offer", token, build_offer())
         offer_id = resp.get("offerId") if ok else None
     if not ok or not offer_id:
-        sys.exit("Stopped: offer create/update failed.")
+        sys.exit("Stopped: offer create/update failed. Re-GET the offer: a 4xx PUT can still write.")
     print(f"OFFER  {offer_id}")
+
+    # GET-VERIFY what eBay stored, not what was sent (docs/ebay-api.md, "Sync model").
+    _, it = L.api("GET", f"/sell/inventory/v1/inventory_item/{SKU}", token)
+    _, of = L.api("GET", f"/sell/inventory/v1/offer/{offer_id}", token)
+    p = it.get("product") or {}
+    print(f"VERIFY title   {p.get('title')!r}")
+    print(f"VERIFY aspects {p.get('aspects')}")
+    print(f"VERIFY images  {len(p.get('imageUrls') or [])}  qty {qty(it)}")
+    print(f"VERIFY offer   status={of.get('status')} price={(of.get('pricingSummary') or {}).get('price')} "
+          f"cat={of.get('categoryId')} qty={of.get('availableQuantity')}")
+    if p.get("title") != TITLE or len(p.get("imageUrls") or []) != len(GALLERY_FILES):
+        sys.exit("Stopped: the stored item does not match what was built.")
 
     if commit:
         ok, published = L.api("POST", f"/sell/inventory/v1/offer/{offer_id}/publish", token, {})
         item_id = published.get("listingId") if ok else None
         print(f"LIVE   ItemID {item_id}")
+        if not item_id:
+            # Before 2026-09-24 the template fell through to the checklist below on a refused
+            # publish, printing "LIVE ItemID None" and then "NOT DONE YET ... Do all five".
+            sys.exit("Stopped: publish refused, the offer is still UNPUBLISHED. Fix the error above "
+                     "(a 25002 naming a missing item specific is normal, see RUN ORDER) and re-run.")
         print(f"""
 NOT DONE YET. A published listing that is not enrolled and not in the registry is invisible to
 every check in this repo. Do all five:
