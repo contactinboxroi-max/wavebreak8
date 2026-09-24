@@ -124,3 +124,11 @@ Wholesale2B was named in search results and NOT evaluated.
 **2026-09-24: Wholesale2B and TopDawg looked at (pricing pages only, catalogues need a login).** Both have a FREE
 account that shows wholesale prices; detail and plan prices in `docs/lanes.md`, "SUPPLY FIRST, TWO MORE PASSES".
 They are the cheapest next read: $0 to look, owner opens the account.
+**TopDawg, signed in on the FREE plan by the owner, 2026-09-24 (phone screenshots):** the free plan shows the wholesale
+price table only; **"Product Details is available on Business plan and above"**, so shipping cost and stock depth are
+NOT visible for free. Business is $34.99/mo billed annually ($419.88 up front, per integration), Scale $69.99, Premier
+$139.99 (API only on Premier); monthly billing costs about 30% more. First product read, doorway pull-up bar: chrome
+telescopic bar **$23.45 free / $22.51 Business** (MSRP $44.01), heavy-duty bar **$34.56 / $33.18** (MSRP $61.35),
+**both Out of Stock**, ships from the US. Against the eBay lane (usual $26.39, leader $18.49, a different
+multi-function frame bar) both lose before shipping is even added. Pattern to watch: TopDawg wholesale sits near
+half of MSRP, which can still be ABOVE what eBay buyers pay.
