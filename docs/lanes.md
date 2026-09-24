@@ -830,3 +830,15 @@ at **$9.97** (267439588029, 54 sold in 342 days) and $9.99; white and warm white
 - **$12.99: $2.89 (22.3%) / $2.63 (20.3%) / $2.24 (17.3%) / $1.33 (10.3%).**
 So 20% needs $12.99, which is $3 above the Multicolor sellers, from China at 8-13 days against US stock at 4-7.
 The Browse daily limit (429 "Too many requests") was hit after this read, so no further eBay reads that day.
+
+## ORGANIZER CART, SIGNED IN: AND EVERY 2026-09-24 LANDED COST WAS MISSING SALES TAX. (2026-09-24, owner's desktop)
+Owner's signed-in cart, US ship-to, USD. **White (cream/ivory in its own thumbnail): $2.14 SuperDeals, "Only 10 left",
+list $5.03 -> $2.14 - $0.02 + $1.99 shipping + $0.29 "Additional charges" = $4.40.** Black: $2.53 ($2.40 at 2+, $2.28 at
+5+), "Only 10 left" -> $2.53 - $0.03 + $1.99 + $0.32 = $4.81. The "Additional charges" line is buyer-state sales tax,
+**7.06% and 7.13%** on a Florida ship-to. The live kits all carry ~7.5% for exactly this, but `winner_match.py` and the
+handoff's candidate table did not, so **every landed cost from the 2026-09-24 sweep was ~7% low**. Fixed in
+`winner_match.py` (`SALES_TAX = 0.075`). Corrected, at $7.99:
+- Ivory at the normal $2.52 (landed $4.85): 18.8% no ad, **16.8% at 2%**, 6.8% at 12%.
+- Ivory at the $2.14 deal (landed $4.40): 24.4% / 22.4% / 12.4%. The deal is limited, so it is not the planning cost.
+- $8.99 at the normal cost: 26.1% / 24.1% / 14.1%, but no seller of this exact rack has sold above $7.99.
+Curtain lights move the same way: Multicolor landed $7.68 -> ~$8.26 with tax, so $12.99 at a 2% ad is 15.8% (17.8% with no ad), not 20.3%.

@@ -32,6 +32,10 @@ from lane_screen import CANDIDATES
 
 HERE = Path(__file__).parent
 PROMO = 0.12
+# US buyer-state sales tax AliExpress adds at checkout as "Additional charges". The live kits all
+# carry ~7.5%; the 2026-09-24 organizer carts read 7.06% and 7.13% (Florida ship-to). Left out
+# before 2026-09-24, so every landed cost this script printed that day was ~7% low.
+SALES_TAX = 0.075
 AE_TOP = 3
 
 
@@ -78,7 +82,7 @@ def ae_cost(tok, p):
     ship = 0.0 if best.get("free_shipping") else float(best.get("shipping_fee_cent") or 0)
     row.update(ship=ship, shipFrom=best.get("ship_from_country"),
                days=f"{best.get('min_delivery_days')}-{best.get('max_delivery_days')}",
-               landed=round(row["price"] + ship, 2))
+               landed=round((row["price"] + ship) * (1 + SALES_TAX), 2))
     return row
 
 

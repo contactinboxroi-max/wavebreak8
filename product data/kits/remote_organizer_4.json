@@ -25,59 +25,66 @@
   },
   "plannedPrice": "7.99",
   "priceLadder": {
-    "_note": "feePct = 0.1554 + promoted. Net = price x (1 - feePct) - 0.40 - landed.",
-    "7.99_ad0": {
-      "landed": 4.51,
+    "_note": "feePct = 0.1554 + promoted. Net = price x (1 - feePct) - 0.40 - landed. Landed includes ~7.5% sales tax.",
+    "7.99_normal_ad0": {
+      "landed": 4.85,
       "feePct": 0.1554,
-      "profit": 1.84,
-      "margin": 23.0,
+      "profit": 1.5,
+      "margin": 18.8,
       "promo": 0.0
     },
-    "7.99_ad2": {
-      "landed": 4.51,
+    "7.99_normal_ad2": {
+      "landed": 4.85,
       "feePct": 0.1754,
-      "profit": 1.68,
-      "margin": 21.0,
+      "profit": 1.34,
+      "margin": 16.8,
       "promo": 0.02
     },
-    "7.99_ad5": {
-      "landed": 4.51,
-      "feePct": 0.2054,
-      "profit": 1.44,
-      "margin": 18.0,
-      "promo": 0.05
-    },
-    "7.99_ad12": {
-      "landed": 4.51,
+    "7.99_normal_ad12": {
+      "landed": 4.85,
       "feePct": 0.2754,
-      "profit": 0.88,
-      "margin": 11.0,
+      "profit": 0.54,
+      "margin": 6.8,
       "promo": 0.12
     },
-    "6.99_ad0": {
-      "landed": 4.51,
-      "feePct": 0.1554,
-      "profit": 0.99,
-      "margin": 14.2,
-      "promo": 0.0
+    "7.99_deal_ad2": {
+      "landed": 4.4,
+      "feePct": 0.1754,
+      "profit": 1.79,
+      "margin": 22.4,
+      "promo": 0.02
+    },
+    "8.99_normal_ad2": {
+      "landed": 4.85,
+      "feePct": 0.1754,
+      "profit": 2.16,
+      "margin": 24.1,
+      "promo": 0.02
+    },
+    "8.99_normal_ad12": {
+      "landed": 4.85,
+      "feePct": 0.2754,
+      "profit": 1.26,
+      "margin": 14.1,
+      "promo": 0.12
     }
   },
   "_priceNote": "PROPOSAL, not approved. This exact rack sells at $5.80-6.00 (snow_cart, 1 in 34 days), $7.99 (baba_distribution, 1 in 103 days) and $13.29 (fandi_store, 0 in 135 days). $7.99 is the top of what has actually sold. Floor: do not go below $7.99 at the current landed cost, because $6.99 nets $0.99 with no ad.",
-  "landedTotalEst": 4.51,
-  "_landedNote": "API read 2026-09-24 under ship-to US in USD: 'White' option $2.52 (stock 110) + CAINIAO_FULFILLMENT_STD $1.99, 6-11 days from CN. NOT cart-verified; queued in product data/desktop_queue.json.",
+  "landedTotalEst": 4.85,
+  "_landedNote": "SIGNED-IN CART READ by the owner 2026-09-24, US ship-to, USD: 'White' option $2.14 SuperDeals ('Only 10 left', list $5.03) - $0.02 coupon + $1.99 shipping + $0.29 'Additional charges' (sales tax, 7.06%) = $4.40 total. Black at the same time: $2.53 - $0.03 + $1.99 + $0.32 = $4.81. The $2.14 is a limited deal, so the PLANNING landed is the normal API price: ($2.52 + $1.99) x 1.075 tax = $4.85. The White option photo in the cart is cream/ivory, confirmed.",
   "score": {
     "price": 7.99,
-    "landed": 4.51,
+    "landed": 4.85,
     "feePct": 0.1754,
-    "profit": 1.68,
-    "margin": 21.0,
+    "profit": 1.34,
+    "margin": 16.8,
     "verdict": "AMBER",
-    "_verdictNote": "AMBER: clears 20% only at 0-2% ad, under $2 a sale, and the lane sells about one unit a month across all sellers.",
+    "_verdictNote": "AMBER: at $7.99 it clears 20% only while the $2.14 deal lasts. At the normal $2.52 it is 16.8% with a 2% ad. $8.99 gives 24.1% but is above any price this exact rack has sold at.",
     "flags": [
       "weak demand: ~1 sale/month lane-wide for this exact item",
       "supplier 4.3 stars, item-as-described 4.3",
       "no clean ivory photo exists",
-      "not cart-verified"
+      "$2.14 cart price is a limited SuperDeals offer ('Only 10 left')"
     ]
   },
   "components": [
@@ -156,7 +163,6 @@
     },
     "openSteps": [
       "Gallery (see images).",
-      "Signed-in cart price of the White option (desktop queue).",
       "Owner go on price $7.99 and promoted rate.",
       "Per-action go before --stage and --commit."
     ]

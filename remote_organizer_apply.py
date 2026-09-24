@@ -12,7 +12,7 @@ BLOCKED ON PURPOSE UNTIL THREE THINGS CLOSE:
   1. The GALLERY. The supplier has no ivory frame on a plain background (every ivory photo sits on
      a straw mat) and an automatic cutout left speckles and holes. GALLERY_FILES names files that do
      not exist yet, so a dry run stops at "Compose the gallery first".
-  2. The SIGNED-IN CART price of the 'White' (ivory) option, queued in product data/desktop_queue.json.
+  2. DONE 2026-09-24: owner's signed-in cart, White $2.14 deal ($4.40 with ship and tax), $2.52 normal.
   3. The owner's go on PRICE and PROMOTED_PCT, both PROPOSALS below.
 
 RUN ORDER
@@ -54,7 +54,7 @@ PRICE = "7.99"                           # PROPOSAL, owner has not approved. $7.
 CATEGORY = "159897"                      # Home & Garden > Home Organization > Storage Boxes. All 3
                                          # sellers of this exact rack use it; 15 of ~40 remote-holder
                                          # listings read 2026-09-24 did too, the most of any leaf.
-PROMOTED_PCT = 0.02                      # PROPOSAL. At 12% this nets $0.88 (11.0%). Owner's choice.
+PROMOTED_PCT = 0.02                      # PROPOSAL. Owner's choice. Nets: kits json priceLadder.
 
 TITLE = "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand"
 
