@@ -703,3 +703,36 @@ reads showed:** $1.99 on most, **$24.31 on a pull-up bar**.
 whether their sold count covers every variation was not checked. Every AliExpress price is an API
 candidate cost, not a signed-in cart, and most carry a "list" price 2 to 3x higher (the shape that
 was a one-per-shopper deal on the neck pillow). Photos were not compared. One read, n=20 per lane.
+
+## CORRECTION, SAME DAY: THE SOLAR MOTION LIGHT FAILS TOO, ON THE SAME TRAP. (2026-09-24)
+Owner chose to take the one pass further. Photos now download from a cloud session (every
+`ae01.alicdn.com` gallery image returned 200; they 403'd on 2026-09-23), so the products were
+looked at, not just priced. **The pass above is WITHDRAWN.**
+1. **The eBay winners sell a different light.** The two leaders ($16.88, 320 sold since 07-15; $15.89)
+   and most of the head are **3-head lights with a separate adjustable solar panel**. The costed
+   AliExpress item (1005007351557375) is a **one-piece 100-LED wall light**. Read as itself
+   ("100 LED solar motion sensor wall light", n=20): 75% sell, but the leaders sell a single at
+   **$5.99**, a 4-pack at **$19.08** and an 8-pack at **$33.11**, about $4 to $6 per light, under our
+   $5.21 per light landed. Dead for us.
+2. **The honesty bar fails on it as well.** Its gallery says "IP65 Waterproof"; the seller's own
+   spec field says **`Protection Level: ip44`** (splash resistant). The listing could claim at most
+   IP44, against competitors all claiming IP65.
+3. **The 3-head light, costed as itself** (eBay "2 pack solar motion sensor light 3 head", n=20: 70%
+   sell, single leader **$12.88 at 111/mo**, 2-pack leader **$25.99 at 52/mo**):
+   STAARICC 1005011910797512 shows the 3-head in 5 of 6 photos, but its cheap option "100LED" ($5.34,
+   2PCS $9.92) is **the one-piece light again** (its option photo), the "Only 1pc bag" trap from
+   `docs/fulfillment.md`. The real 3-head options: "Blue" $13.10 (stock 4), 2PCS $32.13 (stock 2);
+   "160COB-Remote" 2PCS $24.73. Spec field again says **ip44** under an IP65 title. Other 3-head
+   rows: 1005008710940105 $11.73 (stock 3), 1005009801777844 $13.54 (stock 19), 1005010448258833
+   $15.36 (stock 1,551), all plus $1.99. **At $12.88 every one loses; a 2-pack at $25.99 nets $18.43
+   before goods against $23.46+ landed. Loss.**
+4. **CJ US stock:** 2097011207768924162 "2PCS" $14.64 **shipping included, US 3 to 5 days, 230
+   units** is a small 616C COB wall "street lamp" (1200 mAh, 163 g), not the 3-head. Its own lane
+   is weak: the eBay street-light winners ($19.99, 201 sold since 09-04; $13.66, 206 sold) sell a
+   45 cm commercial fixture, while small-COB 2 to 4-packs at $14.98 to $26.99 read 0 to 20 sold.
+**VERDICT: THE DEMAND-FIRST SCREEN ENDS AT ZERO PASSES.** Every winner that looked copyable was, on
+inspection, a specific product the winners buy at or below our landed cost. **Two method rules to
+keep:** (a) look at the winner's PHOTO before costing, because titles like "2 Pack Solar LED Motion
+Sensor Lights" describe three different products; (b) read the supplier's `ae_item_properties`
+spec, not the gallery, for any claimed rating: on both lights read today the gallery said IP65 and
+the spec said ip44.
