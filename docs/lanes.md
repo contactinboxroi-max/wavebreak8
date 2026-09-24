@@ -617,4 +617,16 @@ silver-plated havdalah set (23.1%, 0.5/mo). **VERDICT: aJudaica dropship does no
 product line for this store at 16.7% off and $9.90 per order.** The kiddush cup is the one
 listing that clears the numbers, on a lane selling about once a month.
 
+**SHIPPING IT YOURSELF FROM ISRAEL DOES NOT BEAT $9.90. Read 2026-09-24.** Israel Post's
+official ECO Post price list (tracked, 5-7 business days, up to 2 kg, USA is group 1; the PDF
+linked from israelpost.co.il/en/international-mail/eco-post/ is stamped **1.4.2021** and says
+it is updated from time to time, so today's rates are this or higher). At 1 to 4 items a
+month: **0-100 g NIS 43.00, 101-250 g NIS 47.30, 251-500 g NIS 56.50**, which at 3.0161 NIS/USD
+(frankfurter.dev, 2026-09-23) is **$14.26, $15.68 and $18.73**. Even the over-100-items tier is
+NIS 28.60 to 41.80 ($9.48 to $13.86). aJudaica's $9.90 is already cheaper than posting it
+yourself at this store's volume. **So a wholesale discount can lower the product cost, but
+nothing lowers the shipping, and the cheap high-demand Israeli items (Dead Sea cream at $18.78,
+anointing oil at $13.50, Israel flag at $8.95) stay out of reach from Israel.** Untracked post
+was not priced: on an account whose two negatives are delivery failures it is not an option.
+
 **2026-09-23 (about 21:30 UTC): the owner APPLIED for the aJudaica dropship account; waiting for their reply.** Open question to ask them in writing: who pays US import duties (their dropship FAQ says prices exclude duties, their shipping page says US duties are "fully covered by us").

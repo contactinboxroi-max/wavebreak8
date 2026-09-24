@@ -145,8 +145,10 @@
       "aJudaica answer: tracking on Air mail / ECO",
       "aJudaica answer: permission to use their photo",
       "aJudaica answer: duties, return address, processing time",
-      "order_prep.py and supplier_check.py assume AliExpress; a first aJudaica order is placed by hand from the fulfillmentJsonBlock"
-    ]
+      "order_prep.py and supplier_check.py assume AliExpress; a first aJudaica order is placed by hand from the fulfillmentJsonBlock",
+      "aJudaica processing time is unknown: the store's handling time is 2 business days (WB8 Intl Standard). If aJudaica ships slower, this listing needs a longer-handling policy before a second order. Ask in the reply to their answer."
+    ],
+    "orderSteps": "docs/ajudaica-order-steps.md"
   },
   "laneEvidence": {
     "window": "2026-09-24, Browse ACTIVE read via lane_deep (sold counts are lifetime per listing).",
