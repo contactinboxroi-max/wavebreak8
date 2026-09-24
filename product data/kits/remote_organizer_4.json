@@ -1,0 +1,180 @@
+{
+  "_note": "Stamped from _templates/kit.json 2026-09-24. A single product, not a kit. Builder: remote_organizer_apply.py.",
+  "key": "remote-organizer-4",
+  "sku": "RC-ORG-4-IVORY",
+  "status": "PLANNED",
+  "categoryId": "159897",
+  "_categoryNote": "Browse getItem categoryId, 2026-09-24: all 3 eBay sellers of this exact rack (398309358984, 800170771799, 366403987459) sit in 159897, and it was the most common leaf (15) across ~40 remote-holder listings read, ahead of 25339 Desk & Drawer Organizers (11) and 20621 Other Home Organization (9).",
+  "buildStructure": "Single-SKU, ivory only. Black ($2.98) is left out: 17.3% at $7.99 with no ad, and it would make this a multi-variation listing.",
+  "persona": {
+    "who": "A US household buyer tidying a living room or bedside table, buying a cheap organizer on impulse or as an add-on. Price-led: this exact rack has only sold at $5.80 to $7.99.",
+    "derivedFrom": "Browse ACTIVE listings 2026-09-24 with estimatedSoldQuantity and age. Competition and asking price, not demand; no Terapeak SOLD read yet.",
+    "painPoints": [
+      "Remotes lost in the couch or scattered on the table"
+    ],
+    "buyingTriggers": [
+      "Low price",
+      "Neutral colour that matches the room"
+    ],
+    "listingImplications": {
+      "hero": "The ivory rack alone, clean background. Not yet available (see buildPlan.images).",
+      "color": "Ivory. The supplier calls the option 'White' and its photo is cream.",
+      "copy": "'Remote Control Holder' leads, which is how every seller of this rack titles it.",
+      "aspects": "Color, Material, Item Length, Item Width, as seen on comp 398334544795 in 159897."
+    }
+  },
+  "plannedPrice": "7.99",
+  "priceLadder": {
+    "_note": "feePct = 0.1554 + promoted. Net = price x (1 - feePct) - 0.40 - landed.",
+    "7.99_ad0": {
+      "landed": 4.51,
+      "feePct": 0.1554,
+      "profit": 1.84,
+      "margin": 23.0,
+      "promo": 0.0
+    },
+    "7.99_ad2": {
+      "landed": 4.51,
+      "feePct": 0.1754,
+      "profit": 1.68,
+      "margin": 21.0,
+      "promo": 0.02
+    },
+    "7.99_ad5": {
+      "landed": 4.51,
+      "feePct": 0.2054,
+      "profit": 1.44,
+      "margin": 18.0,
+      "promo": 0.05
+    },
+    "7.99_ad12": {
+      "landed": 4.51,
+      "feePct": 0.2754,
+      "profit": 0.88,
+      "margin": 11.0,
+      "promo": 0.12
+    },
+    "6.99_ad0": {
+      "landed": 4.51,
+      "feePct": 0.1554,
+      "profit": 0.99,
+      "margin": 14.2,
+      "promo": 0.0
+    }
+  },
+  "_priceNote": "PROPOSAL, not approved. This exact rack sells at $5.80-6.00 (snow_cart, 1 in 34 days), $7.99 (baba_distribution, 1 in 103 days) and $13.29 (fandi_store, 0 in 135 days). $7.99 is the top of what has actually sold. Floor: do not go below $7.99 at the current landed cost, because $6.99 nets $0.99 with no ad.",
+  "landedTotalEst": 4.51,
+  "_landedNote": "API read 2026-09-24 under ship-to US in USD: 'White' option $2.52 (stock 110) + CAINIAO_FULFILLMENT_STD $1.99, 6-11 days from CN. NOT cart-verified; queued in product data/desktop_queue.json.",
+  "score": {
+    "price": 7.99,
+    "landed": 4.51,
+    "feePct": 0.1754,
+    "profit": 1.68,
+    "margin": 21.0,
+    "verdict": "AMBER",
+    "_verdictNote": "AMBER: clears 20% only at 0-2% ad, under $2 a sale, and the lane sells about one unit a month across all sellers.",
+    "flags": [
+      "weak demand: ~1 sale/month lane-wide for this exact item",
+      "supplier 4.3 stars, item-as-described 4.3",
+      "no clean ivory photo exists",
+      "not cart-verified"
+    ]
+  },
+  "components": [
+    {
+      "name": "4 Compartment Remote Control Organizer, PP plastic",
+      "role": "MAIN",
+      "supplierItem": "1005009905982018",
+      "supplierUrl": "https://www.aliexpress.us/item/1005009905982018.html",
+      "isChoice": true,
+      "trust": "HomelyChef Store (store 1105000053), 4.3 stars on 3,753 reviews, 10,000+ sold, item-as-described 4.3, Choice item.",
+      "variantPick": "Color: White (sku 12000050538451517). Its option photo is CREAM / IVORY, which is what the listing says.",
+      "priceUsdTaxIn": 2.52,
+      "_priceNote": "API offer_sale_price 2026-09-24, list price $5.03, ship-to US.",
+      "_blastRadius": "Used by no other listing.",
+      "images": []
+    }
+  ],
+  "listingCopy": {
+    "title": "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand",
+    "titleLen": 80,
+    "guaranteeBrand": "",
+    "angle": "Stop losing remotes in the couch.",
+    "_honestyNote": "Ivory, never 'white'. No height (undocumented), no 'fits all remotes' (slot size undocumented), no 'stain resistant' (supplier claim, unverified). The lane mixes this rack with clear acrylic boxes and leather or bamboo caddies, so those words are banned. 'Remotes not included' is required because every supplier photo shows remotes in it."
+  },
+  "buildPlan": {
+    "images": "BLOCKED. Every ivory supplier frame sits on a straw mat. rembg (isnet, u2net, birefnet) left straw inside the slots and holes in the shaded plastic. Options for the owner: a lifestyle hero on the mat, a cleaned cutout by hand, or one unit photographed.",
+    "video": "None planned.",
+    "weight": "0.066 kg gross (supplier package_info_dto), package 19 x 8 x 7 cm.",
+    "publish": "Dry run, then --stage and GET-verify the draft, then --commit only after the owner's per-action go.",
+    "readyBlocks": {
+      "_note": "Fill these BEFORE publishing and paste them in AFTER --commit returns an ItemID. Pre-writing them is the point: a listing that is live but absent from listings.json is invisible to verify.py, and a field nothing writes and nothing checks rots silently.",
+      "listingsJsonEntry": {
+        "key": "remote-organizer-4",
+        "itemId": "REPLACE-ME-after-publish",
+        "title": "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand",
+        "groupKey": "",
+        "_groupKeyNote": "Empty string asserts the listing really is single-SKU. verify.py treats more than one SKU behind an empty groupKey as a lost variation listing.",
+        "tiers": [
+          {
+            "tier": "Single Bundle",
+            "price": "7.99",
+            "landed": 4.51,
+            "skus": [
+              "RC-ORG-4-IVORY"
+            ],
+            "offers": [
+              "REPLACE-ME-after-publish"
+            ],
+            "_positionalNote": "skus and offers are PARALLEL ARRAYS checked positionally, not as sets. Right set, wrong order ships the buyer the wrong variant."
+          }
+        ],
+        "promotedPct": 0.02
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "REPLACE-ME-after-publish",
+        "title": "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single, $7.99, SKU RC-ORG-4-IVORY",
+            "sku": "RC-ORG-4-IVORY",
+            "components": [
+              {
+                "name": "4 Compartment Remote Control Organizer",
+                "supplierUrl": "https://www.aliexpress.us/item/1005009905982018.html",
+                "cost": 2.52,
+                "isChoice": true,
+                "variantPick": "Color: White (ivory)",
+                "note": "sku 12000050538451517"
+              }
+            ],
+            "cartRule": "One Choice cart, one item. $2.52 is under the $10 free-ship threshold, so shipping is the $1.99 flat rate (read per SKU via freight query)."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "Gallery (see images).",
+      "Signed-in cart price of the White option (desktop queue).",
+      "Owner go on price $7.99 and promoted rate.",
+      "Per-action go before --stage and --commit."
+    ]
+  },
+  "laneEvidence": {
+    "window": "2026-09-24, Browse ACTIVE listings with estimatedSoldQuantity and listing age. Not Terapeak SOLD.",
+    "scouted": [
+      {
+        "query": "remote control organizer 4 compartment",
+        "active": 361,
+        "thisExactItem": "3 sellers: $5.80-6.00 (1 sold/34d), $7.99 (1/103d), $13.29 (0/135d)",
+        "verdict": "weak"
+      }
+    ],
+    "_filterNote": "Matched by PHOTO, not title. The lane's $7.50 'leader' and $11.99 seller are a clear acrylic box; the $12.99-$13.99 '[4/5 Compartments]' caddies are metal or faux leather.",
+    "methodNote": "docs/lanes.md, REMOTE-CONTROL ORGANIZER, PHOTO-MATCHED."
+  },
+  "listed": false,
+  "liveItemId": null,
+  "liveOfferId": null
+}

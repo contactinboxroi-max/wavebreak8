@@ -237,3 +237,5 @@
 {"ts": "2026-09-23T20:11:55.192104+00:00", "task": "bulk", "rung": "cheap", "model": "deepseek/deepseek-v4-flash-0731", "ms": 90918, "cost": 0.00825088, "chars": 608, "rejected": false, "tried": ["free:ValueError"]}
 {"ts": "2026-09-23T20:12:07.781735+00:00", "task": "bulk", "rung": "free", "model": "liquid/lfm-2.5-2.6b:free", "ms": 6146, "cost": 0.0, "chars": 636, "rejected": false, "tried": []}
 {"ts": "2026-09-23T20:12:14.610332+00:00", "task": "bulk", "rung": "free", "model": "nex-agi/nex-n2.5-mini:free", "ms": 4033, "cost": 0.0, "chars": 638, "rejected": false, "tried": []}
+{"ts": "2026-09-24T16:18:35.951467+00:00", "task": "junk-filter", "rung": "jev", "model": "jev-latest", "ms": 2103, "cost": null, "chars": 8630, "rejected": false, "tried": [], "metered": false}
+{"ts": "2026-09-24T16:19:23.392585+00:00", "task": "junk-filter", "rung": "jev", "model": "jev-latest", "ms": 1610, "cost": null, "chars": 6801, "rejected": false, "tried": [], "metered": false}

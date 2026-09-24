@@ -11,5 +11,29 @@
       "Is it really inflatable (a valve in the photos), matching the eBay inflatable neck pillow lane?"
     ],
     "status": "pending"
+  },
+  {
+    "id": "1005009905982018",
+    "name": "remote-control organizer, 4 slots (HomelyChef Store)",
+    "added": "2026-09-24",
+    "why": "Handoff candidate 1 (docs/lanes.md, photo-matched 2026-09-24). API reads: 'White' option $2.52 (stock 110), black $2.98 (stock 107), shipping $1.99 CAINIAO_FULFILLMENT_STD, 6-11 days. Every margin rests on the $2.52, and API prices can be one-per-shopper deals.",
+    "questions": [
+      "Signed-in price of the 'White' option, and does its photo show cream / ivory (as the API image does) or true white?",
+      "Shipping to a US address at quantity 1: still $1.99 Choice, and not a new-shopper promo price?",
+      "Is the page still aliexpress.us in USD (not a redirected domain quoting another currency)?"
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "1005009559134196",
+    "name": "LED curtain lights 3x3 m 300 LED (VZLTXN YJW Store)",
+    "added": "2026-09-24",
+    "why": "Handoff candidate 2 (docs/lanes.md, 2026-09-24 second session). API: 3x3M 300LEDS Multicolor $5.69 (stock 969), shipping $1.99, 8-13 days. Warm White (stock 5) and White (stock 6) are nearly out.",
+    "questions": [
+      "Signed-in price of 3x3M 300LEDS Multicolor, and shipping at quantity 1 to a US address.",
+      "Warm White and White stock in the 3x3M size: still single digits?",
+      "Does the page or box show any brand name or a UL mark on the USB plug?"
+    ],
+    "status": "pending"
   }
 ]

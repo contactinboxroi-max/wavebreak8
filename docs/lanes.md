@@ -797,3 +797,36 @@ Profit (fees 15.54% + $0.40, ivory landed $4.51 / black $4.97), ad 0% / 2% / 5% 
 **Verdict: weak. Clears 20% only as ivory at $7.99 with 0-2% ad, for under $2 a sale, in a lane that sells about
 one unit a month.** Adjacent demand that IS real: futureonestop 193460164756, a black 5-compartment desktop caddy,
 $9.99, 1,584 sold (20.4/mo); two copycats at $7.47 and $7.85 sold 2-3 each in their first 3 weeks. Not sourced yet.
+
+## THE AliExpress SEARCH SORT WAS HIDING PRODUCTS. (2026-09-24, second session)
+`aliexpress.ds.text.search` with `sortBy: "orders,desc"` (what `winner_match.ae_search` sends) returned the SAME
+handful of high-order items for four different leather-caddy keywords: 57 rows, **zero** PU-leather caddies. The
+same keywords with NO sortBy returned 40 rows, almost all PU-leather 5-compartment caddies. So the order sort
+outweighs the keyword, and **every AliExpress "no match" in the 2026-09-24 400-product sweep was read through it.**
+A "nothing on AliExpress" verdict from that sweep is therefore weaker than it looked. Search without the sort, then
+rank by orders yourself.
+
+## 5-COMPARTMENT REMOTE CADDY: A LOSS. (2026-09-24, second session)
+The eBay winner (futureonestop 193460164756, $9.99, 1,584 sold) is the **Fintie** brand faux-leather caddy, MPN
+ASAD007FOS; copies at $7.47 and $7.85 sold 2-3 each in their first 3 weeks. AliExpress has the generic PU version,
+read per variant with freight: the ones with real sales and $1.99 shipping land at **$11.25** (Focus On 3C
+1005010806515341, $9.26 + $1.99, 600+ sold, 4.8 stars) and **$10.99** (Zhumi Factory 1005008476763828, $9.00 + $1.99,
+stock 4). The cheap listings ($2.25 to $5.76) carry $8.55 to $60.49 shipping. Landed is above the $9.99 winner's
+price, and $12.99 with no ad still loses $0.68. Closed.
+
+## CURTAIN LIGHTS 3x3 m 300 LED: PHOTO MATCHES, STOCK AND PRICE DO NOT HELP. (2026-09-24, second session)
+Supplier AliExpress 1005009559134196 (VZLTXN YJW Store, 4.5 stars on 1,345 reviews, 5,000+ sold, item-as-described
+4.4). **In the 3x3M 300LEDS size, Warm White has stock 5 and White stock 6**; only Multicolor ($5.69, 969), Blue
+($5.72, 983) and Purple ($5.73, 974) are stocked. Freight re-read $1.99 CAINIAO_FULFILLMENT_STD, now **8-13 days**
+(was 6-11). Landed Multicolor **$7.68**.
+**Spec traps for the copy:** brand field VZLTXN; "UL" sits in the certification list with nothing behind it; luminous
+flux "<60"; 5V USB; **the remote ships WITHOUT its battery** (the supplier's own diagram says so). Claim none of UL,
+waterproof or brightness; state "remote battery not included".
+**eBay (Browse, 754 active):** photo-matched, it is the same generic light, same remote, same USB box; one seller
+uses the supplier's own multicolor frame. Every seller in the top 20 ships from the US in 4-7 days. Multicolor sells
+at **$9.97** (267439588029, 54 sold in 342 days) and $9.99; white and warm white at $11.45 to $12.99 (156510605061,
+83 sold in 681 days). Profit on Multicolor, ad 0% / 2% / 5% / 12%:
+- $9.99: $0.36 (3.6%) / $0.16 / -$0.14 / -$0.84. $11.99: 17.1% / 15.1% / 12.1% / 5.1%.
+- **$12.99: $2.89 (22.3%) / $2.63 (20.3%) / $2.24 (17.3%) / $1.33 (10.3%).**
+So 20% needs $12.99, which is $3 above the Multicolor sellers, from China at 8-13 days against US stock at 4-7.
+The Browse daily limit (429 "Too many requests") was hit after this read, so no further eBay reads that day.
