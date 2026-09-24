@@ -778,3 +778,22 @@ brand itself; the rest are brand batteries (DJI, Energizer), Pokemon, a HOND-A e
 Nothing a supplier we can reach would sell us.
 **CJ all-warehouse (China included), same near-misses, 2026-09-24:** 3-head solar light $19.88, 300 LED solar curtain
 $8.36, no rummy set, no aluminum bike holder, remote-control caddies $37.99+. All dearer than AliExpress. Closed.
+
+## REMOTE-CONTROL ORGANIZER, PHOTO-MATCHED: THE $9.99 WAS A DIFFERENT PRODUCT. (2026-09-24, second session)
+Handoff candidate 1 (`docs/handoff-2026-09-24.md`), re-read live. Supplier AliExpress 1005009905982018
+(HomelyChef Store, 4.3 stars on 3,753 reviews, "item as described" 4.3, 10,000+ sold): black $2.98 (stock 107),
+"White" $2.52 (stock 110), freight read per SKU $1.99 CAINIAO_FULFILLMENT_STD, CN 6-11 days. Size from its own
+gallery: 18 cm x 7 cm (7.09 x 2.76 in). Spec: plastic (PP), no brand. **Option trap: the "White" option's own
+photo is CREAM / IVORY, not white.** A listing must call it ivory or cream.
+**Photo match against every eBay seller in the "4 compartment" lane (Browse, 361 active):**
+- The $7.50 "leader" (snow_cart 398334544795, 3 sold in 26 days) and blazeglobe2026 $11.99 are a CLEAR ACRYLIC
+  BOX, a different product. The $12.99 and $13.99 "[4/5 Compartments]" caddies are metal or leather. Not ours.
+- The SAME wavy plastic rack sells at: snow_cart 398309358984 **$5.80 / $6.00, 1 sold in 34 days**;
+  baba_distribution 800170771799 **$7.99, 1 sold in 103 days**; fandi_store 366403987459 **$13.29, 0 in 135 days**.
+- So the real price for this exact item is **$6 to $8**, at roughly **one sale a month across all sellers**.
+Profit (fees 15.54% + $0.40, ivory landed $4.51 / black $4.97), ad 0% / 2% / 5% / 12%:
+- $7.99 ivory: $1.84 (23.0%) / $1.68 (21.0%) / $1.44 (18.0%) / $0.88 (11.0%). Black: 17.3% / 15.3% / 12.3% / 5.3%.
+- $6.99 ivory: 14.2% / 12.2% / 9.2% / 2.2%. Black loses money at 12% ad.
+**Verdict: weak. Clears 20% only as ivory at $7.99 with 0-2% ad, for under $2 a sale, in a lane that sells about
+one unit a month.** Adjacent demand that IS real: futureonestop 193460164756, a black 5-compartment desktop caddy,
+$9.99, 1,584 sold (20.4/mo); two copycats at $7.47 and $7.85 sold 2-3 each in their first 3 weeks. Not sourced yet.
