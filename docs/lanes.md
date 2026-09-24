@@ -569,4 +569,32 @@ and only once the real discount is known. The owner's screenshot shows a Talitni
 10.1% at 25% off, and the $20.95 size was NOT matched to the 24"x72" size that sells.
 Rows: `product data/israel_dropship_lanes_rest.json`.
 
+**THE WHOLE MENU, SECOND BATCH, 2026-09-24.** The owner screen-recorded aJudaica's full category
+menu, so 32 more product types were read on the same rule (`judaica_lanes.py`, rows in
+`product data/israel_dropship_lanes_batch2_20260924.json`) and aJudaica's prices were read off
+the first page (up to 32 items, logged out) of each matching category (`ajudaica_catalog.py`, rows
+in `product data/ajudaica_catalog_20260924.json`). **Page 2 onward does NOT load without a
+browser, so big categories are a sample.** Four pass demand (40%+ sell AND $20+ typical); the
+other 28 fail it, most on price (Israel flag 96.7% sold at $8.95, anointing oil 100% at $13.50,
+Dead Sea cream 66.7% at $18.78, red string 86.2% at $8.90: busy lanes, all too cheap to survive
+$9.90 shipping). The four:
+```
+  lane              sold%  typical   aJudaica must be under (20% at 10% off)   result
+  wash-cup           60.0   23.70     5.53    cheapest aJudaica is 28.95       LOSES
+  tzedakah-box       46.7   25.37     6.73    cheapest aJudaica is 6.95        LOSES
+  mezuzah-necklace   43.3   43.00    19.35    see below                        BORDERLINE
+  tefillin           46.7  220.00   146.12    see below                        BORDERLINE, and a trap
+```
+**mezuzah-necklace:** the $43 median is inflated; the lane's sellers are US sterling silver at
+$24.99 to $27.50 (158, 114 and 90 sold). aJudaica's sterling one is $25.95, a loss. Its $6.95
+rhodium (plated, NOT sterling) one nets about $4.56 (18%) at $25 with 10% off, $5.61 (22%) with 25%
+off, against sterling rivals at the same price. **tefillin:** the Israeli leaders sell full kosher
+sets at $495 to $499 (72 and 81 sold) and kosher straps at $85 (76 and 60 sold). aJudaica's full
+sets were NOT on the page read; its straps are $52.95 (lower grade "Shpalt") and $80.95 (top
+grade "Elyon"). Top grade against $85 loses; lower grade makes 16.3% at 10% off, 25.6% at 25% off,
+IF a buyer paying for "high quality" accepts the lower grade, which is an honesty question and not
+a pricing one. A kosher ritual object sold on the seller's word, from a store at 81.8% feedback
+with two negatives for fulfilment, is the worst place to test that. **NET, ACROSS 44 PRODUCT TYPES:
+nothing clears the rule cleanly.**
+
 **2026-09-23 (about 21:30 UTC): the owner APPLIED for the aJudaica dropship account; waiting for their reply.** Open question to ask them in writing: who pays US import duties (their dropship FAQ says prices exclude duties, their shipping page says US duties are "fully covered by us").
