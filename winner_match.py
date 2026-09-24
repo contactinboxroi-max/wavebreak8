@@ -88,7 +88,7 @@ def main():
     etok, atok = CS.token(), A.token()
     out = []
     for c in cands:
-        CANDIDATES[c["key"]] = {"q": c["q"], "cat": c.get("cat"), "must": c["must"],
+        CANDIDATES[c["key"]] = {"q": c["q"], "cat": c.get("cat"), "must": [[g] if isinstance(g, str) else g for g in c["must"]],
                                 "must_not": c.get("must_not", [])}
         lane = LD.read_lane(etok, c["key"], c.get("n", 20), use_jev=False)
         typ = lane["medPriceSelling"]

@@ -1,0 +1,483 @@
+[
+ {
+  "key": "solar-motion-light",
+  "q": "solar motion sensor light outdoor 2 pack",
+  "must": [
+   "solar",
+   "motion"
+  ],
+  "must_not": [
+   "street"
+  ],
+  "ae_kw": "solar motion sensor wall light outdoor",
+  "ae_must": [
+   "solar",
+   "motion"
+  ]
+ },
+ {
+  "key": "solar-street-light",
+  "q": "solar street light dusk to dawn",
+  "must": [
+   "solar",
+   "street"
+  ],
+  "ae_kw": "solar street light outdoor dusk to dawn",
+  "ae_must": [
+   "solar",
+   "street"
+  ]
+ },
+ {
+  "key": "solar-flagpole-light",
+  "q": "solar flag pole light",
+  "must": [
+   "solar",
+   "flag"
+  ],
+  "ae_kw": "solar flagpole light",
+  "ae_must": [
+   "solar",
+   "flag"
+  ]
+ },
+ {
+  "key": "pull-up-bar",
+  "q": "doorway pull up bar",
+  "must": [
+   "pull up",
+   "bar"
+  ],
+  "ae_kw": "doorway pull up bar",
+  "ae_must": [
+   "pull",
+   "bar"
+  ]
+ },
+ {
+  "key": "bike-phone-mount",
+  "q": "aluminum bike phone holder quick release",
+  "must": [
+   "phone",
+   "holder"
+  ],
+  "ae_kw": "aluminum bike phone holder quick release",
+  "ae_must": [
+   "phone",
+   "holder"
+  ]
+ },
+ {
+  "key": "car-fuse-kit",
+  "q": "car blade fuse assortment kit",
+  "must": [
+   "fuse"
+  ],
+  "ae_kw": "car blade fuse assortment kit",
+  "ae_must": [
+   "fuse"
+  ]
+ },
+ {
+  "key": "magnetic-hooks",
+  "q": "magnetic hooks heavy duty pack",
+  "must": [
+   "magnetic",
+   "hook"
+  ],
+  "ae_kw": "magnetic hooks heavy duty",
+  "ae_must": [
+   "magnetic",
+   "hook"
+  ]
+ },
+ {
+  "key": "spark-plug-socket",
+  "q": "magnetic swivel spark plug socket set",
+  "must": [
+   "spark plug",
+   "socket"
+  ],
+  "ae_kw": "magnetic swivel spark plug socket set",
+  "ae_must": [
+   "spark plug",
+   "socket"
+  ]
+ },
+ {
+  "key": "phone-tripod",
+  "q": "phone tripod stand selfie stick remote",
+  "must": [
+   "tripod"
+  ],
+  "ae_kw": "phone tripod selfie stick remote",
+  "ae_must": [
+   "tripod"
+  ]
+ },
+ {
+  "key": "dent-puller",
+  "q": "car dent puller kit paintless",
+  "must": [
+   "dent"
+  ],
+  "ae_kw": "paintless dent repair puller kit",
+  "ae_must": [
+   "dent"
+  ]
+ },
+ {
+  "key": "arm-trainer",
+  "q": "hydraulic power twister arm trainer",
+  "must": [
+   "arm"
+  ],
+  "must_not": [],
+  "ae_kw": "hydraulic power twister arm exerciser",
+  "ae_must": [
+   "arm"
+  ]
+ },
+ {
+  "key": "slant-board",
+  "q": "slant board calf stretching",
+  "must": [
+   "slant board"
+  ],
+  "ae_kw": "slant board calf stretch",
+  "ae_must": [
+   "slant"
+  ]
+ },
+ {
+  "key": "garden-sprayer",
+  "q": "2 gallon pump pressure garden sprayer",
+  "must": [
+   "sprayer"
+  ],
+  "must_not": [
+   "electric",
+   "battery",
+   "backpack"
+  ],
+  "ae_kw": "pump pressure garden sprayer 2 gallon",
+  "ae_must": [
+   "sprayer"
+  ]
+ },
+ {
+  "key": "electric-sprayer",
+  "q": "electric garden sprayer rechargeable 8L",
+  "must": [
+   "sprayer"
+  ],
+  "ae_kw": "electric garden sprayer usb rechargeable",
+  "ae_must": [
+   "sprayer",
+   "electric"
+  ]
+ },
+ {
+  "key": "wood-moisture-meter",
+  "q": "wood moisture meter digital",
+  "must": [
+   "moisture meter"
+  ],
+  "ae_kw": "wood moisture meter digital",
+  "ae_must": [
+   "moisture"
+  ]
+ },
+ {
+  "key": "rain-gauge",
+  "q": "rain gauge outdoor",
+  "must": [
+   "rain gauge"
+  ],
+  "ae_kw": "rain gauge outdoor",
+  "ae_must": [
+   "rain gauge"
+  ]
+ },
+ {
+  "key": "can-cover",
+  "q": "silicone beer can cover sleeve hide a beer",
+  "must": [
+   "can"
+  ],
+  "ae_kw": "silicone beer can cover sleeve",
+  "ae_must": [
+   "can",
+   "silicone"
+  ]
+ },
+ {
+  "key": "expanding-hose",
+  "q": "expandable garden hose",
+  "must": [
+   "hose"
+  ],
+  "must_not": [
+   "splitter",
+   "reel"
+  ],
+  "ae_kw": "expandable garden hose",
+  "ae_must": [
+   "hose"
+  ]
+ },
+ {
+  "key": "hose-splitter",
+  "q": "garden hose splitter 2 way stainless",
+  "must": [
+   "splitter"
+  ],
+  "ae_kw": "garden hose splitter 2 way",
+  "ae_must": [
+   "splitter"
+  ]
+ },
+ {
+  "key": "bike-cover",
+  "q": "waterproof bike cover outdoor",
+  "must": [
+   [
+    "bike cover",
+    "bicycle cover"
+   ]
+  ],
+  "ae_kw": "waterproof bike cover outdoor",
+  "ae_must": [
+   "cover"
+  ]
+ },
+ {
+  "key": "hummingbird-feeder",
+  "q": "glass hummingbird feeder",
+  "must": [
+   "hummingbird"
+  ],
+  "ae_kw": "glass hummingbird feeder",
+  "ae_must": [
+   "hummingbird"
+  ]
+ },
+ {
+  "key": "wind-chimes",
+  "q": "wind chimes outdoor deep tone",
+  "must": [
+   "wind chime"
+  ],
+  "ae_kw": "wind chimes outdoor deep tone",
+  "ae_must": [
+   "wind chime"
+  ]
+ },
+ {
+  "key": "steering-lock",
+  "q": "steering wheel lock anti theft",
+  "must": [
+   "steering wheel lock"
+  ],
+  "ae_kw": "steering wheel lock anti theft",
+  "ae_must": [
+   "steering"
+  ]
+ },
+ {
+  "key": "rj45-tool-kit",
+  "q": "network tool kit rj45 crimper tester",
+  "must": [
+   "crimp"
+  ],
+  "ae_kw": "rj45 crimping tool kit tester",
+  "ae_must": [
+   "crimp"
+  ]
+ },
+ {
+  "key": "hook-loop-strips",
+  "q": "hook and loop strips adhesive roll",
+  "must": [
+   "hook",
+   "loop"
+  ],
+  "ae_kw": "hook and loop tape adhesive heavy duty roll",
+  "ae_must": [
+   "hook",
+   "loop"
+  ]
+ },
+ {
+  "key": "music-stand",
+  "q": "sheet music stand metal",
+  "must": [
+   "music stand"
+  ],
+  "ae_kw": "metal sheet music stand",
+  "ae_must": [
+   "music stand"
+  ]
+ },
+ {
+  "key": "squirrel-bird-feeder",
+  "q": "squirrel proof bird feeder metal",
+  "must": [
+   "bird feeder"
+  ],
+  "ae_kw": "squirrel proof bird feeder metal",
+  "ae_must": [
+   "bird feeder"
+  ]
+ },
+ {
+  "key": "bidet-attachment",
+  "q": "non electric bidet attachment",
+  "must": [
+   "bidet"
+  ],
+  "ae_kw": "non electric bidet attachment",
+  "ae_must": [
+   "bidet"
+  ]
+ },
+ {
+  "key": "digital-caliper",
+  "q": "digital caliper 150mm stainless",
+  "must": [
+   "caliper"
+  ],
+  "ae_kw": "digital caliper 150mm stainless steel",
+  "ae_must": [
+   "caliper"
+  ]
+ },
+ {
+  "key": "mixing-bowls",
+  "q": "stainless steel mixing bowls with lids set",
+  "must": [
+   "mixing bowl"
+  ],
+  "ae_kw": "stainless steel mixing bowls with lids set",
+  "ae_must": [
+   "mixing bowl"
+  ]
+ },
+ {
+  "key": "fishing-lure-kit",
+  "q": "fishing lure kit hard bait minnow",
+  "must": [
+   "lure"
+  ],
+  "ae_kw": "fishing lure kit minnow hard bait set",
+  "ae_must": [
+   "lure"
+  ]
+ },
+ {
+  "key": "seat-organizer",
+  "q": "tactical car back seat organizer",
+  "must": [
+   "seat organizer"
+  ],
+  "ae_kw": "tactical car back seat organizer molle",
+  "ae_must": [
+   "seat"
+  ]
+ },
+ {
+  "key": "flag-pole-kit",
+  "q": "6ft flag pole kit bracket",
+  "must": [
+   [
+    "flag pole",
+    "flagpole"
+   ]
+  ],
+  "ae_kw": "6ft flag pole kit bracket",
+  "ae_must": [
+   "flag"
+  ]
+ },
+ {
+  "key": "wood-utensils",
+  "q": "wooden kitchen utensil set",
+  "must": [
+   "utensil"
+  ],
+  "must_not": [
+   "silicone"
+  ],
+  "ae_kw": "wooden kitchen utensil set spatula spoon",
+  "ae_must": [
+   "utensil"
+  ]
+ },
+ {
+  "key": "fishing-light",
+  "q": "12v green underwater fishing light",
+  "must": [
+   "fishing light"
+  ],
+  "ae_kw": "12v green underwater fishing light",
+  "ae_must": [
+   "fishing",
+   "light"
+  ]
+ },
+ {
+  "key": "window-well-cover",
+  "q": "window well cover",
+  "must": [
+   "window well"
+  ],
+  "ae_kw": "window well cover",
+  "ae_must": [
+   "window well"
+  ]
+ },
+ {
+  "key": "garment-rack",
+  "q": "rolling garment rack double rail",
+  "must": [
+   "rack"
+  ],
+  "ae_kw": "rolling garment rack double rail",
+  "ae_must": [
+   "rack"
+  ]
+ },
+ {
+  "key": "shoe-rack",
+  "q": "metal shoe rack tiers",
+  "must": [
+   "shoe rack"
+  ],
+  "ae_kw": "metal shoe rack tiers",
+  "ae_must": [
+   "shoe rack"
+  ]
+ },
+ {
+  "key": "bike-inner-tube",
+  "q": "26 inch bike inner tube 2 pack",
+  "must": [
+   "inner tube"
+  ],
+  "ae_kw": "26 inch bike inner tube schrader",
+  "ae_must": [
+   "inner tube"
+  ]
+ },
+ {
+  "key": "steel-wool",
+  "q": "steel wool 0000 pads",
+  "must": [
+   "steel wool"
+  ],
+  "ae_kw": "steel wool 0000",
+  "ae_must": [
+   "steel wool"
+  ]
+ }
+]
