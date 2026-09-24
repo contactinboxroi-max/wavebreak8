@@ -80,7 +80,7 @@ Each piece is built just before the thing that needs it, not all at once:
   lands), and the product's listing promises only what the supplier's own record shows.
 - **CJ order API.** Whether an order can be created through the API and left unpaid was not
   tested. Find out on a harmless test before building step 7.
-- **AliExpress search from the cloud.** Its search pages worked from here on 2026-09-22; product
-  pages did not. Whether that holds is untested.
+- ~~**AliExpress search from the cloud.**~~ **ANSWERED 2026-09-24: the API's `aliexpress.ds.text.search`
+  works from a cloud session** (docs/lanes.md, "DEMAND FIRST"). Its relevance is poor: match by hand.
 - **More suppliers.** Each needs an account the owner opens. Spocket has no public API; Doba's
   costs $142.67/month (docs/us-suppliers.md).

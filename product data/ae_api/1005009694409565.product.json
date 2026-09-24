@@ -1,0 +1,283 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:365458#A3",
+      "offer_sale_price": "9.00",
+      "sku_id": "12000049877475288",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.00",
+      "offer_bulk_sale_price": "9.00",
+      "sku_available_stock": 4,
+      "id": "14:365458#A3",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S1f6e11a4c8234ec3922c380d868c8797H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A3",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#A3",
+      "offer_sale_price": "10.25",
+      "sku_id": "12000049877475289",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.50",
+      "offer_bulk_sale_price": "10.25",
+      "sku_available_stock": 9877,
+      "id": "14:173#A3",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S66a8b0781eac4ec69740ae4b8adb6423F.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A3",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#A1",
+      "offer_sale_price": "6.57",
+      "sku_id": "12000049877475286",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.14",
+      "offer_bulk_sale_price": "6.57",
+      "sku_available_stock": 1,
+      "id": "14:193#A1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S3cdf7499abdb48bd929b0033d8c21e44f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A1",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771#A2",
+      "offer_sale_price": "8.17",
+      "sku_id": "12000049877475287",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.35",
+      "offer_bulk_sale_price": "8.17",
+      "sku_available_stock": 4,
+      "id": "14:771#A2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/Se12940197ac540fdbf4f81d7b5eb99d1k.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A2",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S940d9db1ae5f46208ed8167fec8396b8W.jpg",
+       "ali_member_id": 6000062720,
+       "media_id": 5000276934935,
+       "media_url": "https://video.aliexpress-media.com/play/5000276934935.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S7710847ace2140778717cea8ee2d6419i.jpg;https://ae01.alicdn.com/kf/Se713424627ff424688429fe67d8d50b9V.jpg;https://ae01.alicdn.com/kf/S73a9e74648ec4f55ac849728906c05c19.jpg;https://ae01.alicdn.com/kf/S1eb79a6500404f51b7a5433c08e4666eQ.jpg;https://ae01.alicdn.com/kf/Sb9c818cdf0fe43188dcb8d77b653f762y.jpg;https://ae01.alicdn.com/kf/S3e1e590a9a15498da78f7b8a4633cba5y.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 22,
+    "package_height": 3,
+    "package_length": 31,
+    "gross_weight": "0.269",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009694409565,
+    "sub_product_id": "{\"US\":3256809508094813}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7710847ace2140778717cea8ee2d6419i.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S73a9e74648ec4f55ac849728906c05c19.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se713424627ff424688429fe67d8d50b9V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa510829786124330a8e48bf7ca44d11a1.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbce58fbbdfce4a5ebb1b32190eb2adf2k.jpg\",\"style\":{\"width\":960,\"height\":960}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se3cf48e02c334ba286d58ff8517b5ac6j.jpg\",\"style\":{\"width\":700,\"height\":700}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1eb79a6500404f51b7a5433c08e4666eQ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb9c818cdf0fe43188dcb8d77b653f762y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3e1e590a9a15498da78f7b8a4633cba5y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3cdf7499abdb48bd929b0033d8c21e44f.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se12940197ac540fdbf4f81d7b5eb99d1k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S66a8b0781eac4ec69740ae4b8adb6423F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1f6e11a4c8234ec3922c380d868c8797H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S291352eea2a947a89c10e506693cef531.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se72b15bb599b406597b36bd3ae913917Q.jpg\",\"style\":{\"width\":800,\"height\":1209}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3930644191194c4e9b8aed135038e463m.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Fitness AB Sling Straps Suspension Rip-Resistant Heavy Duty Pair for Pull Up Bar Hanging Leg Raiser Home Gym Fitness Equipment",
+    "evaluation_count": "232",
+    "sales_count": "900+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001943,
+    "product_id": 1005009694409565,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S7710847ace2140778717cea8ee2d6419i.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S73a9e74648ec4f55ac849728906c05c19.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se713424627ff424688429fe67d8d50b9V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa510829786124330a8e48bf7ca44d11a1.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sbce58fbbdfce4a5ebb1b32190eb2adf2k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se3cf48e02c334ba286d58ff8517b5ac6j.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1eb79a6500404f51b7a5433c08e4666eQ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb9c818cdf0fe43188dcb8d77b653f762y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3e1e590a9a15498da78f7b8a4633cba5y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3cdf7499abdb48bd929b0033d8c21e44f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se12940197ac540fdbf4f81d7b5eb99d1k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S66a8b0781eac4ec69740ae4b8adb6423F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1f6e11a4c8234ec3922c380d868c8797H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S291352eea2a947a89c10e506693cef531.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se72b15bb599b406597b36bd3ae913917Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3930644191194c4e9b8aed135038e463m.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203062806,
+      "attr_name": "Brand Name",
+      "attr_value": "other"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200011250,
+      "attr_name": "Type",
+      "attr_value": "A Type Gripper"
+     },
+     {
+      "attr_name_id": 200000043,
+      "attr_value_id": 1882,
+      "attr_name": "Department Name",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400093205,
+      "attr_value_id": 23399582356,
+      "attr_name": "Harness Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 439,
+      "attr_name": "Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 400092807,
+      "attr_value_id": 1984089055,
+      "attr_name": "Enclosure material",
+      "attr_value": "Athletic weave fabric"
+     },
+     {
+      "attr_name_id": 232972309,
+      "attr_value_id": 23399582356,
+      "attr_name": "Cable features",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200009238,
+      "attr_value_id": 316890768,
+      "attr_name": "Type of sports",
+      "attr_value": "Strength Training"
+     },
+     {
+      "attr_name_id": 236918833,
+      "attr_value_id": 200004314,
+      "attr_name": "Training Site",
+      "attr_value": "Waist"
+     },
+     {
+      "attr_name_id": 236918833,
+      "attr_value_id": 200004310,
+      "attr_name": "Training Site",
+      "attr_value": "ARMS"
+     },
+     {
+      "attr_name_id": 236918833,
+      "attr_value_id": 7942,
+      "attr_name": "Training Site",
+      "attr_value": "Legs"
+     },
+     {
+      "attr_name_id": 236918833,
+      "attr_value_id": 200011118,
+      "attr_name": "Training Site",
+      "attr_value": "Waist & Abdomen Exercise"
+     },
+     {
+      "attr_name_id": 236918833,
+      "attr_value_id": 1848,
+      "attr_name": "Training Site",
+      "attr_value": "Chest"
+     },
+     {
+      "attr_name_id": 230125275,
+      "attr_value_id": 23399582356,
+      "attr_name": "Fastening type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 100002227,
+      "attr_value_id": 349907,
+      "attr_name": "Portable",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200494265,
+      "attr_value_id": 23399582356,
+      "attr_name": "Control Method",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 200004310,
+      "attr_name": "Function",
+      "attr_value": "ARMS"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103831670,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103835639 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17902569519784058",
+  "_trace_id_": "2151fd3a17902569519767751e101c"
+ }
+}

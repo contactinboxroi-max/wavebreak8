@@ -1,0 +1,182 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:347#Silvery",
+      "offer_sale_price": "9.98",
+      "sku_id": "12000056685462746",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.80",
+      "offer_bulk_sale_price": "9.98",
+      "sku_available_stock": 20,
+      "id": "14:347#Silvery",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SILVER",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd6205fee7b234de899fd5bfabfe80fcfI.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Silvery",
+         "property_value_id": 347,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:201336230#Gray",
+      "offer_sale_price": "9.93",
+      "sku_id": "12000056685462745",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.68",
+      "offer_bulk_sale_price": "9.93",
+      "sku_available_stock": 4,
+      "id": "14:201336230#Gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GOLD",
+         "sku_image": "https://ae01.alicdn.com/kf/Safe76a7117594f7e974d33fbe0ce3b59v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gray",
+         "property_value_id": 201336230,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "9.96",
+      "sku_id": "12000056685462744",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.75",
+      "offer_bulk_sale_price": "9.96",
+      "sku_available_stock": 10,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa414a222dc0e4a97b471aafbdb151d26u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S736ebca365d346578b7a85987bfd3a67S.jpg",
+       "ali_member_id": 6002426502,
+       "media_id": 5000352484341,
+       "media_url": "https://video.aliexpress-media.com/play/5000352484341.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sad650bdb5075454c9b7e56ada0bbd313r.png;https://ae01.alicdn.com/kf/S5bd48689d6f14ce7b9f3fc955524a525S.jpg;https://ae01.alicdn.com/kf/S7f1d71af160f4be994ff7f59f14235ceu.jpg;https://ae01.alicdn.com/kf/S2e347633b8024c08b00486b7e3ddb3a2m.jpg;https://ae01.alicdn.com/kf/S2e64798001a64a91994e69a7c5a9bb5aU.png;https://ae01.alicdn.com/kf/S274114314a1a41a0839549322cbab416U.png"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 7,
+    "package_length": 15,
+    "gross_weight": "0.286",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011818888126,
+    "sub_product_id": "{\"US\":3256811632573374}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Strong Spray Gun\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Origin: Chinese Mainland\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Black, Grey, Silver\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package includes: dual control angle valve, spray gun, telescopic hose, fixed bracket\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Functional purpose: Designed for toilet cleaning and cleaning around the bathroom, it can efficiently flush toilet gaps and bathroom floor stains with high-pressure water flow. It can also be used for flushing mops, pet cleaning, and other scenarios.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Component composition: including dual control angle valve, spray gun, telescopic hose, some sets also have fixed brackets. The angle valve is responsible for water distribution, the spray gun is the outlet end, and the hose ensures flexible operation.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Space utilization: The spray gun and hose can be stored with the help of a bracket. When not in use, they can be placed against the wall without taking up extra space, keeping the bathroom clean. The telescopic hose can stretch freely and has a wide operating range.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Appearance design: available in various colors such as black, silver, gray, etc., with a simple and modern design that is suitable for different bathroom decoration styles. The spray gun is small and exquisite, making it easy to hold\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Water pressure performance: Under reasonable design, it can effectively utilize household water pressure, and the sprayed water flow has sufficient momentum to easily dissolve dirt. However, the water pressure is affected by the household water supply system, and the effect varies in different environments.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note: For manual measurement, please allow for slight dimensional errors.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to different screen displays, there may be slight differences in color.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5bd48689d6f14ce7b9f3fc955524a525S.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7f1d71af160f4be994ff7f59f14235ceu.jpg\",\"style\":{\"width\":938,\"height\":938}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2e347633b8024c08b00486b7e3ddb3a2m.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S274114314a1a41a0839549322cbab416U.png\",\"style\":{\"width\":944,\"height\":944}}}]}",
+    "subject": "Homefish High Pressure Handheld Toilet Bidet Sprayer Dual Mode Nozzle Bathroom Toilet Cleaning Spray",
+    "evaluation_count": "553",
+    "sales_count": "2000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.3",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100007078,
+    "product_id": 1005011818888126,
+    "detail": "<p>Product Name: Strong Spray Gun</p><p>Origin: Chinese Mainland</p><p>Color: Black, Grey, Silver</p><p>Package includes: dual control angle valve, spray gun, telescopic hose, fixed bracket</p><p>features:</p><p>1. Functional purpose: Designed for toilet cleaning and cleaning around the bathroom, it can efficiently flush toilet gaps and bathroom floor stains with high-pressure water flow. It can also be used for flushing mops, pet cleaning, and other scenarios.</p><p>2. Component composition: including dual control angle valve, spray gun, telescopic hose, some sets also have fixed brackets. The angle valve is responsible for water distribution, the spray gun is the outlet end, and the hose ensures flexible operation.</p><p>3. Space utilization: The spray gun and hose can be stored with the help of a bracket. When not in use, they can be placed against the wall without taking up extra space, keeping the bathroom clean. The telescopic hose can stretch freely and has a wide operating range.</p><p>4. Appearance design: available in various colors such as black, silver, gray, etc., with a simple and modern design that is suitable for different bathroom decoration styles. The spray gun is small and exquisite, making it easy to hold</p><p>5. Water pressure performance: Under reasonable design, it can effectively utilize household water pressure, and the sprayed water flow has sufficient momentum to easily dissolve dirt. However, the water pressure is affected by the household water supply system, and the effect varies in different environments.</p><p><br/></p><p><strong><span style=\"color:rgb(211, 49, 21)\">Note: For manual measurement, please allow for slight dimensional errors.</span></strong></p><p><strong><span style=\"color:rgb(211, 49, 21)\">Due to different screen displays, there may be slight differences in color.</span></strong></p><p><img width=\"944\" height=\"944\" src=\"https://ae01.alicdn.com/kf/S5bd48689d6f14ce7b9f3fc955524a525S.jpg\" slate-data-type=\"image\"/><img width=\"938\" height=\"938\" src=\"https://ae01.alicdn.com/kf/S7f1d71af160f4be994ff7f59f14235ceu.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae01.alicdn.com/kf/S2e347633b8024c08b00486b7e3ddb3a2m.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae01.alicdn.com/kf/S274114314a1a41a0839549322cbab416U.png\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 204860297,
+      "attr_name": "Brand Name",
+      "attr_value": "HOMEFISH"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100004606,
+      "attr_value_id": 100013227,
+      "attr_name": "Faucet Mount",
+      "attr_value": "Single Hole"
+     },
+     {
+      "attr_name_id": 100004171,
+      "attr_value_id": 100016460,
+      "attr_name": "Type",
+      "attr_value": "Bidet Faucets"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 100013308,
+      "attr_name": "Style",
+      "attr_value": "Contemporary"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104751680,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "HardSet Super Deals Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617902576914362235",
+  "_trace_id_": "2151fd2c17902576914353127e1054"
+ }
+}

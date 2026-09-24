@@ -1,0 +1,211 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#yellow",
+      "offer_sale_price": "2.42",
+      "sku_id": "12000031635085018",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.11",
+      "offer_bulk_sale_price": "2.42",
+      "sku_available_stock": 145,
+      "id": "14:366#yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S3727dbe4f8bc454a8fe1f88921d66c56W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "yellow",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#grey",
+      "offer_sale_price": "1.74",
+      "sku_id": "12000031635085019",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.27",
+      "offer_bulk_sale_price": "1.74",
+      "sku_available_stock": 502,
+      "id": "14:29#grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S0e70312959884936b93bc8ff882943c1O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "grey",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#blue",
+      "offer_sale_price": "2.82",
+      "sku_id": "12000031635085017",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.27",
+      "offer_bulk_sale_price": "2.82",
+      "sku_available_stock": 0,
+      "id": "14:10#blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S57e2401401b34daa974682977952d2d6o.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blue",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#orange",
+      "offer_sale_price": "2.93",
+      "sku_id": "12000049658405953",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.98",
+      "offer_bulk_sale_price": "2.93",
+      "sku_available_stock": 13,
+      "id": "14:200002984#orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S925ba88eb6be470c89257c055e58857dj.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "orange",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://img.alicdn.com/imgextra/i1/6000000001674/O1CN01MJWWDD1OEjkFhnoSW_!!6000000001674-0-tbvideo.jpg",
+       "ali_member_id": 2673603346,
+       "media_id": 342831358537,
+       "media_url": "https://video.aliexpress-media.com/play/342831358537.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S49d1219f41354827abecfe596adfff40J.jpg;https://ae01.alicdn.com/kf/S58a90cd2ab0645adb2a2fc8c41bf0bff2.jpg;https://ae01.alicdn.com/kf/Sd65f82bc82f14070a7319ebc899ea8afd.jpg;https://ae01.alicdn.com/kf/Sdab28ee746004f7e9e7676739fd3a2172.jpg;https://ae01.alicdn.com/kf/S3d6ef75d9c574a1789927fe5a13071fa1.jpg;https://ae01.alicdn.com/kf/S58d8e2e2faa4468f8b27cc7f38c4cfbbV.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 2,
+    "package_length": 29,
+    "gross_weight": "0.067",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005094365983,
+    "sub_product_id": "{\"US\":3256804908051231}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n   \u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This bottle spray nozzle is a perfect fit for garden watering or cleaning, it can provide water mist or water stream.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" You can rotate the nozzle to quickly adust the water stream to meet your different needs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Fit for be used with normal size plastic beverage bottle, easy to connect and operate.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Mainly made of plastic, it has a strong structure, can last for a long time.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Comfortable to use and convenient to store.It is small and portable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Material: Plastic.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Color: Show as picture.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Size: 29x3x4cm.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Pipe length: 30cm.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Capacity: 1-8L.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Note\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" There might be a bit color distortions due to different computer resolutions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" There might be a slight errors due to different hand measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Package included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" 1x Sprayer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" 1x Pipe\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" 1x Rubber ring\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H9ee463b667074100a7b3593f2a547ea17.jpg\",\"style\":{\"width\":790,\"height\":1848}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H227bc8f9818342879f9b980be862dd64u.jpg\",\"style\":{\"width\":790,\"height\":1998}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H8163be99147b404eba2381453921cff8P.jpg\",\"style\":{\"width\":790,\"height\":1752}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hbf9808113af7453487ad08392d19606fJ.jpg\",\"style\":{\"width\":790,\"height\":2634}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hffea29ab87fe460dbb630f11dfe70148y.jpg\",\"style\":{\"width\":790,\"height\":1848}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H700af3c423624b638f1e81072b6a5dd8y.jpg\",\"style\":{\"width\":790,\"height\":1056}}}]}",
+    "subject": "High Pressure Air Pump Manual Sprayer Adjustable Drink Bottle Spray Head Nozzle Garden Watering Tool Sprayer Agriculture Tools",
+    "evaluation_count": "7831",
+    "sales_count": "10000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 1250317,
+    "product_id": 1005005094365983,
+    "detail": "<div class=\"detailmodule_dynamic\"><kse:widget data-widget-type=\"customText\" id=\"1005000000362079\" type=\"relation\"></kse:widget></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><br/></div><p><span style=\"color:rgb(255, 0, 0);font-size:18px;font-family:Helvetica\"><strong>Description</strong></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-family:Helvetica\"><span style=\"font-size:16px\">This bottle spray nozzle is a perfect fit for garden watering or cleaning, it can provide water mist or water stream.<br/> You can rotate the nozzle to quickly adust the water stream to meet your different needs.<br/> Fit for be used with normal size plastic beverage bottle, easy to connect and operate.<br/> Mainly made of plastic, it has a strong structure, can last for a long time.<br/> Comfortable to use and convenient to store.It is small and portable.<br/> <br/> Specification:<br/> Material: Plastic.<br/> Color: Show as picture.<br/> Size: 29x3x4cm.<br/> Pipe length: 30cm.<br/> Capacity: 1-8L.<br/> <br/> Note<br/> There might be a bit color distortions due to different computer resolutions.<br/> There might be a slight errors due to different hand measurement.<br/> <br/> Package included:<br/> 1x Sprayer<br/> 1x Pipe<br/> 1x Rubber ring</span></span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><img src=\"https://ae01.alicdn.com/kf/H9ee463b667074100a7b3593f2a547ea17.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H227bc8f9818342879f9b980be862dd64u.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H8163be99147b404eba2381453921cff8P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hbf9808113af7453487ad08392d19606fJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hffea29ab87fe460dbb630f11dfe70148y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H700af3c423624b638f1e81072b6a5dd8y.jpg\" slate-data-type=\"image\"/></p><div><br/><br/><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Garden Watering Tool Sprayer"
+     },
+     {
+      "attr_name_id": 20691,
+      "attr_value_id": 366043,
+      "attr_name": "Sprayer Type",
+      "attr_value": "TRIGGER"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 366065,
+      "attr_name": "Type",
+      "attr_value": "Sprayers"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102548428,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "ZITONG maoyi Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a639d17902573021534681",
+  "_trace_id_": "2151fce817902573021526065e0d48"
+ }
+}

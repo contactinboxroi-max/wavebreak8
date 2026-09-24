@@ -1,0 +1,141 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#1pc",
+      "offer_sale_price": "1.44",
+      "sku_id": "12000043858588607",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.11",
+      "offer_bulk_sale_price": "1.44",
+      "sku_available_stock": 321,
+      "id": "14:193#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sca9919732de24f2da45918590161240cI.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:201733807#2pcs",
+      "offer_sale_price": "2.96",
+      "sku_id": "12000043858588606",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.47",
+      "offer_bulk_sale_price": "2.96",
+      "sku_available_stock": 188,
+      "id": "14:201733807#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S853235db8acc42b49771ecb4e980e1cdg.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 201733807,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9362ee48d75f47ff96465ea00cd5de16W.jpg",
+       "ali_member_id": 2680995028,
+       "media_id": 5000487750725,
+       "media_url": "https://video.aliexpress-media.com/play/5000487750725.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S6d716917da5e431dac55467ab82b96b2s.png;https://ae01.alicdn.com/kf/S8882ec294e4741079e1d4bd046b2258bf.png;https://ae01.alicdn.com/kf/Sfaaa3c8830784bd39c1f7d92c8138a2fj.png;https://ae01.alicdn.com/kf/S64f136fe28b84aeb955d76b96d0944ceW.png;https://ae01.alicdn.com/kf/S39dbe8d37d994d718e5e240bd12f3232W.png;https://ae01.alicdn.com/kf/S785df0589ad544ecab4a2be54120ccf7Z.png"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 4,
+    "package_length": 9,
+    "gross_weight": "0.037",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008105797936,
+    "sub_product_id": "{\"US\":3256807919483184}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Dent Puller Pull Bodywork Panel Remover Sucker Tool Car Repair Sucker ToolSuction Cup Suitable For Small Dents\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features: \\nSolvent with small teeth 2 inches to pull the damage caused by the hail and the door of the car. \\nDesigned to pull teeth from almost any vehicle surface, including metal and plastic. \\nCan be used on glass, mirror or any smooth sheet material. \\nThe rugged rubber suction pad allows for smooth, scratch-free operation. \\nQuick release handle, easy to use.  Specification: \\nType: car repair puller \\nMaterial: plastic, rubber \\nQuantity: 1 pc \\nItem Color: Black \\nSize of the article: 5.8 * 5 * 6 cm \\nPackage included: 1 x car suction cup repair puller\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d716917da5e431dac55467ab82b96b2s.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfaaa3c8830784bd39c1f7d92c8138a2fj.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8882ec294e4741079e1d4bd046b2258bf.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64f136fe28b84aeb955d76b96d0944ceW.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S39dbe8d37d994d718e5e240bd12f3232W.png\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Dent Puller Pull Bodywork Panel Remover Sucker Tool Car Repair Sucker ToolSuction Cup Suitable For Small Dents",
+    "evaluation_count": "13247",
+    "sales_count": "10000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.3",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200181146,
+    "product_id": 1005008105797936,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Dent Puller Pull Bodywork Panel Remover Sucker Tool Car Repair Sucker ToolSuction Cup Suitable For Small Dents</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Features: <br/>Solvent with small teeth 2 inches to pull the damage caused by the hail and the door of the car. <br/>Designed to pull teeth from almost any vehicle surface, including metal and plastic. <br/>Can be used on glass, mirror or any smooth sheet material. <br/>The rugged rubber suction pad allows for smooth, scratch-free operation. <br/>Quick release handle, easy to use.  Specification: <br/>Type: car repair puller <br/>Material: plastic, rubber <br/>Quantity: 1 pc <br/>Item Color: Black <br/>Size of the article: 5.8 * 5 * 6 cm <br/>Package included: 1 x car suction cup repair puller</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d716917da5e431dac55467ab82b96b2s.png\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfaaa3c8830784bd39c1f7d92c8138a2fj.png\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8882ec294e4741079e1d4bd046b2258bf.png\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64f136fe28b84aeb955d76b96d0944ceW.png\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S39dbe8d37d994d718e5e240bd12f3232W.png\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103477013,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "PIYADI E-commerce Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917902571164158921",
+  "_trace_id_": "2151fce817902571164153315e0eb4"
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Black 3pcs",
+      "offer_sale_price": "8.79",
+      "sku_id": "12000048801651199",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.57",
+      "offer_bulk_sale_price": "8.79",
+      "sku_available_stock": 4,
+      "id": "14:10#Black 3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Scd21abcff4bd4cd29f58066223d55f0cm.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black 3pcs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Water gun set",
+      "offer_sale_price": "15.75",
+      "sku_id": "12000047852647224",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.50",
+      "offer_bulk_sale_price": "15.75",
+      "sku_available_stock": 0,
+      "id": "14:29#Water gun set",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb7bee24318e544359aca1c61e7658290Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Water gun set",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#black",
+      "offer_sale_price": "2.73",
+      "sku_id": "12000039007849359",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.03",
+      "offer_bulk_sale_price": "2.73",
+      "sku_available_stock": 394,
+      "id": "14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S6d89ae33a82b4f8f8e5defe5b7002e09e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#Black 5pcs",
+      "offer_sale_price": "14.85",
+      "sku_id": "12000048801651200",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.70",
+      "offer_bulk_sale_price": "14.85",
+      "sku_available_stock": 10,
+      "id": "14:200002984#Black 5pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Scd21abcff4bd4cd29f58066223d55f0cm.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black 5pcs",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S61c8b43324ed4dc3acd67398306213d4W.jpg",
+       "ali_member_id": 2674657382,
+       "media_id": 5000248636017,
+       "media_url": "https://video.aliexpress-media.com/play/5000248636017.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5f8235f453eb4f83a1fc6a0065c953f8t.jpg;https://ae01.alicdn.com/kf/S74773af6034b4c779c70d7dd955b673cG.jpg;https://ae01.alicdn.com/kf/S5d0e6130b61e41c593ea2ad71a2a7f9aY.jpg;https://ae01.alicdn.com/kf/S3d20ebb8841048859043c9a0cffd8b12A.jpg;https://ae01.alicdn.com/kf/S8ddbef84cb324b66bf913a499330dcfcM.jpg;https://ae01.alicdn.com/kf/S87549f5ae6f3414a9f3e3fbdb9c1979cn.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 7,
+    "package_length": 19,
+    "gross_weight": "0.288",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007000800554,
+    "sub_product_id": "{\"US\":3256806814485802}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Material:ABS(Overall shell)+aluminum alloy(only the gun)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: as picture\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: length*width17*14cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package include: \u00a01/3/5pcs ,1 set(Water gun+triple joint+2.5M water pipe) (Rope accessories are random)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Conversion: 1inch=2.54cm, \u00a01cm=0.393inches\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Warm Tip : \u00a0Please be reminded that due lighting effects, monitor's brightness/contrast settings etc, there could be some slight differences in the colour tone of the website's photo and the actual item\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8ddbef84cb324b66bf913a499330dcfcM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S07e7f9564d15476982d7a3047baeeee2Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5d0e6130b61e41c593ea2ad71a2a7f9aY.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S74773af6034b4c779c70d7dd955b673cG.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3d20ebb8841048859043c9a0cffd8b12A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd3b39a3cc182415685db1372ace3d0839.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5f8235f453eb4f83a1fc6a0065c953f8t.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa3da4a121b09491cb234590b6094f595Y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb7bee24318e544359aca1c61e7658290Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S87549f5ae6f3414a9f3e3fbdb9c1979cn.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4678020ce175476498133b062318369dJ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfac39c04f1794f56af29d4d88fd22e1ff.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1/3/5pcs High Pressure Water Gun  Car Washing Garden Watering Hose Nozzle Sprinkler Foam Jug Water Faucet Joint Quick Connector",
+    "evaluation_count": "2269",
+    "sales_count": "10000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001817,
+    "product_id": 1005007000800554,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Material:ABS(Overall shell)+aluminum alloy(only the gun)</p><p>Color: as picture</p><p>Size:  length*width17*14cm</p><p>Package include: \u00a01/3/5pcs ,1 set<span style=\"color:rgb(159, 5, 0)\"><strong>(Water gun+triple joint+2.5M water pipe) (Rope accessories are random)</strong></span></p><p>Conversion: 1inch=2.54cm, \u00a01cm=0.393inches</p><p>Warm Tip : \u00a0Please be reminded that due lighting effects, monitor&#x27;s brightness/contrast settings etc, there could be some slight differences in the colour tone of the website&#x27;s photo and the actual item</p><p><img src=\"https://ae01.alicdn.com/kf/S8ddbef84cb324b66bf913a499330dcfcM.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S07e7f9564d15476982d7a3047baeeee2Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5d0e6130b61e41c593ea2ad71a2a7f9aY.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S74773af6034b4c779c70d7dd955b673cG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3d20ebb8841048859043c9a0cffd8b12A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd3b39a3cc182415685db1372ace3d0839.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5f8235f453eb4f83a1fc6a0065c953f8t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa3da4a121b09491cb234590b6094f595Y.jpg\" slate-data-type=\"image\"/></p></div></div><p><img src=\"https://ae01.alicdn.com/kf/Sb7bee24318e544359aca1c61e7658290Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S87549f5ae6f3414a9f3e3fbdb9c1979cn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4678020ce175476498133b062318369dJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfac39c04f1794f56af29d4d88fd22e1ff.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 20690,
+      "attr_value_id": 366037,
+      "attr_name": "Garden Water Gun Type",
+      "attr_value": "Nozzles"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 1983477219,
+      "attr_name": "Use",
+      "attr_value": "Garden shovel"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "636372"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 366061,
+      "attr_name": "Type",
+      "attr_value": "Garden Water Guns"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102888786,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1102892780 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17902574217172681",
+  "_trace_id_": "212a7b8d17902574217162101e0f3e"
+ }
+}

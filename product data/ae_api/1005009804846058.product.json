@@ -1,0 +1,118 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#GJ199",
+      "offer_sale_price": "12.10",
+      "sku_id": "12000050227009031",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.20",
+      "offer_bulk_sale_price": "12.10",
+      "sku_available_stock": 3,
+      "id": "14:193#GJ199",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S7bdc8b7d0df54f06ac0770a70460b503F.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "GJ199",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sb46621801aea461d9fdc1612ec684eb7I.jpg;https://ae01.alicdn.com/kf/S59cb2108f38346fb9b680a4ec28f9513S.jpg;https://ae01.alicdn.com/kf/S7bdc8b7d0df54f06ac0770a70460b503F.jpg;https://ae01.alicdn.com/kf/S49bb2b7b991d45dba1a95474028a2c02a.jpg;https://ae01.alicdn.com/kf/S92d34c9c491c46ba84b864d65a636c924.jpg;https://ae01.alicdn.com/kf/S30de905e7b0049398a979460f477dca98.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 22,
+    "package_height": 6,
+    "package_length": 30,
+    "gross_weight": "0.367",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009804846058,
+    "sub_product_id": "{\"US\":3256809618531306}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u00dcbersicht\",\"style\":{\"color\":\"rgb(25, 25, 25)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Berichtpunkt\",\"style\":{\"color\":\"rgb(25, 25, 25)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udce6 Lieferumfang & Wichtige Hinweise\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"18-teiliges Komplettset: Enth\u00e4lt 1x Zugbr\u00fccke, 15x Zugadapter (f\u00fcr verschiedene Dellen) und 2x Klebeschaber. (Bitte nach Erhalt auf Vollst\u00e4ndigkeit pr\u00fcfen!)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u26a0\ufe0f WICHTIGER HINWEIS: Hei\u00dfklebepistole und Klebesticks sind NICHT im Lieferumfang enthalten und m\u00fcssen f\u00fcr die Anwendung zwingend separat bereitgestellt werden.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2b50 Produkt-Highlights\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udcaa Professionelles ABS-Material: Hochfester technischer Kunststoff. Repariert Dellen effektiv, ohne den Original-Autolack zu besch\u00e4digen.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd27 Dual-Mode (Auswerferstange): Pr\u00e4zises Herausziehen tiefer Depressionen und Gruben.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd04 Dual-Mode (Verstellbarer Saugnapf): Zerst\u00f6rungsfreie Nivellierung gro\u00dffl\u00e4chiger Dellen.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u26c8\ufe0f Gegen Hagelsch\u00e4den & Parkrempler: Die verschiedenen Adapter-Gr\u00f6\u00dfen passen sich perfekt an unterschiedlichste Dellen-Formen an.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\ude4c Ergonomisches Design: Rutschfester Griff + arbeitssparender Hebel. Sehr einfache Bedienung \u2013 auch f\u00fcr Anf\u00e4nger problemlos nutzbar.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\ude97 Universell f\u00fcr alle Autos: Geeignet f\u00fcr PKW, SUV und MPV. Ideal f\u00fcr Dellen mit einem Durchmesser von 0,5 bis 10 cm.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udee1\ufe0f Qualit\u00e4tssicherung: Kostenloser Ersatz bei Werkzeugbruch (gem\u00e4\u00df unseren Garantie-Richtlinien).\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0c207f5d2dc4abab641d7a734ceaf35g.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0db6d35559a4225944cc99a6f6de9de9.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S48840214e2944300b2a7217d2e6a431aG.jpg\",\"style\":{\"width\":750,\"height\":750,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4edee0153ec143939837fdbbbfa77a753.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S71c8408376e245f8a610df6a078f9f13k.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "PDR Paintless Dent Repair Kit - Auto Body Bridge Dent Puller Tool for Car Hail Damage & Door Ding Removal",
+    "evaluation_count": "17",
+    "sales_count": "101",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200376154,
+    "product_id": 1005009804846058,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:56px;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:flex;height:56px;box-sizing:border-box\" class=\"title--wrap--NWOaiSp description--title--NMh4UiD\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:inline-block;height:56px;box-sizing:border-box\" class=\"title--text--Otu0bLr\"><h2 style=\"font-size:24px;font-weight:700;color:rgb(25, 25, 25);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;display:inline-block;box-sizing:border-box\" class=\"title--title--O6xcB1q\">\u00dcbersicht</h2></div><div><a style=\"font-size:15px;font-weight:700;color:rgb(25, 25, 25);background-color:transparent;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"description--report--_8LzMSh\" href=\"https://report.aliexpress.com/health/reportIndex.htm?product_id=1005009718088170&amp;b_login_id=cn1103136139mehae\" target=\"_blank\">Berichtpunkt</a></div></div><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;position:relative;box-sizing:border-box\" class=\"extend--wrap--yXwoDbO\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-height:1200px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"extend--content--VuIQZia\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div id=\"product-description\" style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:944px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"description--product-description--Mjtql28\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"description--origin-part--rWy05pE\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_html\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_html\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><ol style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif;font-size:16.002px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(64, 64, 64);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding-left:0px;box-sizing:border-box\" align=\"start\"><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><br/><p>\ud83d\udce6 <strong>Lieferumfang &amp; Wichtige Hinweise</strong></p><ul><li><p><strong>18-teiliges Komplettset:</strong> Enth\u00e4lt 1x Zugbr\u00fccke, 15x Zugadapter (f\u00fcr verschiedene Dellen) und 2x Klebeschaber. <i>(Bitte nach Erhalt auf Vollst\u00e4ndigkeit pr\u00fcfen!)</i></p></li><li><p>\u26a0\ufe0f <strong>WICHTIGER HINWEIS:</strong> Hei\u00dfklebepistole und Klebesticks sind <strong>NICHT</strong> im Lieferumfang enthalten und m\u00fcssen f\u00fcr die Anwendung zwingend separat bereitgestellt werden.</p></li></ul><p>\u2b50 <strong>Produkt-Highlights</strong></p><ul><li><p>\ud83d\udcaa <strong>Professionelles ABS-Material:</strong> Hochfester technischer Kunststoff. Repariert Dellen effektiv, <strong>ohne den Original-Autolack zu besch\u00e4digen</strong>.</p></li><li><p>\ud83d\udd27 <strong>Dual-Mode (Auswerferstange):</strong> Pr\u00e4zises Herausziehen tiefer Depressionen und Gruben.</p></li><li><p>\ud83d\udd04 <strong>Dual-Mode (Verstellbarer Saugnapf):</strong> Zerst\u00f6rungsfreie Nivellierung gro\u00dffl\u00e4chiger Dellen.</p></li><li><p>\u26c8\ufe0f <strong>Gegen Hagelsch\u00e4den &amp; Parkrempler:</strong> Die verschiedenen Adapter-Gr\u00f6\u00dfen passen sich perfekt an unterschiedlichste Dellen-Formen an.</p></li><li><p>\ud83d\ude4c <strong>Ergonomisches Design:</strong> Rutschfester Griff + arbeitssparender Hebel. Sehr einfache Bedienung \u2013 auch f\u00fcr Anf\u00e4nger problemlos nutzbar.</p></li><li><p>\ud83d\ude97 <strong>Universell f\u00fcr alle Autos:</strong> Geeignet f\u00fcr PKW, SUV und MPV. Ideal f\u00fcr Dellen mit einem Durchmesser von <strong>0,5 bis 10 cm</strong>.</p></li><li><p>\ud83d\udee1\ufe0f <strong>Qualit\u00e4tssicherung:</strong> Kostenloser Ersatz bei Werkzeugbruch (gem\u00e4\u00df unseren Garantie-Richtlinien).</p></li></ul><br/></li></ol></div></div></div></div></div></div></div></div></div><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0c207f5d2dc4abab641d7a734ceaf35g.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0db6d35559a4225944cc99a6f6de9de9.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb0e1a1c761954570b4abbb3652470f7cc.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0cd80467b6f8479ea6a2df810ead91ee4.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4edee0153ec143939837fdbbbfa77a753.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S71c8408376e245f8a610df6a078f9f13k.jpg\" slate-data-type=\"image\"/></p></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "GJ199"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature",
+      "attr_value": "Paintless Dent Repair, Non-destructive"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102517891,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "MIANQI toy Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21410da317902583080485086",
+  "_trace_id_": "2151fce817902583080461348e0fbc"
+ }
+}

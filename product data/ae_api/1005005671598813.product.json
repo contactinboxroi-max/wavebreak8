@@ -1,0 +1,241 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350852#150mm",
+      "offer_sale_price": "4.37",
+      "sku_id": "12000033964322736",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.49",
+      "offer_bulk_sale_price": "4.37",
+      "sku_available_stock": 643,
+      "id": "14:350852#150mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S47574666c2514498997764e3462e89a92.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "150mm",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#150mm-2pcs",
+      "offer_sale_price": "7.48",
+      "sku_id": "12000049825714222",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.91",
+      "offer_bulk_sale_price": "7.48",
+      "sku_available_stock": 149,
+      "id": "14:350850#150mm-2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/Se7eb6acee6904e319cb6138939e4c5ffj.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "150mm-2pcs",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853#100mm-2pcs",
+      "offer_sale_price": "6.85",
+      "sku_id": "12000049825714221",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.58",
+      "offer_bulk_sale_price": "6.85",
+      "sku_available_stock": 89,
+      "id": "14:350853#100mm-2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S3ad7839b5d7c4969b302c2941479b5c7c.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "100mm-2pcs",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#100mm",
+      "offer_sale_price": "3.82",
+      "sku_id": "12000033964322735",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.31",
+      "offer_bulk_sale_price": "3.82",
+      "sku_available_stock": 1148,
+      "id": "14:193#100mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdbea47dce20347f6bd26a64db9e0c6c0b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "100mm",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1ad84b91cd349039a176616a3a01fa4J.jpg",
+       "ali_member_id": 2671632251,
+       "media_id": 1100154501665,
+       "media_url": "https://video.aliexpress-media.com/play/1100154501665.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S8ae9ccf01d0b454a8b6b81e669828e2aj.jpg;https://ae01.alicdn.com/kf/S3db57bc9e4bc4399a72e94b7d4533d0dI.jpg;https://ae01.alicdn.com/kf/S215e87701e8c484486391970445e1038u.jpg;https://ae01.alicdn.com/kf/Sbd26699f9cf24c399f3bd6a390793394c.jpg;https://ae01.alicdn.com/kf/S8ab7b09b722945cc825167dd6361fd6bW.jpg;https://ae01.alicdn.com/kf/S5107746b18604dc09e71961dfacfe7a0o.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 2,
+    "package_length": 25,
+    "gross_weight": "0.087",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005671598813,
+    "sub_product_id": "{\"US\":3256805485284061}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"N\u200bote: no battery include in shipping due to airport shipping rules\",\"style\":{\"color\":\"#df2c2c\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Internal and external dimensions can be easily and accurately measured \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Linear capacitive measuring system \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Zero setting in any position \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With a small locking thumb screw which locks the jaws in place \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Base measuring function: Inside, outside \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With easy to read large LCD display \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Resolution: 0.1mm/0.01inch \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Accuracy: \u00b10.2mm \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"size:245 x 80 x 12mm \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"power:AG13 1.5V cell battery(Battery NOT Included) \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"weight:53g \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package include: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x100mmDigitalPlastic Caliper(Battery NOT Included) \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"OR \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x150mmBlack DigitalPlastic Caliper(Battery NO TIncluded)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S370a5f6f45a44b3f9cae8fbe511f5984c.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S31bb9a96abac45338f0dccf7e5d432806.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5f91f5b9081d4725bb280720c38686cbe.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5622caef7f51450992218e71fc9a1179h.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbdf2b608b8bf4bf18e4f307ace48ca34a.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7aead4375d714cff8b9f974a7288d1d6X.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "150mm 100mm Electronic Digital Caliper Carbon Fiber Dial Vernier Caliper Gauge Micrometer Measuring Tool Digital Ruler",
+    "evaluation_count": "8957",
+    "sales_count": "10000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 14200605,
+    "product_id": 1005005671598813,
+    "detail": "<p><span style=\"color:rgb(244, 78, 59);font-size:20px;font-family:arial, helvetica, sans-serif\">Note: no battery include in shipping due to airport shipping rules</span></p><p><br/><br/><br/></p><p>Internal and external dimensions can be easily and accurately measured</p><p>Linear capacitive measuring system</p><p><br/></p><p>Zero setting in any position</p><p><br/></p><p>With a small locking thumb screw which locks the jaws in place</p><p><br/></p><p>Base measuring function: Inside, outside</p><p><br/></p><p>With easy to read large LCD display</p><p><br/></p><p>Resolution: 0.1mm/0.01inch</p><p><br/></p><p>Accuracy: \u00b10.2mm</p><p><br/></p><p>size:245 x 80 x 12mm</p><p><br/></p><p>power:AG13 1.5V cell battery(Battery NOT  Included)</p><p><br/></p><p>weight:53g</p><p><br/><br/></p><p>Package include:</p><p><br/></p><p>1x100mmDigitalPlastic Caliper(Battery NOT  Included)</p><p>OR</p><p>1x150mmBlack DigitalPlastic Caliper(Battery NO TIncluded)</p><p><img src=\"https://ae01.alicdn.com/kf/S370a5f6f45a44b3f9cae8fbe511f5984c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S31bb9a96abac45338f0dccf7e5d432806.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5f91f5b9081d4725bb280720c38686cbe.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5622caef7f51450992218e71fc9a1179h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sbdf2b608b8bf4bf18e4f307ace48ca34a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7aead4375d714cff8b9f974a7288d1d6X.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202628928,
+      "attr_name": "Brand Name",
+      "attr_value": "lefavor"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400086809,
+      "attr_value_id": 23399554847,
+      "attr_name": "Semi-finishedproduct",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 201441181,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Electrical"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 648,
+      "attr_value_id": 201442822,
+      "attr_name": "Measurement Range",
+      "attr_value": "0 - 150 MM"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 200009121,
+      "attr_value_id": 201442826,
+      "attr_name": "Accuracy",
+      "attr_value": "0.01mm"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 200096262,
+      "attr_value_id": 201857811,
+      "attr_name": "Caliper Type",
+      "attr_value": "Digital Calipers"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "100mm-150mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102633801,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shenzhen Lefavor tool's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17902577185248571",
+  "_trace_id_": "2140f88817902577185221223e0f1b"
+ }
+}

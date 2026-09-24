@@ -649,3 +649,57 @@ anointing oil at $13.50, Israel flag at $8.95) stay out of reach from Israel.** 
 was not priced: on an account whose two negatives are delivery failures it is not an option.
 
 **2026-09-23 (about 21:30 UTC): the owner APPLIED for the aJudaica dropship account; waiting for their reply.** Open question to ask them in writing: who pays US import duties (their dropship FAQ says prices exclude duties, their shipping page says US duties are "fully covered by us").
+
+## DEMAND FIRST, "COPY WHAT ALREADY WINS". (2026-09-24, external date, `demand_scan.py` + `winner_match.py`)
+Owner's method: start from listings that ALREADY sell on eBay, read the winning seller (price,
+delivery, photos, ship-from), then find a supplier that matches or beats it. Every earlier screen
+started from product types we chose; this one did not name them first.
+**STEP 1, `demand_scan.py`:** the Best-Match head of **75 categories** (home, kitchen, pet, tools,
+car, phone, garden, fitness, crafts, office, accessories), up to 25 listings each in the $12 to $80
+band, read through Browse `getItem` for `estimatedSoldQuantity` and age. **1,832 listings read.**
+177 are unbranded, at least 30 days old and sell 6+ units/month. Rows:
+`product data/demand_scan_2026-09-24.json`. **The biggest numbers are things this store must not
+sell:** licensed toys (NeeDoh advent calendars, 1,000 to 3,465/mo), horse dewormer, MREs, gun parts
+and body armour, brand-compatible power-tool batteries, fake-lumen flashlights, live aquarium plants.
+Also: listings younger than 30 days read absurd units/month (a 1-day burst x 30), hence the age floor.
+**THE ONE FINDING THAT HOLDS ACROSS ALL 40 WINNER LANES READ: the winners ship from US stock in 4 to
+8 days.** Of 40 lanes (n=20 each, `lane_deep.read_lane`, keyword filter, no Jev), the only one where
+China-located listings sell in volume is the **digital caliper** (two CN sellers at 18 and 19 days,
+38 and 31/mo, $10.99), and it is a $12.99 lane.
+**STEP 2, `winner_match.py` + hand matching.** AliExpress `aliexpress.ds.text.search` **WORKS FROM
+A CLOUD SESSION** (it was an open question in `docs/sourcing-system.md`). **Its automatic match is
+junk and must never be read as a result:** sorted by orders it returned an olive-oil sprayer for
+"garden sprayer", a single suction cup for "dent puller kit", cabinet handles for "pull up bar", so
+the printed margins in `product data/winner_matches_2026-09-24.log` are meaningless. Every figure
+below was matched BY HAND: relevance search, the exact variant read through
+`aliexpress.ds.product.get`, and freight read for THAT variant.
+```
+  winner lane (eBay, n=20)         usual $  top seller $   supplier (AE unless noted)           landed           verdict
+  solar motion light, 2-pack        22.49   16.88 135/mo   1005007351557375 100 LED x2          4.22x2+1.99      24.3% at usual, 8.3% at top   ONLY PASS
+                                                            1005006348228819 "2PCS" 6/30 LED     7.41+1.99        stock 22 pairs, LED count unread
+  solar street light                39.99   19.99 300/mo   1005010722242814 "small"             15.58+1.99       27.5% at usual, LOSES 3.49 at top; lane sold on fake lumens
+  solar flag pole light 26 LED      27.99   15.88 148/mo   1005009554762593 YYWAVLET            28.87            loss
+  doorway pull-up bar               26.39   18.49 102/mo   1005009974064799 telescopic          7.07+24.31 ship  loss (and a different bar)
+  phone tripod 67 in                16.75   16.89  56/mo   1005010078410833 F16                 11.08+1.99       0.7 net
+  RJ45 network tool kit             18.67   15.99  34/mo   1005006208315815 12-in-1 BASIC       16.44            loss
+  6 ft flag pole kit                25.43   22.99  32/mo   1005006812300921 1.8 m pole          16.41            loss
+  magnetic hooks 30-pk "30 lb"      11.82   14.99  58/mo   1005005887390499 30PC is 2 kg rated  7.71+1.99        not the same product (4.4 lb, not 30 lb)
+  wooden utensil set 5-6 pc         22.49   22.45  17/mo   1005005932370775 5pcs                19.08+1.99       loss
+  wood moisture meter               15.00   12.82  35/mo   4000042914338 EMT01                  8.92             loss
+  digital caliper 150 mm            12.99   10.99  38/mo   1005011983927557                     11.78            loss
+  NOT FOUND AT A PRICE: 7 pc spark plug socket set ($31.34, 58/mo), 77 pc dent puller kit ($41.99),
+  hydraulic arm twister ($36, AE $22 to $42), squirrel-proof bird feeder, 12V green fishing light.
+  CJ US warehouses, same lanes: solar motion 2PCS $14.64 before freight, 67 in tripod $16.99, nothing
+  for hooks, hose, fuse kit or flag pole kit at a price. Same shared-catalogue shape as 2026-09-23.
+```
+Net as `lane_screen.price_gate`: fees `list.fees_model()` (15.54% + $0.40) plus 12% promoted.
+**THE FINDING: copying a US winner from AliExpress mostly fails ON PRICE, not on demand.** The
+winners' own price is at or below AliExpress landed cost in 12 of 13 lanes costed, so the winners are
+not buying where we can buy. The one lane that clears 20% (solar motion light) clears it only at the
+lane median; at the two leaders' $15.89 and $16.88 it makes $0.68 to $1.40, and our 6 to 11 day
+delivery (plus handling) sits against their 5 to 7. **And shipping is per product, as the aJudaica
+reads showed:** $1.99 on most, **$24.31 on a pull-up bar**.
+**WHAT THIS DOES NOT SAY.** Multi-variation listings were read through `getItem` like any other;
+whether their sold count covers every variation was not checked. Every AliExpress price is an API
+candidate cost, not a signed-in cart, and most carry a "list" price 2 to 3x higher (the shape that
+was a one-per-shopper deal on the neck pillow). Photos were not compared. One read, n=20 per lane.
