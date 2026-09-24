@@ -542,4 +542,31 @@ sizes, and aJudaica's matching vest is $20.95, so it LOSES $4.05 at 10% off; Dea
 havdalah set, dreidel, kippah, tallit bag) were NOT read: the Browse quota ran out (5,040 of
 5,000, HTTP 429, resets 2026-09-24T07:00Z).** Rows: `product data/israel_dropship_lanes_20260923.json`.
 
+**THE REST, READ 2026-09-24 (external date), same rule, n=30 per lane, keyword filter, no Jev.**
+Six from the diary plus three added off the owner's aJudaica screenshots (shofar, mezuzah case,
+mezuzah scroll). aJudaica prices are the logged-out category pages read the same day. **NONE PASSES.**
+```
+  lane            sold%  units/mo  typical $   verdict
+  dead-sea-salt    60.0     12.2     17.49     fails $20 bar; 7.95 salt at 10% off + 9.90 ship = 17.06 cost vs 14.37 net
+  challah-cover    33.3      2.6     25.49     fails demand
+  havdalah-set     26.7      1.3     64.62     fails demand
+  dreidel          26.7      6.0     19.69     fails demand and price
+  kippah           73.3     17.2     11.72     fails $20 bar, shipping alone is most of the price
+  tallit-bag       26.7     14.1     26.95     fails demand
+  mezuzah-case     50.0     32.0     14.63     fails $20 bar; 5.95 case at 10% off + 9.90 = 15.26 cost vs 11.96 net
+  mezuzah-scroll   63.3     39.5     35.20     LOSES: aJudaica scroll 48.95 (owner screenshot) vs 39.99/45.99 US sellers
+  shofar           76.7     87.8    103.50     LOSES at every size (below)
+```
+Shofar, eBay leaders (all US-located) against aJudaica retail: ram 12-14" $33.92 vs medium ram
+$37.95; kudu 24-28" $71.24 vs medium Yemenite $134.95; kudu XL 31-41" $120.65 vs XL kudu $230
+($196 on sale); XXL $205 vs jumbo $295. aJudaica sits 1.1x to 1.9x ABOVE the eBay price before
+a 10-25% discount, fees, or a shipping cost for a 40-inch horn that was NOT measured (the $9.90
+cart read was for a tallit and a cup). **THE PATTERN ACROSS ALL 12 LANES:** $9.90 shipping from
+Israel sinks anything under about $30, and above that aJudaica's retail is at or above what US
+sellers get on eBay. The kiddush cup (20.0% at 10% off, 0.37 sales/mo) stays the only candidate,
+and only once the real discount is known. The owner's screenshot shows a Talitnia tallit
+"starting at $20.95"; against the $34.99 typical tallit that is about 1.1% profit at 10% off and
+10.1% at 25% off, and the $20.95 size was NOT matched to the 24"x72" size that sells.
+Rows: `product data/israel_dropship_lanes_rest.json`.
+
 **2026-09-23 (about 21:30 UTC): the owner APPLIED for the aJudaica dropship account; waiting for their reply.** Open question to ask them in writing: who pays US import duties (their dropship FAQ says prices exclude duties, their shipping page says US duties are "fully covered by us").

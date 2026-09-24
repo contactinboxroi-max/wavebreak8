@@ -13,6 +13,9 @@ SPECS = {
  "dreidel": dict(q="dreidel", must=[("dreidel",)], must_not=("candy","gnome","plush","costume")),
  "kippah": dict(q="kippah", must=[("kippah","kippa","yarmulke","kipa","kippot")], must_not=()),
  "tallit-bag": dict(q="tallit bag", must=[("tallit bag","tefillin bag","tallis bag","talit bag")], must_not=()),
+ "mezuzah-case": dict(q="mezuzah case", must=[("mezuzah","mezuza","mezuzza")], must_not=("scroll only","necklace","pendant","charm")),
+ "mezuzah-scroll": dict(q="kosher mezuzah scroll", must=[("scroll","klaf","parchment")], must_not=("case only",)),
+ "shofar": dict(q="shofar", must=[("shofar",)], must_not=("pendant","necklace","charm","stand only","bag only")),
 }
 keys = sys.argv[1:] or list(SPECS)
 OUT = "/home/user/wavebreak8/product data/israel_dropship_lanes_%s.json" % ("rest" if sys.argv[1:] else "20260923")
