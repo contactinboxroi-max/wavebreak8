@@ -10,8 +10,9 @@ PER CANDIDATE (from a JSON file of {key, q, must, must_not, ae_kw, ae_must}):
      ae_must, then the top AE_TOP by orders read through aliexpress.ds.product.get and
      aliexpress.ds.freight.query for the CHEAPEST variant, to a US address. Every shipping
      cost is read for THAT product and variant, never borrowed from another.
-  3. Profit: net = price x (1 - fvfPct - 12% promoted) - fvfFixed - landed, fees from
-     list.fees_model(). Also printed with no promotion.
+  3. Profit from charter.new_product_net: the supplier's item + shipping (cost, before tax)
+     and eBay's fees, for a buyer at the charter's buyer_tax_ceiling (the worst case), at the
+     12% promoted rate, with no ad, and at the new-product ad; the no-tax best case beside it.
 
 WHAT IT CANNOT SEE: whether the cheapest variant is the one the lane sells (pack count, size),
 photos and quality. So every row it prints is a CANDIDATE that a person still checks, variant
@@ -30,25 +31,16 @@ import aliexpress_api as A
 import competitor_scout as CS
 import lane_deep as LD
 import charter
-import list as L
 from lane_screen import CANDIDATES
 
 HERE = Path(__file__).parent
 PROMO = 0.12
-# US buyer-state sales tax AliExpress adds at checkout as "Additional charges". The live kits all
-# carry ~7.5%; the 2026-09-24 organizer carts read 7.06% and 7.13% (Florida ship-to). Left out
-# before 2026-09-24, so every landed cost this script printed that day was ~7% low.
-SALES_TAX = 0.075
 AE_TOP = 3
 
 
 def orders(s):
     n = re.sub(r"[^\d]", "", str(s or ""))
     return int(n) if n else 0
-
-
-def net(price, landed, fvf, fixed, promo=PROMO):
-    return round(price * (1 - fvf - promo) - fixed - landed, 2)
 
 
 def ae_search(tok, kw, must):
@@ -86,13 +78,12 @@ def ae_cost(tok, p):
     ship = 0.0 if best.get("free_shipping") else float(best.get("shipping_fee_cent") or 0)
     row.update(ship=ship, shipFrom=best.get("ship_from_country"),
                days=f"{best.get('min_delivery_days')}-{best.get('max_delivery_days')}",
-               landed=round((row["price"] + ship) * (1 + SALES_TAX), 2))
+               cost=round(row["price"] + ship, 2))
     return row
 
 
 def main():
     cands = json.loads(Path(sys.argv[1]).read_text())
-    fvf, fixed = L.fees_model()
     new_ad, new_floor = charter.limit("new_product_default_ad"), charter.limit("new_product_min_net_usd")
     etok, atok = CS.token(), A.token()
     out = []
@@ -111,25 +102,27 @@ def main():
         rows = []
         for p in ae_search(atok, c["ae_kw"], c["ae_must"])[:AE_TOP]:
             r = ae_cost(atok, p)
-            if "landed" in r and typ:
-                r["netAtTypical"] = net(typ, r["landed"], fvf, fixed)
+            if "cost" in r and typ:
+                # Every net is the WORST case: a buyer at the charter's highest US tax.
+                r["netAtTypical"] = round(charter.new_product_net(typ, r["cost"], PROMO), 2)
                 r["marginAtTypical"] = round(100 * r["netAtTypical"] / typ, 1)
-                r["netNoAd"] = net(typ, r["landed"], fvf, fixed, 0.0)
+                r["netNoAd"] = round(charter.new_product_net(typ, r["cost"], 0.0), 2)
                 # The owner's rule for new single products, from the charter: $1.00 net at the
-                # proposed ad (2%). A pass here is a candidate, not a go.
-                r["netAtNewAd"] = net(typ, r["landed"], fvf, fixed, new_ad)
+                # proposed ad (2%), worst case. A pass here is a candidate, not a go.
+                r["netAtNewAd"] = round(charter.new_product_net(typ, r["cost"], new_ad), 2)
+                r["netAtNewAdNoTax"] = round(charter.new_product_net(typ, r["cost"], new_ad, tax=0), 2)
                 # A one-per-buyer price is not the cost of the second order, so it cannot pass.
                 r["clearsNewFloor"] = r["netAtNewAd"] >= new_floor and not r["onePerBuyer"]
                 if top:
-                    r["netAtTop"] = net(top["price"], r["landed"], fvf, fixed)
+                    r["netAtTop"] = round(charter.new_product_net(top["price"], r["cost"], PROMO), 2)
             rows.append(r)
-            if "landed" in r:
+            if "cost" in r:
                 promo = (f" ONE-PER-BUYER PROMO (limit {r['promoLimit']}), not the standing price"
                          if r["onePerBuyer"] else "")
-                print(f"   AE {r['pid']} {r['orders']} orders | ${r['price']}{promo}+{r['ship']} = ${r['landed']} "
+                print(f"   AE {r['pid']} {r['orders']} orders | ${r['price']}{promo}+{r['ship']} = ${r['cost']} before tax "
                       f"from {r['shipFrom']} {r['days']}d stock {r['stock']} | net@usual "
                       f"{r.get('netAtTypical')} ({r.get('marginAtTypical')}%) no-ad {r.get('netNoAd')} "
-                      f"@{new_ad:.0%}ad {r.get('netAtNewAd')} "
+                      f"@{new_ad:.0%}ad {r.get('netAtNewAd')} (no-tax buyer {r.get('netAtNewAdNoTax')}) "
                       f"(${new_floor:.2f} floor {'PASS' if r.get('clearsNewFloor') else 'FAIL'}) "
                       f"@top {r.get('netAtTop')} | {r['props']} | {r['title'][:60]}")
             else:
@@ -137,7 +130,7 @@ def main():
         out.append(dict(cand=c, lane=lane, ae=rows))
     dst = Path(sys.argv[1]).with_name(Path(sys.argv[1]).stem.replace("candidates", "matches") + ".json")
     dst.write_text(json.dumps(out, indent=1), encoding="utf-8")
-    print(f"\nwrote {dst}. API prices are candidate costs; the signed-in cart is authority.")
+    print(f"\nwrote {dst}. Nets are the worst case, a buyer at the charter's buyer_tax_ceiling.")
 
 
 if __name__ == "__main__":

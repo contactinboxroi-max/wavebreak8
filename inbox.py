@@ -144,7 +144,7 @@ def card_line(c):
     f = c["fields"]
     if c["kind"] == "NEW_LISTING":
         head = (f"New listing \"{f['title']}\": price ${float(f['price']):.2f}, costs "
-                f"${float(f['landed']):.2f} delivered, {float(f['ad']):.0%} ad.")
+                f"${float(f['cost']):.2f} before the buyer's tax, {float(f['ad']):.0%} ad.")
     else:
         head = f"{KINDS.get(c['kind'], c['kind'])} for {c['key']}: " + ", ".join(
             f"{k} {v}" for k, v in f.items()) + "."
@@ -248,7 +248,7 @@ def selftest():
     results = [(g[0], G.BEHIND, "ORDERS     ACTION: 1 order waiting"),
                (g[2], G.OK, "on pace: 0 of 20")]
     card = {"id": "abc12345", "state": "proposed", "kind": "NEW_LISTING", "key": "org",
-            "fields": {"price": 7.99}, "summary": "nets $1.34 a sale."}
+            "fields": {"price": 7.99}, "summary": "nets $1.04 to $1.83 a sale, by the buyer's tax."}
     owner = needs_owner(today, results)
     want("an order waiting becomes a job only the owner can do",
          any("Paying the cart is yours only" in o for o in owner))
@@ -264,12 +264,12 @@ def selftest():
     text = render(today, "test", results, [card], ["x"], owner, (0, "all zero", []))
     want("an open card is numbered for a one-line reply", "[1] NEW_LISTING org" in text)
     plain = render_owner(today, clock.EXTERNAL, results, [dict(card, fields=dict(
-        price=7.99, landed=4.85, ad=0.02, title="Remote Organizer"))], ["x"], owner,
+        price=7.99, cost=4.51, ad=0.02, title="Remote Organizer"))], ["x"], owner,
         (1, "", ["not on master: some-branch"]))
     want("the owner view names goals plainly and says behind", "1. Orders arrive safely: behind." in plain)
     want("the owner view renames labels and keeps the number", "Orders: needs attention: 1 order waiting." in plain)
     want("the owner view prints a card in plain words",
-         '[1] New listing "Remote Organizer": price $7.99, costs $4.85 delivered, 2% ad. nets $1.34 a sale.' in plain)
+         '[1] New listing "Remote Organizer": price $7.99, costs $4.51 before the buyer\'s tax, 2% ad. nets $1.04 to $1.83 a sale, by the buyer\'s tax.' in plain)
     want("the owner view hides ids and check labels",
          not any(w in plain for w in ("abc12345", "ORDERS", "FRESHNESS", "NEW_LISTING")))
     want("a diary item keeps its date and first sentence only",

@@ -67,9 +67,15 @@
  "limits": {
   "new_product_min_net_usd": {
    "value": 1.0,
-   "plain": "A new single product must make at least $1.00 net per sale at the price that actually sells, with fees from the fee model, the ad included, and landed cost including about 7.5% sales tax.",
-   "source": "docs/owner-decisions.md FIFTH amendment rule 1, 2026-09-24",
+   "plain": "A new single product must make at least $1.00 net per sale at the price that actually sells, even for a buyer at the highest US sales tax (buyer_tax_ceiling). That tax is added to the supplier's item and shipping AND to eBay's fee basis, and the ad is included.",
+   "source": "docs/owner-decisions.md FIFTH amendment rule 1, 2026-09-24; worst-case tax added by owner go 2026-09-24",
    "review_on": "2026-11-15"
+  },
+  "buyer_tax_ceiling": {
+   "value": 0.135,
+   "plain": "The highest sales tax a US buyer can trigger, used as the worst case when a new product is approved. The highest official rate found is 12.99% (Walnut St EDD, Monroe, Louisiana: LATA rate table effective 2026-07-01); 13.5% also covers districts reported up to 13.5% that no official table confirmed. A buyer's real tax is read at the order, not assumed.",
+   "source": "owner go 2026-09-24; lataonline.org/for-taxpayers/city-to-parish-index/ouachita/ read 2026-09-24",
+   "review_on": "2026-12-31"
   },
   "new_product_default_ad": {
    "value": 0.02,

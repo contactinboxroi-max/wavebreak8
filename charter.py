@@ -200,14 +200,16 @@ def due_for_review(today=None):
     return out
 
 
-def new_product_net(price, landed, ad=None):
-    """Net per sale for a new single product, with fees from the fee model and the ad
-    included. landed must already include sales tax (winner_match.SALES_TAX)."""
+def new_product_net(price, cost, ad=None, tax=None):
+    """Net per sale for a new single product. cost is the supplier's item plus shipping BEFORE
+    sales tax. tax defaults to buyer_tax_ceiling, the worst case, which is what the floor is
+    judged at; pass tax=0 for the best case. list.net_at_tax() has the arithmetic."""
     import list as L
-    fvf_pct, fvf_fixed = L.fees_model()
     if ad is None:
         ad = limit("new_product_default_ad")
-    return float(price) * (1 - fvf_pct - float(ad)) - fvf_fixed - float(landed)
+    if tax is None:
+        tax = limit("buyer_tax_ceiling")
+    return L.net_at_tax(price, cost, tax, ad)
 
 
 def duplicates(root=HERE):
@@ -306,8 +308,12 @@ def selftest():
     want("an unknown kind reads ask", dial("NO_SUCH_KIND")[0] == "ask")
     want("PURCHASE reads never", dial("PURCHASE")[0] == "never")
 
-    want("the remote organizer's documented $1.34 reproduces",
-         round(new_product_net(7.99, 4.85), 2) == 1.34)
+    # The remote organizer: $7.99, $2.52 + $1.99 before tax, 2% ad (2026-09-24 figures).
+    worst, best = new_product_net(7.99, 4.51), new_product_net(7.99, 4.51, tax=0)
+    want("the organizer's worst case ($1.04) is under its no-tax case ($1.83)",
+         round(worst, 2) == 1.04 and round(best, 2) == 1.83)
+    want("the buyer's tax moves eBay's fee too, not only the cost",
+         round(best - worst - 4.51 * limit("buyer_tax_ceiling"), 2) > 0)
     want("no charter value is re-defined in code", not duplicates())
 
     with tempfile.TemporaryDirectory() as td:

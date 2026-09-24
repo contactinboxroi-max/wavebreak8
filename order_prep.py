@@ -10,6 +10,9 @@ Claude via Chrome MCP using this plan.
     python order_prep.py <x>          # x = eBay username OR buyer name (substring, ci)
     python order_prep.py <x> --all    # include already-shipped orders too
     python order_prep.py <x> --json   # also emit machine-readable plan JSON
+    python order_prep.py <x> --cart=19.80   # once the cart is built: that order's exact profit,
+                                            # recorded in product data/order_actuals.jsonl
+    python order_prep.py --selftest
 
 Flow: you say "get x's order ready to ship" -> run this -> Claude drives AliExpress.
 """
@@ -66,6 +69,12 @@ def parse_order(o):
             # beach-dry-set-v4, so the order looked variation-less downstream.
             "variation": {k.lower(): v for k, v in var.items()},
             "shipped": bool(tagval("ShippedTime", tr)),
+            # What THIS buyer paid, for the cart-time profit check (--cart). The tax is the
+            # sales tax eBay collected, read off the order, never assumed.
+            # Both tags carry currencyID="USD", so tagval() (exact tag) reads them as empty.
+            "price": float(g1(r"<TransactionPrice[^>]*>(.*?)</TransactionPrice>", tr) or 0),
+            "tax": float(g1(r"<TotalTaxAmount[^>]*>(.*?)</TotalTaxAmount>",
+                            g1(r"<eBayCollectAndRemitTaxes>(.*?)</eBayCollectAndRemitTaxes>", tr)) or 0),
         })
     return {
         "orderId": tagval("OrderID", o),
@@ -164,6 +173,69 @@ KNOWN_UNSOURCEABLE = {
 }
 
 
+ACTUALS = Path(__file__).parent / "product data" / "order_actuals.jsonl"
+
+
+def order_money(order, cart, ad_pct):
+    """The exact result of ONE order once its AliExpress cart total is on screen.
+
+    Every input is read, none assumed: price and the buyer's tax from the eBay order, fee rates
+    from listings.json (list.fees_basis, checked against payouts by verify.py), the cart total
+    from AliExpress. eBay charges its fee and any ad fee on price plus the buyer's tax. Whether
+    the ad fee applies is only known later (it needs an ad click), so both results are shown.
+    """
+    fvf, intl, small, fixed, small_max = L.fees_basis()
+    price = round(sum(l["price"] * l["qty"] for l in order["lines"]), 2)
+    tax = round(sum(l["tax"] for l in order["lines"]), 2)
+    basis = price + tax
+    fees = round((fvf + intl) * basis + (small if basis <= small_max else fixed), 2)
+    ad_fee = round(ad_pct * basis, 2)
+    return dict(orderId=order["orderId"], itemIds=sorted({l["itemId"] for l in order["lines"]}),
+                price=price, tax=tax, taxRate=round(tax / price, 4) if price else None,
+                cart=round(float(cart), 2), ebayFees=fees, adFeeIfAd=ad_fee,
+                netNoAd=round(price - fees - float(cart), 2),
+                netWithAd=round(price - fees - ad_fee - float(cart), 2))
+
+
+def show_money(m):
+    print(f"MONEY  sale ${m['price']:.2f}, buyer's tax ${m['tax']:.2f} ({(m['taxRate'] or 0):.2%}), "
+          f"eBay fees ${m['ebayFees']:.2f}, cart ${m['cart']:.2f}")
+    print(f"       nets ${m['netWithAd']:.2f} if the sale came from an ad "
+          f"(ad fee ${m['adFeeIfAd']:.2f}), ${m['netNoAd']:.2f} if not")
+    if m["netWithAd"] < 0:
+        print("  !! THIS SALE LOSES MONEY. Ship it anyway: a seller cancel is a defect, and on-time\n"
+              "     delivery and standing come first in the charter. Tell the owner, and reprice the\n"
+              "     listing before the next sale.")
+
+
+def selftest():
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    # The store's 2026-07-04 order: $29.99, $2.10 tax. eBay charged $5.18 in fees (Sell Finances).
+    # Parsed from the tag shapes GetOrders really returns (currencyID attributes).
+    order = parse_order(
+        '<OrderID>t</OrderID><Transaction><ItemID>1</ItemID><QuantityPurchased>1</QuantityPurchased>'
+        '<TransactionPrice currencyID="USD">29.99</TransactionPrice><eBayCollectAndRemitTaxes>'
+        '<TotalTaxAmount currencyID="USD">2.1</TotalTaxAmount><TaxDetails><Imposition>SalesTax'
+        '</Imposition><TaxAmount currencyID="USD">2.1</TaxAmount></TaxDetails>'
+        '</eBayCollectAndRemitTaxes></Transaction>')
+    want("price and tax are read off the order's own tags",
+         [(l["price"], l["tax"]) for l in order["lines"]] == [(29.99, 2.1)])
+    m = order_money(order, 19.80, 0.12)
+    want("the fee math reproduces what eBay charged on a real order ($5.18)", m["ebayFees"] == 5.18)
+    want("the ad fee is charged on price plus tax", m["adFeeIfAd"] == round(0.12 * 32.09, 2))
+    want("a $30 cart on that order reads as a loss", order_money(order, 30.00, 0.12)["netWithAd"] < 0)
+    small = {"orderId": "s", "lines": [{"itemId": "2", "price": 7.99, "qty": 1, "tax": 0.56}]}
+    want("an order at or under $10 with tax pays the $0.30 fee",
+         order_money(small, 4.83, 0.02)["ebayFees"] == round(0.149 * 8.55 + 0.30, 2))
+    return ok
+
+
 def build_plan(order, fjson):
     prods = {p["itemId"]: p for p in fjson["products"] if p.get("itemId")}
     plan_lines = []
@@ -206,6 +278,9 @@ def build_plan(order, fjson):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     flags = [a for a in sys.argv[1:] if a.startswith("--")]
+    if "--selftest" in flags:
+        sys.exit(0 if selftest() else 1)
+    cart = next((f.split("=", 1)[1] for f in flags if f.startswith("--cart=")), None)
     if not args:
         sys.exit("usage: python order_prep.py <buyer-username-or-name> [--all] [--json]")
     x = args[0].lower()
@@ -226,6 +301,8 @@ def main():
         print(f"No {'matching' if include_shipped else 'UNSHIPPED'} order for {args[0]!r}. "
               f"(Try --all to include shipped.)")
         return
+    if cart is not None and len(hits) != 1:
+        sys.exit(f"--cart needs exactly one order; {len(hits)} match {args[0]!r}. Narrow the name.")
 
     for o in hits:
         s = o["ship"]
@@ -260,6 +337,18 @@ def main():
             print("\n  JSON:")
             print(json.dumps({"order": o["orderId"], "ship": s, "plan": plan},
                              indent=2, ensure_ascii=False))
+        if cart is not None:
+            reg = json.loads(LISTINGS.read_text(encoding="utf-8"))["listings"]
+            ad = max((float(r.get("promotedPct") or 0) for r in reg
+                      if str(r["itemId"]) in {l["itemId"] for l in o["lines"]}), default=0.0)
+            m = order_money(o, cart, ad)
+            show_money(m)
+            # The record has no name or address: money only.
+            import clock
+            day, _ = clock.today_str()
+            with ACTUALS.open("a", encoding="utf-8") as fh:
+                fh.write(json.dumps(dict(m, date=day, adPct=ad)) + "\n")
+            print(f"       recorded in {ACTUALS.relative_to(Path(__file__).parent)}")
     print("=" * 64)
     print("Next: Claude opens each supplierUrl, picks the variant, Add to Cart, "
           "fills the ship-to above, STOPS at cart. Owner pays.")

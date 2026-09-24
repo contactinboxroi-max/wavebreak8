@@ -151,17 +151,16 @@ def guard_copy():
         print("NOTE copy guard is empty. Confirm that is deliberate for this kit.")
 
 
-def margin_line(landed):
-    """Print net and margin using the REGISTRY fee model. Never hardcode a fee constant here.
-
-    list.fees_model() hard-exits rather than defaulting, because three scripts once carried a
-    hardcoded 0.135 and kept computing margins 2 percentage points too generously after the model
-    was corrected.
-    """
-    fvf_pct, fvf_fixed = L.fees_model()
+def margin_line(cost):
+    """Net for a buyer at the highest US tax (the charter's buyer_tax_ceiling) and for a buyer
+    who pays none, from the REGISTRY fee basis. Never hardcode a fee constant here: three
+    scripts once carried a hardcoded 0.135 and kept computing margins too generously."""
+    import charter
     price = float(PRICE)
-    net = price * (1 - fvf_pct - PROMOTED_PCT) - fvf_fixed - float(landed)
-    return f"NET    ${net:.2f} / {net / price * 100:.1f}% at {PROMOTED_PCT * 100:.0f}% promoted"
+    worst = charter.new_product_net(price, cost, PROMOTED_PCT)
+    best = charter.new_product_net(price, cost, PROMOTED_PCT, tax=0)
+    return (f"NET    ${worst:.2f} ({worst / price * 100:.1f}%) worst case to ${best:.2f} "
+            f"with no buyer tax, at {PROMOTED_PCT * 100:.0f}% promoted")
 
 
 def build_inventory_item(gallery):
@@ -227,12 +226,12 @@ def main():
     if verdict != "GREEN":
         print(f"NOTE verdict={verdict}. Review margin before publishing.")
 
-    landed = kit.get("landedTotalEst", 0)
+    cost = kit.get("costBeforeTax", 0)
     print(f"ENV    {L.env_name()}  mode={mode}")
     print(f"SKU    {SKU}   CAT {CATEGORY}")
     print(f"TITLE  ({len(TITLE)}) {TITLE}")
-    print(f"PRICE  ${PRICE}   landed ${landed}   qty {QTY}")
-    print(margin_line(landed))
+    print(f"PRICE  ${PRICE}   cost ${cost} before tax   qty {QTY}")
+    print(margin_line(cost))
     print(f"IMAGES {len(GALLERY_FILES)} own-composed PNGs")
 
     if not (commit or stage):
@@ -242,13 +241,13 @@ def main():
         return
 
     # THE OWNER'S YES, CHECKED BEFORE ANYTHING GOES LIVE (added 2026-09-24). --commit needs an
-    # approved, unused card whose price, title, landed cost and ad match this build exactly
+    # approved, unused card whose price, title, cost before tax and ad match this build exactly
     # (tickets.py). A changed number matches nothing and stops here. --stage (a draft) needs none.
     card = None
     if commit:
         import tickets
         try:
-            card = tickets.check("NEW_LISTING", KIT_KEY, price=PRICE, landed=landed,
+            card = tickets.check("NEW_LISTING", KIT_KEY, price=PRICE, cost=cost,
                                  ad=PROMOTED_PCT, title=TITLE)
         except tickets.TicketError as e:
             sys.exit(f"Stopped before any write: {e}")

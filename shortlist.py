@@ -261,7 +261,7 @@ def selftest():
     tests = {"20% at typical": False, "profit at leader": True, "in season": True, "20+ US units": True}
     j = dict(tests=tests, typical=9.99, landed=4.85)
     for label, cond in (
-            ("a 20%-only miss that nets $2.99 at 2% is a feedback candidate", clears_new_floor(dict(j, **{"pass": False}))),
+            ("a 20%-only miss that nets $2.17 at 2% (worst-case tax) is a feedback candidate", clears_new_floor(dict(j, **{"pass": False}))),
             ("the same product at a $7.50 landed is not", not clears_new_floor(dict(j, landed=7.50, **{"pass": False}))),
             ("a product failing another test too is not",
              not clears_new_floor(dict(j, tests=dict(tests, **{"in season": False}), **{"pass": False})))):

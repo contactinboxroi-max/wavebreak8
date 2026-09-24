@@ -143,6 +143,13 @@ outlived the replacement by a day.
    fulfillment.json tier -> components; Color+Package Option -> exact AliExpress variant).
 2. Claude drives AliExpress via Chrome MCP: open each supplierUrl, pick variant, Add to Cart,
    ship-to = buyer address. **STOP at cart. Do NOT pay.**
+3. **Before the owner pays (since 2026-09-24, owner go):** `python order_prep.py x --cart=<cart
+   total with tax>`. It reads that buyer's real price and sales tax off the eBay order, applies
+   eBay's fee rates on price plus tax, and prints the exact net with and without an ad fee. It
+   records the money (no name, no address) in `product data/order_actuals.jsonl`, the record the
+   fee model and the charter's `buyer_tax_ceiling` are checked against over time. **A loss is
+   shipped anyway** (a seller cancel is a defect; goals 1 and 4 come first): tell the owner and
+   reprice before the next sale.
 - Match on username OR ship-to name; UNSHIPPED orders only; pre-rehab orders have blank SKU ->
   resolver maps by itemId + variation specifics. (Sell Fulfillment API 403 -> uses Trading GetOrders.)
 

@@ -6,7 +6,8 @@ exactly what was shown; any later change (price, title, supplier) needs a new go
 session must remember is cause D in docs/goal-driven-design.md section 8. So:
 
   1. A CARD records what the owner is shown: a kind of action (a dial in the charter), the
-     listing key, the checkable FIELDS (price, title, landed, ad) and a free-text summary.
+     listing key, the checkable FIELDS (price, title, cost, ad) and a free-text summary. cost is
+     the supplier's item plus shipping BEFORE sales tax (the buyer's tax is not known yet).
   2. The owner's reply APPROVES named cards. Each approval expires after TICKET_DAYS.
   3. The script that acts CHECKS for an approved, unexpired, unused card whose every field
      matches what it is about to do, and REDEEMS it after the action lands. One yes, one action.
@@ -17,13 +18,13 @@ DRIFT between what the owner saw and what gets published, not a lock against Cla
 summary (supplier, photo, delivery) is shown but not machine-checked; only FIELDS are.
 
 A NEW_LISTING card must clear the owner's floor (charter limit new_product_min_net_usd at the
-card's ad) before it can even be proposed, and at most `new_listings_per_day` may be proposed a
+card's ad, for a buyer at buyer_tax_ceiling, the worst case) before it can even be proposed, and at most `new_listings_per_day` may be proposed a
 day. A kind whose dial reads 'never' cannot be carded at all.
 
 Append-only: product data/autonomy/tickets.jsonl. A card's state is worked out from its
 events, never stored, so it cannot go stale.
 
-    python tickets.py propose NEW_LISTING <key> price=7.99 landed=4.85 ad=0.02 title="..." \\
+    python tickets.py propose NEW_LISTING <key> price=7.99 cost=4.51 ad=0.02 title="..." \\
         --summary "supplier AE 1005009905982018, ivory, 6-11 days, stock 110"
     python tickets.py approve <card> --quote "yes 1 and 3"
     python tickets.py void <card> --reason "owner changed their mind"
@@ -43,7 +44,7 @@ import clock
 HERE = Path(__file__).parent
 LEDGER = HERE / "product data" / "autonomy" / "tickets.jsonl"
 TICKET_DAYS = 3
-NEW_LISTING_FIELDS = ("price", "landed", "ad", "title")
+NEW_LISTING_FIELDS = ("price", "cost", "ad", "title")
 
 
 class TicketError(Exception):
@@ -114,16 +115,17 @@ def propose(kind, key, fields, summary=""):
         missing = [f for f in NEW_LISTING_FIELDS if f not in fields]
         if missing:
             raise TicketError(f"a NEW_LISTING card needs {', '.join(missing)}")
-        net = charter.new_product_net(fields["price"], fields["landed"], fields["ad"])
+        net = charter.new_product_net(fields["price"], fields["cost"], fields["ad"])
+        best = charter.new_product_net(fields["price"], fields["cost"], fields["ad"], tax=0)
         floor = charter.limit("new_product_min_net_usd")
         if net < floor:
-            raise TicketError(f"{key} nets ${net:.2f} a sale at a {fields['ad']:.0%} ad, under the "
-                              f"owner's ${floor:.2f} floor. It cannot be proposed.")
+            raise TicketError(f"{key} nets ${net:.2f} a sale at a {fields['ad']:.0%} ad for a buyer at the "
+                              f"highest US tax, under the owner's ${floor:.2f} floor. It cannot be proposed.")
         cap = charter.limit("new_listings_per_day")
         n = sum(1 for c in cards(today) if c["kind"] == kind and c["date"] == today.isoformat())
         if n >= cap:
             raise TicketError(f"already {n} NEW_LISTING cards today; the owner's limit is {cap}")
-        summary = f"nets ${net:.2f} a sale. " + summary
+        summary = f"nets ${net:.2f} to ${best:.2f} a sale, by the buyer's tax. " + summary
     cid = hashlib.sha1(json.dumps([kind, key, fields], sort_keys=True).encode()).hexdigest()[:8]
     if any(c["id"] == cid and c["state"] in ("proposed", "approved") for c in cards(today)):
         raise TicketError(f"card {cid} is already open for exactly this")
@@ -162,7 +164,7 @@ def check(kind, key, **fields):
             if near["fields"].get(k) != want.get(k)}
     raise TicketError(f"card {near['id']} is {near['state']}"
                       + (f"; it differs from this action: {diff} (card, now)" if diff else "")
-                      + ". A changed price, title, landed cost or ad needs a new yes.")
+                      + ". A changed price, title, cost or ad needs a new yes.")
 
 
 def redeem(cid):
@@ -198,11 +200,11 @@ def selftest():
     with tempfile.TemporaryDirectory() as td:
         os.environ["WAVEBREAK_TICKETS"] = str(Path(td) / "t.jsonl")
         os.environ["WAVEBREAK_FAKE_TODAY"] = "2026-09-25"
-        good = dict(price=7.99, landed=4.85, ad=0.02, title="Remote Control Organizer 4 Slot")
+        good = dict(price=7.99, cost=4.51, ad=0.02, title="Remote Control Organizer 4 Slot")
         c = propose("NEW_LISTING", "org", good, "AE 1005009905982018")
-        want("a card that clears $1.00 can be proposed", c["summary"].startswith("nets $1.34"))
+        want("a card that clears $1.00 can be proposed", c["summary"].startswith("nets $1.04 to $1.83"))
         want("a card under the $1.00 floor cannot",
-             raises(propose, "NEW_LISTING", "cheap", dict(good, landed=6.50)))
+             raises(propose, "NEW_LISTING", "cheap", dict(good, cost=6.50)))
         want("the same card twice is refused", raises(propose, "NEW_LISTING", "org", good))
         want("PURCHASE cannot be carded", raises(propose, "PURCHASE", "cart", {"total": 9}))
         want("an unapproved card does not cover the action",

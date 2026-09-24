@@ -34,23 +34,30 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
      were ip44 in the spec. Claim only what the spec shows.
    - **Nothing that is a brand, trademark or licence** (never "Rummikub"), no weapon parts,
      brand-compatible batteries, food, live plants or anything the listing would overclaim.
-   - **Landed = item + freight + 7.5% sales tax** (`winner_match.SALES_TAX`).
-   - **Profit = price x (1 - fvfPct - ad) - fvfFixed - landed**, fees from `list.fees_model()`.
-     It must be **$1.00 or more at the proposed ad**. Propose 2% unless there is a reason, and
-     show 2% and 12% both.
+   - **Cost = item + freight, before sales tax.** The buyer's tax is not known until an order
+     comes in (AliExpress taxes the parcel by where it goes, and it goes to the buyer), so it is
+     not guessed. It is set to the worst case, the charter's `buyer_tax_ceiling` (since
+     2026-09-24, owner go; it replaced a 7.5% estimate that was right for one Florida address).
+   - **Profit = `charter.new_product_net(price, cost, ad)`.** That tax is added to the cost AND
+     to eBay's fee basis (eBay charges its fee and the ad on price plus the buyer's tax), with
+     the fee rates from `list.fees_basis()`. It must be **$1.00 or more at the proposed ad for a
+     buyer at the highest US tax**. Show the no-tax best case beside it (`tax=0`). Propose 2%
+     unless there is a reason, and show 2% and 12% both.
    - **Delivery:** the supplier's estimate plus 2 handling days fits inside the 13 to 33 days
      eBay shows the buyer.
    Anything that cannot be evaluated does not pass.
 4. **Log every product checked**, pass or fail, one line each, in `product data/batch_log.md`:
-   date, product, supplier id and option, price that sells, landed, profit, verdict and reason.
+   date, product, supplier id and option, price that sells, cost before tax, profit (worst to best
+   case), verdict and reason.
 5. **Record each pass as a card**, so the owner's yes can be checked later (since 2026-09-24):
-   `python tickets.py propose NEW_LISTING <key> price=<p> landed=<l> ad=<a> title="<title>"
+   `python tickets.py propose NEW_LISTING <key> price=<p> cost=<c> ad=<a> title="<title>"
    --summary "<supplier id and option, delivery, stock>"`. It refuses a card under the $1.00 floor
    and a sixth card in one day, both read from the charter. **Show up to 5 passes in ONE message**:
    since 2026-09-24 that message is `python inbox.py --owner`, sent unchanged, which already
    numbers the cards and prints each one's title, price, cost, ad and net. Add after it, per card,
    what it cannot know: the supplier's option photo, the
-   proposed title, price, landed cost, profit at the proposed ad and at 12%, the ad %, the
+   proposed title, price, cost before tax, profit at the proposed ad and at 12% (worst and best
+   case), the ad %, the
    supplier link with its rating and sales, delivery estimate, stock, and the honesty bans the
    copy must keep. **Zero passes is a valid answer**: say so, and say what was checked.
 6. Commit ONLY `product data/batch_log.md` and `product data/autonomy/tickets.jsonl` to master and
@@ -62,7 +69,7 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
    `listings.json` and `fulfillment.json`, then `volume_pricing_apply.py` (dry run first),
    `verify.py` and `order_path_audit.py`. **The go covers exactly what the card showed.** A
    different price, title or supplier needs a new go, and the template's `--commit` enforces it:
-   it stops before any write unless the approved card matches price, title, landed cost and ad
+   it stops before any write unless the approved card matches price, title, cost before tax and ad
    exactly, and uses the card up once the listing is live. The supplier is in the card's summary,
    which the owner sees but the code does not check, so compare it by eye.
 

@@ -333,9 +333,31 @@ def check_fees(state, token, quiet):
                                                           if len(fixed) > 1 else "")
         rows.append(("fvfFixed", f"{m['fvfFixed']:.2f}", seen_txt, st))
 
+    # THE UNAVERAGED RATES list.net_at_tax() uses (added 2026-09-24): each fee as a share of the
+    # tax-inclusive basis, and the small-order tier. These ARE independent claims, so they drift.
+    basis = sum(b for b, _ in items)
+    # Each rate is read over the sales it was CHARGED on: the international fee missed 6 of the
+    # first 55, and averaging it over those would understate what one US order pays.
+    for field, ft in (("fvfBasisPct", "FINAL_VALUE_FEE"), ("intlFeeBasisPct", "INTERNATIONAL_FEE")):
+        hit = [(b, f) for b, f in items if ft in f]
+        seen_rate = sum(f[ft] for _, f in hit) / (sum(b for b, _ in hit) or 1)
+        st = "OK" if abs(seen_rate - m[field]) <= 0.005 else "DRIFT"
+        if st != "OK":
+            drift += 1
+        if not quiet or st != "OK":
+            rows.append((field, f"{m[field] * 100:.2f}% of basis",
+                         f"{seen_rate * 100:.2f}% charged  n={len(items)} line items", st))
+    small = {round(f.get("FINAL_VALUE_FEE_FIXED_PER_ORDER", 0.0), 2) for b, f in items
+             if b <= m["smallOrderMax"]}
+    st = "OK" if small <= {round(m["fvfFixedSmall"], 2)} else "DRIFT"
+    if st != "OK":
+        drift += 1
+    if not quiet or st != "OK":
+        rows.append(("fvfFixedSmall", f"{m['fvfFixedSmall']:.2f} at or under ${m['smallOrderMax']:.2f}",
+                     "/".join(f"{x:.2f}" for x in sorted(small)) or "none seen", st))
+
     # A charged fee type with no term in the model. INTERNATIONAL_FEE is knowingly absorbed
     # into fvfPct; anything else is a cost this store has never accounted for.
-    basis = sum(b for b, _ in items)
     absorbed = {"INTERNATIONAL_FEE"}
     modelled = {"FINAL_VALUE_FEE", "FINAL_VALUE_FEE_FIXED_PER_ORDER"}
     for ft in sorted({k for _, f in items for k in f} - modelled):

@@ -78,6 +78,20 @@ kits. The owner chose each rule in chat, from options with the trade-off stated:
 3. **SUPPLIER EMAILS: CLAUDE SENDS THEM after the owner OKs the supplier list AND the email text.**
    The OK covers that list and that text only, and Claude tracks the replies. An email may ask for
    prices and terms. It never accepts terms, signs up, or pays; TERMS and PURCHASE stay owner-only.
+4. **ADDED LATER 2026-09-24 (owner "yes" to the plan in chat): NO GUESSED SALES TAX. RULE 1 IS NOW
+   JUDGED AT THE WORST CASE.** The ~7.5% was right for one Florida test address, and the math
+   used it on the supplier side while eBay's fee side carried a different average (5.04%). A buyer's
+   tax moves both, because AliExpress taxes the parcel by where it goes and eBay charges its fee
+   and the ad on price plus that tax. So: a new product must make $1.00 even for a buyer at the
+   charter's `buyer_tax_ceiling` (13.5%, above the highest official rate found, 12.99% in a
+   Monroe, Louisiana district), with the supplier cost recorded BEFORE tax
+   (`charter.new_product_net`, cards carry `cost`). At each order the real tax is read off the eBay
+   order and the exact net is printed before the owner pays (`order_prep.py --cart=`); a loss is
+   still shipped, because a seller cancel is a defect. Why the owner chose it: "I just don't want
+   you to guess". Earlier in the same conversation the owner also confirmed that the cart check
+   happens at the order, not when a supplier is qualified (recorded only in
+   `docs/handoff-2026-09-24.md` point 4 until now; its "$1.09 neck pillow" example was the neck
+   fan).
 **UNCHANGED:** the honesty bar, never buying feedback, `_templates/` for a new listing, the 16 kits
 frozen to 2026-10-16, dive-nav position 0, and the per-action go on purchases and tracking uploads.
 **ON 2026-10-16 pull the PL report and `analytics_report.py --all --days 30`.** One pull answers

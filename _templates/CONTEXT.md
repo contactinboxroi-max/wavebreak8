@@ -28,7 +28,7 @@ different kit, that guard is either wrong or silently deleted.
    a half-filled template cannot reach eBay.
 3. Dry run. Then `--stage`. Then `--commit` only after the per-action confirm. Since 2026-09-24
    `--commit` checks for that confirm itself: it stops before any write unless an approved, unused
-   card in `tickets.py` matches this build's price, title, landed cost and ad exactly
+   card in `tickets.py` matches this build's price, title, cost before tax and ad exactly
    (`python tickets.py propose NEW_LISTING ...`, then `approve <card> --quote "<owner's words>"`).
    Expect more than one `--commit`: eBay names a missing required aspect one per publish attempt (25002), and since
    2026-09-24 a re-run reuses the staged gallery and skips any PUT that would not change anything.

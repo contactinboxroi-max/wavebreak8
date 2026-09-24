@@ -3,6 +3,11 @@
   "feesModel": {
     "fvfPct": 0.1554,
     "fvfFixed": 0.4,
+    "fvfBasisPct": 0.136,
+    "intlFeeBasisPct": 0.013,
+    "fvfFixedSmall": 0.3,
+    "smallOrderMax": 10.0,
+    "_basisNote": "The four fields above are the SAME fees as fvfPct, unaveraged: rates on eBay's TAX-INCLUSIVE fee basis (price plus the buyer's sales tax), and the per-order fee by order total with tax (fvfFixedSmall at or below smallOrderMax, else fvfFixed). Measured 2026-09-24 from Sell Finances, 55 sales: FINAL_VALUE_FEE 13.603% of basis; INTERNATIONAL_FEE 1.297% of basis on the 49 sales it was charged on (1.23% to 1.34% per sale; the 1.19% in _note spreads it over all 55, and every sale today is a US buyer, so it applies every time); the $0.30 fee applied up to a $9.97 basis and $0.40 from $10.60. list.net_at_tax() uses them so a buyer's tax moves both the supplier cost and eBay's fee; verify.py checks them against live Finances.",
     "promotedPct": 0.04,
     "_note": "fvfPct is an EFFECTIVE rate charged on PRICE, NOT eBay's headline 13.5%. MEASURED 2026-08-03 from Sell Finances (apiz.ebay.com) across 55 orders / $1139.56. Three things fold into it: (1) eBay charges FVF on a TAX-INCLUSIVE basis, and buyer sales tax averaged 5.04% of price here; (2) INTERNATIONAL_FEE at 1.19% of basis hit 49 of 55 line items because the seller is not US-based; (3) the real FVF rate measured 13.60%, not 13.5%. Split on PRICE: FVF 14.29% + INTERNATIONAL_FEE 1.25% = 15.54%. fvfFixed 0.40 is the >$10 tier ($0.30 at or below $10). Promoted is billed separately on top, per-listing via promotedPct. `python verify.py` re-measures this against live Finances and flags drift. CAVEAT: those 55 orders are mostly pre-rehab $9.97 singles and none of the 16 current kits has sold, so re-measure once kit orders land."
   },
