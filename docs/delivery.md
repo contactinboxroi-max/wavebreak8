@@ -117,3 +117,12 @@ band this file opened with, while leaving about 6 days over the real worst case.
 SYNC. So the two-day reading above ("not a lever while goods ship from China") holds for 2
 handling days only: longer handling buys the margin. Readout: calendar entry
 `expedited-4day-readout`, 2026-10-16. Nothing else was moved; the kits stay frozen.
+**THEN THREE MORE, SAME EVENING, owner "1, 2 and 4, Expedited":** remote-organizer-4 158334005127,
+mop-holder-6 158336386141 and fuse-kit-300 158337861157 moved Economy -> 426049561022 one at a
+time (cards 2d84791b, 60c32274, e2e53415), each supplier quoting 6 to 11 days on the option sold.
+Each rendered 2026-10-09 to 2026-10-14 and passed the same bar. `verify.py` IN SYNC; none of the
+three carries a video. **WARNING THAT FOLLOWS FROM IT:** each of the four listings' own build
+script (`remote_organizer_apply.py`, `mop_holder_apply.py`, `curtain_lights_apply.py`,
+`fuse_kit_300_apply.py`) still reads `EBAY_FULFILLMENT_POLICY_ID`, which names Economy, so
+re-running one with `--commit` would put that listing back on Economy. Re-read what the buyer
+sees after any such run.

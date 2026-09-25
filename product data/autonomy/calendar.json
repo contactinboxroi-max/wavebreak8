@@ -161,7 +161,7 @@
   {
    "id": "expedited-4day-readout",
    "due": "2026-10-16",
-   "what": "Read the Expedited test on curtain lights 158336408318 (policy 426049561022, 4 handling days, live since 2026-09-25). Did clicks or sales move against the other single-product listings on Standard, and did any order arrive after the latest date eBay promised?",
+   "what": "Read the Expedited setting (policy 426049561022, 4 handling days) on the 4 single-product listings now on it: curtain lights 158336408318 (since 2026-09-25, the test), and remote organizer 158334005127, mop holder 158336386141 and fuse kit 158337861157 (moved the same evening on the owner's yes). Did any order arrive after the latest date eBay promised? Did clicks move against fishing pliers 158307060803, the one single still on Standard?",
    "why": "On 2026-09-25 Expedited at 2 handling days showed buyers 11 to 13 days, inside real China transit, and was reverted in the same minute. At 4 handling days it showed 2026-10-09 to 2026-10-14 (19 days at most), inside the roughly 20-day band where delivery stops mattering (docs/delivery.md) and still with margin over the supplier's 6 to 11 days plus up to 2 days to order. One listing is a thin base: read clicks and any late delivery, not impressions.",
    "then": "Pull the PL report and python analytics_report.py --all --days 30 (the same pull as the kit readout). If no late delivery and clicks are no worse, propose moving the other single-product listings (not the kits until their verdict is called) to Expedited, one yes each. If an order arrived late, move curtain lights back with python shipping_policy_apply.py curtain-lights-100 --expedited --revert --commit on the owner's yes.",
    "repeat_days": null,
