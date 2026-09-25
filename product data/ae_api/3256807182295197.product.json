@@ -5,12 +5,12 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "136:200002573#8773 PackageB-2600mA;1628:9170;200000531:771#L2-LED-Brighter",
-      "offer_sale_price": "13.09",
+      "offer_sale_price": "13.08",
       "sku_id": "12000040459275662",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "28.45",
-      "offer_bulk_sale_price": "13.09",
+      "sku_price": "28.43",
+      "offer_bulk_sale_price": "13.08",
       "sku_available_stock": 4,
       "id": "136:200002573#8773 PackageB-2600mA;1628:9170;200000531:771#L2-LED-Brighter",
       "ae_sku_property_dtos": {
@@ -41,12 +41,12 @@
      },
      {
       "sku_attr": "136:200002572#8773 PackageD-2600mA;1628:9170;200000531:771#L2-LED-Brighter",
-      "offer_sale_price": "19.19",
+      "offer_sale_price": "19.17",
       "sku_id": "12000040459275660",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "41.71",
-      "offer_bulk_sale_price": "19.19",
+      "sku_price": "41.68",
+      "offer_bulk_sale_price": "19.17",
       "sku_available_stock": 91,
       "id": "136:200002572#8773 PackageD-2600mA;1628:9170;200000531:771#L2-LED-Brighter",
       "ae_sku_property_dtos": {
@@ -81,7 +81,7 @@
       "sku_id": "12000040459275661",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "28.15",
+      "sku_price": "28.14",
       "offer_bulk_sale_price": "12.95",
       "sku_available_stock": 138,
       "id": "136:175#8773 Package A;1628:9170;200000531:771#L2-LED-Brighter",
@@ -113,12 +113,12 @@
      },
      {
       "sku_attr": "136:173#8773 PackageC-2600mA;1628:9170;200000531:771#L2-LED-Brighter",
-      "offer_sale_price": "18.01",
+      "offer_sale_price": "18.00",
       "sku_id": "12000040459275659",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "39.16",
-      "offer_bulk_sale_price": "18.01",
+      "sku_price": "39.13",
+      "offer_bulk_sale_price": "18.00",
       "sku_available_stock": 137,
       "id": "136:173#8773 PackageC-2600mA;1628:9170;200000531:771#L2-LED-Brighter",
       "ae_sku_property_dtos": {
@@ -150,6 +150,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa587c360c74447b083cf0e2566eec099R.jpg",
+       "ali_member_id": 6000017099,
+       "media_id": 5000257462016,
+       "media_url": "https://video.aliexpress-media.com/play/5000257462016.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/S7eec1ed073844dddbddaac5b7f4b0879J.jpg;https://ae01.alicdn.com/kf/Sacffea2fcbdb4483900b69f75c1f8c03v.jpg;https://ae01.alicdn.com/kf/Sfa8bc67b9fff4f0c95741afb4c43ecb6a.jpg;https://ae01.alicdn.com/kf/Sa153e640c91544acb19efb157f8cea354.jpg;https://ae01.alicdn.com/kf/S683af635151e439093afa5d74e23c562D.jpg;https://ae01.alicdn.com/kf/S35cb40fad6884e5fb7d973e624b023997.jpg"
    },
    "package_info_dto": {
@@ -359,7 +371,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "210137bd17903469198784629",
-  "_trace_id_": "2140d33617903469198775253e0e66"
+  "request_id": "2141138a17902691458352641",
+  "_trace_id_": "2151fd3a17902691458338277e0ef2"
  }
 }
