@@ -19,6 +19,8 @@ offer PUT re-publishes the listing, so run video_audit.py after a commit.
     python shipping_policy_apply.py fishing-pliers                     # dry run
     python shipping_policy_apply.py fishing-pliers --commit            # LIVE
     python shipping_policy_apply.py fishing-pliers --revert --commit   # back to Economy
+    python shipping_policy_apply.py curtain-lights-100 --expedited             # dry run, to Expedited
+    python shipping_policy_apply.py curtain-lights-100 --expedited --revert    # Expedited -> Standard
 """
 import argparse
 import json
@@ -33,6 +35,10 @@ from active_listings import trading, tag
 HERE = Path(__file__).parent
 FAST = "424678066022"   # WB8 Intl Standard, StandardShippingFromOutsideUS
 SLOW = "417882274022"   # WB8 Intl Free, EconomyShippingFromOutsideUS
+# WB8 Intl Expedited, ExpeditedShippingFromOutsideUS. Created by the owner in Seller Hub on
+# 2026-09-25 for a ONE-listing test of what buyers are shown (docs/delivery.md). Keep it only
+# if the latest date shown still covers real transit; otherwise --expedited --revert.
+EXPEDITED = "426049561022"
 READ_ONLY = ("offerId", "sku", "listing", "status")   # as pro_dive_reprice_apply.py
 
 
@@ -58,8 +64,13 @@ def main():
     ap.add_argument("key")
     ap.add_argument("--commit", action="store_true")
     ap.add_argument("--revert", action="store_true")
+    ap.add_argument("--expedited", action="store_true",
+                    help="to Expedited from Economy or Standard; with --revert, Expedited -> Standard")
     a = ap.parse_args()
-    src, dst = (FAST, SLOW) if a.revert else (SLOW, FAST)
+    if a.expedited:
+        src, dst = ((EXPEDITED,), FAST) if a.revert else ((SLOW, FAST), EXPEDITED)
+    else:
+        src, dst = ((FAST,), SLOW) if a.revert else ((SLOW,), FAST)
 
     rows = {x["key"]: x for x in json.loads((HERE / "listings.json").read_text(encoding="utf-8"))["listings"]}
     if a.key not in rows:
@@ -84,12 +95,12 @@ def main():
         if now == dst:
             print(f"    offer {oid} already on {dst}, skip")
             continue
-        if now != src:
-            sys.exit(f"Stopped: offer {oid} is on {now}, expected {src}. Not guessing.")
+        if now not in src:
+            sys.exit(f"Stopped: offer {oid} is on {now}, expected one of {src}. Not guessing.")
         plan.append((oid, off))
 
     if not a.commit:
-        print(f"\nDRY RUN. Nothing sent. Would move {len(plan)} offer(s) {src} -> {dst}, "
+        print(f"\nDRY RUN. Nothing sent. Would move {len(plan)} offer(s) {'/'.join(src)} -> {dst}, "
               f"GET-verify each, then re-read what the buyer sees.")
         return
 
@@ -102,7 +113,8 @@ def main():
         got = policy(v) if ok2 else None
         if got != dst:
             print(f"\nFAILED on offer {oid}: PUT ok={ok}, offer now on {got}.")
-            sys.exit(f"Stopped. Undo: python shipping_policy_apply.py {a.key} "
+            flag = " --expedited" if a.expedited else ""
+            sys.exit(f"Stopped. Undo: python shipping_policy_apply.py {a.key}{flag} "
                      + ("--commit" if a.revert else "--revert --commit"))
         print(f"    offer {oid} verified on {got}")
 
