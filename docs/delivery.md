@@ -88,3 +88,49 @@ with a supplier that ships FROM US STOCK. `docs/lanes.md` (2026-09-22 deep read)
 listings in six candidate lanes deliver in a median 3 to 6 days, almost all from the US, which is
 why this is the lever worth testing and not a cosmetic one. Untested: US-warehouse unit cost for
 any BOM here, and whether eBay renders Expedited from an IL location at all like the table says.
+
+## EXPEDITED TESTED, 2026-09-25: IT OVERPROMISES FROM CHINA. REVERTED THE SAME MINUTE.
+The owner created policy **426049561022 "WB8 Intl Expedited"** (`ExpeditedShippingFromOutsideUS`,
+free, 2 handling days) in Seller Hub, and approved a one-listing test on curtain-lights-100
+158336408318 (card 2dadfdb3, "yes, test on curtain lights"), with the pass bar set BEFORE the
+test: keep it only if the latest date shown is 16 or more days out (supplier quote 6 to 11 days
+plus up to 2 days to place the order, with margin).
+**Browse rendered `Expedited Shipping from outside US`, 2026-10-06 to 2026-10-08, read
+2026-09-25: 11 to 13 days.** The table says 1-4, so the Israel-origin stretch is real here too,
+but the latest date falls inside real China transit (the supplier alone quotes up to 11 days, and
+kit parts up to 14). FAILED the bar. `shipping_policy_apply.py curtain-lights-100 --expedited
+--revert --commit` moved it to Standard straight away: Browse 2026-10-07 to 2026-10-27.
+`verify.py` IN SYNC; the listing has no video.
+**SO: EXPEDITED IS NOT A LEVER WHILE GOODS SHIP FROM CHINA.** It becomes honest only with US
+stock, as the section above said. The policy stays on the account unused (policies are the
+owner's); `--expedited` in `shipping_policy_apply.py` is the way back to it if US stock ever exists.
+**AMENDED THE SAME EVENING: EXPEDITED AT 4 HANDLING DAYS PASSES, AND IS LIVE ON ONE LISTING.**
+The owner asked why 11 + 2 = 13 was not good enough (answer: the quote is an estimate; the fishing
+pliers supplier quoting the same 6 to 11 days reads "82.8% within 12 days", so about 1 in 6
+parcels would miss a 13-day promise) and chose to raise the policy's handling time to 4 business
+days in Seller Hub. Second test, card 2dadfdb3 re-proposed ("Saved, test"), bar set first: keep
+only if the latest date is 2026-10-11 or later AND earlier than Standard's 2026-10-27.
+**Browse rendered `Expedited Shipping from outside US`, 2026-10-09 to 2026-10-14 (14 to 19
+days), read twice 3 minutes apart on 2026-09-25. PASSED both. curtain-lights-100 stays on
+426049561022.** That is 13 days shorter than Standard's latest date and inside the roughly 20-day
+band this file opened with, while leaving about 6 days over the real worst case. `verify.py` IN
+SYNC. So the two-day reading above ("not a lever while goods ship from China") holds for 2
+handling days only: longer handling buys the margin. Readout: calendar entry
+`expedited-4day-readout`, 2026-10-16. Nothing else was moved; the kits stay frozen.
+**THEN THREE MORE, SAME EVENING, owner "1, 2 and 4, Expedited":** remote-organizer-4 158334005127,
+mop-holder-6 158336386141 and fuse-kit-300 158337861157 moved Economy -> 426049561022 one at a
+time (cards 2d84791b, 60c32274, e2e53415), each supplier quoting 6 to 11 days on the option sold.
+Each rendered 2026-10-09 to 2026-10-14 and passed the same bar. `verify.py` IN SYNC; none of the
+three carries a video. **WARNING THAT FOLLOWS FROM IT:** each of the four listings' own build
+script (`remote_organizer_apply.py`, `mop_holder_apply.py`, `curtain_lights_apply.py`,
+`fuse_kit_300_apply.py`) still reads `EBAY_FULFILLMENT_POLICY_ID`, which names Economy, so
+re-running one with `--commit` would put that listing back on Economy. Re-read what the buyer
+sees after any such run.
+**BUILT THE SAME NIGHT, owner "build it": NEW LISTINGS NO LONGER TAKE THE ECONOMY DEFAULT.** The
+template `_templates/kit_apply.py` and the four single-product builders pick shipping with
+`shipping_policy_apply.policy_for(SUPPLIER_MAX_DAYS)` (the fastest of Expedited / Standard whose
+shown latest date covers the supplier's max + 2 days to buy + 3 days margin; `SHOWN_LATEST` holds
+the 19 and 32 read above) and run `check_shown` right after publish, stopping on a FAIL.
+`python shipping_policy_apply.py --selftest` covers the rule. **What still reads
+`EBAY_FULFILLMENT_POLICY_ID`:** the older kit builders and a few other scripts. The owner was
+guided the same night to change that environment value from Economy to Standard (424678066022).

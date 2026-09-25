@@ -40,6 +40,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 try:
     import list as L
+    import shipping_policy_apply as SP
 except ModuleNotFoundError:
     # Running the template from inside _templates/. Expected: every path in this file is relative
     # to the file itself, so it only resolves once copied to the repo root. Fail with the
@@ -62,6 +63,7 @@ IMG_DIR = Path(__file__).with_name("kit images")
 SKU = "KIT-REPLACE-ME"
 QTY = 2                                  # rehab account: low on-hand on purpose, not a typo
 PRICE = "REPLACE-ME"                     # string, matches plannedPrice in the kit json
+SUPPLIER_MAX_DAYS = "REPLACE-ME"          # the supplier's own MAX delivery days for the variant sold (freight read on the card). Picks the shipping policy.
 CATEGORY = "REPLACE-ME"                  # leaf id. See the category note below.
 PROMOTED_PCT = 0.12                      # control-arm default. Read the A/B before changing.
 
@@ -113,6 +115,7 @@ def check_template_filled():
     for name, value in (
         ("KIT_KEY", KIT_KEY), ("SKU", SKU), ("PRICE", PRICE), ("CATEGORY", CATEGORY),
         ("TITLE", TITLE), ("DESC_HTML", DESC_HTML), ("KIT_PATH", str(KIT_PATH)),
+        ("SUPPLIER_MAX_DAYS", SUPPLIER_MAX_DAYS),
     ):
         if PLACEHOLDER in str(value):
             unfilled.append(name)
@@ -187,7 +190,7 @@ def build_offer():
         "pricingSummary": {"price": {"value": PRICE, "currency": "USD"}},
         "merchantLocationKey": L.cfg("EBAY_MERCHANT_LOCATION_KEY", required=True),
         "listingPolicies": {
-            "fulfillmentPolicyId": L.cfg("EBAY_FULFILLMENT_POLICY_ID", required=True),
+            "fulfillmentPolicyId": SP.policy_for(SUPPLIER_MAX_DAYS),   # not the env default: docs/delivery.md
             "paymentPolicyId": L.cfg("EBAY_PAYMENT_POLICY_ID", required=True),
             "returnPolicyId": L.cfg("EBAY_RETURN_POLICY_ID", required=True),
         },
@@ -335,6 +338,9 @@ def main():
             # publish, printing "LIVE ItemID None" and then "NOT DONE YET ... Do all five".
             sys.exit("Stopped: publish refused, the offer is still UNPUBLISHED. Fix the error above "
                      "(a 25002 naming a missing item specific is normal, see RUN ORDER) and re-run.")
+        if SP.check_shown(item_id, SUPPLIER_MAX_DAYS) is False:
+            sys.exit("STOP: live, but buyers are promised delivery sooner than the supplier can manage. "
+                     "Move it with shipping_policy_apply.py before anything else.")
         print(f"""
 NOT DONE YET. A published listing that is not enrolled and not in the registry is invisible to
 every check in this repo. Do all five:
