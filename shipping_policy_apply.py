@@ -35,9 +35,10 @@ from active_listings import trading, tag
 HERE = Path(__file__).parent
 FAST = "424678066022"   # WB8 Intl Standard, StandardShippingFromOutsideUS
 SLOW = "417882274022"   # WB8 Intl Free, EconomyShippingFromOutsideUS
-# WB8 Intl Expedited, ExpeditedShippingFromOutsideUS. Created by the owner in Seller Hub on
-# 2026-09-25 for a ONE-listing test of what buyers are shown (docs/delivery.md). Keep it only
-# if the latest date shown still covers real transit; otherwise --expedited --revert.
+# WB8 Intl Expedited, ExpeditedShippingFromOutsideUS, 4 handling days. Created by the owner in
+# Seller Hub on 2026-09-25. At 2 handling days it showed 11-13 days and was reverted; at 4 it
+# showed 14-19 days and curtain-lights-100 stays on it (docs/delivery.md). Before moving any
+# other listing: read what the buyer sees and keep it only if the latest date covers transit.
 EXPEDITED = "426049561022"
 READ_ONLY = ("offerId", "sku", "listing", "status")   # as pro_dive_reprice_apply.py
 

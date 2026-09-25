@@ -104,3 +104,16 @@ kit parts up to 14). FAILED the bar. `shipping_policy_apply.py curtain-lights-10
 **SO: EXPEDITED IS NOT A LEVER WHILE GOODS SHIP FROM CHINA.** It becomes honest only with US
 stock, as the section above said. The policy stays on the account unused (policies are the
 owner's); `--expedited` in `shipping_policy_apply.py` is the way back to it if US stock ever exists.
+**AMENDED THE SAME EVENING: EXPEDITED AT 4 HANDLING DAYS PASSES, AND IS LIVE ON ONE LISTING.**
+The owner asked why 11 + 2 = 13 was not good enough (answer: the quote is an estimate; the fishing
+pliers supplier quoting the same 6 to 11 days reads "82.8% within 12 days", so about 1 in 6
+parcels would miss a 13-day promise) and chose to raise the policy's handling time to 4 business
+days in Seller Hub. Second test, card 2dadfdb3 re-proposed ("Saved, test"), bar set first: keep
+only if the latest date is 2026-10-11 or later AND earlier than Standard's 2026-10-27.
+**Browse rendered `Expedited Shipping from outside US`, 2026-10-09 to 2026-10-14 (14 to 19
+days), read twice 3 minutes apart on 2026-09-25. PASSED both. curtain-lights-100 stays on
+426049561022.** That is 13 days shorter than Standard's latest date and inside the roughly 20-day
+band this file opened with, while leaving about 6 days over the real worst case. `verify.py` IN
+SYNC. So the two-day reading above ("not a lever while goods ship from China") holds for 2
+handling days only: longer handling buys the margin. Readout: calendar entry
+`expedited-4day-readout`, 2026-10-16. Nothing else was moved; the kits stay frozen.
