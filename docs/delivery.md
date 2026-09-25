@@ -134,3 +134,6 @@ the 19 and 32 read above) and run `check_shown` right after publish, stopping on
 `python shipping_policy_apply.py --selftest` covers the rule. **What still reads
 `EBAY_FULFILLMENT_POLICY_ID`:** the older kit builders and a few other scripts. The owner was
 guided the same night to change that environment value from Economy to Standard (424678066022).
+**Owner confirmed the save the same night** ("Environment saved"): `EBAY_PRODUCTION_FULFILLMENT_POLICY_ID`
+= 424678066022 (Standard). A running session keeps the old value, so it is checked on the next
+run (calendar `fulfillment-default-confirm`, 2026-09-26).

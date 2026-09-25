@@ -167,6 +167,26 @@
    "repeat_days": null,
    "done": false,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "candidate-groups-readout",
+   "due": "2026-10-09",
+   "what": "Read the candidate-group preference in the daily batch (docs/feedback-batch.md step 2): for groups A (US-warehouse option), B (categories where outside-US sellers sell, or buy-ahead holiday items) and C (everything else), how many products were checked, how many passed, and how many of the listings from each group sold.",
+   "why": "Applied on the owner's \"apply it\" 2026-09-25 as a preference, not a check, on the reasoning that our later delivery date loses least where slow shippers already sell. It was never measured. Two weeks of batch_log lines carry the group tag from 2026-09-26.",
+   "then": "Count the group column in product data/batch_log.md from 2026-09-26, and sales per listing from scorecard.py. If group B passes or sells no better than C, tell the owner and propose dropping the preference.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "feedback-runway"
+  },
+  {
+   "id": "fulfillment-default-confirm",
+   "due": "2026-09-26",
+   "what": "Confirm the owner's environment change: `python -c \"import list as L; print(L.cfg('EBAY_FULFILLMENT_POLICY_ID'))\"` must print 424678066022 (Standard), not 417882274022 (Economy).",
+   "why": "The owner saved EBAY_PRODUCTION_FULFILLMENT_POLICY_ID = 424678066022 on 2026-09-25. The session that guided it still carried the old value, so it could not check. The new-listing builders no longer read it; the older kit scripts still do.",
+   "then": "If it still prints 417882274022, tell the owner the save did not take and walk them through it again (docs/delivery.md). Mark this done either way with what it printed.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "orders-arrive"
   }
  ]
 }
