@@ -1,0 +1,166 @@
+{
+  "_note": "Stamped from _templates/kit.json 2026-09-25. A single product from the daily feedback batch, not a kit. Builder: fuse_kit_300_apply.py. Card b2fe6dd7, owner's yes 2026-09-25 ('yes 1').",
+  "key": "fuse-kit-300",
+  "sku": "FUSE-KIT-300",
+  "status": "LIVE",
+  "categoryId": "50551",
+  "_categoryNote": "Browse getItem categoryId, 2026-09-25: every comp read sits in 50551 Fuses & Fuse Holders (318591078806, 377482962425, 336572003388, 127947588911, 127732763370, 374470815471). Taxonomy 2026-09-25: required Brand, MPN; recommended Type, Fuse Type, Wire Gauge, Amperage.",
+  "buildStructure": "Single-SKU, the 300B option only.",
+  "persona": {
+    "who": "A US driver or DIY mechanic keeping spare blade fuses in the car or garage. Price-led.",
+    "derivedFrom": "Browse ACTIVE listings 2026-09-25 with estimatedSoldQuantity and age (product data/batch_log.md). Competition and asking price, not Terapeak SOLD demand.",
+    "painPoints": [
+      "A blown fuse and no spare of the right rating",
+      "Not knowing which size the fuse box takes"
+    ],
+    "buyingTriggers": [
+      "Many ratings in one case",
+      "Labeled case"
+    ],
+    "listingImplications": {
+      "hero": "The 300B option's own photo: the labeled case.",
+      "copy": "'Car Blade Fuse Assortment Kit' leads, with the counts, as the selling comps title it.",
+      "size": "The lid says Micro Size, the supplier's size chart says Low Profile Mini (11 x 10 mm). Copy and the _sizes image say it is not Micro2 or Micro3.",
+      "aspects": "Brand, MPN (required), Type, Fuse Type, Amperage from the category's list."
+    }
+  },
+  "plannedPrice": "15.99",
+  "priceLadder": {
+    "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis. Worst case at buyer_tax_ceiling, best case at no tax.",
+    "15.99_ad2_worst": {
+      "net": 1.49,
+      "margin": 9.3,
+      "ad": 0.02,
+      "buyerTax": 0.135
+    },
+    "15.99_ad2_notax": {
+      "net": 3.17,
+      "margin": 19.8,
+      "ad": 0.02,
+      "buyerTax": 0
+    },
+    "15.99_ad12_worst": {
+      "net": -0.32,
+      "margin": -2.0,
+      "ad": 0.12,
+      "buyerTax": 0.135
+    },
+    "15.99_ad12_notax": {
+      "net": 1.57,
+      "margin": 9.8,
+      "ad": 0.12,
+      "buyerTax": 0
+    }
+  },
+  "_priceNote": "Card b2fe6dd7: $15.99 at 2%, the lowest price that clears the owner's $1.00 floor with a margin. Most sellers of this box ask $11.19 to $12.99, where this cost loses money; one seller gets $25.98 (176 in 71 days).",
+  "costBeforeTax": 9.72,
+  "_costNote": "AliExpress API read 2026-09-25: option 300B sku 12000052926420451 $7.73 (list $15.47, no one-per-buyer limit), freight CAINIAO_FULFILLMENT_STD $1.99, CN 6-11 days, stock 31.",
+  "landedTotalEst": 11.03,
+  "_landedNote": "Cost before tax plus the charter's worst-case buyer tax (13.5%). An API price, not a signed-in cart: the owner checks the cart at the first real order (owner decision 2026-09-24).",
+  "score": {
+    "price": 15.99,
+    "cost": 9.72,
+    "net": 1.49,
+    "margin": 9.3,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN here means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax.",
+    "flags": [
+      "stock 31 on the option",
+      "loses $0.32 at a 12% ad for a buyer at the highest tax",
+      "priced above the $11.19 to $12.99 most sellers ask"
+    ]
+  },
+  "components": [
+    {
+      "name": "Car blade fuse assortment, 300 pcs (160 mini, 90 standard, 50 low-profile mini), labeled case",
+      "role": "MAIN",
+      "supplierItem": "1005010593119574",
+      "supplierUrl": "https://www.aliexpress.us/item/1005010593119574.html",
+      "isChoice": true,
+      "trust": "Shop1102826156 Store, 4.6 stars on 108 reviews, 1,000+ sold; store 4.7 described, 4.7 communication, 4.8 shipping. Choice item.",
+      "variantPick": "300B",
+      "priceUsdTaxIn": null,
+      "_priceNote": "$7.73 before tax, API read 2026-09-25, ship-to US, USD.",
+      "_blastRadius": "Used by this listing only.",
+      "images": [
+        "https://ae01.alicdn.com/kf/Sbe4d80958d6b439c8653798ecace1aafi.jpg",
+        "https://ae01.alicdn.com/kf/S0c31defdbd32479686bbddbef7a6e0218.jpg",
+        "https://ae01.alicdn.com/kf/S9fee4f3f3449464dbd07ae1904e5803ay.jpg"
+      ]
+    }
+  ],
+  "listingCopy": {
+    "title": "300 Pcs Car Blade Fuse Assortment Kit 160 Mini 90 Standard 50 Micro 2A-40A Box",
+    "titleLen": 78,
+    "angle": "Every common blade rating in three sizes, in one labeled case.",
+    "_honestyNote": "Micro-size means low-profile mini (11 x 10 mm), not Micro2 or Micro3. No puller promised (the photo shows one, the option does not say). No aluminum, heat, voltage, certification, fuse-standard or fits-all claim."
+  },
+  "buildPlan": {
+    "images": "compose_fuse_kit_images.py: hero (option photo, no text), value (the supplier's breakdown chart and 4 facts), sizes (the three fuse drawings cropped from the supplier's size chart without its misprinted labels, our mm and inch labels, and the honesty lines).",
+    "video": "None.",
+    "weight": "Package 0.231 kg (supplier record).",
+    "publish": "Dry run, then --stage and GET-verify the draft, then --commit (card b2fe6dd7).",
+    "readyBlocks": {
+      "listingsJsonEntry": {
+        "key": "fuse-kit-300",
+        "itemId": "AFTER-PUBLISH",
+        "title": "300 Pcs Car Blade Fuse Assortment Kit 160 Mini 90 Standard 50 Micro 2A-40A Box",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single",
+            "price": "15.99",
+            "landed": 11.03,
+            "costBeforeTax": 9.72,
+            "skus": [
+              "FUSE-KIT-300"
+            ],
+            "offers": [
+              "AFTER-PUBLISH"
+            ]
+          }
+        ],
+        "promotedPct": 0.02
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "AFTER-PUBLISH",
+        "title": "300 Pcs Car Blade Fuse Assortment Kit 160 Mini 90 Standard 50 Micro 2A-40A Box",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single, $15.99, SKU FUSE-KIT-300",
+            "sku": "FUSE-KIT-300",
+            "components": [
+              {
+                "name": "Car blade fuse assortment kit, 300 pcs, orange-label case",
+                "supplierUrl": "https://www.aliexpress.us/item/1005010593119574.html",
+                "cost": 7.73,
+                "isChoice": true,
+                "variantPick": "300B (NOT 301pcs, NOT 180pcs)",
+                "note": "Shop1102826156 Store, sku 12000052926420451. Stock was 31 on 2026-09-25."
+              }
+            ],
+            "cartRule": "One Choice cart, one item, $7.73 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+    ]
+  },
+  "laneEvidence": {
+    "window": "Browse ACTIVE listings read 2026-09-25 (estimatedSoldQuantity and listing age), not SOLD data.",
+    "scouted": [
+      {
+        "query": "car blade fuse assortment kit; 300pcs car fuse assortment kit micro mini standard; 180pcs car fuse assortment kit",
+        "exactMatch": "linwz_preferred_ 318591078806 $25.98 (176 in 71 days); curisity_mall 377482962425 $11.19 (36 in 16 days); gestone 336755355636 $12.55 (41 in 34 days); tarlar-store 336572003388 $12.99 (109 in 141 days); martymouse 226599872315 $20.43 (331 in 586 days, JOREST logo on the lid)",
+        "verdict": "PASS at $15.99"
+      }
+    ],
+    "methodNote": "Photo-matched: the unbranded orange-label box on the supplier's 300B option photo and on the comps. The 180 pc kit does not sell in the US."
+  },
+  "listed": true,
+  "liveItemId": "158337861157",
+  "liveOfferId": "276470391011"
+}
