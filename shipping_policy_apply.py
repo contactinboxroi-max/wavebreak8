@@ -40,6 +40,53 @@ SLOW = "417882274022"   # WB8 Intl Free, EconomyShippingFromOutsideUS
 # showed 14-19 days and curtain-lights-100 stays on it (docs/delivery.md). Before moving any
 # other listing: read what the buyer sees and keep it only if the latest date covers transit.
 EXPEDITED = "426049561022"
+
+# The latest delivery date buyers were SHOWN, in days from the order, read live 2026-09-25
+# (docs/delivery.md). Economy is never picked: it shows 27-55 days for the same parcel.
+SHOWN_LATEST = {EXPEDITED: 19, FAST: 32}
+BUY_DAYS = 2      # sale to our order on AliExpress
+MARGIN = 3        # the supplier's quote is an estimate: 82.8% within 12 days on a "6-11" supplier
+
+
+def policy_for(supplier_max_days):
+    """The fastest policy whose shown latest date still covers the supplier's own max quote,
+    the days to buy and MARGIN. Used by every builder instead of EBAY_FULFILLMENT_POLICY_ID,
+    which named Economy and put four new listings at 27-55 days on 2026-09-24/25."""
+    need = int(supplier_max_days) + BUY_DAYS + MARGIN
+    for pid in (EXPEDITED, FAST):
+        if need <= SHOWN_LATEST[pid]:
+            return pid
+    sys.exit(f"Stopped: a {supplier_max_days}-day supplier fits no shipping policy honestly.")
+
+
+def check_shown(item_id, supplier_max_days):
+    """After a publish: does the latest date buyers are shown cover real delivery? SHOWN_LATEST
+    is a reading, not a promise from eBay, so this is what catches it drifting. True, False, or
+    None when eBay shows no dates yet (a fresh listing can lag)."""
+    import clock
+    r = rendered(item_id)
+    if not r or not r[2]:
+        print(f"SHIPPING CHECK: eBay shows no dates yet for {item_id}. Re-read in a few minutes:\n"
+              f"  python -c \"import shipping_policy_apply as S; S.check_shown('{item_id}', {supplier_max_days})\"")
+        return None
+    import datetime as dt
+    days = (dt.date.fromisoformat(r[2]) - clock.today()[0]).days
+    need = int(supplier_max_days) + BUY_DAYS + MARGIN
+    ok = days >= need
+    print(f"SHIPPING CHECK {'OK' if ok else 'FAIL'}: buyers see {r[0]}, {r[1]} to {r[2]}, latest "
+          f"{days} days; needs {need} (supplier {supplier_max_days} + buy {BUY_DAYS} + margin {MARGIN})")
+    return ok
+
+
+def selftest():
+    assert policy_for(11) == EXPEDITED and policy_for(14) == EXPEDITED
+    assert policy_for(15) == FAST and policy_for(27) == FAST
+    try:
+        policy_for(28)
+        raise AssertionError("28 days must fit nothing")
+    except SystemExit:
+        pass
+    print("selftest ok")
 READ_ONLY = ("offerId", "sku", "listing", "status")   # as pro_dive_reprice_apply.py
 
 
@@ -61,6 +108,8 @@ def rendered(item_id):
 
 
 def main():
+    if "--selftest" in sys.argv:
+        return selftest()
     ap = argparse.ArgumentParser()
     ap.add_argument("key")
     ap.add_argument("--commit", action="store_true")

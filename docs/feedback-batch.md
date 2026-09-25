@@ -43,8 +43,11 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
      the fee rates from `list.fees_basis()`. It must be **$1.00 or more at the proposed ad for a
      buyer at the highest US tax**. Show the no-tax best case beside it (`tax=0`). Propose 2%
      unless there is a reason, and show 2% and 12% both.
-   - **Delivery:** the supplier's estimate plus 2 handling days fits inside the 13 to 33 days
-     eBay shows the buyer.
+   - **Delivery:** the supplier's own MAX days for the variant sold, from the freight read. It goes
+     in the builder as `SUPPLIER_MAX_DAYS` and decides the shipping (since 2026-09-25, owner "build
+     it"): `shipping_policy_apply.policy_for` picks Expedited, which buyers are shown as up to 19
+     days, when max + 2 days to buy + 3 days margin fits, else Standard (up to 32 days). A supplier
+     slower than that fails. Write the max days in the log line.
    Anything that cannot be evaluated does not pass.
 4. **Log every product checked**, pass or fail, one line each, in `product data/batch_log.md`:
    date, product, supplier id and option, price that sells, cost before tax, profit (worst to best
@@ -67,7 +70,9 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
    Publish each ONE AT A TIME from
    `_templates/` (dry run, then `--commit`), promote at the approved ad %, register it in
    `listings.json` and `fulfillment.json`, then `volume_pricing_apply.py` (dry run first),
-   `verify.py` and `order_path_audit.py`. **The go covers exactly what the card showed.** A
+   `verify.py` and `order_path_audit.py`. After publish the builder reads the dates buyers are
+   shown (`SHIPPING CHECK`) and stops if the latest one is sooner than real delivery. **The go
+   covers exactly what the card showed.** A
    different price, title or supplier needs a new go, and the template's `--commit` enforces it:
    it stops before any write unless the approved card matches price, title, cost before tax and ad
    exactly, and uses the card up once the listing is live. The supplier is in the card's summary,
