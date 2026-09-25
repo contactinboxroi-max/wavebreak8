@@ -145,6 +145,16 @@
    "then": "No reply from either: tell the owner, who can phone Talitnia (its website blocks automated reads) or fill Israel-Catalog's dropship form.",
    "done": false,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "organizer-volume-pricing",
+   "due": "2026-09-25",
+   "what": "Run `python volume_pricing_apply.py` (dry run). If the remote organizer 158334005127 is still missing from the multi-buy discount, show the owner the dry run and, on their yes in that session, run it with --commit and read the verify line. Then `python verify.py`.",
+   "why": "eBay silently dropped 158334005127 from the volume-pricing promotion minutes after it went live on 2026-09-24 (docs/lanes.md, 'ORGANIZER CART'). The 2026-09-25 08:00 UTC check-in that was to retry it never ran: it switched itself off because its session had closed. A cloud session on 2026-09-25 could not run the dry run either (its permission guard refused the command).",
+   "then": "python volume_pricing_apply.py",
+   "repeat_days": null,
+   "done": false,
+   "goal": "feedback-runway"
   }
  ]
 }
