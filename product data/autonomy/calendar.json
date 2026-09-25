@@ -153,8 +153,10 @@
    "why": "eBay silently dropped 158334005127 from the volume-pricing promotion minutes after it went live on 2026-09-24 (docs/lanes.md, 'ORGANIZER CART'). The 2026-09-25 08:00 UTC check-in that was to retry it never ran: it switched itself off because its session had closed. A cloud session on 2026-09-25 could not run the dry run either (its permission guard refused the command). All three pass the script's guard at 3 units and 10% off for a buyer at the highest US tax (per unit $0.69, $2.38 and $1.06), worked out 2026-09-25 with list.net_at_tax.",
    "then": "python volume_pricing_apply.py",
    "repeat_days": null,
-   "done": false,
-   "goal": "feedback-runway"
+   "done": true,
+   "goal": "feedback-runway",
+   "last_read": "2026-09-25",
+   "outcome": "PAID 2026-09-25 by Claude on the owner's go (the owner wanted Claude to do it, not Seller Hub). Dry run showed exactly +158334005127, +158336386141, +158336408318 and nothing removed; --commit PUT 200, verify: 20 listings enrolled, RUNNING, all wanted enrolled (no silent drop this time). The guard still refuses and KEEPS pro-dive, dive-nav and pool-swim, as before."
   }
  ]
 }
