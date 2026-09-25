@@ -132,3 +132,13 @@ telescopic bar **$23.45 free / $22.51 Business** (MSRP $44.01), heavy-duty bar *
 **both Out of Stock**, ships from the US. Against the eBay lane (usual $26.39, leader $18.49, a different
 multi-function frame bar) both lose before shipping is even added. Pattern to watch: TopDawg wholesale sits near
 half of MSRP, which can still be ABOVE what eBay buyers pay.
+
+## 5. OWNER DECISION, 2026-09-25: NO OWN US STOCK FOR NOW
+Asked how US-stock wholesalers work and whether the store could hold its own US stock for free
+(it cannot: stock is paid before it sells, plus freight, US import duty, a US fulfilment warehouse
+or a person there, and US postage on every order), the owner answered: "Right now this feels too
+risky. I'll consider it once I'm able to reinvest into the business." So buying stock or opening
+a fulfilment-warehouse account is OFF the table until the owner raises it. Do not re-propose it
+on the back of a failed screen. When the owner does raise it, the first step offered on
+2026-09-25 still stands and costs nothing: cost 2 or 3 proven-demand products on paper (bulk
+price, current duty, a warehouse quote, US postage) against the $1.00 floor before any money moves.
