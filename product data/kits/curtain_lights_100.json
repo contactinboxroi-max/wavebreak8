@@ -1,0 +1,163 @@
+{
+  "_note": "Stamped from _templates/kit.json 2026-09-25. A single product from the daily feedback batch, not a kit. Builder: curtain_lights_apply.py. Card 7598698d, owner's yes 2026-09-25.",
+  "key": "curtain-lights-100",
+  "sku": "CURTAIN-100-WW",
+  "status": "LIVE",
+  "categoryId": "116022",
+  "_categoryNote": "Browse getItem categoryId, 2026-09-25: all 8 comps read sit in 116022 String Lights, Fairy Lights (366482978111, 407166951764, 267439588029, 156510605061, 355069298453, 377395528617, 176584366053, 185755830145).",
+  "buildStructure": "Single-SKU, the Warm White 3x1M 100LEDS option only.",
+  "persona": {
+    "who": "A US buyer decorating a window, bedroom wall or party backdrop for Christmas, wanting a cheap warm white fairy light that runs from USB.",
+    "derivedFrom": "Browse ACTIVE listings 2026-09-25 with estimatedSoldQuantity and age (product data/batch_log.md). Competition and asking price, not Terapeak SOLD demand.",
+    "painPoints": [
+      "Full-size curtains too big for a small window or wall"
+    ],
+    "buyingTriggers": [
+      "Christmas decorating",
+      "Low price",
+      "USB and a remote"
+    ],
+    "listingImplications": {
+      "hero": "The Warm White option photo with the size in a band, because the photo shows a longer curtain.",
+      "color": "Warm white, per the option.",
+      "copy": "'100 LED Curtain Fairy String Lights' leads; the size is in the title, on the hero, and in the description.",
+      "aspects": "Light Color, Number of Lights, Power Source, Voltage, Control Style, Number of Settings, as on comps in 116022."
+    }
+  },
+  "plannedPrice": "8.99",
+  "priceLadder": {
+    "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis.",
+    "8.99_ad2_worst": {
+      "net": 1.38,
+      "margin": 15.4,
+      "ad": 0.02,
+      "buyerTax": 0.135
+    },
+    "8.99_ad2_notax": {
+      "net": 2.34,
+      "margin": 26.0,
+      "ad": 0.02,
+      "buyerTax": 0
+    },
+    "8.99_ad12_worst": {
+      "net": 0.36,
+      "margin": 4.0,
+      "ad": 0.12,
+      "buyerTax": 0.135
+    },
+    "8.99_ad12_notax": {
+      "net": 1.44,
+      "margin": 16.0,
+      "ad": 0.12,
+      "buyerTax": 0
+    }
+  },
+  "_priceNote": "Card 7598698d: $8.99 at 2%, under both sellers of this exact light ($11.62, $12.00) and level with the cheapest 300-LED seller ($8.99). Do not reprice under $8.49: that is about where the $1.00 floor sits at 2% for a buyer at the highest tax.",
+  "costBeforeTax": 4.83,
+  "_costNote": "AliExpress API read 2026-09-25: Warm White 3x1M 100LEDS sku 12000049461606740 $2.84 (list $6.05, no one-per-buyer limit), freight CAINIAO_FULFILLMENT_STD $1.99, CN 6-11 days, stock 315. The owner's signed-in cart on 2026-09-24 matched the API to the cent on 5 of 5 colours (White 3x1M, not Warm White).",
+  "landedTotalEst": 5.48,
+  "_landedNote": "Cost before tax plus the charter's worst-case buyer tax (13.5%).",
+  "score": {
+    "price": 8.99,
+    "cost": 4.83,
+    "net": 1.38,
+    "margin": 15.4,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN here means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax.",
+    "flags": [
+      "thin demand: 2 sales in 100 days for the only seller of this size"
+    ]
+  },
+  "components": [
+    {
+      "name": "LED curtain string lights, 3 m x 1 m, 100 LEDs, warm white, USB with remote",
+      "role": "MAIN",
+      "supplierItem": "1005009559134196",
+      "supplierUrl": "https://www.aliexpress.us/item/1005009559134196.html",
+      "isChoice": true,
+      "trust": "VZLTXN YJW Store, 4.5 stars on 1,346 reviews, 5,000+ sold, item as described 4.4. Choice item.",
+      "variantPick": "Emitting Color: Warm White; Style: 3x1M 100LEDS",
+      "priceUsdTaxIn": null,
+      "_priceNote": "$2.84 before tax, API read 2026-09-25, ship-to US, USD.",
+      "_blastRadius": "Used by this listing only.",
+      "images": [
+        "https://ae01.alicdn.com/kf/S3238299c64f142fcb4e36b8c2578c290i.jpg",
+        "https://ae01.alicdn.com/kf/Scdb2f3b683b446c1a60ce1b08b6f32bcl.jpg"
+      ]
+    }
+  ],
+  "listingCopy": {
+    "title": "100 LED Curtain Fairy String Lights USB Remote 8 Modes Warm White 9.8 x 3.3 ft",
+    "titleLen": 78,
+    "angle": "The short size for a window or wall, warm white, USB and remote.",
+    "_honestyNote": "The supplier's photos show a floor-length curtain; this is the 1 m drop, said on the hero, in a drawn diagram and in the copy. No UL, waterproof, brightness or timer claims. Remote battery and USB adapter not included."
+  },
+  "buildPlan": {
+    "images": "compose_curtain_lights_images.py: hero (option photo with a size band), size (drawn diagram), modes (remote and plug with the honesty lines).",
+    "video": "None.",
+    "weight": "Not documented.",
+    "publish": "Dry run, then --stage and GET-verify the draft, then --commit (card 7598698d).",
+    "readyBlocks": {
+      "listingsJsonEntry": {
+        "key": "curtain-lights-100",
+        "itemId": "AFTER-PUBLISH",
+        "title": "100 LED Curtain Fairy String Lights USB Remote 8 Modes Warm White 9.8 x 3.3 ft",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single",
+            "price": "8.99",
+            "landed": 5.48,
+            "costBeforeTax": 4.83,
+            "skus": [
+              "CURTAIN-100-WW"
+            ],
+            "offers": [
+              "AFTER-PUBLISH"
+            ]
+          }
+        ],
+        "promotedPct": 0.02
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "AFTER-PUBLISH",
+        "title": "100 LED Curtain Fairy String Lights USB Remote 8 Modes Warm White 9.8 x 3.3 ft",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single, $8.99, SKU CURTAIN-100-WW",
+            "sku": "CURTAIN-100-WW",
+            "components": [
+              {
+                "name": "LED curtain string lights 3x1M 100 LEDs, WARM WHITE, USB with remote",
+                "supplierUrl": "https://www.aliexpress.us/item/1005009559134196.html",
+                "cost": 2.84,
+                "isChoice": true,
+                "variantPick": "Emitting Color: Warm White AND Style: 3x1M 100LEDS (NOT 3x3M 300LEDS, NOT White)",
+                "note": "VZLTXN YJW Store, sku 12000049461606740. Stock was 315 on 2026-09-25."
+              }
+            ],
+            "cartRule": "One Choice cart, one item, $2.84 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+    ]
+  },
+  "laneEvidence": {
+    "window": "Browse ACTIVE listings read 2026-09-25, not SOLD data.",
+    "scouted": [
+      {
+        "query": "100 led curtain lights; usb led curtain lights remote",
+        "exactMatch": "ceba-store 366482978111, 2 sold in 100 days at $11.62; bollamart 407166951764, 0 in 31 days at $12.00",
+        "verdict": "PASS at $8.99, thin demand"
+      }
+    ],
+    "methodNote": "Photo-matched: both exact sellers use the supplier's own photos."
+  },
+  "listed": true,
+  "liveItemId": "158336408318",
+  "liveOfferId": "276092871011"
+}
