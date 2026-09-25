@@ -88,3 +88,19 @@ with a supplier that ships FROM US STOCK. `docs/lanes.md` (2026-09-22 deep read)
 listings in six candidate lanes deliver in a median 3 to 6 days, almost all from the US, which is
 why this is the lever worth testing and not a cosmetic one. Untested: US-warehouse unit cost for
 any BOM here, and whether eBay renders Expedited from an IL location at all like the table says.
+
+## EXPEDITED TESTED, 2026-09-25: IT OVERPROMISES FROM CHINA. REVERTED THE SAME MINUTE.
+The owner created policy **426049561022 "WB8 Intl Expedited"** (`ExpeditedShippingFromOutsideUS`,
+free, 2 handling days) in Seller Hub, and approved a one-listing test on curtain-lights-100
+158336408318 (card 2dadfdb3, "yes, test on curtain lights"), with the pass bar set BEFORE the
+test: keep it only if the latest date shown is 16 or more days out (supplier quote 6 to 11 days
+plus up to 2 days to place the order, with margin).
+**Browse rendered `Expedited Shipping from outside US`, 2026-10-06 to 2026-10-08, read
+2026-09-25: 11 to 13 days.** The table says 1-4, so the Israel-origin stretch is real here too,
+but the latest date falls inside real China transit (the supplier alone quotes up to 11 days, and
+kit parts up to 14). FAILED the bar. `shipping_policy_apply.py curtain-lights-100 --expedited
+--revert --commit` moved it to Standard straight away: Browse 2026-10-07 to 2026-10-27.
+`verify.py` IN SYNC; the listing has no video.
+**SO: EXPEDITED IS NOT A LEVER WHILE GOODS SHIP FROM CHINA.** It becomes honest only with US
+stock, as the section above said. The policy stays on the account unused (policies are the
+owner's); `--expedited` in `shipping_policy_apply.py` is the way back to it if US stock ever exists.
