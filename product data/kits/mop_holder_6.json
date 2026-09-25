@@ -1,0 +1,163 @@
+{
+  "_note": "Stamped from _templates/kit.json 2026-09-25. A single product from the daily feedback batch, not a kit. Builder: mop_holder_apply.py. Card f3f64ab4, owner's yes 2026-09-25.",
+  "key": "mop-holder-6",
+  "sku": "MOP-HOLD-6-WHITE",
+  "status": "LIVE",
+  "categoryId": "36024",
+  "_categoryNote": "Browse getItem categoryId, 2026-09-25: 6 of 7 comps read in this lane sit in 36024 Hooks & Hangers (820048506817, 336591272833, 406762427350, 203780957645, 316732681143, 365145119474); 188928402522 is in 54075 Bathtub Caddies & Trays.",
+  "buildStructure": "Single-SKU, the 6pcs-White option only.",
+  "persona": {
+    "who": "A US household buyer tidying a utility closet, laundry room or bathroom, wanting mops and brooms off the floor without drilling. Price-led impulse buy.",
+    "derivedFrom": "Browse ACTIVE listings 2026-09-25 with estimatedSoldQuantity and age (product data/batch_log.md). Competition and asking price, not Terapeak SOLD demand.",
+    "painPoints": [
+      "Mops and brooms falling over or leaning in a corner",
+      "Renters who cannot drill"
+    ],
+    "buyingTriggers": [
+      "Low price for six",
+      "No drilling"
+    ],
+    "listingImplications": {
+      "hero": "The option's own photo: six white clips on clear pads.",
+      "color": "White clips on clear pads, per the 6pcs-White option photo.",
+      "copy": "'Mop Broom Holder Wall Mount' leads, as the selling comps title it. No size, no load.",
+      "aspects": "Type, Color, Material, Mounting, Number in Pack, Features, as on comps in 36024."
+    }
+  },
+  "plannedPrice": "11.99",
+  "priceLadder": {
+    "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis. Worst case at buyer_tax_ceiling, best case at no tax.",
+    "11.99_ad2_worst": {
+      "net": 2.95,
+      "margin": 24.6,
+      "ad": 0.02,
+      "buyerTax": 0.135
+    },
+    "11.99_ad2_notax": {
+      "net": 3.97,
+      "margin": 33.1,
+      "ad": 0.02,
+      "buyerTax": 0
+    },
+    "11.99_ad12_worst": {
+      "net": 1.58,
+      "margin": 13.2,
+      "ad": 0.12,
+      "buyerTax": 0.135
+    },
+    "11.99_ad12_notax": {
+      "net": 2.77,
+      "margin": 23.1,
+      "ad": 0.12,
+      "buyerTax": 0
+    }
+  },
+  "_priceNote": "Card f3f64ab4: $11.99 at 2%, about $1 under the only exact-match seller with sales ($6.99 + $5.99 ship, 7 in 30 days).",
+  "costBeforeTax": 5.59,
+  "_costNote": "AliExpress API read 2026-09-25: option 6pcs-White sku 12000043492002147 $3.60 (list $10.29, no one-per-buyer limit), freight CAINIAO_FULFILLMENT_STD $1.99, CN 6-11 days, stock 29.",
+  "landedTotalEst": 6.34,
+  "_landedNote": "Cost before tax plus the charter's worst-case buyer tax (13.5%). An API price, not a signed-in cart: the owner checks the cart at the first real order (owner decision 2026-09-24).",
+  "score": {
+    "price": 11.99,
+    "cost": 5.59,
+    "net": 2.95,
+    "margin": 24.6,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN here means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax.",
+    "flags": [
+      "stock 29 on the option"
+    ]
+  },
+  "components": [
+    {
+      "name": "Wall mop and broom holder, 6 clips, white clips on clear pads",
+      "role": "MAIN",
+      "supplierItem": "1005008059797629",
+      "supplierUrl": "https://www.aliexpress.us/item/1005008059797629.html",
+      "isChoice": true,
+      "trust": "Global Best Store, 4.5 stars on 5,975 reviews, 10,000+ sold, item as described 4.5. Choice item.",
+      "variantPick": "Color: 6pcs-White",
+      "priceUsdTaxIn": null,
+      "_priceNote": "$3.60 before tax, API read 2026-09-25, ship-to US, USD.",
+      "_blastRadius": "Used by this listing only.",
+      "images": [
+        "https://ae01.alicdn.com/kf/Sb2676ecd1fe7439b9a0adf101c44b7443.jpg",
+        "https://ae01.alicdn.com/kf/S928e393358394f919ba782fa89052263g.jpg"
+      ]
+    }
+  ],
+  "listingCopy": {
+    "title": "6 Pack Mop Broom Holder Wall Mount Self Adhesive Gripper Clip No Drill White",
+    "titleLen": 76,
+    "angle": "Six no-drill clips for the price of the four-packs.",
+    "_honestyNote": "No size (the supplier's frames disagree), no load rating, no 'no marks', no 'waterproof'. Smooth walls only. Mop and broom not included."
+  },
+  "buildPlan": {
+    "images": "compose_mop_holder_images.py: hero (option photo, no text), value (4 facts), in_use (wall frame with the honesty lines).",
+    "video": "None.",
+    "weight": "About 22 g per clip (supplier spec).",
+    "publish": "Dry run, then --stage and GET-verify the draft, then --commit (card f3f64ab4).",
+    "readyBlocks": {
+      "listingsJsonEntry": {
+        "key": "mop-holder-6",
+        "itemId": "AFTER-PUBLISH",
+        "title": "6 Pack Mop Broom Holder Wall Mount Self Adhesive Gripper Clip No Drill White",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single",
+            "price": "11.99",
+            "landed": 6.34,
+            "costBeforeTax": 5.59,
+            "skus": [
+              "MOP-HOLD-6-WHITE"
+            ],
+            "offers": [
+              "AFTER-PUBLISH"
+            ]
+          }
+        ],
+        "promotedPct": 0.02
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "AFTER-PUBLISH",
+        "title": "6 Pack Mop Broom Holder Wall Mount Self Adhesive Gripper Clip No Drill White",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single, $11.99, SKU MOP-HOLD-6-WHITE",
+            "sku": "MOP-HOLD-6-WHITE",
+            "components": [
+              {
+                "name": "Wall mop and broom holder, 6 clips, WHITE clips on clear pads",
+                "supplierUrl": "https://www.aliexpress.us/item/1005008059797629.html",
+                "cost": 3.6,
+                "isChoice": true,
+                "variantPick": "Color: 6pcs-White (NOT 6pcs-Grey, NOT 4pcs)",
+                "note": "Global Best Store, sku 12000043492002147. Stock was 29 on 2026-09-25."
+              }
+            ],
+            "cartRule": "One Choice cart, one item, $3.60 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+    ]
+  },
+  "laneEvidence": {
+    "window": "Browse ACTIVE listings read 2026-09-25 (estimatedSoldQuantity and listing age), not SOLD data.",
+    "scouted": [
+      {
+        "query": "mop broom holder wall mount adhesive; 4 pcs / 6 pcs mop holder",
+        "exactMatch": "xxstrading 820048506817, 7 sold in 30 days at $6.99 + $5.99 ship",
+        "verdict": "PASS at $11.99"
+      }
+    ],
+    "methodNote": "Photo-matched: sellers using the supplier's own option photos; the lane's leader (kyosun 203780957645, $11.50) sells a different clip."
+  },
+  "listed": true,
+  "liveItemId": "158336386141",
+  "liveOfferId": "276090617011"
+}
