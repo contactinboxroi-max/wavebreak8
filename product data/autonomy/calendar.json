@@ -149,8 +149,8 @@
   {
    "id": "organizer-volume-pricing",
    "due": "2026-09-25",
-   "what": "Run `python volume_pricing_apply.py` (dry run). If the remote organizer 158334005127 is still missing from the multi-buy discount, show the owner the dry run and, on their yes in that session, run it with --commit and read the verify line. Then `python verify.py`.",
-   "why": "eBay silently dropped 158334005127 from the volume-pricing promotion minutes after it went live on 2026-09-24 (docs/lanes.md, 'ORGANIZER CART'). The 2026-09-25 08:00 UTC check-in that was to retry it never ran: it switched itself off because its session had closed. A cloud session on 2026-09-25 could not run the dry run either (its permission guard refused the command).",
+   "what": "Run `python volume_pricing_apply.py` (dry run) and read its SENT vs STORED line. Three listings should be enrolled: the remote organizer 158334005127, the mop holder 158336386141 and the curtain lights 158336408318 (the last two went live 2026-09-25). The owner was guided to add all three by hand in Seller Hub on 2026-09-25. If any is still missing, show the owner the dry run and, on their yes in that session, run it with --commit. Then `python verify.py`.",
+   "why": "eBay silently dropped 158334005127 from the volume-pricing promotion minutes after it went live on 2026-09-24 (docs/lanes.md, 'ORGANIZER CART'). The 2026-09-25 08:00 UTC check-in that was to retry it never ran: it switched itself off because its session had closed. A cloud session on 2026-09-25 could not run the dry run either (its permission guard refused the command). All three pass the script's guard at 3 units and 10% off for a buyer at the highest US tax (per unit $0.69, $2.38 and $1.06), worked out 2026-09-25 with list.net_at_tax.",
    "then": "python volume_pricing_apply.py",
    "repeat_days": null,
    "done": false,
