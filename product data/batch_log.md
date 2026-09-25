@@ -3,6 +3,7 @@
 Procedure: `docs/feedback-batch.md`. Newest at the bottom. A product listed here is not
 re-checked unless its line says "re-check after <date>".
 Fields: date | product | supplier id, option | price that sells | landed | profit at ad | verdict, reason
+(from 2026-09-26 also) | group A / B / C (docs/feedback-batch.md step 2) | supplier max days
 
 2026-09-24 | 4-compartment remote organizer, ivory | AE 1005009905982018 White | $7.99 | $4.85 | $1.34 at 2% | LIVE 158334005127
 2026-09-24 | 5-compartment remote caddy | AE 1005010806515341 | $9.99 | $11.25 | loss | FAIL, landed above the winner's price
