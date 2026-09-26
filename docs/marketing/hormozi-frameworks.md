@@ -225,6 +225,7 @@ spam, and any incentivised review.
 - Content compounds slowly. It will not deliver the 20 sales by 2026-11-15 on its own; it runs
   alongside the singles hunt, not instead of it.
 - A channel that gets switched on needs a readout defined BEFORE it starts (`docs/brand-testing.md`)
-  and a place in the charter if it becomes routine. There is no off-eBay posting dial today; that
-  is a gap, not a permission. A channel with no measurement is the change-with-no-readout pattern
-  this repo already refuses to re-litigate.
+  and a place in the charter if it becomes routine. There is still no off-eBay posting dial: on
+  2026-09-26 the owner moved prepared Pinterest pins off the owner-only list instead, as a
+  supervised batch rule in `docs/marketing/growth_sop.md`. A channel with no measurement is the
+  change-with-no-readout pattern this repo already refuses to re-litigate.
