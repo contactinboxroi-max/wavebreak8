@@ -66,6 +66,18 @@
    DRIFT; a live variant the registry does not track prints EXTRA-SKUS and does NOT count as drift,
    since that is coverage_audit.py's direction of problem. `groupKey == ""` asserts the listing
    really is single (more than one SKU behind an empty groupKey = a lost variation listing).
+   **THE OFFER GET AND THE GROUP GET BOTH RETRY BEFORE THEY REPORT (added 2026-09-26, both
+   measured).** The offer GET answers 404 "This Offer is not available" and 500 "A system error
+   has occurred" for an offer that serves 200 seconds later: three back-to-back GETs on offer
+   276470391011 returned 200, 404, 200, and 5 of 20 calls in a row failed. Two verify.py runs
+   failed a DIFFERENT set of 8 offers each, and the daily message read that as "PRICING ACTION: 1
+   drift row(s)" on a registry that was in sync. The 1 was itself a bug: store_status.py was
+   counting lines that contain the word DRIFT, which caught the summary line and missed the ERROR
+   rows. It now quotes verify.py's own issue count. Tries is 4 because of that rate: one retry
+   still reports a false ERROR on 1 offer in 16. The group GET misleads the other way, by
+   returning 200: one run got a body carrying no variantSKUs and reported NOT IN GROUP for all
+   four SKUs of kids-snorkel-set, which four straight reads then returned in full. A 200 there is
+   not evidence either, so a chain that does not resolve gets a re-read before it is called DRIFT.
    **THE FEE MODEL WAS WRONG FOR THE WHOLE LIFE OF THIS STORE AND WAS CORRECTED 2026-08-03.
    `fvfPct` IS NOW 0.1554, AN EFFECTIVE RATE ON PRICE, NOT eBay's HEADLINE 13.5%.** Every margin
    in this repo dropped exactly 2.0 percentage points. Authority is the Sell Finances API

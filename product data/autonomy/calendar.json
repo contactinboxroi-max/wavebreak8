@@ -185,7 +185,9 @@
    "why": "The owner saved EBAY_PRODUCTION_FULFILLMENT_POLICY_ID = 424678066022 on 2026-09-25. The session that guided it still carried the old value, so it could not check. The new-listing builders no longer read it; the older kit scripts still do.",
    "then": "If it still prints 417882274022, tell the owner the save did not take and walk them through it again (docs/delivery.md). Mark this done either way with what it printed.",
    "repeat_days": null,
-   "done": false,
+   "done": true,
+   "last_read": "2026-09-26",
+   "outcome": "PAID 2026-09-26: prints 424678066022 (Standard), not 417882274022 (Economy). The owner's 2026-09-25 save took, so no second walkthrough. Read from the desktop against production, date confirmed against api.ebay.com.",
    "goal": "orders-arrive"
   }
  ]

@@ -98,8 +98,14 @@ def check_drift():
             return f"PRICING    {FAIL}: verify.py produced no output", False, False
         if "IN SYNC" in out:
             return "PRICING    in sync with live eBay", False, True
-        bad = [ln for ln in out.splitlines() if "DRIFT" in ln or "MISMATCH" in ln]
-        return (f"PRICING    ACTION: {len(bad)} drift row(s)", True, True)
+        # The count verify.py itself reports. Counting LINES that contain "DRIFT" was wrong
+        # twice over: it counted the summary line ("DRIFT: 16 issue(s).") as one row, and it
+        # missed rows whose failure reads ERROR or BLIND, so 8 unreadable offers reached the
+        # owner as "1 drift row(s)". The number below is drift PLUS unreadable, hence the
+        # wording: a read that failed is not a price that moved.
+        found = re.search(r"^DRIFT: (\d+) issue\(s\)\.", out, re.M)
+        n = found.group(1) if found else "?"
+        return (f"PRICING    ACTION: {n} row(s) failed the live check", True, True)
     except (Exception, SystemExit) as e:
         return f"PRICING    {FAIL}: {type(e).__name__}: {e}", False, False
 

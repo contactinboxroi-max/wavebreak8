@@ -99,6 +99,51 @@ def live_title(item_id, token, retry=True):
     return (html.unescape(t) if t else None), "Success"
 
 
+def live_offer(oid, token, tries=4):
+    """The offer GET, re-read before a failure is believed. Returns (body or None, err).
+
+    SAME REASON AS live_title, AND MEASURED 2026-09-26. This endpoint answers 404 "This Offer
+    is not available" and 500 "A system error has occurred" for an offer that serves 200
+    seconds later: three back-to-back GETs on offer 276470391011 returned 200, 404, 200, and
+    5 of 20 calls in a row failed. The daily message read that as `PRICING ACTION: 1 drift
+    row(s)` on a registry that was in sync, which is the exact failure check_titles' docstring
+    warns about: a check that cries drift on a flake trains people to ignore it.
+
+    Tries is 4 BECAUSE OF THAT RATE, not for luck. At p=0.25 a single retry (2 reads) still
+    reports a false ERROR on 1 offer in 16, which is about 2 per run of 29 offers, and 5 of 20
+    is what was measured, not a worst case. 4 reads put it at 1 in 250 offers. Reads only
+    repeat on failure, so a healthy call pays nothing.
+
+    err is "-" when the first read answered, the errorId seen on the failed read when a later
+    read answered, and the LAST errorId when every read failed (body None, a real ERROR).
+    """
+    err = "-"
+    for _ in range(tries):
+        ok, off = L.api("GET", f"/sell/inventory/v1/offer/{oid}", token)
+        if ok:
+            return off, err
+        err = (off.get("errors") or [{}])[0].get("errorId") or "?"
+    return None, err
+
+
+def live_group(gk, token, tries=4):
+    """The inventory_item_group GET, re-read before a failure is believed. (body, err).
+
+    Same measurement and same rate as live_offer (2026-09-26): this endpoint throws 25001 on
+    random resources on this account, which audit_specifics.py retries for the same reason,
+    and a single hiccup on any of the grouped listings made store_status.py print NEEDS
+    ATTENTION with the store perfectly in sync. Grouped listings are few, so the extra reads
+    cost nothing.
+    """
+    err = "-"
+    for _ in range(tries):
+        ok, grp = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{gk}", token)
+        if ok:
+            return grp, err
+        err = group_err(grp)
+    return None, err
+
+
 def live_bids(token):
     """{listingId: bidPercentage} for the campaign. One call, not one per listing."""
     ok, r = L.api("GET", f"/sell/marketing/v1/ad_campaign/{CAMPAIGN}/ad?limit=500", token)
@@ -458,33 +503,32 @@ def check_groups(state, token, seen, quiet):
             elif not quiet:
                 rows.append((lst["key"], "(single, no group)", "1 sku", "OK"))
             continue
-        ok, grp = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{gk}", token)
-        if not ok:
-            # RE-QUERY ONCE, same as check_titles and check_bids. A failed READ is not
-            # evidence of a wrong REGISTRY, and this branch used to count one as DRIFT
-            # outright. The Inventory API throws transient errors on random resources on
-            # this account (audit_specifics.py retries the same 25001 for the same
-            # reason), so a single hiccup on any of the 4 grouped listings made
-            # store_status.py print "NEEDS ATTENTION" with the store perfectly in sync.
-            # That is the flap this file's own docstrings call worse than being wrong:
-            # the first false DRIFT teaches everyone to re-run until green.
-            err = group_err(grp)
-            ok, grp = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{gk}", token)
-            if ok:
-                if not quiet:
-                    rows.append((lst["key"], gk, f"FLAKY GET-FAIL {err} then OK", "FLAKY"))
-            else:
-                # Survived the re-query, so stay LOUD. Two failed reads mean this check
-                # is BLIND to the group, which is not the same thing as green. Never let
-                # an unreadable resource print as a clean one.
-                rows.append((lst["key"], gk,
-                             f"GET-FAIL {err} then {group_err(grp)}", "DRIFT"))
-                drift += 1
-                continue
+        grp, err = live_group(gk, token)
+        if grp is None:
+            # Every read failed, so stay LOUD: BLIND is not the same thing as green, and an
+            # unreadable resource must never print as a clean one. A failed READ is not
+            # evidence of a wrong REGISTRY either, which is why the reads repeat first
+            # (live_group). This branch used to count a single hiccup as DRIFT, and a hiccup
+            # on any of the grouped listings printed NEEDS ATTENTION with the store in sync.
+            rows.append((lst["key"], gk, f"GET-FAIL {err}", "DRIFT"))
+            drift += 1
+            continue
+        if err != "-" and not quiet:
+            rows.append((lst["key"], gk, f"FLAKY GET-FAIL {err} then OK", "FLAKY"))
         live = set(grp.get("variantSKUs") or [])
         missing = sorted(tier_skus - live)
         extra = sorted(live - tier_skus)
         if missing:
+            # A 200 whose body carries no variantSKUs is one more read that is not evidence.
+            # MEASURED 2026-09-26: one verify.py run reported NOT IN GROUP for all four SKUs
+            # of kids-snorkel-set, and the same group then answered with all four on four
+            # straight GETs. Second read before crying drift, same rule as check_titles.
+            ok2, grp2 = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{gk}", token)
+            live2 = set(grp2.get("variantSKUs") or []) if ok2 else set()
+            if ok2 and not (tier_skus - live2):
+                rows.append((lst["key"], gk,
+                             f"FLAKY {len(live)} then {len(live2)} variantSKUs", "FLAKY"))
+                continue
             rows.append((lst["key"], gk, f"NOT IN GROUP: {', '.join(missing)}", "DRIFT"))
             drift += 1
         elif extra:
@@ -639,11 +683,14 @@ def _run():
             label = f"{lst['key']} / {t['tier']}"
             live_prices = set()
             for oid in t["offers"]:
-                ok, off = L.api("GET", f"/sell/inventory/v1/offer/{oid}", token)
-                if not ok:
-                    rows.append((f"{label} [{oid}]", want, "GET-FAIL", "ERROR"))
+                off, err = live_offer(oid, token)
+                if off is None:
+                    rows.append((f"{label} [{oid}]", want, f"GET-FAIL {err}", "ERROR"))
                     drift += 1
                     continue
+                if err != "-":
+                    # Failed once, answered on the retry. Named, NOT drift: see live_offer.
+                    rows.append((f"{label} [{oid}]", want, f"FLAKY {err} then OK", "FLAKY"))
                 seen[oid] = off
                 p = off.get("pricingSummary", {}).get("price", {}).get("value")
                 live_prices.add(p)
