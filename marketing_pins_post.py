@@ -60,9 +60,10 @@ the public can see. No token, scope or header change fixes this; it is an app-le
     and it requires: Trial already approved; a VIDEO RECORDING of the app completing an action
     through the OAuth flow (a screen recording of a terminal run IS accepted); and a publicly
     reachable privacy policy on a domain associated with the app. Reviews are periodic.
-  - UNTIL THEN, real public pins come from `pinterest_pins_ui.py`, which drives the web UI and
-    needs no API at all. It is UNPROVEN and needs a desktop, but it is the only path that puts a
-    public pin on a board today.
+  - UNTIL THEN, real public pins go by hand from docs/marketing/pinterest_pins.md. The web-UI
+    driver scripts (pinterest_pins_ui.py, pinterest_audit.py) were PARKED 2026-09-26: Pinterest's
+    developer guidelines prohibit automated browsing outside the API, and the Standard-access
+    application (submitted 2026-09-26) is under review. The API path below is the future.
   - DO NOT "test" the tier by loosening scopes or re-running OAuth. It was measured once.
 
 SAFE BY DEFAULT:
@@ -83,6 +84,17 @@ DESIGN PINS (the P3/P8 layout test, added 2026-09-26):
   - --sandbox posts to api-sandbox.pinterest.com and does NOT write the state file: a sandbox
     entity must not mark a real post as done.
   - Every posted pin is read back (board AND link) before the next; any failure STOPS the batch.
+
+SANDBOX TESTING (added 2026-09-26; sandbox needs its OWN token, production tokens 401 there):
+    python marketing_pins_post.py --sandbox --list-boards        # read-only; may show NO boards
+    python marketing_pins_post.py --sandbox --create-board "Wavebreak8 Sandbox Test"
+    python marketing_pins_post.py --designs --sandbox --commit --max 1 --board-id <board id>
+  - Sandbox is a SEPARATE universe: production boards are invisible there (measured 2026-09-26:
+    GET /boards answered 200 and EMPTY) and a production board id cannot receive a sandbox pin.
+    So a sandbox batch needs its own board first, and --board-id points the batch at it.
+  - Sandbox pins are visible only to the app owner. Nothing there touches the real store.
+  - --create-board without --sandbox writes a board on the LIVE profile, so it needs an owner
+    yes first, like any other write to the live store.
 
 NO em dashes anywhere (project rule).
 """
@@ -166,6 +178,19 @@ def list_boards():
     print("\nYour Pinterest boards (copy ids into BOARDS):")
     for b in resp.get("items", []):
         print(f"  {b.get('id')}  {b.get('name')}")
+
+
+def create_board(name):
+    """Create a board on whichever host API_BASE points at. For sandbox testing: sandbox boards
+    are separate entities, so a sandbox pin needs a sandbox board first."""
+    tok = sandbox_token() if API_BASE == SANDBOX_API else pin_token()
+    ok, resp = pin_api("POST", "/boards", tok, {
+        "name": name,
+        "description": "Sandbox test board for design pin batches. Separate from production.",
+    })
+    if not ok:
+        sys.exit("Could not create board - check token scope (boards:write).")
+    print(f"\nCreated board {resp.get('id')}  {resp.get('name')!r}")
 
 
 def load_state():
@@ -271,7 +296,7 @@ def build_design_pin(board_id, b64, hook, desc, tags, link):
     }
 
 
-def design_batch(commit, sandbox, only, style, max_n, force):
+def design_batch(commit, sandbox, only, style, max_n, force, board_override=None):
     """Post up to max_n designed pins from the queue. STOPS on the first failure or bad
     read-back, because a half-verified batch is worse than a small one."""
     state = load_state()
@@ -303,7 +328,7 @@ def design_batch(commit, sandbox, only, style, max_n, force):
         if not c or not lst:
             print("  SKIP: no COPY entry or listing for this key.")
             continue
-        board_id = BOARDS.get(c["board"], "")
+        board_id = board_override or BOARDS.get(c["board"], "")
         if not board_id:
             print("  SKIP: board id not filled in BOARDS. Run --list-boards.")
             continue
@@ -311,7 +336,8 @@ def design_batch(commit, sandbox, only, style, max_n, force):
             print(f"  SKIP: image not found: {img}")
             continue
         link = f"https://www.ebay.com/itm/{lst['itemId']}"
-        print(f"  board: {c['board']!r} id={board_id}")
+        board_label = f"OVERRIDE id={board_id}" if board_override else f"{c['board']!r} id={board_id}"
+        print(f"  board: {board_label}")
         print(f"  image: {img.name} ({round(img.stat().st_size / 1024)} KB)")
         print(f"  title: {c['hook']}")
         print(f"  link : {link}")
@@ -355,6 +381,9 @@ def main():
     if "--list-boards" in args:
         list_boards()
         return
+    if "--create-board" in args:
+        create_board(args[args.index("--create-board") + 1])
+        return
     commit = "--commit" in args
     force = "--force" in args
     only = None
@@ -368,8 +397,11 @@ def main():
         max_n = int(args[args.index("--max") + 1])
     elif designs:
         max_n = 2
+    board_override = None
+    if "--board-id" in args:
+        board_override = args[args.index("--board-id") + 1]
     if designs:
-        design_batch(commit, sandbox, only, style, min(max_n, 3), force)
+        design_batch(commit, sandbox, only, style, min(max_n, 3), force, board_override)
         return
 
     data = json.loads(LISTINGS.read_text(encoding="utf-8"))
@@ -440,8 +472,9 @@ def main():
                 print("  Sandbox pins, visible to the creator alone. Real public pins need")
                 print("  STANDARD access (My apps > the app > Upgrade, needs a demo video of the")
                 print("  OAuth flow and a public privacy policy).")
-                print("  Use the web-UI fallback for public pins today:")
-                print("      python pinterest_pins_ui.py --commit --max 1")
+                print("  Standard access was SUBMITTED 2026-09-26 and is under review. Until it")
+                print("  lands, public pins go out by hand from docs/marketing/pinterest_pins.md")
+                print("  (the web-UI scripts are parked).")
                 print("  Not retrying: a tier refusal does not change between runs.")
                 return
             missing = []

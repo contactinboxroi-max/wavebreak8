@@ -185,6 +185,15 @@ gets a 401 there. One owner consent gets it:
 `python pinterest_scope_grant.py url --serve --sandbox`. The first real batch posts only after
 Standard access is granted.
 
+**SANDBOX-TESTED 2026-09-26, END TO END, WITH THE OWNER'S ONE CONSENT CLICK.** Sandbox is a
+separate universe: the sandbox board list came back 200 and empty, because production boards do
+not exist there. So a test board was created on the sandbox (--create-board; "Wavebreak8 Sandbox
+Test", id 1124774144377498501), and one design pin (pro-dive-kit P3a) went through: POST /pins
+answered 201, the read-back matched board and link, and the state file was NOT written, because a
+sandbox entity must never mark a real post as done. The posting path is therefore proven and waits
+only on Standard access. Re-run the test any time with:
+`python marketing_pins_post.py --designs --sandbox --commit --max 1 --board-id 1124774144377498501`
+
 ---
 
 ## 5. Pinterest - the free, evergreen, off-eBay traffic channel
