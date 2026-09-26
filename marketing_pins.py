@@ -284,16 +284,12 @@ def main():
         url = f"https://www.ebay.com/itm/{lst['itemId']}"
         lines.append(f"| {i} | {key} | {c['hook']} | {c['board']} | {url} |")
 
-    lines += ["", "---", "", "## POST THESE FIRST (copy-paste, 2 to 3 a day)", ""]
+    lines += ["", "---", "", "## POST THESE FIRST (after Standard access, 2 to 3 a day)", ""]
     lines += [
-        "**WHY THESE, AND WHY BY HAND.** Until Pinterest grants Standard access, pins go up by",
-        "hand (docs/marketing/growth_sop.md, supervised batches). These are the four singles",
-        "published 2026-09-26: the newest listings, the ones that most need exposure, and a sale",
-        "on any of them counts toward charter goal 3.",
-        "",
-        "1. Open https://www.pinterest.com/pin-builder/",
-        "2. Paste the Destination URL. Pinterest pulls the listing image automatically.",
-        "3. Pick the board from the list below, paste the Description and Tags, publish.",
+        "**WHY THESE.** The four singles published 2026-09-26: the newest listings, the ones that",
+        "most need exposure, and a sale on any of them counts toward charter goal 3. **NOTHING POSTS",
+        "BY HAND** (owner, 2026-09-26): these go first through `marketing_pins_post.py` once",
+        "Pinterest grants Standard access, as a supervised batch (docs/marketing/growth_sop.md).",
         "",
     ]
     first = [k for k in ("car_seat_gap_filler_2pc_black", "door_draft_stopper_36in_black",

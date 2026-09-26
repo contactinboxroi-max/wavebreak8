@@ -149,3 +149,10 @@ hold reads the keys and end date of the charter freeze `kits-2026-10-16`, so it 
 `marketing_pins.held_keys()` leaves those listings off `docs/marketing/pinterest_pins.md`, and
 `pinterest_post_schedule.py` does not list their pins as due. Pin copy for the eight live singles
 was written the same day, each held to its record's honesty note.
+**2026-09-26, LATER THE SAME DAY: NO PINS BY HAND. POSTING WAITS FOR STANDARD ACCESS.** The
+owner's words: "I decided to wait for Pinterest's approval because I don't want to list these by
+hand." This replaces the manual queue as the route to public pins; the supervised-batch rule in
+`docs/marketing/growth_sop.md` is unchanged and applies once `marketing_pins_post.py` can post.
+**Stated cost:** goal 6 counts from 2026-09-26 toward 2026-11-15, so every day of review is a day
+with no new pins, and no new pin traffic reaches the goal 3 listings until approval. The goals
+are not changed. The calendar item `pinterest-standard-access-check` asks weekly.
