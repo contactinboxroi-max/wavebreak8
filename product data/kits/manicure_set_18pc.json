@@ -1,0 +1,141 @@
+{
+  "_note": "Stamped from _templates/kit.json 2026-09-26. A single product from the daily feedback batch, not a kit. Builder: manicure_set_apply.py. Card 4c746ccd, owner's yes 2026-09-26 ('Yes 1, 2 and 3.').",
+  "key": "manicure_set_18pc_green",
+  "sku": "MANICURE-SET-18PC",
+  "status": "PLANNED",
+  "categoryId": "11872",
+  "_categoryNote": "Trading GetItem 2026-09-26: all three selling comps sit in 11872 Health & Beauty: Nail Care, Manicure & Pedicure: Nail Care Tools: Manicure & Pedicure Tools & Kits (398246577614, 204064600839, 800701694527), and none of them carries an item specific.",
+  "buildStructure": "Single-SKU, the SET086-18pcs set option only.",
+  "persona": {
+    "who": "A US buyer who wants a full nail care kit at home, often as a gift. Buys on the number of tools and the case.",
+    "derivedFrom": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age): 202 active, 50% of the sampled 20 sell, 13.0 units a month across them.",
+    "painPoints": ["Paying for single clippers and files one at a time", "Loose tools in a drawer"],
+    "buyingTriggers": ["Eighteen tools in one case", "A case that holds everything"],
+    "listingImplications": {
+      "hero": "The 18-piece option's own photo: the open case with its tools on white.",
+      "copy": "'18 Piece Manicure Pedicure Set' leads, with the piece count, as the selling comps title it.",
+      "size": "The supplier sells this case as a 7, 10, 12 and 18 piece set, so the count is stated on the chart frame and in the copy.",
+      "aspects": "Brand, MPN, Type, Color and Material. The lane's comps carry no item specifics."
+    }
+  },
+  "plannedPrice": "16.99",
+  "priceLadder": {
+    "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis.",
+    "16.99_ad2_worst": {"net": 3.22, "margin": 19.0, "ad": 0.02, "buyerTax": 0.135},
+    "16.99_ad2_notax": {"net": 4.81, "margin": 28.3, "ad": 0.02, "buyerTax": 0},
+    "16.99_ad12_worst": {"net": 1.29, "margin": 7.6, "ad": 0.12, "buyerTax": 0.135},
+    "16.99_ad12_notax": {"net": 3.11, "margin": 18.3, "ad": 0.12, "buyerTax": 0},
+    "13.97_ad2_worst": {"net": 1.08, "margin": 7.7, "ad": 0.02, "buyerTax": 0.135}
+  },
+  "_priceNote": "Card 4c746ccd: $16.99 at 2%, a price the photo-matched seller asks (2 sold in 53 days). The lane's usual (median sold) is $13.97, where it still clears the floor at $1.08. The two sellers under $10 are near-dead (32 sales in 1,509 days and 1 sale in 91 days).",
+  "costBeforeTax": 8.91,
+  "_costNote": "AliExpress API read 2026-09-26: option SET086-18pcs set $6.92 (list $20.96, no one-per-buyer limit), freight CAINIAO_FULFILLMENT_STD $1.99, CN 6-10 days, stock 180. OURINER High-Quality Store, 8,216 evaluations at 4.5 stars, 10,000+ orders on the listing.",
+  "landedTotalEst": 10.11,
+  "_landedNote": "Cost before tax plus the charter's worst-case buyer tax (13.5%). An API price, not a signed-in cart: the owner checks the cart at the first real order (owner decision 2026-09-24).",
+  "score": {
+    "price": 16.99,
+    "cost": 8.91,
+    "net": 3.22,
+    "margin": 19.0,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, at the proposed price and at the lane's usual sold price.",
+    "flags": [
+      "the lane is quiet: median seller 0.3 a month",
+      "the supplier's gallery carries an OURINER brand mark and a German flag, and one frame prints 217 g against the spec's 0.114 kg: none of it is used",
+      "the supplier's option NAME for the 18 piece set says Red while its own option photo is a green case: the photo is the authority, so the listing says green"
+    ]
+  },
+  "components": [
+    {
+      "name": "18 piece manicure and pedicure set, stainless steel tools, green case",
+      "role": "MAIN",
+      "supplierItem": "1005007456970647",
+      "supplierUrl": "https://www.aliexpress.us/item/1005007456970647.html",
+      "isChoice": true,
+      "trust": "OURINER High-Quality Store, 8,216 evaluations at 4.5 stars, 10,000+ orders. Choice item.",
+      "variantPick": "SET086-18pcs set",
+      "priceUsdTaxIn": null,
+      "_priceNote": "$6.92 before tax, API read 2026-09-26, ship-to US, USD.",
+      "_blastRadius": "Used by this listing only.",
+      "images": [
+        "https://ae01.alicdn.com/kf/Sa3623ef1e9bd4476a9a9daddd442efb2x.jpg",
+        "https://ae01.alicdn.com/kf/S03f70a40f33f42efbbfc0d5a919fb66eo.jpg",
+        "https://ae01.alicdn.com/kf/S7dcb041097bf42299bc28f713dfeb9e8d.jpg"
+      ]
+    }
+  ],
+  "listingCopy": {
+    "title": "18 Piece Manicure Pedicure Set Stainless Steel Nail Clippers Kit Green Case",
+    "titleLen": 76,
+    "angle": "Eighteen nail tools in one case with elastic straps, at a gift price.",
+    "_honestyNote": "No brand, no Germany, no German steel, no sterilisation, no professional or salon claim, no rust proofing and no dishwasher claim. The set has 18 tools and the case is the green one its own option photo shows. The supplier's own pack chart (7, 10, 12, 18) is on the gallery with a line saying this listing is the 18 piece set."
+  },
+  "buildPlan": {
+    "images": "compose_manicure_set_images.py: hero (the 18-piece option photo, no text), value (the nipper close-up and four facts), count (the supplier's own pack-size chart with the honesty lines).",
+    "video": "None.",
+    "weight": "Package 0.114 kg (supplier spec record). One supplier frame prints 217 g, which disagrees, so no weight is claimed in the listing.",
+    "publish": "Dry run, then --stage and GET-verify the draft, then --commit (card 4c746ccd).",
+    "readyBlocks": {
+      "listingsJsonEntry": {
+        "key": "manicure_set_18pc_green",
+        "itemId": "AFTER-PUBLISH",
+        "title": "18 Piece Manicure Pedicure Set Stainless Steel Nail Clippers Kit Green Case",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single",
+            "price": "16.99",
+            "landed": 10.11,
+            "costBeforeTax": 8.91,
+            "skus": ["MANICURE-SET-18PC"],
+            "offers": ["AFTER-PUBLISH"]
+          }
+        ],
+        "promotedPct": 0.02
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "AFTER-PUBLISH",
+        "title": "18 Piece Manicure Pedicure Set Stainless Steel Nail Clippers Kit Green Case",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single, $16.99, SKU MANICURE-SET-18PC",
+            "sku": "MANICURE-SET-18PC",
+            "components": [
+              {
+                "name": "18 piece manicure and pedicure set, stainless steel tools, green case",
+                "supplierUrl": "https://www.aliexpress.us/item/1005007456970647.html",
+                "cost": 6.92,
+                "isChoice": true,
+                "variantPick": "SET086-18pcs set (NOT SET086-7pcs, NOT SET086-10pcs, NOT SET086-12pcs)",
+                "note": "OURINER High-Quality Store. Stock was 180 on 2026-09-26."
+              }
+            ],
+            "cartRule": "One Choice cart, one item, $6.92 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+    ]
+  },
+  "laneEvidence": {
+    "window": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age), not SOLD data.",
+    "scouted": [
+      {
+        "query": "18 piece manicure pedicure set nail clippers case",
+        "active": 202,
+        "sellShare": 0.5,
+        "unitsPerMonthInSample": 13.0,
+        "usualSoldPrice": 13.97,
+        "exactMatch": "398246577614 $16.99 (2 sold in 53 days); 204064600839 $9.89 (32 in 1,509 days); 398246577614 shows the same 18-tool set with a cream case",
+        "verdict": "PASS at $16.99"
+      }
+    ],
+    "methodNote": "Photo-matched on the tool set: the supplier's 18-piece option photo shows the same 18 tools and layout as the $16.99 comp, in a different case colour."
+  },
+  "listed": false,
+  "liveItemId": null,
+  "liveOfferId": null
+}

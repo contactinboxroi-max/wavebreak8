@@ -1,0 +1,142 @@
+{
+  "_note": "Stamped from _templates/kit.json 2026-09-26. A single product from the daily feedback batch, not a kit. Builder: knife_sharpener_apply.py. Card 775ac93f, owner's yes 2026-09-26 ('Yes 1, 2 and 3.').",
+  "key": "knife_sharpener_4stage_red",
+  "sku": "KNIFE-SHARPENER-4STAGE",
+  "status": "PLANNED",
+  "categoryId": "116005",
+  "_categoryNote": "Trading GetItem 2026-09-26: the photo-matched comp 158215848088 and the score comp 358735599084 sit in 116005 Home & Garden: Kitchen, Dining & Bar: Kitchen Tools & Gadgets: Sharpeners; a third comp 407187237667 sits in 42290 Tools & Workshop Equipment: Sharpening Tools. No comp carries an item specific. NOTE for the next one: 45220 (Hair Accessories) answered 25019, gated for this account, on the claw clip card the same day.",
+  "buildStructure": "Single-SKU, the Red option only.",
+  "persona": {
+    "who": "A US home cook who wants a knife sharp enough to cut again without buying an electric tool or learning to use a whetstone.",
+    "derivedFrom": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age): 651 active, 50% of the sampled 20 sell, 14.0 units a month across them.",
+    "painPoints": ["Blunt knives in the block", "Whetstones need skill and time"],
+    "buyingTriggers": ["Four slots in one tool", "A base that does not slide"],
+    "listingImplications": {
+      "hero": "The supplier's counter shot: the sharpener on a board, no text.",
+      "copy": "'4 Stage Kitchen Knife Sharpener' leads, as the selling comps title it.",
+      "size": "No dimensions are printed on the supplier's record, so the listing states none.",
+      "aspects": "Brand, MPN, Type, Color and Material. Material is left to the photo because the spec says Other."
+    }
+  },
+  "plannedPrice": "7.99",
+  "priceLadder": {
+    "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis.",
+    "7.99_ad2_worst": {"net": 1.8, "margin": 22.5, "ad": 0.02, "buyerTax": 0.135},
+    "7.99_ad2_notax": {"net": 2.5, "margin": 31.3, "ad": 0.02, "buyerTax": 0},
+    "7.99_ad12_worst": {"net": 0.89, "margin": 11.1, "ad": 0.12, "buyerTax": 0.135},
+    "7.99_ad12_notax": {"net": 1.7, "margin": 21.3, "ad": 0.12, "buyerTax": 0},
+    "8.52_ad2_worst": {"net": 2.23, "margin": 26.2, "ad": 0.02, "buyerTax": 0.135},
+    "6.99_ad2_worst": {"net": 1.23, "margin": 17.6, "ad": 0.02, "buyerTax": 0.135},
+    "4.99_ad2_worst": {"net": -1.19, "margin": -23.8, "ad": 0.02, "buyerTax": 0.135}
+  },
+  "_priceNote": "Card 775ac93f: $7.99 at 2%, below the lane's usual (median sold) $8.52 where it nets $2.23, and above the $6.99 seller (3 sold in 34 days) where the floor is $1.23. The two cheapest sellers at $4.19 and $4.99 move the most units and are the ones this price cannot meet; it loses $1.19 at $4.99.",
+  "costBeforeTax": 3.84,
+  "_costNote": "AliExpress API read 2026-09-26: option Red $1.85 (list $4.11, no one-per-buyer limit), freight CAINIAO_FULFILLMENT_STD $1.99, CN 6-10 days, stock 2,209. Shop1103515678 Store, 9,309 evaluations at 4.4 stars, 10,000+ orders on the listing.",
+  "landedTotalEst": 4.36,
+  "_landedNote": "Cost before tax plus the charter's worst-case buyer tax (13.5%). An API price, not a signed-in cart: the owner checks the cart at the first real order (owner decision 2026-09-24).",
+  "score": {
+    "price": 7.99,
+    "cost": 3.84,
+    "net": 1.8,
+    "margin": 22.5,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, at the proposed price, at $6.99 and at the lane's median of $8.52.",
+    "flags": [
+      "the cheapest moving sellers ask $4.19 and $4.99, where this cost loses $1.19 or more",
+      "no dimensions or angle guide are on the supplier's record, so the copy states none",
+      "the spec says Material Other and Metal Type Aluminum alloy while the photos show steel-coloured cutters, so no metal is named"
+    ]
+  },
+  "components": [
+    {
+      "name": "4 stage kitchen knife sharpener, hand held, red and black, anti-slip base",
+      "role": "MAIN",
+      "supplierItem": "1005007062364830",
+      "supplierUrl": "https://www.aliexpress.us/item/1005007062364830.html",
+      "isChoice": true,
+      "trust": "Shop1103515678 Store, 9,309 evaluations at 4.4 stars, 10,000+ orders. Choice item.",
+      "variantPick": "Red",
+      "priceUsdTaxIn": null,
+      "_priceNote": "$1.85 before tax, API read 2026-09-26, ship-to US, USD.",
+      "_blastRadius": "Used by this listing only.",
+      "images": [
+        "https://ae01.alicdn.com/kf/Sdc0e2fd97502488c9e4f5ebf28239d78M.jpg",
+        "https://ae01.alicdn.com/kf/S79b2831bea384e88a9b8be7abe058524n.jpg"
+      ]
+    }
+  ],
+  "listingCopy": {
+    "title": "4 Stage Kitchen Knife Sharpener Handheld Non Slip Base Red and Black",
+    "titleLen": 68,
+    "angle": "One hand-held tool with four slots, so a dull knife is a few strokes away from cutting.",
+    "_honestyNote": "No metal named, no slot function named (nothing calls a slot fine or coarse), no tungsten, ceramic or diamond, no angle guide, no claim to sharpen every knife, and no Eco-Friendly wording. Four slots and an anti-slip base are on the supplier's own photos and its option title. The listing says it is not an electric sharpener."
+  },
+  "buildPlan": {
+    "images": "compose_knife_sharpener_images.py: hero (the supplier's counter shot), value (the underside with the four slots and the anti-slip pads, four facts), slots (a zoom on the cutters with the honesty lines).",
+    "video": "None.",
+    "weight": "Package 0.096 kg (supplier record).",
+    "publish": "Dry run, then --stage and GET-verify the draft, then --commit (card 775ac93f).",
+    "readyBlocks": {
+      "listingsJsonEntry": {
+        "key": "knife_sharpener_4stage_red",
+        "itemId": "AFTER-PUBLISH",
+        "title": "4 Stage Kitchen Knife Sharpener Handheld Non Slip Base Red and Black",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single",
+            "price": "7.99",
+            "landed": 4.36,
+            "costBeforeTax": 3.84,
+            "skus": ["KNIFE-SHARPENER-4STAGE"],
+            "offers": ["AFTER-PUBLISH"]
+          }
+        ],
+        "promotedPct": 0.02
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "AFTER-PUBLISH",
+        "title": "4 Stage Kitchen Knife Sharpener Handheld Non Slip Base Red and Black",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single, $7.99, SKU KNIFE-SHARPENER-4STAGE",
+            "sku": "KNIFE-SHARPENER-4STAGE",
+            "components": [
+              {
+                "name": "4 stage kitchen knife sharpener, hand held, red and black",
+                "supplierUrl": "https://www.aliexpress.us/item/1005007062364830.html",
+                "cost": 1.85,
+                "isChoice": true,
+                "variantPick": "Red",
+                "note": "Shop1103515678 Store. Stock was 2,209 on 2026-09-26."
+              }
+            ],
+            "cartRule": "One Choice cart, one item, $1.85 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+    ]
+  },
+  "laneEvidence": {
+    "window": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age), not SOLD data.",
+    "scouted": [
+      {
+        "query": "4 stage knife sharpener kitchen manual",
+        "active": 651,
+        "sellShare": 0.5,
+        "unitsPerMonthInSample": 14.0,
+        "usualSoldPrice": 8.52,
+        "exactMatch": "158215848088 $6.99 (3 sold in 34 days, photo-matched to this unit); 407187237667 $4.99 (3 in 24 days); 358735599084 $9.89 (Longzon, a brand, 7 in 88 days); 137490397449 $4.19 (5 in 81 days)",
+        "verdict": "PASS at $7.99"
+      }
+    ],
+    "methodNote": "Photo-matched on the mould: the supplier's Red option photo and the $6.99 seller's photo show the same red and black hand-held unit with the four slots and the anti-slip base."
+  },
+  "listed": false,
+  "liveItemId": null,
+  "liveOfferId": null
+}

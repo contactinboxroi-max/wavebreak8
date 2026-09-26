@@ -1,0 +1,141 @@
+{
+  "_note": "Stamped from _templates/kit.json 2026-09-26. A single product from the daily feedback batch, not a kit. Builder: claw_clips_apply.py. Card 24975d06, owner's yes 2026-09-26 ('Yes 1, 2 and 3.'). BLOCKED, NOT PUBLISHED: publishing answered 25019 'Your account isn't currently approved to list items in this high-risk category' for 45220, and 22 of 25 live comps for this product sit in that one leaf. The card was voided and the draft offer is left unpublished. The build is otherwise complete, so if the account is ever approved for that tree this can be published after a new card.",
+  "key": "claw_clips_4pk_assorted",
+  "sku": "CLAW-CLIPS-4PK",
+  "status": "BLOCKED (category 45220 gated, 25019)",
+  "categoryId": "45220",
+  "_categoryNote": "Trading GetItem 2026-09-26: all three selling comps sit in 45220 Clothing, Shoes & Accessories: Women: Women's Accessories: Hair Accessories (137630294499, 377298135023, 357923254125), and none of them carries an item specific.",
+  "buildStructure": "Single-SKU, the 4PCS option only.",
+  "persona": {
+    "who": "A US buyer with long or thick hair who wants a large clip that holds a twist or a bun. Buys on the size and the colour.",
+    "derivedFrom": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age): 142 active, 40% of the sampled 20 sell, 4.9 units a month across them.",
+    "painPoints": ["Small clips that slip out of thick hair", "Paying salon prices for a claw clip"],
+    "buyingTriggers": ["5 inch clips, larger than the common 4 inch", "Four clips in one pack"],
+    "listingImplications": {
+      "hero": "The clip worn in a bun with its four colourways beside it.",
+      "copy": "'4 Pack 5 Inch Extra Large Claw Clips' leads, as the selling comps title it.",
+      "size": "5.0 inches from the supplier's own comparison chart, which is the frame that carries the measurement.",
+      "aspects": "Brand, MPN, Type, Color and Material. Color is Multicolor because the option is an assorted pack."
+    }
+  },
+  "plannedPrice": "12.99",
+  "priceLadder": {
+    "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis.",
+    "12.99_ad2_worst": {"net": 2.38, "margin": 18.3, "ad": 0.02, "buyerTax": 0.135},
+    "12.99_ad2_notax": {"net": 3.59, "margin": 27.6, "ad": 0.02, "buyerTax": 0},
+    "12.99_ad12_worst": {"net": 0.91, "margin": 7.0, "ad": 0.12, "buyerTax": 0.135},
+    "12.99_ad12_notax": {"net": 2.3, "margin": 17.7, "ad": 0.12, "buyerTax": 0},
+    "9.76_ad2_worst": {"net": 0.1, "margin": 1.0, "ad": 0.02, "buyerTax": 0.135}
+  },
+  "_priceNote": "Card 24975d06: $12.99 at 2%. The photo-matched unbranded comp asks $14.38 (2 sold in 40 days) and a second asks $12.05. The three cheap sellers at $9.11 to $9.76 are all one brand (Minmunjiu), and at $9.76 the floor is only $0.10, which is why the price sits between the two unbranded sellers instead.",
+  "costBeforeTax": 6.8,
+  "_costNote": "AliExpress API read 2026-09-26: option 4PCS $4.81 (list $15.07, no one-per-buyer limit), freight CAINIAO_FULFILLMENT_STD $1.99, CN 8-13 days, stock 801. NanliAccessory Apparel Accessories Store, 432 evaluations at 4.4 stars, 800+ orders on the listing. The 1PC option is $2.03 with stock 1,979 if a single clip is ever wanted.",
+  "landedTotalEst": 7.72,
+  "_landedNote": "Cost before tax plus the charter's worst-case buyer tax (13.5%). An API price, not a signed-in cart: the owner checks the cart at the first real order (owner decision 2026-09-24).",
+  "score": {
+    "price": 12.99,
+    "cost": 6.8,
+    "net": 2.38,
+    "margin": 18.3,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, at the proposed price and at the median sold price of $12.04.",
+    "flags": [
+      "thin demand: 4.9 units a month across the sampled lane",
+      "the three cheapest sellers are one brand and each moves about one a month at $9.11 to $9.76, where the floor is at or under $0.10",
+      "the colour mix is assorted, so the listing says so rather than naming a colour"
+    ]
+  },
+  "components": [
+    {
+      "name": "Claw hair clips, 4 pack, 5 inch extra large, matte, assorted colours",
+      "role": "MAIN",
+      "supplierItem": "1005006393537564",
+      "supplierUrl": "https://www.aliexpress.us/item/1005006393537564.html",
+      "isChoice": true,
+      "trust": "NanliAccessory Apparel Accessories Store, 432 evaluations at 4.4 stars, 800+ orders. Choice item.",
+      "variantPick": "4PCS",
+      "priceUsdTaxIn": null,
+      "_priceNote": "$4.81 before tax, API read 2026-09-26, ship-to US, USD.",
+      "_blastRadius": "Used by this listing only.",
+      "images": [
+        "https://ae01.alicdn.com/kf/S29b97608a99f404dae57afe18b47078dP.jpg",
+        "https://ae01.alicdn.com/kf/Sd438f253fb934a46a38d69f4e26dc122V.jpg",
+        "https://ae01.alicdn.com/kf/Sd64c95a3bdd84fe7accb9b8043a5e63ay.jpg"
+      ]
+    }
+  ],
+  "listingCopy": {
+    "title": "4 Pack 5 Inch Extra Large Claw Clips for Thick Hair Matte Assorted Colors",
+    "titleLen": 73,
+    "angle": "Four large matte clips in one pack, sized to hold a bun.",
+    "_honestyNote": "No non-slip or strength claim, no high quality or premium wording, no material beyond Plastic (one of the supplier's own callouts says rubber, so the copy says neither), and no claim to suit every hair type. The pack is four clips in assorted colours and the listing says the mix can differ."
+  },
+  "buildPlan": {
+    "images": "compose_claw_clips_images.py: hero (the worn clip and its colourways, no text), value (the measured clip cropped from the supplier's own size chart with the 5.0 inch line, four facts), colours (the four colourways with the honesty line about the assorted mix).",
+    "video": "None.",
+    "weight": "Package 0.062 kg (supplier record).",
+    "publish": "Dry run, then --stage and GET-verify the draft, then --commit (card 24975d06).",
+    "readyBlocks": {
+      "listingsJsonEntry": {
+        "key": "claw_clips_4pk_assorted",
+        "itemId": "AFTER-PUBLISH",
+        "title": "4 Pack 5 Inch Extra Large Claw Clips for Thick Hair Matte Assorted Colors",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single",
+            "price": "12.99",
+            "landed": 7.72,
+            "costBeforeTax": 6.8,
+            "skus": ["CLAW-CLIPS-4PK"],
+            "offers": ["AFTER-PUBLISH"]
+          }
+        ],
+        "promotedPct": 0.02
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "AFTER-PUBLISH",
+        "title": "4 Pack 5 Inch Extra Large Claw Clips for Thick Hair Matte Assorted Colors",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single, $12.99, SKU CLAW-CLIPS-4PK",
+            "sku": "CLAW-CLIPS-4PK",
+            "components": [
+              {
+                "name": "Claw hair clips, 4 pack, 5 inch, matte, assorted colours",
+                "supplierUrl": "https://www.aliexpress.us/item/1005006393537564.html",
+                "cost": 4.81,
+                "isChoice": true,
+                "variantPick": "4PCS (NOT the 1PC options)",
+                "note": "NanliAccessory Apparel Accessories Store. Stock was 801 on 2026-09-26."
+              }
+            ],
+            "cartRule": "One Choice cart, one item, $4.81 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+    ]
+  },
+  "laneEvidence": {
+    "window": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age), not SOLD data.",
+    "scouted": [
+      {
+        "query": "5 inch extra large claw clips thick hair 4 pack",
+        "active": 142,
+        "sellShare": 0.4,
+        "unitsPerMonthInSample": 4.9,
+        "usualSoldPrice": 12.04,
+        "exactMatch": "137630294499 $14.38 unbranded (2 sold in 40 days); 357923254125 $12.05 (3 in 311 days); 377298135023, 198464855245 and 407029692812 are the same clip from one brand at $9.11 to $9.76",
+        "verdict": "PASS at $12.99"
+      }
+    ],
+    "methodNote": "Photo-matched on the mould: the supplier's 4-piece option photo and the unbranded seller's photo show the same clip, with the same 5.0 x 2.1 in body, inner ribbed jaw and window cut-out."
+  },
+  "listed": false,
+  "liveItemId": null,
+  "liveOfferId": null
+}
