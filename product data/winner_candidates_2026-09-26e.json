@@ -1,0 +1,55 @@
+[
+ {
+  "key": "mesh-sink-strainer",
+  "q": "kitchen sink strainer mesh basket stainless steel stopper",
+  "must": [
+   "mesh"
+  ],
+  "must_not": [
+   "corner",
+   "bathroom",
+   "sink drain snake"
+  ],
+  "ae_kw": "kitchen sink strainer mesh basket stopper stainless",
+  "ae_must": [
+   "mesh"
+  ],
+  "why": "the AliExpress 2Set strainer (1005007532301365, $1.98, 4,000 orders) is a MESH basket; the sunk-strainer lane's volume seller is the hole-type basket, so this reads the mesh product's own lane"
+ },
+ {
+  "key": "collapsible-dog-bowl-single",
+  "q": "collapsible dog bowl silicone single travel portable",
+  "must": [
+   "bowl"
+  ],
+  "must_not": [
+   "2 in 1",
+   "2-in-1",
+   "slow feeder",
+   "elevated",
+   "stainless"
+  ],
+  "ae_kw": "collapsible dog bowl silicone portable travel",
+  "ae_must": [
+   "bowl"
+  ],
+  "why": "read the collapsible-dog-bowl lane without the 2-in-1 head seller, to see what a plain single bowl actually sells for"
+ },
+ {
+  "key": "vacuum-storage-bag",
+  "q": "vacuum storage bags compression clothes space saver",
+  "must": [
+   "vacuum"
+  ],
+  "must_not": [
+   "food",
+   "sealer",
+   "mason jar"
+  ],
+  "ae_kw": "vacuum storage bag compression clothes blanket",
+  "ae_must": [
+   "vacuum"
+  ],
+  "why": "AliExpress best-seller direction, a fresh keyword: the supplier side has 10,000-order listings and the item is a multi-pack, the shape the two 2026-09-25 passes had"
+ }
+]

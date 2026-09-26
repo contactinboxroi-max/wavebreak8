@@ -1,0 +1,53 @@
+[
+ {
+  "key": "expanding-hose-25ft",
+  "q": "expanding water hose flexible 25 ft",
+  "must": [
+   "hose"
+  ],
+  "must_not": [
+   "fire hose",
+   "air hose",
+   "leader"
+  ],
+  "ae_kw": "expanding garden hose flexible telescopic water",
+  "ae_must": [
+   "hose"
+  ],
+  "why": "demand_scan 2026-09-24: 267543917838 29.1/mo at $23.99, expanding water hose 25 to 100 ft, unbranded, US 4 days"
+ },
+ {
+  "key": "christmas-laser-projector",
+  "q": "christmas laser projector light outdoor snow",
+  "must": [
+   "projector"
+  ],
+  "must_not": [
+   "star",
+   "galaxy",
+   "tripod only"
+  ],
+  "ae_kw": "christmas laser projector light outdoor snowflake",
+  "ae_must": [
+   "projector"
+  ],
+  "why": "demand_scan 2026-09-24: 178521890382 30.0/mo at $23.99, Christmas projector, plug and play, and the season opens now (group B until 2026-12-05)"
+ },
+ {
+  "key": "garlic-grinder",
+  "q": "garlic press chopper stainless steel",
+  "must": [
+   "garlic"
+  ],
+  "must_not": [
+   "peeler",
+   "electric",
+   "planter"
+  ],
+  "ae_kw": "garlic grinder press manual mashing tool",
+  "ae_must": [
+   "garlic"
+  ],
+  "why": "AliExpress best-seller 2026-09-26: 1005006816128436 5,000 orders at $1.13, a mini garlic grinder, generic title"
+ }
+]

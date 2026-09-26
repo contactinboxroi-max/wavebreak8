@@ -1,0 +1,112 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "5.10",
+      "sku_id": "12000042509704833",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.01",
+      "offer_bulk_sale_price": "5.10",
+      "sku_available_stock": 6,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S67da161c0f804becb96c764000d0b00eR.jpg;https://ae01.alicdn.com/kf/Sbdab2571503145928a031553cbe79595g.jpg;https://ae01.alicdn.com/kf/S03be5226dc144576a233d0eccc87e9f98.jpg;https://ae01.alicdn.com/kf/S85ec010c8095441791ec823a6ae0b89bN.jpg;https://ae01.alicdn.com/kf/S1293c82c65f24d0f8583ed9b1716a689c.jpg;https://ae01.alicdn.com/kf/S645cee3b4a954cae94594cf7eaf90003k.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 7,
+    "package_length": 16,
+    "gross_weight": "0.164",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007803399369,
+    "sub_product_id": "{\"US\":3256807617084617}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Brand new and high quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Can be directly connected to the nipple faucet connector\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Simple installation, affordable and economical, is a good option for household water pipes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Car wash and garden irrigation are often used, easy to disassemble.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Widely used in gardening irrigation, the balcony watering the flowers, garden irrigation, washing the car, garden irrigation, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* High quality product ensures leakage proof and long service life.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Used for connecting hose with water tap(need a quick connector to fix hose tightly),convenient for gardening, car washing, and other cleaning work.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* It is not easy to rust and can be tightened for many times, solid and durable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Color: As Pictures Show\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Material: Plastic\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Size: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Suitable place: patio, nursery stock, lawn\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Contents:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"10 pcs (5 pairs) Quick Connectors\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S67da161c0f804becb96c764000d0b00eR.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbdab2571503145928a031553cbe79595g.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S03be5226dc144576a233d0eccc87e9f98.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S85ec010c8095441791ec823a6ae0b89bN.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1293c82c65f24d0f8583ed9b1716a689c.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S645cee3b4a954cae94594cf7eaf90003k.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sce0b94d2f697401aac6feb1204f497ad7.jpg\",\"style\":{\"width\":1001,\"height\":1001}}}]}",
+    "subject": "10pcs Hose Faucet Quick Connector 3/4 & 1/2 Inch Graden Hose Water Tap Threaded Connector Faucet Adapter For Garden Irrigation",
+    "evaluation_count": "78",
+    "sales_count": "401",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001818,
+    "product_id": 1005007803399369,
+    "detail": "<p><strong>Features:</strong><br/><br/><br/><br/>*  Brand new and high quality<br/><br/>* Can be directly connected to the nipple faucet connector<br/><br/>* Simple installation, affordable and economical, is a good option for household water pipes<br/><br/>* Car wash and garden irrigation are often used, easy to disassemble.<br/><br/>* Widely used in gardening irrigation, the balcony watering the flowers, garden irrigation, washing the car, garden irrigation, etc.<br/><br/>* High quality product ensures leakage proof and long service life.<br/><br/>* Used for connecting hose with water tap(need a quick connector to fix hose tightly),convenient for gardening, car washing, and other cleaning work.<br/><br/>* It is not easy to rust and can be tightened for many times, solid and durable.<br/><br/><br/><strong><br/>Specifications:</strong><br/><br/><br/><br/>*Color: As Pictures Show<br/><br/>*Material: Plastic<br/><br/>*Size: <br/><br/>*Suitable place: patio, nursery stock, lawn<br/><br/><br/><br/>Package Contents:<br/><br/><br/><br/>10 pcs (5 pairs) Quick Connectors</p><p><img src=\"https://ae01.alicdn.com/kf/S67da161c0f804becb96c764000d0b00eR.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sbdab2571503145928a031553cbe79595g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S03be5226dc144576a233d0eccc87e9f98.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S85ec010c8095441791ec823a6ae0b89bN.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1293c82c65f24d0f8583ed9b1716a689c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S645cee3b4a954cae94594cf7eaf90003k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sce0b94d2f697401aac6feb1204f497ad7.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 297,
+      "attr_value_id": 1983352282,
+      "attr_name": "Pressure",
+      "attr_value": "\uff1c850 kPa"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 366060,
+      "attr_name": "Type",
+      "attr_value": "Garden Water Connectors"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102991394,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "WUJIE Garden Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317904262248062971",
+  "_trace_id_": "21013cc617904262248043262e0dbe"
+ }
+}

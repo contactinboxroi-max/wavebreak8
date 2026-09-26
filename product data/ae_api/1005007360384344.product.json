@@ -1,0 +1,211 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#90PCS White",
+      "offer_sale_price": "3.44",
+      "sku_id": "12000047918122439",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.02",
+      "offer_bulk_sale_price": "3.44",
+      "sku_available_stock": 27,
+      "id": "14:175#90PCS White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S3892ed6ab38a461b98bbe18c14d22f86x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "90PCS White",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#30PCS Black",
+      "offer_sale_price": "1.79",
+      "sku_id": "12000040421194177",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.13",
+      "offer_bulk_sale_price": "1.79",
+      "sku_available_stock": 109,
+      "id": "14:193#30PCS Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdd69eeadf48740739a288e37787b9331b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30PCS Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#90PCS Black",
+      "offer_sale_price": "3.43",
+      "sku_id": "12000047918122440",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.00",
+      "offer_bulk_sale_price": "3.43",
+      "sku_available_stock": 57,
+      "id": "14:10#90PCS Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S66d34f47261c42dd8e0480106489f421X.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "90PCS Black",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#30PCS White",
+      "offer_sale_price": "1.76",
+      "sku_id": "12000040421194176",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.03",
+      "offer_bulk_sale_price": "1.76",
+      "sku_available_stock": 61,
+      "id": "14:29#30PCS White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S351db7d89ef24e0c9970f8dfaeef8c0dM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30PCS White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S52af40dc95084f0eb832d2ee8f1b3b01O.jpg",
+       "ali_member_id": 6000007546,
+       "media_id": 5000257728872,
+       "media_url": "https://video.aliexpress-media.com/play/5000257728872.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sd5fba1b82f73408a9e6e2f269dc9c9d4g.jpg;https://ae01.alicdn.com/kf/S3fdda930369d47e2a66356749c33463ai.jpg;https://ae01.alicdn.com/kf/S4a3875ed5d05493ea621246f515186ab3.jpg;https://ae01.alicdn.com/kf/S60a461f4cbbb4ec7a8a4b9d5939e972c3.jpg;https://ae01.alicdn.com/kf/Sbb938a2f8ea14423a0f00598993b4a1bw.jpg;https://ae01.alicdn.com/kf/Sd479a0aa173b43b79379665ea80b72a1N.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 3,
+    "package_length": 14,
+    "gross_weight": "0.075",
+    "package_type": false,
+    "product_unit": 100000000
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007360384344,
+    "sub_product_id": "{\"US\":3256807174069592}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Advantage:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product description \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25baAbout Us Organizing your cords and cables has never been easier! Simply peel and stick the adhesive clips to any surface or bundle cables together to apply the cable sleeves and cable ties. Get such great tool and get rid of messy cables! \\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Service \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25baIf you have any question, please feel free to contact us and we will try our best to serve you.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbca948c5a2d74137b49161cfaa5dc6f9P.jpg\",\"style\":{\"width\":790,\"height\":1200,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S459071f51e4a48269098c9dfedd66132c.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8cbc76712bbf44f2a5f65007e9ccbe5et.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S691bd55f6b0e42e28ed4e515c0774d17B.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc850cc69ac9d4a73bdff313003baeb43v.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdba08cd063354c32846def553f64f6a59.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6106798d149d40058e3d52b1b313da01T.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb719a7a418e34cff99932a8bc6c92803Y.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S096da53e470b4dca998a5e54fe2aa81eR.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc202024068574701901691ff27cd3c89V.jpg\",\"style\":{\"width\":950,\"height\":950}}}]}",
+    "subject": "30pcs Cable Organizer Clips Cord Holder Desktop Workstation Wire Manager USB Charging Data Line Bobbin Winder Cable Management",
+    "evaluation_count": "8937",
+    "sales_count": "10000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001603,
+    "product_id": 1005007360384344,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Advantage:</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Product description</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">\u25baAbout Us Organizing your cords and cables has never been easier! Simply peel and stick the adhesive clips to any surface or bundle cables together to apply the cable sleeves and cable ties. Get such great tool and get rid of messy cables!</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Service</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">\u25baIf you have any question, please feel free to contact us and we will try our best to serve you.</p></div><div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/Sbca948c5a2d74137b49161cfaa5dc6f9P.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S459071f51e4a48269098c9dfedd66132c.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S8cbc76712bbf44f2a5f65007e9ccbe5et.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S691bd55f6b0e42e28ed4e515c0774d17B.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sc850cc69ac9d4a73bdff313003baeb43v.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sdba08cd063354c32846def553f64f6a59.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S6106798d149d40058e3d52b1b313da01T.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sb719a7a418e34cff99932a8bc6c92803Y.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S096da53e470b4dca998a5e54fe2aa81eR.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sc202024068574701901691ff27cd3c89V.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203062806,
+      "attr_name": "Brand Name",
+      "attr_value": "other"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": -1,
+      "attr_name": "Shape",
+      "attr_value": "other"
+     },
+     {
+      "attr_name_id": 200000941,
+      "attr_value_id": 350216,
+      "attr_name": "Package",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "NY3095"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103843101,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1103838123 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17904257336862148",
+  "_trace_id_": "2102f1cd17904257336848729e10ca"
+ }
+}

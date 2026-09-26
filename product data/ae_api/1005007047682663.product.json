@@ -1,0 +1,562 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:1410#2Head(Normal Type);249:200006306#White;200007763:201336100",
+      "offer_sale_price": "17.31",
+      "sku_id": "12000039217765369",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.62",
+      "offer_bulk_sale_price": "17.31",
+      "sku_available_stock": 15,
+      "id": "136:1410#2Head(Normal Type);249:200006306#White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ROSE",
+         "sku_image": "https://ae01.alicdn.com/kf/S4425f9c0c49a43c798b844de698d326fj.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "2Head(Normal Type)",
+         "property_value_id": 1410,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "6-10W",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "White",
+         "property_value_id": 200006306,
+         "sku_property_id": 249
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:1410#2Head(Normal Type);249:200006305#Warm White;200007763:201336100",
+      "offer_sale_price": "16.18",
+      "sku_id": "12000039217765368",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.49",
+      "offer_bulk_sale_price": "16.18",
+      "sku_available_stock": 10,
+      "id": "136:1410#2Head(Normal Type);249:200006305#Warm White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ROSE",
+         "sku_image": "https://ae01.alicdn.com/kf/S4425f9c0c49a43c798b844de698d326fj.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "2Head(Normal Type)",
+         "property_value_id": 1410,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "0-5W",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "Warm White",
+         "property_value_id": 200006305,
+         "sku_property_id": 249
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:40808150#2Head(Large Type);249:200006306#White;200007763:201336100",
+      "offer_sale_price": "33.16",
+      "sku_id": "12000039217765367",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.60",
+      "offer_bulk_sale_price": "33.16",
+      "sku_available_stock": 9,
+      "id": "136:40808150#2Head(Large Type);249:200006306#White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "moon blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdab030ba1f63458e969aee6c1f668d88d.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "2Head(Large Type)",
+         "property_value_id": 40808150,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "6-10W",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "White",
+         "property_value_id": 200006306,
+         "sku_property_id": 249
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:40808150#2Head(Large Type);249:200006305#Warm White;200007763:201336100",
+      "offer_sale_price": "33.77",
+      "sku_id": "12000039217765366",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "34.21",
+      "offer_bulk_sale_price": "33.77",
+      "sku_available_stock": 7,
+      "id": "136:40808150#2Head(Large Type);249:200006305#Warm White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "moon blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdab030ba1f63458e969aee6c1f668d88d.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "2Head(Large Type)",
+         "property_value_id": 40808150,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "0-5W",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "Warm White",
+         "property_value_id": 200006305,
+         "sku_property_id": 249
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:173#1Head(Normal Type);249:200006306#White;200007763:201336100",
+      "offer_sale_price": "13.03",
+      "sku_id": "12000039217765365",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.28",
+      "offer_bulk_sale_price": "13.03",
+      "sku_available_stock": 7,
+      "id": "136:173#1Head(Normal Type);249:200006306#White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc051581b791d468aa3c49af6882a36c3Z.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "1Head(Normal Type)",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "6-10W",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "White",
+         "property_value_id": 200006306,
+         "sku_property_id": 249
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:173#1Head(Normal Type);249:200006305#Warm White;200007763:201336100",
+      "offer_sale_price": "14.07",
+      "sku_id": "12000039217765364",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.32",
+      "offer_bulk_sale_price": "14.07",
+      "sku_available_stock": 215,
+      "id": "136:173#1Head(Normal Type);249:200006305#Warm White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc051581b791d468aa3c49af6882a36c3Z.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "1Head(Normal Type)",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "0-5W",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "Warm White",
+         "property_value_id": 200006305,
+         "sku_property_id": 249
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:865#1Head(Large Type);249:200006306#White;200007763:201336100",
+      "offer_sale_price": "15.23",
+      "sku_id": "12000039217765363",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.53",
+      "offer_bulk_sale_price": "15.23",
+      "sku_available_stock": 5,
+      "id": "136:865#1Head(Large Type);249:200006306#White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S2e6597f7eaed43ddb82fc7c4c9ace182V.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "1Head(Large Type)",
+         "property_value_id": 865,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "6-10W",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "White",
+         "property_value_id": 200006306,
+         "sku_property_id": 249
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:865#1Head(Large Type);249:200006305#Warm White;200007763:201336100",
+      "offer_sale_price": "15.23",
+      "sku_id": "12000039217765362",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.53",
+      "offer_bulk_sale_price": "15.23",
+      "sku_available_stock": 2,
+      "id": "136:865#1Head(Large Type);249:200006305#Warm White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S2e6597f7eaed43ddb82fc7c4c9ace182V.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "1Head(Large Type)",
+         "property_value_id": 865,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "0-5W",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "Warm White",
+         "property_value_id": 200006305,
+         "sku_property_id": 249
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9f9296cdb36f48f48d84b748ad4452ea7.jpg",
+       "ali_member_id": 2674296052,
+       "media_id": 5000114068606,
+       "media_url": "https://video.aliexpress-media.com/play/5000114068606.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S73cac305f348484c8ce54a0aee399b9aj.jpg;https://ae01.alicdn.com/kf/Sc44c8c148ed94aec91b1bea02fd95a40m.jpg;https://ae01.alicdn.com/kf/S7dc31b7dd7394d6da5da1c8860bf9dcbm.jpg;https://ae01.alicdn.com/kf/S1112dfa425f44fdf8c3c20c95a96d42bT.jpg;https://ae01.alicdn.com/kf/Se77b862fae6c49c88b3ed916eeb19093X.jpg;https://ae01.alicdn.com/kf/Sefc70fa94e58438d862f98a2f7f23930U.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 3,
+    "package_length": 10,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 5,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007047682663,
+    "sub_product_id": "{\"US\":3256806861367911}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Pay Attention:2Head(Large Type) chandelier give an extra remote control as a gift, Other chandelier only one remote control.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Q&A\\n\\nQuestion 1 : Why does the solar light can not work ?\\nAnswer : Please check the following items.\\n1. The solar energy is exhausted and needs to be placed outdoors for charging;\\n2. Did not press the switch behind the solar panel;\\n3. The solar panel is not covered, and the solar panel is exposed to light;\\n4. The remote control did not remove the insulating plastic sheet.\\nQuestion 2 : Is the light flashing normal?\\nAnswer:It is normal. This is to test whether the light can work normally, you need to use it with the remote control.\\nIf the solar panel is in a half-bright and half-dark environment, it will flicker crazily, and you need to transfer it to a completely dark environment for it to work properly.\\n\\n\u200bPackage included:\\n1x Solar Chandelier Light (1 head/ 2 head)\\n1/2x Remote control(2Head(Large Type) chandelier give an extra remote control as a gift, Other chandelier only one remote control.)\\n1x accessories\\n\\nNote:\\n1.Dear friend, this product is controlled by remote control, it does not support light/motion sensor temporarily, please pay attention before buying,Does not automatically light up.\\n2.Please allow 1-10mm difference due to manual measurement.\\n3.Due to light and screen difference, the item's color may be slightly different from the pictures.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Solar Pane: 1.5W 5.5V\\nWorking Mode: Normally On\\nLed: 30pcs SMD 2835\\nLampshade Material: PC\\nLed Light Color: White/Warm white\\nColor Temperature: 3000K, 6000K\\nShell Material: PC+ABS\\nWaterproof: IP65\\nMode: Three functions\\n\\nFeature:\\nSOLAR LED PENDANT LIGHT: \\n\\nThe solar LED light is operated during the day by sunlight with a solar collector by storing electricity with a built-in lithium battery, lights up in the dark. Comes with remote control for easy and convenient use. Solar module made of polycrystalline silicon, conversion rate up to 18%, absorption of more light and faster charging.\\n\\nEASY INSTALLATION AND OPERATION: \\n\\nScrew the wall bracket to the installation surface and expose the solar panel to direct sunlight by adjusting it to the right angle. Hang the LED light where you need the light. Solar panel with 3m cable from solar panel to lamp, easy to install.\\n\\nLONG WORKING TIME: \\n\\nThe solar garden light is fully charged within 6 hours in strong direct sunlight. white light , no light falloff, high color rendering, soft natural light, color rendering is more realisticSingle head and double head design with a lamp head and a retro lampshade to create a wider range of light sources and decorate your home.\\n\\nWATERPROOF AND WIDE APPLICATIONS: \\n\\nIP65 waterproof, can also be used on rainy days. Perfect for home, outdoor, outdoor, decorative lighting, camping, patio, umbrella, shed, umbrella, gazebo, trees, patio, garden, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S71b60ac8bbf741d9a926c23142e3ea4cP.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S70a49359064f4117ba33d19c60df094bQ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S152b00ead6ae4e36a32058f280ae1673k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5c0aeebc4ece47ab88217710d36e4ab6X.jpg\",\"style\":{\"width\":800,\"height\":825}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S41efacaf56a249fdb303c09cc6a27937Y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6c3b3cfd6fa647ab868a46fd6e06f3d8O.jpg\",\"style\":{\"width\":845,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2463b63c5d434ce3b197d731f9475b7dQ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2a9bed9a52a34e3881d248d64faf40edP.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1555c55acfab4f3fb0269820eb91d7de0.jpg\",\"style\":{\"width\":831,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf4a1c40cb8fc41569252fb313147174ao.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6c53530a6b40486e83ce4ae45f1d8274Y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se78573a0e0704fe9933b9d76802847dfv.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd6094ad254e9459d843d68e322f2b298l.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Solar Pendant Light Outdoor Waterproof LED Lamp Double-head Chandelier Decorations with Remote Control for Indoor Shed Barn Room",
+    "evaluation_count": "921",
+    "sales_count": "2000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.2",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 39050207,
+    "product_id": 1005007047682663,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><h1>Pay Attention:2Head(Large Type) chandelier give an extra remote control as a gift, Other chandelier only one remote control.</h1><h1>Q&amp;A</h1><ul><li><p><span>Question 1 : Why does the solar light can not work ?</span></p></li><li><p><span>Answer : Please check the following items.</span></p></li><li><p><span>1. The solar energy is exhausted and needs to be placed outdoors for charging;</span></p></li><li><p><span>2. Did not press the switch behind the solar panel;</span></p></li><li><p><span>3. The solar panel is not covered, and the solar panel is exposed to light;</span></p></li><li><p><span>4. The remote control did not remove the insulating plastic sheet.</span></p></li><li><p><span>Question 2 : Is the light flashing normal?</span></p></li><li><p><span>Answer:It is normal. This is to test whether the light can work normally, you need to use it with the remote control.</span></p></li><li><p><span>If the solar panel is in a half-bright and half-dark environment, it will flicker crazily, and you need to transfer it to a completely dark environment for it to work properly.</span></p></li></ul><h1><br/><span>Package included:</span></h1><p><span>1x Solar Chandelier Light (1 head/ 2 head)</span></p><p><span>1/2x Remote control(2Head(Large Type) chandelier give an extra remote control as a gift, Other chandelier only one remote control.)</span></p><p><span>1x accessories</span></p><h2><span>Note:</span></h2><p><span>1.Dear friend, this product is controlled by remote control, it does not support light/motion sensor temporarily, please pay attention before buying,Does not automatically light up.</span></p><p><span>2.Please allow 1-10mm difference due to manual measurement.</span></p><p><span>3.Due to light and screen difference, the item&#x27;s color may be slightly different from the pictures.</span></p><h2><span>Specifications:</span></h2><p><span>Solar Pane: 1.5W 5.5V</span></p><p><span>Working Mode: Normally On</span></p><p><span>Led: 30pcs SMD 2835</span></p><p><span>Lampshade Material: PC</span></p><p><span>Led Light Color: White/Warm white</span></p><p><span>Color Temperature: 3000K, 6000K</span></p><p><span>Shell Material: PC+ABS</span></p><p><span>Waterproof: IP65</span></p><p><span>Mode: Three functions</span></p><h2><span>Feature:</span></h2><p><span>SOLAR LED PENDANT LIGHT: </span></p><p><span>The solar LED light is operated during the day by sunlight with a solar collector by storing electricity with a built-in lithium battery, lights up in the dark. Comes with remote control for easy and convenient use. Solar module made of polycrystalline silicon, conversion rate up to 18%, absorption of more light and faster charging.</span></p><p><span>EASY INSTALLATION AND OPERATION: </span></p><p><span>Screw the wall bracket to the installation surface and expose the solar panel to direct sunlight by adjusting it to the right angle. Hang the LED light where you need the light. Solar panel with 3m cable from solar panel to lamp, easy to install.</span></p><p><span>LONG WORKING TIME: </span></p><p><span>The solar garden light is fully charged within 6 hours in strong direct sunlight. white light , no light falloff, high color rendering, soft natural light, color rendering is more realisticSingle head and double head design with a lamp head and a retro lampshade to create a wider range of light sources and decorate your home.</span></p><p><span>WATERPROOF AND WIDE APPLICATIONS: </span></p><p><span>IP65 waterproof, can also be used on rainy days. Perfect for home, outdoor, outdoor, decorative lighting, camping, patio, umbrella, shed, umbrella, gazebo, trees, patio, garden, etc.</span></p><p><img src=\"https://ae01.alicdn.com/kf/Saf84d4e646b04d5eae3f0a4c3822de0eX.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb550517f15b8449cbcccbe00cddc8c43y.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9bf49c9af27a4876a03f0792350e237eU.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S63b249eba3a0462c9fedf22520c5d430E.jpg?width=800&amp;height=825&amp;hash=1625\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9fed735b9f2f42aaa956435ea1af44c6U.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa6fddffc6d474574b1a66841282b49a4z.jpg?width=845&amp;height=800&amp;hash=1645\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7035f5f3d2fa43339c41792881717d93t.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S50d32623403f4cbbb2f74eadbb131374P.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S133841efaf3a458cbe9ce88e5c179bfa0.jpg?width=831&amp;height=800&amp;hash=1631\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6ddb61486114431a801245a9a06356e0i.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc735d87f945147ce963b75cda34bd1727.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4a0a973c5b7b4f02807f869bdcd465966.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7d1d4d60798948e3b884b76039aeb2268.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></p><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1896887564,
+      "attr_name": "Brand Name",
+      "attr_value": "super-cheese"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349907,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002537,
+      "attr_name": "Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 1213,
+      "attr_name": "Certification",
+      "attr_value": "CQC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002539,
+      "attr_name": "Certification",
+      "attr_value": "EMC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002540,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002541,
+      "attr_name": "Certification",
+      "attr_value": "GS"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002542,
+      "attr_name": "Certification",
+      "attr_value": "LVD"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002543,
+      "attr_name": "Certification",
+      "attr_value": "pse"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002544,
+      "attr_name": "Certification",
+      "attr_value": "ROHS"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002545,
+      "attr_name": "Certification",
+      "attr_value": "SAA"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002546,
+      "attr_name": "Certification",
+      "attr_value": "UL"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 1218,
+      "attr_name": "Certification",
+      "attr_value": "VDE"
+     },
+     {
+      "attr_name_id": 200000536,
+      "attr_value_id": 349907,
+      "attr_name": "Is Dimmable",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200007025,
+      "attr_value_id": 200844193,
+      "attr_name": "Installation Method",
+      "attr_value": "self-contained"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": 200007635,
+      "attr_name": "Size",
+      "attr_value": "5m"
+     },
+     {
+      "attr_name_id": 200000520,
+      "attr_value_id": -1,
+      "attr_name": "Warranty",
+      "attr_value": "1 Year"
+     },
+     {
+      "attr_name_id": 472,
+      "attr_value_id": 3734,
+      "attr_name": "Protection Level",
+      "attr_value": "IP65"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 899,
+      "attr_name": "Body Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 131,
+      "attr_name": "Power Source",
+      "attr_value": "SOLAR"
+     },
+     {
+      "attr_name_id": 200000519,
+      "attr_value_id": 202024814,
+      "attr_name": "Base Type",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 12,
+      "attr_value_id": 200002670,
+      "attr_name": "Usage",
+      "attr_value": "HOLIDAY"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": -1,
+      "attr_name": "Features",
+      "attr_value": "3 Model"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 100013308,
+      "attr_name": "Style",
+      "attr_value": "Contemporary"
+     },
+     {
+      "attr_name_id": 246,
+      "attr_value_id": 7465,
+      "attr_name": "Solar Cell Type",
+      "attr_value": "Lithium battery"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature",
+      "attr_value": "with remote control"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Service life",
+      "attr_value": "10000 h"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102882142,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "TLDRoll9 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e59e617904305391873148",
+  "_trace_id_": "2141315917904305391866932e0fa2"
+ }
+}
