@@ -258,6 +258,10 @@ automatically via the refresh token, so the channel cannot silently die once a m
    consent flow end to end (`python pinterest_scope_grant.py url --serve`), and at least one
    authenticated API read that returns real account data
    (`python marketing_pins_post.py --list-boards`). Update this note when the outcome is known.
+   **RE-RECORDED AND VERIFIED THE SAME DAY.** The new demo, about 25 seconds, shows the consent
+   screen, the Give access click, the callback, GRANTED SCOPES with pins:write, and the boards read.
+   The scope-grant script's message was fixed first (`61fb375`) so the demo no longer suggests the
+   parked UI fallback. Resubmission pending; update this note when the outcome is known.
 2. Once Standard access is granted, the same command that fails today just works:
    `python marketing_pins_post.py --commit --max 3`.
 
