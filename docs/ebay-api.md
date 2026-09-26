@@ -36,7 +36,9 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
 - **25019** TWO meanings, read the `parameters` not the message. (a) **Item location in a country
   different from the seller's registered address is REFUSED**, parameter text "forward-deployed
   item in a country different from your registered address ... export policy". Measured
-  2026-09-16 trying to declare a CN ship-from on an IL-registered account. Not workaroundable.
+  2026-09-16 trying to declare a CN ship-from on an IL-registered account. Not workaroundable by
+  any field: it is the Overseas Warehouse Block Policy, and only eBay's approval lifts it
+  (docs/us-suppliers.md section 6, 2026-09-26).
   **AND THE REJECTED PUT STILL WROTE THE OFFER RECORD**: 25019 is a publish-time refusal, so the
   Inventory side took the change. Re-GET after any 4xx on an offer PUT. (b) category is a real
   leaf but GATED ("account not approved for this high-risk category")

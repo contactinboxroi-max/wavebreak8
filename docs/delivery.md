@@ -33,6 +33,15 @@ item in a country different from your registered address. These items cannot be 
 according to our export policy."* So a seller registered in Israel may not declare stock in
 China, full stop. This is a platform rule, not a judgment call, and no address or wording gets
 around it.
+**AMENDED 2026-09-26: THE RULE HAS A NAME AND AN APPROVAL ROUTE, SO "FULL STOP" WAS TOO STRONG.**
+It is eBay's Overseas Warehouse Block Policy (export.ebay.com, "Authorization Requirements for
+Forward-Deployed Inventory"): since 2025-04-01 a seller shipping from a warehouse in a country other
+than its registered address needs eBay's approval, and **Israel was added on 2025-07-15**. "New
+sellers, who do not have any forward-deployment selling history, need to apply for eBay approval."
+This account has none, so it must apply first; no address or wording gets around that, which still
+stands. What changed: the route exists, it is an application, and applying is the owner's (account
+policy). Detail and the service bar an approved US warehouse must meet: `docs/us-suppliers.md`
+section 6. Nothing here says eBay would approve a China origin for US buyers; that was not read.
 Two mechanical notes from that attempt, both worth keeping:
 - **A country-only location is REJECTED (25802).** The minimum accepted address is country plus
   EITHER city or postalCode, so declaring a China origin would have required naming a city or

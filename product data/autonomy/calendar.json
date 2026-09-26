@@ -189,6 +189,16 @@
    "last_read": "2026-09-26",
    "outcome": "PAID 2026-09-26: prints 424678066022 (Standard), not 417882274022 (Economy). The owner's 2026-09-25 save took, so no second walkthrough. Read from the desktop against production, date confirmed against api.ebay.com.",
    "goal": "orders-arrive"
+  },
+  {
+   "id": "us-stock-reinvest-hold",
+   "due": "2026-11-15",
+   "what": "HELD by the owner until profits can be reinvested: cost US stock on paper for 2 or 3 proven-demand products (first the 300 pc car fuse kit and the car rust remover paste): bulk price, US import duty, a US warehouse quote, US postage, against the $1.00 floor",
+   "why": "Owner, 2026-09-26: 'hold for when reinvesting profits into the business is possible' (same call as 2026-09-25, docs/us-suppliers.md section 5). The higher-leverage move after the draft stopper price cut: both products have proven US demand (fuse kit sellers of the identical box at 176 in 71 days, 109 in 141, 41 in 34, 36 in 16; rust paste lane 169 a month in the sample) and lose today on cost, speed or supplier stock. eBay check done 2026-09-26: an Israel-registered account needs eBay's approval to list US-warehouse stock (docs/us-suppliers.md section 6).",
+   "then": "Ask the owner whether reinvesting is possible yet (profit to date from scorecard.py and the orders). No: move due 30 days on, say nothing else. Yes: step zero is eBay's overseas-warehouse approval (owner applies; confirm the address in Seller Hub first), then the paper costing. No money moves and nothing is listed before both.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "feedback-runway"
   }
  ]
 }

@@ -142,3 +142,30 @@ a fulfilment-warehouse account is OFF the table until the owner raises it. Do no
 on the back of a failed screen. When the owner does raise it, the first step offered on
 2026-09-25 still stands and costs nothing: cost 2 or 3 proven-demand products on paper (bulk
 price, current duty, a warehouse quote, US postage) against the $1.00 floor before any money moves.
+
+## 6. CAN THIS ACCOUNT LIST US-WAREHOUSE STOCK? NOT WITHOUT eBAY'S APPROVAL (read 2026-09-26)
+Asked by the owner as the first check on the "buy in bulk, store in the US" idea (fuse kit, rust
+remover paste). Read-only: eBay's own export pages and search results, no API write, no test listing.
+- **The rule.** eBay's Overseas Warehouse Block Policy (export.ebay.com, "Overseas Warehouse Block
+  Policy: Authorization Requirements for Forward-Deployed Inventory"): from 2025-04-01, shipping from
+  a warehouse in a country other than the registered address needs authorization; **"effective July
+  15, 2025", sellers registered in India, Israel, Ukraine, Turkey and Singapore are included.** "New
+  sellers, who do not have any forward-deployment selling history, need to apply for eBay approval."
+  This account has no such history, so a US warehouse means applying first. It is the same wall as
+  the 2026-09-16 China refusal (25019, `docs/delivery.md`).
+- **The bar an approved US warehouse must then meet** (export.ebay.com, "Warehouse Service Standard
+  for forward-deployed inventory"): 100% of live forward-deployed US listings promise delivery in 8
+  business days or less; 100% ship with a carrier scan inside the handling time; at least 90%
+  delivered on time; open item-not-received cases at 2.0% or less. Missing it "may result in ...
+  eBay ending or removing your listings."
+- **Not established.** How to apply: the fetched eBay pages give no address or form. A search summary
+  named `whappeals@ebay.com`; it was NOT seen on a fetched eBay page, so confirm it in Seller Hub or
+  with eBay support before using it. What eBay asks for, how long it takes and how often it approves:
+  unread. A value cap of $500 per item was reported by a third party for affected sellers from
+  2025-08-27; irrelevant at this store's prices.
+- **What it changes.** The section 5 hold stands (owner, 2026-09-25 and again 2026-09-26: bulk price
+  and US storage wait until profits can be reinvested). When the owner raises it, **step zero is now
+  eBay's approval**, before any bulk price or warehouse quote: applying is account policy, so it is
+  the owner's, and money spent on US stock before approval could not be listed. Calendar:
+  `us-stock-reinvest-hold`.
+
