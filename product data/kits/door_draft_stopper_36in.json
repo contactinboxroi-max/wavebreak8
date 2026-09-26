@@ -1,0 +1,184 @@
+{
+  "_note": "Stamped from _templates/kit.json 2026-09-26. A single product from the daily feedback batch, not a kit. Builder: door_draft_stopper_apply.py. Card edfc5987, owner's yes 2026-09-26 ('yes 1 and 2').",
+  "key": "door_draft_stopper_36in_black",
+  "sku": "DOOR-DRAFT-STOPPER-36IN",
+  "status": "PLANNED",
+  "categoryId": "36022",
+  "_categoryNote": "Trading GetItem on the selling comps, 2026-09-26: dayztech-1 377193805002 (the photo-matched one, $13.79, 6 sold in 130 days) and the MAXTID comp 168617812721 both sit in 36022 Home & Garden: Home Decor: Decorative Accessories: Doorstops; the Tuffen comp 256280007183 sits in 20593 Other Door Hardware and is the only one carrying an item specific (Size). 36022 is where the comps sit and it has no proven required aspect.",
+  "buildStructure": "Single-SKU, option C only (the black one).",
+  "persona": {
+    "who": "A US homeowner closing the gap under a door in a cold or noisy room. Buys on the size in the photo, because doors and gaps differ.",
+    "derivedFrom": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age), not Terapeak SOLD demand. 1,056 active, 55% of the sampled 20 sell, 9.3 units a month across them (median seller 0.5 a month).",
+    "painPoints": [
+      "A cold draft under the door in winter",
+      "Light and hallway noise coming in from under the door"
+    ],
+    "buyingTriggers": [
+      "A size that covers the whole door width",
+      "No fixing, it just slides under"
+    ],
+    "listingImplications": {
+      "hero": "The option C photo: the black stopper on white, with the supplier's own promo frame cropped off.",
+      "copy": "'Under Door Draft Stopper' leads, with the length in inches, as the selling comps title it.",
+      "size": "93 cm (36.6 in) long, 9.6 cm (3.7 in) across the two tubes, 2.8 cm (1.1 in) a tube, all from the supplier's own size chart. The supplier's OPTION NAMES for the colours are wrong (C is named chocolate but its own photo says Black), so the listing follows the option photo.",
+      "aspects": "Brand, MPN, Type, Color, Material and Country/Region of Manufacture. Material Fabric is on the supplier's spec field."
+    }
+  },
+  "plannedPrice": "13.79",
+  "priceLadder": {
+    "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis. Worst case at buyer_tax_ceiling, best case at no tax.",
+    "13.79_ad2_worst": {
+      "net": 6.24,
+      "margin": 45.3,
+      "ad": 0.02,
+      "buyerTax": 0.135
+    },
+    "13.79_ad2_notax": {
+      "net": 7.09,
+      "margin": 51.4,
+      "ad": 0.02,
+      "buyerTax": 0
+    },
+    "13.79_ad12_worst": {
+      "net": 4.67,
+      "margin": 33.9,
+      "ad": 0.12,
+      "buyerTax": 0.135
+    },
+    "13.79_ad12_notax": {
+      "net": 5.71,
+      "margin": 41.4,
+      "ad": 0.12,
+      "buyerTax": 0
+    },
+    "8.98_ad2_worst": {
+      "net": 2.35,
+      "margin": 26.2,
+      "ad": 0.02,
+      "buyerTax": 0.135
+    }
+  },
+  "_priceNote": "Card edfc5987: $13.79 at 2%, the price the photo-matched seller asks. The lane's usual (median sold) is $15.34 and the prices that sell are $8.98 (78 sold in 1,013 days), $13.79, $15.34, $18.59 and $29.99 (Tuffen, a brand). The floor clears at $8.98 too, where it nets $2.35.",
+  "costBeforeTax": 3.97,
+  "_costNote": "AliExpress API read 2026-09-26: option C, listed as chocolate but its own option photo says Black, $1.98 (list 4.09 to 13.92 across the colours, no one-per-buyer limit on any variant), freight CAINIAO_FULFILLMENT_STD $1.99, CN 6-10 days, stock 88. The other colours are the same product at $1.79 with stock 527 (brown, option A), 38 (grey, option B) and 29 (white, option D). Shop1104036979 Store, 2,000 evaluations at 4.5 stars, 3,000+ orders.",
+  "landedTotalEst": 4.51,
+  "_landedNote": "Cost before tax plus the charter's worst-case buyer tax (13.5%). An API price, not a signed-in cart: the owner checks the cart at the first real order (owner decision 2026-09-24).",
+  "score": {
+    "price": 13.79,
+    "cost": 3.97,
+    "net": 6.24,
+    "margin": 45.3,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN here means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, at every price the lane sells at.",
+    "flags": [
+      "the lane is quiet: 9.3 units a month across 20 sampled sellers, median seller 0.5 a month",
+      "the supplier's colour option names are wrong, so the copy follows the option photo (black)",
+      "the supplier's gallery draws cockroaches and snowflakes: no pest, noise or insulation claim is made"
+    ]
+  },
+  "components": [
+    {
+      "name": "Under door draft stopper, fabric covered twin foam tube, black, 93 cm",
+      "role": "MAIN",
+      "supplierItem": "1005008219029146",
+      "supplierUrl": "https://www.aliexpress.us/item/1005008219029146.html",
+      "isChoice": true,
+      "trust": "Shop1104036979 Store, 2,000 evaluations at 4.5 stars, 3,000+ orders on the listing. Choice item.",
+      "variantPick": "option C (colour name 'chocolate', but its own option photo says Black)",
+      "priceUsdTaxIn": null,
+      "_priceNote": "$1.98 before tax, API read 2026-09-26, ship-to US, USD.",
+      "_blastRadius": "Used by this listing only.",
+      "images": [
+        "https://ae01.alicdn.com/kf/S059a55728c754187ae8736f73b4cbd11i.jpg",
+        "https://ae01.alicdn.com/kf/Sb48e906ad02b4d8f96e65cc6fb413147x.jpg"
+      ]
+    }
+  ],
+  "listingCopy": {
+    "title": "Under Door Draft Stopper 36.6 in Fabric Blocker Noise and Light Guard Black",
+    "titleLen": 73,
+    "angle": "One fabric covered stopper that slides under the door and covers the gap from both sides.",
+    "_honestyNote": "No pest or insect claim (the supplier's gallery draws cockroaches), no warmth, cold or sound rating (it draws snowflakes), and no soundproofing wording. Size only from the supplier's own size chart: 93 cm (36.6 in) long, 9.6 cm (3.7 in) across the two tubes, 2.8 cm (1.1 in) a tube. The colour is black because the option photo says Black, not because of the option name. The buyer measures the door and the gap first."
+  },
+  "buildPlan": {
+    "images": "compose_door_draft_stopper_images.py: hero (the option C photo with the supplier's pink promo frame cropped off), value (a zoom on the two tubes and the fabric spine with four facts from the size chart), size (the supplier's size chart with the honesty lines: measure the door and the gap, not a pest or insect barrier, and the chart is drawn in grey while the listing ships black).",
+    "video": "None.",
+    "weight": "Package 0.042 kg (supplier record, gross_weight on the product reply).",
+    "publish": "Dry run, then --stage and GET-verify the draft, then --commit (card edfc5987).",
+    "readyBlocks": {
+      "listingsJsonEntry": {
+        "key": "door_draft_stopper_36in_black",
+        "itemId": "AFTER-PUBLISH",
+        "title": "Under Door Draft Stopper 36.6 in Fabric Blocker Noise and Light Guard Black",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single",
+            "price": "13.79",
+            "landed": 4.51,
+            "costBeforeTax": 3.97,
+            "skus": [
+              "DOOR-DRAFT-STOPPER-36IN"
+            ],
+            "offers": [
+              "AFTER-PUBLISH"
+            ]
+          }
+        ],
+        "promotedPct": 0.02
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "AFTER-PUBLISH",
+        "title": "Under Door Draft Stopper 36.6 in Fabric Blocker Noise and Light Guard Black",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single, $13.79, SKU DOOR-DRAFT-STOPPER-36IN",
+            "sku": "DOOR-DRAFT-STOPPER-36IN",
+            "components": [
+              {
+                "name": "Under door draft stopper, twin foam tube in a fabric cover, black, 93 cm",
+                "supplierUrl": "https://www.aliexpress.us/item/1005008219029146.html",
+                "cost": 1.98,
+                "isChoice": true,
+                "variantPick": "option C (colour name 'chocolate', its own option photo says Black)",
+                "note": "Shop1104036979 Store. Stock was 88 on 2026-09-26. Brown (option A) is $1.79 with stock 527 if black runs out, but the listing says black."
+              }
+            ],
+            "cartRule": "One Choice cart, one item, $1.98 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+    ]
+  },
+  "laneEvidence": {
+    "window": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age), not SOLD data.",
+    "scouted": [
+      {
+        "query": "under door draft blocker fabric stopper noise insulation",
+        "active": 1056,
+        "sellShare": 0.55,
+        "unitsPerMonthInSample": 9.3,
+        "usualSoldPrice": 15.34,
+        "exactMatch": "dayztech-1 377193805002 $13.79 (6 sold in 130 days), photo-matched; 256280007183 Tuffen $29.99 (92 in 1,058 days); 158077799258 uxcell $18.59; 168617812721 MAXTID $15.34",
+        "verdict": "PASS at $13.79"
+      },
+      {
+        "query": "under door draft stopper blocker strip",
+        "active": 645,
+        "sellShare": 0.8,
+        "unitsPerMonthInSample": 168.5,
+        "usualSoldPrice": 10.98,
+        "exactMatch": "188144356694 $3.90 (243 in 199 days), 800142213230 $4.00, 406277596857 $4.00, 127423356352 $5.90",
+        "verdict": "different product: the adhesive weather-strip sweep, not a fabric stopper"
+      }
+    ],
+    "methodNote": "Photo-matched: the black double-roll stopper in the supplier's option C photo against dayztech-1 377193805002. The first query's head is the adhesive strip, so the fabric stopper was read as its own lane."
+  },
+  "listed": false,
+  "liveItemId": null,
+  "liveOfferId": null
+}

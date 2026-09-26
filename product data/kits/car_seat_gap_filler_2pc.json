@@ -1,0 +1,176 @@
+{
+  "_note": "Stamped from _templates/kit.json 2026-09-26. A single product from the daily feedback batch, not a kit. Builder: car_seat_gap_filler_apply.py. Card 3afd85c1, owner's yes 2026-09-26 ('yes 1 and 2').",
+  "key": "car_seat_gap_filler_2pc_black",
+  "sku": "CAR-SEAT-GAP-FILLER-2PC",
+  "status": "PLANNED",
+  "categoryId": "9887",
+  "_categoryNote": "Trading GetItem on the exact selling comps, 2026-09-26: wheresthesales 287121994504 sits in 63690, gtautohaus 176789819370 in 9887 and imna_2886 406884914563 in 33701, three different leaves for the same product. _probe_cat.py over 15 comps: 9887 4/15 and 66693 4/15 (66693 is Baby: Car Safety Seats, wrong for a strip), 33702 2/15, 33701 2/15, 63690 2/15. Chose 9887 Other Interior Parts & Accessories, the catch-all where the most comps sit. None of the three comps carries any NameValueList, so no aspect is proven required by the lane.",
+  "buildStructure": "Single-SKU, the black option only.",
+  "persona": {
+    "who": "A US driver losing coins, keys, cards and a phone into the gap between the front seat and the center console. Price-led, buys on the shape of the strip in the photo.",
+    "derivedFrom": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age), not Terapeak SOLD demand. 1,603 active, 45% of the sampled 20 sell, 12.3 units a month across them.",
+    "painPoints": [
+      "Small items drop into the seat gap and are hard to reach",
+      "The gap collects crumbs and looks untidy"
+    ],
+    "buyingTriggers": [
+      "Two strips cover both front seats",
+      "A slot that holds what usually falls through"
+    ],
+    "listingImplications": {
+      "hero": "The black option's own photo: the two strips on white with the supplier's measurements.",
+      "copy": "'2 Pack Car Seat Gap Filler Organizer' leads, as the selling comps title it.",
+      "size": "40.9 cm (16.1 in) long, from the supplier's own measured photo on the black option. No pack-weight or material claim: its spec field carries neither.",
+      "aspects": "Brand, MPN, Type, Color and Placement on Vehicle. The lane's comps carry no item specifics, so nothing is proven required."
+    }
+  },
+  "plannedPrice": "12.99",
+  "priceLadder": {
+    "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis. Worst case at buyer_tax_ceiling, best case at no tax.",
+    "12.99_ad2_worst": {
+      "net": 4.17,
+      "margin": 32.1,
+      "ad": 0.02,
+      "buyerTax": 0.135
+    },
+    "12.99_ad2_notax": {
+      "net": 5.17,
+      "margin": 39.8,
+      "ad": 0.02,
+      "buyerTax": 0
+    },
+    "12.99_ad12_worst": {
+      "net": 2.7,
+      "margin": 20.8,
+      "ad": 0.12,
+      "buyerTax": 0.135
+    },
+    "12.99_ad12_notax": {
+      "net": 3.88,
+      "margin": 29.9,
+      "ad": 0.12,
+      "buyerTax": 0
+    },
+    "9.31_ad2_worst": {
+      "net": 1.2,
+      "margin": 12.9,
+      "ad": 0.02,
+      "buyerTax": 0.135
+    }
+  },
+  "_priceNote": "Card 3afd85c1: $12.99 at 2%. The lane's usual (median sold) price is $14.49 and the sellers with volume ask $9.31 (19 sold in 233 days), $12.99 (48 in 620 days) and $14.49 (11 in 153 days). $12.99 matches a real selling price and still clears the owner's $1.00 floor at the cheapest price that sells ($9.31 nets $1.20).",
+  "costBeforeTax": 5.22,
+  "_costNote": "AliExpress API read 2026-09-26: option black $3.23 (list $10.09, no one-per-buyer limit on the variant), freight CAINIAO_FULFILLMENT_STD $1.99, CN 6-10 days, stock 274. Shop1103837725 Store, 2,821 evaluations at 4.4 stars, 5,000+ orders.",
+  "landedTotalEst": 5.93,
+  "_landedNote": "Cost before tax plus the charter's worst-case buyer tax (13.5%). An API price, not a signed-in cart: the owner checks the cart at the first real order (owner decision 2026-09-24).",
+  "score": {
+    "price": 12.99,
+    "cost": 5.22,
+    "net": 4.17,
+    "margin": 32.1,
+    "verdict": "GREEN",
+    "_verdictNote": "GREEN here means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, and also at the cheapest price the lane actually sells at.",
+    "flags": [
+      "the volume seller asks $9.31, under our price",
+      "the lane is modest: 12.3 units a month across 20 sampled sellers",
+      "the supplier's spec field carries no material, so the copy claims none"
+    ]
+  },
+  "components": [
+    {
+      "name": "Car seat gap filler strip, 2 pcs, black",
+      "role": "MAIN",
+      "supplierItem": "1005007457696439",
+      "supplierUrl": "https://www.aliexpress.us/item/1005007457696439.html",
+      "isChoice": true,
+      "trust": "Shop1103837725 Store, 2,821 evaluations at 4.4 stars, 5,000+ orders on the listing. Choice item.",
+      "variantPick": "Color Name: black (the only variant)",
+      "priceUsdTaxIn": null,
+      "_priceNote": "$3.23 before tax, API read 2026-09-26, ship-to US, USD.",
+      "_blastRadius": "Used by this listing only.",
+      "images": [
+        "https://ae01.alicdn.com/kf/Sf871e454a6dc48ac9e32f2cf1174d9ffe.jpg",
+        "https://ae01.alicdn.com/kf/S43790234e2bb43f1a9ff91abb192cbfeN.jpg",
+        "https://ae01.alicdn.com/kf/Sfa00c16abffe4172b542ea94b7fa3250o.jpg"
+      ]
+    }
+  ],
+  "listingCopy": {
+    "title": "2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Blocker Strip Black",
+    "titleLen": 75,
+    "angle": "Two strips that keep coins, keys, cards and a phone out of the seat gap.",
+    "_honestyNote": "No material claim (the spec field has none, the supplier's title says PU and waterproof, neither is on the record). No car make or model, no 'fits all'. No phone holder and no phone mount: the lane has listings with a phone holder and this is not one. Size only from the supplier's own measured photo: 40.9 cm (16.1 in) long, 6.5 cm (2.6 in) across the wide end, 3.3 cm (1.3 in) across the strip."
+  },
+  "buildPlan": {
+    "images": "compose_car_seat_gap_filler_images.py: hero (the black option's own measured photo, no text of ours), value (the in-use photo and four facts, all from that measured photo), fit (the supplier's installed frame with the honesty lines: gap width varies, check your car's gap).",
+    "video": "None.",
+    "weight": "Package 0.105 kg (supplier record, gross_weight on the product reply).",
+    "publish": "Dry run, then --stage and GET-verify the draft, then --commit (card 3afd85c1).",
+    "readyBlocks": {
+      "listingsJsonEntry": {
+        "key": "car_seat_gap_filler_2pc_black",
+        "itemId": "AFTER-PUBLISH",
+        "title": "2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Blocker Strip Black",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single",
+            "price": "12.99",
+            "landed": 5.93,
+            "costBeforeTax": 5.22,
+            "skus": [
+              "CAR-SEAT-GAP-FILLER-2PC"
+            ],
+            "offers": [
+              "AFTER-PUBLISH"
+            ]
+          }
+        ],
+        "promotedPct": 0.02
+      },
+      "fulfillmentJsonBlock": {
+        "itemId": "AFTER-PUBLISH",
+        "title": "2 Pack Car Seat Gap Filler Organizer Universal Seat Gap Blocker Strip Black",
+        "groupKey": "",
+        "tiers": [
+          {
+            "tier": "Single, $12.99, SKU CAR-SEAT-GAP-FILLER-2PC",
+            "sku": "CAR-SEAT-GAP-FILLER-2PC",
+            "components": [
+              {
+                "name": "Car seat gap filler strip, 2 pcs, black",
+                "supplierUrl": "https://www.aliexpress.us/item/1005007457696439.html",
+                "cost": 3.23,
+                "isChoice": true,
+                "variantPick": "Color Name: black (the only variant)",
+                "note": "Shop1103837725 Store. Stock was 274 on 2026-09-26."
+              }
+            ],
+            "cartRule": "One Choice cart, one item, $3.23 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+          }
+        ]
+      }
+    },
+    "openSteps": [
+      "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+    ]
+  },
+  "laneEvidence": {
+    "window": "Browse ACTIVE listings read 2026-09-26 (estimatedSoldQuantity beside listing age), not SOLD data.",
+    "scouted": [
+      {
+        "query": "car seat gap filler organizer 2 pack",
+        "active": 1603,
+        "sellShare": 0.45,
+        "unitsPerMonthInSample": 12.3,
+        "usualSoldPrice": 14.49,
+        "exactMatch": "wheresthesales 287121994504 $9.31 (19 sold in 233 days); gtautohaus 176789819370 $12.99 (48 in 620 days); imna_2886 406884914563 $14.49 (11 in 153 days)",
+        "verdict": "PASS at $12.99"
+      }
+    ],
+    "methodNote": "Photo-matched: the same two-slot strip, shown in beige at $9.31 and in black at $12.99 and $14.49, against the supplier's black option photo and its installed frame."
+  },
+  "listed": false,
+  "liveItemId": null,
+  "liveOfferId": null
+}
