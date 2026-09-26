@@ -173,3 +173,58 @@ names hypotheses that the read can test rather than actions to take now. Concret
   inside them. **That is the stop-or-pivot signal, and this document does not soften it.**
 
 **Read the hooks framework as an explanation of a result, not as a reason to skip the result.**
+
+---
+
+## Added 2026-09-26: the free lead-gen half, mapped for external traffic
+
+Source: the publicly listed lesson outline of Hormozi's free Lead Generation course
+(`acquisition.com/training/leads`), read 2026-09-26. Framework names and the general shape of each
+idea only; nothing copied. This adds a fourth block to the three above. It does not reopen the
+vendored-set decision in `docs/vendor.md`, and it is still a source of HYPOTHESES, never evidence,
+and never an authorization.
+
+**Why it is here now.** The owner asked, on 2026-09-26, what Hormozi would do to maximise EXTERNAL
+traffic with AI, for free. The three frameworks above say why an external click dies if the hook
+and the proof are weak. This block maps the free channels his lead-gen course runs in place of
+paid ads, and what free AI tooling changes about the labour of each one.
+
+**His four channels, for completeness:** warm outreach, cold outreach, posting content, paid ads.
+Free means the first three, and warm outreach has no external version here: its on-eBay equivalent
+is the offer to watchers, which already exists and is governed by the GROWTH dial.
+
+**State at writing, so this doc does not read as stale.** The kit verdict was called early on
+2026-09-26 (pivot; charter goal 5, SIXTH amendment in `docs/owner-decisions.md`). The 16 kits stay
+frozen to 2026-10-16 and the 10-16 pull now runs as a confirmation. Nothing here authorizes a
+change to any listing.
+
+**The free channels, mapped.**
+
+| His channel | What it is | This store's free version | What it needs first |
+|---|---|---|---|
+| Lead magnet | a free thing valuable enough to earn attention | one useful free asset for ONE avatar (US kayak / beach / dive buyers), for example a packing checklist or a dry-bag size guide | an owner decision on where it lives; a page with an email tool is new infrastructure, and eBay transactions still close on eBay |
+| First 5 clients | hand-to-hand sales before scale | the first sales on the pivot singles, then their words become proof | nothing new; it is goal 3 (`docs/feedback-batch.md`) |
+| Content method | the course's content playbook; More Better New = more, better, then new | reuse media this store ALREADY owns: listing videos, composed frames, raw kit photos, the pin generator (`marketing_pins.py`) | owner posting from owner accounts; the Pinterest channel is parked (`docs/marketing/growth_sop.md`) |
+| Cold outreach | high-volume direct contact | PARTNERS ONLY: small kayak / dive / beach creators | eBay's own Partner Network (commission on a qualifying sale) is the free affiliate deal; cold contact with buyers is not available here |
+| Referral | customers bring customers | a reason in every package and after every sale for a friend | do not let it become an incentivised-review scheme; that stays forbidden |
+| Affiliate | others promote you for a cut | the same EPN route, handed to creators as ready-made links and clips | an EPN account, and owner-run recruitment |
+
+**Where AI fits, free and honest.** Free tiers can draft hook variants, captions, translations and
+clip descriptions, and can mine reviews for the questions buyers ask. AI cannot post without
+risking accounts, and it must not invent a claim the product record does not show (the honesty
+bar). AI drafts, the owner approves, and the no-em-dash rule applies to captions too.
+
+**What he would refuse, and this store must too.** Paid ads as the first move (the brief is free,
+and this store's only ad test already failed), bought followers or engagement, invented proof,
+spam, and any incentivised review.
+
+**The honest catches.**
+- His system assumes you own the offer, the price, the email list and the landing page. This store
+  owns none of them. Every external click has to land on an eBay listing that converts with the
+  badge as it stands.
+- Content compounds slowly. It will not deliver the 20 sales by 2026-11-15 on its own; it runs
+  alongside the singles hunt, not instead of it.
+- A channel that gets switched on needs a readout defined BEFORE it starts (`docs/brand-testing.md`)
+  and a place in the charter if it becomes routine. There is no off-eBay posting dial today; that
+  is a gap, not a permission. A channel with no measurement is the change-with-no-readout pattern
+  this repo already refuses to re-litigate.
