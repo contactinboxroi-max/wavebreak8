@@ -16,8 +16,9 @@ WHAT THIS SCRIPT CAN AND CANNOT DO, STATED PLAINLY BECAUSE IT IS THE WHOLE POINT
     If trial tier excludes pins:write, an OAuth token from the same app will exclude it too.
   - So this is a CHEAP TEST of one open question: does an OAuth token from this app carry
     pins:write where the generated token did not? Nobody here knows, and one run answers it.
-  - If it fails, the fix is "Upgrade access" on app 1594926 in the Pinterest developer portal,
-    or the Playwright UI fallback (pinterest_pins_ui.py), which needs no scope at all.
+  - If it fails, the fix is "Upgrade access" on app 1594926 in the Pinterest developer portal.
+    (The Playwright UI fallback is PARKED as of 2026-09-26: Pinterest's developer guidelines
+    prohibit automated browsing outside the API. See docs/marketing/growth_sop.md.)
 
 PREREQUISITE (owner, one-time, Pinterest developer portal):
   1. App 1594926 must have a redirect URI configured. Pinterest requires an EXACT match.
@@ -304,17 +305,16 @@ def cmd_exchange(code):
     missing = [s for s in ("pins:write", "boards:write") if s not in granted]
     if missing:
         print(f"\nNOT GRANTED: {', '.join(missing)}")
-        print("So this app is not entitled to write. The fix is 'Upgrade access' on the app,")
-        print("or the Playwright UI fallback:")
-        print("    python pinterest_pins_ui.py")
+        print("So this app is not entitled to write. The fix is 'Upgrade access' on the app.")
+        print("(The Playwright UI fallback is PARKED: Pinterest's developer guidelines prohibit")
+        print("automated browsing outside the API. See docs/marketing/growth_sop.md.)")
     else:
         print("\nWrite scopes are GRANTED. **THIS IS NOT THE SAME AS BEING ABLE TO PUBLISH.**")
         print("Measured 2026-09-18: with both write scopes present, a live pin POST still")
         print("answers 403 code 29, because an app on TRIAL access may only create Sandbox")
         print("pins, visible to the creator alone. Publishing needs STANDARD access.")
-        print("    python marketing_pins_post.py --commit --max 1   # will confirm the tier")
-        print("For real public pins before the upgrade, use:")
-        print("    python pinterest_pins_ui.py --commit --max 1")
+        print("Until it is granted, public pins go out by hand. After the upgrade:")
+        print("    python marketing_pins_post.py --commit")
     print("\nNOTE: env vars are read once at session start, so a cloud session needs a NEW")
     print("session to see the new token. The .env path takes effect immediately.")
 
