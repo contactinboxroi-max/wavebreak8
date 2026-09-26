@@ -1,0 +1,69 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "DGM_US_SMALL",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 9,
+      "tracking": true,
+      "delivery_date_desc": "Sep. 29 - Oct. 05",
+      "company": "DGM_US_SMALL",
+      "ship_from_country": "US",
+      "min_delivery_days": 3
+     },
+     {
+      "code": "USPS",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 10,
+      "tracking": true,
+      "delivery_date_desc": "Sep. 30 - Oct. 06",
+      "company": "USPS",
+      "ship_from_country": "US",
+      "min_delivery_days": 4
+     },
+     {
+      "code": "FEDEX_US",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 8,
+      "tracking": true,
+      "shipping_fee_format": "$3.26",
+      "delivery_date_desc": "Sep. 29 - Oct. 04",
+      "company": "FEDEX",
+      "ship_from_country": "US",
+      "min_delivery_days": 3,
+      "shipping_fee_cent": "3.26"
+     },
+     {
+      "code": "UPS_US",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 9,
+      "tracking": true,
+      "shipping_fee_format": "$3.26",
+      "delivery_date_desc": "Sep. 29 - Oct. 05",
+      "company": "UPS",
+      "ship_from_country": "US",
+      "min_delivery_days": 3,
+      "shipping_fee_cent": "3.26"
+     }
+    ]
+   }
+  },
+  "request_id": "2151e41c17904219896492201",
+  "_trace_id_": "212a7b8d17904219896468050e1046"
+ }
+}

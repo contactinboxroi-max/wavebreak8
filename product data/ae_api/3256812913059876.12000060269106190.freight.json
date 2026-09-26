@@ -1,0 +1,28 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "USPS",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 10,
+      "tracking": true,
+      "delivery_date_desc": "Sep. 30 - Oct. 06",
+      "company": "USPS",
+      "ship_from_country": "US",
+      "min_delivery_days": 4,
+      "available_stock": "59"
+     }
+    ]
+   }
+  },
+  "request_id": "214125d717904219666548641",
+  "_trace_id_": "2141315917904219666527821e0e79"
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200003699#black 1 hole",
+      "offer_sale_price": "5.53",
+      "sku_id": "12000046537754664",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.53",
+      "offer_bulk_sale_price": "5.53",
+      "sku_available_stock": 999,
+      "id": "14:200003699#black 1 hole",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/S0f07d46a46e54421b6fe0d59b34d5631t.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black 1 hole",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004891#white 1 hole",
+      "offer_sale_price": "5.80",
+      "sku_id": "12000046537754663",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.80",
+      "offer_bulk_sale_price": "5.80",
+      "sku_available_stock": 12,
+      "id": "14:200004891#white 1 hole",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lavender",
+         "sku_image": "https://ae01.alicdn.com/kf/Sde53d7ccc56f46b3b2df04f7f4d9baae4.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "white 1 hole",
+         "property_value_id": 200004891,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004890#black 2 holes",
+      "offer_sale_price": "5.60",
+      "sku_id": "12000046537754662",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.60",
+      "offer_bulk_sale_price": "5.60",
+      "sku_available_stock": 997,
+      "id": "14:200004890#black 2 holes",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S96a0ec1b21fd4520ade7bcf7a1c18fb9H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black 2 holes",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#white 2 holes",
+      "offer_sale_price": "5.80",
+      "sku_id": "12000046537754661",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.80",
+      "offer_bulk_sale_price": "5.80",
+      "sku_available_stock": 12,
+      "id": "14:200004889#white 2 holes",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd1bcf61a94054e2bb3e961f70acfbd08z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "white 2 holes",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sae5e27b07be249f58af1d636b5730d19u.jpg",
+       "ali_member_id": 2668898406,
+       "media_id": 5000484900953,
+       "media_url": "https://video.aliexpress-media.com/play/5000484900953.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Seed7dda120584464bb2b4da52fb538855.jpg;https://ae01.alicdn.com/kf/Sa03f44736e0b43ef836db28cf5a02798s.jpg;https://ae01.alicdn.com/kf/S0adf6bcde2c344fcaf25ae08d8542147A.jpg;https://ae01.alicdn.com/kf/S5c72f71eaf32423b84ec94d9f9c07a65n.jpg;https://ae01.alicdn.com/kf/S24300f73467b43018700ac3b9e5679f7z.jpg;https://ae01.alicdn.com/kf/Sf9ab9b854de248e492d252eac0a1a7c07.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 2,
+    "package_length": 20,
+    "gross_weight": "0.035",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008756633979,
+    "sub_product_id": "{\"US\":3256808570319227}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Size: 7.5*2.8*13cm\\nMaterial: ABS+PP\\nVoltage: 110V-120V\\nLED\uff1a10PCS/5pcs per side\\n\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S84dad7cb38da43fea589db3aabb20cebo.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S08e92ca5ec664c1ab9d9dd2d97538d4aE.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sccf040ec290b4d37af6a9a3a992a069cN.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S48b1ec9e49a7461d8a589e32ddd3afc1D.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2f62adf82f41427ea001d33dbecf0554Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scf6b2b9f480d47bca68391254109aac1H.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5b9e47d5cd074b1a998cbed67ffbf9c47.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6de55aa636644c21be321742393877cc5.jpg\",\"style\":{\"width\":1499,\"height\":1499}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se1232fb48a6948a8b5e4ad777bb8b5d98.jpg\",\"style\":{\"width\":600,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S457083b61cd947c2bfe63f8c2774a5000.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc6d65bf6ee634686973830cc88a030e24.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Duplex Electrical Outlet Cover Plugboard Plug-In Receptacle Wall Plate With LED Night Lights Up and Down- Auto Sensor",
+    "evaluation_count": "22",
+    "sales_count": "73",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.7",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200325144,
+    "product_id": 1005008756633979,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"><p>Size: 7.5*2.8*13cm<br/>Material: ABS+PP<br/>Voltage: 110V-120V<br/>LED\uff1a10PCS/5pcs per side<img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Secb7cc62dc1c4dadbdb828d84698249er.jpg?width=1500&amp;height=1500&amp;hash=3000\" useMap=\"#_sdmap_1\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S9f8c4d63be6641348706b48d352b4397n.jpg?width=1000&amp;height=1000&amp;hash=2000\" useMap=\"#_sdmap_2\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S29b0cc7482d742179bd0c870d8d50578h.jpg?width=1000&amp;height=1000&amp;hash=2000\" useMap=\"#_sdmap_3\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S5c42776f17744d85af95312599129b71D.jpg?width=1000&amp;height=1000&amp;hash=2000\" useMap=\"#_sdmap_4\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sfee1ade8ea274db8a68f07e443a28988i.jpg?width=800&amp;height=800&amp;hash=1600\" useMap=\"#_sdmap_5\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S95360a3c15cc4985937def82d444d76dG.jpg?width=1000&amp;height=1000&amp;hash=2000\" useMap=\"#_sdmap_6\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sa8edcfbe9b794f43afc507e80d9848e3D.jpg?width=1000&amp;height=1000&amp;hash=2000\" useMap=\"#_sdmap_7\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S65f119fbfd57400a83d6a3933db39322N.jpg?width=1499&amp;height=1499&amp;hash=2998\" useMap=\"#_sdmap_8\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S6d5e281f22334156960d790193293b3dN.jpg?width=600&amp;height=600&amp;hash=1200\" useMap=\"#_sdmap_9\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S307bb036c033485585bd241cdaca23069.jpg?width=1500&amp;height=1500&amp;hash=3000\" useMap=\"#_sdmap_10\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S7a3a070f0eab47df9709cafd559e1710D.jpg?width=1500&amp;height=1500&amp;hash=3000\" useMap=\"#_sdmap_11\" slate-data-type=\"image\"/></p></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 351785,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102245845,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "onenightrich Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a639d17904232841818026",
+  "_trace_id_": "0b8ded7b17904232841798887e1034"
+ }
+}

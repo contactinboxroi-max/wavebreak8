@@ -37,6 +37,14 @@ HERE = Path(__file__).parent
 PROMO = 0.12
 AE_TOP = 3
 
+# A real eBay title carried a gift-box emoji on 2026-09-26 and the whole run died on the way out
+# (UnicodeEncodeError, cp1252 console) AFTER the lane reads were paid for. Titles are data, so
+# they must never be able to kill a run.
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except (AttributeError, ValueError):
+    pass
+
 
 def orders(s):
     n = re.sub(r"[^\d]", "", str(s or ""))
@@ -44,9 +52,13 @@ def orders(s):
 
 
 def ae_search(tok, kw, must):
+    # NO sortBy, ON PURPOSE. docs/lanes.md, 2026-09-24: "sortBy: orders,desc" outweighed the
+    # keyword and returned the SAME handful of high-order items for four different leather-caddy
+    # searches, so every "nothing on AliExpress" read through it was weaker than it looked. Sort
+    # by orders HERE, after the keyword has done its job.
     r = A.call("aliexpress.ds.text.search", {"keyWord": kw, "local": "en_US", "countryCode": "US",
-                                             "currency": "USD", "pageSize": "40", "pageIndex": "1",
-                                             "sortBy": "orders,desc"}, session=tok)
+                                             "currency": "USD", "pageSize": "40", "pageIndex": "1"},
+               session=tok)
     rows = A.as_list(A.find(r, "selection_search_product"))
     keep = [p for p in rows if all(m in (p.get("title") or "").lower() for m in must)]
     return sorted(keep, key=lambda p: -orders(p.get("orders")))

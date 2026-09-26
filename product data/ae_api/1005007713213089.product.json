@@ -1,0 +1,267 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:504#1PC",
+      "offer_sale_price": "4.31",
+      "sku_id": "12000042308210205",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.49",
+      "offer_bulk_sale_price": "4.31",
+      "sku_available_stock": 616,
+      "id": "136:504#1PC",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/S659ece7d61f840af8e6027707fe80356f.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "1PC",
+         "property_value_id": 504,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:865#2PC",
+      "offer_sale_price": "8.98",
+      "sku_id": "12000047991946388",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.72",
+      "offer_bulk_sale_price": "8.98",
+      "sku_available_stock": 18,
+      "id": "136:865#2PC",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf761c10b84b94607b9e7bdf13c897f4cq.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "2PC",
+         "property_value_id": 865,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2dbc23c0b12e46a88ac6685d62b70fc3Q.jpg",
+       "ali_member_id": 2673747391,
+       "media_id": 5000141400420,
+       "media_url": "https://video.aliexpress-media.com/play/5000141400420.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3b66f70b88554a79bcbcc6f9f8541a03m.jpg;https://ae01.alicdn.com/kf/S93f11a6987b8423e86f3deef7fd91d277.jpg;https://ae01.alicdn.com/kf/Sa985cfe851d34237af3504db7aa6e185u.jpg;https://ae01.alicdn.com/kf/Sb3319e6f3b32467dac89dd09569ccb40x.jpg;https://ae01.alicdn.com/kf/S11a3cee893594b6f88aee0c6ab716e878.jpg;https://ae01.alicdn.com/kf/S765861e7e89a4725b693307d5242b810Q.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 8,
+    "package_length": 10,
+    "gross_weight": "0.14",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007713213089,
+    "sub_product_id": "{\"US\":3256807526898337}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"The product needs to be plugged in to use, otherwise it cannot be used\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Caution: Usage conditions: A plug with an output of 5V 2A. The product cannot use a fast charger plug or be directly plugged into a socket, otherwise it may not work or even burn out\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Shipping & Packaging Note\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please be kindly advised that during long-distance transportation, external factors such as handling operations, transportation vibrations, or pressure from other packages may occasionally cause minor issues to the product packaging. These potential situations include, but are not limited to:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Slight creases on the packaging surface (without affecting the integrity of the internal product)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Minimal wear on the edges of the packaging box\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Small dents on the packaging caused by accidental pressure (only on the outer layer, not damaging the inner protective materials)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"We would like to emphasize that all products undergo strict quality inspections before shipment to ensure they are in perfect condition. The aforementioned packaging imperfections are purely cosmetic and do not impact the functionality, quality, or safety of the internal product.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If you receive a package with severe packaging damage (e.g., broken boxes leading to product exposure, obvious signs of product tampering) rather than minor cosmetic issues, please take photos of the outer packaging and the product immediately, and contact our customer service team within 48 hours of receipt. We will provide you with a timely solution, such as arranging a replacement or refund, according to our after-sales policy.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Thank you for your understanding and support. We are committed to optimizing our packaging and logistics processes to minimize such situations and provide you with a better shopping experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S956c825dc1de46f6b7768707365166f96.png\",\"style\":{\"width\":799,\"height\":1127}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S765861e7e89a4725b693307d5242b810Q.jpg\",\"style\":{\"width\":970,\"height\":970}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S11a3cee893594b6f88aee0c6ab716e878.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb3319e6f3b32467dac89dd09569ccb40x.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0d0e77a98bd04df5a38b8bcaf072812d7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79bd201ed2774a09ada9128c801c624ex.jpg\",\"style\":{\"width\":970,\"height\":970}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Name: projector light\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: ABS+PC\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Light source type: light-emitting diode\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power supply: USB plug-in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Voltage: 5V\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product size: about 7.8x7.8x8.7cm/3.07x3.07x3.43 inches\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Commodity weight: 0.3 pounds/0.14 kg\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Function mode self-propelled, remote control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Change effect: RGB, colorful changes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Applicable places: bedroom, living room, camping, birthday parties, family entertainment, gifts, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*projection light\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* USB cable - it only lights up when plugged in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*remote control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Instruction manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "LED Galaxy Projector Light Colorful Galaxy Sky Projector Bedroom Night Light Kids Room Decoration Christmas Party Decoration",
+    "evaluation_count": "3558",
+    "sales_count": "10000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 39050508,
+    "product_id": 1005007713213089,
+    "detail": "<p><span style=\"color:rgb(244, 78, 59);font-size:28px\">The product needs to be plugged in to use, otherwise it cannot be used</span></p><p><br/></p><p><span style=\"color:rgb(244, 78, 59);font-size:28px\">Caution: Usage conditions: A plug with an output of 5V 2A. The product cannot use a fast charger plug or be directly plugged into a socket, otherwise it may not work or even burn out</span></p><p><br/></p><p><span style=\"color:rgb(244, 78, 59);font-size:28px\">Product Shipping &amp; Packaging Note</span></p><p><span style=\"color:rgb(244, 78, 59);font-size:28px\">Please be kindly advised that during long-distance transportation, external factors such as handling operations, transportation vibrations, or pressure from other packages may occasionally cause minor issues to the product packaging. These potential situations include, but are not limited to:</span></p><p><span style=\"color:rgb(244, 78, 59);font-size:28px\">Slight creases on the packaging surface (without affecting the integrity of the internal product)</span></p><p><span style=\"color:rgb(244, 78, 59);font-size:28px\">Minimal wear on the edges of the packaging box</span></p><p><span style=\"color:rgb(244, 78, 59);font-size:28px\">Small dents on the packaging caused by accidental pressure (only on the outer layer, not damaging the inner protective materials)</span></p><p><span style=\"color:rgb(244, 78, 59);font-size:28px\">We would like to emphasize that all products undergo strict quality inspections before shipment to ensure they are in perfect condition. The aforementioned packaging imperfections are purely cosmetic and do not impact the functionality, quality, or safety of the internal product.</span></p><p><span style=\"color:rgb(244, 78, 59);font-size:28px\">If you receive a package with severe packaging damage (e.g., broken boxes leading to product exposure, obvious signs of product tampering) rather than minor cosmetic issues, please take photos of the outer packaging and the product immediately, and contact our customer service team within 48 hours of receipt. We will provide you with a timely solution, such as arranging a replacement or refund, according to our after-sales policy.</span></p><p><span style=\"color:rgb(244, 78, 59);font-size:28px\">Thank you for your understanding and support. We are committed to optimizing our packaging and logistics processes to minimize such situations and provide you with a better shopping experience.</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S956c825dc1de46f6b7768707365166f96.png\" slate-data-type=\"image\"/></p><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S765861e7e89a4725b693307d5242b810Q.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S11a3cee893594b6f88aee0c6ab716e878.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb3319e6f3b32467dac89dd09569ccb40x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0d0e77a98bd04df5a38b8bcaf072812d7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79bd201ed2774a09ada9128c801c624ex.jpg\" slate-data-type=\"image\"/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Specification:</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Name: projector light</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Material: ABS+PC</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Light source type: light-emitting diode</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Power supply: USB plug-in</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Voltage: 5V</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Product size: about 7.8x7.8x8.7cm/3.07x3.07x3.43 inches</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Commodity weight: 0.3 pounds/0.14 kg</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Function mode self-propelled, remote control</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Change effect: RGB, colorful changes</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Applicable places: bedroom, living room, camping, birthday parties, family entertainment, gifts, etc.</span><br/><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">Packing List:</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">1*projection light</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">1* USB cable - it only lights up when plugged in</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">1*remote control</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;font-size:24px;&quot;\">1*Instruction manual</span></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984097056,
+      "attr_name": "Brand Name",
+      "attr_value": "Lumipixie"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1284,
+      "attr_name": "Voltage",
+      "attr_value": "5V"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204834,
+      "attr_name": "Luminous Flux",
+      "attr_value": "<60"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 201446961,
+      "attr_name": "Type",
+      "attr_value": "Night light"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 349906,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 1535,
+      "attr_name": "Shape",
+      "attr_value": "Star"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349907,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 4000,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "4.5V"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002539,
+      "attr_name": "Certification",
+      "attr_value": "EMC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002540,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 135,
+      "attr_name": "Power Source",
+      "attr_value": "DC"
+     },
+     {
+      "attr_name_id": 12,
+      "attr_value_id": 200002670,
+      "attr_name": "Usage",
+      "attr_value": "HOLIDAY"
+     },
+     {
+      "attr_name_id": 249,
+      "attr_value_id": 200006305,
+      "attr_name": "Wattage",
+      "attr_value": "0-5W"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 124,
+      "attr_name": "Body Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 235,
+      "attr_value_id": 1644,
+      "attr_name": "Power Generation",
+      "attr_value": "Switch"
+     },
+     {
+      "attr_name_id": 129,
+      "attr_value_id": 202000806,
+      "attr_name": "Battery Type",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000534,
+      "attr_value_id": 349906,
+      "attr_name": "Is Batteries Required",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002645,
+      "attr_name": "Item Type",
+      "attr_value": "Night Lights"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Working mode",
+      "attr_value": "plug-in"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102578207,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "New Fashion Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210171a817904231186788118",
+  "_trace_id_": "2140d33617904231186757887e0d82"
+ }
+}

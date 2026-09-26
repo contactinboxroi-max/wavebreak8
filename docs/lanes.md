@@ -878,3 +878,22 @@ plus a tax ID), Judaica.com ($1,000 a year minimum), aJudaica (asked the same mo
 **Read the lane honestly before hoping:** Israel-located kosher tallits sell about 0.16 to 0.42 per listing per
 month, so a good price here is a slow product, not a route to the 20 sales the badge needs. Reply check:
 `calendar.json` `tallit-maker-replies`, 2026-09-30.
+
+## THE 2026-09-23 US-STOCK SHORTLIST READS AS PROMO PRICES. (2026-09-26)
+`product data/us_stock_reads_20260923_newlanes.json` was read on 2026-09-23, before
+`aliexpress_api.one_per_buyer` existed (it was added the next day, after the neck pillow). Re-read live
+on 2026-09-26 with `python aliexpress_api.py --product <id>`, **five of the six products that looked
+cheap are ONE-PER-BUYER PROMO prices**:
+- Feliztrip inflatable travel pillow 3256812778719351: $5.95, standing **$66.14**, stock 100.
+- Hooded velvet memory foam travel pillow 3256812746537523: $10.49, standing **$55.21**, stock 20 / 19 / 17.
+- Men's UPF 50+ shirt 3256812913059876: $7.11 across 156 US variants, standing **$64.66**; the only
+  variant without the promo reads **$28.59**, and its stock is 0.
+- OUTDOORMASTER swim goggles 3256812568142060: $8.82, standing **$23.83**, stock 40.
+- 90L waterproof backpack 3256813005795807: $14.59, standing **$42.92**, stock 5.
+The sixth, compression socks 3256803942143069 in the 3-pair S-M option, **is** a standing price:
+$9.25 against a list of $20.55, stock 2000.
+**So the cheap end of that file is not a supplier price list, and a US-warehouse variant is not by
+itself a lead.** The standing price is 3 to 9 times the promo, which leaves nothing after fees. What it
+costs to be wrong: `python aliexpress_api.py --product <id>` prints `ONE-PER-BUYER PROMO (limit 1)` beside
+the price, so the check is one command. The products in that file that were not re-read today are not
+ruled out, they are unread.

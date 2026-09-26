@@ -1,0 +1,37 @@
+[
+ {
+  "key": "star-projector",
+  "q": "galaxy star projector night light bedroom",
+  "must": [
+   "projector"
+  ],
+  "must_not": [
+   "projector screen",
+   "movie",
+   "phone projector"
+  ],
+  "ae_kw": "galaxy star projector night light bedroom ceiling",
+  "ae_must": [
+   "projector"
+  ],
+  "why": "demand_scan 2026-09-24, lamps: 377466821280 247.1/mo at $24.69, 12 days, unbranded; a gift item for the season"
+ },
+ {
+  "key": "oil-extractor-100w",
+  "q": "12v electric oil extractor pump 100w",
+  "must": [
+   "oil",
+   "pump"
+  ],
+  "must_not": [
+   "fuel",
+   "siphon hose only"
+  ],
+  "ae_kw": "12v 100w electric oil extractor pump engine",
+  "ae_must": [
+   "oil",
+   "pump"
+  ],
+  "why": "demand_scan 2026-09-24, auto tools: 820159144995 120.0/mo at $58.99; the first read matched a mini pump, a different product, so this searches the 100W extractor itself"
+ }
+]

@@ -1,0 +1,157 @@
+[
+ {
+  "key": "rfid-popup-wallet",
+  "q": "men slim popup bifold wallet rfid blocking",
+  "must": [
+   "wallet"
+  ],
+  "must_not": [
+   "women",
+   "purse",
+   "handbag"
+  ],
+  "ae_kw": "men wallet rfid blocking pop up slim card holder",
+  "ae_must": [
+   "wallet"
+  ],
+  "why": "demand_scan 2026-09-24, wallets: 137762187965 110.0/mo at $17.09, 5 days, unbranded"
+ },
+ {
+  "key": "tactical-flashlight-2pack",
+  "q": "2 pack led tactical flashlight rechargeable",
+  "must": [
+   "flashlight",
+   "led"
+  ],
+  "must_not": [
+   "headlamp",
+   "torch light bulb"
+  ],
+  "ae_kw": "led tactical flashlight rechargeable zoomable",
+  "ae_must": [
+   "flashlight"
+  ],
+  "why": "demand_scan 2026-09-24, camping: 206347884766 138.7/mo at $19.99, 6 days, unbranded"
+ },
+ {
+  "key": "led-flashlight-single",
+  "q": "led tactical flashlight rechargeable single",
+  "must": [
+   "flashlight"
+  ],
+  "must_not": [
+   "headlamp",
+   "2 pack",
+   "2pack",
+   "2-pack",
+   "3 pack"
+  ],
+  "ae_kw": "powerful led flashlight rechargeable zoomable",
+  "ae_must": [
+   "flashlight"
+  ],
+  "why": "the supplier match for the 2-pack lane is a SINGLE light: price it against the single lane, not against a 2-pack price"
+ },
+ {
+  "key": "led-flashlight-2pack-ae",
+  "q": "2 pack led flashlight rechargeable tactical",
+  "must": [
+   "flashlight"
+  ],
+  "must_not": [
+   "headlamp"
+  ],
+  "ae_kw": "2pcs led flashlight rechargeable zoomable torch set",
+  "ae_must": [
+   "flashlight",
+   "2pcs"
+  ],
+  "why": "the 2-pack is what the lane sells: read a 2-pack cost, not a single doubled by hand"
+ },
+ {
+  "key": "shoe-boxes-20",
+  "q": "20 pack clear foldable shoe storage boxes stackable",
+  "must": [
+   "shoe"
+  ],
+  "must_not": [
+   "shelf",
+   "rack"
+  ],
+  "ae_kw": "foldable shoe box storage clear stackable plastic",
+  "ae_must": [
+   "shoe"
+  ],
+  "why": "demand_scan 2026-09-24, home organization: 318888582094 168.0/mo at $14.49, 7 days, unbranded"
+ },
+ {
+  "key": "chin-up-bar",
+  "q": "doorway chin up bar pull up bar",
+  "must": [
+   "pull up",
+   "chin up"
+  ],
+  "must_not": [
+   "wall mount",
+   "ceiling"
+  ],
+  "ae_kw": "doorway pull up bar chin up bar home gym",
+  "ae_must": [
+   "pull up",
+   "bar"
+  ],
+  "why": "demand_scan 2026-09-24, fitness: 406898992471 102.0/mo at $18.49, 7 days, unbranded"
+ },
+ {
+  "key": "oil-extractor-pump",
+  "q": "12v electric oil extractor pump",
+  "must": [
+   "oil",
+   "pump"
+  ],
+  "must_not": [
+   "fuel pump",
+   "vacuum pump only"
+  ],
+  "ae_kw": "electric oil extractor pump 12v",
+  "ae_must": [
+   "oil"
+  ],
+  "why": "demand_scan 2026-09-24, auto tools: 820159144995 120.0/mo at $58.99, 8 days, unbranded"
+ },
+ {
+  "key": "solar-motion-2pack",
+  "q": "2 pack solar motion sensor light outdoor",
+  "must": [
+   "solar",
+   "motion"
+  ],
+  "must_not": [
+   "street"
+  ],
+  "ae_kw": "solar motion sensor light outdoor waterproof 2 pack",
+  "ae_must": [
+   "solar",
+   "motion"
+  ],
+  "why": "demand_scan 2026-09-24, outdoor lighting: 358798162112 135.2/mo at $16.88, 7 days, unbranded"
+ },
+ {
+  "key": "advent-calendar-box",
+  "q": "advent calendar 24 day countdown box",
+  "must": [
+   "advent"
+  ],
+  "must_not": [
+   "needoh",
+   "nee doh",
+   "lego",
+   "funko"
+  ],
+  "ae_kw": "advent calendar box 24 days fill your own",
+  "ae_must": [
+   "advent"
+  ],
+  "why": "docs/feedback-batch.md group B, a holiday item people buy ahead of time; season opens now"
+ }
+]

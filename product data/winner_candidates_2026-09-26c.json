@@ -1,0 +1,52 @@
+[
+ {
+  "key": "silicone-utensil-set-12",
+  "q": "12 piece silicone kitchen utensil set wooden handle",
+  "must": [
+   "utensil"
+  ],
+  "must_not": [
+   "toy",
+   "kids"
+  ],
+  "ae_kw": "silicone kitchen utensil set wooden handle 12 pcs",
+  "ae_must": [
+   "utensil"
+  ],
+  "why": "demand_scan 2026-09-24, kitchen tools: 318828586767 55.3/mo at $29.99, 19 days, unbranded"
+ },
+ {
+  "key": "outlet-cover-led-6pack",
+  "q": "6 pack outlet cover built in led night light wall plate",
+  "must": [
+   "outlet cover"
+  ],
+  "must_not": [
+   "single",
+   "1 pack"
+  ],
+  "ae_kw": "outlet cover plate led night light",
+  "ae_must": [
+   "outlet"
+  ],
+  "why": "demand_scan 2026-09-24, home improvement: 257733918903 57.9/mo at $20.99, 4 days, unbranded"
+ },
+ {
+  "key": "dish-drying-rack-2tier",
+  "q": "2 tier dish drying rack drainboard kitchen",
+  "must": [
+   "dish",
+   "rack"
+  ],
+  "must_not": [
+   "toy",
+   "drain only"
+  ],
+  "ae_kw": "2 tier dish drying rack drainboard kitchen organizer",
+  "ae_must": [
+   "dish",
+   "rack"
+  ],
+  "why": "demand_scan 2026-09-24, kitchen storage: 307192018215 60.0/mo at $19.57, 13 days, unbranded"
+ }
+]
