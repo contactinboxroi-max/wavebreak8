@@ -41,6 +41,13 @@ posts can run at all.
 **Tell me which of those two happened.** It decides whether pins are posted by script or by
 browser.
 
+**DONE 2026-09-26.** The owner re-ran the flow (`python pinterest_scope_grant.py url --serve`):
+the code was exchanged, a fresh access token was written to `.env`, and `GRANTED SCOPES` read
+`boards:read boards:write pins:read pins:write user_accounts:read`. The Google-only login was
+switched off the same day, so email and password sign-in now works for the browser paths. Re-auth
+again if the refresh token ever returns code 283; the 30-day access token rotates itself through
+`pinterest_auth.py`.
+
 ---
 
 ## 2. Upload the new profile art
