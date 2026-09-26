@@ -261,7 +261,8 @@ automatically via the refresh token, so the channel cannot silently die once a m
    **RE-RECORDED AND VERIFIED THE SAME DAY.** The new demo, about 25 seconds, shows the consent
    screen, the Give access click, the callback, GRANTED SCOPES with pins:write, and the boards read.
    The scope-grant script's message was fixed first (`61fb375`) so the demo no longer suggests the
-   parked UI fallback. Resubmission pending; update this note when the outcome is known.
+   parked UI fallback. **SUBMITTED 2026-09-26** with `pinterest-demo2.mp4`. Reviews are periodic;
+   update this note when the outcome is known.
 2. Once Standard access is granted, the same command that fails today just works:
    `python marketing_pins_post.py --commit --max 3`.
 
