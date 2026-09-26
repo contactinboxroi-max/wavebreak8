@@ -54,13 +54,13 @@
   {
    "id": "kits-readout",
    "rank": 5,
-   "name": "The kit verdict on 2026-10-16",
-   "plain": "Call the stop-or-pivot verdict on the 16 kits on 2026-10-16, by the rule set in advance.",
+   "name": "The kit verdict (called early: pivot)",
+   "plain": "The kit verdict is called early, 2026-09-26: pivot. The 16 kits stay live and untouched until 2026-10-16, and the pull still runs that day, as a confirmation.",
    "gauge": "obligation",
    "obligation": "pivot-readout-2026-10-16",
-   "why": "The one decision the 2026-09-16 freeze exists to protect.",
+   "why": "The owner called it early on the evidence in hand. The freeze, dive-nav position 0 and the 10-16 pull all stay: the pull now confirms the call or is a surprise, and the open delivery question (did fixing the promise produce clicks) is still worth an answer.",
    "playbook": "product data/autonomy/calendar.json (pivot-readout-2026-10-16, its 'then')",
-   "source": "docs/owner-decisions.md, 2026-09-16 decision rule; owner, chat 2026-09-24 (goal order confirmed)",
+   "source": "owner, chat 2026-09-26 (early call of the 2026-09-16 decision rule); docs/owner-decisions.md SIXTH amendment, 2026-09-26",
    "review_on": "2026-10-17"
   }
  ],

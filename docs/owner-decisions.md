@@ -116,3 +116,15 @@ hard: **the 14 kits took 2,356 impressions, 0 clicks and 0 views in the 30 days 
 impressions, which can detect a large CTR change and cannot detect a small one. That is
 acceptable only because a small one does not matter at this store's scale. Do not upgrade an
 ambiguous read into a positive one.
+**AMENDED A SIXTH TIME 2026-09-26: THE OWNER CALLS THE KIT VERDICT EARLY, PIVOT.**
+The owner called the stop-or-pivot verdict now rather than wait for 2026-10-16, on the evidence
+already in hand: the $313/month ceiling, bundles losing 6 of 6 paired lane tests, listing-craft
+and editing levers flat or inverse, and a feedback badge that starts decaying in late November.
+**SCOPE:** the verdict is recorded as PIVOT. Nothing is done to the kits: **the 16 kits stay live
+and untouched until 2026-10-16, the freeze is unchanged, and dive-nav 158112804122 position 0 is
+unchanged** (owner re-confirmed the same day). The pivot work itself has been under way since the
+FOURTH amendment (2026-09-23): new work goes into singles, preferably US stock, with the daily
+batch of up to 5. **Stated cost, accepted:** the delivery question (did fixing the promise produce
+clicks) stays open, and the 10-16 pull is downgraded from the decision gate to a confirmation
+pull, on the same baseline (the 14 kits at 2,356 impressions, 0 clicks, 0 views in the 30 days to
+2026-09-14). Its outcome is information for the owner, not grounds to re-open the called verdict.
