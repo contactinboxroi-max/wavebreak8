@@ -7,182 +7,53 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 
 | # | Listing | Pin title (hook) | Board | Destination URL |
 |---|---------|------------------|-------|-----------------|
-| 1 | pro-dive-kit | Adult Snorkel Set with GoPro Mount + Anti-Fog Dive Mask | Snorkel and Dive Gear | https://www.ebay.com/itm/157159947957 |
-| 2 | snorkel-care-kit | Snorkel Care Kit: Anti-Fog + Mouthpiece + Strap Keeper | Snorkel and Dive Gear | https://www.ebay.com/itm/158086617150 |
-| 3 | kids-snorkel-set | Kids Snorkel Set: Anti-Fog Mask, Dry Snorkel, 4 Colors | Family Beach and Pool | https://www.ebay.com/itm/158091394019 |
-| 4 | family-bundle | Family Snorkel Bundle: Adult + Kids Masks with GoPro Mount | Family Beach and Pool | https://www.ebay.com/itm/158092139802 |
-| 5 | beach-dry-set-v4 | Beach Dry Set: Roll-Top Dry Bag + Floating Pouch + Waist Pack | Dry Bags and Water Carry | https://www.ebay.com/itm/158144213253 |
-| 6 | dive-nav-kit | Scuba Navigation Kit: Wrist Compass + Slate + Coil Lanyard | Snorkel and Dive Gear | https://www.ebay.com/itm/158112804122 |
-| 7 | cruise-kit | Cruise Essentials Kit: Floating Pouch, Cabin Hooks, RFID Wallet | Cruise and Travel | https://www.ebay.com/itm/158117343063 |
-| 8 | pool-swim-kit | Swim Training Kit: Anti-Fog Goggles, Cap, Ear Plugs, Nose Clip | Swim Training | https://www.ebay.com/itm/158119731817 |
-| 9 | adventure-drybag-kit | Dry Bag Set: 20L + 5 Nesting Bags + Floating Phone Pouch | Dry Bags and Water Carry | https://www.ebay.com/itm/158121294734 |
-| 10 | swim-buoy-kit | Open Water Swim Buoy: Hi-Vis Tow Float + Phone Pouch + Whistle | Swim Training | https://www.ebay.com/itm/158124328784 |
-| 11 | dive-light-kit | Scuba Dive Light Kit: IP68 100M Torch + Backup Safety Strobe | Snorkel and Dive Gear | https://www.ebay.com/itm/158124480574 |
-| 12 | kayak-deck-bag-kit | Kayak Deck Bag: Bungee-Mount Mesh Storage + Floating Phone Pouch | Dry Bags and Water Carry | https://www.ebay.com/itm/158124606956 |
-| 13 | scuba-mesh-gear-bag-kit | Scuba Gear Bag Kit: Mesh Dive Duffle + Phone Pouch + Anti-Fog | Snorkel and Dive Gear | https://www.ebay.com/itm/158125441569 |
-| 14 | surf-changing-mat-kit | Surf Changing Mat: Waterproof-Lined 70cm Mat + Carry Bag | Dry Bags and Water Carry | https://www.ebay.com/itm/158128630249 |
-| 15 | ski-snowboard-travel-kit | Ski and Snowboard Travel Bag: Unpadded Polyester Sleeve | Snow Travel and Gear | https://www.ebay.com/itm/158137955003 |
-| 16 | fishing-tool-kit | Fishing Tool Kit: 4 Real Tools, No Padded Piece Count | Fishing and Angling | https://www.ebay.com/itm/158144109700 |
-| 17 | kayak-seat-kit | Kayak Seat with Adjustable Backrest + Storage Bag | Dry Bags and Water Carry | https://www.ebay.com/itm/158306856637 |
-| 18 | fishing-pliers | Stainless Fishing Pliers: Split Ring, Hook Remover, Braid Cutter | Fishing and Angling | https://www.ebay.com/itm/158307060803 |
+| 1 | fishing-pliers | Stainless Fishing Pliers: Split Ring, Hook Remover, Braid Cutter | Fishing and Angling | https://www.ebay.com/itm/158307060803 |
+| 2 | remote-organizer-4 | Remote Control Holder: 4 Compartment Ivory Desk Organizer | Home Organization | https://www.ebay.com/itm/158334005127 |
+| 3 | mop-holder-6 | Mop and Broom Holder, 6 Pack: No Drill Wall Mount Clips | Home Organization | https://www.ebay.com/itm/158336386141 |
+| 4 | curtain-lights-100 | 100 LED Curtain Fairy Lights: Warm White, USB, Remote, 8 Modes | Cozy Home and Holiday Decor | https://www.ebay.com/itm/158336408318 |
+| 5 | fuse-kit-300 | 300 Car Blade Fuse Assortment: 2A to 40A in a Labeled Case | Car Organization and Care | https://www.ebay.com/itm/158337861157 |
+| 6 | car_seat_gap_filler_2pc_black | Car Seat Gap Filler, 2 Pack: Keep Keys and Coins Out of the Gap | Car Organization and Care | https://www.ebay.com/itm/158343217704 |
+| 7 | door_draft_stopper_36in_black | Under Door Draft Stopper, 36.6 in: Slides Under, Covers Both Sides | Cozy Home and Holiday Decor | https://www.ebay.com/itm/158343288196 |
+| 8 | manicure_set_18pc_green | 18 Piece Manicure and Pedicure Set in a Green Case | Self Care and Gift Ideas | https://www.ebay.com/itm/158343614922 |
+| 9 | knife_sharpener_4stage_red | 4 Stage Kitchen Knife Sharpener: Handheld with a Non Slip Base | Kitchen Tools | https://www.ebay.com/itm/158343684528 |
 
 ---
 
-## POST THESE THREE FIRST (copy-paste, about ten minutes)
+## POST THESE FIRST (after Standard access, 2 to 3 a day)
 
-**WHY THESE THREE, AND WHY BY HAND.** The API path is blocked on Pinterest app review,
-and the UI-automation path is blocked because this account is GOOGLE-CONNECTED: Pinterest
-demands the Google button, and Google refuses OAuth from any automated browser. That is a
-deadlock with no agent-side fix. Posting three by hand costs ten minutes and answers the
-question no amount of plumbing can: **does a pin from an eBay listing draw any traffic at
-all.** These three were chosen because pro-dive is the store's only listing with real
-traffic, and the two new listings are the ones that most need exposure.
+**WHY THESE.** The four singles published 2026-09-26: the newest listings, the ones that
+most need exposure, and a sale on any of them counts toward charter goal 3. **NOTHING POSTS
+BY HAND** (owner, 2026-09-26): these go first through `marketing_pins_post.py` once
+Pinterest grants Standard access, as a supervised batch (docs/marketing/growth_sop.md).
 
-1. Open https://www.pinterest.com/pin-builder/
-2. Paste the Destination URL. Pinterest pulls the listing image automatically.
-3. Pick the board from the list below, paste the Description and Tags, publish.
+### Pin 1: Car Seat Gap Filler, 2 Pack: Keep Keys and Coins Out of the Gap
+- **Board:** Car Organization and Care
+- **Destination URL:** https://www.ebay.com/itm/158343217704
+- **Description:** Two black strips that fill the gap between the front seats and the center console, so coins, keys, cards and a phone stop falling through. 40.9 cm (16.1 in) long. Not a phone holder.
+- **Tags:** #carorganization #caraccessories #carhacks #roadtrip #caressentials
 
-### Pin 1: Adult Snorkel Set with GoPro Mount + Anti-Fog Dive Mask
-- **Board:** Snorkel and Dive Gear
-- **Destination URL:** https://www.ebay.com/itm/157159947957
-- **Description:** Complete snorkel and dive kit: anti-fog tempered mask, dry-top snorkel, GoPro mount and a mesh carry bag. Everything you need for reef days and clear underwater video.
-- **Tags:** #snorkeling #scubadiving #snorkelset #divemask #gopro #oceanlife
+### Pin 2: Under Door Draft Stopper, 36.6 in: Slides Under, Covers Both Sides
+- **Board:** Cozy Home and Holiday Decor
+- **Destination URL:** https://www.ebay.com/itm/158343288196
+- **Description:** One black fabric covered stopper that slides under the door and covers the gap from both sides. 93 cm (36.6 in) long, two tubes of 2.8 cm (1.1 in). Measure your door and the gap before you order.
+- **Tags:** #cozyhome #homehacks #apartmentliving #fallhome #winterhome
 
-### Pin 2: Kayak Seat with Adjustable Backrest + Storage Bag
-- **Board:** Dry Bags and Water Carry
-- **Destination URL:** https://www.ebay.com/itm/158306856637
-- **Description:** Back support for a longer paddle. An adjustable backrest that straps to the deck you already have, a non-slip base, and a storage bag for a phone and keys. One seat, not a two-pack. Fits kayaks, canoes, paddle boards and rowboats.
-- **Tags:** #kayaking #kayakfishing #paddleboarding #sup #kayakseat #kayakgear
+### Pin 3: 18 Piece Manicure and Pedicure Set in a Green Case
+- **Board:** Self Care and Gift Ideas
+- **Destination URL:** https://www.ebay.com/itm/158343614922
+- **Description:** Eighteen stainless steel nail tools in one green case with elastic straps, so the clippers and the rest stop getting lost in a drawer. Easy to gift, easy to pack.
+- **Tags:** #selfcare #nailcare #manicure #giftideas #stockingstuffers
 
-### Pin 3: Stainless Fishing Pliers: Split Ring, Hook Remover, Braid Cutter
-- **Board:** Fishing and Angling
-- **Destination URL:** https://www.ebay.com/itm/158307060803
-- **Description:** One pocket tool for the three jobs your hands should not do: opening a split ring, backing a hook out, and cutting braid that clippers only chew. Stainless and corrosion resistant. Rinse it after saltwater and it keeps going.
-- **Tags:** #fishing #angling #fishinggear #fishingtools #bassfishing #saltwaterfishing
+### Pin 4: 4 Stage Kitchen Knife Sharpener: Handheld with a Non Slip Base
+- **Board:** Kitchen Tools
+- **Destination URL:** https://www.ebay.com/itm/158343684528
+- **Description:** A dull knife is a few strokes away from cutting again. One hand-held sharpener, red and black, with four slots and an anti-slip base. Not an electric sharpener.
+- **Tags:** #kitchentools #kitchenessentials #homecook #kitchengadgets #cookingtips
 
 
 ---
 
 ## Full pin copy (ready to paste)
-
-### Adult Snorkel Set with GoPro Mount + Anti-Fog Dive Mask
-- **Listing:** pro-dive-kit (item 157159947957, $57.99)
-- **Board:** Snorkel and Dive Gear
-- **Link:** https://www.ebay.com/itm/157159947957
-- **Description:** Complete snorkel and dive kit: anti-fog tempered mask, dry-top snorkel, GoPro mount and a mesh carry bag. Everything you need for reef days and clear underwater video.
-- **Tags:** #snorkeling #scubadiving #snorkelset #divemask #gopro #oceanlife
-
-### Snorkel Care Kit: Anti-Fog + Mouthpiece + Strap Keeper
-- **Listing:** snorkel-care-kit (item 158086617150, $23.95)
-- **Board:** Snorkel and Dive Gear
-- **Link:** https://www.ebay.com/itm/158086617150
-- **Description:** Keep your mask crystal clear and your snorkel comfy. Anti-fog spray, a soft silicone replacement mouthpiece and a strap keeper in one small kit. The dive-day essentials nobody remembers to pack.
-- **Tags:** #snorkeling #scubadiving #divegear #maskdefog #snorkel
-
-### Kids Snorkel Set: Anti-Fog Mask, Dry Snorkel, 4 Colors
-- **Listing:** kids-snorkel-set (item 158091394019, $19.99)
-- **Board:** Family Beach and Pool
-- **Link:** https://www.ebay.com/itm/158091394019
-- **Description:** A snorkel set sized for kids: easy-seal anti-fog mask, dry-top snorkel and swim goggles in four bright colors. Safer, clearer first snorkel adventures.
-- **Tags:** #kidssnorkel #familytravel #beachkids #snorkeling #poolday
-
-### Family Snorkel Bundle: Adult + Kids Masks with GoPro Mount
-- **Listing:** family-bundle (item 158092139802, $64.99)
-- **Board:** Family Beach and Pool
-- **Link:** https://www.ebay.com/itm/158092139802
-- **Description:** One bundle for the whole family: matched adult and kids snorkel sets with anti-fog masks, dry snorkels and a GoPro mount. Pick your color combo and hit the water together.
-- **Tags:** #familysnorkeling #familytravel #snorkelset #beachvacation #oceanadventure
-
-### Beach Dry Set: Roll-Top Dry Bag + Floating Pouch + Waist Pack
-- **Listing:** beach-dry-set-v4 (item 158144213253, $23.99)
-- **Board:** Dry Bags and Water Carry
-- **Link:** https://www.ebay.com/itm/158144213253
-- **Description:** Keep the sand and surf out of your stuff. A roll-top dry bag in 6L, 12L or 24L, a floating waterproof phone pouch and a PVC waist pack for the small stuff. Pick your size at checkout.
-- **Tags:** #drybag #beachessentials #waterproof #kayaking #boatlife #beachday
-
-### Scuba Navigation Kit: Wrist Compass + Slate + Coil Lanyard
-- **Listing:** dive-nav-kit (item 158112804122, $34.99)
-- **Board:** Snorkel and Dive Gear
-- **Link:** https://www.ebay.com/itm/158112804122
-- **Description:** Navigate and take notes underwater. Luminous wrist compass, a write-on dive slate with pencil and a quick-release coil lanyard. Built for divers who plan their dives.
-- **Tags:** #scubadiving #divegear #underwaternavigation #scuba #diving
-
-### Cruise Essentials Kit: Floating Pouch, Cabin Hooks, RFID Wallet
-- **Listing:** cruise-kit (item 158117343063, $29.99)
-- **Board:** Cruise and Travel
-- **Link:** https://www.ebay.com/itm/158117343063
-- **Description:** Everything a cruiser forgets to pack: floating waterproof phone pouch, magnetic cabin hooks, RFID passport wallet, lanyard and a badge reel. One kit, whole cruise sorted.
-- **Tags:** #cruise #cruisetips #cruiseessentials #travelgear #cruiselife #caribbean
-
-### Swim Training Kit: Anti-Fog Goggles, Cap, Ear Plugs, Nose Clip
-- **Listing:** pool-swim-kit (item 158119731817, $24.99)
-- **Board:** Swim Training
-- **Link:** https://www.ebay.com/itm/158119731817
-- **Description:** Lap-swim ready year round. Anti-fog mirrored goggles, silicone swim cap, ear plugs, nose clip and a quick-dry mesh bag. Indoor pool or open water.
-- **Tags:** #swimming #lapswimming #swimtraining #triathlon #poolworkout #swimgear
-
-### Dry Bag Set: 20L + 5 Nesting Bags + Floating Phone Pouch
-- **Listing:** adventure-drybag-kit (item 158121294734, $34.99)
-- **Board:** Dry Bags and Water Carry
-- **Link:** https://www.ebay.com/itm/158121294734
-- **Description:** Keep every layer of gear dry. A heavy-duty 20L roll-top, a 5-piece nesting dry bag set (2 to 20L) and an IPX8 floating phone pouch. Kayak, fishing, camping and rafting.
-- **Tags:** #drybag #kayaking #camping #fishinggear #outdoors #waterproof
-
-### Open Water Swim Buoy: Hi-Vis Tow Float + Phone Pouch + Whistle
-- **Listing:** swim-buoy-kit (item 158124328784, $29.99)
-- **Board:** Swim Training
-- **Link:** https://www.ebay.com/itm/158124328784
-- **Description:** Be seen, stay safe. A hi-vis orange tow float with dry storage and waist belt, a floating phone pouch and an emergency whistle. Open-water swimming and triathlon safety.
-- **Tags:** #openwaterswimming #triathlon #swimsafety #towfloat #wildswimming #swimming
-
-### Scuba Dive Light Kit: IP68 100M Torch + Backup Safety Strobe
-- **Listing:** dive-light-kit (item 158124480574, $39.99)
-- **Board:** Snorkel and Dive Gear
-- **Link:** https://www.ebay.com/itm/158124480574
-- **Description:** Honest specs, real safety. An IP68 100M rechargeable dive torch (battery included) plus a water-activated clip-on marker strobe. Night, wreck and spearfishing dives.
-- **Tags:** #scubadiving #divelight #nightdiving #spearfishing #divegear #scuba
-
-### Kayak Deck Bag: Bungee-Mount Mesh Storage + Floating Phone Pouch
-- **Listing:** kayak-deck-bag-kit (item 158124606956, $34.99)
-- **Board:** Dry Bags and Water Carry
-- **Link:** https://www.ebay.com/itm/158124606956
-- **Description:** Keep gear on deck and your phone dry. A bungee-mount mesh deck bag that fits any kayak or SUP, plus a floating waterproof phone pouch. Snacks, keys and sunglasses within reach.
-- **Tags:** #kayaking #paddleboarding #sup #kayakfishing #paddling #watersports
-
-### Scuba Gear Bag Kit: Mesh Dive Duffle + Phone Pouch + Anti-Fog
-- **Listing:** scuba-mesh-gear-bag-kit (item 158125441569, $34.99)
-- **Board:** Snorkel and Dive Gear
-- **Link:** https://www.ebay.com/itm/158125441569
-- **Description:** Haul all your wet gear in one drains-and-dries mesh duffle, keep your phone dry in a floating pouch, and defog your mask for the first descent. Scuba, snorkel and freedive ready.
-- **Tags:** #scubadiving #divegear #gearbag #snorkeling #diving #scuba
-
-### Surf Changing Mat: Waterproof-Lined 70cm Mat + Carry Bag
-- **Listing:** surf-changing-mat-kit (item 158128630249, $24.99)
-- **Board:** Dry Bags and Water Carry
-- **Link:** https://www.ebay.com/itm/158128630249
-- **Description:** Change out of a wetsuit without sand or a wet car seat. A 70cm waterproof-LINED mat to stand on, a drawstring bag that holds the dripping suit, and a floating phone pouch. Surf, open water and dive days.
-- **Tags:** #surfing #openwaterswimming #wetsuit #surflife #beachday #wildswimming
-
-### Ski and Snowboard Travel Bag: Unpadded Polyester Sleeve
-- **Listing:** ski-snowboard-travel-kit (item 158137955003, $39.99)
-- **Board:** Snow Travel and Gear
-- **Link:** https://www.ebay.com/itm/158137955003
-- **Description:** Move your skis or board from car to mountain. An unpadded polyester travel sleeve with straps to cinch it down. We say unpadded because it is: this carries your gear, it does not armour it.
-- **Tags:** #skitravel #snowboarding #skitrip #wintertravel #snowsports #skigear
-
-### Fishing Tool Kit: 4 Real Tools, No Padded Piece Count
-- **Listing:** fishing-tool-kit (item 158144109700, $24.99)
-- **Board:** Fishing and Angling
-- **Link:** https://www.ebay.com/itm/158144109700
-- **Description:** The hand-tool layer your tackle box is missing: stainless corrosion-resistant pliers, a fish gripper, braid scissors and a zinger. Four real tools. No padded piece count, no sheath and no lanyard promised.
-- **Tags:** #fishing #angling #fishinggear #tacklebox #fishingtools #bankfishing
-
-### Kayak Seat with Adjustable Backrest + Storage Bag
-- **Listing:** kayak-seat-kit (item 158306856637, $39.99)
-- **Board:** Dry Bags and Water Carry
-- **Link:** https://www.ebay.com/itm/158306856637
-- **Description:** Back support for a longer paddle. An adjustable backrest that straps to the deck you already have, a non-slip base, and a storage bag for a phone and keys. One seat, not a two-pack. Fits kayaks, canoes, paddle boards and rowboats.
-- **Tags:** #kayaking #kayakfishing #paddleboarding #sup #kayakseat #kayakgear
 
 ### Stainless Fishing Pliers: Split Ring, Hook Remover, Braid Cutter
 - **Listing:** fishing-pliers (item 158307060803, $14.99)
@@ -191,13 +62,73 @@ traffic, and the two new listings are the ones that most need exposure.
 - **Description:** One pocket tool for the three jobs your hands should not do: opening a split ring, backing a hook out, and cutting braid that clippers only chew. Stainless and corrosion resistant. Rinse it after saltwater and it keeps going.
 - **Tags:** #fishing #angling #fishinggear #fishingtools #bassfishing #saltwaterfishing
 
+### Remote Control Holder: 4 Compartment Ivory Desk Organizer
+- **Listing:** remote-organizer-4 (item 158334005127, $7.99)
+- **Board:** Home Organization
+- **Link:** https://www.ebay.com/itm/158334005127
+- **Description:** Stop losing remotes in the couch. An ivory plastic stand with four compartments that keeps your remotes together on the coffee table or nightstand. Remotes not included.
+- **Tags:** #homeorganization #livingroom #tidyhome #organizationideas #remotecontrolholder
+
+### Mop and Broom Holder, 6 Pack: No Drill Wall Mount Clips
+- **Listing:** mop-holder-6 (item 158336386141, $11.99)
+- **Board:** Home Organization
+- **Link:** https://www.ebay.com/itm/158336386141
+- **Description:** Get mops and brooms off the floor without drilling. Six self-adhesive gripper clips, white on clear pads, for smooth walls in a closet or laundry room. Mop and broom not included.
+- **Tags:** #cleaningcloset #laundryroom #homeorganization #rentalfriendly #organizationideas
+
+### 100 LED Curtain Fairy Lights: Warm White, USB, Remote, 8 Modes
+- **Listing:** curtain-lights-100 (item 158336408318, $8.99)
+- **Board:** Cozy Home and Holiday Decor
+- **Link:** https://www.ebay.com/itm/158336408318
+- **Description:** The short size for a window or a wall: 9.8 x 3.3 ft, a 1 m (3.3 ft) drop, 100 warm white LEDs, USB powered, with a remote and 8 modes. Bedroom, dorm or holiday decorating. Remote battery and USB adapter not included.
+- **Tags:** #fairylights #bedroomdecor #dormdecor #christmasdecor #cozyhome
+
+### 300 Car Blade Fuse Assortment: 2A to 40A in a Labeled Case
+- **Listing:** fuse-kit-300 (item 158337861157, $15.99)
+- **Board:** Car Organization and Care
+- **Link:** https://www.ebay.com/itm/158337861157
+- **Description:** A spare for the fuse that just blew. 160 mini, 90 standard and 50 low profile mini blade fuses (11 x 10 mm, not Micro2 or Micro3), 2A to 40A, in one labeled case. Check which size your fuse box takes first.
+- **Tags:** #carmaintenance #diycar #carcare #roadtrip #autorepair
+
+### Car Seat Gap Filler, 2 Pack: Keep Keys and Coins Out of the Gap
+- **Listing:** car_seat_gap_filler_2pc_black (item 158343217704, $12.99)
+- **Board:** Car Organization and Care
+- **Link:** https://www.ebay.com/itm/158343217704
+- **Description:** Two black strips that fill the gap between the front seats and the center console, so coins, keys, cards and a phone stop falling through. 40.9 cm (16.1 in) long. Not a phone holder.
+- **Tags:** #carorganization #caraccessories #carhacks #roadtrip #caressentials
+
+### Under Door Draft Stopper, 36.6 in: Slides Under, Covers Both Sides
+- **Listing:** door_draft_stopper_36in_black (item 158343288196, $8.98)
+- **Board:** Cozy Home and Holiday Decor
+- **Link:** https://www.ebay.com/itm/158343288196
+- **Description:** One black fabric covered stopper that slides under the door and covers the gap from both sides. 93 cm (36.6 in) long, two tubes of 2.8 cm (1.1 in). Measure your door and the gap before you order.
+- **Tags:** #cozyhome #homehacks #apartmentliving #fallhome #winterhome
+
+### 18 Piece Manicure and Pedicure Set in a Green Case
+- **Listing:** manicure_set_18pc_green (item 158343614922, $16.99)
+- **Board:** Self Care and Gift Ideas
+- **Link:** https://www.ebay.com/itm/158343614922
+- **Description:** Eighteen stainless steel nail tools in one green case with elastic straps, so the clippers and the rest stop getting lost in a drawer. Easy to gift, easy to pack.
+- **Tags:** #selfcare #nailcare #manicure #giftideas #stockingstuffers
+
+### 4 Stage Kitchen Knife Sharpener: Handheld with a Non Slip Base
+- **Listing:** knife_sharpener_4stage_red (item 158343684528, $7.99)
+- **Board:** Kitchen Tools
+- **Link:** https://www.ebay.com/itm/158343684528
+- **Description:** A dull knife is a few strokes away from cutting again. One hand-held sharpener, red and black, with four slots and an anti-slip base. Not an electric sharpener.
+- **Tags:** #kitchentools #kitchenessentials #homecook #kitchengadgets #cookingtips
+
 ## Notes
+- HELD, 16 kit listing(s) left off this sheet until the kit freeze ends (kits-2026-10-16): no new pin points at a frozen kit before the 2026-10-16 read (owner, 2026-09-26). Pins already live stay up. Re-run after the freeze ends and they come back.
 - EVERY live listing must have a COPY entry. The generator SKIPS a listing that has none,
   silently, so the printed pin count is the check: it must equal the number of live
   listings. THREE kits were missing from this sheet until 2026-09-17 for exactly that
   reason, and one of its rows pointed at an ENDED listing.
 - Rotate boards so no single board floods. Re-pin evergreen seasonal kits ahead of season
   (cruise + pool swim into winter; snorkel + beach into spring/summer).
+- FIVE MORE BOARDS ARE NEW (2026-09-26) FOR THE SINGLES AND MUST EXIST BEFORE THEIR PINS
+  CAN POST: "Home Organization", "Cozy Home and Holiday Decor", "Car Organization and
+  Care", "Kitchen Tools" and "Self Care and Gift Ideas".
 - TWO BOARDS ARE NEW AND MUST EXIST BEFORE THOSE PINS CAN POST: "Snow Travel and Gear"
   (ski kit) and "Fishing and Angling" (fishing kit). An empty board_id in the BOARDS dict
   of marketing_pins_post.py means that board's pins are SKIPPED, not failed.

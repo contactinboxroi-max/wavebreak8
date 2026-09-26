@@ -96,7 +96,8 @@ positives during rehab.
 6. Note anything odd (a listing with views but zero watchers = title/thumbnail problem, flag for a
    copy/image pass).
 7. Pinterest: see section 5. Once the push is live, a scheduled run prints the batch and the owner
-   approves it. Until then, post 2 to 3 pins/day from docs/marketing/pinterest_pins.md by hand.
+   approves it. Until then, nothing posts: the owner chose to wait for Standard access rather
+   than post by hand (2026-09-26, docs/owner-decisions.md).
 
 ---
 
@@ -163,7 +164,7 @@ and cannot be pre-authorized away in a file - each send gets its own explicit go
 
 CHANGED 2026-09-26 (owner-authorized): posting prepared Pinterest pins moved OUT of this list,
 SUPERVISED BATCHES ONLY. Claude may run the pin posting script under these guardrails (the API
-script, `marketing_pins_post.py`, once Standard access is granted; until then, by hand), all of
+script, `marketing_pins_post.py`, once Standard access is granted; until then, nothing posts, owner 2026-09-26), all of
 which bind: a dry run showing the batch first, and the owner's go covers exactly that batch; pins
 publish one at a time; every pin is read back (board AND destination) before the next; any warning,
 captcha, wrong board or failed read-back STOPS the run and hands off; at most 2 to 3 pins a day; a
@@ -174,8 +175,8 @@ manual queue remains the fallback whenever the script misbehaves.
 PARKED 2026-09-26, ON PINTEREST'S OWN RULES, WHILE THE STANDARD ACCESS APPLICATION IS OPEN:
 `pinterest_pins_ui.py` and `pinterest_audit.py` do not run. Pinterest's developer guidelines
 prohibit automated browsing and scraping outside the API, and those two scripts exist to do exactly
-that. Pins go out by hand from `docs/marketing/pinterest_pins.md`; after approval they go through
-`marketing_pins_post.py`.
+that. No pins go out until approval (owner, 2026-09-26: no posting by hand); after approval they go
+through `marketing_pins_post.py`.
 
 **DESIGNS MODE BUILT 2026-09-26, WHILE THE APPLICATION IS UNDER REVIEW.** `marketing_pins_post.py
 --designs` posts the P3/P8 test pins from `kit images/pins/` as image_base64 (no public hosting

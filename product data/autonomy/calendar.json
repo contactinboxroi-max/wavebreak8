@@ -199,6 +199,16 @@
    "repeat_days": null,
    "done": false,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "pinterest-standard-access-check",
+   "due": "2026-10-03",
+   "what": "Check whether Pinterest has granted Standard access to app 1594926 (applied 2026-09-26)",
+   "why": "Owner, 2026-09-26: no pins by hand, posting waits for approval. Until then goal 6 gets no new pins and the goal 3 singles get no pin traffic.",
+   "then": "Not yet: move due 7 days on, say nothing else. Granted: show the owner (1) creating the 5 new boards through marketing_pins_post.py --create-board, one yes, and (2) the first dry-run batch of 2 to 3 singles; post only on the owner's go, per docs/marketing/growth_sop.md.",
+   "repeat_days": 7,
+   "done": false,
+   "goal": "pin-attention"
   }
  ]
 }

@@ -19,6 +19,7 @@ once the owner connects an account and approves a cadence. NO em dashes anywhere
 """
 import json
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -138,16 +139,8 @@ COPY = {
         "tags": ["#fishing", "#angling", "#fishinggear", "#tacklebox", "#fishingtools", "#bankfishing"],
         "board": "Fishing and Angling",
     },
-    # HONESTY BAR, same as the listing's own guard_copy(): the seat is NOT "padded" (the lane's
-    # top comps use that word and the supplier title does not) and it is NOT "waterproof" (it is
-    # a seat). It ships BLACK. The single-vs-pair line is the listing's whole honesty position
-    # because the lane's top comp is a 2-pack, so it belongs here too.
-    "kayak-seat-kit": {
-        "hook": "Kayak Seat with Adjustable Backrest + Storage Bag",
-        "desc": "Back support for a longer paddle. An adjustable backrest that straps to the deck you already have, a non-slip base, and a storage bag for a phone and keys. One seat, not a two-pack. Fits kayaks, canoes, paddle boards and rowboats.",
-        "tags": ["#kayaking", "#kayakfishing", "#paddleboarding", "#sup", "#kayakseat", "#kayakgear"],
-        "board": "Dry Bags and Water Carry",
-    },
+    # kayak-seat-kit ENDED 2026-09-22 (docs/listings/KITS.md) and its entry was removed on
+    # 2026-09-26, same rule as v3 above: a dead listing's copy cannot be posted by mistake.
     # HONESTY BAR, same as fishing_pliers_apply.py's guard_copy(): the claim is "corrosion
     # resistant", NEVER rustproof, and no steel grade is named because nothing documents one.
     # Black ships; the same tool also comes in red and blue.
@@ -157,7 +150,85 @@ COPY = {
         "tags": ["#fishing", "#angling", "#fishinggear", "#fishingtools", "#bassfishing", "#saltwaterfishing"],
         "board": "Fishing and Angling",
     },
+    # THE EIGHT SINGLES BELOW, added 2026-09-26. Each line is held to its record's
+    # listingCopy._honestyNote in product data/kits/<file>.json; read that note before editing.
+    # Ivory, never white; no height, no "fits all remotes"; remotes not included.
+    "remote-organizer-4": {
+        "hook": "Remote Control Holder: 4 Compartment Ivory Desk Organizer",
+        "desc": "Stop losing remotes in the couch. An ivory plastic stand with four compartments that keeps your remotes together on the coffee table or nightstand. Remotes not included.",
+        "tags": ["#homeorganization", "#livingroom", "#tidyhome", "#organizationideas", "#remotecontrolholder"],
+        "board": "Home Organization",
+    },
+    # No size, no load rating, no "no marks", no "waterproof". Smooth walls only.
+    "mop-holder-6": {
+        "hook": "Mop and Broom Holder, 6 Pack: No Drill Wall Mount Clips",
+        "desc": "Get mops and brooms off the floor without drilling. Six self-adhesive gripper clips, white on clear pads, for smooth walls in a closet or laundry room. Mop and broom not included.",
+        "tags": ["#cleaningcloset", "#laundryroom", "#homeorganization", "#rentalfriendly", "#organizationideas"],
+        "board": "Home Organization",
+    },
+    # The 1 m drop, not the floor-length curtain in the supplier's photos. No UL, waterproof,
+    # brightness or timer claim.
+    "curtain-lights-100": {
+        "hook": "100 LED Curtain Fairy Lights: Warm White, USB, Remote, 8 Modes",
+        "desc": "The short size for a window or a wall: 9.8 x 3.3 ft, a 1 m (3.3 ft) drop, 100 warm white LEDs, USB powered, with a remote and 8 modes. Bedroom, dorm or holiday decorating. Remote battery and USB adapter not included.",
+        "tags": ["#fairylights", "#bedroomdecor", "#dormdecor", "#christmasdecor", "#cozyhome"],
+        "board": "Cozy Home and Holiday Decor",
+    },
+    # "Micro" on the lid means low profile mini (11 x 10 mm), not Micro2 or Micro3. No puller,
+    # no fits-all, no certification.
+    "fuse-kit-300": {
+        "hook": "300 Car Blade Fuse Assortment: 2A to 40A in a Labeled Case",
+        "desc": "A spare for the fuse that just blew. 160 mini, 90 standard and 50 low profile mini blade fuses (11 x 10 mm, not Micro2 or Micro3), 2A to 40A, in one labeled case. Check which size your fuse box takes first.",
+        "tags": ["#carmaintenance", "#diycar", "#carcare", "#roadtrip", "#autorepair"],
+        "board": "Car Organization and Care",
+    },
+    # No material, no car make or model, no "fits all", and NOT a phone holder.
+    "car_seat_gap_filler_2pc_black": {
+        "hook": "Car Seat Gap Filler, 2 Pack: Keep Keys and Coins Out of the Gap",
+        "desc": "Two black strips that fill the gap between the front seats and the center console, so coins, keys, cards and a phone stop falling through. 40.9 cm (16.1 in) long. Not a phone holder.",
+        "tags": ["#carorganization", "#caraccessories", "#carhacks", "#roadtrip", "#caressentials"],
+        "board": "Car Organization and Care",
+    },
+    # No pest, warmth, cold or sound claim, no soundproofing. Size from the supplier's chart only.
+    "door_draft_stopper_36in_black": {
+        "hook": "Under Door Draft Stopper, 36.6 in: Slides Under, Covers Both Sides",
+        "desc": "One black fabric covered stopper that slides under the door and covers the gap from both sides. 93 cm (36.6 in) long, two tubes of 2.8 cm (1.1 in). Measure your door and the gap before you order.",
+        "tags": ["#cozyhome", "#homehacks", "#apartmentliving", "#fallhome", "#winterhome"],
+        "board": "Cozy Home and Holiday Decor",
+    },
+    # No brand, no Germany or German steel, no salon or professional claim, no sterilisation,
+    # no rust proofing. 18 tools, green case.
+    "manicure_set_18pc_green": {
+        "hook": "18 Piece Manicure and Pedicure Set in a Green Case",
+        "desc": "Eighteen stainless steel nail tools in one green case with elastic straps, so the clippers and the rest stop getting lost in a drawer. Easy to gift, easy to pack.",
+        "tags": ["#selfcare", "#nailcare", "#manicure", "#giftideas", "#stockingstuffers"],
+        "board": "Self Care and Gift Ideas",
+    },
+    # No metal named, no slot named fine or coarse, no angle guide, no "every knife". Not electric.
+    "knife_sharpener_4stage_red": {
+        "hook": "4 Stage Kitchen Knife Sharpener: Handheld with a Non Slip Base",
+        "desc": "A dull knife is a few strokes away from cutting again. One hand-held sharpener, red and black, with four slots and an anti-slip base. Not an electric sharpener.",
+        "tags": ["#kitchentools", "#kitchenessentials", "#homecook", "#kitchengadgets", "#cookingtips"],
+        "board": "Kitchen Tools",
+    },
 }
+
+
+# The owner's call, 2026-09-26: no new pins point at the 16 frozen kits until the kit read on
+# 2026-10-16, so pin traffic cannot muddy that read. The keys and the end date come from the
+# charter freeze, one home, so this hold ends when the freeze does.
+KIT_FREEZE = "kits-2026-10-16"
+
+
+def held_keys(today=None):
+    """The listing keys no new pin may point at today. Empty once the kit freeze has ended."""
+    import charter
+    until = charter.freeze_until(KIT_FREEZE)
+    day = today or date.today()
+    if until is None or day > until:
+        return set()
+    fz = next(f for f in charter.load()["freezes"] if f["id"] == KIT_FREEZE)
+    return set(fz["keys"])
 
 
 def check_coverage(live):
@@ -192,6 +263,9 @@ def main():
     data = json.loads(LISTINGS.read_text(encoding="utf-8"))
     live = [x for x in data["listings"]]
     check_coverage(live)
+    held = held_keys()
+    held_live = [x["key"] for x in live if x["key"] in held]
+    live = [x for x in live if x["key"] not in held]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     lines = [
         "# Pinterest pin specs - wavebreak8",
@@ -210,22 +284,16 @@ def main():
         url = f"https://www.ebay.com/itm/{lst['itemId']}"
         lines.append(f"| {i} | {key} | {c['hook']} | {c['board']} | {url} |")
 
-    lines += ["", "---", "", "## POST THESE THREE FIRST (copy-paste, about ten minutes)", ""]
+    lines += ["", "---", "", "## POST THESE FIRST (after Standard access, 2 to 3 a day)", ""]
     lines += [
-        "**WHY THESE THREE, AND WHY BY HAND.** The API path is blocked on Pinterest app review,",
-        "and the UI-automation path is blocked because this account is GOOGLE-CONNECTED: Pinterest",
-        "demands the Google button, and Google refuses OAuth from any automated browser. That is a",
-        "deadlock with no agent-side fix. Posting three by hand costs ten minutes and answers the",
-        "question no amount of plumbing can: **does a pin from an eBay listing draw any traffic at",
-        "all.** These three were chosen because pro-dive is the store's only listing with real",
-        "traffic, and the two new listings are the ones that most need exposure.",
-        "",
-        "1. Open https://www.pinterest.com/pin-builder/",
-        "2. Paste the Destination URL. Pinterest pulls the listing image automatically.",
-        "3. Pick the board from the list below, paste the Description and Tags, publish.",
+        "**WHY THESE.** The four singles published 2026-09-26: the newest listings, the ones that",
+        "most need exposure, and a sale on any of them counts toward charter goal 3. **NOTHING POSTS",
+        "BY HAND** (owner, 2026-09-26): these go first through `marketing_pins_post.py` once",
+        "Pinterest grants Standard access, as a supervised batch (docs/marketing/growth_sop.md).",
         "",
     ]
-    first = [k for k in ("pro-dive-kit", "kayak-seat-kit", "fishing-pliers") if k in COPY]
+    first = [k for k in ("car_seat_gap_filler_2pc_black", "door_draft_stopper_36in_black",
+                         "manicure_set_18pc_green", "knife_sharpener_4stage_red") if k in COPY]
     for n, key in enumerate(first, 1):
         lst = next((x for x in live if x["key"] == key), None)
         if not lst:
@@ -258,12 +326,19 @@ def main():
         ]
     lines += [
         "## Notes",
+        f"- HELD, {len(held_live)} kit listing(s) left off this sheet until the kit freeze ends"
+        f" ({KIT_FREEZE}): no new pin points at a frozen kit before the 2026-10-16 read"
+        " (owner, 2026-09-26). Pins already live stay up. Re-run after the freeze ends and"
+        " they come back.",
         "- EVERY live listing must have a COPY entry. The generator SKIPS a listing that has none,",
         "  silently, so the printed pin count is the check: it must equal the number of live",
         "  listings. THREE kits were missing from this sheet until 2026-09-17 for exactly that",
         "  reason, and one of its rows pointed at an ENDED listing.",
         "- Rotate boards so no single board floods. Re-pin evergreen seasonal kits ahead of season",
         "  (cruise + pool swim into winter; snorkel + beach into spring/summer).",
+        "- FIVE MORE BOARDS ARE NEW (2026-09-26) FOR THE SINGLES AND MUST EXIST BEFORE THEIR PINS",
+        "  CAN POST: \"Home Organization\", \"Cozy Home and Holiday Decor\", \"Car Organization and",
+        "  Care\", \"Kitchen Tools\" and \"Self Care and Gift Ideas\".",
         "- TWO BOARDS ARE NEW AND MUST EXIST BEFORE THOSE PINS CAN POST: \"Snow Travel and Gear\"",
         "  (ski kit) and \"Fishing and Angling\" (fishing kit). An empty board_id in the BOARDS dict",
         "  of marketing_pins_post.py means that board's pins are SKIPPED, not failed.",
@@ -278,7 +353,8 @@ def main():
         "  (owner approves the cadence first). It is dry-run by default.",
     ]
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"wrote {OUT}  ({len(live)} pins, one per live listing)")
+    print(f"wrote {OUT}  ({len(live)} pins, one per live listing; {len(held_live)} kit(s) held"
+          f" until the {KIT_FREEZE} freeze ends)")
 
 
 if __name__ == "__main__":
