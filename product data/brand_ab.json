@@ -23,7 +23,7 @@
       "guardrail": "outbound clicks per pin must not fall below the pre-test rate",
       "per_listing_design": "Every style is posted for every listing in the set, so the comparison is WITHIN a listing. Between-listing traffic differences therefore cannot produce a false winner.",
       "listing_set": ["pro-dive-kit", "snorkel-care-kit", "kids-snorkel-set", "beach-dry-set-v4", "cruise-kit", "kayak-seat-kit"],
-      "read_note": "DIRECTIONAL ONLY. At this account's traffic an eight-arm test cannot reach significance on any realistic effect size. See docs/brand-testing.md section 2 for the arithmetic. Treat the result as a tie-breaker between designs that are already close, never as proof.",
+      "read_note": "DIRECTIONAL ONLY. At this account's traffic an eight-arm test cannot reach significance on any realistic effect size. See docs/brand-testing.md section 2 for the arithmetic. Treat the result as a tie-breaker between designs that are already close, never as proof. ADDED 2026-09-26 (owner, docs/owner-decisions.md SEVENTH amendment): under 500 total impressions at the read is a verdict about the PINS (hooks, images, volume), not about Pinterest, which is treated as working; extend, and fix the pins before any new channel.",
       "kill_condition": "If total impressions across the set are under 500 at the read date, report NOT ENOUGH EXPOSURE and extend rather than naming a winner. A winner chosen on 40 impressions is noise wearing a result's clothes.",
       "results": null
     },

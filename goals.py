@@ -158,8 +158,37 @@ def g_obligation(goal, today):
     return BEHIND, f"due {due}" + (f", {late} days overdue" if late else ", due today")
 
 
+def g_pin_metrics(goal, today):
+    """Views and outbound clicks across the store's pins, read live in one account-level call.
+    The owner's floor: under 500 views across a full 28 days of batches running is a verdict
+    about the PINS (hooks, images), not about Pinterest, which is treated as working."""
+    import pinterest_metrics as PM
+    since = dt.date.fromisoformat(goal["since"])
+    by = dt.date.fromisoformat(goal["by"])
+    try:
+        t = PM.totals(since, today)
+    except (Exception, SystemExit) as e:
+        return UNKNOWN, f"could not read Pinterest pin metrics ({type(e).__name__}: {str(e)[:80]})"
+    v_state, v_words = pace(t["views"], goal["targets"]["views"], since, by, today)
+    c_state, c_words = pace(t["clicks"], goal["targets"]["clicks"], since, by, today)
+    fl = goal.get("floor") or {}
+    start = PM.batch_start()
+    if start and (today - start).days >= fl.get("days", 28):
+        try:
+            fv = PM.totals(start, today)["views"]
+        except (Exception, SystemExit):
+            fv = None
+        if fv is not None and fv < fl.get("views", 500):
+            return BEHIND, (f"pins verdict: {fv} views in the {fl.get('days', 28)} days since "
+                            f"the first batch, under {fl.get('views', 500)}: hooks and images "
+                            f"are the fix, not a new platform")
+    state = BEHIND if BEHIND in (v_state, c_state) else OK
+    return state, f"views {v_words}; clicks {c_words}"
+
+
 GAUGES = {"orders": g_orders, "no_loss": g_no_loss, "sales": g_sales,
-          "manual_read": g_manual_read, "obligation": g_obligation}
+          "manual_read": g_manual_read, "obligation": g_obligation,
+          "pin_metrics": g_pin_metrics}
 
 
 def read(today=None):
@@ -300,6 +329,29 @@ def selftest():
     want("a fresh manual read is ok", g_manual_read(std, d(2026, 9, 24))[0] == OK)
     want("a manual read older than its limit is unknown, not ok",
          g_manual_read(std, d(2027, 3, 1))[0] == UNKNOWN)
+
+    import pinterest_metrics as PM
+    save_pm = (PM.totals, PM.batch_start)
+    try:
+        pg = {"since": "2026-09-26", "by": "2026-11-15",
+              "targets": {"views": 5000, "clicks": 50}, "floor": {"views": 500, "days": 28}}
+        PM.batch_start = lambda: None
+        PM.totals = lambda s, e: {"views": 100, "saves": 0, "clicks": 1}
+        st, words = g_pin_metrics(pg, d(2026, 10, 10))
+        want("a pin count behind both straight lines is behind", st == BEHIND and "views" in words)
+        PM.totals = lambda s, e: {"views": 2600, "saves": 4, "clicks": 26}
+        want("pin counts on both straight lines are on pace",
+             g_pin_metrics(pg, d(2026, 10, 20))[0] == OK)
+        PM.totals = lambda s, e: {"views": 400, "saves": 0, "clicks": 0}
+        PM.batch_start = lambda: d(2026, 9, 1)
+        st, words = g_pin_metrics(pg, d(2026, 10, 10))
+        want("under 500 views 28+ days into batches is the pins verdict",
+             st == BEHIND and words.startswith("pins verdict"))
+        PM.totals = lambda s, e: (_ for _ in ()).throw(RuntimeError("down"))
+        want("an unreadable Pinterest reads unknown, never zero",
+             g_pin_metrics(pg, d(2026, 10, 1))[0] == UNKNOWN)
+    finally:
+        PM.totals, PM.batch_start = save_pm
 
     saved = dict(GAUGES)     # stub every gauge, so this test never touches the network
     GAUGES.update({k: (lambda g, t: (OK, "stub")) for k in GAUGES})

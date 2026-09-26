@@ -99,8 +99,9 @@ def check_policy_integrity(f):
 def check_charter(f):
     """The owner's charter (product data/autonomy/charter.json): it loads under its own rules,
     the four owner-only kinds stay 'never', every action class has a dial, no rule the charter
-    owns is re-defined in code, every freeze names a live registry listing, and every goal that
-    reads a diary item finds it. docs/goal-driven-design.md section 9 is why each exists."""
+    owns is re-defined in code, every freeze names a live registry listing, every goal that
+    reads a diary item finds it, and every goal's gauge exists in goals.py.
+    docs/goal-driven-design.md section 9 is why each exists."""
     import autonomy
     import charter
     try:
@@ -126,6 +127,11 @@ def check_charter(f):
     lost = [g["id"] for g in c["goals"] if g.get("obligation") and g["obligation"] not in cal]
     if lost:
         f.add(FAIL, "charter", f"goal(s) point at a diary item that does not exist: {', '.join(lost)}",
+              "the gauge would read unknown forever")
+    import goals as G
+    unimplemented = [g["id"] for g in c["goals"] if g["gauge"] not in G.GAUGES]
+    if unimplemented:
+        f.add(FAIL, "charter", f"goal(s) name a gauge no code implements: {', '.join(unimplemented)}",
               "the gauge would read unknown forever")
     due = charter.due_for_review()
     if due:

@@ -35,7 +35,7 @@ PATH = HERE / "product data" / "autonomy" / "charter.json"
 
 DIALS = ("auto", "batch", "ask", "never")
 OWNER_ONLY = ("PURCHASE", "TERMS", "CREDENTIAL", "ACCOUNT")
-GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation")
+GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics")
 
 # Names that USED to hold a charter value in code. A literal re-definition of any of them is a
 # second home for a rule, which is cause C in docs/goal-driven-design.md section 8.
@@ -78,7 +78,8 @@ def check(c):
             out.append(f"goal {gid} review_on is not a date")
         need = {"sales": ("target", "since", "by"),
                 "manual_read": ("obligation", "target", "max_age_days"),
-                "obligation": ("obligation",)}.get(g.get("gauge"), ())
+                "obligation": ("obligation",),
+                "pin_metrics": ("targets", "since", "by")}.get(g.get("gauge"), ())
         for f in need:
             if g.get(f) in (None, ""):
                 out.append(f"goal {gid} ({g['gauge']}) needs {f}")
@@ -282,9 +283,9 @@ def selftest():
 
     real = load()
     want("the real charter loads and obeys its own rules", not check(real))
-    want("the owner's goal order holds: orders, no-loss, sales, standing, readout",
+    want("the owner's goal order holds: orders, no-loss, sales, standing, readout, pins",
          [g["id"] for g in goals()] == ["orders-arrive", "no-loss", "feedback-runway",
-                                        "standing", "kits-readout"])
+                                        "standing", "kits-readout", "pin-attention"])
 
     bad = json.loads(json.dumps(real))
     bad["dials"]["PURCHASE"]["dial"] = "auto"

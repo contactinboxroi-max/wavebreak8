@@ -128,3 +128,16 @@ batch of up to 5. **Stated cost, accepted:** the delivery question (did fixing t
 clicks) stays open, and the 10-16 pull is downgraded from the decision gate to a confirmation
 pull, on the same baseline (the 14 kits at 2,356 impressions, 0 clicks, 0 views in the 30 days to
 2026-09-14). Its outcome is information for the owner, not grounds to re-open the called verdict.
+**AMENDED A SEVENTH TIME 2026-09-26: A SIXTH CHARTER GOAL, EXTERNAL ATTENTION.** The owner added
+goal 6: **the pin channel earns its first 5,000 views and 50 clicks through to listings, counted
+from 2026-09-26, by 2026-11-15**, read live by a new `pin_metrics` gauge in the daily message.
+The owner's instruction was to set it NOW rather than wait for Pinterest's Standard-access
+review: approval gates posting volume, not intent. **Two counting rules, both owner-stated:** a
+view is a Pinterest impression, read through the API; and **under 500 views across a full 28 days
+once batches are running reads as a verdict about the PINS (hooks, images, volume), not about
+Pinterest**, which is treated as working. The fix in that case is better pins, never a new
+platform. The numbers are anchored to the measured baseline (pulled 2026-09-26: the four pins
+with readable metrics then live held 98 impressions and 1 outbound click between them, about 2
+to 3 impressions per pin per day); the target asks those rates to hold as volume grows. Review
+2026-11-15, beside the sales goal. The registered experiment `pin-layout-2026-09` is unchanged;
+its read now carries the same reading rule as a dated note in `product data/brand_ab.json`.

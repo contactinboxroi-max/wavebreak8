@@ -92,7 +92,9 @@ SANDBOX TESTING (added 2026-09-26; sandbox needs its OWN token, production token
   - Sandbox is a SEPARATE universe: production boards are invisible there (measured 2026-09-26:
     GET /boards answered 200 and EMPTY) and a production board id cannot receive a sandbox pin.
     So a sandbox batch needs its own board first, and --board-id points the batch at it.
-  - Sandbox pins are visible only to the app owner. Nothing there touches the real store.
+  - Sandbox pins are visible only to the app owner, but they DO leave creator-only residue in
+    the account (measured 2026-09-26: the test board showed up in a production GET /boards;
+    see docs/marketing/growth_sop.md).
   - --create-board without --sandbox writes a board on the LIVE profile, so it needs an owner
     yes first, like any other write to the live store.
 

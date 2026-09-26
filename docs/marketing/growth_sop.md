@@ -194,6 +194,12 @@ sandbox entity must never mark a real post as done. The posting path is therefor
 only on Standard access. Re-run the test any time with:
 `python marketing_pins_post.py --designs --sandbox --commit --max 1 --board-id 1124774144377498501`
 
+**A CORRECTION TO "SEPARATE UNIVERSE", MEASURED THE SAME DAY.** A later PRODUCTION read
+(GET /boards, 2026-09-26) DID show the sandbox-created board "Wavebreak8 Sandbox Test" and its
+test pin, because Trial-created entities are "visible only to their creator": the owner can see
+them, the public cannot. So a sandbox test leaves creator-only residue in the account. Keep
+tests few and meaningful for that reason, and only the owner deletes anything.
+
 ---
 
 ## 5. Pinterest - the free, evergreen, off-eBay traffic channel

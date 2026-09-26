@@ -62,6 +62,21 @@
    "playbook": "product data/autonomy/calendar.json (pivot-readout-2026-10-16, its 'then')",
    "source": "owner, chat 2026-09-26 (early call of the 2026-09-16 decision rule); docs/owner-decisions.md SIXTH amendment, 2026-09-26",
    "review_on": "2026-10-17"
+  },
+  {
+   "id": "pin-attention",
+   "rank": 6,
+   "name": "The pin channel earns attention",
+   "plain": "The pin channel earns its first 5,000 views and 50 clicks through to listings, counted from 2026-09-26. A view is what Pinterest calls an impression, read through the API. If views stay under 500 across a full 28 days once batches are running, the verdict is about the pins themselves (hooks, images) and the fix is better pins, not a new platform.",
+   "gauge": "pin_metrics",
+   "targets": {"views": 5000, "clicks": 50},
+   "since": "2026-09-26",
+   "by": "2026-11-15",
+   "floor": {"views": 500, "days": 28},
+   "why": "Owner, 2026-09-26: the external channel gets its goal now, not at approval; approval gates posting volume, not intent. Baseline pulled the same day: the four pins with readable metrics held 98 impressions and 1 outbound click between them, about 2 to 3 impressions per pin per day. The target asks those rates to hold as volume grows.",
+   "playbook": "docs/marketing/growth_sop.md",
+   "source": "owner, chat 2026-09-26 (SEVENTH amendment, docs/owner-decisions.md)",
+   "review_on": "2026-11-15"
   }
  ],
  "limits": {

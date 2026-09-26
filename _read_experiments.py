@@ -71,11 +71,12 @@ def show(ledger):
 def pull_results(exp_id):
     """Pull live Pinterest pin metrics for a pin-layout experiment.
 
-    Prints what Pinterest reports per pin. It does NOT compute a winner: the sample is far
-    too small for that and naming one would be the mistake this file exists to prevent.
+    COMPACT ON PURPOSE (rewritten 2026-09-26): the first version printed the whole daily
+    structure and produced 81KB of rows. This prints one line per pin and the account totals.
+    It does NOT compute a winner: the sample is far too small for that and naming one would
+    be the mistake this file exists to prevent.
     """
-    import requests
-    from pinterest_auth import access_token
+    import pinterest_metrics as PM
 
     ledger = load()
     exp = next((e for e in ledger["experiments"] if e["id"] == exp_id), None)
@@ -84,45 +85,22 @@ def pull_results(exp_id):
     if exp.get("surface") != "pinterest":
         sys.exit(f"{exp_id} is not a Pinterest experiment")
 
-    h = {"Authorization": f"Bearer {access_token()}"}
-    # Pinterest reports per-pin analytics under the pin's own analytics endpoint.
-    boards = requests.get("https://api.pinterest.com/v5/boards", headers=h,
-                          params={"page_size": 100}, timeout=30).json().get("items", [])
-    print(f"{len(boards)} board(s). Pulling pins and per-pin metrics.\n")
-
-    rows = []
-    for b in boards:
-        pins = requests.get(f"https://api.pinterest.com/v5/boards/{b['id']}/pins",
-                            headers=h, params={"page_size": 100}, timeout=30)
-        if pins.status_code != 200:
-            continue
-        for p in pins.json().get("items", []):
-            style = ""
-            title = p.get("title") or ""
-            if "__" in title:
-                style = title.split("__")[-1]
-            rows.append({"board": b["name"], "pin": p["id"], "title": title,
-                         "link": p.get("link"), "style": style})
-
-    print(f"{len(rows)} pin(s) found.")
+    start, end = date(2026, 9, 1), date.today()
+    rows = PM.pin_rows(start, end)
+    print(f"{len(rows)} pin(s), metrics {start} to {end}.\n")
     if not rows:
         print("Nothing to read yet. Post the test set first.")
         return
-
-    # The per-pin analytics endpoint is separate and its availability depends on the app
-    # tier. Report what comes back rather than assuming the shape.
-    print("\nPer-pin metrics (from /pins/{id}/analytics):")
-    for r in rows[:40]:
-        a = requests.get(f"https://api.pinterest.com/v5/pins/{r['pin']}/analytics",
-                         headers=h,
-                         params={"start_date": "2026-09-01", "end_date": "2026-12-31",
-                                 "metric_types": "IMPRESSION,SAVE,OUTBOUND_CLICK"},
-                         timeout=30)
-        if a.status_code == 200:
-            print(f"  {r['pin']}  {r['style'] or '-':6} {a.json().get('all', {})}")
+    for r in rows:
+        if r["error"]:
+            print(f"  {r['board'][:26]:26} {r['pin']}  {r['error']}")
         else:
-            print(f"  {r['pin']}  analytics HTTP {a.status_code}: {a.text[:120]}")
-            break
+            print(f"  {r['board'][:26]:26} {r['pin']}  imp {r['imp']:>5}  save {r['save']:>3}  "
+                  f"click {r['click']:>3}  {(r['title'] or '')[:40]}")
+    t = PM.totals(start, end)
+    print(f"\nACCOUNT TOTALS: {t['views']} impressions, {t['saves']} saves, "
+          f"{t['clicks']} outbound clicks.")
+    print(f"Kill condition on file: {exp['kill_condition']}")
 
 
 def main():
