@@ -108,11 +108,21 @@ def load_or_build(reset=False):
 
 def due_rows(sched, today=None, wave=None):
     today = today or date.today().isoformat()
+    # No new pin for a frozen kit until the 2026-10-16 read (owner, 2026-09-26). The rows stay
+    # in the file and come back due when the freeze ends.
+    # And none for a listing that is no longer live: kayak-seat-kit ENDED 2026-09-22 and still
+    # sat in the wave plan. listings.json is the live registry, so it decides.
+    from marketing_pins import held_keys
+    held = held_keys(date.fromisoformat(today))
+    live = {x["key"] for x in load(HERE / "listings.json", {"listings": []})["listings"]}
+    held |= {r["listing"] for r in sched["rows"]} - live
     out = []
     for r in sched["rows"]:
         if r.get("posted"):
             continue
         if wave and r["wave"] != wave:
+            continue
+        if r["listing"] in held:
             continue
         if r["due"] <= today:
             out.append(r)
@@ -152,7 +162,8 @@ def main():
     print(f"SCHEDULE  started {sched['started']}  today {date.today()}\n")
     if not todo:
         show_plan(sched)
-        print("\nNothing due today. Next wave is on its due date.")
+        print("\nNothing due today. Kit pins are held until the kit freeze ends (owner, "
+              "2026-09-26) and pins for ended listings are skipped.")
         return
 
     batch = todo[:a.max]

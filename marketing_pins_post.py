@@ -107,7 +107,7 @@ from pathlib import Path
 
 import list as L
 import pinterest_auth
-from marketing_pins import COPY
+from marketing_pins import COPY, held_keys
 
 ROOT = Path(__file__).parent
 LISTINGS = ROOT / "listings.json"
@@ -330,6 +330,9 @@ def design_batch(commit, sandbox, only, style, max_n, force, board_override=None
         if not c or not lst:
             print("  SKIP: no COPY entry or listing for this key.")
             continue
+        if key in held_keys():
+            print("  SKIP: a frozen kit, no new pins until the kit freeze ends (owner, 2026-09-26).")
+            continue
         board_id = board_override or BOARDS.get(c["board"], "")
         if not board_id:
             print("  SKIP: board id not filled in BOARDS. Run --list-boards.")
@@ -412,12 +415,13 @@ def main():
 
     # candidate listings: live + has COPY + (not already posted unless --force) + board id filled
     candidates = []
+    held = held_keys()  # the 16 kits, until the kit freeze ends (owner, 2026-09-26)
     for lst in data["listings"]:
         key = lst["key"]
         if only and key != only:
             continue
         c = COPY.get(key)
-        if not c:
+        if not c or key in held:
             continue
         if key in posted and not force:
             continue
