@@ -162,13 +162,20 @@ and still owner-only. Note the per-send chat confirm is Claude's own baseline fo
 and cannot be pre-authorized away in a file - each send gets its own explicit go.
 
 CHANGED 2026-09-26 (owner-authorized): posting prepared Pinterest pins moved OUT of this list,
-SUPERVISED BATCHES ONLY. Claude may run the pin posting script under these guardrails, all of which
-bind: a dry run showing the batch first, and the owner's go covers exactly that batch; pins publish
-one at a time; every pin is read back (board AND destination) before the next; any warning, captcha,
-wrong board or failed read-back STOPS the run and hands off; at most 2 to 3 pins a day; a pin
-already recorded as posted is skipped. Deleting a pin, editing the profile or anything else on
+SUPERVISED BATCHES ONLY. Claude may run the pin posting script under these guardrails (the API
+script, `marketing_pins_post.py`, once Standard access is granted; until then, by hand), all of
+which bind: a dry run showing the batch first, and the owner's go covers exactly that batch; pins
+publish one at a time; every pin is read back (board AND destination) before the next; any warning,
+captcha, wrong board or failed read-back STOPS the run and hands off; at most 2 to 3 pins a day; a
+pin already recorded as posted is skipped. Deleting a pin, editing the profile or anything else on
 Pinterest stays owner-only. The honesty bar applies to pin copy exactly as it does to listings. The
 manual queue remains the fallback whenever the script misbehaves.
+
+PARKED 2026-09-26, ON PINTEREST'S OWN RULES, WHILE THE STANDARD ACCESS APPLICATION IS OPEN:
+`pinterest_pins_ui.py` and `pinterest_audit.py` do not run. Pinterest's developer guidelines
+prohibit automated browsing and scraping outside the API, and those two scripts exist to do exactly
+that. Pins go out by hand from `docs/marketing/pinterest_pins.md`; after approval they go through
+`marketing_pins_post.py`.
 
 ---
 
@@ -266,6 +273,12 @@ app. Three things to know before relying on it:
 - **THE FASTEST REAL TEST IS 2 TO 3 PINS BY HAND.** The boards are created, the copy is written,
   and the images resolve. A human can publish those in ten minutes. Use the script only if the
   manual posting is the thing you want to avoid.
+
+**PARKED 2026-09-26, AND THIS IS THE OWNER'S CALL RECORDED IN SECTION 5.** Pinterest's developer
+guidelines prohibit automated browsing and scraping outside the API, and this path and
+`pinterest_audit.py` both do that. Neither runs while the Standard access application is open. The
+manual queue stays the route to public pins, and `marketing_pins_post.py` takes over if and when
+Standard access is granted.
 
 ### THE UI PATH IS BLOCKED ON A GOOGLE DEADLOCK, AND IT IS NOT A CODE PROBLEM (2026-09-19)
 
