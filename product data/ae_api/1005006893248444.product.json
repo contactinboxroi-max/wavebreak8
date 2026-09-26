@@ -1,0 +1,359 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:201299649#2 PCS;14:200000195#Thick-0.7mm",
+      "offer_sale_price": "5.94",
+      "sku_id": "12000046239453636",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.87",
+      "offer_bulk_sale_price": "5.94",
+      "sku_available_stock": 0,
+      "id": "5:201299649#2 PCS;14:200000195#Thick-0.7mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Chocolate",
+         "sku_image": "https://ae01.alicdn.com/kf/S6da9636ab4524580a9cf99c07b98b945g.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Thick-0.7mm",
+         "property_value_id": 200000195,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Option2",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "2 PCS",
+         "property_value_id": 201299649,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:201299648#1pc;14:10#Red",
+      "offer_sale_price": "2.36",
+      "sku_id": "12000038639710121",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.73",
+      "offer_bulk_sale_price": "2.36",
+      "sku_available_stock": 10,
+      "id": "5:201299648#1pc;14:10#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S132eff4e20df457090bd896be76ffa06H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Option1",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 201299648,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:201299649#2 PCS;14:10#Red",
+      "offer_sale_price": "3.43",
+      "sku_id": "12000038639710120",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.86",
+      "offer_bulk_sale_price": "3.43",
+      "sku_available_stock": 2,
+      "id": "5:201299649#2 PCS;14:10#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S132eff4e20df457090bd896be76ffa06H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Option2",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "2 PCS",
+         "property_value_id": 201299649,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:201299649#2 PCS;14:100013777#Black-white",
+      "offer_sale_price": "6.07",
+      "sku_id": "12000046239453634",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.13",
+      "offer_bulk_sale_price": "6.07",
+      "sku_available_stock": 33,
+      "id": "5:201299649#2 PCS;14:100013777#Black-white",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfb629facdb634af9a882c7844f6204efe.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black-white",
+         "property_value_id": 100013777,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Option2",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "2 PCS",
+         "property_value_id": 201299649,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:201299648#1pc;14:100013777#Black-white",
+      "offer_sale_price": "3.53",
+      "sku_id": "12000046239453635",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.05",
+      "offer_bulk_sale_price": "3.53",
+      "sku_available_stock": 87,
+      "id": "5:201299648#1pc;14:100013777#Black-white",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfb629facdb634af9a882c7844f6204efe.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black-white",
+         "property_value_id": 100013777,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Option1",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 201299648,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:201299648#1pc;14:193#Black",
+      "offer_sale_price": "2.36",
+      "sku_id": "12000038639710119",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.72",
+      "offer_bulk_sale_price": "2.36",
+      "sku_available_stock": 6,
+      "id": "5:201299648#1pc;14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4aa9ce512942430db2a5f8172def5d20f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Option1",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 201299648,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:201299649#2 PCS;14:193#Black",
+      "offer_sale_price": "3.47",
+      "sku_id": "12000038639710118",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.94",
+      "offer_bulk_sale_price": "3.47",
+      "sku_available_stock": 4,
+      "id": "5:201299649#2 PCS;14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4aa9ce512942430db2a5f8172def5d20f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Option2",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "2 PCS",
+         "property_value_id": 201299649,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S17ebf26f70474fbb95abecf1ada4e867m.jpg",
+       "ali_member_id": 6000048384,
+       "media_id": 5000222442427,
+       "media_url": "https://video.aliexpress-media.com/play/5000222442427.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S882cd0cb57bd42d29cbec3a13bc1e629z.jpg;https://ae01.alicdn.com/kf/S17b084d5fcc54ec9a10c8f662a8224b4J.jpg;https://ae01.alicdn.com/kf/Saf613db03375457e92e31fd1183b76acz.jpg;https://ae01.alicdn.com/kf/Sa0f6ed06fcb741e4ba7ceadf62bfcc5fv.jpg;https://ae01.alicdn.com/kf/S00b3e5db2dc24520b22f29282d8b9867V.jpg;https://ae01.alicdn.com/kf/S246471ab55ce40aebb156d5e3923b7b4f.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 24,
+    "package_height": 3,
+    "package_length": 25,
+    "gross_weight": "0.123",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006893248444,
+    "sub_product_id": "{\"US\":3256806706933692}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9ead0e02598b469eb74abaaf706e6056h.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd448251e31c24994983bc7ca16384ca5G.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S86bda68a3a434c818b485af05e5656dbw.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfa063e86c35a40f2bec4d0ec6833a7faX.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S82cbafc44abe436595adbe3417f74a13N.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc0522fa1920b498cb3e91bda5e57d968u.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S71144efc65d54a898e0e35acc1f8d400l.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0eb88280859146ada9b0af54eee61511n.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6920dec167b34ca3a10ceaf88b3f43b9M.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S68bdd007bedf424785a362e0e408d0019.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Silicone Bread Sling for Dutch Oven, Reusable Baking Mat with Long Handles, Non-Stick Sheet Liners for Transferable Dough Pastry",
+    "evaluation_count": "433",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003041,
+    "product_id": 1005006893248444,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae01.alicdn.com/kf/S1229ac65126f46309d72db263bfc91eem.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S12fe6ee40c484680b17b5b40f6f989554.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa8b95b1b638741878a5e7684a2728eafe.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sba8f7ffe03b748a08ff4f3e811dbc481N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2dbaa1d75cc64dfea57bd245d80af6a0S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S405c2ff8a9c34d61b76097a80c75d09aB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb1fe5e7a3ccc4c7b95197023844d5b28u.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfea210b47d4b428bae879bd5cfb448162.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S383b7254c1fa4b1db5b19f881d6840baH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb21a122fb6f1496f9762fbcfa3039dc1U.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 21540821673,
+      "attr_name": "Brand Name",
+      "attr_value": "Cippes"
+     },
+     {
+      "attr_name_id": 200001453,
+      "attr_value_id": 150,
+      "attr_name": "Kit Number",
+      "attr_value": "1"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 399,
+      "attr_name": "Material",
+      "attr_value": "Silicone"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100004813,
+      "attr_value_id": 100007022,
+      "attr_name": "Baking u0026 Pastry Tools Type",
+      "attr_value": "Baking Mats & Liners"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "AEM-DOM-001"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007011,
+      "attr_name": "Type",
+      "attr_value": "Baking & Pastry Tools"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 202098654,
+      "attr_name": "Certification",
+      "attr_value": "FCM"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007064,
+      "attr_name": "Certification",
+      "attr_value": "LFGB"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103841795,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Global Baking Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17904254946207393",
+  "_trace_id_": "212a7b8d17904254946185480e0e31"
+ }
+}

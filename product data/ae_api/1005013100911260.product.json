@@ -1,0 +1,198 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385;14:10#3 Segment",
+      "offer_sale_price": "3.38",
+      "sku_id": "12000060246131286",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000057823946460,
+      "sku_price": "6.76",
+      "offer_bulk_sale_price": "3.38",
+      "sku_available_stock": 18,
+      "id": "5:361385;14:10#3 Segment",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S10af6361442c458d97e68b93c72c3d33G.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3 Segment",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:1052#4 Segment",
+      "offer_sale_price": "3.42",
+      "sku_id": "12000060246131287",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000057823946461,
+      "sku_price": "6.85",
+      "offer_bulk_sale_price": "3.42",
+      "sku_available_stock": 9812,
+      "id": "5:361385;14:1052#4 Segment",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfa70465391234cc5b7370a88a02bbc69W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4 Segment",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S22c2c4e700b849a5b9fb005836ab2cb24.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000496856644,
+       "media_url": "https://video.aliexpress-media.com/play/5000496856644.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sf380a645015c4efc865e3ee459e28c1cy.jpg;https://ae01.alicdn.com/kf/Sebfff8b492424b68a3ddf8d8b4a1c4570.jpg;https://ae01.alicdn.com/kf/S3f3307cf5b4f4f8daecf570856439b40z.jpg;https://ae01.alicdn.com/kf/S1a774a21ab314734878206094dd716b8u.jpg;https://ae01.alicdn.com/kf/S2680a983ec0e4899923e08d8cb0b3f21Q.jpg;https://ae01.alicdn.com/kf/Sbc0df24f7c1541aebcc5970ffd8f8ba7H.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 5,
+    "package_length": 24,
+    "gross_weight": "0.107",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013100911260,
+    "sub_product_id": "{\"US\":3256812914596508}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Multifunctional Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" This 3/4 segment knife sharpener is a versatile tool, perfect for sharpening various kitchen utensils, enhancing your culinary experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Non-Slip Base\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Equipped with a non-slip base, this sharpener provides stability during use, reducing the risk of accidents in the kitchen.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy to Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" With its intuitive design, this sharpener is easy to operate, allowing even novice users to sharpen their knives with ease.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Construction\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Built to last, this sharpener's durable construction ensures long-term use, making it a worthwhile investment for any kitchen.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Manual Operation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" As a manual sharpener, it requires no electricity, making it a reliable choice for those seeking an eco-conscious sharpening solution.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3/4 Segment Knife Sharpener Kitchen Multifunctional Manual Sharpening Stone with Non Slip Base Kitchen Utensils Grinding Tools\",\"style\":{\"fontSize\":13,\"align\":\"center\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3f3307cf5b4f4f8daecf570856439b40z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03ad62b697da492c9b73e0ee6ea29e7bU.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2680a983ec0e4899923e08d8cb0b3f21Q.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S883b5daa33ac42e4a0eede47e2e32910C.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sebfff8b492424b68a3ddf8d8b4a1c4570.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc0df24f7c1541aebcc5970ffd8f8ba7H.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1a774a21ab314734878206094dd716b8u.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "3/4 Segment Knife Sharpener Kitchen Multifunctional Manual Sharpening Stone with Non Slip Base Kitchen Utensils Grinding Tools",
+    "evaluation_count": "247",
+    "sales_count": "1000+",
+    "sl_related_product_id": 1005012224519219,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100003286,
+    "product_id": 1005013100911260,
+    "detail": "<p><strong>Multifunctional Design</strong></p><p>This 3/4 segment knife sharpener is a versatile tool, perfect for sharpening various kitchen utensils, enhancing your culinary experience.</p><p><strong>Non-Slip Base</strong></p><p>Equipped with a non-slip base, this sharpener provides stability during use, reducing the risk of accidents in the kitchen.</p><p><strong>Easy to Use</strong></p><p>With its intuitive design, this sharpener is easy to operate, allowing even novice users to sharpen their knives with ease.</p><p><strong>Durable Construction</strong></p><p>Built to last, this sharpener&#x27;s durable construction ensures long-term use, making it a worthwhile investment for any kitchen.</p><p><strong>Manual Operation</strong></p><p>As a manual sharpener, it requires no electricity, making it a reliable choice for those seeking an eco-conscious sharpening solution.</p><div class=\"detailmodule_text-image\"><p style=\"font-size:13px;text-align:center;display:block;width:100%\" align=\"center\">3/4 Segment Knife Sharpener Kitchen Multifunctional Manual Sharpening Stone with Non Slip Base Kitchen Utensils Grinding Tools</p><div><img class=\"detail-desc-decorate-image\" width=\"943\" height=\"943\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3f3307cf5b4f4f8daecf570856439b40z.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03ad62b697da492c9b73e0ee6ea29e7bU.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2680a983ec0e4899923e08d8cb0b3f21Q.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S883b5daa33ac42e4a0eede47e2e32910C.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sebfff8b492424b68a3ddf8d8b4a1c4570.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc0df24f7c1541aebcc5970ffd8f8ba7H.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1a774a21ab314734878206094dd716b8u.jpg\" slate-data-type=\"image\"/></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 20234,
+      "attr_value_id": 206,
+      "attr_name": "Metal Type",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 200531005,
+      "attr_value_id": 23399620951,
+      "attr_name": "Power Source",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007479,
+      "attr_name": "Type",
+      "attr_value": "Sharpeners"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c11517904314234258806",
+  "_trace_id_": "2140f89017904314234235091e0ece"
+ }
+}

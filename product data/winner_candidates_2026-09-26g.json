@@ -1,0 +1,21 @@
+[
+ {
+  "key": "fabric-door-draft-stopper",
+  "q": "under door draft blocker fabric stopper noise insulation",
+  "must": [
+   "draft"
+  ],
+  "must_not": [
+   "sweep",
+   "weather stripping",
+   "adhesive",
+   "window",
+   "chimney"
+  ],
+  "ae_kw": "door draft stopper fabric under door blocker noise",
+  "ae_must": [
+   "draft"
+  ],
+  "why": "the door-draft-stopper lane's head is the adhesive strip at $3.90 to $4.00; the supplier 1005008219029146 is a FABRIC 38x15cm stopper, so this reads the price that sells for that product on its own"
+ }
+]

@@ -1,0 +1,154 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200003699#300Pcs",
+      "offer_sale_price": "2.91",
+      "sku_id": "12000045365185033",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.82",
+      "offer_bulk_sale_price": "2.91",
+      "sku_available_stock": 901,
+      "id": "14:200003699#300Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb405c77149f5496da85fa85c31c0d6f6N.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "300Pcs",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd07dbe5aafc24d768f710042be56ee460.jpg",
+       "ali_member_id": 6000230517,
+       "media_id": 5000605198859,
+       "media_url": "https://video.aliexpress-media.com/play/5000605198859.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sb405c77149f5496da85fa85c31c0d6f6N.jpg;https://ae01.alicdn.com/kf/S9ab70e97c4a9404cb1b00d8b602b45a0T.jpg;https://ae01.alicdn.com/kf/S7f510acddc4b465d8003b3fd506cfe2ey.jpg;https://ae01.alicdn.com/kf/Sbc0dcce3afba4306b9c83ecc272748a1i.jpg;https://ae01.alicdn.com/kf/S7756b1c0b99a4df2aeebc2ef4e62102fo.jpg;https://ae01.alicdn.com/kf/Saa7e973417ea423cb14ed2fe471d39a1U.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 5,
+    "package_length": 7,
+    "gross_weight": "0.064",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008488588283,
+    "sub_product_id": "{\"US\":3256808302273531}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sad4ba36252f8417c8cffe175cd9ce460S.jpg\",\"style\":{\"width\":790,\"height\":756}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S67941d85221b4fc2ade2d044b7cdc1c9U.jpg\",\"style\":{\"width\":790,\"height\":891}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8d1fccd3eb6d4d93b513b5805c9e8113e.jpg\",\"style\":{\"width\":790,\"height\":455}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se8dffdfc10b04ae08095892ef9ac907e0.jpg\",\"style\":{\"width\":790,\"height\":1012}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7bebbc22b4fe47b5877def7b5908b727g.jpg\",\"style\":{\"width\":790,\"height\":753}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0d93a50201e1475c8e5fc67c907ca10fv.jpg\",\"style\":{\"width\":790,\"height\":1031}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0099fc7b3bc7426b8997f5f19c6372c9I.jpg\",\"style\":{\"width\":790,\"height\":392}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S42408ab6bb614a94accaf3bfc7198a66N.jpg\",\"style\":{\"width\":790,\"height\":476}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5541802070834dca84295e3a3e9b4c04e.jpg\",\"style\":{\"width\":790,\"height\":534}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1a8f6c76879c49a594c056793a1ad71cF.jpg\",\"style\":{\"width\":790,\"height\":649}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se73e88c73fab4a2ab0a97ff1b36dc452s.jpg\",\"style\":{\"width\":790,\"height\":648}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S742f9cdb3fae419299438793e4e8f7559.jpg\",\"style\":{\"width\":790,\"height\":651}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S32c4a0decae1488388bb0e6714c98fbdO.jpg\",\"style\":{\"width\":790,\"height\":650}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S60f79ddffd4249d79c363180b59c706b2.jpg\",\"style\":{\"width\":790,\"height\":648}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4a972ffd911644a1a5ab3afc39422f91I.jpg\",\"style\":{\"width\":790,\"height\":650}}}]}",
+    "subject": "300 PCs Boxed Toothpick Brush Plastic Toothpick Disposable Household Interdental Brush Teeth Picking Dental Floss",
+    "evaluation_count": "2176",
+    "sales_count": "2000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100000620,
+    "product_id": 1005008488588283,
+    "detail": "<p><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Description</span></p><p><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/Sad4ba36252f8417c8cffe175cd9ce460S.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S67941d85221b4fc2ade2d044b7cdc1c9U.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S8d1fccd3eb6d4d93b513b5805c9e8113e.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/Se8dffdfc10b04ae08095892ef9ac907e0.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S7bebbc22b4fe47b5877def7b5908b727g.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S0d93a50201e1475c8e5fc67c907ca10fv.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S0099fc7b3bc7426b8997f5f19c6372c9I.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S42408ab6bb614a94accaf3bfc7198a66N.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S5541802070834dca84295e3a3e9b4c04e.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S1a8f6c76879c49a594c056793a1ad71cF.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/Se73e88c73fab4a2ab0a97ff1b36dc452s.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S742f9cdb3fae419299438793e4e8f7559.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S32c4a0decae1488388bb0e6714c98fbdO.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S60f79ddffd4249d79c363180b59c706b2.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span><img src=\"https://ae01.alicdn.com/kf/S4a972ffd911644a1a5ab3afc39422f91I.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(25, 25, 25);font-size:24px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"></span></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202473020,
+      "attr_name": "Brand Name",
+      "attr_value": "FAWN MUM"
+     },
+     {
+      "attr_name_id": 967,
+      "attr_value_id": -1,
+      "attr_name": "Quantity",
+      "attr_value": "300"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 353075,
+      "attr_name": "Item Type",
+      "attr_value": "Interdental brush"
+     },
+     {
+      "attr_name_id": 227611301,
+      "attr_value_id": 1888,
+      "attr_name": "Age",
+      "attr_value": "adults"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "300/box"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103886442,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Super Deer Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bafcbae17904304941785263",
+  "_trace_id_": "0b8ded7b17904304941767829e1034"
+ }
+}

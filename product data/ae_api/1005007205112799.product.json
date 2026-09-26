@@ -1,0 +1,230 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Purple",
+      "offer_sale_price": "4.41",
+      "sku_id": "12000039798128652",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.22",
+      "offer_bulk_sale_price": "4.41",
+      "sku_available_stock": 327,
+      "id": "14:10#Purple",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S57528cf17e524ccaacc8fcce214be5e9z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Purple",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Blue",
+      "offer_sale_price": "3.98",
+      "sku_id": "12000039798128651",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.82",
+      "offer_bulk_sale_price": "3.98",
+      "sku_available_stock": 480,
+      "id": "14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S8737fff18e994cebb8b3da6f1bfd349b7.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#Green",
+      "offer_sale_price": "4.54",
+      "sku_id": "12000039798128650",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.66",
+      "offer_bulk_sale_price": "4.54",
+      "sku_available_stock": 234,
+      "id": "14:175#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S82b7241d62414e96aec7566d9a05e4f3P.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S495e04cf6ae84e7f873dd6f4129ec145V.jpg;https://ae01.alicdn.com/kf/S65a1fe9ebda742129b925de708e55410r.jpg;https://ae01.alicdn.com/kf/S3942138979294291919dea2ed20de44by.jpg;https://ae01.alicdn.com/kf/S2760aa35fe6e4501b9adc2e65bf2878fh.jpg;https://ae01.alicdn.com/kf/Sf1046a498be844e588f44dd0ecf21a94m.jpg;https://ae01.alicdn.com/kf/Sa00f5d8501b84e69a3240ab93659e4f3M.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 2,
+    "package_length": 14,
+    "gross_weight": "0.138",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007205112799,
+    "sub_product_id": "{\"US\":3256807018798047}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Note:\\n1. Due to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you!\\n2. Please allow slightly measuring deviation Due to manual measurement, there may be errors in the dimensionsand weight.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S65a1fe9ebda742129b925de708e55410r.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9f23fbec85e14362936e7d4f0ca8c11bh.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S495e04cf6ae84e7f873dd6f4129ec145V.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2760aa35fe6e4501b9adc2e65bf2878fh.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc8a7fe3d29fa4130a3c86d757fb5616fJ.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc98d0cee25cb4eaca0b30fb615152ed1D.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf1046a498be844e588f44dd0ecf21a94m.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2e8e8f3fb41443f0b82188cf79bee153n.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}}]}",
+    "subject": "16pcs Professional Nail Clippers and Cuticle Nippers Set with Travel Case Manicure Set Pedicure Sets Nail Clippers",
+    "evaluation_count": "5362",
+    "sales_count": "10000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001305,
+    "product_id": 1005007205112799,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">Note:<br/>1. Due to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you!<br/>2. Please allow slightly measuring deviation Due to manual measurement, there may be errors in the dimensionsand weight.<img src=\"https://ae01.alicdn.com/kf/S65a1fe9ebda742129b925de708e55410r.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S495e04cf6ae84e7f873dd6f4129ec145V.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S2760aa35fe6e4501b9adc2e65bf2878fh.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S9f23fbec85e14362936e7d4f0ca8c11bh.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sc8a7fe3d29fa4130a3c86d757fb5616fJ.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sc98d0cee25cb4eaca0b30fb615152ed1D.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sf1046a498be844e588f44dd0ecf21a94m.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S2e8e8f3fb41443f0b82188cf79bee153n.jpg\" slate-data-type=\"image\"/></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 200000204,
+      "attr_value_id": 200002961,
+      "attr_name": "Item Type",
+      "attr_value": "Clipper & Trimmer"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "16PCS"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "DS21FGF13"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353026,
+      "attr_name": "Application",
+      "attr_value": "Finger"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353027,
+      "attr_name": "Application",
+      "attr_value": "Toe"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002961,
+      "attr_name": "Item Type",
+      "attr_value": "Clipper & Trimmer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product Attributes",
+      "attr_value": "Unscented"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Power Supply",
+      "attr_value": "Use without power"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Effect",
+      "attr_value": "Tools & Accessories"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Battery Properties",
+      "attr_value": "Without Battery"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item ID",
+      "attr_value": "QE49603"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102646418,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "FuLi Healthey Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17904304086997049",
+  "_trace_id_": "2102f1cd17904304086976909e0df4"
+ }
+}

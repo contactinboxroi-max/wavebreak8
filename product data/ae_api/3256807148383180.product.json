@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:366#YY",
-      "offer_sale_price": "5.00",
+      "offer_sale_price": "5.01",
       "sku_id": "12000040311625424",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "10.21",
-      "offer_bulk_sale_price": "5.00",
-      "sku_available_stock": 3,
+      "sku_price": "10.22",
+      "offer_bulk_sale_price": "5.01",
+      "sku_available_stock": 2,
       "id": "14:366#YY",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -32,7 +32,7 @@
       "sku_id": "12000040311625423",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "10.42",
+      "sku_price": "10.43",
       "offer_bulk_sale_price": "5.11",
       "sku_available_stock": 1,
       "id": "14:10#R",
@@ -55,7 +55,7 @@
       "sku_id": "12000040311625422",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "10.20",
+      "sku_price": "10.21",
       "offer_bulk_sale_price": "5.10",
       "sku_available_stock": 0,
       "id": "14:175#G",
@@ -74,12 +74,12 @@
      },
      {
       "sku_attr": "14:173#L",
-      "offer_sale_price": "5.09",
+      "offer_sale_price": "5.10",
       "sku_id": "12000040311625421",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "10.19",
-      "offer_bulk_sale_price": "5.09",
+      "sku_price": "10.20",
+      "offer_bulk_sale_price": "5.10",
       "sku_available_stock": 0,
       "id": "14:173#L",
       "ae_sku_property_dtos": {
@@ -173,15 +173,15 @@
    "ae_store_info": {
     "store_id": 1103065344,
     "shipping_speed_rating": "4.6",
-    "communication_rating": "4.6",
+    "communication_rating": "4.5",
     "store_name": "AngelCity Clothes Store",
     "store_country_code": "CN",
-    "item_as_described_rating": "4.5"
+    "item_as_described_rating": "4.4"
    }
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "214125d717902691362693248",
-  "_trace_id_": "2151fd3a17902691362672700e0d46"
+  "request_id": "2151e4fa17904337750086242",
+  "_trace_id_": "0b8ded7b17904337750068410e0f4d"
  }
 }

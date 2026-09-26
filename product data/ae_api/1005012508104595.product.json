@@ -1,0 +1,154 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200003699#China Mainland",
+      "offer_sale_price": "3.08",
+      "sku_id": "12000058580460588",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.56",
+      "offer_bulk_sale_price": "3.08",
+      "sku_available_stock": 16,
+      "id": "14:200003699#China Mainland",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/Sddb20a911e314195b12fa2297f1bc8f9h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "China Mainland",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Saf636a3653f343db99b0cf03269aa675q.jpeg;https://ae01.alicdn.com/kf/S5429dd81c4124502b77b06f24ae79064i.png;https://ae01.alicdn.com/kf/Sc9382e60fe454120952450ada2e6b8200.png;https://ae01.alicdn.com/kf/Sd201bcfd6b01406095fa3c6fe0a79b93O.png;https://ae01.alicdn.com/kf/S508d42e163264f03a6233c96cd9c00065.png;https://ae01.alicdn.com/kf/Sa29e18d8fce84c40a133f04f8491c672C.png"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 2,
+    "package_length": 7,
+    "gross_weight": "0.034",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012508104595,
+    "sub_product_id": "{\"US\":3256812321789843}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"This\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"box contains 150 soft rubber interdental cleaners, specially designed for\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"adults to clean food residue between teeth for daily oral care.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Flexible\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" soft rubber brush head fits tightly into interdental gaps to sweep away\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" plaque and debris gently\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ergonomic\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" plastic handle offers stable grip, easy to operate without hurting gums\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Portable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" transparent storage box keeps all cleaners tidy, convenient for home,\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" travel and office carry\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Disposable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" single-use design maintains oral hygiene, replace after each use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Free\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" of harmful irritating chemicals, comfortable for daily long-term use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Material:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Plastic handle + soft rubber cleaning head\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Total\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Quantity: 150 pieces per box\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Target\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" User: Adults\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Type: Interdental oral cleaning tool\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Harmful\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Chemical Content: None\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Origin:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Mainland China\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"How to Use\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Take\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" one interdental cleaner out of the storage box\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Insert\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" the rubber brush head gently into the gaps between teeth\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Move\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" back and forth to clear leftover food and plaque\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Discard\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" the cleaner after single use; close the box tightly for storage\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notes\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Do not\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" apply excessive force when inserting to avoid gum soreness\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Keep\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" out of reach of children to prevent accidental swallowing\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Store\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" in cool and dry place, avoid high temperature and direct sunlight\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Minor\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" size deviation may exist due to manual production, within normal range\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Slight\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" color difference between real goods and pictures caused by light and\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" screen display is normal\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"All\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" products pass strict pre-shipping inspection. Contact customer service\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" with photos if defective items are received for solution\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa29e18d8fce84c40a133f04f8491c672C.png\",\"style\":{\"width\":498,\"height\":409}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S508d42e163264f03a6233c96cd9c00065.png\",\"style\":{\"width\":465,\"height\":542}}}]}",
+    "subject": "Interdental Brushes 150 Pieces, Dental Cleaning Tools for Daily Oral Hygiene",
+    "evaluation_count": "198",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100000620,
+    "product_id": 1005012508104595,
+    "detail": "<div class=\"detailmodule_html\"><br/><p style=\"line-height:18pt;margin-bottom:0cm\" class=\"MsoNormal\"><span style=\"color:black;font-size:12pt;font-family:Arial, sans-serif\">This<br/>box contains 150 soft rubber interdental cleaners, specially designed for<br/>adults to clean food residue between teeth for daily oral care.</span></p><ul style=\"margin-top:0cm\"><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Flexible<br/>     soft rubber brush head fits tightly into interdental gaps to sweep away<br/>     plaque and debris gently</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Ergonomic<br/>     plastic handle offers stable grip, easy to operate without hurting gums</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Portable<br/>     transparent storage box keeps all cleaners tidy, convenient for home,<br/>     travel and office carry</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Disposable<br/>     single-use design maintains oral hygiene, replace after each use</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Free<br/>     of harmful irritating chemicals, comfortable for daily long-term use</span></p></li></ul><p style=\"line-height:18pt;margin-bottom:0cm\" class=\"MsoNormal\"><span style=\"color:black;font-size:12pt;font-family:Arial, sans-serif\">Specifications</span></p><ul style=\"margin-top:0cm\"><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Material:<br/>     Plastic handle + soft rubber cleaning head</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Total<br/>     Quantity: 150 pieces per box</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Target<br/>     User: Adults</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Item<br/>     Type: Interdental oral cleaning tool</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Harmful<br/>     Chemical Content: None</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Origin:<br/>     Mainland China</span></p></li></ul><p style=\"line-height:18pt;margin-bottom:0cm\" class=\"MsoNormal\"><span style=\"color:black;font-size:12pt;font-family:Arial, sans-serif\">How to Use</span></p><ol style=\"margin-top:0cm\"><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Take<br/>     one interdental cleaner out of the storage box</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Insert<br/>     the rubber brush head gently into the gaps between teeth</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Move<br/>     back and forth to clear leftover food and plaque</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Discard<br/>     the cleaner after single use; close the box tightly for storage</span></p></li></ol><p style=\"line-height:18pt;margin-bottom:0cm\" class=\"MsoNormal\"><span style=\"color:black;font-size:12pt;font-family:Arial, sans-serif\">Notes</span></p><ol style=\"margin-top:0cm\"><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Do not<br/>     apply excessive force when inserting to avoid gum soreness</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Keep<br/>     out of reach of children to prevent accidental swallowing</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Store<br/>     in cool and dry place, avoid high temperature and direct sunlight</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Minor<br/>     size deviation may exist due to manual production, within normal range</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">Slight<br/>     color difference between real goods and pictures caused by light and<br/>     screen display is normal</span></p></li><li style=\"line-height:18pt;color:black;margin-bottom:0cm\" class=\"MsoNormal\"><p><span style=\"font-size:12pt;font-family:Arial, sans-serif\">All<br/>     products pass strict pre-shipping inspection. Contact customer service<br/>     with photos if defective items are received for solution</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa29e18d8fce84c40a133f04f8491c672C.png\" slate-data-type=\"image\"/><span style=\"font-size:12pt;font-family:Arial, sans-serif\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S508d42e163264f03a6233c96cd9c00065.png\" slate-data-type=\"image\"/><span style=\"font-size:12pt;font-family:Arial, sans-serif\"></span></p></li></ol></div>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 988,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electric",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1983486025,
+      "attr_name": "Voltage",
+      "attr_value": "Below-50V AC (Safety Extra-Low Voltage AC, SELV AC)"
+     },
+     {
+      "attr_name_id": 967,
+      "attr_value_id": -1,
+      "attr_name": "Quantity",
+      "attr_value": "150"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 353075,
+      "attr_name": "Item Type",
+      "attr_value": "Interdental brush"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "150"
+     },
+     {
+      "attr_name_id": 227611301,
+      "attr_value_id": 1888,
+      "attr_name": "Age",
+      "attr_value": "adults"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105498427,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Premium Electronics Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c5a217904308339912849",
+  "_trace_id_": "210152bd17904308339881997e0e13"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1254#2PCS",
+      "offer_sale_price": "3.72",
+      "sku_id": "12000060217646859",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000057257776158,
+      "sku_price": "7.74",
+      "offer_bulk_sale_price": "3.72",
+      "sku_available_stock": 2,
+      "id": "14:1254#2PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S18aaa1c997994790bf607d45ab81ebb5A.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100013777#Rose Red",
+      "offer_sale_price": "2.56",
+      "sku_id": "12000060217646858",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000039722850896,
+      "sku_price": "5.34",
+      "offer_bulk_sale_price": "2.56",
+      "sku_available_stock": 2,
+      "id": "14:100013777#Rose Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S864d7b7a8a6e47908e50ab564443b3c4Q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Rose Red",
+         "property_value_id": 100013777,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#Green",
+      "offer_sale_price": "1.85",
+      "sku_id": "12000038541804778",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000039722850897,
+      "sku_price": "3.85",
+      "offer_bulk_sale_price": "1.85",
+      "sku_available_stock": 3,
+      "id": "14:175#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S9ada11ecb531410c99e3b632325a23d2h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sd96749c03a5e4b64a2d16f65c579aea3y.jpg;https://ae01.alicdn.com/kf/Sf40f48c167af4ef5a8da3f3f809ea97eS.jpg;https://ae01.alicdn.com/kf/S45c1edd8502347e2b00fd43a3047069fq.jpg;https://ae01.alicdn.com/kf/S7abf882885b145b38edb27b83a99d21fq.jpg;https://ae01.alicdn.com/kf/Sa0a01c41f296417b84eeafa67334d514l.jpg;https://ae01.alicdn.com/kf/S10d06c2871f14859929b507479524e014.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 5,
+    "package_length": 24,
+    "gross_weight": "0.066",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006860902308,
+    "sub_product_id": "{\"US\":3256806674587556}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Mini manual garlic grinder, environmentally friendly and odorless, suitable for grinding garlic puree and ginger foam, compact and convenient, a kitchen tool.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 14cm*4.5cm*4cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight: 0.026kg\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: PP\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packaging:\u00a0Opp bag packaging\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9a3c81b86006459daeeaee0a748b4fcft.jpg\",\"style\":{\"width\":728,\"height\":724}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf727abd6f98444b68c5e5015e7db3ec0J.jpg\",\"style\":{\"width\":747,\"height\":781}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8882fd5532654e13a5eacf60d3e00d61A.jpg\",\"style\":{\"width\":718,\"height\":827}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S232acd01fb5c4fafa8295384c9f34a96e.jpg\",\"style\":{\"width\":675,\"height\":874}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf53119cb08e2462fbdb58d38568cc672K.jpg\",\"style\":{\"width\":725,\"height\":474}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb66ae9affcdd4d078612d27ef4faeeb2D.jpg\",\"style\":{\"width\":736,\"height\":788}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6de463a842d74572b7525ba8795a8ff6g.jpg\",\"style\":{\"width\":736,\"height\":809}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S87cb266993474fee9e00139d0390e329n.jpg\",\"style\":{\"width\":734,\"height\":871}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc8f9b08e8ae7489eb3ceb0bad1ccc64c5.jpg\",\"style\":{\"width\":759,\"height\":539}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S026c90151036427cab501e032cd59ed7V.jpg\",\"style\":{\"width\":758,\"height\":440}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Due to manual measurement, please allow a difference of 1-3cm.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Due to the differences between different monitors, the images may not reflect the actual color of the item.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Images on this page are for illustration only and the design of the actual product may differ.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Channel availability may vary between markets. Local standards and laws may vary, please ensure this product meets local.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "1 Pack Mini Garlic Grinder Creative Garlic Press Kitchen Garlic Mash Manual Garlic Mashing Green Kitchen Gadgets",
+    "evaluation_count": "736",
+    "sales_count": "700+",
+    "sl_related_product_id": 1005007181538871,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 201218621,
+    "product_id": 1005006860902308,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Features:</p><p>Mini manual garlic grinder, environmentally friendly and odorless, suitable for grinding garlic puree and ginger foam, compact and convenient, a kitchen tool.</p><p>Specifications:</p><p>Size: 14cm*4.5cm*4cm</p><p>Weight: 0.026kg</p><p>Material: PP</p><p>Packaging:\u00a0Opp bag packaging</p><p><img src=\"https://ae01.alicdn.com/kf/S9a3c81b86006459daeeaee0a748b4fcft.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf727abd6f98444b68c5e5015e7db3ec0J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8882fd5532654e13a5eacf60d3e00d61A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S232acd01fb5c4fafa8295384c9f34a96e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf53119cb08e2462fbdb58d38568cc672K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb66ae9affcdd4d078612d27ef4faeeb2D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6de463a842d74572b7525ba8795a8ff6g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S87cb266993474fee9e00139d0390e329n.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc8f9b08e8ae7489eb3ceb0bad1ccc64c5.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S026c90151036427cab501e032cd59ed7V.jpg\" slate-data-type=\"image\"/></p><p>Notice:</p><p>*Due to manual measurement, please allow a difference of 1-3cm.</p><p>*Due to the differences between different monitors, the images may not reflect the actual color of the item.</p><p>*Images on this page are for illustration only and the design of the actual product may differ.</p><p>*Channel availability may vary between markets. Local standards and laws may vary, please ensure this product meets local.</p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203062806,
+      "attr_name": "Brand Name",
+      "attr_value": "other"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217904313463021034",
+  "_trace_id_": "2140d33617904313463003420e111e"
+ }
+}
