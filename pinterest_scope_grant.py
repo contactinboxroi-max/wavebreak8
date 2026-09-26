@@ -42,7 +42,11 @@ FLOW:
       python pinterest_scope_grant.py url --auto
 
 Codes expire in about 5 minutes. Exchange promptly.
-
+  SANDBOX (trial-tier testing, added 2026-09-26): add --sandbox to url or exchange. The consent
+  page is the same; the code is exchanged against the SANDBOX token endpoint and the token is
+  stored as PINTEREST_SANDBOX_ACCESS_TOKEN. Production and Sandbox tokens are NOT
+  interchangeable: a production token answers 401 on api-sandbox.pinterest.com and vice versa.
+      python pinterest_scope_grant.py url --serve --sandbox
 NO em dashes anywhere (project rule).
 """
 import argparse
@@ -59,6 +63,7 @@ SCOPES = ["pins:write", "boards:write", "pins:read", "boards:read", "user_accoun
 
 AUTH_URL = "https://www.pinterest.com/oauth/"
 TOKEN_URL = "https://api.pinterest.com/v5/oauth/token"
+SANDBOX_TOKEN_URL = "https://api-sandbox.pinterest.com/v5/oauth/token"
 
 # Persistent browser profile so the Pinterest login survives between runs. Gitignored with the
 # rest of product data. Deleting it just means signing in again.
@@ -101,10 +106,10 @@ def consent_url():
     return AUTH_URL + "?" + urllib.parse.urlencode(params)
 
 
-def cmd_url(auto, serve):
+def cmd_url(auto, serve, sandbox=False):
     url = consent_url()
     if serve:
-        serve_and_capture(url)
+        serve_and_capture(url, sandbox)
         return
     print("Open this URL, sign in as the wavebreak8 BUSINESS account, click Give access:\n")
     print(url)
@@ -113,7 +118,7 @@ def cmd_url(auto, serve):
         code = auto_consent(url)
         if code:
             print(f"\nCaptured code automatically. Exchanging now.")
-            cmd_exchange(code)
+            cmd_exchange(code, sandbox)
             return
         print("\nAutomatic capture did not get a code. Falling back to manual.")
     # WARN LOUDLY, because this is the exact trap that was hit on 2026-09-19: running plain
@@ -132,7 +137,7 @@ def cmd_url(auto, serve):
     print('    python pinterest_scope_grant.py exchange "<code>"')
 
 
-def serve_and_capture(url):
+def serve_and_capture(url, sandbox=False):
     """Open the consent URL in the OWNER'S OWN browser and catch the redirect locally.
 
     WHY THIS IS THE PREFERRED PATH, after the Playwright version failed:
@@ -197,7 +202,7 @@ def serve_and_capture(url):
 
     if "code" in result:
         print("Got the authorization code. Exchanging it now.\n")
-        cmd_exchange(result["code"])
+        cmd_exchange(result["code"], sandbox)
     else:
         print(f"No code captured ({result.get('error', 'timed out')}).")
         print("If the browser showed an error about redirect_uri, then the URI configured on the")
@@ -265,13 +270,13 @@ def write_env_value(key, value):
     p.write_text("\n".join(out) + "\n", encoding="utf-8")
 
 
-def cmd_exchange(code):
+def cmd_exchange(code, sandbox=False):
     import requests
     app_id, secret = app_creds()
     code = urllib.parse.unquote(code)  # address-bar code is URL-encoded
     basic = base64.b64encode(f"{app_id}:{secret}".encode()).decode()
     r = requests.post(
-        TOKEN_URL,
+        SANDBOX_TOKEN_URL if sandbox else TOKEN_URL,
         headers={"Authorization": f"Basic {basic}",
                  "Content-Type": "application/x-www-form-urlencoded"},
         data={"grant_type": "authorization_code", "code": code,
@@ -290,17 +295,27 @@ def cmd_exchange(code):
     if not tok:
         print("No access_token in response - unexpected. NOT writing .env.")
         sys.exit(1)
-    write_env_value("PINTEREST_ACCESS_TOKEN", tok)
-    if j.get("refresh_token"):
-        write_env_value("PINTEREST_REFRESH_TOKEN", j["refresh_token"])
-    if j.get("expires_in"):
-        # Record the absolute expiry so pinterest_auth can refresh BEFORE it lapses. Without
-        # this the channel would die silently 30 days later, which is the whole reason
-        # pinterest_auth exists.
-        write_env_value("PINTEREST_TOKEN_EXPIRES_AT",
-                        str(int(time.time() + int(j["expires_in"]))))
+    if sandbox:
+        write_env_value("PINTEREST_SANDBOX_ACCESS_TOKEN", tok)
+        if j.get("refresh_token"):
+            write_env_value("PINTEREST_SANDBOX_REFRESH_TOKEN", j["refresh_token"])
+        if j.get("expires_in"):
+            write_env_value("PINTEREST_SANDBOX_TOKEN_EXPIRES_AT",
+                            str(int(time.time() + int(j["expires_in"]))))
+    else:
+        write_env_value("PINTEREST_ACCESS_TOKEN", tok)
+        if j.get("refresh_token"):
+            write_env_value("PINTEREST_REFRESH_TOKEN", j["refresh_token"])
+        if j.get("expires_in"):
+            # Record the absolute expiry so pinterest_auth can refresh BEFORE it lapses. Without
+            # this the channel would die silently 30 days later, which is the whole reason
+            # pinterest_auth exists.
+            write_env_value("PINTEREST_TOKEN_EXPIRES_AT",
+                            str(int(time.time() + int(j["expires_in"]))))
     granted = j.get("scope", "")
-    print("OK. New access token written to .env [PINTEREST_ACCESS_TOKEN].")
+    print("OK. New SANDBOX access token written to .env [PINTEREST_SANDBOX_ACCESS_TOKEN]."
+          if sandbox else
+          "OK. New access token written to .env [PINTEREST_ACCESS_TOKEN].")
     print(f"GRANTED SCOPES: {granted}")
     missing = [s for s in ("pins:write", "boards:write") if s not in granted]
     if missing:
@@ -308,6 +323,10 @@ def cmd_exchange(code):
         print("So this app is not entitled to write. The fix is 'Upgrade access' on the app.")
         print("(The Playwright UI fallback is PARKED: Pinterest's developer guidelines prohibit")
         print("automated browsing outside the API. See docs/marketing/growth_sop.md.)")
+    elif sandbox:
+        print("\nSandbox write scopes are GRANTED. Sandbox Pins are visible only to you.")
+        print("Test the design posting with:")
+        print("    python marketing_pins_post.py --designs --sandbox --commit --max 1")
     else:
         print("\nWrite scopes are GRANTED. **THIS IS NOT THE SAME AS BEING ABLE TO PUBLISH.**")
         print("Measured 2026-09-18: with both write scopes present, a live pin POST still")
@@ -328,14 +347,18 @@ def main():
     u.add_argument("--serve", action="store_true",
                    help="PREFERRED: open the consent page in YOUR browser and catch the redirect "
                         "locally, so no sign-in inside a separate browser is needed")
+    u.add_argument("--sandbox", action="store_true",
+                   help="exchange against the SANDBOX token endpoint (trial-tier testing)")
     ex = sub.add_parser("exchange", help="exchange the returned code for a token")
     ex.add_argument("code", help="the code query param from the redirect URL")
+    ex.add_argument("--sandbox", action="store_true",
+                    help="exchange against the SANDBOX token endpoint (trial-tier testing)")
     args = ap.parse_args()
 
     if args.cmd == "url":
-        cmd_url(args.auto, args.serve)
+        cmd_url(args.auto, args.serve, args.sandbox)
     elif args.cmd == "exchange":
-        cmd_exchange(args.code)
+        cmd_exchange(args.code, args.sandbox)
 
 
 if __name__ == "__main__":

@@ -177,6 +177,14 @@ prohibit automated browsing and scraping outside the API, and those two scripts 
 that. Pins go out by hand from `docs/marketing/pinterest_pins.md`; after approval they go through
 `marketing_pins_post.py`.
 
+**DESIGNS MODE BUILT 2026-09-26, WHILE THE APPLICATION IS UNDER REVIEW.** `marketing_pins_post.py
+--designs` posts the P3/P8 test pins from `kit images/pins/` as image_base64 (no public hosting
+needed), reads every pin back (board and link) before the next, and keeps state per listing and
+style. `--sandbox` targets api-sandbox.pinterest.com, which needs its OWN token: a production token
+gets a 401 there. One owner consent gets it:
+`python pinterest_scope_grant.py url --serve --sandbox`. The first real batch posts only after
+Standard access is granted.
+
 ---
 
 ## 5. Pinterest - the free, evergreen, off-eBay traffic channel
