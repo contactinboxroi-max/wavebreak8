@@ -449,8 +449,8 @@
         {
           "tier": "Single Plier",
           "price": "14.99",
-          "landed": 6.5,
-          "costBeforeTax": 5.73,
+          "landed": 6.51,
+          "costBeforeTax": 5.74,
           "skus": [
             "KIT-fishing-pliers"
           ],
@@ -460,7 +460,7 @@
         }
       ],
       "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), re-read 2026-09-27 through the AliExpress API (US ship-to): N01 black $3.74, not a one-per-buyer price, plus $1.99 shipping, 6 to 11 days, stock 13 (under the 20 bar). landed = cost plus the charter's worst-case buyer tax (13.5%), the convention the singles use. The 2026-09-18 page read was $6.66 with free shipping; an API price is not a signed-in cart, so the cart is checked at the first order (owner rule 2026-09-24)."
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), re-read 2026-09-27 through the AliExpress API (US ship-to): N01 black $3.74, not a one-per-buyer price, plus $1.99 shipping, 6 to 11 days, stock 13 (under the 20 bar). landed = cost plus the charter's worst-case buyer tax (13.5%), the convention the singles use. The 2026-09-18 page read was $6.66 with free shipping; an API price is not a signed-in cart, so the cart is checked at the first order (owner rule 2026-09-24). SIGNED-IN CART READ by the owner 2026-09-27, US ship-to: N01 $3.75 (list $7.49, a 'Reduced price' discount of $3.74), shipping $1.99, delivery Oct 02-07, 'Almost sold out', seller Minzhiyue Global Life Store. $5.74 before tax, matching the API read. IF THE DISCOUNT ENDS the cost is $7.49 + $1.99 = $9.48, which LOSES $0.75 at $14.99 and a 12% ad for a buyer at the highest US tax (the $7.94 stop line catches it)."
     },
     {
       "key": "remote-organizer-4",
