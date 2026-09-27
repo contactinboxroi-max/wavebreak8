@@ -150,6 +150,8 @@ def plan(start=None):
     done = []
     if RESTORE_DIR.exists():
         for p in sorted(RESTORE_DIR.glob("*.json")):
+            if p.stem.endswith(".append"):   # an --append, not a re-skin
+                continue
             try:
                 if json.loads(p.read_text(encoding="utf-8")).get("completed"):
                     done.append(p.stem)
@@ -479,8 +481,76 @@ def do_reskin(key, images, commit, force=False):
           "IN SYNC.")
 
 
-def do_restore(key, commit):
-    path = RESTORE_DIR / f"{key}.json"
+EBAY_MAX_IMAGES = 24
+
+
+def do_append(key, images, commit, force=False):
+    """Add frames AFTER the live gallery, keeping every existing frame where it is.
+
+    Added 2026-09-27 (owner "yes 3": more photos on the singles, which carry 3 each). The
+    re-skin path refuses to grow a gallery by accident; this is the deliberate way. Its own
+    snapshot (<key>.append.json) keeps it apart from the re-skin idempotency guard, and
+    `--restore --append` puts the pre-append gallery back.
+    """
+    group_key, skus, item_id = target(key)
+    path = RESTORE_DIR / f"{key}.append.json"
+    if path.exists() and json.loads(path.read_text(encoding="utf-8")).get("completed") \
+            and not force:
+        sys.exit(f"{key} already had frames appended. Undo first with "
+                 f"`python reskin_apply.py {key} --restore --append --commit`, or pass --force.")
+    for p in images or []:
+        if not Path(p).exists():
+            sys.exit(f"missing image {p}")
+    if not images:
+        sys.exit("pass --images to append")
+
+    token = L.mint_access_token()
+    grp, items, gallery, mirrors, _sw = live_gallery(group_key, skus, token)
+    final_n = len(gallery) + len(images)
+    print(f"\n{key}   itemId {item_id}   group {group_key or '(single-SKU)'}")
+    print(f"live gallery: {len(gallery)} frame(s), appending {len(images)} -> {final_n}")
+    if final_n > EBAY_MAX_IMAGES:
+        sys.exit(f"{final_n} frames is over eBay's {EBAY_MAX_IMAGES}.")
+    for i, u in enumerate(gallery):
+        print(f"  [{i}] keep   {u[:64]}")
+    for j, p in enumerate(images):
+        print(f"  [{len(gallery) + j}] ADD    {Path(p).name}")
+
+    reversal = f"python reskin_apply.py {key} --restore --append --commit"
+    if not commit:
+        print(f"\nDRY RUN. Nothing sent. Undo after a commit: {reversal}")
+        return
+
+    RESTORE_DIR.mkdir(parents=True, exist_ok=True)
+    snapshot = {"key": key, "groupKey": group_key, "skus": skus, "itemId": item_id,
+                "gallery": gallery, "savedOn": date.today().isoformat(), "completed": False,
+                "appended": [Path(p).name for p in images]}
+    path.write_text(json.dumps(snapshot, indent=1), encoding="utf-8")
+    print(f"\nold gallery saved to {path.relative_to(HERE)}")
+
+    with write_gate.acting("MEDIA", key,
+                           action=f"append {len(images)} frame(s) after position {len(gallery) - 1}",
+                           reason="more photos on the singles (owner yes 2026-09-27)",
+                           reversal=reversal,
+                           play="MEDIA/append"):
+        new_urls = []
+        for p in images:
+            url = upload_local(Path(p), f"add-{key}-{Path(p).stem}"[:64], token)
+            print(f"  OK  {Path(p).name:<34} -> {url}")
+            new_urls.append(url)
+        final = gallery + new_urls
+        if not apply_gallery(group_key, skus, items, grp, final, mirrors, token):
+            return
+        verify(group_key, skus, item_id, final, token)
+
+    snapshot["completed"] = True
+    snapshot["completedOn"] = date.today().isoformat()
+    path.write_text(json.dumps(snapshot, indent=1), encoding="utf-8")
+    print(f"\nDone. Undo with: {reversal}")
+
+
+def do_restore(key, commit, append=False):
+    path = RESTORE_DIR / f"{key}{'.append' if append else ''}.json"
     if not path.exists():
         sys.exit(f"no saved gallery for {key}. Nothing to restore.")
     saved = json.loads(path.read_text(encoding="utf-8"))
@@ -519,6 +589,8 @@ def status():
     partial = []
     if RESTORE_DIR.exists():
         for p in sorted(RESTORE_DIR.glob("*.json")):
+            if p.stem.endswith(".append"):
+                continue
             try:
                 snap = json.loads(p.read_text(encoding="utf-8"))
             except (OSError, ValueError):
@@ -560,6 +632,9 @@ def main():
                     help="re-skin a listing that already has a completed re-skin. Keeps the "
                          "previous snapshot under a timestamped name, so the ORIGINAL gallery "
                          "still survives")
+    ap.add_argument("--append", action="store_true",
+                    help="add --images AFTER the live gallery instead of replacing from 0; "
+                         "with --restore, undo the append")
     ap.add_argument("--commit", action="store_true", help="actually write")
     ap.add_argument("--status", action="store_true", help="what is done, what is left")
     a = ap.parse_args()
@@ -570,7 +645,9 @@ def main():
     if not a.key:
         ap.error("pass a listing key, or --status")
     if a.restore:
-        do_restore(a.key, a.commit)
+        do_restore(a.key, a.commit, append=a.append)
+    elif a.append:
+        do_append(a.key, a.images, a.commit, force=a.force)
     else:
         do_reskin(a.key, a.images, a.commit, force=a.force)
 

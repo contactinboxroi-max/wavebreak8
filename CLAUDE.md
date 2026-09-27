@@ -56,6 +56,7 @@ more easily: accuracy wins.
 | Any lane number | `docs/lane-spec-drift.md` first |
 | The feedback badge and seller standing | `docs/account-standing.md` |
 | Traffic, ads, delivery estimate | `docs/traffic.md`, `docs/delivery.md` |
+| Buyers outside the US (Canada, Australia, UK, EU) | `docs/international.md`, `intl_screen.py` |
 | Brand, images, video | `docs/brand.md`, `docs/video.md` |
 | Proposing or reading a test | `docs/brand-testing.md`, `Skill(ab-testing)` |
 | Which machine can do what, credentials, routines | `docs/environments.md`, `docs/aliexpress-api.md` |

@@ -156,3 +156,17 @@ hand." This replaces the manual queue as the route to public pins; the supervise
 **Stated cost:** goal 6 counts from 2026-09-26 toward 2026-11-15, so every day of review is a day
 with no new pins, and no new pin traffic reaches the goal 3 listings until approval. The goals
 are not changed. The calendar item `pinterest-standard-access-check` asks weekly.
+**2026-09-27: THE WATCHERS ON THE SINGLES ARE THE OWNER'S BROTHER.** The owner's words: "There are
+no people watching, it's just my little brother showing support." So a watcher count is not a
+buyer signal here. `watchers_prep.KNOWN_FRIENDLY_WATCHERS` subtracts his one watch per listing
+before any offer rule reads it (eBay counts one watch per account per listing, so pro-dive's 17
+still has other people on it). Do not propose watcher offers off a count of 1.
+**2026-09-27: PINS BY HAND AFTER ALL. THE OWNER POSTS THEM.** The owner's words: "Guide me through
+posting by hand step by step." This replaces the 2026-09-26 line "NO PINS BY HAND. POSTING WAITS
+FOR STANDARD ACCESS." The owner posts from the Pinterest app, 2 to 3 a day, in the order printed
+in docs/marketing/pinterest_pins.md ("HAND POSTING ORDER"): the ten pins of the registered photo
+test `pin-photo-2026-09` first, then one pin per remaining single. **Unchanged:** no new pins for
+the 16 kits until the 2026-10-16 read; the honesty bar on pin copy; `pinterest_pins_ui.py` stays
+parked (a script driving Pinterest's web pages is what Pinterest's developer rules forbid, a
+person posting is not). Claude records each posted pin's link in
+docs/marketing/pinterest_posted.json and sets the test's readAfter when the tenth posts.

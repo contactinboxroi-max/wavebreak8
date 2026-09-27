@@ -211,6 +211,30 @@ COPY = {
         "tags": ["#kitchentools", "#kitchenessentials", "#homecook", "#kitchengadgets", "#cookingtips"],
         "board": "Kitchen Tools",
     },
+    "tool_roll_14pocket_black": {
+        "hook": "14 Pocket Wrench Roll: Roll Up Tool Storage, Tools Not Included",
+        "desc": "An empty roll for your own wrenches: 14 pockets printed with sizes 8 to 24 mm, rolls up for the toolbox or the truck, two hanging holes. Black with red trim. Tools not included.",
+        "tags": ["#toolstorage", "#garageorganization", "#diytools", "#mechanic", "#toolbox"],
+        "board": "Car Organization and Care",
+    },
+    "windshield_wand_4pad_blue": {
+        "hook": "Windshield Cleaning Wand with 4 Pads: Reach the Inside Glass",
+        "desc": "Reach the inside of the windshield from the driver's seat. One long-handled wand and 4 slip-on pads (1 fitted, 3 spare), blue. A hand tool: no cleaning spray is included.",
+        "tags": ["#carcleaning", "#carcare", "#cardetailing", "#carhacks", "#caressentials"],
+        "board": "Car Organization and Care",
+    },
+    "bike_mirror_2pack_black": {
+        "hook": "Bike Handlebar Mirror, 2 Pack: Bendable Arm, Clamp On",
+        "desc": "See behind you without turning around. Two round mirrors on bendable arms that clamp onto the handlebar, with 4 rubber strips and 2 ring shims in the box. Check the clamp against your handlebar before you ride.",
+        "tags": ["#cycling", "#bikeaccessories", "#bikecommute", "#cyclinglife", "#bikesafety"],
+        "board": "Bike and Cycling",
+    },
+    "nail_liner_brush_5pc_pink": {
+        "hook": "5 Nail Art Liner Brushes: Fine Lines and Detail, Pink",
+        "desc": "Five fine liner brushes for stripes, outlines and small detail on nails, short tips to long. Pink plastic handles. Brushes only: no polish, gel or lamp.",
+        "tags": ["#nailart", "#naildesign", "#nailsathome", "#diynails", "#nailbrushes"],
+        "board": "Self Care and Gift Ideas",
+    },
 }
 
 
@@ -284,14 +308,25 @@ def main():
         url = f"https://www.ebay.com/itm/{lst['itemId']}"
         lines.append(f"| {i} | {key} | {c['hook']} | {c['board']} | {url} |")
 
-    lines += ["", "---", "", "## POST THESE FIRST (after Standard access, 2 to 3 a day)", ""]
+    lines += ["", "---", "", "## HAND POSTING ORDER (owner, 2026-09-27): 2 to 3 a day", ""]
     lines += [
-        "**WHY THESE.** The four singles published 2026-09-26: the newest listings, the ones that",
-        "most need exposure, and a sale on any of them counts toward charter goal 3. **NOTHING POSTS",
-        "BY HAND** (owner, 2026-09-26): these go first through `marketing_pins_post.py` once",
-        "Pinterest grants Standard access, as a supervised batch (docs/marketing/growth_sop.md).",
+        "**BY HAND, BY THE OWNER, FROM 2026-09-27.** The owner reversed the 2026-09-26 wait for",
+        "Standard access. The first ten pins are the registered photo test `pin-photo-2026-09`",
+        "(product data/brand_ab.json), in this order so neither arm gets the earlier days. Each",
+        "image is `kit images/pins/<listing>__<arm>.png`; board, link, title and description are",
+        "in the full pin copy below. After each post, the pin's link goes into",
+        "docs/marketing/pinterest_posted.json. When the tenth posts, set the test's readAfter.",
         "",
     ]
+    try:
+        from marketing_pins_post import PHOTO_TEST
+    except Exception:                                        # noqa: BLE001
+        PHOTO_TEST = []
+    for n, (key, arm) in enumerate(PHOTO_TEST, 1):
+        if key in COPY:
+            lines.append(f"{n}. `{key}__{arm}.png` to {COPY[key]['board']}: {COPY[key]['hook']}")
+    lines += ["", "Then the singles without a test pin, one pin each, from the full copy below.", "",
+              "## POST THESE NEXT", ""]
     first = [k for k in ("car_seat_gap_filler_2pc_black", "door_draft_stopper_36in_black",
                          "manicure_set_18pc_green", "knife_sharpener_4stage_red") if k in COPY]
     for n, key in enumerate(first, 1):
