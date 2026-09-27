@@ -170,3 +170,9 @@ the 16 kits until the 2026-10-16 read; the honesty bar on pin copy; `pinterest_p
 parked (a script driving Pinterest's web pages is what Pinterest's developer rules forbid, a
 person posting is not). Claude records each posted pin's link in
 docs/marketing/pinterest_posted.json and sets the test's readAfter when the tenth posts.
+**2026-09-27: TEST SELLING TO CANADA.** The owner's words: "I want to test shipping to Canada.
+Guide me through it." Scope: the 12 singles, which alone use shipping policy 426049561022 "WB8
+Intl Expedited" (the 16 kits use 424678066022 and are untouched, so the kit freeze holds). The
+owner adds free international shipping to Canada to that policy in Seller Hub (a policy change is
+owner-only). Evidence and caveats: docs/international.md. Calendar: canada-test-policy-check,
+canada-test-read (2026-10-27).

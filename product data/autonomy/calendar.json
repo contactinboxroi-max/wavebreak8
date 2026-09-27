@@ -209,6 +209,26 @@
    "repeat_days": 7,
    "done": false,
    "goal": "pin-attention"
+  },
+  {
+   "id": "canada-test-policy-check",
+   "due": "2026-09-28",
+   "what": "Read shipping policy 426049561022 'WB8 Intl Expedited': does it now offer free international shipping to Canada, with Canada not excluded? Then read the delivery dates eBay shows a Canadian buyer (Browse, contextualLocation country=CA) on the 12 singles.",
+   "why": "Owner, 2026-09-27: test selling to Canada (docs/international.md). The owner edits the policy in Seller Hub (ACCOUNT dial: never). AliExpress to Canada is 7 to 11 days, so the latest date eBay shows must be at least 16 days after purchase plus handling, or the promise is shorter than real delivery.",
+   "then": "Not changed yet: move due 1 day on and remind the owner once. Changed: record the dates; if the latest date is under purchase + 4 handling days + 16, tell the owner which service to switch to before any Canadian order.",
+   "repeat_days": 1,
+   "done": false,
+   "goal": "orders-arrive"
+  },
+  {
+   "id": "canada-test-read",
+   "due": "2026-10-27",
+   "what": "Read the Canada test: Canadian orders, views from Canada if readable, and on the first Canadian order the fees in Finances (1.65% or 1.30% international fee, or both) and whether the buyer paid anything at the door.",
+   "why": "Owner, 2026-09-27: test shipping to Canada. docs/international.md lists what is not established (demand, ranking on ebay.ca, the fee).",
+   "then": "Report to the owner in plain words: keep, extend to Australia, or remove Canada.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "feedback-runway"
   }
  ]
 }

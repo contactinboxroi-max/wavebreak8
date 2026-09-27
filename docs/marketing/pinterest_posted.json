@@ -40,6 +40,31 @@
       "ts": null,
       "via": "ui",
       "verified": "reconciled from pinterest_audit.py, which READS each pin page"
+    },
+    "remote-organizer-4::PHA": {
+      "pinId": "1124774075719922243",
+      "board": "Home Organization",
+      "style": "PHA",
+      "ts": 1790534288,
+      "via": "hand",
+      "verified": "API GET /v5/pins read board and link 2026-09-27",
+      "note": "NO TITLE on the pin (owner may add it)"
+    },
+    "mop-holder-6::PHB": {
+      "pinId": "1124774075719922372",
+      "board": "Home Organization",
+      "style": "PHB",
+      "ts": 1790534382,
+      "via": "hand",
+      "verified": "API GET /v5/pins read board and link 2026-09-27"
+    },
+    "car_seat_gap_filler_2pc_black::PHA": {
+      "pinId": "1124774075719922473",
+      "board": "Car Organization and Care",
+      "style": "PHA",
+      "ts": 1790534449,
+      "via": "hand",
+      "verified": "API GET /v5/pins read board and link 2026-09-27"
     }
   },
   "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."
