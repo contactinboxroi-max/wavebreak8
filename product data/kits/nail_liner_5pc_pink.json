@@ -1,0 +1,190 @@
+{
+ "_note": "Stamped from _templates/kit.json 2026-09-27. A single product from the daily feedback batch, not a kit. Builder: nail_liner_apply.py. Card 9f2eb734, owner's yes 2026-09-27 ('Yes 1 and 2.').",
+ "key": "nail_liner_brush_5pc_pink",
+ "sku": "NAIL-LINER-5PC-PINK",
+ "status": "LIVE",
+ "categoryId": "107876",
+ "_categoryNote": "Browse 2026-09-27, 40 results for 'nail art liner brush set 5pcs': 36 in 107876 Health & Beauty: Nail Care, Manicure & Pedicure: Nail Art: Nail Art Tools, including the photo-matched seller 397192632943.",
+ "buildStructure": "Single-SKU, the 'Pink' option only.",
+ "persona": {
+  "who": "A US home nail artist who paints stripes, outlines and small designs with gel or polish.",
+  "derivedFrom": "Browse ACTIVE listings read 2026-09-27: 149 active, 45% of the sampled 20 sell, 31.0 units a month across them, most of it the BEAUTE GALLERIA brand.",
+  "painPoints": [
+   "Thick lines from a wide polish brush"
+  ],
+  "buyingTriggers": [
+   "Five tip lengths in one set",
+   "Pink handles"
+  ],
+  "listingImplications": {
+   "hero": "The five pink brushes side by side, without the supplier's mm labels.",
+   "color": "Pink handles, rose gold ferrules.",
+   "copy": "'5pcs Nail Art Liner Brush Set' leads, as the lane's titles do.",
+   "aspects": "Brand, Type, Material, Color, MPN."
+  }
+ },
+ "plannedPrice": "7.49",
+ "priceLadder": {
+  "7.49_ad2_worst": {
+   "net": 1.1,
+   "margin": 14.7,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "7.49_ad2_notax": {
+   "net": 1.82,
+   "margin": 24.4,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "7.49_ad12_worst": {
+   "net": 0.25,
+   "margin": 3.3,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "7.49_ad12_notax": {
+   "net": 1.08,
+   "margin": 14.4,
+   "ad": 0.12,
+   "buyerTax": 0
+  },
+  "7.99_ad2_worst": {
+   "net": 1.5,
+   "margin": 18.8,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "7.99_ad2_notax": {
+   "net": 2.24,
+   "margin": 28.0,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "7.99_ad12_worst": {
+   "net": 0.6,
+   "margin": 7.5,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "7.99_ad12_notax": {
+   "net": 1.44,
+   "margin": 18.0,
+   "ad": 0.12,
+   "buyerTax": 0
+  }
+ },
+ "_priceNote": "Card price at a 2% ad: the exact-match seller nygratitudeusa 397192632943 sells this set at $7.49 (10 in 337 days).",
+ "costBeforeTax": 4.1,
+ "_costNote": "AliExpress API read 2026-09-27: option 'Pink' sku 12000045320811728 $2.11 (list $4.40, no one-per-buyer limit), freight $1.99, CN 6-10 days, stock 286.",
+ "landedTotalEst": 4.65,
+ "_landedNote": "costBeforeTax plus the charter's buyer_tax_ceiling (13.5%), the worst case.",
+ "score": {
+  "price": 7.49,
+  "cost": 4.1,
+  "net": 1.1,
+  "margin": 14.7,
+  "verdict": "GREEN",
+  "_verdictNote": "GREEN means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, at the approved price.",
+  "flags": [
+   "at a 12% ad the worst case is $0.25: approved at 2% only",
+   "thin demand: about 0.9 a month at the one exact-match seller",
+   "the eBay seller calls the handles aluminum; the supplier's spec says plastic, so the copy says plastic",
+   "the option photo labels bristle lengths in mm that the spec does not show, so it is not used and no length is stated"
+  ]
+ },
+ "components": [
+  {
+   "name": "Nail art liner brush set, 5 pcs, pink handles",
+   "role": "MAIN",
+   "supplierItem": "1005008477234774",
+   "supplierUrl": "https://www.aliexpress.us/item/1005008477234774.html",
+   "isChoice": true,
+   "trust": "JinZi Nail Art Store, 5,000+ sold, rating 4.8 of 5 on 1,322 reviews. Choice item. Stock 286 on the Pink option on 2026-09-27.",
+   "variantPick": "Pink",
+   "priceUsdTaxIn": null,
+   "_priceNote": "$2.11 before tax, API read 2026-09-27, ship-to US, USD.",
+   "_blastRadius": "Used by this listing only.",
+   "images": [
+    "https://ae01.alicdn.com/kf/S1b70d062fe3e4b4fa0896eb2261bb514E.jpg",
+    "https://ae01.alicdn.com/kf/S66f58c39faa74ad8a985f07630fa10992.jpg"
+   ]
+  }
+ ],
+ "listingCopy": {
+  "title": "5pcs Nail Art Liner Brush Set, Pink, Fine Line Striping Drawing Detail Brushes",
+  "titleLen": 78,
+  "angle": "Five fine liner brushes for lines and detail, pink handles.",
+  "_honestyNote": "No bristle length or material, no aluminum or metal handles, no caps, no professional or salon grade. Plastic handles and 'brushes only' are REQUIRED_PHRASES."
+ },
+ "buildPlan": {
+  "images": "compose_nail_liner_images.py: hero (the five pink brushes), value (in use, four facts), tips (a close crop with the honesty lines).",
+  "video": "None.",
+  "weight": "Package 0.026 kg, 17 x 4 x 1 cm (supplier record).",
+  "publish": "Dry run, then --stage and GET-verify the draft, then --commit.",
+  "readyBlocks": {
+   "listingsJsonEntry": {
+    "key": "nail_liner_brush_5pc_pink",
+    "itemId": "158349689008",
+    "title": "5pcs Nail Art Liner Brush Set, Pink, Fine Line Striping Drawing Detail Brushes",
+    "groupKey": "",
+    "tiers": [
+     {
+      "tier": "Single",
+      "price": "7.49",
+      "landed": 4.65,
+      "costBeforeTax": 4.1,
+      "skus": [
+       "NAIL-LINER-5PC-PINK"
+      ],
+      "offers": [
+       "280201238011"
+      ]
+     }
+    ],
+    "promotedPct": 0.02,
+    "_note": "LIVE 2026-09-27 (offer 280201238011). Single product from the daily feedback batch, card 9f2eb734 (owner: 'Yes 1 and 2.'). A set of 5 nail art liner brushes, pink plastic handles, rose gold ferrules, category 107876 Nail Art Tools (36 of 40 comps and the photo-matched seller), published on the first attempt. $7.49 at a 2% promoted bid: nets $1.10 for a buyer at the highest US tax, $1.82 with none; $0.25 at 12%, so the bid stays at 2%. Demand for the exact set is thin (10 sold in 337 days at the matched seller). Supplier AE 1005008477234774 'Pink' $2.11 + $1.99, stock 286, CN 6-10 days, Expedited. Honesty bans in nail_liner_apply.py: plastic handles (the eBay seller says aluminum, the spec says plastic), no tip length in mm, no bristle material, no caps, brushes only. Research record product data/kits/nail_liner_5pc_pink.json."
+   },
+   "fulfillmentJsonBlock": {
+    "itemId": "158349689008",
+    "title": "5pcs Nail Art Liner Brush Set, Pink, Fine Line Striping Drawing Detail Brushes",
+    "groupKey": "",
+    "tiers": [
+     {
+      "tier": "Single, $7.49, SKU NAIL-LINER-5PC-PINK (offer 280201238011)",
+      "sku": "NAIL-LINER-5PC-PINK",
+      "components": [
+       {
+        "name": "Nail art liner brush set, 5 pcs, pink handles",
+        "supplierUrl": "https://www.aliexpress.us/item/1005008477234774.html",
+        "isChoice": true,
+        "variantPick": "Pink",
+        "cost": 2.11,
+        "note": "JinZi Nail Art Store, 5,000+ sold, rating 4.8 of 5 on 1,322 reviews. Choice item. Stock 286 on the Pink option on 2026-09-27."
+       }
+      ],
+      "cartRule": "One Choice cart, one item, $2.11 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+     }
+    ],
+    "_note": "LIVE 2026-09-27 (offer 280201238011). Single product from the daily feedback batch, card 9f2eb734 (owner: 'Yes 1 and 2.'). $7.49 at a 2% promoted bid: nets $1.10 for a buyer at the highest US tax, $1.82 with none. Category 107876. Supplier AE 1005008477234774. Order the 'Pink' option: the listing promises 5 brushes with pink handles. Research record product data/kits/nail_liner_5pc_pink.json."
+   }
+  },
+  "openSteps": [
+   "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+  ]
+ },
+ "laneEvidence": {
+  "window": "Browse ACTIVE listings read 2026-09-27, estimatedSoldQuantity beside age.",
+  "scouted": [
+   {
+    "query": "nail art liner brush set striping 5 pcs",
+    "avgSold": 7.99,
+    "sellers": 20,
+    "verdict": "45% sell, 31.0 units a month in the sample"
+   }
+  ]
+ },
+ "listed": true,
+ "liveItemId": "158349689008",
+ "liveOfferId": "280201238011"
+}
