@@ -449,8 +449,8 @@
         {
           "tier": "Single Plier",
           "price": "14.99",
-          "landed": 6.66,
-          "costBeforeTax": 6.66,
+          "landed": 6.5,
+          "costBeforeTax": 5.73,
           "skus": [
             "KIT-fishing-pliers"
           ],
@@ -460,7 +460,7 @@
         }
       ],
       "promotedPct": 0.12,
-      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: item 6.66, free shipping page-verified 2026-09-18. NOTE: its `landed` 6.66 carries NO tax."
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), re-read 2026-09-27 through the AliExpress API (US ship-to): N01 black $3.74, not a one-per-buyer price, plus $1.99 shipping, 6 to 11 days, stock 13 (under the 20 bar). landed = cost plus the charter's worst-case buyer tax (13.5%), the convention the singles use. The 2026-09-18 page read was $6.66 with free shipping; an API price is not a signed-in cart, so the cart is checked at the first order (owner rule 2026-09-24)."
     },
     {
       "key": "remote-organizer-4",
