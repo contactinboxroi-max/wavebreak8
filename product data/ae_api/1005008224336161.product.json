@@ -1,0 +1,224 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#B;200007763:201336100",
+      "offer_sale_price": "3.24",
+      "sku_id": "12000044290365853",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.24",
+      "offer_bulk_sale_price": "3.24",
+      "sku_available_stock": 97,
+      "id": "14:200006152#B;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S2c089b08a4174cde82c4678022241fd3P.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#A;200007763:201336100",
+      "offer_sale_price": "3.18",
+      "sku_id": "12000044290365852",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.18",
+      "offer_bulk_sale_price": "3.18",
+      "sku_available_stock": 96,
+      "id": "14:200006151#A;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S172f076ec2624456b04c3f717b446c97d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S19b7a2f687a34f47a9306d9852ca9b4fZ.jpg;https://ae01.alicdn.com/kf/S2ac6a11ab0f24f488677d2d3886a058aX.jpg;https://ae01.alicdn.com/kf/S4a8d5bf035ad4addb61c325411bc51aej.jpg;https://ae01.alicdn.com/kf/Sd4191dfbb23b45c6a3956be59857bf37m.jpg;https://ae01.alicdn.com/kf/S3d92a7297dbf4e2ab7eb99c925a12912y.jpg;https://ae01.alicdn.com/kf/Sbfac0555172e4f1f8d2c93f9fe1ff66fP.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 2,
+    "package_length": 7,
+    "gross_weight": "0.036",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008224336161,
+    "sub_product_id": "{\"US\":3256808038021409}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Introduction:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3Pcs Mini Cookie Cutter Set Stainless Steel Sugar Biscuit Veggie Cutters DIY Cookie Fondant Cake Pastry Dough Mold Baking Tool \\n\ufeff \\nFeature:  \\n1.The Cookie cutter set is made of stainless steel material, which is corrosion-resistant and not easy to rust, and is durable Can come into direct contact with food, safe and healthy   \\n2.Non stick to quality, easy to clean   \\n3.Multiple shapes and sizes to meet your baking needs   \\n\ufeff  \\nSpecifications:   \\nType:Cookie cutter set   \\nMaterial:Stainless steel   \\nSize:As shown in the picture  \\nmodel:A,B\\n\ufeff  \\nPackage includes:  \\n1*Cookie cutter set  \\n\ufeff  \\nNote:  \\n1.Due to differences in lighting and display, please allow for slight color variations.  \\n2.Due to manual measurement, please allow for an error of 0.2-1cm.  \\n3.If you have any questions, please contact our customer service in a timely manner, and we will quickly answer them for you. \\n\ufeff\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S19b7a2f687a34f47a9306d9852ca9b4fZ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2ac6a11ab0f24f488677d2d3886a058aX.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4a8d5bf035ad4addb61c325411bc51aej.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd4191dfbb23b45c6a3956be59857bf37m.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3d92a7297dbf4e2ab7eb99c925a12912y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:As shown in the picture\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbfac0555172e4f1f8d2c93f9fe1ff66fP.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Detail display:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9fd51a8a3c8d4c8d9baafa19ff634de39.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1d1bf178215540c2b5f6724aa965c7e97.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa89e018f3b7342d58027fa74c9d55daeA.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd1f2be4d6a814193a145cd5bf87ad5805.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "3Pcs Mini Cookie Cutter Set Stainless Steel Sugar Biscuit Veggie Cutters DIY Cookie Fondant Cake Pastry Dough Mold Baking Tool",
+    "evaluation_count": "46",
+    "sales_count": "75",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 100003044,
+    "product_id": 1005008224336161,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Product Introduction:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">3Pcs Mini Cookie Cutter Set Stainless Steel Sugar Biscuit Veggie Cutters DIY Cookie Fondant Cake Pastry Dough Mold Baking Tool <br/><br/>Feature:<br/>1.The Cookie cutter set is made of stainless steel material, which is corrosion-resistant and not easy to rust, and is durable Can come into direct contact with food, safe and healthy<br/>2.Non stick to quality, easy to clean<br/>3.Multiple shapes and sizes to meet your baking needs<br/><br/>Specifications:<br/>Type:Cookie cutter set<br/>Material:Stainless steel<br/>Size:As shown in the picture<br/>model:A,B<br/><br/>Package includes:<br/>1*Cookie cutter set<br/><br/>Note:<br/>1.Due to differences in lighting and display, please allow for slight color variations.<br/>2.Due to manual measurement, please allow for an error of 0.2-1cm.<br/>3.If you have any questions, please contact our customer service in a timely manner, and we will quickly answer them for you.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S19b7a2f687a34f47a9306d9852ca9b4fZ.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S2ac6a11ab0f24f488677d2d3886a058aX.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S4a8d5bf035ad4addb61c325411bc51aej.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sd4191dfbb23b45c6a3956be59857bf37m.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3d92a7297dbf4e2ab7eb99c925a12912y.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Size:As shown in the picture</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sbfac0555172e4f1f8d2c93f9fe1ff66fP.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Detail display:</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S9fd51a8a3c8d4c8d9baafa19ff634de39.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S1d1bf178215540c2b5f6724aa965c7e97.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa89e018f3b7342d58027fa74c9d55daeA.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sd1f2be4d6a814193a145cd5bf87ad5805.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 6067940639,
+      "attr_name": "Brand Name",
+      "attr_value": "XINCHEN"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 100004816,
+      "attr_value_id": 100007045,
+      "attr_name": "Cookie Tools Type",
+      "attr_value": "Cookie Cutters"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007014,
+      "attr_name": "Type",
+      "attr_value": "Cookie Tools"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007065,
+      "attr_name": "Certification",
+      "attr_value": "CE / EU"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007066,
+      "attr_name": "Certification",
+      "attr_value": "CIQ"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007068,
+      "attr_name": "Certification",
+      "attr_value": "EEC"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007064,
+      "attr_name": "Certification",
+      "attr_value": "LFGB"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007067,
+      "attr_name": "Certification",
+      "attr_value": "SGS"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "ZH100208"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name",
+      "attr_value": "Cookie Cutter Set"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Use1",
+      "attr_value": "Sugar Biscuit Veggie Cutters"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Use2",
+      "attr_value": "Cookie Fondant Cake Pastry Dough Mold"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101548000,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "ZL Kitchen Utensils Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717905303162282693",
+  "_trace_id_": "212a7b8d17905303162297367e0fa1"
+ }
+}
