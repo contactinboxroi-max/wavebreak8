@@ -1,0 +1,216 @@
+{
+ "_note": "Stamped from _templates/kit.json 2026-09-27. A single product from the daily feedback batch, not a kit. Builder: tool_roll_apply.py. Card 8a322476, owner's yes 2026-09-27 ('Yes 1 and 2').",
+ "key": "tool_roll_14pocket_black",
+ "sku": "TOOL-ROLL-14POCKET",
+ "status": "LIVE",
+ "categoryId": "42362",
+ "_categoryNote": "Browse getItem tally 2026-09-27 of 40 'wrench roll organizer pouch' results: all 40 in 42362 Home & Garden: Tools & Workshop Equipment: Tool Boxes & Storage: Tool Bags, Belts & Pouches.",
+ "buildStructure": "Single-SKU, the black option (the only one).",
+ "persona": {
+  "who": "A US mechanic or home DIYer with a loose set of combination wrenches who wants them sorted and carried in one roll.",
+  "derivedFrom": "Browse ACTIVE listings read 2026-09-27: 371 active, 55% of the sampled 20 sell, 15.4 units a month across them.",
+  "painPoints": [
+   "Loose wrenches in a drawer",
+   "Finding the right size"
+  ],
+  "buyingTriggers": [
+   "Sizes printed on the pockets",
+   "Rolls up for the truck"
+  ],
+  "listingImplications": {
+   "hero": "The empty roll laid flat, captions cropped off.",
+   "color": "Black with red trim, the only option.",
+   "copy": "'Wrench Roll Organizer' leads; 'Tools Not Included' is in the title.",
+   "aspects": "Brand, MPN, Type, Color, Material, Number of Compartments, as the comps in 42362 carry them."
+  }
+ },
+ "plannedPrice": "9.69",
+ "priceLadder": {
+  "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis.",
+  "9.69_ad2_worst": {
+   "net": 2.55,
+   "margin": 26.3,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "9.69_ad2_notax": {
+   "net": 3.45,
+   "margin": 35.6,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "9.69_ad12_worst": {
+   "net": 1.45,
+   "margin": 15.0,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "9.69_ad12_notax": {
+   "net": 2.48,
+   "margin": 25.6,
+   "ad": 0.12,
+   "buyerTax": 0
+  },
+  "8.99_ad2_worst": {
+   "net": 1.99,
+   "margin": 22.1,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "8.99_ad2_notax": {
+   "net": 2.87,
+   "margin": 31.9,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "8.99_ad12_worst": {
+   "net": 0.96,
+   "margin": 10.7,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "8.99_ad12_notax": {
+   "net": 1.97,
+   "margin": 21.9,
+   "ad": 0.12,
+   "buyerTax": 0
+  },
+  "13.04_ad2_worst": {
+   "net": 5.26,
+   "margin": 40.3,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "13.04_ad2_notax": {
+   "net": 6.14,
+   "margin": 47.1,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "13.04_ad12_worst": {
+   "net": 3.78,
+   "margin": 29.0,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "13.04_ad12_notax": {
+   "net": 4.83,
+   "margin": 37.1,
+   "ad": 0.12,
+   "buyerTax": 0
+  }
+ },
+ "_priceNote": "Card price at a 2% ad; see batch_log.md 2026-09-27 for the prices that sell.",
+ "costBeforeTax": 4.3,
+ "_costNote": "AliExpress API read 2026-09-27: option black sku 12000056640274386 $2.31 (list $4.72, no one-per-buyer limit), freight CAINIAO_FULFILLMENT_STD $1.99, CN 6-10 days, stock 137.",
+ "landedTotalEst": 4.88,
+ "_landedNote": "costBeforeTax plus the charter's buyer_tax_ceiling (13.5%), the worst case, as the other singles carry it.",
+ "score": {
+  "price": 9.69,
+  "cost": 4.3,
+  "net": 2.55,
+  "margin": 26.3,
+  "verdict": "GREEN",
+  "_verdictNote": "GREEN means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, at the approved price.",
+  "flags": [
+   "thin demand for the single roll: the photo-matched seller sold 3 in 56 days",
+   "the roll is printed like a wrench set, so 'tools not included' is in the title, the copy and the third image",
+   "the spec says COTTON and Fabric; the gallery's canvas, waterproof and 55 x 35 cm are not repeated"
+  ]
+ },
+ "components": [
+  {
+   "name": "14 pocket wrench roll, black with red trim, empty",
+   "role": "MAIN",
+   "supplierItem": "1005011810126437",
+   "supplierUrl": "https://www.aliexpress.us/item/1005011810126437.html",
+   "isChoice": true,
+   "trust": "Shop1105002131 Store, 10,000+ sold, rating 4.2 of 5. Choice item. Stock 137 on 2026-09-27.",
+   "variantPick": "black",
+   "priceUsdTaxIn": null,
+   "_priceNote": "$2.31 before tax, API read 2026-09-27, ship-to US, USD.",
+   "_blastRadius": "Used by this listing only.",
+   "images": [
+    "https://ae01.alicdn.com/kf/S758e33574a5140d5823aaae1a4f862b5W.jpg",
+    "https://ae01.alicdn.com/kf/S4945df8a89154929bc757f30e6537483U.jpg",
+    "https://ae01.alicdn.com/kf/S4aff49a7462c4ce990091b491aa152eel.jpg"
+   ]
+  }
+ ],
+ "listingCopy": {
+  "title": "14 Pocket Wrench Roll Organizer Bag, Roll Up Tool Storage, Tools Not Included",
+  "titleLen": 77,
+  "angle": "Sort a wrench set by size and roll it up.",
+  "_honestyNote": "It is NOT a wrench set, not canvas or Oxford, not waterproof, and no size is on the spec. Those become BANNED_PHRASES; 'tools not included', 'wrenches are not included' and 'empty roll' are REQUIRED_PHRASES."
+ },
+ "buildPlan": {
+  "images": "compose_tool_roll_images.py: hero (the empty roll laid flat), value (rolled up and the back, four facts), fit (filled with wrenches, with 'wrenches are not included' on the image).",
+  "video": "None.",
+  "weight": "Package 0.040 kg, 17 x 15 x 2 cm (supplier record).",
+  "publish": "Dry run, then --stage and GET-verify the draft, then --commit.",
+  "readyBlocks": {
+   "listingsJsonEntry": {
+    "key": "tool_roll_14pocket_black",
+    "itemId": "158348214966",
+    "title": "14 Pocket Wrench Roll Organizer Bag, Roll Up Tool Storage, Tools Not Included",
+    "groupKey": "",
+    "tiers": [
+     {
+      "tier": "Single",
+      "price": "9.69",
+      "landed": 4.88,
+      "costBeforeTax": 4.3,
+      "skus": [
+       "TOOL-ROLL-14POCKET"
+      ],
+      "offers": [
+       "279806251011"
+      ]
+     }
+    ],
+    "promotedPct": 0.02,
+    "_note": "LIVE 2026-09-27 (offer 279806251011). Single product from the daily feedback batch, card 8a322476 (owner: 'Yes 1 and 2'). An empty 14 pocket fabric wrench roll, black with red trim, pockets printed 8 to 24 mm, category 42362 Tool Bags, Belts & Pouches (40 of 40 comps), published on the first attempt. $9.69 at a 2% promoted bid: nets $2.55 for a buyer at the highest US tax, $3.45 with none; $1.45 at 12%. Demand for the exact roll is thin (3 sold in 56 days at the photo-matched seller). Supplier AE 1005011810126437 black $2.31 + $1.99, stock 137, CN 6-10 days, Expedited. Honesty bans in tool_roll_apply.py: tools not included in the title, copy and third image; no canvas, Oxford, waterproof or size. Research record product data/kits/tool_roll_14pocket.json."
+   },
+   "fulfillmentJsonBlock": {
+    "itemId": "158348214966",
+    "title": "14 Pocket Wrench Roll Organizer Bag, Roll Up Tool Storage, Tools Not Included",
+    "groupKey": "",
+    "tiers": [
+     {
+      "tier": "Single, $9.69, SKU TOOL-ROLL-14POCKET (offer 279806251011)",
+      "sku": "TOOL-ROLL-14POCKET",
+      "components": [
+       {
+        "name": "14 pocket wrench roll, black with red trim, empty",
+        "supplierUrl": "https://www.aliexpress.us/item/1005011810126437.html",
+        "isChoice": true,
+        "variantPick": "black",
+        "cost": 2.31,
+        "note": "Shop1105002131 Store, 10,000+ sold, rating 4.2 of 5. Choice item. Stock 137 on 2026-09-27."
+       }
+      ],
+      "cartRule": "One Choice cart, one item, $2.31 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+     }
+    ],
+    "_note": "LIVE 2026-09-27 (offer 279806251011). Single product from the daily feedback batch, card 8a322476 (owner: 'Yes 1 and 2'). $9.69 at a 2% promoted bid: nets $2.55 for a buyer at the highest US tax, $3.45 with none. Category 42362. Supplier AE 1005011810126437 black $2.31 + $1.99. The buyer gets the EMPTY roll: order the roll only, no wrenches. Research record product data/kits/tool_roll_14pocket.json."
+   }
+  },
+  "openSteps": [
+   "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+  ]
+ },
+ "laneEvidence": {
+  "window": "Browse ACTIVE listings read 2026-09-27, estimatedSoldQuantity beside age.",
+  "scouted": [
+   {
+    "query": "tool roll organizer 14 pocket wrench roll bag",
+    "avgSold": 13.04,
+    "sellers": 20,
+    "verdict": "55% sell, 15.4 units a month in the sample"
+   }
+  ]
+ },
+ "listed": true,
+ "liveItemId": "158348214966",
+ "liveOfferId": "279806251011"
+}

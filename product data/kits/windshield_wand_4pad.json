@@ -1,0 +1,241 @@
+{
+ "_note": "Stamped from _templates/kit.json 2026-09-27. A single product from the daily feedback batch, not a kit. Builder: windshield_wand_apply.py. Card 4a7561ee, owner's yes 2026-09-27 ('Yes 1 and 2').",
+ "key": "windshield_wand_4pad_blue",
+ "sku": "WINDSHIELD-WAND-4PAD",
+ "status": "LIVE",
+ "categoryId": "259621",
+ "_categoryNote": "Browse getItem tally 2026-09-27 of 40 'windshield cleaner wand inside' results: 24 in 259621 Home & Garden: Household Supplies & Cleaning: Cleaning Products, 7 in eBay Motors 43998, 3 in 112579 Squeegees & Window Cleaning. Motors avoided: three Motors leaves answered 25005 for this account on 2026-09-26. Fallback 112579.",
+ "buildStructure": "Single-SKU, the 'Blue and 3pcs Rag' option only.",
+ "persona": {
+  "who": "A US driver whose windshield fogs or smears on the inside and who cannot reach the bottom of the glass by hand.",
+  "derivedFrom": "Browse ACTIVE listings read 2026-09-27 (estimatedSoldQuantity beside listing age): 119 active, 80% of the sampled 20 sell, 56.4 units a month across them.",
+  "painPoints": [
+   "The inside of the windshield is hard to reach",
+   "Film and smears on the inside of the glass"
+  ],
+  "buyingTriggers": [
+   "A long handle",
+   "Spare pads in the box"
+  ],
+  "listingImplications": {
+   "hero": "The option photo: the wand with a blue pad and three spare pads.",
+   "color": "Blue shades, as the option photo shows.",
+   "copy": "'Car Windshield Cleaning Tool' leads; the box contents are stated.",
+   "aspects": "Brand, MPN, Type, For, Color, Material, Number in Pack, as the comps in 259621 carry them."
+  }
+ },
+ "plannedPrice": "9.99",
+ "priceLadder": {
+  "_note": "charter.new_product_net: cost before tax, buyer tax added to cost and to eBay's fee basis.",
+  "9.99_ad2_worst": {
+   "net": 1.77,
+   "margin": 17.7,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "9.99_ad2_notax": {
+   "net": 2.8,
+   "margin": 28.0,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "9.99_ad12_worst": {
+   "net": 0.64,
+   "margin": 6.4,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "9.99_ad12_notax": {
+   "net": 1.8,
+   "margin": 18.0,
+   "ad": 0.12,
+   "buyerTax": 0
+  },
+  "10.44_ad2_worst": {
+   "net": 2.14,
+   "margin": 20.5,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "10.44_ad2_notax": {
+   "net": 3.08,
+   "margin": 29.5,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "10.44_ad12_worst": {
+   "net": 0.95,
+   "margin": 9.1,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "10.44_ad12_notax": {
+   "net": 2.03,
+   "margin": 19.5,
+   "ad": 0.12,
+   "buyerTax": 0
+  },
+  "9.49_ad2_worst": {
+   "net": 1.37,
+   "margin": 14.4,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "9.49_ad2_notax": {
+   "net": 2.39,
+   "margin": 25.1,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "9.49_ad12_worst": {
+   "net": 0.29,
+   "margin": 3.1,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "9.49_ad12_notax": {
+   "net": 1.44,
+   "margin": 15.1,
+   "ad": 0.12,
+   "buyerTax": 0
+  },
+  "6.22_ad2_worst": {
+   "net": -1.18,
+   "margin": -18.9,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "6.22_ad2_notax": {
+   "net": -0.33,
+   "margin": -5.3,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "6.22_ad12_worst": {
+   "net": -1.88,
+   "margin": -30.2,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "6.22_ad12_notax": {
+   "net": -0.95,
+   "margin": -15.3,
+   "ad": 0.12,
+   "buyerTax": 0
+  }
+ },
+ "_priceNote": "Card price at a 2% ad; see batch_log.md 2026-09-27 for the prices that sell.",
+ "costBeforeTax": 5.2,
+ "_costNote": "AliExpress API read 2026-09-27: option 'Blue and 3pcs Rag' sku 12000038646186081 $3.21 (list $9.72, no one-per-buyer limit), freight CAINIAO_FULFILLMENT_STD $1.99, CN 6-10 days, stock 184.",
+ "landedTotalEst": 5.9,
+ "_landedNote": "costBeforeTax plus the charter's buyer_tax_ceiling (13.5%), the worst case, as the other singles carry it.",
+ "score": {
+  "price": 9.99,
+  "cost": 5.2,
+  "net": 1.77,
+  "margin": 17.7,
+  "verdict": "GREEN",
+  "_verdictNote": "GREEN means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, at the approved price.",
+  "flags": [
+   "at a 12% ad the worst case is $0.64, under the floor: approved at 2% only",
+   "cheaper sellers move at $6.22 (33 in 304 days) and $5.22",
+   "the busiest seller ships 5 pads for $10.44; ours ships 4",
+   "the gallery's microfiber, 180 degree head and 40 cm are not in the spec, so the copy states none"
+  ]
+ },
+ "components": [
+  {
+   "name": "Windshield cleaning wand with 4 pads (1 fitted, 3 spare), blue",
+   "role": "MAIN",
+   "supplierItem": "1005006893741431",
+   "supplierUrl": "https://www.aliexpress.us/item/1005006893741431.html",
+   "isChoice": true,
+   "trust": "Shop1102659735 Store, 10,000+ sold, rating 4.4 of 5. Choice item. Stock 184 on 2026-09-27.",
+   "variantPick": "Blue and 3pcs Rag",
+   "priceUsdTaxIn": null,
+   "_priceNote": "$3.21 before tax, API read 2026-09-27, ship-to US, USD.",
+   "_blastRadius": "Used by this listing only.",
+   "images": [
+    "https://ae01.alicdn.com/kf/S9dae1ca4db024a6aaaee6b4db41076c46.jpg",
+    "https://ae01.alicdn.com/kf/S28b83d2d51034f0d8ace0f25a5e7bdd96.jpg",
+    "https://ae01.alicdn.com/kf/S03a2b6b2ded74e2e86935defb1b8ebafh.jpg"
+   ]
+  }
+ ],
+ "listingCopy": {
+  "title": "Car Windshield Cleaning Tool with Long Handle and 4 Cleaning Pads, Inside Glass",
+  "titleLen": 79,
+  "angle": "Reach the inside of the glass; four pads in the box.",
+  "_honestyNote": "It is NOT microfiber, anti-fog, rotating or a set length as far as the spec shows, and it comes with no cleaner. Those become BANNED_PHRASES; the box contents and 'no cleaning spray is included' are REQUIRED_PHRASES."
+ },
+ "buildPlan": {
+  "images": "compose_windshield_wand_images.py: hero (the option photo), value (in use, four facts, a note that the pads shown are green), pads (a pad being changed, with the honesty lines).",
+  "video": "None.",
+  "weight": "Package 0.069 kg, 34 x 9 x 2 cm (supplier record).",
+  "publish": "Dry run, then --stage and GET-verify the draft, then --commit.",
+  "readyBlocks": {
+   "listingsJsonEntry": {
+    "key": "windshield_wand_4pad_blue",
+    "itemId": "158348238944",
+    "title": "Car Windshield Cleaning Tool with Long Handle and 4 Cleaning Pads, Inside Glass",
+    "groupKey": "",
+    "tiers": [
+     {
+      "tier": "Single",
+      "price": "9.99",
+      "landed": 5.9,
+      "costBeforeTax": 5.2,
+      "skus": [
+       "WINDSHIELD-WAND-4PAD"
+      ],
+      "offers": [
+       "279810177011"
+      ]
+     }
+    ],
+    "promotedPct": 0.02,
+    "_note": "LIVE 2026-09-27 (offer 279810177011). Single product from the daily feedback batch, card 4a7561ee (owner: 'Yes 1 and 2'). A windshield cleaning wand with 4 pads (1 fitted, 3 spare), blue, category 259621 Cleaning Products (24 of 40 comps; eBay Motors avoided after its 25005 refusals), published on the first attempt. $9.99 at a 2% promoted bid: nets $1.77 for a buyer at the highest US tax, $2.80 with none; only $0.64 at 12%, so the bid stays at 2%. Cheaper sellers move at $6.22 and $5.22. Supplier AE 1005006893741431 'Blue and 3pcs Rag' $3.21 + $1.99, stock 184, CN 6-10 days, Expedited. Honesty bans in windshield_wand_apply.py: no microfiber, anti-fog, rotating head or length; no cleaner included. Research record product data/kits/windshield_wand_4pad.json."
+   },
+   "fulfillmentJsonBlock": {
+    "itemId": "158348238944",
+    "title": "Car Windshield Cleaning Tool with Long Handle and 4 Cleaning Pads, Inside Glass",
+    "groupKey": "",
+    "tiers": [
+     {
+      "tier": "Single, $9.99, SKU WINDSHIELD-WAND-4PAD (offer 279810177011)",
+      "sku": "WINDSHIELD-WAND-4PAD",
+      "components": [
+       {
+        "name": "Windshield cleaning wand with 4 pads (1 fitted, 3 spare), blue",
+        "supplierUrl": "https://www.aliexpress.us/item/1005006893741431.html",
+        "isChoice": true,
+        "variantPick": "Blue and 3pcs Rag",
+        "cost": 3.21,
+        "note": "Shop1102659735 Store, 10,000+ sold, rating 4.4 of 5. Choice item. Stock 184 on 2026-09-27."
+       }
+      ],
+      "cartRule": "One Choice cart, one item, $3.21 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+     }
+    ],
+    "_note": "LIVE 2026-09-27 (offer 279810177011). Single product from the daily feedback batch, card 4a7561ee (owner: 'Yes 1 and 2'). $9.99 at a 2% promoted bid: nets $1.77 for a buyer at the highest US tax, $2.80 with none. Category 259621. Supplier AE 1005006893741431. Order the 'Blue and 3pcs Rag' option: the listing promises 1 wand and 4 pads. Research record product data/kits/windshield_wand_4pad.json."
+   }
+  },
+  "openSteps": [
+   "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+  ]
+ },
+ "laneEvidence": {
+  "window": "Browse ACTIVE listings read 2026-09-27, estimatedSoldQuantity beside age.",
+  "scouted": [
+   {
+    "query": "car windshield inside cleaning tool microfiber wand",
+    "avgSold": 10.21,
+    "sellers": 20,
+    "verdict": "80% sell, 56.4 units a month in the sample"
+   }
+  ]
+ },
+ "listed": true,
+ "liveItemId": "158348238944",
+ "liveOfferId": "279810177011"
+}

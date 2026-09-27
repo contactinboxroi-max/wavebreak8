@@ -638,6 +638,50 @@
       ],
       "promotedPct": 0.02,
       "_note": "LIVE 2026-09-26 (offer 277449190011). Single product from the daily feedback batch, card 775ac93f (owner: 'Yes 1, 2 and 3.'). A hand-held 4 slot kitchen knife sharpener with an anti-slip base, red and black, category 116005 Sharpeners, published on the first attempt. $7.99 at a 2% promoted bid: nets $1.80 for a buyer at the highest US tax, $2.50 with none; $2.23 at the lane's usual sold price of $8.52 and $1.23 at the $6.99 seller, but it loses $1.19 at the $4.99 the cheapest moving sellers ask. Supplier AE 1005007062364830 Red $1.85 + $1.99, stock 2,209 on 2026-09-26. Honesty bans in knife_sharpener_apply.py: no metal named (its spec says Material Other and Metal Type Aluminum alloy while the photos show steel coloured cutters), no slot function, no tungsten, ceramic or diamond, no angle guide, no 'sharpens every knife', no Eco-Friendly and no dimensions. Research record product data/kits/knife_sharpener_4stage.json."
+    },
+    {
+      "key": "tool_roll_14pocket_black",
+      "itemId": "158348214966",
+      "title": "14 Pocket Wrench Roll Organizer Bag, Roll Up Tool Storage, Tools Not Included",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "9.69",
+          "landed": 4.88,
+          "costBeforeTax": 4.3,
+          "skus": [
+            "TOOL-ROLL-14POCKET"
+          ],
+          "offers": [
+            "279806251011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-27 (offer 279806251011). Single product from the daily feedback batch, card 8a322476 (owner: 'Yes 1 and 2'). An empty 14 pocket fabric wrench roll, black with red trim, pockets printed 8 to 24 mm, category 42362 Tool Bags, Belts & Pouches (40 of 40 comps), published on the first attempt. $9.69 at a 2% promoted bid: nets $2.55 for a buyer at the highest US tax, $3.45 with none; $1.45 at 12%. Demand for the exact roll is thin (3 sold in 56 days at the photo-matched seller). Supplier AE 1005011810126437 black $2.31 + $1.99, stock 137, CN 6-10 days, Expedited. Honesty bans in tool_roll_apply.py: tools not included in the title, copy and third image; no canvas, Oxford, waterproof or size. Research record product data/kits/tool_roll_14pocket.json."
+    },
+    {
+      "key": "windshield_wand_4pad_blue",
+      "itemId": "158348238944",
+      "title": "Car Windshield Cleaning Tool with Long Handle and 4 Cleaning Pads, Inside Glass",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "9.99",
+          "landed": 5.9,
+          "costBeforeTax": 5.2,
+          "skus": [
+            "WINDSHIELD-WAND-4PAD"
+          ],
+          "offers": [
+            "279810177011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-27 (offer 279810177011). Single product from the daily feedback batch, card 4a7561ee (owner: 'Yes 1 and 2'). A windshield cleaning wand with 4 pads (1 fitted, 3 spare), blue, category 259621 Cleaning Products (24 of 40 comps; eBay Motors avoided after its 25005 refusals), published on the first attempt. $9.99 at a 2% promoted bid: nets $1.77 for a buyer at the highest US tax, $2.80 with none; only $0.64 at 12%, so the bid stays at 2%. Cheaper sellers move at $6.22 and $5.22. Supplier AE 1005006893741431 'Blue and 3pcs Rag' $3.21 + $1.99, stock 184, CN 6-10 days, Expedited. Honesty bans in windshield_wand_apply.py: no microfiber, anti-fog, rotating head or length; no cleaner included. Research record product data/kits/windshield_wand_4pad.json."
     }
   ]
 }
