@@ -90,3 +90,11 @@ of 2026-09-25: 1 USD = 1.4143 CAD, 1.4224 AUD, 0.75458 GBP):
    manicure set, mop holder, tool roll, door draft stopper.
 4. On the first Canadian order: read the fees in Finances (which international fee) and whether
    the buyer was charged anything at the door.
+
+## Canada test, LIVE 2026-09-27
+The owner added Standard International Shipping, $0.00, Canada only, to policy 426049561022 (the
+12 singles) and removed Canada from the excluded locations. Read back the same day: the policy
+carries it, and a Toronto buyer (Browse, contextualLocation CA M5V3L9) sees free shipping with
+delivery estimated 2026-10-13 to 2026-12-01. The latest date sits far past real delivery (about
+4 handling days plus AliExpress's 7 to 11), so the promise is honest; the cost is that the window
+looks slow next to US sellers. Read on 2026-10-27 (calendar canada-test-read).

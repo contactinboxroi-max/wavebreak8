@@ -217,8 +217,10 @@
    "why": "Owner, 2026-09-27: test selling to Canada (docs/international.md). The owner edits the policy in Seller Hub (ACCOUNT dial: never). AliExpress to Canada is 7 to 11 days, so the latest date eBay shows must be at least 16 days after purchase plus handling, or the promise is shorter than real delivery.",
    "then": "Not changed yet: move due 1 day on and remind the owner once. Changed: record the dates; if the latest date is under purchase + 4 handling days + 16, tell the owner which service to switch to before any Canadian order.",
    "repeat_days": 1,
-   "done": false,
-   "goal": "orders-arrive"
+   "done": true,
+   "goal": "orders-arrive",
+   "last_read": "2026-09-27",
+   "outcome": "DONE 2026-09-27 (owner edited in Seller Hub). Policy 426049561022 now has INTERNATIONAL StandardInternational, $0.00, to CA; Canada no longer excluded (MX, BM, GL, PM still are). Browse as a Toronto buyer (M5V3L9) on 158343217704 and 158336386141: free, estimated delivery 2026-10-13 to 2026-12-01. Real delivery about 4 handling days plus 7 to 11 AliExpress days, well inside the latest date."
   },
   {
    "id": "canada-test-read",
