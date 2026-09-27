@@ -1,0 +1,695 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361386#550ml-PC;14:193",
+      "offer_sale_price": "6.21",
+      "sku_id": "12000033892078483",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.03",
+      "offer_bulk_sale_price": "6.21",
+      "sku_available_stock": 1,
+      "id": "5:361386#550ml-PC;14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S6e66187d1f2c4446be5c1c6c888494f1G.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "550ml-PC",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#350ml-PC;14:193",
+      "offer_sale_price": "5.40",
+      "sku_id": "12000033892078482",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.42",
+      "offer_bulk_sale_price": "5.40",
+      "sku_available_stock": 9,
+      "id": "5:100014064#350ml-PC;14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S6e66187d1f2c4446be5c1c6c888494f1G.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "350ml-PC",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014066#300ml-PET;14:193",
+      "offer_sale_price": "5.17",
+      "sku_id": "12000033892078481",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.67",
+      "offer_bulk_sale_price": "5.17",
+      "sku_available_stock": 4,
+      "id": "5:100014066#300ml-PET;14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S6e66187d1f2c4446be5c1c6c888494f1G.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "300ml-PET",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#550ml-PC;14:29",
+      "offer_sale_price": "6.23",
+      "sku_id": "12000033892078480",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.09",
+      "offer_bulk_sale_price": "6.23",
+      "sku_available_stock": 4,
+      "id": "5:361386#550ml-PC;14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Se28fc666919c4786b212704f0162bc5fg.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "550ml-PC",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#350ml-PC;14:175#Green",
+      "offer_sale_price": "5.92",
+      "sku_id": "12000039951251956",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.91",
+      "offer_bulk_sale_price": "5.92",
+      "sku_available_stock": 6,
+      "id": "5:100014064#350ml-PC;14:175#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S2fd00131c3f6448c86d7a7b64151875d4.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "350ml-PC",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#550ml-PC;14:175#Green",
+      "offer_sale_price": "6.78",
+      "sku_id": "12000039951251957",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.37",
+      "offer_bulk_sale_price": "6.78",
+      "sku_available_stock": 2,
+      "id": "5:361386#550ml-PC;14:175#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S2fd00131c3f6448c86d7a7b64151875d4.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "550ml-PC",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#550ml-PC;14:1052",
+      "offer_sale_price": "6.17",
+      "sku_id": "12000033892078471",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.90",
+      "offer_bulk_sale_price": "6.17",
+      "sku_available_stock": 8,
+      "id": "5:361386#550ml-PC;14:1052",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S125d305fb3da4e6bbc58b757e1523ebfM.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "550ml-PC",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#350ml-PC;14:1052",
+      "offer_sale_price": "5.42",
+      "sku_id": "12000033892078470",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.48",
+      "offer_bulk_sale_price": "5.42",
+      "sku_available_stock": 13,
+      "id": "5:100014064#350ml-PC;14:1052",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S125d305fb3da4e6bbc58b757e1523ebfM.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "350ml-PC",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014066#300ml-PET;14:175#Green",
+      "offer_sale_price": "5.72",
+      "sku_id": "12000039951251955",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.35",
+      "offer_bulk_sale_price": "5.72",
+      "sku_available_stock": 1,
+      "id": "5:100014066#300ml-PET;14:175#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S2fd00131c3f6448c86d7a7b64151875d4.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "300ml-PET",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014066#300ml-PET;14:1052",
+      "offer_sale_price": "5.21",
+      "sku_id": "12000033892078469",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.80",
+      "offer_bulk_sale_price": "5.21",
+      "sku_available_stock": 9,
+      "id": "5:100014066#300ml-PET;14:1052",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S125d305fb3da4e6bbc58b757e1523ebfM.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "300ml-PET",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014066#300ml-PET;14:200006152#turquoise",
+      "offer_sale_price": "5.27",
+      "sku_id": "12000033892078475",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.00",
+      "offer_bulk_sale_price": "5.27",
+      "sku_available_stock": 5,
+      "id": "5:100014066#300ml-PET;14:200006152#turquoise",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S15aeb531b3144c7595303809bd5080c2T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "turquoise",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "300ml-PET",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#550ml-PC;14:691",
+      "offer_sale_price": "6.23",
+      "sku_id": "12000033892078474",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.09",
+      "offer_bulk_sale_price": "6.23",
+      "sku_available_stock": 5,
+      "id": "5:361386#550ml-PC;14:691",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S2d734ceb3e5c45cd89316e8fe8300a82w.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "550ml-PC",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#350ml-PC;14:691",
+      "offer_sale_price": "4.92",
+      "sku_id": "12000033892078473",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.88",
+      "offer_bulk_sale_price": "4.92",
+      "sku_available_stock": 15,
+      "id": "5:100014064#350ml-PC;14:691",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S2d734ceb3e5c45cd89316e8fe8300a82w.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "350ml-PC",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014066#300ml-PET;14:691",
+      "offer_sale_price": "5.13",
+      "sku_id": "12000033892078472",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.54",
+      "offer_bulk_sale_price": "5.13",
+      "sku_available_stock": 6,
+      "id": "5:100014066#300ml-PET;14:691",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S2d734ceb3e5c45cd89316e8fe8300a82w.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "300ml-PET",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#350ml-PC;14:29",
+      "offer_sale_price": "5.53",
+      "sku_id": "12000033892078479",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.84",
+      "offer_bulk_sale_price": "5.53",
+      "sku_available_stock": 8,
+      "id": "5:100014064#350ml-PC;14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Se28fc666919c4786b212704f0162bc5fg.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "350ml-PC",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014066#300ml-PET;14:29",
+      "offer_sale_price": "5.38",
+      "sku_id": "12000033892078478",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.90",
+      "offer_bulk_sale_price": "5.38",
+      "sku_available_stock": 0,
+      "id": "5:100014066#300ml-PET;14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Se28fc666919c4786b212704f0162bc5fg.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "300ml-PET",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#550ml-PC;14:200006152#turquoise",
+      "offer_sale_price": "6.28",
+      "sku_id": "12000033892078477",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.24",
+      "offer_bulk_sale_price": "6.28",
+      "sku_available_stock": 12,
+      "id": "5:361386#550ml-PC;14:200006152#turquoise",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S15aeb531b3144c7595303809bd5080c2T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "turquoise",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "550ml-PC",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#350ml-PC;14:200006152#turquoise",
+      "offer_sale_price": "5.34",
+      "sku_id": "12000033892078476",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.22",
+      "offer_bulk_sale_price": "5.34",
+      "sku_available_stock": 7,
+      "id": "5:100014064#350ml-PC;14:200006152#turquoise",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S15aeb531b3144c7595303809bd5080c2T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "turquoise",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "350ml-PC",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfcb709fa46744f0ebe196c2ba57b944e3.jpg",
+       "ali_member_id": 2671560946,
+       "media_id": 5000257324118,
+       "media_url": "https://video.aliexpress-media.com/play/5000257324118.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S2b545a1fa67f46f5be26d7237b0e9efe3.jpg;https://ae01.alicdn.com/kf/Se7dd7116329d457e9f6520bfc115ea29W.jpg;https://ae01.alicdn.com/kf/Sef15784e8e644a1cabe79bd9b41d8a7d2.jpg;https://ae01.alicdn.com/kf/Sf539a87a6e9448bdb62afd4435a3ac07i.jpg;https://ae01.alicdn.com/kf/S75d213c41e3d424592186e47ecaaf23aw.jpg;https://ae01.alicdn.com/kf/S61935b90ea174f6ebbecafb963ecbc309.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 7,
+    "package_length": 26,
+    "gross_weight": "0.154",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005583585038,
+    "sub_product_id": "{\"US\":3256805397270286}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Portable Dog Water Bottle For Small Large Dogs Cat Outdoor Leakproof Walking Drinking Bowls Chihuahua French Bulldog Supplies\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"PET material is ony suit for water below 45 degree.\\nPC material suit for both hot water and cold water\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Feature\uff1a\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made\u00a0of\u00a0eco friendly\u00a0PC,\u00a0durable\u00a0and\u00a0long\u00a0lasting\u00a0\\nThe\u00a0lanyard\u00a0is\u00a0designed\u00a0for\u00a0easy\u00a0hanging\u00a0and\u00a0carrying\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable\u00a0for\u00a0walking,\u00a0riding,\u00a0or\u00a0hiking\u00a0with\u00a0your\u00a0dog\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"You\u00a0pet\u00a0will\u00a0be\u00a0convenient\u00a0to\u00a0drink\u00a0water\u00a0with\u00a0the\u00a0sink\u00a0One-key\u00a0operation,\u00a0\\nconvenient\u00a0to\u00a0water\u00a0your\u00a0pet\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package\u00a0included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1\u00a0x\u00a0pet\u00a0water\u00a0bottle\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1d8d090522a944b687207402a2140310A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2302895a7bb64e0a9878deeb57b013e8V.jpg\",\"style\":{\"width\":800,\"height\":884}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6ebde42ba770490e879b8908e3305ffdr.jpg\",\"style\":{\"width\":800,\"height\":245}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seb1733f613e342c19a00d79ca35d2281n.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1588a6a9cecc48a9a467d29cd5f83eaaO.jpg\",\"style\":{\"width\":944,\"height\":548}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6f7075b99d9e47a182d884a5b64fffaaX.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3f4a506892e24c4087a525df53b635ae7.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sef29c9af3970439594174c48d7c7f5c1H.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S493d4d846bdc460691ceb4b54c4416506.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2fd00131c3f6448c86d7a7b64151875d4.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S900ed8d775ef4410835954f83081f7357.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2987199daa244484847bf8d5b05b42baR.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf77cd63bbd024795a00b79884b1793deM.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8fae91b1588340188348ced2c62279b2i.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff7f071f23294572ba6fa2ae728f6ea8b.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a81f51fe6764e79b40aeb128f39e51eA.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c0123c27cc54e02b6631c553dbbccecv.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3c366572e6e7445fb65cf9d938c98ca13.jpg\",\"style\":{\"width\":1340,\"height\":1785}}}]}",
+    "subject": "Portable Dog Water Bottle For Small Large Dogs Cat Outdoor Leakproof Walking Drinking Bowls Chihuahua French Bulldog Supplies",
+    "evaluation_count": "1224",
+    "sales_count": "4000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003781,
+    "product_id": 1005005583585038,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>Portable Dog Water Bottle For Small Large Dogs Cat Outdoor Leakproof Walking Drinking Bowls Chihuahua French Bulldog Supplies</div><div>\u00a0</div><div class=\"detailmodule_text\"><div><span style=\"background-color:rgb(255, 255, 255);color:rgb(244, 78, 59);font-size:26px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Notice: PET material is ony suit for water below 45 degree.<br/> PC material suit for both hot water and cold water</span></div><div><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0);font-size:20px;font-family:arial, helvetica, sans-serif\"><strong>Feature\uff1a</strong></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0);font-size:20px;font-family:arial, helvetica, sans-serif\">Made\u00a0of\u00a0eco-friendly\u00a0PC,\u00a0durable\u00a0and\u00a0long\u00a0lasting\u00a0The\u00a0lanyard\u00a0is\u00a0designed\u00a0for\u00a0easy\u00a0hanging\u00a0and\u00a0carrying</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0);font-size:20px;font-family:arial, helvetica, sans-serif\">Suitable\u00a0for\u00a0walking,\u00a0riding,\u00a0or\u00a0hiking\u00a0with\u00a0your\u00a0dog</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0);font-size:20px;font-family:arial, helvetica, sans-serif\">You\u00a0pet\u00a0will\u00a0be\u00a0convenient\u00a0to\u00a0drink\u00a0water\u00a0with\u00a0the\u00a0sink\u00a0One-key\u00a0operation,\u00a0convenient\u00a0to\u00a0water\u00a0your\u00a0pet</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\"><strong><span style=\"color:rgb(0, 0, 0);font-size:20px;font-family:arial, helvetica, sans-serif\">Package\u00a0included:</span></strong></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0);font-size:20px;font-family:arial, helvetica, sans-serif\">1\u00a0x\u00a0pet\u00a0water\u00a0bottle</span></span><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1d8d090522a944b687207402a2140310A.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2302895a7bb64e0a9878deeb57b013e8V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6ebde42ba770490e879b8908e3305ffdr.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seb1733f613e342c19a00d79ca35d2281n.jpg\" slate-data-type=\"image\"/></p></div></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" width=\"944\" height=\"548\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1588a6a9cecc48a9a467d29cd5f83eaaO.jpg\" slate-data-type=\"image\"/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6f7075b99d9e47a182d884a5b64fffaaX.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7d2caec39e249bea3077c5b4ed735f5M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3f4a506892e24c4087a525df53b635ae7.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sef29c9af3970439594174c48d7c7f5c1H.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S493d4d846bdc460691ceb4b54c4416506.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2fd00131c3f6448c86d7a7b64151875d4.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S900ed8d775ef4410835954f83081f7357.jpg\" slate-data-type=\"image\"/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2987199daa244484847bf8d5b05b42baR.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf77cd63bbd024795a00b79884b1793deM.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8fae91b1588340188348ced2c62279b2i.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sff7f071f23294572ba6fa2ae728f6ea8b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a81f51fe6764e79b40aeb128f39e51eA.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c0123c27cc54e02b6631c553dbbccecv.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3c366572e6e7445fb65cf9d938c98ca13.jpg\" slate-data-type=\"image\"/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202451093,
+      "attr_name": "Brand Name",
+      "attr_value": "Holapet"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1124,
+      "attr_value_id": 23399620951,
+      "attr_name": "Power Source",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 400092204,
+      "attr_value_id": 1984091437,
+      "attr_name": "Container Shape",
+      "attr_value": "Cup-like"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 201336400,
+      "attr_name": "Item Type",
+      "attr_value": "Water Bottles"
+     },
+     {
+      "attr_name_id": 213726505,
+      "attr_value_id": 23399582356,
+      "attr_name": "Item Form",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000204,
+      "attr_value_id": 201336400,
+      "attr_name": "Item Type",
+      "attr_value": "Water Bottles"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013848,
+      "attr_name": "Type",
+      "attr_value": "Dogs"
+     },
+     {
+      "attr_name_id": 200001471,
+      "attr_value_id": 350452,
+      "attr_name": "Applicable Dog Breed",
+      "attr_value": "Universal"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Turquoise,Gray,White,Pink,Green,Black"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Capacity",
+      "attr_value": "300ML,350ML,550ML"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Dog Water Bottle",
+      "attr_value": "Portable Dog Water Bottle"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suit",
+      "attr_value": "Small Medium Large Dogs Cats"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102627579,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Golden Pet Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17905100380602926",
+  "_trace_id_": "2140d33617905100380581882e0f0e"
+ }
+}

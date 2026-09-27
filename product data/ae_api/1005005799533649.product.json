@@ -1,0 +1,164 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200356268:4",
+      "offer_sale_price": "3.25",
+      "sku_id": "12000034393955700",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.62",
+      "offer_bulk_sale_price": "3.25",
+      "sku_available_stock": 41,
+      "id": "200356268:4",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Shower Head Size",
+         "property_value_id": 4,
+         "sku_property_id": 200356268
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6f838454b6784a8a810420e34f36a1b1k.jpg",
+       "ali_member_id": 2675954135,
+       "media_id": 5000501952261,
+       "media_url": "https://video.aliexpress-media.com/play/5000501952261.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sa4f84ddc22e641fbb4a26bd47777d5deK.jpg;https://ae01.alicdn.com/kf/Secd5a88ce19a43c5b1f05f58f9de353a6.jpg;https://ae01.alicdn.com/kf/S973531547646458ba11f008fc6f350d3X.jpg;https://ae01.alicdn.com/kf/S0ce6599ae7aa49ffa466ed552c910aff0.jpg;https://ae01.alicdn.com/kf/S74557001573a40e99174fae348b7e812p.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 5,
+    "package_length": 22,
+    "gross_weight": "0.111",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005799533649,
+    "sub_product_id": "{\"US\":3256805613218897}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"300-Hole Square Shower Head Pressurized Water-Saving Shower Head Abs Chrome High Pressure Shower Head Bathroom Accessories\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: ABS + stainless steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shower shape: Square\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Electroplated silver\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Feature:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"electroplating process,\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Thickened material, anti drop and durable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"300 holes Supercharged shower head\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Strong pressurization Specialfor low water pressure\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(2cm) 4 Ports Universal installation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Can be connected to the home's original hose\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc204219061074a7e9311e874ed31b242j.jpg\",\"style\":{\"width\":1500,\"height\":2322}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6ae15746240f4188a068ccb7e2fe464fV.jpg\",\"style\":{\"width\":1500,\"height\":2178}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc9ec72c3ecc44274a2559cfebe4a7661T.jpg\",\"style\":{\"width\":1500,\"height\":1854}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc1a85e15112d4f6d919ca50b2f8a16fdT.jpg\",\"style\":{\"width\":1500,\"height\":2298}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S749061db59c546e7acd95e77f5b28097H.jpg\",\"style\":{\"width\":1500,\"height\":1978}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S930724a6f6c24c7c8f0bc67f6104db72p.jpg\",\"style\":{\"width\":790,\"height\":1175}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3a1373f62aef4ae9805a74acac1cf7927.png\",\"style\":{\"width\":1536,\"height\":2730}}}]}",
+    "subject": "300 Holes Pressurized Showerhead Hand Hold Square Shower Head Water Saving Rainfall Spray Nozzle Bathroom Accessories",
+    "evaluation_count": "2545",
+    "sales_count": "900+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001750,
+    "product_id": 1005005799533649,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">300-Hole Square Shower Head Pressurized Water-Saving Shower Head Abs Chrome High Pressure Shower Head Bathroom Accessories</span></p><p><strong>Material: ABS + stainless steel</strong></p><p><strong>Shower shape: Square</strong></p><p><strong>Color: Electroplated silver</strong></p><p><br/></p><p><strong><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Feature:</span></strong></p><p>electroplating process,</p><p>Thickened material, anti drop and durable.</p><p><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">300 holes Supercharged shower head</span></p><p><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Strong pressurization Specialfor low water pressure</span></p><p><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">(2cm) 4 Ports Universal installation</span></p><p><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Can be connected to the home&#x27;s original hose</span></p><p><img src=\"https://ae01.alicdn.com/kf/Sc204219061074a7e9311e874ed31b242j.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6ae15746240f4188a068ccb7e2fe464fV.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc9ec72c3ecc44274a2559cfebe4a7661T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc1a85e15112d4f6d919ca50b2f8a16fdT.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S749061db59c546e7acd95e77f5b28097H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S930724a6f6c24c7c8f0bc67f6104db72p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3a1373f62aef4ae9805a74acac1cf7927.png\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 25085215908,
+      "attr_name": "Brand Name",
+      "attr_value": "DOCO LAB"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 100014236,
+      "attr_name": "Material",
+      "attr_value": "ABS Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 201456031,
+      "attr_name": "Installation Type",
+      "attr_value": "Hand Hold"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200009011,
+      "attr_name": "Type",
+      "attr_value": "Fixed Support Type"
+     },
+     {
+      "attr_name_id": 200001213,
+      "attr_value_id": 202726806,
+      "attr_name": "Shower shape",
+      "attr_value": "Bar Shape"
+     },
+     {
+      "attr_name_id": 122,
+      "attr_value_id": 1612,
+      "attr_name": "Surface Finishing",
+      "attr_value": "Chrome"
+     },
+     {
+      "attr_name_id": 100004668,
+      "attr_value_id": 100013525,
+      "attr_name": "Shower Head Feature",
+      "attr_value": "Shower Heads With Arm"
+     },
+     {
+      "attr_name_id": 327,
+      "attr_value_id": 4346,
+      "attr_name": "Style",
+      "attr_value": "Single Head"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102937151,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "DOCO LAB Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c5a217905107401451046",
+  "_trace_id_": "2140d36117905107401445707e0fc7"
+ }
+}

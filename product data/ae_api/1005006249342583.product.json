@@ -1,0 +1,177 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004889#big",
+      "offer_sale_price": "2.01",
+      "sku_id": "12000036465235983",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.10",
+      "offer_bulk_sale_price": "2.01",
+      "sku_available_stock": 78,
+      "id": "14:200004889#big",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc9d5588af5474e35a662b1c27bd8c053W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "big",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#small",
+      "offer_sale_price": "1.89",
+      "sku_id": "12000036465235982",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.54",
+      "offer_bulk_sale_price": "1.89",
+      "sku_available_stock": 140,
+      "id": "14:193#small",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S13a6a392b02d4500949b0357c442e317h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "small",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6c23ff87abe6465ebce6cc8455b1fe226.jpg",
+       "ali_member_id": 2671057167,
+       "media_id": 5000525264891,
+       "media_url": "https://video.aliexpress-media.com/play/5000525264891.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S0b2053f61d814b70b495446d35377471B.jpg;https://ae01.alicdn.com/kf/S0517c682ad8a46e1b195c6bfa4cfb7dcr.jpg;https://ae01.alicdn.com/kf/Scfa1d617099a4300b974d9475ca04848F.jpg;https://ae01.alicdn.com/kf/S449208c3b7414d9a82174db03721273bd.jpg;https://ae01.alicdn.com/kf/S47655b6a127a4951baaf5db38379a6450.jpg;https://ae01.alicdn.com/kf/Sb4a241b8ccd6426dbeb00f35b377c92bB.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 2,
+    "package_length": 24,
+    "gross_weight": "0.041",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006249342583,
+    "sub_product_id": "{\"US\":3256806063027831}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae03.alicdn.com/kf/S0517c682ad8a46e1b195c6bfa4cfb7dcr.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae03.alicdn.com/kf/S1155ad0c3e2d429ab8449cae95fc331fU.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae03.alicdn.com/kf/Scfa1d617099a4300b974d9475ca04848F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae03.alicdn.com/kf/S47655b6a127a4951baaf5db38379a6450.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae03.alicdn.com/kf/S449208c3b7414d9a82174db03721273bd.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfd689a200b9e475f860c38d1925d5af0K.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S061316f1503e42aeacd2ebd380ed97cds.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8bf22be469054aed976cdb5ee2ef43edr.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2b521602b59b4b58a9b59f2e417618ef1.jpg?width=1024&height=1024&hash=2048\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb4a241b8ccd6426dbeb00f35b377c92bB.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1pcs Car Interior Detailing Brush Soft Bristle Cleaning Brush Motorcycle CarCleaning Tool Auto Detail Dash Duster Brush",
+    "evaluation_count": "3611",
+    "sales_count": "10000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000761,
+    "product_id": 1005006249342583,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img src=\"https://ae03.alicdn.com/kf/S0517c682ad8a46e1b195c6bfa4cfb7dcr.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S1155ad0c3e2d429ab8449cae95fc331fU.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/Scfa1d617099a4300b974d9475ca04848F.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S47655b6a127a4951baaf5db38379a6450.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S449208c3b7414d9a82174db03721273bd.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sfd689a200b9e475f860c38d1925d5af0K.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S061316f1503e42aeacd2ebd380ed97cds.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S8bf22be469054aed976cdb5ee2ef43edr.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S2b521602b59b4b58a9b59f2e417618ef1.jpg?width=1024&amp;height=1024&amp;hash=2048\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sb4a241b8ccd6426dbeb00f35b377c92bB.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000192,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "6.9"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000779,
+      "attr_name": "Item Type",
+      "attr_value": "care"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "motorcycle car detailing brush"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "0.1"
+     },
+     {
+      "attr_name_id": 200000194,
+      "attr_value_id": -1,
+      "attr_name": "Item Height",
+      "attr_value": "0.1"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.02"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102524467,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "BMLEI Car Accessories Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17905110691118612",
+  "_trace_id_": "21013cc017905110691106524e0e58"
+ }
+}

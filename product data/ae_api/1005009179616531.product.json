@@ -1,0 +1,248 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:5130808#50CM",
+      "offer_sale_price": "4.76",
+      "sku_id": "12000048212913040",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.91",
+      "offer_bulk_sale_price": "4.76",
+      "sku_available_stock": 11,
+      "id": "14:5130808#50CM",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SET1",
+         "sku_image": "https://ae01.alicdn.com/kf/S98afd0b9c0aa4045b6be7b9fd65d672aW.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "50CM",
+         "property_value_id": 5130808,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:5107433#30CM",
+      "offer_sale_price": "3.85",
+      "sku_id": "12000048212913038",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.85",
+      "offer_bulk_sale_price": "3.85",
+      "sku_available_stock": 12,
+      "id": "14:5107433#30CM",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SET3",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd20e7a316b3c436bb4facce1cac5b5fdr.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30CM",
+         "property_value_id": 5107433,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:5123125#40CM",
+      "offer_sale_price": "5.03",
+      "sku_id": "12000048212913039",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.27",
+      "offer_bulk_sale_price": "5.03",
+      "sku_available_stock": 9,
+      "id": "14:5123125#40CM",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SET2",
+         "sku_image": "https://ae01.alicdn.com/kf/S60a8f47ab2744b83af68b798f8ff9707E.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "40CM",
+         "property_value_id": 5123125,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa8fd9d5ef7394ad3a469bf79f39f3b72u.jpg",
+       "ali_member_id": 6002222578,
+       "media_id": 5000252884361,
+       "media_url": "https://video.aliexpress-media.com/play/5000252884361.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sb8fb813a6d8943b3871606576e57c8b1c.jpg;https://ae01.alicdn.com/kf/S91b2559a17bd48fabf5c601f0e8fe75aR.jpg;https://ae01.alicdn.com/kf/Sf31878c306254ee183677ea589743a187.jpg;https://ae01.alicdn.com/kf/S0881cdb5cce041a688acf27bd1edbf6bE.jpg;https://ae01.alicdn.com/kf/S26c62e20f3e54e96bc35839ed4592d33T.jpg;https://ae01.alicdn.com/kf/Sd20e7a316b3c436bb4facce1cac5b5fdr.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 4,
+    "package_length": 51,
+    "gross_weight": "0.146",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009179616531,
+    "sub_product_id": "{\"US\":3256808993301779}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2a0f2c15277b409e9e1bb9d991fafa53G.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/store/1104705130?spm=a2g0o.detail.0.0.7bbdZ9ukZ9uk3L&sortType=bestmatch_sort\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb5cf48fceb214002a32a89f11a50364e3.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/3256808673355703.html?pdp_npi=4%40pre%21USD%21US%20%2424.43%21%21US%20%249.53%21%21176.15%2177.26%21%40212e5b2517469292209921864d222c%2112000046980868116%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008859670455\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9c75996e4fe74a0191036a171fc8ac5dL.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008793368139.html?pdp_npi=4%40dis%21USD%21US%20%249.51%21US%20%243.26%21%21%2168.56%2123.46%21%40212e5b2517469292209921864d222c%2112000046683862853%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008793368139&gatewayAdapt=4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd7220f3b959946e0a838427153511883G.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008830467288.html?pdp_npi=4%40dis%21USD%21US%20%2410.69%21US%20%245.35%21%21%2177.06%2138.53%21%40212e5b2517469301091821288d222c%2112000046864350491%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008830467288&gatewayAdapt=4itemAdapt\"}},{\"type\":\"text\",\"data\":{\"content\":\"The Garden Hoe is an essential tool for every gardener and farmer, designed to make weeding and soil cultivation effortless. Whether you're maintaining a small herb garden or managing a large farm, this durable and versatile tool ensures efficient weed control and soil preparation.\\n\\n\\nKey Features:\\n\u2714 Effective Weed Removal \u2013 Easily uproots weeds and unwanted plants, keeping your garden neat and healthy.\\n\u2714 Durable Construction \u2013 Made from high-quality materials for long-lasting performance in tough conditions.\\n\u2714 Ergonomic Handle \u2013 Designed for a comfortable grip, reducing hand fatigue during extended use.\\n\u2714 Multi-Purpose Use \u2013 Ideal for breaking up soil, shaping beds, and clearing debris.\\n\u2714 Perfect for Teachers & Beginners \u2013 A great tool for gardening lessons and farming education.\\n\u2714 Herbicide-Free Solution \u2013 A manual alternative to chemical weed control, promoting eco-friendly gardening.\\n\\n\\nUpgrade your gardening toolkit with the Garden Hoe \u2013 the reliable choice for effortless farming and weed management! \ud83c\udf31\ud83d\udee0\ufe0f\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sca7acfa5330041a0bc0460ed73f393afw.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5d926fb857114f28b6c60c53d503a883e.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0881cdb5cce041a688acf27bd1edbf6bE.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S91b2559a17bd48fabf5c601f0e8fe75aR.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf31878c306254ee183677ea589743a187.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3948e8ee2fb14af7933d36ca14f42817M.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1d8b0123f53c48359886729f5f0d1be6k.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S26c62e20f3e54e96bc35839ed4592d33T.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S566b63699f8d47b183450b2f842269fcB.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008735490040.html?pdp_npi=4%40pre%21USD%21US%20%2416.99%21%21US%20%248.33%21%21122.46%2149.19%21%40212e5b2517469292209921864d222c%2112000046451791025%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008735490040&gatewayAdapt=4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb5cf48fceb214002a32a89f11a50364e3.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/3256808673355703.html?pdp_npi=4%40pre%21USD%21US%20%2424.43%21%21US%20%249.53%21%21176.15%2177.26%21%40212e5b2517469292209921864d222c%2112000046980868116%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008859670455\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9c75996e4fe74a0191036a171fc8ac5dL.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008793368139.html?pdp_npi=4%40dis%21USD%21US%20%249.51%21US%20%243.26%21%21%2168.56%2123.46%21%40212e5b2517469292209921864d222c%2112000046683862853%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008793368139&gatewayAdapt=4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scd24d840e2b8414395711a3753ba2502S.jpg\",\"style\":{\"width\":900,\"height\":410,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008710795926.html?pdp_npi=4%40pre%21USD%21US%20%249.72%21%21US%20%244.76%21%2170.09%2123.52%21%40212e5b2517469292209921864d222c%2112000046346994306%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008710795926&gatewayAdapt=4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S57accedbefda4a12b714c20175a06fbb6.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008757443811.html?pdp_npi=4%40pre%21USD%21US%20%2428.06%21%21US%20%2413.75%21%21202.28%2199.12%21%402151e92d17469306177936173d2a9d%2112000046542169381%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008757443811&gatewayAdapt=4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb5fe04149b7e47a7a8b26981fc7988c95.jpg\",\"style\":{\"width\":900,\"height\":410,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008704859061.html?pdp_npi=4%40pre%21USD%21US%20%2410.65%21%21US%20%245.22%21%2176.79%2126.81%21%40212e5b2517469292209921864d222c%2112000046322101367%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008704859061&gatewayAdapt=4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3eccab7437af440682b8561f2f2be146J.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008800746370.html?pdp_npi=4%40dis%21USD%21US%20%2430.09%21US%20%2415.05%21%21%21216.92%21108.46%21%40212e5b2517469292209921864d222c%2112000046715914709%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008800746370&gatewayAdapt=4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se50c80ad89cb4a979a25ebf6357409b6m.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008758863008.html?pdp_npi=4%40dis%21USD%21US%20%2429.78%21US%20%247.74%21%21%21215.02%2155.91%21%402101024017438959824837212d249f%2112000046548315847%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008758863008&gatewayAdapt=4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfd94bd9dbae44174bb42f4259f451d25h.jpg\",\"style\":{\"width\":800,\"height\":338,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008744760685.html?pdp_npi=4%40pre%21USD%21US%20%2412.78%21%21US%20%246.39%21%2192.14%2135.25%21%40212e5b2517469292209921864d222c%2112000046491077867%21sh%21US%216002222578%21X&spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008744760685&gatewayAdapt=4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3069e61a039846b7bc467812fd11ac2aV.jpg\",\"style\":{\"width\":800,\"height\":1410,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/store/1104705130?spm=a2g0o.detail.0.0.7bbdZ9ukZ9uk3L&sortType=bestmatch_sort\"}}]}",
+    "subject": "Garden Hoe Agricultural Supplies Weeds Tool Gardening Tools Utensils Hand Herbicide Weed Teacher Farming Farm Accessories",
+    "evaluation_count": "142",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.3",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 1250307,
+    "product_id": 1005009179616531,
+    "detail": "<div class=\"detailmodule_image\"><a href=\"https://www.aliexpress.com/store/1104705130?spm=a2g0o.detail.0.0.7bbdZ9ukZ9uk3L&amp;sortType=bestmatch_sort\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S2a0f2c15277b409e9e1bb9d991fafa53G.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/3256808673355703.html?pdp_npi=4%40pre%21USD%21US%20%2424.43%21%21US%20%249.53%21%21176.15%2177.26%21%40212e5b2517469292209921864d222c%2112000046980868116%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008859670455\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sb5cf48fceb214002a32a89f11a50364e3.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/1005008793368139.html?pdp_npi=4%40dis%21USD%21US%20%249.51%21US%20%243.26%21%21%2168.56%2123.46%21%40212e5b2517469292209921864d222c%2112000046683862853%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008793368139&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S9c75996e4fe74a0191036a171fc8ac5dL.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/1005008830467288.html?pdp_npi=4%40dis%21USD%21US%20%2410.69%21US%20%245.35%21%21%2177.06%2138.53%21%40212e5b2517469301091821288d222c%2112000046864350491%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008830467288&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sd7220f3b959946e0a838427153511883G.jpg\" slate-data-type=\"image\"/></a></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">The Garden Hoe is an essential tool for every gardener and farmer, designed to make weeding and soil cultivation effortless. Whether you&#x27;re maintaining a small herb garden or managing a large farm, this durable and versatile tool ensures efficient weed control and soil preparation.<br/><br/><br/>Key Features:<br/>\u2714 Effective Weed Removal \u2013 Easily uproots weeds and unwanted plants, keeping your garden neat and healthy.<br/>\u2714 Durable Construction \u2013 Made from high-quality materials for long-lasting performance in tough conditions.<br/>\u2714 Ergonomic Handle \u2013 Designed for a comfortable grip, reducing hand fatigue during extended use.<br/>\u2714 Multi-Purpose Use \u2013 Ideal for breaking up soil, shaping beds, and clearing debris.<br/>\u2714 Perfect for Teachers &amp; Beginners \u2013 A great tool for gardening lessons and farming education.<br/>\u2714 Herbicide-Free Solution \u2013 A manual alternative to chemical weed control, promoting eco-friendly gardening.<br/><br/><br/>Upgrade your gardening toolkit with the Garden Hoe \u2013 the reliable choice for effortless farming and weed management! \ud83c\udf31\ud83d\udee0\ufe0f</p><div><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sca7acfa5330041a0bc0460ed73f393afw.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S5d926fb857114f28b6c60c53d503a883e.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S0881cdb5cce041a688acf27bd1edbf6bE.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S91b2559a17bd48fabf5c601f0e8fe75aR.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf31878c306254ee183677ea589743a187.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3948e8ee2fb14af7933d36ca14f42817M.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S1d8b0123f53c48359886729f5f0d1be6k.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S26c62e20f3e54e96bc35839ed4592d33T.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_image\"><a href=\"https://www.aliexpress.com/item/1005008735490040.html?pdp_npi=4%40pre%21USD%21US%20%2416.99%21%21US%20%248.33%21%21122.46%2149.19%21%40212e5b2517469292209921864d222c%2112000046451791025%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008735490040&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S566b63699f8d47b183450b2f842269fcB.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/3256808673355703.html?pdp_npi=4%40pre%21USD%21US%20%2424.43%21%21US%20%249.53%21%21176.15%2177.26%21%40212e5b2517469292209921864d222c%2112000046980868116%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008859670455\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sb5cf48fceb214002a32a89f11a50364e3.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/1005008793368139.html?pdp_npi=4%40dis%21USD%21US%20%249.51%21US%20%243.26%21%21%2168.56%2123.46%21%40212e5b2517469292209921864d222c%2112000046683862853%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008793368139&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S9c75996e4fe74a0191036a171fc8ac5dL.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/1005008710795926.html?pdp_npi=4%40pre%21USD%21US%20%249.72%21%21US%20%244.76%21%2170.09%2123.52%21%40212e5b2517469292209921864d222c%2112000046346994306%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008710795926&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Scd24d840e2b8414395711a3753ba2502S.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/1005008757443811.html?pdp_npi=4%40pre%21USD%21US%20%2428.06%21%21US%20%2413.75%21%21202.28%2199.12%21%402151e92d17469306177936173d2a9d%2112000046542169381%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008757443811&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S57accedbefda4a12b714c20175a06fbb6.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/1005008704859061.html?pdp_npi=4%40pre%21USD%21US%20%2410.65%21%21US%20%245.22%21%2176.79%2126.81%21%40212e5b2517469292209921864d222c%2112000046322101367%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008704859061&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sb5fe04149b7e47a7a8b26981fc7988c95.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/1005008800746370.html?pdp_npi=4%40dis%21USD%21US%20%2430.09%21US%20%2415.05%21%21%21216.92%21108.46%21%40212e5b2517469292209921864d222c%2112000046715914709%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008800746370&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3eccab7437af440682b8561f2f2be146J.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/1005008758863008.html?pdp_npi=4%40dis%21USD%21US%20%2429.78%21US%20%247.74%21%21%21215.02%2155.91%21%402101024017438959824837212d249f%2112000046548315847%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008758863008&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Se50c80ad89cb4a979a25ebf6357409b6m.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/item/1005008744760685.html?pdp_npi=4%40pre%21USD%21US%20%2412.78%21%21US%20%246.39%21%2192.14%2135.25%21%40212e5b2517469292209921864d222c%2112000046491077867%21sh%21US%216002222578%21X&amp;spm=a2g0o.store_pc_home.allitems_choice_2012004972794.1005008744760685&amp;gatewayAdapt=4itemAdapt\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sfd94bd9dbae44174bb42f4259f451d25h.jpg\" slate-data-type=\"image\"/></a><a href=\"https://www.aliexpress.com/store/1104705130?spm=a2g0o.detail.0.0.7bbdZ9ukZ9uk3L&amp;sortType=bestmatch_sort\" target=\"_self\" class=\"\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3069e61a039846b7bc467812fd11ac2aV.jpg\" slate-data-type=\"image\"/></a></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 100016970,
+      "attr_name": "Shape",
+      "attr_value": "Fork-shaped"
+     },
+     {
+      "attr_name_id": 100006032,
+      "attr_value_id": 365921,
+      "attr_name": "Head Material",
+      "attr_value": "Carbon Steel"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "11A207"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Hoe",
+      "attr_value": "Farming Tools"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gardening Tools",
+      "attr_value": "Agricultural Supplies"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Garden Tool",
+      "attr_value": "Hand Tool"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Herbicide Tool",
+      "attr_value": "Gardening Tools and Accessories"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Farming Supplies New",
+      "attr_value": "Tools"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gardening Tools",
+      "attr_value": "Farming Tools"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Garden Garden Products",
+      "attr_value": "Weed Removal Tool"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Herbicide Tool",
+      "attr_value": "Hand Tool"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gardening Supplies",
+      "attr_value": "Agricultural Hoes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Garden Hoe",
+      "attr_value": "Farming Tools"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104705130,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Garden Hand Tools Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17905101757045475",
+  "_trace_id_": "2140d36117905101757037698e0d54"
+ }
+}

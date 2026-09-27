@@ -1,0 +1,240 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#GREY",
+      "offer_sale_price": "3.89",
+      "sku_id": "12000046391636564",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.89",
+      "offer_bulk_sale_price": "3.89",
+      "sku_available_stock": 2,
+      "id": "14:175#GREY",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S0ab3a9e3490f44a6b6e7b98fe6f8fe4eS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "GREY",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1063#BLACK",
+      "offer_sale_price": "3.99",
+      "sku_id": "12000047323694278",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.99",
+      "offer_bulk_sale_price": "3.99",
+      "sku_available_stock": 7,
+      "id": "14:1063#BLACK",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S016e27d8ea134735ade381318793f70a3.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "BLACK",
+         "property_value_id": 1063,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#GREEN",
+      "offer_sale_price": "4.03",
+      "sku_id": "12000046391636562",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.03",
+      "offer_bulk_sale_price": "4.03",
+      "sku_available_stock": 9,
+      "id": "14:29#GREEN",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S3ad0f46cb3b74a7c8ad5f348299e1134l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "GREEN",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#BROWN",
+      "offer_sale_price": "4.10",
+      "sku_id": "12000046391636563",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.10",
+      "offer_bulk_sale_price": "4.10",
+      "sku_available_stock": 4,
+      "id": "14:193#BROWN",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S32e74d2e13144e288edd412cab84f62aj.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "BROWN",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2277c142e3d349d6b75a0da4df03aa92e.jpg",
+       "ali_member_id": 6002021064,
+       "media_id": 5000521482232,
+       "media_url": "https://video.aliexpress-media.com/play/5000521482232.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S71bfdee3f91b4261bcc8293545ef9edd0.jpg;https://ae01.alicdn.com/kf/Saa04b94fa03447e791aa4f9ab5439677s.jpg;https://ae01.alicdn.com/kf/S57d7f55760914a15b69f0db27f740d76J.jpg;https://ae01.alicdn.com/kf/S0bd92d5c00564b46b129737924c32896m.jpg;https://ae01.alicdn.com/kf/S631067091dd24677962feb965bc37f98C.jpg;https://ae01.alicdn.com/kf/S32e74d2e13144e288edd412cab84f62aj.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 1,
+    "package_length": 12,
+    "gross_weight": "0.040",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008722018006,
+    "sub_product_id": "{\"US\":3256808535703254}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Dog Training Snack Bag Outdoor Travel Pet Dog Treat Pouch Portable Oil Resistance Food Dispenser Bag Durable Pet Accessories\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Material: cotton\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: as picture shown\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features: oil resistance, durable, portable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5e3abaa381ce43f3a59af5a71bb82c0bG.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2428bea0bc9d47a2b7a94572ce78fe0dP.jpg\",\"style\":{\"width\":800,\"height\":1151}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1836495a4e474dcdbd5718218e5971e6d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S50d0e6fa1a9445ca9972a572b410a171n.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S65b2cf260c594ba4b31c2260a8608e71o.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Dog Training Snack Bag Outdoor Travel Pet Dog Treat Pouch Portable Oil Resistance Food Dispenser Bag Durable Pet Accessories",
+    "evaluation_count": "111",
+    "sales_count": "262",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003746,
+    "product_id": 1005008722018006,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><kse:widget data-widget-type=\"customText\" id=\"1005000021785602\" type=\"relation\"></kse:widget></p><p><span style=\"color:rgb(255, 0, 0);font-size:16px\">Dog Training Snack Bag Outdoor Travel Pet Dog Treat Pouch Portable Oil Resistance Food Dispenser Bag Durable Pet Accessories</span></p><p><br/></p><div><span style=\"color:rgb(34, 34, 34)\"><span style=\"font-size:14px\">Material: cotton</span></span></div><p><br/></p><p><span style=\"color:rgb(34, 34, 34)\"><span style=\"font-size:14px\"><br/></span></span><span style=\"color:rgb(34, 34, 34);font-size:14px\">Size: as picture shown</span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px\">Features: oil resistance, durable, portable.</span><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5e3abaa381ce43f3a59af5a71bb82c0bG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2428bea0bc9d47a2b7a94572ce78fe0dP.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1836495a4e474dcdbd5718218e5971e6d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S50d0e6fa1a9445ca9972a572b410a171n.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S65b2cf260c594ba4b31c2260a8608e71o.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 246639247,
+      "attr_value_id": 1983470436,
+      "attr_name": "Water Resistance Level",
+      "attr_value": "Water resistant"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365242,
+      "attr_name": "Material",
+      "attr_value": "Linen"
+     },
+     {
+      "attr_name_id": 214546183,
+      "attr_value_id": 3774,
+      "attr_name": "Target Pet",
+      "attr_value": "Dog"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 201336405,
+      "attr_name": "Item Type",
+      "attr_value": "Agility Equipment"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013848,
+      "attr_name": "Type",
+      "attr_value": "Dogs"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104646679,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "ABUBU Pet Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17905102129085024",
+  "_trace_id_": "2140d36217905102129048462e0ec4"
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#shower set B;200356268:202734814#8.2 inch",
+      "offer_sale_price": "13.64",
+      "sku_id": "12000046648888991",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.21",
+      "offer_bulk_sale_price": "13.64",
+      "sku_available_stock": 893,
+      "id": "14:10#shower set B;200356268:202734814#8.2 inch",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Se31d1018e53d49dba8dcca4cbfed55c8e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "shower set B",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "3 inch",
+         "sku_property_name": "Shower Head Size",
+         "property_value_definition_name": "8.2 inch",
+         "property_value_id": 202734814,
+         "sku_property_id": 200356268
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#300-hole shower 1PC;200356268:202734814#8.2 inch",
+      "offer_sale_price": "6.85",
+      "sku_id": "12000046648888990",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.14",
+      "offer_bulk_sale_price": "6.85",
+      "sku_available_stock": 746,
+      "id": "14:366#300-hole shower 1PC;200356268:202734814#8.2 inch",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S3cc826e22423490384ba2be0a0a096f6X.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "300-hole shower 1PC",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "3 inch",
+         "sku_property_name": "Shower Head Size",
+         "property_value_definition_name": "8.2 inch",
+         "property_value_id": 202734814,
+         "sku_property_id": 200356268
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#shower set A;200356268:202734814#8.2 inch",
+      "offer_sale_price": "11.28",
+      "sku_id": "12000046648888989",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.75",
+      "offer_bulk_sale_price": "11.28",
+      "sku_available_stock": 907,
+      "id": "14:29#shower set A;200356268:202734814#8.2 inch",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S5444b0e84fb041898e8789f4fce38ed23.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "shower set A",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "3 inch",
+         "sku_property_name": "Shower Head Size",
+         "property_value_definition_name": "8.2 inch",
+         "property_value_id": 202734814,
+         "sku_property_id": 200356268
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc42e3f71807e40b4a3acd2013cf30e8e6.jpg",
+       "ali_member_id": 6000300397,
+       "media_id": 4000211750113,
+       "media_url": "https://video.aliexpress-media.com/play/4000211750113.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5927b3ce020540e99cb25511a4331f31R.jpg;https://ae01.alicdn.com/kf/S342b180533d24045b6311b91800e6c73l.jpg;https://ae01.alicdn.com/kf/Sc08260c81899444fbdd4516f095230ab3.jpg;https://ae01.alicdn.com/kf/S3074629d29d441c88e444d7345ed6d84o.jpg;https://ae01.alicdn.com/kf/S7a184f1f74aa41c9a54220a7ec3493c4v.jpg;https://ae01.alicdn.com/kf/Sebf31ac3fa1749dd92c8124a291f19f2D.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 6,
+    "package_length": 25,
+    "gross_weight": "0.300",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008713058654,
+    "sub_product_id": "{\"US\":3256808526743902}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"type :\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Pressurized High Pressure shower head\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"color : silver\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"material :ABS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"size : 21cmx6cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Water-saving designer shower head\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Water-saving shower head without loss of comfort\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Pleasant showering\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Provides savings of up to 30% (depending on the existing pressure conditions)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Elegant design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High quality workmanship and modern design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Provides high pressure performance\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Up to 30% water savings and up to 200% faster water speed\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Water-saving designer shower head!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy Installation - Connect to any standard hose in seconds, directly into your shower tube (hose & mount base not included)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"As shown\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S62059188761c4ed98e3640f0362d7cc5y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saab77ca556394a65bf380b05b9269cafe.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa0e25dd227224e8bb6f7811965a0878d1.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S861c18f63b494bcaa142942e70984b0e7.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd45e7ea94af94aaba170e364e0843693u.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9da7469ba61f4f8a98d41fb55c7ac671u.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6e80552dd2ec4e5fb1005229f81583dfq.jpg\",\"style\":{\"width\":1000,\"height\":1278}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S944752b885e74959b1d3dfba7ed0e05bp.jpg\",\"style\":{\"width\":1000,\"height\":1230}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S01e76057b0ac4d98afa7933f7f92d128W.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1667eb9372704e4eb5e69db98734a68bi.jpg\",\"style\":{\"width\":1000,\"height\":473}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S450583e7a4d14e7e89c9b53bef76f2c6V.jpg\",\"style\":{\"width\":1000,\"height\":617}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd77b31aa264044418296693e65915293E.jpg\",\"style\":{\"width\":1000,\"height\":628}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se84331fe9424485a8b759d56facb1b680.jpg\",\"style\":{\"width\":1000,\"height\":1424}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S94b06a8052434591b9c52a8363a706b8y.jpg\",\"style\":{\"width\":1000,\"height\":1101}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S045da69a43494287b8b834b8ea44dbfaw.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7eaf8f575d0b493a98812af097b6e28et.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "300-hole supercharged shower head set, large water output shower head, hand-held electroplated square shower head",
+    "evaluation_count": "95",
+    "sales_count": "291",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001750,
+    "product_id": 1005008713058654,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Description:</p><p>type :</p><p>Pressurized High Pressure shower head</p><p>color : silver</p><p>material :ABS</p><p>size : 21cmx6cm</p><p>Specifications:</p><p>Water-saving designer shower head</p><p>Water-saving shower head without loss of comfort</p><p>Pleasant showering</p><p>Provides savings of up to 30% (depending on the existing pressure conditions)</p><p>Elegant design</p><p>High quality workmanship and modern design</p><p>Provides high pressure performance</p><p>Up to 30% water savings and up to 200% faster water speed</p><p>Water-saving designer shower head!</p><p>Easy Installation - Connect to any standard hose in seconds, directly into your shower tube (hose &amp; mount base not included)</p><p>Package Included:</p><p>As shown</p><p><img src=\"https://ae01.alicdn.com/kf/S62059188761c4ed98e3640f0362d7cc5y.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Saab77ca556394a65bf380b05b9269cafe.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa0e25dd227224e8bb6f7811965a0878d1.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S861c18f63b494bcaa142942e70984b0e7.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd45e7ea94af94aaba170e364e0843693u.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9da7469ba61f4f8a98d41fb55c7ac671u.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6e80552dd2ec4e5fb1005229f81583dfq.jpg?width=1000&amp;height=1278&amp;hash=2278\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S944752b885e74959b1d3dfba7ed0e05bp.jpg?width=1000&amp;height=1230&amp;hash=2230\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S01e76057b0ac4d98afa7933f7f92d128W.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1667eb9372704e4eb5e69db98734a68bi.jpg?width=1000&amp;height=473&amp;hash=1473\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S450583e7a4d14e7e89c9b53bef76f2c6V.jpg?width=1000&amp;height=617&amp;hash=1617\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd77b31aa264044418296693e65915293E.jpg?width=1000&amp;height=628&amp;hash=1628\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se84331fe9424485a8b759d56facb1b680.jpg?width=1000&amp;height=1424&amp;hash=2424\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S94b06a8052434591b9c52a8363a706b8y.jpg?width=1000&amp;height=1101&amp;hash=2101\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S045da69a43494287b8b834b8ea44dbfaw.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7eaf8f575d0b493a98812af097b6e28et.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/></p><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 201456031,
+      "attr_name": "Installation Type",
+      "attr_value": "Hand Hold"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200009011,
+      "attr_name": "Type",
+      "attr_value": "Fixed Support Type"
+     },
+     {
+      "attr_name_id": 200001213,
+      "attr_value_id": 202726806,
+      "attr_name": "Shower shape",
+      "attr_value": "Bar Shape"
+     },
+     {
+      "attr_name_id": 122,
+      "attr_value_id": 1612,
+      "attr_name": "Surface Finishing",
+      "attr_value": "Chrome"
+     },
+     {
+      "attr_name_id": 100004668,
+      "attr_value_id": 100014239,
+      "attr_name": "Shower Head Feature",
+      "attr_value": "Water Saving Shower Heads"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 327,
+      "attr_value_id": 4346,
+      "attr_name": "Style",
+      "attr_value": "Single Head"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103925217,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Mu Yi Home Furnishing Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617905107444692962",
+  "_trace_id_": "2151fd2c17905107444678155e0e43"
+ }
+}

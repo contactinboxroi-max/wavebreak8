@@ -1,0 +1,177 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:691",
+      "offer_sale_price": "5.84",
+      "sku_id": "12000052776999518",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.16",
+      "offer_bulk_sale_price": "5.84",
+      "sku_available_stock": 6,
+      "id": "14:691",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb8b78793945c49bda89ead1c6412d9ccx.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S38ecf7c9d8bd41e1941f8d91cd5e24ca1.jpg",
+       "ali_member_id": 2678427027,
+       "media_id": 5000399392693,
+       "media_url": "https://video.aliexpress-media.com/play/5000399392693.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sca50f91e62184ac69c4ebe7c06e09d18g.jpg;https://ae01.alicdn.com/kf/Se8b0b6c197fb476c934eb32270970075e.jpg;https://ae01.alicdn.com/kf/Sb8b78793945c49bda89ead1c6412d9ccx.jpg;https://ae01.alicdn.com/kf/S3b1b111ba7ca46489f85b4414f2e8f3cH.jpg;https://ae01.alicdn.com/kf/S031e0683037e44b3ab75accffb9c8b33Q.jpg;https://ae01.alicdn.com/kf/S9990839676c848719332e4a71d1f99d1b.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 3,
+    "package_length": 18,
+    "gross_weight": "0.059",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010547444619,
+    "sub_product_id": "{\"US\":3256810361129867}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Title:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dog Training Treat Pouch with Waste Bag Holder \u2013 Adjustable Waist Pack for Walks & Training\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Keep your hands free and your dog well-behaved during walks, training sessions, or outdoor adventures with our versatile Dog Training Treat Pouch. Designed for convenience, durability, and functionality, this waist-mounted treat pouch is the perfect companion for pet owners who want to train their dogs effectively while staying organized on the go.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Whether you're teaching basic commands, reinforcing good behavior, or simply enjoying a stroll in the park, this practical dog treat bag keeps your treats within easy reach \u2014 no more digging through pockets or carrying bulky bags!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Key Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Spacious Main Compartment \u2013 Holds up to 100+ small treats, kibble, or training snacks. The wide opening allows quick access so you can reward your pup instantly.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Built-in Waste Bag Holder \u2013 A dedicated side pocket securely holds plastic poop bags. Includes a convenient pull-out tab for easy dispensing \u2014 clean up after your dog without missing a beat.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Adjustable Waist Strap \u2013 Lightweight, durable nylon belt with a secure buckle ensures a comfortable, customizable fit for men, women, and kids.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Multiple Storage Pockets \u2013 Features a zippered side pocket for extra storage of keys, phone, leash clips, or grooming tools.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Durable & Water-Resistant Material \u2013 Made from high-quality, rugged Oxford fabric that resists wear, tear, and moisture. Easy to wipe clean after use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Convenient Carrying Ring \u2013 Metal D-ring on the front allows you to attach a leash clip, whistle, or other accessories for added convenience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Compact & Lightweight Design \u2013 Measuring 7.9\\\" (20 cm) H x 4.7\\\" (12 cm) W x 5.5\\\" (14 cm) D, it\u2019s compact enough to carry comfortably without bulk.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Stylish & Functional Look \u2013 Embroidered paw print logo and \\\"Dog Treat Pouch\\\" text add a touch of charm. Available in sleek black and silver design.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Perfect For:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dog training (obedience, agility, tricks)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Daily walks\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Park visits\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Travel and camping\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Puppy socialization\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dog shows or competitions\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Why Choose This Dog Treat Pouch?\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Say goodbye to fumbling for treats or forgetting your waste bags! This all-in-one waist pack combines practicality, comfort, and style \u2014 making every walk with your furry friend smoother and more enjoyable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed by pet lovers, for pet lovers.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Dog Training Treat Pouch \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Adjustable Waist Belt\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Built-in Waste Bag Holder \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Care Instructions:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wipe clean with a damp cloth. Do not machine wash. Air dry.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ideal Gift for Dog Lovers!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Give the gift of organization and bonding \u2014 perfect for birthdays, holidays, or as a thoughtful present for any dog owner.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Make Every Walk a Training Success \u2013 With the Dog Treat Pouch You Can Trust! \ud83d\udc3e\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sca50f91e62184ac69c4ebe7c06e09d18g.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3b1b111ba7ca46489f85b4414f2e8f3cH.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95ae99da6eb746adab25285c495b8065q.jpg\",\"style\":{\"width\":679,\"height\":679}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se8b0b6c197fb476c934eb32270970075e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9990839676c848719332e4a71d1f99d1b.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S031e0683037e44b3ab75accffb9c8b33Q.jpg\",\"style\":{\"width\":600,\"height\":600}}}]}",
+    "subject": "Dog Outdoor Training Bag Dog Fanny Pack Therapy Bag Multi-Functional Pet Bag Pet Treats Bag Train Snack Reward Waist Bag Pet Bag",
+    "evaluation_count": "88",
+    "sales_count": "600+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003746,
+    "product_id": 1005010547444619,
+    "detail": "<p><strong>Product Title:</strong><br/><strong>Dog Training Treat Pouch with Waste Bag Holder \u2013 Adjustable Waist Pack for Walks &amp; Training</strong></p><hr/><p><strong>Product Description:</strong></p><p>Keep your hands free and your dog well-behaved during walks, training sessions, or outdoor adventures with our <strong>versatile Dog Training Treat Pouch</strong>. Designed for convenience, durability, and functionality, this waist-mounted treat pouch is the perfect companion for pet owners who want to train their dogs effectively while staying organized on the go.</p><p>Whether you&#x27;re teaching basic commands, reinforcing good behavior, or simply enjoying a stroll in the park, this practical dog treat bag keeps your treats within easy reach \u2014 no more digging through pockets or carrying bulky bags!</p><hr/><p><strong>Key Features:</strong></p><p>\u2705 <strong>Spacious Main Compartment</strong> \u2013 Holds up to 100+ small treats, kibble, or training snacks. The wide opening allows quick access so you can reward your pup instantly.</p><p>\u2705 <strong>Built-in Waste Bag Holder</strong> \u2013 A dedicated side pocket securely holds plastic poop bags. Includes a convenient pull-out tab for easy dispensing \u2014 clean up after your dog without missing a beat.</p><p>\u2705 <strong>Adjustable Waist Strap</strong> \u2013 Lightweight, durable nylon belt with a secure buckle ensures a comfortable, customizable fit for men, women, and kids.</p><p>\u2705 <strong>Multiple Storage Pockets</strong> \u2013 Features a zippered side pocket for extra storage of keys, phone, leash clips, or grooming tools.</p><p>\u2705 <strong>Durable &amp; Water-Resistant Material</strong> \u2013 Made from high-quality, rugged Oxford fabric that resists wear, tear, and moisture. Easy to wipe clean after use.</p><p>\u2705 <strong>Convenient Carrying Ring</strong> \u2013 Metal D-ring on the front allows you to attach a leash clip, whistle, or other accessories for added convenience.</p><p>\u2705 <strong>Compact &amp; Lightweight Design</strong> \u2013 Measuring <strong>7.9&quot; (20 cm) H x 4.7&quot; (12 cm) W x 5.5&quot; (14 cm) D</strong>, it\u2019s compact enough to carry comfortably without bulk.</p><p>\u2705 <strong>Stylish &amp; Functional Look</strong> \u2013 Embroidered paw print logo and &quot;Dog Treat Pouch&quot; text add a touch of charm. Available in sleek black and silver design.</p><hr/><p><strong>Perfect For:</strong></p><ul><li><p>Dog training (obedience, agility, tricks)</p></li><li><p>Daily walks</p></li><li><p>Park visits</p></li><li><p>Travel and camping</p></li><li><p>Puppy socialization</p></li><li><p>Dog shows or competitions</p></li></ul><hr/><p><strong>Why Choose This Dog Treat Pouch?</strong></p><p>Say goodbye to fumbling for treats or forgetting your waste bags! This all-in-one waist pack combines <strong>practicality, comfort, and style</strong> \u2014 making every walk with your furry friend smoother and more enjoyable.</p><p>Designed by pet lovers, for pet lovers.</p><hr/><p><strong>Package Includes:</strong></p><ul><li><p>1 x Dog Training Treat Pouch</p></li><li><p>1 x Adjustable Waist Belt</p></li><li><p>1 x Built-in Waste Bag Holder</p></li></ul><hr/><p><strong>Care Instructions:</strong><br/>Wipe clean with a damp cloth. Do not machine wash. Air dry.</p><hr/><p><strong>Ideal Gift for Dog Lovers!</strong><br/>Give the gift of organization and bonding \u2014 perfect for birthdays, holidays, or as a thoughtful present for any dog owner.</p><hr/><p><strong>Make Every Walk a Training Success \u2013 With the Dog Treat Pouch You Can Trust!</strong> \ud83d\udc3e</p><p style=\"text-align:center\" align=\"center\"><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sca50f91e62184ac69c4ebe7c06e09d18g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3b1b111ba7ca46489f85b4414f2e8f3cH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95ae99da6eb746adab25285c495b8065q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se8b0b6c197fb476c934eb32270970075e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9990839676c848719332e4a71d1f99d1b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S031e0683037e44b3ab75accffb9c8b33Q.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 246639247,
+      "attr_value_id": 1983470436,
+      "attr_name": "Water Resistance Level",
+      "attr_value": "Water resistant"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "nylon"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -2,
+      "attr_name": "Material",
+      "attr_value": "Polyester"
+     },
+     {
+      "attr_name_id": 214546183,
+      "attr_value_id": 3774,
+      "attr_name": "Target Pet",
+      "attr_value": "Dog"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 201336407,
+      "attr_name": "Item Type",
+      "attr_value": "Training Leashes"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013848,
+      "attr_name": "Type",
+      "attr_value": "Dogs"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "dropshipping"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102977197,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "PDQ Love Life Love Lamily Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bafcbae17905102080631554",
+  "_trace_id_": "212a7b8d17905102080628727e0fa1"
+ }
+}

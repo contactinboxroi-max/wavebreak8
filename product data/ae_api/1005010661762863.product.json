@@ -1,0 +1,244 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10",
+      "offer_sale_price": "2.73",
+      "sku_id": "12000053110507302",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.73",
+      "offer_bulk_sale_price": "2.73",
+      "sku_available_stock": 10,
+      "id": "14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S8a4c92daef554a408a1d2179c9789886h.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Black",
+      "offer_sale_price": "2.63",
+      "sku_id": "12000053110507303",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.63",
+      "offer_bulk_sale_price": "2.63",
+      "sku_available_stock": 10,
+      "id": "14:29#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S0e12f0a2dab44c0d949f52a04053066fh.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Purple",
+      "offer_sale_price": "2.73",
+      "sku_id": "12000053110507304",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.73",
+      "offer_bulk_sale_price": "2.73",
+      "sku_available_stock": 18,
+      "id": "14:193#Purple",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S00158cda7a4b47df97ffe2c10d0712ddt.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Purple",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173",
+      "offer_sale_price": "2.81",
+      "sku_id": "12000053110507305",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.81",
+      "offer_bulk_sale_price": "2.81",
+      "sku_available_stock": 4,
+      "id": "14:173",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd5c2bccc08fe452b927539b1f920dc065.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S50725c2e5ab242479fa08d9d8708b55c2.jpg",
+       "ali_member_id": 6003189852,
+       "media_id": 5000523314510,
+       "media_url": "https://video.aliexpress-media.com/play/5000523314510.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3d4b564f89754903a03fd07211272a8eH.jpg;https://ae01.alicdn.com/kf/S8d6ec26a7a634f688cb3bf4a6b9fef69D.jpg;https://ae01.alicdn.com/kf/S9bcee12f657849ad8ad344c465ae8454r.jpg;https://ae01.alicdn.com/kf/S6655de076dfe4f54a3cb2a7c1155c4f8h.jpg;https://ae01.alicdn.com/kf/S809994262f554abfa8947f44b91c6ba05.jpg;https://ae01.alicdn.com/kf/Sc4c9890e81db4f899e157bedd987586c3.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 2,
+    "package_length": 16,
+    "gross_weight": "0.025",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010661762863,
+    "sub_product_id": "{\"US\":3256810475448111}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n   Faeture\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   1. Keep Pet Treats Fresh & Secure\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   The zippered closure ensures snacks stay fresh and protected from dirt, making it perfect for outdoor adventures.\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   2. Portable & Hands-Free Convenience\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Clip it to your belt or bag for easy access during walks, training, or travel\u2014always ready for rewarding your pet.\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   3. Durable & Lightweight for Daily Use\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Designed to withstand active lifestyles while remaining lightweight enough to carry anywhere without hassle.\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   4. Quick-Reward Training Companion\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Ideal for obedience training\u2014grab treats instantly to reinforce good behavior and strengthen your bond.\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   5. Stylish Design for Pet Lovers\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Vibrant colors and sleek look make it a fashionable accessory for owners who value function and style.\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc1f14e59c904f9b85bd93055a5fe9cbG.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S88793ebfc23b429998ee3d018d4eae09K.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9977eb92af8b4ee9947431da1750a155F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9bcee12f657849ad8ad344c465ae8454r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sad7af67d004e439e8c109b40fb622aa8T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S66d4915e5dd04e0fbe0ce39c39880794Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9ac34f60d1814c839b3695d834b44a035.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ae0f10381594befa8032a25efe7c5e3P.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Portable Dog Treat Bag Outdoor Training Dog Food Pocket Multifunctional Dog Reward Bags Pet Supplies",
+    "evaluation_count": "314",
+    "sales_count": "2000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003746,
+    "product_id": 1005010661762863,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"ybc-p\"><span style=\"font-size:22px\"><strong>Faeture</strong></span></div><div class=\"ybc-p\"><strong>1. Keep Pet Treats Fresh &amp; Secure</strong></div><div class=\"ybc-p\">The zippered closure ensures snacks stay fresh and protected from dirt, making it perfect for outdoor adventures.</div><div class=\"ybc-p\"><strong>2. Portable &amp; Hands-Free Convenience</strong></div><div class=\"ybc-p\">Clip it to your belt or bag for easy access during walks, training, or travel\u2014always ready for rewarding your pet.</div><div class=\"ybc-p\"><strong>3. Durable &amp; Lightweight for Daily Use</strong></div><div class=\"ybc-p\">Designed to withstand active lifestyles while remaining lightweight enough to carry anywhere without hassle.</div><div class=\"ybc-p\"><strong>4. Quick-Reward Training Companion</strong></div><div class=\"ybc-p\">Ideal for obedience training\u2014grab treats instantly to reinforce good behavior and strengthen your bond.</div><div class=\"ybc-p\"><strong>5. Stylish Design for Pet Lovers</strong></div><div class=\"ybc-p\">Vibrant colors and sleek look make it a fashionable accessory for owners who value function and style.</div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc1f14e59c904f9b85bd93055a5fe9cbG.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S88793ebfc23b429998ee3d018d4eae09K.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9977eb92af8b4ee9947431da1750a155F.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9bcee12f657849ad8ad344c465ae8454r.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sad7af67d004e439e8c109b40fb622aa8T.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S66d4915e5dd04e0fbe0ce39c39880794Z.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9ac34f60d1814c839b3695d834b44a035.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0ae0f10381594befa8032a25efe7c5e3P.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></div><p><br/></p></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 246639247,
+      "attr_value_id": 1983470436,
+      "attr_name": "Water Resistance Level",
+      "attr_value": "Water resistant"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365242,
+      "attr_name": "Material",
+      "attr_value": "Linen"
+     },
+     {
+      "attr_name_id": 214546183,
+      "attr_value_id": 3774,
+      "attr_name": "Target Pet",
+      "attr_value": "Dog"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": -1,
+      "attr_name": "Item Type",
+      "attr_value": "Dog Treat Bag"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013848,
+      "attr_name": "Type",
+      "attr_value": "Dogs"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "bag"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104976091,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "PawsN\u2019Tails Pet Hub Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17905102966183438",
+  "_trace_id_": "2101611117905102966173146e0edd"
+ }
+}
