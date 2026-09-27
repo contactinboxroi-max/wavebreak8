@@ -261,9 +261,20 @@ DESIGN_WAVE1 = [("pro-dive-kit", "P3a"), ("kids-snorkel-set", "P3c"),
                 ("pro-dive-kit", "P8c"), ("kayak-seat-kit", "P8d")]
 
 
+# The pooled photo test `pin-photo-2026-09` (product data/brand_ab.json), composed by
+# compose_pin_photo_test.py: PHA is the plain photo, PHB the in-use photo. It goes FIRST, since the
+# layout test's six kits are held or ended. The order alternates the arms, so at 2 to 3 pins a day
+# neither arm gets the earlier days or a better weekday.
+PHOTO_TEST = [("remote-organizer-4", "PHA"), ("mop-holder-6", "PHB"),
+              ("car_seat_gap_filler_2pc_black", "PHA"), ("manicure_set_18pc_green", "PHB"),
+              ("knife_sharpener_4stage_red", "PHA"), ("remote-organizer-4", "PHB"),
+              ("mop-holder-6", "PHA"), ("car_seat_gap_filler_2pc_black", "PHB"),
+              ("manicure_set_18pc_green", "PHA"), ("knife_sharpener_4stage_red", "PHB")]
+
+
 def design_queue():
-    """Wave 1 order first, then every remaining pair, style by style. 40 pairs follow the 8."""
-    wave1 = list(DESIGN_WAVE1)
+    """The photo test first, then layout-test wave 1, then every remaining layout pair."""
+    wave1 = list(PHOTO_TEST) + list(DESIGN_WAVE1)
     seen = set(wave1)
     rest = [(key, st) for st in DESIGN_STYLES for key in DESIGN_LISTINGS]
     return wave1 + [p for p in rest if p not in seen]
