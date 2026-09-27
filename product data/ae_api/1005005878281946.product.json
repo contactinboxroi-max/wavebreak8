@@ -1,0 +1,118 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200005536#1pc",
+      "offer_sale_price": "4.98",
+      "sku_id": "12000034680067410",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.38",
+      "offer_bulk_sale_price": "4.98",
+      "sku_available_stock": 23,
+      "id": "14:200005536#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S2e1da5aa6aae404ab570d097e9e5b79cm.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 200005536,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/4000065224043.jpg",
+       "ali_member_id": 2671056425,
+       "media_id": 4000065224043,
+       "media_url": "https://video.aliexpress-media.com/play/4000065224043.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S7b7ca1f933be4728a9474c992099b584w.jpg;https://ae01.alicdn.com/kf/Sf30fe313f6a04a399262c9ed28aaeed51.jpg;https://ae01.alicdn.com/kf/S1bd3bc53d9cc48c6918f6175bb9cc72c3.jpg;https://ae01.alicdn.com/kf/S5b7d8a168a134845888e50cc6b1e2379H.jpg;https://ae01.alicdn.com/kf/S52e1504892cc42b4856025fdbdaa4256B.jpg;https://ae01.alicdn.com/kf/S452245531032498a97943684addf498e3.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 26,
+    "package_height": 5,
+    "package_length": 36,
+    "gross_weight": "0.144",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005878281946,
+    "sub_product_id": "{\"US\":3256805691967194}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Bicycle rearview mirror\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Can rotate 360 degrees\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: about 37.5*8*2cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight:120g\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scba6cc0dce5c460b844698e7c3851a58j.jpg?width=710&height=687&hash=1397\",\"style\":{\"width\":710,\"height\":687}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seb6df4ae7a7249a2b39f249655d62f76B.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2c34aac5e8e64322ad77854e3c8718702.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S316eacc8c646405c8182f8dfef851134W.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S192faec3596642a796bf3cdad87cf28eh.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sca864d6ecaa44f5ca714f279aa96ad91K.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd353e8ccca294c96b5710c00ed6e8ba0L.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7015424727fa4c31b174173bec918892y.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9e8d4a6234b4464ab22551d79aa0d345V.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se0ecd4ad200b496786a21f310b2574ae4.jpg?width=790&height=1308&hash=2098\",\"style\":{\"width\":790,\"height\":1308}}}]}",
+    "subject": "1PC Bicycle Rearview Handlebar Mirrors 360 for Mountain Road Bike Motorcycle Bendable Hose Adjustable Rearview Mirror",
+    "evaluation_count": "337",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200076143,
+    "product_id": 1005005878281946,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><strong><span style=\"font-size:16px\">Bicycle rearview mirror<br/>Can rotate 360 degrees<br/>Size: about 37.5*8*2cm<br/>Weight:120g</span></strong></p><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/Scba6cc0dce5c460b844698e7c3851a58j.jpg?width=710&amp;height=687&amp;hash=1397\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Seb6df4ae7a7249a2b39f249655d62f76B.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2c34aac5e8e64322ad77854e3c8718702.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S316eacc8c646405c8182f8dfef851134W.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S192faec3596642a796bf3cdad87cf28eh.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sca864d6ecaa44f5ca714f279aa96ad91K.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd353e8ccca294c96b5710c00ed6e8ba0L.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7015424727fa4c31b174173bec918892y.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9e8d4a6234b4464ab22551d79aa0d345V.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se0ecd4ad200b496786a21f310b2574ae4.jpg?width=790&amp;height=1308&amp;hash=2098\" slate-data-type=\"image\"/></p><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102520620,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Toptrek Sports Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d42a17905216712736667",
+  "_trace_id_": "2140d36217905216712734763e0ddd"
+ }
+}

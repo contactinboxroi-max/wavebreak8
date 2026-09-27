@@ -1,0 +1,110 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173",
+      "offer_sale_price": "1.15",
+      "sku_id": "12000038878326938",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.30",
+      "offer_bulk_sale_price": "1.15",
+      "sku_available_stock": 94,
+      "id": "14:173",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_property_name": "Color",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S0512114402654a54a1f8a7148d1b1a0bC.jpg;https://ae01.alicdn.com/kf/S89404e95878d4665ab432c67175f25a37.jpg;https://ae01.alicdn.com/kf/S175d457579ad404191d7a7249d203dd5d.jpg;https://ae01.alicdn.com/kf/S15f55dc54a7c4596b8ed3dbf97156eeag.jpg;https://ae01.alicdn.com/kf/S9ed44f53a34443828e650c2f3d18941cf.jpg;https://ae01.alicdn.com/kf/Safe415ef2015441cb9602fbd6a414000F.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 2,
+    "package_length": 11,
+    "gross_weight": "0.028",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006964662936,
+    "sub_product_id": "{\"US\":3256806778348184}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S86c70064ff4542e8a575f227fced5abak.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Watch Link Removal Tool Kit, Watch Band Tool Strap Chain Pin Remover Repair Tool Kit For Watch Band Strap Adjustment",
+    "evaluation_count": "595",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100007505,
+    "product_id": 1005006964662936,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae01.alicdn.com/kf/S0512114402654a54a1f8a7148d1b1a0bC.jpg\" slate-data-type=\"image\"></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203062806,
+      "attr_name": "Brand Name",
+      "attr_value": "other"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 8060,
+      "attr_name": "Type",
+      "attr_value": "Screwdrivers"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 6864,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Woodworking"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103841722,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103837725 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a640e17905222930191907",
+  "_trace_id_": "2151fce817905222930186206e0ec1"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "7.51",
+      "sku_id": "12000052435625590",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.33",
+      "offer_bulk_sale_price": "7.51",
+      "sku_available_stock": 22,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S88308008d63b4e228f37f1589edc1188X.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:94",
+      "offer_sale_price": "7.60",
+      "sku_id": "12000052435625589",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.51",
+      "offer_bulk_sale_price": "7.60",
+      "sku_available_stock": 6,
+      "id": "14:94",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S4f0245e1ef18425ea9b9303fb20ad57bh.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 94,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "7.60",
+      "sku_id": "12000052435625588",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.51",
+      "offer_bulk_sale_price": "7.60",
+      "sku_available_stock": 15,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Se9ddcf93bf7d4565841a960d1a1f61d6c.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S0fd5139efe7e4a4ab89f4e69dd5c3f98G.jpg;https://ae01.alicdn.com/kf/S14eba4bf17634c2782b48a30a35e7552s.jpg;https://ae01.alicdn.com/kf/S08f6a31c653346ca9a2a2317daf06642n.jpg;https://ae01.alicdn.com/kf/S4b5c3507085c46c9a3f34c28c7dd6628P.jpg;https://ae01.alicdn.com/kf/Sf8e2176227e84522afb0b02dbd981739Z.jpg;https://ae01.alicdn.com/kf/S09aa35dd50254ed5b6554c361d4b99096.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 10,
+    "package_length": 24,
+    "gross_weight": "0.314",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010445989487,
+    "sub_product_id": "{\"US\":3256810259674735}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S30b5ca98f3f1492f8e570b4e9b5df8bde.jpg\",\"style\":{\"width\":790,\"height\":1499}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S131e22dd33c84c4991c7b0ab7b8b0dfdW.jpg\",\"style\":{\"width\":790,\"height\":1208}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd56b0ac1a45f434e959c23f12b28392fX.jpg\",\"style\":{\"width\":790,\"height\":1344}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7ba7604fea2c4551972858fc9c3ef5c2o.jpg\",\"style\":{\"width\":790,\"height\":1455}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saa2a36118bda4fe1bb26957a822fadb9w.jpg\",\"style\":{\"width\":790,\"height\":1909}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S509fd4a3bf524571b65d643925c3d2c57.jpg\",\"style\":{\"width\":790,\"height\":1077}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S85389f4459d74b0e8396deb7fdc6abe2n.jpg\",\"style\":{\"width\":790,\"height\":1061}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S40260d9985674a5f88b510626a633aacb.jpg\",\"style\":{\"width\":790,\"height\":729}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd6a640a383f44388a7dba31e10010e7bH.jpg\",\"style\":{\"width\":790,\"height\":1483}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf982dabb7aaa48cd84b3b086ef1d73f5A.jpg\",\"style\":{\"width\":790,\"height\":1500}}}]}",
+    "subject": "Kitchen Sponge Holder Drain Rack Sink Organizer for Dish Cloth Scrubber Storage with Hanging Hook",
+    "evaluation_count": "272",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200044148,
+    "product_id": 1005010445989487,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"></div><div style=\"width:790px\"><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S30b5ca98f3f1492f8e570b4e9b5df8bde.jpg\" useMap=\"#_sdmap_0\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S131e22dd33c84c4991c7b0ab7b8b0dfdW.jpg\" useMap=\"#_sdmap_1\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sd56b0ac1a45f434e959c23f12b28392fX.jpg\" useMap=\"#_sdmap_2\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S7ba7604fea2c4551972858fc9c3ef5c2o.jpg\" useMap=\"#_sdmap_3\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Saa2a36118bda4fe1bb26957a822fadb9w.jpg\" useMap=\"#_sdmap_4\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S509fd4a3bf524571b65d643925c3d2c57.jpg\" useMap=\"#_sdmap_5\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S85389f4459d74b0e8396deb7fdc6abe2n.jpg\" useMap=\"#_sdmap_6\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S40260d9985674a5f88b510626a633aacb.jpg\" useMap=\"#_sdmap_7\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sd6a640a383f44388a7dba31e10010e7bH.jpg\" useMap=\"#_sdmap_8\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sf982dabb7aaa48cd84b3b086ef1d73f5A.jpg\" useMap=\"#_sdmap_9\" slate-data-type=\"image\"/></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 351785,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 400049002,
+      "attr_value_id": 23710544761,
+      "attr_name": "If with drawers",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105216589,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Shop1105225172 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317905218160847866",
+  "_trace_id_": "2140da8b17905218160827650e0f1b"
+ }
+}

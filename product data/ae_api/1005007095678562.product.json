@@ -1,0 +1,112 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#black",
+      "offer_sale_price": "2.11",
+      "sku_id": "12000039387609141",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.40",
+      "offer_bulk_sale_price": "2.11",
+      "sku_available_stock": 197,
+      "id": "14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Se8819f445b7b467e925eb6b65b7b8dc77.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sb119d7154ce84b33a95d0abf524296ebJ.jpg;https://ae01.alicdn.com/kf/S534e6a1484484172b0b11aba2144ad64q.jpg;https://ae01.alicdn.com/kf/S49852d4dbd96495f9dff7f4c92510ab5M.jpg;https://ae01.alicdn.com/kf/Sabf2143b0deb4b39a5ee9b40e7afa338j.jpg;https://ae01.alicdn.com/kf/S104660b1099d401f8d679ca30f349377m.jpg;https://ae01.alicdn.com/kf/S1f4aec59a4c94f54b42ae253cb6ec3b3m.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 2,
+    "package_length": 19,
+    "gross_weight": "0.044",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007095678562,
+    "sub_product_id": "{\"US\":3256806909363810}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Customer Reviews\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"You may also like \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Report Item / Suspicious Activity\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"-Food grade 304 Stainless Steel Ground Coffee Measuring Spoon/Scoop with Bag Clip.Dishwasher safe.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" -2 in 1:Equipped with crocodile clip to ensure your coffee stays sealed and fresh,a nice gift for a coffee aficionado.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" -Wild use:Instant or beans coffee,tea,protein powder,coffee grounds,sugar,flour\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf398787880404d81a3ea38b1781ec5cd5.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S629aaa4ec41544fdb248f2e12949a8aa5.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sacd5e2c010844598aa7a350869264468c.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa968e3d50a924d418a0ba56629a9ce22n.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S500973734cc0472885e5b8a09a93aacbN.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0991dc78b45744a386d72152124e9290Z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sda97e840f4034317a26df0f487b19ab0A.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "2-in-1 Coffee Scoop Stainless Steel Coffee Powder Measuring Scoop with Sealing Clip Tea Milk Powder Scoop Coffee Accessories",
+    "evaluation_count": "699",
+    "sales_count": "3000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003261,
+    "product_id": 1005007095678562,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Description</p><p>Specifications</p><p>Customer Reviews</p><p>You may also like</p><p>Description</p><p>Report Item / Suspicious Activity</p><p>-Food grade 304 Stainless Steel Ground Coffee Measuring Spoon/Scoop with Bag Clip.Dishwasher safe.</p><p>-2 in 1:Equipped with crocodile clip to ensure your coffee stays sealed and fresh,a nice gift for a coffee aficionado.</p><p>-Wild use:Instant or beans coffee,tea,protein powder,coffee grounds,sugar,flour</p><p><img src=\"https://ae01.alicdn.com/kf/Sb119d7154ce84b33a95d0abf524296ebJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S534e6a1484484172b0b11aba2144ad64q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S49852d4dbd96495f9dff7f4c92510ab5M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sabf2143b0deb4b39a5ee9b40e7afa338j.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S104660b1099d401f8d679ca30f349377m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1f4aec59a4c94f54b42ae253cb6ec3b3m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se8819f445b7b467e925eb6b65b7b8dc77.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203062806,
+      "attr_name": "Brand Name",
+      "attr_value": "other"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007162,
+      "attr_name": "Type",
+      "attr_value": "Specialty Tools"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103838135,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "RY LivingBasic Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17905228652942795",
+  "_trace_id_": "2141149b17905228652924578e0e19"
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "2.33",
+      "sku_id": "12000044371361625",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000040401362909,
+      "sku_price": "4.86",
+      "offer_bulk_sale_price": "2.33",
+      "sku_available_stock": 87,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sba144f3503384c09a3a2b199099eabc49.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000170744262,
+       "media_url": "https://video.aliexpress-media.com/play/5000170744262.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3cade723b2c94425b85290cd609298a5Z.jpg;https://ae01.alicdn.com/kf/S127bc0aa926c4eadb3df0132c227b60da.jpg;https://ae01.alicdn.com/kf/S1ad452a7ca10428487d578eab9c6977fN.jpg;https://ae01.alicdn.com/kf/Sbbeee1ca45a544269303bbd670528d5aO.jpg;https://ae01.alicdn.com/kf/S072522ae5f8e4582818e27fdc2733756z.jpg;https://ae01.alicdn.com/kf/S24d3649f9526412983410c7633a43546J.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 2,
+    "package_length": 11,
+    "gross_weight": "0.034",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008248016998,
+    "sub_product_id": "{\"US\":3256808061702246}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u301022 SLOTS\u3011 Each SD Card Holder has 8 pages, 22 slots in total. The small slots hold cards up to 24mm wide and the 4 large slots hold cards up to 43mm wide. Small card slot size: 33mm * 30mm, large card slot size: 45mm * 40mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010IDEAL ORGANIZER \u3011Perfect storage and travel accessory for your photo/video camera, mobile phone, audio player/recorder, and other memory card devices. Keep your memory cards organized and labeled inside this strong nylon case. Perfect storage and travel accessory!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010FITS VARIOUS CARDS\u3011 All 22 slots (small and large) will fit SD, SDHC, Mini SD, Micro SD, Memory Stick Pro Duo, XD and MMC cards. The Compact Flash (CF) cards can be stored in 4 large slots.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010MORE POSSIBILITIES\u3011 The SD Card Holder can also be used to keep other things organized, like sim cards, coins, car fuses, guitar picks, button cell batteries, fishing hooks, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S127bc0aa926c4eadb3df0132c227b60da.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1ad452a7ca10428487d578eab9c6977fN.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S072522ae5f8e4582818e27fdc2733756z.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbeee1ca45a544269303bbd670528d5aO.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S24d3649f9526412983410c7633a43546J.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69262889559642edb849511f9755f21cI.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09b9538451ae4f12b18bf243d9b66cf9t.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sca3de80799324c83a57efa4d27d16ab8k.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se259bc98591c463d83e041eafc07d475M.png\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2fa5f74b07b4690962364b610489c43c.jpg\",\"style\":{\"width\":1276,\"height\":1276}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb59c213f258b44198cad2754c040cc70B.jpg\",\"style\":{\"width\":1276,\"height\":1276}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8d900db2b62345099ed9316d12a5d50bC.jpg\",\"style\":{\"width\":1276,\"height\":1702}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S39c8fe7bb9cf45bda6c5073fd157edc6V.jpg\",\"style\":{\"width\":1276,\"height\":1702}}}]}",
+    "subject": "Memory Card Storage Bag Carrying Case Holder Wallet 22 Slots for CF/SD/Micro SD/SDHC/MS/DS Game Accessories Memory Card Box",
+    "evaluation_count": "599",
+    "sales_count": "2000+",
+    "sl_related_product_id": 1005007355412950,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 200002089,
+    "product_id": 1005008248016998,
+    "detail": "<p>\u301022 SLOTS\u3011 Each SD Card Holder has 8 pages, 22 slots in total. The small slots hold cards up to 24mm wide and the 4 large slots hold cards up to 43mm wide. Small card slot size: 33mm * 30mm, large card slot size: 45mm * 40mm</p><p><br/></p><p><br/></p><p>\u3010IDEAL ORGANIZER \u3011Perfect storage and travel accessory for your photo/video camera, mobile phone, audio player/recorder, and other memory card devices. Keep your memory cards organized and labeled inside this strong nylon case. Perfect storage and travel accessory!</p><p><br/></p><p><br/></p><p>\u3010FITS VARIOUS CARDS\u3011 All 22 slots (small and large) will fit SD, SDHC, Mini SD, Micro SD, Memory Stick Pro Duo, XD and MMC cards. The Compact Flash (CF) cards can be stored in 4 large slots.</p><p><br/></p><p><br/></p><p>\u3010MORE POSSIBILITIES\u3011 The SD Card Holder can also be used to keep other things organized, like sim cards, coins, car fuses, guitar picks, button cell batteries, fishing hooks, etc.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S127bc0aa926c4eadb3df0132c227b60da.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1ad452a7ca10428487d578eab9c6977fN.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S072522ae5f8e4582818e27fdc2733756z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbeee1ca45a544269303bbd670528d5aO.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S24d3649f9526412983410c7633a43546J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69262889559642edb849511f9755f21cI.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09b9538451ae4f12b18bf243d9b66cf9t.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sca3de80799324c83a57efa4d27d16ab8k.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se259bc98591c463d83e041eafc07d475M.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2fa5f74b07b4690962364b610489c43c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb59c213f258b44198cad2754c040cc70B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8d900db2b62345099ed9316d12a5d50bC.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S39c8fe7bb9cf45bda6c5073fd157edc6V.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 7547890230,
+      "attr_name": "Brand Name",
+      "attr_value": "ValueWin"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "polyester"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 202451869,
+      "attr_name": "Use",
+      "attr_value": "Micro SD"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200005910,
+      "attr_name": "Use",
+      "attr_value": "MS-Pro Card"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200005911,
+      "attr_name": "Use",
+      "attr_value": "MS-Duo Card"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200005913,
+      "attr_name": "Use",
+      "attr_value": "RS-MMC Card"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 350359,
+      "attr_name": "Use",
+      "attr_value": "MMC Card"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 350360,
+      "attr_name": "Use",
+      "attr_value": "SD Card"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 3802,
+      "attr_name": "Use",
+      "attr_value": "CF Card"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 3803,
+      "attr_name": "Use",
+      "attr_value": "XD Card"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 3804,
+      "attr_name": "Use",
+      "attr_value": "SM Card"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 5114,
+      "attr_name": "Use",
+      "attr_value": "MD Card"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200255271,
+      "attr_value_id": -1,
+      "attr_name": "Maximum Support",
+      "attr_value": "22"
+     },
+     {
+      "attr_name_id": 14,
+      "attr_value_id": 193,
+      "attr_name": "Color",
+      "attr_value": "black"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "MD123"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417905237140264529",
+  "_trace_id_": "2102f1cd17905237140257981e0e36"
+ }
+}

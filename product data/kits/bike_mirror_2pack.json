@@ -1,0 +1,190 @@
+{
+ "_note": "Stamped from _templates/kit.json 2026-09-27. A single product from the daily feedback batch, not a kit. Builder: bike_mirror_apply.py. Card 62790be3, owner's yes 2026-09-27 ('Yes 1 and 2.').",
+ "key": "bike_mirror_2pack_black",
+ "sku": "BIKE-MIRROR-2PACK",
+ "status": "LIVE",
+ "categoryId": "111264",
+ "_categoryNote": "Browse 2026-09-27, 40 results for 'bike handlebar mirror 2 pack': 35 in 111264 Sporting Goods: Cycling: Bicycle Accessories: Mirrors, including all three photo-matched sellers.",
+ "buildStructure": "Single-SKU, the '2pcs' option only.",
+ "persona": {
+  "who": "A US cyclist or e-bike rider who wants to see behind without turning round.",
+  "derivedFrom": "Browse ACTIVE listings read 2026-09-27: 4,441 active, 85% of the sampled 20 sell, 100.5 units a month across them.",
+  "painPoints": [
+   "Turning to look back on the road"
+  ],
+  "buyingTriggers": [
+   "A pair, one each side",
+   "Bendable arm"
+  ],
+  "listingImplications": {
+   "hero": "The option photo: two mirrors with clamps, strips and ring shims.",
+   "color": "Black.",
+   "copy": "'Bike Handlebar Mirror 2 Pack' leads, as the matched sellers' titles do.",
+   "aspects": "Type, Brand, Color, Position, Mounting Type, MPN."
+  }
+ },
+ "plannedPrice": "13.99",
+ "priceLadder": {
+  "13.99_ad2_worst": {
+   "net": 1.37,
+   "margin": 9.8,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "13.99_ad2_notax": {
+   "net": 2.83,
+   "margin": 20.2,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "13.99_ad12_worst": {
+   "net": -0.22,
+   "margin": -1.5,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "13.99_ad12_notax": {
+   "net": 1.43,
+   "margin": 10.2,
+   "ad": 0.12,
+   "buyerTax": 0
+  },
+  "12.95_ad2_worst": {
+   "net": 0.53,
+   "margin": 4.1,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "12.95_ad2_notax": {
+   "net": 1.96,
+   "margin": 15.1,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "12.95_ad12_worst": {
+   "net": -0.94,
+   "margin": -7.2,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "12.95_ad12_notax": {
+   "net": 0.67,
+   "margin": 5.1,
+   "ad": 0.12,
+   "buyerTax": 0
+  }
+ },
+ "_priceNote": "Card price at a 2% ad. The two leaders sell at $12.95, where it nets $0.53 worst case; $13.99 is what moshar974 820069802479 sells at (8 in 26 days).",
+ "costBeforeTax": 8.4,
+ "_costNote": "AliExpress API read 2026-09-27: option '2pcs' sku 12000040563363402 $6.41 (list $6.41, no one-per-buyer limit), freight $1.99, CN 6-10 days, stock 44.",
+ "landedTotalEst": 9.53,
+ "_landedNote": "costBeforeTax plus the charter's buyer_tax_ceiling (13.5%), the worst case.",
+ "score": {
+  "price": 13.99,
+  "cost": 8.4,
+  "net": 1.37,
+  "margin": 9.8,
+  "verdict": "GREEN",
+  "_verdictNote": "GREEN means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, at the approved price.",
+  "flags": [
+   "at a 12% ad the worst case is -$0.22: approved at 2% only",
+   "the two leaders sell at $12.95, a dollar lower, where it nets $0.53",
+   "the supplier's gallery gives two different handlebar sizes and its spec none, so the copy states no size"
+  ]
+ },
+ "components": [
+  {
+   "name": "Bike handlebar mirror, 2 pack, round, bendable arm, black",
+   "role": "MAIN",
+   "supplierItem": "1005007393308549",
+   "supplierUrl": "https://www.aliexpress.us/item/1005007393308549.html",
+   "isChoice": true,
+   "trust": "YC Go Outdoor Cycling Store, 1,000+ sold, rating 4.5 of 5 on 552 reviews. Choice item. Stock 44 on the 2pcs option on 2026-09-27.",
+   "variantPick": "2pcs",
+   "priceUsdTaxIn": null,
+   "_priceNote": "$6.41 before tax, API read 2026-09-27, ship-to US, USD.",
+   "_blastRadius": "Used by this listing only.",
+   "images": [
+    "https://ae01.alicdn.com/kf/S66403c2eaf0c49f1bcba8945f5b763cc1.jpg",
+    "https://ae01.alicdn.com/kf/S28b9153e3b8f493fad2ea6b91efdda2ax.jpg",
+    "https://ae01.alicdn.com/kf/Sb05c1a1d514d4703bb24e935ace74137k.jpg"
+   ]
+  }
+ ],
+ "listingCopy": {
+  "title": "Bike Handlebar Mirror 2 Pack, 360 Degree Rotating Rear View Mirror, Bendable Arm",
+  "titleLen": 80,
+  "angle": "A pair of bendable-arm mirrors, one for each side.",
+  "_honestyNote": "No handlebar size, wide angle, convex, HD, shatterproof, material or motorcycle fit: the spec shows only Type Round. The box contents and a check-your-handlebar line are REQUIRED_PHRASES."
+ },
+ "buildPlan": {
+  "images": "compose_bike_mirror_images.py: hero (the option photo), value (the pair bent, four facts), fit (the supplier's fitting steps with the honesty lines).",
+  "video": "None.",
+  "weight": "Package 0.255 kg, 38 x 9 x 5 cm (supplier record).",
+  "publish": "Dry run, then --stage and GET-verify the draft, then --commit.",
+  "readyBlocks": {
+   "listingsJsonEntry": {
+    "key": "bike_mirror_2pack_black",
+    "itemId": "158349639998",
+    "title": "Bike Handlebar Mirror 2 Pack, 360 Degree Rotating Rear View Mirror, Bendable Arm",
+    "groupKey": "",
+    "tiers": [
+     {
+      "tier": "Single",
+      "price": "13.99",
+      "landed": 9.53,
+      "costBeforeTax": 8.4,
+      "skus": [
+       "BIKE-MIRROR-2PACK"
+      ],
+      "offers": [
+       "280195793011"
+      ]
+     }
+    ],
+    "promotedPct": 0.02,
+    "_note": "LIVE 2026-09-27 (offer 280195793011). Single product from the daily feedback batch, card 62790be3 (owner: 'Yes 1 and 2.'). A 2 pack of round bike handlebar mirrors on bendable arms, black, category 111264 Bicycle Mirrors (35 of 40 comps and all three photo-matched sellers), published on the first attempt. $13.99 at a 2% promoted bid: nets $1.37 for a buyer at the highest US tax, $2.83 with none; -$0.22 at 12%, so the bid stays at 2%. The two leaders sell the same pair at $12.95, where it would net $0.53. Supplier AE 1005007393308549 '2pcs' $6.41 + $1.99, stock 44, CN 6-10 days, Expedited. Honesty bans in bike_mirror_apply.py: no handlebar size (the supplier's gallery gives two different ones), no wide angle, convex, HD, shatterproof, material or motorcycle fit. Research record product data/kits/bike_mirror_2pack.json."
+   },
+   "fulfillmentJsonBlock": {
+    "itemId": "158349639998",
+    "title": "Bike Handlebar Mirror 2 Pack, 360 Degree Rotating Rear View Mirror, Bendable Arm",
+    "groupKey": "",
+    "tiers": [
+     {
+      "tier": "Single, $13.99, SKU BIKE-MIRROR-2PACK (offer 280195793011)",
+      "sku": "BIKE-MIRROR-2PACK",
+      "components": [
+       {
+        "name": "Bike handlebar mirror, 2 pack, round, bendable arm, black",
+        "supplierUrl": "https://www.aliexpress.us/item/1005007393308549.html",
+        "isChoice": true,
+        "variantPick": "2pcs",
+        "cost": 6.41,
+        "note": "YC Go Outdoor Cycling Store, 1,000+ sold, rating 4.5 of 5 on 552 reviews. Choice item. Stock 44 on the 2pcs option on 2026-09-27."
+       }
+      ],
+      "cartRule": "One Choice cart, one item, $6.41 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+     }
+    ],
+    "_note": "LIVE 2026-09-27 (offer 280195793011). Single product from the daily feedback batch, card 62790be3 (owner: 'Yes 1 and 2.'). $13.99 at a 2% promoted bid: nets $1.37 for a buyer at the highest US tax, $2.83 with none. Category 111264. Supplier AE 1005007393308549. Order the '2pcs' option, NOT '1pc': the listing promises 2 mirrors, 4 rubber strips and 2 ring shims. Research record product data/kits/bike_mirror_2pack.json."
+   }
+  },
+  "openSteps": [
+   "Publish, then register, promote at 2%, volume pricing, verify.py, order_path_audit.py."
+  ]
+ },
+ "laneEvidence": {
+  "window": "Browse ACTIVE listings read 2026-09-27, estimatedSoldQuantity beside age.",
+  "scouted": [
+   {
+    "query": "bike handlebar rear view mirror adjustable",
+    "avgSold": 12.99,
+    "sellers": 20,
+    "verdict": "85% sell, 100.5 units a month in the sample"
+   }
+  ]
+ },
+ "listed": true,
+ "liveItemId": "158349639998",
+ "liveOfferId": "280195793011"
+}

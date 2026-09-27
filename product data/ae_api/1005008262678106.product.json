@@ -1,0 +1,193 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1052#D",
+      "offer_sale_price": "4.12",
+      "sku_id": "12000051736960179",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.24",
+      "offer_bulk_sale_price": "4.12",
+      "sku_available_stock": 0,
+      "id": "14:1052#D",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S30da91d4e634401c95cbe9b75593b256Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "D",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004890#B",
+      "offer_sale_price": "3.79",
+      "sku_id": "12000044405716367",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.49",
+      "offer_bulk_sale_price": "3.79",
+      "sku_available_stock": 21,
+      "id": "14:200004890#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Se37246decaf44513921f963657285f98C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006156#A",
+      "offer_sale_price": "4.08",
+      "sku_id": "12000044405716366",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.88",
+      "offer_bulk_sale_price": "4.08",
+      "sku_available_stock": 0,
+      "id": "14:200006156#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "plum",
+         "sku_image": "https://ae01.alicdn.com/kf/S19deb15967fe46169e1467430b57c640y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 200006156,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:94#C",
+      "offer_sale_price": "7.71",
+      "sku_id": "12000047717082031",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.07",
+      "offer_bulk_sale_price": "7.71",
+      "sku_available_stock": 17,
+      "id": "14:94#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S30208b2109024dd1bd138f0288d53094f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 94,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S82a1db59c79546e0996b4639fd8ddb05Q.jpg;https://ae01.alicdn.com/kf/Sea43f423312645b096224bb27fccfaeaZ.jpg;https://ae01.alicdn.com/kf/S3f86cfcc8e694f88b530d9260a06baa8d.jpg;https://ae01.alicdn.com/kf/S7f67f968cce24c9282349c8673bebd8fQ.jpg;https://ae01.alicdn.com/kf/S6e4ee01c2e784157bab37ed508e91490s.jpg;https://ae01.alicdn.com/kf/S19deb15967fe46169e1467430b57c640y.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 5,
+    "package_length": 13,
+    "gross_weight": "0.096",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008262678106,
+    "sub_product_id": "{\"US\":3256808076363354}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Report Item\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Environmental protection materials: This product uses high-quality wooden materials, harmless and tasteless, after fine polishing, the texture is delicate, effectively prevents scratches, and conforms to the concept of environmental protection.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Large Capacity Storage: can store a large number of business cards, reasonable design, will not let the business card clutter, but also can easily find the required business card.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Functional partition design: reasonable design of the partition, easy to confirm the location of all kinds of business cards, improve work efficiency, save time.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Multi-functional use: not only can store business cards, but also can be used as a display stand, which greatly improves the cleanliness of your desk and brings a clean and comfortable office environment to your work space.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Universal Design: simple design style, can be easily integrated into a variety of office decoration style, suitable for business people, company offices, teachers, families and other places of use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"size:as shown in the picture\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material\uff1aWooden\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Origin\uff1aMainland China\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Conversion:1inch=2.54cm, 1cm=0.394inches\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"package\uff1a1pcs *Business Card Holder\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow slight dimension difference due to different manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please note that slight color difference should be acceptable due to the light and screen.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S82a1db59c79546e0996b4639fd8ddb05Q.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sea43f423312645b096224bb27fccfaeaZ.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3f86cfcc8e694f88b530d9260a06baa8d.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f67f968cce24c9282349c8673bebd8fQ.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6e4ee01c2e784157bab37ed508e91490s.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S065c4479903d4522a499e83a3af742bcG.jpg\",\"style\":{\"width\":900,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6ab518a7fbf942d0bd29702a958c6b6bg.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S19deb15967fe46169e1467430b57c640y.jpg\",\"style\":{\"width\":900,\"height\":900}}}]}",
+    "subject": "Business Card Holder Organizer Office Desk Display Stand Memo Counter Accessories Tabletop Shelf Home Wooden Card Holder Storage",
+    "evaluation_count": "802",
+    "sales_count": "2000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 21110601,
+    "product_id": 1005008262678106,
+    "detail": "<p>Description</p><p>Report Item</p><p>1. Environmental protection materials: This product uses high-quality wooden materials, harmless and tasteless, after fine polishing, the texture is delicate, effectively prevents scratches, and conforms to the concept of environmental protection.</p><p>2. Large Capacity Storage: can store a large number of business cards, reasonable design, will not let the business card clutter, but also can easily find the required business card.</p><p>3. Functional partition design: reasonable design of the partition, easy to confirm the location of all kinds of business cards, improve work efficiency, save time.</p><p>4. Multi-functional use: not only can store business cards, but also can be used as a display stand, which greatly improves the cleanliness of your desk and brings a clean and comfortable office environment to your work space.</p><p>5. Universal Design: simple design style, can be easily integrated into a variety of office decoration style, suitable for business people, company offices, teachers, families and other places of use.</p><p>Specifications</p><p>size:as shown in the picture</p><p>Material\uff1aWooden</p><p>Origin\uff1aMainland China</p><p>Conversion:1inch=2.54cm, 1cm=0.394inches</p><p>package\uff1a1pcs *Business Card Holder</p><p>Notes:</p><p>Please allow slight dimension difference due to different manual measurement.</p><p>Please note that slight color difference should be acceptable due to the light and screen.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S82a1db59c79546e0996b4639fd8ddb05Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sea43f423312645b096224bb27fccfaeaZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3f86cfcc8e694f88b530d9260a06baa8d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f67f968cce24c9282349c8673bebd8fQ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6e4ee01c2e784157bab37ed508e91490s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S065c4479903d4522a499e83a3af742bcG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6ab518a7fbf942d0bd29702a958c6b6bg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S19deb15967fe46169e1467430b57c640y.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 348,
+      "attr_name": "Material",
+      "attr_value": "Wooden"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "GT0059"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100019373,
+      "attr_name": "Type",
+      "attr_value": "Card Holders & Note Holders"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104265926,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1104279957 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517905238937637714",
+  "_trace_id_": "2151fce817905238937616955e0e52"
+ }
+}

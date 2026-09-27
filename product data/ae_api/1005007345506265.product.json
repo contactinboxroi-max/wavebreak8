@@ -1,0 +1,206 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10",
+      "offer_sale_price": "3.98",
+      "sku_id": "12000040355025521",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000039357099056,
+      "sku_price": "8.28",
+      "offer_bulk_sale_price": "3.98",
+      "sku_available_stock": 9,
+      "id": "14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf055f2bea35d4583b72db84938117348f.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200005536",
+      "offer_sale_price": "3.94",
+      "sku_id": "12000040355025520",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000039357099057,
+      "sku_price": "8.20",
+      "offer_bulk_sale_price": "3.94",
+      "sku_available_stock": 2,
+      "id": "14:200005536",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S570b73ad21f040c39535d9919ab31be3s.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 200005536,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "4.04",
+      "sku_id": "12000040355025519",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000039357099054,
+      "sku_price": "8.42",
+      "offer_bulk_sale_price": "4.04",
+      "sku_available_stock": 7,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S665651ea1c174db79429e31595ac4e0e1.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:691",
+      "offer_sale_price": "3.76",
+      "sku_id": "12000040355025518",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000039357099055,
+      "sku_price": "7.84",
+      "offer_bulk_sale_price": "3.76",
+      "sku_available_stock": 12,
+      "id": "14:691",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S0e26fe791ffd4224adee13f3ec5cf91ax.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7d85b13865e244408997e2ae786c86122.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000300642594,
+       "media_url": "https://video.aliexpress-media.com/play/5000300642594.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S665651ea1c174db79429e31595ac4e0e1.jpg;https://ae01.alicdn.com/kf/S25a5e6abfb6749b2bb0564a7ddfd3e88L.jpg;https://ae01.alicdn.com/kf/S90cae278bd0645c585ec0581abaa254eS.jpg;https://ae01.alicdn.com/kf/Scd0a14eba1d6490492075993d1856895u.jpg;https://ae01.alicdn.com/kf/S7447410c8a6240c3972a9f9a7f5db324F.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 7,
+    "package_length": 23,
+    "gross_weight": "0.121",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007345506265,
+    "sub_product_id": "{\"US\":3256807159191513}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S25a5e6abfb6749b2bb0564a7ddfd3e88L.jpg\",\"style\":{\"width\":2500,\"height\":2500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S90cae278bd0645c585ec0581abaa254eS.jpg\",\"style\":{\"width\":2500,\"height\":2500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S665651ea1c174db79429e31595ac4e0e1.jpg\",\"style\":{\"width\":2500,\"height\":2500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7dd37b80b9634076a5c730d6a7effb42v.jpg\",\"style\":{\"width\":2500,\"height\":2500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7447410c8a6240c3972a9f9a7f5db324F.jpg\",\"style\":{\"width\":2500,\"height\":2500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scd0a14eba1d6490492075993d1856895u.jpg\",\"style\":{\"width\":2500,\"height\":2500}}}]}",
+    "subject": "1pc, Strainer, Silicone Pot Strainer, Adjustable Silicone Clip On Strainer For Pots Pans And Bowls, Kitchen Pot Strainer",
+    "evaluation_count": "643",
+    "sales_count": "2000+",
+    "sl_related_product_id": 1005007087606167,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100003246,
+    "product_id": 1005007345506265,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S25a5e6abfb6749b2bb0564a7ddfd3e88L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S90cae278bd0645c585ec0581abaa254eS.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S665651ea1c174db79429e31595ac4e0e1.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7dd37b80b9634076a5c730d6a7effb42v.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7447410c8a6240c3972a9f9a7f5db324F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scd0a14eba1d6490492075993d1856895u.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 20234,
+      "attr_value_id": 206,
+      "attr_name": "Metal Type",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007147,
+      "attr_name": "Type",
+      "attr_value": "Colanders & Strainers"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17905236569035936",
+  "_trace_id_": "2151fd2c17905236569026917e0ec7"
+ }
+}

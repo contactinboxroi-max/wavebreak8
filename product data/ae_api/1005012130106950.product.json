@@ -1,0 +1,164 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:771#C",
+      "offer_sale_price": "8.18",
+      "sku_id": "12000057591648885",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.04",
+      "offer_bulk_sale_price": "8.18",
+      "sku_available_stock": 8,
+      "id": "14:771#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd17d64e1cced43a6bf17309b8f646ab6O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#B",
+      "offer_sale_price": "6.09",
+      "sku_id": "12000057591648884",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.69",
+      "offer_bulk_sale_price": "6.09",
+      "sku_available_stock": 1,
+      "id": "14:365458#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa630eb84301240f69166da1e54bf0caf5.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:691#A",
+      "offer_sale_price": "5.56",
+      "sku_id": "12000057591648883",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.58",
+      "offer_bulk_sale_price": "5.56",
+      "sku_available_stock": 8,
+      "id": "14:691#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S0d44822ff77e4814b76351078ba3d2a1R.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfcb5c7d21a2445f8bdeed237188288a3i.jpg",
+       "ali_member_id": 2683515136,
+       "media_id": 5000484616341,
+       "media_url": "https://video.aliexpress-media.com/play/5000484616341.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S0d44822ff77e4814b76351078ba3d2a1R.jpg;https://ae01.alicdn.com/kf/Sa630eb84301240f69166da1e54bf0caf5.png;https://ae01.alicdn.com/kf/S05944b229bf4485fa79c5672f285c30ck.jpg;https://ae01.alicdn.com/kf/Sa2f97de1adcc44c793fa8947f39dba6bV.jpg;https://ae01.alicdn.com/kf/Sb100c08797354be285a173c8e724ad6f6.jpg;https://ae01.alicdn.com/kf/S174c22ad7ee64750ac3ffa068789d77do.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 2,
+    "package_length": 17,
+    "gross_weight": "0.146",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012130106950,
+    "sub_product_id": "{\"US\":3256811943792198}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S174c22ad7ee64750ac3ffa068789d77do.jpg\",\"style\":{\"width\":917,\"height\":917}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2f97de1adcc44c793fa8947f39dba6bV.jpg\",\"style\":{\"width\":918,\"height\":918}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb100c08797354be285a173c8e724ad6f6.jpg\",\"style\":{\"width\":918,\"height\":918}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S364a0abdb6af4f078b91e8f6c0cf29161.jpg\",\"style\":{\"width\":917,\"height\":917}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sad9b8257e8eb478f946dadd1271a140ah.jpg\",\"style\":{\"width\":917,\"height\":917}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S05944b229bf4485fa79c5672f285c30ck.jpg\",\"style\":{\"width\":917,\"height\":917}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sad116efc64a044b38c83e8d69966a48bm.jpg\",\"style\":{\"width\":917,\"height\":917}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa630eb84301240f69166da1e54bf0caf5.png\",\"style\":{\"width\":916,\"height\":902}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd17d64e1cced43a6bf17309b8f646ab6O.jpg\",\"style\":{\"width\":916,\"height\":874}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0d44822ff77e4814b76351078ba3d2a1R.jpg\",\"style\":{\"width\":916,\"height\":916}}}]}",
+    "subject": "Portable Bike Tire Repair Kits with Bike Tire Levers, Rubber Patches Bicycles Inner Tube Puncture Patches Repair Tool",
+    "evaluation_count": "17",
+    "sales_count": "160",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201338915,
+    "product_id": 1005012130106950,
+    "detail": "<p><img width=\"917\" height=\"917\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S174c22ad7ee64750ac3ffa068789d77do.jpg\" slate-data-type=\"image\"/><img width=\"918\" height=\"918\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2f97de1adcc44c793fa8947f39dba6bV.jpg\" slate-data-type=\"image\"/><img width=\"918\" height=\"918\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb100c08797354be285a173c8e724ad6f6.jpg\" slate-data-type=\"image\"/><img width=\"917\" height=\"917\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S364a0abdb6af4f078b91e8f6c0cf29161.jpg\" slate-data-type=\"image\"/><img width=\"917\" height=\"917\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sad9b8257e8eb478f946dadd1271a140ah.jpg\" slate-data-type=\"image\"/><img width=\"917\" height=\"917\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S05944b229bf4485fa79c5672f285c30ck.jpg\" slate-data-type=\"image\"/><img width=\"917\" height=\"917\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sad116efc64a044b38c83e8d69966a48bm.jpg\" slate-data-type=\"image\"/><img width=\"916\" height=\"902\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa630eb84301240f69166da1e54bf0caf5.png\" slate-data-type=\"image\"/><img width=\"916\" height=\"874\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd17d64e1cced43a6bf17309b8f646ab6O.jpg\" slate-data-type=\"image\"/><img width=\"916\" height=\"916\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0d44822ff77e4814b76351078ba3d2a1R.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103607714,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103614632 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117905238710646312",
+  "_trace_id_": "214114e317905238710632963e0db5"
+ }
+}

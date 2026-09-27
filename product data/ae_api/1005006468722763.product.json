@@ -1,0 +1,187 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "5.29",
+      "sku_id": "12000040564107023",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.80",
+      "offer_bulk_sale_price": "5.29",
+      "sku_available_stock": 52,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfa3b2c6a7b3946379eb9b2e65e49b70dc.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853",
+      "offer_sale_price": "4.25",
+      "sku_id": "12000037306062677",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.68",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 106,
+      "id": "14:350853",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S0940881bbd8e45d6990d7b142d4c1fa3p.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2cb16f08f0904c5fb572ebe9dae26330U.jpg",
+       "ali_member_id": 2672018789,
+       "media_id": 5000214040479,
+       "media_url": "https://video.aliexpress-media.com/play/5000214040479.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S19f58249a03d498e831e63ff8eacd3092.jpg;https://ae01.alicdn.com/kf/S0940881bbd8e45d6990d7b142d4c1fa3p.jpg;https://ae01.alicdn.com/kf/Sc5cac8ebd1114325990b0a09281d6622X.jpg;https://ae01.alicdn.com/kf/S1aeb98e9321646fd95eeb656e0b078c3o.jpg;https://ae01.alicdn.com/kf/Sf8135a6e56d14b49ae2b9caaf6c62634e.jpg;https://ae01.alicdn.com/kf/Sbc86e90c936f4f28a82373a6c5bd3121r.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 2,
+    "package_length": 18,
+    "gross_weight": "0.056",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006468722763,
+    "sub_product_id": "{\"US\":3256806282408011}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S19f58249a03d498e831e63ff8eacd3092.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0940881bbd8e45d6990d7b142d4c1fa3p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc5cac8ebd1114325990b0a09281d6622X.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1aeb98e9321646fd95eeb656e0b078c3o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf8135a6e56d14b49ae2b9caaf6c62634e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5148d7e3159b45b69e82727191b55c6bA.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S706c64070c0a47c182999fe2719175fey.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2ff37f422ba348398fc3376b242808c2G.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc86e90c936f4f28a82373a6c5bd3121r.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S103d72243b7947f3a659649df0ff8587B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S54cb420cae97477daee2bb63d3355acfo.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Watch Spring Bar Plier Tool Kit Spring Bar Tweezer Tool For Watch Wrist Bands Strap Removal Repair Fix Set",
+    "evaluation_count": "1904",
+    "sales_count": "5000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000131,
+    "product_id": 1005006468722763,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S19f58249a03d498e831e63ff8eacd3092.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0940881bbd8e45d6990d7b142d4c1fa3p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc5cac8ebd1114325990b0a09281d6622X.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1aeb98e9321646fd95eeb656e0b078c3o.jpg\" slate-data-type=\"image\"/></p></div></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf8135a6e56d14b49ae2b9caaf6c62634e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5148d7e3159b45b69e82727191b55c6bA.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S706c64070c0a47c182999fe2719175fey.png\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2ff37f422ba348398fc3376b242808c2G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc86e90c936f4f28a82373a6c5bd3121r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S103d72243b7947f3a659649df0ff8587B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S54cb420cae97477daee2bb63d3355acfo.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201488163,
+      "attr_name": "Brand Name",
+      "attr_value": "JBAILI"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400026410,
+      "attr_value_id": 12521301252,
+      "attr_name": "Recommended Uses For Product",
+      "attr_value": "Disassembly and assembly"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 361466,
+      "attr_name": "Type",
+      "attr_value": "Tools"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Aluminum alloy"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001554,
+      "attr_name": "Item Type",
+      "attr_value": "Repair Tools & Kits"
+     },
+     {
+      "attr_name_id": 200000063,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "9"
+     },
+     {
+      "attr_name_id": 200000194,
+      "attr_value_id": -1,
+      "attr_name": "Item Height",
+      "attr_value": "3"
+     },
+     {
+      "attr_name_id": 200000065,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "4"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.05"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102563902,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "TIMARCO Factory store Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117905239801421835",
+  "_trace_id_": "21013cc617905239801413820e0d32"
+ }
+}
