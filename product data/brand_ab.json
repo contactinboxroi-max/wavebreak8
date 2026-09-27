@@ -28,6 +28,51 @@
       "results": null
     },
     {
+      "id": "pin-photo-2026-09",
+      "status": "REGISTERED",
+      "surface": "pinterest",
+      "registeredOn": "2026-09-27",
+      "readAfter": null,
+      "readRule": "28 days after the LAST of the ten test pins posts, so every pin has had at least 28 days. Posting waits on Pinterest Standard access (calendar: pinterest-standard-access-check). Set readAfter to that date the day the tenth pin posts.",
+      "question": "Does a photo of the product IN USE earn more outbound clicks per impression than a PLAIN product photo?",
+      "hypothesis": "Because an in-use photo shows the problem the product solves, we believe it will out-click a plain product photo for cold feed traffic. We will know this is true when the in-use arm (PHB) beats the plain arm (PHA) on pooled outbound clicks per impression, by the win rule below.",
+      "one_variable": "THE PHOTO ONLY. Both arms of a listing share the frame (gold head, deep foot), the hook from marketing_pins.COPY, the price, the shipping line, the footnote, the board and the destination. Composed by compose_pin_photo_test.py.",
+      "arms": [
+        "PHA",
+        "PHB"
+      ],
+      "arm_meaning": {
+        "PHA": "plain product photo",
+        "PHB": "the product in use"
+      },
+      "controls": [
+        "PHA"
+      ],
+      "listing_set": [
+        "remote-organizer-4",
+        "mop-holder-6",
+        "car_seat_gap_filler_2pc_black",
+        "manicure_set_18pc_green",
+        "knife_sharpener_4stage_red"
+      ],
+      "excluded": {
+        "curtain-lights-100": "no plain photo exists: every supplier frame is a lit room",
+        "fuse-kit-300": "no in-use photo on record",
+        "door_draft_stopper_36in_black": "in-use frames show grey or brown stoppers only, one implying water and insect claims the record does not carry"
+      },
+      "posting_order": "marketing_pins_post.PHOTO_TEST: the arms alternate, so at 2 to 3 pins a day neither arm gets the earlier days.",
+      "primary_metric": "outbound clicks per impression, pooled across the five listings, per arm",
+      "secondary_metrics": [
+        "saves per impression",
+        "impressions",
+        "listings where PHB beats PHA on outbound clicks per impression (of 5)"
+      ],
+      "win_rule": "An arm wins only if its pooled outbound clicks per impression is at least 1.5 times the other arm's AND it wins on at least 4 of the 5 listings. Otherwise report NO CLEAR DIFFERENCE and keep using whichever photo exists for a product.",
+      "kill_condition": "Under 1,000 impressions or under 20 outbound clicks in total at the read: report NOT ENOUGH EXPOSURE and extend 28 days, naming no winner. Under 500 impressions is also the goal 6 verdict on the pins themselves (charter).",
+      "read_note": "DIRECTIONAL ONLY. At a 1% click rate, telling a 50% lift apart needs about 6,000 impressions per arm (docs/brand-testing.md section 2). The win rule guards against noise; it does not make the result proof. Pooling is what makes it readable at all: five listings feed one answer.",
+      "results": null
+    },
+    {
       "id": "palette-2026-09",
       "status": "CLOSED_BY_EYE",
       "surface": "pinterest",

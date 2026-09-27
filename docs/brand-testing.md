@@ -79,6 +79,17 @@ significance. The honest use of this test is as a **tie-breaker between designs 
 already close**, and as a source of direction. A winner named on 40 impressions is noise
 wearing a result's clothes, and the ledger says so.
 
+**The second experiment: `pin-photo-2026-09`** (registered 2026-09-27, owner request)
+
+- **Question:** does an in-use photo out-click a plain product photo?
+- **One variable:** the photo. Frame, hook, price, footnote, board and destination are shared
+  (`compose_pin_photo_test.py`, images `kit images/pins/<key>__PHA.png` and `__PHB.png`).
+- **Pooled:** five listings feed one answer, which is what makes it readable at this traffic.
+  Three singles are left out because no honest pair of photos exists; the ledger says why.
+- **It posts first** (`marketing_pins_post.PHOTO_TEST`), because the layout test's six kits are
+  held until 2026-10-16 or ended, so `pin-layout-2026-09` cannot start on its 2026-10-17 read date.
+- **Read:** 28 days after the last of its ten pins posts. Win rule and kill condition: the ledger.
+
 ---
 
 ## 4. What is NOT testable, and what to do instead
