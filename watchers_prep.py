@@ -40,6 +40,13 @@ import list as L
 import active_listings as A
 
 DEFAULT_MIN_WATCHERS = 3
+
+# The owner's brother watches the store's listings to show support (owner, 2026-09-27: "There
+# are no people watching, it's just my little brother showing support."). eBay counts one
+# watch per account per listing, so at most ONE watcher on any listing is him. Subtracted
+# before any rule reads the count, so a 1-watcher listing is not mistaken for a buyer.
+# A listing with more than one watcher still has other people on it (pro-dive read 17).
+KNOWN_FRIENDLY_WATCHERS = 1
 DEFAULT_STALE_DAYS = 7
 ORDER_LOOKBACK = 30  # days of orders to scan for "recent sale"
 
@@ -163,7 +170,8 @@ def get_watch_count(token, item_id):
     wc = tagval("WatchCount", xml)
     state = tagval("ListingStatus", xml)  # Active / Completed / Ended
     has_var = "<Variations>" in xml
-    return (int(wc) if wc.isdigit() else 0, state == "Active", has_var)
+    raw = int(wc) if wc.isdigit() else 0
+    return (max(0, raw - KNOWN_FRIENDLY_WATCHERS), state == "Active", has_var)
 
 
 def last_sale_by_item(token, days):

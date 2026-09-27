@@ -62,7 +62,19 @@ INV = "https://api.ebay.com/sell/inventory/v1"
 
 # listings.json key -> {aspect name: [values]}. Keep value lists SHORT: cat 21229 caps
 # Sport/Activity at ONE value and 25002s on a two-value list (ski kit, 2026-07-31).
-PLAN = {}
+#
+# 2026-09-27: the singles, against eBay's OWN list this time (Taxonomy
+# get_item_aspects_for_category, RECOMMENDED and absent), not the store-relative audit, which
+# flagged Features on curtain-lights (already there) and MPN on fuse-kit (already there). Only
+# values the research record documents: product data/kits/<key>.json honesty notes. Each entry
+# needs the owner's own yes (COPY dial: ask).
+PLAN = {
+    "door_draft_stopper_36in_black": {"Item Length": ["36.6 in"], "Item Width": ["3.7 in"]},
+    "knife_sharpener_4stage_red": {"Features": ["Non-slip Base", "Manual"]},
+    "mop-holder-6": {"Number of Hooks": ["6"], "MPN": ["Does Not Apply"]},
+    "remote-organizer-4": {"MPN": ["Does Not Apply"]},
+    "curtain-lights-100": {"MPN": ["Does Not Apply"]},
+}
 
 # Deliberately absent from PLAN. Kept here so the next reader sees a decision, not a hole,
 # and so a --commit aimed at one of these exits loudly instead of doing something clever.

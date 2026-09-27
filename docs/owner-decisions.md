@@ -156,3 +156,8 @@ hand." This replaces the manual queue as the route to public pins; the supervise
 **Stated cost:** goal 6 counts from 2026-09-26 toward 2026-11-15, so every day of review is a day
 with no new pins, and no new pin traffic reaches the goal 3 listings until approval. The goals
 are not changed. The calendar item `pinterest-standard-access-check` asks weekly.
+**2026-09-27: THE WATCHERS ON THE SINGLES ARE THE OWNER'S BROTHER.** The owner's words: "There are
+no people watching, it's just my little brother showing support." So a watcher count is not a
+buyer signal here. `watchers_prep.KNOWN_FRIENDLY_WATCHERS` subtracts his one watch per listing
+before any offer rule reads it (eBay counts one watch per account per listing, so pro-dive's 17
+still has other people on it). Do not propose watcher offers off a count of 1.
