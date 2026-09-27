@@ -16,15 +16,36 @@ spread across boards, so it looks organic and does not spike. No em dashes (proj
 | 7 | door_draft_stopper_36in_black | Under Door Draft Stopper, 36.6 in: Slides Under, Covers Both Sides | Cozy Home and Holiday Decor | https://www.ebay.com/itm/158343288196 |
 | 8 | manicure_set_18pc_green | 18 Piece Manicure and Pedicure Set in a Green Case | Self Care and Gift Ideas | https://www.ebay.com/itm/158343614922 |
 | 9 | knife_sharpener_4stage_red | 4 Stage Kitchen Knife Sharpener: Handheld with a Non Slip Base | Kitchen Tools | https://www.ebay.com/itm/158343684528 |
+| 10 | tool_roll_14pocket_black | 14 Pocket Wrench Roll: Roll Up Tool Storage, Tools Not Included | Car Organization and Care | https://www.ebay.com/itm/158348214966 |
+| 11 | windshield_wand_4pad_blue | Windshield Cleaning Wand with 4 Pads: Reach the Inside Glass | Car Organization and Care | https://www.ebay.com/itm/158348238944 |
+| 12 | bike_mirror_2pack_black | Bike Handlebar Mirror, 2 Pack: Bendable Arm, Clamp On | Bike and Cycling | https://www.ebay.com/itm/158349639998 |
+| 13 | nail_liner_brush_5pc_pink | 5 Nail Art Liner Brushes: Fine Lines and Detail, Pink | Self Care and Gift Ideas | https://www.ebay.com/itm/158349689008 |
 
 ---
 
-## POST THESE FIRST (after Standard access, 2 to 3 a day)
+## HAND POSTING ORDER (owner, 2026-09-27): 2 to 3 a day
 
-**WHY THESE.** The four singles published 2026-09-26: the newest listings, the ones that
-most need exposure, and a sale on any of them counts toward charter goal 3. **NOTHING POSTS
-BY HAND** (owner, 2026-09-26): these go first through `marketing_pins_post.py` once
-Pinterest grants Standard access, as a supervised batch (docs/marketing/growth_sop.md).
+**BY HAND, BY THE OWNER, FROM 2026-09-27.** The owner reversed the 2026-09-26 wait for
+Standard access. The first ten pins are the registered photo test `pin-photo-2026-09`
+(product data/brand_ab.json), in this order so neither arm gets the earlier days. Each
+image is `kit images/pins/<listing>__<arm>.png`; board, link, title and description are
+in the full pin copy below. After each post, the pin's link goes into
+docs/marketing/pinterest_posted.json. When the tenth posts, set the test's readAfter.
+
+1. `remote-organizer-4__PHA.png` to Home Organization: Remote Control Holder: 4 Compartment Ivory Desk Organizer
+2. `mop-holder-6__PHB.png` to Home Organization: Mop and Broom Holder, 6 Pack: No Drill Wall Mount Clips
+3. `car_seat_gap_filler_2pc_black__PHA.png` to Car Organization and Care: Car Seat Gap Filler, 2 Pack: Keep Keys and Coins Out of the Gap
+4. `manicure_set_18pc_green__PHB.png` to Self Care and Gift Ideas: 18 Piece Manicure and Pedicure Set in a Green Case
+5. `knife_sharpener_4stage_red__PHA.png` to Kitchen Tools: 4 Stage Kitchen Knife Sharpener: Handheld with a Non Slip Base
+6. `remote-organizer-4__PHB.png` to Home Organization: Remote Control Holder: 4 Compartment Ivory Desk Organizer
+7. `mop-holder-6__PHA.png` to Home Organization: Mop and Broom Holder, 6 Pack: No Drill Wall Mount Clips
+8. `car_seat_gap_filler_2pc_black__PHB.png` to Car Organization and Care: Car Seat Gap Filler, 2 Pack: Keep Keys and Coins Out of the Gap
+9. `manicure_set_18pc_green__PHA.png` to Self Care and Gift Ideas: 18 Piece Manicure and Pedicure Set in a Green Case
+10. `knife_sharpener_4stage_red__PHB.png` to Kitchen Tools: 4 Stage Kitchen Knife Sharpener: Handheld with a Non Slip Base
+
+Then the singles without a test pin, one pin each, from the full copy below.
+
+## POST THESE NEXT
 
 ### Pin 1: Car Seat Gap Filler, 2 Pack: Keep Keys and Coins Out of the Gap
 - **Board:** Car Organization and Care
@@ -117,6 +138,34 @@ Pinterest grants Standard access, as a supervised batch (docs/marketing/growth_s
 - **Link:** https://www.ebay.com/itm/158343684528
 - **Description:** A dull knife is a few strokes away from cutting again. One hand-held sharpener, red and black, with four slots and an anti-slip base. Not an electric sharpener.
 - **Tags:** #kitchentools #kitchenessentials #homecook #kitchengadgets #cookingtips
+
+### 14 Pocket Wrench Roll: Roll Up Tool Storage, Tools Not Included
+- **Listing:** tool_roll_14pocket_black (item 158348214966, $9.69)
+- **Board:** Car Organization and Care
+- **Link:** https://www.ebay.com/itm/158348214966
+- **Description:** An empty roll for your own wrenches: 14 pockets printed with sizes 8 to 24 mm, rolls up for the toolbox or the truck, two hanging holes. Black with red trim. Tools not included.
+- **Tags:** #toolstorage #garageorganization #diytools #mechanic #toolbox
+
+### Windshield Cleaning Wand with 4 Pads: Reach the Inside Glass
+- **Listing:** windshield_wand_4pad_blue (item 158348238944, $9.99)
+- **Board:** Car Organization and Care
+- **Link:** https://www.ebay.com/itm/158348238944
+- **Description:** Reach the inside of the windshield from the driver's seat. One long-handled wand and 4 slip-on pads (1 fitted, 3 spare), blue. A hand tool: no cleaning spray is included.
+- **Tags:** #carcleaning #carcare #cardetailing #carhacks #caressentials
+
+### Bike Handlebar Mirror, 2 Pack: Bendable Arm, Clamp On
+- **Listing:** bike_mirror_2pack_black (item 158349639998, $13.99)
+- **Board:** Bike and Cycling
+- **Link:** https://www.ebay.com/itm/158349639998
+- **Description:** See behind you without turning around. Two round mirrors on bendable arms that clamp onto the handlebar, with 4 rubber strips and 2 ring shims in the box. Check the clamp against your handlebar before you ride.
+- **Tags:** #cycling #bikeaccessories #bikecommute #cyclinglife #bikesafety
+
+### 5 Nail Art Liner Brushes: Fine Lines and Detail, Pink
+- **Listing:** nail_liner_brush_5pc_pink (item 158349689008, $7.49)
+- **Board:** Self Care and Gift Ideas
+- **Link:** https://www.ebay.com/itm/158349689008
+- **Description:** Five fine liner brushes for stripes, outlines and small detail on nails, short tips to long. Pink plastic handles. Brushes only: no polish, gel or lamp.
+- **Tags:** #nailart #naildesign #nailsathome #diynails #nailbrushes
 
 ## Notes
 - HELD, 16 kit listing(s) left off this sheet until the kit freeze ends (kits-2026-10-16): no new pin points at a frozen kit before the 2026-10-16 read (owner, 2026-09-26). Pins already live stay up. Re-run after the freeze ends and they come back.
