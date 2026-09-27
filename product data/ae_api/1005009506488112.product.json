@@ -1,0 +1,228 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350852#40pcs",
+      "offer_sale_price": "3.61",
+      "sku_id": "12000049850057633",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.37",
+      "offer_bulk_sale_price": "3.61",
+      "sku_available_stock": 498,
+      "id": "14:350852#40pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3a3e58df7d04f29ae7557cb1a0f531cZ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "40pcs",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853#25pcs",
+      "offer_sale_price": "3.42",
+      "sku_id": "12000049850057634",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.97",
+      "offer_bulk_sale_price": "3.42",
+      "sku_available_stock": 23,
+      "id": "14:350853#25pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/Scc434371adf7440e954b6f02671392bdM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "25pcs",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#44pcs",
+      "offer_sale_price": "4.17",
+      "sku_id": "12000049850057635",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.50",
+      "offer_bulk_sale_price": "4.17",
+      "sku_available_stock": 43,
+      "id": "14:10#44pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S085f57a1c32643ae984b30395bd4c3665.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "44pcs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350686#72pcs",
+      "offer_sale_price": "7.29",
+      "sku_id": "12000049850057636",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.88",
+      "offer_bulk_sale_price": "7.29",
+      "sku_available_stock": 8,
+      "id": "14:350686#72pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S1aef870712f74dc59f19bcbf002cc3e60.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "72pcs",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#30pcs",
+      "offer_sale_price": "3.48",
+      "sku_id": "12000049850057637",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.11",
+      "offer_bulk_sale_price": "3.48",
+      "sku_available_stock": 4,
+      "id": "14:350850#30pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S5c456c2865534f1993e7bd2eed04af7ep.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30pcs",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S1aef870712f74dc59f19bcbf002cc3e60.jpg;https://ae01.alicdn.com/kf/S725a036c8d574083bc8a4b0e58a2385dM.jpg;https://ae01.alicdn.com/kf/Se5cf1f280ecc487896e97a1b71b853f1s.jpg;https://ae01.alicdn.com/kf/S2714f6d558904bd9b0762ff783a7ae3fZ.jpg;https://ae01.alicdn.com/kf/S1c18bb33546845da873dcbcc7e6db1a0K.jpg;https://ae01.alicdn.com/kf/Sfc68d44362a14ed9985ad73ca1bec421G.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 3,
+    "package_length": 15,
+    "gross_weight": "0.065",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009506488112,
+    "sub_product_id": "{\"US\":3256809320173360}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sea30affd004b4442bdf2d3dda71297ffi.png\",\"style\":{\"width\":1000,\"height\":50}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description\\nFeatures:\\nAs a repair tool, can bring surprising repair effects. This bike tire patch repair kit ensuring everything you need for comprehensive and effective bike tire repairs whether it's on the road or anywhere.\\nSpecifications:\\nMaterial: \u200eplastic\\nColor: black\\nSize:\\nAs the pictures shown\\nPackage includes:\\nAs the pictures shown\\nNotes:\\nManual measurement, please allow slight errors on size.\\nThe color may exist a slight difference due to different screen displays.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3704d42d0bc64a0abc05600e36d41ae67.png\",\"style\":{\"width\":1000,\"height\":60}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S725a036c8d574083bc8a4b0e58a2385dM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se5cf1f280ecc487896e97a1b71b853f1s.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2714f6d558904bd9b0762ff783a7ae3fZ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1c18bb33546845da873dcbcc7e6db1a0K.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfc68d44362a14ed9985ad73ca1bec421G.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0137f03119a24c62885b9a8953a1715fx.jpg\",\"style\":{\"width\":1500,\"height\":1474}}}]}",
+    "subject": "Bike Tire Repair Kit with Vulcanizing Patches, Pre Glued Patches Vulcanizing Fluid, Metal Rasp for Cycling Motorcycle Bicycle",
+    "evaluation_count": "187",
+    "sales_count": "438",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000257,
+    "product_id": 1005009506488112,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"productDescription_feature_div\" class=\"a-row feature\"><div class=\"a-divider a-divider-section\"><div class=\"a-divider-inner\"><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/Sea30affd004b4442bdf2d3dda71297ffi.png?width=1000&amp;height=50&amp;hash=1050\" slate-data-type=\"image\"/></p></div></div><h2 class=\"default\"><strong>Product Description</strong></h2><div id=\"productDescription\" class=\"a-section a-spacing-small\"><h2></h2><p><span><br/>Features:<br/>As a repair tool, can bring surprising repair effects. This bike tire patch repair kit ensuring everything you need for comprehensive and effective bike tire repairs whether it&#x27;s on the road or anywhere.<br/><br/>Specifications:<br/>Material: \u200eplastic<br/>Color: black<br/>Size:<br/>As the pictures shown<br/>Package includes:<br/>As the pictures shown<br/></span><span><span style=\"color:rgb(231, 76, 60)\"><strong><br/>Notes:<br/>Manual measurement, please allow slight errors on size.<br/>The color may exist a slight difference due to different screen displays.</strong></span></span><img src=\"https://ae01.alicdn.com/kf/S3704d42d0bc64a0abc05600e36d41ae67.png?width=1000&amp;height=60&amp;hash=1060\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S725a036c8d574083bc8a4b0e58a2385dM.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se5cf1f280ecc487896e97a1b71b853f1s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2714f6d558904bd9b0762ff783a7ae3fZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1c18bb33546845da873dcbcc7e6db1a0K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfc68d44362a14ed9985ad73ca1bec421G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0137f03119a24c62885b9a8953a1715fx.jpg?width=1500&amp;height=1474&amp;hash=2974\" slate-data-type=\"image\"/></p><br/><br/></div><div>#productDescription h3 {<br/>            margin: 0.75em 0px 0.375em -1px;<br/>        }</div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "rubber"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000535,
+      "attr_name": "Item Type",
+      "attr_value": "tyres"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "repair tyre"
+     },
+     {
+      "attr_name_id": 200000187,
+      "attr_value_id": -1,
+      "attr_name": "Model Name",
+      "attr_value": "tyre repair tools"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.15"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104923883,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1104933812 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17905238664845105",
+  "_trace_id_": "0b8ded7b17905238664833705e0dc2"
+ }
+}

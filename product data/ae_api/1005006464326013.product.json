@@ -1,0 +1,153 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#1pc",
+      "offer_sale_price": "4.94",
+      "sku_id": "12000037291927121",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.89",
+      "offer_bulk_sale_price": "4.94",
+      "sku_available_stock": 3,
+      "id": "14:193#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S948f13ddc6c7428282dfd81e3eddaae82.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200005536#2pc",
+      "offer_sale_price": "8.17",
+      "sku_id": "12000037291927120",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.35",
+      "offer_bulk_sale_price": "8.17",
+      "sku_available_stock": 7,
+      "id": "14:200005536#2pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa7565886607f4f9c9ade90cc9ff2518fO.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pc",
+         "property_value_id": 200005536,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S30ca5c3f8c75428fb4cc5b429c10f5ec7.jpg",
+       "ali_member_id": 2684354129,
+       "media_id": 1100209515818,
+       "media_url": "https://video.aliexpress-media.com/play/1100209515818.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S30ca5c3f8c75428fb4cc5b429c10f5ec7.jpg;https://ae01.alicdn.com/kf/S537bbe12e76240fb88c8eb6bbf51bb11M.jpg;https://ae01.alicdn.com/kf/S0d948ec9e93b4dfeae35f72689597016D.jpg;https://ae01.alicdn.com/kf/Sf401dfec686a4a9f97769f7221e57bb7L.jpg;https://ae01.alicdn.com/kf/Scbbbe9240eac40c996c5041cc48de673Y.jpg;https://ae01.alicdn.com/kf/Sb0762925d96a4eea93e8bbbef50ca69bN.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 4,
+    "package_length": 44,
+    "gross_weight": "0.147",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006464326013,
+    "sub_product_id": "{\"US\":3256806278011261}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Rotatable and Adjustable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"These bike mirrors are both rotatable and adjustable, allowing you to customize your rearview for optimal visibility.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wide Angle Rear View\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With their wide angle design, these mirrors provide an expansive view behind you, enhancing your safety when cycling.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shockproof Convex Mirror\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed as a shockproof convex mirror, it withstands bumps and vibrations, ensuring clear and stable images at all times.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Universal Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The universal design of these mirrors makes them suitable for all types of bike handlebars, enhancing their versatility and convenience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from durable materials, these mirrors are designed to withstand the rigors of daily use, ensuring long-lasting performance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Origin\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Mainland China\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Lens Curvature Description:\u00a0Convex\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable types: universal fit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item Shape:\u00a0Round\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: ABS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Feature\uff1a\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010High Quality:This rear view mirror accessories features Acrylic Convex Mirror with a wide field of view for any viewing angle. Shockproof and anti-fall; weather resistant; long service life and easy to clean.\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\\\n \u3010High Quality:This rear view mirror accessories features Acrylic Convex Mirror with a wide field of view for any viewing angle. Shockproof and anti-fall; weather resistant; long service life and easy to clean.\u3011\\\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\\\n \u3010Easy to Install: Bicycle accessories equipped with the required screws and non-slip gaskets to adjust the gasket according to the size of the handlebar. Installate the bicycle mirrors for handlebars without any tools.\u3011\\\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\\\nMulti-Purpose: suitable for handlebar diameter 22mm-32mm\\\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\\\n \u3010Safer Cycling: No doubt cycling is fun and with the bicycle accessories clear view mirror you can see whats behind you or coming up real fast. These days drivers are distracted on the phone or not paying attention and as cyclist we need to watch out.\u3011\\\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note that the size is manual measurement, there may be errors, please refer to the actual.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S98fc9c52f8e64fffa15002c483580c952.jpeg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S11699d6dc7f84530b134dacd5b0cec7d0.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S687a44216246469289b4f64e96659fb1i.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd4357e0c4db74ceaa44f533b56e29bb47.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S28ab63b96af94746a55fed8caef9afe2L.jpeg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6d9d7c87bf7d48db89c84a90e62e18fey.jpeg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfaef54618d7b463e9abd41c0ce82499dE.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3ba65b7514e74ecbb0bc8a29155d8408I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S15e5bc3489b9499ba52350d84e6a6b3dK.jpeg\",\"style\":{\"width\":944,\"height\":944}}}]}",
+    "subject": "2PCS Bike Mirror Bike Handlebar Rearview Mirror Rotatable And Adjustable Wide Angle Rear View Shockproof Convex Mirror Universal",
+    "evaluation_count": "140",
+    "sales_count": "700+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200076143,
+    "product_id": 1005006464326013,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"ai-description\"><div class=\"origin-part box-sizing\"><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Rotatable and Adjustable :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">These bike mirrors are both rotatable and adjustable, allowing you to customize your rearview for optimal visibility.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Wide Angle Rear View :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">With their wide angle design, these mirrors provide an expansive view behind you, enhancing your safety when cycling.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Shockproof Convex Mirror :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Designed as a shockproof convex mirror, it withstands bumps and vibrations, ensuring clear and stable images at all times.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Universal Design :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The universal design of these mirrors makes them suitable for all types of bike handlebars, enhancing their versatility and convenience.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Durable Material :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Crafted from durable materials, these mirrors are designed to withstand the rigors of daily use, ensuring long-lasting performance.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Origin :</strong></span><span style=\"background-color:rgb(255, 255, 255)\"> Mainland China</span></p><p><br/></p></div></div><div class=\"detailmodule_text\"><p>Lens Curvature Description:Convex</p></div><div class=\"detailmodule_text\"><p>Suitable types: universal fit</p></div><div class=\"detailmodule_text\"><p>Item Shape:Round</p></div><div class=\"detailmodule_text\"><p>Material:ABS</p></div><div class=\"detailmodule_text\"><p>Feature\uff1a</p></div><div class=\"detailmodule_text\"><p>\u3010High Quality:This rear view mirror accessories features Acrylic Convex Mirror with a wide field of view for any viewing angle. Shockproof and anti-fall; weather resistant; long service life and easy to clean.\u3011</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(51, 51, 51)\">\u3010High Quality:This rear view mirror accessories features Acrylic Convex Mirror with a wide field of view for any viewing angle. Shockproof and anti-fall; weather resistant; long service life and easy to clean.\u3011</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(51, 51, 51)\">\u3010Easy to Install: Bicycle accessories equipped with the required screws and non-slip gaskets to adjust the gasket according to the size of the handlebar. Installate the bicycle mirrors for handlebars without any tools.\u3011</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(51, 51, 51)\">Multi-Purpose: suitable for handlebar diameter 22mm-32mm</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(51, 51, 51)\">\u3010Safer Cycling: No doubt cycling is fun and with the bicycle accessories clear view mirror you can see whats behind you or coming up real fast. These days drivers are distracted on the phone or not paying attention and as cyclist we need to watch out.\u3011</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Note:</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Note that the size is manual measurement, there may be errors, please refer to the actual.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S0cfc89d2466541edab4f9239b0844705O.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S537bbe12e76240fb88c8eb6bbf51bb11M.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S0d948ec9e93b4dfeae35f72689597016D.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf401dfec686a4a9f97769f7221e57bb7L.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sdf37f11e766f400da360ee99baba280c6.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S39687707167a4127a4e85642621e2883v.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S903f5e5b9294499d86b36e79c387a408Y.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S948f13ddc6c7428282dfd81e3eddaae82.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa7565886607f4f9c9ade90cc9ff2518fO.jpeg\" slate-data-type=\"image\"/></div><div><br/></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "540431"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 353,
+      "attr_name": "Type",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103809024,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Cool Riders Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155bd17905216507652744",
+  "_trace_id_": "2140d33617905216507645701e1058"
+ }
+}

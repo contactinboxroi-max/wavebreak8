@@ -1,0 +1,165 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#Blue Square",
+      "offer_sale_price": "4.56",
+      "sku_id": "12000047025402596",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.11",
+      "offer_bulk_sale_price": "4.56",
+      "sku_available_stock": 0,
+      "id": "14:200006151#Blue Square",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S2439f27f23e842c0bbde6aabe0d214e3s.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue Square",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#blue",
+      "offer_sale_price": "5.36",
+      "sku_id": "12000040226627781",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.62",
+      "offer_bulk_sale_price": "5.36",
+      "sku_available_stock": 9,
+      "id": "14:200004889#blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S7decadba7c71417497c7f4b73ecdf2a4X.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blue",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7cbf712aa80a46f9a5f61b3a3759185bl.jpg",
+       "ali_member_id": 2672425109,
+       "media_id": 5000472014371,
+       "media_url": "https://video.aliexpress-media.com/play/5000472014371.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S2879512918404d80978d9afcf8921842h.jpg;https://ae01.alicdn.com/kf/S7decadba7c71417497c7f4b73ecdf2a4X.jpg;https://ae01.alicdn.com/kf/S1c7749e05c074aaba4215751053b0d36V.jpg;https://ae01.alicdn.com/kf/S060803fe0f324674a58dc4e3221b9a69R.jpg;https://ae01.alicdn.com/kf/Sb71b00a38d2e4afaab6efec15c5d1e03N.jpg;https://ae01.alicdn.com/kf/Se9e3b944c45e49878ecfac4db6846c96V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 23,
+    "package_height": 6,
+    "package_length": 24,
+    "gross_weight": "0.164",
+    "package_type": false,
+    "product_unit": 100000017
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007314742267,
+    "sub_product_id": "{\"US\":3256807128427515}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa090a049f3e440c891fd260b22c0d80bk.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9fa0524466404a79aeeae01d0340a839r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0977330b47844b87915dff628e8f6bf9p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S36518ac6a302496793d41730bb9be9e9h.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8be229576a3e48ae871778b806d3ecb8Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdb23e370bd7d4a54856da841a37ef0b2S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S742835f328e14f86b90761811163dd3fB.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sebd75b77f3b640cdbaa2abf092aeb1aca.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sefd20413a9f349109057dfb62f043c48M.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5cd34b6585754edb8f8ae1e34aa3b038f.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S971d781aed8b465491009f15a9f773c4c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0eeca3c51e3d4e9497cf6794de8dc016F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdf3fa198ffd947599e195d043c09ce096.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf94cd6d6344c4019a324db5a52704e93M.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0737fd43588b495482da36a69c7793050.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd3ede8106c284f2382612451b98b08958.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4fe5e5f311484eee9e28b479c8f37df3p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3e9650cc9da144a4b0fc7f306957d1ca5.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Tennis Trainer Rebound Ball with String Baseboard Self Study Tennis Dampener Training Tool Exercise Equipment",
+    "evaluation_count": "41",
+    "sales_count": "295",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100005652,
+    "product_id": 1005007314742267,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/Sa090a049f3e440c891fd260b22c0d80bk.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9fa0524466404a79aeeae01d0340a839r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0977330b47844b87915dff628e8f6bf9p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S36518ac6a302496793d41730bb9be9e9h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8be229576a3e48ae871778b806d3ecb8Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdb23e370bd7d4a54856da841a37ef0b2S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S742835f328e14f86b90761811163dd3fB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sebd75b77f3b640cdbaa2abf092aeb1aca.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sefd20413a9f349109057dfb62f043c48M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5cd34b6585754edb8f8ae1e34aa3b038f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S971d781aed8b465491009f15a9f773c4c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0eeca3c51e3d4e9497cf6794de8dc016F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdf3fa198ffd947599e195d043c09ce096.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf94cd6d6344c4019a324db5a52704e93M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0737fd43588b495482da36a69c7793050.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4fe5e5f311484eee9e28b479c8f37df3p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3e9650cc9da144a4b0fc7f306957d1ca5.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Scf52fc5e8bba409a9b02af93a5320d2cv.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa48b4b01d8534accafde7b190f899da0q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdda8d93255774a7e80a8ece9b16147177.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc5420b19e3444e38b01e6c0c6cefe0b40.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb87e3cb66aeb452682635d51fae92fbcT.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2439f27f23e842c0bbde6aabe0d214e3s.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 1153,
+      "attr_value_id": 200012509,
+      "attr_name": "Category",
+      "attr_value": "Training Ball"
+     },
+     {
+      "attr_name_id": 148,
+      "attr_value_id": 351170,
+      "attr_name": "Packaging",
+      "attr_value": "Single Package"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": ":blue"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Package",
+      "attr_value": ":one set"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102735591,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1102732563 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917905224204694558",
+  "_trace_id_": "2151fce817905224204682877e0d4b"
+ }
+}

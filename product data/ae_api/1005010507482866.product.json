@@ -1,0 +1,258 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#Khaki",
+      "offer_sale_price": "9.29",
+      "sku_id": "12000052633689597",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.97",
+      "offer_bulk_sale_price": "9.29",
+      "sku_available_stock": 2,
+      "id": "14:173#Khaki",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sab39d21157464aa0a90a68819a6d2bacE.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Khaki",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "15.03",
+      "sku_id": "12000060106850684",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "30.07",
+      "offer_bulk_sale_price": "15.03",
+      "sku_available_stock": 198,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S988f444d90b14157a6c6cb7eeb3a1433q.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#Coffee Brown",
+      "offer_sale_price": "5.88",
+      "sku_id": "12000052633689596",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.00",
+      "offer_bulk_sale_price": "5.88",
+      "sku_available_stock": 14,
+      "id": "14:365458#Coffee Brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S96289071b78148bb8e91a75702338e835.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Coffee Brown",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "5.87",
+      "sku_id": "12000052633689595",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.97",
+      "offer_bulk_sale_price": "5.87",
+      "sku_available_stock": 10,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4ddc652e064a41f4a63a2dcb8282faafw.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b31efbc27f445df8c0d837243398180Q.jpg",
+       "ali_member_id": 6004060979,
+       "media_id": 5000492074030,
+       "media_url": "https://video.aliexpress-media.com/play/5000492074030.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se0badcf20f214cb394de553a4763b01en.jpg;https://ae01.alicdn.com/kf/S4ddc652e064a41f4a63a2dcb8282faafw.jpg;https://ae01.alicdn.com/kf/S33725b3ede094f26ae488d966b4a1e28L.jpg;https://ae01.alicdn.com/kf/S09b05107c3954375a62a27706ab3f8e6i.jpg;https://ae01.alicdn.com/kf/S0b2877a679054cd7b812c01541330823X.jpg;https://ae01.alicdn.com/kf/Sbd09a8a33b4548a9b13413bf855a4d16v.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 3,
+    "package_length": 55,
+    "gross_weight": "0.121",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010507482866,
+    "sub_product_id": "{\"US\":3256810321168114}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se0badcf20f214cb394de553a4763b01en.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S33725b3ede094f26ae488d966b4a1e28L.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09b05107c3954375a62a27706ab3f8e6i.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbd09a8a33b4548a9b13413bf855a4d16v.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0b2877a679054cd7b812c01541330823X.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Premium Beech Wood 55cm Long Handle Shoe Horn - Magnetic Base No-Bend Shoe Helper for Elderly, Pregnant Women & Lazy Adults",
+    "evaluation_count": "284",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 3221007,
+    "product_id": 1005010507482866,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se0badcf20f214cb394de553a4763b01en.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S33725b3ede094f26ae488d966b4a1e28L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09b05107c3954375a62a27706ab3f8e6i.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbd09a8a33b4548a9b13413bf855a4d16v.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0b2877a679054cd7b812c01541330823X.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 350383,
+      "attr_name": "Material",
+      "attr_value": "Wood"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "C1008"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001248,
+      "attr_name": "Pattern Type",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 100005005,
+      "attr_name": "Item Type",
+      "attr_value": "Shoe Horns"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product Type",
+      "attr_value": "Shoe Horn / Magnetic Shoe Helper / Solid Wood Shoe Puller / Home Shoe Aid"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Length",
+      "attr_value": "55cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Solid Beech Wood"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Key Feature",
+      "attr_value": "Magnetic Base"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function",
+      "attr_value": "Easy Shoe Wearing/Space-Saving Storage/Protect Shoe Shape"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Usage Scene",
+      "attr_value": "Home Use/ Entryway / Bedroom / Shoe Cabinet"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Target User",
+      "attr_value": "Elderly / Pregnant Women / Lazy Adults / People with Back Pai"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Installation Type",
+      "attr_value": "Magnetic Adsorptio/Drill-Free/Wall-Mounted"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105247689,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "ONNESO Home Goods Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d42a17905235639838366",
+  "_trace_id_": "21013cc617905235639801639e0f85"
+ }
+}

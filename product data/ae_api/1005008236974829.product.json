@@ -1,0 +1,199 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:771#Red",
+      "offer_sale_price": "2.59",
+      "sku_id": "12000044330937475",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.75",
+      "offer_bulk_sale_price": "2.59",
+      "sku_available_stock": 1,
+      "id": "14:771#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S000f0065b32e487fa740cce7ab613edaM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#Orange",
+      "offer_sale_price": "2.54",
+      "sku_id": "12000044330937478",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.53",
+      "offer_bulk_sale_price": "2.54",
+      "sku_available_stock": 0,
+      "id": "14:365458#Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S31514f3a2966473282375777b1c53addX.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Colour",
+      "offer_sale_price": "2.63",
+      "sku_id": "12000044330937476",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.85",
+      "offer_bulk_sale_price": "2.63",
+      "sku_available_stock": 3,
+      "id": "14:193#Colour",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdfd6558dcfe74ed0b92bc0e31b5ce2a4f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colour",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Light Blue",
+      "offer_sale_price": "2.56",
+      "sku_id": "12000044330937477",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.57",
+      "offer_bulk_sale_price": "2.56",
+      "sku_available_stock": 0,
+      "id": "14:173#Light Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S3f9789fb559e4395ab498ddf75f91174A.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Light Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S2adf5e5619294f94a2c240e62efc6c509.jpg;https://ae01.alicdn.com/kf/See44f7f783b44626803fab3157aee8816.jpg;https://ae01.alicdn.com/kf/Sa4175b770f2d4e278cd89de646f1a922N.jpg;https://ae01.alicdn.com/kf/S000f0065b32e487fa740cce7ab613edaM.jpg;https://ae01.alicdn.com/kf/Sdfd6558dcfe74ed0b92bc0e31b5ce2a4f.jpg;https://ae01.alicdn.com/kf/S3f9789fb559e4395ab498ddf75f91174A.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 4,
+    "package_length": 11,
+    "gross_weight": "0.073",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008236974829,
+    "sub_product_id": "{\"US\":3256808050660077}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Fabric: Polyester\\nWidth: 1.98 \\\"\u00a0(5cm)\\nLength: 78.74 \\\"\u00a0(200cm)\\nNet weight\uff1a90G\",\"style\":{\"fontSize\":20}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2adf5e5619294f94a2c240e62efc6c509.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See44f7f783b44626803fab3157aee8816.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa4175b770f2d4e278cd89de646f1a922N.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdfd6558dcfe74ed0b92bc0e31b5ce2a4f.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3f9789fb559e4395ab498ddf75f91174A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S000f0065b32e487fa740cce7ab613edaM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S31514f3a2966473282375777b1c53addX.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Travel Luggage Strap Adjustable Password Lock Packing Belt Baggage Secure Lock Anti-theft Luggage Strap Bundling Belt Packing",
+    "evaluation_count": "820",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000523,
+    "product_id": 1005008236974829,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-size:20px\">Fabric: Polyester<br/>Width: 1.98 &quot;\u00a0(5cm)<br/>Length: 78.74 &quot;\u00a0(200cm)<br/>Net weight\uff1a90G</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S2adf5e5619294f94a2c240e62efc6c509.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/See44f7f783b44626803fab3157aee8816.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa4175b770f2d4e278cd89de646f1a922N.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sdfd6558dcfe74ed0b92bc0e31b5ce2a4f.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3f9789fb559e4395ab498ddf75f91174A.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S000f0065b32e487fa740cce7ab613edaM.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S31514f3a2966473282375777b1c53addX.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 20205,
+      "attr_value_id": 48,
+      "attr_name": "Main Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "B382"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001590,
+      "attr_name": "Item Type",
+      "attr_value": "TRAVEL ACCESSORIES"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103712341,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "XOUHAM Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717905232811636372",
+  "_trace_id_": "2140da8b17905232811628714e0f3c"
+ }
+}

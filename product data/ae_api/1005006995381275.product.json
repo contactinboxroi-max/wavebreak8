@@ -1,0 +1,125 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:4#yellow",
+      "offer_sale_price": "3.52",
+      "sku_id": "12000038985587906",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000056764505887,
+      "sku_price": "7.04",
+      "offer_bulk_sale_price": "3.52",
+      "sku_available_stock": 11,
+      "id": "5:4#yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "yellow",
+         "property_value_id": 4,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9b960f455f7043dd9c56451bcceb3aecS.jpeg;https://ae01.alicdn.com/kf/S29e0576eda7e4796a699ae9ecea96818S.jpeg;https://ae01.alicdn.com/kf/S5ea588672aa544ed94a2d6c01d0e3bd7D.jpeg;https://ae01.alicdn.com/kf/Sf2522a40b6904eb3be1a0c77420ac849I.jpeg;https://ae01.alicdn.com/kf/Sc721b80800984a3aabc6cd42c1532aa8S.jpeg;https://ae01.alicdn.com/kf/S922f7d416e384667bca4f708f739aab1M.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 3,
+    "package_length": 22,
+    "gross_weight": "0.100",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006995381275,
+    "sub_product_id": "{\"US\":3256806809066523}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Note: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you! Please allow 1-2cm measuring deviation due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"15-In-1 Multi Use Putty Knife Stainless Steel Paint Scraper Tool Wallpaper Can Opener Cleaning Paint Rollers Home DIY\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"About this item\uff1a\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Tough Scraper\u3011The putty knife scraper features a robust, polished, rustproof stainless-steel blade that resists flexing or bending. It enables you to swiftly and effortlessly remove peeling paint while achieving a smooth, professional finish.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Multi-functional Scraper Tool\u3011The multi-functional putty knife scraper can serve as a planer, straight scraper, screwdriver, roller cleaner, bottle opener, can opener, nail puller, curved scraper, convex scraper, 14mm hex wrench, 10mm hex wrench, and hanging hole. It is an ideal choice for home renovation and professional painters.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Caulk Tool\u3011The blade of this caulk remover tool is extremely sharp, making it safer and more efficient than dull blades when scraping old paint and removing outdated caulk. The paint stripper, crafted from super-strong polished rustproof stainless steel, is easy to clean and resistant to corrosion.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Soft-grip Comfortable Handle\u3011This putty knife features a 4.5-inch two-tone handle with a light and soft grip, designed to prevent hand fatigue during long hours of work.The two-tone handle with a hanging hole is both practical and aesthetically pleasing.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010A Great Help to You\u3011Throughout the entire construction process, it flexibly switches roles: serving as a can opener when applying paint, transforming into a scraper tool when removing damaged paint, and becoming a cleaning scraper when cleaning is needed, helping you efficiently complete every step of the operation.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc151a65058a54aab9c53613d76ef0d87X.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seb9a62a91cae4b26800ac0079969c3f3b.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa4ebd9ee70954253ba80bb71606d1a85I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S48ca8300b9a6472ea11d6c177d2e8e92o.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sffe329427a70403999bc6bf617d79ca7O.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scf029118e8a2444c8ccd2d3a01fb044bN.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "15-In-1 Multi Use Putty Knife Stainless Steel Paint Scraper Tool Wallpaper Can Opener Cleaning Paint Rollers Home DIY",
+    "evaluation_count": "720",
+    "sales_count": "1000+",
+    "sl_related_product_id": 1005011846481049,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 14201605,
+    "product_id": 1005006995381275,
+    "detail": "<p>Note:</p><p>Due to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you! Please allow 1-2cm measuring deviation due to manual measurement.</p><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin:0px 0px 12px;margin-bottom:12px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"detail-desc-decorate-title\">15-In-1 Multi Use Putty Knife Stainless Steel Paint Scraper Tool Wallpaper Can Opener Cleaning Paint Rollers Home DIY</p><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><br/></div></div><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin:0px 0px 12px;margin-bottom:12px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"detail-desc-decorate-title\">About this item\uff1a</p><p style=\"font-size:16px;font-weight:bold;line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\">\u3010Tough Scraper\u3011The putty knife scraper features a robust, polished, rustproof stainless-steel blade that resists flexing or bending. It enables you to swiftly and effortlessly remove peeling paint while achieving a smooth, professional finish.<br/><br/>\u3010Multi-functional Scraper Tool\u3011The multi-functional putty knife scraper can serve as a planer, straight scraper, screwdriver, roller cleaner, bottle opener, can opener, nail puller, curved scraper, convex scraper, 14mm hex wrench, 10mm hex wrench, and hanging hole. It is an ideal choice for home renovation and professional painters.<br/><br/>\u3010Caulk Tool\u3011The blade of this caulk remover tool is extremely sharp, making it safer and more efficient than dull blades when scraping old paint and removing outdated caulk. The paint stripper, crafted from super-strong polished rustproof stainless steel, is easy to clean and resistant to corrosion.<br/><br/>\u3010Soft-grip Comfortable Handle\u3011This putty knife features a 4.5-inch two-tone handle with a light and soft grip, designed to prevent hand fatigue during long hours of work.The two-tone handle with a hanging hole is both practical and aesthetically pleasing.<br/><br/>\u3010A Great Help to You\u3011Throughout the entire construction process, it flexibly switches roles: serving as a can opener when applying paint, transforming into a scraper tool when removing damaged paint, and becoming a cleaning scraper when cleaning is needed, helping you efficiently complete every step of the operation.</p><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><br/></div></div><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_image\"><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sc151a65058a54aab9c53613d76ef0d87X.jpg\" slate-data-type=\"image\"/><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Seb9a62a91cae4b26800ac0079969c3f3b.jpg\" slate-data-type=\"image\"/><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa4ebd9ee70954253ba80bb71606d1a85I.jpg\" slate-data-type=\"image\"/><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S48ca8300b9a6472ea11d6c177d2e8e92o.jpg\" slate-data-type=\"image\"/><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sffe329427a70403999bc6bf617d79ca7O.jpg\" slate-data-type=\"image\"/><img style=\"border:0px;margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Scf029118e8a2444c8ccd2d3a01fb044bN.jpg\" slate-data-type=\"image\"/></div><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 898,
+      "attr_value_id": 124,
+      "attr_name": "Handle Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 201441183,
+      "attr_name": "DIY Supplies",
+      "attr_value": "TiLing"
+     },
+     {
+      "attr_name_id": 418,
+      "attr_value_id": 206,
+      "attr_name": "Blade Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742e9b117905228979448684",
+  "_trace_id_": "2140d36217905228979431631e0ddd"
+ }
+}
