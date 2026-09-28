@@ -141,6 +141,29 @@ def all_active(token):
     return out
 
 
+def traffic(tok, ids, start, end):
+    """{itemId: {"views", "impressions"}} for these listings over start..end (YYYYMMDD, end no
+    later than yesterday). A listing with no traffic reads 0. Raises RuntimeError on a failed
+    read, so a caller can never mistake it for zero traffic. Same query as main()."""
+    mp = L.cfg("EBAY_MARKETPLACE_ID", default="EBAY_US")
+    q = (f"/sell/analytics/v1/traffic_report?dimension=LISTING"
+         f"&filter=marketplace_ids:{{{mp}}},date_range:[{start}..{end}],"
+         f"listing_ids:{{{'|'.join(ids)}}}"
+         f"&metric=LISTING_IMPRESSION_TOTAL,LISTING_VIEWS_TOTAL")
+    ok, resp = L.api("GET", q, tok)
+    if not ok:
+        raise RuntimeError(f"traffic report failed: {str(resp)[:300]}")
+    keys = [m.get("key") for m in resp.get("header", {}).get("metrics", [])]
+    out = {str(i): {"views": 0, "impressions": 0} for i in ids}
+    for rec in resp.get("records", []):
+        iid = str(rec["dimensionValues"][0]["value"])
+        mv = {keys[i]: x.get("value") for i, x in enumerate(rec.get("metricValues", []))
+              if i < len(keys)}
+        out[iid] = {"views": int(mv.get("LISTING_VIEWS_TOTAL") or 0),
+                    "impressions": int(mv.get("LISTING_IMPRESSION_TOTAL") or 0)}
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description="Per-listing traffic + conversion report")
     ap.add_argument("--days", type=int, default=14, help="window size (default 14)")

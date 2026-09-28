@@ -56,6 +56,7 @@ more easily: accuracy wins.
 | Any lane number | `docs/lane-spec-drift.md` first |
 | The feedback badge and seller standing | `docs/account-standing.md` |
 | Traffic, ads, delivery estimate | `docs/traffic.md`, `docs/delivery.md` |
+| Which stage a listing is in (test, fix, keep, end) | `lifecycle.py`; the rule: `docs/owner-decisions.md` TENTH amendment |
 | Facebook and Instagram (goal 7) | `docs/marketing/meta.md` |
 | Buyers outside the US (Canada, Australia, UK, EU) | `docs/international.md`, `intl_screen.py` |
 | Brand, images, video | `docs/brand.md`, `docs/video.md` |

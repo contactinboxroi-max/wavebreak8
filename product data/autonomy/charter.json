@@ -133,6 +133,30 @@
    "plain": "Facebook and Instagram posts go out at least this many minutes apart. It spaces the posts through the day and does not cap how many: the owner sets the number each week by what the batch holds, up to Meta's own daily limit.",
    "source": "docs/owner-decisions.md EIGHTH amendment, 2026-09-28",
    "review_on": "2026-11-15"
+  },
+  "lifecycle_cycle_days": {
+   "value": 28,
+   "plain": "The product life cycle runs in steps of this many days: a new listing's test, and each fix after it. Nothing about a listing changes inside a step, so its result can be read.",
+   "source": "docs/owner-decisions.md TENTH amendment, 2026-09-28",
+   "review_on": "2026-11-15"
+  },
+  "lifecycle_fix_cycles": {
+   "value": 3,
+   "plain": "A listing with no sale gets this many fix steps (one change each). After the last one, with still no sale and no improvement, it is ended, with the owner's yes.",
+   "source": "docs/owner-decisions.md TENTH amendment, 2026-09-28",
+   "review_on": "2026-11-15"
+  },
+  "lifecycle_improve_factor": {
+   "value": 2,
+   "plain": "Improvement, when there is no sale, means the number the last fix aimed at (page views for a price or photo fix, times shown in search for a title or category fix) reached at least this many times its level in the step before. An improving listing gets another fix step instead of ending.",
+   "source": "docs/owner-decisions.md TENTH amendment, 2026-09-28",
+   "review_on": "2026-11-15"
+  },
+  "lifecycle_keep_days": {
+   "value": 56,
+   "plain": "A listing that has sold stays KEEP while it has a sale within this many days. Past that, it goes back to fix steps.",
+   "source": "docs/owner-decisions.md TENTH amendment, 2026-09-28",
+   "review_on": "2026-11-15"
   }
  },
  "freezes": [
