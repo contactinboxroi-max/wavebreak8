@@ -8,6 +8,10 @@ warnings attached to each route. Read the entry for the work at hand, not the wh
 ## Navigation map (READ the target file BEFORE the matching work)
 - Building/repricing/republishing a listing, or ANY eBay error code -> READ `docs/ebay-api.md`
   (do this BEFORE, gotchas prevent account damage) + `docs/building-kits.md` (scripts + pattern).
+  **SINCE 2026-09-28 A NEW PRODUCT STARTS AS A PRODUCT FILE, AND NO NEW BUILDER SCRIPT IS
+  WRITTEN (owner, `docs/owner-decisions.md` ELEVENTH): `python products.py new <key>`, fill it,
+  `python products.py build <key>`; read `product data/products/CONTEXT.md` first.** The rule
+  below is the older one for kits, kept as it was written:
   **A NEW kit STARTS FROM `_templates/` (added 2026-08-16), never from a copy of the last kit's
   builder.** `cp _templates/kit_apply.py <kit>_kit_apply.py` + `cp _templates/kit.json "product
   data/kits/<kit>.json"`; both HARD-EXIT while any `REPLACE-ME` remains. Copying the previous

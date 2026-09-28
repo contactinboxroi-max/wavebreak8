@@ -61,7 +61,7 @@ must stay where they are.
 |---|---|
 | Watch the store (read-only) | `due.py`, `store_status.py`, `verify.py`, `scorecard.py`, `coverage_audit.py`, `video_audit.py`, `order_path_audit.py`, `suppliers.py`, `cred_health.py` |
 | Find products | `demand_scan.py`, `winner_match.py`, `shortlist.py`, `lane_deep.py`, `wide_screen.py`, `cj_screen.py`, `aliexpress_api.py`, `sold_scout.py`, `ctr_scout.py`, `appearance_audit.py` |
-| Build and publish a listing | `_templates/kit_apply.py`, `brand.py`, `compose_video.py`, `video_attach.py`, `promoted_apply.py`, `volume_pricing_apply.py` |
+| Build and publish a listing | `products.py` (a single product; `_templates/kit_apply.py` for a kit), `brand.py`, `compose_video.py`, `video_attach.py`, `promoted_apply.py`, `volume_pricing_apply.py` |
 | Change a live listing | `title_apply.py`, `aspects_apply.py`, `reprice_apply.py`, `promoted_bid_ab.py`, `reskin_apply.py`, `end_listing.py` |
 | Fulfil orders | `new_orders.py`, `order_prep.py`, `order_guard.py`, `fulfillment.json` |
 | Grow | `watchers_prep.py`, `watchers_send.py`, `feedback_prep.py`, the Pinterest scripts |
@@ -266,7 +266,7 @@ The first set, from the current goals:
 | no-loss | supplier part dead | `suppliers.py --live`, then a find-a-replacement work order | read: auto |
 | no-loss | listing under its floor | reprice or end proposal with the numbers | price: ask |
 | feedback-runway | behind pace | daily sourcing batch per `docs/feedback-batch.md`, up to 5 cards | new_listing: batch |
-| feedback-runway | approved card | publish from `_templates/`, promote, volume pricing, `verify.py`, `order_path_audit.py` | runs under the card's yes |
+| feedback-runway | approved card | publish with `products.py build --commit`, promote, volume pricing, `verify.py`, `order_path_audit.py` | runs under the card's yes |
 | feedback-runway | listing 30 days with no sale | end proposal | ask |
 | standing | feedback-ready orders | `feedback_prep.py` (ends in a Seller Hub click, no API) | owner |
 | kits-readout | date reached | calendar obligation, verdict per the rule set in advance | ask |
@@ -669,7 +669,7 @@ said a branch was unmerged when it was fully on master (marked corrected, not de
 2. The 16 kits are refused by the gate for copy, price, promo, gallery and end/republish until
    2026-10-16, even on the unattended MEDIA path. The re-skin that path existed for finished on
    2026-09-19.
-3. A new listing built from `_templates/` cannot `--commit` without an approved card that matches it.
+3. A new listing built from `_templates/` or with `products.py` cannot `--commit` without an approved card that matches it.
 
 **Slice 3, waiting on master.** The daily listing routine (`trig_01FJZmi41amV4ta2hxTvmbpC`) runs
 on master, and none of this is on master yet. Once it is, the routine's step 4 becomes: "Read

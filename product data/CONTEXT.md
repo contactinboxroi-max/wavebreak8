@@ -8,6 +8,7 @@ go. Nothing here is authoritative about a live listing. `listings.json` is.
 | Path | Role | Universe | Read by |
 |---|---|---|---|
 | `kits/` (21 files) | the full research and build record per kit: persona, lane evidence, price ladder, components, copy, and the ready-to-paste registry blocks | leftover after publish | the matching `*_kit_apply.py`, at build time only |
+| `products/` (12 files) | one file per single product since 2026-09-28: IDs, copy, item details, photos, price, honesty bans, parts, evidence (`products/CONTEXT.md`) | **live**: where it shares a field with `listings.json` or `fulfillment.json`, `products.py check` reports any difference | `products.py` (new, import, check, build) |
 | `video_ids.json` | staged videoId per kit, plus style | **live** | `video_guard.py` on EVERY guarded PUT, `video_attach.py`, `video_audit.py` |
 | `promoted_bid_ab.json` | A/B baseline and `lastAction` | **live** | `promoted_bid_ab.py` |
 | `supplier_check_fixtures.json` | stub fixtures for `supplier_check.py --selftest` | test only | `supplier_check.py` |

@@ -238,3 +238,22 @@ decides:** working out the stage is automatic and read-only; every fix follows i
 freeze lifts after 2026-10-16, all 16 kits (57 to 74 days old, no sale) read FIX DUE step 1 at
 once, so 16 fix proposals arrive together and still pass the velocity caps one at a time. Tool:
 `lifecycle.py`; a fix must be recorded with `lifecycle.py fixed` the day it is made.
+**AMENDED AN ELEVENTH TIME 2026-09-28: A NEW PRODUCT STARTS AS A PRODUCT FILE, NOT A BUILDER
+SCRIPT.** Shown a draft (one file per product in `product data/products/`, one shared command
+`products.py` in place of a builder script per listing, proven on the nail liner with 0
+differences against the registry and live eBay), the owner answered "approved, go ahead with 1 to
+3": merge it to master, make new products start as a product file so no new builder scripts are
+written, and retire the 12 old single-product builders. **The rule:** a new product starts with
+`python products.py new <key>` from the stamp `_templates/product.json`, never from another
+product's file, and is published with `python products.py build <key> --commit`, which needs
+the same matching approved card as before and then writes its `listings.json` and
+`fulfillment.json` entries itself. This replaces the "`_templates/` rule for a new listing" named
+in the FOURTH and FIFTH amendments; the reason for that rule (start from a clean stamp, so no
+product inherits another's honesty bans) is unchanged. **UNCHANGED:** the card and its yes, the
+honesty bar, the velocity caps, the freeze. **Found while doing it:** 7 of the 12 old builders
+were behind their live listing (item details and photos added later), so re-running one would
+have deleted those; the 12 products were imported from live eBay into product files and all 12
+check with 0 differences. `products.py build` refuses a live product outright, since a PUT to a
+published offer revises it at once. Deleting or disabling the 12 old builders was blocked by a
+safety check in this session and is left for the owner to allow; until then they stay in place,
+marked "do not run" in `docs/map/processes/CONTEXT.md`. Layout: `product data/products/CONTEXT.md`.

@@ -1,7 +1,8 @@
 # kit images: composed gallery PNGs
 
-One job: hold the own-composed gallery frames a `*_kit_apply.py` uploads to eBay EPS. 44 files.
-Written by the `compose_*_images.py` family, read by the builders and by `video_upload.py`.
+One job: hold the own-composed gallery frames that `products.py build` or a `*_kit_apply.py`
+uploads to eBay EPS.
+Written by the `compose_*_images.py` family, read by the builders, `products.py` and `video_upload.py`.
 
 ## Naming
 

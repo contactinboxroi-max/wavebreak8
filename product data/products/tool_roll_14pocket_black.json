@@ -1,0 +1,112 @@
+{
+  "_note": "ONE product, ONE file. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "tool_roll_14pocket_black",
+  "status": "live",
+  "ebay": {
+    "sku": "TOOL-ROLL-14POCKET",
+    "itemId": "158348214966",
+    "offerId": "279806251011",
+    "categoryId": "42362",
+    "quantity": 3,
+    "supplierMaxDays": 10
+  },
+  "listing": {
+    "title": "14 Pocket Wrench Roll Organizer Bag, Roll Up Tool Storage, Tools Not Included",
+    "descriptionHtml": "<h2>14 Pocket Wrench Roll, Tools Not Included</h2><p>An empty fabric roll with 14 pockets for a set of combination wrenches. Lay it flat to fill it, then roll it up for the toolbox or the truck.</p><ul><li>14 pockets, printed with the metric sizes 8 to 24 mm, smallest to largest</li><li>Rolls up for carrying</li><li>Two holes at the top corners</li><li>Black fabric with red trim</li></ul><p><b>Wrenches are not included. You get the empty roll.</b> The roll is printed with a wrench set design, and the photo that shows wrenches in the pockets only shows how it looks filled.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Roll Up Tool Pouch"
+      ],
+      "Number of Compartments": [
+        "14"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Material": [
+        "Fabric"
+      ],
+      "Country/Region of Manufacture": [
+        "China"
+      ]
+    },
+    "gallery": [
+      {
+        "file": "kit images/tool_roll_hero.png",
+        "slug": "tool-roll-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/kFkAAeSwIRlquQ41/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/tool_roll_value.png",
+        "slug": "tool-roll-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/b-UAAeSwmIRquQ41/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/tool_roll_fit.png",
+        "slug": "tool-roll-fit",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/iAYAAeSwOJNquQ42/$_12.PNG?set_id=880000500F"
+      }
+    ]
+  },
+  "money": {
+    "promotedPct": 0.02,
+    "price": "9.69",
+    "costBeforeTax": 4.3
+  },
+  "honesty": {
+    "banned": [
+      "canvas",
+      "oxford",
+      "600d",
+      "waterproof",
+      "water resistant",
+      "water-resistant",
+      "thickened",
+      "drop forged",
+      "heavy duty",
+      "premium",
+      "professional",
+      "sae",
+      "inch",
+      "55 cm",
+      "21.65",
+      "with wrenches",
+      "wrenches included",
+      "tools included",
+      "set of wrenches included"
+    ],
+    "required": [
+      "tools not included",
+      "wrenches are not included",
+      "empty roll"
+    ],
+    "negated": [],
+    "why": "thin demand for the single roll: the photo-matched seller sold 3 in 56 days the roll is printed like a wrench set, so 'tools not included' is in the title, the copy and the third image the spec says COTTON and Fabric; the gallery's canvas, waterproof and 55 x 35 cm are not repeated"
+  },
+  "parts": [
+    {
+      "name": "14 pocket wrench roll, black with red trim, empty",
+      "supplierUrl": "https://www.aliexpress.us/item/1005011810126437.html",
+      "option": "black",
+      "cost": 2.31,
+      "isChoice": true,
+      "note": "Shop1105002131 Store, 10,000+ sold, rating 4.2 of 5. Choice item. Stock 137 on 2026-09-27."
+    }
+  ],
+  "cartRule": "One Choice cart, one item, $2.31 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "evidence": {
+    "research": "product data/kits/tool_roll_14pocket.json",
+    "card": "8a322476",
+    "summary": "LIVE 2026-09-27 (offer 279806251011). Single product from the daily feedback batch, card 8a322476 (owner: 'Yes 1 and 2'). An empty 14 pocket fabric wrench roll, black with red trim, pockets printed 8 to 24 mm, category 42362 Tool Bags, Belts & Pouches (40 of 40 comps), published on the first attempt"
+  },
+  "migratedFrom": {
+    "builder": "tool_roll_apply.py",
+    "date": "2026-09-28"
+  }
+}

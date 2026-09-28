@@ -45,7 +45,7 @@ Citations: `list.py:209`, `verify.py:347`.
 | Surface | Role |
 |---|---|
 | `verify.py` | read, the price and status check |
-| `reprice_apply.py`, `*_kit_apply.py` | write |
+| `reprice_apply.py`, `*_kit_apply.py`, `products.py build` | write (`products.py` refuses a live product) |
 
 ## See
 

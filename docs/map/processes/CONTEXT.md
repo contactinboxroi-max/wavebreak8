@@ -58,6 +58,15 @@ are the same family: one-shot build records, read by nothing once the listing is
 `kids_snorkel_apply.py` built LIVE listings. Either way, keep them, do not run them, and never
 copy one as the starting point for a new kit (that is what `_templates/` is for).
 
+**The 12 single-product builders are superseded by their product files (2026-09-28).**
+`remote_organizer_apply.py`, `mop_holder_apply.py`, `curtain_lights_apply.py`,
+`fuse_kit_300_apply.py`, `car_seat_gap_filler_apply.py`, `door_draft_stopper_apply.py`,
+`manicure_set_apply.py`, `knife_sharpener_apply.py`, `tool_roll_apply.py`,
+`windshield_wand_apply.py`, `bike_mirror_apply.py` and `nail_liner_apply.py` each built a live
+single product whose file is now `product data/products/<key>.json`. **Do not run them:** 7 of the
+12 are behind their live listing (item details and photos added later by other tools), so a
+`--stage` or `--commit` would put the first-publish copy back and delete those.
+
 **Other ran-once and parked root scripts, named so they are not mistaken for live tools.** Several
 are one-shot helpers that already did their job; a few are parked because the owner never took the
 follow-on step they were built for.

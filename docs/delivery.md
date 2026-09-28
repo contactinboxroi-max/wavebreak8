@@ -139,7 +139,8 @@ sees after any such run.
 template `_templates/kit_apply.py` and the four single-product builders pick shipping with
 `shipping_policy_apply.policy_for(SUPPLIER_MAX_DAYS)` (the fastest of Expedited / Standard whose
 shown latest date covers the supplier's max + 2 days to buy + 3 days margin; `SHOWN_LATEST` holds
-the 19 and 32 read above) and run `check_shown` right after publish, stopping on a FAIL.
+the 19 and 32 read above) and run `check_shown` right after publish, stopping on a FAIL. Since
+2026-09-28 `products.py build` does the same from the product file's `supplierMaxDays`.
 `python shipping_policy_apply.py --selftest` covers the rule. **What still reads
 `EBAY_FULFILLMENT_POLICY_ID`:** the older kit builders and a few other scripts. The owner was
 guided the same night to change that environment value from Economy to Standard (424678066022).

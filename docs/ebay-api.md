@@ -66,7 +66,8 @@ READ THIS before building/repricing/republishing any listing, or when any eBay e
      RE-STAGE, which is routine: aspects live on the inventory_item, so any aspect fix means a
      second `--stage` against an unchanged offer. Fix = diff the live offer against the built body
      and skip the PUT when nothing drifted (pattern in `ski_snowboard_travel_kit_apply.py` step 4, and in
-     `_templates/kit_apply.py` since 2026-09-24, so every new builder inherits it).
+     `_templates/kit_apply.py` since 2026-09-24, so every new builder inherits it, and in `products.py
+     build` since 2026-09-28).
      Skipping a write is strictly safer than sending it. Do NOT "fix" this by recreating the offer.
 - **25101** "Invalid <ShippingPackage>" on publish = do NOT send `packageWeightAndSize` with a
   FLAT_RATE free-ship fulfillment policy ("WB8 Intl Free" 417882274022).
