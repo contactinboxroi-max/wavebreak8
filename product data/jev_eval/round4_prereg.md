@@ -48,3 +48,20 @@ INCONCLUSIVE, not a pass.
 ## What a pass means
 It licenses the OWNER to decide; it decides nothing by itself. A fail leaves Jev as a second
 opinion with the store sentence.
+
+## Result, 2026-09-28: FAIL. Jev stays a logged second opinion; nothing changes.
+Owner labelled all 40 listed rows keep ("Keep: 1-40", `d_labels.json`), so truth is keep on all 171.
+- GUARD: owner overruled the shared Claude-Jev answer on 0 of 10 sampled rows. PASS.
+- Condition 1: 22 disputed rows; Jev right 12 (54.5%), keywords 10. FAIL (bar 2 of 3).
+- Condition 2: confidence right 0.590 (144), wrong 0.197 (27), gap +0.392. PASS.
+- Condition 3: lanes won Jev 1, keywords 2, tied 2. FAIL.
+Claude: 167 of 171 right; the 4 misses were its "unclear" rows (automotive and RV seals), all keep.
+
+Where Jev failed: 25 of its 27 wrong answers were in `hummingbird-wind-chime`, including the exact
+item searched ("Large Hummingbird Wind Chimes Outdoor Garden Decor Black Aluminum Tubes"). 24 of
+the 27 sat under 0.5 confidence; 58 of 171 answers were under 0.5 in all.
+Probable cause, a HYPOTHESIS not tested here: two parts of the setup describe the store as it was.
+`CRITERIA_V2` lists "decorations" as junk (written when every lane was water sports gear), and the
+frozen store sentence says the store sells water sports gear, while it now sells home, kitchen,
+garden and car items. Testing a corrected setup needs fresh lanes, never a re-run of these.
+The sentence was frozen before this was noticed; the owner was told before labelling.
