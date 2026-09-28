@@ -242,6 +242,14 @@ def details(rows):
     return [speed(r, d) for r, d in zip(rows, got) if d]
 
 
+def uniq(rows):
+    """One row per eBay listing (a listing with options comes back once per option), first kept."""
+    first = {}
+    for r in rows:
+        first.setdefault(r["legacyId"], r)
+    return list(first.values())
+
+
 def ebay_photo_search(raw):
     r = requests.post(f"{L.base_url()}/buy/browse/v1/item_summary/search_by_image",
                       params={"limit": 50, "filter": "buyingOptions:{FIXED_PRICE},conditions:{NEW}"},
@@ -445,7 +453,7 @@ def own_photo(r):
     if not raw:
         return
     mine = fps([url])
-    found = [x for x in ebay_photo_search(raw) if x["imageUrls"]]
+    found = uniq([x for x in ebay_photo_search(raw) if x["imageUrls"]])
     fps([x["imageUrls"][0] for x in found])
     found = sorted((x for x in found if distance(fps(x["imageUrls"][:1]), mine) <= SAME),
                    key=lambda x: x["total"])[:COPIES]
@@ -471,13 +479,15 @@ def follow(anchor, lane_rows, text_ids, seed_ids=()):
         return dict(anchor=anchor, error="the listing's photo could not be read")
     anchor_fps = fps(anchor["imageUrls"][:5])
     # Every same-photo listing: from the lane read, and from eBay's photo search.
-    same = {r["itemId"]: r for r in lane_rows
-            if r["itemId"] != anchor["itemId"] and distance(fps(r["imageUrls"][:3]), anchor_fps) <= SAME}
-    found = [r for r in ebay_photo_search(hero) if r["itemId"] not in same and r["itemId"] != anchor["itemId"]]
+    # Keyed by listing number: a listing with options comes back once per option.
+    same = {r["legacyId"]: r for r in lane_rows
+            if r["legacyId"] != anchor["legacyId"] and distance(fps(r["imageUrls"][:3]), anchor_fps) <= SAME}
+    found = [r for r in ebay_photo_search(hero) if r["legacyId"] not in same and r["legacyId"] != anchor["legacyId"]]
+    found = uniq(found)
     fps([r["imageUrls"][0] for r in found if r["imageUrls"]])
     found = sorted((r for r in found if r["imageUrls"] and distance(fps(r["imageUrls"][:1]), anchor_fps) <= SAME),
                    key=lambda r: r["total"])[:COPIES]
-    same.update({r["itemId"]: r for r in details(found)})
+    same.update({r["legacyId"]: r for r in details(found)})
     sellers = [anchor] + sorted(same.values(), key=lambda r: r["total"])
     fast = [r for r in sellers if r.get("fast")]
     price, evidence = round(min(r["total"] for r in fast), 2), compact(fast)
@@ -537,8 +547,8 @@ def evaluate(c):
                 return done(out, t0, "NOT EVALUATED", f"AliExpress item {c['ae']} could not be read")
             hero = fetch(prod["gallery"][0])
             gal = fps(prod["gallery"])
-            found = [r for r in (ebay_photo_search(hero) if hero else [])
-                     if r["imageUrls"] and distance(fps(r["imageUrls"][:1]), gal) <= SAME]
+            found = uniq([r for r in (ebay_photo_search(hero) if hero else [])
+                          if r["imageUrls"] and distance(fps(r["imageUrls"][:1]), gal) <= SAME])
             rows = details(sorted(found, key=lambda r: r["total"])[:COPIES])
             text_ids, seeds = [], (c["ae"],)
         if not rows:
@@ -639,8 +649,10 @@ def line(o, verdict=None, day=None):
     profit = (f"{money(n['worst'])} to {money(n['best'])} at {n['ad']:.0%}, {money(n['worst12'])} to "
               f"{money(n['best12'])} at 12%, at ${b['sells']:.2f}") if n else "-"
     v = verdict or f"{o['verdict']}, {o['reason']}"
-    return (f"{day or today()} | {o['name']} ({o['key']}) | {sup} | {sells} | {cost} | {profit} | "
+    text = (f"{day or today()} | {o['name']} ({o['key']}) | {sup} | {sells} | {cost} | {profit} | "
             f"{v} (scout) | {o['group']} | {b.get('maxDays', 'not read') if b else 'n/a'}")
+    # Titles are other people's text and can carry dash characters; nothing written here may.
+    return re.sub("[\u2013\u2014]", "-", text)
 
 
 def today():
@@ -964,11 +976,13 @@ def selftest():
     want("an option with no stated count is left to the eye", not r["fails"])
     # A logged line is counted by goals.batch_day, and a skip is not.
     import goals as G
-    fail = dict(key="k", name="thing", group="C", verdict="FAIL", reason="closest option: stock 17")
+    fail = dict(key="k", name="thing \u2014 with a dash", group="C", verdict="FAIL", reason="closest option: stock 17")
     skip = dict(fail, key="s", verdict="SKIPPED", reason="none of the 20 eBay listings read has 2 or more")
     lines = [line(fail, day="2026-01-01"), line(skip, day="2026-01-01")]
     want("a FAIL line counts as checked, a SKIPPED one does not", G.batch_day(lines, "2026-01-01") == (1, 0))
-    want("no dash characters in a line", not re.search("[–—]", "".join(lines)))
+    want("no dash characters in a line", not re.search("[\\u2013\\u2014]", "".join(lines)))
+    want("a listing with options counts once", [r["itemId"] for r in uniq([
+        {"legacyId": "1", "itemId": "a"}, {"legacyId": "2", "itemId": "b"}, {"legacyId": "1", "itemId": "c"}])] == ["a", "b"])
     return ok
 
 
