@@ -1,0 +1,141 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "9.46",
+      "sku_id": "12000038858792081",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.29",
+      "offer_bulk_sale_price": "9.46",
+      "sku_available_stock": 6,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S8615e4354ce74411b457b237e7531b7db.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S803068f9ce1d42e1a1c205319cf0cfc6f.jpg",
+       "ali_member_id": 2674968478,
+       "media_id": 5000220664957,
+       "media_url": "https://video.aliexpress-media.com/play/5000220664957.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se42ad41a2d62416aaa648576b5246c59V.jpg;https://ae01.alicdn.com/kf/S8615e4354ce74411b457b237e7531b7db.jpg;https://ae01.alicdn.com/kf/S4b9cadd2799c4fcba861e47c60688263r.jpg;https://ae01.alicdn.com/kf/S065882b64dd84a58bad7c8290bde45b3x.jpg;https://ae01.alicdn.com/kf/S80e557ecf1bc47388175a8b5bd7f87aa9.jpg;https://ae01.alicdn.com/kf/S22b0fece44194bc5bc6ca111df626c0ec.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 2,
+    "package_length": 17,
+    "gross_weight": "0.128",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006958348856,
+    "sub_product_id": "{\"US\":3256806772034104}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se42ad41a2d62416aaa648576b5246c59V.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8c73d293ae9e4c9bbed6aa98b4715c9cR.jpg\",\"style\":{\"width\":1336,\"height\":1782}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S065882b64dd84a58bad7c8290bde45b3x.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S80e557ecf1bc47388175a8b5bd7f87aa9.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S22b0fece44194bc5bc6ca111df626c0ec.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S15781c47496a422ba99550aebd0b1727S.jpg\",\"style\":{\"width\":1340,\"height\":1785}}}]}",
+    "subject": "1pc Circular Can Opener Kitchen Cabinet Bottom Cover Bottle Opener Table Bottom Can Opener",
+    "evaluation_count": "85",
+    "sales_count": "177",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003257,
+    "product_id": 3256806772034104,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se42ad41a2d62416aaa648576b5246c59V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8c73d293ae9e4c9bbed6aa98b4715c9cR.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S065882b64dd84a58bad7c8290bde45b3x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S80e557ecf1bc47388175a8b5bd7f87aa9.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S22b0fece44194bc5bc6ca111df626c0ec.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S15781c47496a422ba99550aebd0b1727S.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 20234,
+      "attr_value_id": 365921,
+      "attr_name": "Metal Type",
+      "attr_value": "Carbon Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007158,
+      "attr_name": "Type",
+      "attr_value": "Openers"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 200009585,
+      "attr_value_id": 1981794053,
+      "attr_name": "Operation Mode",
+      "attr_value": "Manual"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102922866,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Luna Cycling Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e398317906350867312465",
+  "_trace_id_": "2140f88817906350867295548e0ed9"
+ }
+}
