@@ -27,6 +27,7 @@ EXIT CODES, same meaning as store_status.py:
 THE VERDICT WAS CALIBRATED BEFORE IT WAS TRUSTED (2026-09-23), against parts whose fate the
 rendered desktop audit had already established:
     605 ITEM_ID_NOT_FOUND    -> DEAD   IPX8 pouch 3256809762426441, page "can not be found"
+    482 SHIP_TO_COUNTRY_PROHIBITED -> DEAD  swim buoy 3256807159301515 (2026-09-28)
     604 All SKU Unsaleable   -> DEAD   Beach v3 pouch 3256811467458989, "unavailable in your location"
     every option at stock 0  -> DEAD   RFID wallet 3256806851912377, page "no longer available"
                                        (the API still says onSelling; only the stock gives it away)
@@ -104,6 +105,10 @@ def verdict(p, err):
             return DEAD, "item not found (605)", None
         if code == "604":
             return DEAD, "every option unsaleable to the US (604)", None
+        if code == "482":   # SHIP_TO_COUNTRY_PROHIBITED. Calibrated 2026-09-28: the swim buoy
+            # 3256807159301515 read ALIVE (stock 2) on 09-26 and 482 on 09-28, and the same
+            # product was still sold to the US by another store. A refusal to ship, like 604.
+            return DEAD, "will not ship to the US (482)", None
         return UNREADABLE, str(err)[:80], None
     stocks = [s.get("stock") for s in p["skus"]]
     known = [int(s) for s in stocks if str(s).isdigit()]

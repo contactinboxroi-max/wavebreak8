@@ -9,7 +9,13 @@ A replacement found in advance, while nothing is on fire, turns that into one co
     python backups.py                          # OFFLINE: every live part and its backups
     python backups.py add <part> <candidate> [--option TEXT]
                                                # read both through the API, record the backup
+    python backups.py find [<part>]            # search every part without one; records only
+                                               # same-photo matches, reports the rest
     python backups.py swap <part> [<backup>]   # print the exact change, touch nothing
+    python backups.py auto                     # swap each DEAD part whose same-photo backup is
+                                               # ALIVE, through autonomy.authorize (charter dial
+                                               # SUPPLIER_SWAP, 12% floor); the rest are proposals
+    python backups.py undo <new part>          # put back what a swap replaced
     python backups.py swap <part> [<backup>] --commit
                                                # make it (owner yes first: it moves a cost)
 
@@ -128,16 +134,10 @@ def add(part, cand, option):
         return 1
     s = skus[0]
     opts, ferr = A.freight(cand, s["sku_id"], tok)
-    fr = {"error": ferr} if ferr else [
-        {k: o.get(k) for k in ("code", "ship_from_country", "free_shipping", "shipping_fee_cent",
-                               "free_shipping_threshold", "min_delivery_days", "max_delivery_days")}
-        for o in opts[:2]]
     match = photo_match(images(part), images(cand))
     day, _ = clock.today_str()
-    row = {"supplierItem": cand, "supplierUrl": f"https://www.aliexpress.us/item/{cand}.html",
-           "option": s["props"], "skuId": s["sku_id"], "cost": float(s["price"]),
-           "stock": s["stock"], "photoMatch": match, "freight": fr, "read": day,
-           "via": "backups.py add (aliexpress_api product.get + freight.query)"}
+    row = _row(cand, s, opts, ferr, match, day, "backups.py add")
+    fr = row["freight"]
     for _, _, c in hits:
         c["backups"] = [b for b in c.get("backups", []) if b["supplierItem"] != cand] + [row]
     save(FULFILLMENT, ful)
@@ -147,6 +147,147 @@ def add(part, cand, option):
     if perr:
         print(f"   NOTE the part itself did not read ({perr}); photos compared to its last saved read.")
     return 0
+
+
+def pick_option(skus, text):
+    """The one option whose words best match the part's own record, or None when unclear."""
+    if len(skus) == 1:
+        return skus[0]
+    text = text.lower()
+
+    def score(s):
+        words = re.findall(r"[a-z0-9]+", " ".join(map(str, s["props"].values())).lower())
+        return sum(1 for w in set(words) if len(w) > 1 and re.search(rf"\b{re.escape(w)}\b", text))
+    ranked = sorted(skus, key=score, reverse=True)
+    top = score(ranked[0])
+    return ranked[0] if top and score(ranked[1]) < top else None
+
+
+def _read(A, pid, tok, fn="product", *extra):
+    """One API read with one retry on a network error, never raising (see suppliers.read_live)."""
+    import time
+    for attempt in (1, 2):
+        try:
+            time.sleep(0.6)   # the app is rate-limited
+            return getattr(A, fn)(pid, *extra, tok)
+        except Exception as e:
+            err = f"{type(e).__name__}: {e}"
+            time.sleep(3)
+    return None, err
+
+
+def find(only=None, per=6):
+    """Search AliExpress for every live part without a backup and record a SAME-PHOTO one.
+
+    Only `same` is recorded: the same product from another store, found by image file. Anything
+    else needs eyes on the listing, so it is written to the report for a person to judge.
+    """
+    import aliexpress_api as A
+    import clock
+    import scrape
+    import suppliers as S
+    import supplier_search as SS
+    from supplier_audit import canon
+    day, _ = clock.today_str()
+    state = S.load_state()
+    todo = {}
+    for _, _, c in components(load(FULFILLMENT), only):
+        pid = canon(item_id(c["supplierUrl"]))
+        if not c.get("backups") and pid not in todo:
+            todo[pid] = c
+    print(f"FIND  {len(todo)} part(s) without a backup. Only same-photo matches are recorded.\n")
+    tok = A.token()
+    pw, ctx = SS.open_ctx(True)
+    page = ctx.pages[0] if ctx.pages else ctx.new_page()
+    report = {"read": day, "parts": {}}
+    try:
+        for i, (pid, c) in enumerate(todo.items(), 1):
+            title = state.get(pid, {}).get("title") or c["name"]
+            # AliExpress returns NOTHING for a long query (the 8-word anti-fog title read 0 cards
+            # while "anti fog spray" read 60), so words with digits go and it tries 5, then 3.
+            words = [re.sub(r"[^A-Za-z]", "", w) for w in title.split()
+                     if not re.search(r"\d", w)]
+            words = [w for w in words if len(w) > 1]
+            cards, captcha = [], False
+            for n in (5, 3):
+                query = " ".join(words[:n])
+                page.goto(SS.search_url(query), timeout=60000, wait_until="domcontentloaded")
+                for _ in range(20):   # same wait and scroll as supplier_search.main
+                    if scrape.has_captcha(page) or page.query_selector("a[href*='/item/']"):
+                        break
+                    page.wait_for_timeout(1000)
+                page.wait_for_timeout(3000)
+                for _ in range(3):
+                    page.mouse.wheel(0, 1600)
+                    page.wait_for_timeout(900)
+                if scrape.has_captcha(page):
+                    captcha = True
+                    break
+                found = SS.parse_items_json(page.content()) or SS.parse_cards(page)
+                cards = [x for x in found if canon(str(x["id"])) != pid][:per]
+                if cards:
+                    break
+            if captcha:
+                print(f"  CAPTCHA at part {i}. A failed read, not 'nothing found'. Stopping here.")
+                break
+            if not cards:
+                report["parts"][pid] = {"name": c["name"], "query": query, "failed": "0 cards"}
+                print(f"  [{i}/{len(todo)}] {pid}  {c['name'][:40]}: SEARCH READ 0 CARDS, "
+                      "a failed read, not 'nothing found'")
+                continue
+            mine = images(pid)
+            rows, chosen = [], None
+            for x in cards:
+                p, err = _read(A, str(x["id"]), tok)
+                if err:
+                    rows.append({"id": x["id"], "error": str(err)[:60]})
+                    continue
+                m = photo_match(mine, images(str(x["id"])))
+                rows.append({"id": x["id"], "photos": m, "title": (p["title"] or "")[:70],
+                             "orders": x.get("orders")})
+                if m == "same" and chosen is None:
+                    chosen = (str(x["id"]), p)
+            report["parts"][pid] = {"name": c["name"], "query": query, "candidates": rows}
+            if chosen is None:
+                why = "no same-photo candidate" if mine else "the part's own photos were never saved"
+                print(f"  [{i}/{len(todo)}] {pid}  {c['name'][:40]}: {why}")
+                continue
+            cid, p = chosen
+            text = " ".join(str(c.get(k, "")) for k in ("name", "note", "variantPick"))
+            s = pick_option([s for s in p["skus"] if str(s["stock"]) != "0"], text) \
+                if any(str(s["stock"]) != "0" for s in p["skus"]) else None
+            if s is None:
+                report["parts"][pid]["unrecorded"] = f"{cid} same photos, option unclear"
+                print(f"  [{i}/{len(todo)}] {pid}  {c['name'][:40]}: {cid} same photos, "
+                      "but which option we buy is unclear. Left for: backups.py add --option")
+                continue
+            opts, ferr = _read(A, cid, tok, "freight", s["sku_id"])
+            row = _row(cid, s, opts, ferr, "same", day, "backups.py find")
+            ful = load(FULFILLMENT)
+            for _, _, cc in components(ful, pid):
+                cc["backups"] = [b for b in cc.get("backups", []) if b["supplierItem"] != cid] + [row]
+            save(FULFILLMENT, ful)
+            report["parts"][pid]["recorded"] = cid
+            print(f"  [{i}/{len(todo)}] {pid}  {c['name'][:40]}: RECORDED {cid} "
+                  f"{s['props']} ${s['price']} stock {s['stock']}")
+    finally:
+        ctx.close()
+        pw.stop()
+        out = HERE / "product data" / "backup_search.json"
+        out.write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8")
+        print(f"\nEvery candidate read is in {out.relative_to(HERE)}.")
+    return 0
+
+
+def _row(cid, s, opts, ferr, match, day, via):
+    fr = {"error": ferr} if ferr else [
+        {k: o.get(k) for k in ("code", "ship_from_country", "free_shipping", "shipping_fee_cent",
+                               "free_shipping_threshold", "min_delivery_days", "max_delivery_days")}
+        for o in (opts or [])[:2]]
+    return {"supplierItem": cid, "supplierUrl": f"https://www.aliexpress.us/item/{cid}.html",
+            "option": s["props"], "skuId": s["sku_id"], "cost": float(s["price"]),
+            "stock": s["stock"], "photoMatch": match, "freight": fr, "read": day,
+            "via": f"{via} (aliexpress_api product.get + freight.query)"}
 
 
 def show():
@@ -248,7 +389,8 @@ def swap(part, backup, commit):
                          f"re-order it). Pick {b['option']}. Backup read {b['read']}: "
                          f"${b['cost']}, stock {b['stock']}, photos {b['photoMatch']}. "
                          f"Choice not read; the cart is the authority.")
-            c["backups"] = [x for x in c.get("backups", []) if x is not b]
+            c["backups"] = [x for x in c.get("backups", [])
+                            if x["supplierItem"] != b["supplierItem"]]
     if by_hand:
         print("   listings.json NOT changed for (order and listing tiers do not map one to one): "
               + "; ".join(by_hand) + ". Edit costBeforeTax and landed there by hand.")
@@ -267,9 +409,109 @@ def swap(part, backup, commit):
     return 0
 
 
+def margins_after(part, b):
+    """{listing key: lowest net margin across its tiers after swapping to b}, or None per key
+    whose order and listing tiers do not map one to one. verify.py's own fee model."""
+    import verify as V
+    lst = load(LISTINGS)
+    m, live = lst["feesModel"], {str(r["itemId"]): r for r in lst["listings"]}
+    out = {}
+    for prod, tier, c in components(load(FULFILLMENT), part):
+        listing = live[str(prod["itemId"])]
+        tm = tier_map(prod, listing)
+        lt = tm.get(tier.get("tier", "")) if tm else None
+        if lt is None or not lt.get("costBeforeTax"):
+            out[listing["key"]] = None
+            continue
+        cost = lt["costBeforeTax"] + b["cost"] - float(c.get("cost") or 0)
+        landed = cost * lt["landed"] / lt["costBeforeTax"]
+        price = float(lt["price"])
+        net = price - landed - V.fees(price, m, listing.get("promotedPct", m["promotedPct"]))
+        if out.get(listing["key"], 1) is not None:
+            out[listing["key"]] = min(out.get(listing["key"], 1), net / price)
+    return out
+
+
+def auto():
+    """Swap every DEAD part whose same-photo backup is ALIVE, through the autonomy gate.
+
+    The charter dial SUPPLIER_SWAP and the 12% floor decide; a refusal leaves the swap as a
+    proposal with its reason. Records only, never eBay. Undo: backups.py undo <new part>.
+    """
+    import autonomy
+    import clock
+    import journal
+    import suppliers as S
+    from datetime import date
+    from supplier_audit import canon
+    state = S.load_state()
+    today = clock.today()[0] or date.today()
+    done = 0
+    for pid, info in sorted(S.parts()[0].items()):
+        if state.get(pid, {}).get("status") != S.DEAD:
+            continue
+        ready = sorted((b for b in info["backups"].values()
+                        if b["photoMatch"] == "same"
+                        and state.get(canon(b["supplierItem"]), {}).get("status") == S.ALIVE
+                        and (today - date.fromisoformat(state[canon(b["supplierItem"])]["read"]))
+                        .days <= S.STALE_DAYS), key=lambda b: b["cost"])
+        print(f"DEAD {pid}  {info['name'][:50]}")
+        if not ready:
+            print("   PROPOSAL ONLY: no same-photo backup read ALIVE in the last "
+                  f"{S.STALE_DAYS} days. See: python backups.py")
+            continue
+        b = ready[0]
+        margins = margins_after(pid, b)
+        action = f"swap part {pid} -> {b['supplierItem']} (${b['cost']}, photos same)"
+        refusals = []
+        for key, mg in margins.items():
+            if mg is None:
+                refusals.append(f"{key}: order and listing tiers do not map one to one")
+                continue
+            d = autonomy.authorize("SUPPLIER_SWAP", key, action, margin_after=mg,
+                                   reversal=f"python backups.py undo {b['supplierItem']}")
+            if not d.ok:
+                refusals.append(f"{key}: {d.reason}")
+        if refusals:
+            print(f"   PROPOSAL ONLY, needs the owner's yes: {action}")
+            for r in refusals:
+                print(f"   refused: {r}")
+            print(f"   To make it after a yes: python backups.py swap {pid} {b['supplierItem']} --commit")
+            continue
+        swap(pid, b["supplierItem"], True)
+        for key, mg in margins.items():
+            journal.record("SUPPLIER_SWAP", key, action,
+                           f"part read DEAD ({state[pid]['reason']}); backup same photos, "
+                           f"margin after {mg:.1%}", f"python backups.py undo {b['supplierItem']}",
+                           before=pid, after=b["supplierItem"], play="dead-part-swap")
+        print(f"   SWAPPED without a per-swap yes (dial SUPPLIER_SWAP=auto): {action}")
+        done += 1
+    print(f"\n{done} swap(s) made. Each is in the journal and undone by: python backups.py undo <new part>")
+    return 0
+
+
+def undo(new_part):
+    """Put back the supplier a swap replaced, from the component's `replaced` history."""
+    ful = load(FULFILLMENT)
+    hits = list(components(ful, new_part))
+    if not hits or not hits[0][2].get("replaced"):
+        print(f"{new_part} has no swap on record to undo.")
+        return 1
+    old = hits[0][2]["replaced"][-1]
+    oid = item_id(old["supplierUrl"])
+    row = {"supplierItem": oid, "supplierUrl": old["supplierUrl"], "cost": old["cost"],
+           "option": "as before the swap", "stock": None, "photoMatch": "same",
+           "freight": [], "read": old["replaced"], "via": "backups.py undo"}
+    for _, _, c in hits:
+        c["backups"] = [x for x in c.get("backups", []) if x["supplierItem"] != oid] + [row]
+    save(FULFILLMENT, ful)
+    print(f"UNDO: putting {oid} back in place of {new_part}.")
+    return swap(new_part, oid, True)
+
+
 def main():
     ap = argparse.ArgumentParser(description="Checked backup suppliers for every part")
-    ap.add_argument("cmd", nargs="?", choices=["add", "swap"])
+    ap.add_argument("cmd", nargs="?", choices=["add", "swap", "find", "auto", "undo"])
     ap.add_argument("part", nargs="?")
     ap.add_argument("other", nargs="?")
     ap.add_argument("--option", help="text that picks one option, e.g. orange")
@@ -279,6 +521,14 @@ def main():
         if not (a.part and a.other):
             ap.error("add needs <part> <candidate>")
         return add(a.part, a.other, a.option)
+    if a.cmd == "find":
+        return find(a.part)
+    if a.cmd == "auto":
+        return auto()
+    if a.cmd == "undo":
+        if not a.part:
+            ap.error("undo needs <new part>")
+        return undo(a.part)
     if a.cmd == "swap":
         if not a.part:
             ap.error("swap needs <part>")

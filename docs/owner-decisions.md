@@ -204,3 +204,18 @@ pins). Meta is added by the owner's choice alongside Pinterest, not as the answe
 result. **Until the first post** the goal reads the calendar item `meta-first-post`; the Meta
 statistics gauge, the posting tool and the autonomy classes for the two new dials are built when
 the access key exists and can be tested. Playbook: `docs/marketing/meta.md`.
+**AMENDED A NINTH TIME 2026-09-28: DEAD PARTS SWAP TO A SAME-PHOTO BACKUP WITHOUT A PER-SWAP
+YES, AT A 12% FLOOR.** Asked "what should X be" (the lowest margin at which a dead part may swap
+to its backup without asking), the owner chose **12%**, the recommended option, over 15%, "only
+if cost drops" and "always ask". **New charter entry:** dial `SUPPLIER_SWAP` at auto, with no end
+date, so it takes effect when supervision ends (`autonomy.ACTIVATION`, 2026-10-17); until then
+every swap is a proposal. **The conditions, all required:** the part reads DEAD; the backup
+carries the SAME photo files (the same product from another store, so the listing's photos stay
+honest); the backup read ALIVE within 14 days; and every price tier it touches keeps at least
+`autonomous_min_margin` (12%, the existing limit, not a new one) at verify.py's fee model. It
+changes fulfillment.json and listings.json only, never eBay; it is journalled and undone by
+`python backups.py undo <new part>`; daily cap 3. **Stated to the owner before the choice:** 3
+listings are already under 12% (Pro Dive Kit 6.9% and 7.0%, Fuse kit 11.0%, Bike mirror 11.5%),
+so their swaps always ask; and refusing a swap is not free, because a dead part means an order
+that cannot be filled. **Same day:** `suppliers.py` now reads AliExpress error 482
+(SHIP_TO_COUNTRY_PROHIBITED) as DEAD, calibrated on the swim buoy. Tool: `backups.py`.

@@ -182,6 +182,11 @@ CLASSES = {
 
     # Cannot be unsent. Allowed because the damage is bounded BEFORE the send: the
     # honesty gate runs on the drafted text, the margin floor runs on the offer.
+    # Records only: swaps a dead part's supplier and cost in fulfillment.json and listings.json,
+    # never an eBay call. Undone by `backups.py undo`. Owner dial and 12% floor 2026-09-28.
+    "SUPPLIER_SWAP": dict(disposition=AUTO, daily_cap=3, undo=BY_COMMAND,
+                          what="swap a DEAD part to its same-photo backup in the records"),
+
     "MESSAGE":    dict(disposition=AUTO, daily_cap=8, undo=BY_CORRECTION,
                        what="reply to a buyer message"),
     "GROWTH":     dict(disposition=AUTO, daily_cap=1, undo=BY_CORRECTION,
@@ -239,7 +244,7 @@ REACTIVE = ("FULFILMENT", "MESSAGE")
 # floor is mandatory rather than optional. COPY and MEDIA are absent on purpose: a
 # title rewrite costs no margin, and demanding one there would freeze the thinnest
 # listings out of the very changes most likely to fix them.
-MONEY_CLASSES = ("PRICING", "PROMO", "GROWTH")
+MONEY_CLASSES = ("PRICING", "PROMO", "GROWTH", "SUPPLIER_SWAP")
 
 
 # ---------------------------------------------------------------------- the floors
