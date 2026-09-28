@@ -62,12 +62,28 @@ it is the owner's (it accepts Meta's terms); replacing it is `CREDENTIAL`, owner
 user tokens expire after 60 days; a Page token made from a long-lived user token does not, and
 the daily message must say plainly when a read fails rather than go quiet.
 
+## BUILT 2026-09-28: `meta_post.py`
+
+- `python meta_post.py check`: the read-only key check as a command (valid, Page, Instagram,
+  data-access date).
+- `plan` runs every gate on `product data/meta_batch.json` and `plan --propose` makes one
+  SOCIAL_POST card per post; the owner's one reply approves them. A SOCIAL_POST card's yes lasts
+  to the day after its own slot (`tickets.approve`), not 3 days, so a week's batch stays covered.
+- `due --commit` posts at most ONE approved post whose time has come, to both accounts, after
+  every gate (card, freeze, the product's own bans, price on file, no dashes, the 60-minute gap,
+  the 3-a-day cap, Instagram's own quota read from Meta), reads both back, then records
+  `product data/meta_posted.json`, the journal and the card. A routine runs it at each slot.
+- Undo: `delete <n>` removes the Facebook post; Instagram has no API delete, so the owner
+  removes that one by hand.
+- Week 1 is photo posts: none of the 12 singles has real footage on file, and the charter allows
+  photo posts for products without it. Its test is time of day (`brand_ab.json`,
+  `meta-time-of-day-2026-09`).
+
 ## NOT BUILT YET, on purpose
 
-Nothing below exists until the key exists and can be tested, so none of it is written blind:
-- the read-only check as a command (done once by hand on 2026-09-28, above), so `inbox.py` can
-  say when the key stops working;
-- the posting tool, and `autonomy.CLASSES` entries for `SOCIAL_POST` and `COMMENT_REPLY`;
+- `inbox.py` running `meta_post.py check`, so the daily message says when the key stops working;
+- `autonomy.CLASSES` entries for `SOCIAL_POST` and `COMMENT_REPLY` (posting runs on the owner's
+  cards, not on autonomy);
 - the Meta statistics gauge (clicks, views, the 14-day measuring period, the 28-day rule). Until
   the first post, goal 7 reads the calendar item `meta-first-post`;
 - a tall Reels mode in `compose_video.py`. The listing videos are 1280x720; Reels are 1080x1920.

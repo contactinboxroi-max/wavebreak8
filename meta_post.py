@@ -1,0 +1,329 @@
+#!/usr/bin/env python3
+"""meta_post.py - post the owner's approved weekly batch to the Wavebreak8 Facebook Page and the
+wavebreak8 Instagram (charter goal 7, dial SOCIAL_POST: batch). Playbook: docs/marketing/meta.md.
+
+One "post" is one product photo with one caption, sent to BOTH accounts: a Facebook photo post
+whose caption carries the eBay link (clickable there), and an Instagram image post whose caption
+points to the bio link (Instagram captions do not make links clickable).
+
+    python meta_post.py check            # read-only: is the key valid, what can it reach
+    python meta_post.py plan             # the batch in product data/meta_batch.json, every gate run
+    python meta_post.py plan --propose   # the same, then one SOCIAL_POST card per post
+    python meta_post.py due              # DRY RUN: the post that would go out now, if any
+    python meta_post.py due --commit     # posts at most ONE approved post whose time has come
+    python meta_post.py delete <n>       # deletes post n on Facebook; Instagram has no API delete
+    python meta_post.py --selftest
+
+EVERY GATE RUNS BEFORE ANY SEND, and a failed gate stops the run with nothing posted:
+  - an approved, unexpired card for exactly this post (key, time, caption, photo), tickets.py;
+  - the kits freeze (charter.frozen on SOCIAL_POST);
+  - the caption: no word the product's own record bans, no global ban, no en or em dash, the
+    price in the caption equal to the price on file, the eBay link to the product's own item;
+  - at least social_post_min_gap_minutes since the last post, at most social_posts_max_per_day
+    in one UTC day (both charter limits), and Instagram's own publishing quota read from Meta.
+Posted records go to product data/meta_posted.json and the journal. Commit both to master.
+"""
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+from pathlib import Path
+
+import charter
+
+HERE = Path(__file__).parent
+BATCH = HERE / "product data" / "meta_batch.json"
+POSTED = HERE / "product data" / "meta_posted.json"
+PRODUCTS = HERE / "product data" / "products"
+GRAPH = "https://graph.facebook.com/v21.0/"
+PAGE_ID = "995117643693711"          # Wavebreak8, read 2026-09-28 (docs/marketing/meta.md)
+IG_ID = "17841445624740969"          # wavebreak8
+DASHES = ("\u2013", "\u2014")
+
+
+class Stop(Exception):
+    """A gate failed. Nothing was sent."""
+
+
+# ------------------------------------------------------------------------- records
+
+def product(key):
+    p = json.loads((PRODUCTS / f"{key}.json").read_text(encoding="utf-8"))
+    if p.get("status") != "live":
+        raise Stop(f"{key} is not live")
+    return p
+
+
+def photo(p):
+    """The listing's first photo as eBay's full-size JPEG (Instagram takes JPEG only)."""
+    return p["listing"]["gallery"][0]["url"].split("$_")[0] + "$_57.JPG"
+
+
+def link(p):
+    return f"https://www.ebay.com/itm/{p['ebay']['itemId']}"
+
+
+def load(path, empty):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else empty
+
+
+def posted():
+    return load(POSTED, {"posts": []})["posts"]
+
+
+def when(s):
+    return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+# --------------------------------------------------------------------------- gates
+
+def caption_problems(post, p):
+    """Everything wrong with this caption for this product. Empty means it may go out."""
+    import autonomy
+    text = post["caption"]
+    low = f" {text.lower()} "
+    out = [f"banned for {post['key']}: {w!r}" for w in p["honesty"]["banned"] if w.lower() in low]
+    out += [f"banned: {pat!r} ({why})" for pat, why in autonomy.copy_violations(text, post["key"])]
+    out += ["an en or em dash" for d in DASHES if d in text]
+    prices = re.findall(r"\$(\d+\.\d\d)", text)
+    if prices != [f"{float(p['money']['price']):.2f}"]:
+        out.append(f"price in caption {prices} is not the price on file ${p['money']['price']}")
+    return out
+
+
+def schedule_problems(at, history, gap_min, per_day):
+    """Gap since the last post and the day's count, both from the posted record."""
+    out = []
+    times = sorted(when(h["at"]) for h in history)
+    if times and at - times[-1] < dt.timedelta(minutes=gap_min):
+        out.append(f"last post {times[-1]:%H:%M} UTC is under {gap_min} minutes ago")
+    if sum(t.date() == at.date() for t in times) >= per_day:
+        out.append(f"already {per_day} posts on {at.date()} (UTC)")
+    return out
+
+
+def gates(post, now, history, need_card=True):
+    """(product, card) or raise Stop naming every failed gate."""
+    p = product(post["key"])
+    problems = []
+    if charter.frozen(post["key"], "SOCIAL_POST"):
+        problems.append(f"{post['key']} is frozen for SOCIAL_POST")
+    if charter.dial("SOCIAL_POST")[0] == "never":
+        problems.append("the SOCIAL_POST dial reads never")
+    if post.get("image") != photo(p):
+        problems.append("the photo is not the listing's first photo")
+    problems += caption_problems(post, p)
+    problems += schedule_problems(now, history, charter.limit("social_post_min_gap_minutes"),
+                                  charter.limit("social_posts_max_per_day"))
+    card = None
+    if need_card:
+        import tickets
+        try:
+            card = tickets.check("SOCIAL_POST", post["key"], **card_fields(post))
+        except tickets.TicketError as e:
+            problems.append(str(e))
+    if problems:
+        raise Stop(f"post {post['n']} {post['key']}: " + "; ".join(problems))
+    return p, card
+
+
+def card_fields(post):
+    return {"when": post["when"], "caption": post["caption"], "image": post["image"]}
+
+
+# ------------------------------------------------------------------------------ Meta
+
+def token():
+    t = os.environ.get("META_PAGE_TOKEN")
+    if not t:
+        raise Stop("META_PAGE_TOKEN is not in this environment")
+    return t
+
+
+def call(method, path, **params):
+    import requests
+    params["access_token"] = token()
+    r = requests.request(method, GRAPH + path, params=params if method == "GET" else None,
+                         data=None if method == "GET" else params, timeout=60)
+    body = r.json() if r.content else {}
+    if r.status_code >= 400 or "error" in body:
+        raise RuntimeError(f"Meta {method} {path}: {(body.get('error') or {}).get('message') or r.status_code}")
+    return body
+
+
+def ig_quota():
+    """(used, allowed) Instagram posts in the last 24 hours, from Meta itself."""
+    d = (call("GET", f"{IG_ID}/content_publishing_limit", fields="quota_usage,config")
+         .get("data") or [{}])[0]
+    return int(d.get("quota_usage") or 0), int((d.get("config") or {}).get("quota_total") or 0)
+
+
+def send(post, p):
+    """Facebook first, then Instagram. Returns the record, read back from Meta."""
+    fb = call("POST", f"{PAGE_ID}/photos", url=post["image"],
+              caption=f"{post['caption']}\n\nOn eBay: {link(p)}")
+    fb_id = fb.get("post_id") or fb["id"]
+    ig = call("POST", f"{IG_ID}/media", image_url=post["image"],
+              caption=f"{post['caption']}\n\nLink in bio: wavebreak8 on eBay.")
+    for _ in range(30):     # the container must finish before it can publish
+        if call("GET", ig["id"], fields="status_code").get("status_code") == "FINISHED":
+            break
+        time.sleep(5)
+    else:
+        raise RuntimeError(f"Instagram container {ig['id']} never finished; Facebook post {fb_id} IS live")
+    ig_id = call("POST", f"{IG_ID}/media_publish", creation_id=ig["id"])["id"]
+    fb_url = call("GET", fb_id, fields="permalink_url").get("permalink_url")
+    ig_url = call("GET", ig_id, fields="permalink").get("permalink")
+    if not (fb_url and ig_url):
+        raise RuntimeError(f"read-back failed: facebook {fb_url}, instagram {ig_url}")
+    return {"n": post["n"], "key": post["key"], "at": dt.datetime.now(dt.timezone.utc).isoformat(),
+            "tests": post.get("tests"), "facebook": {"id": fb_id, "url": fb_url},
+            "instagram": {"id": ig_id, "url": ig_url}}
+
+
+# -------------------------------------------------------------------------- commands
+
+def cmd_check():
+    d = call("GET", "debug_token", input_token=token()).get("data") or {}
+    me = call("GET", "me", fields="id,name,instagram_business_account{id,username,media_count}")
+    ig = me.get("instagram_business_account") or {}
+    left = dt.datetime.fromtimestamp(d.get("data_access_expires_at") or 0, dt.timezone.utc)
+    ok = d.get("is_valid") and me.get("id") == PAGE_ID and ig.get("id") == IG_ID
+    print(f"META KEY {'valid' if ok else 'NOT USABLE'}: page {me.get('name')} {me.get('id')}, "
+          f"instagram {ig.get('username')} ({ig.get('media_count')} posts), "
+          f"data access until {left:%Y-%m-%d}")
+    return 0 if ok else 1
+
+
+def cmd_plan(propose):
+    b = load(BATCH, None)
+    if not b:
+        raise Stop(f"no batch at {BATCH.relative_to(HERE)}")
+    posts = sorted(b["posts"], key=lambda x: x["when"])
+    sim, bad = list(posted()), []
+    for post in posts:
+        at = when(post["when"])
+        try:
+            p, _ = gates(post, at, sim, need_card=False)
+        except Stop as e:
+            bad.append(str(e))
+            continue
+        sim.append({"at": post["when"]})
+        print(f"[{post['n']}] {at:%a %d %b %H:%M} UTC  {post['key']}  tests: {post.get('tests')}\n"
+              f"    {post['caption']}\n    photo {post['image']}\n    link  {link(p)}")
+    if bad:
+        print("\nREFUSED:\n  " + "\n  ".join(bad))
+        return 1
+    print(f"\n{len(posts)} posts, every gate passed.")
+    if propose:
+        import tickets
+        for post in posts:
+            c = tickets.propose("SOCIAL_POST", post["key"], card_fields(post),
+                                f"post {post['n']}, {post['when']}, tests {post.get('tests')}")
+            print(f"card {c['id']} for post {post['n']}")
+    return 0
+
+
+def cmd_due(commit):
+    b = load(BATCH, {"posts": []})
+    now = dt.datetime.now(dt.timezone.utc)
+    done = {h["n"] for h in posted() if h.get("batch") == b.get("id")}
+    ready = [x for x in sorted(b["posts"], key=lambda x: x["when"])
+             if x["n"] not in done and when(x["when"]) <= now]
+    if not ready:
+        print("Nothing due.")
+        return 0
+    post = ready[0]
+    p, card = gates(post, now, posted())
+    used, allowed = ig_quota()
+    if allowed and used >= allowed:
+        raise Stop(f"Instagram quota used: {used} of {allowed} in 24 hours")
+    print(f"DUE post {post['n']} {post['key']} (card {card['id']}, {len(ready) - 1} more due after it)")
+    if not commit:
+        print("DRY RUN. Nothing sent.")
+        return 0
+    import journal
+    import tickets
+    rec = dict(send(post, p), batch=b.get("id"), card=card["id"])
+    data = load(POSTED, {"posts": []})
+    data["posts"].append(rec)
+    POSTED.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
+    tickets.redeem(card["id"])
+    journal.record("SOCIAL_POST", post["key"], f"posted batch {b.get('id')} post {post['n']}",
+                   f"owner-approved weekly batch, card {card['id']}",
+                   f"python meta_post.py delete {post['n']}  (Facebook only; Instagram by hand)",
+                   after=rec, metric="meta_clicks", window_days=14, play=post.get("tests"))
+    print(f"POSTED {rec['facebook']['url']}\n       {rec['instagram']['url']}")
+    print("Commit product data/meta_posted.json, tickets.jsonl and the journal to master.")
+    return 0
+
+
+def cmd_delete(n):
+    data = load(POSTED, {"posts": []})
+    rec = next((h for h in data["posts"] if str(h["n"]) == str(n) and not h.get("deleted")), None)
+    if not rec:
+        raise Stop(f"no live post {n} on record")
+    call("DELETE", rec["facebook"]["id"])
+    rec["deleted"] = dt.datetime.now(dt.timezone.utc).isoformat()
+    POSTED.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
+    print(f"Deleted the Facebook post. Instagram has no API delete: remove {rec['instagram']['url']} by hand.")
+    return 0
+
+
+def selftest():
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    p = product("remote-organizer-4")
+    good = {"n": 1, "key": "remote-organizer-4", "image": photo(p), "when": "2026-09-29T15:00:00Z",
+            "caption": "Four remotes, one spot. Remotes not included. $7.99 on eBay."}
+    want("a clean caption at the price on file passes", caption_problems(good, p) == [])
+    want("a word the product bans is caught",
+         any("white" in x for x in caption_problems(dict(good, caption="White. $7.99"), p)))
+    want("a wrong price is caught", caption_problems(dict(good, caption="Remotes. $6.99"), p) != [])
+    want("an em dash is caught",
+         "an en or em dash" in caption_problems(dict(good, caption="One spot \u2014 $7.99"), p))
+    at = dt.datetime(2026, 9, 29, 15, tzinfo=dt.timezone.utc)
+    hist = [{"at": "2026-09-29T14:30:00+00:00"}]
+    want("30 minutes after the last post is refused", schedule_problems(at, hist, 60, 3) != [])
+    want("61 minutes after is fine",
+         schedule_problems(at, [{"at": "2026-09-29T13:59:00+00:00"}], 60, 3) == [])
+    three = [{"at": f"2026-09-29T0{h}:00:00+00:00"} for h in (1, 3, 5)]
+    want("a fourth post in one day is refused", schedule_problems(at, three, 60, 3) != [])
+    want("the photo is the listing's first photo as a JPEG", photo(p).endswith("$_57.JPG"))
+    try:
+        gates(good, at, [], need_card=True)
+        want("no approved card means no post", False)
+    except Stop as e:
+        want("no approved card means no post", "card" in str(e))
+    return ok
+
+
+def main():
+    a = sys.argv[1:]
+    try:
+        if "--selftest" in a:
+            return 0 if selftest() else 1
+        if a[:1] == ["check"]:
+            return cmd_check()
+        if a[:1] == ["plan"]:
+            return cmd_plan("--propose" in a)
+        if a[:1] == ["due"]:
+            return cmd_due("--commit" in a)
+        if a[:1] == ["delete"] and len(a) > 1:
+            return cmd_delete(a[1])
+    except (Stop, RuntimeError) as e:
+        print(f"STOPPED: {e}")
+        return 1
+    print(__doc__)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

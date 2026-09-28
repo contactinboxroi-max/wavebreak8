@@ -142,8 +142,11 @@ def approve(cid, quote):
         raise TicketError(f"card {cid} is {c['state'] if c else 'unknown'}, not waiting for a yes")
     if not str(quote or "").strip():
         raise TicketError("an approval records the owner's own words; none were given")
+    expires = today + dt.timedelta(days=TICKET_DAYS)
+    if c["kind"] == "SOCIAL_POST":   # a weekly batch: each post's yes lasts to the day after its slot
+        expires = max(expires, dt.date.fromisoformat(c["fields"]["when"][:10]) + dt.timedelta(days=1))
     return _append({"type": "approve", "card": cid, "quote": quote, "date": today.isoformat(),
-                    "expires": (today + dt.timedelta(days=TICKET_DAYS)).isoformat()})
+                    "expires": expires.isoformat()})
 
 
 def void(cid, reason):

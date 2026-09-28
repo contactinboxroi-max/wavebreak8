@@ -82,6 +82,41 @@
       "outcome": "Sea glass (palette C) chosen 2026-09-19 from six colour directions, by eye, on brand_directions.py C_colour.png. NOT tested.",
       "why_not_tested": "The owner saw the six side by side and picked. Running a test would have cost six weeks to answer a question that a single look settled, and the answer would have been weaker evidence than the look, because a palette preference at this traffic is not measurable. Both earlier palettes stay implemented in brand.py, so a future swap is one constant.",
       "results": null
+    },
+    {
+      "id": "meta-time-of-day-2026-09",
+      "status": "REGISTERED",
+      "surface": "facebook and instagram",
+      "registeredOn": "2026-09-28",
+      "readAfter": "2026-10-19",
+      "readRule": "14 days after the last week 1 post (2026-10-05), the end of goal 7's measuring period.",
+      "question": "Do posts at 9pm Eastern earn more clicks through to eBay per view than posts at 11am Eastern?",
+      "one_variable": "THE POSTING TIME ONLY. Every post is one product photo and one caption to both accounts; each product is posted once, alternating morning and evening (product data/meta_batch.json, batch meta-2026-09-29).",
+      "arms": [
+        "morning",
+        "evening"
+      ],
+      "arm_meaning": {
+        "morning": "15:00 UTC, 11am Eastern, 8am Pacific",
+        "evening": "01:00 UTC, 9pm Eastern, 6pm Pacific"
+      },
+      "primary_metric": "clicks through to eBay per view, pooled per arm, Facebook and Instagram read separately",
+      "win_rule": "An arm wins only if its pooled clicks per view is at least 1.5 times the other's. Each product is in one arm only, so product and time are mixed: a win is a lead to repeat with the arms swapped, not a finding.",
+      "kill_condition": "Under 10 clicks in total at the read: report NOT ENOUGH EXPOSURE, name no winner, and swap the arms in the next batch.",
+      "listing_set": [
+        "remote-organizer-4",
+        "curtain-lights-100",
+        "knife_sharpener_4stage_red",
+        "manicure_set_18pc_green",
+        "car_seat_gap_filler_2pc_black",
+        "mop-holder-6",
+        "nail_liner_brush_5pc_pink",
+        "fuse-kit-300",
+        "door_draft_stopper_36in_black",
+        "windshield_wand_4pad_blue",
+        "tool_roll_14pocket_black",
+        "bike_mirror_2pack_black"
+      ]
     }
   ],
 
