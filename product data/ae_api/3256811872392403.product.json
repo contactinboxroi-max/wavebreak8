@@ -1,0 +1,204 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:173#2PCS Brown",
+      "offer_sale_price": "3.84",
+      "sku_id": "12000057416372883",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000044574386783,
+      "sku_price": "7.69",
+      "offer_bulk_sale_price": "3.84",
+      "sku_available_stock": 383,
+      "id": "200000182:173#2PCS Brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S13016d8df1b849d580d5b4f9a371fa23n.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "2PCS Brown",
+         "property_value_id": 173,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:10#2PCS Black",
+      "offer_sale_price": "2.90",
+      "sku_id": "12000057416372884",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000044574386781,
+      "sku_price": "5.80",
+      "offer_bulk_sale_price": "2.90",
+      "sku_available_stock": 15,
+      "id": "200000182:10#2PCS Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S139dcf6f13a84cba925a7e2f1b9473518.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "2PCS Black",
+         "property_value_id": 10,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:29#2PCS Beige",
+      "offer_sale_price": "3.85",
+      "sku_id": "12000060780722348",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000044574386782,
+      "sku_price": "7.70",
+      "offer_bulk_sale_price": "3.85",
+      "sku_available_stock": 2,
+      "id": "200000182:29#2PCS Beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa9b943e174de4bce95b8739975185980o.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "2PCS Beige",
+         "property_value_id": 29,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:175#2PCS Red",
+      "offer_sale_price": "3.78",
+      "sku_id": "12000057416372886",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000044574386784,
+      "sku_price": "7.56",
+      "offer_bulk_sale_price": "3.78",
+      "sku_available_stock": 1,
+      "id": "200000182:175#2PCS Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa4551454be00478db15b24ad950746b82.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "2PCS Red",
+         "property_value_id": 175,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sff6595fc41fa47c69b927ef59da51bae3.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000127276759,
+       "media_url": "https://video.aliexpress-media.com/play/5000127276759.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3752852606ed4267a8515646ae1e80b2X.jpg;https://ae01.alicdn.com/kf/S8f992ad3375a4fa58bb45c72fa7107b09.jpg;https://ae01.alicdn.com/kf/S414d5e7f6b5345f784ef325577a1a0cft.jpg;https://ae01.alicdn.com/kf/Sdff18d6416054d868aa4f76329337cd7E.jpg;https://ae01.alicdn.com/kf/Sddf007c7a9204c969f58a61df2e595fdu.jpg;https://ae01.alicdn.com/kf/Sbd047d8834c745f7ad59f6bce15bdfc9R.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 4,
+    "package_length": 39,
+    "gross_weight": "0.117",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012058707155,
+    "sub_product_id": "{\"US\":3256811872392403}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Please carefully review the following content to confirm whether your car is suitable for installation\",\"style\":{\"fontWeight\":\"bold\",\"align\":\"center\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8f992ad3375a4fa58bb45c72fa7107b09.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf27f085d67964640a04368f2181a84127.png\",\"style\":{\"width\":1000,\"height\":382}}},{\"type\":\"text\",\"data\":{\"content\":\"Cannot be larger than 3cm\",\"style\":{\"align\":\"center\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If it is larger than 3cm, the product cannot be fixed and will fall directly.\",\"style\":{\"align\":\"center\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Not less than 2.3cm\",\"style\":{\"align\":\"center\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If it is less than 2.3cm, the storage groove will be squeezed, making it impossible to place items.\",\"style\":{\"fontWeight\":\"bold\",\"align\":\"center\",\"color\":\"#ff0000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Install on the reverse side\",\"style\":{\"align\":\"center\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\uff08But if you don\u2019t need a groove for placing items, you can place the product with the bottom facing up, and it can be used normally. The rendering is as follows. If the width of your seat gap is less than 2.5cm, and you don\u2019t need a groove for placing items , then you can buy with confidence, the renderings are as follows\uff09\",\"style\":{\"align\":\"center\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3d455b77c3f6400891fb5d1007e6648aD.jpg\",\"style\":{\"width\":1000,\"height\":484}}},{\"type\":\"text\",\"data\":{\"content\":\"There are 4 colors to choose from. The pictures are all real shots and the colors have not been modified in any way.\",\"style\":{\"align\":\"center\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2b57599739349c49ce4b815bd5ab8c5O.png\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7089d94f2ae4e6cbcb5025c82383538W.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se8fe81fa906c4d17af0e0592d022e2e13.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa412add8e35a4d1c9768ce5c5a69438dH.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Package quantity: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 Set (1PC Left and 1PC Right)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2b48a0a6a1d242e48956ee1c5a3ec65eU.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5f9940b17b4445d6987dc6fee29a8885a.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seaf481246a7a4dd9892d3828a4908cdeq.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S846e6b70578044ee8d3823d8427bab989.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saadb07880d824150abd1f318249e88a9m.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S55fea35ecac54caf998d053607cd5c665.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se820e25d3d534c039a37b38fbd539df9y.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S397d3ba7abf941bb99cbb1310a17e5b3W.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}}]}",
+    "subject": "1 Pair Universal Car Seat Gap Plug Strip Side Seam Car Gap Filler Leak Proof Seat Gap Storage Organizer Interior Decoration",
+    "evaluation_count": "1053",
+    "sales_count": "700+",
+    "sl_related_product_id": 1005008310892821,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 202177804,
+    "product_id": 3256811872392403,
+    "detail": "<p style=\"text-align:center\" align=\"center\"><strong><span style=\"font-size:26px\">Please carefully review the following content to confirm whether your </span></strong></p><p><br/></p><p style=\"text-align:center\" align=\"center\"><strong><span style=\"font-size:26px\">car is suitable for installation</span></strong><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8f992ad3375a4fa58bb45c72fa7107b09.jpg\" slate-data-type=\"image\"/></p><p><br/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf27f085d67964640a04368f2181a84127.png\" slate-data-type=\"image\"/></p><p><br/></p><p style=\"text-align:center\" align=\"center\"><span style=\"font-size:26px\"><strong>Cannot be larger than 3cm</strong></span></p><p><br/></p><p style=\"text-align:center\" align=\"center\">If it is larger than 3cm, the product cannot be fixed and will fall directly.</p><p><br/></p><p style=\"text-align:center\" align=\"center\"><strong><span style=\"font-size:26px\">Not less than 2.3cm</span></strong></p><p><br/></p><p style=\"text-align:center\" align=\"center\">If it is less than 2.3cm, the storage groove will be squeezed, making it impossible to place items.</p><p><br/></p><p>\uff08But if you don\u2019t need a groove for placing items, you can place the product with the bottom facing up, and it can be used normally. The rendering is as follows. If the width of your seat gap is less than 2.5cm, and you don\u2019t need a groove for placing items , then you can buy with confidence, the renderings are as follows\uff09</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3d455b77c3f6400891fb5d1007e6648aD.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S54fcf129fc6a4057b0683aed29f06b31b.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 202607823,
+      "attr_name": "Type",
+      "attr_value": "Seat Crevice Storage Box / Bag"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "EVA"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217905869165393288",
+  "_trace_id_": "2151fca717905869165396488e0cfc"
+ }
+}

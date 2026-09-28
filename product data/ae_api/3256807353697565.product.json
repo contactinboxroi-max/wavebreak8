@@ -1,0 +1,166 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361386;14:193",
+      "offer_sale_price": "1.83",
+      "sku_id": "12000041212000389",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060445247681,
+      "sku_price": "3.65",
+      "offer_bulk_sale_price": "1.83",
+      "sku_available_stock": 3,
+      "id": "5:361386;14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Se7dd78ecf720472b8ad2f5b009e79a86a.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386;14:10",
+      "offer_sale_price": "0.99",
+      "sku_id": "12000041212000390",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060445247682,
+      "sku_price": "1.98",
+      "offer_bulk_sale_price": "0.99",
+      "sku_available_stock": 32,
+      "id": "5:361386;14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S984fd0c07289471c840209f0125f4e58B.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S19f60ae5db7a4c7ea5d1de32ca0c584cI.jpg;https://ae01.alicdn.com/kf/S9f3a54e1183b466196e260e0d5e2915a4.jpg;https://ae01.alicdn.com/kf/Sa82aa5e0bf1d48f28c94ee7372fd379a5.jpg;https://ae01.alicdn.com/kf/S48c6b255fbdf483c9cb6f81fb03dbb1ey.jpg;https://ae01.alicdn.com/kf/Sbfb3e95b8f704a638d5a2513d7b3d2d9h.jpg;https://ae01.alicdn.com/kf/Sd6fa72259d3a4e6cbdbcb96481182d24e.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 3,
+    "package_height": 1,
+    "package_length": 11,
+    "gross_weight": "0.012",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007540012317,
+    "sub_product_id": "{\"US\":3256807353697565}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Professional Grade\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"As a professional kitchen tool, this sharpener offers superior performance, ensuring your blades are always at their peak sharpness.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Tungsten Carbide Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted with high-quality tungsten carbide, this sharpener ensures a durable and long-lasting sharpening experience for all blades.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy to Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With its user-friendly design, this sharpener allows for easy sharpening, saving you time and effort in maintaining your kitchen tools.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Carbon Steel Compatibility\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifically designed for carbon steel blades, this sharpener guarantees optimal sharpening results for your valuable kitchenware.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This sharpener is designed to tackle various kitchen tools, including knives and garden shears, making it a versatile addition to any household.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S19f60ae5db7a4c7ea5d1de32ca0c584cI.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa82aa5e0bf1d48f28c94ee7372fd379a5.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S11f5c302ecf14c91bfaf4961111ab0432.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf7ed686dcbb1481095d3bb2ac430e505S.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9f3a54e1183b466196e260e0d5e2915a4.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6fa72259d3a4e6cbdbcb96481182d24e.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "2026 Professional Kitchen Knife Sharpener - Tungsten & Diamond Ceramic Sharpening Stone For All Blades, Including Garden Shears",
+    "evaluation_count": "7874",
+    "sales_count": "10000+",
+    "sl_related_product_id": 1005013175309158,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100003286,
+    "product_id": 3256807353697565,
+    "detail": "<p><strong>Professional Grade</strong></p><p>As a professional kitchen tool, this sharpener offers superior performance, ensuring your blades are always at their peak sharpness.</p><p><strong>Tungsten Carbide Material</strong></p><p>Crafted with high-quality tungsten carbide, this sharpener ensures a durable and long-lasting sharpening experience for all blades.</p><p><strong>Easy to Use</strong></p><p>With its user-friendly design, this sharpener allows for easy sharpening, saving you time and effort in maintaining your kitchen tools.</p><p><strong>Carbon Steel Compatibility</strong></p><p>Specifically designed for carbon steel blades, this sharpener guarantees optimal sharpening results for your valuable kitchenware.</p><p><strong>Versatile Use</strong></p><p>This sharpener is designed to tackle various kitchen tools, including knives and garden shears, making it a versatile addition to any household.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S19f60ae5db7a4c7ea5d1de32ca0c584cI.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa82aa5e0bf1d48f28c94ee7372fd379a5.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S11f5c302ecf14c91bfaf4961111ab0432.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf7ed686dcbb1481095d3bb2ac430e505S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9f3a54e1183b466196e260e0d5e2915a4.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6fa72259d3a4e6cbdbcb96481182d24e.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 4316,
+      "attr_name": "Material",
+      "attr_value": "Tungsten carbide"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 20234,
+      "attr_value_id": 365921,
+      "attr_name": "Metal Type",
+      "attr_value": "Carbon Steel"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007478,
+      "attr_name": "Type",
+      "attr_value": "Knives"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17905870064456884",
+  "_trace_id_": "2151fca717905870064437226e0c79"
+ }
+}

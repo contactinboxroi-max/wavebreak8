@@ -1,0 +1,122 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000137:7469403542",
+      "offer_sale_price": "6.26",
+      "sku_id": "12000043789184986",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.57",
+      "offer_bulk_sale_price": "6.26",
+      "sku_available_stock": 4,
+      "id": "200000137:7469403542",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Antifogging",
+         "sku_property_name": "Item Type",
+         "property_value_id": 7469403542,
+         "sku_property_id": 200000137
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se003db9c9fcc45da9ac248fbf78805b8Z.jpg",
+       "ali_member_id": 6000969888,
+       "media_id": 5000207302833,
+       "media_url": "https://video.aliexpress-media.com/play/5000207302833.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5523544cec4c461495b0452dac690406G.jpg;https://ae01.alicdn.com/kf/S1934cad02f7443fa8d8df308402c1fe6b.jpg;https://ae01.alicdn.com/kf/S15469a4ba6584dad90388a3f76d58f83e.jpg;https://ae01.alicdn.com/kf/S03408c90d41f494aab581153a6a4903bL.jpg;https://ae01.alicdn.com/kf/Se18bd6034a824aab8350948bbdd6ba10Y.jpg;https://ae01.alicdn.com/kf/S5f09c4398129482fbef025440e6616ddh.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 7,
+    "package_length": 14,
+    "gross_weight": "0.282",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008105403448,
+    "sub_product_id": "{\"US\":3256807919088696}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n   ttps:\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If your glass often fogs or has water droplets, our products are a good solution\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"media\",\"data\":{\"mediaId\":5000207310051,\"previewImage\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se003db9c9fcc45da9ac248fbf78805b8Z.jpg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5523544cec4c461495b0452dac690406G.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S15469a4ba6584dad90388a3f76d58f83e.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03408c90d41f494aab581153a6a4903bL.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se18bd6034a824aab8350948bbdd6ba10Y.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdd6becb601264c36aac7f51887dbab2bH.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sae455d9e668b4faaaf6605b47bc6a365T.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5f09c4398129482fbef025440e6616ddh.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sac5dcd0f5e6440c580c0118234d64478C.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1934cad02f7443fa8d8df308402c1fe6b.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3ecbb3351add46e39e72b53634004852s.jpg\",\"style\":{\"width\":944,\"height\":944}}}]}",
+    "subject": "Car Glass Anti-Rain Spray Auto Water Repellent Coating Agent Waterproof Rainproof Anti-fog Glass Cleaner Auto Windshield Clear",
+    "evaluation_count": "738",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.3",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201317101,
+    "product_id": 3256807919088696,
+    "detail": "<p><br/></p><p><br/></p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>ttps:</div><p>If your glass often fogs or has water droplets, our products are a good solution</p><div><br/></div><div><div><div><div><div class=\"detailmodule_media\"><div class=\"video-container-5000207310051\"><div class=\"detail-video\" id=\"5000207310051\" data-previewUrl=\"https://ae-pic-a1.aliexpress-media.com/kf/Se003db9c9fcc45da9ac248fbf78805b8Z.jpg\"></div></div></div></dada-widget:video></div></div></div><div><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5523544cec4c461495b0452dac690406G.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S15469a4ba6584dad90388a3f76d58f83e.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03408c90d41f494aab581153a6a4903bL.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se18bd6034a824aab8350948bbdd6ba10Y.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdd6becb601264c36aac7f51887dbab2bH.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sae455d9e668b4faaaf6605b47bc6a365T.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5f09c4398129482fbef025440e6616ddh.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sac5dcd0f5e6440c580c0118234d64478C.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1934cad02f7443fa8d8df308402c1fe6b.jpg\" slate-data-type=\"image\"/><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3ecbb3351add46e39e72b53634004852s.jpg\" slate-data-type=\"image\"/></div></div><div><br/></div></div></div><p><br/></p><p><br/></p><p><br/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000197,
+      "attr_value_id": -1,
+      "attr_name": "Item Volume",
+      "attr_value": "200ml"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104159752,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Shop1104166767 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17905858946231615",
+  "_trace_id_": "2101611117905858946223023e0d30"
+ }
+}

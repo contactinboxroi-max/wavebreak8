@@ -1,0 +1,124 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:1216;14:193#black",
+      "offer_sale_price": "3.28",
+      "sku_id": "12000041474730371",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.66",
+      "offer_bulk_sale_price": "3.28",
+      "sku_available_stock": 8,
+      "id": "5:1216;14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S82ecfd3833e0438bb7535dbb3c138b8ff.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S2c9a6efaa3da4c53b0d59f6f40599ca6t.jpg;https://ae01.alicdn.com/kf/S8b8d83eed45849b0879e983022a3b86dk.jpg;https://ae01.alicdn.com/kf/S4617a12cd5ad4032b4c97cc646816864U.jpg;https://ae01.alicdn.com/kf/S82ecfd3833e0438bb7535dbb3c138b8ff.jpg;https://ae01.alicdn.com/kf/S3f30f354930241d8ab2480734c5f1bc70.jpg;https://ae01.alicdn.com/kf/S548b7085234646958a92a9b06a9a29fcm.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 3,
+    "package_length": 16,
+    "gross_weight": "0.088",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007510966010,
+    "sub_product_id": "{\"US\":3256807324651258}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Color: Black\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand new, high-quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Very suitable for home or travel.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Lightweight and portable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Folding into a bag for easy storage when not in use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Mesh fabric is breathable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Package includes]: 1 dirty clothes basket\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4617a12cd5ad4032b4c97cc646816864U.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S82ecfd3833e0438bb7535dbb3c138b8ff.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3f30f354930241d8ab2480734c5f1bc70.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S002436a3139444a1b29c296635e2aa99d.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S548b7085234646958a92a9b06a9a29fcm.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8b8d83eed45849b0879e983022a3b86dk.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2c9a6efaa3da4c53b0d59f6f40599ca6t.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "1pc-Folding Dirty Laundry Sorting Basket Washing FrameBathroomCloth MeshStorage BagFrame Bucket LaundryOrganizers Storage Pouch",
+    "evaluation_count": "372",
+    "sales_count": "298",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200379148,
+    "product_id": 3256807324651258,
+    "detail": "<p><br/></p><p>Color: Black</p><p>Brand new, high-quality</p><p>Very suitable for home or travel.</p><p>Lightweight and portable.</p><p>Folding into a bag for easy storage when not in use.</p><p>Mesh fabric is breathable.</p><p>[Package includes]: 1 dirty clothes basket<img src=\"https://ae01.alicdn.com/kf/S4617a12cd5ad4032b4c97cc646816864U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S82ecfd3833e0438bb7535dbb3c138b8ff.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3f30f354930241d8ab2480734c5f1bc70.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S002436a3139444a1b29c296635e2aa99d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S548b7085234646958a92a9b06a9a29fcm.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8b8d83eed45849b0879e983022a3b86dk.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2c9a6efaa3da4c53b0d59f6f40599ca6t.jpg\" slate-data-type=\"image\"/></p><p><br/><br/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Polyester cloth mesh fabric"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103310994,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Lucker Kitchen 2 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83c70d17905865832898360",
+  "_trace_id_": "2141149b17905865832872968e10cf"
+ }
+}

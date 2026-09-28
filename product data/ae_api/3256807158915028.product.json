@@ -1,0 +1,372 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385;14:175#Red",
+      "offer_sale_price": "42.55",
+      "sku_id": "12000040355051380",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000033607311936,
+      "sku_price": "88.64",
+      "offer_bulk_sale_price": "42.55",
+      "sku_available_stock": 2,
+      "id": "5:361385;14:175#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf51a5c6d343a46e999ab6861a72585deY.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:10#Blue",
+      "offer_sale_price": "43.92",
+      "sku_id": "12000040355051381",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000033607311938,
+      "sku_price": "91.49",
+      "offer_bulk_sale_price": "43.92",
+      "sku_available_stock": 28,
+      "id": "5:361385;14:10#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc2c9235313144e1aa20ec486dea4eba3t.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386;14:193#Black",
+      "offer_sale_price": "37.05",
+      "sku_id": "12000040355051376",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000033607311933,
+      "sku_price": "77.18",
+      "offer_bulk_sale_price": "37.05",
+      "sku_available_stock": 6,
+      "id": "5:361386;14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S83fbdbedfbfa413680b09a7eb8d04fb2G.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386;14:175#Red",
+      "offer_sale_price": "40.04",
+      "sku_id": "12000040355051377",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000033607311935,
+      "sku_price": "83.42",
+      "offer_bulk_sale_price": "40.04",
+      "sku_available_stock": 3,
+      "id": "5:361386;14:175#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf51a5c6d343a46e999ab6861a72585deY.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:193#Black",
+      "offer_sale_price": "38.48",
+      "sku_id": "12000040355051378",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000033607311934,
+      "sku_price": "80.17",
+      "offer_bulk_sale_price": "38.48",
+      "sku_available_stock": 12,
+      "id": "5:361385;14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S83fbdbedfbfa413680b09a7eb8d04fb2G.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386;14:10#Blue",
+      "offer_sale_price": "37.42",
+      "sku_id": "12000040355051379",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000033607311937,
+      "sku_price": "77.96",
+      "offer_bulk_sale_price": "37.42",
+      "sku_available_stock": 6,
+      "id": "5:361386;14:10#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc2c9235313144e1aa20ec486dea4eba3t.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386;14:1063#Navy",
+      "offer_sale_price": "40.20",
+      "sku_id": "12000060779484833",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000048178441268,
+      "sku_price": "83.75",
+      "offer_bulk_sale_price": "40.20",
+      "sku_available_stock": 9,
+      "id": "5:361386;14:1063#Navy",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S60711c0defbd4d84a7fc135d99716bd8j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Navy",
+         "property_value_id": 1063,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:1063#Navy",
+      "offer_sale_price": "43.77",
+      "sku_id": "12000060779484834",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000048178441269,
+      "sku_price": "91.19",
+      "offer_bulk_sale_price": "43.77",
+      "sku_available_stock": 4,
+      "id": "5:361385;14:1063#Navy",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S60711c0defbd4d84a7fc135d99716bd8j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Navy",
+         "property_value_id": 1063,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S4c5ef8767029457e9ed6e281c8d6cc264.jpg;https://ae01.alicdn.com/kf/Sa4ba0517b9d84dcb94f4ce649397c3e3b.jpg;https://ae01.alicdn.com/kf/Saf5cac3e06c24cb795523fc5b9375bceB.jpg;https://ae01.alicdn.com/kf/Scef0204891144317bd9f80cbbbd056aa0.jpg;https://ae01.alicdn.com/kf/Sed851d2e966d49c28ee71015cc30f1f7z.jpg;https://ae01.alicdn.com/kf/S167fdb9f44c341858c939ddeb5dabb9dR.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 14,
+    "package_length": 27,
+    "gross_weight": "0.828",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007345229780,
+    "sub_product_id": "{\"US\":3256807158915028}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S23d348fa68e242bbb00ab165d5f87a36h.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7e4c576c14964f829b86de049ee0b3ffL.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saf5cac3e06c24cb795523fc5b9375bceB.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S153530b0584f4ff9af31239adb853bb9n.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S55073f4d79cc4868b140a1d6815eab98S.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S24a1a9f309754ae09ed75d148999fd75i.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9df704015ca04d42acc1490ec05eef9et.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S72a722e67e0142c796fad88663ace9a3L.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Hiturbo Short Sleeve Hooded Waterproof Cape Changing Cape Windproof Quick Dry Swimming Surfing Climbing Warm Quick Dry Cape",
+    "evaluation_count": "226",
+    "sales_count": "800+",
+    "sl_related_product_id": 1005005574573659,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 200003631,
+    "product_id": 3256807158915028,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S23d348fa68e242bbb00ab165d5f87a36h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7e4c576c14964f829b86de049ee0b3ffL.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Saf5cac3e06c24cb795523fc5b9375bceB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S153530b0584f4ff9af31239adb853bb9n.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S55073f4d79cc4868b140a1d6815eab98S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S24a1a9f309754ae09ed75d148999fd75i.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9df704015ca04d42acc1490ec05eef9et.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S72a722e67e0142c796fad88663ace9a3L.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015200,
+      "attr_name": "CN",
+      "attr_value": "Jiangsu"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": -1,
+      "attr_name": "Feature",
+      "attr_value": "Waterproof, windproof and warm"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 95,
+      "attr_name": "Pattern Type",
+      "attr_value": "Plain Dyed"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 3026,
+      "attr_name": "Material",
+      "attr_value": "100% Polyester"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "4 colors"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "100%polyester"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Use",
+      "attr_value": "Swimming Surfing Climbing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristic",
+      "attr_value": "Waterproof, windproof and warm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101521417905866386821214",
+  "_trace_id_": "21013cc617905866386817962e0d96"
+ }
+}

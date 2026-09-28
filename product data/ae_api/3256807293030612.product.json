@@ -1,0 +1,193 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200005536#Orange;200007763:201441035",
+      "offer_sale_price": "4.56",
+      "sku_id": "12000040921299252",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.56",
+      "offer_bulk_sale_price": "4.56",
+      "sku_available_stock": 0,
+      "id": "14:200005536#Orange;200007763:201441035",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S53140f7dd8564d7989093a97ceadd0fdV.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange",
+         "property_value_id": 200005536,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#WHITE;200007763:201441035",
+      "offer_sale_price": "4.63",
+      "sku_id": "12000040921299248",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.63",
+      "offer_bulk_sale_price": "4.63",
+      "sku_available_stock": 99,
+      "id": "14:29#WHITE;200007763:201441035",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S33f6883628ae417881d5c1661e91c4d2x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "WHITE",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Blue;200007763:201441035",
+      "offer_sale_price": "4.76",
+      "sku_id": "12000040921299244",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.76",
+      "offer_bulk_sale_price": "4.76",
+      "sku_available_stock": 3,
+      "id": "14:173#Blue;200007763:201441035",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S08b435da46ae48248d72f6a628545b77j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3998016230574237aeb96f4209b5150cW.jpg",
+       "ali_member_id": 2680539360,
+       "media_id": 5000213462998,
+       "media_url": "https://video.aliexpress-media.com/play/5000213462998.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S29093092c39f4c399752e62c237008113.jpg;https://ae01.alicdn.com/kf/Sc7e741a059ee4aa99c31a0e4652432ecH.jpg;https://ae01.alicdn.com/kf/Sce7a0c1b791f4a5185b5b12ba3654c4f2.jpg;https://ae01.alicdn.com/kf/Sf7750ff5b3a146a9824f361607c66d4cQ.jpg;https://ae01.alicdn.com/kf/S1ac5c87030ba45b09bafdbdb6e98cc64J.jpg;https://ae01.alicdn.com/kf/S3eb9b279cc8f4e6aac17869b0306253dw.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 2,
+    "package_length": 8,
+    "gross_weight": "0.020",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007479345364,
+    "sub_product_id": "{\"US\":3256807293030612}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Scuba Diving Silicone Mouthpiece Tab Replacement Regulator Snorkel Comfort Fit Mouth Piece Black/Yellow Color\\n\\t\\n\\n\\nBullet Points:\\n1.Reduces Fatigue During Diving: With an ergonomic design that provides the ideal comfortable bite experience, this mouthpiece makes you feel more relaxed when exploring underwater. \\n2.Long-Lasting Use: An indispensable accessory for deep diving and snorkeling, crafted from wear-resistant silicone, resistant to saltwater and sunlight erosion, offering excellent durability with no fading or deformation even after prolonged usage. \\n3.High Compatibility: With its exquisite two-color scheme, this scuba diving mouthpiece gives your gear a chic edge. Upgrade your diving equipment to look stylish and practical. Suitable for standard regulators, it matches beautifully with your diving gear. \\n4.Protect Your Health: Keep your health in check with an individually packaged scuba diving mouthpiece that ensures hygiene and is easy to carry and store. Ideal for daily use and travel, keep it clean and safe for every dive. \\n5.Improve Diving Experience: Enhance your scuba diving experience and optimize performance with our mouthpiece. Enjoy smoother and longer dives as our design reduces obstacles and improves airflow, saving you energy with every breath. \\nOur Silicone Snorkel Mouthpiece provides the ultimate comfortable bite experience for both travel and daily use. Its good durability improves the overall appearance of your gear. Plus, every breath is smoother with this high-quality mouthpiece. Say goodbye to uncomfortable and restrictive snorkel mouthpieces!\\nSpecification:\\nProduct name: Scuba Diving Mouthpiece\\nMaterial: Silicone\\nProduct size: about 6x6.2x2.9cm/2.36x2.44x1.14 inches\\nProduct color: black and blue, black and white, black and orange\\nPacking List:\\n1 x Scuba Diving Mouthpiece\\n1 x Cable Ties\\nNote:\\nDue to different lighting and screen settings, the item color may be slightly different from the picture.\\nDue to different manual measurements, please allow a 1-2cm difference in size.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S33f6883628ae417881d5c1661e91c4d2x.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S13fade0d70fa462d96a45438347350f1W.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sed28fa5c0bca45e1af6d0beb4c9adf92q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S158cd7ca783b40bfb96fcd7b3df9b2b7p.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb8ec36907bb9495197abf1423cf9547bZ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbe272e601d9a42f6a73cfb585caaab71z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9286adb66373484197b9ff3fd36628b7X.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Scuba Diving Silicone Mouthpiece Tab Replacement Regulator Snorkel Comfort Fit Mouth Piece Black/Yellow Color",
+    "evaluation_count": "27",
+    "sales_count": "56",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100005669,
+    "product_id": 3256807293030612,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><br><div style=\"margin:16px 0px 0px;margin-bottom:0px;margin-top:16px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"title--wrap--UUHae_g\"><br /> <h1 style=\"font-size:var(--font-size-2);font-weight:var(--font-weight-bold);line-height:var(--font-lineheight-3);color:var(--color-black);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;display:inline;box-sizing:border-box\"><strong><span style=\"font-size:24px\">Scuba Diving Silicone Mouthpiece Tab Replacement Regulator Snorkel Comfort Fit Mouth Piece Black/Yellow Color</span></strong></h1><br /></div><br /><p>Bullet Points:</p><br /><div><br /> 1.Reduces Fatigue During Diving: With an ergonomic design that provides the ideal comfortable bite experience, this mouthpiece makes you feel more relaxed when exploring underwater. <br /> <br>2.Long-Lasting Use: An indispensable accessory for deep diving and snorkeling, crafted from wear-resistant silicone, resistant to saltwater and sunlight erosion, offering excellent durability with no fading or deformation even after prolonged usage. <br /> <br>3.High Compatibility: With its exquisite two-color scheme, this scuba diving mouthpiece gives your gear a chic edge. Upgrade your diving equipment to look stylish and practical. Suitable for standard regulators, it matches beautifully with your diving gear. <br /> <br>4.Protect Your Health: Keep your health in check with an individually packaged scuba diving mouthpiece that ensures hygiene and is easy to carry and store. Ideal for daily use and travel, keep it clean and safe for every dive. <br /> <br>5.Improve Diving Experience: Enhance your scuba diving experience and optimize performance with our mouthpiece. Enjoy smoother and longer dives as our design reduces obstacles and improves airflow, saving you energy with every breath. <br /> <br>Our Silicone Snorkel Mouthpiece provides the ultimate comfortable bite experience for both travel and daily use. Its good durability improves the overall appearance of your gear. Plus, every breath is smoother with this high-quality mouthpiece. Say goodbye to uncomfortable and restrictive snorkel mouthpieces!<br /> <br><br>Specification:<br /> <br>Product name: Scuba Diving Mouthpiece<br /> <br>Material: Silicone<br /> <br>Product size: about 6x6.2x2.9cm/2.36x2.44x1.14 inches<br /> <br>Product color: black and blue, black and white, black and orange<br /> <br><br>Packing List:<br /> <br>1 x Scuba Diving Mouthpiece<br /> <br>1 x Cable Ties<br /> <br><br>Note:<br /> <br>Due to different lighting and screen settings, the item color may be slightly different from the picture.<br /> <br>Due to different manual measurements, please allow a 1-2cm difference in size.<br /> <br><br /></div<br /><img src=\"https://ae01.alicdn.com/kf/S33f6883628ae417881d5c1661e91c4d2x.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S13fade0d70fa462d96a45438347350f1W.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sed28fa5c0bca45e1af6d0beb4c9adf92q.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S158cd7ca783b40bfb96fcd7b3df9b2b7p.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sb8ec36907bb9495197abf1423cf9547bZ.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sbe272e601d9a42f6a73cfb585caaab71z.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S9286adb66373484197b9ff3fd36628b7X.jpg\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103840750,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Pacers Outdoor Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155bd17905860479806627",
+  "_trace_id_": "2140da8b17905860479795368e1002"
+ }
+}

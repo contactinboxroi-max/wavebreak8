@@ -1,0 +1,205 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:203603266#100ML",
+      "offer_sale_price": "4.21",
+      "sku_id": "12000040028623793",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.77",
+      "offer_bulk_sale_price": "4.21",
+      "sku_available_stock": 13,
+      "id": "14:203603266#100ML",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S8550a81531c543289d1ef9ce23ea3d447.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "100ML",
+         "property_value_id": 203603266,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366106#30ML",
+      "offer_sale_price": "2.52",
+      "sku_id": "12000040028623792",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.26",
+      "offer_bulk_sale_price": "2.52",
+      "sku_available_stock": 24,
+      "id": "14:366106#30ML",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf1ede7233d0540b88584a680971a12d53.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30ML",
+         "property_value_id": 366106,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:691#300ML",
+      "offer_sale_price": "12.03",
+      "sku_id": "12000040028623791",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.05",
+      "offer_bulk_sale_price": "12.03",
+      "sku_available_stock": 13,
+      "id": "14:691#300ML",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Sed3f1172cb724384b476d4701982bd1cL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "300ML",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#200ML",
+      "offer_sale_price": "8.17",
+      "sku_id": "12000040028623790",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.01",
+      "offer_bulk_sale_price": "8.17",
+      "sku_available_stock": 9982,
+      "id": "14:366#200ML",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd1c55a301098420c99cd2572cd8c3ddai.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "200ML",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa559cb43cd2c431791915b35ff4c4db2J.jpg",
+       "ali_member_id": 6000021734,
+       "media_id": 1100211142367,
+       "media_url": "https://video.aliexpress-media.com/play/1100211142367.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3daa9e44159f4639b8623c6dd843eecfa.jpg;https://ae01.alicdn.com/kf/Sa98bcb3d1e5143eeaac8f7e40a79c093B.jpg;https://ae01.alicdn.com/kf/Sf3b0e36ea0e6428fb97ce0bdd730f3b3n.jpg;https://ae01.alicdn.com/kf/S34076594b8044e7a932406c9229eac06m.jpg;https://ae01.alicdn.com/kf/Sca788a861fa147ea984edafe613c30aaB.jpg;https://ae01.alicdn.com/kf/S0d2c82fc739341098f14c201c89b5012E.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 8,
+    "package_length": 17,
+    "gross_weight": "0.121",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007239026975,
+    "sub_product_id": "{\"US\":3256807052712223}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Hydrophobic Self-cleaning. Ultra hydrophobic coating to reduce the damage of sewage/acid rain/guano to car glass.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Safe Driving. Repels water to improve driving visibility in the rain, whether it is the windshield or the rearview mirrors.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High-speed driving without wipers. When you are driving at high speed, the rain will fly away, and you can even not to use the wipers.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy to use. No need professional tools and skills, just spray and wipe.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Hydrophobic Self-cleaning. Ultra hydrophobic coating to reduce the damage of sewage/acid rain/guano to car glass.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Safe Driving. Repels water to improve driving visibility in the rain, whether it is the windshield or the rearview mirrors.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High-speed driving without wipers. When you are driving at high speed, the rain will fly away, and you can even not to use the wipers.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"TIPS FOR USING:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Clean the glass and wipe dry, it is best to use Glass Cleaning Polishing Paste.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Spray glass hydrophobic coating on the glass and wait for half-dry, which takes about 3-5 minutes.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Wipe the glass with a dry towel until it is clean.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"ATTENTION:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Do not drink! If get in eyes, please wash with plenty of water or go to hospital. Keep out of reach of children and animal.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S653c58f850ac4b62977640c7cca24acc8.jpg\",\"style\":{\"width\":790,\"height\":632}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6e52804c542448b0b654bd60aa8d8255R.jpg\",\"style\":{\"width\":790,\"height\":423}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S559c6294afb34eeba33e828e3b4aa22eZ.jpg\",\"style\":{\"width\":790,\"height\":480}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se327a0461ce543f5ad5e3c0d094e1e1fO.jpg\",\"style\":{\"width\":790,\"height\":522}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S100e2c9154b24ece9c420a95f80be41fe.jpg\",\"style\":{\"width\":790,\"height\":569}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3365928956b34813b060b96298daab25p.jpg\",\"style\":{\"width\":790,\"height\":390}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S82151350301d44b796dee37f59279ef3w.jpg\",\"style\":{\"width\":790,\"height\":428}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S197244b148db4e3bbda1e7e2f8c953fdR.jpg\",\"style\":{\"width\":790,\"height\":252}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2d2a20c6193c4612b687425fbccf5412o.jpg\",\"style\":{\"width\":790,\"height\":292}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See9d642b952d48f795f4580ab8f2fcccJ.jpg\",\"style\":{\"width\":790,\"height\":467}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3e29a59fba474de2afadc8a011554c5dm.jpg\",\"style\":{\"width\":790,\"height\":548}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4e60bcabd4814c8ea5228b6e736ac0573.jpg\",\"style\":{\"width\":790,\"height\":564}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S95faf6df012d41018aa84a84c5292ee88.jpg\",\"style\":{\"width\":790,\"height\":496}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4f9ed57c3caf4b80855c5ba1d2e3a3dda.jpg\",\"style\":{\"width\":790,\"height\":392}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S19f0def7d3d34c37a33dde20d1a5b2fah.jpg\",\"style\":{\"width\":790,\"height\":704}}}]}",
+    "subject": "Auto Water Repellent Spray Anti Rain Coating For Car Glass Hydrophobic Anti-rain Car Liquid Windshield Mirror Water Repellent",
+    "evaluation_count": "1328",
+    "sales_count": "4000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201317101,
+    "product_id": 3256807052712223,
+    "detail": "<p>Description</p><p><br/></p><p>Hydrophobic Self-cleaning. Ultra hydrophobic coating to reduce the damage of sewage/acid rain/guano to car glass.</p><p><br/></p><p>Safe Driving. Repels water to improve driving visibility in the rain, whether it is the windshield or the rearview mirrors.</p><p><br/></p><p>High-speed driving without wipers. When you are driving at high speed, the rain will fly away, and you can even not to use the wipers.</p><p><br/></p><p>Easy to use. No need professional tools and skills, just spray and wipe.</p><p>Hydrophobic Self-cleaning. Ultra hydrophobic coating to reduce the damage of sewage/acid rain/guano to car glass.</p><p><br/></p><p>Safe Driving. Repels water to improve driving visibility in the rain, whether it is the windshield or the rearview mirrors.</p><p><br/></p><p>High-speed driving without wipers. When you are driving at high speed, the rain will fly away, and you can even not to use the wipers.</p><p><br/></p><p>TIPS FOR USING:</p><p>1. Clean the glass and wipe dry, it is best to use Glass Cleaning Polishing Paste.</p><p><br/></p><p>2. Spray glass hydrophobic coating on the glass and wait for half-dry, which takes about 3-5 minutes.</p><p><br/></p><p>3. Wipe the glass with a dry towel until it is clean.</p><p><br/></p><p>ATTENTION:</p><p><br/></p><p>Do not drink! If get in eyes, please wash with plenty of water or go to hospital. Keep out of reach of children and animal.</p><p><img src=\"https://ae01.alicdn.com/kf/S653c58f850ac4b62977640c7cca24acc8.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6e52804c542448b0b654bd60aa8d8255R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S559c6294afb34eeba33e828e3b4aa22eZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se327a0461ce543f5ad5e3c0d094e1e1fO.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S100e2c9154b24ece9c420a95f80be41fe.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3365928956b34813b060b96298daab25p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S82151350301d44b796dee37f59279ef3w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S197244b148db4e3bbda1e7e2f8c953fdR.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2d2a20c6193c4612b687425fbccf5412o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/See9d642b952d48f795f4580ab8f2fcccJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3e29a59fba474de2afadc8a011554c5dm.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4e60bcabd4814c8ea5228b6e736ac0573.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S95faf6df012d41018aa84a84c5292ee88.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4f9ed57c3caf4b80855c5ba1d2e3a3dda.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S19f0def7d3d34c37a33dde20d1a5b2fah.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000197,
+      "attr_value_id": -1,
+      "attr_name": "Item Volume",
+      "attr_value": "30/100/200/300ML"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000191,
+      "attr_value_id": 803,
+      "attr_name": "External Testing Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Car Glass Waterproof Spray"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103841276,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Grade A Collective Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101521417905858917635431",
+  "_trace_id_": "2140d36117905858917635922e0ede"
+ }
+}

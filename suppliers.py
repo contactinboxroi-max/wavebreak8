@@ -11,6 +11,10 @@ names a dead supplier. It names this command.
     python suppliers.py --live    # re-read every part through the AliExpress API, record, print
     python suppliers.py --all     # also list the parts that are fine
 
+BACKUPS (2026-09-28). --live also re-reads every backup `backups.py add` recorded, and a DEAD or
+UNREADABLE part is printed with its ALIVE backups and the swap command. A backup never counts
+toward the exit code: only the parts a listing uses today do.
+
 A WEEKLY ROUTINE RUNS --live (Mondays 06:30 UTC, trig_01YHrKMyF6zDsQx4acpGbNxe, see
 docs/environments.md) and commits the state file to master, so a fresh session reads a fresh
 result offline. If `store_status.py` says the read is stale, that routine is what stopped.
@@ -23,6 +27,7 @@ EXIT CODES, same meaning as store_status.py:
 THE VERDICT WAS CALIBRATED BEFORE IT WAS TRUSTED (2026-09-23), against parts whose fate the
 rendered desktop audit had already established:
     605 ITEM_ID_NOT_FOUND    -> DEAD   IPX8 pouch 3256809762426441, page "can not be found"
+    482 SHIP_TO_COUNTRY_PROHIBITED -> DEAD  swim buoy 3256807159301515 (2026-09-28)
     604 All SKU Unsaleable   -> DEAD   Beach v3 pouch 3256811467458989, "unavailable in your location"
     every option at stock 0  -> DEAD   RFID wallet 3256806851912377, page "no longer available"
                                        (the API still says onSelling; only the stock gives it away)
@@ -84,8 +89,11 @@ def parts():
                 m = re.search(r"/item/(\d+)", c.get("supplierUrl") or "")
                 if not m:
                     continue
-                e = out.setdefault(canon(m.group(1)), {"name": c.get("name", "?"), "kits": set()})
+                e = out.setdefault(canon(m.group(1)), {"name": c.get("name", "?"), "kits": set(),
+                                                       "backups": {}})
                 e["kits"].add(key)
+                for b in c.get("backups", []):   # written by backups.py add
+                    e["backups"][b["supplierItem"]] = b
     return out, ended
 
 
@@ -97,6 +105,10 @@ def verdict(p, err):
             return DEAD, "item not found (605)", None
         if code == "604":
             return DEAD, "every option unsaleable to the US (604)", None
+        if code == "482":   # SHIP_TO_COUNTRY_PROHIBITED. Calibrated 2026-09-28: the swim buoy
+            # 3256807159301515 read ALIVE (stock 2) on 09-26 and 482 on 09-28, and the same
+            # product was still sold to the US by another store. A refusal to ship, like 604.
+            return DEAD, "will not ship to the US (482)", None
         return UNREADABLE, str(err)[:80], None
     stocks = [s.get("stock") for s in p["skus"]]
     known = [int(s) for s in stocks if str(s).isdigit()]
@@ -182,6 +194,14 @@ def report(show_all=False):
             why = f"{row['reason']}, read {row['read']}" if row else "never read"
             print(f"  {pid}  {info['name'][:44]:<44}  {why}")
             print(f"  {'':16}  used by: {kits}")
+            if row and row["status"] in (DEAD, UNREADABLE):
+                ready = [(bid, b) for bid, b in info["backups"].items()
+                         if state.get(bid, {}).get("status") == ALIVE]
+                for bid, b in ready:
+                    print(f"  {'':16}  BACKUP READY: {bid} ${b['cost']}, photos {b['photoMatch']}, "
+                          f"ALIVE {state[bid]['read']}. python backups.py swap {pid} {bid}")
+                if not ready:
+                    print(f"  {'':16}  no ALIVE backup on record (python backups.py)")
 
     show("DEAD: a buyer order for these kits cannot be filled as listed", dead)
     show("UNREADABLE at the last read: NOT a pass", unread)
@@ -211,8 +231,9 @@ def main():
     a = ap.parse_args()
     if a.live:
         want, _ = parts()
-        print(f"Reading {len(want)} parts through the AliExpress API...")
-        read_live(want)
+        spare = {b for info in want.values() for b in info["backups"]} - set(want)
+        print(f"Reading {len(want)} parts and {len(spare)} backups through the AliExpress API...")
+        read_live(set(want) | spare)
         print()
     rc, _ = report(a.all)
     return rc

@@ -38,10 +38,24 @@ Status 2026-09-28, from the owner's screenshots and words, NOT yet read through 
 - The older app `sofia-diagnostic` (business "Sofia Mercer") is left untouched; deleting it is
   the owner's call.
 
-**Next session, first step:** a read-only check with `META_PAGE_TOKEN`: `debug_token` (type
-Page, the Page name, Expires, Data access expires, the granted scopes), then the Page's linked
-`instagram_business_account`. Report both dates to the owner. Nothing posts before the first
-weekly batch gets its yes.
+**Read through the API 2026-09-28 (07:23 UTC), read-only:** `debug_token` on `META_PAGE_TOKEN`
+and `me?fields=instagram_business_account{...}`, Graph API v21.0. Nothing was posted or changed.
+
+| Field | Read |
+|---|---|
+| Valid | true |
+| Type | `PAGE` |
+| App | Wavebreak8 Posting |
+| Page | Wavebreak8, ID 995117643693711, category "Sporting Goods Store" |
+| Expires | never (`expires_at` 0) |
+| Data access expires | **2026-12-27 06:40 UTC** |
+| Linked Instagram | `wavebreak8`, ID 17841445624740969, 36 followers, 0 posts at read time |
+| Scopes | the 11 above, plus `public_profile` (Meta adds it) |
+
+On 2026-12-27 the key stops reading and posting until the owner renews data access in Meta;
+renewing it is the owner's (`CREDENTIAL`). The check was run once from a session, not built as a
+tool, so re-running it means repeating those two calls. Nothing posts before the first weekly
+batch gets its yes.
 
 **The key goes into the environment settings as `META_PAGE_TOKEN`, never into chat.** Creating
 it is the owner's (it accepts Meta's terms); replacing it is `CREDENTIAL`, owner-only. Some Meta
@@ -51,7 +65,8 @@ the daily message must say plainly when a read fails rather than go quiet.
 ## NOT BUILT YET, on purpose
 
 Nothing below exists until the key exists and can be tested, so none of it is written blind:
-- the read-only check that the key sees the Wavebreak8 Page and the `wavebreak8` Instagram;
+- the read-only check as a command (done once by hand on 2026-09-28, above), so `inbox.py` can
+  say when the key stops working;
 - the posting tool, and `autonomy.CLASSES` entries for `SOCIAL_POST` and `COMMENT_REPLY`;
 - the Meta statistics gauge (clicks, views, the 14-day measuring period, the 28-day rule). Until
   the first post, goal 7 reads the calendar item `meta-first-post`;

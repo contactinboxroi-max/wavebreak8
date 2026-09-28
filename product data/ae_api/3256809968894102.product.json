@@ -1,0 +1,162 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350686#pink-1pcs;200007763:201336100",
+      "offer_sale_price": "3.74",
+      "sku_id": "12000051347247378",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000058395966624,
+      "sku_price": "7.48",
+      "offer_bulk_sale_price": "3.74",
+      "sku_available_stock": 0,
+      "id": "14:350686#pink-1pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf7db2ac932ea479091a350f06fd283ca3.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "pink-1pcs",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#blue-1pcs;200007763:201336100",
+      "offer_sale_price": "2.88",
+      "sku_id": "12000051347247375",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000058395966625,
+      "sku_price": "6.01",
+      "offer_bulk_sale_price": "2.88",
+      "sku_available_stock": 5,
+      "id": "14:350852#blue-1pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S3be0f0ae2bad497c92668b825bf01048H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blue-1pcs",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9d2f935222c943038fd8820ec68a097bH.jpg;https://ae01.alicdn.com/kf/S9eeb9720686e4c8d992e95ddc046262bT.jpg;https://ae01.alicdn.com/kf/S69e60cd116834aba8bd6431ed61377f3p.jpg;https://ae01.alicdn.com/kf/S8718386e60d64c9ab4cd5cd33b9856f4O.jpg;https://ae01.alicdn.com/kf/S8c98a46191f34fe1a824fda82699e4b7R.jpg;https://ae01.alicdn.com/kf/S561c91eb16654ae3954ade4a7ca5ae76f.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 0,
+    "package_height": 0,
+    "package_length": 0,
+    "gross_weight": "0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010155208854,
+    "sub_product_id": "{\"US\":3256809968894102}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\".product-description {          position: relative;          max-width: 944px;          overflow: hidden;        }                .product-description span {          max-width: 100%;          word-break: break-word;        }                .product-description img {          max-width: 100%;          vertical-align: middle;        }                .product-description p {          margin: 0;          line-height: inherit;        }                .product-description pre {          white-space: pre;          white-space: pre-wrap;          word-wrap: break-word;        }                .product-description .video-container-detail {          justify-content: center;          align-items: center;        }                .product-description div {          box-sizing: content-box;        }                .product-description ul {          list-style-type: disc;        }                .product-description ol {          list-style-type: decimal;        }                .product-description ul,        .product-description ol {          margin-block-start: 1em;          margin-block-end: 1em;          margin-inline-start: 0px;          margin-inline-end: 0px;          padding-inline-start: 40px;        }\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3827f25518b1474f80acd4c854cb44b36.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3fe859005b1f4392bd023049866c31a3f.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa3fb9a2a9aad45989da239d098e2ed99j.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc70ac90ad2084e3dad5cce9767b320faz.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sab88ed40c07c4e09a9de00723c3c36e4T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5eac124da20e43988ecd5d77eb1db101V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03dd67cf8d73433d8ea6287dc78ae76bw.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1f6a2eb8198a458b86bf7050f7d02f4cw.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sae679d47cf8e49edbd4038dfe979823bw.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1f2a7c10331749478c6524e0fc047c71f.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sefe1f2be4f9a41dd9216f41b5b3a8f5ey.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd713dcff79b24b3fa6d06f8ca99efe65M.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc13d729c6c674e6882b37a00a9849eeeZ.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Miwayer 8.1\" Floating Fish Lip Gripper with Digital Weigh Scale - Heavy Duty Stainless Steel Hook Remover & Fishing Pliers Tool",
+    "evaluation_count": "416",
+    "sales_count": "800+",
+    "sl_related_product_id": 1005012440370493,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 200075142,
+    "product_id": 3256809968894102,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3827f25518b1474f80acd4c854cb44b36.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3fe859005b1f4392bd023049866c31a3f.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa3fb9a2a9aad45989da239d098e2ed99j.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc70ac90ad2084e3dad5cce9767b320faz.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sab88ed40c07c4e09a9de00723c3c36e4T.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5eac124da20e43988ecd5d77eb1db101V.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03dd67cf8d73433d8ea6287dc78ae76bw.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1f6a2eb8198a458b86bf7050f7d02f4cw.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sae679d47cf8e49edbd4038dfe979823bw.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1f2a7c10331749478c6524e0fc047c71f.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sefe1f2be4f9a41dd9216f41b5b3a8f5ey.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd713dcff79b24b3fa6d06f8ca99efe65M.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S52b9702456214fa1a9f136ac8cd253362.jpg\"></p>\n</div>\n</div>\n</div>\n</div>\n<p>&nbsp;</p>\n</div>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "ABS Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 280616884,
+      "attr_value_id": 2467,
+      "attr_name": "Magnet Fishing",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 201299032,
+      "attr_name": "Type",
+      "attr_value": "Fish Grip"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17905867345833580",
+  "_trace_id_": "214114e317905867345825068e0df6"
+ }
+}

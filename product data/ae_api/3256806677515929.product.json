@@ -4,71 +4,23 @@
    "ae_item_sku_info_dtos": {
     "ae_item_sku_info_d_t_o": [
      {
-      "sku_attr": "14:200002130#White",
-      "offer_sale_price": "3.24",
-      "sku_id": "12000060125777747",
-      "price_include_tax": false,
-      "currency_code": "USD",
-      "sl_related_skuId": 12000051170627253,
-      "sku_price": "6.74",
-      "offer_bulk_sale_price": "3.24",
-      "sku_available_stock": 996,
-      "id": "14:200002130#White",
-      "ae_sku_property_dtos": {
-       "ae_sku_property_d_t_o": [
-        {
-         "sku_property_value": "Ivory",
-         "sku_image": "https://ae01.alicdn.com/kf/S1e508fc984a14897bd143cc845e96fb30.jpg",
-         "sku_property_name": "Color",
-         "property_value_definition_name": "White",
-         "property_value_id": 200002130,
-         "sku_property_id": 14
-        }
-       ]
-      }
-     },
-     {
-      "sku_attr": "14:201447326#blue",
-      "offer_sale_price": "3.23",
-      "sku_id": "12000060125777746",
-      "price_include_tax": false,
-      "currency_code": "USD",
-      "sl_related_skuId": 12000051170627254,
-      "sku_price": "6.72",
-      "offer_bulk_sale_price": "3.23",
-      "sku_available_stock": 999,
-      "id": "14:201447326#blue",
-      "ae_sku_property_dtos": {
-       "ae_sku_property_d_t_o": [
-        {
-         "sku_property_value": "Dark Blue",
-         "sku_image": "https://ae01.alicdn.com/kf/Sd34b6c022025433d9fa34d059ad8fb97A.jpg",
-         "sku_property_name": "Color",
-         "property_value_definition_name": "blue",
-         "property_value_id": 201447326,
-         "sku_property_id": 14
-        }
-       ]
-      }
-     },
-     {
-      "sku_attr": "14:193#Black",
-      "offer_sale_price": "2.40",
+      "sku_attr": "14:193#black",
+      "offer_sale_price": "2.33",
       "sku_id": "12000038553285327",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sl_related_skuId": 12000051170627252,
-      "sku_price": "5.01",
-      "offer_bulk_sale_price": "2.40",
-      "sku_available_stock": 13,
-      "id": "14:193#Black",
+      "sl_related_skuId": 12000060074588042,
+      "sku_price": "4.85",
+      "offer_bulk_sale_price": "2.33",
+      "sku_available_stock": 20,
+      "id": "14:193#black",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
         {
          "sku_property_value": "black",
-         "sku_image": "https://ae01.alicdn.com/kf/S7ce36b9b9d0a436cbbedc2da3b54bce81.jpg",
+         "sku_image": "https://ae01.alicdn.com/kf/S09037ae1988b484f9eaa6970575f365cu.jpg",
          "sku_property_name": "Color",
-         "property_value_definition_name": "Black",
+         "property_value_definition_name": "black",
          "property_value_id": 193,
          "sku_property_id": 14
         }
@@ -78,13 +30,25 @@
     ]
    },
    "ae_multimedia_info_dto": {
-    "image_urls": "https://ae01.alicdn.com/kf/S2607a71081e841c4ba3248d0cd3036c5W.jpg;https://ae01.alicdn.com/kf/Sb977f043f18f421e956716b7b99b00daT.jpg;https://ae01.alicdn.com/kf/Sbac7636f81ea43f7bb9f4f647b61d424I.jpg;https://ae01.alicdn.com/kf/S819404f538004659b0267756714313f9o.jpg;https://ae01.alicdn.com/kf/S49860c8121444823ab27ae5711cdae38P.jpg;https://ae01.alicdn.com/kf/S376b52267ca645e28ee12d129ca230b9W.jpg"
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S55b7c2aa86cc43b4ad789a09f9ffa73cY.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000601180558,
+       "media_url": "https://video.aliexpress-media.com/play/5000601180558.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S4bec4418ded441938bec3a7aa20ee9d8C.jpg;https://ae01.alicdn.com/kf/S42ecdf8dc49c401b909a3885228a1c45q.jpg;https://ae01.alicdn.com/kf/S0568f023d13e438d8346af2e79eafc15B.jpg;https://ae01.alicdn.com/kf/Saf4c506e6b074d6d8f7a77f005c8e780m.jpg;https://ae01.alicdn.com/kf/S8484d6aa45cc41079205125767615860T.jpg;https://ae01.alicdn.com/kf/S2af322c3a4b14707afd61de1a3ab6183C.jpg"
    },
    "package_info_dto": {
-    "package_width": 14,
-    "package_height": 2,
-    "package_length": 25,
-    "gross_weight": "0.041",
+    "package_width": 0,
+    "package_height": 0,
+    "package_length": 0,
+    "gross_weight": "0",
     "package_type": false,
     "product_unit": 100000015
    },
@@ -97,11 +61,11 @@
     "sub_product_id": "{\"US\":3256806677515929}"
    },
    "ae_item_base_info_dto": {
-    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S76646d4316da48f5a82513dfbb4bfe4fk.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1389eb01eead492ca1b48fc557220ff44.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S66ae0f96e10a4a1ab04b992447bf8010c.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1399a515b97c4289a6780bb40168c250m.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa1956d23ab5f4bdfac6383b46e19525bD.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc693fca45e2e4666abb102f8950234567.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc219ad3abf62421e96872ba0d1534534p.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9694a7fe8dce4ae9ad506f0ddd7a6dd6X.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sad633d8d479044409a7cf718848426afb.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
-    "subject": "Floating Airbag Waterproof Swim Bag Phone Case For iPhone 12 13 14 15 16 17 Pro Max Samsung S25 S23 S22 Xiaomi Huawei P30 Cover",
-    "evaluation_count": "153",
-    "sales_count": "499",
-    "sl_related_product_id": 1005010107490353,
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09037ae1988b484f9eaa6970575f365cu.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S61aeb9a3f49d47b3808bec6617b168ffd.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa837f30e32c4685aa5b18c4a68bece1Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7b7eede4ead34a6d8976758e26817d7fC.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S442ea3cedec447508b2b88ecf9137a27h.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa61f7e389f4d401a8c148ffa26f398a5o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S706ba308aef049639c823582f2fa8521D.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Kind Reminder: Due to differences in shooting light and angles, the product may have a slight color difference; hand-measured dimensions may have a minor error of 2-3 cm, thank you for your understanding.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "1 One Pack High-Quality Universal Waterproof Phone Pouch\uff0cFloating waterproof phone case\uff0cAirbag phone pouch for outdoor swimming",
+    "evaluation_count": "145",
+    "sales_count": "462",
+    "sl_related_product_id": 1005013023894109,
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "4.9",
     "separated_listing": false,
@@ -109,16 +73,16 @@
     "sl_product": true,
     "category_id": 380230,
     "product_id": 3256806677515929,
-    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"product-description\" data-spm=\"1000023\" class=\"description--product-description--Mjtql28\" data-pl=\"product-description\"><div class=\"description--origin-part--rWy05pE\"><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S76646d4316da48f5a82513dfbb4bfe4fk.jpg\" slate-data-type=\"image\" data-src=\"https://ae01.alicdn.com/kf/S76646d4316da48f5a82513dfbb4bfe4fk.jpg\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S1389eb01eead492ca1b48fc557220ff44.jpg\" slate-data-type=\"image\" data-src=\"https://ae01.alicdn.com/kf/S1389eb01eead492ca1b48fc557220ff44.jpg\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S66ae0f96e10a4a1ab04b992447bf8010c.jpg\" slate-data-type=\"image\" data-src=\"https://ae01.alicdn.com/kf/S66ae0f96e10a4a1ab04b992447bf8010c.jpg\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S1399a515b97c4289a6780bb40168c250m.jpg\" slate-data-type=\"image\" data-src=\"https://ae01.alicdn.com/kf/S1399a515b97c4289a6780bb40168c250m.jpg\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa1956d23ab5f4bdfac6383b46e19525bD.jpg\" slate-data-type=\"image\" data-src=\"https://ae01.alicdn.com/kf/Sa1956d23ab5f4bdfac6383b46e19525bD.jpg\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sc693fca45e2e4666abb102f8950234567.jpg\" slate-data-type=\"image\" data-src=\"https://ae01.alicdn.com/kf/Sc693fca45e2e4666abb102f8950234567.jpg\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sc219ad3abf62421e96872ba0d1534534p.jpg\" slate-data-type=\"image\" data-src=\"https://ae01.alicdn.com/kf/Sc219ad3abf62421e96872ba0d1534534p.jpg\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S9694a7fe8dce4ae9ad506f0ddd7a6dd6X.jpg\" slate-data-type=\"image\" data-src=\"https://ae01.alicdn.com/kf/S9694a7fe8dce4ae9ad506f0ddd7a6dd6X.jpg\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sad633d8d479044409a7cf718848426afb.jpg\" slate-data-type=\"image\" data-src=\"https://ae01.alicdn.com/kf/Sad633d8d479044409a7cf718848426afb.jpg\"></div><p><br></p></div></div><br></div></div>\r\n"
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n<div>\n<div>\n<div>\n<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09037ae1988b484f9eaa6970575f365cu.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S61aeb9a3f49d47b3808bec6617b168ffd.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa837f30e32c4685aa5b18c4a68bece1Z.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7b7eede4ead34a6d8976758e26817d7fC.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S442ea3cedec447508b2b88ecf9137a27h.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa61f7e389f4d401a8c148ffa26f398a5o.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S706ba308aef049639c823582f2fa8521D.jpg\"></p>\n<p>Kind Reminder: Due to differences in shooting light and angles, the product may have a slight color difference; hand-measured dimensions may have a minor error of 2-3 cm, thank you for your understanding.</p>\n</div>\n</div>\n</div>\n</div></div></div>\r\n"
    },
    "has_whole_sale": false,
    "ae_item_properties": {
     "ae_item_property": [
      {
       "attr_name_id": 2,
-      "attr_value_id": 202205953,
+      "attr_value_id": 201512802,
       "attr_name": "Brand Name",
-      "attr_value": "Ricestate"
+      "attr_value": "NONE"
      },
      {
       "attr_name_id": 400000603,
@@ -134,30 +98,6 @@
      },
      {
       "attr_name_id": 100002145,
-      "attr_value_id": 200004800,
-      "attr_name": "Features",
-      "attr_value": "Washable"
-     },
-     {
-      "attr_name_id": 100002145,
-      "attr_value_id": 89658397,
-      "attr_name": "Features",
-      "attr_value": "Anti-Fingerprint"
-     },
-     {
-      "attr_name_id": 100002145,
-      "attr_value_id": 100012912,
-      "attr_name": "Features",
-      "attr_value": "Dustproof"
-     },
-     {
-      "attr_name_id": 100002145,
-      "attr_value_id": 14946150136,
-      "attr_name": "Features",
-      "attr_value": "Storage Compartment"
-     },
-     {
-      "attr_name_id": 100002145,
       "attr_value_id": 14946198072,
       "attr_name": "Features",
       "attr_value": "Waterproof/Underwater"
@@ -167,66 +107,6 @@
       "attr_value_id": 439,
       "attr_name": "Main Material",
       "attr_value": "PVC"
-     },
-     {
-      "attr_name_id": 351,
-      "attr_value_id": 200005254,
-      "attr_name": "Type",
-      "attr_value": "Pouch"
-     },
-     {
-      "attr_name_id": 200389261,
-      "attr_value_id": 618,
-      "attr_name": "Design",
-      "attr_value": "Transparent"
-     },
-     {
-      "attr_name_id": -1,
-      "attr_value_id": -1,
-      "attr_name": "Compatible",
-      "attr_value": "with all electronic devices 6.7 inches or smaller"
-     },
-     {
-      "attr_name_id": -1,
-      "attr_value_id": -1,
-      "attr_name": "Features 1",
-      "attr_value": "Waterproof Case"
-     },
-     {
-      "attr_name_id": -1,
-      "attr_value_id": -1,
-      "attr_name": "Features 2",
-      "attr_value": "Universal Phone Case"
-     },
-     {
-      "attr_name_id": -1,
-      "attr_value_id": -1,
-      "attr_name": "Features 3",
-      "attr_value": "Sensitive Touch Cover"
-     },
-     {
-      "attr_name_id": -1,
-      "attr_value_id": -1,
-      "attr_name": "Features 4",
-      "attr_value": "Swim Water Proof Cover"
-     },
-     {
-      "attr_name_id": -1,
-      "attr_value_id": -1,
-      "attr_name": "Features 5",
-      "attr_value": "Full Protection Phone Case"
-     },
-     {
-      "attr_name_id": -1,
-      "attr_value_id": -1,
-      "attr_name": "Features 6",
-      "attr_value": "IP68 Water Proof Bag"
-     },
-     {
-      "attr_name_id": -1,
-      "attr_value_id": -1,
-      "attr_name": "Features 7",
-      "attr_value": "Phone Accessories"
      },
      {
       "attr_name_id": -1,
@@ -246,7 +126,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "2151e4fa17904337488248881",
-  "_trace_id_": "2151fca717904337488236257e0f45"
+  "request_id": "212a715417905872355366227",
+  "_trace_id_": "2141315917905872355358787e0f1e"
  }
 }

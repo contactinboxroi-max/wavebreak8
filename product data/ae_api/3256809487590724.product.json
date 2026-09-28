@@ -1,0 +1,481 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:201447303#Blue",
+      "offer_sale_price": "61.02",
+      "sku_id": "12000049916813869",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "203.43",
+      "offer_bulk_sale_price": "61.02",
+      "sku_available_stock": 19,
+      "id": "14:201447303#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose",
+         "sku_image": "https://ae01.alicdn.com/kf/S00674f1e98d94e6a85f5359aabc5ee29C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 201447303,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200005100#Grey",
+      "offer_sale_price": "61.02",
+      "sku_id": "12000049916813871",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "203.43",
+      "offer_bulk_sale_price": "61.02",
+      "sku_available_stock": 51,
+      "id": "14:200005100#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Coffee",
+         "sku_image": "https://ae01.alicdn.com/kf/S327a6a8aadb64747acfdb440e865c778H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 200005100,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200000080#Red",
+      "offer_sale_price": "61.02",
+      "sku_id": "12000049916813870",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "203.43",
+      "offer_bulk_sale_price": "61.02",
+      "sku_available_stock": 45,
+      "id": "14:200000080#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Multicolor",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa6ce5dc26f5c40568cc82d57367b4eb0h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 200000080,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4f9a1d2443e4105913a5097ffd7e3931.jpg",
+       "ali_member_id": 6003307571,
+       "media_id": 5000351738213,
+       "media_url": "https://video.aliexpress-media.com/play/5000351738213.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S55d2c5cbd65340ce923d927ffd91e31ch.jpg;https://ae01.alicdn.com/kf/S5f28ff6b25d747629809c2f9decd12400.jpg;https://ae01.alicdn.com/kf/S1e07125964f14e779b98336ae94cbcdb6.jpg;https://ae01.alicdn.com/kf/S0b4bc6f2293d4784b08d8e88936ccbbdc.jpg;https://ae01.alicdn.com/kf/Sb2d93b2391274eab9894f7e1c492f4e0L.jpg;https://ae01.alicdn.com/kf/Sb29f91edc13c41d1a2e72884515ad3a1e.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 10,
+    "package_length": 20,
+    "gross_weight": "0.300",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009673905476,
+    "sub_product_id": "{\"US\":3256809487590724}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Watch Model: AD2513\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Watch Type: Dive Watch\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Movement Type: Japanese Quartz Movement\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Movement Model: Japanese 2115\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Movement Functions: 3 Hands/Date, Japanese Original Battery\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Case Material: 316L Stainless Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Case Finish: Brushed + Polished\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Buckle Type: Safety Fold-Over Clasp\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Case Back Material: 316L Stainless Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Case Back Type: Screw-Down Case Back\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Watch Diameter: 41mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Case Length: 48mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Case Thickness: 13mm (including crystal and case back)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Lug Width: 20mm (where the case meets the strap)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Watch Weight: 158.5g\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Watch Length: 220mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Strap Material: Stainless Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crystal Material: Mineral Glass\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crystal Type: Domed Mineral Glass\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crystal Coating: Anti-Glare Blue Coating\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crown Type: Screw-Down Screw Crown\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crown Size: 7mm (Diameter)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Bezel Material: Stainless Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Bezel Features: 120-Tooth Unidirectional Rotating Bezel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Luminous bezel: BGW9 super luminous powder emitting blue light\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dial finish: 3D oil-pressed + genuine nail luminous hour markers\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dial luminescence: BGW9 super luminous powder emitting blue light\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Hands finish: Engraved hands with blue luminous coating\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Water resistance: 200m water-resistant/diving [Suitable for handwashing, swimming, and diving, meeting all daily water-resistant needs]\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packaging standard: Tool box\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S54ff7b8b11c146619d45943291f103f9a.jpg\",\"style\":{\"width\":1000,\"height\":1521}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7dcf4fa63a44e2a8021cf8bd6918915h.jpg\",\"style\":{\"width\":1000,\"height\":1975}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa62fcb7d3ea64e21bf0c714e56954b32U.jpg\",\"style\":{\"width\":1000,\"height\":1443}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6e396b675230445187e2edec2a5ed97d7.jpg\",\"style\":{\"width\":1000,\"height\":1318}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc9b31034b4b44681a15bee6a78c90cc4h.jpg\",\"style\":{\"width\":1000,\"height\":1301}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6febbd7ac40d473e82f5f8f271b15efdo.jpg\",\"style\":{\"width\":1000,\"height\":1105}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9e460ffbab5244c2959f6c7a4e15649an.jpg\",\"style\":{\"width\":1000,\"height\":1310}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S99cd704a4b734af2b07340de2b9dbbd1W.jpg\",\"style\":{\"width\":1000,\"height\":1198}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5f67b06337854fd58b10b3f186722e01J.jpg\",\"style\":{\"width\":1000,\"height\":1866}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S037f44a1ebcd490b88eb115905f40268K.jpg\",\"style\":{\"width\":1000,\"height\":1610}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d830a26bf7e41e8b62363fd958a4cb0a.jpg\",\"style\":{\"width\":1000,\"height\":1609}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4fdb370e78743aeb865b87a415c15ffH.jpg\",\"style\":{\"width\":1000,\"height\":1609}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S24cb51258ec34fb78d4cda50f62b55f6G.jpg\",\"style\":{\"width\":1000,\"height\":1615}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S698056e32117438da83c24280275b0c7W.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S74d7ecb397be488c89dd3e9901661446b.png\",\"style\":{\"width\":1000,\"height\":1188}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se5fadbc0f5524ed6b21dae0745d0f5c3j.png\",\"style\":{\"width\":1000,\"height\":918}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scadbfa8cf89a4d52b6012e05cd4923bcI.png\",\"style\":{\"width\":1000,\"height\":1179}}}]}",
+    "subject": "ADDIESDIVE 41mm Men's Diving Watch AD2513 200m Waterproof 316L Stainless Steel Quartz Wrist Watch Calendar BGW9 Super Luminous",
+    "evaluation_count": "391",
+    "sales_count": "452",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200034143,
+    "product_id": 3256809487590724,
+    "detail": "<div class=\"detailmodule_dynamic\"><kse:widget data-widget-type=\"customText\" id=\"1005000025595202\" type=\"relation\"></kse:widget></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"></div><p><span style=\"font-size:20px\">Watch Model: AD2513</span></p><p><span style=\"font-size:20px\">Watch Type: Dive Watch</span></p><p><span style=\"font-size:20px\">Movement Type: Japanese Quartz Movement</span></p><p><span style=\"font-size:20px\">Movement Model: Japanese 2115</span></p><p><span style=\"font-size:20px\">Movement Functions: 3 Hands/Date, Japanese Original Battery</span></p><p><span style=\"font-size:20px\">Case Material: 316L Stainless Steel</span></p><p><span style=\"font-size:20px\">Case Finish: Brushed + Polished</span></p><p><span style=\"font-size:20px\">Buckle Type: Safety Fold-Over Clasp</span></p><p><span style=\"font-size:20px\">Case Back Material: 316L Stainless Steel</span></p><p><span style=\"font-size:20px\">Case Back Type: Screw-Down Case Back</span></p><p><span style=\"font-size:20px\">Watch Diameter: 41mm</span></p><p><span style=\"font-size:20px\">Case Length: 48mm</span></p><p><span style=\"font-size:20px\">Case Thickness: 13mm (including crystal and case back)</span></p><p><span style=\"font-size:20px\">Lug Width: 20mm (where the case meets the strap)</span></p><p><span style=\"font-size:20px\">Watch Weight: 158.5g</span></p><p><span style=\"font-size:20px\">Watch Length: 220mm</span></p><p><span style=\"font-size:20px\">Strap Material: Stainless Steel</span></p><p><span style=\"font-size:20px\">Crystal Material: Mineral Glass</span></p><p><span style=\"font-size:20px\">Crystal Type: Domed Mineral Glass</span></p><p><span style=\"font-size:20px\">Crystal Coating: Anti-Glare Blue Coating</span></p><p><span style=\"font-size:20px\">Crown Type: Screw-Down Screw Crown</span></p><p><span style=\"font-size:20px\">Crown Size: 7mm (Diameter)</span></p><p><span style=\"font-size:20px\">Bezel Material: Stainless Steel</span></p><p><span style=\"font-size:20px\">Bezel Features: 120-Tooth Unidirectional Rotating Bezel</span></p><p><span style=\"font-size:20px\">Luminous bezel: BGW9 super luminous powder emitting blue light</span></p><p><span style=\"font-size:20px\">Dial finish: 3D oil-pressed + genuine nail luminous hour markers</span></p><p><span style=\"font-size:20px\">Dial luminescence: BGW9 super luminous powder emitting blue light</span></p><p><span style=\"font-size:20px\">Hands finish: Engraved hands with blue luminous coating</span></p><p><span style=\"font-size:20px\">Water resistance: 200m water-resistant/diving [Suitable for handwashing, swimming, and diving, meeting all daily water-resistant needs]</span></p><p><span style=\"font-size:20px\">Packaging standard: Tool box</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S54ff7b8b11c146619d45943291f103f9a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7dcf4fa63a44e2a8021cf8bd6918915h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa62fcb7d3ea64e21bf0c714e56954b32U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6e396b675230445187e2edec2a5ed97d7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc9b31034b4b44681a15bee6a78c90cc4h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6febbd7ac40d473e82f5f8f271b15efdo.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9e460ffbab5244c2959f6c7a4e15649an.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S99cd704a4b734af2b07340de2b9dbbd1W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5f67b06337854fd58b10b3f186722e01J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S037f44a1ebcd490b88eb115905f40268K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d830a26bf7e41e8b62363fd958a4cb0a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4fdb370e78743aeb865b87a415c15ffH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S24cb51258ec34fb78d4cda50f62b55f6G.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S698056e32117438da83c24280275b0c7W.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S74d7ecb397be488c89dd3e9901661446b.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se5fadbc0f5524ed6b21dae0745d0f5c3j.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scadbfa8cf89a4d52b6012e05cd4923bcI.png\" slate-data-type=\"image\"/></p><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 204290054,
+      "attr_name": "Brand Name",
+      "attr_value": "ADDIESDIVE"
+     },
+     {
+      "attr_name_id": 200000050,
+      "attr_value_id": 206,
+      "attr_name": "Band Material Type",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 905,
+      "attr_value_id": 1981770201,
+      "attr_name": "Display Type",
+      "attr_value": "Arabic Numeral Markers"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 200000112,
+      "attr_name": "Feature",
+      "attr_value": "Luminous"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 361689,
+      "attr_name": "Feature",
+      "attr_value": "Complete Calendar"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 361691,
+      "attr_name": "Feature",
+      "attr_value": "DIVER"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 361699,
+      "attr_name": "Feature",
+      "attr_value": "Water-Resistance"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 200001706,
+      "attr_name": "Feature",
+      "attr_value": "swim"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 202779806,
+      "attr_name": "Feature",
+      "attr_value": "Luminous Hands"
+     },
+     {
+      "attr_name_id": 400030258,
+      "attr_value_id": 9442072771,
+      "attr_name": "Movement origin",
+      "attr_value": "Jp(origin)"
+     },
+     {
+      "attr_name_id": 200000052,
+      "attr_value_id": -1,
+      "attr_name": "Band Length",
+      "attr_value": "22"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 361293,
+      "attr_name": "Style",
+      "attr_value": "SPORT"
+     },
+     {
+      "attr_name_id": 200000053,
+      "attr_value_id": 200000085,
+      "attr_name": "Clasp Type",
+      "attr_value": "Folding Clasp with Safety"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2468,
+      "attr_name": "Battery Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 581,
+      "attr_value_id": 1568,
+      "attr_name": "Movement",
+      "attr_value": "Quartz"
+     },
+     {
+      "attr_name_id": 200000057,
+      "attr_value_id": 201599829,
+      "attr_name": "Water Resistance Depth",
+      "attr_value": "20Bar"
+     },
+     {
+      "attr_name_id": 20280,
+      "attr_value_id": 206,
+      "attr_name": "Case Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 200009205,
+      "attr_value_id": -1,
+      "attr_name": "Case Thickness",
+      "attr_value": "13"
+     },
+     {
+      "attr_name_id": 100005870,
+      "attr_value_id": 124,
+      "attr_name": "Boxes & Cases Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "AD2513"
+     },
+     {
+      "attr_name_id": 200000047,
+      "attr_value_id": 353,
+      "attr_name": "Case Shape",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": 200000041,
+      "attr_value_id": 200000062,
+      "attr_name": "Dial Window Material Type",
+      "attr_value": "Hardlex"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 201564807,
+      "attr_name": "Item Type",
+      "attr_value": "Quartz Wristwatches"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Watch Model",
+      "attr_value": "AD2513"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Watch Type",
+      "attr_value": "Diving Watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Movement Type",
+      "attr_value": "Japanese Quartz Movement"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Movement Model",
+      "attr_value": "Japanese 2115"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Movement Functions",
+      "attr_value": "3 Hands/Date, Japanese Original Battery"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Case Material",
+      "attr_value": "316L Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Case Finish",
+      "attr_value": "Brushed + Polished"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Buckle Type",
+      "attr_value": "Safety Fold-Over Clasp"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Case Back Material",
+      "attr_value": "316L Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Case Back Type",
+      "attr_value": "Screw-Down Case Back"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Watch Diameter",
+      "attr_value": "41mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Case Length",
+      "attr_value": "48mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Case Thickness",
+      "attr_value": "13mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Lug Width",
+      "attr_value": "20mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Watch Weight",
+      "attr_value": "158.5g"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Watch Length",
+      "attr_value": "220mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Strap Material",
+      "attr_value": "Mineral Glass"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Crystal Material",
+      "attr_value": "Mineral Glass"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Crystal Type",
+      "attr_value": "Domed Mineral Glass"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Crystal Coating",
+      "attr_value": "Anti-Glare Blue Coating"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Crown Type",
+      "attr_value": "Screw-Down Screw Crown"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Crown Size",
+      "attr_value": "7mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Bezel Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Bezel Features",
+      "attr_value": "120-Tooth Unidirectional Rotating Bezel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Luminous bezel",
+      "attr_value": "BGW9 super luminous powder emitting blue light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Dial finish",
+      "attr_value": "3D oil-pressed + genuine nail luminous hour markers"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Dial luminescence",
+      "attr_value": "BGW9 super luminous powder emitting blue light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Hands finish",
+      "attr_value": "Engraved hands with blue luminous coating"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Water resistance",
+      "attr_value": "200m water-resistant/diving"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Packaging standard",
+      "attr_value": "Tool box"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105051478,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "ADDIESDIVE Men Watch Factory Store Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417905865701026231",
+  "_trace_id_": "212a7b8d17905865701002677e1025"
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#1pc;200007763:201336100",
+      "offer_sale_price": "2.53",
+      "sku_id": "12000052001098428",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000052820587394,
+      "sku_price": "5.27",
+      "offer_bulk_sale_price": "2.53",
+      "sku_available_stock": 39,
+      "id": "14:193#1pc;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S07adfc1c8b6e499dbdd3d58f699dbad3z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:691#2pcs;200007763:201336100",
+      "offer_sale_price": "4.41",
+      "sku_id": "12000052001098427",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000052820587395,
+      "sku_price": "9.20",
+      "offer_bulk_sale_price": "4.41",
+      "sku_available_stock": 1,
+      "id": "14:691#2pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Sba5305cfee5245d5b0738b705be831cdS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdf52b34c00a54a71ab3d577d619fef78G.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000400686434,
+       "media_url": "https://video.aliexpress-media.com/play/5000400686434.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se9461675dc664e579d712ccc31676f7bh.jpg;https://ae01.alicdn.com/kf/S1004d8151a754440bbe9260e7698fdbfN.jpg;https://ae01.alicdn.com/kf/S0324fa4d3bad4979beb2622b87b2fed36.jpg;https://ae01.alicdn.com/kf/Sf920aa01aae44d26b783e47bc886a81bU.jpg;https://ae01.alicdn.com/kf/Sdf3131bb96364bd38fee4f0ed825ba00L.jpg;https://ae01.alicdn.com/kf/S29d83b0423a641f1b6d3b473bab60d868.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 5,
+    "package_length": 13,
+    "gross_weight": "0.057",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010332504013,
+    "sub_product_id": "{\"US\":3256810146189261}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Feature:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wear resistant to use: these ski and pole carrier straps are made of nylon material, which can keep the fixed ski and reduce wear, can be applied for a long time.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Adjustable design: The longest length of ski strap is 46.7 inch/ 116 cm and the shortest length is 25.9 inch/ 66 cm, convenient for you to find a proper size for yourself.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fit most board and poles: the hook and loop fasteners allows to secure the ski tightly, it's suitable for most mountain skis; The cushioned strap loop helps to prevent your skis from scratches.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Release your hands: the adjustable ski and pole carrier strap is thick and strong, can be lengthened to carry skis on your back or over your shoulder, reducing fatigue of your hands and giving you a comfy experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9e111807efd640098f67430b81bb35fd0.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1004d8151a754440bbe9260e7698fdbfN.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0324fa4d3bad4979beb2622b87b2fed36.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdf3131bb96364bd38fee4f0ed825ba00L.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S997d92b9c38345d78c3e570bba099cf4T.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf920aa01aae44d26b783e47bc886a81bU.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S29d83b0423a641f1b6d3b473bab60d868.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Tolex Ski Fixed Straps Adjustable Shoulder Straps with Cushioned Fastener Tape Strap Loop Strong for Adults Kids Ski Accessories",
+    "evaluation_count": "855",
+    "sales_count": "470",
+    "sl_related_product_id": 1005010562014185,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 201377203,
+    "product_id": 3256810146189261,
+    "detail": "<p><span style=\"font-size:16px\"><strong>Feature:</strong></span></p><p><strong>Wear resistant to use:</strong> these ski and pole carrier straps are made of nylon material, which can keep the fixed ski and reduce wear, can be applied for a long time.</p><p><strong>Adjustable design:</strong> The longest length of ski strap is 46.7 inch/ 116 cm and the shortest length is 25.9 inch/ 66 cm, convenient for you to find a proper size for yourself.</p><p><strong>Fit most board and poles:</strong> the hook and loop fasteners allows to secure the ski tightly, it&#x27;s suitable for most mountain skis;  The cushioned strap loop helps to prevent your skis from scratches.</p><p><strong>Release your hands</strong>: the adjustable ski and pole carrier strap is thick and strong, can be lengthened to carry skis on your back or over your shoulder, reducing fatigue of your hands and giving you a comfy experience.</p><p><img src=\"https://ae01.alicdn.com/kf/S9e111807efd640098f67430b81bb35fd0.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1004d8151a754440bbe9260e7698fdbfN.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0324fa4d3bad4979beb2622b87b2fed36.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdf3131bb96364bd38fee4f0ed825ba00L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S997d92b9c38345d78c3e570bba099cf4T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf920aa01aae44d26b783e47bc886a81bU.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S29d83b0423a641f1b6d3b473bab60d868.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 265886411,
+      "attr_name": "Brand Name",
+      "attr_value": "Tolex"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 439,
+      "attr_name": "Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 1",
+      "attr_value": "Board Bindings Straps"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 2",
+      "attr_value": "Adjustables Ski Sled Straps with Handle"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 3",
+      "attr_value": "Ski Sled Slings Fixed Straps with Handle"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 4",
+      "attr_value": "Shoulder Adjustables Ski Sled Straps"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17905866793243359",
+  "_trace_id_": "2151fd3a17905866793241853e0c5f"
+ }
+}

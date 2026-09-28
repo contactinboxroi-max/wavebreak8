@@ -128,7 +128,8 @@
   swimmer/triathlete, hi-vis ORANGE, one-size buoy (no fit-return risk). Swim Training Kit adjacency,
   does NOT cannibalize it (pool/goggles vs open-water/safety). Net $8.58 / 28.6% @12%. Aspects
   Color=Orange, Material=PVC. Reorder (ONE Choice cart, subtotal $12.43 > $10 US free-ship): buoy
-  3256807159301515 (Orange, waist belt; "Only 3 left" at lock) + floating pouch 1005006863830681
+  3256812260722068 (Orange, waist belt; re-sourced 2026-09-28 from 3256807159301515, which read
+  SHIP_TO_COUNTRY_PROHIBITED; same six photos, $10.78, see fulfillment.json) + floating pouch 1005006863830681
   (Black, reused Cruise) + whistle 3256802388918891 (Orange 1PC). Video swim_buoy_branded.mp4 =
   HYBRID (reused Cruise floating-pouch demo clip + Ken-Burns real buoy + whistle photos), ATTACH via
   Seller Hub. Motion clip may strip ~24h -> fall back to showcase. v2 idea: buoy color x size
