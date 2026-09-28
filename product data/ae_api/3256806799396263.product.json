@@ -1,0 +1,205 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#white",
+      "offer_sale_price": "6.27",
+      "sku_id": "12000038948382541",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.53",
+      "offer_bulk_sale_price": "6.27",
+      "sku_available_stock": 61,
+      "id": "14:29#white",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S875ce3a070f1402484ff1af0c78c3002n.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "white",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#BROWN",
+      "offer_sale_price": "7.25",
+      "sku_id": "12000038948382540",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.79",
+      "offer_bulk_sale_price": "7.25",
+      "sku_available_stock": 186,
+      "id": "14:365458#BROWN",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdcb9ddaf5a254911abd634273f819cbbp.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "BROWN",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#black",
+      "offer_sale_price": "8.62",
+      "sku_id": "12000038948382542",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.24",
+      "offer_bulk_sale_price": "8.62",
+      "sku_available_stock": 7,
+      "id": "14:193#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Se95349c6379345afb16db780f25304b5h.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:618#Transparent",
+      "offer_sale_price": "6.32",
+      "sku_id": "12000038948382539",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.63",
+      "offer_bulk_sale_price": "6.32",
+      "sku_available_stock": 0,
+      "id": "14:618#Transparent",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Transparent",
+         "sku_image": "https://ae01.alicdn.com/kf/S1636dc1afc264467aae166e927dc415bJ.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Transparent",
+         "property_value_id": 618,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5575462282bb4bf19bc2f321d0c700fdl.jpg",
+       "ali_member_id": 6000019363,
+       "media_id": 5000110370942,
+       "media_url": "https://video.aliexpress-media.com/play/5000110370942.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5575462282bb4bf19bc2f321d0c700fdl.jpg;https://ae01.alicdn.com/kf/Sd0140b868cf24ac79eb61345462551adV.png;https://ae01.alicdn.com/kf/S8a2a74e6e8104476a4ea228ebae549d7v.png;https://ae01.alicdn.com/kf/S98891dae38034da0973b7b636c8b3b2fK.png;https://ae01.alicdn.com/kf/S12c07d3f2b244499a834b7d8a22c744bt.png;https://ae01.alicdn.com/kf/S81d44d0fddc34179b788dd4b17fcb83fE.png"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 4,
+    "package_length": 21,
+    "gross_weight": "0.211",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006985711015,
+    "sub_product_id": "{\"US\":3256806799396263}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"High-Quality Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from durable materials, this weather stripping door seal ensures long-lasting performance and reliability.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed for versatility, it can be used as a door seal, window seal, or soundproofing strip, catering to various needs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Self-Adhesive Backing\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Equipped with a self-adhesive backing, this weather stripping door seal ensures easy installation and adherence to surfaces.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Soundproofing Function\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The soundproofing feature of this weather stripping door seal helps in reducing noise transmission, providing peace and quiet in your space.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"D-Shape Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Its D-shape design allows for a secure fit and efficient performance, making it an ideal choice for door and window seals.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Origin\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Mainland China\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"About this item \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010PACKAGE INCLUDES\u3011Total length 23 feet, Width: 0.35inch\\\\/(7\\\\/20inch)\\\\/9mm; Thickness: 0.23inch\\\\/(23\\\\/100inch)\\\\/6mm; Suitable for gaps and gaps of 1\\\\/10 to 11\\\\/50 inches (2.5 to 5.5 mm). \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010MULTI-FUNCTIONAL\u3011The simple use of the draught excluder around a door or window frame can drastically help keep a comfortable temperature in your home. It's made of a flexible material and will not freeze or crack under extreme temperatures. Door weather stripping can be used for preventing wind, dust, sound, cold, protecting the window and door, reducing wear on the window\\\\/door while opening and closing. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010EASY INSTALLATION\u3011Super strong self-adhesive door\\\\/window weather stripping is covered on one side with a strong sticky substance. Install it just by tearing the red film on the surface. After being pasted for 24 hours, the sealing strip is very firm and will not fall off (no longer affected by extreme temperatures). \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010WIDELY USED\u3011The adhesive rubber weather stripping is widely used in various door seals and window insulation, furniture, electrical cabinets, speakers, toys, handicrafts, sports equipment, etc. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010EASY CUT TO SIZE\u3011The rubber weather stripping tape is easy enough to customize and cut to size with scissors or utility knife, and bend easily and conform to any shape, which ensures quick and easy installation, Any dissatisfied with our Fingwerk products, please contact us.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S44442c07f3364bb7ba69d3aaa5533953V.png\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb14e2de7937b4babad3ceb67c1e5def6Q.png\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S11283606673f4c21869bbcf2c6de8acfu.png\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9d5719bbc8144db0b219e408953f4d50Z.png\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S63c7c367c92447dfa70cafd9329ec911m.png\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S802857408b3a4d0896acad5656737a1cD.png\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbb4ecd3fc40a47d78c76e293f1ee15fcX.png\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saa68c9fe9c7047798770cbcc3389d3caz.png\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf04aeb1606424558961b66cab58d3fe9C.png\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S59e385c01d7045dba60826a3ce53bcd0f.png\",\"style\":{\"width\":1340,\"height\":1340}}}]}",
+    "subject": "1pc Weather Stripping Door Seal, Window And Door Door Seal Strip, Soundproofing Self-Adhesive Backing D-Shape Door Weather Strip",
+    "evaluation_count": "28",
+    "sales_count": "33",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001787,
+    "product_id": 3256806799396263,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"ai-description\"><div class=\"origin-part box-sizing\"><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 High-Quality Material :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Crafted from durable materials, this weather stripping door seal ensures long-lasting performance and reliability.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Versatile Use :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Designed for versatility, it can be used as a door seal, window seal, or soundproofing strip, catering to various needs.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Self-Adhesive Backing :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Equipped with a self-adhesive backing, this weather stripping door seal ensures easy installation and adherence to surfaces.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Soundproofing Function :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The soundproofing feature of this weather stripping door seal helps in reducing noise transmission, providing peace and quiet in your space.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 D-Shape Design :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Its D-shape design allows for a secure fit and efficient performance, making it an ideal choice for door and window seals.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Origin :</strong></span><span style=\"background-color:rgb(255, 255, 255)\"> Mainland China</span></p><p><br/></p></div></div><p>About this item</p><p>\u3010PACKAGE INCLUDES\u3011Total length 23 feet, Width: 0.35inch/(7/20inch)/9mm; Thickness: 0.23inch/(23/100inch)/6mm; Suitable for gaps and gaps of 1/10 to 11/50 inches (2.5 to 5.5 mm).</p><p>\u3010MULTI-FUNCTIONAL\u3011The simple use of the draught excluder around a door or window frame can drastically help keep a comfortable temperature in your home. It&#x27;s made of a flexible material and will not freeze or crack under extreme temperatures. Door weather stripping can be used for preventing wind, dust, sound, cold, protecting the window and door, reducing wear on the window/door while opening and closing.</p><p>\u3010EASY INSTALLATION\u3011Super strong self-adhesive door/window weather stripping is covered on one side with a strong sticky substance. Install it just by tearing the red film on the surface. After being pasted for 24 hours, the sealing strip is very firm and will not fall off (no longer affected by extreme temperatures).</p><p>\u3010WIDELY USED\u3011The adhesive rubber weather stripping is widely used in various door seals and window insulation, furniture, electrical cabinets, speakers, toys, handicrafts, sports equipment, etc.</p><p>\u3010EASY CUT TO SIZE\u3011The rubber weather stripping tape is easy enough to customize and cut to size with scissors or utility knife, and bend easily and conform to any shape, which ensures quick and easy installation, Any dissatisfied with our Fingwerk products, please contact us.<img src=\"https://ae01.alicdn.com/kf/Sbb964f224608431a976de6b13b288258a.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scc5690330b8241fa9a7ae6fa3fda20a3r.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4a14fc7bafe146409d30628c113bce6fP.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S921d365ad4ee46be95cfe5989bd1b5e0e.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S68d5e1c63b06483d9c9375a9494e78396.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S58986418b1cd4091a873c87aa608587co.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7595d50dcb934fdf95625ba86cbf3451p.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S42cda6043114412a926bb2d94b9319b2W.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd6c5de003dfd46fa9ab5fefe9e517ae3F.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa7115d49dd91485fa5ddb6fe7369f0daF.png\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 439,
+      "attr_name": "Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "10*6*7"
+     },
+     {
+      "attr_name_id": 100004171,
+      "attr_value_id": 200003951,
+      "attr_name": "Type",
+      "attr_value": "Sealing Strips"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103831170,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Puyuan Rubber Technology Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117906358781623263",
+  "_trace_id_": "2102f1cd17906358781608065e1011"
+ }
+}

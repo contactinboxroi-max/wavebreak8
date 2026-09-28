@@ -1,0 +1,105 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "1.81",
+      "sku_id": "12000059274539084",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.62",
+      "offer_bulk_sale_price": "1.81",
+      "sku_available_stock": 4,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S81944c8506c5472594ec3581abea49b0e.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S4e111abc2dab4603ae71f3812ab5a47da.jpg;https://ae01.alicdn.com/kf/S3482d64a739b448e94317ba26d53877fo.jpg;https://ae01.alicdn.com/kf/S2701922368af488ab4c515b0c4d6696b4.jpg;https://ae01.alicdn.com/kf/S400c9ba88d1d4cfbbbc686035254a737H.jpg;https://ae01.alicdn.com/kf/S92bd61be191343f9accefdeb441b065bX.jpg;https://ae01.alicdn.com/kf/Sfd2712aa42694c5a928fb80c18681284F.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 2,
+    "package_length": 13,
+    "gross_weight": "0.028",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012747081817,
+    "sub_product_id": "{\"US\":3256812560767065}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Small Portable Clothing Tailoring Measuring Ruler\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u6750\u8d28\uff1a\u5851\u6599\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u957f\u5ea6\uff1a1.5\u7c73/60\u82f1\u5bf8\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u5bbd\u5ea6\uff1a2\u5398\u7c73/0.79\u82f1\u5bf8\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u91cd\u91cf\uff1a20\u514b\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u5305\u88c5\u6e05\u5355\uff1a\u4e00\u4e2a\u5377\u5c3a\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u7279\u70b9\uff1a\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- \u5e94\u7528\u5e7f\u6cdb\uff0c\u53ef\u4f5c\u4e3a\u4eba\u4f53\u5377\u5c3a\u3001\u7f1d\u7eab\u5377\u5c3a\u3001\u8170\u56f4\u91cf\u5c3a\u3001\u88c1\u7f1d\u91cf\u5c3a\u4f7f\u7528\uff0c\u80fd\u6d4b\u91cf\u4efb\u4f55\u66f2\u9762\u3002\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- \u8bfb\u6570\u6e05\u6670\u3001\u6d4b\u91cf\u7cbe\u51c6\uff0c\u5bbd\u5ea62\u5398\u7c73\uff0c\u523b\u5ea6\u5927\u4e14\u6e05\u6670\u3002\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- \u65f6\u5c1a\u7684\u9ed1\u767d\u914d\u8272\uff0c\u5398\u7c73\u52a0\u82f1\u5bf8\u53cc\u523b\u5ea6\uff0c\u957f1.5\u7c73\uff0c\u7f8e\u89c2\u5b9e\u7528\u3002\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- \u91c7\u7528\u5851\u6599\u6750\u8d28\uff0c\u7ecf\u4e45\u8010\u7528\uff0c\u4e0d\u6613\u635f\u574f\u3002\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2701922368af488ab4c515b0c4d6696b4.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S81944c8506c5472594ec3581abea49b0e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3482d64a739b448e94317ba26d53877fo.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S400c9ba88d1d4cfbbbc686035254a737H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S92bd61be191343f9accefdeb441b065bX.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd2712aa42694c5a928fb80c18681284F.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "150cm / 60inch Body Measuring Tape, Sewing Tape, Tailor's Tape Measure, Centimeter Ruler, Sewing Ruler, Suitable for Tailors, Fabric, Body Measurement, and DIY Sewing Accessories",
+    "evaluation_count": "2",
+    "sales_count": "32",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202184222,
+    "product_id": 3256812560767065,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Product name: small portable clothing tailoring ruler</p><p><br></p><p>Material: plastic</p><p><br></p><p>Length: 1.5m / 60inch</p><p><br></p><p>Width: 2cm / 0.79inch</p><p><br></p><p>Weight: 20g</p><p><br></p><p>Package includes: a tape measure</p><p><br></p><p>Characteristic :</p><p>Widely applicable, it can be used as a body measuring tape, sewing tape measure, waist measuring tape, or tailor's tape measure, capable of measuring any curved surface.</p><p>- clear reading and accurate measurement, width is 2cm , and the scale is large and clear.</p><p>- fashionable black and white color scheme, centimeter plus inch double scale, length 1.5m cm, beautiful and practical.</p><p>-&nbsp;adopted of plastic material, which is durable and not easy to damage.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2701922368af488ab4c515b0c4d6696b4.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S81944c8506c5472594ec3581abea49b0e.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3482d64a739b448e94317ba26d53877fo.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S400c9ba88d1d4cfbbbc686035254a737H.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S92bd61be191343f9accefdeb441b065bX.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd2712aa42694c5a928fb80c18681284F.jpg\" slate-data-type=\"image\"><br></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105205173,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "HY Handicraft Workshop Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17906364414988238",
+  "_trace_id_": "210152bd17906364414978184e1065"
+ }
+}

@@ -589,6 +589,14 @@ def decide(out, t0):
         if errs:
             return done(out, t0, "NOT EVALUATED", errs)
         return done(out, t0, "FAIL", "no supplier found by photo or keyword search")
+    # A look-alike is not tied to any one listing, so it gets the lowest price that sells among
+    # every listing followed (2026-09-28: a single peeler priced against a $13.45 2-pack that
+    # also sells at $6.99). Only its own photo's listings can lower it further.
+    low = min((f for f in out["followed"] if f.get("price") is not None), key=lambda f: f["price"])
+    for r in merged.values():
+        if r["photo"] == "look-alike" and r["sells"] > low["price"]:
+            reprice(r, low["price"], compact([x for x in low["sellers"] if x.get("fast")]),
+                    charter.limit("new_product_min_net_usd"))
     opts = sorted(merged.values(), key=rank)
     for r in [r for r in opts if not r["fails"] and r["photo"] == "look-alike"][:3]:
         own_photo(r)
@@ -959,11 +967,21 @@ def selftest():
                                                   stock=25, us=False, photo=photo, sells=sells, fails=fails,
                                                   nets=dict(nets(sells, 8.87), worst=worst), evidence=[])
     o = decide(dict(key="k", name="cup", group="C", followed=[
-        {"options": [opt("look-alike", 19.99, [], 5.69)]},
-        {"options": [opt("photo-matched", 12.55, [["net", "nets -$0.32 at $12.55 with freight"]], -0.32)]}]),
+        {"price": 19.99, "sellers": [], "options": [opt("look-alike", 19.99, [], 5.69)]},
+        {"price": 12.55, "sellers": [], "options": [opt("photo-matched", 12.55, [["net", "nets -$0.32 at $12.55 with freight"]], -0.32)]}]),
         time.time())
     want("photo-identical evidence beats a look-alike's higher price", o["verdict"] == "FAIL"
          and "-$0.32" in o["reason"])
+    # The peeler, 2026-09-28: a look-alike found beside a $13.45 listing is judged at the $6.99
+    # the same product also sells for.
+    seller = dict(seller="s", legacyId="2", title="2 PCS peeler", total=6.99, sold=20, age=92, fast=True,
+                  imageUrls=[None])
+    peel = dict(opt("look-alike", 13.45, [], 4.19), price=3.54, cost=5.53, props={"Color": "wood"})
+    o = decide(dict(key="p", name="peeler", group="C", followed=[
+        {"price": 13.45, "sellers": [], "options": [peel]},
+        {"price": 6.99, "sellers": [seller], "options": []}]), time.time())
+    want("a look-alike is judged at the lowest price any followed listing sells at",
+         o["verdict"] == "FAIL" and o["best"]["sells"] == 6.99 and "net" in [f[0] for f in o["best"]["fails"]])
     # Pack size: stated on both sides, the smaller option fails; unstated, the eye decides.
     want("counts read from titles and options", [count(t) for t in (
         "12 Pack Stainless Steel Chip Clips", "1PC", "Silver", "pack of 2 dispensers", "300Pcs Car Fuse",
