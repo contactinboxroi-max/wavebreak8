@@ -20,11 +20,15 @@ ONE PRODUCT, START TO END
      supplier option whose OWN photo matches an eBay photo is "photo-matched"; the rest only look
      alike and need eyes (the cheap option was a different item 3 times on 2026-09-28).
   4. THE PRICE THAT SELLS is the LOWEST price, item plus shipping, among same-photo listings that
-     pass the speed filter. Conservative on purpose: a buyer can get it there.
+     pass the speed filter. Conservative on purpose: a buyer can get it there. An option that only
+     looks alike is judged at the lowest price ANY listing followed for the product sells at, or
+     lower if its own photo sells for less.
   5. EVERY option of every supplier product read is checked: net at that price $1.00 or more for a
      buyer at the charter's highest US tax at the proposed ad (charter.new_product_net), no
-     one-per-buyer promo, 20+ in stock, no brand in the spec, freight read, delivery that fits a
-     shipping policy (shipping_policy_apply.policy_for). A check that cannot be read fails.
+     one-per-buyer promo, 20+ in stock, no brand in the spec, freight read (every survivor's),
+     delivery that fits a shipping policy (shipping_policy_apply.policy_for), and, when both the
+     listing and the option state them, a pack count and a length no smaller than the listing's.
+     A check that cannot be read fails.
   6. An option that clears every check makes the product a SURVIVOR, never a pass. Claude looks at
      its sheet (eBay photo beside the option's photo), then `confirm` (card + PASS line) or
      `reject` (FAIL line). Every other product is one FAIL line naming what failed on its closest
