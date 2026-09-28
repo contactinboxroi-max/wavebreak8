@@ -1,0 +1,204 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:691#E",
+      "offer_sale_price": "10.93",
+      "sku_id": "12000058263068922",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.87",
+      "offer_bulk_sale_price": "10.93",
+      "sku_available_stock": 2,
+      "id": "14:691#E",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Sef3cf6f32d4b4b36bb6cd67a62503548G.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "E",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#C",
+      "offer_sale_price": "9.63",
+      "sku_id": "12000058263068920",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.26",
+      "offer_bulk_sale_price": "9.63",
+      "sku_available_stock": 0,
+      "id": "14:175#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Scd56f88b5e864ae9a2e2eff359223cc7j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#D",
+      "offer_sale_price": "12.18",
+      "sku_id": "12000058263068921",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.36",
+      "offer_bulk_sale_price": "12.18",
+      "sku_available_stock": 2,
+      "id": "14:10#D",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S23f80b57c0104ef19048da7efb4fdedcq.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "D",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#A",
+      "offer_sale_price": "7.28",
+      "sku_id": "12000058263068918",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.56",
+      "offer_bulk_sale_price": "7.28",
+      "sku_available_stock": 2,
+      "id": "14:29#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc20c94859f8b4c64a3a1491325cbbb8aI.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#B",
+      "offer_sale_price": "10.04",
+      "sku_id": "12000058263068919",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.08",
+      "offer_bulk_sale_price": "10.04",
+      "sku_available_stock": 0,
+      "id": "14:193#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb03c6e18d6f5492cb61ee789b80468cdq.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S036c369f1ea140ceb1c7fd896d3598b7X.jpg;https://ae01.alicdn.com/kf/Sc9b999f0a0f7464288ed410503a8b075g.png;https://ae01.alicdn.com/kf/S4284af471c494ea8814d655f943c5d77a.png;https://ae01.alicdn.com/kf/S68bc68ef401b4f15a0ab2d50c06b73b80.jpg;https://ae01.alicdn.com/kf/Sabeec8679a014d29a379c6aa90fc44c5Q.jpg;https://ae01.alicdn.com/kf/S93f3058a4d81484bb40e0483c0cad53du.png"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 11,
+    "package_length": 25,
+    "gross_weight": "0.355",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012388378885,
+    "sub_product_id": "{\"US\":3256812202064133}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Suction Cup Window Bird Feeder \\r\\nMaterial: Plastic\\r\\nDimensions: 15 x 6.5 x 15 cm(5.91 x 2.56 x 5.91 in) / 21.5 x 20.5 x 10 cm(8.46 x 8.07 x 3.94 in) / 29 x 10 x 13.5 cm(11.42 x 3.94 x 5.31 in) / 25 x 13 x 14 cm(9.84 x 5.12 x 5.51 in)\\r\\nColor: Clear\\r\\nStyle: Modern\\r\\nFeatures: Dual Seed Tray / Suction Cup Mount / Sturdy Construction\\n\\nProduct Description:\\r\\n1. Tool-Free Window Installation: Equipped with suction cups for quick and easy attachment to windows without drilling or extra tools.  \\r\\n2. Dual Seed Tray Design: Features two separate compartments for holding different seeds to attract a wider variety of wild birds.  \\r\\n3. Clear Large Capacity Feeder: Transparent design allows easy bird viewing and helps you monitor seed levels at a glance.  \\r\\n4. Easy to Clean and Refill: Designed for simple cleaning and convenient refilling to support regular bird feeding and hygiene.  \\r\\n5. Ideal for Bird Viewing: Perfect for windows, balconies, patios, and outdoor spaces, offering a fun way to enjoy wild bird watching at home.\\r\\n\\r\\nPackage includes: 1pc Bird Feeder\\r\\n\\r\\nNote:\\r\\n1. Due to the light and screen difference, the item's color may be slightly different from the pictures.\\r\\n2. Please allow 1-2 mm(0.04-0.08 in) differences due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S93f3058a4d81484bb40e0483c0cad53du.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S11349b7a4a704b4bb4e4b1ba0e5b3c5fx.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S355d9096d41f4ac4a92f647acc9871cdn.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0b0794c01ce44eb1b8c29bdaa4eecd8bR.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se82232e7330c4572beb149e52beb845bz.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S340414302b4c468ab9cd9905edbf43efJ.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4284af471c494ea8814d655f943c5d77a.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7ab53dbe03ed455c9bf05d875ccee27eX.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9158e5a67a464a5b8d9017ac83b8cc6dX.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sae4a78a60b314beca91caec7dea29a46T.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sabeec8679a014d29a379c6aa90fc44c5Q.jpg\",\"style\":{}}}]}",
+    "subject": "New Suction Cups Window Bird Feeder Tool-Free Easy To Clean Clear Bird Feeder Dual Seed Tray Large Size Wild Birdfeeder Home Use",
+    "evaluation_count": "1",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003688,
+    "product_id": 3256812202064133,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Product Name: Suction Cup Window Bird Feeder <br>Material: Plastic<br>Dimensions: 15 x 6.5 x 15 cm(5.91 x 2.56 x 5.91 in) / 21.5 x 20.5 x 10 cm(8.46 x 8.07 x 3.94 in) / 29 x 10 x 13.5 cm(11.42 x 3.94 x 5.31 in) / 25 x 13 x 14 cm(9.84 x 5.12 x 5.51 in)<br>Color: Clear<br>Style: Modern<br>Features: Dual Seed Tray / Suction Cup Mount / Sturdy Construction\n\nProduct Description:<br>1. Tool-Free Window Installation: Equipped with suction cups for quick and easy attachment to windows without drilling or extra tools.  <br>2. Dual Seed Tray Design: Features two separate compartments for holding different seeds to attract a wider variety of wild birds.  <br>3. Clear Large Capacity Feeder: Transparent design allows easy bird viewing and helps you monitor seed levels at a glance.  <br>4. Easy to Clean and Refill: Designed for simple cleaning and convenient refilling to support regular bird feeding and hygiene.  <br>5. Ideal for Bird Viewing: Perfect for windows, balconies, patios, and outdoor spaces, offering a fun way to enjoy wild bird watching at home.<br><br>Package includes: 1pc Bird Feeder<br><br>Note:<br>1. Due to the light and screen difference, the item's color may be slightly different from the pictures.<br>2. Please allow 1-2 mm(0.04-0.08 in) differences due to manual measurement.</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S93f3058a4d81484bb40e0483c0cad53du.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S11349b7a4a704b4bb4e4b1ba0e5b3c5fx.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S355d9096d41f4ac4a92f647acc9871cdn.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0b0794c01ce44eb1b8c29bdaa4eecd8bR.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se82232e7330c4572beb149e52beb845bz.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S340414302b4c468ab9cd9905edbf43efJ.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4284af471c494ea8814d655f943c5d77a.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7ab53dbe03ed455c9bf05d875ccee27eX.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9158e5a67a464a5b8d9017ac83b8cc6dX.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sae4a78a60b314beca91caec7dea29a46T.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sabeec8679a014d29a379c6aa90fc44c5Q.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105409115,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Shop1105402209 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617906334949302110",
+  "_trace_id_": "2151fca717906334949317596e0c57"
+ }
+}
