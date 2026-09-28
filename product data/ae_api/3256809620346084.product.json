@@ -1,0 +1,192 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#black;200007763:201336100",
+      "offer_sale_price": "2.69",
+      "sku_id": "12000050236467854",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060085299974,
+      "sku_price": "5.61",
+      "offer_bulk_sale_price": "2.69",
+      "sku_available_stock": 3,
+      "id": "14:193#black;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sde819f9adba2466c9156931f4a3d114fw.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771#5pcs Mixed;200007763:201336100",
+      "offer_sale_price": "10.56",
+      "sku_id": "12000050236467855",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060085299976,
+      "sku_price": "21.13",
+      "offer_bulk_sale_price": "10.56",
+      "sku_available_stock": 0,
+      "id": "14:771#5pcs Mixed;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S483dc42afe6d4de0aebf37c333761824E.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5pcs Mixed",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3266652b938e4ce59145905a3c0f9361s.jpg;https://ae01.alicdn.com/kf/Sad8fc9cf8c8c4b77b122676b26753739Q.jpg;https://ae01.alicdn.com/kf/S6e1cbaed9c664038864878ed23ddb709s.jpg;https://ae01.alicdn.com/kf/S96a8468e07494e7f96f4ff537f58660dN.jpg;https://ae01.alicdn.com/kf/S2b21a20fb560493db0b3ecc2e2f3f7a7X.jpg;https://ae01.alicdn.com/kf/Sc486857cc9bb4db9bcd187ea07c7f8c4S.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 1,
+    "package_length": 11,
+    "gross_weight": "0.04",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009806660836,
+    "sub_product_id": "{\"US\":3256809620346084}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Note: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. The pictures are for reference only. The actual product shall prevail. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Please refer to measurement. Slight measurement errors (1-3cm ) are allowed within the normal range. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.There may be a slight color difference due to the monitor, camera or other factors, please refer to the actual product. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.Please check the dimensions before purchase to ensure the item fits properly. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5.Bags feature extensive stitching. Due to manufacturing processes, excess stitching joints may appear at seam connections. Please note this before purchasing. Perfectionists are advised to consider carefully before placing an order. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Thanks for your understanding \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2b21a20fb560493db0b3ecc2e2f3f7a7X.jpg\",\"style\":{\"width\":970,\"height\":970}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7ccce1c87bfd4063b09c9d5752cf9056b.jpg\",\"style\":{\"width\":800,\"height\":1067}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sad8fc9cf8c8c4b77b122676b26753739Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2e3884bba47e4c12a5418431e273ace8x.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S61823f353bbf49a69e13f5885e2dc0132.jpg\",\"style\":{\"width\":970,\"height\":1383}}}]}",
+    "subject": "Homefish PU Leather Long Wallet Passport ID Driver License Holder Multifunctional Pouch for Cash Headphone Data Cable Storage",
+    "evaluation_count": "1150",
+    "sales_count": "2000+",
+    "sl_related_product_id": 1005013034317816,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 152405,
+    "product_id": 3256809620346084,
+    "detail": "<p>Note:\r</p><p>1. The pictures are for reference only. The actual product shall prevail.\r</p><p>2.Please refer to measurement. Slight measurement errors (1-3cm ) are allowed within the normal range.\r</p><p>3.There may be a slight color difference due to the monitor, camera or other factors, please refer to the actual product.\r</p><p>4.Please check the dimensions before purchase to ensure the item fits properly.\r</p><p>5.Bags feature extensive stitching. Due to manufacturing processes, excess stitching joints may appear at seam connections. Please note this before purchasing. Perfectionists are advised to consider carefully before placing an order.\r</p><p>Thanks for your understanding\r</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b21a20fb560493db0b3ecc2e2f3f7a7X.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7ccce1c87bfd4063b09c9d5752cf9056b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sad8fc9cf8c8c4b77b122676b26753739Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2e3884bba47e4c12a5418431e273ace8x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S61823f353bbf49a69e13f5885e2dc0132.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 204860297,
+      "attr_name": "Brand Name",
+      "attr_value": "HOMEFISH"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 100004114,
+      "attr_value_id": 100014040,
+      "attr_name": "Lining Material",
+      "attr_value": "Synthetic Leather"
+     },
+     {
+      "attr_name_id": 20205,
+      "attr_value_id": 452,
+      "attr_name": "Main Material",
+      "attr_value": "PU"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000400,
+      "attr_value_id": -1,
+      "attr_name": "Material Composition",
+      "attr_value": "PU"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 200003913,
+      "attr_name": "Interior",
+      "attr_value": "Interior Compartment"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 4702,
+      "attr_name": "Item Type",
+      "attr_value": "Wallet"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001248,
+      "attr_name": "Pattern Type",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817905862677398469",
+  "_trace_id_": "210152bd17905862677386988e0f3d"
+ }
+}

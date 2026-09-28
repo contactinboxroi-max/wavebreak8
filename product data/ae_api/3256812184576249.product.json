@@ -1,0 +1,384 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:201447598#Black",
+      "offer_sale_price": "138.78",
+      "sku_id": "12000058197807933",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060136775910,
+      "sku_price": "277.56",
+      "offer_bulk_sale_price": "138.78",
+      "sku_available_stock": 9999,
+      "id": "14:201447598#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/S6bc483ee8373409381f91c28d6024fbeS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 201447598,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:201447303#White",
+      "offer_sale_price": "138.61",
+      "sku_id": "12000058197807934",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060136775911,
+      "sku_price": "277.22",
+      "offer_bulk_sale_price": "138.61",
+      "sku_available_stock": 10000,
+      "id": "14:201447303#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose",
+         "sku_image": "https://ae01.alicdn.com/kf/S2e3dfabac64d4a7d8d4159e69d4196398.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 201447303,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sed2bd4cf3811493db3d47771126baeadL.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000548292480,
+       "media_url": "https://video.aliexpress-media.com/play/5000548292480.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S4c71cf54bbb049c49494edf27c64924az.jpg;https://ae01.alicdn.com/kf/S6bc483ee8373409381f91c28d6024fbeS.jpg;https://ae01.alicdn.com/kf/S0d10178b014c48d7a95703c1bdab1051c.jpg;https://ae01.alicdn.com/kf/S0c725594ed9d4bc1b204e3edf33ee75eP.jpg;https://ae01.alicdn.com/kf/Sf8d23e928b144182ace0958d85143e9aS.jpg;https://ae01.alicdn.com/kf/S4302bc0913c54d6eba5bb47cc524aec7p.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 8,
+    "package_length": 11,
+    "gross_weight": "0.318",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012370891001,
+    "sub_product_id": "{\"US\":3256812184576249}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Silicone Band Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The silicone band is comfortable and adjustable, providing a secure fit for all-day wear during diving activities.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dive Computer Functionality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Equipped with dive computer features, this watch helps monitor your depth, time, and no-deco time, ensuring safe and enjoyable dives.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Stainless Steel Case\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The round stainless steel case provides durability and longevity, suitable for both professional and recreational diving.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Compass and Altimeter\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Integrated compass and altimeter offer directional guidance and altitude measurement, enhancing your diving experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Digital Display\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The digital display offers clear and easy-to-read information, making it ideal for underwater navigation and timekeeping.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S71754a371e224dcdb909593c03dd584dZ.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d84f8762e904fc49c6d66cb4d2a66fbz.jpg\",\"style\":{\"width\":950,\"height\":1487}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sac857890425145bea348933fd40840e58.jpg\",\"style\":{\"width\":950,\"height\":1305}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd6243ffe11c44749ff15bdf13a48974n.jpg\",\"style\":{\"width\":950,\"height\":730}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S73a4d8f7a3a844f280dc0eac377da704D.jpg\",\"style\":{\"width\":950,\"height\":656}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7e69668da8a4e8199a54d80c23749dfD.jpg\",\"style\":{\"width\":950,\"height\":708}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8740aecb1334388b07b5eb7c3cec8424.jpg\",\"style\":{\"width\":950,\"height\":675}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7892c51d93be414dad91a26c99127614f.jpg\",\"style\":{\"width\":950,\"height\":679}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4e8fc1e1f6f246deba938ccca92985b9T.jpg\",\"style\":{\"width\":950,\"height\":701}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2bf8667de7f24878bb8c98b0dc11dc86z.jpg\",\"style\":{\"width\":950,\"height\":1141}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5e0d9e2cefb6472c8edc413e89bd8881j.jpg\",\"style\":{\"width\":950,\"height\":1118}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S966d20071d2e42fe90795dc4743163daE.jpg\",\"style\":{\"width\":950,\"height\":1481}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Secdf733d8b9345aea5b31103b2aafd11b.jpg\",\"style\":{\"width\":950,\"height\":907}}}]}",
+    "subject": "NORTH EDGE Men's Professional Diving Computer Watch Scuba Diving NDL (No Deco Time) 50M Dive Watches Altimeter Barometer Compass",
+    "evaluation_count": "128",
+    "sales_count": "307",
+    "sl_related_product_id": 1005013056189803,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 200033144,
+    "product_id": 3256812184576249,
+    "detail": "<p><strong>Silicone Band Material</strong></p><p>The silicone band is comfortable and adjustable, providing a secure fit for all-day wear during diving activities.</p><p><strong>Dive Computer Functionality</strong></p><p>Equipped with dive computer features, this watch helps monitor your depth, time, and no-deco time, ensuring safe and enjoyable dives.</p><p><strong>Stainless Steel Case</strong></p><p>The round stainless steel case provides durability and longevity, suitable for both professional and recreational diving.</p><p><strong>Compass and Altimeter</strong></p><p>Integrated compass and altimeter offer directional guidance and altitude measurement, enhancing your diving experience.</p><p><strong>Digital Display</strong></p><p>The digital display offers clear and easy-to-read information, making it ideal for underwater navigation and timekeeping.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S71754a371e224dcdb909593c03dd584dZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d84f8762e904fc49c6d66cb4d2a66fbz.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sac857890425145bea348933fd40840e58.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd6243ffe11c44749ff15bdf13a48974n.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S73a4d8f7a3a844f280dc0eac377da704D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7e69668da8a4e8199a54d80c23749dfD.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8740aecb1334388b07b5eb7c3cec8424.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7892c51d93be414dad91a26c99127614f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4e8fc1e1f6f246deba938ccca92985b9T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2bf8667de7f24878bb8c98b0dc11dc86z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5e0d9e2cefb6472c8edc413e89bd8881j.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S966d20071d2e42fe90795dc4743163daE.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Secdf733d8b9345aea5b31103b2aafd11b.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201563189,
+      "attr_name": "Brand Name",
+      "attr_value": "NORTH EDGE"
+     },
+     {
+      "attr_name_id": 20280,
+      "attr_value_id": 206,
+      "attr_name": "Case Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2468,
+      "attr_name": "Battery Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400086810,
+      "attr_value_id": 23399554847,
+      "attr_name": "Rechargeable Battery Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 905,
+      "attr_value_id": 23399594096,
+      "attr_name": "Display Type",
+      "attr_value": "Digital"
+     },
+     {
+      "attr_name_id": 200000057,
+      "attr_value_id": 201564811,
+      "attr_name": "Water Resistance Depth",
+      "attr_value": "5Bar"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 361293,
+      "attr_name": "Style",
+      "attr_value": "SPORT"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000050,
+      "attr_value_id": 350016,
+      "attr_name": "Band Material Type",
+      "attr_value": "Silicone"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200472265,
+      "attr_value_id": 23710544761,
+      "attr_name": "Wireless",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": 200000052,
+      "attr_value_id": -1,
+      "attr_name": "Band Length",
+      "attr_value": "25"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1983489016,
+      "attr_name": "Voltage",
+      "attr_value": "<36V"
+     },
+     {
+      "attr_name_id": 581,
+      "attr_value_id": 291,
+      "attr_name": "Movement",
+      "attr_value": "Digital"
+     },
+     {
+      "attr_name_id": 200000053,
+      "attr_value_id": 200000082,
+      "attr_name": "Clasp Type",
+      "attr_value": "Buckle"
+     },
+     {
+      "attr_name_id": 200000047,
+      "attr_value_id": 353,
+      "attr_name": "Case Shape",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": 200000041,
+      "attr_value_id": 200000062,
+      "attr_name": "Dial Window Material Type",
+      "attr_value": "Hardlex"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 361691,
+      "attr_name": "Feature",
+      "attr_value": "DIVER"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "AQUA"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 201564808,
+      "attr_name": "Item Type",
+      "attr_value": "Digital Wristwatches"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 360587,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 200009205,
+      "attr_value_id": -1,
+      "attr_name": "Case Thickness",
+      "attr_value": "16"
+     },
+     {
+      "attr_name_id": 100005870,
+      "attr_value_id": 436,
+      "attr_name": "Boxes & Cases Material",
+      "attr_value": "Paper"
+     },
+     {
+      "attr_name_id": 200000051,
+      "attr_value_id": -1,
+      "attr_name": "Band Width",
+      "attr_value": "24"
+     },
+     {
+      "attr_name_id": 200000046,
+      "attr_value_id": -1,
+      "attr_name": "Dial Diameter",
+      "attr_value": "48"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "dive computer watch",
+      "attr_value": "scuba diving watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "freediving watch",
+      "attr_value": "diving computer wrist"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "underwater dive watch",
+      "attr_value": "professional dive watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "diving depth watch",
+      "attr_value": "waterproof dive computer watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "outdoor sports watch",
+      "attr_value": "military tactical watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "altimeter compass watch",
+      "attr_value": "barometer watch outdoor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "hiking tactical watch",
+      "attr_value": "survival outdoor watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "multi function sports watch",
+      "attr_value": "rugged outdoor watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "military style watch men",
+      "attr_value": "tactical watch men digital"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "rugged digital watch men",
+      "attr_value": "waterproof military watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "shock resistant sports watch",
+      "attr_value": "outdoor digital wrist watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "no decompression limit watch",
+      "attr_value": "NDL dive computer watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "freedive depth meter watch",
+      "attr_value": "scuba diving depth gauge watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "water temperature dive watch",
+      "attr_value": "dive log watch underwater"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "dive computer watch waterproof 100m",
+      "attr_value": "professional scuba diving computer watch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "military outdoor dive computer watch",
+      "attr_value": "digital dive watch altimeter compass barometer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "freediving scuba diving wrist computer watch",
+      "attr_value": "2026 New"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c11517905861767667777",
+  "_trace_id_": "21013cc617905861767646413e0d32"
+ }
+}

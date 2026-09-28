@@ -1,0 +1,306 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Blue",
+      "offer_sale_price": "26.57",
+      "sku_id": "12000040910332867",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060175683683,
+      "sku_price": "53.13",
+      "offer_bulk_sale_price": "26.57",
+      "sku_available_stock": 0,
+      "id": "14:10#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf3a38dba01a248ff923126115478acafe.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#White",
+      "offer_sale_price": "24.38",
+      "sku_id": "12000040910332864",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060175683684,
+      "sku_price": "48.77",
+      "offer_bulk_sale_price": "24.38",
+      "sku_available_stock": 18,
+      "id": "14:200002984#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf274f9f498244eb68315d4b22321bf19h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#Green",
+      "offer_sale_price": "25.21",
+      "sku_id": "12000040910332859",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060175683682,
+      "sku_price": "50.42",
+      "offer_bulk_sale_price": "25.21",
+      "sku_available_stock": 0,
+      "id": "14:366#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf949a5d37bbc4d5eaf9d1c5cc191f60cX.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Black",
+      "offer_sale_price": "24.34",
+      "sku_id": "12000040910332860",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060175683681,
+      "sku_price": "48.68",
+      "offer_bulk_sale_price": "24.34",
+      "sku_available_stock": 5,
+      "id": "14:29#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S10fbc75aa8eb435bb5cb170754f43bcev.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2a60cc9b53af43f98542dac0858b3292o.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000487516933,
+       "media_url": "https://video.aliexpress-media.com/play/5000487516933.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S35298d16105b4b37b4acacaffd6cf68ao.png;https://ae01.alicdn.com/kf/S011d7a90d71240b39f87aadd6d29d0ff3.jpg;https://ae01.alicdn.com/kf/S9cf8e0aa83f544c89f676a50cd2b4d23I.jpg;https://ae01.alicdn.com/kf/S44346292818440a1b739b1b38eeb4d46k.jpg;https://ae01.alicdn.com/kf/Sa59cb1d6a38e45cf9bc5074f8247976fW.jpg;https://ae01.alicdn.com/kf/Se7b1fa299b1c4326be5809d63e8ad34bg.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 18,
+    "package_length": 45,
+    "gross_weight": "0.47",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007476671595,
+    "sub_product_id": "{\"US\":3256807290356843}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udf0a Snorkel Mask & Foldable Silicone Snorkel Tube Set | Anti-Fog & Anti-Leak | Wide View | For Adults\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             This snorkel mask and foldable silicone snorkel tube set is designed for adult snorkeling lovers, ideal for island vacations, seaside swimming, and underwater exploration. It is also a popular snorkel kit !\\n            \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             \u2728 Quick Feature Overview\\n            \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Anti-fog tempered glass mask with extra wide view\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Food-grade silicone seal for comfortable, leak-proof fit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Foldable silicone snorkel tube, compact and portable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Soft silicone mouthpiece, comfortable for long use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Available in 4 trendy colors\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             \u2728 Key Features at a Glance\\n            \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Anti-Fog HD Tempered Glass Mask: Made of tempered glass, the lens is clear, scratch-resistant, and anti-fog. The extra wide view design eliminates blind spots, letting you see coral reefs and marine life clearly underwater.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comfortable Leak-Proof Silicone Seal: The soft food-grade silicone skirt fits your face perfectly, no pinching or discomfort. It provides excellent water-tightness to prevent leakage during snorkeling.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Foldable Silicone Snorkel Tube: The fully silicone tube can be easily rolled up and stored with the included clip. It takes up very little space in your backpack, perfect for travel and island trips.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Soft Silicone Mouthpiece: The food-grade soft silicone mouthpiece fits your mouth curve perfectly, no rubbing or pinching. You can wear it comfortably for long snorkeling sessions, even beginners can adapt quickly.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multi-Color Options: Available in 4 trendy colors (Black/Light Blue/White/Green), easy to match with different fins, perfect for couples and friends.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n              \ud83d\udce6 Package Includes\\n             \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n              1 \u00d7 Snorkel Mask, 1 \u00d7 Foldable Silicone Snorkel Tube\\n             \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n              \ud83d\udca1 Perfect For\\n             \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n              Island snorkeling, seaside swimming, pool practice, and casual water activities, great for beginners and snorkeling lovers!\\n             \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             \u2753 FAQ\\n            \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             Will the mask leak or fog up easily?\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             The food-grade silicone skirt provides a good seal. The tempered glass lens is treated with anti-fog coating; you can also use anti-fog spray for better results.\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             Will folding the snorkel affect its use?\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             Made of flexible silicone, the tube can be folded repeatedly and remains fully functional when unfolded, no impact on breathing.\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Is the mouthpiece comfortable to wear?\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      The food-grade soft silicone mouthpiece is soft and fits the mouth curve, no discomfort even after long use.\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      \u00a0\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      \u00a0\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      \u00a0\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      \u00a0\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      \u00a0\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      \u00a0\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Can I use this set for deep diving?\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      This set is designed for snorkeling and shallow water activities, not recommended for deep diving use.\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      How to clean and maintain it?\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Rinse with clean water after use, air dry, and store in a cool place. Avoid long-term exposure to direct sunlight to extend its service life.\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbc65ded3261461a8bb92bfac8ee04a89.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se7f87e7bcde34f8ab43544a44aea33132.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A0c6bbaa4945447938e2d5f3b98662213Z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A9c8c872091f44b9b965202cfd6c712b0q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A0cc54810832a44fdb8b0eb83a04516e0Q.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ae647549d3776495ab4b7627b822f7548V.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ab4271b4b30e04f1f8e4c54e56380da3bY.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A2a2e8c7e81cd430091bab66616928f85p.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Frameless Diving Mask Wet Snorkel Set Low Internal Volume Pure Soft Silicone Swimming Training Diving Glasses Adjustable",
+    "evaluation_count": "103",
+    "sales_count": "600+",
+    "sl_related_product_id": 1005013079682692,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100005665,
+    "product_id": 3256807290356843,
+    "detail": "<div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;position:relative;box-sizing:border-box\" class=\"extend--wrap--yXwoDbO\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-height:1200px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"extend--content--VuIQZia\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div id=\"product-description\" style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:944px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"description--product-description--Mjtql28\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div><br/></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;position:relative;box-sizing:border-box\" class=\"extend--wrap--yXwoDbO\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-height:1200px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"extend--content--VuIQZia\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div id=\"product-description\" style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:944px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"description--product-description--Mjtql28\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><h3 style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"><span style=\"background-color:rgb(252, 220, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\">\ud83c\udf0a Snorkel Mask &amp; Foldable Silicone Snorkel Tube Set | Anti-Fog &amp; Anti-Leak | Wide View | For Adults</span></h3><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">This snorkel mask and foldable silicone snorkel tube set is designed for adult snorkeling lovers, ideal for island vacations, seaside swimming, and underwater exploration. It is also a popular snorkel kit !</span></div><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"></div><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\">\u2728 </span><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Quick Feature Overview</strong></span></div><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"></div><ul style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">Anti-fog tempered glass mask with extra wide view</span></p></li><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">Food-grade silicone seal for comfortable, leak-proof fit</span></p></li><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">Foldable silicone snorkel tube, compact and portable</span></p></li><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">Soft silicone mouthpiece, comfortable for long use</span></p></li><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">Available in 4 trendy colors</span></p></li></ul><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"></div><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\">\u2728 </span><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Key Features at a Glance</strong></span></div><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"></div><ul style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Anti-Fog HD Tempered Glass Mask</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">: Made of tempered glass, the lens is clear, scratch-resistant, and anti-fog. The extra wide view design eliminates blind spots, letting you see coral reefs and marine life clearly underwater.</span></p></li><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Comfortable Leak-Proof Silicone Seal</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">: The soft food-grade silicone skirt fits your face perfectly, no pinching or discomfort. It provides excellent water-tightness to prevent leakage during snorkeling.</span></p></li><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Foldable Silicone Snorkel Tube</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">: The fully silicone tube can be easily rolled up and stored with the included clip. It takes up very little space in your backpack, perfect for travel and island trips.</span></p></li><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Soft Silicone Mouthpiece</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">: The food-grade soft silicone mouthpiece fits your mouth curve perfectly, no rubbing or pinching. You can wear it comfortably for long snorkeling sessions, even beginners can adapt quickly.</span></p></li><li style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:list-item\" align=\"left\"><p><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Multi-Color Options</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">: Available in 4 trendy colors (Black/Light Blue/White/Green), easy to match with different fins, perfect for couples and friends.</span></p></li></ul><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"><div><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\">\ud83d\udce6 </span><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Package Includes</strong></span></div><div><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">1 \u00d7 Snorkel Mask, 1 \u00d7 Foldable Silicone Snorkel Tube</span></div></div><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"><div><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\">\ud83d\udca1 </span><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Perfect For</strong></span></div><div><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">Island snorkeling, seaside swimming, pool practice, and casual water activities, great for beginners and snorkeling lovers!</span></div></div><div style=\"font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;font-size:16px;font-weight:400;line-height:24px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgba(0, 0, 0, 0);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:block\" align=\"left\"><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\">\u2753 </span><span style=\"background-color:rgb(252, 220, 0);color:rgb(0, 0, 0);font-size:28px;font-family:&quot;times new roman&quot;, times, serif\"><strong>FAQ</strong></span></div><div><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:26px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Will the mask leak or fog up easily?</strong></span></div><div><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">The food-grade silicone skirt provides a good seal. The tempered glass lens is treated with anti-fog coating; you can also use anti-fog spray for better results.</span></div><div><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:26px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Will folding the snorkel affect its use?</strong></span></div><div><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">Made of flexible silicone, the tube can be folded repeatedly and remains fully functional when unfolded, no impact on breathing.</span></div></div></div></div></div></div></div></div><div><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:26px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Is the mouthpiece comfortable to wear?</strong></span></div><div><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">The food-grade soft silicone mouthpiece is soft and fits the mouth curve, no discomfort even after long use.</span></div><div>\u00a0</div><div>\u00a0</div><div>\u00a0</div><div>\u00a0</div><div>\u00a0</div><div>\u00a0</div><div><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:26px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Can I use this set for deep diving?</strong></span></div><div><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">This set is designed for snorkeling and shallow water activities, not recommended for deep diving use.</span></div><div><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:26px;font-family:&quot;times new roman&quot;, times, serif\"><strong>How to clean and maintain it?</strong></span></div><div><span style=\"background-color:rgb(255, 255, 255);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\">Rinse with clean water after use, air dry, and store in a cool place. Avoid long-term exposure to direct sunlight to extend its service life.</span></div><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:56px;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:flex;height:56px;box-sizing:border-box\" class=\"title--wrap--NWOaiSp description--title--NMh4UiD\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:inline-block;height:56px;box-sizing:border-box\" class=\"title--text--Otu0bLr\"><div><br/></div></div></div></div></div></div></div></div><p><br/><br/><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbc65ded3261461a8bb92bfac8ee04a89.jpg\" slate-data-type=\"image\"/><br/></p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;position:relative;box-sizing:border-box\" class=\"extend--wrap--yXwoDbO\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-height:1200px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"extend--content--VuIQZia\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div id=\"product-description\" style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:944px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"description--product-description--Mjtql28\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;position:relative;box-sizing:border-box\" class=\"extend--wrap--yXwoDbO\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-height:1200px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"extend--content--VuIQZia\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div id=\"product-description\" style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:944px;overflow:hidden;position:relative;box-sizing:border-box\" class=\"description--product-description--Mjtql28\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><div id=\"product-description\" style=\"max-width:944px;overflow:hidden;position:relative\" class=\"product-description\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(0, 0, 0);margin:0px 0px 12px;margin-bottom:12px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"detail-desc-decorate-content\" align=\"start\"><br/></p></div></div></div></div></div></div></div></div></div></div></div></div></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se7f87e7bcde34f8ab43544a44aea33132.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A0c6bbaa4945447938e2d5f3b98662213Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A9c8c872091f44b9b965202cfd6c712b0q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A0cc54810832a44fdb8b0eb83a04516e0Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ae647549d3776495ab4b7627b822f7548V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ab4271b4b30e04f1f8e4c54e56380da3bY.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A2a2e8c7e81cd430091bab66616928f85p.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 23895468563,
+      "attr_name": "Brand Name",
+      "attr_value": "XIAOTREE"
+     },
+     {
+      "attr_name_id": 400087206,
+      "attr_value_id": 23399554847,
+      "attr_name": "Designedforpersonalprotectiveuse",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 1",
+      "attr_value": "diving mask"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 2",
+      "attr_value": "diving"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 3",
+      "attr_value": "buceo"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 4",
+      "attr_value": "snorkel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 5",
+      "attr_value": "mergulho"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 6",
+      "attr_value": "mascara de mergulho"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 7",
+      "attr_value": "snorkel de mergulho"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 8",
+      "attr_value": "snorkeling mask"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 9",
+      "attr_value": "snorkeling"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 10",
+      "attr_value": "cressi"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 11",
+      "attr_value": "Fishing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 12",
+      "attr_value": "Mask"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 13",
+      "attr_value": "flipper zero"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 14",
+      "attr_value": "Face mask"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 15",
+      "attr_value": "swim"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 16",
+      "attr_value": "mascara de buceo"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 17",
+      "attr_value": "diving equipment"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function 18",
+      "attr_value": "swimming"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917905859514488842",
+  "_trace_id_": "2102f1cd17905859514465306e0e57"
+ }
+}

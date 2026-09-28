@@ -1,0 +1,210 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#4pcsblack",
+      "offer_sale_price": "7.72",
+      "sku_id": "12000049774356198",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.43",
+      "offer_bulk_sale_price": "7.72",
+      "sku_available_stock": 4,
+      "id": "14:200006152#4pcsblack",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfff80411b4de4ef28dabe8f54fa9eafb2.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4pcsblack",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002130#2pcswhite",
+      "offer_sale_price": "4.72",
+      "sku_id": "12000049774356197",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.45",
+      "offer_bulk_sale_price": "4.72",
+      "sku_available_stock": 2,
+      "id": "14:200002130#2pcswhite",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Ivory",
+         "sku_image": "https://ae01.alicdn.com/kf/S95fac2f65ae04b218a84380ae9fafb893.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcswhite",
+         "property_value_id": 200002130,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#8pcs white",
+      "offer_sale_price": "15.32",
+      "sku_id": "12000049912035672",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.31",
+      "offer_bulk_sale_price": "15.32",
+      "sku_available_stock": 6,
+      "id": "14:200006151#8pcs white",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S352136afa42448d2a8b926b15ee3ac42l.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "8pcs white",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#2pcsblack",
+      "offer_sale_price": "4.75",
+      "sku_id": "12000049774356196",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.50",
+      "offer_bulk_sale_price": "4.75",
+      "sku_available_stock": 4,
+      "id": "14:193#2pcsblack",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Se7caf169ebec4468bd1b1db598a563b9Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcsblack",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006156#8pcs black",
+      "offer_sale_price": "15.35",
+      "sku_id": "12000049912035673",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.36",
+      "offer_bulk_sale_price": "15.35",
+      "sku_available_stock": 2,
+      "id": "14:200006156#8pcs black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "plum",
+         "sku_image": "https://ae01.alicdn.com/kf/S0155ef719b074d7c99c117c654b2a283D.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "8pcs black",
+         "property_value_id": 200006156,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc888321422fb460996a4719d72971178J.jpg;https://ae01.alicdn.com/kf/S771084b89f4c46cf987670213f395f70P.jpg;https://ae01.alicdn.com/kf/Sf722232ffae2432eada99216e236e53dI.jpg;https://ae01.alicdn.com/kf/S23e58845bab943e5b63ebe270f923574R.jpg;https://ae01.alicdn.com/kf/Se7caf169ebec4468bd1b1db598a563b9Y.jpg;https://ae01.alicdn.com/kf/S73402896c84f4fb0b2dd59e865f33ee41.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 4,
+    "package_length": 12,
+    "gross_weight": "0.047",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009651939173,
+    "sub_product_id": "{\"US\":3256809465624421}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1. Key Features\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Powerful Magnetic Hold - Neodymium core securely holds up to 5kg (11lbs) - ideal for kitchen utensils and daily essentials\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 360\u00b0 Swivel Design - Rotates smoothly for easy access (includes animated demonstration)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 No-Drill Installation - Strong magnetic base works on tiles/metal/wood surfaces\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Versatile Applications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\uddf2 Refrigerator side (spice jars/condiments)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udeaa Entry door (keys/masks/umbrellas)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udec1 Bathroom (towels/bath accessories)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Specifications\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25aa Material: ABS + N35 Neodymium magnet\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25aa Size: 2cm diameter hook\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25aa Package Options: 2-piece or 4-piece sets\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25aa Color Choices: Classic Black/Space Gray (matte finish)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Smart Organization Solutions\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25b8 Kitchen Space-Saver - Hang cooking tools to maximize counter space\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25b8 Entryway Organizer - Keep essentials handy by the door\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25b8 Car Convenience - Securely store masks/glasses while driving\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Why Our Product?\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd0b Premium Quality - Industrial-strength magnetic hold\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd0b Space Efficient - Compact yet powerful design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd0b Customer Assurance - Satisfaction guaranteed\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S81e90e07a680453295f67b8adc563dbdK.jpg\",\"style\":{\"width\":790,\"height\":1230}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd66e0ca9fa334e7e87826c7724aaf508o.jpg\",\"style\":{\"width\":790,\"height\":1041}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S14b4ebf33c0a464a8349c29cc929a1ec3.jpg\",\"style\":{\"width\":790,\"height\":1229}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfe27fe2988dc49dc91304a7e8d7ad898V.jpg\",\"style\":{\"width\":790,\"height\":1347}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S36ad67bee41342c284e36efc7209d172p.jpg\",\"style\":{\"width\":790,\"height\":1230}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S91afde7500a74f21812160ab0f672d3ec.jpg\",\"style\":{\"width\":790,\"height\":1348}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See34eca4749445a7bc69ea94c4e289b5v.jpg\",\"style\":{\"width\":790,\"height\":1291}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7ec8107066db421c9e6f9f558908d474v.jpg\",\"style\":{\"width\":790,\"height\":1373}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S20692c8511c54d22a5449968de66727aC.jpg\",\"style\":{\"width\":790,\"height\":879}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0040768d3ea34aa984339189d7b5a3fd0.jpg\",\"style\":{\"width\":790,\"height\":815}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se0cd38ec3e944619b4fbff540905a188A.jpg\",\"style\":{\"width\":790,\"height\":857}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S668657b5aeb4431aa739f3a7af59e449Z.jpg\",\"style\":{\"width\":790,\"height\":1073}}}]}",
+    "subject": "Neodymium Magnetic Hooks 5KG - 360\u00b0 Rotating No Drill Hangers for Fridge/Doors, 4PCs Heavy Duty Kitchen Organizer (Black/White)",
+    "evaluation_count": "317",
+    "sales_count": "18",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200377146,
+    "product_id": 3256809465624421,
+    "detail": "<p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:inherit;font-family:inherit\"><strong>1. Key Features</strong></span></p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u2705 <span style=\"font-size:inherit;font-family:inherit\"><strong>Powerful Magnetic Hold</strong></span> -  Neodymium core securely holds up to 5kg (11lbs) - ideal for kitchen utensils and daily essentials</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u2705 <span style=\"font-size:inherit;font-family:inherit\"><strong>360\u00b0 Swivel Design</strong></span> - Rotates smoothly for easy access (includes animated demonstration)</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u2705 <span style=\"font-size:inherit;font-family:inherit\"><strong>No-Drill Installation</strong></span> - Strong magnetic base works on tiles/metal/wood surfaces</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u2705 <span style=\"font-size:inherit;font-family:inherit\"><strong>Versatile Applications</strong></span>:</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\ud83e\uddf2 Refrigerator side (spice jars/condiments)</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\ud83d\udeaa Entry door (keys/masks/umbrellas)</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\ud83d\udec1 Bathroom (towels/bath accessories)</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:inherit;font-family:inherit\"><strong>2. Specifications</strong></span></p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u25aa Material: ABS + N35 Neodymium magnet</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u25aa Size: 2cm diameter hook</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u25aa Package Options: 2-piece or 4-piece sets</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u25aa Color Choices: Classic Black/Space Gray (matte finish)</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:inherit;font-family:inherit\"><strong>3. Smart Organization Solutions</strong></span></p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u25b8 <span style=\"font-size:inherit;font-family:inherit\"><strong>Kitchen Space-Saver</strong></span> - Hang cooking tools to maximize counter space</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u25b8 <span style=\"font-size:inherit;font-family:inherit\"><strong>Entryway Organizer</strong></span> - Keep essentials handy by the door</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\u25b8 <span style=\"font-size:inherit;font-family:inherit\"><strong>Car Convenience</strong></span> - Securely store masks/glasses while driving</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><span style=\"font-size:inherit;font-family:inherit\"><strong>4. Why Our Product?</strong></span></p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\ud83d\udd0b <span style=\"font-size:inherit;font-family:inherit\"><strong>Premium Quality</strong></span> - Industrial-strength magnetic hold</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\ud83d\udd0b <span style=\"font-size:inherit;font-family:inherit\"><strong>Space Efficient</strong></span> - Compact yet powerful design</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\">\ud83d\udd0b <span style=\"font-size:inherit;font-family:inherit\"><strong>Customer Assurance</strong></span> - Satisfaction guaranteed</p><p style=\"font-family:&quot;PingFang SC&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Ubuntu, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, &quot;Source Han Sans CN&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;line-height:1.75;text-align:start;white-space:normal;color:rgba(0, 0, 0, 0.9);background-color:rgb(252, 252, 252);border:0px;margin:8px 0px 12px;margin-bottom:12px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" align=\"start\"><img src=\"https://ae01.alicdn.com/kf/S81e90e07a680453295f67b8adc563dbdK.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd66e0ca9fa334e7e87826c7724aaf508o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S14b4ebf33c0a464a8349c29cc929a1ec3.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfe27fe2988dc49dc91304a7e8d7ad898V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S36ad67bee41342c284e36efc7209d172p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S91afde7500a74f21812160ab0f672d3ec.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/See34eca4749445a7bc69ea94c4e289b5v.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7ec8107066db421c9e6f9f558908d474v.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S20692c8511c54d22a5449968de66727aC.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0040768d3ea34aa984339189d7b5a3fd0.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se0cd38ec3e944619b4fbff540905a188A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S668657b5aeb4431aa739f3a7af59e449Z.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 888,
+      "attr_name": "Material",
+      "attr_value": "Iron"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Neodymium magnet"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103882537,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Arterie Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517905862493262128",
+  "_trace_id_": "2140d33617905862493252156e0d61"
+ }
+}

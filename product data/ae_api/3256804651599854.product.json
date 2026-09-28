@@ -1,0 +1,206 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#B",
+      "offer_sale_price": "7.22",
+      "sku_id": "12000044319063132",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.22",
+      "offer_bulk_sale_price": "7.22",
+      "sku_available_stock": 15,
+      "id": "14:193#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S7036cd3010f843bda34349f49b23802b7.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#A",
+      "offer_sale_price": "19.22",
+      "sku_id": "12000044319063131",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.22",
+      "offer_bulk_sale_price": "19.22",
+      "sku_available_stock": 0,
+      "id": "14:200004889#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S09c907f37cf44180be13225642cf55bdM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S41157fafa04a4d9480b3785c948bbffdj.jpg;https://ae01.alicdn.com/kf/Sa8ac816c453b4055ba19406756cf70bcw.jpg;https://ae01.alicdn.com/kf/S78a42ba8603a429cb62d2daa245b347fe.jpg;https://ae01.alicdn.com/kf/S0ac9c9b27fb147c881a5079efeabff761.jpg;https://ae01.alicdn.com/kf/Sb242ae31993049ac970405fd2db7f3fed.jpg;https://ae01.alicdn.com/kf/S7036cd3010f843bda34349f49b23802b7.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 5,
+    "package_length": 5,
+    "gross_weight": "0.080",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005004837914606,
+    "sub_product_id": "{\"US\":3256804651599854}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wristband Sighting Compass Portable Scuba Diving Navigation Compass Waterproof Luminous Dial With Wrist Strap Compass\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Luminous dial design, powerful magnetic liquid, with clear scale.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Equipped with elastic and adjustable straps, comfortable hand feeling.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"It can show direction in the water, quick locating, more convenient for diving.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Compass clock design, portable and lightweight, easier to carry outside.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Adopt premium acrylic material, sturdy and durable, and you can use for a long for .\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Velcro+Acrylic+ABS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Black\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"No retail package.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Transition: 1cm=10mm=0.39inch.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow 1-2cm error due to manual measurement. pls make sure you do not mind before you bid.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to the difference between different monitors, the picture may not reflect the actual color of the item. Thank you!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Compass\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S41157fafa04a4d9480b3785c948bbffdj.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa8ac816c453b4055ba19406756cf70bcw.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S78a42ba8603a429cb62d2daa245b347fe.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0ac9c9b27fb147c881a5079efeabff761.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb242ae31993049ac970405fd2db7f3fed.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7036cd3010f843bda34349f49b23802b7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sed5fb8be82314d5b942b61414c1dcf92E.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S01fd1719a14d460284f72dfe312fe2beh.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdd11394ccb434639aca95a324a4dd9f7E.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbe668a1794bd401a8dd75d1c7a14c64a4.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3e38342d125e4da0b11edf67b3729b25a.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S481f678fd7ff40f08c9089fe034ebf01B.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Scuba Diving Navigation Compass Wristband Compass Luminous Dial With Wrist Strap",
+    "evaluation_count": "8",
+    "sales_count": "10",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100005530,
+    "product_id": 3256804651599854,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"> \n <kse:widget data-widget-type=\"customText\" id=\"35028745\" type=\"relation\"></kse:widget> \n</div><p>Description: </p><p>Wristband Sighting Compass Portable Scuba Diving Navigation Compass Waterproof Luminous Dial With Wrist Strap Compass</p><br /><p>Features:<br />Luminous dial design, powerful magnetic liquid, with clear scale.<br />Equipped with elastic and adjustable straps, comfortable hand feeling.<br />It can show direction in the water, quick locating, more convenient for diving.<br />Compass clock design, portable and lightweight, easier to carry outside.<br />Adopt premium acrylic material, sturdy and durable, and you can use for a long for .<br /><br />Specifications:<br />Material: Velcro+Acrylic+ABS</p><p>Color: Black<br /><br />Note:<br />No retail package.<br />Transition: 1cm=10mm=0.39inch.<br />Please allow 1-2cm error due to manual measurement. pls make sure you do not mind before you bid.<br />Due to the difference between different monitors, the picture may not reflect the actual color of the item. Thank you!<br /><br />Package Includes:<br />1 x Compass</p><p><img src=\"https://ae01.alicdn.com/kf/S41157fafa04a4d9480b3785c948bbffdj.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/Sa8ac816c453b4055ba19406756cf70bcw.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/S78a42ba8603a429cb62d2daa245b347fe.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/S0ac9c9b27fb147c881a5079efeabff761.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/Sb242ae31993049ac970405fd2db7f3fed.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/S7036cd3010f843bda34349f49b23802b7.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/Sed5fb8be82314d5b942b61414c1dcf92E.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/S01fd1719a14d460284f72dfe312fe2beh.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/Sdd11394ccb434639aca95a324a4dd9f7E.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/Sbe668a1794bd401a8dd75d1c7a14c64a4.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/S3e38342d125e4da0b11edf67b3729b25a.jpg\" slate-data-type=\"image\" /><img src=\"https://ae01.alicdn.com/kf/S481f678fd7ff40f08c9089fe034ebf01B.jpg\" slate-data-type=\"image\" /></p><div class=\"detailmodule_dynamic\"> \n <kse:widget data-widget-type=\"customText\" id=\"23701023\" type=\"custom\"></kse:widget> \n</div><br /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200001184,
+      "attr_value_id": 349907,
+      "attr_name": "Waterproof / Water-Resistant",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 20280,
+      "attr_value_id": -1,
+      "attr_name": "Case Material",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 200001573,
+      "attr_value_id": 349907,
+      "attr_name": "Shockproof or Not",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "4.2CM"
+     },
+     {
+      "attr_name_id": 200001574,
+      "attr_value_id": 349907,
+      "attr_name": "With Noctilucent Display or Not",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200001575,
+      "attr_value_id": 200011969,
+      "attr_name": "Carrying Mode",
+      "attr_value": "Wristwatch Type"
+     },
+     {
+      "attr_name_id": 200000045,
+      "attr_value_id": 200011971,
+      "attr_name": "Dial Display",
+      "attr_value": "Pointer"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200011966,
+      "attr_name": "Use",
+      "attr_value": "Pointing Guide"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Wristband Compass"
+     },
+     {
+      "attr_name_id": 200001436,
+      "attr_value_id": 100016827,
+      "attr_name": "Outdoor Activity",
+      "attr_value": "Skiing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material:",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Quantity:",
+      "attr_value": "1PC"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101231048,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Life E+ Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217905861846105435",
+  "_trace_id_": "2140f88817905861846093592e1044"
+ }
+}

@@ -86,7 +86,33 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256809620554550.html",
               "cost": 3.95,
               "isChoice": true,
-              "note": "BLUE variant. item 3.69 + tax 0.26"
+              "note": "BLUE variant. item 3.69 + tax 0.26",
+              "backups": [
+                {
+                  "supplierItem": "3256806126983088",
+                  "supplierUrl": "https://www.aliexpress.us/item/3256806126983088.html",
+                  "option": {
+                    "Color": "blue"
+                  },
+                  "skuId": "12000036722376115",
+                  "cost": 3.9,
+                  "stock": 3,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 7,
+                      "max_delivery_days": 15
+                    }
+                  ],
+                  "read": "2026-09-28",
+                  "via": "backups.py find (aliexpress_api product.get + freight.query)"
+                }
+              ]
             }
           ]
         }
