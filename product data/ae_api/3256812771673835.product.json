@@ -1,0 +1,160 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:2904#2;200007763:201441035#CN",
+      "offer_sale_price": "11.83",
+      "sku_id": "12000059818567351",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.83",
+      "offer_bulk_sale_price": "11.83",
+      "sku_available_stock": 664,
+      "id": "14:2904#2;200007763:201441035#CN",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Chocolate",
+         "sku_image": "https://ae01.alicdn.com/kf/S3fdfd1301b514c459901d4c9d8e2b141a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2",
+         "property_value_id": 2904,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_definition_name": "CN",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1202#1;200007763:201441035#CN",
+      "offer_sale_price": "12.44",
+      "sku_id": "12000059818567350",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.44",
+      "offer_bulk_sale_price": "12.44",
+      "sku_available_stock": 665,
+      "id": "14:1202#1;200007763:201441035#CN",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S70f0501cdda34ef1a45cd999d1126a84j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_definition_name": "CN",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Saf75508eb22e4600b2129d8815571f2aO.jpg;https://ae01.alicdn.com/kf/Sbeba6c04a0c04531b3d600e583549af6T.jpg;https://ae01.alicdn.com/kf/S6a3bb7de7def4f88815d2db430d45156k.jpg;https://ae01.alicdn.com/kf/S8ccb42449fb24871ba1a82bc2d72eba5W.jpg;https://ae01.alicdn.com/kf/S4d965cc19c4b4a8197d868b059a2d2385.jpg;https://ae01.alicdn.com/kf/Se9c0a5d9cff5499290a186ca35cd8625q.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 7,
+    "package_length": 16,
+    "gross_weight": "0.253",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012957988587,
+    "sub_product_id": "{\"US\":3256812771673835}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Material: Vanadium Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 15 cm / 5.9\\\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010NARROW SPACE ACCESS\u3011This tool assists DIY homeowners and professional carpenters during tight cabinet installations. It easily reaches awkward corners inside deep drawers, pantry shelves, and under-sink areas where standard drills cannot fit.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010ROBUST STEEL CORE\u3011Built with a strong vanadium steel internal structure, this 15cm tool handles high rotational force. It transfers power smoothly without bending, ensuring reliable performance during tough jobs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010STEADY HAND GRIP\u3011The bright yellow ABS sleeve provides a reliable grip, allowing you to stabilize the tool with your hand while the inner shaft rotates. This design helps maintain control in dark, cramped workspaces.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010EFFICIENT REPAIR WORK\u3011Great for automotive maintenance or plumbing repairs under the dashboard. This compact attachment helps you turn screws inside narrow engine compartments without dismantling surrounding parts.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010UNIVERSAL HEX FIT\u3011Featuring a standard 1/4-inch hex shank, this 90-degree attachment fits standard electric drills and impact drivers. It securely holds 6.35mm bits to prevent slipping during high-torque driving tasks.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x Right Angle Drill Adapter\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S70f0501cdda34ef1a45cd999d1126a84j.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3fdfd1301b514c459901d4c9d8e2b141a.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6a3bb7de7def4f88815d2db430d45156k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8ccb42449fb24871ba1a82bc2d72eba5W.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4d965cc19c4b4a8197d868b059a2d2385.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S999b2f6c7dc14ae59120274190ca2996j.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se9c0a5d9cff5499290a186ca35cd8625q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S40f51a56b57f45edb4bdd01fa5838adep.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6293d51e77544979955d056a55c8c2c9S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9d11d1d1725e4171907f87d91a6ae0a0V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9dbb591278904585bdd470a12f70958cH.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc64fd931ab6b4554bd9f92c4a96526b4A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S21cebe2528a0437689f25fa3ac222794L.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9eebf07bd41e48a49c60875af5c680bfF.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S97c022197e234e098b9b06c90e6d07ffT.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8f6c50e6d92446d9b2de6e06406e7a8bp.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "105 Degree Magnetic Right Angle Drill Attachment Vanadium Steel 1/4\u2011Inch Hex Shank Angle Driver Bit Adapter for Narrow Corner",
+    "evaluation_count": "3",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100007488,
+    "product_id": 3256812771673835,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p \"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Material: Vanadium Steel<br>Size: 15 cm / 5.9\"<br>\u3010NARROW SPACE ACCESS\u3011This tool assists DIY homeowners and professional carpenters during tight cabinet installations. It easily reaches awkward corners inside deep drawers, pantry shelves, and under-sink areas where standard drills cannot fit.<br>\u3010ROBUST STEEL CORE\u3011Built with a strong vanadium steel internal structure, this 15cm tool handles high rotational force. It transfers power smoothly without bending, ensuring reliable performance during tough jobs.<br>\u3010STEADY HAND GRIP\u3011The bright yellow ABS sleeve provides a reliable grip, allowing you to stabilize the tool with your hand while the inner shaft rotates. This design helps maintain control in dark, cramped workspaces.<br>\u3010EFFICIENT REPAIR WORK\u3011Great for automotive maintenance or plumbing repairs under the dashboard. This compact attachment helps you turn screws inside narrow engine compartments without dismantling surrounding parts.<br>\u3010UNIVERSAL HEX FIT\u3011Featuring a standard 1/4-inch hex shank, this 90-degree attachment fits standard electric drills and impact drivers. It securely holds 6.35mm bits to prevent slipping during high-torque driving tasks.<br>Package list:<br>1x Right Angle Drill Adapter<br></p>\n\t<div><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S70f0501cdda34ef1a45cd999d1126a84j.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3fdfd1301b514c459901d4c9d8e2b141a.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6a3bb7de7def4f88815d2db430d45156k.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8ccb42449fb24871ba1a82bc2d72eba5W.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4d965cc19c4b4a8197d868b059a2d2385.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S999b2f6c7dc14ae59120274190ca2996j.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9c0a5d9cff5499290a186ca35cd8625q.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S40f51a56b57f45edb4bdd01fa5838adep.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6293d51e77544979955d056a55c8c2c9S.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9d11d1d1725e4171907f87d91a6ae0a0V.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9dbb591278904585bdd470a12f70958cH.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc64fd931ab6b4554bd9f92c4a96526b4A.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S21cebe2528a0437689f25fa3ac222794L.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9eebf07bd41e48a49c60875af5c680bfF.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S97c022197e234e098b9b06c90e6d07ffT.jpg\"><br><img \"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8f6c50e6d92446d9b2de6e06406e7a8bp.jpg\"><br></div>\n\t<p \"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 100016875,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Metalworking"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104930391,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "BambooBreeze Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517906367608898419",
+  "_trace_id_": "2140da8b17906367608888309e0f7e"
+ }
+}

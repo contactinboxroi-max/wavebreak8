@@ -1,0 +1,200 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350686#B",
+      "offer_sale_price": "35.89",
+      "sku_id": "12000049457439523",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "71.77",
+      "offer_bulk_sale_price": "35.89",
+      "sku_available_stock": 2,
+      "id": "14:350686#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S7a9b222728af4e4b9abc50c7bfe2fc73B.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202642826#A",
+      "offer_sale_price": "35.56",
+      "sku_id": "12000049457439522",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "71.13",
+      "offer_bulk_sale_price": "35.56",
+      "sku_available_stock": 4,
+      "id": "14:202642826#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "COLORLESS",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa6ab6cc04934430482f775f3522fa2bdw.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 202642826,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#C",
+      "offer_sale_price": "35.97",
+      "sku_id": "12000049457439524",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "71.94",
+      "offer_bulk_sale_price": "35.97",
+      "sku_available_stock": 4,
+      "id": "14:193#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S58e38869b805443ab57527aff448fb45u.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9af62191c9ca43449aba79494dc3898dP.jpg",
+       "ali_member_id": 2675688299,
+       "media_id": 5000495118601,
+       "media_url": "https://video.aliexpress-media.com/play/5000495118601.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S729ae19292b54b2dade90eda70c15129H.png;https://ae01.alicdn.com/kf/S3b5cc7a453f54d6793a67f85d0c52b990.png;https://ae01.alicdn.com/kf/S3d23b23285e24f3ca63047f9d1971a142.jpg;https://ae01.alicdn.com/kf/Sd2ba39ad90384af9a94c8d46cd9afe2er.jpg;https://ae01.alicdn.com/kf/Se662e21996084191b22cc7b6bf4220fcL.jpg;https://ae01.alicdn.com/kf/S710e2367babc4c27954bbdc05b9e922bS.png"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 13,
+    "package_length": 23,
+    "gross_weight": "0.835",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009556711904,
+    "sub_product_id": "{\"US\":3256809370397152}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se77eec14d46b4cbd98233549da05c367z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb403cfe0c2814474b7bb52bc274a18a8E.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S47df1be73ba74966805f68516779b01ab.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd1ca0e0fe2984338a44d3ec197d64cb9f.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S441618fbe1c24037a59f548aab4fa9bc4.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd2ba39ad90384af9a94c8d46cd9afe2er.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S45247b0556d94604842f4d8de8184bc9m.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3d23b23285e24f3ca63047f9d1971a142.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S829155c1b7a445e08551964ac90a920ai.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf2c1da4692cf47fe818b0d7c38a0a64b0.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S07d2121757f34b4080fc5b7931592e35x.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3b5cc7a453f54d6793a67f85d0c52b990.png\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb9b6f28226494e678e5010d3d609dbe4S.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S123c65ade9354ced8e4227dad05da3463.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S710e2367babc4c27954bbdc05b9e922bS.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc484889f9fdb4b25878919486c4ea340p.png\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "High Pressure Washer Gun & Foam Cannon Kit - 1/4\u2032\u2032 Quick Connect\uff0cwith Hose Adapter Compatible Karcher/Nilfisk/Bosch",
+    "evaluation_count": "9",
+    "sales_count": "54",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200216147,
+    "product_id": 3256809370397152,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/Se77eec14d46b4cbd98233549da05c367z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb403cfe0c2814474b7bb52bc274a18a8E.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S47df1be73ba74966805f68516779b01ab.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd1ca0e0fe2984338a44d3ec197d64cb9f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S441618fbe1c24037a59f548aab4fa9bc4.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd2ba39ad90384af9a94c8d46cd9afe2er.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S45247b0556d94604842f4d8de8184bc9m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3d23b23285e24f3ca63047f9d1971a142.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S829155c1b7a445e08551964ac90a920ai.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf2c1da4692cf47fe818b0d7c38a0a64b0.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S07d2121757f34b4080fc5b7931592e35x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3b5cc7a453f54d6793a67f85d0c52b990.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb9b6f28226494e678e5010d3d609dbe4S.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S123c65ade9354ced8e4227dad05da3463.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S710e2367babc4c27954bbdc05b9e922bS.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc484889f9fdb4b25878919486c4ea340p.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 402,
+      "attr_value_id": 202623882,
+      "attr_name": "Handle Type",
+      "attr_value": "Finger Grip"
+     },
+     {
+      "attr_name_id": 200237261,
+      "attr_value_id": 499,
+      "attr_name": "Nozzle Material",
+      "attr_value": "Alloy"
+     },
+     {
+      "attr_name_id": 200321268,
+      "attr_value_id": 499,
+      "attr_name": "Interface Material",
+      "attr_value": "Alloy"
+     },
+     {
+      "attr_name_id": 200324268,
+      "attr_value_id": 499,
+      "attr_name": "Body Material",
+      "attr_value": "Alloy"
+     },
+     {
+      "attr_name_id": 200326264,
+      "attr_value_id": 202644839,
+      "attr_name": "Water Spray Type",
+      "attr_value": "Fan"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103076606,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Boyan Automotive Supplies Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2154147317906369918976342",
+  "_trace_id_": "2140d33617906369918968914e0d60"
+ }
+}

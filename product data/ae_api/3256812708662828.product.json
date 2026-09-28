@@ -1,0 +1,105 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "17.09",
+      "sku_id": "12000059694774248",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "36.19",
+      "offer_bulk_sale_price": "17.09",
+      "sku_available_stock": 792,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/A0d38d494ae8b43aea24a345b4944de7c6.jpg;https://ae01.alicdn.com/kf/A80c77013d5144e73bfe31f6d2a265a82a.jpg;https://ae01.alicdn.com/kf/Afaabc942e7e34dd1b5bdf206cf4f045e6.jpg;https://ae01.alicdn.com/kf/A9cab7a620052432a996e422fddbf6e565.jpg;https://ae01.alicdn.com/kf/A3232ec1b8f0b4db2b457a853587d9d2d3.jpg;https://ae01.alicdn.com/kf/A65392f09313a44e7ad9696f54408396cm.jpg;https://ae01.alicdn.com/kf/Ac76079454ba84878987d6dec8b546569V.jpg;https://ae01.alicdn.com/kf/A01ad3c55c8a64ca1b6c5288d7105ad761.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 5,
+    "package_length": 8,
+    "gross_weight": "0.4",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012894977580,
+    "sub_product_id": "{\"US\":3256812708662828}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"100% brand new and high-quality made.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Our Cannon produces a thick, luxurious layer of foam that makes car washing faster, easier, and more effective. Its large, easy-to-pour bottle prevents soap waste while ensuring maximum foam coverage for your car, truck, motorcycle, or SUV.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The upgraded adjustable nozzle lets you control both water flow and foam thickness with a simple turn of the top knob. Turn right for thicker, denser foam that clings to your vehicle\u2019s surface and lifts away dirt, grime, and debris effortlessly. This design guarantees a rich, high-quality foam perfect for detailing professionals and car enthusiasts alike.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Built with premium materials, the foam cannon features a heavy-duty brass core and stainless-steel components for superior durability and leak-free performance. It supports up to 4000 PSI of working pressure, providing powerful cleaning capability for tough jobs. The adjustable nozzle allows you to customize the spray width and angle for complete coverage on any surface.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This snow foam cannon is simple and convenient to use. It includes a 1/4-inch quick connect fitting for fast attachment to your pressure washer gun. The upgraded filter design helps block debris and protect the internal components, ensuring long-lasting use. Adjustable foam concentration and spray pattern settings let you fine-tune your wash for professional-grade results every time.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Compatible with most pressure washers, this foam cannon is perfect for cleaning cars, trucks, bikes, motorcycles, RVs, and boats. It can also be used for home cleaning tasks such as washing windows, driveways, patios, and siding. From removing dust to blasting away stubborn dirt in small crevices, this foam sprayer offers powerful, efficient cleaning for all your detailing needs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Capacity: 1000ML\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Water Pressure: 4000PSI\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x Foam Bottle + Sprayer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Snow Foam Lance Cannon with Soap Bottle, Adjustable Foam Sprayer Nozzle for Pressure Washer Gun, High Pressure Car Wash Foamer For Car, Truck, SUV, Motorcycle & Home Cleaning",
+    "evaluation_count": "0",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200216147,
+    "product_id": 3256812708662828,
+    "detail": "<ul><li><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">100% brand new and high-quality made.</span></p></li><li><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">Our Cannon produces a thick, luxurious layer of foam that makes car washing faster, easier, and more effective. Its large, easy-to-pour bottle prevents soap waste while ensuring maximum foam coverage for your car, truck, motorcycle, or SUV.</span></p></li><li><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">The upgraded adjustable nozzle lets you control both water flow and foam thickness with a simple turn of the top knob. Turn right for thicker, denser foam that clings to your vehicle\u2019s surface and lifts away dirt, grime, and debris effortlessly. This design guarantees a rich, high-quality foam perfect for detailing professionals and car enthusiasts alike.</span></p></li><li><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">Built with premium materials, the foam cannon features a heavy-duty brass core and stainless-steel components for superior durability and leak-free performance. It supports up to 4000 PSI of working pressure, providing powerful cleaning capability for tough jobs. The adjustable nozzle allows you to customize the spray width and angle for complete coverage on any surface.</span></p></li><li><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">This snow foam cannon is simple and convenient to use. It includes a 1/4-inch quick connect fitting for fast attachment to your pressure washer gun. The upgraded filter design helps block debris and protect the internal components, ensuring long-lasting use. Adjustable foam concentration and spray pattern settings let you fine-tune your wash for professional-grade results every time.</span></p></li><li><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">Compatible with most pressure washers, this foam cannon is perfect for cleaning cars, trucks, bikes, motorcycles, RVs, and boats. It can also be used for home cleaning tasks such as washing windows, driveways, patios, and siding. From removing dust to blasting away stubborn dirt in small crevices, this foam sprayer offers powerful, efficient cleaning for all your detailing needs.</span></p></li></ul><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Specifications:</strong></span></p><ul><li><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">Capacity: 1000ML</span></p></li><li><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">Water Pressure: 4000PSI</span></p></li></ul><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Package Includes:</strong></span></p><ul><li><p><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">1x Foam Bottle + Sprayer</span></p></li></ul><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105748905,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.4",
+    "store_name": "DailyGadgetz Store",
+    "store_country_code": "US",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e59e617906370150022440",
+  "_trace_id_": "2151fce817906370150017274e1039"
+ }
+}

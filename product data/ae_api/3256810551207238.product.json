@@ -1,0 +1,211 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:202642826#A",
+      "offer_sale_price": "19.84",
+      "sku_id": "12000053357788543",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.68",
+      "offer_bulk_sale_price": "19.84",
+      "sku_available_stock": 28,
+      "id": "14:202642826#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "COLORLESS",
+         "sku_image": "https://ae01.alicdn.com/kf/S91d00ae74d534312b1aba2736f04692fA.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 202642826,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853#D",
+      "offer_sale_price": "12.19",
+      "sku_id": "12000053357788546",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.88",
+      "offer_bulk_sale_price": "12.19",
+      "sku_available_stock": 2,
+      "id": "14:350853#D",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/Se31df80806b247fa8f86bacb15bf2ba4n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "D",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#C",
+      "offer_sale_price": "19.87",
+      "sku_id": "12000053357788545",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.74",
+      "offer_bulk_sale_price": "19.87",
+      "sku_available_stock": 26,
+      "id": "14:350850#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa058832fad3743fea34f47c4df1d70ffQ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350686#B",
+      "offer_sale_price": "12.17",
+      "sku_id": "12000053357788544",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.84",
+      "offer_bulk_sale_price": "12.17",
+      "sku_available_stock": 1,
+      "id": "14:350686#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S5146689bfe4c4afbaf75950299a92e6eK.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4d5aa53fca5d46c4b1d278ff0d4e8b9fA.jpg",
+       "ali_member_id": 6004269842,
+       "media_id": 5000417114109,
+       "media_url": "https://video.aliexpress-media.com/play/5000417114109.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3280f627915a4f4884e0a2b7aec75246F.jpg;https://ae01.alicdn.com/kf/S2692a0947e684e5d89a9df0571cfc670g.jpg;https://ae01.alicdn.com/kf/S6022d335ac2a47a990fdd0a65febf5923.jpg;https://ae01.alicdn.com/kf/S520b32067f714584b7d3d7a6bc0856fbN.jpg;https://ae01.alicdn.com/kf/S298a28bfbc214290a1139bf32bf9cab0Z.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 11,
+    "package_length": 17,
+    "gross_weight": "0.527",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010737521990,
+    "sub_product_id": "{\"US\":3256810551207238}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc1ee8c7640114d6e88fefcf170e0f793l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S04b3a1f7f99a4eaca0c4ea665090d715R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd48f789668e24ff4842859ccd4fda5fbK.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2692a0947e684e5d89a9df0571cfc670g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa7056a78e61b42899ab8962dca5cb9acb.jpg\",\"style\":{\"width\":676,\"height\":879}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3ea737305f934337a5e4d89fd12ffb32W.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Adjustable High Pressure PA Foam Cannon Snow Foam Gun, Car Washing Cleaning Kit Accessories for Pressure Washers",
+    "evaluation_count": "27",
+    "sales_count": "86",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200216147,
+    "product_id": 3256810551207238,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/Sc1ee8c7640114d6e88fefcf170e0f793l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S04b3a1f7f99a4eaca0c4ea665090d715R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd48f789668e24ff4842859ccd4fda5fbK.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2692a0947e684e5d89a9df0571cfc670g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa7056a78e61b42899ab8962dca5cb9acb.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3ea737305f934337a5e4d89fd12ffb32W.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200237261,
+      "attr_value_id": 499,
+      "attr_name": "Nozzle Material",
+      "attr_value": "Alloy"
+     },
+     {
+      "attr_name_id": 200321268,
+      "attr_value_id": 499,
+      "attr_name": "Interface Material",
+      "attr_value": "Alloy"
+     },
+     {
+      "attr_name_id": 200324268,
+      "attr_value_id": 202637904,
+      "attr_name": "Body Material",
+      "attr_value": "Engineering Plastic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105272423,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Sandao Washing Tool Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e81a17906370048712598",
+  "_trace_id_": "2151fce817906370048707887e0d6c"
+ }
+}

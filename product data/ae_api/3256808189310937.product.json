@@ -1,0 +1,166 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "35:4#Black;200009209:200660849",
+      "offer_sale_price": "7.75",
+      "sku_id": "12000044769396189",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.80",
+      "offer_bulk_sale_price": "7.75",
+      "sku_available_stock": 11,
+      "id": "35:4#Black;200009209:200660849",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Other",
+         "sku_image": "https://ae01.alicdn.com/kf/S403eba3a03024dd79c25914a90bb4c21F.jpg",
+         "sku_property_name": "Voltage",
+         "property_value_definition_name": "Black",
+         "property_value_id": 4,
+         "sku_property_id": 35
+        },
+        {
+         "sku_property_value": "US",
+         "sku_property_name": "Plug Type",
+         "property_value_id": 200660849,
+         "sku_property_id": 200009209
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S63dd6e983baa42eca6e59541c6abb44eC.jpg",
+       "ali_member_id": 2672496069,
+       "media_id": 5000523794371,
+       "media_url": "https://video.aliexpress-media.com/play/5000523794371.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S4cce8b5070ca4b0bbd824f580f86c2474.jpg;https://ae01.alicdn.com/kf/S42c1f1b7347d436bbaee7abfa967e6f3W.jpg;https://ae01.alicdn.com/kf/Sb22526bb3de447fb944efabdb6a23a34w.jpg;https://ae01.alicdn.com/kf/Sf91bcee422ae46e99cd7c565292592250.jpg;https://ae01.alicdn.com/kf/Sa1ce80cd37bd40678b5f395ce7e9e53a5.jpg;https://ae01.alicdn.com/kf/S4ab7599f859f4b448f16040a058113afe.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 7,
+    "package_length": 13,
+    "gross_weight": "0.250",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008375625689,
+    "sub_product_id": "{\"US\":3256808189310937}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u3010STABLE PERFORMANCE]\u3011\\nMade of ABS plastic, small size, lightweight, large flow, low operating noise, high efficiency. Durable and environmentally friendly, and will not pollute liquids. Exquisite craftsmanship makes it last longer.\\n\u3010EASY TO USE\u3011\\nConnecting the water pipe to the nozzle can raise the water column without making too much noise. Note: During use, make sure that the joint is tightly sealed.\\n\u3010SCOPE OF APPLICATION\u3011\\nElectric drilling rig pump is suitable for home, garden, and outdoor. It is an ideal choice for transporting light liquids such as freshwater, seawater, petroleum, dilute organic solvents, pesticides, and liquid fertilizers.\\n\u3010Usage Scenarios\u3011\\nSuitable for shallow wells used in ponds, pools, sprinkler systems, flow irrigation systems, gardening, rain barrels, aquariums, and agricultural environments.\\nNote:\\n1.Due to the difference between different monitors, the pictures may not reflect the actual color of the item.\\n2.Compare the detail sizes with yours, please allow 1-3mm error, due to manual measurement.\\nCategory:Portable Hand Drill Water Pump\\nMaterial:PP\\nColor:Black\\nSize:about 12.6*6.3cm\\nInlet/outlet inner diameter: 16mm\\nOuter diameter of water inlet/outlet: 19mm (suitable for 6 pipes)\\nPackage Included:\\n1 PC * Portable Hand Drill Water Pump\\nEquipped with installation accessories\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7ca58c37d6644a5eb0ceb67708692c19N.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S42c1f1b7347d436bbaee7abfa967e6f3W.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb22526bb3de447fb944efabdb6a23a34w.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf91bcee422ae46e99cd7c565292592250.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1ce80cd37bd40678b5f395ce7e9e53a5.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4ab7599f859f4b448f16040a058113afe.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se738fa2ee4544960b9ae21924ec8a6e6o.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2181c2ac7cf54abbbcc01adee5efa335o.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf5c676d1a7f4a26854cb43dc2a5c5043.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S403eba3a03024dd79c25914a90bb4c21F.jpg\",\"style\":{\"width\":0,\"height\":0},\"targetUrl\":\"\"}}]}",
+    "subject": "Portable Home Garden Outdoor Tool Electric Drill Pump Diesel Oil Fluid Water Pump Mini Hand Self-priming Liquid Transfer Pumps",
+    "evaluation_count": "311",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 4104,
+    "product_id": 3256808189310937,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><span style=\"color:rgb(25, 42, 50);font-size:14px;font-family:ginto, sans-serif\">\u3010STABLE PERFORMANCE]\u3011<br/>Made of ABS plastic, small size, lightweight, large flow, low operating noise, high efficiency. Durable and environmentally friendly, and will not pollute liquids. Exquisite craftsmanship makes it last longer.<br/>\u3010EASY TO USE\u3011<br/>Connecting the water pipe to the nozzle can raise the water column without making too much noise. Note: During use, make sure that the joint is tightly sealed.<br/>\u3010SCOPE OF APPLICATION\u3011<br/>Electric drilling rig pump is suitable for home, garden, and outdoor. It is an ideal choice for transporting light liquids such as freshwater, seawater, petroleum, dilute organic solvents, pesticides, and liquid fertilizers.<br/>\u3010Usage Scenarios\u3011<br/>Suitable for shallow wells used in ponds, pools, sprinkler systems, flow irrigation systems, gardening, rain barrels, aquariums, and agricultural environments.<br/><br/>Note:<br/>1.Due to the difference between different monitors, the pictures may not reflect the actual color of the item.<br/>2.Compare the detail sizes with yours, please allow 1-3mm error, due to manual measurement.<br/><br/>Category:Portable Hand Drill Water Pump<br/>Material:PP<br/>Color:Black<br/>Size:about 12.6*6.3cm<br/>Inlet/outlet inner diameter: 16mm<br/>Outer diameter of water inlet/outlet: 19mm (suitable for 6 pipes)<br/><br/>Package Included:<br/>1 PC * Portable Hand Drill Water Pump<br/>Equipped with installation accessories</span><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7ca58c37d6644a5eb0ceb67708692c19N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S42c1f1b7347d436bbaee7abfa967e6f3W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb22526bb3de447fb944efabdb6a23a34w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf91bcee422ae46e99cd7c565292592250.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1ce80cd37bd40678b5f395ce7e9e53a5.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4ab7599f859f4b448f16040a058113afe.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se738fa2ee4544960b9ae21924ec8a6e6o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2181c2ac7cf54abbbcc01adee5efa335o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf5c676d1a7f4a26854cb43dc2a5c5043.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S403eba3a03024dd79c25914a90bb4c21F.jpg\" slate-data-type=\"image\"/></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400078606,
+      "attr_value_id": 1984064083,
+      "attr_name": "EU LVD Voltage",
+      "attr_value": "Electricty-free"
+     },
+     {
+      "attr_name_id": 119,
+      "attr_value_id": 201446945,
+      "attr_name": "Structure",
+      "attr_value": "Garden Pump"
+     },
+     {
+      "attr_name_id": 1124,
+      "attr_value_id": 213,
+      "attr_name": "Power Source",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 400082207,
+      "attr_value_id": 200005332,
+      "attr_name": "Does it include batteries",
+      "attr_value": "Not included"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 19261,
+      "attr_value_id": 213,
+      "attr_name": "Power (W)",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": 296,
+      "attr_value_id": 353035,
+      "attr_name": "Fuel",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102764370,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "STONEGO Department Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a36417906369195266990",
+  "_trace_id_": "2141149b17906369195241971e0f42"
+ }
+}

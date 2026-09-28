@@ -374,6 +374,16 @@ PACK = re.compile(r"\b(?:set|pack|lot|box) of (\d{1,3})\b|\b(\d{1,3}) ?-?(?:pack
                   re.I)
 
 
+LENGTH = re.compile(r"(\d+(?:\.\d+)?) ?(ft|feet|foot|m|meters?|metres?)\b", re.I)
+
+
+def meters(text):
+    """The length a title or option states, in meters ("19.7FT", "3meters", "130ft/40m"), or None.
+    Feet and meters only: inches and centimeters are usually the item's own size."""
+    m = LENGTH.search(text or "")
+    return None if not m else round(float(m.group(1)) * (0.3048 if m.group(2).lower().startswith("f") else 1), 1)
+
+
 def count(text):
     """The unit count a title or option states ("12 Pack", "1PC", "set of 4"), or None."""
     m = PACK.search(text or "")
@@ -384,7 +394,7 @@ def reprice(r, price, evidence, floor):
     """Judge one option's profit and pack size against the listing a price rests on, replacing
     any earlier judgment of both. A pack check only ever fails an option: on 2026-09-28 the
     listing sold 12 clips, or a boxed pair of dispensers, and the option was one."""
-    r["fails"] = [f for f in r["fails"] if f[0] not in ("net", "pack")]
+    r["fails"] = [f for f in r["fails"] if f[0] not in ("net", "pack", "length")]
     r.update(sells=price, evidence=evidence, nets=nets(price, r.get("cost", r["price"])))
     if r["nets"]["worst"] < floor:
         r["fails"].append(["net", f"nets {money(r['nets']['worst'])} at ${price:.2f}"
@@ -393,6 +403,10 @@ def reprice(r, price, evidence, floor):
     have = count(" ".join(map(str, (r.get("props") or {}).values()))) or count(r.get("aeTitle"))
     if need and have and have < need:
         r["fails"].append(["pack", f"the listing sells {need}, this option is {have}"])
+    # The same for length (2026-09-28: 3 m and 5 m options against 19.7 ft and 130 ft listings).
+    long, mine = meters((evidence[0] if evidence else {}).get("title")), meters(" ".join(map(str, (r.get("props") or {}).values())))
+    if long and mine and mine < 0.9 * long:
+        r["fails"].append(["length", f"the listing sells {long} m, this option is {mine} m"])
 
 
 def judge(prod, price, evidence, anchor_fps, prod_dist):
@@ -992,6 +1006,14 @@ def selftest():
     r = dict(props={"Color": "Silver"}, price=4.2, fails=[], aeTitle="Stainless clip")
     reprice(r, 14.92, [{"title": "12 Packs Metal Black Chip Clips"}], 1.0)
     want("an option with no stated count is left to the eye", not r["fails"])
+    want("lengths read in meters", [meters(t) for t in ("19.7FT D-Shape Door Seal", "3meters", "130ft/40m Drip",
+         "300ml mug", "5mm bit", "6m")] == [6.0, 3.0, 39.6, None, None, 6.0])
+    r = dict(props={"Color": "WHITE", "Length": "3meters"}, price=4.84, fails=[])
+    reprice(r, 14.98, [{"title": "19.7FT D-Shape Door Seal Strip"}], 1.0)
+    want("a 3 m option against a 19.7 ft listing fails on length", "length" in [f[0] for f in r["fails"]])
+    r = dict(props={"Color": "WHITE", "Length": "6m"}, price=7.09, fails=[])
+    reprice(r, 14.98, [{"title": "19.7FT D-Shape Door Seal Strip"}], 1.0)
+    want("the 6 m option does not", "length" not in [f[0] for f in r["fails"]])
     # A logged line is counted by goals.batch_day, and a skip is not.
     import goals as G
     fail = dict(key="k", name="thing \u2014 with a dash", group="C", verdict="FAIL", reason="closest option: stock 17")
