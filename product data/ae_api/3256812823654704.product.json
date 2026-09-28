@@ -1,0 +1,257 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:100014066#1PCS;14:193#White Feather",
+      "offer_sale_price": "1.67",
+      "sku_id": "12000060427729332",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.97",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.67",
+      "sku_available_stock": 110,
+      "id": "5:100014066#1PCS;14:193#White Feather",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S2265dfadfeb64e9ea737dd9ff7caf662n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White Feather",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1PCS",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014066#1PCS;14:175#Black Feather",
+      "offer_sale_price": "1.67",
+      "sku_id": "12000060427729333",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.97",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.67",
+      "sku_available_stock": 110,
+      "id": "5:100014066#1PCS;14:175#Black Feather",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S686980e650274d9caea2f6d2a573ccf9r.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black Feather",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1PCS",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014066#1PCS;14:29#Pink Feather",
+      "offer_sale_price": "1.67",
+      "sku_id": "12000060427729331",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.97",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.67",
+      "sku_available_stock": 110,
+      "id": "5:100014066#1PCS;14:29#Pink Feather",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sad3d3df6a64c420e84b16f7afba641acj.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink Feather",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1PCS",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7cfd3ce0ddf645fd95be3858a4068cf02.jpg",
+       "ali_member_id": 6002680928,
+       "media_id": 4000265208050,
+       "media_url": "https://video.aliexpress-media.com/play/4000265208050.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5a85a38e60ca4e0eb8916186b83da5c49.jpg;https://ae01.alicdn.com/kf/S620263e053684abea19128b011ce85643.jpg;https://ae01.alicdn.com/kf/S38d878e980de43d78d67057f0100c0c7I.jpg;https://ae01.alicdn.com/kf/S0e26bf036bd1414e9c17d44c39781a42C.jpg;https://ae01.alicdn.com/kf/S3a59c7d24236430ba251e66cdc953d49N.jpg;https://ae01.alicdn.com/kf/S2265dfadfeb64e9ea737dd9ff7caf662n.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 3,
+    "package_length": 20,
+    "gross_weight": "0.06",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013009969456,
+    "sub_product_id": "{\"US\":3256812823654704}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Durable Plastic Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Made from sturdy plastic, this toy withstands energetic play, offering long-lasting fun for your feline friend.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Feather Toy Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" The feather toy design attracts cats' natural hunting instincts, providing hours of playful activity.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Floor Mounting\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Designed for floor mounting, this toy allows for easy setup and adjustment to suit your cat's play preferences.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Strong Suction Cup\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Equipped with a robust suction cup, this toy securely attaches to any flat surface, ensuring your cat stays entertained.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Non-Electrical\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" This non-electrical toy operates purely on your cat's energy, making it an eco-friendly choice for pet owners.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sae49a43d3a8449c79b87d0afdf40de354.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S53d462fd847f4cb4b4a5755fef01dd30e.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se0d0eeae76ea46dcbaa77aa4a23ac6a4a.jpg\",\"style\":{\"width\":750,\"height\":1044}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7118d3b2438419ea3c5e3f89799624el.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S336dbb6333a24ebda7b80a364d2a805bM.jpg\",\"style\":{\"width\":750,\"height\":969}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S470fdb194c3a44ff9893ebb2e900849ep.jpg\",\"style\":{\"width\":750,\"height\":1044}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27a81c7df6774c44a41b53a67c1779aft.jpg\",\"style\":{\"width\":750,\"height\":975}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sffd580e490eb43aeaa7f725412bc50c76.jpg\",\"style\":{\"width\":750,\"height\":725}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2fa9185797d548a191627954c9112adcA.jpg\",\"style\":{\"width\":750,\"height\":1233}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf7f831a9d723473f98011e2775d22e80y.jpg\",\"style\":{\"width\":750,\"height\":1032}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0397f13815eb4b1dacc9344c94549c5eC.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S837b0a767ae544e2ba2d19de2183a127v.jpg\",\"style\":{\"width\":750,\"height\":700}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3c458a44ada2441fb0c4c67f0f4079cdR.jpg\",\"style\":{\"width\":750,\"height\":1350}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa75987c699014de2ad40a3750460c533H.jpg\",\"style\":{\"width\":750,\"height\":1350}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se1f7f225048d4cdd9076309fb5c19badg.jpg\",\"style\":{\"width\":750,\"height\":1350}}}]}",
+    "subject": "Feather long pole cat toy with strong suction cup and cat toys",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003723,
+    "product_id": 3256812823654704,
+    "detail": "<p><strong>Durable Plastic Material</strong></p><p>Made from sturdy plastic, this toy withstands energetic play, offering long-lasting fun for your feline friend.</p><p><strong>Feather Toy Design</strong></p><p>The feather toy design attracts cats&#x27; natural hunting instincts, providing hours of playful activity.</p><p><strong>Floor Mounting</strong></p><p>Designed for floor mounting, this toy allows for easy setup and adjustment to suit your cat&#x27;s play preferences.</p><p><strong>Strong Suction Cup</strong></p><p>Equipped with a robust suction cup, this toy securely attaches to any flat surface, ensuring your cat stays entertained.</p><p><strong>Non-Electrical</strong></p><p>This non-electrical toy operates purely on your cat&#x27;s energy, making it an eco-friendly choice for pet owners.</p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"></div><div style=\"width:790px\"><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sae49a43d3a8449c79b87d0afdf40de354.jpg?width=750&amp;height=1122&amp;hash=1872\" useMap=\"#_sdmap_2\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S53d462fd847f4cb4b4a5755fef01dd30e.jpg?width=750&amp;height=1140&amp;hash=1890\" useMap=\"#_sdmap_3\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se0d0eeae76ea46dcbaa77aa4a23ac6a4a.jpg?width=750&amp;height=1044&amp;hash=1794\" useMap=\"#_sdmap_4\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7118d3b2438419ea3c5e3f89799624el.jpg?width=750&amp;height=1104&amp;hash=1854\" useMap=\"#_sdmap_5\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S336dbb6333a24ebda7b80a364d2a805bM.jpg?width=750&amp;height=969&amp;hash=1719\" useMap=\"#_sdmap_6\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S470fdb194c3a44ff9893ebb2e900849ep.jpg?width=750&amp;height=1044&amp;hash=1794\" useMap=\"#_sdmap_7\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27a81c7df6774c44a41b53a67c1779aft.jpg?width=750&amp;height=975&amp;hash=1725\" useMap=\"#_sdmap_8\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sffd580e490eb43aeaa7f725412bc50c76.jpg?width=750&amp;height=725&amp;hash=1475\" useMap=\"#_sdmap_9\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2fa9185797d548a191627954c9112adcA.jpg?width=750&amp;height=1233&amp;hash=1983\" useMap=\"#_sdmap_10\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf7f831a9d723473f98011e2775d22e80y.jpg?width=750&amp;height=1032&amp;hash=1782\" useMap=\"#_sdmap_11\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0397f13815eb4b1dacc9344c94549c5eC.jpg?width=750&amp;height=1041&amp;hash=1791\" useMap=\"#_sdmap_12\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S837b0a767ae544e2ba2d19de2183a127v.jpg?width=750&amp;height=700&amp;hash=1450\" useMap=\"#_sdmap_13\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3c458a44ada2441fb0c4c67f0f4079cdR.jpg?width=750&amp;height=1350&amp;hash=2100\" useMap=\"#_sdmap_14\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa75987c699014de2ad40a3750460c533H.jpg?width=750&amp;height=1350&amp;hash=2100\" useMap=\"#_sdmap_15\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se1f7f225048d4cdd9076309fb5c19badg.jpg?width=750&amp;height=1350&amp;hash=2100\" useMap=\"#_sdmap_16\" slate-data-type=\"image\"/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Polyester"
+     },
+     {
+      "attr_name_id": 340062610,
+      "attr_value_id": 24058878834,
+      "attr_name": "Mounting Type",
+      "attr_value": "Floor mount"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 365210,
+      "attr_name": "Shape",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 246639247,
+      "attr_value_id": 1982306495,
+      "attr_name": "Water Resistance Level",
+      "attr_value": "Not water resistant"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013847,
+      "attr_name": "Type",
+      "attr_value": "cats"
+     },
+     {
+      "attr_name_id": 200007795,
+      "attr_value_id": 201336363,
+      "attr_name": "Toys Type",
+      "attr_value": "Feather Toys"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104893017,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Selected Satisfied Home Furnishings Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917906377456167692",
+  "_trace_id_": "0b8ded7b17906377456147154e0d9f"
+ }
+}

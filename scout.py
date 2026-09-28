@@ -443,19 +443,26 @@ def judge(prod, price, evidence, anchor_fps, prod_dist):
         if i >= FREIGHT_READS:
             r["fails"].append(["freight", "freight not read (more than 3 options cleared the rest)"])
             continue
-        opts, err = freight(r["pid"], r["sku"])
-        if err or not opts:
-            r["fails"].append(["freight", f"freight not readable ({err or 'no option'})"])
-            continue
-        o, policy, why = delivery(opts)
-        ship = 0.0 if o.get("free_shipping") else float(o.get("shipping_fee_cent") or 0)
-        r.update(ship=ship, shipFrom=o.get("ship_from_country"), maxDays=o.get("max_delivery_days"),
-                 days=f"{o.get('min_delivery_days')}-{o.get('max_delivery_days')}", policy=policy,
-                 cost=round(r["price"] + ship, 2))
-        if why:
-            r["fails"].append(["delivery", why])
-        reprice(r, price, evidence, floor)
+        add_freight(r)
     return rows
+
+
+def add_freight(r):
+    """Read the option's freight and judge delivery and profit with it. Every survivor has been
+    through here: an option can clear its other checks only later, against another listing's
+    price, and a survivor with no freight read would be a pass nobody costed (2026-09-28)."""
+    opts, err = freight(r["pid"], r["sku"])
+    if err or not opts:
+        r["fails"].append(["freight", f"freight not readable ({err or 'no option'})"])
+        return
+    o, policy, why = delivery(opts)
+    ship = 0.0 if o.get("free_shipping") else float(o.get("shipping_fee_cent") or 0)
+    r.update(ship=ship, shipFrom=o.get("ship_from_country"), maxDays=o.get("max_delivery_days"),
+             days=f"{o.get('min_delivery_days')}-{o.get('max_delivery_days')}", policy=policy,
+             cost=round(r["price"] + ship, 2))
+    if why:
+        r["fails"].append(["delivery", why])
+    reprice(r, r["sells"], r["evidence"], charter.limit("new_product_min_net_usd"))
 
 
 def own_photo(r):
@@ -614,6 +621,11 @@ def decide(out, t0):
     opts = sorted(merged.values(), key=rank)
     for r in [r for r in opts if not r["fails"] and r["photo"] == "look-alike"][:3]:
         own_photo(r)
+    for r in [r for r in opts if not r["fails"] and "cost" not in r][:FREIGHT_READS]:
+        add_freight(r)
+    for r in opts:
+        if not r["fails"] and "cost" not in r:
+            r["fails"].append(["freight", "freight not read (more than 3 options cleared the rest)"])
     opts.sort(key=rank)
     best = opts[0]
     out.update(best=best, survivors=[r for r in opts if not r["fails"]][:3])
@@ -996,6 +1008,14 @@ def selftest():
         {"price": 6.99, "sellers": [seller], "options": []}]), time.time())
     want("a look-alike is judged at the lowest price any followed listing sells at",
          o["verdict"] == "FAIL" and o["best"]["sells"] == 6.99 and "net" in [f[0] for f in o["best"]["fails"]])
+    # No survivor without a freight read: an option re-priced clean in decide() is costed there.
+    bare = dict(opt("look-alike", 19.99, [], 5.0), price=3.0, stock=50)
+    bare.pop("cost", None)
+    _FREIGHT.clear()
+    with um.patch.object(A, "freight", return_value=(opts, None)):
+        o = decide(dict(key="f", name="bare", group="C", followed=[
+            {"price": 19.99, "sellers": [], "options": [dict(bare, photo="photo-matched")]}]), time.time())
+    want("a survivor always has its freight read", o["verdict"] == "SURVIVOR" and o["best"]["cost"] == 4.99)
     # Pack size: stated on both sides, the smaller option fails; unstated, the eye decides.
     want("counts read from titles and options", [count(t) for t in (
         "12 Pack Stainless Steel Chip Clips", "1PC", "Silver", "pack of 2 dispensers", "300Pcs Car Fuse",
