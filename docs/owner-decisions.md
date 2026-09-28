@@ -219,3 +219,22 @@ listings are already under 12% (Pro Dive Kit 6.9% and 7.0%, Fuse kit 11.0%, Bike
 so their swaps always ask; and refusing a swap is not free, because a dead part means an order
 that cannot be filled. **Same day:** `suppliers.py` now reads AliExpress error 482
 (SHIP_TO_COUNTRY_PROHIBITED) as DEAD, calibrated on the swim buoy. Tool: `backups.py`.
+**AMENDED A TENTH TIME 2026-09-28: THE PRODUCT LIFE CYCLE.** Shown a draft (test, fix, keep,
+park) in chat, the owner answered "yes 28 days, end if 3 28 day fix cycles and no improvement",
+and chose "a sale, or the number the fix aimed at at least doubled" as improvement. **The rule,
+in steps of 28 days:** TEST for the first 28 days after publishing, with no change; with no sale,
+a FIX step changes ONE thing and waits 28 days (an offer fix, price or first photo, when the
+listing drew 3+ page views, a watcher, or 100+ times shown in search without clicks; a
+visibility fix, title or category, when it was shown under 100 times); a sale within 56 days is
+KEEP, and a kept listing under the 12% autonomous margin gets an offer fix proposed; after 3 fix
+steps with no sale, the listing is ENDED unless the number the last fix aimed at (views for an
+offer fix, times shown for a visibility fix) at least doubled against the 28 days before it, in
+which case it gets another step. A count of 0 is treated as 1 for that test, so 0 -> 2 counts
+and 0 -> 1 does not. **This replaces the draft's PARK:** a listing is ended, not parked. **Who
+decides:** working out the stage is automatic and read-only; every fix follows its own dial
+(PRICING, COPY, MEDIA: ask) and every end follows LISTING (ask); a freeze beats all of it.
+**New charter limits:** `lifecycle_cycle_days` 28, `lifecycle_fix_cycles` 3,
+`lifecycle_improve_factor` 2, `lifecycle_keep_days` 56. **Stated consequence:** when the kits
+freeze lifts after 2026-10-16, all 16 kits (57 to 74 days old, no sale) read FIX DUE step 1 at
+once, so 16 fix proposals arrive together and still pass the velocity caps one at a time. Tool:
+`lifecycle.py`; a fix must be recorded with `lifecycle.py fixed` the day it is made.

@@ -95,6 +95,18 @@ def coming_due(today, full=False):
         if read <= today + dt.timedelta(days=SOON_DAYS):
             out.append(f"Experiment {e.get('id', '?')} reads after {read}: "
                        f"python _read_experiments.py")
+    try:   # the product life cycle (lifecycle.py, owner TENTH amendment): its last recorded read
+        lc = json.loads((HERE / "product data" / "lifecycle_status.json").read_text(encoding="utf-8"))
+        age = (today - dt.date.fromisoformat(lc["read"])).days
+        due = {k: [n for n, v in lc["listings"].items() if v["stage"] == k]
+               for k in ("FIX DUE", "END DUE")}
+        if due["FIX DUE"] or due["END DUE"]:
+            out.append(f"Life cycle: {len(due['FIX DUE'])} fix(es) and {len(due['END DUE'])} "
+                       f"end(s) due: python lifecycle.py")
+        if age > 7:
+            out.append(f"Life cycle read is {age} days old: python lifecycle.py --live")
+    except (OSError, ValueError, KeyError):
+        out.append("Life cycle never read: python lifecycle.py --live")
     for ob in sorted((G._calendar() or {}).values(), key=lambda o: o.get("due", "")):
         if ob.get("done"):
             continue
