@@ -362,13 +362,29 @@ def compact(rows):
             for r in sorted(rows, key=lambda r: r["total"])]
 
 
+PACK = re.compile(r"\b(?:set|pack|lot|box) of (\d{1,3})\b|\b(\d{1,3}) ?-?(?:pack|packs|pk|pcs|pc|pieces|piece|count|ct)\b",
+                  re.I)
+
+
+def count(text):
+    """The unit count a title or option states ("12 Pack", "1PC", "set of 4"), or None."""
+    m = PACK.search(text or "")
+    return int(m.group(1) or m.group(2)) if m else None
+
+
 def reprice(r, price, evidence, floor):
-    """Judge one option's profit at a price that sells, replacing any earlier profit check."""
-    r["fails"] = [f for f in r["fails"] if f[0] != "net"]
+    """Judge one option's profit and pack size against the listing a price rests on, replacing
+    any earlier judgment of both. A pack check only ever fails an option: on 2026-09-28 the
+    listing sold 12 clips, or a boxed pair of dispensers, and the option was one."""
+    r["fails"] = [f for f in r["fails"] if f[0] not in ("net", "pack")]
     r.update(sells=price, evidence=evidence, nets=nets(price, r.get("cost", r["price"])))
     if r["nets"]["worst"] < floor:
         r["fails"].append(["net", f"nets {money(r['nets']['worst'])} at ${price:.2f}"
                            + (" with freight" if "cost" in r else " before freight")])
+    need = count((evidence[0] if evidence else {}).get("title"))
+    have = count(" ".join(map(str, (r.get("props") or {}).values()))) or count(r.get("aeTitle"))
+    if need and have and have < need:
+        r["fails"].append(["pack", f"the listing sells {need}, this option is {have}"])
 
 
 def judge(prod, price, evidence, anchor_fps, prod_dist):
@@ -386,6 +402,7 @@ def judge(prod, price, evidence, anchor_fps, prod_dist):
         row = dict(pid=prod["pid"], sku=str(s["sku_id"]), props=s["props"], price=cost,
                    listPrice=s["list_price"], stock=stock, promoLimit=s["promo_limit"],
                    image=s.get("image"), gallery0=(prod["gallery"] or [None])[0], dist=dist,
+                   aeTitle=prod.get("title", ""),
                    photo="photo-matched" if dist <= SAME else "look-alike",
                    us="united states" in str(s["ships_from"] or "").lower(), fails=[])
         if A.one_per_buyer(s):
@@ -935,6 +952,16 @@ def selftest():
         time.time())
     want("photo-identical evidence beats a look-alike's higher price", o["verdict"] == "FAIL"
          and "-$0.32" in o["reason"])
+    # Pack size: stated on both sides, the smaller option fails; unstated, the eye decides.
+    want("counts read from titles and options", [count(t) for t in (
+        "12 Pack Stainless Steel Chip Clips", "1PC", "Silver", "pack of 2 dispensers", "300Pcs Car Fuse",
+        "100 LED curtain lights", "2 in 1 holder", "Mouse Traps 6 Pack")] == [12, 1, None, 2, 300, None, None, 6])
+    r = dict(props={"Color": "1PC"}, price=4.2, fails=[], aeTitle="Stainless clip")
+    reprice(r, 14.92, [{"title": "12 Packs Metal Black Chip Clips"}], 1.0)
+    want("one clip against a 12-pack fails on pack", ["pack", "the listing sells 12, this option is 1"] in r["fails"])
+    r = dict(props={"Color": "Silver"}, price=4.2, fails=[], aeTitle="Stainless clip")
+    reprice(r, 14.92, [{"title": "12 Packs Metal Black Chip Clips"}], 1.0)
+    want("an option with no stated count is left to the eye", not r["fails"])
     # A logged line is counted by goals.batch_day, and a skip is not.
     import goals as G
     fail = dict(key="k", name="thing", group="C", verdict="FAIL", reason="closest option: stock 17")
