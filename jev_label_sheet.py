@@ -171,6 +171,8 @@ CRITERIA_V2 = {
             "connected to the query by nothing but a shared word.",
 }
 
+# V3 (2026-09-28) is the question that RUNS: `jev_filter.CRITERIA` plus the store's listings. build()
+# calls `jev_filter.classify` so a new sheet scores that. This V2 default is for --rescore replays.
 CRITERIA = CRITERIA_V2
 
 
@@ -257,7 +259,11 @@ def build(lanes, limit, dispute_budget=DISPUTE_BUDGET, agree_sample=AGREE_SAMPLE
         print(f"{lane:24s} {origin:9s} fetched {len(rows):3d} of {total} live")
 
         kw = {r["rid"]: CS.keep(r["title"], sp["must"], sp["must_not"]) for r in rows}
-        jv = jev_verdicts(lane, sp["q"], rows)
+        import jev_filter
+        v = jev_filter.classify(lane, sp["q"], [r["title"] for r in rows])
+        if v is None:
+            raise SystemExit("Jev did not answer (key, SDK or network); no sheet written")
+        jv = {r["rid"]: v[r["title"]] for r in rows if r["title"] in v}
 
         agree, disagree = [], []
         for r in rows:

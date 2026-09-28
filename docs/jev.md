@@ -163,3 +163,38 @@ first real use of this path is now behind us rather than ahead.
 The keyword filter still picks the rows. Jev failed one of three preregistered bars, so
 nothing here may depend on it, and `typesafe-sdk` stays out of requirements.txt.
 -> The three rounds, the win conditions and what the billiards lane proved: **`docs/jev.md`**.
+
+## QUESTION V3: THE STORE AS IT IS, AND NO "DECORATIONS" IN JUNK. (2026-09-28)
+**Owner: "Update Jev's instructions", after round 4 FAILED** (`product data/jev_eval/round4_prereg.md`).
+Round 4's diagnosis: 25 of Jev's 27 wrong answers were wind chimes, because the V2 junk examples
+named "decorations" (written when every lane was water sports gear) and the frozen store sentence
+still said the store sells water sports gear. `jev_filter.py` now asks V3: "decorations" is out of
+the junk examples, and `store()` sends the titles in `listings.json` on every call, so the store
+description is read, not typed, and cannot go stale the way the sentence did. Every logged row
+carries `question: "v3"`; rows without it were asked V2 with no store. `jev_label_sheet.py`'s
+`build()` now calls `jev_filter.classify`, so a fresh sheet scores the question that runs;
+`--rescore` still replays V1 or V2 as they were asked.
+
+**ONE IN-SAMPLE RUN, ONCE, NOT RE-RUN** (raw: `product data/jev_eval/jev_v3_insample.json`),
+counted rows right:
+
+| | V2, no store | V2 + water sports sentence | V3 | Claude |
+|---|---|---|---|---|
+| Round 2 (48) | 40 | 44 | 45 | 45 |
+| Round 3, beach belt (40) | 25 | 39 | 33 | 37 |
+| Round 4 (171) | not run | 144 | 170 | 167 |
+
+- Round 4: wind chimes 39 of 40, against 15 of 40 in the test itself. The one miss is a solar LED
+  chime at 0.16. Answers under 0.5 confidence fell from 58 to 24 of 171.
+- Round 2: `pool-accessories-set`, the billiards lane, 12 of 13. The broad store list did not
+  bring billiards back.
+- Round 3 fell 39 to 33: it kept 6 belts (4 Tommy Bahama, 1 Vans, 1 woven) and a seashell belt
+  bag that the owner labelled junk, every one at confidence 0.29 or less. They count as wrong. The
+  likely reason is that the store list is now broad (nail brushes, car fuses), so clothing is no
+  longer plainly outside it; this file already calls that lane degenerate.
+- Wrong answers, all three rounds: 11, of which 9 sat under 0.5.
+**WHAT THIS IS NOT.** It is in-sample twice over: rounds 2 to 4 are the rows that exposed the fault,
+and the fix was chosen knowing where it would help. Run-to-run spread on these rounds has been 4 to
+10 points before. It shows the change does what it was meant to; it proves nothing about promotion.
+**The test that counts:** fresh lanes, preregistered like round 4 (conditions 1 to 3 plus the
+guard), scored on V3 as it runs.

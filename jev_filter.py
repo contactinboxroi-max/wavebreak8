@@ -64,9 +64,21 @@ step 4, only when the key is set, in a branch that can never fail the hook. So i
 present without anyone doing anything, and its absence is still a normal skip rather than a
 fault.
 
+QUESTION V3, 2026-09-28 (owner: "Update Jev's instructions"), AFTER ROUND 4 FAILED. Two parts of
+the question described the store as it WAS. The junk examples named "decorations", written when
+every lane was water sports gear, and Jev then dropped 25 of 40 wind chime rows, including the
+exact item searched. And it was never told what the store sells at all, which the in-sample
+diagnostic in `product data/jev_eval/claude_labeler_test.md` found cost it most of its gap to
+Claude. V3 removes "decorations" and passes `store()`, the titles in `listings.json`, read on
+every call. A TYPED store sentence is not an option: the one round 4 froze still said water
+sports gear, and the store had moved on. V3 is UNTESTED on fresh lanes; a round scored with
+`jev_score.py` decides whether it counts. Its one in-sample run is in `docs/jev.md`. Every logged row carries `question`; rows without it
+were asked the V2 question with no store, so never pool the two.
+
 COSTS ABOUT A CENT PER FULL SCAN. Jev bills input tokens only, $0.042/Mtok, and batching 10
 titles per call measures ~174 input tokens per title. `ctr_scout.py --all` is 16 lanes of up
-to 100 rows, so roughly 280k tokens.
+to 100 rows, so roughly 280k tokens. V3's store list adds about 2,400 characters to each call of
+10, estimated from its length, not metered.
 """
 import json
 import os
@@ -76,15 +88,22 @@ from pathlib import Path
 LOG = Path(__file__).with_name("product data") / "jev_eval" / "second_opinion.jsonl"
 BATCH = 10
 SHAKY = 0.50   # below this, Jev's own answer is flagged rather than trusted.
+QUESTION = "v3"  # logged on every row; change it whenever CRITERIA, store() or the wording changes.
 
 CRITERIA = {
     "keep": "A shopper running this exact search could plausibly buy this instead of, or "
             "alongside, the products this lane sells. Parts, accessories, spares and add-ons "
             "FOR the item named in the query DO count as in lane.",
     "junk": "A different product the query dragged in: another category entirely (clothing, "
-            "jewellery, decorations, food), gear for an unrelated activity, or a listing "
+            "jewellery, food), gear for an unrelated activity, or a listing "
             "connected to the query by nothing but a shared word.",
 }
+
+
+def store():
+    """The store's listing titles, read from the registry each call so it cannot go stale."""
+    reg = json.loads(Path(__file__).with_name("listings.json").read_text(encoding="utf-8"))
+    return [x["title"] for x in reg["listings"]]
 
 
 def _client():
@@ -110,18 +129,22 @@ def classify(lane, query, titles):
         return None
     try:
         from typesafe_sdk import Choice
+        sells = store()
         out = {}
         for i in range(0, len(titles), BATCH):
             chunk = titles[i:i + BATCH]
             keys = {f"t{j}": t for j, t in enumerate(chunk)}
             resp = client.system_one(
-                state={"lane": lane, "search_query": query, "titles": keys},
+                state={"lane": lane, "search_query": query, "store_listings": sells,
+                       "titles": keys},
                 questions={
                     k: Choice(
                         instructions=(
                             f"A shopper searched eBay for '{query}'. Is the listing at key "
                             f"{k} a genuine competitor in that lane, or adjacent junk the "
-                            f"keyword query dragged in? Judge only the title at that key."
+                            f"keyword query dragged in? Judge only the title at that key. "
+                            f"The store running this search is the eBay store whose current "
+                            f"listings are under store_listings."
                         ),
                         criteria=CRITERIA,
                     )
@@ -169,7 +192,7 @@ def second_opinion(lane, query, rows, kw_keep, source="ctr_scout"):
                 "title": r["title"], "price_total": r.get("total"),
                 "keyword": "keep" if kw_keep.get(r["title"]) else "junk",
                 "jev": choice, "jev_confidence": conf, "provider": provider,
-                "source": source,
+                "source": source, "question": QUESTION,
             })
     _append(disagree)
     return {"n": len(verdicts), "disagree": len(disagree), "shaky": shaky, "provider": provider,
