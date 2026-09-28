@@ -23,8 +23,13 @@ live in the charter (lifecycle_* limits), not here:
                                      # 28-day numbers before it, which END's doubling test needs
     python lifecycle.py --selftest
 
-A FIX THAT IS NOT RECORDED IS INVISIBLE: the listing keeps reading "FIX DUE". Every tool that
-makes a fix does not call this yet, so record it by hand the same day.
+A FIX IS FOUND EVEN WHEN NOBODY RECORDS IT (2026-09-28, owner go). Each --live read keeps a
+snapshot of every listing's price(s), title, category and first photo, and a change since the
+last read is recorded as a fix dated the day it was FOUND: a price or photo change is an offer
+fix, a title or category change a visibility fix. It catches every tool and a hand edit in
+Seller Hub alike. The routine reads weekly, so a found fix can be dated up to 7 days late, which
+starts its 28 days late by as much; `fixed` on the day of the change is still the exact record,
+and a read after it does not record the same change twice.
 
 THE FIELD. `lifecycle.fixes` on a listings.json listing, written only by `fixed`:
     {"date", "kind", "what", "before": {"views", "impressions"}, "before_window"}
@@ -148,12 +153,52 @@ def last_sales(token, today):
     return out
 
 
+FIELDS = {"price": "offer", "photo": "offer", "title": "visibility", "category": "visibility"}
+
+
+def item_snapshot(token, iid):
+    """(watchers, snapshot) from ONE GetItem: every price (a multi-variation listing has one
+    per variation), the title, the category and the first gallery photo. A field that could
+    not be read is None, and a snapshot with a None is never compared."""
+    import active_listings as A
+    import watchers_prep as W
+    xml = A.trading("GetItem", token,
+                    f"<ItemID>{iid}</ItemID><IncludeWatchCount>true</IncludeWatchCount>")
+    wc = W.tagval("WatchCount", xml)
+    photo = re.search(r"<PictureDetails>.*?<PictureURL>(.*?)</PictureURL>", xml, re.S)
+    cat = re.search(r"<PrimaryCategory>\s*<CategoryID>(\d+)</CategoryID>", xml)
+    title = re.search(r"<Title>(.*?)</Title>", xml, re.S)
+    prices = sorted(set(re.findall(r"<StartPrice[^>]*>([\d.]+)</StartPrice>", xml)), key=float)
+    snap = {"price": " / ".join(prices) or None, "title": title.group(1) if title else None,
+            "category": cat.group(1) if cat else None, "photo": photo.group(1) if photo else None}
+    return max(0, (int(wc) if wc.isdigit() else 0) - W.KNOWN_FRIENDLY_WATCHERS), snap
+
+
+def changes(old, new):
+    """[(field, before, after)] between two complete snapshots; [] if either is incomplete."""
+    if not old or not new or None in old.values() or None in new.values():
+        return []
+    return [(f, old[f], new[f]) for f in FIELDS if old.get(f) != new.get(f)]
+
+
+def detected_fix(diff, today, before):
+    """The fix row for changes found between two reads. Several changes at once are one step
+    (the rule wants one): it is named by the first, and says so, because its result cannot
+    be pinned on either."""
+    words = "; ".join(f"{f} {a!r} -> {b!r}" if f != "photo" else "first photo replaced"
+                      for f, a, b in diff)
+    kind = FIELDS[diff[0][0]]
+    note = " (MORE THAN ONE CHANGE: the step cannot say which worked)" if len(diff) > 1 else ""
+    return {"date": str(today), "kind": kind, "what": f"detected by lifecycle.py --live: "
+            f"{words}{note}", "before": before, "before_window": "the 28 days to yesterday"}
+
+
 def read_live(today):
     import analytics_report as AR
     import charter
     import list as L
-    import watchers_prep as W
     data = json.loads(LISTINGS.read_text(encoding="utf-8"))
+    prior = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     ls, m, r = data["listings"], data["feesModel"], rules()
     ids = [str(x["itemId"]) for x in ls]
     tok, atok = L.mint_access_token(), AR.mint_analytics_token()
@@ -162,10 +207,22 @@ def read_live(today):
     y = today - dt.timedelta(days=1)
     fmt = lambda d: d.strftime("%Y%m%d")
     last28 = AR.traffic(atok, ids, fmt(y - dt.timedelta(days=r["cycle_days"] - 1)), fmt(y))
-    rows, problems = {}, []
+    rows, problems, found = {}, [], []
     for x in ls:
         iid, key = str(x["itemId"]), x["key"]
         problems += check(x)
+        wc, snap = item_snapshot(tok, iid)
+        was = (prior.get("listings") or {}).get(key) or {}
+        diff = changes(was.get("snap"), snap)
+        recorded = [f for f in (x.get("lifecycle") or {}).get("fixes", [])
+                    if f.get("date", "") >= prior.get("read", "9999")]
+        if diff and not recorded:   # a change nobody recorded: record it now
+            x.setdefault("lifecycle", {}).setdefault("fixes", []).append(
+                detected_fix(diff, today, last28[iid]))
+            found.append(key)
+        if None in snap.values():
+            problems.append(f"{key}: could not read {[k for k, v in snap.items() if v is None]}"
+                            " from eBay, so a change to it would go unseen")
         fixes = [f for f in (x.get("lifecycle") or {}).get("fixes", []) if not check({"key": key, "lifecycle": {"fixes": [f]}})]
         cycle = last28[iid]
         if fixes:
@@ -173,7 +230,6 @@ def read_live(today):
             end = min(y, start + dt.timedelta(days=r["cycle_days"] - 1))
             if end >= start:
                 cycle = AR.traffic(atok, [iid], fmt(start), fmt(end))[iid]
-        wc = W.get_watch_count(tok, iid)[0]
         age = ages.get(iid)
         if age is None:
             problems.append(f"{key}: {iid} is not among the active listings eBay returned")
@@ -184,7 +240,11 @@ def read_live(today):
                           fz["until"] if fz else None, r)
         rows[key] = {"itemId": iid, "stage": st, "words": words, "age": age,
                      "last_sale": str(sales[iid]) if iid in sales else None,
-                     "last28": last28[iid], "watchers": wc, "fixes": len(fixes)}
+                     "last28": last28[iid], "watchers": wc, "fixes": len(fixes), "snap": snap}
+    if found:
+        LISTINGS.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+                            encoding="utf-8")
+        print(f"Recorded a fix found by comparing with the last read: {', '.join(found)}")
     STATE.write_text(json.dumps({
         "_note": "WRITTEN BY lifecycle.py --live, never by hand. Read it with python lifecycle.py.",
         "read": str(today), "listings": rows, "problems": problems}, indent=1) + "\n",
@@ -232,6 +292,10 @@ def fixed(key, kind, what, today):
     return 0
 
 
+def _s(**kw):
+    return {**{"price": "29.99", "title": "T", "category": "1", "photo": "u"}, **kw}
+
+
 def selftest():
     r = {"cycle_days": 28, "fix_cycles": 3, "improve_factor": 2, "keep_days": 56, "min_margin": .12}
     T = dt.date(2026, 11, 1)
@@ -257,6 +321,11 @@ def selftest():
         ("visibility fix doubles on shown", stage(T, T - dt.timedelta(days=150), None, [fx(90), fx(60), fx(30, "visibility", i=40)], z, {"views": 0, "impressions": 80}, 0, .2, None, r)[0], "FIX DUE"),
         ("a sale after fixes keeps", stage(T, T - dt.timedelta(days=150), T - dt.timedelta(days=3), [fx(90), fx(60), fx(30)], z, z, 0, .2, None, r)[0], "KEEP"),
         ("bad row is caught", bool(check({"key": "k", "lifecycle": {"fixes": [{"date": "x"}]}})), True),
+        ("price change -> offer fix", detected_fix(changes(_s(), _s(price="27.99")), T, z)["kind"], "offer"),
+        ("title change -> visibility fix", detected_fix(changes(_s(), _s(title="New")), T, z)["kind"], "visibility"),
+        ("no change, no fix", changes(_s(), _s()), []),
+        ("half-read snapshot never compared", changes(_s(), _s(photo=None)), []),
+        ("two changes flagged", "MORE THAN ONE" in detected_fix(changes(_s(), _s(price="1", title="N")), T, z)["what"], True),
     ]
     bad = [(n, got, want) for n, got, want in cases if got != want]
     for n, got, want in cases:

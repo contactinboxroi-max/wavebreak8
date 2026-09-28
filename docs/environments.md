@@ -295,6 +295,9 @@ rather than as a healthy store.
   `product data/autonomy/journal.jsonl` when that changed them: a DEAD part swaps to its
   same-photo backup through the gate (dial SUPPLIER_SWAP, 12% floor, from 2026-10-17; before that
   only proposals). Records only, never eBay; undone by `backups.py undo`.
+  **CHANGED AGAIN 2026-09-28, owner go:** it also runs `lifecycle.py --live` (read-only toward
+  eBay) and commits `product data/lifecycle_status.json`, plus `listings.json` when the read
+  found a price, title, category or first-photo change nobody recorded as a fix.
   **CREATED THROUGH THE TOOL, SO IT STORES NO REPOSITORY** (same as the token routine's first two
   fires): until the owner attaches `contactinboxroi-max/wavebreak8` in the routine's settings on
   claude.ai, a run can only report "the repository is not attached". It also reports, and stops,
