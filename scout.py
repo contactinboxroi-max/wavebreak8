@@ -356,7 +356,7 @@ def nets(price, cost):
 
 def compact(rows):
     """The eBay listings a price rests on, cheapest first, as the log line and the card show them."""
-    return [dict(seller=r["seller"], legacyId=r["legacyId"], total=round(r["total"], 2), sold=r["sold"],
+    return [dict(seller=r["seller"], legacyId=r["legacyId"], title=r["title"][:90], total=round(r["total"], 2), sold=r["sold"],
                  age=r["age"], options=r.get("options"), image=(r["imageUrls"] or [None])[0],
                  brand="" if (r.get("brand") or "").strip().lower() in NO_BRAND else r["brand"].strip())
             for r in sorted(rows, key=lambda r: r["total"])]
@@ -665,6 +665,7 @@ def sheet(o):
         d.text((4, 430 * j + 402), f"{j + 1}. eBay {ev['seller']} ${ev['total']:.2f} | AE {r['pid']} "
                f"{', '.join(map(str, r['props'].values()))} ${r['cost']:.2f} | {r['photo']} | "
                f"nets ${r['nets']['worst']:.2f}", fill="black")
+        d.text((4, 430 * j + 416), f"eBay title: {ev.get('title', '')}", fill="black")
     path = RUNS / "eye" / f"{o['key']}.jpg"
     path.parent.mkdir(parents=True, exist_ok=True)
     out.save(path, quality=85)
