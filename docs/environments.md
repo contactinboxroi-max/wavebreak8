@@ -290,7 +290,11 @@ rather than as a healthy store.
   `product data/supplier_status.json` straight to master, so every session's `store_status.py`
   SUPPLIERS line reads a fresh result without a pull request. **That direct push to master is the
   one thing it writes, it is the reason it exists, and it was stated to the owner when created.**
-  It never sources a replacement, edits fulfillment.json, touches a listing or buys anything.
+  It never sources a replacement, touches a listing or buys anything. **CHANGED 2026-09-28, owner
+  yes:** it now also runs `backups.py auto` and commits `fulfillment.json`, `listings.json` and
+  `product data/autonomy/journal.jsonl` when that changed them: a DEAD part swaps to its
+  same-photo backup through the gate (dial SUPPLIER_SWAP, 12% floor, from 2026-10-17; before that
+  only proposals). Records only, never eBay; undone by `backups.py undo`.
   **CREATED THROUGH THE TOOL, SO IT STORES NO REPOSITORY** (same as the token routine's first two
   fires): until the owner attaches `contactinboxroi-max/wavebreak8` in the routine's settings on
   claude.ai, a run can only report "the repository is not attached". It also reports, and stops,
