@@ -21,10 +21,27 @@ Posting to your own Page and your own Instagram needs a Meta app but no App Revi
 owner holds a role on the app (development mode). App Review applies only when other people
 connect their accounts.
 
-Status 2026-09-28: the owner is registering as a Meta developer; the site asked for two-step
-verification first. Next: create the app (name must not contain Facebook, Instagram, FB or IG),
-pick the use case from a screenshot of the owner's list, add the posting, statistics and comment
-permissions, and create a long-lived Page access token.
+Status 2026-09-28, from the owner's screenshots and words, NOT yet read through the API:
+- Two-step verification is on for the owner's Facebook login (set in the Facebook app; the
+  browser was refused as an unfamiliar device).
+- App **Wavebreak8 Posting**, unpublished (development mode), no business portfolio, "No
+  requirements identified". Use cases: "Manage everything on your Page" and "Manage messaging &
+  content on Instagram" (API setup with Facebook login). Messaging permissions deliberately not
+  added.
+- Token made in the Graph API Explorer with 11 permissions: `business_management`,
+  `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `pages_read_user_content`,
+  `pages_manage_engagement`, `read_insights`, `instagram_basic`, `instagram_content_publish`,
+  `instagram_manage_insights`, `instagram_manage_comments`. The owner read the user token as
+  "Expires: Never", with data access expiring in about 3 months.
+- The owner says the Page token from `me/accounts` is saved as `META_PAGE_TOKEN`. A session
+  sees it only if it started after the save.
+- The older app `sofia-diagnostic` (business "Sofia Mercer") is left untouched; deleting it is
+  the owner's call.
+
+**Next session, first step:** a read-only check with `META_PAGE_TOKEN`: `debug_token` (type
+Page, the Page name, Expires, Data access expires, the granted scopes), then the Page's linked
+`instagram_business_account`. Report both dates to the owner. Nothing posts before the first
+weekly batch gets its yes.
 
 **The key goes into the environment settings as `META_PAGE_TOKEN`, never into chat.** Creating
 it is the owner's (it accepts Meta's terms); replacing it is `CREDENTIAL`, owner-only. Some Meta
