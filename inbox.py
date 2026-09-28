@@ -116,7 +116,8 @@ WORDS = [("ACTION: ", "needs attention: "), ("COULD NOT CHECK", "could not check
 KINDS = {"NEW_LISTING": "New listing", "SUPPLIER_EMAIL": "Supplier email", "PRICING": "Price change",
          "PROMO": "Ad change", "COPY": "Wording change", "LISTING": "Listing change",
          "MEDIA": "Photo change", "FULFILMENT": "Tracking upload", "MESSAGE": "Buyer reply",
-         "GROWTH": "Offer to watchers"}
+         "GROWTH": "Offer to watchers", "SOCIAL_POST": "Facebook and Instagram posts",
+         "COMMENT_REPLY": "Comment reply"}
 
 
 def plainly(words):
