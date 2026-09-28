@@ -153,11 +153,13 @@ def _hdr(tok):
     return {"Authorization": f"Bearer {tok}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_US"}
 
 
-def search(tok, q=None, cat=None, seller=None, limit=100, offset=0):
+def search(tok, q=None, cat=None, seller=None, limit=100, offset=0, sort=None):
     filters = ["buyingOptions:{FIXED_PRICE}", "conditions:{NEW}"]
     if seller:
         filters.append("sellers:{%s}" % seller)
     params = {"limit": limit, "offset": offset, "filter": ",".join(filters)}
+    if sort:
+        params["sort"] = sort
     if q:
         params["q"] = q
     if cat:
@@ -167,32 +169,39 @@ def search(tok, q=None, cat=None, seller=None, limit=100, offset=0):
     if r.status_code != 200:
         return None, []
     d = r.json()
-    out = []
-    for it in d.get("itemSummaries") or []:
-        p = (it.get("price") or {}).get("value")
-        if p is None:
-            continue
-        ship = 0.0
-        for so in it.get("shippingOptions") or []:
-            c = (so.get("shippingCost") or {}).get("value")
-            if c is not None:
-                ship = float(c)
-                break
-        s = it.get("seller") or {}
-        out.append({
-            "itemId": it.get("itemId", ""),
-            "legacyId": it.get("legacyItemId", ""),
-            "title": it.get("title", ""),
-            "price": float(p),
-            "total": float(p) + ship,
-            "freeShip": ship == 0.0,
-            "seller": s.get("username", ""),
-            "fbPct": s.get("feedbackPercentage", ""),
-            "fbScore": s.get("feedbackScore", 0),
-            "country": (it.get("itemLocation") or {}).get("country", ""),
-            "images": 1 + len(it.get("additionalImages") or []),
-        })
-    return d.get("total"), out
+    return d.get("total"), [x for x in map(summary_row, d.get("itemSummaries") or []) if x]
+
+
+def summary_row(it):
+    """One item summary as a row, or None without a price. Shared with scout.py, which reads the
+    summaries of search_by_image the same way."""
+    p = (it.get("price") or {}).get("value")
+    if p is None:
+        return None
+    ship = 0.0
+    for so in it.get("shippingOptions") or []:
+        c = (so.get("shippingCost") or {}).get("value")
+        if c is not None:
+            ship = float(c)
+            break
+    s = it.get("seller") or {}
+    return {
+        "itemId": it.get("itemId", ""),
+        "legacyId": it.get("legacyItemId", ""),
+        "title": it.get("title", ""),
+        "price": float(p),
+        "total": float(p) + ship,
+        "freeShip": ship == 0.0,
+        "seller": s.get("username", ""),
+        "fbPct": s.get("feedbackPercentage", ""),
+        "fbScore": s.get("feedbackScore", 0),
+        "country": (it.get("itemLocation") or {}).get("country", ""),
+        "images": 1 + len(it.get("additionalImages") or []),
+        # scout.py matches products by photo (2026-09-28), so it needs the files, not a count.
+        "imageUrls": [u for u in [(it.get("image") or {}).get("imageUrl")]
+                      + [x.get("imageUrl") for x in it.get("additionalImages") or []] if u],
+        "options": bool(it.get("itemGroupHref")),
+    }
 
 
 def detail(tok, item_id):

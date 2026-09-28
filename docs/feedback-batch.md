@@ -12,6 +12,19 @@ count against it every morning, so log every product (step 4) or it does not cou
 
 Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`), or by hand.
 
+**`scout.py` runs steps 2 to 4 as code** (built 2026-09-28, owner "build it"; its docstring has
+the method). `python scout.py daily --log` reads group A (AliExpress's US-warehouse feed), then B
+(the saved reseller shops, `product data/scout_shops.json`), then C (a candidate file with
+`--candidates`, then AliExpress's top sellers under $20), until the day's target. It adds one rule
+the owner set that day: **an eBay listing with fewer than 2 sales in the last 30 days is skipped
+before any supplier work, and a skip is never counted toward the target.** Every check below is in
+it; a product whose option clears them all is only a SURVIVOR. Claude opens its sheet
+(`product data/scout/eye/<key>.jpg`: the eBay photo beside the option's own photo), then
+`python scout.py confirm <key> --title "..."` (the card and the PASS line) or
+`python scout.py reject <key> "what the photos show"` (the FAIL line). `python scout.py watch`
+re-reads the near misses (a photo-matched option short only of stock). The rules below stay the
+rules; the code is how they are applied.
+
 ## Each run
 
 0. `python inbox.py` (since 2026-09-24 the one start command: store health, the goals, any card
