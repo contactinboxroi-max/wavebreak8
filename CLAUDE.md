@@ -49,7 +49,7 @@ more easily: accuracy wins.
 |---|---|
 | Building, repricing or publishing a listing, any eBay error | `docs/ebay-api.md`, `docs/building-kits.md`; a new listing starts from `_templates/` |
 | The daily new-product batch (the sales goal) | `docs/feedback-batch.md`, then `tickets.py` |
-| Orders, carts, suppliers | `docs/fulfillment.md`; `order_path_audit.py`, `order_guard.py`, `suppliers.py` |
+| Orders, carts, suppliers | `docs/fulfillment.md`; `order_path_audit.py`, `order_guard.py`, `suppliers.py`, `backups.py` |
 | One listing's IDs, parts and honesty bans | `docs/listings/KITS.md`, `docs/listings/shared-state.md` |
 | Running unattended: the gate, the ledger, the planner | `docs/autonomy.md`; `autopilot.py`, `journal.py`, `selfcheck.py` |
 | Strategy, lanes, sourcing, suppliers | `docs/strategy.md`, `docs/lanes.md`, `docs/sourcing-system.md`, `docs/us-suppliers.md` |

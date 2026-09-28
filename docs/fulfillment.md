@@ -162,6 +162,9 @@ owner pays.**
 **SUPPLIER LINK ROT IS A RECURRING FAILURE AND IT ALWAYS FAILS SILENTLY: the page still
 loads.** **WHICH SUPPLIERS ARE DEAD RIGHT NOW is `python suppliers.py`'s answer** (no
 credentials, prints the last recorded read; `store_status.py` carries its one-line summary),
+**A DEAD PART'S REPLACEMENT is `python backups.py`'s answer** (2026-09-28): a backup checked in
+advance per part, re-read with the parts every week, and `backups.py swap <part>` prints the
+exact change (it commits only after the owner's yes). Photos are matched by image file.
 refreshed by **`python suppliers.py --live`**, which re-reads every part a live listing uses
 through the AliExpress API from any session, cloud included. **THIS FILE DELIBERATELY NAMES NO
 DEAD SUPPLIER.** On 2026-09-23 it still said two were dead "with no replacement sourced", a

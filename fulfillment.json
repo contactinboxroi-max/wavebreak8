@@ -473,7 +473,33 @@
               "supplierUrl": "https://www.aliexpress.us/item/3256812260722068.html",
               "cost": 10.78,
               "isChoice": null,
-              "note": "**REPLACED 2026-09-28, owner yes. THE PREVIOUS SUPPLIER 3256807159301515 (Stone's Store) READ 482 SHIP_TO_COUNTRY_PROHIBITED ON THE 2026-09-28 WEEKLY API READ AND MUST NOT BE RE-ORDERED** (it read ALIVE with stock 2 on 2026-09-24 to 09-26). THIS REPLACEMENT is the same product: its six image_urls are byte-for-byte the same image files as the old listing's, so the gallery and copy stay honest with no listing edit. API read 2026-09-28 (product.get, US, USD): ONE option, Color orange, $10.78 (list $22.47), stock 2, onSelling, delivery_time 7, Shop1105436025 Store, 4.8 stars, 134 reviews, 1000+ sold. Freight read 2026-09-28 (freight.query, 1 unit, US): CAINIAO_FULFILLMENT_STD from CN, 6-10 days, $1.99 under a $10.00 free-shipping threshold, which the buoy alone ($10.78) clears. Whether it is Choice was NOT read, so isChoice is null until a cart says. Pick ORANGE, the only option. Stock 2 is thin, same as the old supplier showed: reconfirm stock at order-time. Backup if it dies: 3256812333166540 (Stone's Store, 1pc-orange $9.28, stock 5, different photos, not yet compared to the listing)."
+              "note": "**REPLACED 2026-09-28, owner yes. THE PREVIOUS SUPPLIER 3256807159301515 (Stone's Store) READ 482 SHIP_TO_COUNTRY_PROHIBITED ON THE 2026-09-28 WEEKLY API READ AND MUST NOT BE RE-ORDERED** (it read ALIVE with stock 2 on 2026-09-24 to 09-26). THIS REPLACEMENT is the same product: its six image_urls are byte-for-byte the same image files as the old listing's, so the gallery and copy stay honest with no listing edit. API read 2026-09-28 (product.get, US, USD): ONE option, Color orange, $10.78 (list $22.47), stock 2, onSelling, delivery_time 7, Shop1105436025 Store, 4.8 stars, 134 reviews, 1000+ sold. Freight read 2026-09-28 (freight.query, 1 unit, US): CAINIAO_FULFILLMENT_STD from CN, 6-10 days, $1.99 under a $10.00 free-shipping threshold, which the buoy alone ($10.78) clears. Whether it is Choice was NOT read, so isChoice is null until a cart says. Pick ORANGE, the only option. Stock 2 is thin, same as the old supplier showed: reconfirm stock at order-time. Backup if it dies: 3256812333166540 (Stone's Store, 1pc-orange $9.28, stock 5, different photos, not yet compared to the listing).",
+              "backups": [
+                {
+                  "supplierItem": "3256812333166540",
+                  "supplierUrl": "https://www.aliexpress.us/item/3256812333166540.html",
+                  "option": {
+                    "Color": "1pc-orange"
+                  },
+                  "skuId": "12000058591511262",
+                  "cost": 9.28,
+                  "stock": 5,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-09-28",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)"
+                }
+              ]
             },
             {
               "name": "Floating airbag waterproof phone pouch",
