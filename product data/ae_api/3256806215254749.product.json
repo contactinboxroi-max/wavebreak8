@@ -1,0 +1,146 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#Orange",
+      "offer_sale_price": "8.08",
+      "sku_id": "12000037034781820",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.08",
+      "offer_bulk_sale_price": "8.08",
+      "sku_available_stock": 2,
+      "id": "14:366#Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S45162638bb384bea82ccaf123ad226e7g.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Green",
+      "offer_sale_price": "7.58",
+      "sku_id": "12000037034781819",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.58",
+      "offer_bulk_sale_price": "7.58",
+      "sku_available_stock": 0,
+      "id": "14:29#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S92220de5395c45bb9f4baf4a98d48750L.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sda73c0e00e8047a7aac932eb6f6ce082W.jpg",
+       "ali_member_id": 242187312,
+       "media_id": 5000238062636,
+       "media_url": "https://video.aliexpress-media.com/play/5000238062636.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S7f0b7bd3dad14599990418c93152dd3cV.jpg;https://ae01.alicdn.com/kf/Sb12e2dd3a9494e719ae3c1d5c01c0e42Z.jpg;https://ae01.alicdn.com/kf/Seddbc868aef040d8b9d26045146898481.jpg;https://ae01.alicdn.com/kf/See1242cae3404628ae292a307b8d2dda7.jpg;https://ae01.alicdn.com/kf/S7b04392f284d4ee0a3a8aec771b0f940H.jpg;https://ae01.alicdn.com/kf/S335f0690067f4537a1b5dd869481c2a89.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 35,
+    "package_height": 2,
+    "package_length": 35,
+    "gross_weight": "0.268",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006401569501,
+    "sub_product_id": "{\"US\":3256806215254749}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb12e2dd3a9494e719ae3c1d5c01c0e42Z.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seddbc868aef040d8b9d26045146898481.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See1242cae3404628ae292a307b8d2dda7.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7f0b7bd3dad14599990418c93152dd3cV.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7b04392f284d4ee0a3a8aec771b0f940H.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S759e7ded78154baca42600d6dcf25483w.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4cc61b3122bc4d39bd89b966c504c367o.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9dbb4e8a23744b76ace7289c895932f2Q.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S335f0690067f4537a1b5dd869481c2a89.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "Outdoor Safety Swimming Buoy Multifunction Swim Float Bag With Waist Belt Waterproof PVC Lifebelt Storage Bag For Water Sports",
+    "evaluation_count": "3",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 300603,
+    "product_id": 3256806215254749,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:16px;font-family:Verdana;\">Description:</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Suitable for rafting, rafting, swimming, hiking, climbing, camping, surfing, diving, fishing, water park, self-driving tour and other outdoor activities.</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Lightweight and easy to use.</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">The in-line safety buckle has the characteristics of fast fastening, and the adjustable waist belt is firm and resistant to pulling.</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">PVC thickened waterproof fabric, impact resistant, high strength and safer.</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">You can rest with the buoyancy of floats when you are tired. At the same time, it reminds passing people and ships.</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Specifications:</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Material: PVC</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Color: Green,orange</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Size: 28*45cm</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Instructions:</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">1. Fill with air, and then check whether the airbag leaks. Please make sure it will not leak before use \u00a0</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">2. Connect the airbag to the waist belt with a short belt. Adjust the length of the belt and tie it to the waist</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">3. Flush the airbag after use, drain the air and dry it for next use</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Package Included: 1pc</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Notes:</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Please allow slight dimension difference due to different manual measurement.</span></p><p><span style=\"font-size:16px;font-family:Verdana;\">Please note that slight color difference should be acceptable due to the light and screen.</span></p></div></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/Sb12e2dd3a9494e719ae3c1d5c01c0e42Z.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/Seddbc868aef040d8b9d26045146898481.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/See1242cae3404628ae292a307b8d2dda7.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S7f0b7bd3dad14599990418c93152dd3cV.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S7b04392f284d4ee0a3a8aec771b0f940H.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S759e7ded78154baca42600d6dcf25483w.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S4cc61b3122bc4d39bd89b966c504c367o.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S9dbb4e8a23744b76ace7289c895932f2Q.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S335f0690067f4537a1b5dd869481c2a89.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101400582,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Timewalker Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117905824480292801",
+  "_trace_id_": "2141315917905824480283602e112f"
+ }
+}
