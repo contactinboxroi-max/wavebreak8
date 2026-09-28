@@ -1,0 +1,215 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "2.89",
+      "sku_id": "12000058659078335",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.01",
+      "offer_bulk_sale_price": "2.89",
+      "sku_available_stock": 2,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb55185041d1f4d85ab107b2890800af56.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052",
+      "offer_sale_price": "2.89",
+      "sku_id": "12000058659078337",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.01",
+      "offer_bulk_sale_price": "2.89",
+      "sku_available_stock": 6,
+      "id": "14:1052",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc4f48032963c4040a2e627e179bc494aT.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "2.89",
+      "sku_id": "12000058659078336",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.02",
+      "offer_bulk_sale_price": "2.89",
+      "sku_available_stock": 6,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc6f14e11292241318c72db6fb4c5f28dy.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se1c4aa5eca494e00afdc3d922f180fb0F.jpg",
+       "ali_member_id": 6005222570,
+       "media_id": 5000547854841,
+       "media_url": "https://video.aliexpress-media.com/play/5000547854841.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S412cee65dda6487f9683dd7dd29c4bfdU.jpg;https://ae01.alicdn.com/kf/S3c9453e8a663438a8f21663f8179b11cx.jpg;https://ae01.alicdn.com/kf/S5bd17111607245d3b332da6cfa45b1b2F.jpg;https://ae01.alicdn.com/kf/Sd770d6ebba4e4332a633328f949b15536.jpg;https://ae01.alicdn.com/kf/Sf53cbe0436c5415799c33bba15934df1m.jpg;https://ae01.alicdn.com/kf/S128e32418d634690993d4e972fdbba1fS.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 5,
+    "package_length": 25,
+    "gross_weight": "0.065",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012534675825,
+    "sub_product_id": "{\"US\":3256812348361073}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b2fc2b075be4ca4837d49215cf4bbbdn.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S67a9e251a0014bcca5cd72e276b6a520U.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd770d6ebba4e4332a633328f949b15536.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5d5a84618ff247e0954341ee3a4630c13.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4953f4598604f5bacbf310041e215c0q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdde3af057dfe4faebb6ff7bd4de06cdcF.jpg\",\"style\":{\"width\":3024,\"height\":3024}}}]}",
+    "subject": "New Powerful Suction Cat-Teasing Stick with Bell Long Rod Detachable Cat Self Hi Toy Pet Supplies",
+    "evaluation_count": "6",
+    "sales_count": "46",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003723,
+    "product_id": 3256812348361073,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8b2fc2b075be4ca4837d49215cf4bbbdn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S67a9e251a0014bcca5cd72e276b6a520U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd770d6ebba4e4332a633328f949b15536.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5d5a84618ff247e0954341ee3a4630c13.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4953f4598604f5bacbf310041e215c0q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdde3af057dfe4faebb6ff7bd4de06cdcF.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 12187902796,
+      "attr_name": "Brand Name",
+      "attr_value": "GOT-TOG"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 340062610,
+      "attr_value_id": 24058878834,
+      "attr_name": "Mounting Type",
+      "attr_value": "Floor mount"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 365210,
+      "attr_name": "Shape",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 246639247,
+      "attr_value_id": 1982306495,
+      "attr_name": "Water Resistance Level",
+      "attr_value": "Not water resistant"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013847,
+      "attr_name": "Type",
+      "attr_value": "cats"
+     },
+     {
+      "attr_name_id": 200007795,
+      "attr_value_id": 201336403,
+      "attr_name": "Toys Type",
+      "attr_value": "Ropes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105627229,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105624218 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17906333981924481",
+  "_trace_id_": "212a7b8d17906333981917222e0fe3"
+ }
+}
