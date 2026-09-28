@@ -61,11 +61,42 @@ def _status_rows(rows):
 
 # ------------------------------------------------------------------------- gauges
 
+def pay_clock(orders, links, now):
+    """[(order id, hours since the sale or None)] for orders sold but not yet paid on
+    AliExpress: not cancelled, not shipped, not linked. Paying is the owner's step and
+    `order_guard.py link` records it, so an unlinked open order is an unpaid one."""
+    return [(o["id"], int((now - o["created"]).total_seconds() // 3600) if o.get("created") else None)
+            for o in orders
+            if o["status"] not in ("Cancelled", "Inactive") and not o["shipped"]
+            and not links.get(o["id"])]
+
+
+def pay_words(unpaid, limit):
+    if not unpaid:
+        return "Every open order is paid"
+    return "To pay: " + "; ".join(
+        f"order {oid}: sale time not given by eBay" if h is None
+        else f"order {oid} sold {h} hours ago, over the {limit}-hour limit" if h > limit
+        else f"order {oid} sold {h} hours ago, {limit - h} hours left of {limit}"
+        for oid, h in unpaid)
+
+
 def g_orders(goal, today):
     """Orders to buy, bought orders in transit, and buyers waiting on a reply. With no_loss this
-    covers every line of store_status.py, which is what lets inbox.py be the one start command."""
+    covers every line of store_status.py, which is what lets inbox.py be the one start command.
+    With an order waiting, it adds each unpaid order's hours since the sale against the owner's
+    limit (THIRTEENTH amendment). No order waiting costs no extra eBay call."""
     import store_status as S
-    return _status_rows([S.check_orders(), S.check_deliveries(), S.check_messages()])
+    rows = [S.check_orders(), S.check_deliveries(), S.check_messages()]
+    state, words = _status_rows(rows)
+    if not rows[0][1]:
+        return state, words
+    import order_guard as OG
+    try:
+        unpaid = pay_clock(OG.ebay_orders(), OG.load_links(), dt.datetime.now(dt.timezone.utc))
+    except (Exception, SystemExit) as e:
+        return UNKNOWN, f"{words}. Could not time the unpaid orders ({type(e).__name__}: {str(e)[:60]})"
+    return state, f"{words}. {pay_words(unpaid, goal['work']['pay_within_hours'])}"
 
 
 def losing_tiers(listings, tax):
@@ -247,7 +278,39 @@ def g_pin_metrics(goal, today):
                             f"the first batch, under {fl.get('views', 500)}: hooks and images "
                             f"are the fix, not a new platform")
     state = BEHIND if BEHIND in (v_state, c_state) else OK
-    return state, f"views {v_words}; clicks {c_words}"
+    words = f"views {v_words}; clicks {c_words}"
+    if not goal.get("work"):
+        return state, words
+    w_state, w_words = pin_work(goal, today)
+    return worst(state, w_state), f"{words}. {w_words}"
+
+
+def pin_work(goal, today, posted=None, cal=None):
+    """Goal 6's work (THIRTEENTH amendment): pins posted in the last 7 full days against
+    pins_per_day each. While the access diary item is open, nothing can post, so it says that
+    instead of counting. A new run is judged only on the days since its first pin."""
+    w = goal["work"]
+    cal = _calendar() if cal is None else cal
+    ob = (cal or {}).get(w["waits_on"])
+    if ob is None:
+        return UNKNOWN, f"diary item {w['waits_on']} not found"
+    if not ob.get("done"):
+        return OK, "Pins: waiting on Pinterest's approval, so none can be posted yet"
+    if posted is None:
+        import pinterest_metrics as PM
+        try:
+            posted = json.loads(PM.STATE.read_text(encoding="utf-8"))["posted"]
+        except (OSError, ValueError, KeyError) as e:
+            return UNKNOWN, f"could not read the posted pins: {e!r}"
+    days = sorted(dt.datetime.fromtimestamp(v["ts"]).date() for v in posted.values() if v.get("ts"))
+    end = today - dt.timedelta(days=1)
+    start = max(end - dt.timedelta(days=6), days[0]) if days else end - dt.timedelta(days=6)
+    if start > end:
+        return OK, "Pins: the first ones went up today; the count starts tomorrow"
+    n = sum(start <= d <= end for d in days)
+    target = w["pins_per_day"] * ((end - start).days + 1)
+    return (OK if n >= target else BEHIND,
+            f"Pins posted {start} to {end}: {n} (target {target})")
 
 
 GAUGES = {"orders": g_orders, "no_loss": g_no_loss, "sales": g_sales,
@@ -402,6 +465,37 @@ def selftest():
     want("the pass-rate test waits until the log covers all 7 days",
          g_work(wg, d(2026, 9, 30), week(0), [])[0] == OK)
     want("a missing work reading makes the goal unknown, never ok", worst(OK, UNKNOWN) == UNKNOWN)
+
+    utc = dt.timezone.utc
+    now = dt.datetime(2026, 10, 2, 12, tzinfo=utc)
+    orders = [{"id": "A", "status": "Completed", "created": dt.datetime(2026, 10, 1, 6, tzinfo=utc),
+               "shipped": None},
+              {"id": "B", "status": "Completed", "created": dt.datetime(2026, 10, 2, 2, tzinfo=utc),
+               "shipped": None},
+              {"id": "C", "status": "Completed", "created": dt.datetime(2026, 10, 2, 2, tzinfo=utc),
+               "shipped": None},
+              {"id": "D", "status": "Cancelled", "created": None, "shipped": None}]
+    unpaid = pay_clock(orders, {"C": ["123456789012"]}, now)
+    want("a linked (paid) order and a cancelled one are not on the pay clock",
+         unpaid == [("A", 30), ("B", 10)])
+    want("30 hours is over the limit, 10 hours has 14 left",
+         pay_words(unpaid, 24) == "To pay: order A sold 30 hours ago, over the 24-hour limit; "
+                                  "order B sold 10 hours ago, 14 hours left of 24")
+    want("no unpaid order says so", pay_words([], 24) == "Every open order is paid")
+
+    pg6 = {"work": {"pins_per_day": 2, "waits_on": "pins-access"}}
+    ts = lambda y, m, dd: dt.datetime(y, m, dd, 12).timestamp()
+    st, words = pin_work(pg6, d(2026, 10, 1), {}, {"pins-access": {"done": False}})
+    want("before access, pins read waiting, not behind", st == OK and "waiting" in words)
+    want("a missing access item reads unknown", pin_work(pg6, d(2026, 10, 1), {}, {})[0] == UNKNOWN)
+    open_ = {"pins-access": {"done": True}}
+    week = {str(i): {"ts": ts(2026, 10, 3 + i // 2)} for i in range(14)}   # 2 a day, 10-03..09
+    want("14 pins in 7 days meets 2 a day",
+         pin_work(pg6, d(2026, 10, 10), week, open_) == (OK, "Pins posted 2026-10-03 to 2026-10-09: 14 (target 14)"))
+    want("a new run is judged on its own days: 4 pins over 10-03..04 meets 4",
+         pin_work(pg6, d(2026, 10, 5), week, open_) == (OK, "Pins posted 2026-10-03 to 2026-10-04: 4 (target 4)"))
+    st, words = pin_work(pg6, d(2026, 10, 17), week, open_)
+    want(f"a week with no pins after access is behind ({words})", st == BEHIND and ": 0 (target 14)" in words)
 
     rows = [("A line", False, True), ("B line", True, True)]
     want("a needed action reads behind", _status_rows(rows)[0] == BEHIND)

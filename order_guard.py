@@ -91,6 +91,7 @@ def ebay_orders(days=WINDOW_DAYS):
         "id": OP.tagval("OrderID", o),
         "buyer": OP.tagval("BuyerUserID", o),
         "status": OP.tagval("OrderStatus", o),
+        "created": when(OP.tagval("CreatedTime", o)),
         "shipped": when(OP.tagval("ShippedTime", o)),
         "handleBy": when(OP.tagval("HandleByTime", o)),
         "latest": when(OP.tagval("EstimatedDeliveryTimeMax", o)),

@@ -36,6 +36,10 @@ PATH = HERE / "product data" / "autonomy" / "charter.json"
 DIALS = ("auto", "batch", "ask", "never")
 OWNER_ONLY = ("PURCHASE", "TERMS", "CREDENTIAL", "ACCOUNT")
 GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics")
+# The fields of a goal's `work`, by gauge, and what each must be.
+WORK = {"orders": {"pay_within_hours": "count"},
+        "sales": {"checked_per_day": "count", "pass_rate_days": "count", "pass_rate_floor": "share"},
+        "pin_metrics": {"pins_per_day": "count", "waits_on": "text"}}
 
 # Names that USED to hold a charter value in code. A literal re-definition of any of them is a
 # second home for a rule, which is cause C in docs/goal-driven-design.md section 8.
@@ -76,22 +80,24 @@ def check(c):
             out.append(f"goal {gid} names unknown gauge {g.get('gauge')!r}")
         if g.get("review_on") and not _date(g["review_on"]):
             out.append(f"goal {gid} review_on is not a date")
-        need = {"sales": ("target", "since", "by", "work"),
+        need = {"orders": ("work",),
+                "sales": ("target", "since", "by", "work"),
                 "manual_read": ("obligation", "target", "max_age_days"),
                 "obligation": ("obligation",),
-                "pin_metrics": ("targets", "since", "by")}.get(g.get("gauge"), ())
+                "pin_metrics": ("targets", "since", "by", "work")}.get(g.get("gauge"), ())
         for f in need:
             if g.get(f) in (None, ""):
                 out.append(f"goal {gid} ({g['gauge']}) needs {f}")
-        w = g.get("work")
-        if w is not None:     # the daily work behind a count goal (TWELFTH amendment)
-            if not (type(w.get("checked_per_day")) is int and w["checked_per_day"] > 0):
-                out.append(f"goal {gid} work.checked_per_day is not a whole number over 0")
-            if not (type(w.get("pass_rate_days")) is int and w["pass_rate_days"] > 0):
-                out.append(f"goal {gid} work.pass_rate_days is not a whole number over 0")
-            if not (isinstance(w.get("pass_rate_floor"), (int, float))
-                    and 0 < w["pass_rate_floor"] < 1):
-                out.append(f"goal {gid} work.pass_rate_floor is not a share between 0 and 1")
+        w = g.get("work")     # the work behind a goal (TWELFTH and THIRTEENTH amendments)
+        for f, kind in (WORK.get(g.get("gauge"), {}).items() if isinstance(w, dict) else ()):
+            v = w.get(f)
+            fine = {"count": type(v) is int and v > 0,
+                    "share": isinstance(v, (int, float)) and 0 < v < 1,
+                    "text": isinstance(v, str) and bool(v)}[kind]
+            if not fine:
+                want = {"count": "a whole number over 0", "share": "a share between 0 and 1",
+                        "text": "a name"}[kind]
+                out.append(f"goal {gid} work.{f} is not {want}")
     for name, lim in (c.get("limits") or {}).items():
         if not isinstance(lim.get("value"), (int, float)):
             out.append(f"limit {name} has no numeric value")
@@ -318,6 +324,12 @@ def selftest():
     bad = json.loads(json.dumps(real))
     next(g for g in bad["goals"] if g["id"] == "feedback-runway")["work"]["pass_rate_floor"] = 5
     want("a pass-rate floor written as 5 rather than 0.05 is refused", bool(check(bad)))
+    want("orders carry a 24-hour pay limit, pins 2 a day",
+         goal("orders-arrive")["work"]["pay_within_hours"] == 24
+         and goal("pin-attention")["work"]["pins_per_day"] == 2)
+    bad = json.loads(json.dumps(real))
+    next(g for g in bad["goals"] if g["id"] == "pin-attention")["work"]["pins_per_day"] = 2.5
+    want("half a pin a day is refused", any("pins_per_day" in p for p in check(bad)))
 
     want("a kit is frozen for COPY before 2026-10-16",
          frozen("cruise-kit", "COPY", "2026-10-01") is not None)

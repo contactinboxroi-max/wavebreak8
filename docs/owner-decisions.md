@@ -276,3 +276,17 @@ charter, checked by `charter.py` (a sales goal without it does not load), read b
 `goals.py g_work` from `product data/batch_log.md` and the cards' used-on date (`tickets.py`).
 A product counts as checked once it has a verdict (PASS, LIVE, FAIL, DROPPED); a day's VERDICT
 summary, a VOIDED card and a NOT EVALUATED line do not count.
+**AMENDED A THIRTEENTH TIME 2026-09-28: WORK TARGETS FOR GOALS 1 AND 6.** Shown drafts for every
+goal (with a recommendation to leave 2, 4 and 5 alone, since 2 already measures its own work, 4
+rests on goal 1's work and 5 is a single readout) and a plain explanation of what each change
+does, the owner answered "yes 1, 6 and 7, with the minimum set to up to 3 posts a day". **Goal
+1:** each order's supplier order paid within 24 hours of the sale, and tracking on eBay before
+eBay's ship-by date; the daily check shows each unpaid order's hours since the sale against the
+24. An unpaid order is an open one not yet linked by `order_guard.py link`, so no new record was
+needed; `order_guard.ebay_orders` now also returns the sale time. **Goal 6:** 2 pins a day once
+Pinterest grants access (the 3-a-day limit stays); the check shows pins posted in the last 7 full
+days against 14, judged only on the days since the first pin of a new run, and until the diary
+item `pinterest-standard-access-check` is done it reads "waiting on Pinterest's approval". **Goal
+7 is NOT applied:** "minimum set to up to 3 posts a day" reads as either a floor of 3 a day or a
+cap of 3 a day, and the owner was asked which. **Where it lives:** `work` on each goal, its
+fields checked by `charter.WORK`, read by `goals.py` (`pay_clock`, `pin_work`).
