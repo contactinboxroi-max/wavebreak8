@@ -1,0 +1,244 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:100014064#s;14:29#white;200007763:201336100",
+      "offer_sale_price": "11.73",
+      "sku_id": "12000060324965148",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.73",
+      "offer_bulk_sale_price": "11.73",
+      "sku_available_stock": 199,
+      "id": "5:100014064#s;14:29#white;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "s",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdb9d75e4f9e447aa8d6ce9921ecbe6b2M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "white",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#s;14:200006151#grey;200007763:201336100",
+      "offer_sale_price": "11.73",
+      "sku_id": "12000060324965146",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.73",
+      "offer_bulk_sale_price": "11.73",
+      "sku_available_stock": 199,
+      "id": "5:100014064#s;14:200006151#grey;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "s",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S0c4eef39c7a6493c8928a512a1bee312c.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "grey",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#s;14:193#black;200007763:201336100",
+      "offer_sale_price": "13.35",
+      "sku_id": "12000060324965147",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.35",
+      "offer_bulk_sale_price": "13.35",
+      "sku_available_stock": 199,
+      "id": "5:100014064#s;14:193#black;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "s",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S42fffc5f4d1b4c8cb7feff14b6276d22m.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Saa69838a37c74321a71df60dbb619c67r.jpg;https://ae01.alicdn.com/kf/S72ae43704e4940e19ad146c98de3dcb7v.jpg;https://ae01.alicdn.com/kf/S45e4f9c78a794ce2890565bd6109c220I.jpg;https://ae01.alicdn.com/kf/Sb7969fb0e29b485d9782a3e7b0232d7a6.jpg;https://ae01.alicdn.com/kf/Sfde9f72449104e7693e3afdf79389161b.jpg;https://ae01.alicdn.com/kf/Saf0f09b709ee41b0838305b281e481efX.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 30,
+    "package_height": 1,
+    "package_length": 40,
+    "gross_weight": "0.308",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013142192693,
+    "sub_product_id": "{\"US\":3256812955877941}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S121f80dfae7f4f5ab2e459f2a2b14635U.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Silicone Drying Mat Large Sloped Drain Non-Slip Kitchen Features: 1. Integrated Drain Border: The sloped drain mat design of this silicone dish drying mat includes a built-in raised edge that channels pooled water back into the sink automatically 2. Food-Grade Construction: This countertop drying mat is made from food-grade silicone mat that is odorless soft and for use with dishes glasses and kitchen tools 3. Heat Protective Dual Role: Serves as a heat mat and dish drying pad simultaneously protecting countertops from hot pots roasting pans and everyday surface damage 4. Ventilated Non-Slip Texture: Ribbed grooves on the non-slip kitchen mat keep dishes stable improve airflow for faster drying and keep the mat secure on wet or dry countertops 5. Generous 16x12in Size: The extra large drying mat accommodates home kitchens bars RVs and small spaces neatly organizing dishes cups bottles pots and miscellaneous kitchen items Specification: Product size: 400.00x300.00x10.00mm Product size: 15.75x11.81x0.39inch Material: silicone Note: Due to the different monitor and light effect, the actual color of the item might be slightly different from the color shown in the images. Thank you! Please allow a 1-2 cm difference in measurements due to manual measuring.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seb461dea60774231ad9fbe4938bc421c4.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"1*draining pad\\n\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb9d75e4f9e447aa8d6ce9921ecbe6b2M.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa69838a37c74321a71df60dbb619c67r.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saf0f09b709ee41b0838305b281e481efX.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4f8a52c654d041a19c8d5c07141e8fd0y.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdbc94ed378b44b178d06660ebbd88493p.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0c4eef39c7a6493c8928a512a1bee312c.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S76733233a696418a852fdff97766b8aez.jpg\",\"style\":{\"paddingBottom\":10}}}]}",
+    "subject": "Silicone Dish Drying Mat Extra Large Sloped Drain Kitchen Counter Non-Slip Heat Pad 16x12in",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003327,
+    "product_id": 3256812955877941,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div> <br /> </div> <img src=\"http://cbu01.alicdn.com/img/ibank/2019/794/161/12729161497_1806315764.jpg\" alt=\"\" /><br /> <div style=\"padding:15px;border:1px solid #AEAEAE;\"> <p style=\"color:black;font-family:inherit;font-size:12px;\"> <span>Silicone Drying Mat Large Sloped Drain Non-Slip Kitchen</span> </p> <p style=\"color:black;font-family:inherit;font-size:12px;\"> <strong>Features:</strong> </p> <p style=\"color:black;font-family:inherit;font-size:12px;\"> <strong>1. Integrated Drain Border: </strong><span>The sloped drain mat design of this silicone dish drying mat includes a built-in raised edge that channels pooled water back into the sink automatically</span> </p> <p style=\"color:black;font-family:inherit;font-size:12px;\"> <strong>2. Food-Grade Construction: </strong><span>This countertop drying mat is made from food-grade silicone mat that is odorless soft and for use with dishes glasses and kitchen tools</span> </p> <p style=\"color:black;font-family:inherit;font-size:12px;\"> <strong>3. Heat Protective Dual Role: </strong><span>Serves as a heat mat and dish drying pad simultaneously protecting countertops from hot pots roasting pans and everyday surface damage</span> </p> <p style=\"color:black;font-family:inherit;font-size:12px;\"> <strong>4. Ventilated Non-Slip Texture: </strong><span>Ribbed grooves on the non-slip kitchen mat keep dishes stable improve airflow for faster drying and keep the mat secure on wet or dry countertops</span> </p> <p style=\"color:black;font-family:inherit;font-size:12px;\"> <strong>5. Generous 16x12in Size: </strong><span>The extra large drying mat accommodates home kitchens bars RVs and small spaces neatly organizing dishes cups bottles pots and miscellaneous kitchen items</span> </p><br/><br/><span style=\"color:black;font-family:inherit;font-size:12px;\"><strong>Specification:</strong></span><br /> <p style=\"color:black;font-family:inherit;font-size:12px;\"> Product size: 400.00x300.00x10.00mm </p> <p style=\"color:black;font-family:inherit;font-size:12px;\"> Product size: 15.75x11.81x0.39inch </p> <p style=\"color:black;font-family:inherit;font-size:12px;\"> Material: silicone </p> <br /> <p style=\"color:black;font-family:inherit;font-size:12px;\"> <strong>Note:</strong><br /> Due to the different monitor and light effect, the actual color of the item might be slightly different from the color shown in the images. Thank you!<br /> Please allow a 1-2 cm difference in measurements due to manual measuring. </p> <br />&nbsp;<br /> </div> <br /> <div> <img src=\"http://cbu01.alicdn.com/img/ibank/2019/181/671/12729176181_1806315764.jpg\" alt=\"\" /><br /> </div> <div style=\"padding:15px;border:1px solid #AEAEAE;\"> <p style=\"color:black;font-family:inherit;font-size:12px;\"> 1*draining pad </p>&nbsp;<br /> </div> <img src=\"http://cbu01.alicdn.com/img/ibank/2019/156/896/12689698651_1806315764.jpg\" alt=\"\" /><br /> <div style=\"text-align:center;\"> <div>  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb9d75e4f9e447aa8d6ce9921ecbe6b2M.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa69838a37c74321a71df60dbb619c67r.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saf0f09b709ee41b0838305b281e481efX.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4f8a52c654d041a19c8d5c07141e8fd0y.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdbc94ed378b44b178d06660ebbd88493p.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0c4eef39c7a6493c8928a512a1bee312c.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S76733233a696418a852fdff97766b8aez.jpg\" alt=\"\" width=\"auto\" />  </div> <div> <br /> </div> </div> <br /> <p> <br /> </p> <br /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1982807266,
+      "attr_name": "Brand Name",
+      "attr_value": "LAIMANEI"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Mats & Pads"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 1600,
+      "attr_name": "Shape",
+      "attr_value": "Rectangle"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 399,
+      "attr_name": "Material",
+      "attr_value": "Silicone"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 23399582356,
+      "attr_name": "Finish Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100004846,
+      "attr_value_id": 100007578,
+      "attr_name": "Table Decoration u0026 Accessories Type",
+      "attr_value": "Mats & Pads"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105559341,
+    "shipping_speed_rating": "4.3",
+    "communication_rating": "4.2",
+    "store_name": "Bvxae Club Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17906331771293934",
+  "_trace_id_": "2151fd2c17906331771286660e0e64"
+ }
+}
