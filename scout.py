@@ -92,7 +92,8 @@ MIN_STOCK = 20
 SAME = 24
 LANE_N = 20          # listings read per keyword lane, as the hand checks did
 ANCHORS = 2          # distinct fast products followed per lane
-COPIES = 8           # same-photo copies read for sold count, cheapest first
+COPIES = 16          # same-photo copies read for sold count, cheapest first. 8 missed the burr
+                     # set's $9.75 seller on a first read (15 copies at $9.65 to $14.90), 2026-09-28
 AE_READ = 6          # supplier products read per fast product
 FREIGHT_READS = 3    # options per supplier product whose freight is read
 PROMO_AD = 0.12
@@ -256,7 +257,7 @@ def uniq(rows):
 
 def ebay_photo_search(raw):
     r = requests.post(f"{L.base_url()}/buy/browse/v1/item_summary/search_by_image",
-                      params={"limit": 50, "filter": "buyingOptions:{FIXED_PRICE},conditions:{NEW}"},
+                      params={"limit": 100, "filter": "buyingOptions:{FIXED_PRICE},conditions:{NEW}"},
                       headers={**CS._hdr(ebay_tok()), "Content-Type": "application/json"},
                       json={"image": base64.b64encode(small(raw)).decode()}, timeout=60)
     if r.status_code == 429:
