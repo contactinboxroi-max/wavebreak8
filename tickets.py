@@ -86,7 +86,7 @@ def _norm(v):
 
 def cards(today=None):
     """Every card with its state worked out from its events: proposed, approved, redeemed,
-    expired or void."""
+    expired or void. A redeemed or void card also carries `closed`, the day it was used up."""
     today = today or _today()
     out = {}
     for e in _events():
@@ -99,6 +99,7 @@ def cards(today=None):
                          quote=e.get("quote"))
             elif e["type"] in ("redeem", "void"):
                 c["state"] = "redeemed" if e["type"] == "redeem" else "void"
+                c["closed"] = e["date"]
     for c in out.values():
         if c["state"] == "approved" and dt.date.fromisoformat(c["expires"]) < today:
             c["state"] = "expired"

@@ -27,14 +27,15 @@
    "id": "feedback-runway",
    "rank": 3,
    "name": "20 sales by 2026-11-15",
-   "plain": "20 sales by 2026-11-15, counted from 2026-09-24, so new feedback lands before the badge decays. A sale on any listing counts.",
+   "plain": "20 sales by 2026-11-15, counted from 2026-09-24, so new feedback lands before the badge decays. A sale on any listing counts. The daily work behind it: at least 40 products checked each day, and every product that passes offered as a card, up to 5 a day. The daily check reports yesterday's products checked, passed and published beside the sales count. If fewer than 1 in 20 checked products pass over 7 days in a row, Claude proposes a change to where products are looked for, never a lower profit floor.",
    "gauge": "sales",
    "target": 20,
    "since": "2026-09-24",
    "by": "2026-11-15",
-   "why": "8 of the 10 supporting positives age out between 2026-11-27 and 2026-12-30, and only about half of buyers leave feedback (29 feedbacks on 56 items sold).",
+   "work": {"checked_per_day": 40, "pass_rate_floor": 0.05, "pass_rate_days": 7},
+   "why": "8 of the 10 supporting positives age out between 2026-11-27 and 2026-12-30, and only about half of buyers leave feedback (29 feedbacks on 56 items sold). The work target measures what goes in as well as what comes out, so a day with too little searching shows the next morning instead of as a missing sale weeks later. 40 is under every full day logged before it (48, 48 and 83 checked on 2026-09-25 to 27) and under eBay's 5,000-call daily search limit, which the batch hit on 2026-09-24 (batch_log.md).",
    "playbook": "docs/feedback-batch.md",
-   "source": "docs/owner-decisions.md FIFTH amendment, 2026-09-24; order confirmed by the owner 2026-09-24",
+   "source": "docs/owner-decisions.md FIFTH amendment, 2026-09-24; order confirmed by the owner 2026-09-24; daily work target: TWELFTH amendment, owner 'yes', 2026-09-28",
    "review_on": "2026-11-15"
   },
   {

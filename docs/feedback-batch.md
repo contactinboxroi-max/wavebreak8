@@ -5,6 +5,10 @@ between 2026-11-27 and 2026-12-30 and only about half of buyers leave feedback (
 items sold). `python scorecard.py` tracks it. The rules come from the FIFTH amendment (`docs/owner-decisions.md`; live values in the charter):
 **$1.00 net per sale or more, up to 5 new listings a day, the owner approves the batch in one
 reply, Claude publishes them one at a time.** Every other guardrail still binds.
+**The daily work behind it** (TWELFTH amendment, 2026-09-28) is in the charter, goal 3's `work`:
+a minimum of products checked a day, and a pass rate that, if it stays low for a week, means
+changing where candidates come from (step 2), never the floor. `inbox.py` reports yesterday's
+count against it every morning, so log every product (step 4) or it does not count.
 
 Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`), or by hand.
 

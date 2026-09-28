@@ -39,7 +39,6 @@ import journal
 import tickets
 
 HERE = Path(__file__).parent
-BATCH_LOG = HERE / "product data" / "batch_log.md"
 DESKTOP_QUEUE = HERE / "product data" / "desktop_queue.json"
 SOON_DAYS = 7
 
@@ -50,14 +49,13 @@ def done_today(today):
            for e in journal.actions() if e.get("date") == day]
     try:
         out += [f"ticket {c['id']} used: {c['kind']} {c['key']}" for c in tickets.cards(today)
-                if c["state"] == "redeemed" and c.get("date") == day]
+                if c["state"] == "redeemed" and c.get("closed") == day]
     except tickets.TicketError:
         pass
-    try:
-        checked = [l for l in BATCH_LOG.read_text(encoding="utf-8").splitlines()
-                   if l.startswith(day + " |")]
+    try:   # counted the way goal 3's work line counts it, so the two never disagree
+        checked, passed = G.batch_day(G.BATCH_LOG.read_text(encoding="utf-8").splitlines(), day)
         if checked:
-            out.append(f"Checked {len(checked)} product(s) for the daily listing batch.")
+            out.append(f"Checked {checked} product(s) for the daily listing batch, {passed} passed.")
     except OSError:
         pass
     return out

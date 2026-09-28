@@ -260,3 +260,19 @@ marked "do not run" in `docs/map/processes/CONTEXT.md`. Layout: `product data/pr
 **Same day, owner "Yes, yes":** (1) the 12 old single-product builders are DELETED (git history
 keeps them); (2) the Monday routine runs `python products.py check all`, read-only, and reports
 any difference between a product file and its live listing.
+**AMENDED A TWELFTH TIME 2026-09-28: GOAL 3 GETS A DAILY WORK TARGET.** After reading how Alex
+Hormozi sets goals (measure what you do as well as what you get: "Impatient with inputs. Patient
+with outputs."), the owner asked for goal 3 to say how much work stands behind the 20 sales,
+was shown the exact wording in chat, and answered "yes". **The rule:** at least 40 products
+checked each day, every product that passes offered as a card, up to the existing 5 a day; the
+daily check reports yesterday's products checked, passed and published beside the sales count;
+and if fewer than 1 in 20 checked products pass over 7 days (counted together, and only once the
+batch log covers all 7), Claude proposes a change to WHERE products are looked for, never a
+lower profit floor. **UNCHANGED:** the 20 sales, the dates, the $1.00 floor, the 5-a-day cap.
+Published is reported, not targeted, because it also waits on the owner's reply. **Why 40:**
+under every full day logged before it (48, 48 and 83 on 2026-09-25 to 27) and under eBay's
+5,000-call daily search limit. **Where it lives:** `work` on goal `feedback-runway` in the
+charter, checked by `charter.py` (a sales goal without it does not load), read by
+`goals.py g_work` from `product data/batch_log.md` and the cards' used-on date (`tickets.py`).
+A product counts as checked once it has a verdict (PASS, LIVE, FAIL, DROPPED); a day's VERDICT
+summary, a VOIDED card and a NOT EVALUATED line do not count.

@@ -24,6 +24,7 @@ Exit 0 all ok, 10 something is behind or stale, 1 something could not be read.
 """
 import datetime as dt
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -33,9 +34,11 @@ import clock
 
 HERE = Path(__file__).parent
 CALENDAR = HERE / "product data" / "autonomy" / "calendar.json"
+BATCH_LOG = HERE / "product data" / "batch_log.md"
 
 OK, BEHIND, UNKNOWN = "ok", "behind", "unknown"
 RECENT_BRANCH_DAYS = 14
+VERDICT = re.compile(r"(PASS|FAIL|LIVE|DROPPED)\b")
 
 
 def _calendar():
@@ -115,6 +118,64 @@ def pace(n, target, since, by, today):
     return (OK, f"on pace: {words}") if n >= expected else (BEHIND, f"behind pace: {words}")
 
 
+def worst(*states):
+    return UNKNOWN if UNKNOWN in states else (BEHIND if BEHIND in states else OK)
+
+
+def batch_day(lines, day):
+    """(checked, passed) on one day of product data/batch_log.md. A product counts as checked
+    once it has a verdict: PASS or LIVE (passed), FAIL or DROPPED. A day's VERDICT summary, a
+    VOIDED card and a product the eBay limit stopped before judging (NOT EVALUATED) do not."""
+    checked = passed = 0
+    for line in lines:
+        f = [x.strip() for x in line.split(" | ")]
+        if f[0] != day or len(f) < 3 or f[1].startswith("VERDICT"):
+            continue
+        v = next((m.group(1) for m in (VERDICT.match(x) for x in f[2:]) if m), None)
+        if v:
+            checked += 1
+            passed += v in ("PASS", "LIVE")
+    return checked, passed
+
+
+def g_work(goal, today, lines=None, cards=None):
+    """Goal 3's daily work (owner, 2026-09-28, TWELFTH amendment): yesterday's products checked
+    against the target, with passes and listings published beside it, then the pass rate over
+    the last `pass_rate_days` together. Yesterday, because the batch runs through the day and
+    today's count is still growing. The pass-rate test waits until the log covers its window."""
+    w = goal["work"]
+    if lines is None:
+        try:
+            lines = BATCH_LOG.read_text(encoding="utf-8").splitlines()
+        except OSError as e:
+            return UNKNOWN, f"could not read the batch log: {e}"
+    if cards is None:
+        import tickets
+        try:
+            cards = tickets.cards(today)
+        except tickets.TicketError as e:
+            return UNKNOWN, f"could not read the cards: {e}"
+    day = today - dt.timedelta(days=1)
+    checked, passed = batch_day(lines, day.isoformat())
+    published = sum(1 for c in cards if c["kind"] == "NEW_LISTING" and c["state"] == "redeemed"
+                    and c.get("closed") == day.isoformat())
+    words = (f"Work yesterday ({day}): {checked} products checked (target "
+             f"{w['checked_per_day']}), {passed} passed, {published} published")
+    state = OK if checked >= w["checked_per_day"] else BEHIND
+    n = w["pass_rate_days"]
+    start = day - dt.timedelta(days=n - 1)
+    logged = sorted(l[:10] for l in lines if re.match(r"\d{4}-\d\d-\d\d \|", l))
+    if logged and logged[0] <= start.isoformat():
+        days = [batch_day(lines, (start + dt.timedelta(days=i)).isoformat()) for i in range(n)]
+        c, p = sum(d[0] for d in days), sum(d[1] for d in days)
+        if c and p / c < w["pass_rate_floor"]:
+            state = BEHIND
+            words += (f". Only {p} of {c} passed in the {n} days to {day}, under 1 in "
+                      f"{round(1 / w['pass_rate_floor'])}: Claude proposes a change to where "
+                      f"products are looked for, never a lower profit floor")
+    return state, words
+
+
 def g_sales(goal, today):
     import list as L
     import scorecard as SC
@@ -122,10 +183,13 @@ def g_sales(goal, today):
         now = dt.datetime.now(dt.timezone.utc)
         sold = SC.sales(L.mint_access_token(), now)
     except (Exception, SystemExit) as e:
-        return UNKNOWN, f"could not read eBay orders ({type(e).__name__}: {str(e)[:80]})"
-    since = dt.date.fromisoformat(goal["since"])
-    n = len({s["order"] for s in sold if s["at"].date() >= since})
-    return pace(n, goal["target"], since, dt.date.fromisoformat(goal["by"]), today)
+        state, words = UNKNOWN, f"could not read eBay orders ({type(e).__name__}: {str(e)[:80]})"
+    else:
+        since = dt.date.fromisoformat(goal["since"])
+        n = len({s["order"] for s in sold if s["at"].date() >= since})
+        state, words = pace(n, goal["target"], since, dt.date.fromisoformat(goal["by"]), today)
+    work_state, work_words = g_work(goal, today)
+    return worst(state, work_state), f"{words}. {work_words}"
 
 
 def g_manual_read(goal, today):
@@ -309,6 +373,35 @@ def selftest():
          pace(3, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 11, 20))[1].startswith("missed"))
     want("a weekly need of about 2.7 on day one",
          "2.7 a week" in pace(0, 20, d(2026, 9, 24), d(2026, 11, 15), d(2026, 9, 24))[1])
+
+    log = ["2026-09-26 | a | AE 1 | $9 | $4 | $2 at 2% | PASS, card x | C | 10",
+           "2026-09-26 | b | AE 2 | $9 | $8 | loss | FAIL, no demand | C | 10",
+           "2026-09-26 | VERDICT OF THE DAY | 2 checked, 1 passed | x | y | z | ZERO PASSES | A | n/a",
+           "2026-09-26 | c | AE 3 | $9 | $4 | $2 at 2% | VOIDED, category gated | - | 13",
+           "2026-09-26 | d | AE 4 | not read | $5 | n/a | NOT EVALUATED, eBay daily limit",
+           "2026-09-24 | e | AE 5 | $7.99 | $4.85 | $1.34 at 2% | LIVE 158334005127"]
+    want("a day's count skips its VERDICT line, a void and a product never judged",
+         batch_day(log, "2026-09-26") == (2, 1))
+    want("a product listed the same day (LIVE) counts as passed", batch_day(log, "2026-09-24") == (1, 1))
+    wg = {"work": {"checked_per_day": 40, "pass_rate_floor": 0.05, "pass_rate_days": 7}}
+    card = {"kind": "NEW_LISTING", "state": "redeemed", "closed": "2026-09-26"}
+    st, words = g_work(wg, d(2026, 9, 27), log, [card, dict(card, kind="COPY")])
+    want(f"2 checked against a target of 40 is behind, one listing published ({words})",
+         st == BEHIND and "2 products checked (target 40), 1 passed, 1 published" in words)
+
+    def week(passes):     # 41 checked a day, 2026-09-24 to 09-30, `passes` of them PASS each day
+        return [f"2026-09-{n} | p{n}-{i} | AE | $9 | $5 | $1.10 | {'PASS' if i < passes else 'FAIL'}, x"
+                for n in range(24, 31) for i in range(41)]
+    st, words = g_work(wg, d(2026, 10, 1), week(0) + [week(1)[-41]], [])
+    want(f"target met but 1 of 288 passing over 7 days is behind ({words[-120:]})",
+         st == BEHIND and "Only 1 of 288 passed in the 7 days to 2026-09-30" in words
+         and "never a lower profit floor" in words)
+    want("3 of 41 passing a day is over 1 in 20 and on track",
+         g_work(wg, d(2026, 10, 1), week(3), []) == (OK, "Work yesterday (2026-09-30): 41 products "
+                                                     "checked (target 40), 3 passed, 0 published"))
+    want("the pass-rate test waits until the log covers all 7 days",
+         g_work(wg, d(2026, 9, 30), week(0), [])[0] == OK)
+    want("a missing work reading makes the goal unknown, never ok", worst(OK, UNKNOWN) == UNKNOWN)
 
     rows = [("A line", False, True), ("B line", True, True)]
     want("a needed action reads behind", _status_rows(rows)[0] == BEHIND)

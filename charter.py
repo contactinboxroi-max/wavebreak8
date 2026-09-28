@@ -76,13 +76,22 @@ def check(c):
             out.append(f"goal {gid} names unknown gauge {g.get('gauge')!r}")
         if g.get("review_on") and not _date(g["review_on"]):
             out.append(f"goal {gid} review_on is not a date")
-        need = {"sales": ("target", "since", "by"),
+        need = {"sales": ("target", "since", "by", "work"),
                 "manual_read": ("obligation", "target", "max_age_days"),
                 "obligation": ("obligation",),
                 "pin_metrics": ("targets", "since", "by")}.get(g.get("gauge"), ())
         for f in need:
             if g.get(f) in (None, ""):
                 out.append(f"goal {gid} ({g['gauge']}) needs {f}")
+        w = g.get("work")
+        if w is not None:     # the daily work behind a count goal (TWELFTH amendment)
+            if not (type(w.get("checked_per_day")) is int and w["checked_per_day"] > 0):
+                out.append(f"goal {gid} work.checked_per_day is not a whole number over 0")
+            if not (type(w.get("pass_rate_days")) is int and w["pass_rate_days"] > 0):
+                out.append(f"goal {gid} work.pass_rate_days is not a whole number over 0")
+            if not (isinstance(w.get("pass_rate_floor"), (int, float))
+                    and 0 < w["pass_rate_floor"] < 1):
+                out.append(f"goal {gid} work.pass_rate_floor is not a share between 0 and 1")
     for name, lim in (c.get("limits") or {}).items():
         if not isinstance(lim.get("value"), (int, float)):
             out.append(f"limit {name} has no numeric value")
@@ -300,6 +309,15 @@ def selftest():
     bad = json.loads(json.dumps(real))
     bad["dials"]["PRICING"]["dial"] = "sometimes"
     want("a dial outside auto/batch/ask/never is refused", bool(check(bad)))
+    want("the sales goal carries its daily work target: 40 checked, 1 in 20 over 7 days",
+         goal("feedback-runway")["work"] == {"checked_per_day": 40, "pass_rate_floor": 0.05,
+                                             "pass_rate_days": 7})
+    bad = json.loads(json.dumps(real))
+    next(g for g in bad["goals"] if g["id"] == "feedback-runway").pop("work")
+    want("a sales goal with no work target is refused", any("needs work" in p for p in check(bad)))
+    bad = json.loads(json.dumps(real))
+    next(g for g in bad["goals"] if g["id"] == "feedback-runway")["work"]["pass_rate_floor"] = 5
+    want("a pass-rate floor written as 5 rather than 0.05 is refused", bool(check(bad)))
 
     want("a kit is frozen for COPY before 2026-10-16",
          frozen("cruise-kit", "COPY", "2026-10-01") is not None)
