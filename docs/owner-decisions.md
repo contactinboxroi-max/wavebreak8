@@ -257,3 +257,6 @@ check with 0 differences. `products.py build` refuses a live product outright, s
 published offer revises it at once. Deleting or disabling the 12 old builders was blocked by a
 safety check in this session and is left for the owner to allow; until then they stay in place,
 marked "do not run" in `docs/map/processes/CONTEXT.md`. Layout: `product data/products/CONTEXT.md`.
+**Same day, owner "Yes, yes":** (1) the 12 old single-product builders are DELETED (git history
+keeps them); (2) the Monday routine runs `python products.py check all`, read-only, and reports
+any difference between a product file and its live listing.

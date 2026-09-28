@@ -298,6 +298,9 @@ rather than as a healthy store.
   **CHANGED AGAIN 2026-09-28, owner go:** it also runs `lifecycle.py --live` (read-only toward
   eBay) and commits `product data/lifecycle_status.json`, plus `listings.json` when the read
   found a price, title, category or first-photo change nobody recorded as a fix.
+  **CHANGED A THIRD TIME 2026-09-28, owner "yes":** it also runs `products.py check all`, which
+  compares each product file with the registry and live eBay and writes nothing; the report names
+  any product with a difference.
   **CREATED THROUGH THE TOOL, SO IT STORES NO REPOSITORY** (same as the token routine's first two
   fires): until the owner attaches `contactinboxroi-max/wavebreak8` in the routine's settings on
   claude.ai, a run can only report "the repository is not attached". It also reports, and stops,
