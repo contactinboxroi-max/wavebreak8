@@ -47,9 +47,9 @@ Other tools still read `listings.json` and `fulfillment.json`, and some write th
   itself, or on the very first import from the old builder. On 2026-09-28 the 12 live single
   products were imported this way, and 7 of their 12 old builders were behind their own live
   listing (item details and photos added later by other tools).
-- **The 12 old builders are still in the repo root and must not be run**, because a `--stage` or
-  `--commit` would put their first-publish copy back and delete what was added since. Deleting or
-  disabling them waits on the owner (`docs/map/processes/CONTEXT.md` lists them).
+- **The 12 old builders were deleted on 2026-09-28** (owner "yes"; git history keeps them), because
+  a `--stage` or `--commit` would have put their first-publish copy back and deleted what was added
+  since. Each file now refreshes from its own record, not a builder.
 - **Backups and life-cycle fixes stay where their tools write them** (fulfillment.json,
   listings.json). The record does not copy them, so nothing is kept in two places.
 - **Where the record and the registry both hold a field** (title, price, cost, sku, offer, parts),
