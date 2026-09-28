@@ -287,6 +287,10 @@ needed; `order_guard.ebay_orders` now also returns the sale time. **Goal 6:** 2 
 Pinterest grants access (the 3-a-day limit stays); the check shows pins posted in the last 7 full
 days against 14, judged only on the days since the first pin of a new run, and until the diary
 item `pinterest-standard-access-check` is done it reads "waiting on Pinterest's approval". **Goal
-7 is NOT applied:** "minimum set to up to 3 posts a day" reads as either a floor of 3 a day or a
-cap of 3 a day, and the owner was asked which. **Where it lives:** `work` on each goal, its
+7:** "minimum set to up to 3 posts a day" read as either a floor or a cap, so the owner was asked
+and chose "At most 3 a day, no minimum". The number the owner approves each week is that week's
+target, and the check will show posts made in the last 7 days against it; new limit
+`social_posts_max_per_day` = 3 (it replaces "up to Meta's own daily limit", which still binds as
+well). The count is built with the Meta posting tool, when the access key exists (calendar
+`meta-first-post`). **Where it lives:** `work` on each goal, its
 fields checked by `charter.WORK`, read by `goals.py` (`pay_clock`, `pin_work`).

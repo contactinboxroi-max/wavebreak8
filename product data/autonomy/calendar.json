@@ -237,7 +237,7 @@
    "due": "2026-10-05",
    "what": "First Facebook and Instagram post live from the Meta app (goal 7)",
    "why": "Owner, 2026-09-28: goal 7 counts from the first post, so nothing is measured until one is up. The owner is setting up the Meta developer app (two-step verification first); the access key goes into the environment settings as META_PAGE_TOKEN, never into chat. The due date is a check-in, not a deadline the owner set.",
-   "then": "Not yet: ask the owner which setup step is stuck and move due 7 days on. Key in place: run a read-only check that it sees the Wavebreak8 Page and the wavebreak8 Instagram; build the Reels mode and the posting and statistics readers; show the first weekly batch for one yes (SOCIAL_POST, batch). On the first post: mark this done, add a day-14 targets item due 14 days after it, and move goal 7 to a Meta statistics gauge that reads clicks, views and the 28-day rule.",
+   "then": "Not yet: ask the owner which setup step is stuck and move due 7 days on. Key in place: run a read-only check that it sees the Wavebreak8 Page and the wavebreak8 Instagram; build the Reels mode and the posting and statistics readers; show the first weekly batch for one yes (SOCIAL_POST, batch). On the first post: mark this done, add a day-14 targets item due 14 days after it, and move goal 7 to a Meta statistics gauge that reads clicks, views and the 28-day rule, plus the weekly work line (posts made in the last 7 days against the number the owner approved; THIRTEENTH amendment).",
    "repeat_days": null,
    "done": false,
    "goal": "meta-clicks"

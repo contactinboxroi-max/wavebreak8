@@ -85,12 +85,12 @@
    "id": "meta-clicks",
    "rank": 7,
    "name": "Facebook and Instagram: fast testing that earns clicks",
-   "plain": "Posts go to the Wavebreak8 Facebook Page and Instagram as often as the owner chooses: every week's posts are approved in one reply, each post is labelled with the one thing it tests, and posts go out at least 1 hour apart, up to Meta's own daily limit. Reels first; photo posts only for products without real footage. The main number is clicks through to eBay listings, with views supporting it, both read from Meta's own statistics. For the first 14 days after the first post the goal only measures; on day 14 Claude proposes targets from what those days showed, for the owner's yes. If 28 days of posting bring fewer than 10 clicks, one thing about the posts changes; if the next 28 days also bring fewer than 10, the channel stops. No kit posts until 2026-10-16, and no paid boosting.",
+   "plain": "Posts go to the Wavebreak8 Facebook Page and Instagram as often as the owner chooses, at most 3 a day: every week's posts are approved in one reply, each post is labelled with the one thing it tests, and posts go out at least 1 hour apart. The work behind it: the number of posts the owner approves each week is that week's target, and the daily check shows posts made in the last 7 days against it. Reels first; photo posts only for products without real footage. The main number is clicks through to eBay listings, with views supporting it, both read from Meta's own statistics. For the first 14 days after the first post the goal only measures; on day 14 Claude proposes targets from what those days showed, for the owner's yes. If 28 days of posting bring fewer than 10 clicks, one thing about the posts changes; if the next 28 days also bring fewer than 10, the channel stops. No kit posts until 2026-10-16, and no paid boosting.",
    "gauge": "obligation",
    "obligation": "meta-first-post",
    "why": "Owner, 2026-09-28: a second outside channel, run for many fast feedback loops. The accounts have no history, so any target set now would be a guess; the first 14 days set the baseline, the way 98 views and 1 click set goal 6's. Until the first post the goal reads as its setup step, and the gauge moves to Meta's statistics when the reader is built.",
    "playbook": "docs/marketing/meta.md",
-   "source": "owner, chat 2026-09-28 (EIGHTH amendment, docs/owner-decisions.md)",
+   "source": "owner, chat 2026-09-28 (EIGHTH amendment, docs/owner-decisions.md); 3-a-day cap and weekly work target: THIRTEENTH amendment, owner 'At most 3 a day, no minimum', 2026-09-28",
    "review_on": "2026-11-15"
   }
  ],
@@ -133,8 +133,14 @@
   },
   "social_post_min_gap_minutes": {
    "value": 60,
-   "plain": "Facebook and Instagram posts go out at least this many minutes apart. It spaces the posts through the day and does not cap how many: the owner sets the number each week by what the batch holds, up to Meta's own daily limit.",
+   "plain": "Facebook and Instagram posts go out at least this many minutes apart. It spaces the posts through the day; social_posts_max_per_day caps how many, and the owner sets the number each week by what the batch holds.",
    "source": "docs/owner-decisions.md EIGHTH amendment, 2026-09-28",
+   "review_on": "2026-11-15"
+  },
+  "social_posts_max_per_day": {
+   "value": 3,
+   "plain": "At most this many Facebook and Instagram posts go out in one day, never past Meta's own daily limit either. It is a cap, not a minimum: the owner chose no minimum.",
+   "source": "docs/owner-decisions.md THIRTEENTH amendment, owner 'At most 3 a day, no minimum', 2026-09-28",
    "review_on": "2026-11-15"
   },
   "lifecycle_cycle_days": {

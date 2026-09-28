@@ -85,8 +85,9 @@ Nothing below exists until the key exists and can be tested, so none of it is wr
 4. **The weekly batch.** Claude shows every post (picture or Reel, caption, which account, when);
    the owner watches the Reels, since Claude checks video as still frames only; one reply
    approves the batch (`SOCIAL_POST`, batch). Posts go out at least
-   `social_post_min_gap_minutes` apart, up to Meta's own daily limit, which is read from Meta
-   and never assumed.
+   `social_post_min_gap_minutes` apart, at most `social_posts_max_per_day` a day and never past
+   Meta's own daily limit, which is read from Meta and never assumed. The approved number is
+   that week's work target; the daily check counts posts made in the last 7 days against it.
 5. **Kits wait.** `charter.frozen(key, "SOCIAL_POST")` refuses the 16 kits until 2026-10-16.
 6. **Comments.** Each reply is one yes (`COMMENT_REPLY`, ask). Never paid boosting, bought
    followers or engagement, or any incentivised review.
