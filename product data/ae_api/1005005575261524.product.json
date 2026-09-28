@@ -1,0 +1,117 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350850;200336263:200000522",
+      "offer_sale_price": "2.45",
+      "sku_id": "12000033609029528",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.10",
+      "offer_bulk_sale_price": "2.45",
+      "sku_available_stock": 2,
+      "id": "14:350850;200336263:200000522",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/Sca063a0815bb4fffbb793ec688a53a9dV.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "130mm",
+         "sku_property_name": "Overall Length",
+         "property_value_id": 200000522,
+         "sku_property_id": 200336263
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S90063fb610824f4cb5fae46e67ac9e7eH.jpg;https://ae01.alicdn.com/kf/S0c26a01105d745408ca2ecfd03248245q.jpg;https://ae01.alicdn.com/kf/Sb90524e91d204bb6a12a9809f00a0139V.jpg;https://ae01.alicdn.com/kf/S6906148fe8f34e7884d80032a28ea264z.jpg;https://ae01.alicdn.com/kf/Sf5b3b13c6b4f4080aab63cd861fcf8abk.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 3,
+    "package_height": 1,
+    "package_length": 12,
+    "gross_weight": "0.063",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005575261524,
+    "sub_product_id": "{\"US\":3256805388946772}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S90063fb610824f4cb5fae46e67ac9e7eH.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0c26a01105d745408ca2ecfd03248245q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb90524e91d204bb6a12a9809f00a0139V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6906148fe8f34e7884d80032a28ea264z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf5b3b13c6b4f4080aab63cd861fcf8abk.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1pc Automatic Center Punch, 5\" Spring Center Punch, Adjustable Tension, Red Grip",
+    "evaluation_count": "342",
+    "sales_count": "600+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100006468,
+    "product_id": 1005005575261524,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S90063fb610824f4cb5fae46e67ac9e7eH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0c26a01105d745408ca2ecfd03248245q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb90524e91d204bb6a12a9809f00a0139V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6906148fe8f34e7884d80032a28ea264z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf5b3b13c6b4f4080aab63cd861fcf8abk.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 14178843876,
+      "attr_name": "Brand Name",
+      "attr_value": "L-FIRST"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 100016875,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Metalworking"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 4120977073,
+      "attr_name": "Type",
+      "attr_value": "Location Drill Bit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102786408,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1102786407 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917906165232568548",
+  "_trace_id_": "2151fca717906165232541484e0eeb"
+ }
+}

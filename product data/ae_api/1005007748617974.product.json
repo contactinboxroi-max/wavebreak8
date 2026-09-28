@@ -1,0 +1,201 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200005536",
+      "offer_sale_price": "5.02",
+      "sku_id": "12000042077398799",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.33",
+      "offer_bulk_sale_price": "5.02",
+      "sku_available_stock": 11,
+      "id": "14:200005536",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S456e7121dfd9431f9f8bd4c466da521cx.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 200005536,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173",
+      "offer_sale_price": "5.11",
+      "sku_id": "12000042077398798",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.47",
+      "offer_bulk_sale_price": "5.11",
+      "sku_available_stock": 0,
+      "id": "14:173",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S8a637b47343e4d53918e489b0487d81er.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052",
+      "offer_sale_price": "5.15",
+      "sku_id": "12000042077398797",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.59",
+      "offer_bulk_sale_price": "5.15",
+      "sku_available_stock": 0,
+      "id": "14:1052",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf71a21936c524308a33ad1f50e716d02t.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366",
+      "offer_sale_price": "4.64",
+      "sku_id": "12000042077398796",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.26",
+      "offer_bulk_sale_price": "4.64",
+      "sku_available_stock": 9,
+      "id": "14:366",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Se8c139cad3c245af93cc38da75639798C.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se9d2be8484414678a5c31f2765b0b543e.jpg",
+       "ali_member_id": 2674202235,
+       "media_id": 5000550316079,
+       "media_url": "https://video.aliexpress-media.com/play/5000550316079.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sd7057e77969e4222b229b587d470543aL.jpg;https://ae01.alicdn.com/kf/S6d48f63dac5141d7b0392f70b01804aac.jpg;https://ae01.alicdn.com/kf/S99c3fabad3bf428c99014aef2eba95abi.jpg;https://ae01.alicdn.com/kf/S8a3af7b6aa974129ad29e20d1a40c886b.jpg;https://ae01.alicdn.com/kf/Sccdd78cb7886423ca48e9f34a020f850y.jpg;https://ae01.alicdn.com/kf/Sbc54919c33c04d4a858b7925838a6dd2S.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 8,
+    "package_length": 10,
+    "gross_weight": "0.137",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007748617974,
+    "sub_product_id": "{\"US\":3256807562303222}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Egg White Separator Cartoon Shaped Ceramic Egg Yolk Separator Household Baking Tool Egg Liquid Filter\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbc54919c33c04d4a858b7925838a6dd2S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S99c3fabad3bf428c99014aef2eba95abi.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sccdd78cb7886423ca48e9f34a020f850y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6d48f63dac5141d7b0392f70b01804aac.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd7057e77969e4222b229b587d470543aL.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8a3af7b6aa974129ad29e20d1a40c886b.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1c8eae18890f4112ab33af5124fbcb10K.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S660d81587afe4ebb98be6396a215a5e8r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5504510bf45a4c18b7531bbeb05c524fk.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Egg White Separator Cartoon Shaped Ceramic Egg Yolk Separator Household Baking Tool Egg Liquid Filter",
+    "evaluation_count": "198",
+    "sales_count": "800+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003248,
+    "product_id": 1005007748617974,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><h1>Egg White Separator Cartoon Shaped Ceramic Egg Yolk Separator Household Baking Tool Egg Liquid Filter</h1><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/Sbc54919c33c04d4a858b7925838a6dd2S.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S99c3fabad3bf428c99014aef2eba95abi.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sccdd78cb7886423ca48e9f34a020f850y.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S6d48f63dac5141d7b0392f70b01804aac.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sd7057e77969e4222b229b587d470543aL.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S8a3af7b6aa974129ad29e20d1a40c886b.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S1c8eae18890f4112ab33af5124fbcb10K.jpg\" slate-data-type=\"image\"/><br/><br/><img src=\"https://ae01.alicdn.com/kf/S660d81587afe4ebb98be6396a215a5e8r.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S5504510bf45a4c18b7531bbeb05c524fk.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100004827,
+      "attr_value_id": 100007194,
+      "attr_name": "Egg Tools Type",
+      "attr_value": "Egg Dividers"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365609,
+      "attr_name": "Material",
+      "attr_value": "Porcelain"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007149,
+      "attr_name": "Type",
+      "attr_value": "Egg Tools"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102809719,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Wmxmore Living Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117906143430054794",
+  "_trace_id_": "21013cc617906143430038811e0fa6"
+ }
+}

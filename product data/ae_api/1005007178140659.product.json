@@ -1,0 +1,141 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350853;200341261:202813809",
+      "offer_sale_price": "2.16",
+      "sku_id": "12000039715300058",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.31",
+      "offer_bulk_sale_price": "2.16",
+      "sku_available_stock": 63,
+      "id": "14:350853;200341261:202813809",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/Scded7d18d91841fea197fd907343542ep.png",
+         "sku_property_name": "Color",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Hexagonal",
+         "sku_property_name": "Shank Shape",
+         "property_value_id": 202813809,
+         "sku_property_id": 200341261
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S2bfe362987cf4361ac2092e935270bc1M.png;https://ae01.alicdn.com/kf/S05b3c397667f4631a6dbeb4aed2b67bc0.png;https://ae01.alicdn.com/kf/S9a273a34f4ba4fdd88d71a6272ab35fe2.png;https://ae01.alicdn.com/kf/S9d0908f441d24ab584ab54fc8d4693efm.png;https://ae01.alicdn.com/kf/Sadfb99b198864d4ba7005502d000e518V.png;https://ae01.alicdn.com/kf/Sc2db9572f46c40328272025df9bae0feb.png"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 1,
+    "package_length": 8,
+    "gross_weight": "0.067",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007178140659,
+    "sub_product_id": "{\"US\":3256806991825907}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Adjustable Angle\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The 105-degree angle screwdriver set holder adapter allows for easy and precise adjustment, making it ideal for various carpentry tasks.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Magnetic Feature\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Equipped with a magnetic feature, this tool ensures a secure grip on the screwdriver bit, providing efficient and effortless operation.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This tool is perfect for woodworking projects, offering versatility in its use by providing different nozzle sizes to suit various screw types and materials.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Indexable Drill Bit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The indexable drill bit design allows for quick and accurate drilling, saving you time and ensuring perfect holes every time.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made in Mainland China, this tool boasts of durability and longevity, making it a reliable addition to your toolkit.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy to Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Its user-friendly design makes it easy to use, even for novice users, making it an essential tool for anyone engaged in woodworking.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Brand new and high quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Easy, Lightweight , fast , connect to the standard hex screwdriver\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*105 degree Turning head screwdriver,durable, Lasting to use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Fits: 1\\\\/4\\\\\\\" \\\\/6.35mm Hex Drill Bit Screwdriver\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Function: It can be connected to an electric drill, a charging drill or a manual wrench, which can extend to a narrow space.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*It is suitable for wrenches and drills, charging screwdrivers or manual wrenches. Not suitable for impact drills.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Material:Chrome-Vanadium Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Color:S(As Pictures Show)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Size: 5.9*3cm\\\\/2.32*1.18inch\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Shank:1\\\\/4'' Hex Shank(6.35mm)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Extension:105-degree angle\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Contents:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 *Right Angle Drill Adapter\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" The real color of the item may be slightly different from the pictures \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"shown on website caused by many factors such as brightness of your \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"monitor and light brightness.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Please allow slight manual measurement deviation for the data.ilver\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9f418051fd4d419599c220e06c453a40j.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd46cb7d7a35b4f8ba9108d8f4c175473A.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S45351ec4e01b4e34b8ae75e25bf450adO.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se4ca9cafe5254e1180b630ccebedd3fc6.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27ffc4c5502241e9aeafa7509bfdea12X.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4d2cd8d827b4786971d6b50bcc2a623w.png\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "105 Degree Angle Screwdriver Set Holder Adapter Adjustable Bits Nozzles Angle Screw Driver Tool 1/4\" Inch Magnetic Angle Driver",
+    "evaluation_count": "3468",
+    "sales_count": "10000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100006468,
+    "product_id": 1005007178140659,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"ai-description\"><div class=\"origin-part box-sizing\"><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Adjustable Angle :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The 105-degree angle screwdriver set holder adapter allows for easy and precise adjustment, making it ideal for various carpentry tasks.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Magnetic Feature :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Equipped with a magnetic feature, this tool ensures a secure grip on the screwdriver bit, providing efficient and effortless operation.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Versatile Use :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">This tool is perfect for woodworking projects, offering versatility in its use by providing different nozzle sizes to suit various screw types and materials.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Indexable Drill Bit :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The indexable drill bit design allows for quick and accurate drilling, saving you time and ensuring perfect holes every time.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Durable Material :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Made in Mainland China, this tool boasts of durability and longevity, making it a reliable addition to your toolkit.</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Easy to Use :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Its user-friendly design makes it easy to use, even for novice users, making it an essential tool for anyone engaged in woodworking.</span></p><p><br/></p></div></div><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:20px;font-family:&quot;times new roman&quot;\">* Brand new and high quality<br/>*Easy, Lightweight , fast , connect to the standard hex screwdriver<br/>*105 degree Turning head screwdriver,durable, Lasting to use<br/>*Fits: 1/4&quot; /6.35mm Hex Drill Bit Screwdriver<br/>*Function: It can be connected to an electric drill, a charging drill or a manual wrench, which can extend to a narrow space.<br/>*It is suitable for wrenches and drills, charging screwdrivers or manual wrenches. Not suitable for impact drills.</span></p><p><br/></p><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:20px\"><strong><span style=\"font-size:19px;font-family:&quot;Times New Roman&quot;\">Specifications:</span></strong></span></p><p><br/></p><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:20px;font-family:&quot;Times New Roman&quot;\">* Material:Chrome-Vanadium Steel</span></p><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:20px;font-family:&quot;Times New Roman&quot;\">* Color:S(As Pictures Show)</span></p><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:20px;font-family:&quot;Times New Roman&quot;\">* Size: 5.9*3cm/2.32*1.18inch</span></p><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:20px;font-family:&quot;Times New Roman&quot;\">* Shank:1/4&#x27;&#x27; Hex Shank(6.35mm)</span></p><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:20px;font-family:&quot;Times New Roman&quot;\">*Extension:105-degree angle</span></p><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:20px;font-family:&quot;Times New Roman&quot;\"><br/></span></p><p style=\"margin-left:0px;margin-right:0px\"><strong><span style=\"font-size:19px;font-family:&quot;Times New Roman&quot;\">Package Contents:</span></strong></p><p><br/></p><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:20px;font-family:&quot;times new roman&quot;\"><span style=\"font-size:19px;font-family:&quot;Times New Roman&quot;\">1 *</span></span><span style=\"font-size:20px;font-family:&quot;times new roman&quot;\">Right Angle Drill Adapter</span></p><p style=\"margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:&quot;Times New Roman&quot;\"><br/></span></p><p><span style=\"font-size:20px;font-family:&quot;times new noman&quot;\">Note:</span></p><p><span style=\"font-size:20px;font-family:&quot;times new noman&quot;\">1.<br/> The real color of the item may be slightly different from the pictures <br/>shown on website caused by many factors such as brightness of your <br/>monitor and light brightness.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new noman&quot;\">2. Please allow slight manual measurement deviation for the data.ilver</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se295bc9680b54c1291ce5f9a058000b1C.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9f2ff8cc646c4bfa90793e0947ec2a64w.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa9197d5fa3484abaa9e9afdc55dc05ccI.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa19c1a4255304e93849c9489da18401bJ.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7035f67af2cd48d29140c8c3d387f7c1t.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S62bfaacd892e4b78a288bb4efd1676d27.png\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 6864,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Woodworking"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365311,
+      "attr_name": "Material",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100016910,
+      "attr_name": "Type",
+      "attr_value": "Indexable Drill Bit"
+     },
+     {
+      "attr_name_id": 282191595,
+      "attr_value_id": 1984088667,
+      "attr_name": "Grit type",
+      "attr_value": "Fine"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "A00365"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103765287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "LAURYN MAGIC Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017906170846836794",
+  "_trace_id_": "2140f88817906170846812590e10e9"
+ }
+}

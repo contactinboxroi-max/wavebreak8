@@ -1,0 +1,200 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#3Pcs",
+      "offer_sale_price": "2.13",
+      "sku_id": "12000048532519654",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.26",
+      "offer_bulk_sale_price": "2.13",
+      "sku_available_stock": 11,
+      "id": "14:200006151#3Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Se9dafa7ccd664983ab7ee8822464532a8.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3Pcs",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#5Pcs",
+      "offer_sale_price": "2.63",
+      "sku_id": "12000048532519655",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.26",
+      "offer_bulk_sale_price": "2.63",
+      "sku_available_stock": 11,
+      "id": "14:200006152#5Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S8e3fd7483bab4304879fbf4ce88c19b09.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5Pcs",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#10Pcs",
+      "offer_sale_price": "4.22",
+      "sku_id": "12000048532519656",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.44",
+      "offer_bulk_sale_price": "4.22",
+      "sku_available_stock": 2,
+      "id": "14:200006153#10Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S5212fe288298448a96c11474b8607a63P.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10Pcs",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S714e235a592e4c5db0f05dda45b66d73I.jpeg;https://ae01.alicdn.com/kf/Sf0cba38cbc5a4dfcbddac99daaec034aL.jpg;https://ae01.alicdn.com/kf/Sec5d6667efc243b194faecb192335042c.jpeg;https://ae01.alicdn.com/kf/S4b0c669446d94cbf97b406a9475538d1c.jpeg;https://ae01.alicdn.com/kf/S7d43242c720943d493038cbddb81150d0.jpeg;https://ae01.alicdn.com/kf/Sd4670416545346ada48dce5957b41c90F.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 3,
+    "package_length": 11,
+    "gross_weight": "0.030",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009264489701,
+    "sub_product_id": "{\"US\":3256809078174949}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Punch-free Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" This toothbrush holder features a punch-free design, making it easy to install without damaging your walls.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Plastic Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Crafted from durable plastic, this holder ensures long-lasting use and resistance to wear and tear.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Chemical-Free Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Made without high-concerned chemicals, this holder provides a safe and healthy storage solution for your bathroom accessories.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multi-pack Availability\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Available in packs of 3, 5, or 10, this product offers flexibility to suit your needs and budget.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wall-mounted Storage\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Wall-mounted storage saves space in your bathroom, keeping your toothbrushes and toothpaste organized and within reach.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2f24032b0d1449dfab9196ca27389508T.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sab31df9c6e664f2eb76a1e5afb08a6c6w.jpeg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S894c5f0e228249ff8228df15d131db695.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S19d35f67ab994221bd22cb0555f32606Q.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfa7f89a82cdd49ba910031e141d05c3bP.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scbc75e6481334f2d9cf339fc85eee82cj.jpeg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "3/5/10Pcs Punch-free Toothbrush Holder Wall-mounted Toothpaste Holder Storage Rack Holders Organizer Bathroom Accessories",
+    "evaluation_count": "386",
+    "sales_count": "4000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.1",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200256142,
+    "product_id": 1005009264489701,
+    "detail": "<h1><strong>3/5/10Pcs Punch-free Toothbrush Holder Wall-mounted Toothpaste Holder Storage Rack Holders Organizer Bathroom Accessories</strong></h1><p><strong>Punch-free Design</strong></p><p>This toothbrush holder features a punch-free design, making it easy to install without damaging your walls.</p><p><strong>Durable Plastic Material</strong></p><p>Crafted from durable plastic, this holder ensures long-lasting use and resistance to wear and tear.</p><p><strong>Chemical-Free Material</strong></p><p>Made without high-concerned chemicals, this holder provides a safe and healthy storage solution for your bathroom accessories.</p><p><strong>Multi-pack Availability</strong></p><p>Available in packs of 3, 5, or 10, this product offers flexibility to suit your needs and budget.</p><p><strong>Wall-mounted Storage</strong></p><p>Wall-mounted storage saves space in your bathroom, keeping your toothbrushes and toothpaste organized and within reach.</p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://img.cdnfe.com/product/open/0d3aa411692240a980d36158732ae8df-goods.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://img.cdnfe.com/product/open/544e2b60e3a84134902fb63258cbca44-goods.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://img.cdnfe.com/product/open/36106fa32e9d4763ba33743baa7c8177-goods.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://img.cdnfe.com/product/open/09452a5714234260886ca2fb00191fb6-goods.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://img.cdnfe.com/product/fancy/d6b51fa7-a86a-4d66-9e77-3d8d89dad2bb.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://img.cdnfe.com/product/open/f41e219002d84791b958a37b9b8c89f9-goods.jpeg\" slate-data-type=\"image\"/></div><p><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model 1",
+      "attr_value": "Toothpaste Rack"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model 2",
+      "attr_value": "Wall Hook Holder Clip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model 3",
+      "attr_value": "Bathroom"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model 4",
+      "attr_value": "Bathroom Accessories"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model 5",
+      "attr_value": "Storage Holders Bathroom"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model 6",
+      "attr_value": "Wall Hook Holder Clip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103043941,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "BHY Global Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317906148494253268",
+  "_trace_id_": "210152bd17906148494234673e0d4c"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#A",
+      "offer_sale_price": "6.88",
+      "sku_id": "12000059280086060",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.76",
+      "offer_bulk_sale_price": "6.88",
+      "sku_available_stock": 17,
+      "id": "14:200006151#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S14857f63e132465bac8922f88043378aC.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#B",
+      "offer_sale_price": "8.00",
+      "sku_id": "12000060232350638",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.00",
+      "offer_bulk_sale_price": "8.00",
+      "sku_available_stock": 5,
+      "id": "14:200006153#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S850821213db246719ae1e6f14ba99297c.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sefc522bf901a4040932c527c0927a889U.jpg",
+       "ali_member_id": 6003520901,
+       "media_id": 5000608086738,
+       "media_url": "https://video.aliexpress-media.com/play/5000608086738.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S4af89f0b76d44b2280877864cf9b1d51D.png;https://ae01.alicdn.com/kf/S60ccc4e10ad546208af4932c0cf15112e.jpg;https://ae01.alicdn.com/kf/S9eac6c8bafac432388e894d882b8d7c9l.jpg;https://ae01.alicdn.com/kf/Sf2cb816c398b46f584cbfcc4220be34d2.jpg;https://ae01.alicdn.com/kf/Sde20b54c7614421ab3742fcf21d1af294.png;https://ae01.alicdn.com/kf/Sb495b21ec26f499f85da634ce5b823ef9.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 11,
+    "package_length": 22,
+    "gross_weight": "0.230",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012759344301,
+    "sub_product_id": "{\"US\":3256812573029549}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Details:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Stainless Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Silver\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Dimensions: 10*10*10 cm / 3.93*3.93*3.93 inches\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Space-Saving Storage Rack: This silver stainless steel storage rack is designed for busy home cooks and apartment renters, optimizing limited countertop space when preparing dinner on weekday evenings. It keeps cluttered cooking utensils upright and organized.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Multi-Functional Kitchen Shelf: This multi-functional storage rack can hold pot lids and ladles simultaneously, making it an essential accessory for the stove area. It collects grease and food scraps, keeping the cooking countertop clean.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Vertical Smart Storage: The vertical design maximizes kitchen space, allowing you to quickly air dry ladles and pot lids. Its sturdy structure ensures heavy cookware remains upright without tipping over, saving valuable cooking preparation space.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Compact and Stable Base: Measuring only 10 x 10 x 10 cm / 3.94 inches x 3.94 inches x 3.94 inches, it saves space. The one-piece molded silver stainless steel construction provides a stable, wobbly base to support heavy pot lids, allowing them to rest safely on the countertop.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Quick-Clean Design: This silver stainless steel rack is quick and easy to clean. The smooth metal forsurface prevents grease buildup; simply rinse with warm water or put it in the dishwasher for easy kitchen cleaning.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package List: 1 \u00d7 Kitchen Storage Rack\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note: Please allow slight dimensional errors due to manual measurement (1~2 cm / 0.39~0.78 inches), the actual size received shall prevail; please allow slight color differences under different monitors.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6322b1bc6e964d3abf41f6fdf5dcefe8d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6b3f93d141bb420bbf5142cc7e20d9dbp.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S60ccc4e10ad546208af4932c0cf15112e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scdb2ab7b3eee463a8a7c4cb7d8689e85C.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S248bf726462647219b675df6c4e15fb4I.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8351745e6ef4968b4ebcbe740c2686fB.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S718126c8cfb74e4b9008b146593c9543v.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f4feac3ca894326b640d6718367b62ct.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9eac6c8bafac432388e894d882b8d7c9l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb495b21ec26f499f85da634ce5b823ef9.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Stainless Steel Pot Lid Holder Multipurpose Kitchen Countertop Organizer Vertical Storage Rack for Spoons Cookware Utensils",
+    "evaluation_count": "7",
+    "sales_count": "59",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.1",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200044148,
+    "product_id": 1005012759344301,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">Product Details:<br/>Material: Stainless Steel<br/>Color: Silver<br/>Product Dimensions: 10*10*10 cm / 3.93*3.93*3.93 inches<br/><br/>Product Description:<br/>1. Space-Saving Storage Rack: This silver stainless steel storage rack is designed for busy home cooks and apartment renters, optimizing limited countertop space when preparing dinner on weekday evenings. It keeps cluttered cooking utensils upright and organized.<br/><br/>2. Multi-Functional Kitchen Shelf: This multi-functional storage rack can hold pot lids and ladles simultaneously, making it an essential accessory for the stove area. It collects grease and food scraps, keeping the cooking countertop clean.<br/><br/>3. Vertical Smart Storage: The vertical design maximizes kitchen space, allowing you to quickly air dry ladles and pot lids. Its sturdy structure ensures heavy cookware remains upright without tipping over, saving valuable cooking preparation space.<br/><br/>4. Compact and Stable Base: Measuring only 10 x 10 x 10 cm / 3.94 inches x 3.94 inches x 3.94 inches, it saves space. The one-piece molded silver stainless steel construction provides a stable, wobbly base to support heavy pot lids, allowing them to rest safely on the countertop.<br/><br/>5. Quick-Clean Design: This silver stainless steel rack is quick and easy to clean. The smooth metal forsurface prevents grease buildup; simply rinse with warm water or put it in the dishwasher for easy kitchen cleaning.<br/><br/>Package List: 1 \u00d7 Kitchen Storage Rack<br/>Note: Please allow slight dimensional errors due to manual measurement (1~2 cm / 0.39~0.78 inches), the actual size received shall prevail; please allow slight color differences under different monitors.<br/></p><div><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6322b1bc6e964d3abf41f6fdf5dcefe8d.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6b3f93d141bb420bbf5142cc7e20d9dbp.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S60ccc4e10ad546208af4932c0cf15112e.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scdb2ab7b3eee463a8a7c4cb7d8689e85C.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S248bf726462647219b675df6c4e15fb4I.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8351745e6ef4968b4ebcbe740c2686fB.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S718126c8cfb74e4b9008b146593c9543v.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f4feac3ca894326b640d6718367b62ct.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9eac6c8bafac432388e894d882b8d7c9l.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb495b21ec26f499f85da634ce5b823ef9.jpg\" slate-data-type=\"image\"/><br/></div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\"><br/></p></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 708,
+      "attr_name": "Function",
+      "attr_value": "Waterproof"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105129689,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.3",
+    "store_name": "LMLiving Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417906135214622205",
+  "_trace_id_": "0b8ded7b17906135214607852e0ec9"
+ }
+}

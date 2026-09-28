@@ -1,0 +1,211 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1202#Khaki;26:200007963",
+      "offer_sale_price": "7.37",
+      "sku_id": "12000057868099832",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.36",
+      "offer_bulk_sale_price": "7.37",
+      "sku_available_stock": 17,
+      "id": "14:1202#Khaki;26:200007963",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S3fe3199dc66841039da30bd654a6964cQ.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Khaki",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "401-500ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 200007963,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black;26:200007963",
+      "offer_sale_price": "7.36",
+      "sku_id": "12000057868099833",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.33",
+      "offer_bulk_sale_price": "7.36",
+      "sku_available_stock": 20,
+      "id": "14:193#Black;26:200007963",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf48acf125f3c414a8172c38a800bb2d9g.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "401-500ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 200007963,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:94#Grey;26:200007963",
+      "offer_sale_price": "7.64",
+      "sku_id": "12000057868099834",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.28",
+      "offer_bulk_sale_price": "7.64",
+      "sku_available_stock": 0,
+      "id": "14:94#Grey;26:200007963",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc2c8a7271760408da34aad1f1ddaca05y.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 94,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "401-500ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 200007963,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Beige;26:200007963",
+      "offer_sale_price": "7.24",
+      "sku_id": "12000057868099835",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.09",
+      "offer_bulk_sale_price": "7.24",
+      "sku_available_stock": 15,
+      "id": "14:29#Beige;26:200007963",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sba8ab73d23ed44c5878da06a7a173237I.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Beige",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "401-500ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 200007963,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9d6be31971154a2ebfe37d7b13865555R.jpg;https://ae01.alicdn.com/kf/Sa73c9bec9d4049e887813d1ffc9f0464t.jpg;https://ae01.alicdn.com/kf/S277deca091e84b06a8a1e1f7eb560064k.jpg;https://ae01.alicdn.com/kf/Sb00f4f9091024f8bb0f9cbf1b913bd64R.jpg;https://ae01.alicdn.com/kf/Sa03e19108a68482cbb98988b5621e430d.jpg;https://ae01.alicdn.com/kf/S90229c9ed5154e6490d8fbf6c6efa320X.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 10,
+    "package_length": 13,
+    "gross_weight": "0.207",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012240602501,
+    "sub_product_id": "{\"US\":3256812054287749}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Suitable for Adults and Students\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This versatile mug is ideal for both adults and students, making it a great addition to any daily routine.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Leak-Proof Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Say goodbye to spills with our leak-proof travel cup, perfect for on-the-go lifestyles.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Handle Included\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The convenient handle makes it easy to carry your mug, whether you're heading to work or school.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Double Wall Insulation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Enjoy your beverages at the perfect temperature with our double wall insulated mug, designed to keep drinks hot or cold for hours.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"304 Stainless Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from high-quality 304 stainless steel, this mug is durable and resistant to rust, ensuring long-lasting use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S277deca091e84b06a8a1e1f7eb560064k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb00f4f9091024f8bb0f9cbf1b913bd64R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9d6be31971154a2ebfe37d7b13865555R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa73c9bec9d4049e887813d1ffc9f0464t.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa03e19108a68482cbb98988b5621e430d.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S62d3d0aa65ef4cf29f7e73fc4d8b62d2N.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa73c9bec9d4049e887813d1ffc9f0464t.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "Double Wall Insulated 304 Stainless Steel Coffee Mug, Leak-Proof Travel Cup with Handle for Adults and Students",
+    "evaluation_count": "561",
+    "sales_count": "2000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.3",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003290,
+    "product_id": 1005012240602501,
+    "detail": "<p><strong>Suitable for Adults and Students</strong></p><p>This versatile mug is ideal for both adults and students, making it a great addition to any daily routine.</p><p><strong>Leak-Proof Design</strong></p><p>Say goodbye to spills with our leak-proof travel cup, perfect for on-the-go lifestyles.</p><p><strong>Handle Included</strong></p><p>The convenient handle makes it easy to carry your mug, whether you&#x27;re heading to work or school.</p><p><strong>Double Wall Insulation</strong></p><p>Enjoy your beverages at the perfect temperature with our double wall insulated mug, designed to keep drinks hot or cold for hours.</p><p><strong>304 Stainless Steel</strong></p><p>Crafted from high-quality 304 stainless steel, this mug is durable and resistant to rust, ensuring long-lasting use.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S277deca091e84b06a8a1e1f7eb560064k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb00f4f9091024f8bb0f9cbf1b913bd64R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9d6be31971154a2ebfe37d7b13865555R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa73c9bec9d4049e887813d1ffc9f0464t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa03e19108a68482cbb98988b5621e430d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S62d3d0aa65ef4cf29f7e73fc4d8b62d2N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa73c9bec9d4049e887813d1ffc9f0464t.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100004842,
+      "attr_value_id": 100013865,
+      "attr_name": "Drinkware Type",
+      "attr_value": "Mugs"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104268871,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Six Seasons Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017906161820058128",
+  "_trace_id_": "2140f89017906161820038980e0e29"
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361386;14:10#40x31cm",
+      "offer_sale_price": "4.96",
+      "sku_id": "12000051129411599",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.12",
+      "offer_bulk_sale_price": "4.96",
+      "sku_available_stock": 5,
+      "id": "5:361386;14:10#40x31cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S92d6a14ef0b8454eaf17607dd47f9878P.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "40x31cm",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0eb348db1f114bf9af5ae048e4864181J.jpg",
+       "ali_member_id": 6003451311,
+       "media_id": 5000546648534,
+       "media_url": "https://video.aliexpress-media.com/play/5000546648534.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S4c0e7c7cb8e44e4b970a8625319914fcL.jpg;https://ae01.alicdn.com/kf/S0480748444414f9c942b728651d5da66O.jpg;https://ae01.alicdn.com/kf/S9d73ff92422a4d84876880f0fd9bc329k.jpg;https://ae01.alicdn.com/kf/S7b95e6c327aa48e4a37474f8861b40b3Q.jpg;https://ae01.alicdn.com/kf/S6d9f927acea9443c89b9e290f4c61dabh.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 4,
+    "package_length": 34,
+    "gross_weight": "0.197",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010096278352,
+    "sub_product_id": "{\"US\":3256809909963600}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n  Material: Silicone\u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: as photo show\u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:30*40cm\u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package include:1pcs\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note\uff1aDue to manual measurement, please allow 1-2CM error.\u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Origin\uff1aMainland China\\n \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S518483efdd12450b9021789af40aaebbi.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S83e90fcec4624dbe89a16b60cff97588X.png\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Silicone Dish Drying Mat Heat Resistant Drying Mat For Kitchen Counter Sink Refrigerator Drawer Liner Kitchen Drying Mat",
+    "evaluation_count": "50",
+    "sales_count": "208",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003327,
+    "product_id": 1005010096278352,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><strong>Material: Silicone\u00a0<br/><br/>Color: as photo show\u00a0<br/><br/>Size:30*40cm\u00a0<br/>Package include:1pcs<br/><br/>Note\uff1aDue to manual measurement, please allow 1-2CM error.\u00a0<br/>Origin\uff1aMainland China</strong></div></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S518483efdd12450b9021789af40aaebbi.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S83e90fcec4624dbe89a16b60cff97588X.png\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 23399582356,
+      "attr_name": "Finish Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 1600,
+      "attr_name": "Shape",
+      "attr_value": "Rectangle"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100004846,
+      "attr_value_id": 100007578,
+      "attr_name": "Table Decoration u0026 Accessories Type",
+      "attr_value": "Mats & Pads"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 399,
+      "attr_name": "Material",
+      "attr_value": "Silicone"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105114684,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105116667 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217906135732958159",
+  "_trace_id_": "2151fce817906135732946204e0e52"
+ }
+}

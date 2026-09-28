@@ -1,0 +1,124 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#A",
+      "offer_sale_price": "7.63",
+      "sku_id": "12000059621024055",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.23",
+      "offer_bulk_sale_price": "7.63",
+      "sku_available_stock": 6,
+      "id": "14:10#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S1758070931e14d32a7ed5d46011d306f5.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Se94f833d247e412bb65ade9e7e29c15cc.jpg;https://ae01.alicdn.com/kf/S4d420d888d9641b1ab910ebcc4d74ad65.jpg;https://ae01.alicdn.com/kf/S8f77bab79efd4ef0a16632302a07caf5Z.jpg;https://ae01.alicdn.com/kf/S09a10450fa354c2f9780549d3b2611f9i.jpg;https://ae01.alicdn.com/kf/Se4b3935629054900b7db6475b32e8cc03.jpg;https://ae01.alicdn.com/kf/S8ab16059284e4839b632d138f8cdc7d43.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 6,
+    "package_length": 19,
+    "gross_weight": "0.104",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012871455482,
+    "sub_product_id": "{\"US\":3256812685140730}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Material: Plastic, Magnet\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010WHEEL WELL WASH\u3011Tailored for off-road drivers, this black magnetic washer quickly connects to clean hard-to-reach undercarriage areas, easily removing tough winter road salt, dirt, mud, and grime from your car in minutes.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010EASY CAR WASHING\u3011Ideal for DIY car detailing enthusiasts at home, this clever tool allows you to wash underneath your vehicle without crawling under the metal frame, keeping your hands dry and clean during routine maintenance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010SIX SPRAY PORTS\u3011Equipped with six high-pressure spray ports, this black attachment provides uniform water distribution, ensuring thorough rinsing of hidden metal crevices to prevent rust and mud accumulation under your vehicle with ease.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010MAGNETIC \u3011Featuring multiple strong integrated magnets, this device secures itself to steel chassis parts, letting the water pressure do the hard cleaning work while remaining steadily in place during your outdoor wash.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010HOSE COMPATIBLE\u3011The included black washer head comes that fits standard 0.61-inch quick-connect fittings, enabling instant setup with your garden hose for immediate and effective dirt removal at home.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x Magnetic washer head\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1758070931e14d32a7ed5d46011d306f5.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S279d4c98acd04eb2bd9131948e54a1e29.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S10ad210ec5ad4853aa9c1238585cd412j.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se94f833d247e412bb65ade9e7e29c15cc.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S52b3b7e5f91b4100afb7016711954b7bo.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se4b3935629054900b7db6475b32e8cc03.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09a10450fa354c2f9780549d3b2611f9i.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4d420d888d9641b1ab910ebcc4d74ad65.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8f77bab79efd4ef0a16632302a07caf5Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8ab16059284e4839b632d138f8cdc7d43.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6fc0b04a9ec7401696ca210e00972a63X.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "O-Ring Chassis Cleaner Flusher Kit Anti-Rust Efficient High Pressure Tool With Ring Car Chassis Flusher High-pressure Flushing",
+    "evaluation_count": "2",
+    "sales_count": "37",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003203,
+    "product_id": 1005012871455482,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Material: Plastic, Magnet<br>\u3010WHEEL WELL WASH\u3011Tailored for off-road drivers, this black magnetic washer quickly connects to clean hard-to-reach undercarriage areas, easily removing tough winter road salt, dirt, mud, and grime from your car in minutes.<br>\u3010EASY CAR WASHING\u3011Ideal for DIY car detailing enthusiasts at home, this clever tool allows you to wash underneath your vehicle without crawling under the metal frame, keeping your hands dry and clean during routine maintenance.<br>\u3010SIX SPRAY PORTS\u3011Equipped with six high-pressure spray ports, this black attachment provides uniform water distribution, ensuring thorough rinsing of hidden metal crevices to prevent rust and mud accumulation under your vehicle with ease.<br>\u3010MAGNETIC \u3011Featuring multiple strong integrated magnets, this device secures itself to steel chassis parts, letting the water pressure do the hard cleaning work while remaining steadily in place during your outdoor wash.<br>\u3010HOSE COMPATIBLE\u3011The included black washer head comes that fits standard 0.61-inch quick-connect fittings, enabling instant setup with your garden hose for immediate and effective dirt removal at home.<br>Package list:<br>1x Magnetic washer head<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1758070931e14d32a7ed5d46011d306f5.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S279d4c98acd04eb2bd9131948e54a1e29.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S10ad210ec5ad4853aa9c1238585cd412j.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se94f833d247e412bb65ade9e7e29c15cc.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S52b3b7e5f91b4100afb7016711954b7bo.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se4b3935629054900b7db6475b32e8cc03.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09a10450fa354c2f9780549d3b2611f9i.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4d420d888d9641b1ab910ebcc4d74ad65.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8f77bab79efd4ef0a16632302a07caf5Z.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8ab16059284e4839b632d138f8cdc7d43.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6fc0b04a9ec7401696ca210e00972a63X.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"><br></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000611,
+      "attr_value_id": 202905806,
+      "attr_name": "Motor",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 400083601,
+      "attr_value_id": 1954480462,
+      "attr_name": "Wireless Support",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103728297,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "March Magic Pocket Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817906163298367574",
+  "_trace_id_": "2140d36117906163298354017e10cf"
+ }
+}

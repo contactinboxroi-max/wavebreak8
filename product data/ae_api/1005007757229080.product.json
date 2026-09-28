@@ -1,0 +1,289 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:200002572#white3pcs-withremote",
+      "offer_sale_price": "13.32",
+      "sku_id": "12000042102311647",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.19",
+      "offer_bulk_sale_price": "13.32",
+      "sku_available_stock": 10,
+      "id": "136:200002572#white3pcs-withremote",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "changeable",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb4c3194715c24551b407204f1919b293n.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "white3pcs-withremote",
+         "property_value_id": 200002572,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:200003939#white-3pcs-no remote",
+      "offer_sale_price": "10.74",
+      "sku_id": "12000042102311646",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.57",
+      "offer_bulk_sale_price": "10.74",
+      "sku_available_stock": 19,
+      "id": "136:200003939#white-3pcs-no remote",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Cold White",
+         "sku_image": "https://ae01.alicdn.com/kf/S2e3c606e9e1c415eaeb77cd5a5465045c.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "white-3pcs-no remote",
+         "property_value_id": 200003939,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:10#gray3pcs-withremote",
+      "offer_sale_price": "12.21",
+      "sku_id": "12000042102311649",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "35.91",
+      "offer_bulk_sale_price": "12.21",
+      "sku_available_stock": 3,
+      "id": "136:10#gray3pcs-withremote",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Se9089252daa24996b59688b14486c596U.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "gray3pcs-withremote",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:200002573#beige3pcs-withremote",
+      "offer_sale_price": "13.09",
+      "sku_id": "12000042102311648",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "38.51",
+      "offer_bulk_sale_price": "13.09",
+      "sku_available_stock": 466,
+      "id": "136:200002573#beige3pcs-withremote",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "RGB",
+         "sku_image": "https://ae01.alicdn.com/kf/S142ed6da601b43228c70115fb013bbaeN.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "beige3pcs-withremote",
+         "property_value_id": 200002573,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S18a3caf0d575403abcb222c84151a46eP.jpg",
+       "ali_member_id": 2684307162,
+       "media_id": 5000253662304,
+       "media_url": "https://video.aliexpress-media.com/play/5000253662304.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S996c4ccd5dbb4499a45251ec7a609e9a8.jpg;https://ae01.alicdn.com/kf/Sb25bec198e8b4c5e937a642df3a4480fH.jpg;https://ae01.alicdn.com/kf/S840bf4a917bf42c0b5870e58a18f11a0a.jpg;https://ae01.alicdn.com/kf/Se5a70227867a4148ad9f86f969ba84b9I.jpg;https://ae01.alicdn.com/kf/S9c339b3668904d8ea345a35ec60e57c3T.jpg;https://ae01.alicdn.com/kf/S64c7db486e24489c98275adb7558c351v.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 9,
+    "package_length": 22,
+    "gross_weight": "0.419",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007757229080,
+    "sub_product_id": "{\"US\":3256807570914328}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2764\u2764Warm reminder:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.There might be a bit color distortions due to different computer resolutions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Please allow 1-2cm measuring deviation due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.This product requires batteries. Batteries are not included when purchased. Please purchase them yourself.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2605Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Realistic Flameless Candles\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Acrylic Candle Shell + 3D flame, flickering softly and giving these battery candles a warm yellow and blue glow, creating a cozy feeling, which is perfect for home, festival decorations,and gifts.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Perfect Indoor Decoration\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"These LED candles will be the ideal decoration for Christmas, Home decorations, Bars, hotels, Parties, Holidays, Weddings, or other occasions. Set them into wall sconces, lanterns, fireplace, tables, or candle holders, the candles will convincingly impress you and your friends.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Remote Control\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The smart 10-key remote control makes the operation more convenient and flexible: adjust the brightness, the light modes and set the timer freely within 50 feet\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Timer Function\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Remote ControlSet a 2H/4H/6H/8H timers will save your trouble to turn the electric candles on/off because they will come back on automatically at the same time every day.Also, you can adjust the light modes(flicker/steady glow) and brightness level as you want\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Energy sacing\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"These impressive candles require batteries(not included) per candle, that are expected to last for about 150 hours, while the lifetime of the led lamps is up to 50,000 hours. Unlike real candles, these flameless pillar candles are made to last; you buy them once, you have them forever!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Safe & No Mess\u3011\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"You can put these LED fake candles anywhere without worrying about kids or pets knocking them over, nearby objects catching on fire, or a breeze blowing them out.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2605Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Plastic\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Colour: Grey/White/Beige\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Use:Parties/wedding/birthday party/Thanksgiving Day Valentine's day\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Plastic + electronic components\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"7.5*10cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"7.5*12.5cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"7.5*15cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2/3PCS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S16058ba50f8a4139a482d3511a4603ff6.jpg\",\"style\":{\"width\":790,\"height\":3200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S18a0d0b4c6ee4dc1bb037731841ffa20t.jpg\",\"style\":{\"width\":790,\"height\":3200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S388d341a71234254a38c391783885536l.jpg\",\"style\":{\"width\":790,\"height\":3200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S54842b6a642c48bf87709f6533d516afI.jpg\",\"style\":{\"width\":1080,\"height\":1440}}}]}",
+    "subject": "Led Electronic Candles Light Flameless Remote Timer Flickering Lamp Clear Acrylic Glass Battery Powered Wedding Party Christmas",
+    "evaluation_count": "351",
+    "sales_count": "700+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003681,
+    "product_id": 1005007757229080,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:30pt\"><span style=\"font-family:Calibri\">\u2764\u2764Warm reminder:</span></span><br/><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:12pt;font-family:arial, helvetica, sans-serif\">1.There might be a bit color distortions due to different computer resolutions.<br/>2.Please allow 1-2cm measuring deviation due to manual measurement.<br/>3.This product requires batteries. Batteries are not included when purchased. Please purchase them yourself.</span></span></p><p><span style=\"font-size:30pt\"><span style=\"font-family:Calibri\">\u2605Features:</span></span><br/><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:12pt;font-family:arial, helvetica, sans-serif\">\u3010Realistic Flameless Candles\u3011<br/>Acrylic Candle Shell + 3D flame, flickering softly and giving these battery candles a warm yellow and blue glow, creating a cozy feeling, which is perfect for home, festival decorations,and gifts.<br/>\u3010Perfect Indoor Decoration\u3011<br/>These LED candles will be the ideal decoration for Christmas, Home decorations, Bars, hotels, Parties, Holidays, Weddings, or other occasions. Set them into wall sconces, lanterns, fireplace, tables, or candle holders, the candles will convincingly impress you and your friends.<br/>\u3010Remote Control\u3011<br/>The smart 10-key remote control makes the operation more convenient and flexible: adjust the brightness, the light modes and set the timer freely within 50 feet<br/>\u3010Timer Function\u3011<br/>Remote ControlSet a 2H/4H/6H/8H timers will save your trouble to turn the electric candles on/off because they will come back on automatically at the same time every day.Also, you can adjust the light modes(flicker/steady glow) and brightness level as you want<br/>\u3010Energy sacing\u3011<br/>These impressive candles require batteries(not included) per candle, that are expected to last for about 150 hours, while the lifetime of the led lamps is up to 50,000 hours. Unlike real candles, these flameless pillar candles are made to last; you buy them once, you have them forever!<br/>\u3010Safe &amp; No Mess\u3011<br/>You can put these LED fake candles anywhere without worrying about kids or pets knocking them over, nearby objects catching on fire, or a breeze blowing them out.</span></span></p><p><span style=\"font-size:30pt\"><span style=\"font-family:Calibri\">\u2605Description:</span></span><br/><span style=\"font-size:10.5pt;font-family:arial, helvetica, sans-serif\"><span style=\"font-family:arial, helvetica, sans-serif\">Material: Plastic<br/>Colour: Grey/White/Beige<br/>Use:Parties/wedding/birthday party/Thanksgiving Day Valentine&#x27;s day<br/>Material: Plastic + electronic components<br/>Size:<br/>7.5*10cm<br/>7.5*12.5cm<br/>7.5*15cm<br/><br/><br/><br/></span></span><span style=\"font-size:10.5pt;font-family:arial, helvetica, sans-serif\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:22px\"><strong>2/3PCS</strong></span></span></span><br/><br/><img style=\"width:790px\" width=\"790px\" src=\"https://ae01.alicdn.com/kf/S16058ba50f8a4139a482d3511a4603ff6.jpg\" slate-data-type=\"image\"/><img style=\"width:790px\" width=\"790px\" src=\"https://ae01.alicdn.com/kf/S18a0d0b4c6ee4dc1bb037731841ffa20t.jpg\" slate-data-type=\"image\"/><img style=\"width:790px\" width=\"790px\" src=\"https://ae01.alicdn.com/kf/S388d341a71234254a38c391783885536l.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:790px\" width=\"790px\" src=\"https://ae01.alicdn.com/kf/S54842b6a642c48bf87709f6533d516afI.jpg\" slate-data-type=\"image\"/></p><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 22808576925,
+      "attr_name": "Brand Name",
+      "attr_value": "VENUSWING"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204835,
+      "attr_name": "Luminous Flux",
+      "attr_value": "249-2000"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 349906,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 796,
+      "attr_name": "Power Source",
+      "attr_value": "DRY BATTERY"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349906,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351628,
+      "attr_name": "Certification",
+      "attr_value": "RoHS"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 100006095,
+      "attr_name": "Material",
+      "attr_value": "Acryl"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "LED Candle Light",
+      "attr_value": "Electronic Candle Light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Flickering light",
+      "attr_value": "Fake Tealight"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Remote Control light",
+      "attr_value": "Timer light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Christmas Decor",
+      "attr_value": "Party Decor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Home Decor",
+      "attr_value": "Wedding Decor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Acrylic Glass light",
+      "attr_value": "Flickering Lamp"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Battery Powered light",
+      "attr_value": "Clear Glass Flameless Candles"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "3Pcs/Set LED Flameless Electronic Candle",
+      "attr_value": "Candle Decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103711538,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "VENUSWING Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17906147198897985",
+  "_trace_id_": "0b8ded7b17906147198876216e0ed2"
+ }
+}

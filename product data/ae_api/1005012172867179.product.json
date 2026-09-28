@@ -1,0 +1,174 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#1Pc",
+      "offer_sale_price": "0.62",
+      "sku_id": "12000057680567586",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060342363019,
+      "sku_price": "1.25",
+      "offer_bulk_sale_price": "0.62",
+      "sku_available_stock": 34,
+      "id": "14:10#1Pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S107703904c6a4541bebfc6da02ef7c10U.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1Pc",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#5Pcs",
+      "offer_sale_price": "1.98",
+      "sku_id": "12000057680567584",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060342363020,
+      "sku_price": "3.96",
+      "offer_bulk_sale_price": "1.98",
+      "sku_available_stock": 2,
+      "id": "14:29#5Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S8f9399a38b494955bf8776c9639e9952x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5Pcs",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#10Pcs",
+      "offer_sale_price": "7.61",
+      "sku_id": "12000057680567585",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000060342363021,
+      "sku_price": "15.23",
+      "offer_bulk_sale_price": "7.61",
+      "sku_available_stock": 0,
+      "id": "14:173#10Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb65ac9c7e5424f0c8ce51c9c5b065824v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10Pcs",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000616200003.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000616200003,
+       "media_url": "https://video.aliexpress-media.com/play/5000616200003.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S161afd2eb59348d1ad300b798b528705K.jpg;https://ae01.alicdn.com/kf/Sa8c2de46cd184f46b7160fd59f30c789q.jpg;https://ae01.alicdn.com/kf/Sb23a3d937d2d46b499e976aeed04c541y.jpg;https://ae01.alicdn.com/kf/S83e0897aefe148df9e57b082c0b7ccdb1.jpg;https://ae01.alicdn.com/kf/Scb2aea9a9c0e42d6bcd5032cc838a0caZ.jpg;https://ae01.alicdn.com/kf/S0e9d18df4ff140a0a5a17fd469679241r.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 1,
+    "package_length": 8,
+    "gross_weight": "0.016",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012172867179,
+    "sub_product_id": "{\"US\":3256811986552427}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Soft Plastic Material\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Made from soft plastic, this tape measure is gentle on fabrics while ensuring durability.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Multipurpose Tool\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Ideal for quilting, tailoring, and general sewing, this tape measure is a versatile addition to any crafter's toolkit.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Random Color Design\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Each tape measure comes in a random color, adding a fun and unpredictable element to your sewing kit.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile Quantity Options\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Choose from 1, 5, or 10pcs sets to suit your sewing needs, offering flexibility and value.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Convenient Length\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"The 150cm/60\\\" ruler provides ample measurement range for various sewing projects.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se1a14db94e554d8ba522bdc3b88c8fab8.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2ba77200cbd94a948c138d6358a87368h.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8dfcf00d84b545f5be6ed5ae9f463853h.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S58a6700ca244470a98dcc113a1babd5fM.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc5b4a22cbd74508a7654833e306b312o.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S190322b071c84762bdbf534bb8a42e63p.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07a16e7ec8004c3b8837ed5ea7c7c2a2D.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S061d8032b05e40ef902e40b15ec8a7d3I.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S629037e1b9eb46f49b327ad103178cc6Y.jpg\",\"style\":{\"width\":900,\"height\":900}}}]}",
+    "subject": "1/5/10Pcs 150cm/60-Inch Soft Body Measuring Ruler Tailor Tape Measure Centimeter Meter Sewing Measuring Tape in Random Colors",
+    "evaluation_count": "801",
+    "sales_count": "5000+",
+    "sl_related_product_id": 1005013149860999,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 202184222,
+    "product_id": 1005012172867179,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><strong>Soft Plastic Material</strong></p><p>Made from soft plastic, this tape measure is gentle on fabrics while ensuring durability.</p><p><strong>Multipurpose Tool</strong></p><p>Ideal for quilting, tailoring, and general sewing, this tape measure is a versatile addition to any crafter's toolkit.</p><p><strong>Random Color Design</strong></p><p>Each tape measure comes in a random color, adding a fun and unpredictable element to your sewing kit.</p><p><strong>Versatile Quantity Options</strong></p><p>Choose from 1, 5, or 10pcs sets to suit your sewing needs, offering flexibility and value.</p><p><strong>Convenient Length</strong></p><p>The 150cm/60\" ruler provides ample measurement range for various sewing projects.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se1a14db94e554d8ba522bdc3b88c8fab8.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2ba77200cbd94a948c138d6358a87368h.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8dfcf00d84b545f5be6ed5ae9f463853h.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S58a6700ca244470a98dcc113a1babd5fM.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc5b4a22cbd74508a7654833e306b312o.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S190322b071c84762bdbf534bb8a42e63p.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07a16e7ec8004c3b8837ed5ea7c7c2a2D.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S061d8032b05e40ef902e40b15ec8a7d3I.jpg\" slate-data-type=\"image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S629037e1b9eb46f49b327ad103178cc6Y.jpg\" slate-data-type=\"image\"></p><br><br></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Quantity",
+      "attr_value": "1/5/10Pcs"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917906169176286357",
+  "_trace_id_": "2141149b17906169176271418e0d53"
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#E",
+      "offer_sale_price": "2.32",
+      "sku_id": "12000057597873968",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.83",
+      "offer_bulk_sale_price": "2.32",
+      "sku_available_stock": 32,
+      "id": "14:10#E",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/See045165b9f14417bbe8a3d302d149a28.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "E",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350686#A",
+      "offer_sale_price": "8.42",
+      "sku_id": "12000057597873964",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.53",
+      "offer_bulk_sale_price": "8.42",
+      "sku_available_stock": 21,
+      "id": "14:350686#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S368c7d07687540e3820038b7cf0626e0n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#B",
+      "offer_sale_price": "8.35",
+      "sku_id": "12000057597873965",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.40",
+      "offer_bulk_sale_price": "8.35",
+      "sku_available_stock": 15,
+      "id": "14:350850#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S6a312821fb49461c875f98ababca4c0aS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#C",
+      "offer_sale_price": "10.65",
+      "sku_id": "12000057597873966",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.18",
+      "offer_bulk_sale_price": "10.65",
+      "sku_available_stock": 15,
+      "id": "14:350852#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S87d5a173fa064425a923a4add01c1cf5D.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853#D",
+      "offer_sale_price": "10.60",
+      "sku_id": "12000057597873967",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.08",
+      "offer_bulk_sale_price": "10.60",
+      "sku_available_stock": 37,
+      "id": "14:350853#D",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S56b8bcd27ecc42d8b7a05ab4fae77086V.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "D",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sbd26fc3038ec458d86ab118bb43ddb00B.jpg;https://ae01.alicdn.com/kf/S950fe7303c8548439af1bbe603a457cdr.jpg;https://ae01.alicdn.com/kf/S7791a4eeca4848f7a2a8f46a3ce58101w.jpg;https://ae01.alicdn.com/kf/S10eac5f7cf494774ac3a8a58918dcd03i.jpg;https://ae01.alicdn.com/kf/S30adb3e30f7a4f35925a2d7661488bfaJ.jpg;https://ae01.alicdn.com/kf/S146279b727e044a187bd89d336a9f918p.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 1,
+    "package_length": 18,
+    "gross_weight": "0.032",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012136317257,
+    "sub_product_id": "{\"US\":3256811950002505}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07c69acbb50b458a806c8cf864347535P.jpg\",\"style\":{\"width\":790,\"height\":1448}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se17883f077f1426793266b501d2b01b1a.jpg\",\"style\":{\"width\":790,\"height\":1090}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S42b03ab4c61c43f6a17925708c1aab7d3.jpg\",\"style\":{\"width\":790,\"height\":1522}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se9ee80afba2f44a795586a669b3001adg.jpg\",\"style\":{\"width\":790,\"height\":1393}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S63c37ac572ea4b2e8baec305d2fb3903C.jpg\",\"style\":{\"width\":790,\"height\":1439}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S46691b26fd1e47e38423e46a04a2059bT.jpg\",\"style\":{\"width\":790,\"height\":1396}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9c48c15d2be844b29927f69405e1d14dU.jpg\",\"style\":{\"width\":790,\"height\":1397}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc099447023054ec5b329b030f1d47481c.jpg\",\"style\":{\"width\":790,\"height\":1495}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3da1fa2f6f749fba975b6b54f99e0c7U.jpg\",\"style\":{\"width\":790,\"height\":1441}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8ecefb6e0bbd47079b5e9b2dc44215310.jpg\",\"style\":{\"width\":790,\"height\":1738}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb0c9874ee8b49efb2ae1c82d7b2c67es.jpg\",\"style\":{\"width\":790,\"height\":1396}}}]}",
+    "subject": "Portable Chainsaw Chain Sharpening Jig, Aluminum Alloy Hand Chain Saw Sharpener, for All Kinds of Chain Saws/Electric Saws",
+    "evaluation_count": "18",
+    "sales_count": "116",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 4204,
+    "product_id": 1005012136317257,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07c69acbb50b458a806c8cf864347535P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se17883f077f1426793266b501d2b01b1a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S42b03ab4c61c43f6a17925708c1aab7d3.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9ee80afba2f44a795586a669b3001adg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S63c37ac572ea4b2e8baec305d2fb3903C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S46691b26fd1e47e38423e46a04a2059bT.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9c48c15d2be844b29927f69405e1d14dU.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc099447023054ec5b329b030f1d47481c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3da1fa2f6f749fba975b6b54f99e0c7U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8ecefb6e0bbd47079b5e9b2dc44215310.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb0c9874ee8b49efb2ae1c82d7b2c67es.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 1981803611,
+      "attr_name": "Type",
+      "attr_value": "Special Grinding Tools"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 100016875,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Metalworking"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352913,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Portable Chainsaw Chain Sharpening Jig"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104783572,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Newshark Hand Tools Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717906154068952582",
+  "_trace_id_": "2151fca717906154068947578e0faf"
+ }
+}

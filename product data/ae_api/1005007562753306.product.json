@@ -1,0 +1,165 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "6.38",
+      "sku_id": "12000041306351563",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.01",
+      "offer_bulk_sale_price": "6.38",
+      "sku_available_stock": 23,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S903c7e49e5c546c69b46237279595871H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#White",
+      "offer_sale_price": "6.30",
+      "sku_id": "12000041306351562",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.86",
+      "offer_bulk_sale_price": "6.30",
+      "sku_available_stock": 84,
+      "id": "14:29#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbd59d68e20d54f9a87435e25295d02e0S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S192c5b4187314c14893f1dca7a0ad99dn.jpg",
+       "ali_member_id": 2682360036,
+       "media_id": 4000223350487,
+       "media_url": "https://video.aliexpress-media.com/play/4000223350487.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbd59d68e20d54f9a87435e25295d02e0S.jpg;https://ae01.alicdn.com/kf/Sc2305ee40e9240fbba28bfc8f8dfb1a5b.jpg;https://ae01.alicdn.com/kf/Sba60549fca2a41ba8980b71e3f2edf42L.jpg;https://ae01.alicdn.com/kf/S461fc9b8bbb945589ba69bdb12638ee8w.jpg;https://ae01.alicdn.com/kf/Sbed4acfd26804512a4a826fa32afd854K.jpg;https://ae01.alicdn.com/kf/S8c42b2d0cf6a4d4aa6dd3ea29a0bed49S.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 2,
+    "package_length": 25,
+    "gross_weight": "0.220",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007562753306,
+    "sub_product_id": "{\"US\":3256807376438554}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"[Laptop Stand-6-Level Adjustment]You can adjust the comfortable height and angle, ergonomically designed, easy for viewing and typing, while correcting your sitting posture, effectively improving the troubles of neck fatigue or back pain\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Material-Aluminum Alloy]The portable laptop stand is high-grade Silvery and made of high-quality thickened aluminum alloy, so it is lightweight and the stand is strong and stable, and can support the weight of the computer more firmly\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Anti-Slip Rubber Pads]The travel laptop stand slides down, and the four counter-slip rubber pads on the bottom of the stand can more effectively prevent your computer from slipping when you use the folding laptop stand. Rubber pads on the stand better Safeguard your computer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Laptop Stand-Ventilation and Heat Dissipation]The bottom of the laptop stand for desk is made of aluminum alloy has a hollow design, and the bottom open ventilation design ensures better heat dissipation of the computer, cools the laptop, prevents the computer from overheating, and greatly increases the service life of the laptop\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Compatible with Laptops of Various Sizes]The computer stand for laptop is suitable for all laptops from 8 to 16 inches, easy to store and takes up little space; easy to carry, you can put the aluminum laptop stand in your backpack or bag\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7f2bfbf2e24e4340bd5f3187bcd97efaA.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S459218c048334684bae810b7f3447910L.jpg\",\"style\":{\"width\":970,\"height\":600}}}]}",
+    "subject": "Adjustable Aluminum Laptop Stand - 6-Level Height, Foldable & Portable Design For 8-16\u201d Laptops, Enhanced Ventilation & Heat",
+    "evaluation_count": "2749",
+    "sales_count": "5000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003384,
+    "product_id": 1005007562753306,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>[Laptop Stand-6-Level Adjustment]You can adjust the comfortable height and angle, ergonomically designed, easy for viewing and typing, while correcting your sitting posture, effectively improving the troubles of neck fatigue or back pain</p><p>[Material-Aluminum Alloy]The portable laptop stand is high-grade Silvery and made of high-quality thickened aluminum alloy, so it is lightweight and the stand is strong and stable, and can support the weight of the computer more firmly</p><p>[Anti-Slip Rubber Pads]The travel laptop stand slides down, and the four counter-slip rubber pads on the bottom of the stand can more effectively prevent your computer from slipping when you use the folding laptop stand. Rubber pads on the stand better Safeguard your computer</p><p>[Laptop Stand-Ventilation and Heat Dissipation]The bottom of the laptop stand for desk is made of aluminum alloy has a hollow design, and the bottom open ventilation design ensures better heat dissipation of the computer, cools the laptop, prevents the computer from overheating, and greatly increases the service life of the laptop</p><p>[Compatible with Laptops of Various Sizes]The computer stand for laptop is suitable for all laptops from 8 to 16 inches, easy to store and takes up little space; easy to carry, you can put the aluminum laptop stand in your backpack or bag</p><div><br/><img src=\"https://ae01.alicdn.com/kf/S7f2bfbf2e24e4340bd5f3187bcd97efaA.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S459218c048334684bae810b7f3447910L.jpg\" slate-data-type=\"image\"/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 11791610767,
+      "attr_name": "Brand Name",
+      "attr_value": "DUTRIEUX"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 732,
+      "attr_name": "Material",
+      "attr_value": "Aluminum alloy"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 577,
+      "attr_value_id": 704,
+      "attr_name": "Application",
+      "attr_value": "Laptop"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Aluminum Alloy"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item ID",
+      "attr_value": "AW221604"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103743678,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Jeffrey Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517906141885462337",
+  "_trace_id_": "2140f89017906141885444723e0eef"
+ }
+}

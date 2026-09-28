@@ -1,0 +1,146 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "7.35",
+      "sku_id": "12000039955484835",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.01",
+      "offer_bulk_sale_price": "7.35",
+      "sku_available_stock": 7,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sda3c7ee39d674e52a8f08c78ad94ff60k.jpg;https://ae01.alicdn.com/kf/S927f9e62bff8436fbc0e9574c59b8d59R.jpg;https://ae01.alicdn.com/kf/Sd6adc0aa82b84c6f883750f8e62333d4v.jpg;https://ae01.alicdn.com/kf/Sdd6741e653fc4cdcbcb1d1b73999b345S.jpg;https://ae01.alicdn.com/kf/S61cc2d1d443a4ccd9f0633f1f90f2eefo.jpg;https://ae01.alicdn.com/kf/S17dee43d2c764625a77cdf64a329ca058.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 7,
+    "package_length": 15,
+    "gross_weight": "0.253",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007253086430,
+    "sub_product_id": "{\"US\":3256807066771678}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1RrMLbpyZBuNjt_jJq6zDlXXaN.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Fit all drill chucks, you can get a pump with a electric drill.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Exquisite workmanship, small size, light weight, convenient installation.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High flow, stable performance and high efficiency.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fit all drill chucks, you can get a pump with a electric drill.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fine quality but inexpensive.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: black\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: plastic\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Pump shank: 8mm round shank\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Self-priming: 3.0 meters\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package size: 106 * 74 * 80mm / 4.2 * 2.9 * 3.1in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package weight: 252g / 8.9ounce\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * Water Pump\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB18Q2Vir3nBKNjSZFMq6yUSFXas.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S927f9e62bff8436fbc0e9574c59b8d59R.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd6adc0aa82b84c6f883750f8e62333d4v.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2375d5aef790400aa2dd143cc8111fd65.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdd6741e653fc4cdcbcb1d1b73999b345S.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4f1eb10ac15d4652abcc525b76e34e662.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S61cc2d1d443a4ccd9f0633f1f90f2eefo.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saffa39eb5b3944c1be9ea09eaa916b64x.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S17dee43d2c764625a77cdf64a329ca058.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S783f66e6035147e7bce93a3120c8f06c1.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb7106da71f75495b8fbaabc3d3ee8634P.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se7d13b4468ff4463b22f2870c374c051U.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1KpYOirZnBKNjSZFhq6A.oXXak.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Shipping:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.We guarantee to ship goods out within 24-72 hour after payment confirmation except holiday.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.We ship by China post,HKpost EMS,DHL,Fedex,according to your choice when placing orders .\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.If you didn't receive the item after 45 days,please feel free to contact us.We will make all our effort to resolve the problem.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.We are not responsible for delays causedby the customs,Import duties,taxes or other customscharges.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Warranty:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.All items have 1 year guarantee.IF your purchase do not meet merchantable quality, fitness for purpose or match the description, We can make sure your issues are resolved .\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.For wrongly-shipped items, Please contact us in 48 hours after delivery.We will arrange to deliver the correct items or return all your payment.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.For defective or faulty products,please take photos or videos,we would resend or refund after confirmation.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB10yhqyh9YBuNjy0Ffq6xIsVXa2.jpg\",\"style\":{}}}]}",
+    "subject": "Portable Electric Drill Pump Self Priming Transfer Pumps Oil Fluid Water Pump Suit for All Drill Chucks",
+    "evaluation_count": "46",
+    "sales_count": "417",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 4104,
+    "product_id": 1005007253086430,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\u00a0</div><div style=\"font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:150%\"><p style=\"margin-bottom:6px;margin-top:6px\"><img width=\"960\" height=\"25\" src=\"http://ae01.alicdn.com/kf/HTB1RrMLbpyZBuNjt_jJq6zDlXXaN.jpg\" slate-data-type=\"image\"/></p><div><br/></div><p>Fit all drill chucks, you can get a pump with a electric drill.</p><p><strong>Features:</strong><br/>Exquisite workmanship, small size, light weight, convenient installation.<br/>High flow, stable performance and high efficiency.<br/>Fit all drill chucks, you can get a pump with a electric drill.<br/>Fine quality but inexpensive.</p><p><strong>Specifications:</strong><br/>Color: black<br/>Material: plastic<br/>Pump shank: 8mm round shank<br/>Self-priming: 3.0 meters<br/>Package size: 106 * 74 * 80mm / 4.2 * 2.9 * 3.1in<br/>Package weight: 252g / 8.9ounce</p><p><strong>Package list:</strong><br/>1 * Water Pump</p><div><br/></div><p style=\"margin-bottom:6px;margin-top:6px\"><img width=\"960\" height=\"25\" src=\"http://ae01.alicdn.com/kf/HTB18Q2Vir3nBKNjSZFMq6yUSFXas.jpg\" slate-data-type=\"image\"/></p><p><br/><img src=\"https://ae01.alicdn.com/kf/S927f9e62bff8436fbc0e9574c59b8d59R.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sd6adc0aa82b84c6f883750f8e62333d4v.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S2375d5aef790400aa2dd143cc8111fd65.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sdd6741e653fc4cdcbcb1d1b73999b345S.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S4f1eb10ac15d4652abcc525b76e34e662.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S61cc2d1d443a4ccd9f0633f1f90f2eefo.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Saffa39eb5b3944c1be9ea09eaa916b64x.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S17dee43d2c764625a77cdf64a329ca058.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S783f66e6035147e7bce93a3120c8f06c1.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sb7106da71f75495b8fbaabc3d3ee8634P.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Se7d13b4468ff4463b22f2870c374c051U.jpg\" slate-data-type=\"image\"/></p><div style=\"margin-bottom:6px;margin-top:6px\"><img width=\"960\" height=\"25\" src=\"http://ae01.alicdn.com/kf/HTB1KpYOirZnBKNjSZFhq6A.oXXak.jpg\" slate-data-type=\"image\"/></div><p class=\"STYLE1\"><u>Shipping:</u></p><p>1.We guarantee to ship goods out within 24-72 hour after payment confirmation except holiday.<br/>2.We ship by China post,HKpost EMS,DHL,Fedex,according to your choice when placing orders .<br/>3.If you didn&#x27;t receive the item after 45 days,please feel free to contact us.We will make all our effort to resolve the problem.<br/>4.We are not responsible for delays causedby the customs,Import duties,taxes or other customscharges.</p><p class=\"STYLE1\"><u>Warranty:</u></p><p>1.All items have 1 year guarantee.IF your purchase do not meet merchantable quality, fitness for purpose or match the description, We can make sure your issues are resolved .<br/>2.For wrongly-shipped items, Please contact us in 48 hours after delivery.We will arrange to deliver the correct items or return all your payment.<br/>3.For defective or faulty products,please take photos or videos,we would resend or refund after confirmation.</p><p style=\"margin-top:6px\"><img width=\"960\" height=\"1606\" src=\"http://ae01.alicdn.com/kf/HTB10yhqyh9YBuNjy0Ffq6xIsVXa2.jpg\" slate-data-type=\"image\"/></p></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 119,
+      "attr_value_id": 2219,
+      "attr_name": "Structure",
+      "attr_value": "Gear Pump"
+     },
+     {
+      "attr_name_id": 1124,
+      "attr_value_id": 2259,
+      "attr_name": "Power Source",
+      "attr_value": "Manual"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 1,
+      "attr_name": "Origin",
+      "attr_value": "China Mainland"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Electric Drill Pump"
+     },
+     {
+      "attr_name_id": 19261,
+      "attr_value_id": 213,
+      "attr_name": "Power (W)",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": 295,
+      "attr_value_id": 670,
+      "attr_name": "Standard or Nonstandard",
+      "attr_value": "Standard"
+     },
+     {
+      "attr_name_id": 296,
+      "attr_value_id": 353035,
+      "attr_name": "Fuel",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102938035,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Weytoll Tools Choice Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217906171779945983",
+  "_trace_id_": "2140d36117906171779931280e0e9e"
+ }
+}

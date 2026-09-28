@@ -1,0 +1,230 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:193#Black",
+      "offer_sale_price": "4.10",
+      "sku_id": "12000049847429652",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.54",
+      "offer_bulk_sale_price": "4.10",
+      "sku_available_stock": 5,
+      "id": "200000182:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Se0aef8b356544625ae3ff58313b79312Z.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:29#Grey",
+      "offer_sale_price": "4.28",
+      "sku_id": "12000049847429653",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.56",
+      "offer_bulk_sale_price": "4.28",
+      "sku_available_stock": 0,
+      "id": "200000182:29#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd8292d1964cc49fa815d1bb87b5217493.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 29,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:691#Beige",
+      "offer_sale_price": "3.98",
+      "sku_id": "12000049847429654",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.46",
+      "offer_bulk_sale_price": "3.98",
+      "sku_available_stock": 6,
+      "id": "200000182:691#Beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S3f198ae7eb2a44aba39fcc3517c3d0ebJ.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Beige",
+         "property_value_id": 691,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S791e7231eb1a43e8be672772bc4ac3ffe.jpg",
+       "ali_member_id": 6001421020,
+       "media_id": 5000280264861,
+       "media_url": "https://video.aliexpress-media.com/play/5000280264861.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sd34bf508a8bf4211b47d31e2b51a1ae0C.jpg;https://ae01.alicdn.com/kf/Scafdff5ea21c42cdb55f733484aa62e3c.jpg;https://ae01.alicdn.com/kf/Sdfe6a60c4f64453095d2ef716e10c1c0j.jpg;https://ae01.alicdn.com/kf/S96990ec8a1704905b078036535ce37c4B.jpg;https://ae01.alicdn.com/kf/S5314728d6f87434b8de360700b0d178ed.jpg;https://ae01.alicdn.com/kf/Sce19f9487d354d6fa821b37043df7b760.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 3,
+    "package_length": 12,
+    "gross_weight": "0.059",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009681439758,
+    "sub_product_id": "{\"US\":3256809495125006}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product size:12X9X3cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package size:13X13cm(oppBag packaging)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Heavy\u00a0\u00a0\u00a0Quantity: approx60About grams\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color Color: black/Grey/Off-white/Light brown/Wine red/Orange\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4956b5b5c47f433eb4fab6adbed557adz.jpg\",\"style\":{\"width\":790,\"height\":1106},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2965ccbb577d4cafb10272910f7f7508r.jpg\",\"style\":{\"width\":790,\"height\":1017},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf52312269db3459e83105f89902b7d5dw.jpg\",\"style\":{\"width\":790,\"height\":1033},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb5318f47d175414195a43d0dc226a2524.jpg\",\"style\":{\"width\":790,\"height\":1104},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc591a92b5aa947daba9c04dab1ab85d0f.jpg\",\"style\":{\"width\":790,\"height\":1317},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa6a76c044a8b41518efdb35561abe1faC.jpg\",\"style\":{\"width\":790,\"height\":1449},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S52f703a0ff4e4181ac442b72b87087e5L.jpg\",\"style\":{\"width\":790,\"height\":1117},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4a4596c2c9754eb48be938f04d0461abV.jpg\",\"style\":{\"width\":790,\"height\":1242},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc0861db5887c483eb3af29d868c56effm.jpg\",\"style\":{\"width\":790,\"height\":869},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S82932719782346ba936c03be87c7d204B.jpg\",\"style\":{\"width\":790,\"height\":622},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9eaa1504c15140189a70b88969840e49r.jpg\",\"style\":{\"width\":790,\"height\":618},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb366b6d278344bc3b5a0d56c286cf6f4a.jpg\",\"style\":{\"width\":790,\"height\":679},\"targetUrl\":\"\"}}]}",
+    "subject": "Magnetic Car Sunglasses Holder Sun Visor Glasses Clip PU Eyeglasses Hanger Portable Ticket Card Clip Auto Accessories",
+    "evaluation_count": "577",
+    "sales_count": "2000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000492,
+    "product_id": 1005009681439758,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"></div><div style=\"width:790px\"><div style=\"font-family:ali-webfont;font-size:0px;white-space:break-spaces;padding:10px;padding-bottom:10px;padding-top:10px;padding-left:10px;padding-right:10px;width:395px;box-sizing:border-box\" class=\"rich-text-component\"><div><br/><br/><br/></div><p><span style=\"font-size:20px\"><strong>Product size:12X9X3cm</strong></span></p><p><span style=\"font-size:20px\"><strong>Package size:13X13cm(oppBag packaging)</strong></span></p><p><span style=\"font-size:20px\"><strong>Heavy\u00a0\u00a0\u00a0Quantity: approx60About grams</strong></span></p><div><br/></div><p><span style=\"font-size:20px\"><strong>Color Color: black/Grey/Off-white/Light brown/Wine red/Orange</strong></span></p><div><br/><br/></div></div><div><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S4956b5b5c47f433eb4fab6adbed557adz.jpg\" useMap=\"#_sdmap_3\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S2965ccbb577d4cafb10272910f7f7508r.jpg\" useMap=\"#_sdmap_5\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sf52312269db3459e83105f89902b7d5dw.jpg\" useMap=\"#_sdmap_6\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sb5318f47d175414195a43d0dc226a2524.jpg\" useMap=\"#_sdmap_7\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sc591a92b5aa947daba9c04dab1ab85d0f.jpg\" useMap=\"#_sdmap_8\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sa6a76c044a8b41518efdb35561abe1faC.jpg\" useMap=\"#_sdmap_9\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S52f703a0ff4e4181ac442b72b87087e5L.jpg\" useMap=\"#_sdmap_10\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S4a4596c2c9754eb48be938f04d0461abV.jpg\" useMap=\"#_sdmap_11\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sc0861db5887c483eb3af29d868c56effm.jpg\" useMap=\"#_sdmap_12\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S82932719782346ba936c03be87c7d204B.jpg\" useMap=\"#_sdmap_13\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S9eaa1504c15140189a70b88969840e49r.jpg\" useMap=\"#_sdmap_14\" slate-data-type=\"image\"/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sb366b6d278344bc3b5a0d56c286cf6f4a.jpg\" useMap=\"#_sdmap_15\" slate-data-type=\"image\"/></div></div><div><br/></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000647,
+      "attr_name": "Item Type",
+      "attr_value": "Glasses case"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": 1981797879,
+      "attr_name": "Special Features",
+      "attr_value": "Rust-proof"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": 144359765,
+      "attr_name": "Special Features",
+      "attr_value": "Stretchable"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": 1602,
+      "attr_name": "Special Features",
+      "attr_value": "Foldable"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": 32455562043,
+      "attr_name": "Special Features",
+      "attr_value": "Lightweight"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": 23313064664,
+      "attr_name": "Special Features",
+      "attr_value": "light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Rust-proof,Foldable,Stretchable,Lightweight,light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item Type",
+      "attr_value": "Glasses case"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "12*9*3cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function",
+      "attr_value": "Glasses holder, ticket holder, id holder, others"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Black, gray, off-white, orange, burgundy, light brown"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104409195,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "YG Car Accessories Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e398317906146821186071",
+  "_trace_id_": "210152bd17906146821167106e0d4c"
+ }
+}

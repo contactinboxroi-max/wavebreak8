@@ -1,0 +1,261 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200003699;200323261:100009342#21x25cm",
+      "offer_sale_price": "5.39",
+      "sku_id": "12000046152988765",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.79",
+      "offer_bulk_sale_price": "5.39",
+      "sku_available_stock": 123,
+      "id": "14:200003699;200323261:100009342#21x25cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/S4a6d516519ab4cb9a9abeffded2cdcd5K.jpeg",
+         "sku_property_name": "Color",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Gift Box Size",
+         "property_value_definition_name": "21x25cm",
+         "property_value_id": 100009342,
+         "sku_property_id": 200323261
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S4a6d516519ab4cb9a9abeffded2cdcd5K.jpeg;https://ae01.alicdn.com/kf/S88107d9b9b8d4b6286843478833fe1695.jpg;https://ae01.alicdn.com/kf/S1071b322bdde4eb2a60bc9955cc53212R.jpg;https://ae01.alicdn.com/kf/S351b22b658294db38242451b5d148a86u.jpg;https://ae01.alicdn.com/kf/S83eabeee2d5a4dd6b6eb789093020e016.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 31,
+    "package_height": 4,
+    "package_length": 35,
+    "gross_weight": "0.143",
+    "package_type": true,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008666011545,
+    "sub_product_id": "{\"US\":3256808479696793}"
+   },
+   "ae_item_base_info_dto": {
+    "subject": "10 pcs/set Non-Woven Party Tote Bags Reusable Gift Bags Tote Bags Shopping Bags with Handles for Birthday Party Supplies",
+    "evaluation_count": "8",
+    "sales_count": "21",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200223144,
+    "product_id": 1005008666011545,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"margin:0;display: block;width: 100%;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S4a6d516519ab4cb9a9abeffded2cdcd5K.jpeg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sd7c5c41623f44157a6d102f4a52c52e5q.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S83eabeee2d5a4dd6b6eb789093020e016.jpg\"></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 14137610,
+      "attr_name": "Occasion",
+      "attr_value": "EiD"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 202622853,
+      "attr_name": "Occasion",
+      "attr_value": "Wedding & Engagement"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 202622854,
+      "attr_name": "Occasion",
+      "attr_value": "Christening & Baptism"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 202622855,
+      "attr_name": "Occasion",
+      "attr_value": "St Patrick's Day"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 202622856,
+      "attr_name": "Occasion",
+      "attr_value": "Grand Event"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 202622857,
+      "attr_name": "Occasion",
+      "attr_value": "Retirement"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 200660996,
+      "attr_name": "Occasion",
+      "attr_value": "Birthday Party"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 200010754,
+      "attr_name": "Occasion",
+      "attr_value": "House Moving"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 365513,
+      "attr_name": "Occasion",
+      "attr_value": "Back to School"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 365514,
+      "attr_name": "Occasion",
+      "attr_value": "Chinese New Year"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 365516,
+      "attr_name": "Occasion",
+      "attr_value": "Father's Day"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 365517,
+      "attr_name": "Occasion",
+      "attr_value": "Thanksgiving"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 482,
+      "attr_name": "Occasion",
+      "attr_value": "Party"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 544,
+      "attr_name": "Occasion",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 1743,
+      "attr_name": "Occasion",
+      "attr_value": "Valentine's Day"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 1750,
+      "attr_name": "Occasion",
+      "attr_value": "Wedding"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 1856,
+      "attr_name": "Occasion",
+      "attr_value": "Halloween"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 4487,
+      "attr_name": "Occasion",
+      "attr_value": "Easter"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 6816,
+      "attr_name": "Occasion",
+      "attr_value": "New Year"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 6820,
+      "attr_name": "Occasion",
+      "attr_value": "Graduation"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 6827,
+      "attr_name": "Occasion",
+      "attr_value": "anniversary"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 7672,
+      "attr_name": "Occasion",
+      "attr_value": "Mother's Day"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 200661160,
+      "attr_name": "Material",
+      "attr_value": "Non-woven fabrics"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102646369,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1102646368 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17906162710905619",
+  "_trace_id_": "2151fce817906162710881478e1082"
+ }
+}
