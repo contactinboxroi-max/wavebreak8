@@ -1,26 +1,33 @@
 #!/usr/bin/env python3
-"""products.py - one record per product, one shared builder. DRAFT, 2026-09-28.
+"""products.py - one file per product, one shared builder. Owner's yes 2026-09-28.
 
 The layout and who writes what: product data/products/CONTEXT.md. In short: a product's
 hand-kept facts (identity, copy, aspects, photos, price, honesty bans, parts, evidence) live in
 `product data/products/<key>.json`, and this one command replaces the per-listing `*_apply.py`.
+A NEW product starts here; no new builder script is written (docs/owner-decisions.md, ELEVENTH).
 
+    python products.py new <key>              # start a product file from _templates/product.json
     python products.py show <key>             # the record, readable
-    python products.py import <key>           # write a record for an EXISTING single-SKU listing,
-                                              # from its builder, listings.json, fulfillment.json
-                                              # and the live listing (read-only toward eBay)
-    python products.py check <key>            # record vs registry vs LIVE eBay, field by field;
-                                              # writes nothing. Exit 0 match, 10 differences
+    python products.py import <key>           # write the record of a LIVE single-SKU listing, or
+                                              # bring an existing record up to date; everything
+                                              # eBay holds is read from eBay (read-only)
+    python products.py check <key>|all        # record vs registry vs LIVE eBay, field by field;
+                                              # writes nothing. Exit 0 match, 10 differences,
+                                              # 1 could not read (never "fine")
     python products.py build <key>            # dry run: what it would send, touches nothing
-    python products.py build <key> --stage    # the offer as a DRAFT, not live
+    python products.py build <key> --stage    # the offer as a DRAFT, not live (drafts only)
     python products.py build <key> --commit   # publish; stops unless an approved card matches,
                                               # then writes the listings.json and fulfillment.json
                                               # entries FROM the record (no hand steps)
 
-THE BUILD MACHINERY IS THE TEMPLATE'S (_templates/kit_apply.py), carried over, not rewritten:
-the copy guard with tags stripped, the card check before any write, the all-EPS gallery, the
-no-op PUT skip (eBay answers a no-op offer PUT with a misleading 25002), the GET-verify of what
-eBay stored, and the shipping-promise check after publish. Its comments there say why each exists.
+THE BUILD MACHINERY IS THE OLD BUILDER TEMPLATE'S (_templates/kit_apply.py), carried over, not
+rewritten: the fill check, the copy guard with tags stripped, the
+card check before any write, the all-EPS gallery, the no-op PUT skip (eBay answers a no-op offer
+PUT with a misleading 25002), the GET-verify of what eBay stored, and the shipping-promise check
+after publish.
+
+A LIVE product is never rebuilt: --stage and --commit refuse it, because a PUT to a published
+offer revises the live listing at once. A change to a live listing is a fix with its own card.
 
 Single-SKU only. A multi-variation listing refuses to import.
 """
@@ -36,6 +43,8 @@ HERE = Path(__file__).parent
 DIR = HERE / "product data" / "products"
 LISTINGS = HERE / "listings.json"
 FULFILLMENT = HERE / "fulfillment.json"
+TEMPLATE = HERE / "_templates" / "product.json"
+PLACEHOLDER = "REPLACE-ME"
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -54,7 +63,8 @@ def save(path, data):
 def record(key):
     p = DIR / f"{key}.json"
     if not p.exists():
-        sys.exit(f"No record {p.relative_to(HERE)}. For a live listing: python products.py import {key}")
+        sys.exit(f"No record product data/products/{key}.json. A new product: python products.py "
+                 f"new {key}; a live listing: python products.py import {key}")
     return load(p)
 
 
@@ -70,17 +80,79 @@ def guard(r):
     """[problems] if the copy softened the honesty positioning. Tags stripped before scanning, so
     a banned word split by markup is still caught (the template's reason, unchanged)."""
     h = r["honesty"]
-    blob = re.sub(r"<[^>]+>", " ", r["listing"]["title"] + " " + r["listing"]["descriptionHtml"])
-    blob = re.sub(r"\s+", " ", blob).lower()
+    text = r["listing"]["title"] + " " + r["listing"]["descriptionHtml"]
+    # Read twice: tags as spaces ("<b>metal</b>"), and tags removed, because a tag inside a word
+    # ("met<b>al</b>") reads as two words the first way. The old template read only the first.
+    blobs = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", sep, text)).lower() for sep in (" ", "")]
     for n in h.get("negated", []):
-        blob = blob.replace(n.lower(), "")
+        blobs = [b.replace(n.lower(), "") for b in blobs]
     out = [f"banned phrase {w!r} in the title or description" for w in h.get("banned", [])
-           if w.lower() in blob]
+           if any(w.lower() in b for b in blobs)]
     out += [f"required honesty line {p!r} is missing" for p in h.get("required", [])
-            if p.lower() not in blob]
+            if not any(p.lower() in b for b in blobs)]
     if len(r["listing"]["title"]) > 80:
         out.append(f"title is {len(r['listing']['title'])} characters, over eBay's 80")
     return out
+
+
+def unfilled(x, path=""):
+    """Every field still carrying the template's placeholder. Notes (keys starting with _) are
+    skipped. A record that can build half-filled is worse than none: it lists a literal
+    REPLACE-ME on a rehab account (the old template's reason, unchanged)."""
+    if isinstance(x, dict):
+        return [u for k, v in x.items() if not k.startswith("_")
+                for u in unfilled(v, f"{path}.{k}" if path else k)]
+    if isinstance(x, list):
+        return [u for i, v in enumerate(x) for u in unfilled(v, f"{path}[{i}]")]
+    return [path] if isinstance(x, str) and PLACEHOLDER in x else []
+
+
+def shape(r):
+    """[problems] with the kinds of value the build does arithmetic on or sends to eBay."""
+    e, m, out = r["ebay"], r["money"], []
+    try:
+        if float(m["price"]) <= 0 or not isinstance(m["price"], str):
+            raise ValueError
+    except (TypeError, ValueError):
+        out.append(f"money.price {m['price']!r} must be a number written as text, like \"7.49\"")
+    if not isinstance(m["promotedPct"], (int, float)) or not 0 <= m["promotedPct"] < 1:
+        out.append(f"money.promotedPct {m['promotedPct']!r} must be a fraction, like 0.02")
+    if not isinstance(m["costBeforeTax"], (int, float)) or m["costBeforeTax"] <= 0:
+        out.append(f"money.costBeforeTax {m['costBeforeTax']!r} must be a number above 0")
+    for f in ("quantity", "supplierMaxDays"):
+        if not isinstance(e[f], int) or isinstance(e[f], bool) or e[f] <= 0:
+            out.append(f"ebay.{f} {e[f]!r} must be a whole number above 0")
+    if not r["listing"]["gallery"]:
+        out.append("listing.gallery is empty")
+    if not r["parts"]:
+        out.append("parts is empty: nothing to order")
+    out += [f"parts[{i}].cost {p.get('cost')!r} must be a number" for i, p in enumerate(r["parts"])
+            if not isinstance(p.get("cost"), (int, float))]
+    return out
+
+
+# ------------------------------------------------------------------ new
+
+def do_new(key):
+    """Start a product file from the stamp. Never from another product's file: copying an
+    instance carries its honesty bans onto a product they were never written for."""
+    if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", key):
+        sys.exit("A key is lower case letters, digits, - and _ only, like nail_liner_brush_5pc_pink")
+    path = DIR / f"{key}.json"
+    if path.exists():
+        sys.exit(f"product data/products/{key}.json already exists")
+    if any(x["key"] == key for x in load(LISTINGS)["listings"]):
+        sys.exit(f"{key} is already a listing: python products.py import {key}")
+    r = load(TEMPLATE)
+    r["_note"] = (f"Started {dt.date.today()} from _templates/product.json. Layout and who writes "
+                  "what: product data/products/CONTEXT.md.")
+    r["key"] = key
+    DIR.mkdir(parents=True, exist_ok=True)
+    save(path, r)
+    print(f"Wrote product data/products/{key}.json with {len(unfilled(r))} REPLACE-ME to fill. The notes "
+          f"beside each field (keys starting with _) say what goes there.\nThen: python "
+          f"products.py build {key}   (a dry run; it names anything still blank)")
+    return 0
 
 
 # ------------------------------------------------------------------ what eBay is sent
@@ -144,78 +216,126 @@ def builder_for(key):
     return None
 
 
+def changed(a, b, path=""):
+    """The paths (notes skipped) whose value differs between two records."""
+    if isinstance(a, dict) and isinstance(b, dict):
+        for k in sorted(set(a) | set(b)):
+            if not k.startswith("_"):
+                yield from changed(a.get(k), b.get(k), f"{path}.{k}" if path else k)
+    elif a != b:
+        yield path
+
+
 def do_import(key):
+    """Write the record of a LIVE single-SKU listing, or bring its record up to date.
+
+    WHAT IS ON EBAY COMES FROM EBAY. A builder is a copy of the listing at its first publish; on
+    2026-09-28, 7 of 12 builders had fallen behind their own live listing (aspects and photos
+    added later by other tools), and re-running one would have deleted them. So the live item
+    and offer are the source for everything eBay holds, listings.json for the cost and the ad,
+    and fulfillment.json for the parts. What none of them holds (the honesty guard, the
+    supplier's days, the photo file names, the evidence) comes from the record itself when there
+    is one, and only on the first import from the old builder. So the old builder is needed once,
+    and every field a later refresh changes is printed, never absorbed silently."""
+    import copy
     import list as L
     lst = next((x for x in load(LISTINGS)["listings"] if x["key"] == key), None)
     if lst is None:
         sys.exit(f"{key} is not in listings.json")
     if len(lst["tiers"]) != 1 or len(lst["tiers"][0]["skus"]) != 1:
-        sys.exit(f"{key} is multi-variation; this draft imports single-SKU listings only")
+        sys.exit(f"{key} is multi-variation; products.py imports single-SKU listings only")
     ful = next((x for x in load(FULFILLMENT)["products"] if str(x["itemId"]) == str(lst["itemId"])), None)
-    b = builder_for(key)
-    if b is None:
-        sys.exit(f"no *_apply.py declares KIT_KEY = {key!r}; import needs its builder")
-    mod = importlib.import_module(b.stem)   # safe: the builders act only under __main__
-    missing = [n for n in REQUIRED if not hasattr(mod, n)]
-    if missing:
-        sys.exit(f"{b.name} lacks {missing}: an older builder shape, import it by hand")
     t = lst["tiers"][0]
+    path = DIR / f"{key}.json"
+    old = load(path) if path.exists() else None
+    mod = b = None
+    if old is not None:
+        if old.get("status") != "live":
+            sys.exit(f"{key} is a {old.get('status')} record, not a live one; nothing written")
+        if old["ebay"]["sku"] != t["skus"][0]:
+            sys.exit(f"the record's SKU {old['ebay']['sku']} is not listings.json's {t['skus'][0]}; "
+                     "nothing written")
+        sku = old["ebay"]["sku"]
+    else:
+        b = builder_for(key)
+        if b is None:
+            sys.exit(f"no record and no *_apply.py declares KIT_KEY = {key!r}; import it by hand")
+        mod = importlib.import_module(b.stem)   # safe: the builders act only under __main__
+        missing = [n for n in REQUIRED if not hasattr(mod, n)]
+        if missing:
+            sys.exit(f"{b.name} lacks {missing}: an older builder shape, import it by hand")
+        sku = mod.SKU
     token = L.mint_access_token()
-    # WHAT IS ON EBAY COMES FROM EBAY. A builder is a copy of the listing at its first publish;
-    # on 2026-09-28, 7 of 12 builders had fallen behind their own live listing (aspects and
-    # photos added later by other tools), and re-running one would have deleted them. So the
-    # live item and offer are the source for everything eBay holds, and the builder only for
-    # what eBay does not: the honesty guard, the supplier's days and the photo file names.
-    ok_i, item = L.api("GET", f"/sell/inventory/v1/inventory_item/{mod.SKU}", token)
+    ok_i, item = L.api("GET", f"/sell/inventory/v1/inventory_item/{sku}", token)
     ok_o, off = L.api("GET", f"/sell/inventory/v1/offer/{t['offers'][0]}", token)
     if not (ok_i and ok_o):
         sys.exit("could not read the live item or offer; nothing written")
     lp = item.get("product") or {}
     urls = lp.get("imageUrls") or []
-    gal = [{"file": str(mod.GALLERY_FILES[i][0].relative_to(HERE)), "slug": mod.GALLERY_FILES[i][1],
-            "url": u} if i < len(mod.GALLERY_FILES) else
-           {"file": None, "slug": f"added-after-publish-{i + 1}", "url": u}
-           for i, u in enumerate(urls)]
-    stale = [f"aspects {sorted(set(lp.get('aspects') or {}) - set(mod.ASPECTS))} were added on eBay"
-             ] if set(lp.get("aspects") or {}) - set(mod.ASPECTS) else []
-    if len(urls) != len(mod.GALLERY_FILES):
-        stale.append(f"eBay has {len(urls)} photos, the builder {len(mod.GALLERY_FILES)}")
-    for name, ours, theirs in (("title", lst["title"], lp.get("title")),
-                       ("description", mod.DESC_HTML, lp.get("description")),
-                       ("price", t["price"], ((off.get("pricingSummary") or {}).get("price") or {}).get("value"))):
-        if ours != theirs:
-            src = "the builder" if name == "description" else "listings.json"
-            stale.append(f"{name} differs between {src} and eBay; the record takes eBay's")
-    kit = load(mod.KIT_PATH) if Path(mod.KIT_PATH).exists() else {}
+    price = ((off.get("pricingSummary") or {}).get("price") or {}).get("value")
     comps = ful["tiers"][0]["components"] if ful else []
-    rec = {
-        "_note": "ONE product, ONE file. Layout and who writes what: product data/products/CONTEXT.md.",
-        "key": key, "status": "live",
-        "ebay": {"sku": mod.SKU, "itemId": str(lst["itemId"]), "offerId": t["offers"][0],
-                 "categoryId": off.get("categoryId"), "quantity": off.get("availableQuantity"),
-                 "supplierMaxDays": mod.SUPPLIER_MAX_DAYS},
-        "listing": {"title": lp.get("title"), "descriptionHtml": lp.get("description"),
-                    "aspects": lp.get("aspects"), "gallery": gal},
-        "money": {"price": ((off.get("pricingSummary") or {}).get("price") or {}).get("value"), "promotedPct": lst.get("promotedPct", mod.PROMOTED_PCT),
-                  "costBeforeTax": t["costBeforeTax"]},
-        "honesty": {"banned": mod.BANNED_PHRASES, "required": mod.REQUIRED_PHRASES,
-                    "negated": getattr(mod, "NEGATED_FORMS", []),
-                    "why": " ".join((kit.get("score") or {}).get("flags", []))},
-        "parts": [{"name": c["name"], "supplierUrl": c["supplierUrl"], "option": c.get("variantPick"),
-                   "cost": c.get("cost"), "isChoice": c.get("isChoice"), "note": c.get("note", "")}
-                  for c in comps],
-        "cartRule": ful["tiers"][0].get("cartRule", "") if ful else "",
-        "evidence": {"research": str(Path(mod.KIT_PATH).relative_to(HERE)),
-                     "card": (re.search(r"card ([0-9a-f]{8})", lst.get("_note", "")) or [None, None])[1],
-                     "summary": (lst.get("_note") or "")[:300]},
-        "migratedFrom": {"builder": b.name, "date": str(dt.date.today())},
-    }
+    stale = []
+    if old is not None:
+        # Photos are matched by url, so a photo added or moved later keeps its file name.
+        known = {g["url"]: g for g in old["listing"]["gallery"] if g.get("url")}
+        gal = [known.get(u) or {"file": None, "slug": f"added-after-publish-{i + 1}", "url": u}
+               for i, u in enumerate(urls)]
+        rec = copy.deepcopy(old)
+    else:
+        # The builder's files are in upload order, so at the first import they match by position.
+        gal = [{"file": str(mod.GALLERY_FILES[i][0].relative_to(HERE)), "slug": mod.GALLERY_FILES[i][1],
+                "url": u} if i < len(mod.GALLERY_FILES) else
+               {"file": None, "slug": f"added-after-publish-{i + 1}", "url": u}
+               for i, u in enumerate(urls)]
+        stale = [f"aspects {sorted(set(lp.get('aspects') or {}) - set(mod.ASPECTS))} were added on eBay"
+                 ] if set(lp.get("aspects") or {}) - set(mod.ASPECTS) else []
+        if len(urls) != len(mod.GALLERY_FILES):
+            stale.append(f"eBay has {len(urls)} photos, the builder {len(mod.GALLERY_FILES)}")
+        for name, ours, theirs in (("title", lst["title"], lp.get("title")),
+                                   ("description", mod.DESC_HTML, lp.get("description")),
+                                   ("price", t["price"], price)):
+            if ours != theirs:
+                src = "the builder" if name == "description" else "listings.json"
+                stale.append(f"{name} differs between {src} and eBay; the record takes eBay's")
+        kit = load(mod.KIT_PATH) if Path(mod.KIT_PATH).exists() else {}
+        rec = {
+            "_note": "ONE product, ONE file. Layout and who writes what: product data/products/CONTEXT.md.",
+            "key": key, "status": "live",
+            "ebay": {"sku": None, "itemId": None, "offerId": None, "categoryId": None,
+                     "quantity": None, "supplierMaxDays": mod.SUPPLIER_MAX_DAYS},
+            "listing": {}, "money": {"promotedPct": mod.PROMOTED_PCT},
+            "honesty": {"banned": mod.BANNED_PHRASES, "required": mod.REQUIRED_PHRASES,
+                        "negated": getattr(mod, "NEGATED_FORMS", []),
+                        "why": " ".join((kit.get("score") or {}).get("flags", []))},
+            "parts": [], "cartRule": "",
+            "evidence": {"research": str(Path(mod.KIT_PATH).relative_to(HERE)),
+                         "card": (re.search(r"card ([0-9a-f]{8})", lst.get("_note", "")) or [None, None])[1],
+                         "summary": (lst.get("_note") or "")[:300]},
+            "migratedFrom": {"builder": b.name, "date": str(dt.date.today())},
+        }
+    rec["ebay"].update({"sku": sku, "itemId": str(lst["itemId"]), "offerId": t["offers"][0],
+                        "categoryId": off.get("categoryId"), "quantity": off.get("availableQuantity")})
+    rec["listing"].update({"title": lp.get("title"), "descriptionHtml": lp.get("description"),
+                           "aspects": lp.get("aspects"), "gallery": gal})
+    rec["money"].update({"price": price, "promotedPct": lst.get("promotedPct", rec["money"].get("promotedPct")),
+                         "costBeforeTax": t["costBeforeTax"]})
+    rec["parts"] = [{"name": c["name"], "supplierUrl": c["supplierUrl"], "option": c.get("variantPick"),
+                     "cost": c.get("cost"), "isChoice": c.get("isChoice"), "note": c.get("note", "")}
+                    for c in comps]
+    rec["cartRule"] = ful["tiers"][0].get("cartRule", "") if ful else ""
     DIR.mkdir(parents=True, exist_ok=True)
-    save(DIR / f"{key}.json", rec)
-    print(f"Wrote product data/products/{key}.json: live eBay for the listing, {b.name} for the "
-          f"honesty guard, fulfillment.json for the parts.")
-    for x in stale:
-        print(f"  THE OLD BUILDER WAS BEHIND: {x}")
+    save(path, rec)
+    if old is None:
+        print(f"Wrote product data/products/{key}.json: live eBay for the listing, {b.name} for the "
+              f"honesty guard, fulfillment.json for the parts.")
+        for x in stale:
+            print(f"  THE OLD BUILDER WAS BEHIND: {x}")
+    else:
+        diff = list(changed(old, rec))
+        print(f"Refreshed product data/products/{key}.json from live eBay and the registry: "
+              f"{len(diff)} field(s) changed" + (": " + ", ".join(diff) if diff else ""))
+    for g in guard(rec):
+        print(f"  COPY GUARD: {g}")
     return 0
 
 
@@ -225,8 +345,17 @@ def do_check(key):
     """Every field the record shares with the registry or live eBay, compared. Writes nothing."""
     import list as L
     r = record(key)
+    if r.get("status") != "live":
+        left = unfilled(r)
+        probs = ([] if left else [f"COPY GUARD: {g}" for g in guard(r)] + shape(r))
+        print(f"CHECK {key}: a {r.get('status')} record, not on eBay, so nothing to compare. "
+              f"{len(left)} blank(s) left" + (": " + ", ".join(left) if left else "") +
+              f"; {len(probs)} problem(s)")
+        for d in probs:
+            print(f"  {d}")
+        return 10 if left or probs else 0
     today = dt.date.today()
-    diffs = [f"COPY GUARD: {g}" for g in guard(r)]
+    diffs = [f"COPY GUARD: {g}" for g in guard(r)] + shape(r)
     want_l, want_f = registry_entries(r, today)
     have_l = next((x for x in load(LISTINGS)["listings"] if x["key"] == key), None)
     have_f = next((x for x in load(FULFILLMENT)["products"]
@@ -282,16 +411,45 @@ def do_check(key):
     return 10 if diffs else 0
 
 
+def do_check_all():
+    """check every record. 1 if any could not be read (never "fine"), else 10 if any differ."""
+    codes = []
+    for p in sorted(DIR.glob("*.json")):
+        codes.append(do_check(p.stem))
+    print(f"\nALL {len(codes)} record(s): {codes.count(0)} match, {codes.count(10)} with differences, "
+          f"{codes.count(1)} could not be read")
+    return 1 if 1 in codes else (10 if 10 in codes else 0)
+
+
 # ------------------------------------------------------------------ build
 
 def do_build(key, stage, commit, reupload):
     import charter
     import list as L
     r = record(key)
-    problems = guard(r)
+    left = unfilled(r)
+    if left:
+        sys.exit(f"NOT FILLED: {len(left)} REPLACE-ME left in product data/products/{key}.json: "
+                 + ", ".join(left))
+    problems = [f"COPY GUARD: {g}" for g in guard(r)] + shape(r)
     if problems:
-        sys.exit("COPY GUARD: " + "; ".join(problems))
+        sys.exit("Stopped: " + "; ".join(problems))
     e, m = r["ebay"], r["money"]
+    if r["status"] == "live" and (stage or commit):
+        sys.exit("Stopped: this product is live. A --stage or --commit would PUT to its published "
+                 "offer, which revises the live listing at once. A change to a live listing is a "
+                 "fix, shown to the owner with its own card, not a rebuild.")
+    if r["status"] != "live":
+        ls = load(LISTINGS)["listings"]
+        if any(x["key"] == key for x in ls):
+            sys.exit(f"Stopped: {key} is already in listings.json but its record says "
+                     f"{r['status']}: python products.py import {key}")
+        owner = next((x["key"] for x in ls for t in x["tiers"] if e["sku"] in t["skus"]), None)
+        if owner:
+            sys.exit(f"Stopped: SKU {e['sku']} belongs to {owner}; a PUT would rewrite that listing.")
+        for g in r["listing"]["gallery"]:
+            if not g.get("url") and not (g.get("file") and (HERE / g["file"]).exists()):
+                sys.exit(f"Missing {g.get('file')}. Compose the gallery first.")
     price, cost = float(m["price"]), m["costBeforeTax"]
     worst = charter.new_product_net(price, cost, m["promotedPct"])
     best = charter.new_product_net(price, cost, m["promotedPct"], tax=0)
@@ -305,12 +463,12 @@ def do_build(key, stage, commit, reupload):
     print(f"PHOTOS {len(r['listing']['gallery'])}: " + ", ".join(
         g["slug"] + (" (on eBay)" if g.get("url") else " (to upload)") for g in r["listing"]["gallery"]))
     print(f"GUARD  {len(r['honesty']['banned'])} banned, {len(r['honesty']['required'])} required: clean")
+    if not r["honesty"]["banned"] and not r["honesty"]["required"]:
+        print(f"NOTE   the copy guard is empty. Confirm that is deliberate ({r['honesty'].get('why')!r}).")
     if not (stage or commit):
-        print("\nDRY-RUN. Nothing sent. --stage makes a draft; --commit needs an approved card.")
+        print("\nDRY-RUN. Nothing sent." + ("" if r["status"] == "live" else
+              " --stage makes a draft; --commit needs an approved card."))
         return 0
-    if r["status"] == "live" and commit:
-        sys.exit("Stopped: this record is already live. A change to a live listing is a fix, "
-                 "shown to the owner with its own card, not a re-publish.")
 
     card = None
     if commit:
@@ -321,6 +479,10 @@ def do_build(key, stage, commit, reupload):
         except tickets.TicketError as ex:
             sys.exit(f"Stopped before any write: {ex}")
         print(f"TICKET card {card['id']}, approved {card['approved']} ({card.get('quote')!r})")
+        if r["evidence"].get("card") != card["id"]:
+            print(f"NOTE   evidence.card {r['evidence'].get('card')!r} is not the matched card; "
+                  f"the record takes {card['id']}")
+            r["evidence"]["card"] = card["id"]
 
     from pro_complete_images_apply import upload_local
     import shipping_policy_apply as SP
@@ -387,19 +549,28 @@ def do_build(key, stage, commit, reupload):
     if SP.check_shown(item_id, e["supplierMaxDays"]) is False:
         sys.exit("STOP: live, but buyers are promised delivery sooner than the supplier can manage. "
                  "Move it with shipping_policy_apply.py before anything else.")
-    print(f"\nStill by hand: python promoted_apply.py \"{key}\" --commit; python volume_pricing_apply.py; "
-          "then python verify.py and python products.py check " + key)
+    print(f"""
+NOT DONE YET. The registry entries are written; these stay by hand:
+  1. python promoted_apply.py "{key}" --commit        add the ad, ADD-ONLY
+  2. python volume_pricing_apply.py                    read the SENT vs STORED verify line
+  3. python video_attach.py <job> --commit, then video_audit.py, which is the only proof
+  Then: python verify.py, python coverage_audit.py, python order_path_audit.py and
+        python products.py check {key}""")
     return 0
 
 
 def main():
     ap = argparse.ArgumentParser(description="One record per product, one shared builder")
-    ap.add_argument("cmd", choices=["show", "import", "check", "build"])
+    ap.add_argument("cmd", choices=["new", "show", "import", "check", "build"])
     ap.add_argument("key")
     ap.add_argument("--stage", action="store_true")
     ap.add_argument("--commit", action="store_true")
     ap.add_argument("--reupload", action="store_true")
     a = ap.parse_args()
+    if a.cmd == "new":
+        return do_new(a.key)
+    if a.cmd == "check" and a.key == "all":
+        return do_check_all()
     if a.cmd == "show":
         print(json.dumps(record(a.key), indent=1, ensure_ascii=False))
         return 0

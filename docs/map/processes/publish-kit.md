@@ -30,6 +30,14 @@ Browse category-suggestion path 403. That is a statement about category lookup o
 
 ## Steps
 
+**A single product (every new product since 2026-09-23) has no builder script since 2026-09-28**
+(owner, `docs/owner-decisions.md` ELEVENTH). Steps 1, 2, 4 (compose only; the build uploads), 7,
+9 and 10 below still hold; steps 3, 5, 6 and 8 become:
+`python products.py new <key>` (the stamp is `_templates/product.json`), fill every `REPLACE-ME`
+including the record's `honesty` section, `python products.py build <key>` (a dry run), then
+`--commit`, which also writes the `listings.json` and `fulfillment.json` entries. Layout:
+`product data/products/CONTEXT.md`. The steps below are the kit path, as they were:
+
 1. Scout the active side with Browse `item_summary/search`. **Filter the titles before taking any
    median**: one scan pulled gym tracksuits into a swim-kit query and 113 of 178 results were junk.
    Browse measures competition and asking price, never demand.
@@ -71,5 +79,6 @@ here as unproven and dry-run it.
 ## See
 
 - Objects: `../objects/registries/kit-json.md`, `../objects/ebay-entities/inventory-item.md`
-- Stamp: `_templates/CONTEXT.md`
+- Stamp: `_templates/CONTEXT.md` (`product.json` for a single product, `kit_apply.py` for a kit)
+- One file per product: `product data/products/CONTEXT.md`, `products.py`
 - Source: `docs/building-kits.md`, `docs/ebay-api.md`

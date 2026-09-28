@@ -33,7 +33,9 @@ Citations: `list.py:179`, `list.py:191`, `list.py:209`.
 ## Connected to
 
 - **owns:** the copy, components, and aspects a listing was published with.
-- **joins:** its `*_kit_apply.py` builder by filename convention.
+- **joins:** its `*_kit_apply.py` builder by filename convention; for a single product, its
+  product file `product data/products/<key>.json`, whose `evidence.research` names this file.
+  Since 2026-09-28 a single product is built from that product file, which reads nothing here.
 - **looks-like-but-is-not:** `listings.json`, which is live truth. Never quote a price from here.
 
 ## If you change this

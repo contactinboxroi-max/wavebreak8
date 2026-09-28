@@ -1,0 +1,121 @@
+{
+  "_note": "ONE product, ONE file. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "bike_mirror_2pack_black",
+  "status": "live",
+  "ebay": {
+    "sku": "BIKE-MIRROR-2PACK",
+    "itemId": "158349639998",
+    "offerId": "280195793011",
+    "categoryId": "111264",
+    "quantity": 3,
+    "supplierMaxDays": 10
+  },
+  "listing": {
+    "title": "Bike Handlebar Mirror 2 Pack, 360 Degree Rotating Rear View Mirror, Bendable Arm",
+    "descriptionHtml": "<h2>Bike Handlebar Mirror, 2 Pack</h2><p>Two round rear view mirrors for a bicycle handlebar, one for each side.</p><ul><li>In the box: 2 mirrors, 4 rubber strips, 2 ring shims</li><li>Each mirror sits on a bendable arm, and the mirror turns on the end of the arm</li><li>Clamps onto the handlebar and tightens with a thumb screw</li><li>The rubber strips and ring shims pack the clamp out on a thinner bar</li><li>Color: black</li></ul><p>Handlebars vary, so please check the clamp against your handlebar before you ride. Set the mirror so you can see behind you, and still look over your shoulder before you turn.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Handlebar Mirror"
+      ],
+      "Position": [
+        "Universal"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Number in Pack": [
+        "2"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Mounting Type": [
+        "Clamp"
+      ],
+      "Country/Region of Manufacture": [
+        "China"
+      ]
+    },
+    "gallery": [
+      {
+        "file": "kit images/bike_mirror_hero.png",
+        "slug": "bike-mirror-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/P6IAAeSwh-dquT9O/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/bike_mirror_value.png",
+        "slug": "bike-mirror-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/z64AAeSwtbVquT9P/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/bike_mirror_fit.png",
+        "slug": "bike-mirror-fit",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/NJQAAeSwYtNquT9Q/$_12.PNG?set_id=880000500F"
+      }
+    ]
+  },
+  "money": {
+    "promotedPct": 0.02,
+    "price": "13.99",
+    "costBeforeTax": 8.4
+  },
+  "honesty": {
+    "banned": [
+      "wide angle",
+      "wide-angle",
+      "convex",
+      "hd",
+      "shatter",
+      "unbreakable",
+      "waterproof",
+      "motorcycle",
+      "scooter",
+      "e-bike",
+      "ebike",
+      "22mm",
+      "22 mm",
+      "32mm",
+      "32 mm",
+      "0.87",
+      "1.25",
+      "inch",
+      "aluminum",
+      "alloy",
+      "glass",
+      "blind spot",
+      "professional",
+      "premium",
+      "heavy duty",
+      "no tools"
+    ],
+    "required": [
+      "2 mirrors, 4 rubber strips, 2 ring shims",
+      "check the clamp against your handlebar"
+    ],
+    "negated": [],
+    "why": "at a 12% ad the worst case is -$0.22: approved at 2% only the two leaders sell at $12.95, a dollar lower, where it nets $0.53 the supplier's gallery gives two different handlebar sizes and its spec none, so the copy states no size"
+  },
+  "parts": [
+    {
+      "name": "Bike handlebar mirror, 2 pack, round, bendable arm, black",
+      "supplierUrl": "https://www.aliexpress.us/item/1005007393308549.html",
+      "option": "2pcs",
+      "cost": 6.41,
+      "isChoice": true,
+      "note": "YC Go Outdoor Cycling Store, 1,000+ sold, rating 4.5 of 5 on 552 reviews. Choice item. Stock 44 on the 2pcs option on 2026-09-27."
+    }
+  ],
+  "cartRule": "One Choice cart, one item, $6.41 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "evidence": {
+    "research": "product data/kits/bike_mirror_2pack.json",
+    "card": "62790be3",
+    "summary": "LIVE 2026-09-27 (offer 280195793011). Single product from the daily feedback batch, card 62790be3 (owner: 'Yes 1 and 2.'). A 2 pack of round bike handlebar mirrors on bendable arms, black, category 111264 Bicycle Mirrors (35 of 40 comps and all three photo-matched sellers), published on the first at"
+  },
+  "migratedFrom": {
+    "builder": "bike_mirror_apply.py",
+    "date": "2026-09-28"
+  }
+}

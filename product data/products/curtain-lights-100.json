@@ -1,0 +1,141 @@
+{
+  "_note": "ONE product, ONE file. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "curtain-lights-100",
+  "status": "live",
+  "ebay": {
+    "sku": "CURTAIN-100-WW",
+    "itemId": "158336408318",
+    "offerId": "276092871011",
+    "categoryId": "116022",
+    "quantity": 2,
+    "supplierMaxDays": 11
+  },
+  "listing": {
+    "title": "100 LED Curtain Fairy String Lights USB Remote 8 Modes Warm White 9.8 x 3.3 ft",
+    "descriptionHtml": "<h2>100 LED Curtain Fairy String Lights, Warm White, 9.8 x 3.3 ft</h2><p>A small curtain of warm white fairy lights for a window, wall or backdrop. Ten strands hang from a 3 m (9.8 ft) top wire, each 1 m (3.3 ft) long, with 100 LEDs in all. This is the short size: it is not a floor-length curtain.</p><ul><li>100 warm white LEDs on 10 strands</li><li>Size: 3 m wide x 1 m drop (9.8 x 3.3 ft)</li><li>USB plug, 5 V, on a USB cable of about 2 m (6.5 ft). Runs from a USB wall adapter, power bank or computer USB port.</li><li>8 light modes, from the remote or the button on the USB plug. Dim it up or down from the remote.</li><li>For indoor use</li></ul><p>You get one 100-LED curtain light with its USB controller and remote. Remote battery not included. USB power adapter not included.</p>",
+    "aspects": {
+      "Light Color": [
+        "Warm White"
+      ],
+      "Number of Settings": [
+        "8"
+      ],
+      "Power Source": [
+        "USB"
+      ],
+      "Occasion": [
+        "Christmas"
+      ],
+      "Size": [
+        "9.8 x 3.3 ft"
+      ],
+      "Color": [
+        "Warm White"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Number of Lights": [
+        "100"
+      ],
+      "Installation Area": [
+        "Indoor"
+      ],
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Curtain Lights"
+      ],
+      "Control Style": [
+        "Remote Control"
+      ],
+      "Voltage": [
+        "5 V"
+      ],
+      "Features": [
+        "With Remote Control"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Lighting Technology": [
+        "LED"
+      ]
+    },
+    "gallery": [
+      {
+        "file": "kit images/curtain_lights_hero.png",
+        "slug": "curtain-lights-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/vBcAAeSwEhhqtjmN/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/curtain_lights_size.png",
+        "slug": "curtain-lights-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rWAAAeSwuhlqtjmO/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/curtain_lights_modes.png",
+        "slug": "curtain-lights-modes",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/0csAAeSwWV5qtjmP/$_12.PNG?set_id=880000500F"
+      }
+    ]
+  },
+  "money": {
+    "promotedPct": 0.02,
+    "price": "8.99",
+    "costBeforeTax": 4.83
+  },
+  "honesty": {
+    "banned": [
+      "waterproof",
+      "outdoor",
+      "ul listed",
+      "ul certified",
+      "etl",
+      "lumen",
+      "super bright",
+      "ultra bright",
+      "battery included",
+      "timer",
+      "vzltxn",
+      "300",
+      "600",
+      "solar",
+      "ip65",
+      "ip44",
+      "floor-length",
+      "floor length"
+    ],
+    "required": [
+      "remote battery not included",
+      "1 m (3.3 ft)",
+      "indoor",
+      "short size"
+    ],
+    "negated": [
+      "not a floor-length curtain"
+    ],
+    "why": "thin demand: 2 sales in 100 days for the only seller of this size"
+  },
+  "parts": [
+    {
+      "name": "LED curtain string lights 3x1M 100 LEDs, WARM WHITE, USB with remote",
+      "supplierUrl": "https://www.aliexpress.us/item/1005009559134196.html",
+      "option": "Emitting Color: Warm White AND Style: 3x1M 100LEDS (NOT 3x3M 300LEDS, NOT White)",
+      "cost": 2.84,
+      "isChoice": true,
+      "note": "VZLTXN YJW Store, sku 12000049461606740. Stock was 315 on 2026-09-25."
+    }
+  ],
+  "cartRule": "One Choice cart, one item, $2.84 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "evidence": {
+    "research": "product data/kits/curtain_lights_100.json",
+    "card": "7598698d",
+    "summary": "LIVE 2026-09-25 (offer 276092871011). Single product from the daily feedback batch, card 7598698d (owner: 'Yes 1 and 2'). 100 warm white LEDs, 3 m wide x 1 m drop, USB with remote, category 116022 String Lights, Fairy Lights, published on the first attempt. $8.99 at a 2% promoted bid: nets $1.38 for"
+  },
+  "migratedFrom": {
+    "builder": "curtain_lights_apply.py",
+    "date": "2026-09-28"
+  }
+}

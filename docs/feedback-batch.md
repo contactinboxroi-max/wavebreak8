@@ -80,13 +80,15 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
    push.
 7. **Wait for the owner's reply.** It names the approved cards. Record each yes in the owner's own
    words: `python tickets.py approve <card> --quote "<the reply>"` (commit and push the ledger).
-   Publish each ONE AT A TIME from
-   `_templates/` (dry run, then `--commit`), promote at the approved ad %, register it in
-   `listings.json` and `fulfillment.json`, then `volume_pricing_apply.py` (dry run first),
-   `verify.py` and `order_path_audit.py`. After publish the builder reads the dates buyers are
+   Publish each ONE AT A TIME as a product file, never a new builder script (owner, 2026-09-28):
+   `python products.py new <key>` with the card's key, fill every `REPLACE-ME` from the card and
+   the research, `python products.py build <key>` (dry run), then `--commit`. The commit writes
+   the `listings.json` and `fulfillment.json` entries itself. Then promote at the approved ad %,
+   `volume_pricing_apply.py` (dry run first), `verify.py`, `order_path_audit.py` and
+   `python products.py check <key>`. After publish the build reads the dates buyers are
    shown (`SHIPPING CHECK`) and stops if the latest one is sooner than real delivery. **The go
    covers exactly what the card showed.** A
-   different price, title or supplier needs a new go, and the template's `--commit` enforces it:
+   different price, title or supplier needs a new go, and `products.py build --commit` enforces it:
    it stops before any write unless the approved card matches price, title, cost before tax and ad
    exactly, and uses the card up once the listing is live. The supplier is in the card's summary,
    which the owner sees but the code does not check, so compare it by eye.

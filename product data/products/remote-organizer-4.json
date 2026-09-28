@@ -1,0 +1,124 @@
+{
+  "_note": "ONE product, ONE file. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "remote-organizer-4",
+  "status": "live",
+  "ebay": {
+    "sku": "RC-ORG-4-IVORY",
+    "itemId": "158334005127",
+    "offerId": "275508837011",
+    "categoryId": "159897",
+    "quantity": 2,
+    "supplierMaxDays": 11
+  },
+  "listing": {
+    "title": "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand",
+    "descriptionHtml": "<h2>4-Compartment Remote Control Holder, Ivory</h2><p>Keep your TV, streaming and air-conditioner remotes in one place instead of lost in the couch. Four slots hold four remotes upright on a coffee table, nightstand or desk.</p><ul><li>Color: ivory (a soft cream shade)</li><li>Material: PP plastic</li><li>Size: about 18 x 7 cm (7.1 x 2.8 in), length x depth</li><li>4 compartments</li><li>No assembly needed</li><li>Also handy for pens, makeup or small bottles</li></ul><p>You get one holder. Remotes not included.</p>",
+    "aspects": {
+      "Number of Compartments": [
+        "4"
+      ],
+      "Color": [
+        "Ivory"
+      ],
+      "Material": [
+        "Plastic"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Item Length": [
+        "7.1 in"
+      ],
+      "Brand": [
+        "Unbranded"
+      ],
+      "Mounting": [
+        "Free Standing"
+      ],
+      "Type": [
+        "Holder"
+      ],
+      "Assembly Required": [
+        "No"
+      ],
+      "Number in Pack": [
+        "1"
+      ],
+      "Item Height": [
+        "See photos"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Item Width": [
+        "2.8 in"
+      ]
+    },
+    "gallery": [
+      {
+        "file": "kit images/remote_organizer_hero.png",
+        "slug": "remote-organizer-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/e0MAAeSw0PxqtVUU/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/remote_organizer_value.png",
+        "slug": "remote-organizer-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/wy4AAeSwzd1qtVUW/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/remote_organizer_in_use.png",
+        "slug": "remote-organizer-in-use",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/zHIAAeSwkepqtVUX/$_12.PNG?set_id=880000500F"
+      }
+    ]
+  },
+  "money": {
+    "promotedPct": 0.02,
+    "price": "7.99",
+    "costBeforeTax": 4.51
+  },
+  "honesty": {
+    "banned": [
+      "white",
+      "stain",
+      "universal",
+      "fits all",
+      "leather",
+      "bamboo",
+      "wood",
+      "acrylic",
+      "clear",
+      "5 compartment",
+      "heavy duty",
+      "unbreakable",
+      "non-slip"
+    ],
+    "required": [
+      "ivory",
+      "4 compartment",
+      "remotes not included"
+    ],
+    "negated": [],
+    "why": "weak demand: ~1 sale/month lane-wide for this exact item supplier 4.3 stars, item-as-described 4.3 no clean ivory photo exists $2.14 cart price is a limited SuperDeals offer ('Only 10 left')"
+  },
+  "parts": [
+    {
+      "name": "4 Compartment Remote Control Organizer, PP plastic, IVORY (the supplier calls it 'White')",
+      "supplierUrl": "https://www.aliexpress.us/item/3256809719667266.html",
+      "option": "Color: White (its photo is cream / ivory)",
+      "cost": 2.52,
+      "isChoice": true,
+      "note": "HomelyChef Store, 4.3 stars on 3,754 reviews. Same product as AliExpress 1005009905982018, sku 12000050538451517. Do NOT pick black: the listing sells ivory."
+    }
+  ],
+  "cartRule": "One Choice cart, one item, $1.99 flat shipping (under $10). Plus ~7% buyer-state sales tax at checkout.",
+  "evidence": {
+    "research": "product data/kits/remote_organizer_4.json",
+    "card": null,
+    "summary": "LIVE 2026-09-24 (offer 275508837011). First SINGLE PRODUCT under the 2026-09-23 pivot override (not a kit, not in the 10-16 readout). 4-slot PP plastic remote rack, IVORY only, category 159897 Storage Boxes. Owner-approved $7.99 at a 2% promoted bid, accepting 16.8% (under the 20% bar) for a shot at"
+  },
+  "migratedFrom": {
+    "builder": "remote_organizer_apply.py",
+    "date": "2026-09-28"
+  }
+}

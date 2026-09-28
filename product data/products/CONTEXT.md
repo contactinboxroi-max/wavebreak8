@@ -1,16 +1,16 @@
 # product data/products: one file per product
 
-DRAFT, 2026-09-28, shown to the owner before anything goes live. The third abstraction shift
-(docs/goal-driven-design.md): a product's hand-kept facts live in ONE file, and one shared
-command, `products.py`, builds, checks and imports from it. It replaces the per-listing
-`*_apply.py` builder (60 of them, about 360 lines each, alike but for ~15 facts) and the
-`buildPlan.readyBlocks` copies in `product data/kits/`.
+One job: hold a single product's hand-kept facts in ONE file, so one shared command,
+`products.py`, can start, build, check and refresh it. Owner's yes 2026-09-28
+(`docs/owner-decisions.md`, ELEVENTH amendment): **a new product starts here, and no new builder
+script is written.** It replaces the per-listing `*_apply.py` builder (about 360 lines each, alike
+but for ~15 facts) and the `buildPlan.readyBlocks` copies in `product data/kits/`.
 
 ## The record, `<key>.json`, key = the listing's key in listings.json
 
 | Section | Holds | Was in |
 |---|---|---|
-| `key`, `status` | the listing key; draft, live or ended | the builder's KIT_KEY |
+| `key`, `status` | the listing key; draft or live | the builder's KIT_KEY |
 | `ebay` | sku, itemId, offerId, categoryId, quantity, supplierMaxDays | the builder, listings.json, the kit json |
 | `listing` | title, descriptionHtml, aspects, gallery (file, slug, and the eBay photo url once uploaded) | the builder |
 | `money` | price, promotedPct, costBeforeTax (landed is worked out, never written) | the builder, listings.json, the kit json |
@@ -18,26 +18,43 @@ command, `products.py`, builds, checks and imports from it. It replaces the per-
 | `parts`, `cartRule` | each supplier part: url, option we buy, cost, Choice, note | fulfillment.json, the kit json |
 | `evidence` | the approval card, the research file, a one-line summary | notes in three files |
 
+The blank stamp, with a note beside each field, is `_templates/product.json`.
+
+## The commands
+
+| Command | Does | Writes |
+|---|---|---|
+| `python products.py new <key>` | starts a file from the stamp | the new file only |
+| `python products.py build <key>` | dry run; names every blank left, runs the copy guard, prints the net | nothing |
+| `python products.py build <key> --commit` | publishes, after an approved card matches price, title, cost and ad | eBay, then the file, `listings.json` and `fulfillment.json` |
+| `python products.py check <key>` or `all` | compares the file with the registry and live eBay, field by field | nothing |
+| `python products.py import <key>` | writes or refreshes a LIVE product's file from live eBay and the registry, and prints every field it changed | the file only |
+
+`build --stage` and `--commit` refuse a live product: a PUT to a published offer revises the live
+listing at once, and a change to a live listing is a fix with its own card.
+
 ## Who writes what, in this first phase
 
 Other tools still read `listings.json` and `fulfillment.json`, and some write them (repricing,
 `backups.py` swaps, `lifecycle.py` fixes). So in this phase:
 
 - **A new product is born as a record.** `products.py build <key> --commit` publishes it and then
-  writes its listings.json and fulfillment.json entries itself, from the record. That replaces the
-  two hand steps every builder ended with, and the readyBlocks copies.
+  writes its listings.json and fulfillment.json entries itself, from the record.
 - **An existing product is imported, never rebuilt blind.** `products.py import <key>` takes
-  everything eBay holds (title, description, aspects, photos, category, price, quantity) from
-  the LIVE listing, and from the old builder only what eBay does not hold (the honesty guard,
-  the supplier's days, the photo file names). Measured 2026-09-28: 7 of 12 single builders
-  were behind their own live listing (aspects and photos added later by other tools), so
-  re-running an old builder would have deleted them. `products.py check <key>` then
-  compares the record with the registry AND with live eBay, field by field. It writes nothing.
+  everything eBay holds (title, description, aspects, photos, category, price, quantity) from the
+  LIVE listing, the cost and ad from listings.json, the parts from fulfillment.json, and the rest
+  (the honesty guard, the supplier's days, the photo file names, the evidence) from the file
+  itself, or on the very first import from the old builder. On 2026-09-28 the 12 live single
+  products were imported this way, and 7 of their 12 old builders were behind their own live
+  listing (item details and photos added later by other tools).
+- **The 12 old builders are still in the repo root and must not be run**, because a `--stage` or
+  `--commit` would put their first-publish copy back and delete what was added since. Deleting or
+  disabling them waits on the owner (`docs/map/processes/CONTEXT.md` lists them).
 - **Backups and life-cycle fixes stay where their tools write them** (fulfillment.json,
   listings.json). The record does not copy them, so nothing is kept in two places.
 - **Where the record and the registry both hold a field** (title, price, cost, sku, offer, parts),
-  `check` reports any difference. Two homes are tolerated only while every writer is moved over,
-  and never silently.
+  `check` reports any difference, and `import` brings the file back in line, printing each field
+  it changed. Two homes are tolerated only while every writer is moved over, and never silently.
 
 ## Later phases, not built
 
@@ -45,5 +62,8 @@ Other tools still read `listings.json` and `fulfillment.json`, and some write th
 2. Then generate listings.json and fulfillment.json from the records, so they stop being hand-kept.
 3. Then the owner can set budgets instead of approving tasks one by one.
 
-Single-SKU listings only for now. The 4 multi-variation listings (pro-dive, kids, family, beach)
-refuse to import until the shape is added.
+Single-SKU listings only. The 4 multi-variation listings (pro-dive, kids, family, beach) refuse
+to import until that shape is added, and the 16 kits' builders are an older shape that `import`
+cannot read, so each kit needs its file written by hand. Two builders stamped before 2026-09-28
+never published (`kiddush_cup_apply.py`, planned; `claw_clips_apply.py`, blocked by eBay's
+category gate): if either goes ahead, write its product file first.
