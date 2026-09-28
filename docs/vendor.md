@@ -15,8 +15,9 @@ is: markdown only (no runtime), no credentials, no network call, and no path to 
 | `icm-architect` | github.com/RinDig/icm-architect | `e16cafe6` (2026-08-25) | MIT | folder structure and markdown contracts only |
 | `ponytail`, `ponytail-review`, `ponytail-audit`, `ponytail-debt` | github.com/DietrichGebert/ponytail | `e3ba2aa6` (v4.10.0, 2026-09-14) | MIT | code shape and code review only |
 | `ab-testing` | github.com/coreyhaines31/marketingskills | `5b2c0007` (2026-09-05) | MIT | test DESIGN only, and it authorizes nothing |
+| `social` | github.com/coreyhaines31/marketingskills | `5b2c0007` (2026-09-05) | MIT | Facebook and Instagram craft for goal 7; three network or scraping files left out |
 
-**No set can reach the live store.** All three are methodology. None has credentials, network
+**No set can reach the live store.** All four are methodology. None has credentials, network
 access, a script, or a write path. None extends the `--commit` autonomy rules in the root
 `CLAUDE.md`. The `ab-testing` skill is the one that sounds closest to an authorization and is
 not one: it teaches how to design a test, and the rehab velocity cap, the per-action confirm and
@@ -93,6 +94,10 @@ relevant to a store whose stated problem is invisibility, and they are not:
   into `analytics_report.py` and the Promoted Listings pull.
 - `social` covers LinkedIn, X, Instagram, TikTok and Facebook. **Pinterest is not in its platform
   list**, and the store's off-eBay play is Pinterest pins built by `marketing_pins.py`.
+  **TAKEN 2026-09-28** (owner yes), once charter goal 7 made Facebook and Instagram a channel,
+  which removed this reason. Seven files only; `.claude/skills/social/VENDOR.md` records the three
+  left out (listening, its source sheet, and reverse-engineering, for network recipes and
+  scraping) and why. The other 48 stay declined.
 
 **Revisit if:** the store acquires a website or a DTC channel, which would make `seo-audit`,
 `analytics` and `cro` about that property instead of about the listings. Also revisit `image` if
