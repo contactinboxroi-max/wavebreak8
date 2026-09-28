@@ -84,7 +84,12 @@ sticker is not established; if it cannot, the owner adds it by hand or the Story
 
 ## Marketing skills
 
-On 2026-09-28 the owner chose to add Anthropic's "Marketing" plugin (account level, not vendored
-here). Like everything in `docs/vendor.md`, it is a playbook and authorizes nothing: the charter
-dials, the honesty bar and the freezes bind anything made with it. Its connectors to services the
-store does not use (HubSpot, Klaviyo, Ahrefs and the rest) stay unconnected.
+The vendored `social` skill (`.claude/skills/social/`, taken 2026-09-28) is the craft reference
+for Reels, carousels and captions; its `VENDOR.md` lists what it must not be used for. The
+owner's claude.ai account also shows Anthropic's "Marketing", "Customer Support" and "Design"
+plugins, all added about 2026-09-23 (account level, not vendored here). Whether account plugins
+load in these code sessions is not established: none of their skills appeared in the
+2026-09-28 session. Like everything in `docs/vendor.md`, each is a playbook and authorizes
+nothing: the charter dials, the honesty bar and the freezes bind anything made with them. The
+plugins' connectors to services the store does not use (HubSpot, Klaviyo, Intercom, Ahrefs and
+the rest) stay unconnected.
