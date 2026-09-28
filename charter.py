@@ -283,9 +283,13 @@ def selftest():
 
     real = load()
     want("the real charter loads and obeys its own rules", not check(real))
-    want("the owner's goal order holds: orders, no-loss, sales, standing, readout, pins",
+    want("the owner's goal order holds: orders, no-loss, sales, standing, readout, pins, meta",
          [g["id"] for g in goals()] == ["orders-arrive", "no-loss", "feedback-runway",
-                                        "standing", "kits-readout", "pin-attention"])
+                                        "standing", "kits-readout", "pin-attention",
+                                        "meta-clicks"])
+    want("the kits freeze holds SOCIAL_POST, so no kit is posted to Meta before 2026-10-16",
+         frozen("pro-dive-kit", "SOCIAL_POST", "2026-10-16") is not None
+         and frozen("pro-dive-kit", "SOCIAL_POST", "2026-10-17") is None)
 
     bad = json.loads(json.dumps(real))
     bad["dials"]["PURCHASE"]["dial"] = "auto"

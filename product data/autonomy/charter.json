@@ -77,6 +77,18 @@
    "playbook": "docs/marketing/growth_sop.md",
    "source": "owner, chat 2026-09-26 (SEVENTH amendment, docs/owner-decisions.md)",
    "review_on": "2026-11-15"
+  },
+  {
+   "id": "meta-clicks",
+   "rank": 7,
+   "name": "Facebook and Instagram: fast testing that earns clicks",
+   "plain": "Posts go to the Wavebreak8 Facebook Page and Instagram as often as the owner chooses: every week's posts are approved in one reply, each post is labelled with the one thing it tests, and posts go out at least 1 hour apart, up to Meta's own daily limit. Reels first; photo posts only for products without real footage. The main number is clicks through to eBay listings, with views supporting it, both read from Meta's own statistics. For the first 14 days after the first post the goal only measures; on day 14 Claude proposes targets from what those days showed, for the owner's yes. If 28 days of posting bring fewer than 10 clicks, one thing about the posts changes; if the next 28 days also bring fewer than 10, the channel stops. No kit posts until 2026-10-16, and no paid boosting.",
+   "gauge": "obligation",
+   "obligation": "meta-first-post",
+   "why": "Owner, 2026-09-28: a second outside channel, run for many fast feedback loops. The accounts have no history, so any target set now would be a guess; the first 14 days set the baseline, the way 98 views and 1 click set goal 6's. Until the first post the goal reads as its setup step, and the gauge moves to Meta's statistics when the reader is built.",
+   "playbook": "docs/marketing/meta.md",
+   "source": "owner, chat 2026-09-28 (EIGHTH amendment, docs/owner-decisions.md)",
+   "review_on": "2026-11-15"
   }
  ],
  "limits": {
@@ -115,12 +127,18 @@
    "plain": "An offer to watchers may not take any variation tier under this net margin after the discount.",
    "source": "docs/rules/growth-send.md, the growth-send exception, 2026-07-28 (lowered from 8%)",
    "review_on": "2026-12-31"
+  },
+  "social_post_min_gap_minutes": {
+   "value": 60,
+   "plain": "Facebook and Instagram posts go out at least this many minutes apart. It spaces the posts through the day and does not cap how many: the owner sets the number each week by what the batch holds, up to Meta's own daily limit.",
+   "source": "docs/owner-decisions.md EIGHTH amendment, 2026-09-28",
+   "review_on": "2026-11-15"
   }
  },
  "freezes": [
   {
    "id": "kits-2026-10-16",
-   "plain": "The 16 kits: no copy, price, gallery, title or bid change, and no end or republish, so the 2026-10-16 readout still means something.",
+   "plain": "The 16 kits: no copy, price, gallery, title or bid change, no end or republish, and no Facebook or Instagram post about them, so the 2026-10-16 readout still means something.",
    "keys": [
     "pro-dive-kit",
     "snorkel-care-kit",
@@ -139,9 +157,9 @@
     "ski-snowboard-travel-kit",
     "fishing-tool-kit"
    ],
-   "classes": ["COPY", "PRICING", "PROMO", "MEDIA", "LISTING"],
+   "classes": ["COPY", "PRICING", "PROMO", "MEDIA", "LISTING", "SOCIAL_POST"],
    "until": "2026-10-16",
-   "source": "docs/owner-decisions.md, the 2026-09-16 freeze as restated in its FOURTH amendment, 2026-09-23"
+   "source": "docs/owner-decisions.md, the 2026-09-16 freeze as restated in its FOURTH amendment, 2026-09-23; SOCIAL_POST added by the EIGHTH amendment, 2026-09-28"
   },
   {
    "id": "dive-nav-pos0",
@@ -163,6 +181,8 @@
   "MESSAGE": {"dial": "ask", "plain": "Reply to a buyer.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-10-17"},
   "GROWTH": {"dial": "ask", "plain": "Send an offer to watchers.", "source": "docs/rules/growth-send.md, 2026-07-28", "review_on": "2026-10-17"},
   "SUPPLIER_EMAIL": {"dial": "batch", "plain": "Email suppliers asking for prices and terms, after the owner OKs the supplier list AND the email text. Never accepts terms, signs up or pays.", "source": "docs/owner-decisions.md FIFTH amendment rule 3, 2026-09-24", "review_on": "2026-11-15"},
+  "SOCIAL_POST": {"dial": "batch", "plain": "Post to the Wavebreak8 Facebook Page and Instagram from a weekly batch the owner approved. One reply approves the batch, and the yes covers exactly the posts shown. Paid boosting is not included.", "source": "docs/owner-decisions.md EIGHTH amendment, 2026-09-28", "review_on": "2026-11-15"},
+  "COMMENT_REPLY": {"dial": "ask", "plain": "Reply to a comment on a Wavebreak8 Facebook or Instagram post.", "source": "docs/owner-decisions.md EIGHTH amendment, 2026-09-28", "review_on": "2026-11-15"},
   "PURCHASE": {"dial": "never", "plain": "Pay for anything.", "source": "docs/rules/every-write.md and autonomy.py, owner-only with no exception", "review_on": null},
   "TERMS": {"dial": "never", "plain": "Accept eBay, AliExpress or other terms or policy changes.", "source": "docs/rules/every-write.md, owner-only with no exception", "review_on": null},
   "CREDENTIAL": {"dial": "never", "plain": "Rotate or replace an API credential.", "source": "autonomy.py, owner-only", "review_on": null},

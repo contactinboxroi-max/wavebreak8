@@ -176,3 +176,31 @@ Intl Expedited" (the 16 kits use 424678066022 and are untouched, so the kit free
 owner adds free international shipping to Canada to that policy in Seller Hub (a policy change is
 owner-only). Evidence and caveats: docs/international.md. Calendar: canada-test-policy-check,
 canada-test-read (2026-10-27).
+**2026-09-27: THE SOFIA MERCER ACCOUNTS BECOME WAVEBREAK8.** The owner's words: "Few followers,
+persona is done, rebrand it." The Instagram account sofia_mercerr (Professional) is now
+**wavebreak8**, and the Facebook Page "Sofia Mercer - AI Nurse" is now **Wavebreak8**, category
+Sporting goods store. Both carry `brand/avatar.png`, the bio "Outdoor gear that just works." and
+the link `https://www.ebay.com/usr/wavebreak8` (not `/str/`, which returns 410). The owner
+archived the old posts on both. The owner's other Pages (KlyraAi, Seasonz) are untouched and not
+the store's. Read from the owner's screenshots 2026-09-27 and 2026-09-28.
+**AMENDED AN EIGHTH TIME 2026-09-28: A SEVENTH CHARTER GOAL, FACEBOOK AND INSTAGRAM.** The
+owner's words: "Yes to goal 7", after shaping it in chat, including "I want to post as many as I
+wish to because I want a lot of feedback loops and I think that comes from a lot of testing."
+**The goal (`meta-clicks`, rank 7):** posts to the Wavebreak8 Page and Instagram as often as the
+owner chooses, each labelled with the one thing it tests; Reels first, photo posts only for
+products without real footage; clicks through to eBay listings are the main number and views
+support it, both read from Meta's own statistics; the first 14 days after the first post only
+measure, and on day 14 Claude proposes targets for the owner's yes; fewer than 10 clicks in 28
+days changes one thing about the posts, and a second such 28 days stops the channel. Review
+2026-11-15. **New charter entries:** dial `SOCIAL_POST` at batch (one reply approves a week's
+posts, exactly as shown, no paid boosting); dial `COMMENT_REPLY` at ask; limit
+`social_post_min_gap_minutes` = 60, which spaces posts and does not cap them; and `SOCIAL_POST`
+added to the classes of the freeze `kits-2026-10-16`, so no kit posts until 2026-10-16.
+**Stated cost, accepted:** a heavily posting account with 36 followers, renamed and posting
+through a new app, may be shown to fewer people or flagged by Meta, and the singles will repeat
+quickly until the kits unfreeze. Neither is measured; both were said to the owner before the yes.
+**What this does not change:** goal 6's rule stands (pins under 500 views in 28 days means better
+pins). Meta is added by the owner's choice alongside Pinterest, not as the answer to a pin
+result. **Until the first post** the goal reads the calendar item `meta-first-post`; the Meta
+statistics gauge, the posting tool and the autonomy classes for the two new dials are built when
+the access key exists and can be tested. Playbook: `docs/marketing/meta.md`.

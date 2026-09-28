@@ -1,0 +1,73 @@
+# Facebook and Instagram (charter goal 7, `meta-clicks`)
+
+Written 2026-09-28. The goal, its dials and its stated cost live in the charter and in the
+EIGHTH amendment of `docs/owner-decisions.md`. This file is the playbook: what exists, what is
+built, and how a post gets from an idea to Meta.
+
+## The accounts
+
+| Surface | Name | Notes |
+|---|---|---|
+| Instagram | `wavebreak8` | was `sofia_mercerr`; type reads "Professional" (Business or Creator, both can publish) |
+| Facebook Page | Wavebreak8 | was "Sofia Mercer - AI Nurse"; category Sporting goods store; linked to the Instagram |
+
+Both link to `https://www.ebay.com/usr/wavebreak8`. Never `/str/wavebreak8`: it returns 410
+(found by `pinterest_profile_apply.py`). The Page is managed from the owner's Facebook login. The
+owner's other Pages (KlyraAi, Seasonz) are not the store's and are never posted to.
+
+## Access: the Meta developer app
+
+Posting to your own Page and your own Instagram needs a Meta app but no App Review, because the
+owner holds a role on the app (development mode). App Review applies only when other people
+connect their accounts.
+
+Status 2026-09-28: the owner is registering as a Meta developer; the site asked for two-step
+verification first. Next: create the app (name must not contain Facebook, Instagram, FB or IG),
+pick the use case from a screenshot of the owner's list, add the posting, statistics and comment
+permissions, and create a long-lived Page access token.
+
+**The key goes into the environment settings as `META_PAGE_TOKEN`, never into chat.** Creating
+it is the owner's (it accepts Meta's terms); replacing it is `CREDENTIAL`, owner-only. Some Meta
+user tokens expire after 60 days; a Page token made from a long-lived user token does not, and
+the daily message must say plainly when a read fails rather than go quiet.
+
+## NOT BUILT YET, on purpose
+
+Nothing below exists until the key exists and can be tested, so none of it is written blind:
+- the read-only check that the key sees the Wavebreak8 Page and the `wavebreak8` Instagram;
+- the posting tool, and `autonomy.CLASSES` entries for `SOCIAL_POST` and `COMMENT_REPLY`;
+- the Meta statistics gauge (clicks, views, the 14-day measuring period, the 28-day rule). Until
+  the first post, goal 7 reads the calendar item `meta-first-post`;
+- a tall Reels mode in `compose_video.py`. The listing videos are 1280x720; Reels are 1080x1920.
+  Source clips and finished videos are gitignored, so clips are re-fetched per `docs/video.md`.
+
+## How a post is made
+
+1. **Only real footage.** The listing-video rule applies: a Reel shows the real products, ideally
+   in motion, never a slideshow of marketing cards. A product with photos only gets a photo post.
+2. **Honesty.** Read the product's block in `docs/listings/KITS.md` before writing a caption.
+   Supplier footage is used only where it shows exactly what ships. No em or en dashes.
+3. **One test per post.** Label every post with the one thing it tests (the opening seconds,
+   in-use against on its own, length, time of day). Register the test the way the pin tests are
+   (`docs/brand-testing.md`, `product data/brand_ab.json`) and read it by the same rules.
+4. **The weekly batch.** Claude shows every post (picture or Reel, caption, which account, when);
+   the owner watches the Reels, since Claude checks video as still frames only; one reply
+   approves the batch (`SOCIAL_POST`, batch). Posts go out at least
+   `social_post_min_gap_minutes` apart, up to Meta's own daily limit, which is read from Meta
+   and never assumed.
+5. **Kits wait.** `charter.frozen(key, "SOCIAL_POST")` refuses the 16 kits until 2026-10-16.
+6. **Comments.** Each reply is one yes (`COMMENT_REPLY`, ask). Never paid boosting, bought
+   followers or engagement, or any incentivised review.
+
+## Links that work
+
+Instagram captions do not make links clickable. Clicks come from Facebook post links, the
+Instagram bio link, and Stories. Whether an automatically posted Story can carry the link
+sticker is not established; if it cannot, the owner adds it by hand or the Story goes without.
+
+## Marketing skills
+
+On 2026-09-28 the owner chose to add Anthropic's "Marketing" plugin (account level, not vendored
+here). Like everything in `docs/vendor.md`, it is a playbook and authorizes nothing: the charter
+dials, the honesty bar and the freezes bind anything made with it. Its connectors to services the
+store does not use (HubSpot, Klaviyo, Ahrefs and the rest) stay unconnected.
