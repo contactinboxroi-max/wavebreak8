@@ -1,0 +1,241 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:933#horizontal",
+      "offer_sale_price": "1.99",
+      "sku_id": "12000050337003374",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.99",
+      "offer_bulk_sale_price": "1.99",
+      "sku_available_stock": 89643,
+      "id": "14:933#horizontal",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Coffee",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa325959e8709447997cbf7ce59d470c6s.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "horizontal",
+         "property_value_id": 933,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1063#lanyard",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000050337003375",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.99",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 89691,
+      "id": "14:1063#lanyard",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S868eaf037c1148b1803adcf188b69567T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "lanyard",
+         "property_value_id": 1063,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771#vertical",
+      "offer_sale_price": "1.99",
+      "sku_id": "12000050337003373",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.99",
+      "offer_bulk_sale_price": "1.99",
+      "sku_available_stock": 88281,
+      "id": "14:771#vertical",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S96c5203680314afa9a02e7584357678fC.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "vertical",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:121269549#wristband",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000050337003376",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.99",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 89995,
+      "id": "14:121269549#wristband",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Black&Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S050f18317e0e403a9f484e874c331a52e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "wristband",
+         "property_value_id": 121269549,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006157#rope",
+      "offer_sale_price": "0.50",
+      "sku_id": "12000050337003377",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "1.00",
+      "offer_bulk_sale_price": "0.50",
+      "sku_available_stock": 89814,
+      "id": "14:200006157#rope",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "dark blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S1e54d1a508ca49cf8e1b1fc91d734324H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "rope",
+         "property_value_id": 200006157,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sb5e6f251baf84ba3b2ebe46bc1775f18q.jpg;https://ae01.alicdn.com/kf/S0def3ea1f3194ae7bb3f1de960d9ce61u.jpg;https://ae01.alicdn.com/kf/S26ae7f549ce34a8fb0b16271b0080e9aj.jpg;https://ae01.alicdn.com/kf/S69fa21d59f5045a99cbcf69ac21128b2u.jpg;https://ae01.alicdn.com/kf/S2e697c3382d54268bc88ae8cd52c81a1L.jpg;https://ae01.alicdn.com/kf/S68d5b9c5d6694dca8f47dfe2ea2c39e23.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 2,
+    "gross_weight": "0.030",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009843038780,
+    "sub_product_id": "{\"US\":3256809656724028}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1.Please provide the pictures to the customer service before placing an order, and purchase according to the customer service guidance!\\n2.For mass customization, please contact customer service to provide wholesale price\\n\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sea00da938e3841248c2402e5afbc8634v.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S17562f82613146dc832cc3a614aec703Z.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8907b4ffc3894dddb40e414b954021e8W.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "High-definition Printing ID Cards Holders Custom and Lanyard Badge PVC Holder Personal Tailor Your Own Photo Company Gift Custom",
+    "evaluation_count": "200",
+    "sales_count": "311",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 100001877,
+    "product_id": 3256809656724028,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div style=\"overflow:hidden;height:0px\">modname=ckeditor</div><div><div><div style=\"overflow:hidden;height:0px\"><img src=\"https://ae01.alicdn.com/kf/S2cfd8c074ba44446bcf02c8c6ec791b0N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8907b4ffc3894dddb40e414b954021e8W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9016747b76d740a1854cab7b800eb9ffB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S33d7d22d0bce4e99a964fb74cb0db6a0o.jpg\" slate-data-type=\"image\"/>modname=ckeditor</div><div><div><div><p><span style=\"font-size:22px\"><strong>1.Please provide the pictures to the customer service before placing an order, and purchase according to the customer service guidance!</strong></span></p><p><span style=\"font-size:22px\"><strong>2.For mass customization, please contact customer service to provide wholesale price</strong></span></p></div></div><div>\u00a0</div></div></div></div></div><div><div style=\"overflow:hidden;height:0px\">modname=images&amp;cols=1&amp;colspace=10&amp;rowspace=10&amp;align=center</div><div><div style=\"display:flex\"><div style=\"text-align:center;width:100%\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/Sea00da938e3841248c2402e5afbc8634v.jpg\" slate-data-type=\"image\"/></div></div><div style=\"margin-top:10px;display:flex\"><div style=\"text-align:center;width:100%\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S17562f82613146dc832cc3a614aec703Z.jpg\" slate-data-type=\"image\"/></div></div><div style=\"margin-top:10px;display:flex\"><div style=\"text-align:center;width:100%\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S8907b4ffc3894dddb40e414b954021e8W.jpg\" slate-data-type=\"image\"/></div></div></div></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 20205,
+      "attr_value_id": 439,
+      "attr_name": "Main Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015211,
+      "attr_name": "CN",
+      "attr_value": "Shandong"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 200000063,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "7"
+     },
+     {
+      "attr_name_id": 200000306,
+      "attr_value_id": 200001600,
+      "attr_name": "Closure Type",
+      "attr_value": "No Zipper"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 200661055,
+      "attr_name": "Shape",
+      "attr_value": "Box"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000400,
+      "attr_value_id": -1,
+      "attr_name": "Material Composition",
+      "attr_value": "pvc"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002175,
+      "attr_name": "Item Type",
+      "attr_value": "Card & ID Holders"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101325047,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.9",
+    "store_name": "Senlinkai Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917905862918851985",
+  "_trace_id_": "2151fce817905862918844442e0f38"
+ }
+}

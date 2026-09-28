@@ -1,0 +1,188 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:771#A",
+      "offer_sale_price": "5.40",
+      "sku_id": "12000033716677208",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.40",
+      "offer_bulk_sale_price": "5.40",
+      "sku_available_stock": 47,
+      "id": "14:771#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd823fc0cf8484eb8a701b32bbd50c9825.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:933#B",
+      "offer_sale_price": "5.46",
+      "sku_id": "12000033716677209",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.46",
+      "offer_bulk_sale_price": "5.46",
+      "sku_available_stock": 4,
+      "id": "14:933#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Coffee",
+         "sku_image": "https://ae01.alicdn.com/kf/S3041697c6b74446fb47da1c36f7817c0G.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 933,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1063#C",
+      "offer_sale_price": "5.32",
+      "sku_id": "12000033716677210",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.32",
+      "offer_bulk_sale_price": "5.32",
+      "sku_available_stock": 8,
+      "id": "14:1063#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S73c7444fb16d421082468bd585d2a981l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 1063,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S093e3a1fd70e4bb087c767191f80dee18.jpg;https://ae01.alicdn.com/kf/S7298f5e9e588494cb05b3a8847f7d02cJ.jpg;https://ae01.alicdn.com/kf/Sf84b0b4c5be44aaf91361abd16ef60cek.jpg;https://ae01.alicdn.com/kf/S0b20e2b47b924beb858c2212caff02cay.jpg;https://ae01.alicdn.com/kf/S09afcdcd0bfa40de8c8e1c6f025b0627k.jpg;https://ae01.alicdn.com/kf/S9bbc011a5c7c4f518e8c9944aad93527w.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 5,
+    "package_length": 5,
+    "gross_weight": "0.030",
+    "package_type": false,
+    "product_unit": 100000015,
+    "base_unit": 1
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005603094611,
+    "sub_product_id": "{\"US\":3256805416779859}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Length: 45cm\\n Width: 2.5cm\\n Weight: 15g\\n card base: 22g \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa3d727e18e42418da32308624cbbfcceR.jpg?width=1140&height=1136&hash=2276\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scaf6dfa7c8254629a8e39844e0cecb0bM.jpg?width=1140&height=1136&hash=2276\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9d3503f02cd74acdad7a584ba7afe3aaT.jpg?width=1140&height=1136&hash=2276\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8b9f1c1809694f2794528a6947848316X.jpg?width=1140&height=1136&hash=2276\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3e85466031714bb99d2b0715fd70f68fh.jpg?width=1140&height=1136&hash=2276\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S18ed8d7e473947a98b490c56d35bcee3K.jpg?width=1140&height=1136&hash=2276\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S69f16820f33847c7af8594428a9a2273Y.jpg?width=1000&height=1000&hash=2000\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S543d326de036446a851ebfb3bff1a60eR.jpg?width=1000&height=1000&hash=2000\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S673e1c5c1269417aa00d0599b682859ac.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S29f64a40d2e24efc87ab4447f52fc490w.jpg?width=800&height=800&hash=1600\",\"style\":{\"width\":0,\"height\":0}}}]}",
+    "subject": "Double Sides Umbrella Lanyard & Card Holder By Umbrella Corporation Neck Strap Card ID Holders with Employee information card",
+    "evaluation_count": "260",
+    "sales_count": "800+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001877,
+    "product_id": 3256805416779859,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:14px;font-family:OpenSans\">Length: 45cm</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:14px;font-family:OpenSans\">Width: 2.5cm</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:14px;font-family:OpenSans\">Weight: 15g</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:14px;font-family:OpenSans\">card base: 22g</span></div><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;display:block;width:100%\"><img src=\"https://ae01.alicdn.com/kf/Sa3d727e18e42418da32308624cbbfcceR.jpg?width=1140&amp;height=1136&amp;hash=2276\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scaf6dfa7c8254629a8e39844e0cecb0bM.jpg?width=1140&amp;height=1136&amp;hash=2276\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9d3503f02cd74acdad7a584ba7afe3aaT.jpg?width=1140&amp;height=1136&amp;hash=2276\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8b9f1c1809694f2794528a6947848316X.jpg?width=1140&amp;height=1136&amp;hash=2276\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3e85466031714bb99d2b0715fd70f68fh.jpg?width=1140&amp;height=1136&amp;hash=2276\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S18ed8d7e473947a98b490c56d35bcee3K.jpg?width=1140&amp;height=1136&amp;hash=2276\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S69f16820f33847c7af8594428a9a2273Y.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S543d326de036446a851ebfb3bff1a60eR.jpg?width=1000&amp;height=1000&amp;hash=2000\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S673e1c5c1269417aa00d0599b682859ac.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S29f64a40d2e24efc87ab4447f52fc490w.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></p></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 20205,
+      "attr_value_id": 439,
+      "attr_name": "Main Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 200000400,
+      "attr_value_id": -1,
+      "attr_name": "Material Composition",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002175,
+      "attr_name": "Item Type",
+      "attr_value": "Card & ID Holders"
+     },
+     {
+      "attr_name_id": 318,
+      "attr_value_id": 1882,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102772380,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Mawelry NO-1 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a36417905863019811926",
+  "_trace_id_": "2141149b17905863019792776e0dd7"
+ }
+}

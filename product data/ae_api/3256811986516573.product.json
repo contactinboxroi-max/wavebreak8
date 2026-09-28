@@ -1,0 +1,142 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "4.18",
+      "sku_id": "12000057698154228",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059794850354,
+      "sku_price": "8.37",
+      "offer_bulk_sale_price": "4.18",
+      "sku_available_stock": 5,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfdc74666adb94863b9808d84b3d021e57.png",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "4.27",
+      "sku_id": "12000057698154227",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059794850353,
+      "sku_price": "8.54",
+      "offer_bulk_sale_price": "4.27",
+      "sku_available_stock": 5,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S2387d6b77ae14569a08e0c2fb965cb76N.png",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S2387d6b77ae14569a08e0c2fb965cb76N.png;https://ae01.alicdn.com/kf/Sfdc74666adb94863b9808d84b3d021e57.png;https://ae01.alicdn.com/kf/S20afe545e5ff4106aa3f2fdd11b2cb41I.png;https://ae01.alicdn.com/kf/S629d3e29345244d0a7350a6822c8625av.png;https://ae01.alicdn.com/kf/S91ca56ac8aa247218f65701e5a781755D.png;https://ae01.alicdn.com/kf/See9277a5b29d4524b99c9a6a49b7c873U.png"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 3,
+    "package_length": 9,
+    "gross_weight": "0.015",
+    "package_type": false,
+    "product_unit": 100000013
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012172831325,
+    "sub_product_id": "{\"US\":3256811986516573}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Versatile Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Ideal for various water activities including surfing, bathing, and spring outings, these earplugs offer versatile protection and comfort.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Classic Texture Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Featuring a classic texture design, these earplugs not only provide necessary protection but also add a touch of style to your swimming gear.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comfort Fit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" The earplugs offer a comfortable fit for extended wear, making them suitable for sleeping or prolonged use without causing discomfort.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ease of Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" With their easy-to-use design, these earplugs can be quickly put on and taken off, providing convenience for users.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Waterproof Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" These earplugs are designed to be fully waterproof, ensuring they remain effective in wet environments such as swimming pools or beaches.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Waterproof Earplugs Sleeping Earplugs Bathe Spring Beach Pool Comfort Fit for Swimming Home Use Classic Texture Design Surfing",
+    "evaluation_count": "188",
+    "sales_count": "1000+",
+    "sl_related_product_id": 1005012923907023,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 200003638,
+    "product_id": 3256811986516573,
+    "detail": "<p><strong></strong><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S629d3e29345244d0a7350a6822c8625av.png\" slate-data-type=\"image\"/><strong></strong><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S91ca56ac8aa247218f65701e5a781755D.png\" slate-data-type=\"image\"/><strong></strong><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/See9277a5b29d4524b99c9a6a49b7c873U.png\" slate-data-type=\"image\"/><strong></strong><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfdc74666adb94863b9808d84b3d021e57.png\" slate-data-type=\"image\"/><strong></strong><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2387d6b77ae14569a08e0c2fb965cb76N.png\" slate-data-type=\"image\"/><strong></strong><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4caafc4629de4845a1e2cdb789c732e1Q.png\" slate-data-type=\"image\"/><strong>Versatile Use</strong></p><p>Ideal for various water activities including surfing, bathing, and spring outings, these earplugs offer versatile protection and comfort.</p><p><strong>Classic Texture Design</strong></p><p>Featuring a classic texture design, these earplugs not only provide necessary protection but also add a touch of style to your swimming gear.</p><p><strong>Comfort Fit</strong></p><p>The earplugs offer a comfortable fit for extended wear, making them suitable for sleeping or prolonged use without causing discomfort.</p><p><strong>Ease of Use</strong></p><p>With their easy-to-use design, these earplugs can be quickly put on and taken off, providing convenience for users.</p><p><strong>Waterproof Design</strong></p><p>These earplugs are designed to be fully waterproof, ensuring they remain effective in wet environments such as swimming pools or beaches.</p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400087206,
+      "attr_value_id": 23399554847,
+      "attr_name": "Designedforpersonalprotectiveuse",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": -1,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101521417905864026584505",
+  "_trace_id_": "2140d36117905864026573199e10cf"
+ }
+}

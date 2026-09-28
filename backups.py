@@ -137,6 +137,7 @@ def add(part, cand, option):
     match = photo_match(images(part), images(cand))
     day, _ = clock.today_str()
     row = _row(cand, s, opts, ferr, match, day, "backups.py add")
+    row["store"], row["sharesStock"] = _source(part, cand)
     fr = row["freight"]
     for _, _, c in hits:
         c["backups"] = [b for b in c.get("backups", []) if b["supplierItem"] != cand] + [row]
@@ -263,6 +264,7 @@ def find(only=None, per=6):
                 continue
             opts, ferr = _read(A, cid, tok, "freight", s["sku_id"])
             row = _row(cid, s, opts, ferr, "same", day, "backups.py find")
+            row["store"], row["sharesStock"] = _source(pid, cid)
             ful = load(FULFILLMENT)
             for _, _, cc in components(ful, pid):
                 cc["backups"] = [b for b in cc.get("backups", []) if b["supplierItem"] != cid] + [row]
@@ -277,6 +279,23 @@ def find(only=None, per=6):
         out.write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8")
         print(f"\nEvery candidate read is in {out.relative_to(HERE)}.")
     return 0
+
+
+def _source(part, cid):
+    """(candidate's store, whether its stock mirrors the part's). Identical stock on every
+    option (seen 2026-09-28 on 3 of 3 same-photo matches, each from a different store) means
+    both sell from one stock: a different store survives a store closing or a ship-to ban,
+    not a sell-out."""
+    import aliexpress_api as A
+    def read(pid):
+        f = RAW / f"{pid}.product.json"
+        if not f.exists():
+            return None, None
+        r = load(f)
+        p, _ = A.parse_product(pid, r)
+        return A.find(r, "store_name"), sorted(str(x["stock"]) for x in (p or {}).get("skus", []))
+    (ps, pst), (cs, cst) = read(part), read(cid)
+    return cs, bool(pst) and pst == cst
 
 
 def _row(cid, s, opts, ferr, match, day, via):
@@ -311,6 +330,7 @@ def show():
         for b in bs:
             bst = state.get(b["supplierItem"], {})
             print(f"      backup {b['supplierItem']}  ${b['cost']}  photos {b['photoMatch']}  "
+                  f"{'SHARES STOCK  ' if b.get('sharesStock') else ''}"
                   f"{bst.get('status', 'not re-read')} {bst.get('read', b['read'])}")
     print(f"\n{len(seen) - len(without)} of {len(seen)} parts have a backup on record.")
     if without:
@@ -360,6 +380,9 @@ def swap(part, backup, commit):
     if paid or not isinstance(b["freight"], list):
         print(f"   SHIPPING NOT FREE on its own ({b['freight']}). The cost below is the item "
               "only; the cart decides whether it pools into free shipping.")
+    if b.get("sharesStock"):
+        print(f"   SHARES STOCK with the part ({b.get('store')}): it survives the part's store "
+              "closing or a ship-to ban, NOT a sell-out. Check its stock first.")
     if b["photoMatch"] != "same":
         print("   PHOTOS ARE NOT THE SAME FILES. Check the listing's gallery and copy against the "
               "backup before swapping; a frozen kit cannot change its gallery.")

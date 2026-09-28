@@ -1,0 +1,882 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#Purple;325:200003528",
+      "offer_sale_price": "3.34",
+      "sku_id": "12000038282264168",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498395,
+      "sku_price": "6.96",
+      "offer_bulk_sale_price": "3.34",
+      "sku_available_stock": 13,
+      "id": "14:200006152#Purple;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S9986bb02153e42b6a326ea660218c176g.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Purple",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006156#Skin Pink;325:200003528",
+      "offer_sale_price": "3.42",
+      "sku_id": "12000038282264169",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498397,
+      "sku_price": "7.13",
+      "offer_bulk_sale_price": "3.42",
+      "sku_available_stock": 10,
+      "id": "14:200006156#Skin Pink;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "plum",
+         "sku_image": "https://ae01.alicdn.com/kf/Se548e1df8eda48be887c9e556343ee86W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Skin Pink",
+         "property_value_id": 200006156,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#Colorful 2;325:200003528",
+      "offer_sale_price": "3.40",
+      "sku_id": "12000038282264170",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498383,
+      "sku_price": "7.09",
+      "offer_bulk_sale_price": "3.40",
+      "sku_available_stock": 14,
+      "id": "14:366#Colorful 2;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB1CRByHGSWBuNjSsrbq6y0mVXaN.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 2",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#Colorful 4;325:200003528",
+      "offer_sale_price": "3.43",
+      "sku_id": "12000038282264171",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498379,
+      "sku_price": "7.14",
+      "offer_bulk_sale_price": "3.43",
+      "sku_available_stock": 27,
+      "id": "14:200002984#Colorful 4;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB1R274azfguuRjSspkq6xchpXaf.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 4",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004890#Colorful 10;325:200003528",
+      "offer_sale_price": "3.41",
+      "sku_id": "12000038282264172",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498384,
+      "sku_price": "7.10",
+      "offer_bulk_sale_price": "3.41",
+      "sku_available_stock": 9,
+      "id": "14:200004890#Colorful 10;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB1D2O6chtnkeRjSZSgq6xAuXXal.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 10",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#Colorful 6;325:200003528",
+      "offer_sale_price": "3.54",
+      "sku_id": "12000038282264173",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498381,
+      "sku_price": "7.38",
+      "offer_bulk_sale_price": "3.54",
+      "sku_available_stock": 17,
+      "id": "14:200006151#Colorful 6;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB1SO.9ay6guuRkSnb4q6zu4XXaW.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 6",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100018786#Colorful 7;325:200003528",
+      "offer_sale_price": "3.56",
+      "sku_id": "12000038282264174",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498386,
+      "sku_price": "7.41",
+      "offer_bulk_sale_price": "3.56",
+      "sku_available_stock": 5,
+      "id": "14:100018786#Colorful 7;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Clear",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB15PhCmkomBKNjSZFqq6xtqVXaZ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 7",
+         "property_value_id": 100018786,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Colorful 3;325:200003528",
+      "offer_sale_price": "3.63",
+      "sku_id": "12000038282264175",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498378,
+      "sku_price": "7.56",
+      "offer_bulk_sale_price": "3.63",
+      "sku_available_stock": 18,
+      "id": "14:10#Colorful 3;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB18DMxHNGYBuNjy0Fnq6x5lpXaS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 3",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#Red;325:200003528",
+      "offer_sale_price": "3.59",
+      "sku_id": "12000038282264160",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498396,
+      "sku_price": "7.48",
+      "offer_bulk_sale_price": "3.59",
+      "sku_available_stock": 9,
+      "id": "14:200006153#Red;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S7645408b8faf4cac8012dfdeadd80d07r.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365016#Dark Purple;325:200003528",
+      "offer_sale_price": "3.42",
+      "sku_id": "12000038282264161",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498385,
+      "sku_price": "7.12",
+      "offer_bulk_sale_price": "3.42",
+      "sku_available_stock": 15,
+      "id": "14:365016#Dark Purple;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "VIOLET/\u7d2b\u7f57\u5170",
+         "sku_image": "https://ae01.alicdn.com/kf/S6c6bd4228ac74347b29e238dd8e7fe90q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark Purple",
+         "property_value_id": 365016,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#Light Pink;325:200003528",
+      "offer_sale_price": "3.59",
+      "sku_id": "12000038282264162",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498401,
+      "sku_price": "7.48",
+      "offer_bulk_sale_price": "3.59",
+      "sku_available_stock": 5,
+      "id": "14:200004889#Light Pink;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb52bf1cb84c3472e93140ca5840caa41T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Light Pink",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Sky Blue;325:200003528",
+      "offer_sale_price": "3.57",
+      "sku_id": "12000038282264163",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498393,
+      "sku_price": "7.44",
+      "offer_bulk_sale_price": "3.57",
+      "sku_available_stock": 11,
+      "id": "14:173#Sky Blue;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb859a4f16d964eea8b64a024de899350Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Sky Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#Colorful 8;325:200003528",
+      "offer_sale_price": "3.50",
+      "sku_id": "12000038282264164",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498387,
+      "sku_price": "7.30",
+      "offer_bulk_sale_price": "3.50",
+      "sku_available_stock": 10,
+      "id": "14:200003699#Colorful 8;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB1Zd_AHHuWBuNjSszgq6z8jVXa1.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 8",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Silver;325:200003528",
+      "offer_sale_price": "3.46",
+      "sku_id": "12000038282264165",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498391,
+      "sku_price": "7.22",
+      "offer_bulk_sale_price": "3.46",
+      "sku_available_stock": 3,
+      "id": "14:193#Silver;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S586969f20da84f57b038406c0d9a8436m.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Silver",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#Blue;325:200003528",
+      "offer_sale_price": "3.56",
+      "sku_id": "12000038282264166",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498392,
+      "sku_price": "7.43",
+      "offer_bulk_sale_price": "3.56",
+      "sku_available_stock": 27,
+      "id": "14:175#Blue;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S3c7aa13b6bce44faab296303bdc986d2x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006154#Yellow;325:200003528",
+      "offer_sale_price": "3.51",
+      "sku_id": "12000038282264167",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498400,
+      "sku_price": "7.32",
+      "offer_bulk_sale_price": "3.51",
+      "sku_available_stock": 4,
+      "id": "14:200006154#Yellow;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S87ef65d9bddd404787e0612d8c7958b55.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow",
+         "property_value_id": 200006154,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200005536#Pink;325:200003528",
+      "offer_sale_price": "3.51",
+      "sku_id": "12000038282264155",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498394,
+      "sku_price": "7.32",
+      "offer_bulk_sale_price": "3.51",
+      "sku_available_stock": 12,
+      "id": "14:200005536#Pink;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S43f78a0589b24fc5a096d2913fe7f993h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 200005536,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#Colorful 9;325:200003528",
+      "offer_sale_price": "3.55",
+      "sku_id": "12000038282264156",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498388,
+      "sku_price": "7.39",
+      "offer_bulk_sale_price": "3.55",
+      "sku_available_stock": 11,
+      "id": "14:365458#Colorful 9;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB1RnYmHHGYBuNjy0Foq6AiBFXaq.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 9",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1063#Black;325:200003528",
+      "offer_sale_price": "3.43",
+      "sku_id": "12000038282264157",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498390,
+      "sku_price": "7.14",
+      "offer_bulk_sale_price": "3.43",
+      "sku_available_stock": 16,
+      "id": "14:1063#Black;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S44ad1c7451924a66af7f92c5ab9fc6b8I.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 1063,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Colorful 1;325:200003528",
+      "offer_sale_price": "3.63",
+      "sku_id": "12000038282264158",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498382,
+      "sku_price": "7.56",
+      "offer_bulk_sale_price": "3.63",
+      "sku_available_stock": 18,
+      "id": "14:29#Colorful 1;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB1ezdDzyCYBuNkSnaVq6AMsVXah.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 1",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200000195#Light Blue;325:200003528",
+      "offer_sale_price": "3.54",
+      "sku_id": "12000038282264159",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498399,
+      "sku_price": "7.37",
+      "offer_bulk_sale_price": "3.54",
+      "sku_available_stock": 7,
+      "id": "14:200000195#Light Blue;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Chocolate",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfcea80a88b97498a8745c3039a4eea3bl.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Light Blue",
+         "property_value_id": 200000195,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1254#White;325:200003528",
+      "offer_sale_price": "3.36",
+      "sku_id": "12000038282264176",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498389,
+      "sku_price": "7.01",
+      "offer_bulk_sale_price": "3.36",
+      "sku_available_stock": 31,
+      "id": "14:1254#White;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S3716b8b381fe430db82fdf3140c9e8c2l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:496#Colorful 5;325:200003528",
+      "offer_sale_price": "3.51",
+      "sku_id": "12000038282264177",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498380,
+      "sku_price": "7.32",
+      "offer_bulk_sale_price": "3.51",
+      "sku_available_stock": 9,
+      "id": "14:496#Colorful 5;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/HTB1t0caHHSYBuNjSspfq6AZCpXaM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Colorful 5",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100013777#Light Purple;325:200003528",
+      "offer_sale_price": "3.59",
+      "sku_id": "12000038282264178",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000034062498398,
+      "sku_price": "7.47",
+      "offer_bulk_sale_price": "3.59",
+      "sku_available_stock": 9,
+      "id": "14:100013777#Light Purple;325:200003528",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Saf1fc1e38ba34852b0dd055e13f2f6252.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Light Purple",
+         "property_value_id": 100013777,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "One Size",
+         "sku_property_name": "Size",
+         "property_value_id": 200003528,
+         "sku_property_id": 325
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S14aeab0744244193aaf93f5e3ed4aabb8.jpg;https://ae01.alicdn.com/kf/S175f09940b9c433e997b9ec1cdb8205e7.jpg;https://ae01.alicdn.com/kf/HTB1TmPmHHGYBuNjy0Foq6AiBFXay.jpg;https://ae01.alicdn.com/kf/HTB188pyHGSWBuNjSsrbq6y0mVXaP.jpg;https://ae01.alicdn.com/kf/HTB1bg3uX.vrK1RjSszfq6xJNVXa9.jpg;https://ae01.alicdn.com/kf/Se7a39bac4e714d6cbdb2bb41bc29270cg.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 1,
+    "package_length": 19,
+    "gross_weight": "0.056",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006782874814,
+    "sub_product_id": "{\"US\":3256806596560062}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Waterproof Silicone Swim Caps Women Men High Elastic Flexible Protect Ears Hair Swimming Pool Hat for Adults Children Girls Boys\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"100% Brand New & High Quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Buy with confidence\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item: silicone swimming cap\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: 100% high elasticity silicone\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight: 50g\u00b12g approx.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 23.5*18.5cm (width*height) (very flexible)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Solid Colors: Blue, Sky Blue, Black, Siliver, Purple, Red, Dark Purple, Pink, Skin Pink, Light Purple, Light Blue, Yellow, Light Pink, White\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Coloful Pattern Printed: 10 different colorful pattern printed for choices\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made of ultra soft silicone, the swimming cap has got\u00a0excellent waterproof properties, it is soft and comfortable, has high tensile strength, and good rebound force; Raising the brim of the hat can avoid flipping during swimming. The flat hat has an anti slip design on the inside to prevent slipping. After high-temperature drying, the logo color is firm, the pattern is clear, and it can be easily stretched without cracks or fading.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note: do not touch the cap with sharp tools such as fingernails or hairpin\\nThere might be some slightly errors in the size and weight measurement data, please understand\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S01219c3824d74faf988b966dc96e0b334.jpg\",\"style\":{\"width\":288,\"height\":426}}},{\"type\":\"text\",\"data\":{\"content\":\"Very elastic and flexible, durable material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable for both adults and children\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"It might be not suitable for person who has very long hair\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable for children over 5 years old\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package for each cap: simple clear OPP bag\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Instructions\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Avoid exposure in direct sunlight\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Avoid contact with sharp objects, such as hairpins\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rinse and air dry or towel dry after use with cold water\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"A light sprinkle all over with talcum powder will keep cap in perfect condition\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\\" PLEASE AVOID CONTACT WITH SHARP\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"OBJECTS AVOID FINGERNAIL OR HAIRPIN\\\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1iqWbQVXXXXXmXFXXq6xXFXXXF.jpg\",\"style\":{\"width\":750,\"height\":350}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7bcd005610534fd3bda59909be69b8cbG.jpg\",\"style\":{\"width\":750,\"height\":760}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd188aabaeded451b823b8e117e904a77Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4a77158cfc8e416c807d7bb78c0a1a06l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See2f5d101c244fc3823afc45fee08b52K.jpg\",\"style\":{\"width\":800,\"height\":188}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB16Y3wX5YrK1Rjy0Fdq6ACvVXav.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1XqQtXZnrK1RkHFrdq6xCoFXam.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1l64LQVXXXXbpXVXXq6xXFXXXL.jpg\",\"style\":{\"width\":738,\"height\":738}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1W_BWQVXXXXapXVXXq6xXFXXXx.jpg\",\"style\":{\"width\":739,\"height\":737}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1JqJ2QVXXXXcTXFXXq6xXFXXXa.jpg\",\"style\":{\"width\":739,\"height\":738}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB16qCiQVXXXXaBXpXXq6xXFXXXi.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5b02adf2b14e44cca626e43340cf2fcbI.jpg\",\"style\":{\"width\":740,\"height\":737}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1rzCpQVXXXXXAXpXXq6xXFXXXI.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB14e5sQVXXXXb6XXXXq6xXFXXXl.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1MFOpQVXXXXcWXXXXq6xXFXXXg.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1AsqeQVXXXXbZXpXXq6xXFXXXz.jpg\",\"style\":{\"width\":739,\"height\":738}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1XfxIQVXXXXXYaXXXq6xXFXXX2.jpg\",\"style\":{\"width\":738,\"height\":738}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd6e439b37f724c7ca1f96398aa3ef56aa.jpg\",\"style\":{\"width\":800,\"height\":801}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S43c1bc15e0d74eb78494f50e59476956d.jpg\",\"style\":{\"width\":800,\"height\":801}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S25e0593de1554e63ae9fa4d5a05b6562o.jpg\",\"style\":{\"width\":800,\"height\":801}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf61c8a926f934eefbfce5cd71a152808E.jpg\",\"style\":{\"width\":800,\"height\":801}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S335868ebcea546ab97aa4d5f095e4fc4D.jpg\",\"style\":{\"width\":800,\"height\":801}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S96a3ccfe74614067bb1b59ab475c0be9e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S56664e76a6da4e4783907303db2a2ac46.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S713dbad050744e718e6062197e177767s.jpg\",\"style\":{\"width\":738,\"height\":738}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se73a1aaeb9964c329bfab36a4606eaacI.jpg\",\"style\":{\"width\":800,\"height\":801}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2007d9feeee240c5b3bad88b6c57f2b0o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S51150b5810c547feae1d4e9db5ab0f81O.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S55de940cd21c4c1b8246a039631b81b4o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd3770c6562ad4b009654c6284cc27a63S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8ac16ab31d864904b24510d570b27f96P.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S01f652f23f854f0bbf608b284dd0fb70H.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Waterproof Silicone Swim Caps Women Men High Elastic Flexible Protect Ears Hair Swimming Pool Hat for Adults Children Girls Boys",
+    "evaluation_count": "627",
+    "sales_count": "1000+",
+    "sl_related_product_id": 1005005677916577,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100005670,
+    "product_id": 3256806596560062,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"text-align:center\" align=\"center\"><strong><u>Waterproof Silicone Swim Caps Women Men High Elastic Flexible Protect Ears Hair Swimming Pool Hat for Adults Children Girls Boys</u></strong></div><ul><li><div><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">100% Brand New &amp; High Quality</span></span></div></li><li><div><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Buy with confidence</span></span></div></li><li><p><span style=\"font-size:16px;font-family:verdana\"><span>Item: silicone swimming cap</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Material: </span></span><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\"><span>100% high elasticity silicone</span></span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\"><span>Weight: 50g\u00b12g approx.</span></span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Size: 23.5*18.5cm (width*height) (very flexible)</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">There might be some slightly errors in the size and weight measurement data, please understand</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Solid Colors: Blue, Sky Blue, Black, Siliver, Purple, Red, Dark Purple, Pink, Skin Pink, Light Purple, Light Blue, Yellow, Light Pink, White</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Coloful Pattern Printed: 10 different colorful pattern printed for choices</span></span></p></li><li><div><span style=\"font-family:Tahoma\"><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Made of ultra soft silicone, the swimming cap has got\u00a0excellent waterproof properties, it is soft and comfortable, has high tensile strength, and good rebound force; Raising the brim of the hat can avoid flipping during swimming. The flat hat has an anti slip design on the inside to prevent slipping. After high-temperature drying, the logo color is firm, the pattern is clear, and it can be easily stretched without cracks or fading.</span></span></span></div></li><li><div><span style=\"font-family:Tahoma\"><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Note: do not touch the cap with sharp tools such as fingernails or hairpin</span></span></span><span style=\"font-family:Tahoma\"><br/></span></div></li></ul><p><img src=\"https://ae01.alicdn.com/kf/S01219c3824d74faf988b966dc96e0b334.jpg\" slate-data-type=\"image\"/></p><ul><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Very elastic and flexible, durable material</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Suitable for both adults and children</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">It might be not suitable for person who has very long hair</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Suitable for children over 5 years old</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Package for each cap: simple clear OPP bag</span></span></p></li></ul><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Instructions</span></span></p><ul><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Avoid exposure in direct sunlight</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Avoid contact with sharp objects, such as hairpins</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">Rinse and air dry or towel dry after use with cold water</span></span></p></li><li><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">A light sprinkle all over with talcum powder will keep cap in perfect condition</span></span></p></li></ul><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">&quot;  PLEASE AVOID CONTACT WITH SHARP</span></span></p><p><span style=\"color:rgb(255, 0, 0);font-size:16px;font-family:verdana\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:verdana\">OBJECTS AVOID FINGERNAIL OR HAIRPIN&quot;</span></span></p><p style=\"text-align:center\" align=\"center\"><img width=\"750\" src=\"http://ae01.alicdn.com/kf/HTB1iqWbQVXXXXXmXFXXq6xXFXXXF.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S7bcd005610534fd3bda59909be69b8cbG.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/Sd188aabaeded451b823b8e117e904a77Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4a77158cfc8e416c807d7bb78c0a1a06l.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/See2f5d101c244fc3823afc45fee08b52K.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/HTB16Y3wX5YrK1Rjy0Fdq6ACvVXav.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/HTB1XqQtXZnrK1RkHFrdq6xCoFXam.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img width=\"800\" src=\"http://ae01.alicdn.com/kf/HTB1l64LQVXXXXbpXVXXq6xXFXXXL.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img width=\"800\" src=\"http://ae01.alicdn.com/kf/HTB1W_BWQVXXXXapXVXXq6xXFXXXx.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img width=\"800\" src=\"http://ae01.alicdn.com/kf/HTB1JqJ2QVXXXXcTXFXXq6xXFXXXa.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img width=\"800\" src=\"http://ae01.alicdn.com/kf/HTB16qCiQVXXXXaBXpXXq6xXFXXXi.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S5b02adf2b14e44cca626e43340cf2fcbI.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img width=\"800\" src=\"http://ae01.alicdn.com/kf/HTB1rzCpQVXXXXXAXpXXq6xXFXXXI.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img width=\"800\" src=\"http://ae01.alicdn.com/kf/HTB14e5sQVXXXXb6XXXXq6xXFXXXl.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img width=\"800\" src=\"http://ae01.alicdn.com/kf/HTB1MFOpQVXXXXcWXXXXq6xXFXXXg.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img width=\"800\" src=\"http://ae01.alicdn.com/kf/HTB1AsqeQVXXXXbZXpXXq6xXFXXXz.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img width=\"800\" src=\"http://ae01.alicdn.com/kf/HTB1XfxIQVXXXXXYaXXXq6xXFXXX2.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Sd6e439b37f724c7ca1f96398aa3ef56aa.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S43c1bc15e0d74eb78494f50e59476956d.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S25e0593de1554e63ae9fa4d5a05b6562o.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Sf61c8a926f934eefbfce5cd71a152808E.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S335868ebcea546ab97aa4d5f095e4fc4D.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S96a3ccfe74614067bb1b59ab475c0be9e.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S56664e76a6da4e4783907303db2a2ac46.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S713dbad050744e718e6062197e177767s.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Se73a1aaeb9964c329bfab36a4606eaacI.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S2007d9feeee240c5b3bad88b6c57f2b0o.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S51150b5810c547feae1d4e9db5ab0f81O.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S55de940cd21c4c1b8246a039631b81b4o.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Sd3770c6562ad4b009654c6284cc27a63S.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S8ac16ab31d864904b24510d570b27f96P.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S01f652f23f854f0bbf608b284dd0fb70H.jpg\" slate-data-type=\"image\"/><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200001175,
+      "attr_value_id": 494,
+      "attr_name": "Applicable People",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "10105"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 399,
+      "attr_name": "Material",
+      "attr_value": "Silicone"
+     },
+     {
+      "attr_name_id": 327,
+      "attr_value_id": 200012611,
+      "attr_name": "Style",
+      "attr_value": "Mixed-color Swimming Cap"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Caps Weight",
+      "attr_value": "50g\u00b12g approx."
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gender",
+      "attr_value": "Women, Men, Boys, Girls"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Ages",
+      "attr_value": "Adults, Children"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Wholesale",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "High Elastic Silicone"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Swim Cap Type",
+      "attr_value": "Silicone Swim Cap"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features",
+      "attr_value": "Elastic, Waterproof"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item Type",
+      "attr_value": "Swimming Accessories"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Swimming Cap",
+      "attr_value": "Swimming Supplies"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17905863718338740",
+  "_trace_id_": "2140d36117905863718326904e104b"
+ }
+}
