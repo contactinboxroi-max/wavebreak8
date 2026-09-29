@@ -362,3 +362,16 @@ daily` now stops only at 5 survivors that are exact photo matches, at eBay's rea
 the list is used up. Shown: 3 of 105 checked passed that day, so 40 checks found about 1 card of
 the 5 allowed; 2,830 of eBay's 5,000 daily reads and 118 unchecked list rows were left. The charter
 is unchanged: 40 stays the minimum the morning report checks.
+**2026-09-29, later: FACEBOOK AND INSTAGRAM, 3 A DAY AND AUTO (owner "3 a day starting now", then
+"Switch to auto" and "Yes").** Post 1 went out about an hour late: the 15:05 UTC routine run was
+refused by the safety check because `meta_post.py` was not in `.claude/settings.json` autoMode.allow,
+and the owner added that line by hand (8615e1b) after the owner's "Yes 1". The owner then asked
+for 3 posts a day: the posting routine now runs at 01:05, 15:05 and 20:05 UTC, and posts 13 to 17
+(one per new listing not yet in the batch, 20:00 UTC, 2026-09-29 to 2026-10-03) were added, with an
+afternoon arm on the time-of-day test. Asked why each batch needs a yes, the owner moved the
+`SOCIAL_POST` dial from batch to **auto**, shown the exact wording first: Claude writes the posts
+and they go out without a yes; every other gate in `meta_post.py` still runs (banned words, price
+on file, the listing's first photo, 60 minutes apart, 3 a day, Meta's quota, the kit freeze), and
+each post is reported after it goes out. No end date; review on 2026-11-15 as before.
+`COMMENT_REPLY` stays ask. Told with it: Instagram posts cannot be deleted through the API, and
+nothing posts after 2026-10-05 until a session writes the next batch.

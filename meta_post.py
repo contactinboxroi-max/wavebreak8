@@ -15,7 +15,8 @@ points to the bio link (Instagram captions do not make links clickable).
     python meta_post.py --selftest
 
 EVERY GATE RUNS BEFORE ANY SEND, and a failed gate stops the run with nothing posted:
-  - an approved, unexpired card for exactly this post (key, time, caption, photo), tickets.py;
+  - an approved, unexpired card for exactly this post (key, time, caption, photo), tickets.py,
+    unless the charter's SOCIAL_POST dial reads auto (owner 'Yes', 2026-09-29);
   - the kits freeze (charter.frozen on SOCIAL_POST);
   - the caption: no word the product's own record bans, no global ban, no en or em dash, the
     price in the caption equal to the price on file, the eBay link to the product's own item;
@@ -236,23 +237,32 @@ def cmd_due(commit):
         print("Nothing due.")
         return 0
     post = ready[0]
-    p, card = gates(post, now, posted())
+    auto = charter.dial("SOCIAL_POST")[0] == "auto"
+    p, card = gates(post, now, posted(), need_card=not auto)
+    if auto:   # an approved card still gets used up, so it does not linger as "approved, not done"
+        import tickets
+        try:
+            card = tickets.check("SOCIAL_POST", post["key"], **card_fields(post))
+        except tickets.TicketError:
+            card = None
+    cid = card["id"] if card else None
     used, allowed = ig_quota()
     if allowed and used >= allowed:
         raise Stop(f"Instagram quota used: {used} of {allowed} in 24 hours")
-    print(f"DUE post {post['n']} {post['key']} (card {card['id']}, {len(ready) - 1} more due after it)")
+    print(f"DUE post {post['n']} {post['key']} (card {cid or 'none, dial auto'}, {len(ready) - 1} more due after it)")
     if not commit:
         print("DRY RUN. Nothing sent.")
         return 0
     import journal
     import tickets
-    rec = dict(send(post, p), batch=b.get("id"), card=card["id"])
+    rec = dict(send(post, p), batch=b.get("id"), card=cid)
     data = load(POSTED, {"posts": []})
     data["posts"].append(rec)
     POSTED.write_text(json.dumps(data, indent=1) + "\n", encoding="utf-8")
-    tickets.redeem(card["id"])
+    if card:
+        tickets.redeem(cid)
     journal.record("SOCIAL_POST", post["key"], f"posted batch {b.get('id')} post {post['n']}",
-                   f"owner-approved weekly batch, card {card['id']}",
+                   f"owner-approved weekly batch, card {cid}" if card else "SOCIAL_POST dial auto, every other gate passed",
                    f"python meta_post.py delete {post['n']}  (Facebook only; Instagram by hand)",
                    after=rec, metric="meta_clicks", window_days=14, play=post.get("tests"))
     print(f"POSTED {rec['facebook']['url']}\n       {rec['instagram']['url']}")

@@ -69,6 +69,8 @@ the daily message must say plainly when a read fails rather than go quiet.
 - `plan` runs every gate on `product data/meta_batch.json` and `plan --propose` makes one
   SOCIAL_POST card per post; the owner's one reply approves them. A SOCIAL_POST card's yes lasts
   to the day after its own slot (`tickets.approve`), not 3 days, so a week's batch stays covered.
+- **Since 2026-09-29 the SOCIAL_POST dial reads auto** (docs/owner-decisions.md): no card is
+  needed and every other gate still runs; an approved card, if one exists, is still used up.
 - `due --commit` posts at most ONE approved post whose time has come, to both accounts, after
   every gate (card, freeze, the product's own bans, price on file, no dashes, the 60-minute gap,
   the 3-a-day cap, Instagram's own quota read from Meta), reads both back, then records
