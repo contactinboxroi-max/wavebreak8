@@ -152,5 +152,8 @@ run (calendar `fulfillment-default-confirm`, 2026-09-26).
 2026-10-14 to 2026-10-16, latest 17 days, against the 19 it needs. The same read on all 13 live
 product records shows the same 17 days on every one; the other 12 (supplier max 10 or 11) still
 fit. `SHOWN_LATEST` now holds 17, so `policy_for` gives Expedited only up to a 12-day supplier
-and Standard from 13 days. Moving the turtle's live offer is a LISTING change (dial: ask), so it
-waits for the owner's yes: `python shipping_policy_apply.py emotional-support-turtle --expedited --revert --commit`.
+and Standard from 13 days. **Owner, the same day: "Keep it."** The turtle stays on Expedited by the
+owner's choice, with 1 to 3 spare days instead of the 3-day margin (AliExpress quotes Oct 07 to
+13 for an order placed that day, eBay promises Oct 16), so buy the same day as each sale.
+`products.py check` keeps reporting it; the way back, if the owner changes the call:
+`python shipping_policy_apply.py emotional-support-turtle --expedited --revert --commit`.
