@@ -13,9 +13,11 @@ count against it every morning, so log every product (step 4) or it does not cou
 Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`), or by hand.
 
 **`scout.py` runs steps 2 to 4 as code** (built 2026-09-28, owner "build it"; its docstring has
-the method). `python scout.py daily --log` reads group A (AliExpress's US-warehouse feed), then B
-(the saved reseller shops, `product data/scout_shops.json`), then C (a candidate file with
-`--candidates`, then AliExpress's top sellers under $20), until the day's target. It adds one rule
+the method). `python scout.py daily --log` reads eBay's best-seller list (since 2026-09-29, owner
+yes: the unbranded listings selling 2 or more a month in `product data/demand_scan_*.json`, car,
+home, and nail and beauty first), then a candidate file given with `--candidates`, until the day's
+target. When the list is used up it says so: run `python demand_scan.py --new` once, then
+`python scout.py daily --log` again. It adds one rule
 the owner set that day: **an eBay listing with fewer than 2 sales in the last 30 days is skipped
 before any supplier work, and a skip is never counted toward the target.** Every check below is in
 it; a product whose option clears them all is only a SURVIVOR. Claude opens its sheet
@@ -33,7 +35,13 @@ rules; the code is how they are applied.
    report with anything it marks BEHIND or UNKNOWN.
 1. Read `product data/batch_log.md`. **Never re-check a product already logged** unless its line
    says to re-check after a date that has passed.
-2. Candidates. **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
+2. Candidates. **SINCE 2026-09-29 (owner yes to Claude's proposal under goal 3's rule) the daily
+   run reads group C's eBay best-seller list first and leaves out groups A and B and AliExpress's
+   top-seller feed.** To that day 14 of 275 checked products passed: the list's rows 3 of 13,
+   AliExpress's best-sellers and the reseller shops 6 of 139 then 0 of 51, group A 0 of 11, and
+   eBay bars this account from listing US-warehouse stock without its approval
+   (`docs/us-suppliers.md` section 6). The groups below stay as the record of why.
+   **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
    product from a later group still passes if it clears every check in step 3.
    - **Group A, first:** a product with a US-warehouse option in stock (20 or more units), whatever
      its category (`aliexpress_api.product`: a variant whose "Ships From" is the United States).
@@ -47,8 +55,8 @@ rules; the code is how they are applied.
      `product data/demand_scan_2026-09-24.json` not yet in the log; new eBay categories not yet
      read (`demand_scan.py`).
    Why: winning sellers mostly deliver in 4 to 9 days from the US, so where only they sell our
-   later date loses; where slow shippers already sell, it matters less. Read the groups against
-   each other on 2026-10-09 (calendar `candidate-groups-readout`) and drop them if they do not help.
+   later date loses; where slow shippers already sell, it matters less. The 2026-10-09 read of the
+   groups against each other (calendar `candidate-groups-readout`) was settled early, 2026-09-29.
 3. Every candidate gets ALL of these checks. Each one exists because it caught a bad product on
    2026-09-24 (detail in `docs/lanes.md` from "DEMAND FIRST" on):
    - **The eBay lane read as the product actually is** (n=20), photo-matched to the sellers. Read
