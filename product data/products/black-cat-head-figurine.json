@@ -1,0 +1,116 @@
+{
+  "_note": "Started 2026-09-29 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "black-cat-head-figurine",
+  "status": "live",
+  "ebay": {
+    "sku": "CAT-HEAD-FIGURINE-BLACK",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "158362741590",
+    "offerId": "285157809011",
+    "categoryId": "29511",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Black Cat Head Figurine Resin Marble Look Cat Statue Office Desk Decor Cat Gift",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Black Cat Head Figurine</h2><p>A small cat head figurine in black with a marble texture finish, for a desk, a shelf or a windowsill.</p><ul><li>In the pack: 1 figurine</li><li>Material: resin</li><li>Size about 7 to 8 cm (2.8 to 3.1 in) across</li><li>Color: black with a marble texture finish</li></ul><p>It is resin, not stone or marble. The finish of each piece may look slightly different from the photos.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Figurine"
+      ],
+      "Subject": [
+        "Cat"
+      ],
+      "Shape": [
+        "Cat"
+      ],
+      "Material": [
+        "Resin"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Indoor/Outdoor": [
+        "Indoor"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "gallery": [
+      {
+        "file": "kit images/cat_head_figurine_hero.png",
+        "slug": "cat-head-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/OsgAAeSwp~tqu8bl/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/cat_head_figurine_value.png",
+        "slug": "cat-head-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/jDoAAeSw~XZqu8bn/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "15.99",
+    "promotedPct": 0.02,
+    "costBeforeTax": 10.03,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "natural stone",
+      "real marble",
+      "marble stone",
+      "gemstone",
+      "crystal",
+      "healing",
+      "energy",
+      "luck",
+      "luxury",
+      "handmade",
+      "hand carved",
+      "premium",
+      "high quality",
+      "amber"
+    ],
+    "required": [
+      "in the pack: 1 figurine",
+      "material: resin",
+      "not stone or marble"
+    ],
+    "negated": [],
+    "why": "the supplier's title says 'Cat Stone' and 'Healing Stone', and the selling eBay seller claims crystal therapy and good luck, but the supplier's spec gives Material Resin and its description 8 x 8 cm (its option photo says 7 cm) and 1 ornament; so resin only, no stone, healing, luck or luxury claims, and the size as a range",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Black cat head figurine",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812784807842.html",
+      "option": "as show",
+      "cost": 8.04,
+      "isChoice": true,
+      "note": "Shop1105679011 Store (store 1105677010), item described 4.5 of 5, shipping 4.7. Choice item. Option 'as show', sku 12000059912150904, $8.04 (a sale price; list $16.41), stock 44, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-29. The item has 6 sales and 1 review."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item, $8.04 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "evidence": {
+    "card": "c159e40a",
+    "research": "product data/batch_log.md (2026-09-29, ebay-406252401672)",
+    "summary": "Single product from the daily feedback batch, card c159e40a (owner: 'yes 1 to 3'). A resin black cat head figurine, category 29511 Ornaments & Statues, where 3 of 4 same-photo listings read sit, including the seller meinuousa 406252401672 (112 sold in 364 days at $15.99). Found by scout.py on 2026-09-29 from eBay's best-seller list."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}
