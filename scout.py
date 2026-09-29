@@ -49,6 +49,7 @@ has nothing to do here; copy and money never go to it anyway.
     python scout.py shops [--per 20] [--log]       # group B
     python scout.py feed us [--limit 20] [--log]   # group A (us) or C (top), one page
     python scout.py daily [--candidates FILE] [--log]   # A, then B, then C, to the day's target
+                                                   # any read: --workers N products side by side (default 3)
     python scout.py watch                          # near misses, one read each
     python scout.py confirm <key> --title "..." [--pick N] [--price P] [--ad 0.02]
     python scout.py reject <key> "what the eye saw"
@@ -504,6 +505,7 @@ def own_photo(r):
     """The plan's eBay search with the SUPPLIER's photo, for an option that only looks like the
     listing it was found from: what does its own picture sell for? Its price becomes the lower of
     the two, and it is marked "own photo sells" when its own picture has fast listings."""
+    r["ownPhoto"] = {"sameListings": 0, "fast": 0}      # marked as tried, even if the photo fails
     url = r["image"] or r["gallery0"]
     raw = fetch(url) if url else None
     if not raw:
@@ -667,8 +669,14 @@ def decide(out, t0):
             reprice(r, low["price"], compact([x for x in low["sellers"] if x.get("fast")]),
                     charter.limit("new_product_min_net_usd"))
     opts = sorted(merged.values(), key=rank)
-    for r in [r for r in opts if not r["fails"] and r["photo"] == "look-alike"][:3]:
-        own_photo(r)
+    # Own-photo check until the 3 best survivors (the eye sheet) have all had it, at most 8 reads:
+    # a cap of the first 3 let a 4th pass unchecked on 2026-09-29 (hooks, $0.78 at its own $7.49).
+    for _ in range(8):
+        top = [r for r in sorted(opts, key=rank) if not r["fails"]][:3]
+        todo = [r for r in top if r["photo"] == "look-alike" and "ownPhoto" not in r]
+        if not todo:
+            break
+        own_photo(todo[0])
     for r in [r for r in opts if not r["fails"] and "cost" not in r][:FREIGHT_READS]:
         add_freight(r)
     for r in opts:
@@ -1075,6 +1083,16 @@ def selftest():
         o = decide(dict(key="f", name="bare", group="C", followed=[
             {"price": 19.99, "sellers": [], "options": [dict(bare, photo="photo-matched")]}]), time.time())
     want("a survivor always has its freight read", o["verdict"] == "SURVIVOR" and o["best"]["cost"] == 4.99)
+    # Every option on the eye sheet has had its own-photo check, however many ranked above it.
+    seen_own = []
+    looks = [dict(opt("look-alike", 19.99, [], 9 - i), sku=str(i), cost=4.99) for i in range(5)]
+    with um.patch.object(sys.modules[__name__], "own_photo",
+                         side_effect=lambda r: (seen_own.append(r["sku"]), r.update(ownPhoto={}),
+                                                r["fails"].append(["net", "x"]) if r["sku"] in "01" else None)):
+        o = decide(dict(key="h", name="hooks", group="C", followed=[
+            {"price": 19.99, "sellers": [], "options": looks}]), time.time())
+    want("the 3 options on the eye sheet all had their own-photo check",
+         [r["sku"] for r in o["survivors"]] == ["2", "3", "4"] and seen_own == ["0", "1", "2", "3", "4"])
     # Pack size: stated on both sides, the smaller option fails; unstated, the eye decides.
     want("counts read from titles and options", [count(t) for t in (
         "12 Pack Stainless Steel Chip Clips", "1PC", "Silver", "pack of 2 dispensers", "300Pcs Car Fuse",

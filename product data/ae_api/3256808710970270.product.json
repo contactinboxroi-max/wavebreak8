@@ -1,0 +1,236 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#A;200007763:201336100",
+      "offer_sale_price": "4.74",
+      "sku_id": "12000047113601318",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.74",
+      "offer_bulk_sale_price": "4.74",
+      "sku_available_stock": 8,
+      "id": "14:200006151#A;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S35984692575147348dd9fc1b5acb55d5l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#B;200007763:201336100",
+      "offer_sale_price": "4.81",
+      "sku_id": "12000047113601319",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.81",
+      "offer_bulk_sale_price": "4.81",
+      "sku_available_stock": 81,
+      "id": "14:200006152#B;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S98c22320ce6c47709e11d4252ea969b9g.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S6ec566ad97854f4b90b1d6e2004fe508t.jpg;https://ae01.alicdn.com/kf/Sd59eebe3d1ca46418128d2dc6fd9f3edo.jpg;https://ae01.alicdn.com/kf/S4d9a503c0cac4d51a8ebec4aafa3bfdcf.jpg;https://ae01.alicdn.com/kf/Seb624e3758c647a4b4319076c7db9555I.jpg;https://ae01.alicdn.com/kf/Sf894946bd3da40109caa3fe7479d9b47r.jpg;https://ae01.alicdn.com/kf/Se9226a58d4124338884f390c955db07aw.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 3,
+    "package_length": 12,
+    "gross_weight": "0.090",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008897285022,
+    "sub_product_id": "{\"US\":3256808710970270}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Introduction:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"9Hole Stainless Steel Herb Stripper Multifunctional Herb Peeler Herb Vanilla Stripper Vegetable Leaf Remover Cutter Kitchen Tool \\n\ufeff \\nFeature: \\n1.The herb stripper is made of high-quality stainless steel material, which is corrosion-resistant, not easy to rust, and durable.  \\n2.Designed with a cover to prevent cuts.  \\n3.9 different diameters of pore sizes, suitable for most vegetable and plant leaves, etc.  \\n4.Non stick to quality, easy to clean.  \\n\ufeff \\nSpecifications:  \\nType:Herb Stripper \\nMaterial:Stainless steel  \\nStyle:A\uff0cB  \\nSize:As shown in the picture  \\n\ufeff \\nPackage includes:  \\n1 * Herb Stripper \\n\ufeff \\nNote:  \\n1.Due to differences in lighting and display, please allow for slight color variations.  \\n2.Due to manual measurement, please allow for an error of 0.2-1cm.  \\n3.If you have any questions, please contact our customer service in a timely manner, and we will quickly answer them for you.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6ec566ad97854f4b90b1d6e2004fe508t.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd59eebe3d1ca46418128d2dc6fd9f3edo.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4d9a503c0cac4d51a8ebec4aafa3bfdcf.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seb624e3758c647a4b4319076c7db9555I.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:As shown in the picture\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se9226a58d4124338884f390c955db07aw.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Detail Display:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf894946bd3da40109caa3fe7479d9b47r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"How to use:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4f93aa7d306a465c90eb5679fd74b3e5n.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "9Hole Stainless Steel Herb Stripper Multifunctional Herb Peeler Herb Vanilla Stripper Vegetable Leaf Remover Cutter Kitchen Tool",
+    "evaluation_count": "12",
+    "sales_count": "53",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 100003249,
+    "product_id": 3256808710970270,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Product Introduction:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">9Hole Stainless Steel Herb Stripper Multifunctional Herb Peeler Herb Vanilla Stripper Vegetable Leaf Remover Cutter Kitchen Tool <br/><br/>Feature: <br/>1.The herb stripper is made of high-quality stainless steel material, which is corrosion-resistant, not easy to rust, and durable.<br/>2.Designed with a cover to prevent cuts.<br/>3.9 different diameters of pore sizes, suitable for most vegetable and plant leaves, etc.<br/>4.Non stick to quality, easy to clean.<br/><br/>Specifications:<br/>Type:Herb Stripper <br/>Material:Stainless steel<br/>Style:A\uff0cB<br/>Size:As shown in the picture<br/><br/>Package includes:<br/>1 * Herb Stripper <br/><br/>Note:<br/>1.Due to differences in lighting and display, please allow for slight color variations.<br/>2.Due to manual measurement, please allow for an error of 0.2-1cm.<br/>3.If you have any questions, please contact our customer service in a timely manner, and we will quickly answer them for you.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S6ec566ad97854f4b90b1d6e2004fe508t.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sd59eebe3d1ca46418128d2dc6fd9f3edo.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S4d9a503c0cac4d51a8ebec4aafa3bfdcf.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Seb624e3758c647a4b4319076c7db9555I.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Size:As shown in the picture</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Se9226a58d4124338884f390c955db07aw.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Detail Display:</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf894946bd3da40109caa3fe7479d9b47r.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">How to use:</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S4f93aa7d306a465c90eb5679fd74b3e5n.jpg\" slate-data-type=\"image\"/></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 6067940639,
+      "attr_name": "Brand Name",
+      "attr_value": "XINCHEN"
+     },
+     {
+      "attr_name_id": 418,
+      "attr_value_id": 206,
+      "attr_name": "Blade Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 100004828,
+      "attr_value_id": 100007206,
+      "attr_name": "Fruit & Vegetable Tools Type",
+      "attr_value": "Peelers & Zesters"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007150,
+      "attr_name": "Type",
+      "attr_value": "Fruit & Vegetable Tools"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007065,
+      "attr_name": "Certification",
+      "attr_value": "CE / EU"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 202098654,
+      "attr_name": "Certification",
+      "attr_value": "FCM"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007066,
+      "attr_name": "Certification",
+      "attr_value": "CIQ"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007068,
+      "attr_name": "Certification",
+      "attr_value": "EEC"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007064,
+      "attr_name": "Certification",
+      "attr_value": "LFGB"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007067,
+      "attr_name": "Certification",
+      "attr_value": "SGS"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "ZH100283"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name",
+      "attr_value": "Herb Stripper"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Use1",
+      "attr_value": "Herb Peeler"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Use2",
+      "attr_value": "Herb Vanilla Stripper"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101548000,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "ZL Kitchen Utensils Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517906655891803445",
+  "_trace_id_": "2151fca717906655891784081e0de3"
+ }
+}

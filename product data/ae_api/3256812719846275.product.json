@@ -1,0 +1,196 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#1pcs",
+      "offer_sale_price": "4.75",
+      "sku_id": "12000059729365019",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.50",
+      "offer_bulk_sale_price": "4.75",
+      "sku_available_stock": 5,
+      "id": "14:29#1pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S184f60a70753459b9613e6e8d2731d40p.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pcs",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S79ca76ca62b84b858f649d606451a66cG.jpg",
+       "ali_member_id": 2676241006,
+       "media_id": 5000586487000,
+       "media_url": "https://video.aliexpress-media.com/play/5000586487000.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S2988f82c354d450cb39d712feb560be4W.jpg;https://ae01.alicdn.com/kf/Sc78a90b39ce6446a85714f2fd9cc969d6.jpg;https://ae01.alicdn.com/kf/Sa2444db86be04072a54759c7789e48f6l.jpg;https://ae01.alicdn.com/kf/Sfbe0d9ae2285433296f4c711c58b2b3fl.jpg;https://ae01.alicdn.com/kf/S3db92f145ddb477baeb8c734c7a4c3f1s.jpg;https://ae01.alicdn.com/kf/S184f60a70753459b9613e6e8d2731d40p.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 4,
+    "package_length": 12,
+    "gross_weight": "0.106",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012906161027,
+    "sub_product_id": "{\"US\":3256812719846275}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Silicone\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dimensions: as shown\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes: 1 x High-Efficiency Drain Protector\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc78a90b39ce6446a85714f2fd9cc969d6.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S724196b89adc4037a4a20eda99df5d37w.jpg\",\"style\":{\"width\":800,\"height\":328}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4cae0193be944c33bd17536a3e1ec49dU.jpg\",\"style\":{\"width\":800,\"height\":328}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc384aaf44994d569bb54a9368019959y.jpg\",\"style\":{\"width\":800,\"height\":328}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sde6096187f444952aabeb726d1eb7ca1e.jpg\",\"style\":{\"width\":800,\"height\":328}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2444db86be04072a54759c7789e48f6l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S366195de75b54d1d97970298fee77eeaG.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S78a5c4cc7a434377bd1a07623bd863b1x.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3db92f145ddb477baeb8c734c7a4c3f1s.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4b6cb6f3c2da4fe0abbfef91b9225414I.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S184f60a70753459b9613e6e8d2731d40p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S870ab9032f8e41f4a0df216877bdcf85x.jpg\",\"style\":{\"width\":750,\"height\":1000}}}]}",
+    "subject": "New Bathtub Drain Hair Catcher Collapsible Drain Protector for Pop-Up and Regular Drains of Shower Bathtub Tub Bathroom Sink",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100007091,
+    "product_id": 3256812719846275,
+    "detail": "<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\">Specifications:</p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\">Material: Silicone</p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\">Dimensions: as shown</p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\">Package Includes: 1 x High-Efficiency Drain Protector</p><p><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc78a90b39ce6446a85714f2fd9cc969d6.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S724196b89adc4037a4a20eda99df5d37w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4cae0193be944c33bd17536a3e1ec49dU.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc384aaf44994d569bb54a9368019959y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sde6096187f444952aabeb726d1eb7ca1e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2444db86be04072a54759c7789e48f6l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S366195de75b54d1d97970298fee77eeaG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S78a5c4cc7a434377bd1a07623bd863b1x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3db92f145ddb477baeb8c734c7a4c3f1s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4b6cb6f3c2da4fe0abbfef91b9225414I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S184f60a70753459b9613e6e8d2731d40p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S870ab9032f8e41f4a0df216877bdcf85x.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 200001289,
+      "attr_value_id": 200009243,
+      "attr_name": "Floor Drain Method",
+      "attr_value": "Deodorization Type"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": 200005565,
+      "attr_name": "Size",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 100004692,
+      "attr_value_id": 2478,
+      "attr_name": "Application",
+      "attr_value": "Bathtub"
+     },
+     {
+      "attr_name_id": 100004171,
+      "attr_value_id": 100013762,
+      "attr_name": "Type",
+      "attr_value": "Drains"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Bathtub Drain Hair Catcher",
+      "attr_value": "Bathtub Drain"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Hair Catcher",
+      "attr_value": "Collapsible Drain Protector"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Bathtub Filter",
+      "attr_value": "Sink 2 in 1 Leak-proof Pop Up"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Waste Screen Floor Drains",
+      "attr_value": "Floor Drains"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Pop-Up Regular Drains",
+      "attr_value": "Shower Bathtub Tub Bathroom Sink"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Kitchen Sink Filter",
+      "attr_value": "Drain Hole Trap"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "High-Efficiency Drain Protector",
+      "attr_value": "Bathtub Tub Bathroom Sink"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Bathtub Drain Hair Catcher",
+      "attr_value": "Collapsible Drain Protector"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103202429,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Hi fastSend OK Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a36417906653414211888",
+  "_trace_id_": "214114e317906653414202624e0e39"
+ }
+}

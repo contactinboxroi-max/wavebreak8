@@ -1,0 +1,216 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#2PCS",
+      "offer_sale_price": "3.27",
+      "sku_id": "12000057349302000",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.55",
+      "offer_bulk_sale_price": "3.27",
+      "sku_available_stock": 6,
+      "id": "14:200006151#2PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S80d89fb646164577ad12054b254f004fH.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#4PCS",
+      "offer_sale_price": "5.05",
+      "sku_id": "12000057349889001",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.30",
+      "offer_bulk_sale_price": "5.05",
+      "sku_available_stock": 9,
+      "id": "14:200006152#4PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb25c394569ea4ae8ade88c704da44621v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4PCS",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#6PCS",
+      "offer_sale_price": "7.21",
+      "sku_id": "12000057349889002",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.72",
+      "offer_bulk_sale_price": "7.21",
+      "sku_available_stock": 8,
+      "id": "14:200006153#6PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S988487cb04f742d6b7484a06ffa98097X.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "6PCS",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006154#8PCS",
+      "offer_sale_price": "8.87",
+      "sku_id": "12000057349889003",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.10",
+      "offer_bulk_sale_price": "8.87",
+      "sku_available_stock": 10,
+      "id": "14:200006154#8PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/Safe56ac99e1649b1b038161fd2ba1950I.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "8PCS",
+         "property_value_id": 200006154,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006156#10PCS",
+      "offer_sale_price": "10.32",
+      "sku_id": "12000057349889004",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.07",
+      "offer_bulk_sale_price": "10.32",
+      "sku_available_stock": 9,
+      "id": "14:200006156#10PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "plum",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbd176ab42a324797972e7cd47deda405u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10PCS",
+         "property_value_id": 200006156,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S53cebefea0d247a8bf5a2340bfb53557A.jpg;https://ae01.alicdn.com/kf/Sf694fa246fe74c03bd7ec5344f806b0fH.jpg;https://ae01.alicdn.com/kf/S93850862d65b40fba49a68b7e885211eH.jpg;https://ae01.alicdn.com/kf/S06e7821345974880a117041a86e562e75.jpg;https://ae01.alicdn.com/kf/S1ad8cb19f87d42fe8edae5ef1a00398eo.jpg;https://ae01.alicdn.com/kf/S7b5614632f7446e5a97fe59c01a23466w.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 3,
+    "package_length": 16,
+    "gross_weight": "0.035",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012039435995,
+    "sub_product_id": "{\"US\":3256811853121243}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7a43daaf2b064ce0bcc2f47116adcbb9Y.jpg\",\"style\":{\"width\":960,\"height\":80}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc5f89000acaf4854a4a0370ee64a66afR.jpg\",\"style\":{\"width\":960,\"height\":80}}},{\"type\":\"text\",\"data\":{\"content\":\"2pcs Stainless Steel Tea Ball, Loose Leaf Tea Strainer Infusers, 2.3 inch Extra Fine Mesh Tea Interval Diffuser, with Extended Chain Hook for Herbal, Spices and Seasonings, Silver\\nDescription:\\n1. Durable and important reminder that please clean and keep dry after use.\\n2. Made of high-quality 304 stainless steel, durable.\\n3. Finish the work, easy to fasten, easy to brew loose leaf tea.\\n4. The attached hook allows the ball to hang on the teapot or pan, and it is easy to remove when the herbs are fully soaked.\\n5. Now you can replace old tea bags and enjoy drinking fresh and full-flavored tea. Not suitable for small bulk tea.\\n6. Get rid of your tie with tea bags and welcome the versatility of tea balls.\\nSpecification:\\nItem: stainless steel tea ball\\nMaterial: stainless steel\\nColor: as shown\\nQuantity: 2pcs\\nSize: 2.3*1.7inch\\nWeight: 20g\\nNote:\\nDue to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you!\\nPlease allow 1-3mm measuring deviation due to manual measurement.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0a3633b521fb43d0ac2caa450129a3501.jpg\",\"style\":{\"width\":960,\"height\":80}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf91eb1166d5e411ba74896ca44f511680.jpg\",\"style\":{\"width\":960,\"height\":80}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb2b727eb75f84e629055897d105748e3r.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf694fa246fe74c03bd7ec5344f806b0fH.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S041249a1bf7144c8a08ff75a159119f5U.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S93850862d65b40fba49a68b7e885211eH.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S06e7821345974880a117041a86e562e75.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1ad8cb19f87d42fe8edae5ef1a00398eo.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6ec78aef0f724d449e890419c3a11c56L.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd073c548e56f459c934bd533e697138b9.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf73de593b97846b3a671648659563bb2V.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7b5614632f7446e5a97fe59c01a23466w.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2c84f706e76e454a832beb741a069265e.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd2b6b8dff601497a96ef780949e6eb840.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "10-2pcs Stainless Steel Tea Ball Loose Leaf Tea Strainer Infusers Extra Fine Mesh Tea Interval Diffuser with Chain",
+    "evaluation_count": "1",
+    "sales_count": "35",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200355150,
+    "product_id": 3256811853121243,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"> <p>&nbsp;</p> <p><img height=\"100\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S7a43daaf2b064ce0bcc2f47116adcbb9Y.jpg\" width=\"100%\" /></p> <div> \n <div>\n  <img height=\"80\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sc5f89000acaf4854a4a0370ee64a66afR.jpg\" width=\"100%\" />\n </div> \n</div> <div style=\"border:1px solid rgb(174, 174, 174);padding:15px;padding-bottom:15px;padding-top:15px;padding-left:15px;padding-right:15px\">\n 2pcs Stainless Steel Tea Ball, Loose Leaf Tea Strainer Infusers, 2.3 inch Extra Fine Mesh Tea Interval Diffuser, \n <span class=\"a-size-large product-title-word-break\">with Extended Chain Hook</span> for Herbal, Spices and Seasonings, Silver\n <br /> Description:\n <br /> 1. Durable and important reminder that please clean and keep dry after use.\n <br /> 2. Made of high-quality 304 stainless steel, durable.\n <br /> 3. Finish the work, easy to fasten, easy to brew loose leaf tea.\n <br /> 4. The attached hook allows the ball to hang on the teapot or pan, and it is easy to remove when the herbs are fully soaked.\n <br /> 5. Now you can replace old tea bags and enjoy drinking fresh and full-flavored tea. Not suitable for small bulk tea.\n <br /> 6. Get rid of your tie with tea bags and welcome the versatility of tea balls.\n <br /> \n <br /> Specification:\n <br /> Item: stainless steel tea ball\n <br /> Material: stainless steel\n <br /> Color: as shown\n <br /> Quantity: 2pcs\n <br /> Size: 2.3*1.7inch\n <br /> Weight: 20g\n <br /> \n <br /> Note:\n <br /> Due to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures. Thank you!\n <br /> Please allow 1-3mm measuring deviation due to manual measurement.\n</div> <div>\n <img height=\"80\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S0a3633b521fb43d0ac2caa450129a3501.jpg\" width=\"100%\" />\n</div> <div style=\"border:1px solid rgb(174, 174, 174);padding:15px;padding-bottom:15px;padding-top:15px;padding-left:15px;padding-right:15px\">\n &nbsp;\n</div> <p><img height=\"80\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sf91eb1166d5e411ba74896ca44f511680.jpg\" width=\"100%\" /></p> <div align=\"center\" style=\"text-align:center\">\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sb2b727eb75f84e629055897d105748e3r.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sf694fa246fe74c03bd7ec5344f806b0fH.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S041249a1bf7144c8a08ff75a159119f5U.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S93850862d65b40fba49a68b7e885211eH.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S06e7821345974880a117041a86e562e75.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S1ad8cb19f87d42fe8edae5ef1a00398eo.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S6ec78aef0f724d449e890419c3a11c56L.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sd073c548e56f459c934bd533e697138b9.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sf73de593b97846b3a671648659563bb2V.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S7b5614632f7446e5a97fe59c01a23466w.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S2c84f706e76e454a832beb741a069265e.jpg\" width=\"auto\" />\n <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sd2b6b8dff601497a96ef780949e6eb840.jpg\" width=\"auto\" />\n</div> <div> \n <div> \n  <p>&nbsp;</p> \n </div> \n <div style=\"border:1px solid rgb(174, 174, 174);padding:15px;padding-bottom:15px;padding-top:15px;padding-left:15px;padding-right:15px\">\n  &nbsp;\n </div> \n <p>&nbsp;</p> \n</div> </div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105360339,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Kitchenism Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17906655947571947",
+  "_trace_id_": "21013cc017906655947566669e0cef"
+ }
+}
