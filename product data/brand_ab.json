@@ -92,18 +92,20 @@
       "registeredOn": "2026-09-28",
       "readAfter": "2026-10-19",
       "readRule": "14 days after the last week 1 post (2026-10-05), the end of goal 7's measuring period.",
-      "question": "Do posts at 9pm Eastern earn more clicks through to eBay per view than posts at 11am Eastern?",
-      "one_variable": "THE POSTING TIME ONLY. Every post is one product photo and one caption to both accounts; each product is posted once, alternating morning and evening (product data/meta_batch.json, batch meta-2026-09-29).",
+      "question": "Which posting time earns more clicks through to eBay per view: 11am, 4pm or 9pm Eastern?",
+      "one_variable": "THE POSTING TIME ONLY. Every post is one product photo and one caption to both accounts; each product is posted once, alternating morning and evening, with an afternoon slot added 2026-09-29 (owner: 3 a day starting now) (product data/meta_batch.json, batch meta-2026-09-29).",
       "arms": [
         "morning",
+        "afternoon",
         "evening"
       ],
       "arm_meaning": {
         "morning": "15:00 UTC, 11am Eastern, 8am Pacific",
+        "afternoon": "20:00 UTC, 4pm Eastern, 1pm Pacific (5 posts, 2026-09-29 to 2026-10-03)",
         "evening": "01:00 UTC, 9pm Eastern, 6pm Pacific"
       },
       "primary_metric": "clicks through to eBay per view, pooled per arm, Facebook and Instagram read separately",
-      "win_rule": "An arm wins only if its pooled clicks per view is at least 1.5 times the other's. Each product is in one arm only, so product and time are mixed: a win is a lead to repeat with the arms swapped, not a finding.",
+      "win_rule": "An arm wins only if its pooled clicks per view is at least 1.5 times each other arm's. Each product is in one arm only, so product and time are mixed: a win is a lead to repeat with the arms swapped, not a finding.",
       "kill_condition": "Under 10 clicks in total at the read: report NOT ENOUGH EXPOSURE, name no winner, and swap the arms in the next batch.",
       "listing_set": [
         "remote-organizer-4",
@@ -117,7 +119,12 @@
         "door_draft_stopper_36in_black",
         "windshield_wand_4pad_blue",
         "tool_roll_14pocket_black",
-        "bike_mirror_2pack_black"
+        "bike_mirror_2pack_black",
+        "balaclava-hood-black",
+        "black-cat-head-figurine",
+        "car-circuit-relay-tester-black",
+        "emotional-support-turtle",
+        "heatless-curl-headband-coffee"
       ]
     }
   ],
