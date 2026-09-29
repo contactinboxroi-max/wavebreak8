@@ -113,7 +113,16 @@ the daily message must say plainly when a read fails rather than go quiet.
 ## Links that work
 
 Instagram captions do not make links clickable. Clicks come from Facebook post links, the
-Instagram bio link, and Stories. Whether an automatically posted Story can carry the link
+Instagram bio link, and Stories.
+
+Since 2026-09-29 (owner "bio and link set") the Instagram bio link is one fixed address, all the
+store's items newest first: `https://www.ebay.com/sch/i.html?_ssn=wavebreak8&_sop=10`, set by the
+owner, not read by Claude (eBay refuses automated reads). The bio reads "Small everyday fixes for
+home, car and outdoors. Ships to the US with tracking. Tap the link below." Instagram captions end
+"Link in bio: all our items on eBay, newest first." and open with a hook line (who it is for, then
+what they get), owner "yes captions" the same day. "Newest" means newest listing, not newest post,
+so an older product sits lower on that page. Instagram product tags were weighed and declined:
+Meta allows them only for products sold on a website the seller owns, never a marketplace. Whether an automatically posted Story can carry the link
 sticker is not established; if it cannot, the owner adds it by hand or the Story goes without.
 
 ## Marketing skills

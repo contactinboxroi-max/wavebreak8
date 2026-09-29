@@ -167,7 +167,7 @@ def send(post, p):
               caption=f"{post['caption']}\n\nOn eBay: {link(p)}")
     fb_id = fb.get("post_id") or fb["id"]
     ig = call("POST", f"{IG_ID}/media", image_url=post["image"],
-              caption=f"{post['caption']}\n\nLink in bio: wavebreak8 on eBay.")
+              caption=f"{post['caption']}\n\nLink in bio: all our items on eBay, newest first.")
     for _ in range(30):     # the container must finish before it can publish
         if call("GET", ig["id"], fields="status_code").get("status_code") == "FINISHED":
             break
