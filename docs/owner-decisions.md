@@ -403,3 +403,8 @@ account cannot connect to Amazon's Selling Partner API (Professional only), so e
 and order is done by hand in Seller Central; it is not eligible for the featured offer (Buy Box)
 and has no advertising. It can be upgraded to Professional at any time. The charter wording is
 still waiting for the owner's yes.
+Then, told it is not completely free ($0.99 per item sold plus a referral fee, about 15% in most
+categories, $0.30 minimum), the owner: "Ok let's try it." The owner opens the Individual account.
+A first estimate, not a card: at today's eBay prices, 13.5% buyer tax on the supplier cost, a flat
+15% referral fee and no ad, 16 of the 18 live non-kit singles clear $1.00 net on Amazon; each
+product's real Amazon category fee is checked before it is offered.
