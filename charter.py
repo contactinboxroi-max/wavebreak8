@@ -302,9 +302,9 @@ def selftest():
          [g["id"] for g in goals()] == ["orders-arrive", "no-loss", "feedback-runway",
                                         "standing", "kits-readout", "pin-attention",
                                         "meta-clicks"])
-    want("the kits freeze holds SOCIAL_POST, so no kit is posted to Meta before 2026-10-16",
-         frozen("pro-dive-kit", "SOCIAL_POST", "2026-10-16") is not None
-         and frozen("pro-dive-kit", "SOCIAL_POST", "2026-10-17") is None)
+    want("the kits freeze holds SOCIAL_POST, so no kit is posted to Meta before 2026-11-15",
+         frozen("pro-dive-kit", "SOCIAL_POST", "2026-11-15") is not None
+         and frozen("pro-dive-kit", "SOCIAL_POST", "2026-11-16") is None)
 
     bad = json.loads(json.dumps(real))
     bad["dials"]["PURCHASE"]["dial"] = "auto"
@@ -331,10 +331,10 @@ def selftest():
     next(g for g in bad["goals"] if g["id"] == "pin-attention")["work"]["pins_per_day"] = 2.5
     want("half a pin a day is refused", any("pins_per_day" in p for p in check(bad)))
 
-    want("a kit is frozen for COPY before 2026-10-16",
-         frozen("cruise-kit", "COPY", "2026-10-01") is not None)
-    want("the kit freeze ends after 2026-10-16",
-         frozen("cruise-kit", "COPY", "2026-10-17") is None)
+    want("a kit is still frozen for COPY on 2026-10-17 (owner, 2026-09-29)",
+         frozen("cruise-kit", "COPY", "2026-10-17") is not None)
+    want("the kit freeze ends after 2026-11-15",
+         frozen("cruise-kit", "COPY", "2026-11-16") is None)
     want("a freeze does not touch FULFILMENT", frozen("cruise-kit", "FULFILMENT", "2026-10-01") is None)
     want("a new product is not in the kit freeze", frozen("remote-organizer-4", "COPY", "2026-10-01") is None)
 

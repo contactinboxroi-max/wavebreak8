@@ -108,8 +108,8 @@ def load_or_build(reset=False):
 
 def due_rows(sched, today=None, wave=None):
     today = today or date.today().isoformat()
-    # No new pin for a frozen kit until the 2026-10-16 read (owner, 2026-09-26). The rows stay
-    # in the file and come back due when the freeze ends.
+    # No new pin for a frozen kit while its charter freeze runs (owner, 2026-09-26). The rows
+    # stay in the file and come back due when the freeze ends.
     # And none for a listing that is no longer live: kayak-seat-kit ENDED 2026-09-22 and still
     # sat in the wave plan. listings.json is the live registry, so it decides.
     from marketing_pins import held_keys

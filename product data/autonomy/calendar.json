@@ -88,9 +88,9 @@
   },
   {
    "id": "pro-dive-price-cut-readout",
-   "due": "2026-10-16",
+   "due": "2026-11-15",
    "what": "Read out the pro-dive watcher price cut (Mask + Mount Only 39.99 -> 36.99, Complete 57.99 -> 54.99, live 2026-09-22)",
-   "why": "pro-dive 157159947957 had 16 watchers and no sale since 2026-07-04. Send Offers refuses multi-variation listings, so a price drop of at least 5% was the only channel to them (eBay's watcher price-drop alert: community-reported threshold, not in eBay's help pages, unverified on a multi-variation listing, and buyers can opt out). Baseline, captured before the change: 392 impressions / 6 views / 0 transactions over the 24d to 2026-09-21. Owner go 2026-09-22, a SECOND override of the 2026-09-16 freeze; pro-dive is in neither live test, so the 14-kit readout stays attributable. One sale proves nothing statistically: this is a cheap bet, not a test.",
+   "why": "pro-dive 157159947957 had 16 watchers and no sale since 2026-07-04. Send Offers refuses multi-variation listings, so a price drop of at least 5% was the only channel to them (eBay's watcher price-drop alert: community-reported threshold, not in eBay's help pages, unverified on a multi-variation listing, and buyers can opt out). Baseline, captured before the change: 392 impressions / 6 views / 0 transactions over the 24d to 2026-09-21. Owner go 2026-09-22, a SECOND override of the 2026-09-16 freeze; pro-dive is in neither live test, so the 14-kit readout stays attributable. One sale proves nothing statistically: this is a cheap bet, not a test. MOVED 2026-09-29 from 2026-10-16: the kit freeze now runs to 2026-11-15 (owner, FOURTEENTH amendment), so a revert could not happen before then; it is read with the owner's one decision on the kits.",
    "then": "python learn.py scores it from journal 32a9f5ecd0c3 (metric txn). Cross-check with python sales_report.py and the watch count in python watchers_prep.py. DECISION RULE, set before the data: a pro-dive sale landed -> KEEP the price through the feedback window and fulfil it clean. No sale -> REVERT with python pro_dive_reprice_apply.py --revert --commit (owner go first), because the mask tier was already at the lane median and the cut costs about $2.18 per future sale for nothing.",
    "repeat_days": null,
    "done": false,
@@ -134,7 +134,9 @@
    "why": "The kiddush cup test listing (kiddush_cup_apply.py, $79.99, 12% promoted) is built and dry-run clean, and hard-locked on --commit until aJudaica confirms tracking and photo use. Both negatives on this account are fulfilment failures, so untracked shipping is the main risk. If no reply by this date, the owner sends one follow-up.",
    "then": "python kiddush_cup_apply.py --stage",
    "repeat_days": null,
-   "done": false,
+   "done": true,
+   "last_read": "2026-09-29",
+   "outcome": "CLOSED by the owner 2026-09-29 (FOURTEENTH amendment): no more reminders. Gmail read 2026-09-29: no reply to the 2026-09-24 email or the 2026-09-27 follow-up. If aJudaica answers, the owner sees it in their email and passes it on; kiddush_cup_apply.py stays as it is.",
    "goal": "feedback-runway"
   },
   {
@@ -143,7 +145,9 @@
    "what": "Check Gmail (hugi.liron@gmail.com) for replies to the 2026-09-24 dealer-price email (Hebrew and English) sent to Mishkan Hatchelet (info@mishkan-hatchelet.co.il) and Ben's Tallit Shop (benstallitshop@gmail.com). Cost any quoted tallit against the $1 floor with its real shipping and report to the owner in plain words.",
    "why": "The only Israeli product the research supports is the kosher tallit (about $84 on eBay, slow). At shop prices it loses; only a maker's dealer price can change that, and nobody had asked one before 2026-09-24. Under the $1 floor it needs about 122 NIS or less with no ad (about 92 NIS at 12%) if the owner mails it by tracked Israel Post; more if the supplier ships cheaper. Detail: docs/lanes.md, 'TALLIT MAKERS ASKED'.",
    "then": "No reply from either: tell the owner, who can phone Talitnia (its website blocks automated reads) or fill Israel-Catalog's dropship form.",
-   "done": false,
+   "done": true,
+   "last_read": "2026-09-29",
+   "outcome": "CLOSED by the owner 2026-09-29 (FOURTEENTH amendment): no more reminders. Gmail read 2026-09-29: no reply from either maker. If one answers, the owner sees it in their email and passes it on.",
    "goal": "feedback-runway"
   },
   {
