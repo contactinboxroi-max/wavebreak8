@@ -408,3 +408,13 @@ categories, $0.30 minimum), the owner: "Ok let's try it." The owner opens the In
 A first estimate, not a card: at today's eBay prices, 13.5% buyer tax on the supplier cost, a flat
 15% referral fee and no ad, 16 of the 18 live non-kit singles clear $1.00 net on Amazon; each
 product's real Amazon category fee is checked before it is offered.
+**2026-09-29, later: THE FIRST AMAZON SIGN-UP IS STUCK, AND AMAZON SAID TO REGISTER AGAIN.** The
+owner's first Seller Central registration was set to a company business type, which then asked
+for a company registration number; the owner has no registered business (Hugi'sPlace is not one).
+Amazon Support chat (agent Kit, **case ID 22341590311**) said the business type cannot be changed,
+an unfinished registration cannot be closed and stays pending, and the owner must register again
+with an email and a phone number never used on any Amazon account. Kit did not answer in words
+whether the new one could be treated as a duplicate; the instruction to register again is the
+record. The old registration holds no ID or bank documents and must never be finished. Next: the
+owner gets a new email and a phone number of their own, then registers as "None, I am an
+individual".
