@@ -1270,7 +1270,12 @@ def main():
     goal = next(g for g in charter.goals() if (g.get("work") or {}).get("checked_per_day"))
     target, cap = goal["work"]["checked_per_day"], charter.limit("new_listings_per_day")
     n = lambda v: sum(1 for o in list(run.rows) if o["verdict"] == v)
-    enough = lambda: a.cmd == "daily" and (n("FAIL") + n("SURVIVOR") >= target or n("SURVIVOR") >= cap)
+    # Stop at the day's target, or at `cap` survivors that are exact photo matches. A look-alike
+    # survivor still counts toward the target but no longer stops the run: on 2026-09-29, 10 of 11
+    # look-alikes failed Claude's eye, and stopping at 5 of them ended runs after 9 and 18 reads.
+    matched = lambda: sum(1 for o in list(run.rows)
+                          if o["verdict"] == "SURVIVOR" and o["reason"].startswith("photo-matched"))
+    enough = lambda: a.cmd == "daily" and (n("FAIL") + n("SURVIVOR") >= target or matched() >= cap)
     futs, pending, stopped = [], set(), False
     # Products side by side: while one waits on eBay or photos, another uses the AliExpress turn.
     with cf.ThreadPoolExecutor(a.workers) as ex:

@@ -123,7 +123,9 @@ def propose(kind, key, fields, summary=""):
             raise TicketError(f"{key} nets ${net:.2f} a sale at a {fields['ad']:.0%} ad for a buyer at the "
                               f"highest US tax, under the owner's ${floor:.2f} floor. It cannot be proposed.")
         cap = charter.limit("new_listings_per_day")
-        n = sum(1 for c in cards(today) if c["kind"] == kind and c["date"] == today.isoformat())
+        # A void card never reaches eBay or the owner, so it does not use up a slot (owner, 2026-09-29).
+        n = sum(1 for c in cards(today)
+                if c["kind"] == kind and c["date"] == today.isoformat() and c["state"] != "void")
         if n >= cap:
             raise TicketError(f"already {n} NEW_LISTING cards today; the owner's limit is {cap}")
         summary = f"nets ${net:.2f} to ${best:.2f} a sale, by the buyer's tax. " + summary
