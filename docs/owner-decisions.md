@@ -386,3 +386,14 @@ highest-tax buyer is in the test, and in-test cards alternate 12%, 2%, 12%; the 
 ad is set at publish and never changed inside a listing's first 28 days, so the 28-day life-cycle
 rule holds. Live listings are not touched. Each card still needs the owner's yes. Read 2026-11-04.
 The owner also said: keep adding products through the daily search, from tomorrow's scan.
+**2026-09-29, later: AMAZON, SAME MODEL, RISK ACCEPTED (owner "I want to start selling on Amazon
+as well", then "Risk accepted").** Shown first: Amazon's drop shipping policy allows it only when
+the seller is the seller of record on the packing slip, invoice and box, and forbids buying from
+another online retailer that ships straight to the buyer; AliExpress is one, and its parcels carry
+its own paperwork. The usual penalty is account suspension. Amazon also measures late shipment and
+valid tracking. Offered instead: wait until 2026-11-15, a US supplier that ships under our name
+(CJ, Spocket, `docs/us-suppliers.md`), or Fulfillment by Amazon with bought stock. **The owner
+chose AliExpress dropshipping on Amazon with the risk accepted**, as on eBay (2026-09-23). It lifts
+no other guardrail. **Not yet in the charter:** no Amazon goal, dial or limit exists until the owner
+says yes to the wording. Opening the account, identity checks, accepting Amazon's terms and the
+$39.99 a month Professional plan are the owner's (PURCHASE, TERMS, ACCOUNT stay never).
