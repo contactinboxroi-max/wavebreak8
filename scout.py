@@ -63,6 +63,7 @@ import io
 import json
 import re
 import sys
+import threading
 import time
 from pathlib import Path
 
@@ -128,6 +129,34 @@ def _retrying():
         return orig(self, *a, **k)
     request._scout = True
     requests.Session.request = request
+
+
+AE_GAP = 0.6         # seconds between AliExpress calls, whatever the number of products in flight
+_AE_GATE = [threading.Lock(), 0.0]
+
+
+def ae_gate():
+    """Wait for this call's turn: one AliExpress call starts every AE_GAP seconds across all
+    threads. The app is rate-limited ("ApiCallLimit ... ban will last 1 seconds", 2026-09-23), so
+    running products side by side (--workers) must not ask faster than one product did."""
+    with _AE_GATE[0]:
+        wait = _AE_GATE[1] + AE_GAP - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _AE_GATE[1] = time.time()
+
+
+def _pace_ae():
+    """Route every aliexpress_api call through ae_gate(). Its own per-call pause becomes the gate's."""
+    call = A.call
+    if getattr(call, "_scout", False):
+        return
+
+    def paced(*a, **k):
+        ae_gate()
+        return call(*a, **k)
+    paced._scout = True
+    A.call, A.PACE = paced, 0.0
 
 
 _TOK = {}
@@ -291,7 +320,7 @@ def ae_photo_search(raw):
     api = "aliexpress.ds.image.search"
     app = {"product_cnt": "20", "target_currency": "USD", "target_language": "EN", "shpt_to": "US"}
     for attempt in (1, 2):
-        time.sleep(A.PACE)
+        ae_gate()
         sysp = {"app_key": key, "timestamp": str(int(time.time() * 1000)), "sign_method": "sha256",
                 "session": ae_tok(), "method": api}
         sysp["sign"] = A.sign(secret, api, {**sysp, **app})
@@ -760,13 +789,17 @@ class Run:
     def __init__(self, log):
         RUNS.mkdir(parents=True, exist_ok=True)
         self.path = RUNS / f"{today()}_{time.strftime('%H%M%S')}.json"
-        self.log, self.t0, self.rows = log, time.time(), []
+        self.log, self.t0, self.rows, self.lock = log, time.time(), [], threading.Lock()
 
     def add(self, c):
         if self.log and logged(c["key"]):
             print(f"  {c['key']}: already logged, not re-checked")
             return None
         o = evaluate(c)
+        with self.lock:              # products run side by side (--workers); the record is one at a time
+            return self._record(o)
+
+    def _record(self, o):
         self.rows.append(o)
         if self.log:
             with SEEN.open("a") as f:
@@ -1060,6 +1093,16 @@ def selftest():
     r = dict(props={"Color": "WHITE", "Length": "6m"}, price=7.09, fails=[])
     reprice(r, 14.98, [{"title": "19.7FT D-Shape Door Seal Strip"}], 1.0)
     want("the 6 m option does not", "length" not in [f[0] for f in r["fails"]])
+    # Side by side, AliExpress calls still start one gap apart.
+    global AE_GAP
+    gap, AE_GAP = AE_GAP, 0.05
+    starts = []
+    with cf.ThreadPoolExecutor(3) as ex:
+        list(ex.map(lambda _: (ae_gate(), starts.append(time.time())), range(6)))
+    AE_GAP = gap
+    starts.sort()
+    want("6 calls from 3 threads start at least one gap apart",
+         min(b - a for a, b in zip(starts, starts[1:])) >= 0.045)
     # A logged line is counted by goals.batch_day, and a skip is not.
     import goals as G
     fail = dict(key="k", name="thing \u2014 with a dash", group="C", verdict="FAIL", reason="closest option: stock 17")
@@ -1086,11 +1129,13 @@ def main():
     ap.add_argument("--price", type=float)
     ap.add_argument("--ad", type=float)
     ap.add_argument("--pick", type=int, default=1, help="confirm: survivor number on the eye sheet")
+    ap.add_argument("--workers", type=int, default=3, help="products read side by side")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
     if a.selftest or a.cmd == "--selftest":
         sys.exit(0 if selftest() else 1)
     _retrying()
+    _pace_ae()
     if a.cmd == "watch":
         return watch()
     if a.cmd == "confirm":
@@ -1124,19 +1169,28 @@ def main():
         sources.append(("C", feed_items("top", a.limit)))
     goal = next(g for g in charter.goals() if (g.get("work") or {}).get("checked_per_day"))
     target, cap = goal["work"]["checked_per_day"], charter.limit("new_listings_per_day")
-    try:
-        for name, items in sources:
-            print(f"\nsource {name}")
-            for c in items:
-                check_quota()
-                run.add(c)
-                n = lambda v: sum(1 for o in run.rows if o["verdict"] == v)
-                if a.cmd == "daily" and (n("FAIL") + n("SURVIVOR") >= target or n("SURVIVOR") >= cap):
-                    raise StopIteration
-    except StopIteration:
-        pass
-    except Quota as e:
-        print(f"\nSTOPPED: {e}. What was read is in the run file.")
+    n = lambda v: sum(1 for o in list(run.rows) if o["verdict"] == v)
+    enough = lambda: a.cmd == "daily" and (n("FAIL") + n("SURVIVOR") >= target or n("SURVIVOR") >= cap)
+    futs, pending = [], set()
+    # Products side by side: while one waits on eBay or photos, another uses the AliExpress turn.
+    with cf.ThreadPoolExecutor(a.workers) as ex:
+        try:
+            for name, items in sources:
+                print(f"\nsource {name}")
+                for c in items:
+                    if enough():
+                        break
+                    check_quota()
+                    futs.append(ex.submit(run.add, c))
+                    pending.add(futs[-1])
+                    if len(pending) >= a.workers:
+                        _, pending = cf.wait(pending, return_when=cf.FIRST_COMPLETED)
+                if enough():
+                    break
+        except Quota as e:
+            print(f"\nSTOPPED: {e}. The products already started finish; what was read is in the run file.")
+    for f in futs:
+        f.result()                   # a crash in any product is shown, never swallowed
     run.summary()
 
 
