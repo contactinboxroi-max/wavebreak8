@@ -397,3 +397,9 @@ chose AliExpress dropshipping on Amazon with the risk accepted**, as on eBay (20
 no other guardrail. **Not yet in the charter:** no Amazon goal, dial or limit exists until the owner
 says yes to the wording. Opening the account, identity checks, accepting Amazon's terms and the
 $39.99 a month Professional plan are the owner's (PURCHASE, TERMS, ACCOUNT stay never).
+Same day, the owner: "I want to start for free." So the plan is Amazon's **Individual** plan: no
+monthly fee, $0.99 per item sold plus Amazon's other selling fees. Told with it: an Individual
+account cannot connect to Amazon's Selling Partner API (Professional only), so every Amazon listing
+and order is done by hand in Seller Central; it is not eligible for the featured offer (Buy Box)
+and has no advertising. It can be upgraded to Professional at any time. The charter wording is
+still waiting for the owner's yes.
