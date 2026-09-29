@@ -299,14 +299,13 @@ app. Three things to know before relying on it:
   that the pin exists on the board. A UI flow that reports success is not proof a pin exists.
 - It shares the **same state file and the same COPY dict** as the API path, so the two are
   interchangeable and a listing posted by one is skipped by the other.
-- **THE FASTEST REAL TEST IS 2 TO 3 PINS BY HAND.** The boards are created, the copy is written,
-  and the images resolve. A human can publish those in ten minutes. Use the script only if the
-  manual posting is the thing you want to avoid.
+- **NO PINS BY HAND (owner, 2026-09-29).** The hand-posting advice that stood here is withdrawn;
+  see docs/owner-decisions.md, FOURTEENTH amendment.
 
 **PARKED 2026-09-26, AND THIS IS THE OWNER'S CALL RECORDED IN SECTION 5.** Pinterest's developer
 guidelines prohibit automated browsing and scraping outside the API, and this path and
-`pinterest_audit.py` both do that. Neither runs while the Standard access application is open. The
-manual queue stays the route to public pins, and `marketing_pins_post.py` takes over if and when
+`pinterest_audit.py` both do that. Neither runs while the Standard access application is open. No
+pins go out by hand (owner, 2026-09-29), and `marketing_pins_post.py` takes over if and when
 Standard access is granted.
 
 ### THE UI PATH IS BLOCKED ON A GOOGLE DEADLOCK, AND IT IS NOT A CODE PROBLEM (2026-09-19)
@@ -332,10 +331,8 @@ Two legitimate ways out, in order of cost:
   fields and Pinterest prompts to set a password. It is a normal, reversible account setting and
   it defeats nothing. **The earlier note in this section said "create a password" without naming
   the checkbox, which sent the owner hunting; the checkbox is the thing to change.**
-- **Post 2 to 3 pins by hand.** Ten minutes, no code, and it answers the question the automation
-  cannot: whether a pin from an eBay listing draws ANY traffic. `marketing_pins.py` now emits a
-  "POST THESE THREE FIRST" block at the top of `pinterest_pins.md` with the copy ready to paste,
-  precisely so this path is as short as possible.
+- **Post 2 to 3 pins by hand.** Withdrawn: the owner stopped pins by hand on 2026-09-29, and the pin
+  sheet no longer carries a hand-posting block.
 
 **ALSO VISIBLE ON THAT SETTINGS PAGE, AND RELEVANT TO THE API PATH:** Settings -> Security ->
 "Apps logins" lists **Wavebreak8 Marketing** and **Wavebreak8 Marketing1** as approved apps. Those

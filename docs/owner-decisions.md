@@ -321,3 +321,16 @@ tallit makers (no reply to 2026-09-24), Gmail read 2026-09-29; a reply lands in 
 **Withdrawn the same day, never built:** the "you decide what, I decide how" rule and a proposal to
 batch the October fix wave. **UNCHANGED:** goals 1 to 7 and their numbers, every dial, the life
 cycle for the 14 singles, the daily batch, and the Facebook and Instagram posts the owner approved.
+**Same day, owner "yes, move reviews, clean text":** (1) **46 old scripts DELETED** (git history
+keeps them): 18 build scripts from first publishes, mostly kits, with older versions, the ended
+kayak seat and the blocked claw clips; 13 one-off edits (12 ran, 1 has no record of running); 14
+finished helpers and parked Pinterest profile scripts; and the dropped Highland cow calendar's image
+script, with its draft product file and 3 images. No remaining script imports or names any of them.
+(2) **THE 8 OCTOBER REVIEWS MOVED TO 2026-11-15:** the review dates of PRICING, PROMO, COPY,
+LISTING, FULFILMENT, MESSAGE and GROWTH (2026-10-17) and MEDIA (2026-10-16). Only the day the
+owner is asked "keep, change or drop?" moved: no dial changed, and MEDIA still reads ask after
+2026-10-16 as before. 15 November now holds 26 reviews. (3) **CLEAN TEXT**, scoped as shown to the
+owner: text that was wrong, or named deleted scripts as live tools, was fixed in 5 notes
+(`docs/building-kits.md`, `docs/delivery.md`, `docs/map/processes/CONTEXT.md`,
+`product data/products/CONTEXT.md`, and two pin-by-hand passages in `docs/marketing/growth_sop.md`).
+Dated findings were kept, and past-tense mentions of deleted scripts stay as records.

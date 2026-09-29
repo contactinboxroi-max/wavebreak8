@@ -63,7 +63,6 @@ Other tools still read `listings.json` and `fulfillment.json`, and some write th
 3. Then the owner can set budgets instead of approving tasks one by one.
 
 Single-SKU listings only. The 4 multi-variation listings (pro-dive, kids, family, beach) refuse
-to import until that shape is added, and the 16 kits' builders are an older shape that `import`
-cannot read, so each kit needs its file written by hand. Two builders stamped before 2026-09-28
-never published (`kiddush_cup_apply.py`, planned; `claw_clips_apply.py`, blocked by eBay's
-category gate): if either goes ahead, write its product file first.
+to import until that shape is added, and most kits' builders were deleted on 2026-09-29, so each
+kit needs its file written by hand from its live listing. One builder stamped before 2026-09-28
+never published: `kiddush_cup_apply.py` (planned). If it goes ahead, write its product file first.

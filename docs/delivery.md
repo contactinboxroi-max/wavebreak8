@@ -130,11 +130,9 @@ handling days only: longer handling buys the margin. Readout: calendar entry
 mop-holder-6 158336386141 and fuse-kit-300 158337861157 moved Economy -> 426049561022 one at a
 time (cards 2d84791b, 60c32274, e2e53415), each supplier quoting 6 to 11 days on the option sold.
 Each rendered 2026-10-09 to 2026-10-14 and passed the same bar. `verify.py` IN SYNC; none of the
-three carries a video. **WARNING THAT FOLLOWS FROM IT:** each of the four listings' own build
-script (`remote_organizer_apply.py`, `mop_holder_apply.py`, `curtain_lights_apply.py`,
-`fuse_kit_300_apply.py`) still reads `EBAY_FULFILLMENT_POLICY_ID`, which names Economy, so
-re-running one with `--commit` would put that listing back on Economy. Re-read what the buyer
-sees after any such run.
+three carries a video. (The four listings' old build scripts, which read `EBAY_FULFILLMENT_POLICY_ID`
+and so would have put a listing back on Economy, were deleted 2026-09-28; `products.py build` picks
+the policy by supplier days and refuses a live product.)
 **BUILT THE SAME NIGHT, owner "build it": NEW LISTINGS NO LONGER TAKE THE ECONOMY DEFAULT.** The
 template `_templates/kit_apply.py` and the four single-product builders pick shipping with
 `shipping_policy_apply.policy_for(SUPPLIER_MAX_DAYS)` (the fastest of Expedited / Standard whose

@@ -23,10 +23,8 @@ so treat the first `--commit` on any other endpoint as unproven and dry-run it f
 - `reprice_apply.py` / `title_apply.py <target>` - one-off live reprice / title (registry-driven,
   one target/run). `seo_enrich_aspects.py` - merge missing item specifics (non-destructive, skips
   variation axes, drops stale 0.0 weight to dodge 25709).
-- Per-kit build: `pro_dive_kit_apply.py`, `family_bundle_v2_apply.py`, `beach_dry_kit_v3_apply.py`,
-  `dive_nav_kit_apply.py`, `cruise_kit_apply.py`, `kids_snorkel_apply.py`.
-- Guarantee edits: `*_guarantee_apply.py`. Image apply: `*_images_apply.py` (EPS-upload local PNG
-  via raw multipart, swap into gallery, republish).
+- Per-kit builders and the one-off guarantee and image edits were DELETED 2026-09-29 (owner: "delete
+  old code"); git history keeps them. A new product starts as a product file (`products.py new`).
 - Compose: `compose_*_images.py` (Pillow hero/value, all-EPS to dodge 25014), `eps_upload.py`
   (image hosting: `upload_local` raw multipart / `upload_one` EPS-mirror a URL).
 - Sourcing pipeline: `scrape.py` / `pipeline.py` / `dedupe.py` / `score.py`.
