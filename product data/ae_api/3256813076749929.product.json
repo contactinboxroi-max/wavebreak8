@@ -5,14 +5,14 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:202422806#Set A",
-      "offer_sale_price": "30.73",
+      "offer_sale_price": "30.75",
       "sku_id": "12000060696194455",
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "34.86",
+      "sku_price": "34.88",
       "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "30.73",
+      "offer_bulk_sale_price": "30.75",
       "sku_available_stock": 1,
       "id": "14:202422806#Set A",
       "ae_sku_property_dtos": {
@@ -30,14 +30,14 @@
      },
      {
       "sku_attr": "14:202422807#Set B",
-      "offer_sale_price": "30.73",
+      "offer_sale_price": "30.75",
       "sku_id": "12000060696194456",
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "34.86",
+      "sku_price": "34.88",
       "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "30.73",
+      "offer_bulk_sale_price": "30.75",
       "sku_available_stock": 1,
       "id": "14:202422807#Set B",
       "ae_sku_property_dtos": {
@@ -156,7 +156,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212a639d17906386315877373",
-  "_trace_id_": "2141315917906386315877229e0f60"
+  "request_id": "0baf014817906644983532166",
+  "_trace_id_": "2140da8b17906644983512141e0dd1"
  }
 }

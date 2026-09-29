@@ -5,14 +5,14 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:200006153#F",
-      "offer_sale_price": "4.60",
+      "offer_sale_price": "4.61",
       "sku_id": "12000060270198481",
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "13.53",
+      "sku_price": "13.54",
       "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "4.60",
+      "offer_bulk_sale_price": "4.61",
       "sku_available_stock": 999,
       "id": "14:200006153#F",
       "ae_sku_property_dtos": {
@@ -35,7 +35,7 @@
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "15.13",
+      "sku_price": "15.14",
       "buy_amount_limit_set_by_promotion": "1",
       "offer_bulk_sale_price": "4.84",
       "sku_available_stock": 998,
@@ -60,7 +60,7 @@
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "14.59",
+      "sku_price": "14.60",
       "buy_amount_limit_set_by_promotion": "1",
       "offer_bulk_sale_price": "4.67",
       "sku_available_stock": 999,
@@ -85,7 +85,7 @@
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "13.57",
+      "sku_price": "13.58",
       "buy_amount_limit_set_by_promotion": "1",
       "offer_bulk_sale_price": "4.61",
       "sku_available_stock": 999,
@@ -110,7 +110,7 @@
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "14.30",
+      "sku_price": "14.31",
       "buy_amount_limit_set_by_promotion": "1",
       "offer_bulk_sale_price": "4.58",
       "sku_available_stock": 999,
@@ -135,7 +135,7 @@
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "14.62",
+      "sku_price": "14.63",
       "buy_amount_limit_set_by_promotion": "1",
       "offer_bulk_sale_price": "4.83",
       "sku_available_stock": 999,
@@ -305,7 +305,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "2151e8f117906386875217199",
-  "_trace_id_": "2151fd2c17906386875197603e0ea6"
+  "request_id": "2151e81a17906644611874666",
+  "_trace_id_": "2151fce817906644611862773e0ec1"
  }
 }

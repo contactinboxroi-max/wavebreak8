@@ -5,15 +5,15 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "5:361385#L;14:10#Red",
-      "offer_sale_price": "8.74",
+      "offer_sale_price": "8.75",
       "sku_id": "12000060459182973",
       "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "19.87",
+      "sku_price": "19.88",
       "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "8.74",
-      "sku_available_stock": 7,
+      "offer_bulk_sale_price": "8.75",
+      "sku_available_stock": 3,
       "id": "5:361385#L;14:10#Red",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -139,7 +139,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "212e59e617906385850481793",
-  "_trace_id_": "2151fce817906385850468655e0e73"
+  "request_id": "212a640e17906644508998298",
+  "_trace_id_": "0b8ded7b17906644508977264e0f91"
  }
 }
