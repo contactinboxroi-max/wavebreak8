@@ -334,3 +334,18 @@ owner: text that was wrong, or named deleted scripts as live tools, was fixed in
 (`docs/building-kits.md`, `docs/delivery.md`, `docs/map/processes/CONTEXT.md`,
 `product data/products/CONTEXT.md`, and two pin-by-hand passages in `docs/marketing/growth_sop.md`).
 Dated findings were kept, and past-tense mentions of deleted scripts stay as records.
+**2026-09-29: WHERE PRODUCTS ARE LOOKED FOR (goal 3's rule, proposed early at the owner's
+request).** The owner asked for the proposal before the 1-in-20 test fired ("Propose the new
+places to search now"), was shown it in chat, and answered "Yes". **The change:** the daily search
+reads eBay's best-seller list first (the unbranded listings selling 2 or more a month in
+`demand_scan.py`'s reads, car, home, and nail and beauty first; 188 unchecked on the day), and no
+longer reads AliExpress's best-seller feed, the reseller shops or the US-warehouse feed by default.
+When the list is used up, `python demand_scan.py --new` reads 58 eBay categories added the same
+day, all in those three departments. **The evidence shown:** to 2026-09-29, 14 of 275 checked
+products passed (5.1%); the demand-scan rows gave 3 of 13 on 2026-09-26, the best rate of any
+source; AliExpress's best-sellers and the reseller shops 6 of 139 over three days, then 0 of 51 on
+2026-09-28; US-warehouse products 0 of 11, and eBay bars this account from listing US stock
+without its approval (that application stays on hold, as the owner decided 2026-09-26). 10 of the
+14 passes are car accessories, home items, or nail and beauty items. **UNCHANGED:** the $1.00
+floor, 40 checks a day, 5 cards a day, and every check in `docs/feedback-batch.md` step 3. The
+calendar item `candidate-groups-readout` is settled early.

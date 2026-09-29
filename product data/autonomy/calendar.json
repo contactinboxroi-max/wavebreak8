@@ -179,7 +179,9 @@
    "why": "Applied on the owner's \"apply it\" 2026-09-25 as a preference, not a check, on the reasoning that our later delivery date loses least where slow shippers already sell. It was never measured. Two weeks of batch_log lines carry the group tag from 2026-09-26.",
    "then": "Count the group column in product data/batch_log.md from 2026-09-26, and sales per listing from scorecard.py. If group B passes or sells no better than C, tell the owner and propose dropping the preference.",
    "repeat_days": null,
-   "done": false,
+   "done": true,
+   "last_read": "2026-09-29",
+   "outcome": "SETTLED EARLY 2026-09-29, owner yes to Claude's proposal (docs/owner-decisions.md, same day). Batch log 2026-09-24 to 09-29: 14 of 275 passed; by group A 0 of 11, B 5 of 97, C 5 of 112, untagged 4 of 55. The daily search now reads eBay's best-seller list first and leaves out groups A and B and AliExpress's top-seller feed (docs/feedback-batch.md step 2). No listing had sold, so sales per group could not be compared.",
    "goal": "feedback-runway"
   },
   {

@@ -34,12 +34,18 @@ ONE PRODUCT, START TO END
      `reject` (FAIL line). Every other product is one FAIL line naming what failed on its closest
      option, or NOT EVALUATED when it could not be read (the laptop stand's filter kept nothing).
 
-SOURCES, IN THE CHARTER'S ORDER (a preference, never a check):
+SOURCES. `daily` reads eBay's best-seller list (owner yes, 2026-09-29): the unbranded listings that
+sell 2 or more a month in demand_scan.py's reads, car, home, and nail and beauty first, then a
+candidate file in the winner_match.py format. When the list is used up it says so, and
+`python demand_scan.py --new` refills it. Why: to 2026-09-29, 14 of 275 products passed; the list
+gave 3 of 13, AliExpress's best-sellers and the reseller shops 6 of 139 then 0 of 51, and the
+US-warehouse feed 0 of 11 (eBay also bars this account from listing US stock without its
+approval). Those three stay readable by hand:
   A  AliExpress's US-warehouse feed ("AEB_US Local Items", read 2026-09-28: about 200,000 items)
   B  the newest listings of the saved reseller shops (product data/scout_shops.json), which grows
      by itself: a fast listing whose photo is an AliExpress item, delivered in 6 to 16 days, adds
      its seller
-  C  a candidate file in the winner_match.py format, and AliExpress's top-seller feed under $20
+  C  AliExpress's top-seller feed under $20
 
 NO MODEL IS CALLED. Same-product is decided by photo fingerprint, which is arithmetic, so route.py
 has nothing to do here; copy and money never go to it anyway.
@@ -920,6 +926,36 @@ def recent_keys(days=14):
     return {r["key"] for r in rows if r["date"] >= cut}
 
 
+# Where the 14 passes to 2026-09-29 clustered: car, home, and nail and beauty. demand_scan.NEW_CATS
+# is all of those departments. 45220 (hair accessories) is gated for this account: the claw clips'
+# publish answered 25019, 2026-09-26. The first 165 of the 2026-09-24 scan were read by hand then.
+FIRST_CATS = {"34998", "6028", "262266", "3270", "43502", "10033", "259338", "259345", "20620",
+              "26677", "20697", "63514", "20652", "20635", "47945", "11854"}
+GATED_CATS = {"45220"}
+READ_BY_HAND = {"demand_scan_2026-09-24.json": 165}
+
+
+def demand_items():
+    """eBay's best-seller list: unbranded rows selling 2 or more a month in every demand_scan_*.json,
+    FIRST_CATS and NEW_CATS first, each by sales a month. Skips a row named in the batch log or read
+    in 14 days."""
+    import demand_scan as D
+    first, seen = FIRST_CATS | set(D.NEW_CATS), recent_keys()
+    text = LOG.read_text(encoding="utf-8") if LOG.exists() else ""
+    rows = {}
+    for path in sorted(DATA.glob("demand_scan_*.json")):
+        scan = sorted((r for c in json.loads(path.read_text()) for r in c["rows"]
+                       if not r.get("branded") and (r.get("perMo") or 0) >= MIN_SALES_30D),
+                      key=lambda r: -r["perMo"])
+        for r in scan[READ_BY_HAND.get(path.name, 0):]:
+            rows.setdefault(str(r["itemId"]), r)
+    rows = [r for i, r in rows.items()
+            if r["cat"] not in GATED_CATS and i not in text and f"ebay-{i}" not in seen]
+    for r in sorted(rows, key=lambda r: (r["cat"] not in first, -r["perMo"])):
+        yield {"key": f"ebay-{r['itemId']}", "name": r["title"][:70], "ebay": str(r["itemId"]),
+               "source": "silent", "group": "C"}
+
+
 # ---------- shop list and watch list ----------
 
 def _load(path, empty):
@@ -1228,15 +1264,14 @@ def main():
     elif a.cmd == "feed":
         sources = [(a.args[0], feed_items(a.args[0], a.limit))]
     else:
-        sources = [("A", feed_items("us", a.limit)), ("B", shop_items(a.per))]
+        sources = [("C", demand_items())]
         if a.candidates:
             sources.append(("C", load_candidates(a.candidates)))
-        sources.append(("C", feed_items("top", a.limit)))
     goal = next(g for g in charter.goals() if (g.get("work") or {}).get("checked_per_day"))
     target, cap = goal["work"]["checked_per_day"], charter.limit("new_listings_per_day")
     n = lambda v: sum(1 for o in list(run.rows) if o["verdict"] == v)
     enough = lambda: a.cmd == "daily" and (n("FAIL") + n("SURVIVOR") >= target or n("SURVIVOR") >= cap)
-    futs, pending = [], set()
+    futs, pending, stopped = [], set(), False
     # Products side by side: while one waits on eBay or photos, another uses the AliExpress turn.
     with cf.ThreadPoolExecutor(a.workers) as ex:
         try:
@@ -1253,10 +1288,17 @@ def main():
                 if enough():
                     break
         except Quota as e:
+            stopped = True
             print(f"\nSTOPPED: {e}. The products already started finish; what was read is in the run file.")
     for f in futs:
         f.result()                   # a crash in any product is shown, never swallowed
     run.summary()
+    if a.cmd == "daily" and not stopped and not enough():
+        rescanned = [p for p in DATA.glob("demand_scan_*.json") if p.name not in READ_BY_HAND]
+        print("\nTHE eBay BEST-SELLER LIST IS USED UP before the day's target. "
+              + ("The new categories are read too: tell the owner, and propose where to look next."
+                 if rescanned else "Run `python demand_scan.py --new` once (the categories added "
+                 "2026-09-29), then `python scout.py daily --log` again."))
 
 
 if __name__ == "__main__":

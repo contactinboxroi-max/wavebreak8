@@ -17,6 +17,7 @@ LIMITS, stated up front:
 
     python demand_scan.py                  # every category, 25 listings each
     python demand_scan.py --per-cat 10 20635 20742
+    python demand_scan.py --new            # NEW_CATS: run once scout.py says its list is used up
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -54,6 +55,31 @@ CATS = {
     "163570": "handbag accs", "2996": "wallets", "15200": "camera accs", "30090": "tripods",
     "180008": "music accs", "54968": "video game accs",
 }
+# Not in CATS, and all under the departments where the first 14 passes clustered: car, home, and
+# nail and beauty (owner yes, 2026-09-29). Read with --new once scout.py's list is used up. IDs and
+# names from eBay's Taxonomy API that day (the car ones from the Motors tree, 100).
+NEW_CATS = {
+    "262202": "car storage & organizers", "262199": "car seats & accs", "180120": "steering wheel covers",
+    "262204": "car sun shades", "262195": "car interior safety", "9887": "car interior other",
+    "14769": "car exterior other", "262198": "car power outlets", "179448": "car care & detailing",
+    "179442": "auto safety kits", "179443": "auto tool storage", "43998": "auto tools other",
+    "180136": "vehicle safety", "60207": "car electronics accs",
+    "43503": "closet organizers", "36024": "hooks & hangers", "43506": "shoe organizers",
+    "43504": "storage bags", "122772": "drawer liners", "159897": "storage boxes",
+    "159898": "storage bins & baskets", "20621": "home organization other", "116743": "clothes hangers",
+    "36025": "sculptures & figurines", "31587": "plaques & signs", "262984": "decorative accs",
+    "10034": "home decor other", "259341": "mop & broom accs", "259344": "cleaning brushes",
+    "112579": "squeegees & window", "108412": "hand brushes & dust pans", "29509": "cleaning cloths",
+    "129609": "sponges & scourers", "161648": "dusters", "260133": "mops, brooms & scrubbers",
+    "43516": "laundry bags", "122847": "clothespins", "170626": "lint removers", "259340": "laundry balls",
+    "20622": "clothes drying racks", "20624": "laundry other", "260590": "bathroom accs",
+    "260560": "shower & tub accs", "20646": "spice jars & racks", "46283": "kitchen racks & holders",
+    "20643": "paper towel holders", "11703": "kitchen storage other", "116005": "knife sharpeners",
+    "20641": "peelers & slicers", "178053": "choppers", "134727": "graters & zesters",
+    "122939": "garlic presses", "20651": "kitchen gadgets other", "46285": "stove burner covers",
+    "260764": "nail art", "260772": "nail care tools", "107965": "nail storage", "11855": "brushes & combs",
+}
+ALL_CATS = {**CATS, **NEW_CATS}
 
 
 def scan(tok, cat, per_cat):
@@ -66,14 +92,14 @@ def scan(tok, cat, per_cat):
             groups += 1          # item groups (multi-variation) and unreadable rows land here
             continue
         per_mo = round(d["sold"] * 30.0 / d["ageDays"], 1) if d["sold"] and d["ageDays"] else 0.0
-        out.append(dict(cat=cat, catName=CATS[cat], itemId=r["legacyId"], title=r["title"],
+        out.append(dict(cat=cat, catName=ALL_CATS[cat], itemId=r["legacyId"], title=r["title"],
                         price=d["price"], shipCost=round(r["total"] - r["price"], 2),
                         seller=r["seller"], fbScore=r["fbScore"], fbPct=r["fbPct"],
                         country=d["country"], shipDays=d["shipDays"], brand=d["brand"],
                         branded=d["brand"].lower() not in LD.NO_BRAND, sold=d["sold"] or 0,
                         ageDays=d["ageDays"], perMo=per_mo, images=d["images"],
                         returns=d["returns"], promoted=d["promoted"]))
-    return dict(cat=cat, name=CATS[cat], active=total, head=len(rows), inBand=len(band),
+    return dict(cat=cat, name=ALL_CATS[cat], active=total, head=len(rows), inBand=len(band),
                 read=len(out), skipped=groups, rows=out)
 
 
@@ -81,6 +107,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cats", nargs="*")
     ap.add_argument("--per-cat", type=int, default=25)
+    ap.add_argument("--new", action="store_true", help="read NEW_CATS instead of CATS")
     a = ap.parse_args()
     tok = CS.token()
     def one(c):
@@ -89,7 +116,7 @@ def main():
         print(f"{c:>7} {r['name']:26} read {r['read']:2} skipped {r['skipped']:2}  best {best}/mo", flush=True)
         return r
     with ThreadPoolExecutor(6) as pool:      # 6 categories at once
-        res = list(pool.map(one, a.cats or list(CATS)))
+        res = list(pool.map(one, a.cats or list(NEW_CATS if a.new else CATS)))
     stamp = dt.date.today().isoformat()
     out = HERE / "product data" / f"demand_scan_{stamp}.json"
     out.write_text(json.dumps(res, indent=1), encoding="utf-8")
