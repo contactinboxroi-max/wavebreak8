@@ -1,0 +1,984 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000783:100009342;200001033:361187#Style 3;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785801",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 999,
+      "id": "200000783:100009342;200001033:361187#Style 3;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/Scffd8355dd464f2492b6746dbfd39b26v.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 3",
+         "property_value_id": 361187,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 100009342,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350850;200001033:361187#Style 3;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785800",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:350850;200001033:361187#Style 3;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/Scffd8355dd464f2492b6746dbfd39b26v.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 3",
+         "property_value_id": 361187,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Gold",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350850,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:100009342;200001033:361187#Style 3;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785802",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:100009342;200001033:361187#Style 3;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/Scffd8355dd464f2492b6746dbfd39b26v.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 3",
+         "property_value_id": 361187,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 100009342,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350850;200001033:361181#Style 2;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785793",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 956,
+      "id": "200000783:350850;200001033:361181#Style 2;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold-color",
+         "sku_image": "https://ae01.alicdn.com/kf/S26594c327b2c4b94917135773bd57222N.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 2",
+         "property_value_id": 361181,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Gold",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350850,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350853;200001033:361181#Style 2;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785792",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:350853;200001033:361181#Style 2;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold-color",
+         "sku_image": "https://ae01.alicdn.com/kf/S26594c327b2c4b94917135773bd57222N.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 2",
+         "property_value_id": 361181,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Silver",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350853,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:100009342;200001033:361181#Style 2;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785795",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 999,
+      "id": "200000783:100009342;200001033:361181#Style 2;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold-color",
+         "sku_image": "https://ae01.alicdn.com/kf/S26594c327b2c4b94917135773bd57222N.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 2",
+         "property_value_id": 361181,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 100009342,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350850;200001033:361181#Style 2;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785794",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:350850;200001033:361181#Style 2;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold-color",
+         "sku_image": "https://ae01.alicdn.com/kf/S26594c327b2c4b94917135773bd57222N.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 2",
+         "property_value_id": 361181,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Gold",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350850,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350853;200001033:361187#Style 3;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785797",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 987,
+      "id": "200000783:350853;200001033:361187#Style 3;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/Scffd8355dd464f2492b6746dbfd39b26v.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 3",
+         "property_value_id": 361187,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Silver",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350853,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:100009342;200001033:361181#Style 2;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785796",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:100009342;200001033:361181#Style 2;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold-color",
+         "sku_image": "https://ae01.alicdn.com/kf/S26594c327b2c4b94917135773bd57222N.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 2",
+         "property_value_id": 361181,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 100009342,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350850;200001033:361187#Style 3;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785799",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 985,
+      "id": "200000783:350850;200001033:361187#Style 3;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/Scffd8355dd464f2492b6746dbfd39b26v.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 3",
+         "property_value_id": 361187,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Gold",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350850,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350853;200001033:361187#Style 3;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785798",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:350853;200001033:361187#Style 3;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/Scffd8355dd464f2492b6746dbfd39b26v.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 3",
+         "property_value_id": 361187,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Silver",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350853,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350853;200001033:361180#Style 1;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785785",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 948,
+      "id": "200000783:350853;200001033:361180#Style 1;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S03beafc250394b3aa07efa91648f3ef9Z.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 1",
+         "property_value_id": 361180,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Silver",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350853,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350850;200001033:361180#Style 1;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785787",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 943,
+      "id": "200000783:350850;200001033:361180#Style 1;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S03beafc250394b3aa07efa91648f3ef9Z.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 1",
+         "property_value_id": 361180,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Gold",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350850,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350853;200001033:361180#Style 1;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785786",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:350853;200001033:361180#Style 1;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S03beafc250394b3aa07efa91648f3ef9Z.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 1",
+         "property_value_id": 361180,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Silver",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350853,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:100009342;200001033:361180#Style 1;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785789",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 997,
+      "id": "200000783:100009342;200001033:361180#Style 1;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S03beafc250394b3aa07efa91648f3ef9Z.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 1",
+         "property_value_id": 361180,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 100009342,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350850;200001033:361180#Style 1;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785788",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:350850;200001033:361180#Style 1;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S03beafc250394b3aa07efa91648f3ef9Z.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 1",
+         "property_value_id": 361180,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Gold",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350850,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350853;200001033:361181#Style 2;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785791",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 958,
+      "id": "200000783:350853;200001033:361181#Style 2;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold-color",
+         "sku_image": "https://ae01.alicdn.com/kf/S26594c327b2c4b94917135773bd57222N.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 2",
+         "property_value_id": 361181,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Silver",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350853,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:100009342;200001033:361180#Style 1;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785790",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:100009342;200001033:361180#Style 1;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S03beafc250394b3aa07efa91648f3ef9Z.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 1",
+         "property_value_id": 361180,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 100009342,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350853;200001033:200003757#Style 4;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785809",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 1000,
+      "id": "200000783:350853;200001033:200003757#Style 4;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Imitation Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/S053c960c661b43089a17e335debb41acl.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 4",
+         "property_value_id": 200003757,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Silver",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350853,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350850;200001033:200003757#Style 4;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785811",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 1000,
+      "id": "200000783:350850;200001033:200003757#Style 4;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Imitation Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/S053c960c661b43089a17e335debb41acl.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 4",
+         "property_value_id": 200003757,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Gold",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350850,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350853;200001033:200003757#Style 4;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785810",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:350853;200001033:200003757#Style 4;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Imitation Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/S053c960c661b43089a17e335debb41acl.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 4",
+         "property_value_id": 200003757,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Silver",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350853,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:100009342;200001033:200003757#Style 4;200007763:201336100",
+      "offer_sale_price": "9.04",
+      "sku_id": "12000043604785813",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.04",
+      "offer_bulk_sale_price": "9.04",
+      "sku_available_stock": 1000,
+      "id": "200000783:100009342;200001033:200003757#Style 4;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Imitation Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/S053c960c661b43089a17e335debb41acl.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 4",
+         "property_value_id": 200003757,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 100009342,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:350850;200001033:200003757#Style 4;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785812",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:350850;200001033:200003757#Style 4;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Imitation Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/S053c960c661b43089a17e335debb41acl.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 4",
+         "property_value_id": 200003757,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Gold",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 350850,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000783:100009342;200001033:200003757#Style 4;200007763:201336106",
+      "offer_sale_price": "7.74",
+      "sku_id": "12000043604785814",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "offer_bulk_sale_price": "7.74",
+      "sku_available_stock": 1000,
+      "id": "200000783:100009342;200001033:200003757#Style 4;200007763:201336106",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Imitation Rhodium Plated",
+         "sku_image": "https://ae01.alicdn.com/kf/S053c960c661b43089a17e335debb41acl.png",
+         "sku_property_name": "Metal color",
+         "property_value_definition_name": "Style 4",
+         "property_value_id": 200003757,
+         "sku_property_id": 200001033
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 100009342,
+         "sku_property_id": 200000783
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S03beafc250394b3aa07efa91648f3ef9Z.png;https://ae01.alicdn.com/kf/Sae1e919c7456409990a466de3759b8b9z.png;https://ae01.alicdn.com/kf/S4d9a44a1e6da4cf4a3db7faa2d2e86b23.png;https://ae01.alicdn.com/kf/Saab6b250839b428f9949d41bed798da1n.png;https://ae01.alicdn.com/kf/Sd66480160f7144a49fdfac8e5aa9ee4bU.png;https://ae01.alicdn.com/kf/S873c29c0d6364b0c9a05570fa33f3355R.png"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 3,
+    "package_length": 10,
+    "gross_weight": "0.050",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008082355616,
+    "sub_product_id": "{\"US\":3256807896040864}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Send Within 3 Working Days After Payment\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand: DHQH\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: \u00a045+5cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Gold/ Silver/Rose Gold\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package included: 1 pcs * \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Support drop shipping ! !\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n  We provide wholesale services. When you have the same design or batch, please contact our customer service.\\n  \",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S93a6df33e39e4ea788fe7eb058014d22m.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2990e0b3e97c42afa9a0fc8e4d5fc003Y.jpg\",\"style\":{\"width\":1359,\"height\":1359}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S52a5aebed0564f66999bc04673463491k.jpg\",\"style\":{\"width\":2500,\"height\":2500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03beafc250394b3aa07efa91648f3ef9Z.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sae1e919c7456409990a466de3759b8b9z.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4d9a44a1e6da4cf4a3db7faa2d2e86b23.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saab6b250839b428f9949d41bed798da1n.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd66480160f7144a49fdfac8e5aa9ee4bU.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S873c29c0d6364b0c9a05570fa33f3355R.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8e802e0f3a88477293c8ffe0aaaa4f68d.jpg\",\"style\":{\"width\":944,\"height\":944},\"targetUrl\":\"https://de.aliexpress.com/item/3256804134038452.html?spm=5261.ProductManageOnline.0.0.3a984edfsV3H2e&gatewayAdapt=glo2deu4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf5a797c0774147e8ab0dc7d1466b01de9.jpg\",\"style\":{\"width\":1000,\"height\":50}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Questions 1:When will you ship the parcel out ?\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Answers:We usually send the parcel out within 7-12 working days (except the holiday,weekends and other exceptional case.)\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Questions 2:Do you offer drop shipping ?\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n      Answers:Yes,dear.We could send the package without any promotion information,invoice ,price and so on.\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n       Questions 3:Could you customize styles for me?\\n      \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n       Answers:Yes,dear.We are stainless steel factory.we could customize styles for you once the quantity reaches the Minimum order quantity.\\n      \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n       Questions 4:What shipping way you often use?\\n      \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n       Answers:Friend ,it depends on the order amount.\\n      \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n       Usually we will send the economic shipping ways ,which takes about 35-65 days for to get it .\\n      \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n       If your oder amount is over $10,we will send the standard shipping way for you .it takes about 20-40 days for you to get it .\\n      \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n       If your order amount is over $130,we could offer free express.(except the remote place).\\n      \",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa852971f1ff74d3c9a395bde4df13e9bf.jpg\",\"style\":{\"width\":1000,\"height\":50}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S68c7c7ff5462430ab6ff0038efda06b7h.jpg\",\"style\":{\"width\":1000,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69f04ce792054acab6fd66b48baaaf3a8.jpg\",\"style\":{\"width\":1000,\"height\":1414}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0e642a8aa06f45d2a941c3dc56ce0647h.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9c5d7bc929564e9db157658079f3905do.jpg\",\"style\":{\"width\":1000,\"height\":489}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf60bee6ec0064aedb86e2b05b790de39s.jpg\",\"style\":{\"width\":1000,\"height\":295}}},{\"type\":\"text\",\"data\":{\"content\":\"Friend ,please must give us\u00a05 stars\u00a0if you are satisfied with our products .\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"If the item is broken or lost ,please contact us ,we promise will give you the best solution.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Thank you so much .\",\"style\":{}}}]}",
+    "subject": "DHQH Customized Photo Sunflower Projection Necklace Personalized Picture Projection Pendant Souvenir Jewelry Christmas Gift",
+    "evaluation_count": "3",
+    "sales_count": "158",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 201357904,
+    "product_id": 3256807896040864,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"text-align:center\" align=\"center\"><kse:widget data-widget-type=\"customText\" id=\"1005000001244900\" type=\"relation\"></kse:widget></p><div style=\"text-align:center\" class=\"detailmodule_text-image\" align=\"center\"></div><p style=\"text-align:center\" align=\"center\"><span style=\"color:rgb(244, 78, 59);font-size:32px\">Send Within 3 Working Days After Payment</span></p><div class=\"detailmodule_text\"><p><span style=\"font-size:20px\">Brand: DHQH<br/>Size: \u00a045+5cm<br/>Color: Gold/ Silver/Rose Gold<br/>Package included: 1 pcs * <br/>Support drop shipping ! !</span></p></div><div style=\"text-align:center\" align=\"center\"><span style=\"color:rgb(211, 49, 21);font-size:20px;font-family:tahoma, geneva, sans-serif\">We provide wholesale services. When you have the same design or batch, please contact our customer service.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S93a6df33e39e4ea788fe7eb058014d22m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2990e0b3e97c42afa9a0fc8e4d5fc003Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S52a5aebed0564f66999bc04673463491k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03beafc250394b3aa07efa91648f3ef9Z.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sae1e919c7456409990a466de3759b8b9z.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4d9a44a1e6da4cf4a3db7faa2d2e86b23.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saab6b250839b428f9949d41bed798da1n.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd66480160f7144a49fdfac8e5aa9ee4bU.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S873c29c0d6364b0c9a05570fa33f3355R.png\" slate-data-type=\"image\"/><a href=\"https://de.aliexpress.com/item/3256804134038452.html?spm=5261.ProductManageOnline.0.0.3a984edfsV3H2e&amp;gatewayAdapt=glo2deu4itemAdapt\" target=\"_self\" class=\"\"><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8e802e0f3a88477293c8ffe0aaaa4f68d.jpg\" slate-data-type=\"image\"/></a><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf5a797c0774147e8ab0dc7d1466b01de9.jpg\" slate-data-type=\"image\"/></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_html\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_html\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"color:rgb(244, 78, 59);font-size:20px\">Questions 1:When will you ship the parcel out ?</span></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"font-size:18px\">Answers:We usually send the parcel out within 7-12 working days (except the holiday,weekends and other exceptional case.)</span></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"color:rgb(244, 78, 59);font-size:20px\">Questions 2:Do you offer drop shipping ?</span></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"font-size:18px\">Answers:Yes,dear.We could send the package without any promotion information,invoice ,price and so on.</span></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:center;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"center\"><div style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"color:rgb(244, 78, 59);font-size:20px\">Questions 3:Could you customize styles for me?</span></div><div style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"font-size:18px\">Answers:Yes,dear.We are stainless steel factory.we could customize styles for you once the quantity reaches the Minimum order quantity.</span></div><div style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"></div><div style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"color:rgb(244, 78, 59);font-size:20px\">Questions 4:What shipping way you often use?</span></div><div style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"font-size:18px\">Answers:Friend ,it depends on the order amount.</span></div><div style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"font-size:18px\">Usually we will send the economic shipping ways ,which takes about 35-65 days for to get it .</span></div><div style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"font-size:18px\">If your oder amount is over $10,we will send the standard shipping way for you .it takes about 20-40 days for you to get it .</span></div><div style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"left\"><span style=\"font-size:18px\">If your order amount is over $130,we could offer free express.(except the remote place).</span></div><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"></div></div></div></div></div></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa852971f1ff74d3c9a395bde4df13e9bf.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S68c7c7ff5462430ab6ff0038efda06b7h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69f04ce792054acab6fd66b48baaaf3a8.jpg\" slate-data-type=\"image\"/></div><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0e642a8aa06f45d2a941c3dc56ce0647h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9c5d7bc929564e9db157658079f3905do.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf60bee6ec0064aedb86e2b05b790de39s.jpg\" slate-data-type=\"image\"/><span style=\"color:rgb(255, 0, 0);font-size:22px\"><span style=\"font-size:22px\"><strong>Friend ,please must give us\u00a05 stars\u00a0if you are satisfied with our products .</strong></span></span></p><p style=\"text-align:center\" align=\"center\"><span style=\"font-size:22px\"><strong>If the item is broken or lost ,please contact us ,we promise will give you the best solution.</strong></span></p><p style=\"text-align:center\" align=\"center\"><span style=\"font-size:22px\"><strong>Thank you so much .</strong></span></p><p style=\"text-align:center\" align=\"center\"><br/></p></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 444,
+      "attr_name": "Metals Type",
+      "attr_value": "Copper"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 206,
+      "attr_name": "Metals Type",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006040,
+      "attr_name": "Gender",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 361230,
+      "attr_name": "Item Type",
+      "attr_value": "PENDANTS"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 100013307,
+      "attr_name": "Style",
+      "attr_value": "Classic"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101349631,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "DHQH Custom Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17906402073915446",
+  "_trace_id_": "2141149b17906402073898058e0e19"
+ }
+}

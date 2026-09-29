@@ -201,6 +201,7 @@ def summary_row(it):
         "imageUrls": [u for u in [(it.get("image") or {}).get("imageUrl")]
                       + [x.get("imageUrl") for x in it.get("additionalImages") or []] if u],
         "options": bool(it.get("itemGroupHref")),
+        "created": it.get("itemCreationDate"),
     }
 
 

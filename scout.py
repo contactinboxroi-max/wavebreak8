@@ -196,9 +196,10 @@ def fetch(url):
 
 
 def fps(urls):
-    """Fingerprints of these photos, read 8 at a time and cached for the run."""
+    """Fingerprints of these photos, read 24 at a time (100 eBay thumbnails 8 at a time took most
+    of a 54-second read, 2026-09-29) and cached for the run."""
     todo = [u for u in dict.fromkeys(u for u in urls if u) if u not in _FP]
-    with cf.ThreadPoolExecutor(8) as ex:
+    with cf.ThreadPoolExecutor(24) as ex:
         for u, raw in zip(todo, ex.map(fetch, todo)):
             _FP[u] = fingerprint(raw) if raw else None
     return [_FP[u] for u in urls if u and _FP.get(u) is not None]
@@ -571,10 +572,23 @@ def evaluate(c):
             prod = ae_read(c["ae"])
             if not prod or not prod["gallery"]:
                 return done(out, t0, "NOT EVALUATED", f"AliExpress item {c['ae']} could not be read")
+            # The supplier-side rules first, before any eBay read: a feed is mostly brands and thin
+            # stock (the US feed's first 20 on 2026-09-29: gaming mice, projectors, perfumes).
+            # From a feed that is a skip, never counted; for an item someone chose it is a FAIL.
+            ok = [x for x in prod["skus"] if int(x["stock"] or 0) >= MIN_STOCK and not A.one_per_buyer(x)]
+            if prod["brand"] or not ok:
+                why = (f"the supplier's spec names a brand ({prod['brand']})" if prod["brand"]
+                       else "no option has 20 or more in stock at a standing price")
+                return done(out, t0, "SKIPPED" if c.get("source") == "silent" else "FAIL",
+                            why + ", read before any eBay search")
             hero = fetch(prod["gallery"][0])
             gal = fps(prod["gallery"])
-            found = uniq([r for r in (ebay_photo_search(hero) if hero else [])
-                          if r["imageUrls"] and distance(fps(r["imageUrls"][:1]), gal) <= SAME])
+            found = [r for r in (ebay_photo_search(hero) if hero else []) if r["imageUrls"]]
+            fps([r["imageUrls"][0] for r in found])       # all at once, not one by one
+            found = uniq([r for r in found if distance(fps(r["imageUrls"][:1]), gal) <= SAME])
+            if not found:
+                return done(out, t0, "SKIPPED", "no eBay listing carries its photo, so no sale to price "
+                            "from (speed filter)")
             rows = details(sorted(found, key=lambda r: r["total"])[:COPIES])
             text_ids, seeds = [], (c["ae"],)
         if not rows:
@@ -779,7 +793,7 @@ class Run:
         secs = round(time.time() - self.t0)
         counted = n("FAIL") + n("SURVIVOR")
         print(f"\n{len(self.rows)} read in {secs // 60} min {secs % 60} s: {n('SURVIVOR')} survivor(s), "
-              f"{n('FAIL')} fail, {n('SKIPPED')} skipped by the speed filter, {n('NOT EVALUATED')} not "
+              f"{n('FAIL')} fail, {n('SKIPPED')} skipped (speed filter, or a feed item's brand or stock), {n('NOT EVALUATED')} not "
               f"evaluated. Counted toward the day: {counted}"
               + (f" ({round(counted * 3600 / secs)} an hour)" if secs else "") + f". Run file: {self.path.relative_to(HERE)}")
         return counted
@@ -804,17 +818,23 @@ def load_candidates(path, keys=()):
 
 
 def shop_items(per):
-    """Group B: each saved shop's newest listings (eBay has no best-selling sort; a new listing
-    with sales is the shop's current winner). Each becomes a candidate keyed by its number."""
+    """Group B: each saved shop's recent listings, 7 to 90 days old (eBay has no best-selling sort;
+    a listing that young with sales is the shop's current winner, and one under 7 days has had no
+    time to sell: all 6 of ropeiner's newest read 0 or 1 on 2026-09-29). One search call per 200."""
     shops = json.loads(SHOPS.read_text())["shops"] if SHOPS.exists() else {}
-    seen = recent_keys()
+    seen, now = recent_keys(), dt.datetime.now(dt.timezone.utc)
+    age = lambda r: (now - dt.datetime.fromisoformat(r["created"].replace("Z", "+00:00"))).days
     for name in shops:
-        _, rows = CS.search(ebay_tok(), cat="0", seller=name, limit=per, sort="newlyListed")
-        for r in rows:
-            key = f"ebay-{r['legacyId']}"
-            if key not in seen:
-                yield {"key": key, "name": r["title"][:70], "ebay": r["legacyId"], "row": r,
-                       "source": "silent", "group": "B"}
+        picked = []
+        for offset in range(0, 1000, 200):
+            _, rows = CS.search(ebay_tok(), cat="0", seller=name, limit=200, offset=offset, sort="newlyListed")
+            rows = [r for r in rows if r.get("created")]
+            picked += [r for r in rows if 7 <= age(r) <= 90 and f"ebay-{r['legacyId']}" not in seen]
+            if len(picked) >= per or not rows or age(rows[-1]) > 90:
+                break
+        for r in picked[:per]:
+            yield {"key": f"ebay-{r['legacyId']}", "name": r["title"][:70], "ebay": r["legacyId"], "row": r,
+                   "source": "silent", "group": "B"}
 
 
 def feed_items(name, limit, pages=5):
@@ -826,7 +846,8 @@ def feed_items(name, limit, pages=5):
                     "country": "US", "page_size": str(limit), "page_no": str(page), "sort": "volumeDesc"},
                    session=ae_tok())
         items = A.as_list(A.find(r, "traffic_product_d_t_o"))
-        if not items:
+        if A.error_of(r) or not items:
+            print(f"  feed {name} page {page}: {A.error_of(r) or 'no items'}; stopping this source")
             return
         for p in items:
             key = f"ae-{p['product_id']}"
