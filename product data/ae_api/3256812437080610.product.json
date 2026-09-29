@@ -1,0 +1,141 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:202010806#3Pcs",
+      "offer_sale_price": "33.60",
+      "sku_id": "12000058898714173",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.60",
+      "offer_bulk_sale_price": "33.60",
+      "sku_available_stock": 2,
+      "id": "14:202010806#3Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/S6842b8866ad2431992b10679460f182eO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3Pcs",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S6842b8866ad2431992b10679460f182eO.jpg;https://ae01.alicdn.com/kf/S95f599f2f78e405486640a035d1a38e5p.jpg;https://ae01.alicdn.com/kf/Sf9ed974410cf40898ed2cc79457b5660j.jpg;https://ae01.alicdn.com/kf/S035c8e8aaf4b4a7995012ef2376b4df4u.jpg;https://ae01.alicdn.com/kf/S225952f3409e45249a6eeef6e5eccb2eb.jpg;https://ae01.alicdn.com/kf/S3dbdc760812f41deba6a7d94388a81bb0.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 27,
+    "package_height": 9,
+    "package_length": 27,
+    "gross_weight": "0.660",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012623395362,
+    "sub_product_id": "{\"US\":3256812437080610}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ha0427eda8b414bc4a5b3348ccbd886b2A.jpg\",\"style\":{\"width\":960,\"height\":80,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6842b8866ad2431992b10679460f182eO.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf9ed974410cf40898ed2cc79457b5660j.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3dbdc760812f41deba6a7d94388a81bb0.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S035c8e8aaf4b4a7995012ef2376b4df4u.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95f599f2f78e405486640a035d1a38e5p.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S225952f3409e45249a6eeef6e5eccb2eb.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d8f4b8a32474930b201802bddf77e2az.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ha84e75af099f47c59e8e1a991e900a7ep.jpg\",\"style\":{\"width\":960,\"height\":80,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Receiving time = Processing time + Shipping time\\n2. Processing Time: Around 1-2 Days\\n3. Shipping Time: 5-30 Days\\n3-10 Working Days By Express\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H2c62686cec8e486b9102a3a80a433fa6l.jpg\",\"style\":{\"width\":960,\"height\":80,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"On- Time Delivery\\nFull refund if product isn't received in guaranteed delivery time\\nLonger Protection\\n30 day more protection after order completion\\nReturns Extra\\nReturn any product,only those in perfect condition\\nGuaranteed Quality\\nGuaranteed Quality or Full refund\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H50de96f7535b425a94bb99f82de4444aC.jpg\",\"style\":{\"width\":960,\"height\":80,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Your feedback is very important to us and all buyers. Please give us positive feedback with 5 stars if you are satisfied with our item or service. If you are unsatisfied or any problems, Please contact us \u00a0we are willing to help and offer solution, We will try our best to solve the problem and leave you a happy shopping here. Thank you!\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}}]}",
+    "subject": "Wall Mounted Bathroom Corner Shelf No Drilling Self Adhesive Shower Caddy Storage Rack for Toiletries Shampoo Bath Accessories",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200110150,
+    "product_id": 3256812437080610,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"text-align: left;margin:0;\"><img cke-id=\"img43\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ha0427eda8b414bc4a5b3348ccbd886b2A.jpg?width=960&height=80&hash=1040\"><br>\n<img cke-id=\"img47\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6842b8866ad2431992b10679460f182eO.jpg\"><img cke-id=\"img48\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf9ed974410cf40898ed2cc79457b5660j.jpg\"><img cke-id=\"img49\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3dbdc760812f41deba6a7d94388a81bb0.jpg\"><img cke-id=\"img50\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S035c8e8aaf4b4a7995012ef2376b4df4u.jpg\"><img cke-id=\"img51\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95f599f2f78e405486640a035d1a38e5p.jpg\"><img cke-id=\"img52\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S225952f3409e45249a6eeef6e5eccb2eb.jpg\"><img cke-id=\"img70\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d8f4b8a32474930b201802bddf77e2az.jpg?width=1000&height=1000&hash=2000\" width=\"1000px;\"><br>\n<img cke-id=\"img44\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ha84e75af099f47c59e8e1a991e900a7ep.jpg?width=960&height=80&hash=1040\"></p>\n\n<p style=\"margin: 0px;\"><span style=\"font-size:18px;\">1. Receiving time = Processing time + Shipping time<br>\n2. Processing Time: Around 1-2 Days<br>\n3. Shipping Time: 5-30 Days<br>\n3-10 Working Days By Express</span><br>\n<img cke-id=\"img45\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H2c62686cec8e486b9102a3a80a433fa6l.jpg?width=960&height=80&hash=1040\"><br>\n<span style=\"font-size:20px;\"><em><strong>On- Time Delivery</strong></em></span><span style=\"font-size:18px;\"><br>\nFull refund if product isn't received in guaranteed delivery time</span><br>\n<span style=\"font-size:20px;\"><strong><em>Longer Protection</em></strong></span><span style=\"font-size:18px;\"><br>\n30 day more protection after order completion</span><br>\n<span style=\"font-size:20px;\"><em><strong>Returns Extra</strong></em></span><span style=\"font-size:18px;\"><br>\nReturn any product,only those in perfect condition</span><br>\n<span style=\"font-size:20px;\"><em><strong>Guaranteed Quality</strong></em></span><span style=\"font-size:18px;\"><br>\nGuaranteed Quality or Full refund</span><br>\n<img cke-id=\"img46\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H50de96f7535b425a94bb99f82de4444aC.jpg?width=960&height=80&hash=1040\"><br>\n<span style=\"font-size:18px;\">Your feedback is very important to us and all buyers. Please give us positive feedback with 5 stars if you are satisfied with our item or service. If you are unsatisfied or any problems, Please contact us &nbsp;we are willing to help and offer solution, We will try our best to solve the problem and leave you a happy shopping here. Thank you!</span></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 9219011726,
+      "attr_name": "Brand Name",
+      "attr_value": "XMSJ"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 352913,
+      "attr_name": "Frame Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352913,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 1983457662,
+      "attr_name": "Function",
+      "attr_value": "No-Fuss Installation"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 200009216,
+      "attr_name": "Installation Type",
+      "attr_value": "Wall Mounted Type"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101757404,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.4",
+    "store_name": "HH Global Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17906677613381513",
+  "_trace_id_": "2151fd3a17906677613375260e0eb1"
+ }
+}

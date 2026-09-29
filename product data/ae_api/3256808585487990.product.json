@@ -1,0 +1,135 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:350853#2pcs Silver",
+      "offer_sale_price": "5.45",
+      "sku_id": "12000046607043723",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.90",
+      "offer_bulk_sale_price": "5.45",
+      "sku_available_stock": 27,
+      "id": "200000182:350853#2pcs Silver",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/Se64526826fe249b58cd991bc29b8b861i.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "2pcs Silver",
+         "property_value_id": 350853,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#2pcs Black",
+      "offer_sale_price": "6.83",
+      "sku_id": "12000046607043722",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.66",
+      "offer_bulk_sale_price": "6.83",
+      "sku_available_stock": 5,
+      "id": "200000182:193#2pcs Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S907924fd77324f7f85be82f5f9d2ac9e2.png",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "2pcs Black",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S323da934358747b3a6214239493a3552O.png;https://ae01.alicdn.com/kf/Sd5b26aabaf954decad4df19ec0541018k.png;https://ae01.alicdn.com/kf/S1bdc95379b744ef2831d75994e89e630A.png;https://ae01.alicdn.com/kf/S907924fd77324f7f85be82f5f9d2ac9e2.png;https://ae01.alicdn.com/kf/S4c404c2462f642cd91f1ce34ab50c1b5U.png;https://ae01.alicdn.com/kf/Se64526826fe249b58cd991bc29b8b861i.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 0,
+    "package_length": 6,
+    "gross_weight": "0.002",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008771802742,
+    "sub_product_id": "{\"US\":3256808585487990}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"100% new and High Quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Perfect match for the original car\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"A good direct replacement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy installation,dustproof.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Stable characteristics, high reliability\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable and practical\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Type: Valve Stem Caps\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: aluminium alloy\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Black \u00a0silver\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Quantity: 2pcs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: Height 17mm, Outer diameter 11mm, Inner diameter 8V1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Function: To prevent leakage, so that tire life more durable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2 x Valve Stem Caps\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S323da934358747b3a6214239493a3552O.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S907924fd77324f7f85be82f5f9d2ac9e2.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd5b26aabaf954decad4df19ec0541018k.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S46f7f623193b42fb9b2bb563c7b7deaaO.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1bdc95379b744ef2831d75994e89e630A.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4c404c2462f642cd91f1ce34ab50c1b5U.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se64526826fe249b58cd991bc29b8b861i.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S860e6480a2bc47e6ad643b274ac7c5f2c.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7a6e9c918d854559af8b6b8bb7d71bdcb.png\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "2PCS Motorcycle Wheel Tire Parts Valve Stem Caps Cover For Harley Pan America ADV 1250 PA1250 PANAMERICA Special Accessories",
+    "evaluation_count": "2",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202189010,
+    "product_id": 3256808585487990,
+    "detail": "<p><span style=\"color:rgb(231, 76, 60)\"><strong><span style=\"font-size:20px\"><span style=\"font-family:&quot;Comic Sans MS&quot;, cursive\">Description:</span></span></strong></span><span style=\"font-size:16px\"><span style=\"font-family:&quot;Comic Sans MS&quot;, cursive\"><br/><br/>100% new and High Quality<br/><br/>Perfect match for the original car<br/><br/>A good direct replacement.<br/><br/>Easy installation,dustproof.<br/><br/>Stable characteristics, high reliability<br/><br/>Durable and practical</span></span><br/><br/><span style=\"color:rgb(231, 76, 60)\"><strong><span style=\"font-size:20px\"><span style=\"font-family:&quot;Comic Sans MS&quot;, cursive\">Specification:</span></span></strong></span><span style=\"font-size:16px\"><span style=\"font-family:&quot;Comic Sans MS&quot;, cursive\"><br/><br/>Type: Valve Stem Caps<br/><br/>Material: aluminium alloy<br/><br/>Color: Black \u00a0silver<br/><br/>Quantity: 2pcs<br/><br/>Size: Height 17mm, Outer diameter 11mm, Inner diameter 8V1<br/><br/>Function: To prevent leakage, so that tire life more durable.</span></span><br/><br/><span style=\"color:rgb(231, 76, 60)\"><strong><span style=\"font-size:20px\"><span style=\"font-family:&quot;Comic Sans MS&quot;, cursive\">Package Included:</span></span></strong></span><span style=\"font-size:16px\"><span style=\"font-family:&quot;Comic Sans MS&quot;, cursive\"><br/><br/>2 x Valve Stem Caps</span></span></p><p><img src=\"https://ae01.alicdn.com/kf/S323da934358747b3a6214239493a3552O.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S907924fd77324f7f85be82f5f9d2ac9e2.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd5b26aabaf954decad4df19ec0541018k.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S46f7f623193b42fb9b2bb563c7b7deaaO.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1bdc95379b744ef2831d75994e89e630A.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4c404c2462f642cd91f1ce34ab50c1b5U.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se64526826fe249b58cd991bc29b8b861i.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S860e6480a2bc47e6ad643b274ac7c5f2c.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7a6e9c918d854559af8b6b8bb7d71bdcb.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model",
+      "attr_value": "A00163"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103765287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "LAURYN MAGIC Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83c70d17906669224135839",
+  "_trace_id_": "0b8ded7b17906669224115847e1097"
+ }
+}

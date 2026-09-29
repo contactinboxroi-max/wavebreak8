@@ -147,3 +147,13 @@ guided the same night to change that environment value from Economy to Standard 
 **Owner confirmed the save the same night** ("Environment saved"): `EBAY_PRODUCTION_FULFILLMENT_POLICY_ID`
 = 424678066022 (Standard). A running session keeps the old value, so it is checked on the next
 run (calendar `fulfillment-default-confirm`, 2026-09-26).
+**EXPEDITED SHRANK TO 17 DAYS, READ 2026-09-29.** The emotional support turtle 158360250116
+(supplier max 14 days) went live on Expedited and `check_shown` stopped it: buyers see
+2026-10-14 to 2026-10-16, latest 17 days, against the 19 it needs. The same read on all 13 live
+product records shows the same 17 days on every one; the other 12 (supplier max 10 or 11) still
+fit. `SHOWN_LATEST` now holds 17, so `policy_for` gives Expedited only up to a 12-day supplier
+and Standard from 13 days. **Owner, the same day: "Keep it."** The turtle stays on Expedited by the
+owner's choice, with 1 to 3 spare days instead of the 3-day margin (AliExpress quotes Oct 07 to
+13 for an order placed that day, eBay promises Oct 16), so buy the same day as each sale.
+`products.py check` keeps reporting it; the way back, if the owner changes the call:
+`python shipping_policy_apply.py emotional-support-turtle --expedited --revert --commit`.

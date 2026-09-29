@@ -1,0 +1,135 @@
+{
+  "_note": "Started 2026-09-29 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "emotional-support-turtle",
+  "status": "live",
+  "ebay": {
+    "sku": "TURTLE-RESIN-CARD",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "158360250116",
+    "offerId": "284140126011",
+    "categoryId": "36025",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
+    "_deliveryNote": "Owner 2026-09-29, 'Keep it': stays on Expedited 426049561022, which shows buyers 17 days at the latest, although the rule wants 19 (supplier 14 + buy 2 + margin 3). products.py check reports that difference on purpose. Buy on AliExpress the same day as each sale: that keeps 2 to 3 spare days."
+  },
+  "listing": {
+    "title": "Emotional Support Turtle Resin Figurine with Encouragement Card Gift",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Emotional Support Turtle Figurine with Encouragement Card</h2><p>A small see-through green resin turtle, packed beside a printed encouragement card. A little gift for a friend, a coworker or someone having a hard week, to keep on a desk, shelf or nightstand.</p><ul><li>In the pack: 1 resin turtle figurine and 1 printed card</li><li>The card ends: &quot;Slow down, you matter. One day at a time, friend.&quot;</li><li>Arrives in a clear bag with paper filling, as pictured</li><li>Pack size about 13 x 12 cm (5.1 x 4.7 in)</li></ul><p>The verse on the card is a story: the figurine itself is resin, not glass. A decoration, not a toy.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Figurine"
+      ],
+      "Character": [
+        "Turtle"
+      ],
+      "Subject": [
+        "Turtle"
+      ],
+      "Material": [
+        "Resin"
+      ],
+      "Theme": [
+        "Animals"
+      ],
+      "Color": [
+        "Green"
+      ],
+      "Size": [
+        "Small"
+      ],
+      "Unit Quantity": [
+        "1"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "gallery": [
+      {
+        "file": "kit images/turtle_hero.png",
+        "slug": "turtle-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/AJYAAeSwPjJqu2k-/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/turtle_value.png",
+        "slug": "turtle-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~FEAAeSw0zlqu2k~/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/turtle_card.png",
+        "slug": "turtle-card",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/GvoAAeSwxd1qu2lA/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "16.19",
+    "promotedPct": 0.02,
+    "costBeforeTax": 7.87,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "glass",
+      "recycled",
+      "handmade",
+      "hand made",
+      "hand blown",
+      "crystal",
+      "mason jar",
+      "stress relief",
+      "relieves",
+      "anxiety",
+      "therapy",
+      "therapeutic",
+      "glow",
+      "luminous",
+      "fluorescent",
+      "premium",
+      "high quality",
+      "inch tall",
+      "cm tall",
+      "toy for"
+    ],
+    "required": [
+      "in the pack: 1 resin turtle figurine and 1 printed card",
+      "the figurine itself is resin"
+    ],
+    "negated": [
+      "not glass"
+    ],
+    "why": "the supplier's title says 'Handmade Craft Glass' and its description 'high-quality glass', and the card's printed verse reads 'I used to be a mason jar', but its material spec says Resin and the photo-matched eBay seller sells it as resin, so the copy says resin and says the verse is a story; no figurine size (the supplier gives only the pack, 13 x 12 cm); no claim that it relieves stress or anxiety; the supplier's option is named 'Olive' but the photo shows see-through green, so the copy says green",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Emotional support turtle figurine with encouragement card",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812809067402.html",
+      "option": "Style-3",
+      "cost": 5.88,
+      "isChoice": true,
+      "note": "U's Store (store 1101332816), item described 4.6 of 5, 0 orders and 0 reviews on this item. Choice item. Option Style-3 (named Olive; the turtle), sku 12000059986454838, $5.88, stock 499, no one-per-buyer limit, freight $1.99 from CN 8 to 14 days, read 2026-09-29."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item, $5.88 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "evidence": {
+    "card": "8705fe68",
+    "research": "product data/kits/emotional_support_turtle.json",
+    "summary": "Single product from the daily feedback batch, card 8705fe68 (owner: 'yes 1 and 2, and run 25 more'). A see-through green resin turtle figurine with a printed encouragement card, category 36025 Sculptures & Figurines (the photo-matched seller ropeiner 800604452910, 4 sold in 26 days at $16.19, and 3 of 4 close comps). Found by scout.py on 2026-09-29."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}

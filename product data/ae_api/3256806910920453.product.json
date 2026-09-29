@@ -1,0 +1,198 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385;14:771#blue",
+      "offer_sale_price": "7.43",
+      "sku_id": "12000060798868743",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000058516466575,
+      "sku_price": "14.85",
+      "offer_bulk_sale_price": "7.43",
+      "sku_available_stock": 0,
+      "id": "5:361385;14:771#blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S5f216459e51f43d8ac649d59c2369e88A.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blue",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:29#black",
+      "offer_sale_price": "3.03",
+      "sku_id": "12000039392134201",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000058516466573,
+      "sku_price": "6.32",
+      "offer_bulk_sale_price": "3.03",
+      "sku_available_stock": 19,
+      "id": "5:361385;14:29#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S400d0452ae9248efb5a4497b8a885b60Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:504#red",
+      "offer_sale_price": "7.46",
+      "sku_id": "12000060798868744",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000058516466574,
+      "sku_price": "14.91",
+      "offer_bulk_sale_price": "7.46",
+      "sku_available_stock": 0,
+      "id": "5:361385;14:504#red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/S7d12c72a44674f338401bde1de14b0fbE.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "red",
+         "property_value_id": 504,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S73d26815e72f4abf9c4bf6a40f69d9ceg.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000531370048,
+       "media_url": "https://video.aliexpress-media.com/play/5000531370048.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S132a315bc9cc4d94b510dc34471affdao.jpg;https://ae01.alicdn.com/kf/S06b8f2ae0b344fa8885daa1c54c3277e5.jpg;https://ae01.alicdn.com/kf/Sff822e65e3fc4323b0d73a0bfdd4b0a29.jpg;https://ae01.alicdn.com/kf/S896fae2dcbe54133abb995142eccc118Z.jpg;https://ae01.alicdn.com/kf/S1e1f62dc01fa4c8b9d4f803739e4c2dbZ.jpg;https://ae01.alicdn.com/kf/S9f863912dc42425d8e1b1ec5e909b5743.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 2,
+    "package_length": 13,
+    "gross_weight": "0.1",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007097235205,
+    "sub_product_id": "{\"US\":3256806910920453}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Adjustable magnetic wrist strap design This Adjustable Magnetic Wrist Strap features a secure fit for hands of various sizes, ensuring comfort and stability during tool handling. Ideal for continuous use in tight workspaces.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2022 Heavy-duty magnet holder for small metal tools Equipped with a strong Heavy-Duty Magnet, this holder securely grips screws, nails, and small metal tools. Prevents loss and improves work efficiency on the go.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2022 High-quality nylon material construction Made from durable Nylon, this wrist tool bag resists wear and tear. The material ensures long-lasting performance under frequent use and harsh conditions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2022 Available in multiple color options Choose from Black, Blue, Red to match your preference or tool set color. The vibrant colors enhance visibility and help identify your tool bag easily.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2022 One piece per pack for convenient use Sold as 1 piece per pack, this magnetic wrist holder is ideal for individual users or as a replacement. Simple to store, carry, and use without extra hassle.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2022 Compact and lightweight for portability Designed for on-the-move use, this Magnetic Wrist Tool Bag is lightweight and compact. Perfect for DIY projects, repairs, or professional tasks requiring mobility.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2022 Manufactured in Mainland China Produced in Mainland China, this product meets standard manufacturing quality. The origin ensures consistent production and reliable delivery for global customers.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"view less\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S45539b6e2b0a46559df8ee118fec52cbH.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa7f1977e5e64ae890ab65229069f079k.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa9ffa3c073948b8a4d0ca232c7f8d9bV.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S06f6a73885704b26982b4494f647bb906.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sba646712f90c461f994f74feefa79e8an.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S716bff78177e4479aa1c3b7458891b0dD.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scb7107846c7f4d6fa167d080b8e4fa05a.jpg\",\"style\":{\"width\":936,\"height\":936}}}]}",
+    "subject": "Promotion: Adjustable Magnetic Wrist Strap Heavy-Duty Magnet Holder for Screws Nails Small Metal Tools",
+    "evaluation_count": "7046",
+    "sales_count": "5000+",
+    "sl_related_product_id": 1005012480081182,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100007489,
+    "product_id": 3256806910920453,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><p>Adjustable magnetic wrist strap design This Adjustable Magnetic Wrist Strap features a secure fit for hands of various sizes, ensuring comfort and stability during tool handling. Ideal for continuous use in tight workspaces.</p><p>\u2022 Heavy-duty magnet holder for small metal tools Equipped with a strong Heavy-Duty Magnet, this holder securely grips screws, nails, and small metal tools. Prevents loss and improves work efficiency on the go.</p><p>\u2022 High-quality nylon material construction Made from durable Nylon, this wrist tool bag resists wear and tear. The material ensures long-lasting performance under frequent use and harsh conditions.</p><p>\u2022 Available in multiple color options Choose from Black, Blue, Red to match your preference or tool set color. The vibrant colors enhance visibility and help identify your tool bag easily.</p><p>\u2022 One piece per pack for convenient use Sold as 1 piece per pack, this magnetic wrist holder is ideal for individual users or as a replacement. Simple to store, carry, and use without extra hassle.</p><p>\u2022 Compact and lightweight for portability Designed for on-the-move use, this Magnetic Wrist Tool Bag is lightweight and compact. Perfect for DIY projects, repairs, or professional tasks requiring mobility.</p><p>\u2022 Manufactured in Mainland China Produced in Mainland China, this product meets standard manufacturing quality. The origin ensures consistent production and reliable delivery for global customers.</p><p>view less</p><br/><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S45539b6e2b0a46559df8ee118fec52cbH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa7f1977e5e64ae890ab65229069f079k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa9ffa3c073948b8a4d0ca232c7f8d9bV.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S06f6a73885704b26982b4494f647bb906.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sba646712f90c461f994f74feefa79e8an.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S716bff78177e4479aa1c3b7458891b0dD.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scb7107846c7f4d6fa167d080b8e4fa05a.jpg\" slate-data-type=\"image\"/></p><br/><br/><div><br/></div><div><div><div><video style=\"width:100%;height:auto\" src=\"https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000127616974.mp4?from=edge\" controls=\"\"></video></div></div></div><br/><div><br/></div><br/><br/><p><br/><br/></p><br/><br/></div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 63,
+      "attr_name": "Material",
+      "attr_value": "Nylon"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 4117554908,
+      "attr_name": "Type",
+      "attr_value": "Magnetic Wrist Tool Bag"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a639d17906670011946342",
+  "_trace_id_": "212a7b8d17906670011931412e0d0d"
+ }
+}

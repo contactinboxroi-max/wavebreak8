@@ -1,0 +1,200 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#1pc orange",
+      "offer_sale_price": "5.44",
+      "sku_id": "12000052121817302",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.57",
+      "offer_bulk_sale_price": "5.44",
+      "sku_available_stock": 19,
+      "id": "14:29#1pc orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S909bbfa6189249e081290216f70a1a2bO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc orange",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#3pcs orange",
+      "offer_sale_price": "18.51",
+      "sku_id": "12000052121817303",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "38.57",
+      "offer_bulk_sale_price": "18.51",
+      "sku_available_stock": 190,
+      "id": "14:366#3pcs orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S5e3b1cf676af412186c0b4807b46f7f0n.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs orange",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#5pcs orange",
+      "offer_sale_price": "27.88",
+      "sku_id": "12000052121817304",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.08",
+      "offer_bulk_sale_price": "27.88",
+      "sku_available_stock": 192,
+      "id": "14:10#5pcs orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S8918864f6d29450dbb4735a7b16748f6C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5pcs orange",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8918864f6d29450dbb4735a7b16748f6C.jpg;https://ae01.alicdn.com/kf/S986d2632b7e540ae878d9f4dbe28eab8z.jpg;https://ae01.alicdn.com/kf/Sdb8a0d3377b3418ca7bfd36a1118670aG.jpg;https://ae01.alicdn.com/kf/S2a9f16a449fb489b997fb444d09d79d35.jpg;https://ae01.alicdn.com/kf/S909bbfa6189249e081290216f70a1a2bO.jpg;https://ae01.alicdn.com/kf/Sefe00e54b381456f94a51cda92539648R.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 5,
+    "package_length": 19,
+    "gross_weight": "0.125",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010358705467,
+    "sub_product_id": "{\"US\":3256810172390715}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"100% Brand new and high quality.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Polyethylene, PE\u00a0\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Orange\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Unfolded Size: Approx. 91 x 213 cm = 35.83 x 83.86 inches\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Made from PE material, light weight, ultra-thin, can be folded, easy to carry and store.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\" In the low temperature environment, can be used as sleeping bags when you rest, also it will prevent the cold air into the body. In case of emergency, one side is orange, orange as the first aid color, can let you be rescued at the first time by the rescue personnel found.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. The silver color side ensures warm and comfortable rest while outdoor activities or emergency in \",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"winter or in cold place.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. It is a necessary survival tool, perfectly suitable for wild adventure, inspection, emergency, tourism, and more.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Kindly Notes:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to the light and screen setting difference, the item's real color may be slightly different.\u00a0\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow slight dimension difference due to different manual measurement.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0476bb72c14e4a399b80317038a98b30g.jpg\",\"style\":{\"width\":768,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2a9f16a449fb489b997fb444d09d79d35.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8918864f6d29450dbb4735a7b16748f6C.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdb8a0d3377b3418ca7bfd36a1118670aG.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "1-5Pack Emergency Sleeping Bags Thermal Blanket Waterproof Outdoor Survival Gear",
+    "evaluation_count": "20",
+    "sales_count": "52",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100005533,
+    "product_id": 3256810172390715,
+    "detail": "<p><br/></p><p style=\"margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;box-sizing:border-box\">100% Brand new and high quality.</p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\"><strong>Specifications:</strong></span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\">Material: Polyethylene, PE\u00a0</span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\">Color: Orange</span></p><p><br/></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\">Unfolded Size: Approx. 91 x 213 cm = 35.83 x 83.86 inches</span></p><p><br/></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\"><strong>Features:</strong></span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\">1. Made from PE material, light weight, ultra-thin, can be folded, easy to carry and store.</span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\"> In the low temperature environment, can be used as sleeping bags when you rest, also it will prevent the cold air into the body. In case of emergency, one side is orange, orange as the first aid color, can let you be rescued at the first time by the rescue personnel found.</span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\">4. The silver color side ensures warm and comfortable rest while outdoor activities or emergency in </span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\">winter or in cold place.</span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\">5. It is a necessary survival tool, perfectly suitable for wild adventure, inspection, emergency, tourism, and more.</span></p><p><br/></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\"><strong>Kindly Notes:</strong></span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\">Due to the light and screen setting difference, the item&#x27;s real color may be slightly different.\u00a0</span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><span style=\"font-size:17px\">Please allow slight dimension difference due to different manual measurement.</span></p><p style=\"font-family:Verdana, Arial, Helvetica, sans-serif;font-size:10px;color:rgb(0, 0, 0);margin:2px;margin-bottom:2px;margin-top:2px;margin-left:2px;margin-right:2px;box-sizing:border-box\"><img src=\"https://ae01.alicdn.com/kf/S0476bb72c14e4a399b80317038a98b30g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2a9f16a449fb489b997fb444d09d79d35.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8918864f6d29450dbb4735a7b16748f6C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdb8a0d3377b3418ca7bfd36a1118670aG.jpg\" slate-data-type=\"image\"/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200006480,
+      "attr_value_id": 23399620951,
+      "attr_name": "Power Source",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 200001580,
+      "attr_value_id": 200011999,
+      "attr_name": "Comfortable Temperature Scale",
+      "attr_value": "[0\u2103~-10\u2103]"
+     },
+     {
+      "attr_name_id": 200001581,
+      "attr_value_id": 200012009,
+      "attr_name": "Single/Double Sleeping Bag",
+      "attr_value": "Splicing Single Sleeping Bag"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 380,
+      "attr_value_id": 200012007,
+      "attr_name": "Length",
+      "attr_value": "Lengthened (1.8 m-2 m Height)"
+     },
+     {
+      "attr_name_id": 1153,
+      "attr_value_id": 200011989,
+      "attr_name": "Category",
+      "attr_value": "Sleeping Bag Accessories"
+     },
+     {
+      "attr_name_id": 81,
+      "attr_value_id": -1,
+      "attr_name": "Filling",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200001175,
+      "attr_value_id": 4100,
+      "attr_name": "Applicable People",
+      "attr_value": "Adult"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015192,
+      "attr_name": "CN",
+      "attr_value": "Hebei"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103563582,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "RUMO Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517906674088653442",
+  "_trace_id_": "2151fce817906674088641536e0f59"
+ }
+}

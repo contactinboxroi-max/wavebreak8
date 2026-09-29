@@ -1,0 +1,176 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:202010806#Black 3 piece Set;200007763:201336106",
+      "offer_sale_price": "18.96",
+      "sku_id": "12000059662261756",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "105.33",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "18.96",
+      "sku_available_stock": 99,
+      "id": "14:202010806#Black 3 piece Set;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc34a8ca1b439409bb55ae2eba395da39K.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black 3 piece Set",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#White 3 piece Set;200007763:201336106",
+      "offer_sale_price": "18.96",
+      "sku_id": "12000059662261757",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "105.33",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "18.96",
+      "sku_available_stock": 100,
+      "id": "14:200006151#White 3 piece Set;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa8fd66586260451bb679333064ffe2cdR.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White 3 piece Set",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc34a8ca1b439409bb55ae2eba395da39K.jpg;https://ae01.alicdn.com/kf/S6c2131d0f16b4c259a3686076e37ce495.jpg;https://ae01.alicdn.com/kf/S9e97d6b99387418498c899d45184bd759.jpg;https://ae01.alicdn.com/kf/S62092397b9564e31832abfdf7743aaa62.jpg;https://ae01.alicdn.com/kf/Sd6ac227be69d409f99f423164799f28eb.jpg;https://ae01.alicdn.com/kf/S28ac6f6137b54a39871fe839b5a4f3fbo.jpg;https://ae01.alicdn.com/kf/Sc3c96fad8d244ad996b693f5ff5ebf4cZ.jpg;https://ae01.alicdn.com/kf/S4f1910e25f184a51be4702228c4c25b2L.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 56,
+    "package_height": 50,
+    "package_length": 89,
+    "gross_weight": "16.2",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012899515982,
+    "sub_product_id": "{\"US\":3256812713201230}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2ee326f428114767b903266fc4db0113G.jpg\",\"style\":{\"width\":1340,\"height\":1785}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9e97d6b99387418498c899d45184bd759.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S62092397b9564e31832abfdf7743aaa62.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6c2131d0f16b4c259a3686076e37ce495.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S28ac6f6137b54a39871fe839b5a4f3fbo.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6ac227be69d409f99f423164799f28eb.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4f1910e25f184a51be4702228c4c25b2L.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3c96fad8d244ad996b693f5ff5ebf4cZ.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd66854698c314961b4ef19fa5e7fe643I.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S28ac6f6137b54a39871fe839b5a4f3fbo.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scf5da5700c534fdda150e167e99cccaf9.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S62092397b9564e31832abfdf7743aaa62.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8fd66586260451bb679333064ffe2cdR.jpg\",\"style\":{\"width\":2048,\"height\":2048}}}]}",
+    "subject": "3-Piece Corner Shower Caddy Set, Adhesive Wall Mount Bathroom Shelf Organizer with Soap Dish & Shampoo Holder, No Drilling Rustproof Shower Storage Rack for Bathroom, Black",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200110150,
+    "product_id": 3256812713201230,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2ee326f428114767b903266fc4db0113G.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9e97d6b99387418498c899d45184bd759.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S62092397b9564e31832abfdf7743aaa62.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6c2131d0f16b4c259a3686076e37ce495.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S28ac6f6137b54a39871fe839b5a4f3fbo.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6ac227be69d409f99f423164799f28eb.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4f1910e25f184a51be4702228c4c25b2L.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3c96fad8d244ad996b693f5ff5ebf4cZ.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd66854698c314961b4ef19fa5e7fe643I.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S28ac6f6137b54a39871fe839b5a4f3fbo.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S62092397b9564e31832abfdf7743aaa62.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scf5da5700c534fdda150e167e99cccaf9.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8fd66586260451bb679333064ffe2cdR.jpg\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 352913,
+      "attr_name": "Frame Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 23399620951,
+      "attr_name": "Function",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352913,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Multicolor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Carbon Steel"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105777485,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Home Order Essentials Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21410da317906677546086345",
+  "_trace_id_": "2151fd3a17906677546078126e101c"
+ }
+}

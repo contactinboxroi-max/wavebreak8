@@ -1,0 +1,108 @@
+{
+ "_note": "Stamped from _templates/kit.json 2026-09-29. A single product from the daily feedback batch, not a kit. No builder script: the product is product data/products/emotional-support-turtle.json. Card 8705fe68, owner's yes 2026-09-29 ('yes 1 and 2, and run 25 more'). Found by scout.py.",
+ "key": "emotional-support-turtle",
+ "sku": "TURTLE-RESIN-CARD",
+ "status": "LIVE",
+ "categoryId": "36025",
+ "_categoryNote": "Browse 2026-09-29: the photo-matched seller ropeiner 800604452910 lists it in 36025 Home & Garden: Home Decor: Sculptures & Figurines, and so do 3 of the 4 results for 'emotional support turtle figurine card' (the fourth is in 26385 Favors). The wider 'emotional support turtle' search (42 matching) spreads over 19 categories, 36025 among the top two.",
+ "buildStructure": "Single-SKU, the 'Style-3' option only.",
+ "persona": {
+  "who": "A US buyer looking for a small, kind gift for a friend or coworker having a hard time.",
+  "derivedFrom": "The photo-matched listing (4 sold in 26 days at $16.19) and the 'emotional support' gift lane read 2026-09-29.",
+  "painPoints": [
+   "Wanting a small gift that says something without a big spend"
+  ],
+  "buyingTriggers": [
+   "A cute animal with a ready printed card",
+   "Arrives gift ready in a clear bag"
+  ],
+  "listingImplications": {
+   "hero": "The pack as it arrives: turtle, card, bag.",
+   "color": "See-through green turtle, cream card.",
+   "copy": "'Emotional Support Turtle' leads, as the lane's titles do.",
+   "aspects": "Brand, Type, Character, Subject, Material, Theme, Color, Size."
+  }
+ },
+ "plannedPrice": "16.19",
+ "priceLadder": {
+  "16.19_ad2_worst": {
+   "net": 3.75,
+   "margin": 23.2,
+   "ad": 0.02,
+   "buyerTax": 0.135
+  },
+  "16.19_ad2_notax": {
+   "net": 5.18,
+   "margin": 32.0,
+   "ad": 0.02,
+   "buyerTax": 0
+  },
+  "16.19_ad12_worst": {
+   "net": 1.91,
+   "margin": 11.8,
+   "ad": 0.12,
+   "buyerTax": 0.135
+  },
+  "16.19_ad12_notax": {
+   "net": 3.56,
+   "margin": 22.0,
+   "ad": 0.12,
+   "buyerTax": 0
+  }
+ },
+ "_priceNote": "Card price at a 2% ad: the photo-matched seller ropeiner 800604452910 sells this pack at $16.19 (4 in 26 days).",
+ "costBeforeTax": 7.87,
+ "_costNote": "AliExpress API read 2026-09-29: option 'Style-3' (named Olive, the turtle) sku 12000059986454838 $5.88, no one-per-buyer limit, freight $1.99, CN 8 to 14 days, stock 499.",
+ "landedTotalEst": 8.93,
+ "_landedNote": "costBeforeTax plus the charter's buyer_tax_ceiling (13.5%), the worst case.",
+ "score": {
+  "price": 16.19,
+  "cost": 7.87,
+  "net": 3.75,
+  "margin": 23.2,
+  "verdict": "GREEN",
+  "_verdictNote": "GREEN means it clears the owner's $1.00 floor at 2% for a buyer at the highest US tax, at the approved price.",
+  "flags": [
+   "the supplier listing is new: 0 orders and 0 reviews on this item (store rated 4.6 of 5)",
+   "the supplier's title and description say glass and the card's verse speaks of a mason jar, but its material spec says Resin: the copy says resin, not glass",
+   "no figurine size in the supplier record, only the pack (13 x 12 cm)",
+   "demand is one seller: 4 sold in 26 days"
+  ]
+ },
+ "components": [
+  {
+   "name": "Emotional support turtle figurine with encouragement card",
+   "role": "MAIN",
+   "supplierItem": "3256812809067402",
+   "supplierUrl": "https://www.aliexpress.us/item/3256812809067402.html",
+   "isChoice": true,
+   "trust": "U's Store (store 1101332816), item described 4.6 of 5, 0 orders and 0 reviews on this item. Choice item. Option Style-3 (named Olive; the turtle), sku 12000059986454838, $5.88, stock 499, no one-per-buyer limit, freight $1.99 from CN 8 to 14 days, read 2026-09-29.",
+   "variantPick": "Style-3",
+   "priceUsdTaxIn": null,
+   "_priceNote": "$5.88 before tax, API read 2026-09-29, ship-to US, USD.",
+   "_blastRadius": "Used by this listing only.",
+   "images": [
+    "https://ae01.alicdn.com/kf/S508aa95576a24162ae30508034bf652c4.jpg"
+   ]
+  }
+ ],
+ "listingCopy": {
+  "title": "Emotional Support Turtle Resin Figurine with Encouragement Card Gift",
+  "titleLen": 68,
+  "angle": "A small resin turtle with a printed encouragement card, gift ready.",
+  "_honestyNote": "the supplier's title says 'Handmade Craft Glass' and its description 'high-quality glass', and the card's printed verse reads 'I used to be a mason jar', but its material spec says Resin and the photo-matched eBay seller sells it as resin, so the copy says resin and says the verse is a story; no figurine size (the supplier gives only the pack, 13 x 12 cm); no claim that it relieves stress or anxiety; the supplier's option is named 'Olive' but the photo shows see-through green, so the copy says green"
+ },
+ "buildPlan": {
+  "images": "compose_emotional_turtle_images.py: hero (the pack as it arrives), value (a crop of the turtle, four facts), card (a crop of the card with the honesty lines).",
+  "video": "None.",
+  "weight": "Package 0.060 kg, 10 x 10 x 5 cm (supplier record).",
+  "publish": "products.py build emotional-support-turtle, dry run, then --commit."
+ },
+ "laneEvidence": {
+  "photoMatched": "ropeiner 800604452910, $16.19, 4 sold in 26 days, 'Emotional Support Turtle Resin Figurine Encouragement Gift with Greeting Card'",
+  "readBy": "scout.py, run product data/scout/2026-09-29_064704.json"
+ },
+ "listed": "2026-09-29",
+ "liveItemId": "158360250116",
+ "liveOfferId": "284140126011"
+}
