@@ -267,7 +267,7 @@ def selftest():
          any("STOP-OR-PIVOT" in o for o in coming_due(dt.date(2026, 10, 12))))
     later = coming_due(dt.date(2026, 10, 12))
     want("a registered experiment shows up in its week",
-         any(o.startswith("Experiment pin-layout-2026-09") for o in later))
+         any(o.startswith("Experiment meta-time-of-day-2026-09") for o in later))
     want("an overdue item carries its next step",
          any("next:" in o for o in coming_due(dt.date(2026, 10, 20))))
     want("a diary item is not listed as the owner's job",

@@ -35,12 +35,12 @@ STORED and prints "eBay SILENTLY DROPPED" when they differ. Always read that ver
 **OWNER DECISION 2026-09-24: pro-dive-kit 157159947957 STAYS in volume pricing** although the guard now
 refuses it (tier $54.99 nets $0.21 per unit at 10% off, since the 2026-09-22 price cut). The script keeps it
 enrolled and prints the refusal on every run; that line is expected, not a new problem. Do not re-ask before
-the pro-dive price-cut readout on 2026-10-16.
+the pro-dive price-cut readout (moved to 2026-11-15 with the kit freeze, owner 2026-09-29).
 **SINCE 2026-09-24 (owner "yes, switch them") THE GUARD JUDGES A BUYER AT THE HIGHEST US TAX** (charter
 `buyer_tax_ceiling`, from each tier's `costBeforeTax`). It then also refuses **dive-nav-kit** (a 3-unit order
 nets $2.47, less than a single sale at $2.99) and **pool-swim-kit** (a 3-unit order nets $1.25, less than a
 single sale at $1.89), and pro-dive reads -$3.41 a unit at 10% off. All three stay enrolled (the script never un-enrols an active listing, and the 16 kits
-are frozen to 2026-10-16); their refusal lines are expected. They are for the 2026-10-16 readout, not a new ask.
+are frozen to 2026-11-15 since the owner's 2026-09-29 extension); their refusal lines are expected. They are for the owner's 2026-11-15 decision on the kits, not a new ask.
 **VIDEO STATE, live-audited 2026-08-02 by `python video_audit.py`: 15 of 16 carry video.** Run that
 script, never trust prose or video_ids.json alone. The only one without is ski-snowboard-travel-kit
 158137955003, nothing built, deliberate (seasonal, parked).

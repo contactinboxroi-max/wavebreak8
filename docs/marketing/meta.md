@@ -104,7 +104,7 @@ the daily message must say plainly when a read fails rather than go quiet.
    `social_post_min_gap_minutes` apart, at most `social_posts_max_per_day` a day and never past
    Meta's own daily limit, which is read from Meta and never assumed. The approved number is
    that week's work target; the daily check counts posts made in the last 7 days against it.
-5. **Kits wait.** `charter.frozen(key, "SOCIAL_POST")` refuses the 16 kits until 2026-10-16.
+5. **Kits wait.** `charter.frozen(key, "SOCIAL_POST")` refuses the 16 kits while their freeze runs.
 6. **Comments.** Each reply is one yes (`COMMENT_REPLY`, ask). Never paid boosting, bought
    followers or engagement, or any incentivised review.
 

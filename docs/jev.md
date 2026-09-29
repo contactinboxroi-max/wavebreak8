@@ -197,4 +197,5 @@ counted rows right:
 and the fix was chosen knowing where it would help. Run-to-run spread on these rounds has been 4 to
 10 points before. It shows the change does what it was meant to; it proves nothing about promotion.
 **The test that counts:** fresh lanes, preregistered like round 4 (conditions 1 to 3 plus the
-guard), scored on V3 as it runs.
+guard), scored on V3 as it runs. **NOT BEFORE 2026-11-15** (owner, 2026-09-29: no new Jev rounds
+while building is stopped; Jev keeps running as a logged second opinion).

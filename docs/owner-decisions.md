@@ -294,3 +294,30 @@ target, and the check will show posts made in the last 7 days against it; new li
 well). The count is built with the Meta posting tool, when the access key exists (calendar
 `meta-first-post`). **Where it lives:** `work` on each goal, its
 fields checked by `charter.WORK`, read by `goals.py` (`pay_clock`, `pin_work`).
+**AMENDED A FOURTEENTH TIME 2026-09-29: SUBTRACTION UNTIL 2026-11-15.** Asked what would save the
+most back and forth, the owner was first offered a new rule ("you decide what, I decide how") and
+answered "It feels like adding. Aren't we looking for subtraction?" Shown four things to END
+instead, the owner answered "Yes all", and added: "saving you time = saving me waiting time.
+Consider deleting old code when you can." **1. BUILDING STOPS UNTIL 2026-11-15:** no new tool,
+rule or test unless the owner asks or something breaks; no new Jev round (Jev keeps running as a
+logged second opinion that decides nothing); work the owner approved goes to master with no second
+yes; and old code is deleted when it can be (git history keeps it). One line in the root
+`CLAUDE.md` carries this. It replaced, at the same length: "A new fact gets a command that works
+it out, not a sentence. A new registry field needs a writer and a checker. A branch is not a record
+until it is on master." **2. THE 16 KITS STAY UNTOUCHED UNTIL 2026-11-15, NOT 2026-10-16:** the
+charter freeze (renamed `kits-frozen`) now ends then, so no fix, post or new pin reaches them. They
+stay live, so a sale on one still counts. Why: 16 fix questions would have arrived together after
+2026-10-16 (the TENTH amendment's stated consequence), and every change measured on the kits came
+out flat or worse. On 2026-11-15 the owner decides their future in one reply. The 2026-10-16
+confirmation pull still runs; the pro-dive price readout moved to 2026-11-15, since a revert would
+touch a frozen kit; the separate dive-nav position 0 freeze was removed, because this freeze covers
+it. **3. NO PINS BY HAND** (replaces the 2026-09-27 entry "PINS BY HAND AFTER ALL"): posting waits
+for Standard access (calendar `pinterest-standard-access-check`), and both Pinterest tests are
+CLOSED unread. `pin-photo-2026-09` had 3 of its 10 pins posted, all on 2026-09-27; its read needs
+1,000 impressions and 20 clicks, and the account's pins had 21 impressions from 2026-09-26 to
+2026-09-29. `pin-layout-2026-09` never started, since its kit pins were held. **4. NO MORE
+REMINDERS** for aJudaica (no reply to the 2026-09-24 email or the 2026-09-27 follow-up) or the two
+tallit makers (no reply to 2026-09-24), Gmail read 2026-09-29; a reply lands in the owner's email.
+**Withdrawn the same day, never built:** the "you decide what, I decide how" rule and a proposal to
+batch the October fix wave. **UNCHANGED:** goals 1 to 7 and their numbers, every dial, the life
+cycle for the 14 singles, the daily batch, and the Facebook and Instagram posts the owner approved.

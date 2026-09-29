@@ -120,7 +120,7 @@ ACTIVATION = dt.date(2026, 10, 17)  # deferred from 2026-09-19 on 2026-09-17, ow
 # a dial. Owner go on docs/goal-driven-design.md, 2026-09-24.
 #
 # A FREEZE BEATS A DIAL. A listing the charter freezes is refused for the frozen kinds of
-# action whatever its dial says (the 16 kits until 2026-10-16).
+# action whatever its dial says (the 16 kits, while their freeze runs).
 
 
 def dial_allows(cls, m):
@@ -738,8 +738,11 @@ def selftest():
               authorize("MEDIA", "remote-organizer-4", action="x", reversal="u"), False)
 
         # Everything below tests the MECHANISM, so it runs on a copy of the charter with every
-        # non-'never' dial turned to auto. Testing today's settings is the charter's own job.
+        # non-'never' dial turned to auto, on a day after every freeze has ended. Testing today's
+        # settings is the charter's own job.
         charter.test_copy(td)
+        ends = [dt.date.fromisoformat(f["until"]) for f in charter.load()["freezes"]]
+        os.environ["WAVEBREAK_FAKE_TODAY"] = (max(ends + [ACTIVATION]) + dt.timedelta(days=1)).isoformat()
 
         good = dict(action="x", reversal="python undo.py", margin_after=0.28)
         check("plain pricing action allowed", authorize("PRICING", "k", **good), True)

@@ -229,9 +229,14 @@ def selftest():
         autonomy.STATE_FILE = Path(td) / "state.json"
         autonomy.STATE_FILE.write_text(
             json.dumps({"activated_on": autonomy.ACTIVATION.isoformat()}), encoding="utf-8")
-        # The mechanism is under test, not today's dials, so every non-'never' dial is auto.
+        # The mechanism is under test, not today's dials, so every non-'never' dial is auto, on a
+        # day after every freeze has ended.
         import charter
+        import datetime as dt
         charter.test_copy(td)
+        ends = [dt.date.fromisoformat(f["until"]) for f in charter.load()["freezes"]]
+        os.environ["WAVEBREAK_FAKE_TODAY"] = (
+            max(ends + [autonomy.ACTIVATION]) + dt.timedelta(days=1)).isoformat()
 
         def want(label, cond):
             nonlocal ok

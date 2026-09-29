@@ -33,8 +33,8 @@ in plain words, get a yes, commit it to master the same day. History: `docs/owne
   instructions.
 - Check the date with `curl -sSI https://api.ebay.com | grep -i ^date` before stamping one.
 - Quote prices and margins from `verify.py` and `listings.json`, never from prose.
-- A new fact gets a command that works it out, not a sentence. A new registry field needs a
-  writer and a checker. A branch is not a record until it is on master.
+- Until 2026-11-15, build no new tool, rule or test (Jev rounds too) unless asked or to fix a
+  break. Delete old code. Approved work goes to master with no second yes.
 - Send work that classifies, filters, extracts or summarises many items to `route.py` when you
   can state what a correct answer looks like (`check=`), and say out loud which way you went.
   Never route copy or money. The log is `product data/route_log.jsonl`.
