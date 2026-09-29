@@ -294,9 +294,13 @@ def parse_product(pid, reply):
                  for p in as_list(s.get("ae_sku_property_dtos"))}
         ships = next((v for k, v in props.items() if k and "ship" in k.lower()), None)
         limit = str(s.get("buy_amount_limit_set_by_promotion") or "")
+        # The option's OWN photo (scout.py, 2026-09-28): the cheap option was a different item
+        # 3 times that day, and only its own photo shows it.
+        image = next((p.get("sku_image") for p in as_list(s.get("ae_sku_property_dtos"))
+                      if p.get("sku_image")), None)
         skus.append({"sku_id": s.get("sku_id"), "price": s.get("offer_sale_price") or s.get("sku_price"),
                      "list_price": s.get("sku_price"), "stock": s.get("sku_available_stock"),
-                     "ships_from": ships, "props": props,
+                     "ships_from": ships, "props": props, "image": image,
                      "promo_limit": int(limit) if limit.isdigit() else None,
                      "limit_strategy": s.get("limit_strategy")})
     title = find(reply, "subject")

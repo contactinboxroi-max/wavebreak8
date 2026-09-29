@@ -1,0 +1,146 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350850#A;200007763:201336100",
+      "offer_sale_price": "13.51",
+      "sku_id": "12000058245631324",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.79",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "13.51",
+      "sku_available_stock": 0,
+      "id": "14:350850#A;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S7531e2b1b8cb47018e61ee8357938b59k.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#B;200007763:201336100",
+      "offer_sale_price": "16.71",
+      "sku_id": "12000058245631325",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.70",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "16.71",
+      "sku_available_stock": 999,
+      "id": "14:350852#B;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbf791c84d9bf4aab9640a2bf0a4cd831o.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S7531e2b1b8cb47018e61ee8357938b59k.jpeg;https://ae01.alicdn.com/kf/Safb894158db3418da2c56240ca85127eA.jpeg;https://ae01.alicdn.com/kf/S12c308e1ffb74d0bb796991d2d035080W.jpeg;https://ae01.alicdn.com/kf/Se5b6cf29670d49088cf540bc7f21ae5bk.jpeg;https://ae01.alicdn.com/kf/S2b55e37300c644bc9120c6c37eacf86ci.jpeg;https://ae01.alicdn.com/kf/Sbf791c84d9bf4aab9640a2bf0a4cd831o.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 7,
+    "package_length": 7,
+    "gross_weight": "0.160",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012387783933,
+    "sub_product_id": "{\"US\":3256812201469181}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\\n*Standard Fit: Compatible with most standard bathtub drains ranging from 1.38\\\" to 2.4\\\" for versatile use. \\n*Push-Up Mechanism: Features a convenient push-button design for easy sealing and quick drainage control. \\n*Anti-Clog Design: Includes a detachable filter basket to trap hair and debris, avoiding drain blockages. \\n*Long-lasting Construction: Made of solid brass and premium ABS materials for enduring performance and resistance to rust. \\n*Easy Installation: Simple tool-free setup with included silicone rings for a secure and leak-proof fit.\\n\\n\\nSpecifications:\\n*Product Name:Bathtub Drain Stopper\\n*Material:ABS, Brass\\n*Color:Silver\\n*Size:Approx. 6.95*6.95*4.12cm\\n   7.2*7.2*4cm\\n*Fit: A for1.5&#39;&#39;~2.4&#39;&#39; Drain, B for 1.38&#39;&#39;~1.5&#39;&#39;Drain\\n\\n\\nPackage Content:\\n\\n1*BathtubDrain Stopper\\n\\n\\n\\nNote:\\n1. The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.\\n2. Please allow slight manual measurement deviation for the data.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa441bbe8c9564511a7a4b58cfddc350eN.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7ae9451b31814aa2b36fae0aa3fe575fW.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7531e2b1b8cb47018e61ee8357938b59k.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12c308e1ffb74d0bb796991d2d035080W.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se5b6cf29670d49088cf540bc7f21ae5bk.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2b55e37300c644bc9120c6c37eacf86ci.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S695cc972d284404ba6d2eca659cfc175A.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3d8c0e2dd1f64433a3d573e673440f77Z.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sea69aa4b869b4ddc8c67431d7df972a2G.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa429dc9fb4f4e85b6437dc24603bc0cO.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90b496adea4744a4bbccfb8025867904a.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf791c84d9bf4aab9640a2bf0a4cd831o.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf38d514261af4959b47b49dc67d426488.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S11538827859b40459f272b30b960947cf.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sacb58795ed9c4150a2070d2626f345acy.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scadd0585c5a84a8b863883ec36529541T.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Safb894158db3418da2c56240ca85127eA.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79298a2bc824442eb2ccd0c365b0bb014.jpeg\"}}]}",
+    "subject": "3 in For 1 Metal Bathtub Drain Stopper with Removable Filter and Push Up Function for For 1.38 2.4 Inch Drains",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200251142,
+    "product_id": 3256812201469181,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><strong><span style=\"font-family: times new roman; font-size: 20px;\"><span style=\"font-size: 20px; font-family: &quot;times new roman&quot;;\"></span>Features:</span></strong></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Standard Fit: Compatible with most standard bathtub drains ranging from 1.38&quot; to 2.4&quot; for versatile use. &nbsp;</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Push-Up Mechanism: Features a convenient push-button design for easy sealing and quick drainage control. &nbsp;</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Anti-Clog Design: Includes a detachable filter basket to trap hair and debris, avoiding drain blockages. &nbsp;</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Long-lasting Construction: Made of solid brass and premium ABS materials for enduring performance and resistance to rust. &nbsp;</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Easy Installation: Simple tool-free setup with included silicone rings for a secure and leak-proof fit.</span></p><p><br/></p><p><strong><span style=\"font-family: times new roman; font-size: 20px;\">Specifications:</span></strong></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Product Name:Bathtub Drain Stopper</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Material:ABS, Brass</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Color:Silver</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Size:Approx. 6.95*6.95*4.12cm</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\"> &nbsp; &nbsp; &nbsp;7.2*7.2*4cm</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*<span style=\"font-family: &quot;times new roman&quot;; font-size: 20px; text-wrap-mode: wrap;\">Fit: A for&nbsp;1.5&#39;&#39;~2.4&#39;&#39; Drain, B for 1.38<span style=\"font-family: &quot;times new roman&quot;; font-size: 20px; text-wrap-mode: wrap;\">&#39;&#39;</span>~1.5<span style=\"font-family: &quot;times new roman&quot;; font-size: 20px; text-wrap-mode: wrap;\">&#39;&#39;&nbsp;<span style=\"font-family: &quot;times new roman&quot;; font-size: 20px; text-wrap-mode: wrap;\">Drain</span></span></span></span></p><p><br/></p><p><strong><span style=\"font-size: 20px; font-family: times new roman;\">Package Content:</span></strong></p><p><span style=\"font-size: 20px; font-family: times new roman;\"></span></p><p><span style=\"font-size: 20px; font-family: times new roman;\">1*Bathtub&nbsp;</span><span style=\"font-family: times new roman; font-size: 20px;\">Drain Stopper</span></p><p><br/></p><p><br/><strong><span style=\"font-size: 20px; font-family: times new roman;\">Note:</span></strong></p><p><span style=\"font-size: 20px; font-family: times new roman;\">1. The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.<br/>2. Please allow slight manual measurement deviation for the data.</span></p><div><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa441bbe8c9564511a7a4b58cfddc350eN.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7ae9451b31814aa2b36fae0aa3fe575fW.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7531e2b1b8cb47018e61ee8357938b59k.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S12c308e1ffb74d0bb796991d2d035080W.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se5b6cf29670d49088cf540bc7f21ae5bk.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b55e37300c644bc9120c6c37eacf86ci.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S695cc972d284404ba6d2eca659cfc175A.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3d8c0e2dd1f64433a3d573e673440f77Z.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sea69aa4b869b4ddc8c67431d7df972a2G.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa429dc9fb4f4e85b6437dc24603bc0cO.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90b496adea4744a4bbccfb8025867904a.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf791c84d9bf4aab9640a2bf0a4cd831o.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf38d514261af4959b47b49dc67d426488.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S11538827859b40459f272b30b960947cf.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sacb58795ed9c4150a2070d2626f345acy.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scadd0585c5a84a8b863883ec36529541T.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Safb894158db3418da2c56240ca85127eA.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79298a2bc824442eb2ccd0c365b0bb014.jpeg\" /></div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 19538478878,
+      "attr_name": "Brand Name",
+      "attr_value": "LEENKEA"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101815359,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Bestbuy Tools Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742e9b117906390130261720",
+  "_trace_id_": "2140f89017906390130243457e0e8c"
+ }
+}

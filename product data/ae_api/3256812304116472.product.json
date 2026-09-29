@@ -1,0 +1,124 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1052#Pink feathers",
+      "offer_sale_price": "3.07",
+      "sku_id": "12000058513247284",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.68",
+      "offer_bulk_sale_price": "3.07",
+      "sku_available_stock": 11,
+      "id": "14:1052#Pink feathers",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf547d3026163416a9221a5f44481ad20j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink feathers",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc6447349ffa641e9a0b883da3d036217Y.jpg",
+       "ali_member_id": 6005164812,
+       "media_id": 5000531690852,
+       "media_url": "https://video.aliexpress-media.com/play/5000531690852.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S13d5ca70c4004fd884de1a973ad4e2ddK.jpg;https://ae01.alicdn.com/kf/Sf164e517776643dc84c881d5b73592d2p.jpg;https://ae01.alicdn.com/kf/Sd9a86dbe85244430a5e161c7d8b60d57B.jpg;https://ae01.alicdn.com/kf/S9638f0484fbc46bba60395d788e4bad7s.jpg;https://ae01.alicdn.com/kf/S0f52bd250be149fd9ca767d44d92c094u.jpg;https://ae01.alicdn.com/kf/S85cca79e5db24c05b9d9c4e0270620f9v.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 4,
+    "package_length": 20,
+    "gross_weight": "0.056",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012490431224,
+    "sub_product_id": "{\"US\":3256812304116472}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"This toy is only suitable for pets and is not suitable for children!!! \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf164e517776643dc84c881d5b73592d2p.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S45ac135377864e06b8fc921f5660d6aeQ.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc417e84357084ad7894175ab9fcb16e0S.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4aa4f1483c424b3f9aad167679dd7b23l.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S33e2dbd013184952bb8c338f11051b11q.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S225b8787e501467eae133eedb22134c6t.jpg\",\"style\":{\"width\":1201,\"height\":1201}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09501017a0af4287b4abbff5f777d68dl.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8cd2d9e0ebd84911ae51eb7e263a3af6B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0f953dcf57f0430aac182f192bc9e895x.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1a55b3d7635e48a9a9fbf7c68790ba45q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7876738ca6774d4ca4b5ae20362204d0S.jpg\",\"style\":{\"width\":1201,\"height\":1201}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc85481ccb884064940b31002965327ba.jpg\",\"style\":{\"width\":1201,\"height\":1201}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seca2fe06cee74019902ede0edbb04ec1R.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "Automatic Cat Teaser Stick Toy Fun Entertaining Gadget for Cat Relaxation And Stress Relief Lazy Person's Pet Play Device",
+    "evaluation_count": "8",
+    "sales_count": "49",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003711,
+    "product_id": 3256812304116472,
+    "detail": "<p>This toy is only suitable for pets and is not suitable for children!!!</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf164e517776643dc84c881d5b73592d2p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S45ac135377864e06b8fc921f5660d6aeQ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc417e84357084ad7894175ab9fcb16e0S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4aa4f1483c424b3f9aad167679dd7b23l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S33e2dbd013184952bb8c338f11051b11q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S225b8787e501467eae133eedb22134c6t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09501017a0af4287b4abbff5f777d68dl.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8cd2d9e0ebd84911ae51eb7e263a3af6B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0f953dcf57f0430aac182f192bc9e895x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1a55b3d7635e48a9a9fbf7c68790ba45q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7876738ca6774d4ca4b5ae20362204d0S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc85481ccb884064940b31002965327ba.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seca2fe06cee74019902ede0edbb04ec1R.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013847,
+      "attr_name": "Type",
+      "attr_value": "cats"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105620713,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Pet Park Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517906333311506528",
+  "_trace_id_": "2102f1cd17906333311496477e1046"
+ }
+}

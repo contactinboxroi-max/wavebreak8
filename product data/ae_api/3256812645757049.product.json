@@ -1,0 +1,135 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:173#Black",
+      "offer_sale_price": "8.45",
+      "sku_id": "12000059862124723",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.24",
+      "offer_bulk_sale_price": "8.45",
+      "sku_available_stock": 3,
+      "id": "200000182:173#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S990027dd171d4bd2bb27f5ab5e1e3e2et.png",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Black",
+         "property_value_id": 173,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#Large",
+      "offer_sale_price": "10.40",
+      "sku_id": "12000059456103859",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.81",
+      "offer_bulk_sale_price": "10.40",
+      "sku_available_stock": 0,
+      "id": "200000182:193#Large",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa96eb759217a487882c8856acdf8359ea.png",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Large",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Se93007f145a14d4bb74be0a5d80380f3d.jpg;https://ae01.alicdn.com/kf/Sd8788730628c4d358cb0e003c569cce94.png;https://ae01.alicdn.com/kf/Sbbe6ffbde34f4c22ba7d8de4f6d07ea3M.jpg;https://ae01.alicdn.com/kf/S58094a547302407d9462c208848c17bdN.jpg;https://ae01.alicdn.com/kf/Scb1c2ed5943145df877813e831d2b0cdc.jpg;https://ae01.alicdn.com/kf/Sbb308d8b33c24785bc5e7d9100ce3901w.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 28,
+    "package_height": 2,
+    "package_length": 42,
+    "gross_weight": "0.391",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012832071801,
+    "sub_product_id": "{\"US\":3256812645757049}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Easy Installation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With its easy-to-install design, this steering wheel storage board can be quickly mounted on your car, providing instant storage solutions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Compact Size\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Its compact size allows for easy storage and does not interfere with the steering wheel's functionality, making it a space-saving solution.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Convenient Storage\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The under seat storage box/bag feature provides convenient storage for your essentials, keeping your car organized and tidy.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made from high-quality materials, this product ensures durability and longevity, withstandng the rigors of daily use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This versatile product can be used as a card table or dining tray, making it a useful addition to any car, enhancing its utility.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S506de3d9887e40108c708bfc85054fcf6.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5676132df6374edeb53ae59d8adfdd7a2.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S88118f1e99ae4a418270150f9944458f7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3709fb7af3b1412a8f8ce4e1f9baebe9X.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3dfb96d7b1f54b9cbfcb364c3e50e7a2x.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8668f69ebbd84de393889b29b8a0ffe0V.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Car Steering Wheel Multifunctional Tray Table Steering Wheel Storage Rack Storage Board Card Table Car mounted dining tray",
+    "evaluation_count": "1",
+    "sales_count": "19",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200002227,
+    "product_id": 3256812645757049,
+    "detail": "<p><br/></p><p><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S506de3d9887e40108c708bfc85054fcf6.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5676132df6374edeb53ae59d8adfdd7a2.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S88118f1e99ae4a418270150f9944458f7.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3709fb7af3b1412a8f8ce4e1f9baebe9X.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3dfb96d7b1f54b9cbfcb364c3e50e7a2x.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8668f69ebbd84de393889b29b8a0ffe0V.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 204860297,
+      "attr_name": "Brand Name",
+      "attr_value": "HOMEFISH"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 202622806,
+      "attr_name": "Type",
+      "attr_value": "Armrest Box Storage"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104205080,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Factory Collected Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17906344070401430",
+  "_trace_id_": "2151fd3a17906344070393240e0fd9"
+ }
+}

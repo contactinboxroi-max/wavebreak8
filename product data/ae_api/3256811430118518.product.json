@@ -1,0 +1,193 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#1Set;400014204:1879601082",
+      "offer_sale_price": "13.14",
+      "sku_id": "12000058085460912",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.14",
+      "offer_bulk_sale_price": "13.14",
+      "sku_available_stock": 99996,
+      "id": "14:173#1Set;400014204:1879601082",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S9fbefb98bb884d2d8ba230a574a0d515O.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1Set",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Without Battery",
+         "sku_property_name": "Battery quantity",
+         "property_value_id": 1879601082,
+         "sku_property_id": 400014204
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:4#1 pc;400014204:1879601082",
+      "offer_sale_price": "2.30",
+      "sku_id": "12000058085026912",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.30",
+      "offer_bulk_sale_price": "2.30",
+      "sku_available_stock": 99983,
+      "id": "14:4#1 pc;400014204:1879601082",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Other",
+         "sku_image": "https://ae01.alicdn.com/kf/S64d35397bb964b20b960a8f910eb91e21.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 pc",
+         "property_value_id": 4,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Without Battery",
+         "sku_property_name": "Battery quantity",
+         "property_value_id": 1879601082,
+         "sku_property_id": 400014204
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:201441319#1 Set;400014204:1879601082",
+      "offer_sale_price": "12.42",
+      "sku_id": "12000056063557339",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.42",
+      "offer_bulk_sale_price": "12.42",
+      "sku_available_stock": 25,
+      "id": "14:201441319#1 Set;400014204:1879601082",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange/Black",
+         "sku_image": "https://ae01.alicdn.com/kf/S830ae2e1db19401daedf9c4222ee962fM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 Set",
+         "property_value_id": 201441319,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Without Battery",
+         "sku_property_name": "Battery quantity",
+         "property_value_id": 1879601082,
+         "sku_property_id": 400014204
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S947e97adbc8843bea215a5cf52b0d168h.jpg",
+       "ali_member_id": 6003904842,
+       "media_id": 5000484838080,
+       "media_url": "https://video.aliexpress-media.com/play/5000484838080.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S25da4a08d14b4563922a6db9c84e54c2y.jpg;https://ae01.alicdn.com/kf/S61cb5d35410b48cfbaccdaf042a548ba4.jpg;https://ae01.alicdn.com/kf/S831c736ebc534054b4ef6fb0c0b2f29aQ.jpg;https://ae01.alicdn.com/kf/Sbc26b823eb5c49508c20058ed758e9a8K.jpg;https://ae01.alicdn.com/kf/S151e4792c8044b1e972131f50f99983aB.jpg;https://ae01.alicdn.com/kf/Se56b8a3bb79e474595783003c983b4a3H.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 8,
+    "package_length": 15,
+    "gross_weight": "0.250",
+    "package_type": false,
+    "product_unit": 100000017
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011616433270,
+    "sub_product_id": "{\"US\":3256811430118518}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Chainsaw Chain Sharpening Jig\\nSpecifications\\nMaterial: Aluminum Alloy\\nDimensions: Length 6.8cm/2.68in, Height 5.5cm/2.17in\\nColor: Gold\\nFeatures\\nChain as Sharp as New: Sharpen the chainsaw chain with this jig to make it as sharp as new, making your work more time-saving and labor-saving.\\nEasy to Use: Simply fix the clip on the rod, position the pawl on the tooth, insert the burr into the guide sleeve, and turn the handle.\\nPrecise Maintenance: Every time you grind the teeth, just pull the chain to polish each chain buckle accurately, ensuring consistent chain repair.\\nPrecise Positioning: The pawl acts as a stop device to ensure accurate and repeatable tooth positioning.\\nWide Compatibility: With a standard 30\u00b0 sharpened rake angle, anodized aluminum clamp, detachable crank, and a set of guide sleeves, it is compatible with most chainsaws.\\nApplications\\nSuitable for daily sharpening and maintenance of chainsaw chains by users, ensuring the chainsaw maintains efficient cutting performance in logging, garden trimming, and other operations.\\nPackage Includes\\n1 \u00d7 Chainsaw Chain Sharpening Jig\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}}]}",
+    "subject": "Portable Chainsaw Sharpener Kit - Hand Crank/Electric, All Chainsaws Fit, Fast Sharpening",
+    "evaluation_count": "46",
+    "sales_count": "275",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201248006,
+    "product_id": 3256811430118518,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"></div><ul style=\"font-family:&quot;Amazon Ember&quot;, Arial, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 17);background-color:rgb(255, 255, 255);margin:0px 0px 0px 18px;margin-bottom:0px;margin-top:0px;margin-left:18px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"a-unordered-list a-vertical a-spacing-mini\" align=\"start\"><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">\u3010Easy 30\u00b0 Sharpening in Seconds\u3011 \u2013 Our chainsaw sharpening jig holds your chain at the perfect 30\u00b0 angle for consistent, professional results. Just clamp, align, and turn\u2014no experience needed!</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">\u3010Fits Most Chainsaws (4&quot;\u201322&quot;)\u3011 \u2013 Compatible with standard gas and electric chainsaws. Ideal for tree trimming, firewood cutting, storm cleanup, and more.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">\u3010Portable &amp; Cordless Design\u3011 \u2013 No batteries or power required. Lightweight and compact, it\u2019s easy to carry in your toolbox or truck for on-the-go maintenance.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">\u3010Durable Alloy Construction\u3011 \u2013 Built from rust-resistant, high-strength alloy for long-lasting performance in tough outdoor conditions.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:var(--__dChNmAmGoMXsw4B,#0f1111)\">\u3010Complete Sharpening Jig Kit\u3011 \u2013 Includes everything you need to start sharpening right away (as shown in product images). A practical tool for DIYers, loggers, gardeners, and outdoor enthusiasts.</span></p></li></ul><div class=\"detail-desc-decorate-richtext\">Chainsaw Chain Sharpening Jig<br/>Specifications<br/>Material: Aluminum Alloy<br/>Dimensions: Length 6.8cm/2.68in, Height 5.5cm/2.17in<br/>Color: Gold<br/>Features<br/>Chain as Sharp as New: Sharpen the chainsaw chain with this jig to make it as sharp as new, making your work more time-saving and labor-saving.<br/>Easy to Use: Simply fix the clip on the rod, position the pawl on the tooth, insert the burr into the guide sleeve, and turn the handle.<br/>Precise Maintenance: Every time you grind the teeth, just pull the chain to polish each chain buckle accurately, ensuring consistent chain repair.<br/>Precise Positioning: The pawl acts as a stop device to ensure accurate and repeatable tooth positioning.<br/>Wide Compatibility: With a standard 30\u00b0 sharpened rake angle, anodized aluminum clamp, detachable crank, and a set of guide sleeves, it is compatible with most chainsaws.<br/>Applications<br/>Suitable for daily sharpening and maintenance of chainsaw chains by users, ensuring the chainsaw maintains efficient cutting performance in logging, garden trimming, and other operations.<br/>Package Includes<br/>1 \u00d7 Chainsaw Chain Sharpening Jig or 1 \u00d7 Sharpening rod</div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105313080,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.9",
+    "store_name": "QTG Tool Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717906324230386854",
+  "_trace_id_": "2151fd3a17906324230371090e0f97"
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:691#blue",
+      "offer_sale_price": "2.32",
+      "sku_id": "12000060669059777",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.43",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.32",
+      "sku_available_stock": 1,
+      "id": "14:691#blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Saec5bc948fdd4a6abfd567f4e91ef535y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blue",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#green",
+      "offer_sale_price": "2.32",
+      "sku_id": "12000060669059776",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.43",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.32",
+      "sku_available_stock": 2,
+      "id": "14:10#green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S60ed7e2dde5b4d72b99b2108ed8cbda1u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "green",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#pink",
+      "offer_sale_price": "2.32",
+      "sku_id": "12000060669059775",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.43",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.32",
+      "sku_available_stock": 2,
+      "id": "14:175#pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S952db5aaab444b018a8d31344cc2c6e3N.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "pink",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#white",
+      "offer_sale_price": "2.32",
+      "sku_id": "12000060669059774",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.43",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.32",
+      "sku_available_stock": 1,
+      "id": "14:193#white",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb139b22edaff4a319a23c0ab4265cca6H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "white",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S00639daa5ba74ced8366361777e15b60N.jpg",
+       "ali_member_id": 6005337922,
+       "media_id": 5000628348752,
+       "media_url": "https://video.aliexpress-media.com/play/5000628348752.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sc50f6a6c38fb47bf9f1ccc5d64836163J.jpg;https://ae01.alicdn.com/kf/S3fe79773983f4fe2b67ca571dc386949v.jpg;https://ae01.alicdn.com/kf/S91cb6c913f1f4a14aa5637c1cfb36a884.jpg;https://ae01.alicdn.com/kf/S0876a48231ed4ff18c74851ede94f3b92.jpg;https://ae01.alicdn.com/kf/S0e30b58345be4ae3859d0da56016b47bu.jpg;https://ae01.alicdn.com/kf/Sae6a55cd764647bbaaf510a3fb77c0936.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 3,
+    "package_length": 8,
+    "gross_weight": "0.06",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013264041097,
+    "sub_product_id": "{\"US\":3256813077726345}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\\nLarge Display Digital Timer With Accurate Countdown & Count Up Function For Cooking, Study, Fitness And Daily Time Management\\nFeatures:\\n1. Ultra-Clear Readability: High-contrast 2.3-inch LCD screen with extra-large bold digital display, presents minute and second readings clearly, allows you to check time easily from up to 10 meters away, no need to approach the timer when you are busy cooking or focused on work.\\n2. Durable Scratch-Resistant Shell: tough ABS plastic frame with rounded edge polishing process, resists daily drops,  and stains, ensures long-term stable use, no sharp edges to hurt users of all ages.\\n3. Sensitive Comfortable Operation:  buttons with clear pressing feedback, supports fast minute/second setting, one-touch start/stop and one-key reset, brings smooth, fatigue-free operating experience even after long-time frequent use.\\n4. Accurate Timing Performance: Built-in high-precision electronic timing chip, supports 0-99 minutes 59 seconds countdown and count-up, paired with 80dB loud beep alarm, delivers error-free time control, you will never miss timing reminders even in noisy kitchen or office environments.\\n5. Flexible Space-Saving Placement: Back integrated strong magnetic pad + non-slip desktop stand + small hanging hole, can be attached to metal surfaces like refrigerators, placed on desks or hung on walls, adapts to different scenarios perfectly without occupying extra space.\\nSpecifications:\\nCategory: Digital Electronic Timer\\nMaterial: ABS Plastic, LCD Display, High-precision Electronic Chip\\nSize: Approx. 7 x 6.5 x 1.8 cm / 2.76 x 2.56 x 0.71 in\\nColor:As the picture show\\nApplication: Cooking, baking, student study, fitness timing, office task management, classroom activities, skincare timing\\nQuantity: 1 Piece\\nNote:\\n1. Please note that the photo does not show actual size, please refer to Description for size details.\\n2. Please allow differences due to manual measurement, thanks.\\n3. Due to the difference between different monitors, the image may not reflect the actual color of the item.\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3fe79773983f4fe2b67ca571dc386949v.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0e30b58345be4ae3859d0da56016b47bu.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se84ab805ec38419785f0a49701c8a3bdC.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7174875a374b485eb89f3e1f78c44c3fk.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8625d134cae04dde8ab4f5f90d956088X.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S42969cf2cbff44638e3238a5415b4785b.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9a28cd00c4cd4e4388b2bac36d0ec3fai.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S21a0f812191c4724b356f3c17bafc86fv.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12146294b94a45a8809589f104e06d4am.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Portable Digital Timer for Kids Large Clear LCD Display Simple Operation Buttons for Study Homework Game Time Control",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003264,
+    "product_id": 3256813077726345,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size: 16px; font-family: Verdana;\">Description:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Large Display Digital Timer With Accurate Countdown & Count Up Function For Cooking, Study, Fitness And Daily Time Management</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Features:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1. Ultra-Clear Readability: High-contrast 2.3-inch LCD screen with extra-large bold digital display, presents minute and second readings clearly, allows you to check time easily from up to 10 meters away, no need to approach the timer when you are busy cooking or focused on work.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">2. Durable Scratch-Resistant Shell: tough ABS plastic frame with rounded edge polishing process, resists daily drops,  and stains, ensures long-term stable use, no sharp edges to hurt users of all ages.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">3. Sensitive Comfortable Operation:  buttons with clear pressing feedback, supports fast minute/second setting, one-touch start/stop and one-key reset, brings smooth, fatigue-free operating experience even after long-time frequent use.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">4. Accurate Timing Performance: Built-in high-precision electronic timing chip, supports 0-99 minutes 59 seconds countdown and count-up, paired with 80dB loud beep alarm, delivers error-free time control, you will never miss timing reminders even in noisy kitchen or office environments.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">5. Flexible Space-Saving Placement: Back integrated strong magnetic pad + non-slip desktop stand + small hanging hole, can be attached to metal surfaces like refrigerators, placed on desks or hung on walls, adapts to different scenarios perfectly without occupying extra space.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Specifications:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Category: Digital Electronic Timer</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Material: ABS Plastic, LCD Display, High-precision Electronic Chip</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Size: Approx. 7 x 6.5 x 1.8 cm / 2.76 x 2.56 x 0.71 in</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Color:As the picture show</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Application: Cooking, baking, student study, fitness timing, office task management, classroom activities, skincare timing</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Quantity: 1 Piece</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Note:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1. Please note that the photo does not show actual size, please refer to Description for size details.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">2. Please allow differences due to manual measurement, thanks.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">3. Due to the difference between different monitors, the image may not reflect the actual color of the item.</span></p></div></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3fe79773983f4fe2b67ca571dc386949v.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0e30b58345be4ae3859d0da56016b47bu.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se84ab805ec38419785f0a49701c8a3bdC.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7174875a374b485eb89f3e1f78c44c3fk.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8625d134cae04dde8ab4f5f90d956088X.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S42969cf2cbff44638e3238a5415b4785b.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9a28cd00c4cd4e4388b2bac36d0ec3fai.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S21a0f812191c4724b356f3c17bafc86fv.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S12146294b94a45a8809589f104e06d4am.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105552050,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Sweet Lemon Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17906368334796020",
+  "_trace_id_": "214114e317906368334777499e1069"
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350853#10Pcs",
+      "offer_sale_price": "6.22",
+      "sku_id": "12000060235602159",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.43",
+      "offer_bulk_sale_price": "6.22",
+      "sku_available_stock": 102,
+      "id": "14:350853#10Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/Seb58144c65d04d3f81fa4e5c6d82f29bk.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10Pcs",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2b3ec590e350449fb7b75e1c5743ac9fw.jpg",
+       "ali_member_id": 6000494770,
+       "media_id": 5000477676233,
+       "media_url": "https://video.aliexpress-media.com/play/5000477676233.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3dc73594d03a4ef4abf267c8edc61982I.png;https://ae01.alicdn.com/kf/S89e475d92f6e4c39b6babdeef6c6bd0ax.jpg;https://ae01.alicdn.com/kf/S12c9da39540049d2b90cabb249b1dd10S.jpg;https://ae01.alicdn.com/kf/S4890d67e047f403fbcabc4d5f16c984eJ.jpg;https://ae01.alicdn.com/kf/Sb48e905e72c04234882c9b47f71d5f788.jpg;https://ae01.alicdn.com/kf/Sb40c62cc84d649318f20dd4118abb680u.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 2,
+    "package_length": 14,
+    "gross_weight": "0.062",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013076027121,
+    "sub_product_id": "{\"US\":3256812889712369}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Main applications: Tungsten steel polishing heads are widely used in industrial sectors such as machinery, aviation, automobiles, ships, chemicals, and craft carving, with significant effects,\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(1) Precision machining of various metal mold cavities, such as processing shoe molds, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(2) Various metal and non-metal craft carvings, such as mold carving and edge trimming for craft gifts.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(3) Clean the flying edges, burrs, and welds of castings, forgings, and welded parts, such as in machine casting factories, shipyards, automobile factories, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(4) Chamfering, rounding, and groove processing of various mechanical parts, cleaning of pipelines, and precision machining of inner hole surfaces of mechanical parts, such as in machinery factories, repair shops, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(5) Polishing of impeller flow channels, such as in automotive engine factories.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The tungsten steel polishing head mainly has the following characteristics:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(1) It can process various metals (including quenched steel) and non metals (such as marble, jade, and bone), with a processing hardness of up to HRC70.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(2) It can replace small grinding wheels with handles in a large part of work and has no dust pollution.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(3) High production efficiency, tens of times higher than using a file for processing, and nearly ten times higher than using a small grinding wheel with a handle for processing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(4) The product has good processing quality, high smoothness, and can produce high-precision mold cavities of various shapes.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(5) Long service life, ten times more durable than high-speed steel cutting tools and over 200 times more durable than small grinding wheels.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(6) Easy to use, reliable, can reduce labor intensity, and improve working environment.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(7) The economic benefits have been greatly improved, and the comprehensive processing costs can be reduced by dozens of times.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Tungsten steel polishing head: mainly used on pneumatic or electric drive tools, with a speed of generally 6000-50000 revolutions per minute. When using, the tool should be clamped and aligned, and the cutting method should be reverse milling to avoid reciprocating cutting. During operation, chips should be prevented from flying.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se30ac825dcf74e93a7d800f47516d32e9.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2eeb1abd7620453d8300f15a0b6ff920U.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2888b9e9c96048b8a0faa8064e9b66f9E.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf460e190f9cf4fc4b21a142cfe7fa78eK.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scd67487380884d4b883b304448d390deo.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S26159052a2c844b58b1110438fe4493ac.png\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6a20775eba19452e8fb05b65c58f5a09s.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S96ee785249bb466ab75b8f6541c79c58d.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se468976f779b41ec9681b6e4d54a1f9fg.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S08b02d745d6b4fa7bca72b3bb5babca92.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8ea41e785b72418fab698ca0b34cb484v.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf7269f8c8f04828b9005843ed4928cfJ.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1b81f900d8a14cd69fd410b00b1863d3J.jpg\",\"style\":{\"width\":1001,\"height\":1001}}}]}",
+    "subject": "10Pcs Carbide Burr Set Double Cut Slot 3mm Shank Die Grinder For Dremel Rotary Tool Rasp Bits Metal Carving Electric Grinding",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 4204,
+    "product_id": 3256812889712369,
+    "detail": "<p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Main applications: Tungsten steel polishing heads are widely used in industrial sectors such as machinery, aviation, automobiles, ships, chemicals, and craft carving, with significant effects,</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(1) Precision machining of various metal mold cavities, such as processing shoe molds, etc.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(2) Various metal and non-metal craft carvings, such as mold carving and edge trimming for craft gifts.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(3) Clean the flying edges, burrs, and welds of castings, forgings, and welded parts, such as in machine casting factories, shipyards, automobile factories, etc.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(4) Chamfering, rounding, and groove processing of various mechanical parts, cleaning of pipelines, and precision machining of inner hole surfaces of mechanical parts, such as in machinery factories, repair shops, etc.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(5) Polishing of impeller flow channels, such as in automotive engine factories.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">The tungsten steel polishing head mainly has the following characteristics:</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(1) It can process various metals (including quenched steel) and non metals (such as marble, jade, and bone), with a processing hardness of up to HRC70.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(2) It can replace small grinding wheels with handles in a large part of work and has no dust pollution.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(3) High production efficiency, tens of times higher than using a file for processing, and nearly ten times higher than using a small grinding wheel with a handle for processing.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(4) The product has good processing quality, high smoothness, and can produce high-precision mold cavities of various shapes.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(5) Long service life, ten times more durable than high-speed steel cutting tools and over 200 times more durable than small grinding wheels.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(6) Easy to use, reliable, can reduce labor intensity, and improve working environment.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">(7) The economic benefits have been greatly improved, and the comprehensive processing costs can be reduced by dozens of times.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Tungsten steel polishing head: mainly used on pneumatic or electric drive tools, with a speed of generally 6000-50000 revolutions per minute. When using, the tool should be clamped and aligned, and the cutting method should be reverse milling to avoid reciprocating cutting. During operation, chips should be prevented from flying.</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se30ac825dcf74e93a7d800f47516d32e9.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2eeb1abd7620453d8300f15a0b6ff920U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2888b9e9c96048b8a0faa8064e9b66f9E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf460e190f9cf4fc4b21a142cfe7fa78eK.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scd67487380884d4b883b304448d390deo.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S26159052a2c844b58b1110438fe4493ac.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6a20775eba19452e8fb05b65c58f5a09s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S96ee785249bb466ab75b8f6541c79c58d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se468976f779b41ec9681b6e4d54a1f9fg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S08b02d745d6b4fa7bca72b3bb5babca92.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8ea41e785b72418fab698ca0b34cb484v.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf7269f8c8f04828b9005843ed4928cfJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1b81f900d8a14cd69fd410b00b1863d3J.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 1981803609,
+      "attr_name": "Type",
+      "attr_value": "Handle Grinding Tool"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 201441181,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Electrical"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 23399620951,
+      "attr_name": "Material",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349907,
+      "attr_name": "is_customized",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104035733,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Qian Jin Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101694617906393466611675",
+  "_trace_id_": "21013cc617906393466595299e0f37"
+ }
+}

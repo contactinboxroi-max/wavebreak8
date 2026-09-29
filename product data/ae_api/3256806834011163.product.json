@@ -1,0 +1,319 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Without a seat;200007763:201336106",
+      "offer_sale_price": "815.16",
+      "sku_id": "12000053402694746",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2470.20",
+      "offer_bulk_sale_price": "815.16",
+      "sku_available_stock": 400,
+      "id": "14:10#Without a seat;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbe8602a11d42414faad771804581e1e5n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Without a seat",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366;200007763:201336106",
+      "offer_sale_price": "828.64",
+      "sku_id": "12000039105477049",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2511.03",
+      "offer_bulk_sale_price": "828.64",
+      "sku_available_stock": 689,
+      "id": "14:366;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa51db4e346a94791bf1ba8ab6afc0cbeT.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#Without a seat;200007763:201336106",
+      "offer_sale_price": "960.01",
+      "sku_id": "12000053402694747",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2909.12",
+      "offer_bulk_sale_price": "960.01",
+      "sku_available_stock": 196,
+      "id": "14:200002984#Without a seat;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Sefb9b620aedb48929958c565cc574c8fn.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Without a seat",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#GT08;200007763:201336106",
+      "offer_sale_price": "973.48",
+      "sku_id": "12000048200587636",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2949.95",
+      "offer_bulk_sale_price": "973.48",
+      "sku_available_stock": 244,
+      "id": "14:173#GT08;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sab056be8be6f4cc8b0b9b8bcf1b9c560g.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "GT08",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc410d714042d4606b43cc70777d151b7T.jpg;https://ae01.alicdn.com/kf/Sfe1c2e2fdd994748bd1943b09101a8acF.jpg;https://ae01.alicdn.com/kf/S3cc781032b024cb5b933a028377ac3aae.jpg;https://ae01.alicdn.com/kf/Scc76da3d4ccb4b82bd940b7502670fa5K.jpg;https://ae01.alicdn.com/kf/S0a7bc25c45d44caf9e8d1b264a271257i.jpg;https://ae01.alicdn.com/kf/S4d92b8cceff4448aac98df8bbdeb75b8c.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 73,
+    "package_height": 150,
+    "package_length": 128,
+    "gross_weight": "43.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007020325915,
+    "sub_product_id": "{\"US\":3256806834011163}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5bebbc0576004e72a038d556af950d00b.jpg\",\"style\":{\"width\":792,\"height\":264}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd208edf504fd45aebf1e1ec1b11d10b8D.jpg\",\"style\":{\"width\":790,\"height\":1283}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S665ca2b695a447489603cda9e95f46baZ.jpg\",\"style\":{\"width\":790,\"height\":939}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se91686ee87164297aa6fcdf66086abebz.jpg\",\"style\":{\"width\":790,\"height\":1065}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1dedbd390bac4fe39ef62eff0432daccs.jpg\",\"style\":{\"width\":790,\"height\":1310}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3e6794324a6c48f2afd3168dbe8bb851A.jpg\",\"style\":{\"width\":790,\"height\":1415}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2bfe892bf2274842b4dde0186207dcbeF.jpg\",\"style\":{\"width\":790,\"height\":1474}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S692048e704f44dafb6deabd7e958f5aa0.jpg\",\"style\":{\"width\":790,\"height\":1215}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4d92b8cceff4448aac98df8bbdeb75b8c.jpg\",\"style\":{\"width\":790,\"height\":1469}}}]}",
+    "subject": "Arwibon 5600W Adult Electric Scooter Dual Motor Top Speed 46MPH,60V27AH, 11-inch Off-Road Tires Sport Folding eScooter",
+    "evaluation_count": "198",
+    "sales_count": "296",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100006091,
+    "product_id": 3256806834011163,
+    "detail": "<p><img width=\"792\" height=\"264\" src=\"https://ae01.alicdn.com/kf/S5bebbc0576004e72a038d556af950d00b.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Sd208edf504fd45aebf1e1ec1b11d10b8D.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S665ca2b695a447489603cda9e95f46baZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se91686ee87164297aa6fcdf66086abebz.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S1dedbd390bac4fe39ef62eff0432daccs.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S3e6794324a6c48f2afd3168dbe8bb851A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2bfe892bf2274842b4dde0186207dcbeF.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S692048e704f44dafb6deabd7e958f5aa0.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S4d92b8cceff4448aac98df8bbdeb75b8c.jpg\" slate-data-type=\"image\"/></p><p><br/><br/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 21665646885,
+      "attr_name": "Brand Name",
+      "attr_value": "Arwibon"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1579,
+      "attr_value_id": -1,
+      "attr_name": "Range Per Charge",
+      "attr_value": "25-30miles"
+     },
+     {
+      "attr_name_id": 20231,
+      "attr_value_id": 2468,
+      "attr_name": "Folded",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 453,
+      "attr_value_id": 1108,
+      "attr_name": "Charging Time",
+      "attr_value": "6-8h"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 8824,
+      "attr_name": "Voltage",
+      "attr_value": "60v"
+     },
+     {
+      "attr_name_id": 200001175,
+      "attr_value_id": 361190,
+      "attr_name": "Applicable People",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 19261,
+      "attr_value_id": -1,
+      "attr_name": "Power (W)",
+      "attr_value": "5600W"
+     },
+     {
+      "attr_name_id": 100004076,
+      "attr_value_id": 202530860,
+      "attr_name": "Tire Size",
+      "attr_value": "11 inch"
+     },
+     {
+      "attr_name_id": 1153,
+      "attr_value_id": 200012309,
+      "attr_name": "Category",
+      "attr_value": "Two-wheel Scooter"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 803,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "GT08"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Dimension",
+      "attr_value": "46.4*28.7*59inchs"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Max Speed",
+      "attr_value": "40-46mph"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Battery",
+      "attr_value": "27AH"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Brake",
+      "attr_value": "Front and back oil brake+Electronic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Max Load",
+      "attr_value": "440LBS"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Climbing Angle",
+      "attr_value": "45-50\u00b0"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Orange"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "N.W.",
+      "attr_value": "95lb"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Tire Size",
+      "attr_value": "11 inch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Wheel Material",
+      "attr_value": "Rubber"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Frame Material",
+      "attr_value": "Aluminum + Iron"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103757071,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "Arwibon E-Scooter Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17906403162778306",
+  "_trace_id_": "21013cc617906403162754455e0d54"
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#V6;26:200007969#other",
+      "offer_sale_price": "11.55",
+      "sku_id": "12000056005884825",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.57",
+      "offer_bulk_sale_price": "11.55",
+      "sku_available_stock": 9999,
+      "id": "14:193#V6;26:200007969#other",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4ce907491a3e497f9e2193aed55977a7H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "V6",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "<50ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "other",
+         "property_value_id": 200007969,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#V12;26:200007969#other",
+      "offer_sale_price": "11.02",
+      "sku_id": "12000056005884827",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.68",
+      "offer_bulk_sale_price": "11.02",
+      "sku_available_stock": 9999,
+      "id": "14:10#V12;26:200007969#other",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S1bec8b63e64940f68a1b16544ebe4a31H.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "V12",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "<50ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "other",
+         "property_value_id": 200007969,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#V8;26:200007969#other",
+      "offer_sale_price": "11.25",
+      "sku_id": "12000056005884826",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.06",
+      "offer_bulk_sale_price": "11.25",
+      "sku_available_stock": 9997,
+      "id": "14:175#V8;26:200007969#other",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S3ba65d3f9efd48e98721ad89901cf32a9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "V8",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "<50ml",
+         "sku_property_name": "Capacity",
+         "property_value_definition_name": "other",
+         "property_value_id": 200007969,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7fb48f75bcbc4f8387bde3a67e83326dk.jpg",
+       "ali_member_id": 6002469765,
+       "media_id": 5000435246821,
+       "media_url": "https://video.aliexpress-media.com/play/5000435246821.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sb48fce64e2e04f7eb3f82103a19cef702.jpg;https://ae01.alicdn.com/kf/S92ed34484d4144668475befc39cf8ac6P.jpg;https://ae01.alicdn.com/kf/S5ddaa94f322e4d9695ad6ff72291f177B.png;https://ae01.alicdn.com/kf/S7ac2ddba8eaa4233baba2994d582a3eeS.jpg;https://ae01.alicdn.com/kf/S4e5d155895984730804968c6c178d87cc.jpg;https://ae01.alicdn.com/kf/S2a08b698f89c4881b3321f89b83f3162n.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.465",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011591834842,
+    "sub_product_id": "{\"US\":3256811405520090}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Name: Engine Coffee Cup\\r\\nSize: 14*13*15 cm(5.51*5.12*5.91 in)\\r\\nColor: red, black\\r\\nMaterial: resin + stainless steel\\r\\nPackage: 1 PC Engine Coffee Cup\\n\\nNote:\\r\\nPlease allow 1-2 cm(0.39-0.79 in) differences due to manual measurement, thank you for understanding!\\r\\nDue to the light and screen difference, the item's color may be slightly different from the pictures. Please understand. Make sure you do not mind before you buy.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2a08b698f89c4881b3321f89b83f3162n.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4e5d155895984730804968c6c178d87cc.jpg\",\"style\":{}}}]}",
+    "subject": "Creative Retro Engine Coffee Cup V6/V8/V12 With Handle Stainless Steel Cup 3D Double Wall Insulation Tea Mugs Office",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003290,
+    "product_id": 3256811405520090,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Name: Engine Coffee Cup<br>Size: 14*13*15 cm(5.51*5.12*5.91 in)<br>Color: red, black<br>Material: resin + stainless steel<br>Package: 1 PC Engine Coffee Cup\n\nNote:<br>Please allow 1-2 cm(0.39-0.79 in) differences due to manual measurement, thank you for understanding!<br>Due to the light and screen difference, the item's color may be slightly different from the pictures. Please understand. Make sure you do not mind before you buy.</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S2a08b698f89c4881b3321f89b83f3162n.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae01.alicdn.com/kf/S4e5d155895984730804968c6c178d87cc.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104924693,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.5",
+    "store_name": "Shop1104922685 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717906391724285854",
+  "_trace_id_": "0b8ded7b17906391724274775e0e90"
+ }
+}

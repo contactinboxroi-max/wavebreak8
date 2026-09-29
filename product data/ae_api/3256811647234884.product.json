@@ -1,0 +1,210 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#White",
+      "offer_sale_price": "2.25",
+      "sku_id": "12000056738754860",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.25",
+      "offer_bulk_sale_price": "2.25",
+      "sku_available_stock": 100,
+      "id": "14:366#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S795ed84be9cf4604a0a4aca3d3d3dca3b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Pink",
+      "offer_sale_price": "2.12",
+      "sku_id": "12000056738754861",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.12",
+      "offer_bulk_sale_price": "2.12",
+      "sku_available_stock": 9,
+      "id": "14:10#Pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S79665094a2e84272b27ce52b31cff8faK.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#Green",
+      "offer_sale_price": "2.20",
+      "sku_id": "12000056738754862",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.20",
+      "offer_bulk_sale_price": "2.20",
+      "sku_available_stock": 7,
+      "id": "14:200002984#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd9a54222d5564174b0b9cd6b90f246a2W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Blue",
+      "offer_sale_price": "2.22",
+      "sku_id": "12000056738754859",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.22",
+      "offer_bulk_sale_price": "2.22",
+      "sku_available_stock": 22,
+      "id": "14:29#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S40743c12bde846bf94da51ebf0e9dda4q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9d6cbdd70dfc40a399ff35906facc603M.jpg",
+       "ali_member_id": 2675713190,
+       "media_id": 5000234344614,
+       "media_url": "https://video.aliexpress-media.com/play/5000234344614.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S7f61d71c06434f128a866bf922de3706e.jpg;https://ae01.alicdn.com/kf/Sf78d9798332043d5be207d943e221bd9H.jpg;https://ae01.alicdn.com/kf/Sd9523c637fd84e1da26cf1310bc80341a.jpg;https://ae01.alicdn.com/kf/S5cb80afee44f414687f2d811ed27b62ei.jpg;https://ae01.alicdn.com/kf/Sa3b229fe1b7b4cf79c9172b3127a03ccQ.jpg;https://ae01.alicdn.com/kf/Sc53d90c5aab340ee8f933bb54b2c3f846.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 15,
+    "gross_weight": "0.035",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011833549636,
+    "sub_product_id": "{\"US\":3256811647234884}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Easy and convenient self-watering spike drip water to the soil to irrigate.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. The spike design is not easy to fall down after being inserted into the soil\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Stepless speed regulation adjusts the dripping speed by screwing the regulator.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. It is suitable for water bottles with neck of 28-30 mm in diameter, like water/soda/pop/juice/ bottles.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. For automatic watering indoor or outdoor, home or office, potted or garden plants while away on vacation, holiday, business trip.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfe99d0891b0b47bdac9c14a8ef6bfdbdG.jpg\",\"style\":{\"width\":750,\"height\":865}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb4e1a1c7132d43aab52edcd428e85371Y.jpg\",\"style\":{\"width\":750,\"height\":1480}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd7e48bceebe14eb5a4079cfd442e5093K.jpg\",\"style\":{\"width\":750,\"height\":1177}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S26b9dd7491764e97b157a29a6a68a875x.jpg\",\"style\":{\"width\":750,\"height\":1175}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5d06938e44e84c22a5c1397c2bcf756bW.jpg\",\"style\":{\"width\":750,\"height\":1620}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sff941a27f3e9454cabe775f177c5c9f6m.jpg\",\"style\":{\"width\":750,\"height\":1450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0442f2ae9d8c413782007ea574f35942J.jpg\",\"style\":{\"width\":750,\"height\":1489}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S61047f2847874f60a94dff1a8b63ab9e7.jpg\",\"style\":{\"width\":750,\"height\":1125}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S37438640979542d4a44232c69208572dl.jpg\",\"style\":{\"width\":750,\"height\":1131}}}]}",
+    "subject": "Plants Irrigation System Adjustable Drip Irrigation System Automatic Self Watering Spikes Indoor Outdoors Potted Garden Supplies",
+    "evaluation_count": "7",
+    "sales_count": "27",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001834,
+    "product_id": 3256811647234884,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Features:</span><br/><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">1. Easy and convenient self-watering spike drip water to the soil to irrigate.</span><br/><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">2. The spike design is not easy to fall down after being inserted into the soil</span><br/><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">3. Stepless speed regulation adjusts the dripping speed by screwing the regulator.</span><br/><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">4. It is suitable for water bottles with neck of 28-30 mm in diameter, like water/soda/pop/juice/ bottles.</span><br/><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">5. For automatic watering indoor or outdoor, home or office, potted or garden plants while away on vacation, holiday, business trip.</span></p><p><img src=\"https://ae01.alicdn.com/kf/Sfe99d0891b0b47bdac9c14a8ef6bfdbdG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb4e1a1c7132d43aab52edcd428e85371Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd7e48bceebe14eb5a4079cfd442e5093K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S26b9dd7491764e97b157a29a6a68a875x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5d06938e44e84c22a5c1397c2bcf756bW.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sff941a27f3e9454cabe775f177c5c9f6m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0442f2ae9d8c413782007ea574f35942J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S61047f2847874f60a94dff1a8b63ab9e7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S37438640979542d4a44232c69208572dl.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203384016,
+      "attr_name": "Brand Name",
+      "attr_value": "RPXBGUCKARHG"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 366068,
+      "attr_name": "Type",
+      "attr_value": "Watering Kits"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "PP plastic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103130782,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1103150294 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717906339030783637",
+  "_trace_id_": "2151fd3a17906339030787161e0ef2"
+ }
+}

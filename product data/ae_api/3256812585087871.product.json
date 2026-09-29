@@ -1,0 +1,136 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385#one-size;14:173",
+      "offer_sale_price": "4.67",
+      "sku_id": "12000059316148681",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.73",
+      "offer_bulk_sale_price": "4.67",
+      "sku_available_stock": 17,
+      "id": "5:361385#one-size;14:173",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbc6f40e4dfcf452a9381d292d507e5b8j.png",
+         "sku_property_name": "Color",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "one-size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S02b354e142114b6580e68920be6d4b74E.png;https://ae01.alicdn.com/kf/Sbc6f40e4dfcf452a9381d292d507e5b8j.png;https://ae01.alicdn.com/kf/S4718fb6fb15d4110be7b6ef07a3378c1I.png;https://ae01.alicdn.com/kf/S69d4d585e65c4618bc78f6fb5b46a78b7.png;https://ae01.alicdn.com/kf/S1dda2edffc654004b939bcff46a62bbdF.png"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 6,
+    "package_length": 38,
+    "gross_weight": "0.106",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012771402623,
+    "sub_product_id": "{\"US\":3256812585087871}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S02b354e142114b6580e68920be6d4b74E.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc6f40e4dfcf452a9381d292d507e5b8j.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4718fb6fb15d4110be7b6ef07a3378c1I.png\",\"style\":{\"width\":1280,\"height\":1280}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1dda2edffc654004b939bcff46a62bbdF.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69d4d585e65c4618bc78f6fb5b46a78b7.png\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Kitchen glass bottle cleaning brush, milk bottle teacup scrubber, electricity-free cleaning tool, long-handled cup brush",
+    "evaluation_count": "6",
+    "sales_count": "43",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151402,
+    "product_id": 3256812585087871,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S02b354e142114b6580e68920be6d4b74E.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc6f40e4dfcf452a9381d292d507e5b8j.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4718fb6fb15d4110be7b6ef07a3378c1I.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1dda2edffc654004b939bcff46a62bbdF.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69d4d585e65c4618bc78f6fb5b46a78b7.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 988,
+      "attr_value_id": 23710544761,
+      "attr_name": "Electric",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 520,
+      "attr_name": "Use",
+      "attr_value": "Kitchen"
+     },
+     {
+      "attr_name_id": 400093401,
+      "attr_value_id": -1,
+      "attr_name": "Item model number",
+      "attr_value": "CL-6002"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105340788,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105344752 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17906653859946868",
+  "_trace_id_": "2102f1cd17906653859936531e0df4"
+ }
+}

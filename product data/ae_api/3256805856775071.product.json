@@ -1,0 +1,158 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10",
+      "offer_sale_price": "0.51",
+      "sku_id": "12000035459170349",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "0.54",
+      "offer_bulk_sale_price": "0.51",
+      "sku_available_stock": 98852,
+      "id": "14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Seee2005713b644fea6d54d489effedf40.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "0.51",
+      "sku_id": "12000035459170348",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "0.54",
+      "offer_bulk_sale_price": "0.51",
+      "sku_available_stock": 99141,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S464945a5cc2b44c0bb111aeb35e477f1D.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sad0d803719784e8c8a7ae43ae06a8ed1g.jpg",
+       "ali_member_id": 251798917,
+       "media_id": 5000505274151,
+       "media_url": "https://video.aliexpress-media.com/play/5000505274151.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sc78af1892539421fb7c5377b005d99c7d.jpg;https://ae01.alicdn.com/kf/S3a02c250ab2f4425b2a155718581a0c8n.jpg;https://ae01.alicdn.com/kf/Sbcc8b7856aa34a6a8d878404bb73cb46h.jpg;https://ae01.alicdn.com/kf/S59018dae3bac4ee89e1d645e0039e90ae.jpg;https://ae01.alicdn.com/kf/S49f686b044f64c4da836058a0f6d02afs.jpg;https://ae01.alicdn.com/kf/S10305a7e54364d76a8cca503885f1e664.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.016",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006043089823,
+    "sub_product_id": "{\"US\":3256805856775071}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"100% brand new and good quality \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Centimeters are on one side and inches on the reverse \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made of soft fiberglass with large printed numbers \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Very flexible and portable, with metal ends \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Large print makes it easy to read \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ideal for sewing and measurement \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy to carry and always have it with you \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: PU \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Length: 1.5M/60 inches \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color:red+black\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sea9eddc8e06542008dc6a8fb439bfa78Y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S02fd5acce0a1401baeb4e83ddfe13b5em.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd3941dc8b5ed42689642d535f57ed7a42.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se3296fe9f5754669b4513e390bda0e6bY.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7bbf8ef8d05544f4b17893dbe422058aA.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S708f42efd83044b385c73843dd0468f9d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S727dd046373548b7adcb7d058d493513e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa70fe3d3fa6d4d27a25a563c462a3e75U.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "150cm  60\" Body Measuring Ruler Sewing Tailor Tape Measure Centimeter Meter Sewing Measuring Tape Soft Random Color",
+    "evaluation_count": "42",
+    "sales_count": "160",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200003954,
+    "product_id": 3256805856775071,
+    "detail": "<p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Description</span></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">100% brand new and good quality</span></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Centimeters are on one side and inches on the reverse</span></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Made of soft fiberglass with large printed numbers</span></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Very flexible and portable, with metal ends</span></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Large print makes it easy to read</span></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Ideal for sewing and measurement</span></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Easy to carry and always have it with you</span></p><p><br/></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Material: PU</span></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Length: 1.5M/60 inches</span></p><p><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Color:red+black</span></p><p><img src=\"https://ae01.alicdn.com/kf/Sea9eddc8e06542008dc6a8fb439bfa78Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S02fd5acce0a1401baeb4e83ddfe13b5em.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd3941dc8b5ed42689642d535f57ed7a42.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se3296fe9f5754669b4513e390bda0e6bY.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7bbf8ef8d05544f4b17893dbe422058aA.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S708f42efd83044b385c73843dd0468f9d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S727dd046373548b7adcb7d058d493513e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa70fe3d3fa6d4d27a25a563c462a3e75U.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 100002046,
+      "attr_value_id": 2467,
+      "attr_name": "Set Type",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 362217,
+      "attr_name": "Use",
+      "attr_value": "Embroidery"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014031,
+      "attr_name": "Type",
+      "attr_value": "Tool sets"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101761051,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.8",
+    "store_name": "Shop911942967 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17906364448798699",
+  "_trace_id_": "2140d36117906364448781180e0ee1"
+ }
+}

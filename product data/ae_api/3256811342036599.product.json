@@ -1,0 +1,213 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10",
+      "offer_sale_price": "9.46",
+      "sku_id": "12000055830275043",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.71",
+      "offer_bulk_sale_price": "9.46",
+      "sku_available_stock": 10,
+      "id": "14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbfc68902663e47bba8c031c31468b53bz.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#gold",
+      "offer_sale_price": "9.40",
+      "sku_id": "12000055830275046",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.59",
+      "offer_bulk_sale_price": "9.40",
+      "sku_available_stock": 18,
+      "id": "14:366#gold",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S0d28c3eaecbe468c831716f4b65115e6l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "gold",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#silver",
+      "offer_sale_price": "9.33",
+      "sku_id": "12000055830275047",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.43",
+      "offer_bulk_sale_price": "9.33",
+      "sku_available_stock": 3,
+      "id": "14:200003699#silver",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd058fdb7b285437d92c3350c532fbd54p.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "silver",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "9.35",
+      "sku_id": "12000055830275044",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.48",
+      "offer_bulk_sale_price": "9.35",
+      "sku_available_stock": 15,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S36a8409d84204e73a0185bc10eb47b81Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173",
+      "offer_sale_price": "9.37",
+      "sku_id": "12000055830275045",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.51",
+      "offer_bulk_sale_price": "9.37",
+      "sku_available_stock": 5,
+      "id": "14:173",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S00f4a577aef644459d059f9102c4cc27Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab499c3b83af40d59eaa8ca08c45066aY.jpg",
+       "ali_member_id": 2676554206,
+       "media_id": 5000424314107,
+       "media_url": "https://video.aliexpress-media.com/play/5000424314107.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S286357188bba44658c78d1222cb5a43fE.jpg;https://ae01.alicdn.com/kf/S4e330ea343b3456e8301c0b127b0ca9aE.jpg;https://ae01.alicdn.com/kf/S9394b0b75521482bb486dc24b711ac026.jpg;https://ae01.alicdn.com/kf/S6cd2a4526d8048f8a062eacf5fb20007f.jpg;https://ae01.alicdn.com/kf/S9f1fc371de8f485a88d9e3b31f8c6207t.jpg;https://ae01.alicdn.com/kf/S6ba1c29cb6db4d62a62a60ea5358e7f8Z.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 5,
+    "package_length": 13,
+    "gross_weight": "0.220",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011528351351,
+    "sub_product_id": "{\"US\":3256811342036599}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Description\\nDURABLE & PORTABLE - The chain saw sharpener tool is made of durable alloy material, lightweight and easy to carry. The semi-matte finish ensures a smooth finish that provides a comfortable grip. The upgraded A-grade diamond grinding head has higher hardness. Every time you grind the chain, the precision chain grinder can ensure that every tooth is repaired after pulling the chain.\\nDUAL HOLE PRACTICAL DESIGN - Our chainsaw sharpening jig saw sharpener has two holes for fixing the sharpening head.one hole fixed and the other moving back and forth, providing flexibility and precision during sharpening. (NOTE: If your saw blade is single-hole, you can remove the sliding rivet that moves back and forth, and then install it for use)\\nEASY TO USE - The chainsaw sharpening tool features fixed sharpening holes and a standard 30\u00b0 sharpening rake angle for ease of use, simply position the teeth on the tooth, insert the grinding head into the guide sleeve and rotate the crank, slowly push the sharpening head and polish it like a pencil sharpener. (Please see the manual for details)\\nWIDE APPLICATION - Our chainsaw sharpening tool can be used on 4\\\"-22\\\" chainsaws and fits most chainsaw sizes. Perfect for lumberjack, gardener, DIY hobbies A must-have chainsaw repair sharpener, etc. It can also be given as a gift to friends, family members, etc.\\nPACKAGE CONTAINS- This package includes 1*Chainsaw sharpener (3.38\\\" L*2.24\\\" W*1.8\\\" T/86*57*46mm), 1*Hand crank, 1*Hex wrench and 3*Grinding heads(Dia: 0.17\\\"/4.5mm), 2*Hex screws(One of them is already installed on the hand crank) and 1*Installation Instructions. This comprehensive set provides you with all the tools you need to sharpen your chainsaw efficiently and is easy to take outdoor anywhere.\\n\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S69942bab5615476f849b784e5d07f817L.jpg\",\"style\":{\"width\":1500,\"height\":1375}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sab46350c970d4a0388320537e91d85c0f.jpg\",\"style\":{\"width\":1368,\"height\":1468}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4f449a6fdad3441fbe12cb72abde062ag.jpg\",\"style\":{\"width\":1500,\"height\":1465}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfb96efbc6c9840fb8bcc458e738923d0H.jpg\",\"style\":{\"width\":1500,\"height\":1484}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9cac64d873b3451c8f81aba75854e14fz.jpg\",\"style\":{\"width\":1500,\"height\":1448}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0e31380db8d043f49d643494b1d50f6cK.jpg\",\"style\":{\"width\":1500,\"height\":1476}}}]}",
+    "subject": "Portable Manual Chain Saw Blade Sharpener Tool Burr Grinding Stone Cleaning Brush Chainsaw Jig Kit for Woodworking Machinery",
+    "evaluation_count": "26",
+    "sales_count": "266",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.1",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201248006,
+    "product_id": 3256811342036599,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"font-size:13px;font-weight:normal;text-align:left;color:rgb(67, 70, 73)\" class=\"word-break white-space mt-10\" align=\"left\">Product Description<br/>DURABLE &amp; PORTABLE - The chain saw sharpener tool is made of durable alloy material, lightweight and easy to carry. The semi-matte finish ensures a smooth finish that provides a comfortable grip. The upgraded A-grade diamond grinding head has higher hardness. Every time you grind the chain, the precision chain grinder can ensure that every tooth is repaired after pulling the chain.<br/>DUAL HOLE PRACTICAL DESIGN - Our chainsaw sharpening jig saw sharpener has two holes for fixing the sharpening head.one hole fixed and the other moving back and forth, providing flexibility and precision during sharpening. (NOTE: If your saw blade is single-hole, you can remove the sliding rivet that moves back and forth, and then install it for use)<br/>EASY TO USE - The chainsaw sharpening tool features fixed sharpening holes and a standard 30\u00b0 sharpening rake angle for ease of use, simply position the teeth on the tooth, insert the grinding head into the guide sleeve and rotate the crank, slowly push the sharpening head and polish it like a pencil sharpener. (Please see the manual for details)<br/>WIDE APPLICATION - Our chainsaw sharpening tool can be used on 4&quot;-22&quot; chainsaws and fits most chainsaw sizes. Perfect for lumberjack, gardener, DIY hobbies A must-have chainsaw repair sharpener, etc. It can also be given as a gift to friends, family members, etc.<br/>PACKAGE CONTAINS- This package includes 1*Chainsaw sharpener (3.38&quot; L*2.24&quot; W*1.8&quot; T/86*57*46mm), 1*Hand crank, 1*Hex wrench and 3*Grinding heads(Dia: 0.17&quot;/4.5mm), 2*Hex screws(One of them is already installed on the hand crank) and 1*Installation Instructions. This comprehensive set provides you with all the tools you need to sharpen your chainsaw efficiently and is easy to take outdoor anywhere.</p><div><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S69942bab5615476f849b784e5d07f817L.jpg\" slate-data-type=\"image\"/> <img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sab46350c970d4a0388320537e91d85c0f.jpg\" slate-data-type=\"image\"/> <img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S4f449a6fdad3441fbe12cb72abde062ag.jpg\" slate-data-type=\"image\"/> <img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sfb96efbc6c9840fb8bcc458e738923d0H.jpg\" slate-data-type=\"image\"/> <img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S9cac64d873b3451c8f81aba75854e14fz.jpg\" slate-data-type=\"image\"/> <img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S0e31380db8d043f49d643494b1d50f6cK.jpg\" slate-data-type=\"image\"/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 10092633709,
+      "attr_name": "Brand Name",
+      "attr_value": "TINGBAI"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103077014,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Powerful Second Choice Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417906384522451246",
+  "_trace_id_": "2141149b17906384522435659e108d"
+ }
+}

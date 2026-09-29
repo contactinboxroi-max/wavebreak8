@@ -1,0 +1,222 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350850#Green 100Pcs;200007763:201336100",
+      "offer_sale_price": "4.25",
+      "sku_id": "12000056538540917",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.25",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 7,
+      "id": "14:350850#Green 100Pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf2cf2a81faf14da7b1f98210829b2764d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green 100Pcs",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350686#White 50Pcs;200007763:201336100",
+      "offer_sale_price": "3.01",
+      "sku_id": "12000056538540916",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.01",
+      "offer_bulk_sale_price": "3.01",
+      "sku_available_stock": 94,
+      "id": "14:350686#White 50Pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdfa8683ae5d1484c85edf7900e769134O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White 50Pcs",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#White 100Pcs;200007763:201336100",
+      "offer_sale_price": "4.25",
+      "sku_id": "12000056538540918",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.25",
+      "offer_bulk_sale_price": "4.25",
+      "sku_available_stock": 3,
+      "id": "14:350852#White 100Pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdfa8683ae5d1484c85edf7900e769134O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White 100Pcs",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:201739810#Green 50Pcs;200007763:201336100",
+      "offer_sale_price": "3.01",
+      "sku_id": "12000056538540915",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.01",
+      "offer_bulk_sale_price": "3.01",
+      "sku_available_stock": 90,
+      "id": "14:201739810#Green 50Pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf2cf2a81faf14da7b1f98210829b2764d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green 50Pcs",
+         "property_value_id": 201739810,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3f02a5cfc159435db07d28bd0f61544ei.jpg;https://ae01.alicdn.com/kf/S6c14cc4293c44deebb5a4d91e7243dd36.jpg;https://ae01.alicdn.com/kf/S4c4df61ed5014d9da56e831a54b20905w.jpg;https://ae01.alicdn.com/kf/S69bc8bb8d45649779123038db5a4bb5eN.jpg;https://ae01.alicdn.com/kf/S8c0678804450417eaff059efc1a35ddca.jpg;https://ae01.alicdn.com/kf/Sc02bbfa1addf4499af038abe9630d8d3c.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 5,
+    "package_length": 20,
+    "gross_weight": "0.065",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011780553714,
+    "sub_product_id": "{\"US\":3256811594238962}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Introduction:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"50/100Pcs Plant Fixed Clip Plant Vine Climbing Clip Reusable Plant Support Clip Plant Clip for Climbing Plant Fixed Support\\n\ufeff\\nFeature\\n1. Made of high-quality PP material, safe, odorless, and durable.\\n2. Easy to operate, convenient to use, and time-saving.\\n\ufeff\\nSpecifications\\nType:Plant Fixed Clip\\nMaterial: PP\\nQuantity: 50Pcs, 100Pcs\\nColor: Green, White\\nSize: As shown in the picture\\n\ufeff\\nPackage includes\\n50 * Plant Fixed Clip or 100 * Plant Fixed Clip\\n\ufeff\\nNote\\nDue to differences in lighting and display, please allow for slight color variations.\\nDue to manual measurement, please allow for an error of 0.2-1cm.\\nIf you have any questions, please contact our customer service in a timely manner, and we will quickly answer them for you.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3f02a5cfc159435db07d28bd0f61544ei.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4c4df61ed5014d9da56e831a54b20905w.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S69bc8bb8d45649779123038db5a4bb5eN.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: As shown in the picture\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc02bbfa1addf4499af038abe9630d8d3c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"Detail display:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se374db23b2ec4a3d95438d0dfe586fddM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6c14cc4293c44deebb5a4d91e7243dd36.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"How to use:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8c0678804450417eaff059efc1a35ddca.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf5a80c41420341029ff4d4fe099cfa5bH.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "50/100Pcs Plant Fixed Clip Plant Vine Climbing Clip Reusable Plant Support Clip Plant Clip for Climbing Plant Fixed Support",
+    "evaluation_count": "10",
+    "sales_count": "90",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200367155,
+    "product_id": 3256811594238962,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Product Introduction:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">50/100Pcs Plant Fixed Clip Plant Vine Climbing Clip Reusable Plant Support Clip Plant Clip for Climbing Plant Fixed Support<br/>\ufeff<br/>Feature<br/>1. Made of high-quality PP material, safe, odorless, and durable.<br/>2. Easy to operate, convenient to use, and time-saving.<br/>\ufeff<br/>Specifications<br/>Type:Plant Fixed Clip<br/>Material: PP<br/>Quantity: 50Pcs, 100Pcs<br/>Color: Green, White<br/>Size: As shown in the picture<br/>\ufeff<br/>Package includes<br/>50 * Plant Fixed Clip or 100 * Plant Fixed Clip<br/>\ufeff<br/>Note<br/>Due to differences in lighting and display, please allow for slight color variations.<br/>Due to manual measurement, please allow for an error of 0.2-1cm.<br/>If you have any questions, please contact our customer service in a timely manner, and we will quickly answer them for you.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3f02a5cfc159435db07d28bd0f61544ei.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S4c4df61ed5014d9da56e831a54b20905w.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S69bc8bb8d45649779123038db5a4bb5eN.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Size: As shown in the picture</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sc02bbfa1addf4499af038abe9630d8d3c.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Detail display:</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Se374db23b2ec4a3d95438d0dfe586fddM.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S6c14cc4293c44deebb5a4d91e7243dd36.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">How to use:</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S8c0678804450417eaff059efc1a35ddca.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf5a80c41420341029ff4d4fe099cfa5bH.jpg\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100002046,
+      "attr_value_id": 2468,
+      "attr_name": "Set Type",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name",
+      "attr_value": "Plant Fixed Clip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104214570,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1104210589 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417906354106313428",
+  "_trace_id_": "214114e317906354106293412e1048"
+ }
+}

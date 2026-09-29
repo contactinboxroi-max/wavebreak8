@@ -1,0 +1,175 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#White",
+      "offer_sale_price": "7.01",
+      "sku_id": "12000046245930002",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.01",
+      "offer_bulk_sale_price": "7.01",
+      "sku_available_stock": 2,
+      "id": "14:29#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S2b8953fedeae4dfbb6711ee80ddf23a8b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "7.09",
+      "sku_id": "12000046245930003",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.09",
+      "offer_bulk_sale_price": "7.09",
+      "sku_available_stock": 2,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S0cb475e7944c4b6e98c799283c3e428ai.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Scc25f16362864771bc6ebbc64324a5baj.jpg",
+       "ali_member_id": 2678042183,
+       "media_id": 5000530428926,
+       "media_url": "https://video.aliexpress-media.com/play/5000530428926.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S454eeb229387427aaac078641762bce70.jpg;https://ae01.alicdn.com/kf/Sd2e83d9974aa45d18326bcdfd0cba5812.jpg;https://ae01.alicdn.com/kf/Se26a3a1dca06439b9b614a9639901fe0x.jpg;https://ae01.alicdn.com/kf/S3d302523a96c47e6aada9bf353742e60x.jpg;https://ae01.alicdn.com/kf/Saa1f2a57b27e44299c6b99669111073ff.jpg;https://ae01.alicdn.com/kf/Sce0d0c9224e54c4db7effac7b724a164m.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 8,
+    "package_length": 30,
+    "gross_weight": "0.125",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008687521997,
+    "sub_product_id": "{\"US\":3256808501207245}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features\uff1a\\n100% Brand New and High Quality.\\nIntimate five hooks parts save time and hang items.\\nGood load-bearing, wrought iron material, bearing about 5kg.\\nSuitable for use behind doors, living rooms, kitchens, dormitories, bathrooms, etc.\\nCan be disassembled at will. Suitable for doors with a thickness of about 4.5cm(1.77\\\"), easy to disassemble and hang freely.\\nSpecifications\uff1a\\nMaterial: Iron\\nSize: 29*6.4*4.5\\nColour: white\\nPackaging includes\uff1a\\nHook behind door with five rows*1\\nNotice\uff1a\\n1. Due to the difference in display, shooting light and environment there will be some color difference between the actual color andthe picture color, which is normal.\\n2. Due to manual measurement, the size of the product may have 0.5-1cm difference.\\n3.lf you have any questions, please contact us first and we will solve it for you.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4cdaeadeb75146dfa2472bc76428fae0d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9cf2dadd3d204dccb716854d56b1706fZ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9c6cdfada44e4579ac2a30e83eaa3c0bU.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1af9bad66a0a44bfa335b6b9d6d8cc1fD.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S66584cfe7adb4ed9ae87cb62360b4289u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd8494cc6f5c94a5d9ae86be347bfc377d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scdc0340b93eb4208bce4dbae0bf5d11dM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se702e84a58ec47a4bd72d7e9a89d494eA.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa3c7d9c6d9604c8b9e23777cdd0a4f6cG.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2d388eb705004a328c904ca849a5e4653.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1Pcs Hooks Over The Door Space-Saving Home Bathroom Clothes Coat Hat Towel Hanger Kitchen Accessories Holder",
+    "evaluation_count": "30",
+    "sales_count": "71",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100007121,
+    "product_id": 3256808501207245,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"position:relative\"><span class=\"null\"><span>Features:</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>100% Brand New and High Quality.</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Intimate five hooks parts save time and hang items.</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Good load-bearing, wrought iron material, bearing about 5kg.</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Suitable for use behind doors, living rooms, kitchens, dormitories, bathrooms, etc.</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Can be disassembled at will. Suitable for doors with a thickness of about 4.5cm(1.77&quot;), easy to disassemble and hang freely.</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Specifications:</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Material: Iron</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Size: 29*6.4*4.5</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Colour: white</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Packaging includes:</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Hook behind door with five rows*1</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>Notice:</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>1. Due to the difference in display, shooting light and environment there will be some color difference between the actual color andthe picture color, which is normal.</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>2. Due to manual measurement, the size of the product may have 0.5-1cm difference.</span></span></div><div style=\"position:relative\"></div><div style=\"position:relative\"><span class=\"null\"><span>3.lf you have any questions, please contact us first and we will solve it for you.</span></span></div><div><br/><img src=\"https://ae01.alicdn.com/kf/S7d085efc8b9542e7b60f6c631db37313V.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/> <img src=\"https://ae01.alicdn.com/kf/S06cb53705875467aa0cd940647648171N.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/> <img src=\"https://ae01.alicdn.com/kf/S6bb50a12db9e48f2bb7f0e01c391099bQ.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/> <img src=\"https://ae01.alicdn.com/kf/S6cf25ca64afb4ea28545717fa93b6a2d1.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/> <img src=\"https://ae01.alicdn.com/kf/S81da674039974459bf551c2183b96e30V.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/> <img src=\"https://ae01.alicdn.com/kf/Sc21f4d48ec374089881fd89321aaafa3v.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/> <img src=\"https://ae01.alicdn.com/kf/Sf372cb8eaf804e139635a54afc6c91e2h.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/> <img src=\"https://ae01.alicdn.com/kf/Saf94340e9cf14788845ba44f73145f01h.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/> <img src=\"https://ae01.alicdn.com/kf/S53cf83020a0a43349509c09858eb4e67J.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/> <img src=\"https://ae01.alicdn.com/kf/Sa4ed3e78ad0f441abd19b7e4632bb79ds.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200005572,
+      "attr_name": "Style",
+      "attr_value": "Fasion"
+     },
+     {
+      "attr_name_id": 200001325,
+      "attr_value_id": 352684,
+      "attr_name": "Towel Rack Type",
+      "attr_value": "SINGLE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 479,
+      "attr_name": "Material",
+      "attr_value": "Cast Iron"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200007025,
+      "attr_value_id": 200844193,
+      "attr_name": "Installation Method",
+      "attr_value": "self-contained"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100004171,
+      "attr_value_id": 100016129,
+      "attr_name": "Type",
+      "attr_value": "Towel Racks"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103425031,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Kitchen Life Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17906655334618427",
+  "_trace_id_": "214114e317906655334603513e0e38"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "8.91",
+      "sku_id": "12000060559169272",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.66",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.91",
+      "sku_available_stock": 30,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc2756e3c47044741b0733184c8c5b6d7J.jpg;https://ae01.alicdn.com/kf/Sadcd5b7230a644e3a9e0f4cb9827bd50M.jpg;https://ae01.alicdn.com/kf/S5a73c6bb8ccc4f068be726d98614dd64d.jpg;https://ae01.alicdn.com/kf/S840b7a9614b447b0a1ffbca64a8c14d0Z.jpg;https://ae01.alicdn.com/kf/S3b491e17a9c64c9dbedcef9fad803d0cb.jpg;https://ae01.alicdn.com/kf/S8dfd61b007ac403fac7f8bd447532f6a7.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 609,
+    "gross_weight": "0.09",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013232720940,
+    "sub_product_id": "{\"US\":3256813046406188}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n  .\\n \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Weather Stripping Door Seal Strip, D-Shaped Self-Adhesive, Soundproof Blocks Cold Drafts & Dust, Black TPE 20Ft (3/8\" W \u00d7 1/4\" T) for Door Frames & Windows",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 1343,
+    "product_id": 3256813046406188,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">.</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 437,
+      "attr_name": "Material",
+      "attr_value": "PE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 100013389,
+      "attr_name": "Feature",
+      "attr_value": "Self-Adhesive"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105818869,
+    "store_name": "cogether Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17906391023324792",
+  "_trace_id_": "0b8ded7b17906391023313903e10d9"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#V6 engine cup;26:200007972",
+      "offer_sale_price": "14.41",
+      "sku_id": "12000060645563281",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.16",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "14.41",
+      "sku_available_stock": 10,
+      "id": "14:10#V6 engine cup;26:200007972",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S9fa59a03a7204a3da3792e225ec347bch.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "V6 engine cup",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "201-300ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 200007972,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#V8 engine cup;26:200007972",
+      "offer_sale_price": "14.41",
+      "sku_id": "12000060645563282",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.16",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "14.41",
+      "sku_available_stock": 10,
+      "id": "14:1052#V8 engine cup;26:200007972",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa346a5a233f84f6eaeff6d8721d4e6dfY.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "V8 engine cup",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "201-300ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 200007972,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#V12 engine cup;26:200007972",
+      "offer_sale_price": "15.93",
+      "sku_id": "12000060645563283",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "45.51",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "15.93",
+      "sku_available_stock": 10,
+      "id": "14:365458#V12 engine cup;26:200007972",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S16ecbdeb84344d74af90c84103cf1a5at.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "V12 engine cup",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "201-300ml",
+         "sku_property_name": "Capacity",
+         "property_value_id": 200007972,
+         "sku_property_id": 26
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7e1828df55464c61b03d5b265acfaed6e.jpg",
+       "ali_member_id": 6005035453,
+       "media_id": 5000627406655,
+       "media_url": "https://video.aliexpress-media.com/play/5000627406655.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S2512d54e8cf645dcb6977e0d323b8571Q.jpg;https://ae01.alicdn.com/kf/S61bd1e7f5082408ba1f8e558274033bfM.jpg;https://ae01.alicdn.com/kf/S99dc921d87944c2993d96ed56f2757a4V.jpg;https://ae01.alicdn.com/kf/S846e154cd655420aa621ab68b75e9261T.jpg;https://ae01.alicdn.com/kf/S79fc47ffe2d44daab5567919e1e0e3a9g.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 13,
+    "package_length": 12,
+    "gross_weight": "0.55",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013263162926,
+    "sub_product_id": "{\"US\":3256813076848174}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Engine CupDimensions: 12*10*13cmWeight: 400gPackaging: Polystyrene foam + cardboard box packaging\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79fc47ffe2d44daab5567919e1e0e3a9g.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79fc47ffe2d44daab5567919e1e0e3a9g.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2df431cc6dda4b5d90e769dfc1645448H.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2df431cc6dda4b5d90e769dfc1645448H.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2df431cc6dda4b5d90e769dfc1645448H.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79fc47ffe2d44daab5567919e1e0e3a9g.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S846e154cd655420aa621ab68b75e9261T.jpg\",\"style\":{\"width\":523,\"height\":523}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S846e154cd655420aa621ab68b75e9261T.jpg\",\"style\":{\"width\":523,\"height\":523}}}]}",
+    "subject": "Retro V6 Engine Shaped Coffee Mug Stainless Steel Liner Creative Drinkware For Home Office Car Enthusiast Collection Decor",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003290,
+    "product_id": 3256813076848174,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"detail\"><div id=\"offer-template-0\"></div><div style=\"width:790px\"><div style=\"font-family:ali-webfont;font-size:0px;white-space:break-spaces;padding:10px;padding-bottom:10px;padding-top:10px;padding-left:10px;padding-right:10px;width:395px;box-sizing:border-box\" class=\"rich-text-component\"><p>Product Name: Engine CupProduct Name: Engine CupProduct Name: Engine CupProduct Name: Engine Cup \u00a0 Product Name: Engine Cup<br/>Dimensions: 12*10*13cm<br/>Weight: 400g<br/>Packaging: Polystyrene foam + cardboard box packaging<br/><br/>Dimensions: 12*10*13cm<br/>Weight: 400g<br/>Packaging: Polystyrene foam + cardboard box packaging<br/><br/>Dimensions: 12*10*13cm<br/>Weight: 400g<br/>Packaging: Polystyrene foam + cardboard box packaging<br/><br/>Dimensions: 12*10*13cm<br/>Weight: 400g<br/>Packaging: Polystyrene foam + cardboard box packaging<br/><br/>Dimensions: 12*10*13cm<br/>Weight: 400g<br/>Packaging: Polystyrene foam + cardboard box packaging</p></div><div><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79fc47ffe2d44daab5567919e1e0e3a9g.jpg\" useMap=\"#_sdmap_7\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79fc47ffe2d44daab5567919e1e0e3a9g.jpg\" useMap=\"#_sdmap_8\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2df431cc6dda4b5d90e769dfc1645448H.jpg\" useMap=\"#_sdmap_9\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2df431cc6dda4b5d90e769dfc1645448H.jpg\" useMap=\"#_sdmap_10\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2df431cc6dda4b5d90e769dfc1645448H.jpg\" useMap=\"#_sdmap_11\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79fc47ffe2d44daab5567919e1e0e3a9g.jpg\" useMap=\"#_sdmap_12\" slate-data-type=\"image\"/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S846e154cd655420aa621ab68b75e9261T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S846e154cd655420aa621ab68b75e9261T.jpg\" slate-data-type=\"image\"/></div></div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 272993803,
+      "attr_value_id": 7641319,
+      "attr_name": "Purpose",
+      "attr_value": "universal"
+     },
+     {
+      "attr_name_id": 100004842,
+      "attr_value_id": 100013865,
+      "attr_name": "Drinkware Type",
+      "attr_value": "Mugs"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Category",
+      "attr_value": "resin crafts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Packaging",
+      "attr_value": "Regular packaging"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item Number",
+      "attr_value": "YS-001"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable for gift giving occasions",
+      "attr_value": "Tourism commemoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable for gift giving occasions",
+      "attr_value": "graduate"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable for gift giving occasions",
+      "attr_value": "move into a new house"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable for gift giving occasions",
+      "attr_value": "party gathering"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable for gift giving occasions",
+      "attr_value": "Visiting and comforting patients"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gift giving purpose",
+      "attr_value": "corporate gift"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gift giving purpose",
+      "attr_value": "Advertising Gifts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gift giving purpose",
+      "attr_value": "Promotional gifts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gift giving purpose",
+      "attr_value": "Festival gifts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Is it a gift",
+      "attr_value": "Yes, personal gift"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "appearance design",
+      "attr_value": "cartoon"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105467478,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Outdoor Fishing Home Furnishing Parts Shop Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417906391821876216",
+  "_trace_id_": "212a7b8d17906391821867158e0eab"
+ }
+}

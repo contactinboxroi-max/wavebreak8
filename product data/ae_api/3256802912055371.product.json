@@ -1,0 +1,654 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:201336106",
+      "offer_sale_price": "58.99",
+      "sku_id": "12000044722917231",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.99",
+      "offer_bulk_sale_price": "58.99",
+      "sku_available_stock": 0,
+      "id": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:201336106",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Silver",
+         "property_value_id": 29,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#6000-6500K;136:173#IF22A Black;200007763:201336106",
+      "offer_sale_price": "40.11",
+      "sku_id": "12000044722917230",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.99",
+      "offer_bulk_sale_price": "40.11",
+      "sku_available_stock": 28,
+      "id": "5:361386#6000-6500K;136:173#IF22A Black;200007763:201336106",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa9a706bad6e44e9286f4b22f6dabcde7X.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Black",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#6000-6500K;136:173#IF22A Black;200007763:201336103",
+      "offer_sale_price": "58.99",
+      "sku_id": "12000024069669572",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.99",
+      "offer_bulk_sale_price": "58.99",
+      "sku_available_stock": 0,
+      "id": "5:361386#6000-6500K;136:173#IF22A Black;200007763:201336103",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa9a706bad6e44e9286f4b22f6dabcde7X.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Black",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Russian Federation",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336103,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:201336103",
+      "offer_sale_price": "58.99",
+      "sku_id": "12000032954922812",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.99",
+      "offer_bulk_sale_price": "58.99",
+      "sku_available_stock": 0,
+      "id": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:201336103",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Silver",
+         "property_value_id": 29,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Russian Federation",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336103,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#6000-6500K;136:173#IF22A Black;200007763:203372089",
+      "offer_sale_price": "40.11",
+      "sku_id": "12000024069669569",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.99",
+      "offer_bulk_sale_price": "40.11",
+      "sku_available_stock": 24,
+      "id": "5:361386#6000-6500K;136:173#IF22A Black;200007763:203372089",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa9a706bad6e44e9286f4b22f6dabcde7X.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Black",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Poland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 203372089,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:203372089",
+      "offer_sale_price": "58.99",
+      "sku_id": "12000032954922809",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.99",
+      "offer_bulk_sale_price": "58.99",
+      "sku_available_stock": 0,
+      "id": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:203372089",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Silver",
+         "property_value_id": 29,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Poland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 203372089,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#6000-6500K;136:173#IF22A Black;200007763:201336100",
+      "offer_sale_price": "42.83",
+      "sku_id": "12000024069669568",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "62.99",
+      "offer_bulk_sale_price": "42.83",
+      "sku_available_stock": 18,
+      "id": "5:361386#6000-6500K;136:173#IF22A Black;200007763:201336100",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa9a706bad6e44e9286f4b22f6dabcde7X.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Black",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:201336100",
+      "offer_sale_price": "62.99",
+      "sku_id": "12000032954922808",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "62.99",
+      "offer_bulk_sale_price": "62.99",
+      "sku_available_stock": 0,
+      "id": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:201336100",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Silver",
+         "property_value_id": 29,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#6000-6500K;136:173#IF22A Black;200007763:203054829",
+      "offer_sale_price": "58.99",
+      "sku_id": "12000034349227098",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.99",
+      "offer_bulk_sale_price": "58.99",
+      "sku_available_stock": 104,
+      "id": "5:361386#6000-6500K;136:173#IF22A Black;200007763:203054829",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa9a706bad6e44e9286f4b22f6dabcde7X.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Black",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Brazil",
+         "sku_property_name": "Ships From",
+         "property_value_id": 203054829,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:203054829",
+      "offer_sale_price": "58.99",
+      "sku_id": "12000034349227102",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "58.99",
+      "offer_bulk_sale_price": "58.99",
+      "sku_available_stock": 0,
+      "id": "5:361386#6000-6500K;136:29#IF22A Silver;200007763:203054829",
+      "sku_bulk_order": 20,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "IF22A Silver",
+         "property_value_id": 29,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6000-6500K",
+         "property_value_id": 361386,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Brazil",
+         "sku_property_name": "Ships From",
+         "property_value_id": 203054829,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8bfeb381f4c942208698334cebc4ec59q.png;https://ae01.alicdn.com/kf/Hab9234b0b8604b849af0d3e999abfe713.jpg;https://ae01.alicdn.com/kf/H6004015921af434d88c149cae9643c3f6.jpg;https://ae01.alicdn.com/kf/Hc12187715e8b49d382ae48b7d12664ebL.jpg;https://ae01.alicdn.com/kf/Sd28aab7b41684a72a6c00bf251149c44J.png;https://ae01.alicdn.com/kf/Sc7006347e33647feb3744f4cb0622ee3M.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 4,
+    "package_length": 10,
+    "gross_weight": "0.200",
+    "package_type": false,
+    "product_unit": 100000015,
+    "base_unit": 1
+   },
+   "logistics_info_dto": {
+    "delivery_time": 5,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005003098370123,
+    "sub_product_id": "{\"US\":3256802912055371}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Haa52ccb2b6fa4ee094aaff150181eebbv.jpg\",\"style\":{\"width\":1200,\"height\":675}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8d08368607374c289803d1ab508ad828C.png\",\"style\":{\"width\":944,\"height\":920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H646658a0be5e4c918ffe1bce6c479382y.png\",\"style\":{\"width\":944,\"height\":901}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hea204373689b47a9b4267f897ad70f9f4.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hae8ec9a1973f4c95b43e8a6bfa76fd5bn.jpg\",\"style\":{\"width\":1080,\"height\":764}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H881b6af9231b47669496ba39235c5bd7G.jpg\",\"style\":{\"width\":1200,\"height\":675}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             Specification:\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             Emitter: 1* SFT-40\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             LED Color:6000-6500K\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             Working voltage: 2.8V\u20144.5V\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             Optical cup : 5 degree lens\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             Lens : High translucent glass\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"IF22 Dimension: 136.7mm\u00a0(length) \u00d7 42mm (head diameter)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"IF22A Dimension: 127.1mm (length) \u00d7 42mm (head diameter)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"IF22 Weight: 132grams (without battery)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"IF22A Weight: 120\u00a0grams (without battery)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             Flashlight body: Aerospace grade grade aluminum alloy, CNC manufactured to Military Grade Specification type\u2162hard-anodized anti-abrasive finish to get solid built body, anti-crash geometry and better heat exchange.Toughened mineral glass lens - scratch and wear resistantAutomatic Stepdown: Turbo mode steps down to High mode automatically to prevent overheating.\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Choice:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" with battery kit: including 1 flashlight,1 5000mah 21700 battery, 1 USB cable, 1 user manual, 2 replace orings,1 lanyard\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Attention:Due to the IF22A use TIR Optics Lens, this lens needs special cutting and molding, so there will be a little gap(as picture show)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\".Please understand that this is definitely not a quality issue but cannot be avoided. So if you don't accept this, please carefully before place order! Thank you!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n             \u00a0\\n            \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H3d81be3a51d04b5d9be4c07ecb9cd723l.jpg\",\"style\":{\"width\":1200,\"height\":675}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H1739658ab0514492ae7b1ebcba4d4660H.jpg\",\"style\":{\"width\":2000,\"height\":1333}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hd9dfa926fcad48e2938cc8edbf82b81d9.jpg\",\"style\":{\"width\":2000,\"height\":1333}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hef9ee718372c42f99fb38427d2686608a.jpg\",\"style\":{\"width\":1920,\"height\":1080}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hd47e0110025c4c96916b79b4abc74b02a.jpg\",\"style\":{\"width\":1200,\"height\":675}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Hc06eba303cc44839b0d7ba2ae64cb2b9g.jpg\",\"style\":{\"width\":1200,\"height\":675}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H1d42253e53eb4b2aa02997bfe740a0a60.jpg\",\"style\":{\"width\":1200,\"height\":900}}},{\"type\":\"text\",\"data\":{\"content\":\"Sofirn IF22/IF22A\u00a0is a powerful EDC flashlight for indoor or outdoor use. It uses a single 21700battery and features a USB-C port for convenient recharging, a high efficiency DTP MCPCB board, a super bright LED with up to 2100 lumens.\u00a0Furthermore, it uses sofirn\u2019s user interface with both stepped modes and stepless ramping as well as a more advanced temperature regulation (ATR) with smart heat control.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "SOFIRN IF22A TIR Optics 2100lm LED Flashlight Rechargeable 21700 USB C Powerful EDC Light Torch Outdoor Lantern for Fish",
+    "evaluation_count": "152",
+    "sales_count": "406",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 150410,
+    "product_id": 3256802912055371,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"><kse:widget data-widget-type=\"customText\" id=\"1005000031015202\" type=\"custom\"></kse:widget></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Haa52ccb2b6fa4ee094aaff150181eebbv.jpg\" slate-data-type=\"image\"/></div></div></div></div></div><div class=\"detailmodule_dynamic\"><img width=\"944\" height=\"920\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8d08368607374c289803d1ab508ad828C.png\" slate-data-type=\"image\"/></div></div></div></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><br/><img width=\"944\" height=\"901\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H646658a0be5e4c918ffe1bce6c479382y.png\" slate-data-type=\"image\"/></p></div></div><p><img width=\"944\" height=\"944\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hea204373689b47a9b4267f897ad70f9f4.jpg\" slate-data-type=\"image\"/><br/></p></div></div><div class=\"detailmodule_dynamic\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hae8ec9a1973f4c95b43e8a6bfa76fd5bn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/H881b6af9231b47669496ba39235c5bd7G.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><span style=\"background-color:rgb(252, 220, 0);color:rgb(211, 49, 21);font-size:22px\">Specification:</span></div><div><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Emitter: 1* SFT-40</span></div><div><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">LED Color:6000-6500K</span></div><div><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Working voltage: 2.8V\u20144.5V</span></div><div><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Optical cup : 5 degree lens</span></div><div><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Lens : High translucent glass</span></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:arial, helvetica, sans-serif\"><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">IF22 Dimension: 136.7mm\u00a0(length) \u00d7 42mm (head diameter)</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">IF22A Dimension: 127.1mm (length) \u00d7 42mm (head diameter)</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">IF22 Weight: 132grams (without battery)</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">IF22A Weight: 120\u00a0grams (without battery)</span></p></div></div></div></div></div></div></div></div><div><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Flashlight body: Aerospace grade grade aluminum alloy, CNC manufactured to Military Grade Specification type\u2162hard-anodized anti-abrasive finish to get solid built body, anti-crash geometry and better heat exchange.Toughened mineral glass lens - scratch and wear resistantAutomatic Stepdown: Turbo mode steps down to High mode automatically to prevent overheating.</span></div><p style=\"font-family:&quot;Open Sans&quot;, Arial, Helvetica, sans-serif, Heiti;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\"><strong>Choice:</strong></span></p><p style=\"font-family:&quot;Open Sans&quot;, Arial, Helvetica, sans-serif, Heiti;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\"> with battery kit: including 1 flashlight,1 5000mah 21700 battery, 1 USB cable, 1 user manual, 2 replace orings,1 lanyard</span><br/></p><p><span style=\"background-color:rgb(252, 220, 0);color:rgb(244, 78, 59);font-size:22px;font-family:arial, helvetica, sans-serif\">Attention:Due to the IF22A use TIR Optics Lens, this lens needs special cutting and molding, so there will be a little gap(as picture show)<br/>.Please understand that this is definitely not a quality issue but cannot be avoided. So if you don&#x27;t accept this, please carefully before place order! Thank you!</span></p><div>\u00a0</div></div></div></div></div></div></div></div></div><div class=\"detailmodule_dynamic\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/H3d81be3a51d04b5d9be4c07ecb9cd723l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/H1739658ab0514492ae7b1ebcba4d4660H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hd9dfa926fcad48e2938cc8edbf82b81d9.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hef9ee718372c42f99fb38427d2686608a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hd47e0110025c4c96916b79b4abc74b02a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hc06eba303cc44839b0d7ba2ae64cb2b9g.jpg\" slate-data-type=\"image\"/></div><div><br/></div></div></div><div class=\"detailmodule_dynamic\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/H1d42253e53eb4b2aa02997bfe740a0a60.jpg\" slate-data-type=\"image\"/></div><p><br/></p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\">Sofirn IF22/IF22A\u00a0is a powerful EDC flashlight for indoor or outdoor use. It uses a single 21700battery and features a USB-C port for convenient recharging, a high efficiency DTP MCPCB board, a super bright LED with up to 2100 lumens.\u00a0Furthermore, it uses sofirn\u2019s user interface with both stepped modes and stepless ramping as well as a more advanced temperature regulation (ATR) with smart heat control.</span><br/></p><p><kse:widget data-widget-type=\"customText\" id=\"1005000028911601\" type=\"relation\"></kse:widget><br/></p></div></div></div></div></div></div></div></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201479509,
+      "attr_name": "Brand Name",
+      "attr_value": "Sofirn"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 232986366,
+      "attr_value_id": -1,
+      "attr_name": "Runtime",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": 276794429,
+      "attr_value_id": 23399582356,
+      "attr_name": "Lamp type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200001259,
+      "attr_value_id": 200006533,
+      "attr_name": "Lighting Distance",
+      "attr_value": "100-200 m"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002537,
+      "attr_name": "Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002544,
+      "attr_name": "Certification",
+      "attr_value": "ROHS"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002540,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 249,
+      "attr_value_id": -1,
+      "attr_name": "Wattage",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": 200000846,
+      "attr_value_id": 8653,
+      "attr_name": "Lumen",
+      "attr_value": "1000"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 732,
+      "attr_name": "Body Material",
+      "attr_value": "Aluminum alloy"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 23399582356,
+      "attr_name": "Theme",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200000835,
+      "attr_value_id": -1,
+      "attr_name": "Flashlight Type",
+      "attr_value": "Shock Resistant,Portable,Self Defenfe"
+     },
+     {
+      "attr_name_id": 14,
+      "attr_value_id": 193,
+      "attr_name": "Color",
+      "attr_value": "black"
+     },
+     {
+      "attr_name_id": 200000836,
+      "attr_value_id": -1,
+      "attr_name": "Model of LED Beads",
+      "attr_value": "SFT-40"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 200003420,
+      "attr_name": "Function",
+      "attr_value": "Shock Resistant"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 202133806,
+      "attr_name": "Function",
+      "attr_value": "Self Defense"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 202518806,
+      "attr_name": "Function",
+      "attr_value": "Hard Light"
+     },
+     {
+      "attr_name_id": 200000837,
+      "attr_value_id": 200004040,
+      "attr_name": "Zoom",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000865,
+      "attr_value_id": 200006555,
+      "attr_name": "Support Dimmer",
+      "attr_value": "2 - 4 Files"
+     },
+     {
+      "attr_name_id": 200000838,
+      "attr_value_id": 200004238,
+      "attr_name": "Switch Mode",
+      "attr_value": "High/Middle/Low"
+     },
+     {
+      "attr_name_id": 631,
+      "attr_value_id": 200008913,
+      "attr_name": "Focal Length",
+      "attr_value": "Non-adjustable"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002691,
+      "attr_name": "Item Type",
+      "attr_value": "FLASHLIGHTS"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Sofirn IF22  IF22A"
+     },
+     {
+      "attr_name_id": 1361,
+      "attr_value_id": 5482,
+      "attr_name": "Charger",
+      "attr_value": "Rechargeable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product name",
+      "attr_value": "IF22A LED Flashlight"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "High Lumen",
+      "attr_value": "2100"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Charge port",
+      "attr_value": "USB-C(type-c)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Battery",
+      "attr_value": "21700"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Rechargerable",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 1",
+      "attr_value": "LED Flashlight"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type 2",
+      "attr_value": "LED Torch"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101263743,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "Beamax Lighting Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210171a817906405036582753",
+  "_trace_id_": "2140d36117906405036575879e0d33"
+ }
+}

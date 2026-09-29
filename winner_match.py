@@ -60,7 +60,10 @@ def ae_search(tok, kw, must):
                                              "currency": "USD", "pageSize": "40", "pageIndex": "1"},
                session=tok)
     rows = A.as_list(A.find(r, "selection_search_product"))
-    keep = [p for p in rows if all(m in (p.get("title") or "").lower() for m in must)]
+    # A must entry is a word or a list of alternatives; a list crashed this on 2026-09-28 (truck
+    # frame flusher, AC O-ring kit), the same shape the eBay filter already takes.
+    groups = [[m] if isinstance(m, str) else m for m in must]
+    keep = [p for p in rows if all(any(m in (p.get("title") or "").lower() for m in g) for g in groups)]
     return sorted(keep, key=lambda p: -orders(p.get("orders")))
 
 

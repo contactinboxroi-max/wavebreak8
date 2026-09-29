@@ -1,0 +1,551 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1254#White 10mmx6mmx6m;380:200169257#4pcs",
+      "offer_sale_price": "22.12",
+      "sku_id": "12000060415519022",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "52.67",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "22.12",
+      "sku_available_stock": 1000,
+      "id": "14:1254#White 10mmx6mmx6m;380:200169257#4pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/Scb7fc8b842ad4dd0bed80f432df1e90bG.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White 10mmx6mmx6m",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "10M",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "4pcs",
+         "property_value_id": 200169257,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1202#Black 10mmx6mmx6m;380:200025003#1pc",
+      "offer_sale_price": "5.16",
+      "sku_id": "12000060415519023",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.22",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.16",
+      "sku_available_stock": 9,
+      "id": "14:1202#Black 10mmx6mmx6m;380:200025003#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S5bd2c839dc0d4865afb89138835f5c34Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black 10mmx6mmx6m",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "3M",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 200025003,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1254#White 10mmx6mmx6m;380:200167685#2pcs",
+      "offer_sale_price": "9.08",
+      "sku_id": "12000060415519020",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.90",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.08",
+      "sku_available_stock": 1000,
+      "id": "14:1254#White 10mmx6mmx6m;380:200167685#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/Scb7fc8b842ad4dd0bed80f432df1e90bG.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White 10mmx6mmx6m",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "4m",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 200167685,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1254#White 10mmx6mmx6m;380:201702806#3pcs",
+      "offer_sale_price": "17.00",
+      "sku_id": "12000060415519021",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.46",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "17.00",
+      "sku_available_stock": 1000,
+      "id": "14:1254#White 10mmx6mmx6m;380:201702806#3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/Scb7fc8b842ad4dd0bed80f432df1e90bG.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White 10mmx6mmx6m",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5M",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 201702806,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:4602#Brown 10mmx6mmx6m;380:200169257#4pcs",
+      "offer_sale_price": "22.47",
+      "sku_id": "12000060415519018",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "53.50",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "22.47",
+      "sku_available_stock": 1000,
+      "id": "14:4602#Brown 10mmx6mmx6m;380:200169257#4pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "camel",
+         "sku_image": "https://ae01.alicdn.com/kf/S5bb0647b17954ed6b6646be26dc5a844W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Brown 10mmx6mmx6m",
+         "property_value_id": 4602,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "10M",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "4pcs",
+         "property_value_id": 200169257,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1254#White 10mmx6mmx6m;380:200025003#1pc",
+      "offer_sale_price": "5.22",
+      "sku_id": "12000060415519019",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.39",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.22",
+      "sku_available_stock": 9,
+      "id": "14:1254#White 10mmx6mmx6m;380:200025003#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/Scb7fc8b842ad4dd0bed80f432df1e90bG.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White 10mmx6mmx6m",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "3M",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 200025003,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:4602#Brown 10mmx6mmx6m;380:200167685#2pcs",
+      "offer_sale_price": "9.24",
+      "sku_id": "12000060415519016",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.31",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.24",
+      "sku_available_stock": 1000,
+      "id": "14:4602#Brown 10mmx6mmx6m;380:200167685#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "camel",
+         "sku_image": "https://ae01.alicdn.com/kf/S5bb0647b17954ed6b6646be26dc5a844W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Brown 10mmx6mmx6m",
+         "property_value_id": 4602,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "4m",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 200167685,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:4602#Brown 10mmx6mmx6m;380:201702806#3pcs",
+      "offer_sale_price": "17.24",
+      "sku_id": "12000060415519017",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.06",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "17.24",
+      "sku_available_stock": 1000,
+      "id": "14:4602#Brown 10mmx6mmx6m;380:201702806#3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "camel",
+         "sku_image": "https://ae01.alicdn.com/kf/S5bb0647b17954ed6b6646be26dc5a844W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Brown 10mmx6mmx6m",
+         "property_value_id": 4602,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5M",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 201702806,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:4602#Brown 10mmx6mmx6m;380:200025003#1pc",
+      "offer_sale_price": "5.27",
+      "sku_id": "12000060415519015",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.50",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.27",
+      "sku_available_stock": 9,
+      "id": "14:4602#Brown 10mmx6mmx6m;380:200025003#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "camel",
+         "sku_image": "https://ae01.alicdn.com/kf/S5bb0647b17954ed6b6646be26dc5a844W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Brown 10mmx6mmx6m",
+         "property_value_id": 4602,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "3M",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 200025003,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1202#Black 10mmx6mmx6m;380:200169257#4pcs",
+      "offer_sale_price": "23.44",
+      "sku_id": "12000060415519026",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.81",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "23.44",
+      "sku_available_stock": 999,
+      "id": "14:1202#Black 10mmx6mmx6m;380:200169257#4pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S5bd2c839dc0d4865afb89138835f5c34Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black 10mmx6mmx6m",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "10M",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "4pcs",
+         "property_value_id": 200169257,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1202#Black 10mmx6mmx6m;380:200167685#2pcs",
+      "offer_sale_price": "9.12",
+      "sku_id": "12000060415519024",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.00",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.12",
+      "sku_available_stock": 1000,
+      "id": "14:1202#Black 10mmx6mmx6m;380:200167685#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S5bd2c839dc0d4865afb89138835f5c34Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black 10mmx6mmx6m",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "4m",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 200167685,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1202#Black 10mmx6mmx6m;380:201702806#3pcs",
+      "offer_sale_price": "17.05",
+      "sku_id": "12000060415519025",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.60",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "17.05",
+      "sku_available_stock": 1000,
+      "id": "14:1202#Black 10mmx6mmx6m;380:201702806#3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S5bd2c839dc0d4865afb89138835f5c34Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black 10mmx6mmx6m",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5M",
+         "sku_property_name": "Length",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 201702806,
+         "sku_property_id": 380
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Scfbeccf8f0bd47e79fe2897b49ab3a6fl.jpg",
+       "ali_member_id": 2670936382,
+       "media_id": 5000592010526,
+       "media_url": "https://video.aliexpress-media.com/play/5000592010526.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S6159bde6333545f082d784c2037760087.jpg;https://ae01.alicdn.com/kf/S7ba126b366c343a9b16273bf654dacedS.jpg;https://ae01.alicdn.com/kf/Sd064aeeb10f2411992faaeb6bba85d16a.jpg;https://ae01.alicdn.com/kf/S1a7931a6b3f84d44b539d5467010ad03Z.jpg;https://ae01.alicdn.com/kf/S87f2b27bf7e240aaa9ee3b8a650b3ece9.jpg;https://ae01.alicdn.com/kf/Sc633dbe85d7041e0b4b3755f65b1519en.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 22,
+    "package_height": 2,
+    "package_length": 23,
+    "gross_weight": "0.645",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013167365743,
+    "sub_product_id": "{\"US\":3256812981050991}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Material: Premium TPE\\nShape: Hollow Cavity Design\\nSuitable Gap Size: 0.1 inch to 0.22 inch (approx. 2.5mm - 5.5mm)\\nProduct Height (Unpressed): 0.23 inch (approx. 6mm)\\nProduct Height (Pressed): 0.10 inch (approx. 2.5mm)\\nBase Width: 1.0cm / 0.39in\\nFeature: Self-Adhesive, Waterproof, High Elasticity, Soundproof\\nApplication: Doors, Windows, Wardrobes, Cabinets\\nProduct Description\\nPremium TPE Material: Made of high-quality TPE, this door seal strip offers excellent flexibility and durability. It can be twisted and bent without breaking, ensuring it withstands daily wear and tear\\nHollow Cavity Design: The unique hollow cavity noise insulation design creates an effective barrier against sound, wind, and dust. This weather stripping significantly reduces noise transmission and prevents drafts, keeping your room comfortable and energy-efficient.\\nUltra-Strong Adhesion: Featuring a waterproof glue backing, this self-adhesive seal strip bonds securely to any clean surface. The adhesion strength increases over time\\nPrecise Gap Filling: Designed for gaps ranging from 0.1\\\" to 0.22\\\", this rubber seal strip compresses from 0.23\\\" to 0.10\\\" when pressed, providing a tight seal that blocks out unwanted elements while allowing doors and windows to close smoothly.\\nVersatile Application: Ideal for sealing gaps around doors, windows, wardrobes, and cabinets. Its thickened structure ensures a snug fit even in irregular gaps, making it a versatile solution for improving home insulation and comfort.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbff65db3da7a46e98c5f758f06f2681aj.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S63cf3682d6ed4db08418d5f499a7264fO.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4de3a8f54a0a412cbc66405aa6b7080cL.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scbf22df145f54295a5310f71ff7d3632m.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sce6910704ff446ceaa5d12ca92c485ea7.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5e6177dc056e4007995b672cf1b1ecc8W.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S25aecf1980f4481fac7d8e2d09f97adaZ.jpg\",\"style\":{\"width\":944,\"height\":1200}}}]}",
+    "subject": "6M Door Gap Seal Strip Rubber Soundproof Insulation Self Adhesive Window Frame Weather Stripping Hollow Cavity Design",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001787,
+    "product_id": 3256812981050991,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">Material: Premium TPE<br />\nShape: Hollow Cavity Design<br />\nSuitable Gap Size: 0.1 inch to 0.22 inch (approx. 2.5mm - 5.5mm)<br />\nProduct Height (Unpressed): 0.23 inch (approx. 6mm)<br />\nProduct Height (Pressed): 0.10 inch (approx. 2.5mm)<br />\nBase Width: 1.0cm / 0.39in<br />\nFeature: Self-Adhesive, Waterproof, High Elasticity, Soundproof<br />\nApplication: Doors, Windows, Wardrobes, Cabinets<br />\n<br />\nProduct Description<br />\nPremium TPE Material: Made of high-quality TPE, this door seal strip offers excellent flexibility and durability. It can be twisted and bent without breaking, ensuring it withstands daily wear and tear<br />\n<br />\nHollow Cavity Design: The unique hollow cavity noise insulation design creates an effective barrier against sound, wind, and dust. This weather stripping significantly reduces noise transmission and prevents drafts, keeping your room comfortable and energy-efficient.<br />\n<br />\nUltra-Strong Adhesion: Featuring a waterproof glue backing, this self-adhesive seal strip bonds securely to any clean surface. The adhesion strength increases over time<br />\n<br />\nPrecise Gap Filling: Designed for gaps ranging from 0.1&quot; to 0.22&quot;, this rubber seal strip compresses from 0.23&quot; to 0.10&quot; when pressed, providing a tight seal that blocks out unwanted elements while allowing doors and windows to close smoothly.<br />\n<br />\nVersatile Application: Ideal for sealing gaps around doors, windows, wardrobes, and cabinets. Its thickened structure ensures a snug fit even in irregular gaps, making it a versatile solution for improving home insulation and comfort.\n<p style=\"text-align:center;margin:0;\"><img cke-id=\"img57\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbff65db3da7a46e98c5f758f06f2681aj.jpg\" /><img cke-id=\"img58\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S63cf3682d6ed4db08418d5f499a7264fO.jpg\" /><img cke-id=\"img59\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4de3a8f54a0a412cbc66405aa6b7080cL.jpg\" /><img cke-id=\"img60\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scbf22df145f54295a5310f71ff7d3632m.jpg\" /><img cke-id=\"img61\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sce6910704ff446ceaa5d12ca92c485ea7.jpg\" /><img cke-id=\"img62\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5e6177dc056e4007995b672cf1b1ecc8W.jpg\" /></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 8531354496,
+      "attr_name": "Brand Name",
+      "attr_value": "TFAAI"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 1983436409,
+      "attr_name": "Material",
+      "attr_value": "TPE"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349907,
+      "attr_name": "is_customized",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "6M Self Adhesive Door Seal Strip"
+     },
+     {
+      "attr_name_id": 100004171,
+      "attr_value_id": 200003951,
+      "attr_name": "Type",
+      "attr_value": "Sealing Strips"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Seal Strip Features 1",
+      "attr_value": "self adhesive door seal strip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Seal Strip Features 2",
+      "attr_value": "TPE rubber weather stripping"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Seal Strip Features 3",
+      "attr_value": "hollow cavity noise insulation strip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Seal Strip Features 4",
+      "attr_value": "soundproof door gap filler"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Seal Strip Features 5",
+      "attr_value": "waterproof door seal tape"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Seal Strip Features 6",
+      "attr_value": "draft stopper for bottom of door"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Seal Strip Feature 7",
+      "attr_value": "thickened door weatherstrip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Seal Strip Feature 8",
+      "attr_value": "dust proof window seal"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102476018,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "TFAAI Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a639d17906391180735408",
+  "_trace_id_": "2151fce817906391180723358e0e10"
+ }
+}

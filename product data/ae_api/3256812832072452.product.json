@@ -1,0 +1,203 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "3.28",
+      "sku_id": "12000060086116922",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.56",
+      "offer_bulk_sale_price": "3.28",
+      "sku_available_stock": 3,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S6eac537e0e444ed5b52530545f66dd9ey.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "3.28",
+      "sku_id": "12000060086116923",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.56",
+      "offer_bulk_sale_price": "3.28",
+      "sku_available_stock": 3,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Seceaa5c2c5794b499efa47f55e3e3feeX.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052",
+      "offer_sale_price": "3.28",
+      "sku_id": "12000060086116924",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.56",
+      "offer_bulk_sale_price": "3.28",
+      "sku_available_stock": 3,
+      "id": "14:1052",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Scf13611733d54f60a0c5fecf2802b9b4f.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S87c356094a0348cdafe19f5e4a7469fcr.jpg;https://ae01.alicdn.com/kf/S0d6cab3dbf0449ec827169edd445c7d4R.png;https://ae01.alicdn.com/kf/Se8cbaa2f596c4fd5a4489cfef46d86dfr.png;https://ae01.alicdn.com/kf/S024961faafa947ee8b87ed8ca034176dI.png;https://ae01.alicdn.com/kf/S867ee4bea19449e3851ab8becb9f0789X.png;https://ae01.alicdn.com/kf/Sf84edab939dd4a49a7afa7f245026cdaA.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 5,
+    "package_length": 25,
+    "gross_weight": "0.062",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013018387204,
+    "sub_product_id": "{\"US\":3256812832072452}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Easy to Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" The toy is easy to use, simply attach the feather wand to the pole and watch your cat's excitement build.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Non-electric\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" As a non-electric toy, it relies on manual interaction, promoting physical activity and mental stimulation for your cat.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Long Suction Cup Pole\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Equipped with a long suction cup pole, the toy allows for hands-free play, providing convenience for both pet and owner.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Water Resistance\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Despite not being water-resistant, this toy is perfect for indoor play, keeping your home clean and tidy.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Made from durable materials, the toy withstands energetic play sessions, ensuring long-lasting fun for your feline friend.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2cba4d0f729f437c9e94456f39c878c9E.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf0577b4738e45488caa369203076553C.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc545ad82a0f44af6849cb6288b4a59936.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saed51f52a5f94eb29e205dd439d4c2b40.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf96bc2f884dd4c179195224b64f96a9f4.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se570e1dfeb774b9481f066ff7a222b18y.jpg\",\"style\":{\"width\":1080,\"height\":1080}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se14ed77d9bba41cb8c20d04b0a300062p.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Interactive Cat Teaser Toy with Bell & Feather Wand Long Suction Cup Pole for Engaging Playtime Ultimate Fun for Cats",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003723,
+    "product_id": 3256812832072452,
+    "detail": "<p><strong>Easy to Use</strong></p><p>The toy is easy to use, simply attach the feather wand to the pole and watch your cat&#x27;s excitement build.</p><p><strong>Non-electric</strong></p><p>As a non-electric toy, it relies on manual interaction, promoting physical activity and mental stimulation for your cat.</p><p><strong>Long Suction Cup Pole</strong></p><p>Equipped with a long suction cup pole, the toy allows for hands-free play, providing convenience for both pet and owner.</p><p><strong>Water Resistance</strong></p><p>Despite not being water-resistant, this toy is perfect for indoor play, keeping your home clean and tidy.</p><p><strong>Durable Material</strong></p><p>Made from durable materials, the toy withstands energetic play sessions, ensuring long-lasting fun for your feline friend.</p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-family:-apple-system, &quot;system-ui&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;;font-size:12px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgba(0, 0, 0, 0.8);background-color:rgb(250, 250, 250);box-sizing:border-box\" class=\"product-info_productName__Gcppp\" align=\"left\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2cba4d0f729f437c9e94456f39c878c9E.jpg\" slate-data-type=\"image\"/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf0577b4738e45488caa369203076553C.jpg\" slate-data-type=\"image\"/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc545ad82a0f44af6849cb6288b4a59936.jpg\" slate-data-type=\"image\"/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saed51f52a5f94eb29e205dd439d4c2b40.jpg\" slate-data-type=\"image\"/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf96bc2f884dd4c179195224b64f96a9f4.jpg\" slate-data-type=\"image\"/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se570e1dfeb774b9481f066ff7a222b18y.jpg\" slate-data-type=\"image\"/></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se14ed77d9bba41cb8c20d04b0a300062p.jpg\" slate-data-type=\"image\"/></p><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 340062610,
+      "attr_value_id": 23399582356,
+      "attr_name": "Mounting Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 365210,
+      "attr_name": "Shape",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 246639247,
+      "attr_value_id": 1982306495,
+      "attr_name": "Water Resistance Level",
+      "attr_value": "Not water resistant"
+     },
+     {
+      "attr_name_id": 400023601,
+      "attr_value_id": 23399554847,
+      "attr_name": "whether electrical",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013847,
+      "attr_name": "Type",
+      "attr_value": "cats"
+     },
+     {
+      "attr_name_id": 200007795,
+      "attr_value_id": 201336363,
+      "attr_name": "Toys Type",
+      "attr_value": "Feather Toys"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105784524,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "QFZL YI Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117906377055901265",
+  "_trace_id_": "2140f89017906377055884324e1120"
+ }
+}

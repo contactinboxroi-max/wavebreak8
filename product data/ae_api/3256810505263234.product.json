@@ -1,0 +1,180 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#White",
+      "offer_sale_price": "3.78",
+      "sku_id": "12000053205809087",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.87",
+      "offer_bulk_sale_price": "3.78",
+      "sku_available_stock": 9993,
+      "id": "14:29#White",
+      "sku_bulk_order": 3,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S993cd614315e49b292aa95ed0be41a6cd.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#Green",
+      "offer_sale_price": "3.78",
+      "sku_id": "12000053205809088",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.87",
+      "offer_bulk_sale_price": "3.78",
+      "sku_available_stock": 9998,
+      "id": "14:175#Green",
+      "sku_bulk_order": 3,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S48cbea0291044c8c8353fce07e803dd0j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Blue",
+      "offer_sale_price": "3.78",
+      "sku_id": "12000053205809089",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.87",
+      "offer_bulk_sale_price": "3.78",
+      "sku_available_stock": 9990,
+      "id": "14:173#Blue",
+      "sku_bulk_order": 3,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S2850313a880a43ee84f8199e68ddb13aO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#Orange",
+      "offer_sale_price": "3.78",
+      "sku_id": "12000053205809090",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.87",
+      "offer_bulk_sale_price": "3.78",
+      "sku_available_stock": 9999,
+      "id": "14:350850#Orange",
+      "sku_bulk_order": 3,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa4c21a9facb545a78360b8e0defb3f12x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9dc2873b0dff45f18ed35b219e6ee6abY.jpg;https://ae01.alicdn.com/kf/S2527f5f06cfe40c4add957aa2bf2ccf6a.jpg;https://ae01.alicdn.com/kf/S937087ec7aa943eb81c689ec77378f89z.jpg;https://ae01.alicdn.com/kf/S74bed8c8e5c14560a6d2587e02492868c.jpg;https://ae01.alicdn.com/kf/Sce58cd5f6e634249b8cb458747fc2b3ba.jpg;https://ae01.alicdn.com/kf/S85681e8dd4c444ea8adf73aa45d579a6a.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 6,
+    "package_length": 6,
+    "gross_weight": "0.030",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010691577986,
+    "sub_product_id": "{\"US\":3256810505263234}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Item Information\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Plastic\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: About 5.7cm*4.5cm*4.3cm\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package: 1pc Drain Hair Catcher\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Function: The drain hair catcher is designed to effortlessly catch any type of human or pet hair without disrupting the flow of water, leaving more room for water to flow without clogging\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sba86f8897a964de88f32a1294a1e4fc96.jpg\",\"style\":{\"width\":800,\"height\":856}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3411da8b7c8a440c8e1a16d61f5ad85dS.jpg\",\"style\":{\"width\":2281,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S94b544d5938a48d7bc706efeb28be15ac.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S00dc3134538445f0a2c03c0b4eac3607I.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2967367945514ed19d4b01354076a793f.jpg\",\"style\":{\"width\":1111,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S01fa0b9d790047c9a76e8593d1281863u.jpg\",\"style\":{\"width\":1087,\"height\":800}}}]}",
+    "subject": "Household Bathroom Drain Hair Catcher Bath Stopper Plug Sink Strainer Filter Sewer Dredge Device Shower  Accessories",
+    "evaluation_count": "0",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200251142,
+    "product_id": 3256810505263234,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"\">\n<div class=\"\">\n<p align=\"left\" style=\"font-size:16px;font-weight:bold;text-align:left;color:rgb(67, 70, 73)\">Item Information</p>\n\n<p align=\"left\" style=\"font-size:13px;text-align:left;color:rgb(67, 70, 73)\">Material: Plastic<br>\nSize: About 5.7cm*4.5cm*4.3cm<br>\nPackage: 1pc Drain Hair Catcher<br>\nFunction: The drain hair catcher is designed to effortlessly catch any type of human or pet hair without disrupting the flow of water, leaving more room for water to flow without clogging</p>\n\n<div><img cke-id=\"img65\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sba86f8897a964de88f32a1294a1e4fc96.jpg?width=800&height=856&hash=1656\" style=\"width:100%;height:auto\" width=\"100%\"> <img cke-id=\"img66\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S3411da8b7c8a440c8e1a16d61f5ad85dS.jpg?width=2281&height=800&hash=3081\" style=\"width:100%;height:auto\" width=\"100%\"> <img cke-id=\"img67\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S94b544d5938a48d7bc706efeb28be15ac.jpg?width=800&height=800&hash=1600\" style=\"width:100%;height:auto\" width=\"100%\"> <img cke-id=\"img68\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S00dc3134538445f0a2c03c0b4eac3607I.jpg?width=800&height=800&hash=1600\" style=\"width:100%;height:auto\" width=\"100%\"> <img cke-id=\"img69\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S2967367945514ed19d4b01354076a793f.jpg?width=1111&height=800&hash=1911\" style=\"width:100%;height:auto\" width=\"100%\"> <img cke-id=\"img70\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S01fa0b9d790047c9a76e8593d1281863u.jpg?width=1087&height=800&hash=1887\" style=\"width:100%;height:auto\" width=\"100%\"></div>\n</div>\n</div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104067947,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1104064923 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217906653308496780",
+  "_trace_id_": "21013cc017906653308481862e0fc4"
+ }
+}

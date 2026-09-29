@@ -1,0 +1,1216 @@
+#!/usr/bin/env python3
+"""scout.py - the daily product search behind goal 3, with every rule in docs/feedback-batch.md
+step 3 as a code check. Owner asked for it 2026-09-28 (plan: handoff/scout-build.md on
+claude/system-steering-guidance-onnw3n).
+
+READ-ONLY toward eBay and AliExpress: it buys nothing and lists nothing. It writes batch_log.md lines
+(only with --log, or through confirm/reject), its run file in product data/scout/, the shop list
+and the watch list. A pass still needs Claude's eye on the photos and the owner's yes on a card.
+
+ONE PRODUCT, START TO END
+  1. eBay listings of it, each with its sold count and age. SPEED FILTER (owner, 2026-09-28): a
+     listing with fewer than 2 sales in the last 30 days is dropped before any supplier work. eBay
+     gives a lifetime sold count, not a 30-day one, so: a listing up to 30 days old, its count IS
+     its last 30 days; an older one, its lifetime average per 30 days (an estimate: a listing that
+     sold well once and stopped still passes). A product with no listing left is SKIPPED: logged
+     for a candidate from a file, never counted toward the day's 40.
+  2. The fast listings' photos go to AliExpress image search (the eBay seller's photo) and to eBay
+     search_by_image, so every copy of the same photo counts toward the price, the cheap ones too.
+  3. SAME PRODUCT MEANS SAME PHOTO, by a 256-point fingerprint of each picture, never by title. A
+     supplier option whose OWN photo matches an eBay photo is "photo-matched"; the rest only look
+     alike and need eyes (the cheap option was a different item 3 times on 2026-09-28).
+  4. THE PRICE THAT SELLS is the LOWEST price, item plus shipping, among same-photo listings that
+     pass the speed filter. Conservative on purpose: a buyer can get it there. An option that only
+     looks alike is judged at the lowest price ANY listing followed for the product sells at, or
+     lower if its own photo sells for less.
+  5. EVERY option of every supplier product read is checked: net at that price $1.00 or more for a
+     buyer at the charter's highest US tax at the proposed ad (charter.new_product_net), no
+     one-per-buyer promo, 20+ in stock, no brand in the spec, freight read (every survivor's),
+     delivery that fits a shipping policy (shipping_policy_apply.policy_for), and, when both the
+     listing and the option state them, a pack count and a length no smaller than the listing's.
+     A check that cannot be read fails.
+  6. An option that clears every check makes the product a SURVIVOR, never a pass. Claude looks at
+     its sheet (eBay photo beside the option's photo), then `confirm` (card + PASS line) or
+     `reject` (FAIL line). Every other product is one FAIL line naming what failed on its closest
+     option, or NOT EVALUATED when it could not be read (the laptop stand's filter kept nothing).
+
+SOURCES, IN THE CHARTER'S ORDER (a preference, never a check):
+  A  AliExpress's US-warehouse feed ("AEB_US Local Items", read 2026-09-28: about 200,000 items)
+  B  the newest listings of the saved reseller shops (product data/scout_shops.json), which grows
+     by itself: a fast listing whose photo is an AliExpress item, delivered in 6 to 16 days, adds
+     its seller
+  C  a candidate file in the winner_match.py format, and AliExpress's top-seller feed under $20
+
+NO MODEL IS CALLED. Same-product is decided by photo fingerprint, which is arithmetic, so route.py
+has nothing to do here; copy and money never go to it anyway.
+
+    python scout.py lanes "product data/winner_candidates_2026-09-28.json" [key ...] [--log]
+    python scout.py item 800601014252 [--log]      # one eBay listing (12 digits) or AE item
+    python scout.py shops [--per 20] [--log]       # group B
+    python scout.py feed us [--limit 20] [--log]   # group A (us) or C (top), one page
+    python scout.py daily [--candidates FILE] [--log]   # A, then B, then C, to the day's target
+                                                   # any read: --workers N products side by side (default 3)
+    python scout.py watch                          # near misses, one read each
+    python scout.py confirm <key> --title "..." [--pick N] [--price P] [--ad 0.02]
+    python scout.py reject <key> "what the eye saw"
+    python scout.py shop add <seller> "why"
+    python scout.py --selftest                     # offline
+"""
+import argparse
+import base64
+import concurrent.futures as cf
+import datetime as dt
+import io
+import json
+import re
+import sys
+import threading
+import time
+from pathlib import Path
+
+import requests
+from PIL import Image, ImageOps
+
+import aliexpress_api as A
+import charter
+import competitor_scout as CS
+import list as L
+
+HERE = Path(__file__).parent
+DATA = HERE / "product data"
+LOG = DATA / "batch_log.md"
+RUNS = DATA / "scout"
+SHOPS = DATA / "scout_shops.json"
+WATCH = DATA / "scout_watch.json"
+SEEN = DATA / "scout_seen.jsonl"   # one line per product read: a cloud session starts fresh, so
+                                   # this, not the run files, is what stops a re-read within 14 days
+
+MIN_SALES_30D = 2    # the speed filter (owner, 2026-09-28)
+MIN_STOCK = 20
+# Of 256 fingerprint points. Calibrated 2026-09-28 on eBay photo-search results for the pot lid cup
+# and the chainsaw jig, checked by eye: the same photo, banners added or not, scored 1 to 16; the
+# same product in another photo 34 to 58; a different item (a black cylinder) 39. So only the same
+# photo counts as matched, and everything else is a look-alike for Claude's eye.
+SAME = 24
+LANE_N = 20          # listings read per keyword lane, as the hand checks did
+ANCHORS = 2          # distinct fast products followed per lane
+COPIES = 16          # same-photo copies read for sold count, cheapest first. 8 missed the burr
+                     # set's $9.75 seller on a first read (15 copies at $9.65 to $14.90), 2026-09-28
+AE_READ = 6          # supplier products read per fast product
+FREIGHT_READS = 3    # options per supplier product whose freight is read
+PROMO_AD = 0.12
+QUOTA_FLOOR = 80     # eBay reads kept back: one product costs about 40 to 60
+FEEDS = {"us": "AEB_US Local Items", "top": "AEB_Topseller_PriceRange0~20$"}
+NO_BRAND = {"", "none", "no", "no brand", "nobrand", "noenname_null", "unbranded", "generic",
+            "oem", "n/a", "na", "other"}
+
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except (AttributeError, ValueError):
+    pass
+
+
+class Quota(Exception):
+    """eBay's daily read limit is (nearly) spent: stop and say so (feedback-batch.md)."""
+
+
+# ---------- connections: retried, tokens cached (both failures seen on 2026-09-28) ----------
+
+def _retrying():
+    orig = requests.Session.request
+    if getattr(orig, "_scout", False):
+        return
+
+    def request(self, *a, **k):
+        for i in range(4):
+            try:
+                return orig(self, *a, **k)
+            except (requests.exceptions.ConnectionError, requests.exceptions.Timeout):
+                time.sleep(2 * 2 ** i)
+        return orig(self, *a, **k)
+    request._scout = True
+    requests.Session.request = request
+
+
+AE_GAP = 0.6         # seconds between AliExpress calls, whatever the number of products in flight
+_AE_GATE = [threading.Lock(), 0.0]
+
+
+def ae_gate():
+    """Wait for this call's turn: one AliExpress call starts every AE_GAP seconds across all
+    threads. The app is rate-limited ("ApiCallLimit ... ban will last 1 seconds", 2026-09-23), so
+    running products side by side (--workers) must not ask faster than one product did."""
+    with _AE_GATE[0]:
+        wait = _AE_GATE[1] + AE_GAP - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _AE_GATE[1] = time.time()
+
+
+def _pace_ae():
+    """Route every aliexpress_api call through ae_gate(). Its own per-call pause becomes the gate's."""
+    call = A.call
+    if getattr(call, "_scout", False):
+        return
+
+    def paced(*a, **k):
+        ae_gate()
+        return call(*a, **k)
+    paced._scout = True
+    A.call, A.PACE = paced, 0.0
+
+
+_TOK = {}
+
+
+def ebay_tok():
+    """App token, re-minted after 90 minutes (it lives 2 hours; a stale one reads as empty)."""
+    t = _TOK.get("ebay")
+    if not t or time.time() - t[1] > 5400:
+        for i in range(5):
+            try:
+                _TOK["ebay"] = (L.app_token(), time.time())
+                break
+            except SystemExit:
+                time.sleep(3 * (i + 1))
+        else:
+            raise SystemExit("eBay app token failed 5 times (401 invalid_client seen 2026-09-28)")
+    return _TOK["ebay"][0]
+
+
+def ae_tok():
+    if "ae" not in _TOK:
+        _TOK["ae"] = A.token()
+    return _TOK["ae"]
+
+
+def quota():
+    """eBay Browse reads left today, from eBay's own rate-limit read (it costs no Browse call)."""
+    r = requests.get(f"{L.base_url()}/developer/analytics/v1_beta/rate_limit/",
+                     headers={"Authorization": f"Bearer {ebay_tok()}"},
+                     params={"api_name": "browse"}, timeout=40)
+    for res in A.find(r.json(), "resources") or []:
+        if res.get("name") == "buy.browse":
+            return int(res["rates"][0]["remaining"])
+    return None
+
+
+# ---------- photos ----------
+
+_FP = {}
+
+
+def fingerprint(raw):
+    """256-point difference hash of a photo, plain margins trimmed first so a padded copy of the
+    same picture still matches. None when the bytes are not a picture."""
+    try:
+        im = Image.open(io.BytesIO(raw)).convert("L")
+    except Exception:
+        return None
+    box = ImageOps.invert(im).point(lambda v: 255 if v > 12 else 0).getbbox()
+    px = (im.crop(box) if box else im).resize((17, 16), Image.LANCZOS).tobytes()
+    return sum(1 << i for i, (r, c) in enumerate((r, c) for r in range(16) for c in range(16))
+               if px[r * 17 + c] > px[r * 17 + c + 1])
+
+
+def fetch(url):
+    for i in range(3):
+        try:
+            r = requests.get(url, timeout=40, headers={"User-Agent": "Mozilla/5.0"})
+            if r.status_code == 200:
+                return r.content
+        except requests.RequestException:
+            pass
+        time.sleep(1 + i)
+    return None
+
+
+def fps(urls):
+    """Fingerprints of these photos, read 24 at a time (100 eBay thumbnails 8 at a time took most
+    of a 54-second read, 2026-09-29) and cached for the run."""
+    todo = [u for u in dict.fromkeys(u for u in urls if u) if u not in _FP]
+    with cf.ThreadPoolExecutor(24) as ex:
+        for u, raw in zip(todo, ex.map(fetch, todo)):
+            _FP[u] = fingerprint(raw) if raw else None
+    return [_FP[u] for u in urls if u and _FP.get(u) is not None]
+
+
+def small(raw):
+    """The photo as a JPEG under 90 KB: AliExpress refuses larger uploads ("image size too large",
+    10001, on eBay photos of 210 KB, and of 560 KB even at 640 px; a 102 KB one passed, 2026-09-28)."""
+    im = Image.open(io.BytesIO(raw)).convert("RGB")
+    for side in (800, 640, 500, 400, 300):
+        im.thumbnail((side, side))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=80)
+        if buf.tell() < 90_000:
+            break
+    return buf.getvalue()
+
+
+def distance(a, b):
+    """Fewest differing points between any photo of a and any of b (256 = nothing alike)."""
+    return min(((x ^ y).bit_count() for x in a for y in b), default=256)
+
+
+# ---------- eBay ----------
+
+def speed(row, d):
+    """Fold a detail read into a search row, with the speed filter's 30-day figure."""
+    age, sold = d["ageDays"] or 1, d["sold"] or 0
+    row.update(sold=sold, age=age, per30=round(sold if age <= 30 else sold * 30 / age, 1),
+               shipDays=d["shipDays"], brand=d["brand"], country=d["country"] or row["country"])
+    row["fast"] = row["per30"] >= MIN_SALES_30D
+    return row
+
+
+def details(rows):
+    """Sold count and age for each row, 6 reads at a time. Unreadable rows are dropped and counted."""
+    tok = ebay_tok()
+
+    def one(r):
+        try:
+            return CS.detail(tok, r["itemId"])
+        except requests.RequestException:
+            return None
+    with cf.ThreadPoolExecutor(6) as ex:
+        got = list(ex.map(one, rows))
+    return [speed(r, d) for r, d in zip(rows, got) if d]
+
+
+def uniq(rows):
+    """One row per eBay listing (a listing with options comes back once per option), first kept."""
+    first = {}
+    for r in rows:
+        first.setdefault(r["legacyId"], r)
+    return list(first.values())
+
+
+def ebay_photo_search(raw):
+    r = requests.post(f"{L.base_url()}/buy/browse/v1/item_summary/search_by_image",
+                      params={"limit": 100, "filter": "buyingOptions:{FIXED_PRICE},conditions:{NEW}"},
+                      headers={**CS._hdr(ebay_tok()), "Content-Type": "application/json"},
+                      json={"image": base64.b64encode(small(raw)).decode()}, timeout=60)
+    if r.status_code == 429:
+        raise Quota("eBay answered 429")
+    if r.status_code != 200:
+        return []
+    return [x for x in map(CS.summary_row, r.json().get("itemSummaries") or []) if x]
+
+
+def item_row(legacy):
+    """One eBay listing as a search row, by its number, or None. A listing with options answers
+    only by its group, so that is the second try (handoff/ph.py)."""
+    base, h = f"{L.base_url()}/buy/browse/v1/item", CS._hdr(ebay_tok())
+    r = requests.get(f"{base}/get_item_by_legacy_id", params={"legacy_item_id": legacy}, headers=h, timeout=40)
+    if r.status_code == 200:
+        return CS.summary_row(r.json())
+    g = requests.get(f"{base}/get_items_by_item_group", params={"item_group_id": legacy}, headers=h, timeout=40)
+    items = g.json().get("items") if g.status_code == 200 else None
+    return dict(CS.summary_row(items[0]), options=True) if items else None
+
+
+# ---------- AliExpress ----------
+
+def ae_photo_search(raw):
+    """aliexpress.ds.image.search, V1 as a multipart upload: the one form that answered on
+    2026-09-28 (V2 answers IMG_SEARCH_PARAM_MISS, a base64 field fails). The file is not signed.
+    Returns (item ids, error); an error is never read as "nothing found"."""
+    raw = small(raw)
+    key, secret = A.keys()
+    api = "aliexpress.ds.image.search"
+    app = {"product_cnt": "20", "target_currency": "USD", "target_language": "EN", "shpt_to": "US"}
+    for attempt in (1, 2):
+        ae_gate()
+        sysp = {"app_key": key, "timestamp": str(int(time.time() * 1000)), "sign_method": "sha256",
+                "session": ae_tok(), "method": api}
+        sysp["sign"] = A.sign(secret, api, {**sysp, **app})
+        r = requests.post(f"{A.BASE}/sync", params=sysp, data=app, timeout=60,
+                          files={"image_file_bytes": ("q.jpg", raw, "image/jpeg")}).json()
+        if attempt == 1 and "ApiCallLimit" in json.dumps(r)[:400]:
+            time.sleep(1.5)
+            continue
+        break
+    return [str(p["product_id"]) for p in A.as_list(A.find(r, "traffic_image_product_d_t_o"))], A.error_of(r)
+
+
+def ae_keyword_search(kw, must):
+    import winner_match as W
+    return [str(p["itemId"]) for p in W.ae_search(ae_tok(), kw, must)[:3]]
+
+
+_AE, _FREIGHT = {}, {}
+
+
+def freight(pid, sku):
+    """aliexpress_api.freight, read once per option per run."""
+    if (pid, sku) not in _FREIGHT:
+        _FREIGHT[pid, sku] = A.freight(pid, sku, ae_tok())
+    return _FREIGHT[pid, sku]
+
+
+def ae_read(pid):
+    """One supplier product, read once per run."""
+    if pid not in _AE:
+        _AE[pid] = _ae_read(pid)
+    return _AE[pid]
+
+
+def _ae_read(pid):
+    """One supplier product: every option with its own photo, the gallery, the spec's brand, the
+    store. The raw reply is saved by aliexpress_api.product(), as always."""
+    p, err = A.product(pid, ae_tok())
+    if err:
+        return None
+    raw = json.loads((A.RAW_DIR / f"{pid}.product.json").read_text())
+    props = A.as_list(A.find(raw, "ae_item_properties"))
+    brand = next((str(x.get("attr_value") or "").strip() for x in props
+                  if str(x.get("attr_name") or "").lower() == "brand name"), "")
+    base = A.find(raw, "ae_item_base_info_dto") or {}
+    store = A.find(raw, "ae_store_info") or {}
+    return dict(pid=pid, main=str(A.find(raw, "main_product_id") or pid), title=(p["title"] or "")[:90],
+                brand="" if brand.lower() in NO_BRAND else brand, skus=p["skus"],
+                gallery=[u for u in str(A.find(raw, "image_urls") or "").split(";") if u][:6],
+                store=store.get("store_name"), rating=store.get("item_as_described_rating"),
+                sales=base.get("sales_count"), stars=base.get("avg_evaluation_rating"))
+
+
+def delivery(opts):
+    """(option, policy id, None) for the cheapest freight option whose max days fit a shipping
+    policy, else (fastest option, None, reason)."""
+    import shipping_policy_apply as SP
+    fee = lambda o: 0.0 if o.get("free_shipping") else float(o.get("shipping_fee_cent") or 1e9)
+    for o in sorted(opts, key=fee):
+        try:
+            return o, SP.policy_for(int(o.get("max_delivery_days") or 999)), None
+        except (SystemExit, ValueError):
+            continue
+    fast = min(opts, key=lambda o: int(o.get("max_delivery_days") or 999))
+    return fast, None, f"the supplier's {fast.get('max_delivery_days')}-day delivery fits no shipping policy"
+
+
+# ---------- the checks ----------
+
+def nets(price, cost):
+    ad = charter.limit("new_product_default_ad")
+    f = lambda a, tax: round(charter.new_product_net(price, cost, a, tax=tax), 2)
+    return {"worst": f(ad, None), "best": f(ad, 0), "worst12": f(PROMO_AD, None), "best12": f(PROMO_AD, 0),
+            "ad": ad}
+
+
+def compact(rows):
+    """The eBay listings a price rests on, cheapest first, as the log line and the card show them."""
+    return [dict(seller=r["seller"], legacyId=r["legacyId"], title=r["title"][:90], total=round(r["total"], 2), sold=r["sold"],
+                 age=r["age"], options=r.get("options"), image=(r["imageUrls"] or [None])[0],
+                 brand="" if (r.get("brand") or "").strip().lower() in NO_BRAND else r["brand"].strip())
+            for r in sorted(rows, key=lambda r: r["total"])]
+
+
+PACK = re.compile(r"\b(?:set|pack|lot|box) of (\d{1,3})\b|\b(\d{1,3}) ?-?(?:pack|packs|pk|pcs|pc|pieces|piece|count|ct)\b",
+                  re.I)
+
+
+LENGTH = re.compile(r"(\d+(?:\.\d+)?) ?(ft|feet|foot|m|meters?|metres?)\b", re.I)
+
+
+def meters(text):
+    """The length a title or option states, in meters ("19.7FT", "3meters", "130ft/40m"), or None.
+    Feet and meters only: inches and centimeters are usually the item's own size."""
+    m = LENGTH.search(text or "")
+    return None if not m else round(float(m.group(1)) * (0.3048 if m.group(2).lower().startswith("f") else 1), 1)
+
+
+def count(text):
+    """The unit count a title or option states ("12 Pack", "1PC", "set of 4"), or None."""
+    m = PACK.search(text or "")
+    return int(m.group(1) or m.group(2)) if m else None
+
+
+def reprice(r, price, evidence, floor):
+    """Judge one option's profit and pack size against the listing a price rests on, replacing
+    any earlier judgment of both. A pack check only ever fails an option: on 2026-09-28 the
+    listing sold 12 clips, or a boxed pair of dispensers, and the option was one."""
+    r["fails"] = [f for f in r["fails"] if f[0] not in ("net", "pack", "length")]
+    r.update(sells=price, evidence=evidence, nets=nets(price, r.get("cost", r["price"])))
+    if r["nets"]["worst"] < floor:
+        r["fails"].append(["net", f"nets {money(r['nets']['worst'])} at ${price:.2f}"
+                           + (" with freight" if "cost" in r else " before freight")])
+    need = count((evidence[0] if evidence else {}).get("title"))
+    have = count(" ".join(map(str, (r.get("props") or {}).values()))) or count(r.get("aeTitle"))
+    if need and have and have < need:
+        r["fails"].append(["pack", f"the listing sells {need}, this option is {have}"])
+    # The same for length (2026-09-28: 3 m and 5 m options against 19.7 ft and 130 ft listings).
+    long, mine = meters((evidence[0] if evidence else {}).get("title")), meters(" ".join(map(str, (r.get("props") or {}).values())))
+    if long and mine and mine < 0.9 * long:
+        r["fails"].append(["length", f"the listing sells {long} m, this option is {mine} m"])
+
+
+def judge(prod, price, evidence, anchor_fps, prod_dist):
+    """Every option of one supplier product against the price that sells. Returns option rows,
+    each with every check it fails ([] = clears them all). Freight is read only for options
+    whose other failures are at most stock, cheapest and photo-matched first, FREIGHT_READS each."""
+    floor = charter.limit("new_product_min_net_usd")
+    rows = []
+    fps([s["image"] for s in prod["skus"] if s.get("image")][:40])
+    for s in prod["skus"]:
+        own = fps([s["image"]]) if s.get("image") else []
+        dist = distance(own, anchor_fps) if own else prod_dist
+        stock = int(s["stock"] or 0)
+        cost = round(float(s["price"] or 0), 2)
+        row = dict(pid=prod["pid"], sku=str(s["sku_id"]), props=s["props"], price=cost,
+                   listPrice=s["list_price"], stock=stock, promoLimit=s["promo_limit"],
+                   image=s.get("image"), gallery0=(prod["gallery"] or [None])[0], dist=dist,
+                   aeTitle=prod.get("title", ""),
+                   photo="photo-matched" if dist <= SAME else "look-alike",
+                   us="united states" in str(s["ships_from"] or "").lower(), fails=[])
+        if A.one_per_buyer(s):
+            row["fails"].append(["promo", f"a one-per-buyer promo price (limit {s['promo_limit']})"])
+        if stock < MIN_STOCK:
+            row["fails"].append(["stock", f"stock {stock}, 20 needed"])
+        if prod["brand"]:
+            row["fails"].append(["brand", f"the supplier's spec names a brand ({prod['brand']})"])
+        if not cost:
+            row["fails"].append(["price", "no price on the option"])
+        reprice(row, price, evidence, floor)
+        rows.append(row)
+    todo = sorted((r for r in rows if {f[0] for f in r["fails"]} <= {"stock"}),
+                  key=lambda r: (r["photo"] != "photo-matched", r["price"]))
+    for i, r in enumerate(todo):
+        if i >= FREIGHT_READS:
+            r["fails"].append(["freight", "freight not read (more than 3 options cleared the rest)"])
+            continue
+        add_freight(r)
+    return rows
+
+
+def add_freight(r):
+    """Read the option's freight and judge delivery and profit with it. Every survivor has been
+    through here: an option can clear its other checks only later, against another listing's
+    price, and a survivor with no freight read would be a pass nobody costed (2026-09-28)."""
+    opts, err = freight(r["pid"], r["sku"])
+    if err or not opts:
+        r["fails"].append(["freight", f"freight not readable ({err or 'no option'})"])
+        return
+    o, policy, why = delivery(opts)
+    ship = 0.0 if o.get("free_shipping") else float(o.get("shipping_fee_cent") or 0)
+    r.update(ship=ship, shipFrom=o.get("ship_from_country"), maxDays=o.get("max_delivery_days"),
+             days=f"{o.get('min_delivery_days')}-{o.get('max_delivery_days')}", policy=policy,
+             cost=round(r["price"] + ship, 2))
+    if why:
+        r["fails"].append(["delivery", why])
+    reprice(r, r["sells"], r["evidence"], charter.limit("new_product_min_net_usd"))
+
+
+def own_photo(r):
+    """The plan's eBay search with the SUPPLIER's photo, for an option that only looks like the
+    listing it was found from: what does its own picture sell for? Its price becomes the lower of
+    the two, and it is marked "own photo sells" when its own picture has fast listings."""
+    r["ownPhoto"] = {"sameListings": 0, "fast": 0}      # marked as tried, even if the photo fails
+    url = r["image"] or r["gallery0"]
+    raw = fetch(url) if url else None
+    if not raw:
+        return
+    mine = fps([url])
+    found = uniq([x for x in ebay_photo_search(raw) if x["imageUrls"]])
+    fps([x["imageUrls"][0] for x in found])
+    found = sorted((x for x in found if distance(fps(x["imageUrls"][:1]), mine) <= SAME),
+                   key=lambda x: x["total"])[:COPIES]
+    fast = [x for x in details(found) if x["fast"]]
+    r["ownPhoto"] = dict(sameListings=len(found), fast=len(fast))
+    if fast:
+        r["photo"] = "own photo sells"
+        price = round(min(x["total"] for x in fast), 2)
+        if price < r["sells"]:
+            reprice(r, price, compact(fast), charter.limit("new_product_min_net_usd"))
+
+
+def rank(r):
+    """Closest option first: fewest failed checks, photo evidence, US warehouse, most profit."""
+    return (len(r["fails"]), r["photo"] == "look-alike", r["photo"] != "photo-matched", not r["us"],
+            -r["nets"]["worst"])
+
+
+def follow(anchor, lane_rows, text_ids, seed_ids=()):
+    """One fast eBay listing, followed to its copies and its suppliers."""
+    hero = fetch(anchor["imageUrls"][0])
+    if not hero:
+        return dict(anchor=anchor, error="the listing's photo could not be read")
+    anchor_fps = fps(anchor["imageUrls"][:5])
+    # Every same-photo listing: from the lane read, and from eBay's photo search.
+    # Keyed by listing number: a listing with options comes back once per option.
+    same = {r["legacyId"]: r for r in lane_rows
+            if r["legacyId"] != anchor["legacyId"] and distance(fps(r["imageUrls"][:3]), anchor_fps) <= SAME}
+    found = [r for r in ebay_photo_search(hero) if r["legacyId"] not in same and r["legacyId"] != anchor["legacyId"]]
+    found = uniq(found)
+    fps([r["imageUrls"][0] for r in found if r["imageUrls"]])
+    found = sorted((r for r in found if r["imageUrls"] and distance(fps(r["imageUrls"][:1]), anchor_fps) <= SAME),
+                   key=lambda r: r["total"])[:COPIES]
+    same.update({r["legacyId"]: r for r in details(found)})
+    sellers = [anchor] + sorted(same.values(), key=lambda r: r["total"])
+    fast = [r for r in sellers if r.get("fast")]
+    price, evidence = round(min(r["total"] for r in fast), 2), compact(fast)
+    # Suppliers: any given first, then by the seller's photo, then the keyword search.
+    by_photo, ae_err = ae_photo_search(hero)
+    ids = list(dict.fromkeys(list(seed_ids) + by_photo + list(text_ids)))
+    products, rows, mains = [], [], set()
+    for pid in ids:
+        if len(products) >= AE_READ:
+            break
+        prod = ae_read(pid)
+        if not prod or prod["main"] in mains:
+            continue
+        mains.add(prod["main"])
+        prod_dist = distance(fps(prod["gallery"]), anchor_fps)
+        prod.update(dist=prod_dist, via="given" if pid in seed_ids else
+                    ("keyword search" if pid in text_ids else "photo search"))
+        products.append({k: v for k, v in prod.items() if k != "skus"})
+        rows += judge(prod, price, evidence, anchor_fps, prod_dist)
+    rows.sort(key=rank)
+    return dict(anchor=anchor, price=price, sellers=sellers, products=products, options=rows,
+                aeError=ae_err)
+
+
+def lane_rows(c):
+    """The keyword lane read as the hand checks read it: 100 search rows, the title filter,
+    then sold count and age for the first LANE_N kept."""
+    must = [[g] if isinstance(g, str) else g for g in c["must"]]
+    _, rows = CS.search(ebay_tok(), q=c["q"], cat=c.get("cat"), limit=100)
+    kept = [r for r in rows if CS.keep(r["title"], must, c.get("must_not", []))]
+    return kept, details(kept[:LANE_N])
+
+
+def evaluate(c):
+    """One candidate, any source, to a verdict. c: key, name, and one of q (a keyword lane),
+    ebay (a listing number) or ae (a supplier item)."""
+    t0 = time.time()
+    out = dict(key=c["key"], name=c.get("name") or c.get("q") or c["key"], source=c.get("source"),
+               group=c.get("group"), spec={k: v for k, v in c.items() if k not in ("name",)})
+    try:
+        if c.get("q"):
+            kept, rows = lane_rows(c)
+            out["lane"] = dict(kept=len(kept), read=len(rows), fast=sum(r["fast"] for r in rows),
+                               sellingOutsideUS=sum(1 for r in rows if r["sold"] and r["country"] != "US"))
+            if not kept:
+                return done(out, t0, "NOT EVALUATED", "the lane filter kept no listing, so nothing was read")
+            text_ids = ae_keyword_search(c["ae_kw"], c.get("ae_must", [])) if c.get("ae_kw") else []
+            seeds = ()
+        elif c.get("ebay"):
+            r = c.get("row") or item_row(c["ebay"])
+            if not r:
+                return done(out, t0, "NOT EVALUATED", f"eBay listing {c['ebay']} could not be read")
+            rows, text_ids, seeds = details([r]), [], ()
+        else:
+            prod = ae_read(c["ae"])
+            if not prod or not prod["gallery"]:
+                return done(out, t0, "NOT EVALUATED", f"AliExpress item {c['ae']} could not be read")
+            # The supplier-side rules first, before any eBay read: a feed is mostly brands and thin
+            # stock (the US feed's first 20 on 2026-09-29: gaming mice, projectors, perfumes).
+            # From a feed that is a skip, never counted; for an item someone chose it is a FAIL.
+            ok = [x for x in prod["skus"] if int(x["stock"] or 0) >= MIN_STOCK and not A.one_per_buyer(x)]
+            if prod["brand"] or not ok:
+                why = (f"the supplier's spec names a brand ({prod['brand']})" if prod["brand"]
+                       else "no option has 20 or more in stock at a standing price")
+                return done(out, t0, "SKIPPED" if c.get("source") == "silent" else "FAIL",
+                            why + ", read before any eBay search")
+            hero = fetch(prod["gallery"][0])
+            gal = fps(prod["gallery"])
+            found = [r for r in (ebay_photo_search(hero) if hero else []) if r["imageUrls"]]
+            fps([r["imageUrls"][0] for r in found])       # all at once, not one by one
+            found = uniq([r for r in found if distance(fps(r["imageUrls"][:1]), gal) <= SAME])
+            if not found:
+                return done(out, t0, "SKIPPED", "no eBay listing carries its photo, so no sale to price "
+                            "from (speed filter)")
+            rows = details(sorted(found, key=lambda r: r["total"])[:COPIES])
+            text_ids, seeds = [], (c["ae"],)
+        if not rows:
+            return done(out, t0, "NOT EVALUATED", "no eBay listing of it could be read")
+        fast = sorted((r for r in rows if r["fast"]), key=lambda r: -r["per30"])
+        if not fast:
+            n = len(rows)
+            return done(out, t0, "SKIPPED", f"none of the {n} eBay listing{'s' * (n != 1)} read has "
+                        f"{MIN_SALES_30D} or more sales in 30 days (speed filter)")
+        fps([u for r in rows for u in r["imageUrls"][:3]])
+        anchors = []
+        for r in fast:
+            if len(anchors) >= ANCHORS:
+                break
+            if all(distance(fps(r["imageUrls"][:1]), fps(a["imageUrls"][:1])) > SAME for a in anchors):
+                anchors.append(r)
+        out["followed"] = [follow(a, rows, text_ids, seeds) for a in anchors]
+        return decide(out, t0)
+    except Quota as e:
+        return done(out, t0, "NOT EVALUATED", f"{e}: the eBay daily limit; re-check tomorrow")
+    except (requests.RequestException, ValueError) as e:
+        return done(out, t0, "NOT EVALUATED", f"a read failed after retries ({type(e).__name__})")
+
+
+def decide(out, t0):
+    # One judgment per option. Photo-matched to a listing beats looking alike, whatever the price,
+    # because it is evidence about THIS item; otherwise the lower price that sells, which is the
+    # stricter test.
+    merged = {}
+    for f in out["followed"]:
+        for r in f.get("options", []):
+            k, cur = (r["pid"], r["sku"]), merged.get((r["pid"], r["sku"]))
+            if cur is None or (r["photo"] != "photo-matched", r["sells"]) < (cur["photo"] != "photo-matched", cur["sells"]):
+                merged[k] = r
+    if not merged:
+        errs = "; ".join(f.get("error") or f"AliExpress photo search failed ({f['aeError']})"
+                         for f in out["followed"] if f.get("error") or f.get("aeError"))
+        if errs:
+            return done(out, t0, "NOT EVALUATED", errs)
+        return done(out, t0, "FAIL", "no supplier found by photo or keyword search")
+    # A look-alike is not tied to any one listing, so it gets the lowest price that sells among
+    # every listing followed (2026-09-28: a single peeler priced against a $13.45 2-pack that
+    # also sells at $6.99). Only its own photo's listings can lower it further.
+    low = min((f for f in out["followed"] if f.get("price") is not None), key=lambda f: f["price"])
+    for r in merged.values():
+        if r["photo"] == "look-alike" and r["sells"] > low["price"]:
+            reprice(r, low["price"], compact([x for x in low["sellers"] if x.get("fast")]),
+                    charter.limit("new_product_min_net_usd"))
+    opts = sorted(merged.values(), key=rank)
+    # Own-photo check until the 3 best survivors (the eye sheet) have all had it, at most 8 reads:
+    # a cap of the first 3 let a 4th pass unchecked on 2026-09-29 (hooks, $0.78 at its own $7.49).
+    for _ in range(8):
+        top = [r for r in sorted(opts, key=rank) if not r["fails"]][:3]
+        todo = [r for r in top if r["photo"] == "look-alike" and "ownPhoto" not in r]
+        if not todo:
+            break
+        own_photo(todo[0])
+    for r in [r for r in opts if not r["fails"] and "cost" not in r][:FREIGHT_READS]:
+        add_freight(r)
+    for r in opts:
+        if not r["fails"] and "cost" not in r:
+            r["fails"].append(["freight", "freight not read (more than 3 options cleared the rest)"])
+    opts.sort(key=rank)
+    best = opts[0]
+    out.update(best=best, survivors=[r for r in opts if not r["fails"]][:3])
+    for f in out["followed"]:        # the run file keeps the closest 12 per listing, not hundreds
+        f["options"] = f.get("options", [])[:12]
+    if not best["fails"]:
+        return done(out, t0, "SURVIVOR", f"{best['photo']}: every check cleared; Claude's eye next")
+    why = "; ".join(f[1] for f in best["fails"])
+    if best["photo"] == "look-alike":
+        why += "; it only looks like the listings (not photo-matched)"
+    return done(out, t0, "FAIL", f"closest option: {why}")
+
+
+def done(out, t0, verdict, reason):
+    out.update(verdict=verdict, reason=reason, seconds=round(time.time() - t0, 1))
+    if not out.get("group"):
+        b = out.get("best") or {}
+        outside = (out.get("lane") or {}).get("sellingOutsideUS") or any(
+            r.get("sold") and r.get("country") not in ("US", "") for f in out.get("followed", [])
+            for r in f.get("sellers", []))
+        out["group"] = "A" if b.get("us") else ("B" if outside else "C")
+    out["line"] = line(out)
+    return out
+
+
+# ---------- the batch_log line ----------
+
+def money(x):
+    return f"-${-x:.2f}" if x < 0 else f"${x:.2f}"
+
+
+def line(o, verdict=None, day=None):
+    b = o.get("best") or {}
+    sup = "-"
+    if b:
+        props = ", ".join(f"{v}" for v in (b["props"] or {}).values()) or "one option"
+        sup = (f"AE {b['pid']} {props}, sku {b['sku']} (${b['price']:.2f}, stock {b['stock']}"
+               + (f", ONE-PER-BUYER PROMO" if any(f[0] == "promo" for f in b["fails"]) else "")
+               + (f"; ${b['ship']:.2f} {b['shipFrom']} {b['days']} days" if "ship" in b else "; freight not read")
+               + f"), {b['photo']}")
+    sells = "-"
+    if b.get("evidence"):
+        ev = b["evidence"]
+        sells = (f"${b['sells']:.2f}, lowest of {len(ev)} listing{'s' * (len(ev) != 1)} of "
+                 + ("the option's own photo" if b["photo"] == "own photo sells" else "the same photo")
+                 + f" with {MIN_SALES_30D}+ sales in 30 days; " + ", ".join(
+                     f"{r['seller']} {r['legacyId']} ${r['total']:.2f} ({r['sold']} in {r['age']} days"
+                     + (", has options" if r.get("options") else "")
+                     + (f", brand {r['brand']}" if r.get("brand") else "") + ")" for r in ev[:3]))
+    elif o.get("lane"):
+        ln = o["lane"]
+        sells = f"lane: {ln['read']} read of {ln['kept']} kept, {ln['fast']} with {MIN_SALES_30D}+ sales in 30 days"
+    cost = f"${b.get('cost', b.get('price', 0)):.2f} before tax" + ("" if "cost" in b else " (item only)") if b else "-"
+    n = b.get("nets")
+    profit = (f"{money(n['worst'])} to {money(n['best'])} at {n['ad']:.0%}, {money(n['worst12'])} to "
+              f"{money(n['best12'])} at 12%, at ${b['sells']:.2f}") if n else "-"
+    v = verdict or f"{o['verdict']}, {o['reason']}"
+    text = (f"{day or today()} | {o['name']} ({o['key']}) | {sup} | {sells} | {cost} | {profit} | "
+            f"{v} (scout) | {o['group']} | {b.get('maxDays', 'not read') if b else 'n/a'}")
+    # Titles are other people's text and can carry dash characters; nothing written here may.
+    return re.sub("[\u2013\u2014]", "-", text)
+
+
+def today():
+    import clock
+    return clock.today_str()[0]
+
+
+def logged(key):
+    """True when a batch_log line names this key and none of its lines says to re-check it after a
+    date that has passed (feedback-batch.md step 1)."""
+    text = LOG.read_text(encoding="utf-8") if LOG.exists() else ""
+    lines = [l for l in text.splitlines() if f"({key})" in l]
+    if not lines:
+        return False
+    after = [m.group(1) for l in lines for m in [re.search(r"[Rr]e-check after (\d{4}-\d\d-\d\d)", l)] if m]
+    return not (after and max(after) <= today())
+
+
+def append_log(text):
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write(text.rstrip("\n") + "\n")
+
+
+# ---------- sheets for Claude's eye ----------
+
+def sheet(o):
+    """One row per survivor (up to 3): the eBay photo its price rests on | the option's own photo
+    | the supplier's gallery photo, labelled, so the eye compares like with like."""
+    from PIL import ImageDraw
+    rows = o["survivors"]
+    out = Image.new("RGB", (1200, 430 * len(rows)), "white")
+    d = ImageDraw.Draw(out)
+    for j, r in enumerate(rows):
+        ev = r["evidence"][0]
+        for i, u in enumerate([ev["image"], r.get("image") or r["gallery0"], r["gallery0"]]):
+            raw = fetch(u) if u else None
+            if raw:
+                out.paste(Image.open(io.BytesIO(raw)).convert("RGB").resize((396, 396)), (400 * i, 430 * j))
+        d.text((4, 430 * j + 402), f"{j + 1}. eBay {ev['seller']} ${ev['total']:.2f} | AE {r['pid']} "
+               f"{', '.join(map(str, r['props'].values()))} ${r['cost']:.2f} | {r['photo']} | "
+               f"nets ${r['nets']['worst']:.2f}", fill="black")
+        d.text((4, 430 * j + 416), f"eBay title: {ev.get('title', '')}", fill="black")
+    path = RUNS / "eye" / f"{o['key']}.jpg"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    out.save(path, quality=85)
+    return path
+
+
+# ---------- runs ----------
+
+class Run:
+    def __init__(self, log):
+        RUNS.mkdir(parents=True, exist_ok=True)
+        self.path = RUNS / f"{today()}_{time.strftime('%H%M%S')}.json"
+        self.log, self.t0, self.rows, self.lock = log, time.time(), [], threading.Lock()
+
+    def add(self, c):
+        if self.log and logged(c["key"]):
+            print(f"  {c['key']}: already logged, not re-checked")
+            return None
+        o = evaluate(c)
+        with self.lock:              # products run side by side (--workers); the record is one at a time
+            return self._record(o)
+
+    def _record(self, o):
+        self.rows.append(o)
+        if self.log:
+            with SEEN.open("a") as f:
+                f.write(json.dumps({"date": today(), "key": o["key"], "verdict": o["verdict"]}) + "\n")
+        self.path.write_text(json.dumps(dict(started=self.t0, seconds=round(time.time() - self.t0),
+                                             rows=self.rows), indent=1) + "\n", encoding="utf-8")
+        tail = ""
+        if o["verdict"] == "SURVIVOR":
+            tail = f"  eye sheet: {sheet(o).relative_to(HERE)}"
+        print(f"  {o['verdict']:13} {o['key']}: {o['reason']} ({o['seconds']}s){tail}", flush=True)
+        # A FAIL is always a line. A skip is a line only for a candidate someone chose (a file or
+        # an item); a shop's or a feed's slow listing is just not a candidate, and is kept only in
+        # scout_seen.jsonl so it is not read again for 14 days.
+        if self.log and (o["verdict"] == "FAIL" or o.get("source") != "silent" and o["verdict"] != "SURVIVOR"):
+            append_log(o["line"])
+        if self.log and o["verdict"] == "FAIL":
+            watch_add(o)
+        if self.log:
+            shop_learn(o)
+        return o
+
+    def summary(self):
+        n = lambda v: sum(1 for o in self.rows if o["verdict"] == v)
+        secs = round(time.time() - self.t0)
+        counted = n("FAIL") + n("SURVIVOR")
+        print(f"\n{len(self.rows)} read in {secs // 60} min {secs % 60} s: {n('SURVIVOR')} survivor(s), "
+              f"{n('FAIL')} fail, {n('SKIPPED')} skipped (speed filter, or a feed item's brand or stock), {n('NOT EVALUATED')} not "
+              f"evaluated. Counted toward the day: {counted}"
+              + (f" ({round(counted * 3600 / secs)} an hour)" if secs else "") + f". Run file: {self.path.relative_to(HERE)}")
+        return counted
+
+
+def check_quota():
+    left = quota()
+    if left is not None and left < QUOTA_FLOOR:
+        raise Quota(f"eBay reads left today: {left}")
+    return left
+
+
+# ---------- sources ----------
+
+def load_candidates(path, keys=()):
+    out = []
+    for c in json.loads(Path(path).read_text()):
+        if keys and c["key"] not in keys:
+            continue
+        out.append({**c, "source": "file"})
+    return out
+
+
+def shop_items(per):
+    """Group B: each saved shop's recent listings, 7 to 90 days old (eBay has no best-selling sort;
+    a listing that young with sales is the shop's current winner, and one under 7 days has had no
+    time to sell: all 6 of ropeiner's newest read 0 or 1 on 2026-09-29). One search call per 200."""
+    shops = json.loads(SHOPS.read_text())["shops"] if SHOPS.exists() else {}
+    seen, now = recent_keys(), dt.datetime.now(dt.timezone.utc)
+    age = lambda r: (now - dt.datetime.fromisoformat(r["created"].replace("Z", "+00:00"))).days
+    for name in shops:
+        picked = []
+        for offset in range(0, 1000, 200):
+            _, rows = CS.search(ebay_tok(), cat="0", seller=name, limit=200, offset=offset, sort="newlyListed")
+            rows = [r for r in rows if r.get("created")]
+            picked += [r for r in rows if 7 <= age(r) <= 90 and f"ebay-{r['legacyId']}" not in seen]
+            if len(picked) >= per or not rows or age(rows[-1]) > 90:
+                break
+        for r in picked[:per]:
+            yield {"key": f"ebay-{r['legacyId']}", "name": r["title"][:70], "ebay": r["legacyId"], "row": r,
+                   "source": "silent", "group": "B"}
+
+
+def feed_items(name, limit, pages=5):
+    """Group A or C: an AliExpress feed, best-selling first, skipping items read in 14 days."""
+    seen = recent_keys()
+    for page in range(1, pages + 1):
+        r = A.call("aliexpress.ds.recommend.feed.get",
+                   {"feed_name": FEEDS.get(name, name), "target_currency": "USD", "target_language": "EN",
+                    "country": "US", "page_size": str(limit), "page_no": str(page), "sort": "volumeDesc"},
+                   session=ae_tok())
+        items = A.as_list(A.find(r, "traffic_product_d_t_o"))
+        if A.error_of(r) or not items:
+            print(f"  feed {name} page {page}: {A.error_of(r) or 'no items'}; stopping this source")
+            return
+        for p in items:
+            key = f"ae-{p['product_id']}"
+            if key not in seen:
+                yield {"key": key, "name": (p.get("product_title") or "")[:70], "ae": str(p["product_id"]),
+                       "source": "silent", "group": "A" if name == "us" else None}
+
+
+def recent_keys(days=14):
+    cut = (dt.date.fromisoformat(today()) - dt.timedelta(days=days)).isoformat()
+    rows = [json.loads(l) for l in SEEN.read_text().splitlines() if l.strip()] if SEEN.exists() else []
+    return {r["key"] for r in rows if r["date"] >= cut}
+
+
+# ---------- shop list and watch list ----------
+
+def _load(path, empty):
+    return json.loads(path.read_text()) if path.exists() else empty
+
+
+def shop_learn(o):
+    """A fast listing whose photo is a supplier's, delivered in 6 to 16 days: its seller resells
+    AliExpress items and sells well, so the shop joins the list (plan item 1)."""
+    d = _load(SHOPS, {"shops": {}})
+    for f in o.get("followed", []):
+        a = f.get("anchor") or {}
+        matched = any(r["photo"] == "photo-matched" for r in f.get("options", [])) or any(
+            p.get("dist", 256) <= SAME for p in f.get("products", []))
+        if matched and a.get("fast") and 6 <= (a.get("shipDays") or 0) <= 16 and a["seller"] not in d["shops"]:
+            d["shops"][a["seller"]] = {"added": today(), "why": f"{a['legacyId']} sells {a['per30']} a month, "
+                                       f"{a['shipDays']} days, photo matches AliExpress (scout)"}
+            print(f"    shop list: added {a['seller']}")
+    SHOPS.write_text(json.dumps(d, indent=1) + "\n")
+
+
+def watch_add(o):
+    """A photo-matched option that failed ONLY on stock is re-read daily (plan item 6)."""
+    b = o.get("best") or {}
+    if [f[0] for f in b.get("fails", [])] != ["stock"] or b.get("photo") != "photo-matched":
+        return
+    d = _load(WATCH, {"items": []})
+    if any(w["pid"] == b["pid"] and w["sku"] == b["sku"] for w in d["items"]):
+        return
+    d["items"].append({"key": o["key"], "pid": b["pid"], "sku": b["sku"], "props": b["props"],
+                       "stock": b["stock"], "price": b["price"], "added": today(), "spec": o.get("spec")})
+    WATCH.write_text(json.dumps(d, indent=1) + "\n")
+    print(f"    watch list: added {o['key']} (stock {b['stock']})")
+
+
+def watch():
+    d = _load(WATCH, {"items": []})
+    for w in d["items"]:
+        p, err = A.product(w["pid"], ae_tok())
+        s = next((s for s in (p or {}).get("skus", []) if str(s["sku_id"]) == w["sku"]), None)
+        if not s:
+            print(f"  {w['key']}: {err or 'option gone'}")
+            continue
+        now, price = int(s["stock"] or 0), float(s["price"] or 0)
+        mark = "NOW 20+: re-run it" if now >= MIN_STOCK else "still short"
+        print(f"  {w['key']}: stock {w['stock']} -> {now}, ${w['price']:.2f} -> ${price:.2f}. {mark}")
+        if now >= MIN_STOCK and w.get("spec"):
+            print(f"      python scout.py item {w['spec'].get('ebay') or w['spec'].get('ae') or ''}"
+                  if not w["spec"].get("q") else f"      spec: {json.dumps(w['spec'])}")
+
+
+# ---------- after the eye check ----------
+
+def last_survivor(key):
+    for f in sorted(RUNS.glob("*.json"), reverse=True):
+        for o in reversed(json.loads(f.read_text()).get("rows", [])):
+            if o["key"] == key:
+                if o["verdict"] != "SURVIVOR":
+                    raise SystemExit(f"{key}: its last read ({f.name}) is {o['verdict']}, not a survivor")
+                return o
+    raise SystemExit(f"{key}: no scout read on file")
+
+
+def confirm(key, title, price=None, ad=None, pick=1):
+    """After the eye check: survivor number `pick` on the sheet becomes a card and a PASS line.
+    The price defaults to the price that sells; tickets.propose refuses one under the floor."""
+    import tickets
+    o = last_survivor(key)
+    b = o["best"] = o["survivors"][pick - 1]
+    price = float(price or b["sells"])
+    ad = float(ad if ad is not None else charter.limit("new_product_default_ad"))
+    ev = b["evidence"][0]
+    summary = (f"AE {b['pid']} {', '.join(map(str, b['props'].values())) or 'one option'} sku {b['sku']} "
+               f"${b['price']:.2f} + ${b['ship']:.2f} from {b['shipFrom']}, {b['days']} days (policy "
+               f"{b['policy']}), stock {b['stock']}, {b['photo']}; sells at ${b['sells']:.2f} "
+               f"({ev['seller']} {ev['legacyId']}, {ev['sold']} in {ev['age']} days)")
+    card = tickets.propose("NEW_LISTING", key, {"price": price, "cost": b["cost"], "ad": ad, "title": title},
+                           summary=summary)
+    b["sells"], b["nets"] = price, nets(price, b["cost"])
+    append_log(line(o, verdict=f"PASS, card {card['id']}, photos checked by Claude"))
+    print(f"card {card['id']} proposed; PASS line written")
+
+
+def reject(key, why):
+    """After the eye check: no survivor on the sheet is the item that sells. One FAIL line."""
+    o = last_survivor(key)
+    append_log(line(o, verdict=f"FAIL, {why} (Claude's eye check)"))
+    print("FAIL line written")
+
+
+# ---------- offline check ----------
+
+def selftest():
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    # The speed filter: a young listing's count is its 30 days, an old one's is its average.
+    r = lambda sold, age: speed({"country": "US"}, {"sold": sold, "ageDays": age, "shipDays": 8,
+                                                    "brand": "", "country": "US"})
+    want("2 sales in 20 days passes", r(2, 20)["fast"])
+    want("1 sale in 10 days is skipped", not r(1, 10)["fast"])
+    want("24 sales in 400 days (1.8 a month) is skipped", not r(24, 400)["fast"])
+    want("30 sales in 300 days (3 a month) passes", r(30, 300)["fast"])
+    # Fingerprints: the same picture padded and shrunk still matches; a different one does not.
+    from PIL import ImageDraw
+
+    def pic(flip=False):
+        im = Image.new("L", (300, 300), 255)
+        d = ImageDraw.Draw(im)
+        d.rectangle((20, 20, 170, 120), fill=30)
+        d.ellipse((140, 130, 280, 280), fill=120)
+        d.polygon([(30, 280), (90, 150), (130, 270)], fill=70)
+        return im.transpose(Image.Transpose.ROTATE_180) if flip else im
+
+    def jpg(im):
+        buf = io.BytesIO()
+        im.convert("RGB").save(buf, "JPEG")
+        return fingerprint(buf.getvalue())
+    pad = Image.new("L", (500, 420), 255)
+    pad.paste(pic().resize((200, 200)), (150, 110))
+    a, b, c = jpg(pic()), jpg(pad), jpg(pic(flip=True))
+    want(f"a padded, shrunk copy is the same photo ({distance([a], [b])} of 256)", distance([a], [b]) <= SAME)
+    want(f"the same shapes turned around are not ({distance([a], [c])} of 256)", distance([a], [c]) > SAME)
+    # Every check fails for its own reason, and the closest option leads.
+    import unittest.mock as um
+    sku = lambda sid, price, stock, limit=None, img=None: {
+        "sku_id": sid, "price": price, "list_price": "20", "stock": stock, "ships_from": "China",
+        "props": {"Color": sid}, "promo_limit": limit, "image": img}
+    prod = dict(pid="1", brand="", gallery=[], skus=[sku("ok", "3.00", 50), sku("low", "3.00", 17),
+                                         sku("promo", "1.00", 99, limit=1), sku("dear", "14.00", 99)])
+    opts = [{"free_shipping": False, "shipping_fee_cent": "1.99", "ship_from_country": "CN",
+             "min_delivery_days": 6, "max_delivery_days": 11}]
+    _FREIGHT.clear()
+    with um.patch.object(A, "freight", return_value=(opts, None)), um.patch.object(A, "token", return_value="t"):
+        _TOK["ae"] = "t"
+        rows = {r["sku"]: r for r in judge(prod, 12.99, [], [], 0)}
+    want("an option clearing every check has no failures", rows["ok"]["fails"] == [])
+    want("stock 17 fails on stock alone", [f[0] for f in rows["low"]["fails"]] == ["stock"])
+    want("a one-per-buyer price fails", "promo" in [f[0] for f in rows["promo"]["fails"]])
+    want("a $14.00 option at $12.99 fails on net", "net" in [f[0] for f in rows["dear"]["fails"]])
+    want("the closest option ranks first", sorted(rows.values(), key=rank)[0]["sku"] == "ok")
+    want("its net is the worst case, at the highest tax", rows["ok"]["nets"]["worst"] ==
+         round(charter.new_product_net(12.99, 4.99, charter.limit("new_product_default_ad")), 2))
+    _FREIGHT.clear()
+    with um.patch.object(A, "freight", return_value=([{**opts[0], "max_delivery_days": 40}], None)):
+        rows = judge(dict(prod, brand="FEICAN", skus=[sku("ok", "3.00", 50)]), 12.99, [], [], 0)
+    want("a brand in the spec fails", "brand" in [f[0] for f in rows[0]["fails"]])
+    # The pot lid cup, 2026-09-28: the same option looks like a $19.99 cup but is photo-identical to
+    # a $12.55 one. The photo-identical judgment wins, so it fails at $12.55 instead of passing.
+    opt = lambda photo, sells, fails, worst: dict(pid="p", sku="s", props={"Color": "A"}, price=6.88,
+                                                  stock=25, us=False, photo=photo, sells=sells, fails=fails,
+                                                  nets=dict(nets(sells, 8.87), worst=worst), evidence=[])
+    o = decide(dict(key="k", name="cup", group="C", followed=[
+        {"price": 19.99, "sellers": [], "options": [opt("look-alike", 19.99, [], 5.69)]},
+        {"price": 12.55, "sellers": [], "options": [opt("photo-matched", 12.55, [["net", "nets -$0.32 at $12.55 with freight"]], -0.32)]}]),
+        time.time())
+    want("photo-identical evidence beats a look-alike's higher price", o["verdict"] == "FAIL"
+         and "-$0.32" in o["reason"])
+    # The peeler, 2026-09-28: a look-alike found beside a $13.45 listing is judged at the $6.99
+    # the same product also sells for.
+    seller = dict(seller="s", legacyId="2", title="2 PCS peeler", total=6.99, sold=20, age=92, fast=True,
+                  imageUrls=[None])
+    peel = dict(opt("look-alike", 13.45, [], 4.19), price=3.54, cost=5.53, props={"Color": "wood"})
+    o = decide(dict(key="p", name="peeler", group="C", followed=[
+        {"price": 13.45, "sellers": [], "options": [peel]},
+        {"price": 6.99, "sellers": [seller], "options": []}]), time.time())
+    want("a look-alike is judged at the lowest price any followed listing sells at",
+         o["verdict"] == "FAIL" and o["best"]["sells"] == 6.99 and "net" in [f[0] for f in o["best"]["fails"]])
+    # No survivor without a freight read: an option re-priced clean in decide() is costed there.
+    bare = dict(opt("look-alike", 19.99, [], 5.0), price=3.0, stock=50)
+    bare.pop("cost", None)
+    _FREIGHT.clear()
+    with um.patch.object(A, "freight", return_value=(opts, None)):
+        o = decide(dict(key="f", name="bare", group="C", followed=[
+            {"price": 19.99, "sellers": [], "options": [dict(bare, photo="photo-matched")]}]), time.time())
+    want("a survivor always has its freight read", o["verdict"] == "SURVIVOR" and o["best"]["cost"] == 4.99)
+    # Every option on the eye sheet has had its own-photo check, however many ranked above it.
+    seen_own = []
+    looks = [dict(opt("look-alike", 19.99, [], 9 - i), sku=str(i), cost=4.99) for i in range(5)]
+    with um.patch.object(sys.modules[__name__], "own_photo",
+                         side_effect=lambda r: (seen_own.append(r["sku"]), r.update(ownPhoto={}),
+                                                r["fails"].append(["net", "x"]) if r["sku"] in "01" else None)):
+        o = decide(dict(key="h", name="hooks", group="C", followed=[
+            {"price": 19.99, "sellers": [], "options": looks}]), time.time())
+    want("the 3 options on the eye sheet all had their own-photo check",
+         [r["sku"] for r in o["survivors"]] == ["2", "3", "4"] and seen_own == ["0", "1", "2", "3", "4"])
+    # Pack size: stated on both sides, the smaller option fails; unstated, the eye decides.
+    want("counts read from titles and options", [count(t) for t in (
+        "12 Pack Stainless Steel Chip Clips", "1PC", "Silver", "pack of 2 dispensers", "300Pcs Car Fuse",
+        "100 LED curtain lights", "2 in 1 holder", "Mouse Traps 6 Pack")] == [12, 1, None, 2, 300, None, None, 6])
+    r = dict(props={"Color": "1PC"}, price=4.2, fails=[], aeTitle="Stainless clip")
+    reprice(r, 14.92, [{"title": "12 Packs Metal Black Chip Clips"}], 1.0)
+    want("one clip against a 12-pack fails on pack", ["pack", "the listing sells 12, this option is 1"] in r["fails"])
+    r = dict(props={"Color": "Silver"}, price=4.2, fails=[], aeTitle="Stainless clip")
+    reprice(r, 14.92, [{"title": "12 Packs Metal Black Chip Clips"}], 1.0)
+    want("an option with no stated count is left to the eye", not r["fails"])
+    want("lengths read in meters", [meters(t) for t in ("19.7FT D-Shape Door Seal", "3meters", "130ft/40m Drip",
+         "300ml mug", "5mm bit", "6m")] == [6.0, 3.0, 39.6, None, None, 6.0])
+    r = dict(props={"Color": "WHITE", "Length": "3meters"}, price=4.84, fails=[])
+    reprice(r, 14.98, [{"title": "19.7FT D-Shape Door Seal Strip"}], 1.0)
+    want("a 3 m option against a 19.7 ft listing fails on length", "length" in [f[0] for f in r["fails"]])
+    r = dict(props={"Color": "WHITE", "Length": "6m"}, price=7.09, fails=[])
+    reprice(r, 14.98, [{"title": "19.7FT D-Shape Door Seal Strip"}], 1.0)
+    want("the 6 m option does not", "length" not in [f[0] for f in r["fails"]])
+    # Side by side, AliExpress calls still start one gap apart.
+    global AE_GAP
+    gap, AE_GAP = AE_GAP, 0.05
+    starts = []
+    with cf.ThreadPoolExecutor(3) as ex:
+        list(ex.map(lambda _: (ae_gate(), starts.append(time.time())), range(6)))
+    AE_GAP = gap
+    starts.sort()
+    want("6 calls from 3 threads start at least one gap apart",
+         min(b - a for a, b in zip(starts, starts[1:])) >= 0.045)
+    # A logged line is counted by goals.batch_day, and a skip is not.
+    import goals as G
+    fail = dict(key="k", name="thing \u2014 with a dash", group="C", verdict="FAIL", reason="closest option: stock 17")
+    skip = dict(fail, key="s", verdict="SKIPPED", reason="none of the 20 eBay listings read has 2 or more")
+    lines = [line(fail, day="2026-01-01"), line(skip, day="2026-01-01")]
+    want("a FAIL line counts as checked, a SKIPPED one does not", G.batch_day(lines, "2026-01-01") == (1, 0))
+    want("no dash characters in a line", not re.search("[\\u2013\\u2014]", "".join(lines)))
+    want("a listing with options counts once", [r["itemId"] for r in uniq([
+        {"legacyId": "1", "itemId": "a"}, {"legacyId": "2", "itemId": "b"}, {"legacyId": "1", "itemId": "c"}])] == ["a", "b"])
+    return ok
+
+
+# ---------- main ----------
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("cmd", nargs="?", default="--help")
+    ap.add_argument("args", nargs="*")
+    ap.add_argument("--log", action="store_true", help="write each FAIL, SKIPPED or NOT EVALUATED line")
+    ap.add_argument("--per", type=int, default=20)
+    ap.add_argument("--limit", type=int, default=20)
+    ap.add_argument("--candidates")
+    ap.add_argument("--title")
+    ap.add_argument("--price", type=float)
+    ap.add_argument("--ad", type=float)
+    ap.add_argument("--pick", type=int, default=1, help="confirm: survivor number on the eye sheet")
+    ap.add_argument("--workers", type=int, default=3, help="products read side by side")
+    ap.add_argument("--selftest", action="store_true")
+    a = ap.parse_args()
+    if a.selftest or a.cmd == "--selftest":
+        sys.exit(0 if selftest() else 1)
+    _retrying()
+    _pace_ae()
+    if a.cmd == "watch":
+        return watch()
+    if a.cmd == "confirm":
+        if not a.title:
+            raise SystemExit("confirm needs --title (the listing title the card shows the owner)")
+        return confirm(a.args[0], a.title, a.price, a.ad, a.pick)
+    if a.cmd == "reject":
+        return reject(a.args[0], " ".join(a.args[1:]))
+    if a.cmd == "shop":
+        d = _load(SHOPS, {"shops": {}})
+        d["shops"][a.args[1]] = {"added": today(), "why": " ".join(a.args[2:]) or "added by hand"}
+        SHOPS.write_text(json.dumps(d, indent=1) + "\n")
+        return print(f"{a.args[1]} is on the shop list ({len(d['shops'])} shops)")
+    if a.cmd not in ("lanes", "item", "shops", "feed", "daily"):
+        return ap.print_help()
+    run = Run(a.log)
+    print(f"eBay reads left today: {check_quota()}")
+    if a.cmd == "lanes":
+        sources = [("file", load_candidates(a.args[0], set(a.args[1:])))]
+    elif a.cmd == "item":
+        sources = [("item", [{"key": f"{'ebay' if len(x) <= 13 else 'ae'}-{x}", "source": "file",
+                              ("ebay" if len(x) <= 13 else "ae"): x} for x in a.args])]
+    elif a.cmd == "shops":
+        sources = [("B", shop_items(a.per))]
+    elif a.cmd == "feed":
+        sources = [(a.args[0], feed_items(a.args[0], a.limit))]
+    else:
+        sources = [("A", feed_items("us", a.limit)), ("B", shop_items(a.per))]
+        if a.candidates:
+            sources.append(("C", load_candidates(a.candidates)))
+        sources.append(("C", feed_items("top", a.limit)))
+    goal = next(g for g in charter.goals() if (g.get("work") or {}).get("checked_per_day"))
+    target, cap = goal["work"]["checked_per_day"], charter.limit("new_listings_per_day")
+    n = lambda v: sum(1 for o in list(run.rows) if o["verdict"] == v)
+    enough = lambda: a.cmd == "daily" and (n("FAIL") + n("SURVIVOR") >= target or n("SURVIVOR") >= cap)
+    futs, pending = [], set()
+    # Products side by side: while one waits on eBay or photos, another uses the AliExpress turn.
+    with cf.ThreadPoolExecutor(a.workers) as ex:
+        try:
+            for name, items in sources:
+                print(f"\nsource {name}")
+                for c in items:
+                    if enough():
+                        break
+                    check_quota()
+                    futs.append(ex.submit(run.add, c))
+                    pending.add(futs[-1])
+                    if len(pending) >= a.workers:
+                        _, pending = cf.wait(pending, return_when=cf.FIRST_COMPLETED)
+                if enough():
+                    break
+        except Quota as e:
+            print(f"\nSTOPPED: {e}. The products already started finish; what was read is in the run file.")
+    for f in futs:
+        f.result()                   # a crash in any product is shown, never swallowed
+    run.summary()
+
+
+if __name__ == "__main__":
+    main()

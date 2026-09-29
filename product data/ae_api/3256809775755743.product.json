@@ -1,0 +1,237 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:350853",
+      "offer_sale_price": "2.63",
+      "sku_id": "12000051351719098",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.27",
+      "offer_bulk_sale_price": "2.63",
+      "sku_available_stock": 30,
+      "id": "200000182:350853",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S4df58404f5cc4e3f99da492954b04c3eo.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_id": 350853,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:496",
+      "offer_sale_price": "2.63",
+      "sku_id": "12000051351719099",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.27",
+      "offer_bulk_sale_price": "2.63",
+      "sku_available_stock": 20,
+      "id": "200000182:496",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/S41459a08cde246bca488769b9f8d42a2N.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_id": 496,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193",
+      "offer_sale_price": "2.68",
+      "sku_id": "12000051351719097",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.37",
+      "offer_bulk_sale_price": "2.68",
+      "sku_available_stock": 28,
+      "id": "200000182:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbd949021c743480381a6b7726da95ad23.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:350850",
+      "offer_sale_price": "2.65",
+      "sku_id": "12000051351719100",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.30",
+      "offer_bulk_sale_price": "2.65",
+      "sku_available_stock": 20,
+      "id": "200000182:350850",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S56bbf51d0db641aeaa1f5285c1042b60C.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_id": 350850,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Se02eb1ebb6b844aba70f88204baea511H.jpg;https://ae01.alicdn.com/kf/S9a6618794d404de5895967d6b828c9e5R.jpg;https://ae01.alicdn.com/kf/Sf16f73adca7f43e9bccad07ffd8e87ed3.jpg;https://ae01.alicdn.com/kf/Sf57bc9d2e2554125ae77c8d34d1970f0V.jpg;https://ae01.alicdn.com/kf/Se8a0b6531ae34bb3b8c605d2143ea41cW.jpg;https://ae01.alicdn.com/kf/Sce498992e1b24c0c81338dc78cdbd8bfG.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 4,
+    "package_length": 10,
+    "gross_weight": "0.037",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009962070495,
+    "sub_product_id": "{\"US\":3256809775755743}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Car Glasses Case Universal Car Sun Visor Glasses Holder Sunglasses Clip Card Ticket Eyeglasses Holder Auto Interior Accessories\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Double clips design, convenient to clip 2 stuffs on your car or truck sun visor simultaneously.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.180 degree rotation for the holder, you can adjust it at the best angle as you like.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Convenient to clip your glasses, pens, cards, tickets, etc. Easily reach to these stuff while driving.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.Dual layers soft sponges inside the clip help to fix your eye glasses tightly without causing any damage.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5.Made of high quality ABS material, durable for long time using.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"6.Perfectly fit for most cars, vehicles, trucks, etc. Keep your car organized.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product name: Auto Sun Visor Glasses Fastener Clip Holder\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 3.83*1.71*1.03in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Black/Silver/Gold/Rose Red\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight: 34g\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: ABS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice:\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.There may be slight size deviations due to manual measurement, different measuring methods and tools.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.The picture may not reflect the actual color of the item because of different photographing light, angle and display monitor.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S91e9f5bcbc914a4fb7798f946c5158613.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se426f5b953a349639f60a619ffb82e17F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8aaa41aed2b54ac19fa7cf8d3da12ff3L.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S32985a97b6b04978a0217bc7d255ac00R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sca0fe656ae8142aa89dc9272abf43e01M.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfbc5e7d219b6414caece54c462a045495.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc8b1cccd5de74606a57c8eaf95d329c5Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd365d90145ae4e11a8894c214c73a0c3r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3096a762852047c1bd899c78c7651804U.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5f31878a283e40719f4bdc89427ad172k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sba9118c3ee244b8e9099f3d2ed013ab7F.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfd78ceb171ff46149705836288d2df83i.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S64c337307f4e4adf8549e832095b22c9k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc5358e4c6f8749a8a5a4d284d4ad084ep.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se71d5b1c60d9444897b7cd3f988f7699x.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbcdced8150a64450a3d94e81cccd9613N.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Car Sun Visor Clip Holder Glasses Holder Sunglasses Clip Card Ticket Eyeglasses Holder Auto Universal Car Interior Accessories",
+    "evaluation_count": "2",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000492,
+    "product_id": 3256809775755743,
+    "detail": "<p><strong><span style=\"color:rgb(0, 0, 0);font-size:20px;font-family:tahoma, geneva, sans-serif\">Car Glasses Case Universal Car Sun Visor Glasses Holder Sunglasses Clip Card Ticket Eyeglasses Holder Auto Interior Accessories</span></strong></p><br/><p><span style=\"color:rgb(0, 156, 224);font-size:20px;font-family:tahoma, geneva, sans-serif\"><strong>Features:</strong></span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">1.Double clips design, convenient to clip 2 stuffs on your car or truck sun visor simultaneously.</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">2.180 degree rotation for the holder, you can adjust it at the best angle as you like.</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">3.Convenient to clip your glasses, pens, cards, tickets, etc. Easily reach to these stuff while driving.</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">4.Dual layers soft sponges inside the clip help to fix your eye glasses tightly without causing any damage.</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">5.Made of high quality ABS material, durable for long time using.</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">6.Perfectly fit for most cars, vehicles, trucks, etc. Keep your car organized.</span></p><br/><p><span style=\"color:rgb(0, 156, 224);font-size:20px;font-family:tahoma, geneva, sans-serif\"><strong>Specification:</strong></span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">Product name: Auto Sun Visor Glasses Fastener Clip Holder</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">Size: 3.83*1.71*1.03in</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">Color: Black/Silver/Gold/Rose Red</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">Weight: 34g</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">Material: ABS</span></p><br/><p><span style=\"color:rgb(211, 49, 21);font-size:20px;font-family:tahoma, geneva, sans-serif\"><strong>Notice:</strong></span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">1.There may be slight size deviations due to manual measurement, different measuring methods and tools.</span></p><p><span style=\"font-size:20px;font-family:tahoma, geneva, sans-serif\">2.The picture may not reflect the actual color of the item because of different photographing light, angle and display monitor.</span></p><p><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/S91e9f5bcbc914a4fb7798f946c5158613.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se426f5b953a349639f60a619ffb82e17F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8aaa41aed2b54ac19fa7cf8d3da12ff3L.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/S32985a97b6b04978a0217bc7d255ac00R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sca0fe656ae8142aa89dc9272abf43e01M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfbc5e7d219b6414caece54c462a045495.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc8b1cccd5de74606a57c8eaf95d329c5Z.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/Sd365d90145ae4e11a8894c214c73a0c3r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3096a762852047c1bd899c78c7651804U.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/S5f31878a283e40719f4bdc89427ad172k.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/Sba9118c3ee244b8e9099f3d2ed013ab7F.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/Sfd78ceb171ff46149705836288d2df83i.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/S64c337307f4e4adf8549e832095b22c9k.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/Sc5358e4c6f8749a8a5a4d284d4ad084ep.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/Se71d5b1c60d9444897b7cd3f988f7699x.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/Sbcdced8150a64450a3d94e81cccd9613N.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000647,
+      "attr_name": "Item Type",
+      "attr_value": "Glasses case"
+     },
+     {
+      "attr_name_id": 200000187,
+      "attr_value_id": -1,
+      "attr_name": "Model Name",
+      "attr_value": "Sunglasses Holder"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type1",
+      "attr_value": "Glasses clip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type2",
+      "attr_value": "Ticket clip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type3",
+      "attr_value": "ID card clip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type4",
+      "attr_value": "Fastener & Clip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type5",
+      "attr_value": "Multi-functional Car Eyeglass Storage Clip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Black, Grey, Purple, Gold"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function1",
+      "attr_value": "Adjustable Glasses case"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function2",
+      "attr_value": "Multi Function In Car Creative Eye Box"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104039275,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1104033519 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf723f17906344709454593",
+  "_trace_id_": "2141149b17906344709433717e0f3f"
+ }
+}

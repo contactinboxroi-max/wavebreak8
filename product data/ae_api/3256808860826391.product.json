@@ -1,0 +1,159 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "35:202235806#A;200007763:201336100;200009209:202642856",
+      "offer_sale_price": "8.66",
+      "sku_id": "12000047703413572",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.66",
+      "offer_bulk_sale_price": "8.66",
+      "sku_available_stock": 1,
+      "id": "35:202235806#A;200007763:201336100;200009209:202642856",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "3V",
+         "sku_image": "https://ae01.alicdn.com/kf/S38642404cb9d4c9db3336936a1aaca53v.jpg",
+         "sku_property_name": "Voltage",
+         "property_value_definition_name": "A",
+         "property_value_id": 202235806,
+         "sku_property_id": 35
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Plug Type",
+         "property_value_id": 202642856,
+         "sku_property_id": 200009209
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S02da497058fa4b258d4ef9e9508778d6j.jpg;https://ae01.alicdn.com/kf/S613bc3fc0e38465185c605a56d238a55S.jpg;https://ae01.alicdn.com/kf/S17bcd50565a24cb5a14d4d06125a782bj.jpg;https://ae01.alicdn.com/kf/S38626641ca824a7eb93afce9abda00efp.jpg;https://ae01.alicdn.com/kf/Sf299f091c88b41c9bbe4f004c3f89b54o.jpg;https://ae01.alicdn.com/kf/S707d2ac7a5cc472ab8d5c3d2e0984549a.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 15,
+    "package_length": 15,
+    "gross_weight": "0.250",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009047141143,
+    "sub_product_id": "{\"US\":3256808860826391}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Feature:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Exquisite workmanship, small size, light weight, easy installation and simple use,no battery required.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Large flow, 1800m/h, stable performance and high efficiency.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Install all drill chucks to get a pump with electric drill.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Exquisite workmanship, corrosion resistance and wear resistance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Compact design, easy to carry and store.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"6. Very suitable for transporting light liquids such as fresh water, sea water, oil, dilute organic solvents, pesticides and liquid fertilizers.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"7. Pump, need to be used with electric drill\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: plastic shell\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 126*63mm/4.96*2.48;\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package include:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x Electric Drill Pump\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Photo show:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S38642404cb9d4c9db3336936a1aaca53v.jpg\",\"style\":{\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S613bc3fc0e38465185c605a56d238a55S.jpg\",\"style\":{\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S38626641ca824a7eb93afce9abda00efp.jpg\",\"style\":{\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S02da497058fa4b258d4ef9e9508778d6j.jpg\",\"style\":{\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sef550a1a20f1458298b9d2b58a767f895.jpg\",\"style\":{\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S707d2ac7a5cc472ab8d5c3d2e0984549a.jpg\",\"style\":{\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf299f091c88b41c9bbe4f004c3f89b54o.jpg\",\"style\":{\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S021b009d7ab5405f95a7679c125b02285.jpg\",\"style\":{\"height\":1000}}}]}",
+    "subject": "Mini Hand Self-priming Liquid Transfer Pumps Electric Drill Pump Portable Diesel Oil Fluid Water Pump Home Garden Outdoor Tool",
+    "evaluation_count": "11",
+    "sales_count": "56",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 4104,
+    "product_id": 3256808860826391,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">Feature:</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">1. Exquisite workmanship, small size, light weight, easy installation and simple use,no battery required.</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">2. Large flow, 1800m/h, stable performance and high efficiency.</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">3. Install all drill chucks to get a pump with electric drill.</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">4. Exquisite workmanship, corrosion resistance and wear resistance.</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">5. Compact design, easy to carry and store.</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">6. Very suitable for transporting light liquids such as fresh water, sea water, oil, dilute organic solvents, pesticides and liquid fertilizers.</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">7. Pump, need to be used with electric drill</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">\ufeff</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">Specification:</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">Material: plastic shell</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">Size: 126*63mm/4.96*2.48;</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">\ufeff</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">Package include:</span></span></p><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">1x Electric Drill Pump</span></span></p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\">Photo show:</span></span><p><span style=\"font-size:18px;\"><span style=\"font-family:times new roman,times,serif;\"><img slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S38642404cb9d4c9db3336936a1aaca53v.jpg\"><img slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S613bc3fc0e38465185c605a56d238a55S.jpg\"><img slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S38626641ca824a7eb93afce9abda00efp.jpg\"><img slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S02da497058fa4b258d4ef9e9508778d6j.jpg\"><img slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sef550a1a20f1458298b9d2b58a767f895.jpg\"><img slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S707d2ac7a5cc472ab8d5c3d2e0984549a.jpg\"><img slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sf299f091c88b41c9bbe4f004c3f89b54o.jpg\"><img slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S021b009d7ab5405f95a7679c125b02285.jpg\"></span></span><br><span><kse:widget data-widget-type=\"customText\" id=\"24419474\" title=\"Store Service\" type=\"custom\"></kse:widget>  </span></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "EHG212545"
+     },
+     {
+      "attr_name_id": 296,
+      "attr_value_id": 353035,
+      "attr_name": "Fuel",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 119,
+      "attr_value_id": 201446945,
+      "attr_name": "Structure",
+      "attr_value": "Garden Pump"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 1,
+      "attr_name": "Origin",
+      "attr_value": "China Mainland"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 19261,
+      "attr_value_id": 213,
+      "attr_name": "Power (W)",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": 1124,
+      "attr_value_id": 213,
+      "attr_name": "Power Source",
+      "attr_value": "Electric"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101685104,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Baishituo Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a639d17906369084512263",
+  "_trace_id_": "2151fd2c17906369084503026e0ec7"
+ }
+}
