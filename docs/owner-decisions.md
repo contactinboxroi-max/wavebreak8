@@ -349,3 +349,10 @@ without its approval (that application stays on hold, as the owner decided 2026-
 14 passes are car accessories, home items, or nail and beauty items. **UNCHANGED:** the $1.00
 floor, 40 checks a day, 5 cards a day, and every check in `docs/feedback-batch.md` step 3. The
 calendar item `candidate-groups-readout` is settled early.
+**2026-09-29, later: TWO LIMIT FIXES (owner "Yes to both").** (1) A cancelled (void) NEW_LISTING
+card no longer uses one of the day's 5 slots (`tickets.py`): it never reaches eBay or the owner,
+and counting it had cost the approved headband card its slot the same day. At most 5 cards a day
+can still be live or waiting. (2) `scout.py daily` stops at the day's target, or at 5 survivors
+that are exact photo matches; a look-alike survivor no longer stops the run. On 2026-09-29, 10 of
+11 look-alike survivors failed Claude's photo check, and stopping at 5 of them ended two runs
+after 18 and 9 reads.
