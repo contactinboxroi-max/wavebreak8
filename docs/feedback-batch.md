@@ -81,6 +81,13 @@ rules; the code is how they are applied.
      the fee rates from `list.fees_basis()`. It must be **$1.00 or more at the proposed ad for a
      buyer at the highest US tax**. Show the no-tax best case beside it (`tax=0`). Propose 2%
      unless there is a reason, and show 2% and 12% both.
+   - **AD TEST, cards proposed 2026-09-30 to 2026-10-06 (owner "yes, test ads on tomorrow's
+     cards", 2026-09-29; `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`).** A pass
+     whose profit at 12% is still $1.00 or more for the highest-tax buyer is IN the test; the
+     in-test cards alternate by the order they are proposed, across days, starting with 12%
+     (`python scout.py confirm <key> --title "..." --ad 0.12`), then 2%, then 12%. A pass under
+     $1.00 at 12% goes at 2% and is OUT of the test. Say in the owner message which cards are
+     12% test, 2% test, or out. Never change the ad on a listing after it is live.
    - **Delivery:** the supplier's own MAX days for the variant sold, from the freight read. It goes
      in the builder as `SUPPLIER_MAX_DAYS` and decides the shipping (since 2026-09-25, owner "build
      it"): `shipping_policy_apply.policy_for` picks Expedited, which buyers are shown as up to 19

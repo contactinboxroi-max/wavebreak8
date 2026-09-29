@@ -126,9 +126,34 @@
         "emotional-support-turtle",
         "heatless-curl-headband-coffee"
       ]
+    },
+    {
+      "id": "ebay-ad-rate-new-singles-2026-09",
+      "status": "REGISTERED",
+      "surface": "ebay",
+      "registeredOn": "2026-09-29",
+      "readAfter": "2026-11-04",
+      "readRule": "28 days after the last in-test listing can go live (cards proposed 2026-09-30 to 2026-10-06, published by 2026-10-07); each listing is read over its own first 28 days.",
+      "question": "Does a 12% promoted-listing ad, set at publish, get a new single product shown in search more often than a 2% ad?",
+      "why": "Owner, 2026-09-29, 'yes, test ads on tomorrow's cards'. The bottleneck read that day: 1,451 impressions and 49 page views across 29 listings in 28 days, 0 sales. Against it: the 12% vs 25% kit test showed no clear lift (+16.7%, z=+1.60), and the 13 new singles at mostly 2% drew 10.54 impressions per listing-day against 2.58 for the 16 kits at 12%.",
+      "one_variable": "THE AD RATE ONLY, set when the listing is published and never changed inside its first 28 days. Only products whose worst-case profit at 12% is $1.00 or more are in the test; in-test cards alternate 12%, 2%, 12% in the order proposed (docs/feedback-batch.md step 3).",
+      "arms": [
+        "ad12",
+        "ad2"
+      ],
+      "primary_metric": "impressions per listing-day over each listing's first 28 days, pooled per arm",
+      "secondary_metrics": [
+        "page views per listing-day",
+        "sales"
+      ],
+      "win_rule": "12% wins only if its pooled impressions per listing-day is at least 1.5 times the 2% arm's. Products differ between arms, so a win is a lead, not a finding.",
+      "kill_condition": "Fewer than 3 listings in either arm by 2026-10-06: report NOT ENOUGH LISTINGS and name no winner.",
+      "listing_set": [],
+      "results": null
     }
   ],
 
+  "not_testable_note_2026_09_29": "The ad test ebay-ad-rate-new-singles-2026-09 is not a design test: eBay reports impressions and page views per listing, which is the metric it reads.",
   "not_testable": {
     "_note": "Surfaces where a test is IMPOSSIBLE rather than merely expensive. Recording these stops the same proposal coming back.",
     "ebay_hero_image": "eBay exposes NO per-image metrics. There is no impression or click data attributable to gallery position 0, so a hero-image test has no metric to read. The 2026-09-16 dive-nav hero test works around this by reading the LISTING's ad impressions and clicks, which is a different and much noisier quantity: it cannot separate the hero image from the title, the price or the season.",

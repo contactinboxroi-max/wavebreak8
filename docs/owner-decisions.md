@@ -375,3 +375,14 @@ on file, the listing's first photo, 60 minutes apart, 3 a day, Meta's quota, the
 each post is reported after it goes out. No end date; review on 2026-11-15 as before.
 `COMMENT_REPLY` stays ask. Told with it: Instagram posts cannot be deleted through the API, and
 nothing posts after 2026-10-05 until a session writes the next batch.
+**2026-09-29, later: AN AD-RATE TEST ON NEW PRODUCTS (owner "yes, test ads on tomorrow's
+cards"; "No to idea 2").** Asked what gets past the bottleneck (1,451 impressions and 49 page views
+across 29 listings in 28 days, 0 sales), the owner turned down cutting prices to break even and
+chose to test the ad rate. Shown first: the 12% vs 25% kit test found no clear lift, and the new
+singles at mostly 2% drew about 4 times the impressions per day of the kits at 12%. **The rule**
+(`docs/feedback-batch.md` step 3, `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`):
+for cards proposed 2026-09-30 to 2026-10-06, a pass that still makes $1.00 at 12% for the
+highest-tax buyer is in the test, and in-test cards alternate 12%, 2%, 12%; the rest go at 2%. The
+ad is set at publish and never changed inside a listing's first 28 days, so the 28-day life-cycle
+rule holds. Live listings are not touched. Each card still needs the owner's yes. Read 2026-11-04.
+The owner also said: keep adding products through the daily search, from tomorrow's scan.
