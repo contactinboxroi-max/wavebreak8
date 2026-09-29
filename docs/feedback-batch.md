@@ -15,9 +15,10 @@ Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`)
 **`scout.py` runs steps 2 to 4 as code** (built 2026-09-28, owner "build it"; its docstring has
 the method). `python scout.py daily --log` reads eBay's best-seller list (since 2026-09-29, owner
 yes: the unbranded listings selling 2 or more a month in `product data/demand_scan_*.json`, car,
-home, and nail and beauty first), then a candidate file given with `--candidates`, until the day's
-target. When the list is used up it says so: run `python demand_scan.py --new` once, then
-`python scout.py daily --log` again. It adds one rule
+home, and nail and beauty first), then a candidate file given with `--candidates`, until 5
+survivors are exact photo matches or eBay's reads run low. The day's 40 is a minimum, never a stop
+(owner, 2026-09-29). When the list is used up it says so: run `python demand_scan.py --new` once,
+then `python scout.py daily --log` again. It adds one rule
 the owner set that day: **an eBay listing with fewer than 2 sales in the last 30 days is skipped
 before any supplier work, and a skip is never counted toward the target.** Every check below is in
 it; a product whose option clears them all is only a SURVIVOR. Claude opens its sheet

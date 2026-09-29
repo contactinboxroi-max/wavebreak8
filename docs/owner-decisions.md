@@ -356,3 +356,9 @@ can still be live or waiting. (2) `scout.py daily` stops at the day's target, or
 that are exact photo matches; a look-alike survivor no longer stops the run. On 2026-09-29, 10 of
 11 look-alike survivors failed Claude's photo check, and stopping at 5 of them ended two runs
 after 18 and 9 reads.
+**2026-09-29, later: 40 IS A MINIMUM, NOT A STOP (owner "Yes").** The owner asked why the search
+stopped after 40. Claude had made the charter's daily minimum the run's end as well. `scout.py
+daily` now stops only at 5 survivors that are exact photo matches, at eBay's read reserve, or when
+the list is used up. Shown: 3 of 105 checked passed that day, so 40 checks found about 1 card of
+the 5 allowed; 2,830 of eBay's 5,000 daily reads and 118 unchecked list rows were left. The charter
+is unchanged: 40 stays the minimum the morning report checks.

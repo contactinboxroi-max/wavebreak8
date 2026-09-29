@@ -54,7 +54,7 @@ has nothing to do here; copy and money never go to it anyway.
     python scout.py item 800601014252 [--log]      # one eBay listing (12 digits) or AE item
     python scout.py shops [--per 20] [--log]       # group B
     python scout.py feed us [--limit 20] [--log]   # group A (us) or C (top), one page
-    python scout.py daily [--candidates FILE] [--log]   # A, then B, then C, to the day's target
+    python scout.py daily [--candidates FILE] [--log]   # the list, then FILE, to 5 photo matches
                                                    # any read: --workers N products side by side (default 3)
     python scout.py watch                          # near misses, one read each
     python scout.py confirm <key> --title "..." [--pick N] [--price P] [--ad 0.02]
@@ -1267,15 +1267,14 @@ def main():
         sources = [("C", demand_items())]
         if a.candidates:
             sources.append(("C", load_candidates(a.candidates)))
-    goal = next(g for g in charter.goals() if (g.get("work") or {}).get("checked_per_day"))
-    target, cap = goal["work"]["checked_per_day"], charter.limit("new_listings_per_day")
-    n = lambda v: sum(1 for o in list(run.rows) if o["verdict"] == v)
-    # Stop at the day's target, or at `cap` survivors that are exact photo matches. A look-alike
-    # survivor still counts toward the target but no longer stops the run: on 2026-09-29, 10 of 11
-    # look-alikes failed Claude's eye, and stopping at 5 of them ended runs after 9 and 18 reads.
+    cap = charter.limit("new_listings_per_day")
+    # Stop at `cap` survivors that are exact photo matches, at eBay's read reserve (Quota) or when
+    # the list is used up. The day's 40 is a minimum, never a stop (owner, 2026-09-29): at 3 passes
+    # in 105, 40 checks found about 1 card of the 5 allowed. A look-alike survivor never stops a
+    # run: on 2026-09-29, 10 of 11 failed Claude's eye, and stopping at 5 ended runs after 9 and 18.
     matched = lambda: sum(1 for o in list(run.rows)
                           if o["verdict"] == "SURVIVOR" and o["reason"].startswith("photo-matched"))
-    enough = lambda: a.cmd == "daily" and (n("FAIL") + n("SURVIVOR") >= target or matched() >= cap)
+    enough = lambda: a.cmd == "daily" and matched() >= cap
     futs, pending, stopped = [], set(), False
     # Products side by side: while one waits on eBay or photos, another uses the AliExpress turn.
     with cf.ThreadPoolExecutor(a.workers) as ex:
@@ -1300,7 +1299,7 @@ def main():
     run.summary()
     if a.cmd == "daily" and not stopped and not enough():
         rescanned = [p for p in DATA.glob("demand_scan_*.json") if p.name not in READ_BY_HAND]
-        print("\nTHE eBay BEST-SELLER LIST IS USED UP before the day's target. "
+        print("\nTHE eBay BEST-SELLER LIST IS USED UP. "
               + ("The new categories are read too: tell the owner, and propose where to look next."
                  if rescanned else "Run `python demand_scan.py --new` once (the categories added "
                  "2026-09-29), then `python scout.py daily --log` again."))
