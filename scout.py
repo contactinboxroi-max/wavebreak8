@@ -97,7 +97,9 @@ ANCHORS = 2          # distinct fast products followed per lane
 COPIES = 16          # same-photo copies read for sold count, cheapest first. 8 missed the burr
                      # set's $9.75 seller on a first read (15 copies at $9.65 to $14.90), 2026-09-28
 AE_READ = 6          # supplier products read per fast product
-FREIGHT_READS = 3    # options per supplier product whose freight is read
+FREIGHT_READS = 3    # options per supplier product whose freight is read as it is judged
+FREIGHT_MORE = 8     # further freight reads per product, best option first, to fill the eye sheet
+OWN_CHECKS = 8       # own-photo checks per product, to fill the eye sheet
 PROMO_AD = 0.12
 QUOTA_FLOOR = 80     # eBay reads kept back: one product costs about 40 to 60
 FEEDS = {"us": "AEB_US Local Items", "top": "AEB_Topseller_PriceRange0~20$"}
@@ -343,9 +345,15 @@ _AE, _FREIGHT = {}, {}
 
 
 def freight(pid, sku):
-    """aliexpress_api.freight, read once per option per run."""
+    """aliexpress_api.freight, read once per option per run. A 506 (DELIVERY_SERVICE_EXCEPTION) is
+    AliExpress failing, not the option, so it is read once more (2026-09-29: the splash guard's 506
+    read clean an hour later)."""
     if (pid, sku) not in _FREIGHT:
-        _FREIGHT[pid, sku] = A.freight(pid, sku, ae_tok())
+        got = A.freight(pid, sku, ae_tok())
+        if got[1] and str(got[1]).startswith("506"):
+            time.sleep(2)
+            got = A.freight(pid, sku, ae_tok())
+        _FREIGHT[pid, sku] = got
     return _FREIGHT[pid, sku]
 
 
@@ -475,10 +483,7 @@ def judge(prod, price, evidence, anchor_fps, prod_dist):
         rows.append(row)
     todo = sorted((r for r in rows if {f[0] for f in r["fails"]} <= {"stock"}),
                   key=lambda r: (r["photo"] != "photo-matched", r["price"]))
-    for i, r in enumerate(todo):
-        if i >= FREIGHT_READS:
-            r["fails"].append(["freight", "freight not read (more than 3 options cleared the rest)"])
-            continue
+    for r in todo[:FREIGHT_READS]:      # the rest are read in decide(), best first, if they rise
         add_freight(r)
     return rows
 
@@ -669,19 +674,28 @@ def decide(out, t0):
             reprice(r, low["price"], compact([x for x in low["sellers"] if x.get("fast")]),
                     charter.limit("new_product_min_net_usd"))
     opts = sorted(merged.values(), key=rank)
-    # Own-photo check until the 3 best survivors (the eye sheet) have all had it, at most 8 reads:
-    # a cap of the first 3 let a 4th pass unchecked on 2026-09-29 (hooks, $0.78 at its own $7.49).
-    for _ in range(8):
+    # Until the 3 best survivors (the eye sheet) have all had a freight read and, if they only look
+    # alike, their own-photo check. Freight first: one AliExpress call against several eBay ones.
+    # A cap of the first 3 let a 4th pass unchecked on 2026-09-29 (hooks, $0.78 at its own $7.49),
+    # and a freight cap of 3 failed the ice tray unread when those 3 failed their freight.
+    reads = checks = 0
+    while True:
         top = [r for r in sorted(opts, key=rank) if not r["fails"]][:3]
-        todo = [r for r in top if r["photo"] == "look-alike" and "ownPhoto" not in r]
-        if not todo:
+        unread = [r for r in top if "cost" not in r]
+        own = [r for r in top if r["photo"] == "look-alike" and "ownPhoto" not in r]
+        if unread and reads < FREIGHT_MORE:
+            add_freight(unread[0])
+            reads += 1
+        elif own and checks < OWN_CHECKS:
+            own_photo(own[0])
+            checks += 1
+        else:
             break
-        own_photo(todo[0])
-    for r in [r for r in opts if not r["fails"] and "cost" not in r][:FREIGHT_READS]:
-        add_freight(r)
     for r in opts:
         if not r["fails"] and "cost" not in r:
-            r["fails"].append(["freight", "freight not read (more than 3 options cleared the rest)"])
+            r["fails"].append(["freight", f"freight not read ({reads} options read first, the most "
+                                          f"read for one product)" if reads >= FREIGHT_MORE else
+                               "freight not read (3 options above it cleared)"])
     opts.sort(key=rank)
     best = opts[0]
     out.update(best=best, survivors=[r for r in opts if not r["fails"]][:3])
@@ -689,6 +703,9 @@ def decide(out, t0):
         f["options"] = f.get("options", [])[:12]
     if not best["fails"]:
         return done(out, t0, "SURVIVOR", f"{best['photo']}: every check cleared; Claude's eye next")
+    if all(f[0] == "freight" and "(506" in f[1] for f in best["fails"]):
+        return done(out, t0, "NOT EVALUATED", "AliExpress could not quote the closest option's freight "
+                                              "(506, read twice); it cleared every other check")
     why = "; ".join(f[1] for f in best["fails"])
     if best["photo"] == "look-alike":
         why += "; it only looks like the listings (not photo-matched)"
@@ -1093,6 +1110,36 @@ def selftest():
             {"price": 19.99, "sellers": [], "options": looks}]), time.time())
     want("the 3 options on the eye sheet all had their own-photo check",
          [r["sku"] for r in o["survivors"]] == ["2", "3", "4"] and seen_own == ["0", "1", "2", "3", "4"])
+    # The ice tray, 2026-09-29: the 3 cheapest options failed their freight and a 4th that
+    # cleared everything else was failed unread. It is read now, best first.
+    _FREIGHT.clear()
+    four = [dict(opt("look-alike", 19.99, [], 9 - i), sku=str(i), price=3.0, stock=50, ownPhoto={}) for i in range(4)]
+    for r in four:
+        r.pop("cost", None)
+    with um.patch.object(A, "freight", side_effect=lambda pid, sku, tok: (
+            [{**opts[0], "max_delivery_days": 40 if sku in "012" else 11}], None)):
+        o = decide(dict(key="i", name="ice tray", group="C", followed=[
+            {"price": 19.99, "sellers": [], "options": four}]), time.time())
+    want("an option is not failed unread when the options above it fail their freight",
+         o["verdict"] == "SURVIVOR" and o["best"]["sku"] == "3" and o["best"]["cost"] == 4.99)
+    # The splash guard, 2026-09-29: a 506 is AliExpress failing. It is read again, and if it
+    # fails twice on the closest option the product is not evaluated, never failed.
+    _FREIGHT.clear()
+    calls = []
+    def flaky(pid, sku, tok):
+        calls.append(sku)
+        return ([], "506: DELIVERY_SERVICE_EXCEPTION") if len(calls) == 1 else (opts, None)
+    with um.patch.object(A, "freight", side_effect=flaky), um.patch.object(time, "sleep"):
+        o = decide(dict(key="g", name="guard", group="C", followed=[
+            {"price": 19.99, "sellers": [], "options": [dict(bare, photo="photo-matched", fails=[], nets=dict(bare["nets"]))]}]), time.time())
+    want("a 506 freight error is read once more", o["verdict"] == "SURVIVOR" and len(calls) == 2)
+    _FREIGHT.clear()
+    with um.patch.object(A, "freight", return_value=([], "506: DELIVERY_SERVICE_EXCEPTION")), \
+            um.patch.object(time, "sleep"):
+        o = decide(dict(key="g2", name="guard", group="C", followed=[
+            {"price": 19.99, "sellers": [], "options": [dict(bare, photo="photo-matched", fails=[], nets=dict(bare["nets"]))]}]), time.time())
+    want("a product whose closest option only fails a 506 twice is not evaluated, not failed",
+         o["verdict"] == "NOT EVALUATED")
     # Pack size: stated on both sides, the smaller option fails; unstated, the eye decides.
     want("counts read from titles and options", [count(t) for t in (
         "12 Pack Stainless Steel Chip Clips", "1PC", "Silver", "pack of 2 dispensers", "300Pcs Car Fuse",
