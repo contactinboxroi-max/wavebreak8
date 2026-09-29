@@ -1,0 +1,104 @@
+{
+  "_note": "Started 2026-09-29 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "car-circuit-relay-tester-black",
+  "status": "live",
+  "ebay": {
+    "sku": "CIRCUIT-RELAY-TESTER-BLACK",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "158362742748",
+    "offerId": "285158881011",
+    "categoryId": "126406",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "2 in 1 Automotive Circuit Tester and Relay Tester 12V 24V LED Indicator Black",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>2 in 1 Automotive Circuit and Relay Tester, Black</h2><p>A hand-held tester for 12 V and 24 V vehicle circuits and relays. Clip the leads to the vehicle battery, then touch the probe to a wire or terminal: a red light shows positive, a green light shows negative or ground. It also has a relay test for standard 4 pin and 5 pin automotive relays.</p><ul><li>In the pack: 1 tester with the leads shown in the first photo</li><li>For 12 V and 24 V vehicles, such as cars, vans and trucks</li><li>Digital display, red and green indicator lights and an LED work light</li><li>Color: black</li></ul><p>For DC vehicle circuits only. Never connect it to household AC power. Connect red to positive and black to negative.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Relay & Circuit Tester"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "gallery": [
+      {
+        "file": "kit images/circuit_relay_tester_hero.png",
+        "slug": "circuit-tester-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/mL0AAeSw8zNqu8cE/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/circuit_relay_tester_value.png",
+        "slug": "circuit-tester-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/dfoAAeSwSaZqu8cF/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "39.42",
+    "promotedPct": 0.02,
+    "costBeforeTax": 25.91,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "power probe",
+      "ac/dc",
+      "ac voltage",
+      "all vehicles",
+      "professional",
+      "accurate",
+      "accuracy",
+      "waterproof",
+      "moisture-proof",
+      "shock-resistant",
+      "durable",
+      "premium",
+      "high quality",
+      "diagnose all"
+    ],
+    "required": [
+      "in the pack: 1 tester",
+      "never connect it to household ac power",
+      "for dc vehicle circuits only"
+    ],
+    "negated": [],
+    "why": "'Power Probe' is a brand the selling listings use as a keyword; the supplier's first gallery image claims AC/DC voltage test while its own safety notes say DC 3.5 to 36 V only; its spec field gives no rating, so only the title's 12V/24V, relay and circuit test and LED indicator, plus what its description images show (polarity lights, 4 and 5 pin relays), with the DC-only warning required",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "2 in 1 automotive circuit and relay tester, black",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812977783675.html",
+      "option": "black",
+      "cost": 23.92,
+      "isChoice": true,
+      "note": "Shop Q-YN Store (store 1103529986), item described 4.6 of 5, shipping 4.7. Choice item. Option black, sku 12000060380817423, $23.92 (a sale price; list $50.90), stock 190, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-29. The item has 49 sales and 0 reviews."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $23.92 clears the $10 US free-ship threshold, but the freight read for this option gave $1.99, so the cost keeps the $1.99 (the higher figure). Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "evidence": {
+    "card": "b496bb70",
+    "research": "product data/batch_log.md (2026-09-29, ebay-336760071597)",
+    "summary": "Single product from the daily feedback batch, card b496bb70 (owner: 'yes 1 to 3'). A 2 in 1 automotive circuit and relay tester, black, category 126406 Electrical Testers, as the photo-matched seller deano6942 336760071597 lists it (12 sold in 35 days at $39.42, blue, red and black). Found by scout.py on 2026-09-29 from eBay's best-seller list."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}
