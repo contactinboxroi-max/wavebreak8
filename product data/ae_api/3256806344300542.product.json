@@ -1,0 +1,190 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#Silver",
+      "offer_sale_price": "2.82",
+      "sku_id": "12000037547572778",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.75",
+      "offer_bulk_sale_price": "2.82",
+      "sku_available_stock": 10,
+      "id": "14:200006151#Silver",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S69c3737538e44926ab3ab02b7df968f3D.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Silver",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8d92fefc254640248b07aad1c0462ce9b.jpg",
+       "ali_member_id": 2673818214,
+       "media_id": 1100056554261,
+       "media_url": "https://video.aliexpress-media.com/play/1100056554261.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sa655858de2fd4c1ba9d9c7e01ce94ad1M.jpg;https://ae01.alicdn.com/kf/Sc1c27a587a14439e950a0de88bc30e9e9.jpg;https://ae01.alicdn.com/kf/S155652ce1ee3432e9ba8ba102fe805bfQ.jpg;https://ae01.alicdn.com/kf/Sc3a875eb969240a5a58ab7a1c192de16c.jpg;https://ae01.alicdn.com/kf/S92818805a48840538f459045e552f92fl.jpg;https://ae01.alicdn.com/kf/S69c3737538e44926ab3ab02b7df968f3D.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 2,
+    "package_length": 21,
+    "gross_weight": "0.046",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006530615294,
+    "sub_product_id": "{\"US\":3256806344300542}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Material: Stainless Steel\u00a0\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size(Weight): 19*6cm(50g)\u00a0\u00a0\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable: Corn\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package: 1 x Corn Stripper\u00a0\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Warm Tips:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Due to the light and monitors effect, colors may have lightly difference.\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Please allow slightly size errors due to manual measurement. Thank you for your understand!\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. \u00a0 1cm=0.39inch.\\n     \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb9d970402be46489c8c3c76b4e44aeaI.jpg\",\"style\":{\"width\":790,\"height\":1450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8cc90aaab7148f4bd22326edddd0560u.jpg\",\"style\":{\"width\":790,\"height\":1450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9b9bce301a58448e8389d365c410e1e01.jpg\",\"style\":{\"width\":790,\"height\":1667}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sba216ebb6e9e4f4ebd7403a80017365fU.jpg\",\"style\":{\"width\":790,\"height\":802}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7def82fdc50464f98f30d1f054a8e848.jpg\",\"style\":{\"width\":790,\"height\":617}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S63f67f9e81114a029056bc27468b45b2c.jpg\",\"style\":{\"width\":790,\"height\":1450}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sde0ccf8e5f0442508f52e80999fff5687.jpg\",\"style\":{\"width\":790,\"height\":1491}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S298dbadf4f5d47378a2eda5ddd8f3049O.jpg\",\"style\":{\"width\":790,\"height\":1151}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf437a01e58c2463a9bc74798778f89a4z.jpg\",\"style\":{\"width\":790,\"height\":1409}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb87f7783455e4beaba34a93434740146G.jpg\",\"style\":{\"width\":790,\"height\":826}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd2ebfcc6d5854813a2611a37f1c04b67i.jpg\",\"style\":{\"width\":790,\"height\":790}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4378e33cd8084bf1960184bf3f6d9db91.jpg\",\"style\":{\"width\":790,\"height\":790}}}]}",
+    "subject": "Stainless Steel Corn Stripper Corns Threshing Corn Thresher Stripper Peeler Corn Kerneler Peeler Fruit Vegetable Kitchen Gadgets",
+    "evaluation_count": "111",
+    "sales_count": "130",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003249,
+    "product_id": 3256806344300542,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Material: Stainless Steel</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Size(Weight): 19*6cm(50g)</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Suitable: Corn</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Package: 1 x Corn Stripper</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Warm Tips:</p><div><br/></div></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1.Due to the light and monitors effect, colors may have lightly difference.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">2.Please allow slightly size errors due to manual measurement. Thank you for your understand!</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">3. \u00a0 1cm=0.39inch.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb9d970402be46489c8c3c76b4e44aeaI.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8cc90aaab7148f4bd22326edddd0560u.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9b9bce301a58448e8389d365c410e1e01.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sba216ebb6e9e4f4ebd7403a80017365fU.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7def82fdc50464f98f30d1f054a8e848.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S63f67f9e81114a029056bc27468b45b2c.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sde0ccf8e5f0442508f52e80999fff5687.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S298dbadf4f5d47378a2eda5ddd8f3049O.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf437a01e58c2463a9bc74798778f89a4z.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb87f7783455e4beaba34a93434740146G.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd2ebfcc6d5854813a2611a37f1c04b67i.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4378e33cd8084bf1960184bf3f6d9db91.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 22178175919,
+      "attr_name": "Brand Name",
+      "attr_value": "QIEYUE"
+     },
+     {
+      "attr_name_id": 418,
+      "attr_value_id": 206,
+      "attr_name": "Blade Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 100004828,
+      "attr_value_id": 100007207,
+      "attr_name": "Fruit & Vegetable Tools Type",
+      "attr_value": "Pineapple Slicers"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007150,
+      "attr_name": "Type",
+      "attr_value": "Fruit & Vegetable Tools"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007065,
+      "attr_name": "Certification",
+      "attr_value": "CE / EU"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007066,
+      "attr_name": "Certification",
+      "attr_value": "CIQ"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007068,
+      "attr_name": "Certification",
+      "attr_value": "EEC"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007064,
+      "attr_name": "Certification",
+      "attr_value": "LFGB"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007067,
+      "attr_name": "Certification",
+      "attr_value": "SGS"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 747,
+      "attr_name": "Material",
+      "attr_value": "Ceramic"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Stainless Steel Corn Stripper"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102788839,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "XCQIEYUE Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21410da317906675393423105",
+  "_trace_id_": "2151fd2c17906675393421132e0f6c"
+ }
+}

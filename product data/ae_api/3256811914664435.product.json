@@ -1,0 +1,170 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#green and orange",
+      "offer_sale_price": "21.41",
+      "sku_id": "12000057514559669",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.81",
+      "offer_bulk_sale_price": "21.41",
+      "sku_available_stock": 99,
+      "id": "14:173#green and orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sab2fea5af8564b038c5f26ebef420043t.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "green and orange",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#orange",
+      "offer_sale_price": "21.35",
+      "sku_id": "12000057514559668",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.71",
+      "offer_bulk_sale_price": "21.35",
+      "sku_available_stock": 99,
+      "id": "14:10#orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf4556020cc384326a285f53e79968eb6m.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "orange",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853#green",
+      "offer_sale_price": "21.19",
+      "sku_id": "12000057514559667",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.39",
+      "offer_bulk_sale_price": "21.19",
+      "sku_available_stock": 97,
+      "id": "14:350853#green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S48616bbd0eea4aa1bd9ac8104e32fff2h.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "green",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sb77e5342bb0142d1b26c0950d425eb41u.png;https://ae01.alicdn.com/kf/Sf4556020cc384326a285f53e79968eb6m.jpg;https://ae01.alicdn.com/kf/S157802a55c54458a9610e743efa3d0bcW.jpg;https://ae01.alicdn.com/kf/S3352e339935b4922872e7b478e0c65day.jpg;https://ae01.alicdn.com/kf/S6b71bc6afabf456f838600996cdeac41S.png;https://ae01.alicdn.com/kf/S5d6ab09eec864b64a1571aa14562946aA.png"
+   },
+   "package_info_dto": {
+    "package_width": 23,
+    "package_height": 7,
+    "package_length": 24,
+    "gross_weight": "0.423",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012100979187,
+    "sub_product_id": "{\"US\":3256811914664435}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Engineered for speed and convenience, this emergency tent requires no extra tools or complicated assembly\u2014you can fully deploy it in just 60 seconds to create a stable shelter, perfect for sudden storms or unexpected overnight stops during day hikes. The entire kit compresses down into a tiny, drawstring storage bag that takes up minimal space in your backpack, so you can carry it with you on every desert adventure or short trip without hassle. Built with reinforced seams and wind-resistant materials, the tent stays firmly anchored even in strong desert winds, and the waterproof bivvy provides an extra layer of protection against sand, moisture, and cold.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6b71bc6afabf456f838600996cdeac41S.png\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb77e5342bb0142d1b26c0950d425eb41u.png\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3352e339935b4922872e7b478e0c65day.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S157802a55c54458a9610e743efa3d0bcW.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5d6ab09eec864b64a1571aa14562946aA.png\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "Compact Emergency Thermal Tent & Bivvy Bag \u2013 Quick-Deploy Survival Gear for Desert Adventures and Day Hikes",
+    "evaluation_count": "0",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200016142,
+    "product_id": 3256811914664435,
+    "detail": "<p>Engineered for speed and convenience, this emergency tent requires no extra tools or complicated assembly\u2014you can fully deploy it in just 60 seconds to create a stable shelter, perfect for sudden storms or unexpected overnight stops during day hikes. The entire kit compresses down into a tiny, drawstring storage bag that takes up minimal space in your backpack, so you can carry it with you on every desert adventure or short trip without hassle. Built with reinforced seams and wind-resistant materials, the tent stays firmly anchored even in strong desert winds, and the waterproof bivvy provides an extra layer of protection against sand, moisture, and cold.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6b71bc6afabf456f838600996cdeac41S.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb77e5342bb0142d1b26c0950d425eb41u.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3352e339935b4922872e7b478e0c65day.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S157802a55c54458a9610e743efa3d0bcW.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5d6ab09eec864b64a1571aa14562946aA.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 201522811,
+      "attr_name": "Type",
+      "attr_value": "Emergency Blankets"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electronic",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 437,
+      "attr_name": "Material",
+      "attr_value": "PE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104758302,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "NUERNEW Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17906674357953813",
+  "_trace_id_": "2151fca717906674357936822e0cdb"
+ }
+}

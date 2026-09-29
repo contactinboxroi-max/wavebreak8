@@ -1,0 +1,151 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#1Pc Black",
+      "offer_sale_price": "5.70",
+      "sku_id": "12000060637558866",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.01",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.70",
+      "sku_available_stock": 100,
+      "id": "14:10#1Pc Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S5cd3778083cf419db952b7367cfb9180E.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1Pc Black",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#1Pc Orange",
+      "offer_sale_price": "3.34",
+      "sku_id": "12000060637558865",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.13",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.34",
+      "sku_available_stock": 99,
+      "id": "14:29#1Pc Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S4fcfe01a8f9a4c9da1450943dc2351cdN.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1Pc Orange",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5baf8789517c48eaaa875fbfe5e6e0e9F.jpeg;https://ae01.alicdn.com/kf/S6be32c4cc10e41e9bdd07afa193a70aa4.jpeg;https://ae01.alicdn.com/kf/Sa70716e209704a998c804c6b746d452da.jpeg;https://ae01.alicdn.com/kf/S5211459762b94665922b6ec0928d0131R.jpeg;https://ae01.alicdn.com/kf/S1aac837a47834d57bc9e1bd8ea33172a4.jpg;https://ae01.alicdn.com/kf/Se569d02e8f3f48f2bf54bfd57160669cW.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 5,
+    "package_length": 20,
+    "gross_weight": "0.19",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013240416791,
+    "sub_product_id": "{\"US\":3256813054102039}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5baf8789517c48eaaa875fbfe5e6e0e9F.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4fcfe01a8f9a4c9da1450943dc2351cdN.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa70716e209704a998c804c6b746d452da.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5211459762b94665922b6ec0928d0131R.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1aac837a47834d57bc9e1bd8ea33172a4.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se403d4f44cb74924bbd119f2a171120eI.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S915f158957b44b99b1831fa42f15b907z.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6be32c4cc10e41e9bdd07afa193a70aa4.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37616eaf873c49f587bdc473f0242e56F.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se569d02e8f3f48f2bf54bfd57160669cW.jpeg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Multi Gear Adjustable High-Pressure Spray Gun Head, universal Thread for Gardening, Agriculture Watering, and Car Washing",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001817,
+    "product_id": 3256813054102039,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5baf8789517c48eaaa875fbfe5e6e0e9F.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4fcfe01a8f9a4c9da1450943dc2351cdN.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa70716e209704a998c804c6b746d452da.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5211459762b94665922b6ec0928d0131R.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1aac837a47834d57bc9e1bd8ea33172a4.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se403d4f44cb74924bbd119f2a171120eI.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S915f158957b44b99b1831fa42f15b907z.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6be32c4cc10e41e9bdd07afa193a70aa4.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37616eaf873c49f587bdc473f0242e56F.jpeg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se569d02e8f3f48f2bf54bfd57160669cW.jpeg\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 20690,
+      "attr_value_id": 366038,
+      "attr_name": "Garden Water Gun Type",
+      "attr_value": "Sprayers"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 1983477219,
+      "attr_name": "Use",
+      "attr_value": "Garden shovel"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 366061,
+      "attr_name": "Type",
+      "attr_value": "Garden Water Guns"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104673100,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1104671141 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317906672877461890",
+  "_trace_id_": "21013cc617906672877448628e0fa7"
+ }
+}

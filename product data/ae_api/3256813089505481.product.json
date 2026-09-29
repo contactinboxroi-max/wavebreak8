@@ -1,0 +1,155 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#Blue",
+      "offer_sale_price": "3.57",
+      "sku_id": "12000060725280817",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.82",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.57",
+      "sku_available_stock": 9999,
+      "id": "14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Seb65298f88cf46e3b86b6e5c31b32d61q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#White",
+      "offer_sale_price": "3.57",
+      "sku_id": "12000060725280816",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.82",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.57",
+      "sku_available_stock": 10000,
+      "id": "14:193#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa659874564104974bf69d83c4ac8e94fm.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771#Black",
+      "offer_sale_price": "3.57",
+      "sku_id": "12000060725280815",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.82",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.57",
+      "sku_available_stock": 10000,
+      "id": "14:771#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa3fa589a5232429db09d028d334c72ddz.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9b9b84833c3b408fbfd92a74a2bcd748b.jpg;https://ae01.alicdn.com/kf/S002949e22d0e4ddbbbed57ca25bd7672L.jpg;https://ae01.alicdn.com/kf/S8b0b991741274f9496d6815d2b723a42C.jpg;https://ae01.alicdn.com/kf/S689df1e0ebad40e498a6c70c0611aac96.jpg;https://ae01.alicdn.com/kf/S20064db5cc794cd3beb48aef40812cd3W.jpg;https://ae01.alicdn.com/kf/S9d32211e67df45b987e4f51f558f158di.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 5,
+    "package_length": 15,
+    "gross_weight": "0.045",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013275820233,
+    "sub_product_id": "{\"US\":3256813089505481}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seec67d4508404ef5b77816cdd393de89L.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6eba3ab9f66144e393c04bd206470cc3f.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S019a9cf20a5e4c6cb8f327d08f0abe2eA.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S459b0271fc244458ae36f43c01b9de80L.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9084131b782642778bc85610ae194b5aX.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc9037bf0d257410dbc2f2f70f566afdbM.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdec39e0b1b244c458a5f1e431ea3903aZ.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "Digital Car Tyre Thickness Gauges Depth Meter For Safe Auto Tyre Tread Monitoring Tyre Wear Detection Measure Caliper Instrument",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201357657,
+    "product_id": 3256813089505481,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seec67d4508404ef5b77816cdd393de89L.jpg\" style=\"width:800px;\" data-src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1185293ee2234d1c948e0b5a03f3d9b7L.jpg\"></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6eba3ab9f66144e393c04bd206470cc3f.jpg\" style=\"width:800px;\" data-src=\"https://ae-pic-a1.aliexpress-media.com/kf/S54c0313c528a40ddb358b4c6499b44b2s.jpg\"></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S019a9cf20a5e4c6cb8f327d08f0abe2eA.jpg\" style=\"width:800px;\" data-src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc483652352d74d0e85551635e2d0d09dJ.jpg\"></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S459b0271fc244458ae36f43c01b9de80L.jpg\" style=\"width:800px;\" data-src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd541d282e5764fef8a2851400879795cq.jpg\"></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9084131b782642778bc85610ae194b5aX.jpg\" style=\"width:800px;\" data-src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8f618b7b21024e40a121965ee736de00Z.jpg\"></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc9037bf0d257410dbc2f2f70f566afdbM.jpg\" style=\"width:800px;\" data-src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se1ad4d47185943bab9a3069f644b4f7dx.jpg\"></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdec39e0b1b244c458a5f1e431ea3903aZ.jpg\" style=\"width:800px;\" data-src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scd00e24cb3944e8b8d62c498aaba9aefv.jpg\"></p></div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105846003,
+    "store_name": "Shop1105842021 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17906668751932973",
+  "_trace_id_": "2140d36117906668751926975e0e9e"
+ }
+}

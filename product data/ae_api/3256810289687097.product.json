@@ -1,0 +1,177 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175",
+      "offer_sale_price": "4.87",
+      "sku_id": "12000052536655155",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.94",
+      "offer_bulk_sale_price": "4.87",
+      "sku_available_stock": 1972,
+      "id": "14:175",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S0bd34f868cb143b385caae6e0c28157aS.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sf0996fab93524573840f554b3d95df6dg.jpg;https://ae01.alicdn.com/kf/S03d2bbc4561047dcb725bd32135c64e9c.jpg;https://ae01.alicdn.com/kf/Se2c0c7795f804edc95e93505c2370daau.jpg;https://ae01.alicdn.com/kf/S9490aecf500a441695dd776b8484a51cO.jpg;https://ae01.alicdn.com/kf/Sa12b9cae7b0d492da825381544ff2416x.jpg;https://ae01.alicdn.com/kf/Sa8d9d7e34fec4670883d61aa2455dcbe4.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 5,
+    "package_length": 33,
+    "gross_weight": "0.113",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010476001849,
+    "sub_product_id": "{\"US\":3256810289687097}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"3in1 Soil Moisture Sunlight PH Meter Soil Water Acidity Humidity Light PH Test Garden Plants Acidity Humidity PH Monitor Tester\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Features\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"3-in-1 Detection: Measures soil pH, moisture, and relative light\u2014one tool meets all gardening soil testing needs for potted plants, lawns, and vegetable gardens.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Intuitive Scale: Clear graded scales for quick result reading, no professional skills required, perfect for beginners and gardening enthusiasts.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Probe: 180mm corrosion-resistant probe easily penetrates soil, ensuring accurate and stable detection in different soil types.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Portable & Lightweight: 58g net weight with compact size, fits in gardening bags for on-site testing anytime, anywhere.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Battery-Free Design: Plug-and-play, no battery needed, low maintenance and long service life for hassle-free use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"How to Use\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Clean surface soil of leaves, roots, or other organic impurities that may interfere with results.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wipe probe tip with a cloth to remove dirt and debris.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Insert probe into soil at root-level depth, ensuring full contact with soil.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Read the value once the meter\u2019s indicator stabilizes.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Test 2-3 different spots in the same area and calculate the average for precise data.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wipe probe clean after use and store in a dry place.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Green\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"PH Range: 3.5-8 (3.5-7 Acidic, 7-8 Alkaline)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Moisture Range: 1-10 (1-3 Dry, 3-7 Normal, 7-10 Wet)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Relative Light: 0-2000LUX (0-200 Low, 200-500 Low+, 500-1000 Normal, 1000-2000 High)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * 3-in-1 Soil Test Meter\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9490aecf500a441695dd776b8484a51cO.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se2c0c7795f804edc95e93505c2370daau.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S451df5076dac411694983997f02421eba.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa12b9cae7b0d492da825381544ff2416x.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd9e00ee1ea6741d4ae69e594ac00ce4cp.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa8d9d7e34fec4670883d61aa2455dcbe4.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdb72baa586db4dbc9d1827faf7faf0d2R.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd0061539feea44389af6f8621a22763aY.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S67f42486701e43c8ac0caf3fd3efa7d6R.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S287e076334a54183bc594dd40f42adf6Y.jpg\",\"style\":{\"width\":1000,\"height\":748}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0c8f5073c9cf44bda4cf944758d28b59B.jpg\",\"style\":{\"width\":1000,\"height\":451}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc04e6021a2ff4349a11a4d44c889328fW.jpg\",\"style\":{\"width\":1000,\"height\":439}}}]}",
+    "subject": "3in1 Soil Moisture Sunlight PH Meter Soil Water Acidity Humidity Light PH Test Garden Plants Acidity Humidity PH Monitor Tester",
+    "evaluation_count": "16",
+    "sales_count": "19",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 15370105,
+    "product_id": 3256810289687097,
+    "detail": "<h1 style=\"text-align:center\" align=\"center\"><strong>3in1 Soil Moisture Sunlight PH Meter Soil Water Acidity Humidity Light PH Test Garden Plants Acidity Humidity PH Monitor Tester</strong></h1><h4 style=\"font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:16px;font-weight:600;letter-spacing:normal;line-height:24px;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px solid;margin:12px 0px 0px;margin-bottom:0px;margin-top:12px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"header-iWP5WJ auto-hide-last-sibling-br\" align=\"start\"><strong><span style=\"color:red;font-size:20px\">Features</span></strong></h4><ul style=\"font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px solid;margin:0px 0px 8px;margin-bottom:8px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 20px;padding-bottom:0px;padding-top:0px;padding-left:20px;padding-right:0px;list-style:none;box-sizing:border-box\" class=\"auto-hide-last-sibling-br\" align=\"start\"><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>3-in-1 Detection</strong></span>: Measures soil pH, moisture, and relative light\u2014one tool meets all gardening soil testing needs for potted plants, lawns, and vegetable gardens.</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>Intuitive Scale</strong></span>: Clear graded scales for quick result reading, no professional skills required, perfect for beginners and gardening enthusiasts.</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>Durable Probe</strong></span>: 180mm corrosion-resistant probe easily penetrates soil, ensuring accurate and stable detection in different soil types.</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>Portable &amp; Lightweight</strong></span>: 58g net weight with compact size, fits in gardening bags for on-site testing anytime, anywhere.</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>Battery-Free Design</strong></span>: Plug-and-play, no battery needed, low maintenance and long service life for hassle-free use.</p></li></ul><h4 style=\"font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:16px;font-weight:600;letter-spacing:normal;line-height:24px;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px solid;margin:12px 0px 0px;margin-bottom:0px;margin-top:12px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"header-iWP5WJ auto-hide-last-sibling-br\" align=\"start\"><span style=\"background-color:rgb(252, 220, 0);color:red;font-size:20px\"><strong>How to Use</strong></span></h4><ol style=\"font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px solid;margin:0px 0px 8px;margin-bottom:8px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 24px;padding-bottom:0px;padding-top:0px;padding-left:24px;padding-right:0px;list-style:none;box-sizing:border-box\" class=\"auto-hide-last-sibling-br\" align=\"start\"><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>Clean surface soil of leaves, roots, or other organic impurities that may interfere with results.</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>Wipe probe tip with a cloth to remove dirt and debris.</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>Insert probe into soil at root-level depth, ensuring full contact with soil.</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>Read the value once the meter\u2019s indicator stabilizes.</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>Test 2-3 different spots in the same area and calculate the average for precise data.</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>Wipe probe clean after use and store in a dry place.</p></li></ol><h4 style=\"font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:16px;font-weight:600;letter-spacing:normal;line-height:24px;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px solid;margin:12px 0px 0px;margin-bottom:0px;margin-top:12px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"header-iWP5WJ auto-hide-last-sibling-br\" align=\"start\"><strong><span style=\"color:red;font-size:20px\">Specifications</span></strong></h4><ul style=\"font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px solid;margin:0px 0px 8px;margin-bottom:8px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 20px;padding-bottom:0px;padding-top:0px;padding-left:20px;padding-right:0px;list-style:none;box-sizing:border-box\" class=\"auto-hide-last-sibling-br\" align=\"start\"><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>Color: Green</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>PH Range: 3.5-8 (3.5-7 Acidic, 7-8 Alkaline)</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>Moisture Range: 1-10 (1-3 Dry, 3-7 Normal, 7-10 Wet)</p></li><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>Relative Light: 0-2000LUX (0-200 Low, 200-500 Low+, 500-1000 Normal, 1000-2000 High)</p></li></ul><h4 style=\"font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:16px;font-weight:600;letter-spacing:normal;line-height:24px;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px solid;margin:12px 0px 0px;margin-bottom:0px;margin-top:12px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"header-iWP5WJ auto-hide-last-sibling-br\" align=\"start\"><strong><span style=\"color:red;font-size:20px\">Package Included</span></strong></h4><ul style=\"font-family:Inter, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px solid;margin:0px 0px 8px;margin-bottom:8px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px 0px 0px 20px;padding-bottom:0px;padding-top:0px;padding-left:20px;padding-right:0px;list-style:none;box-sizing:border-box\" class=\"auto-hide-last-sibling-br\" align=\"start\"><li style=\"font-size:16px;font-weight:400;line-height:24px;color:rgb(0, 0, 0);border:0px solid;margin:8px 0px;margin-bottom:8px;margin-top:8px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\"><p>1 * 3-in-1 Soil Test Meter</p></li></ul><p><img src=\"https://ae01.alicdn.com/kf/S9490aecf500a441695dd776b8484a51cO.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se2c0c7795f804edc95e93505c2370daau.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S451df5076dac411694983997f02421eba.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa12b9cae7b0d492da825381544ff2416x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd9e00ee1ea6741d4ae69e594ac00ce4cp.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa8d9d7e34fec4670883d61aa2455dcbe4.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sdb72baa586db4dbc9d1827faf7faf0d2R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd0061539feea44389af6f8621a22763aY.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S67f42486701e43c8ac0caf3fd3efa7d6R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S287e076334a54183bc594dd40f42adf6Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0c8f5073c9cf44bda4cf944758d28b59B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc04e6021a2ff4349a11a4d44c889328fW.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 6864,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Woodworking"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "JBX01"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "3-in-1 Soil Test Meter"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "Three-Function Soil Detector"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "Soil PH/Moisture/Light Tester"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 4",
+      "attr_value": "Multi-Parameter Soil Gauge"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 5",
+      "attr_value": "Basic Soil Condition Tester"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 6",
+      "attr_value": "Garden Soil Test Meter (3-in-1)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 7",
+      "attr_value": "Indoor Potted Soil Humidity & Light Gauge"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 8",
+      "attr_value": "Outdoor Gardening Soil Multi-Tester"
+     },
+     {
+      "attr_name_id": 400086809,
+      "attr_value_id": 23399554847,
+      "attr_name": "Semi-finishedproduct",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103213230,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "3C Globel Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817906673132105699",
+  "_trace_id_": "2140d36117906673132096170e0d97"
+ }
+}

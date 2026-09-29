@@ -1,0 +1,162 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Silver;200007763:201336100",
+      "offer_sale_price": "5.03",
+      "sku_id": "12000052568534898",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000057402487645,
+      "sku_price": "10.48",
+      "offer_bulk_sale_price": "5.03",
+      "sku_available_stock": 6,
+      "id": "14:29#Silver;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S862c314b631842948985cd87a33d1357R.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Silver",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#Golden;200007763:201336100",
+      "offer_sale_price": "8.19",
+      "sku_id": "12000060727099333",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000058651120315,
+      "sku_price": "16.38",
+      "offer_bulk_sale_price": "8.19",
+      "sku_available_stock": 0,
+      "id": "14:366#Golden;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S099aaacb9537448f88d2634de41a46d3K.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Golden",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S58cc992a086e419e9407a6320a6d67bdS.png;https://ae01.alicdn.com/kf/S7556238928054a8f8abd5cb4553d6676p.jpg;https://ae01.alicdn.com/kf/S87b886cd94554cd0bc96de068212a7beo.jpg;https://ae01.alicdn.com/kf/Sda45840ef8ee4ece86e3ae3c04e8aad4J.jpg;https://ae01.alicdn.com/kf/Sc2dd04095a7745eda6953ece4026f6d7x.jpg;https://ae01.alicdn.com/kf/S862c314b631842948985cd87a33d1357R.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 4,
+    "package_length": 17,
+    "gross_weight": "0.143",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010487361367,
+    "sub_product_id": "{\"US\":3256810301046615}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S318af74231704011a5da78a1ddd588c6s.jpg\",\"style\":{\"width\":800,\"height\":1151}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S755689c5a97c4aaab175787913c785a6w.jpg\",\"style\":{\"width\":750,\"height\":1034}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb3f44e219ff6416a9ce849fb5bd01f47c.jpg\",\"style\":{\"width\":750,\"height\":1124}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa507c79932b045c0ac9d51da8bf789bch.jpg\",\"style\":{\"width\":750,\"height\":799}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1a7fda56aca1402ea2dfa0b8b37ee9acs.jpg\",\"style\":{\"width\":750,\"height\":949}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf45bd68765d144db9900fa8ca49de967K.jpg\",\"style\":{\"width\":750,\"height\":804}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6a4e1f30c5d141de93169444c25a8096T.jpg\",\"style\":{\"width\":750,\"height\":1110}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2617662fc8bb4b26a5d136a14a532142W.jpg\",\"style\":{\"width\":750,\"height\":885}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S74215f84640249db969d9d3eafffbbcae.jpg\",\"style\":{\"width\":750,\"height\":981}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa90feae492e54f33b6e52c722453aaff1.jpg\",\"style\":{\"width\":750,\"height\":1268}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3faed5097a9648f08da6afd0a27a3091F.jpg\",\"style\":{\"width\":750,\"height\":1090}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scd1d10ed3e114d3c8554c5404fcc7f71P.jpg\",\"style\":{\"width\":750,\"height\":1126}}}]}",
+    "subject": "High Pressure Water Spray Gun Metal Brass Nozzle Garden Hose Pipe Lawn Car Wash Sprayer Sprinkler Car Wash Tool Water Guns Xy002",
+    "evaluation_count": "1388",
+    "sales_count": "5000+",
+    "sl_related_product_id": 1005012056462343,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 100001817,
+    "product_id": 3256810301046615,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae01.alicdn.com/kf/S318af74231704011a5da78a1ddd588c6s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S755689c5a97c4aaab175787913c785a6w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb3f44e219ff6416a9ce849fb5bd01f47c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa507c79932b045c0ac9d51da8bf789bch.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1a7fda56aca1402ea2dfa0b8b37ee9acs.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf45bd68765d144db9900fa8ca49de967K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6a4e1f30c5d141de93169444c25a8096T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2617662fc8bb4b26a5d136a14a532142W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S74215f84640249db969d9d3eafffbbcae.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa90feae492e54f33b6e52c722453aaff1.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3faed5097a9648f08da6afd0a27a3091F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scd1d10ed3e114d3c8554c5404fcc7f71P.jpg\" slate-data-type=\"image\"/></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 20690,
+      "attr_value_id": 366036,
+      "attr_name": "Garden Water Gun Type",
+      "attr_value": "Lances"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 1983477219,
+      "attr_name": "Use",
+      "attr_value": "Garden shovel"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 366061,
+      "attr_name": "Type",
+      "attr_value": "Garden Water Guns"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517906673948135525",
+  "_trace_id_": "214114e317906673948123362e0db5"
+ }
+}

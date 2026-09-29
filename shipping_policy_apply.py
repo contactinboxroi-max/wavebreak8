@@ -43,7 +43,9 @@ EXPEDITED = "426049561022"
 
 # The latest delivery date buyers were SHOWN, in days from the order, read live 2026-09-25
 # (docs/delivery.md). Economy is never picked: it shows 27-55 days for the same parcel.
-SHOWN_LATEST = {EXPEDITED: 19, FAST: 32}
+# Expedited re-read 2026-09-29 on all 13 live product records: 2026-10-14 to 2026-10-16, latest
+# 17 days (it was 19 on 2026-09-25). check_shown() caught it on the emotional support turtle.
+SHOWN_LATEST = {EXPEDITED: 17, FAST: 32}
 BUY_DAYS = 2      # sale to our order on AliExpress
 MARGIN = 3        # the supplier's quote is an estimate: 82.8% within 12 days on a "6-11" supplier
 
@@ -79,8 +81,8 @@ def check_shown(item_id, supplier_max_days):
 
 
 def selftest():
-    assert policy_for(11) == EXPEDITED and policy_for(14) == EXPEDITED
-    assert policy_for(15) == FAST and policy_for(27) == FAST
+    assert policy_for(11) == EXPEDITED and policy_for(12) == EXPEDITED
+    assert policy_for(13) == FAST and policy_for(27) == FAST
     try:
         policy_for(28)
         raise AssertionError("28 days must fit nothing")
