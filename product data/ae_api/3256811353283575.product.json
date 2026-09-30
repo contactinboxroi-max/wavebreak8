@@ -1,0 +1,107 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "20.56",
+      "sku_id": "12000055863381241",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.12",
+      "offer_bulk_sale_price": "20.56",
+      "sku_available_stock": 993,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sa1e628ec88ba4b21a7e74c0060a47641l.jpg;https://ae01.alicdn.com/kf/S98a6d05f0f3b4089b7815fa5cf3732d5K.jpg;https://ae01.alicdn.com/kf/S1a1b263c79924470b22f955ccd445fbaz.jpg;https://ae01.alicdn.com/kf/Sc5771daa70ca4de9866301edb274188c8.jpg;https://ae01.alicdn.com/kf/S81950f71380a4cefb851269680db5f97c.jpg;https://ae01.alicdn.com/kf/S99bc84d32bb441a9ae49c93d0450a1ffF.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 8,
+    "package_length": 15,
+    "gross_weight": "0.193",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011539598327,
+    "sub_product_id": "{\"US\":3256811353283575}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"welocme to savingbus!\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H50979053594a4b3a821b6c8c5a8e8eb4M.jpg\",\"style\":{\"width\":960,\"height\":40}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hb9733c06069f4c6e977caefd439b74b1w.jpg\",\"style\":{\"width\":960,\"height\":51}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description:\\n1, The WB13K21 Gas Oven Igniter solves stubborn issues like oven failure to heat, gas burner ignition delays, or erratic temperature control.\\n2, Designed for Samsung, GE, Kenmore, Hotpoint, Norton, and more, this upgraded igniter ensures precise burner activation and extended appliance lifespan.\\n3, Fits Models: Samsung NX58H5600SS, NX58H9500WS; GE Gas Ranges; Kenmore 790/970 series; Hotpoint Norton-501A.\\n4, Direct Replacements: WB2X9998, IG9998, AP2020569, PS11720750, DG94-00520A,WB13T10045,WB13K0012/13/14/21.\\n5, Safety First: Disconnect power/gas supply. If connectors mismatch, splice wires with included porcelain nuts.\\n6, Solves Critical Issues: Oven won\u2019t heat or ignite, Requires turning on stove burners to activate oven, Weak/no glow from igniter, Frequent burner shutdowns.\\n7, Total length: 38.5cm/15inch approx.\\nPackage list:\\n1 x WB13K21 Gas Range Oven Igniter\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H3e1a5895367f4229b1bd402ad4d354caH.jpg\",\"style\":{\"width\":960,\"height\":51}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6e912e46c748490cb00c59c95187e8d7a.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5b85f82277444df988a64ed2ce5bc9ddn.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See24628777bf4eb8994394500a602cc9c.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8649bbb150504f05aa840651aa35eeac3.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S36f2e279639748fd8d9779d16a03021ds.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5ef93ddb87e940c5b4a10c0c3b659987n.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb14212773a1841f9baeff93efacb8da9V.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S18a260fab6dc469ca15817941da02a728.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa17528d6910e4406af67c86f1db991d5T.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd2122284cbd2433ebd0ed6d56f3c8ce1V.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hdee1b40b1f704b3584d88b4f3b4d523aN.jpg\",\"style\":{\"width\":960,\"height\":48}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Ha6f5625d20a94b699243db9e422e2fd5A.jpg\",\"style\":{\"width\":960,\"height\":425}}},{\"type\":\"text\",\"data\":{\"content\":\"Please check the tracking information on tracking website\\nPlease contact us by message, e-mail, or trade manager\\nCheck the package and item carefully\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H496444cd079a4abaa08730365b15a835t.jpg\",\"style\":{\"width\":960,\"height\":51}}},{\"type\":\"text\",\"data\":{\"content\":\"All sales are considered final.\\nIf merchandise you received is defective or damaged in the long transit,\\nplease contact us freely. We will give you a satisfying solution ASAP.\\nIf other reason, you want to ship it back to us, buyer will be responsible for the\\nreturning shipping fee, and we will send the replacement after receiving the\\nreturned item.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hb7c558435ffb427d833a9af943ccd7a3e.jpg\",\"style\":{\"width\":960,\"height\":46}}},{\"type\":\"text\",\"data\":{\"content\":\"Item will be sent out within 24-72 Business hours after payment confirmation.(Excluding Weekend\\n& Holiday). If you have request such as color, address and so on, please just leave us message, then\\nwe will arrange it as your request.\\nWe ship to alipay confirmed address ONLY. Please confirm\\nyour address in alipay is matched with your shipping address before you pay.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/He818a7a5442d491295c6ae3b20f7454dC.jpg\",\"style\":{\"width\":960,\"height\":98}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H4f84fb43d1ca4ba39e1ff6750bc90391P.jpg\",\"style\":{\"width\":960,\"height\":683}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H6691bbc1f8b746ef93589d5329506e55b.jpg\",\"style\":{\"width\":960,\"height\":221}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H31e7c2bad2c54ed18d467388fa68e8539.jpg\",\"style\":{\"width\":960,\"height\":287}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hef3857ecf29f40649c698a0bbaa75cc2O.jpg\",\"style\":{\"width\":960,\"height\":705}}}]}",
+    "subject": "1pc WB13K21 Gas Range Oven Igniter for Samsung GE Kenmore Hotpoint Replaces WB2X9998, IG9998, AP2020569 38.5cm Oven Accessories",
+    "evaluation_count": "0",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 142001,
+    "product_id": 3256811353283575,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n<div>\n<table width=\"100%\" border=\"0\" align=\"center\">\n<tbody>\n<tr>\n<td>\n<h2>&nbsp;</h2>\n\n<p style=\"text-align: center;margin-top: 60.0px;margin-bottom: -30.0px;font-size: 54.0px;\" align=\"center\"><span style=\"font-family: times new roman , times , serif;\"> <span style=\"font-size:48px;\"><span style=\"font-family:Comic Sans MS,cursive;\">welocme to savingbus!</span></span> </span></p>\n\n<p align=\"center\">&nbsp;</p>\n\n<p align=\"center\">&nbsp;</p>\n\n<p align=\"center\"><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/H50979053594a4b3a821b6c8c5a8e8eb4M.jpg?width=960&height=40&hash=1000\" width=\"960\"></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n\n<div>\n<div>&nbsp;</div>\n</div>\n\n<div>\n<div>\n<p>&nbsp;</p>\n\n<p align=\"left\"><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Hb9733c06069f4c6e977caefd439b74b1w.jpg?width=960&height=51&hash=1011\" width=\"960\"><span style=\"font-size:16px;\"></span><br>\n<span style=\"font-size:20px;\">Product Description:<br>\n1, The WB13K21 Gas Oven Igniter solves stubborn issues like oven failure to heat, gas burner ignition delays, or erratic temperature control.<br>\n2, Designed for Samsung, GE, Kenmore, Hotpoint, Norton, and more, this upgraded igniter ensures precise burner activation and extended appliance lifespan.<br>\n3, Fits Models: Samsung NX58H5600SS, NX58H9500WS; GE Gas Ranges; Kenmore 790/970 series; Hotpoint Norton-501A.<br>\n4, Direct Replacements: WB2X9998, IG9998, AP2020569, PS11720750, DG94-00520A,WB13T10045,WB13K0012/13/14/21.<br>\n5, Safety First: Disconnect power/gas supply. If connectors mismatch, splice wires with included porcelain nuts.<br>\n6, Solves Critical Issues: Oven won\u2019t heat or ignite, Requires turning on stove burners to activate oven, Weak/no glow from igniter, Frequent burner shutdowns.<br>\n7, Total length: 38.5cm/15inch approx.<br>\n<br>\nPackage list:<br>\n1 x WB13K21 Gas Range Oven Igniter</span></p>\n\n<p style=\"margin-top: 60.0px;margin-bottom: 30.0px;\" align=\"left\"><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/H3e1a5895367f4229b1bd402ad4d354caH.jpg?width=960&height=51&hash=1011\" width=\"960\"></p>\n\n<p style=\"text-align: center;margin:0;\">&nbsp;</p>\n\n<table width=\"100%\" border=\"0\">\n<tbody>\n<tr>\n<td>\n<p style=\"text-align:center;margin:0;\"><img src=\"https://ae01.alicdn.com/kf/S6e912e46c748490cb00c59c95187e8d7a.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"><img src=\"https://ae01.alicdn.com/kf/S5b85f82277444df988a64ed2ce5bc9ddn.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"><img src=\"https://ae01.alicdn.com/kf/See24628777bf4eb8994394500a602cc9c.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"><img src=\"https://ae01.alicdn.com/kf/S8649bbb150504f05aa840651aa35eeac3.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"><img src=\"https://ae01.alicdn.com/kf/S36f2e279639748fd8d9779d16a03021ds.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"><img src=\"https://ae01.alicdn.com/kf/S5ef93ddb87e940c5b4a10c0c3b659987n.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"><img src=\"https://ae01.alicdn.com/kf/Sb14212773a1841f9baeff93efacb8da9V.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"><img src=\"https://ae01.alicdn.com/kf/S18a260fab6dc469ca15817941da02a728.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"><img src=\"https://ae01.alicdn.com/kf/Sa17528d6910e4406af67c86f1db991d5T.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"><img src=\"https://ae01.alicdn.com/kf/Sd2122284cbd2433ebd0ed6d56f3c8ce1V.jpg?width=1600&height=1600&hash=3200\" width=\"800px;\"></p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody>\n</table>\n\n<p>&nbsp;</p>\n\n<h2><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Hdee1b40b1f704b3584d88b4f3b4d523aN.jpg?width=960&height=48&hash=1008\" width=\"960\"></h2>\n\n<p style=\"margin-bottom: 30.0px;\"><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Ha6f5625d20a94b699243db9e422e2fd5A.jpg?width=960&height=425&hash=1385\" width=\"960\"></p>\n\n<p>&nbsp;</p>\n\n<ol>\n<li><span style=\"font-size: 22.0px;\"><span style=\"font-family: times new roman;\">Please check the tracking information on tracking website</span></span></li>\n<li><span style=\"font-size: 22.0px;\"><span style=\"font-family: times new roman;\">Please contact us by message, e-mail, or trade manager</span></span></li>\n<li><span style=\"font-size: 22.0px;\"><span style=\"font-family: times new roman;\">Check the package and item carefully</span></span></li>\n</ol>\n\n<p><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/H496444cd079a4abaa08730365b15a835t.jpg?width=960&height=51&hash=1011\" width=\"960\"></p>\n\n<p>&nbsp;</p>\n\n<ol>\n<li><span style=\"font-size: 22.0px;\"><span style=\"font-family: times new roman;\">All sales are considered final.</span></span></li>\n<li>\n<p><span style=\"font-size: 22.0px;\"><span style=\"font-family: times new roman;\">If merchandise you received is defective or damaged in the long transit, </span><br>\n<span style=\"font-family: times new roman;\">please contact us freely. We will give you a satisfying solution ASAP.</span></span></p>\n</li>\n<li>\n<p><span style=\"font-size: 22.0px;\"><span style=\"font-family: times new roman;\">If other reason, you want to ship it back to us, buyer will be responsible for the</span><br>\n<span style=\"font-family: times new roman;\">returning shipping fee, and we will send the replacement after receiving the </span><br>\n<span style=\"font-family: times new roman;\">returned item.</span></span></p>\n</li>\n</ol>\n\n<p>&nbsp;</p>\n\n<p><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Hb7c558435ffb427d833a9af943ccd7a3e.jpg?width=960&height=46&hash=1006\" width=\"960\"></p>\n\n<ol>\n<li>\n<p><span style=\"font-size: 22.0px;\"><span style=\"font-family: times new roman;\">Item will be sent out within 24-72 Business hours after payment confirmation.(Excluding Weekend </span><br>\n<span style=\"font-family: times new roman;\">&amp; Holiday). If you have request such as color, address and so on, please just leave us message, then </span><br>\n<span style=\"font-family: times new roman;\">we will arrange it as your request.</span></span></p>\n</li>\n<li>\n<p><span style=\"font-size: 22.0px;\"><span style=\"font-family: times new roman;\">We ship to alipay confirmed address ONLY. Please confirm </span><br>\n<span style=\"font-family: times new roman;\">your address in alipay is matched with your shipping address before you pay.</span></span></p>\n</li>\n</ol>\n\n<p><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/He818a7a5442d491295c6ae3b20f7454dC.jpg?width=960&height=98&hash=1058\" width=\"960\"></p>\n\n<p><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/H4f84fb43d1ca4ba39e1ff6750bc90391P.jpg?width=960&height=683&hash=1643\" width=\"960\"></p>\n\n<p><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/H6691bbc1f8b746ef93589d5329506e55b.jpg?width=960&height=221&hash=1181\" width=\"960\"></p>\n\n<p>&nbsp;</p>\n\n<h2>&nbsp;</h2>\n\n<p><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/H31e7c2bad2c54ed18d467388fa68e8539.jpg?width=960&height=287&hash=1247\" width=\"960\"></p>\n\n<h2>&nbsp;</h2>\n\n<p><img alt=\"aeProduct.getSubject()\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Hef3857ecf29f40649c698a0bbaa75cc2O.jpg?width=960&height=705&hash=1665\" width=\"960\"></p>\n\n<p>&nbsp;</p>\n</div>\n</div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 365311,
+      "attr_name": "Type",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "WB13K21 Gas Range Oven Igniter"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101576824,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "savingbus Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517907682400228878",
+  "_trace_id_": "212a7b8d17907682400211619e0fa1"
+ }
+}

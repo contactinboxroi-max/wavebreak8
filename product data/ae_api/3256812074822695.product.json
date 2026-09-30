@@ -1,0 +1,89 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "31.29",
+      "sku_id": "12000057922230528",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.29",
+      "offer_bulk_sale_price": "31.29",
+      "sku_available_stock": 996,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sf250140152734874a46b28c2ac66ffe93.jpg;https://ae01.alicdn.com/kf/Sd0aa2438e29b41618a8318bdec1479947.jpg;https://ae01.alicdn.com/kf/S574abab7d8bd4b6085fb3de540cd9315Z.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012261137447,
+    "sub_product_id": "{\"US\":3256812074822695}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc17a131b81884bdc870209eb52447b92R.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "Landman Season (1-2) 4-Disc Blu-ray disc High Definition",
+    "evaluation_count": "1",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201154806,
+    "product_id": 3256812074822695,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"display:mangofig\">\n <div style=\"height:0;overflow:hidden;\">\n  modname=ckeditor\n </div>\n <div>\n  <div style=\"display:mangofig\">\n   <div style=\"height:0;overflow:hidden;\">\n    modname=ckeditor\n   </div>\n   <div>\n    <br>\n    <br>\n    <br>\n    <div>\n     <br>\n     <div>\n      <br>\n      <p style=\"text-align:left;margin:0;\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf250140152734874a46b28c2ac66ffe93.jpg\"></p>\n      <br>\n     </div>\n     <br>\n    </div>\n    <br>\n    <br>\n    <br>\n   </div>\n  </div>\n </div>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105507999,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.8",
+    "store_name": "Special Price Blu-ray Movie Discs Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a36417907682340468875",
+  "_trace_id_": "0b8ded7b17907682340438936e0f26"
+ }
+}
