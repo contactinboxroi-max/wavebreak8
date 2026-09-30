@@ -1,0 +1,256 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200001249:202408831#100 sets",
+      "offer_sale_price": "51.89",
+      "sku_id": "65560794160",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.80",
+      "offer_bulk_sale_price": "51.89",
+      "sku_available_stock": 969,
+      "id": "200001249:202408831#100 sets",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "30-49Pcs",
+         "sku_property_name": "Package Quantity",
+         "property_value_definition_name": "100 sets",
+         "property_value_id": 202408831,
+         "sku_property_id": 200001249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001249:202408828#10 sets",
+      "offer_sale_price": "7.40",
+      "sku_id": "65453054007",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.96",
+      "offer_bulk_sale_price": "7.40",
+      "sku_available_stock": 901,
+      "id": "200001249:202408828#10 sets",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "5-9Pcs",
+         "sku_property_name": "Package Quantity",
+         "property_value_definition_name": "10 sets",
+         "property_value_id": 202408828,
+         "sku_property_id": 200001249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001249:202408830#50 sets",
+      "offer_sale_price": "28.03",
+      "sku_id": "65453054009",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "30.14",
+      "offer_bulk_sale_price": "28.03",
+      "sku_available_stock": 950,
+      "id": "200001249:202408830#50 sets",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "20-29Pcs",
+         "sku_property_name": "Package Quantity",
+         "property_value_definition_name": "50 sets",
+         "property_value_id": 202408830,
+         "sku_property_id": 200001249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001249:202408829#20 sets",
+      "offer_sale_price": "12.39",
+      "sku_id": "65453054008",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.32",
+      "offer_bulk_sale_price": "12.39",
+      "sku_available_stock": 959,
+      "id": "200001249:202408829#20 sets",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "10-19Pcs",
+         "sku_property_name": "Package Quantity",
+         "property_value_definition_name": "20 sets",
+         "property_value_id": 202408829,
+         "sku_property_id": 200001249
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7af63029a2544e19a582f0091dafb24ba.jpg",
+       "ali_member_id": 230490705,
+       "media_id": 5000561206759,
+       "media_url": "https://video.aliexpress-media.com/play/5000561206759.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/HTB1p1ssdlCw3KVjSZFlq6AJkFXax.jpg;https://ae01.alicdn.com/kf/HTB1x9EodkWE3KVjSZSyq6xocXXay.jpg;https://ae01.alicdn.com/kf/HTB13bMsdlKw3KVjSZFOq6yrDVXaz.jpg;https://ae01.alicdn.com/kf/Sd84d779656d94b9482ae438253eacbb6Q.jpg;https://ae01.alicdn.com/kf/Sabca56d534e347259994af84e7f49d80R.jpg;https://ae01.alicdn.com/kf/S66d8203ab52347f592f467daf4c1a102C.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 4,
+    "package_length": 16,
+    "gross_weight": "0.095",
+    "package_type": false,
+    "product_unit": 100000017
+   },
+   "logistics_info_dto": {
+    "delivery_time": 6,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 32867246832,
+    "sub_product_id": "{\"US\":2251832680932080}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1qg7Tb1SSBuNjy0Flq6zBpVXav.jpg\",\"style\":{\"width\":750,\"height\":52}}},{\"type\":\"text\",\"data\":{\"content\":\"Tips:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"1 set:1 connector+\u00a0complete sets of terminals \u00a0and rubber seals.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB19AssdlGw3KVjSZFDq6xWEpXau.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB17jEodlGE3KVjSZFhq6AkaFXaj.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1vlsndoGF3KVjSZFvq6z_nXXaA.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1_1kndf1G3KVjSZFkq6yK4XXaG.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"text\",\"data\":{\"content\":\"Technical\u00a0Parameters:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbfa5186ac65642e485e28aeabf622e87I.jpg\",\"style\":{\"width\":750,\"height\":68}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0668b1d84a254543a63ff6aba46b6b6ak.jpg\",\"style\":{\"width\":750,\"height\":278}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1eBKvaljTBKNjSZFNq6ysFXXa0.jpg\",\"style\":{\"width\":750,\"height\":55}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1wCZNnN1YBuNjy1zcq6zNcXXal.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1Jmx6bN9YBuNjy0Ffq6xIsVXas.jpg\",\"style\":{\"width\":750,\"height\":55}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1gnYVcf9TBuNjy0Fcq6zeiFXay.jpg\",\"style\":{\"width\":750,\"height\":507},\"targetUrl\":\"https://www.aliexpress.com/store/all-wholesale-products/3057054.html?spm=2114.12010608.0.0.3b49b733fc22BF\"}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1eUQRb7OWBuNjSsppq6xPgpXaF.jpg\",\"style\":{\"width\":750,\"height\":683}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB16fOpcnlYBeNjSszcq6zwhFXag.jpg\",\"style\":{\"width\":750,\"height\":55}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Your feedback is very very important for our store.So please contact us directly before \\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n leaving negative feedback if there anything make you are not satisfied or angry.We will try \\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n to solve problem till you are satisfied.\\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n If you are satisfied with our store.Please leave a positive feedback.And useful comments for \\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n other customers.\\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 1.Item as describes:5 stars\\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 2.communication:5 stars\\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 3.Shipping Speed:5 stars\\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Thank you so much ,my friend.^^\\n\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H7f13ad16bdf14f4fba504b4c7ccd19f4G.jpg\",\"style\":{\"width\":959,\"height\":547}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hc87205d114794979adecf46e81e3c086P.jpg\",\"style\":{\"width\":750,\"height\":523}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/HTB1u1f2X2uSBuNkHFqDq6xfhVXaJ.jpg\",\"style\":{\"width\":750,\"height\":126},\"targetUrl\":\"http://www.aliexpress.com/store/3057054\"}}]}",
+    "subject": "10 Sets 2 Pin Waterproof Outdoor Temperature Sensor Plug Auto Oxygen Sensor Plug Connector 1-967644-1 968405-1",
+    "evaluation_count": "2",
+    "sales_count": "12",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200001565,
+    "product_id": 2251832680932080,
+    "detail": "<h1 style=\"font-family:arial, helvetica, sans-serif;font-size:19px;font-weight:400;line-height:24px;border:0px;margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><kse:widget data-widget-type=\"customText\" id=\"34600626\" type=\"relation\"></kse:widget></h1><p><img src=\"http://ae01.alicdn.com/kf/HTB1qg7Tb1SSBuNjy0Flq6zBpVXav.jpg\" slate-data-type=\"image\"/></p><h1 style=\"font-family:arial, helvetica, sans-serif;font-size:19px;font-weight:400;line-height:24px;border:0px;margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\">Tips:</h1><h1 style=\"font-family:arial, helvetica, sans-serif;font-size:19px;font-weight:400;line-height:24px;border:0px;margin:0px 0px 10px;margin-bottom:10px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\">1 set:1 connector+\u00a0complete sets of terminals \u00a0and rubber seals.</h1><p><img width=\"750\" height=\"750\" src=\"https://ae01.alicdn.com/kf/HTB19AssdlGw3KVjSZFDq6xWEpXau.jpg\" slate-data-type=\"image\"/><img width=\"750\" height=\"750\" src=\"https://ae01.alicdn.com/kf/HTB17jEodlGE3KVjSZFhq6AkaFXaj.jpg\" slate-data-type=\"image\"/><img width=\"750\" height=\"750\" src=\"https://ae01.alicdn.com/kf/HTB1vlsndoGF3KVjSZFvq6z_nXXaA.jpg\" slate-data-type=\"image\"/><img width=\"750\" height=\"750\" src=\"https://ae01.alicdn.com/kf/HTB1_1kndf1G3KVjSZFkq6yK4XXaG.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><span style=\"font-size:22px\"><strong><span style=\"color:rgb(192, 0, 0)\"><span style=\"font-family:arial, helvetica, sans-serif\">Technical\u00a0Parameters:</span></span></strong></span></p><div style=\"font-family:arial, helvetica;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:8px 0px 0px;padding-bottom:0px;padding-top:8px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><div style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:10px 0px;padding-bottom:10px;padding-top:10px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><table style=\"border-collapse:collapse;width:696px\"><tbody><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px;width:74.15pt\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>Material</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px;width:78.65pt\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>Color</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px;width:76.2pt\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>Sealed / Unseal</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px;width:97.15pt\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>Number\u00a0of Positions</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px;width:87.95pt\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-size:inherit\">Packaging</span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px;width:50.9pt\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>QTY</span></span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span>PA66</span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>Black</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>Sealed</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span>2 Pin</span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\">Paper Bubble bag/ \u00a0Paper Box</p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\">5-50</p></td></tr></tbody></table></div></div><p><br/></p><table style=\"border-collapse:collapse;font-family:arial, helvetica;width:695px\"><tbody><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px;width:78.1pt\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>1.Material:</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px;width:271.6pt\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>Housing:PBT+GF,PA66+GF;Terminal:Copper\u00a0Alloy/Brass/Phosphor\u00a0Bronze</span></span><span>;Ecu Enclosure:Aluminum/Plastic \u00a0</span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>2.Size\u00a0Range:</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>8,000\u00a0different\u00a0connectors\u00a0available.</span></span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>3.Authentication:</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>T/S16949,ISO14001\u00a0system\u00a0and\u00a0RoHS.</span></span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>4.Payment Term:</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-weight:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span>Aliexpress or as you request</span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>5.Function</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p><span style=\"font-family:arial, helvetica, sans-serif\"><span>Replacement for Original Brand Cars</span></span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>6.R&amp;D\u00a0ability:</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>Open\u00a0new\u00a0molds\u00a0according\u00a0to\u00a0your\u00a0samples\u00a0or drawings,</span></span></p><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>we\u00a0can\u00a0supply\u00a0wiring\u00a0harness\u00a0products\u00a0also.OEM\u00a0and\u00a0ODM\u00a0are available</span></span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>7.Delivery\u00a0Time:</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>Enough\u00a0stock\u00a0and\u00a0strong\u00a0production capacity\u00a0ensure\u00a0timely\u00a0delivery.</span></span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>8.Quality\u00a0Control:</span></span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span>All\u00a0goods\u00a0will\u00a0be\u00a0100%\u00a0inspected\u00a0before\u00a0dispatching.</span></span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span>9.Packaging:</span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span>1-100PCS\u00a0per\u00a0bag/Box\u00a0with\u00a0label</span></p></td></tr><tr><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span>10.Company\u00a0Type:</span></p></td><td style=\"color:rgb(0, 0, 0);border:1px solid rgb(204, 204, 204);padding:1px\"><p style=\"font-weight:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span>stable factory supply,trade\u00a0integration,years\u00a0of\u00a0export\u00a0experience;</span></p></td></tr></tbody></table><p><br/></p><div style=\"font-family:arial, helvetica;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:8px 0px 0px;padding-bottom:0px;padding-top:8px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><div style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:10px 0px;padding-bottom:10px;padding-top:10px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:1px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><img style=\"font-family:arial, verdana, sans-serif\" src=\"http://ae01.alicdn.com/kf/HTB1eBKvaljTBKNjSZFNq6ysFXXa0.jpg\" slate-data-type=\"image\"/></p><p style=\"font-size:inherit;font-weight:inherit;line-height:inherit;border:1px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><img width=\"750\" height=\"750\" src=\"http://ae01.alicdn.com/kf/HTB1wCZNnN1YBuNjy1zcq6zNcXXal.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p><p><img src=\"http://ae01.alicdn.com/kf/HTB1Jmx6bN9YBuNjy0Ffq6xIsVXas.jpg\" slate-data-type=\"image\"/></p><p><a href=\"https://www.aliexpress.com/store/all-wholesale-products/3057054.html?spm=2114.12010608.0.0.3b49b733fc22BF\" target=\"_self\" class=\"\"><img src=\"http://ae01.alicdn.com/kf/HTB1gnYVcf9TBuNjy0Fcq6zeiFXay.jpg\" slate-data-type=\"image\"/></a></p><p><br/><br/></p><p><img src=\"http://ae01.alicdn.com/kf/HTB1eUQRb7OWBuNjSsppq6xPgpXaF.jpg\" slate-data-type=\"image\"/></p><p><br/></p><p><img src=\"http://ae01.alicdn.com/kf/HTB16fOpcnlYBeNjSszcq6zwhFXag.jpg\" slate-data-type=\"image\"/></p><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(247, 150, 70)\"><span style=\"font-size:16px\">Your feedback is very very important for our store.So please contact us directly before </span></span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(247, 150, 70)\"><span style=\"font-size:16px\">leaving negative feedback if there anything make you are not satisfied or angry.We will try </span></span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(247, 150, 70)\"><span style=\"font-size:16px\">to solve problem till you are satisfied.</span></span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(247, 150, 70)\"><span style=\"font-size:16px\">If you are satisfied with our store.Please leave a positive feedback.And useful comments for </span></span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(247, 150, 70)\"><span style=\"font-size:16px\">other customers.</span></span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(247, 150, 70)\"><span style=\"font-size:16px\">1.Item as describes:5 stars</span></span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(247, 150, 70)\"><span style=\"font-size:16px\">2.communication:5 stars</span></span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(247, 150, 70)\"><span style=\"font-size:16px\">3.Shipping Speed:5 stars</span></span></span></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"></div><div style=\"font-family:arial, helvetica, sans-serif;font-size:13px;line-height:inherit;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(247, 150, 70)\"><span style=\"font-size:16px\">Thank you so much ,my friend.^^</span></span></span></div><p><img src=\"https://ae01.alicdn.com/kf/H7f13ad16bdf14f4fba504b4c7ccd19f4G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hc87205d114794979adecf46e81e3c086P.jpg\" slate-data-type=\"image\"/></p><p><br/><br/></p><p><a href=\"http://www.aliexpress.com/store/3057054\" target=\"_self\" class=\"\"><img src=\"http://ae01.alicdn.com/kf/HTB1u1f2X2uSBuNkHFqDq6xfhVXaJ.jpg\" slate-data-type=\"image\"/></a></p><p><br/><br/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202806904,
+      "attr_name": "Brand Name",
+      "attr_value": "Jorch"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 360509,
+      "attr_name": "Voltage",
+      "attr_value": "48V"
+     },
+     {
+      "attr_name_id": 400083212,
+      "attr_value_id": 23399554847,
+      "attr_name": "Does it include wireless functionality?",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400084007,
+      "attr_value_id": 23399554847,
+      "attr_name": "Does it include a Battery?",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400078606,
+      "attr_value_id": 1984038668,
+      "attr_name": "EU LVD Voltage",
+      "attr_value": "Low voltage: Below 50Vac or 75Vdc"
+     },
+     {
+      "attr_name_id": 395902531,
+      "attr_value_id": 1981802211,
+      "attr_name": "\u7535\u538b",
+      "attr_value": "1V 2V 4V 5V 12V 12V \u7b49 \u6216\u81ea\u5b9a\u4e49"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "968405-1"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Black"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Postion",
+      "attr_value": "2"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Waterptoof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "PA66"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Application",
+      "attr_value": "Automotive, Lighting"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Gender",
+      "attr_value": "Female"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101257717,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "Jorch Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417907669194521857",
+  "_trace_id_": "2102f1cd17907669194512881e1088"
+ }
+}

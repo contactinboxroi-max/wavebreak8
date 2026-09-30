@@ -1,0 +1,266 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:865#Red",
+      "offer_sale_price": "40.39",
+      "sku_id": "12000060544464314",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "65.14",
+      "offer_bulk_sale_price": "40.39",
+      "sku_available_stock": 500,
+      "id": "200000182:865#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf3b4eaa1f4f74ae9be3c85eca6cbd28bK.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Red",
+         "property_value_id": 865,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:1202#black",
+      "offer_sale_price": "40.39",
+      "sku_id": "12000060544464315",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "65.14",
+      "offer_bulk_sale_price": "40.39",
+      "sku_available_stock": 500,
+      "id": "200000182:1202#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/Se42f499c52d044b4bb66e693dbd76dc5c.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "black",
+         "property_value_id": 1202,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#Apricot",
+      "offer_sale_price": "40.39",
+      "sku_id": "12000060544464312",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "65.14",
+      "offer_bulk_sale_price": "40.39",
+      "sku_available_stock": 500,
+      "id": "200000182:193#Apricot",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf6b7af387d1d4a96a245d35e370f0a289.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Apricot",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:771#Grey",
+      "offer_sale_price": "40.39",
+      "sku_id": "12000060544464313",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "65.14",
+      "offer_bulk_sale_price": "40.39",
+      "sku_available_stock": 500,
+      "id": "200000182:771#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdd08f0c78b074d2fb4dd40a2c4c0e682W.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 771,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S57779699558942838412ae04e178354fM.jpg",
+       "ali_member_id": 6001238559,
+       "media_id": 5000622130035,
+       "media_url": "https://video.aliexpress-media.com/play/5000622130035.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S6f6dfc91b96f45f6bdc76aed233bf0181.jpg;https://ae01.alicdn.com/kf/Sf6c27a0fed374157b72f70bd5aaeabb2k.jpg;https://ae01.alicdn.com/kf/Sf0982398306248ac8e0c39703c85f186M.jpg;https://ae01.alicdn.com/kf/S9d3fb45888b546fcb0bfcd499fbc4af6N.jpg;https://ae01.alicdn.com/kf/S08b41d4a0ced409ebc54ceda3bc61c2eZ.jpg;https://ae01.alicdn.com/kf/S6ed25883ede7456bb688e30f0e3bd1e0H.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 8,
+    "package_length": 17,
+    "gross_weight": "0.900",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013202980708,
+    "sub_product_id": "{\"US\":3256813016665956}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Package Include:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Safety Belt\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Lock Catch\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item Type: 3 Point Car Safety Seat Belts\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"100%New brand!!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Length: 278CM (adjustable)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: 100% High strength polyester\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color:Black/Red/Beige/Grey\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"100% brand new and high quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3-Point Retractable Automatic Front Seat Safety Belt Fastener Kit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fit for New Energy Electric Vehicles, Automobiles, Entertainment Equipment, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fully adjustable hardware with quick detachment lock\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Super-long adjustable shoulder strap, suitable for drivers of any size\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Enhance driving safety by firmly fixing on the seat\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Manual measurement, please allow 1-2cm error.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Due to the difference between light and screen, the color of the project may be slightly different from the photo, thank you for your understanding.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6beb8a5678b947d89142d2980c2721d99.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5943091b46654fdab37bb65839782aa2f.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S23f9935dcb6541b988647df41c2b1918c.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf6c27a0fed374157b72f70bd5aaeabb2k.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S83fc8847516846488498bdb387fd8a65S.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9652da623771496a9875ac69a5ee4293C.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7767f6f2e2542e8865d9d18c46453dak.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0982398306248ac8e0c39703c85f186M.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9d3fb45888b546fcb0bfcd499fbc4af6N.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S08b41d4a0ced409ebc54ceda3bc61c2eZ.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf2dd23525f7a435180803630c2830afaL.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S195d16ed6dd74949923a7062e0da2532F.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb85334d458ea44bcbbd23933675ec7d9A.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6ed25883ede7456bb688e30f0e3bd1e0H.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4e6868970354c52b8d96fd858cc543bk.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5aedb3c70284cec982154bcb09d028dK.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03e4ad08767640d99b644a151a813d37k.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S70cf909582ab46349b12f9a120ce9e1do.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S49fc5a3c9ce246a88e843b5160b1f754K.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9ac6b3627830430b873ec5242b3d64a32.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S55cd2a4c51284efab0fa180f5720d1cbm.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3f1c4da62b0c48858d329b15a25dd6e1k.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9abd9e35fe374e2b94edc0620a08ae2bp.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S56a2c2df82794988bd3c9efedf9337edv.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sadadf91316444e55bc025ddb4d0ee1fdi.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S73cbec4c852f4d8a995a83575f592984l.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S44cef1813eb746f38bb2223bd7b561f3J.jpg\",\"style\":{\"width\":950,\"height\":950}}}]}",
+    "subject": "Afarnova 278CM 3-Point Sensor-Equipped Retractable Car Seat Belt Adjustable Heavy-Duty Safety Harness for Bus Taxi  Black Grey",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000488,
+    "product_id": 3256813016665956,
+    "detail": "<p><strong><span style=\"color:rgb(244, 78, 59);font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Package Include:</span></strong></p><p><br/></p><p><br/></p><p><span style=\"font-size:22px\">1*Safety Belt</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:22px\">1*Lock Catch</span></p><p><br/></p><p><br/></p><p><strong><span style=\"color:rgb(244, 78, 59);font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Specification:</span></strong></p><p><br/></p><p><span style=\"font-size:18px\">Item Type: 3 Point Car Safety Seat Belts</span></p><p><span style=\"font-size:18px\">100%New brand!!</span></p><p><br/></p><p><span style=\"font-size:18px\">Length: 278CM (adjustable)</span></p><p><span style=\"font-size:18px\">Material: 100% High strength polyester</span></p><p><span style=\"font-size:18px\">Color:Black/Red/Beige/Grey</span></p><p><br/></p><p><br/></p><p><strong><span style=\"color:rgb(244, 78, 59);font-size:22px;font-family:&quot;comic sans ms&quot;, cursive\">Features:</span></strong></p><p><br/></p><p><span style=\"font-size:18px\">100% brand new and high quality</span></p><p><br/></p><p><span style=\"font-size:18px\">3-Point Retractable Automatic Front Seat Safety Belt Fastener Kit</span></p><p><br/></p><p><span style=\"font-size:18px\">Fit for New Energy Electric Vehicles, Automobiles, Entertainment Equipment, etc.</span></p><p><br/></p><p><span style=\"font-size:18px\">Fully adjustable hardware with quick detachment lock</span></p><p><br/></p><p><span style=\"font-size:18px\">Super-long adjustable shoulder strap, suitable for drivers of any size</span></p><p><br/></p><p><span style=\"font-size:18px\">Enhance driving safety by firmly fixing on the seat</span></p><p><br/></p><p><br/></p><p><strong><span style=\"color:rgb(244, 78, 59);font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Note:</span></strong></p><p><br/></p><p><span style=\"font-size:18px\">1. Manual measurement, please allow 1-2cm error.</span></p><p><span style=\"font-size:18px\">2. Due to the difference between light and screen, the color of the project may be slightly different from the photo, thank you for your understanding.</span></p><br/><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6beb8a5678b947d89142d2980c2721d99.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5943091b46654fdab37bb65839782aa2f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S23f9935dcb6541b988647df41c2b1918c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf6c27a0fed374157b72f70bd5aaeabb2k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S83fc8847516846488498bdb387fd8a65S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9652da623771496a9875ac69a5ee4293C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7767f6f2e2542e8865d9d18c46453dak.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0982398306248ac8e0c39703c85f186M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9d3fb45888b546fcb0bfcd499fbc4af6N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S08b41d4a0ced409ebc54ceda3bc61c2eZ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf2dd23525f7a435180803630c2830afaL.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S195d16ed6dd74949923a7062e0da2532F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb85334d458ea44bcbbd23933675ec7d9A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6ed25883ede7456bb688e30f0e3bd1e0H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4e6868970354c52b8d96fd858cc543bk.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5aedb3c70284cec982154bcb09d028dK.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03e4ad08767640d99b644a151a813d37k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S70cf909582ab46349b12f9a120ce9e1do.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S49fc5a3c9ce246a88e843b5160b1f754K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9ac6b3627830430b873ec5242b3d64a32.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S55cd2a4c51284efab0fa180f5720d1cbm.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3f1c4da62b0c48858d329b15a25dd6e1k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9abd9e35fe374e2b94edc0620a08ae2bp.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S56a2c2df82794988bd3c9efedf9337edv.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sadadf91316444e55bc025ddb4d0ee1fdi.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S73cbec4c852f4d8a995a83575f592984l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S44cef1813eb746f38bb2223bd7b561f3J.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000191,
+      "attr_value_id": 1212,
+      "attr_name": "External Testing Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": 200000192,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "278"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000826,
+      "attr_name": "Item Type",
+      "attr_value": "Seat Belts & Padding"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "4.7"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.9"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "ABS & POM"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Red Gray Black Blue"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Red Gray Black Beige",
+      "attr_value": "Seat Belts & Padding"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "High strength polyester"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Safety Belt,Seat Belt Extension Plug Buckle Seatbelt Clip Auto Accessories,Car Seat Belt Extension"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name of item",
+      "attr_value": "Universal Car Auto Seat Seatbelt"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature1",
+      "attr_value": "Safety Accessories"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature2",
+      "attr_value": "Sensor-Integrated Buckle"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature3",
+      "attr_value": "Universal Car Safety Belt"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104340688,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "AMP Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717907669618252437",
+  "_trace_id_": "214114e317907669618241923e0f40"
+ }
+}
