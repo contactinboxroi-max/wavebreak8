@@ -1,0 +1,169 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175",
+      "offer_sale_price": "6.20",
+      "sku_id": "12000059883732096",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.40",
+      "offer_bulk_sale_price": "6.20",
+      "sku_available_stock": 21,
+      "id": "14:175",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S46b98cf6559f43a390169633f78dc3deH.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173",
+      "offer_sale_price": "6.51",
+      "sku_id": "12000059883732097",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.02",
+      "offer_bulk_sale_price": "6.51",
+      "sku_available_stock": 17,
+      "id": "14:173",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S2fde43241e654a26940f3c5368d89148w.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S4758d32b6f7c4706929bcebf816972b1F.jpg;https://ae01.alicdn.com/kf/Sab95aab72c6a4cf0be2a1db4c5d3aacd4.jpg;https://ae01.alicdn.com/kf/S1ee794fe2bd74a16b77df8a1fc91f9f2R.jpg;https://ae01.alicdn.com/kf/S07754953abb149fe82bbe85b0da9cc24e.jpg;https://ae01.alicdn.com/kf/S5135f7f0157944dc857d0500e517022du.jpg;https://ae01.alicdn.com/kf/S7c65fc9387f84efabbe6dd00e5647da12.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 6,
+    "package_length": 49,
+    "gross_weight": "0.165",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012955809157,
+    "sub_product_id": "{\"US\":3256812769494405}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8fe8c30652f24895a7f5c7b8409d747cH.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"100% Brand new and high quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Move the wiper from side to side to remove steam from mirror\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Keep mirror steam free as you shave or apply makeup\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Convenient cleaning,can be cleaned by the water\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specificaion:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: PP\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Green, Pink, Blue\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: Brush head 20cm, Rod length 50-80cm(Adjustable)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Window Cleaner Brush\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa129ef93896b487db17f39d0f4ad75cau.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4758d32b6f7c4706929bcebf816972b1F.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sab95aab72c6a4cf0be2a1db4c5d3aacd4.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1ee794fe2bd74a16b77df8a1fc91f9f2R.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07754953abb149fe82bbe85b0da9cc24e.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sda88b8a5f7fe48dcb9e214a7626790dbh.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5135f7f0157944dc857d0500e517022du.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc99f48cf09df4fcc83208c23fa8260dcF.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4cbc6e95712144139dff9c9fcf0d0d1bQ.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S933869b6f17f4d779296badaeac3c842W.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbc3ceede65c41feaeff833b175ad3c3K.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7fa99ed249f1433f92e2a5ae9fe355d3w.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc39c30742ab04fceac467eaaffd9725b8.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S55fc04e10431489e9ca53d9f126cd16eq.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c65fc9387f84efabbe6dd00e5647da12.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2fde43241e654a26940f3c5368d89148w.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8528653f55e84b13983b54e80b367e5bp.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S46b98cf6559f43a390169633f78dc3deH.jpg\",\"style\":{\"paddingBottom\":10}}}]}",
+    "subject": "Squeegee Sponge Telescopic Rod Home Cleaning Tools 2 in 1 Window Glass Cleaner Wiper Adjustable Glass Window Cleaner",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151402,
+    "product_id": 3256812769494405,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8fe8c30652f24895a7f5c7b8409d747cH.jpg\" title=\"\" alt=\"\u5bb6\u5c45-\u6807\u9898\u680f2.2.jpg\"/></p><div><p><div data-mce-style=\"color: #333333; font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\" style=\"font-size: 12px; white-space: normal; color: rgb(51, 51, 51); font-family: Arial, Verdana, sans-serif;\"><span data-mce-style=\"font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"font-family: arial, helvetica, sans-serif; font-size: small;\"><strong><span data-mce-style=\"color: #000000;\" style=\"color: rgb(0, 0, 0);\">Features:</span></strong></span></div><ul dir=\"ltr\" data-mce-style=\"color: #333333; font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\" style=\"font-size: 12px; white-space: normal; color: rgb(51, 51, 51); font-family: Arial, Verdana, sans-serif;\"><li><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\">100% Brand new and high quality</span></li><li><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\">Move the wiper from side to side to remove steam from mirror</span></li><li><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\">Keep mirror steam free as you shave or apply makeup</span></li><li><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\">Convenient cleaning,can be cleaned by the water</span></li></ul><div data-mce-style=\"color: #333333; font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\" style=\"font-size: 12px; white-space: normal; color: rgb(51, 51, 51); font-family: Arial, Verdana, sans-serif;\"><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\"><br/></span></div><div data-mce-style=\"color: #333333; font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\" style=\"font-size: 12px; white-space: normal; color: rgb(51, 51, 51); font-family: Arial, Verdana, sans-serif;\"><span data-mce-style=\"font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"font-family: arial, helvetica, sans-serif; font-size: small;\"><strong><span data-mce-style=\"color: #000000;\" style=\"color: rgb(0, 0, 0);\">Specificaion:</span></strong></span></div><ul dir=\"ltr\" data-mce-style=\"color: #333333; font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\" style=\"font-size: 12px; white-space: normal; color: rgb(51, 51, 51); font-family: Arial, Verdana, sans-serif;\"><li><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\">Material: PP</span></li><li><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\">Color: Green, Pink, Blue</span></li><li><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\">Size: Brush head 20cm, Rod length 50-80cm(Adjustable)</span></li></ul><div data-mce-style=\"color: #333333; font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\" style=\"font-size: 12px; white-space: normal; color: rgb(51, 51, 51); font-family: Arial, Verdana, sans-serif;\"><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\"><br/></span></div><div data-mce-style=\"color: #333333; font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\" style=\"font-size: 12px; white-space: normal; color: rgb(51, 51, 51); font-family: Arial, Verdana, sans-serif;\"><span data-mce-style=\"font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"font-family: arial, helvetica, sans-serif; font-size: small;\"><strong><span data-mce-style=\"color: #000000;\" style=\"color: rgb(0, 0, 0);\">Package Included:</span></strong></span></div><ul dir=\"ltr\" data-mce-style=\"color: #333333; font-family: Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;\" style=\"font-size: 12px; white-space: normal; color: rgb(51, 51, 51); font-family: Arial, Verdana, sans-serif;\"><li><span data-mce-style=\"color: #000000; font-family: arial, helvetica, sans-serif; font-size: small;\" style=\"color: rgb(0, 0, 0); font-family: arial, helvetica, sans-serif; font-size: small;\">1 x Window Cleaner Brush</span></li></ul></p></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdbca2acb4cee45e9a729b5e67482cfbe4.jpg\" title=\"\" alt=\"01.jpg\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4758d32b6f7c4706929bcebf816972b1F.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sab95aab72c6a4cf0be2a1db4c5d3aacd4.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1ee794fe2bd74a16b77df8a1fc91f9f2R.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07754953abb149fe82bbe85b0da9cc24e.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sda88b8a5f7fe48dcb9e214a7626790dbh.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5135f7f0157944dc857d0500e517022du.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc99f48cf09df4fcc83208c23fa8260dcF.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4cbc6e95712144139dff9c9fcf0d0d1bQ.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S933869b6f17f4d779296badaeac3c842W.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbc3ceede65c41feaeff833b175ad3c3K.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7fa99ed249f1433f92e2a5ae9fe355d3w.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc39c30742ab04fceac467eaaffd9725b8.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S55fc04e10431489e9ca53d9f126cd16eq.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c65fc9387f84efabbe6dd00e5647da12.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2fde43241e654a26940f3c5368d89148w.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8528653f55e84b13983b54e80b367e5bp.jpg\" style=\"max-width:100%;\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S46b98cf6559f43a390169633f78dc3deH.jpg\" style=\"max-width:100%;\"/><br/></p><p><br style=\"white-space: normal;\"/></p><p><br/></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 438,
+      "attr_name": "Material",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 988,
+      "attr_value_id": 23710544761,
+      "attr_name": "Electric",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 2615,
+      "attr_name": "Shape",
+      "attr_value": "Rectangular"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "24116"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 201441330,
+      "attr_name": "Use",
+      "attr_value": "Window"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 9,
+      "attr_value_id": 845,
+      "attr_name": "Style",
+      "attr_value": "Hand"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102836057,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "NICEYARD Global Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17907671358904245",
+  "_trace_id_": "2102f1cd17907671358894193e1067"
+ }
+}
