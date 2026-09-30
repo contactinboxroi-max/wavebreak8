@@ -1,0 +1,270 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:200004889#Front 2 Set-Gray",
+      "offer_sale_price": "33.19",
+      "sku_id": "12000023245530502",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.19",
+      "offer_bulk_sale_price": "33.19",
+      "sku_available_stock": 41,
+      "id": "200000182:200004889#Front 2 Set-Gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/H72eb90a1eed34cc2a455b3a930eee70aj.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Front 2 Set-Gray",
+         "property_value_id": 200004889,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:26773410#Full Set -Gray",
+      "offer_sale_price": "56.02",
+      "sku_id": "12000023245530500",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "56.02",
+      "offer_bulk_sale_price": "56.02",
+      "sku_available_stock": 50,
+      "id": "200000182:26773410#Full Set -Gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "BLACK BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/H9ad7d625564c43069e83a4dc380618ce6.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Full Set -Gray",
+         "property_value_id": 26773410,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:4873#Full Set -Black",
+      "offer_sale_price": "56.51",
+      "sku_id": "12000023245530498",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "56.51",
+      "offer_bulk_sale_price": "56.51",
+      "sku_available_stock": 51,
+      "id": "200000182:4873#Full Set -Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "CHERRY",
+         "sku_image": "https://ae01.alicdn.com/kf/H32a5a530bcd040e99336905f06702885j.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Full Set -Black",
+         "property_value_id": 4873,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#Front 2 Set-Black",
+      "offer_sale_price": "33.54",
+      "sku_id": "12000023245530497",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.54",
+      "offer_bulk_sale_price": "33.54",
+      "sku_available_stock": 52,
+      "id": "200000182:193#Front 2 Set-Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Head1cf913daf4b47b55c95f6730f012br.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Front 2 Set-Black",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://img.alicdn.com/imgextra/i2/6000000005719/O1CN01YD186s1s7LnMr5GPu_!!6000000005719-0-tbvideo.jpg",
+       "ali_member_id": 252448464,
+       "media_id": 318821441729,
+       "media_url": "https://video.aliexpress-media.com/play/318821441729.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/H9e692995a4524631b46670b1b46fe2d1j.jpg;https://ae01.alicdn.com/kf/Ha1aea27799584f7596c69989e5f6b852q.jpg;https://ae01.alicdn.com/kf/H0026c711c941488ca4e02e85cf42f46fp.jpg;https://ae01.alicdn.com/kf/H1a2574875615473295f1c3977fd5d33bn.jpg;https://ae01.alicdn.com/kf/H776ad58eb88346c19508d8b2ad0af79fA.jpg;https://ae01.alicdn.com/kf/H768bdf9cda2d4a8e95c5c9663801b93fc.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.200",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005003016535914,
+    "sub_product_id": "{\"US\":3256802830221162}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Details:'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Style: Simple'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Material :PU leather and stretch fabric'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Applicable Models:Fit for most 5 seater vehicles with movable headrests'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Place Of Origin: Made in China'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Weight:'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Front 1 Set\uff1a350g'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Front 2 Set\uff1a600g'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Full Set\uff1a 1kg'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Packing Include:'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Full Set\uff1a'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"5 x Separate Headrest Covers'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"2 x Front Bucket Seat Covers'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Rear Bench Seat Covers'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Rear Backrest Seat Covers'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Bag Hook Accessories'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Front 2 Set\uff1a'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"2 x Separate Headrest Covers'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"2 x Front Bucket Seat Covers'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Bag Hook Accessories'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"Front 1 Set\uff1a'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Separate Headrest Covers'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Front Bucket Seat Covers'',''class'':''body\"}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Bag Hook Accessories'',''class'':''body\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H7a1667b1765e4c94bddd5e2c90a8ad7dZ.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H300817bb547c4289a9a22472b690de0bt.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H1b63d6bf24044f5b92513da6b2387bf0j.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/He622ebcfa4014baab09545aa62634b5fl.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H7d213fa7945e4714970b8b96c9085d08u.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/He7a16c3325a247079de249916857f247n.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H8f3ab52c28fc411e81289c46471fd842L.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H1a8027cba16c4455b325812ad72b971bd.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/He6b12e6ecf0e4fe983790ef2e31d9556H.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hbb7afe4a2c0647498c973288dad4761bl.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hd8b6b034482b41718e3ff6c5da5d6a62g.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hb92659be4e7f4951817e7f5f1b599098z.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H8a0fa651b31c4cd49b06fd8a186dcc89K.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H1eaada8b8cc042308e479140a8e86e505.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H7a8734811f004fb88931db94438eb9c9g.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H7c90f3584b614e829b92aed4508764e7i.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H663f5a198b5c46cc809bbeb29348fca7f.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hd1812b6719e94c97bb5b266935f8d3d8U.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H612da0bece6141a79527200ecc20620c2.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H8f379b2dc2f440c5871fc613ef55d909C.jpg\",\"style\":{\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H185774f7c7a54459a3562d13716209a1r.jpg\",\"style\":{\"height\":0}}}]}",
+    "subject": "Universal Car Seat Cover Protector PU Leather Auto Accessories Seat Mats Interior Parts Cushion Tool For SUV Sedan Hatchback",
+    "evaluation_count": "11",
+    "sales_count": "36",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.2",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000206,
+    "product_id": 3256802830221162,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><div><div><br/></div><p><kse:widget data-widget-type=\"customText\" id=\"1005000000434958\" type=\"custom\"></kse:widget></p><div><br/></div></div><div><br/><br/><br/></div><div><div><br/></div><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\">Details:</p><div><br/></div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\">Style: Simple<br/>Material :PU leather and stretch fabric<br/>Applicable Models:Fit for most 5 seater vehicles with movable headrests<br/>Place Of Origin: Made in China</p><div><br/></div></div><div><br/><br/><br/></div><div><div><br/></div><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\">Weight:</p><div><br/></div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\">Front 1 Set\uff1a350g <br/>Front 2 Set\uff1a600g<br/>Full Set\uff1a 1kg</p><div><br/></div></div><div><br/><br/><br/></div><div><div><br/></div><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\">Packing Include:</p><div><br/></div><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\">Full Set\uff1a<br/>5 x Separate Headrest Covers<br/>2 x Front Bucket Seat Covers <br/>1 x Rear Bench Seat Covers <br/>1 x Rear Backrest Seat Covers <br/>1 x Bag Hook Accessories<br/><br/>Front 2 Set\uff1a<br/>2 x Separate Headrest Covers<br/>2 x Front Bucket Seat Covers <br/>1 x Bag Hook Accessories<br/><br/>Front 1 Set\uff1a<br/>1 x Separate Headrest Covers<br/>1 x Front Bucket Seat Covers<br/>1 x Bag Hook Accessories<br/><br/></p><div><br/></div></div><div><br/><br/><br/></div><div><br/><img src=\"https://ae01.alicdn.com/kf/H7a1667b1765e4c94bddd5e2c90a8ad7dZ.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H300817bb547c4289a9a22472b690de0bt.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H1b63d6bf24044f5b92513da6b2387bf0j.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/He622ebcfa4014baab09545aa62634b5fl.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H7d213fa7945e4714970b8b96c9085d08u.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/He7a16c3325a247079de249916857f247n.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H8f3ab52c28fc411e81289c46471fd842L.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H1a8027cba16c4455b325812ad72b971bd.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/He6b12e6ecf0e4fe983790ef2e31d9556H.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Hbb7afe4a2c0647498c973288dad4761bl.jpg\" slate-data-type=\"image\"/><br/></div><div><br/><br/><br/></div><div><br/><img src=\"https://ae01.alicdn.com/kf/Hd8b6b034482b41718e3ff6c5da5d6a62g.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Hb92659be4e7f4951817e7f5f1b599098z.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H8a0fa651b31c4cd49b06fd8a186dcc89K.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H1eaada8b8cc042308e479140a8e86e505.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H7a8734811f004fb88931db94438eb9c9g.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H7c90f3584b614e829b92aed4508764e7i.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H663f5a198b5c46cc809bbeb29348fca7f.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Hd1812b6719e94c97bb5b266935f8d3d8U.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H612da0bece6141a79527200ecc20620c2.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/H8f379b2dc2f440c5871fc613ef55d909C.jpg\" slate-data-type=\"image\"/><br/></div><div><br/><br/><br/></div><div><br/><img src=\"https://ae01.alicdn.com/kf/H185774f7c7a54459a3562d13716209a1r.jpg\" slate-data-type=\"image\"/><br/></div><div><br/><br/><br/><br/><br/></div></div></div><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 81,
+      "attr_value_id": 23399591357,
+      "attr_name": "Filling",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 1169,
+      "attr_name": "Material",
+      "attr_value": "Artificial leather"
+     },
+     {
+      "attr_name_id": 400023004,
+      "attr_value_id": 23399620951,
+      "attr_name": "Product application scenarios",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200443303,
+      "attr_value_id": 200010266,
+      "attr_name": "Applicable Season",
+      "attr_value": "Four Seasons"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015188,
+      "attr_name": "CN",
+      "attr_value": "Anhui"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 1982837881,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Not Clothing or Textiles"
+     },
+     {
+      "attr_name_id": 214546183,
+      "attr_value_id": 200002284,
+      "attr_name": "Target Pet",
+      "attr_value": "Reptiles & Amphibians"
+     },
+     {
+      "attr_name_id": 200001085,
+      "attr_value_id": 200005942,
+      "attr_name": "Thickness",
+      "attr_value": "Thin"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000502,
+      "attr_name": "Item Type",
+      "attr_value": "Seat Covers & Supports"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": 203185810,
+      "attr_name": "Special Features",
+      "attr_value": "Basic Function"
+     },
+     {
+      "attr_name_id": 200443302,
+      "attr_value_id": 350262,
+      "attr_name": "Set Piece",
+      "attr_value": "9"
+     },
+     {
+      "attr_name_id": 200000200,
+      "attr_value_id": -1,
+      "attr_name": "Mfg Series Number",
+      "attr_value": "PU01"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "color",
+      "attr_value": "gray/black/brown/beige"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101788907,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Riches Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17907668659378267",
+  "_trace_id_": "2141315917907668659372168e1026"
+ }
+}
