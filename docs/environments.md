@@ -246,7 +246,7 @@ live list is the routines tool's answer (`list_triggers`), never this paragraph.
   duties moved into the operator. The order check moved from 04:10 to 09:00 UTC, which sits well
   inside eBay's 2-day handling window.
 - ON THE CHEAPER MODEL `claude-haiku-4-5-20251001`: `AliExpress token renewal (weekly)`
-  trig_011d3fc4T2CyTJgDVWRyGUtp and `wavebreak8 supplier check (weekly)` trig_01YHrKMyF6zDsQx4acpGbNxe,
+  trig_011d3fc4T2CyTJgDVWRyGUtp and `wavebreak8 supplier check (daily)` trig_01YHrKMyF6zDsQx4acpGbNxe,
   both mechanical (run one script, commit one file or push one vault, report). Unchanged times.
 - THE THREE OLD REMINDERS STILL RUN AND ONLY THE OWNER CAN PAUSE THEM. Re-tried 2026-09-24 and
   refused: "Agents can only update routines they created ... The user can edit it themselves at"
@@ -284,8 +284,11 @@ rather than as a healthy store.
 - `wavebreak8-crosslink-inject` trig_01A5FiuH1cSSB7xJhv5nixnB, daily 06:10 UTC.
   `cross_links_audit.py` (live descriptions, not the stale table), then a `cross_links_apply.py`
   dry run for ONE listing. Never runs --commit itself.
-- `wavebreak8 supplier check (weekly)` trig_01YHrKMyF6zDsQx4acpGbNxe, Monday 06:30 UTC (half an
-  hour after the AliExpress token renewal, which it depends on), push only. Created 2026-09-23 at
+- `wavebreak8 supplier check (daily)` trig_01YHrKMyF6zDsQx4acpGbNxe, every day 06:24 UTC since
+  2026-09-30 (owner "Yes": new listings went up to 6 days unread; it was Monday 06:30, half an
+  hour after the AliExpress token renewal, which it depends on). Its phone push is meant for a
+  DEAD part only (the prompt's step 10); the routine's own after-run push is still on and only
+  the owner can switch it off in the app. Created 2026-09-23 at
   the owner's request. Runs `suppliers.py --live`, then commits ONLY
   `product data/supplier_status.json` straight to master, so every session's `store_status.py`
   SUPPLIERS line reads a fresh result without a pull request. **That direct push to master is the

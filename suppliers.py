@@ -15,7 +15,7 @@ BACKUPS (2026-09-28). --live also re-reads every backup `backups.py add` recorde
 UNREADABLE part is printed with its ALIVE backups and the swap command. A backup never counts
 toward the exit code: only the parts a listing uses today do.
 
-A WEEKLY ROUTINE RUNS --live (Mondays 06:30 UTC, trig_01YHrKMyF6zDsQx4acpGbNxe, see
+A DAILY ROUTINE RUNS --live (06:24 UTC since 2026-09-30, trig_01YHrKMyF6zDsQx4acpGbNxe, see
 docs/environments.md) and commits the state file to master, so a fresh session reads a fresh
 result offline. If `store_status.py` says the read is stale, that routine is what stopped.
 
