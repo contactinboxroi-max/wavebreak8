@@ -498,3 +498,10 @@ checkout most likely held a record from before post 1 was saved (not confirmed: 
 transcript is not readable from here). `meta_post.py due` now matches each post against the
 Page's and Instagram's own live posts and never posts a second copy. The owner also said yes to
 moving this session's work to master.
+
+## 2026-09-30: the closet hanger Reel approved, in post 6's slot
+
+The owner approved the closet hanger Reel ("Video approved"; `compose_video.py reel closet_black`,
+`reels/closet_black_reel.mp4`). It takes batch post 6 (2026-10-02 01:00 UTC), which was a photo post
+for mop-holder-6, the listing ended the same day, so `meta_post.py` would have refused it. Reel sound
+is now mastered to -15 LUFS, Instagram's level (the first mix measured -24.7 LUFS).
