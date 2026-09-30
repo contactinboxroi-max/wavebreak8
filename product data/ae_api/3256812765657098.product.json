@@ -1,0 +1,171 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#Green",
+      "offer_sale_price": "13.79",
+      "sku_id": "12000059868566931",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.58",
+      "offer_bulk_sale_price": "13.79",
+      "sku_available_stock": 3,
+      "id": "14:175#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S5b51bcc1a4dd4c70863778d0d0de4dcem.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Gray",
+      "offer_sale_price": "5.48",
+      "sku_id": "12000059868566932",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.96",
+      "offer_bulk_sale_price": "5.48",
+      "sku_available_stock": 3,
+      "id": "14:10#Gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb7f25a0888b447c6a749914b7870f271n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gray",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S90ae3a42b4bd4649ae8ef4b70a0e9e1cn.jpg;https://ae01.alicdn.com/kf/S7ba45cea86a74fb4a87ccaef2051df30c.jpg;https://ae01.alicdn.com/kf/S5c52d7d6bfca477b9b2882b662bf243eH.jpg;https://ae01.alicdn.com/kf/S2e03266ef68c4a73a12bf9a588d603e0n.jpg;https://ae01.alicdn.com/kf/Se7501d411dc24e6292bd7ce7d3b33d66I.jpg;https://ae01.alicdn.com/kf/S4a248c39f0e040d9a79ca043643dd6c7m.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 4,
+    "package_length": 59,
+    "gross_weight": "0.196",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012951971850,
+    "sub_product_id": "{\"US\":3256812765657098}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Material: TPE, PP, Stainless Steel, Silicone\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 50 cm / 19.69\\\" brush head, 100 cm / 39.37\\\" pole\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010PET HAIR SCRAPER\u3011This green cleaning squeegee sweeps away pet fur and fine dust without any annoying hair wrapping. Ideal for busy households with shedding dogs or cats, it sweeps dry debris and collects wet spills quickly.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010SWIVEL JOINT SQUEEGEE\u3011Engineered with a responsive 180 degree swivel connector, this tool easily glides beneath low sofas and cabinets. It reaches deep into tight bathroom corners to remove standing water without scratching your hardwood.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010EFFICIENCY BOOST\u3011Featuring a wide 50 cm squeegee head, you cover more ground in fewer passes. The sturdy 100 cm stainless steel handle prevents painful back bending, assembling in under thirty seconds with simple threaded connections.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010RESILIENT SILICONE STRIP\u3011Crafted from premium TPE and flexible silicone, this scraper leaves no streaks or cloudy residue behind. It rinses clean instantly under the tap, avoiding the nasty odor and buildup of old-style bristle brooms.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010SPACE SAVING STORAGE\u3011Designed with a handy hanging hole on the green and orange grip, this broom stores neatly on wall hooks. Use it in laundry rooms, garage entries, or apartment bathrooms to keep your living spaces organized.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x Silicone squeegee broom\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5b51bcc1a4dd4c70863778d0d0de4dcem.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7f25a0888b447c6a749914b7870f271n.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S36e67f136b6642f89745f5d42eaaa6254.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2734edffe9294fd98fc510f870505730G.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se98dbfc05570481990ae1ba3ae0de4a56.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se8931bc30f134021889b0057e36393a5u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07fa2b43cc25447a9327266037a80089u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S648ae4e56657441f8bc62058602812bcl.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S77a4013323664eef938af79d6ceba8e8B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5a905a5d053f4f75a78fcdb311f9f1f3h.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2e03266ef68c4a73a12bf9a588d603e0n.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd858c9f24a0545299684c7a4b2edf085G.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0c609e006f6e4e7e8dabc4c6d05f689eE.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se7501d411dc24e6292bd7ce7d3b33d66I.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90ae3a42b4bd4649ae8ef4b70a0e9e1cn.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7ba45cea86a74fb4a87ccaef2051df30c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5c52d7d6bfca477b9b2882b662bf243eH.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb45217a7849548ca9a1e5e2e699d475fi.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se804d1c2e11f407db30ccd7379cf2776c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4a248c39f0e040d9a79ca043643dd6c7m.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "50cm Multifunctional Silicone Floor Squeegee Water Scraper Kitchen Bathroom Floor Wiper Cleaning Tool",
+    "evaluation_count": "0",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151408,
+    "product_id": 3256812765657098,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Material: TPE, PP, Stainless Steel, Silicone<br>Size: 50 cm / 19.69\" brush head, 100 cm / 39.37\" pole<br>\u3010PET HAIR SCRAPER\u3011This green cleaning squeegee sweeps away pet fur and fine dust without any annoying hair wrapping. Ideal for busy households with shedding dogs or cats, it sweeps dry debris and collects wet spills quickly.<br>\u3010SWIVEL JOINT SQUEEGEE\u3011Engineered with a responsive 180 degree swivel connector, this tool easily glides beneath low sofas and cabinets. It reaches deep into tight bathroom corners to remove standing water without scratching your hardwood.<br>\u3010EFFICIENCY BOOST\u3011Featuring a wide 50 cm squeegee head, you cover more ground in fewer passes. The sturdy 100 cm stainless steel handle prevents painful back bending, assembling in under thirty seconds with simple threaded connections.<br>\u3010RESILIENT SILICONE STRIP\u3011Crafted from premium TPE and flexible silicone, this scraper leaves no streaks or cloudy residue behind. It rinses clean instantly under the tap, avoiding the nasty odor and buildup of old-style bristle brooms.<br>\u3010SPACE SAVING STORAGE\u3011Designed with a handy hanging hole on the green and orange grip, this broom stores neatly on wall hooks. Use it in laundry rooms, garage entries, or apartment bathrooms to keep your living spaces organized.<br>Package list:<br>1x Silicone squeegee broom<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5b51bcc1a4dd4c70863778d0d0de4dcem.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7f25a0888b447c6a749914b7870f271n.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S36e67f136b6642f89745f5d42eaaa6254.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2734edffe9294fd98fc510f870505730G.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se98dbfc05570481990ae1ba3ae0de4a56.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se8931bc30f134021889b0057e36393a5u.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07fa2b43cc25447a9327266037a80089u.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S648ae4e56657441f8bc62058602812bcl.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S77a4013323664eef938af79d6ceba8e8B.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5a905a5d053f4f75a78fcdb311f9f1f3h.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2e03266ef68c4a73a12bf9a588d603e0n.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd858c9f24a0545299684c7a4b2edf085G.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0c609e006f6e4e7e8dabc4c6d05f689eE.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se7501d411dc24e6292bd7ce7d3b33d66I.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90ae3a42b4bd4649ae8ef4b70a0e9e1cn.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7ba45cea86a74fb4a87ccaef2051df30c.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5c52d7d6bfca477b9b2882b662bf243eH.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb45217a7849548ca9a1e5e2e699d475fi.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se804d1c2e11f407db30ccd7379cf2776c.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4a248c39f0e040d9a79ca043643dd6c7m.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"><br></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 200013690,
+      "attr_name": "Material",
+      "attr_value": "Microfibre Fabric"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200013707,
+      "attr_name": "Type",
+      "attr_value": "Single-drive"
+     },
+     {
+      "attr_name_id": 454,
+      "attr_value_id": 124,
+      "attr_name": "Pole Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 200001727,
+      "attr_value_id": 200013700,
+      "attr_name": "Wringing Method",
+      "attr_value": "Sliding Type"
+     },
+     {
+      "attr_name_id": 400,
+      "attr_value_id": 48,
+      "attr_name": "Mop Head Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 200001734,
+      "attr_value_id": 100018975,
+      "attr_name": "Steam Adjustment Function",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105167549,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "JoyFusion Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a640e17907677244823282",
+  "_trace_id_": "0b8ded7b17907677244791096e106d"
+ }
+}

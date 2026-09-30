@@ -1,0 +1,130 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201441035#CN;200321266:352969#100ML",
+      "offer_sale_price": "7.34",
+      "sku_id": "12000060602689669",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.34",
+      "offer_bulk_sale_price": "7.34",
+      "sku_available_stock": 99,
+      "id": "200007763:201441035#CN;200321266:352969#100ML",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Sandalwood",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfd97fe9d6a0149f8a964ff5b791688e55.jpg",
+         "sku_property_name": "Scent Type",
+         "property_value_definition_name": "100ML",
+         "property_value_id": 352969,
+         "sku_property_id": 200321266
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_definition_name": "CN",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sf7f5227f89564f06aed82eac90c0e70dd.jpg;https://ae01.alicdn.com/kf/Sfd97fe9d6a0149f8a964ff5b791688e55.jpg;https://ae01.alicdn.com/kf/S370d4d05c1ef4b06b2a981a78974c182M.jpg;https://ae01.alicdn.com/kf/Sf0022d9b3e504649bc650f448d1f83baz.jpg;https://ae01.alicdn.com/kf/S041c00841cb74f79b7a97ffb0dc475d7u.jpg;https://ae01.alicdn.com/kf/S64216e63de784ba99b2ca54251bbaec55.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 5,
+    "package_length": 15,
+    "gross_weight": "0.123",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013234995577,
+    "sub_product_id": "{\"US\":3256813048680825}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Size: 4.5 x 4.5 x 14.5 cm / 1.77\\\" x 1.77\\\" x 5.71\\\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010NO-RINSE DRY CLEAN\u3011The white foam formula lifts dirt instantly without soaking or warping the hat structure. Use the included blue microfiber cloth to wipe away residue, keeping your sports gear in shape without machine washing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010SWEAT STAIN REMOVAL\u3011Ideal for runners and gym enthusiasts after intense workouts, this dry wash targets forehead sweat rings on the inner band. Refresh your favorite headwear in under three minutes without using a single drop of water.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010FABRIC SAFE FORMULA\u3011Designed for daily cap care, this gentle solution lifts stubborn grime without causing water spots, discoloration, or fabric shrinkage. It is safe for cotton, polyester, and mesh materials on your athletic caps.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010MAKEUP MARK ERASER\u3011Great for daily commuters and cosmetic users who wear hats. This foam easily lifts foundation and powder transfers from the inner brim lining. Keep light-colored caps clean and fresh before heading out.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010PORTABLE TRAVEL SIZE\u3011With a compact 100ml capacity measuring 4.5 x 4.5 x 14.5 cm, this kit fits easily into your gym bag or travel luggage. Clean outdoor dust and grass marks on the go during weekend golf trips or hiking adventures.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x cleaner\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x towel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd97fe9d6a0149f8a964ff5b791688e55.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S370d4d05c1ef4b06b2a981a78974c182M.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S53b5718bb797467f99fff4e9f5095e36X.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S18aa8822f25a4674944ee57d57a2951bj.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0022d9b3e504649bc650f448d1f83baz.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S041c00841cb74f79b7a97ffb0dc475d7u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se90013a3eda54271ba139459655eed81t.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S51e67cfc2f964cb08d6c6aa4d0844078x.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64216e63de784ba99b2ca54251bbaec55.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "100ml No-Rinse Baseball Cap Foam Cleaner, Deep Clean Cap Foam Cleaner Spray for Brim& Inner Band, Waterless Deep Cleaning Foams",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 127926006,
+    "product_id": 3256813048680825,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Size: 4.5 x 4.5 x 14.5 cm / 1.77\" x 1.77\" x 5.71\"<br>\u3010NO-RINSE DRY CLEAN\u3011The white foam formula lifts dirt instantly without soaking or warping the hat structure. Use the included blue microfiber cloth to wipe away residue, keeping your sports gear in shape without machine washing.<br>\u3010SWEAT STAIN REMOVAL\u3011Ideal for runners and gym enthusiasts after intense workouts, this dry wash targets forehead sweat rings on the inner band. Refresh your favorite headwear in under three minutes without using a single drop of water.<br>\u3010FABRIC SAFE FORMULA\u3011Designed for daily cap care, this gentle solution lifts stubborn grime without causing water spots, discoloration, or fabric shrinkage. It is safe for cotton, polyester, and mesh materials on your athletic caps.<br>\u3010MAKEUP MARK ERASER\u3011Great for daily commuters and cosmetic users who wear hats. This foam easily lifts foundation and powder transfers from the inner brim lining. Keep light-colored caps clean and fresh before heading out.<br>\u3010PORTABLE TRAVEL SIZE\u3011With a compact 100ml capacity measuring 4.5 x 4.5 x 14.5 cm, this kit fits easily into your gym bag or travel luggage. Clean outdoor dust and grass marks on the go during weekend golf trips or hiking adventures.<br>Package list:<br>1x cleaner<br>1x towel<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd97fe9d6a0149f8a964ff5b791688e55.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S370d4d05c1ef4b06b2a981a78974c182M.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S53b5718bb797467f99fff4e9f5095e36X.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S18aa8822f25a4674944ee57d57a2951bj.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0022d9b3e504649bc650f448d1f83baz.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S041c00841cb74f79b7a97ffb0dc475d7u.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se90013a3eda54271ba139459655eed81t.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S51e67cfc2f964cb08d6c6aa4d0844078x.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64216e63de784ba99b2ca54251bbaec55.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 365210,
+      "attr_name": "Shape",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 7596848,
+      "attr_name": "Certification",
+      "attr_value": "BPR"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103774391,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Warm-Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742e9b117907677520493211",
+  "_trace_id_": "2140d33617907677520491226e1037"
+ }
+}
