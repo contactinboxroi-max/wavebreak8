@@ -12,6 +12,7 @@ points to the bio link (Instagram captions do not make links clickable).
     python meta_post.py due              # DRY RUN: the post that would go out now, if any
     python meta_post.py due --commit     # posts at most ONE approved post whose time has come
     python meta_post.py delete <n>       # deletes post n on Facebook; Instagram has no API delete
+    python meta_post.py stats [YYYY-MM-DD]  # read-only: clicks and views since that day (default: first post)
     python meta_post.py --selftest
 
 EVERY GATE RUNS BEFORE ANY SEND, and a failed gate stops the run with nothing posted:
@@ -184,7 +185,57 @@ def send(post, p):
             "instagram": {"id": ig_id, "url": ig_url}}
 
 
+def _utc(d):
+    return int(dt.datetime(d.year, d.month, d.day, tzinfo=dt.timezone.utc).timestamp())
+
+
+def stats(since, until):
+    """Clicks and views for the UTC days since <= day < until, read live from Meta.
+    clicks: link clicks on the Facebook posts made in those days, plus the Instagram bio link
+    taps in those days (Instagram captions carry no link, so the bio is its only click).
+    views: each of those posts' own views, Facebook and Instagram. A Facebook post's clicks are
+    lifetime, so a click lands in the window its post was made in, not the day it happened."""
+    fb_clicks = fb_views = ig_views = n = 0
+    for h in posted():
+        if not since <= dt.datetime.fromisoformat(h["at"]).date() < until:
+            continue
+        n += 1
+        fb = {x["name"]: x["values"][0]["value"] for x in call(
+            "GET", f"{h['facebook']['id']}/insights",
+            metric="post_clicks_by_type,post_media_view")["data"]}
+        fb_clicks += int((fb.get("post_clicks_by_type") or {}).get("link clicks") or 0)
+        fb_views += int(fb.get("post_media_view") or 0)
+        ig = call("GET", f"{h['instagram']['id']}/insights", metric="views")["data"]
+        ig_views += int(ig[0]["values"][0]["value"] or 0)
+    bio, day = 0, since
+    while day < until:          # Meta reads at most 30 days per call
+        end = min(day + dt.timedelta(days=30), until)
+        d = call("GET", f"{IG_ID}/insights", metric="website_clicks", period="day",
+                 metric_type="total_value", since=_utc(day), until=_utc(end))["data"]
+        bio += int(d[0]["total_value"]["value"] or 0)
+        day = end
+    return {"posts": n, "clicks": fb_clicks + bio, "views": fb_views + ig_views,
+            "fb_clicks": fb_clicks, "bio_taps": bio, "fb_views": fb_views, "ig_views": ig_views}
+
+
+def first_post():
+    days = [dt.datetime.fromisoformat(h["at"]).date() for h in posted()]
+    return min(days) if days else None
+
+
 # -------------------------------------------------------------------------- commands
+
+def cmd_stats(since=None):
+    since = dt.date.fromisoformat(since) if since else first_post()
+    if not since:
+        print("No post yet.")
+        return 0
+    s = stats(since, dt.datetime.now(dt.timezone.utc).date() + dt.timedelta(days=1))
+    print(f"Since {since}, {s['posts']} post(s): {s['clicks']} clicks ({s['fb_clicks']} Facebook "
+          f"link, {s['bio_taps']} Instagram bio link), {s['views']} views ({s['fb_views']} "
+          f"Facebook, {s['ig_views']} Instagram)")
+    return 0
+
 
 def cmd_check():
     d = call("GET", "debug_token", input_token=token()).get("data") or {}
@@ -326,6 +377,8 @@ def main():
             return cmd_plan("--propose" in a)
         if a[:1] == ["due"]:
             return cmd_due("--commit" in a)
+        if a[:1] == ["stats"]:
+            return cmd_stats(a[1] if len(a) > 1 else None)
         if a[:1] == ["delete"] and len(a) > 1:
             return cmd_delete(a[1])
     except (Stop, RuntimeError) as e:

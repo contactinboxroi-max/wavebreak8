@@ -313,9 +313,59 @@ def pin_work(goal, today, posted=None, cal=None):
             f"Pins posted {start} to {end}: {n} (target {target})")
 
 
+def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
+    """Goal 7 (EIGHTH and THIRTEENTH amendments): clicks through to eBay and views, read live
+    from Meta (meta_post.stats), counted from the first post. The first `measure_days` only
+    measure; targets, once the owner sets them, are paced like goal 6. The 28-day rule: under
+    `rule.clicks` in the first 28 days means one thing about the posts changes; under it in the
+    next 28 as well means the channel stops. Work: posts made in the last 7 full days against
+    the batch posts scheduled in them."""
+    import meta_post as MP
+    posted = MP.posted() if posted is None else posted
+    days = sorted(dt.datetime.fromisoformat(h["at"]).date() for h in posted)
+    if not days:
+        return OK, "no post yet"
+    first, read = days[0], read or MP.stats
+    day = (today - first).days
+    r, w = goal["rule"]["clicks"], goal["rule"]["days"]
+    try:
+        t = read(first, today + dt.timedelta(days=1))
+        win = [read(first + dt.timedelta(days=w * i), first + dt.timedelta(days=w * (i + 1)))["clicks"]
+               for i in range(min(day // w, 2))]
+    except Exception as e:
+        return UNKNOWN, f"could not read Meta statistics ({type(e).__name__}: {str(e)[:80]})"
+    words = f"{t['clicks']} clicks and {t['views']} views since the first post on {first}"
+    if len(win) == 2 and win[0] < r and win[1] < r:
+        state, words = BEHIND, (f"{words}; under {r} clicks in each of two {w}-day stretches "
+                                f"({win[0]}, then {win[1]}): the channel stops")
+    elif win and win[-1] < r:
+        state, words = BEHIND, (f"{words}; {win[-1]} clicks in {w} days, under {r}: change one "
+                                f"thing about the posts")
+    elif day < goal["measure_days"]:
+        state, words = OK, f"measuring, day {day + 1} of {goal['measure_days']}: {words}"
+    elif goal.get("targets"):
+        by = dt.date.fromisoformat(goal["by"])
+        vs, vw = pace(t["views"], goal["targets"]["views"], first, by, today)
+        cs, cw = pace(t["clicks"], goal["targets"]["clicks"], first, by, today)
+        state, words = worst(vs, cs), f"views {vw}; clicks {cw}"
+    else:
+        state, words = OK, f"{words}; targets not set yet"
+    if batch is None:
+        batch = MP.load(MP.BATCH, {"posts": []})
+    end = today - dt.timedelta(days=1)
+    start = max(end - dt.timedelta(days=6), first)
+    if start > end:
+        return state, f"{words}. Posts: the count starts tomorrow"
+    made = sum(start <= d <= end for d in days)
+    due = sum(start <= dt.datetime.fromisoformat(x["when"].replace("Z", "+00:00")).date() <= end
+              for x in batch.get("posts", []))
+    return (worst(state, OK if made >= due else BEHIND),
+            f"{words}. Posts made {start} to {end}: {made} (scheduled {due})")
+
+
 GAUGES = {"orders": g_orders, "no_loss": g_no_loss, "sales": g_sales,
           "manual_read": g_manual_read, "obligation": g_obligation,
-          "pin_metrics": g_pin_metrics}
+          "pin_metrics": g_pin_metrics, "meta_metrics": g_meta_metrics}
 
 
 def read(today=None):
@@ -539,6 +589,24 @@ def selftest():
              g_pin_metrics(pg, d(2026, 10, 1))[0] == UNKNOWN)
     finally:
         PM.totals, PM.batch_start = save_pm
+
+    g7 = {"rule": {"clicks": 10, "days": 28}, "measure_days": 14}
+    at = lambda day: {"at": f"2026-09-{day:02d}T16:00:00+00:00"}
+    sched = {"posts": [{"when": f"2026-09-{day:02d}T15:00:00Z"} for day in (29, 30)]}
+    few = lambda a, b: {"clicks": 3, "views": 50}
+    st, words = g_meta_metrics(g7, d(2026, 10, 1), few, [at(29), at(30)], sched)
+    want(f"goal 7 measures in its first 14 days ({words})",
+         st == OK and "day 3 of 14" in words and "2 (scheduled 2)" in words)
+    st, words = g_meta_metrics(g7, d(2026, 10, 1), few, [at(29)], sched)
+    want("a scheduled post not made reads behind", st == BEHIND)
+    st, words = g_meta_metrics(g7, d(2026, 10, 28), few, [at(29)], {"posts": []})
+    want(f"under 10 clicks in 28 days asks for one change ({words})", st == BEHIND and "change one" in words)
+    st, words = g_meta_metrics(g7, d(2026, 11, 25), few, [at(29)], {"posts": []})
+    want("two short stretches stop the channel", st == BEHIND and "stops" in words)
+    many = lambda a, b: {"clicks": 12, "views": 50}
+    want("10 or more clicks in 28 days reads ok",
+         g_meta_metrics(g7, d(2026, 10, 28), many, [at(29)], {"posts": []})[0] == OK)
+    want("no post yet reads ok", g_meta_metrics(g7, d(2026, 10, 1), few, [], sched)[0] == OK)
 
     saved = dict(GAUGES)     # stub every gauge, so this test never touches the network
     GAUGES.update({k: (lambda g, t: (OK, "stub")) for k in GAUGES})
