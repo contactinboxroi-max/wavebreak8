@@ -1,0 +1,132 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Color random;200007763:201336100",
+      "offer_sale_price": "15.74",
+      "sku_id": "12000058300404868",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "32.80",
+      "offer_bulk_sale_price": "15.74",
+      "sku_available_stock": 981,
+      "id": "14:29#Color random;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S3b28ed3a7c524982adda1a2ae438ca9bz.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Color random",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd40c5f6a367642f3b325612cdff2dc86l.jpg",
+       "ali_member_id": 2668346848,
+       "media_id": 5000378096265,
+       "media_url": "https://video.aliexpress-media.com/play/5000378096265.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S621d279ac9ed40bb9ce6f86cb1d2147bO.jpg;https://ae01.alicdn.com/kf/S3b28ed3a7c524982adda1a2ae438ca9bz.jpg;https://ae01.alicdn.com/kf/S42203aa4ed58420da438abf10b06b875h.jpg;https://ae01.alicdn.com/kf/S443f8dccd64048909f962c92033a66b9b.jpg;https://ae01.alicdn.com/kf/S1aa459b179164c1b9fdadab0da0afcb71.jpg;https://ae01.alicdn.com/kf/S83f247d0e90143da8c430e49b183259aU.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 10,
+    "package_length": 40,
+    "gross_weight": "4.000",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012400005086,
+    "sub_product_id": "{\"US\":3256812213690334}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u26a0\ufe0f\uff1a Important Notes Before Purchasing:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Please confirm your required model, specifications, and part number carefully before ordering to ensure compatibility.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Manual measurement may result in minor errors (\u00b11-3mm), please allow slight differences.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.The actual product color may vary slightly due to lighting and display differences.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udccc\uff1a Tax & Customs Information:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"AliExpress will collect VAT and customs duties from buyers in accordance with the tax regulations of the destination country, and remit these to the relevant tax authorities.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Box color is random\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification: 1 piece\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5d529555b5714901baad986b91c15983w.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7f0bea9fc3f64921880be5d471b2609cx.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6bf58feb6d00494197b045e6d6c06a6au.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7b8a8f7cebfe40f6ae1d9f8e56026c5eK.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7dc212b3b3c442bdb0ced976347452dcO.jpg\",\"style\":{\"width\":900,\"height\":900,\"paddingBottom\":10}}}]}",
+    "subject": "Auto Exhaust Pipe Expander 29-89mm Pipe Hole Expanding Tool for Repair Maintenance",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200379155,
+    "product_id": 3256812213690334,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>\u26a0\ufe0f\uff1a Important Notes Before Purchasing:<br><br>1.Please confirm your required model, specifications, and part number carefully before ordering to ensure compatibility.<br>2.Manual measurement may result in minor errors (\u00b11-3mm), please allow slight differences.<br>3.The actual product color may vary slightly due to lighting and display differences.<br><br>\ud83d\udccc\uff1a Tax &amp; Customs Information:<br><br>AliExpress will collect VAT and customs duties from buyers in accordance with the tax regulations of the destination country, and remit these to the relevant tax authorities.<br>Box color is random<br>Specification: 1 piece<img src=\"https://ae01.alicdn.com/kf/S5d529555b5714901baad986b91c15983w.jpg?width=900&amp;height=900&amp;hash=1800\" slate-data-type=\"image\"><br><img src=\"https://ae01.alicdn.com/kf/S7f0bea9fc3f64921880be5d471b2609cx.jpg?width=900&amp;height=900&amp;hash=1800\" slate-data-type=\"image\"><br><img src=\"https://ae01.alicdn.com/kf/S6bf58feb6d00494197b045e6d6c06a6au.jpg?width=900&amp;height=900&amp;hash=1800\" slate-data-type=\"image\"><br><img src=\"https://ae01.alicdn.com/kf/S7b8a8f7cebfe40f6ae1d9f8e56026c5eK.jpg?width=900&amp;height=900&amp;hash=1800\" slate-data-type=\"image\"><br><img src=\"https://ae01.alicdn.com/kf/S7dc212b3b3c442bdb0ced976347452dcO.jpg?width=900&amp;height=900&amp;hash=1800\" slate-data-type=\"image\"></p><br></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200319262,
+      "attr_value_id": 352913,
+      "attr_name": "Suitable For",
+      "attr_value": "Metal"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102136161,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Car And Motorcycle Parts 007 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17907665720777045",
+  "_trace_id_": "212a7b8d17907665720655340e0db2"
+ }
+}
