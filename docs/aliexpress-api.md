@@ -6,7 +6,9 @@ of copying them into eBay by hand. It is the dropshipping-side counterpart to th
 APIs already in use.
 
 **WHAT IT IS NOT, AND THE DISTINCTION IS LOAD-BEARING.** It does NOT place orders and no
-approval will change that. Carting on AliExpress needs a rendered browser with a live session,
+approval will change that. (CORRECTED 2026-10-01: the app IS permitted to call
+`aliexpress.ds.order.create`; see "ORDER CREATE IS PERMITTED" below. Nothing calls it yet,
+and paying stays the owner's either way.) Carting on AliExpress needs a rendered browser with a live session,
 and the cloud session has none that can reach the network (`docs/environments.md`). The
 CLAUDE.md guardrail 2 rule stands unchanged: a landed cost or cart total cannot be confirmed
 from a cloud session, so purchases STOP at cart and the owner pays. This app buys nothing.
@@ -263,6 +265,22 @@ writes the token ONLY to the vault and unlocks it in memory each run.
   on any other shape. The first real order settles it: read that raw file and correct the parser.
 - `error_of()` does not catch this call's failure shape (`ret`, not `success`), so
   `order_guard.ae_track()` checks `ret` itself.
+
+## ORDER CREATE IS PERMITTED, 2026-10-01. OBSERVED, on a product that does not exist.
+- **Probe, run once on the owner's "run the probe":** `aliexpress.ds.order.create` with
+  `param_place_order_request4_open_api_d_t_o` naming product id 1 and a fake US address answered
+  `result.error_code PRODUCT_NOT_EXIST, is_success false`, an application answer that only comes
+  back after the permission check. No order was created. The same minute, the control
+  `aliexpress.trade.ds.order.get` answered `code 15, isv.insufficient-permission`, as on 2026-09-24.
+- **An empty request proves nothing:** both calls answer `MissingParameter` before any permission
+  check, so a probe has to carry the parameter.
+- **The App Console shows two permission groups, both Active:** System Tool and
+  AliExpress-dropship (owner's screenshot, 2026-10-01). The group page lists groups, not calls.
+- **NOT OBSERVED, only reported by outside tools (Ali2Woo, ShopBase's connector):** an order made
+  this way lands in the owner's AliExpress account as "Awaiting payment" and the owner pays it
+  there; AliExpress cancels unpaid orders after a time not yet known. The first real call settles
+  both. Reading the order's amount back stays impossible while `trade.ds.order.get` is refused,
+  so the owner still gives the total paid for `order_prep.py --cart=`.
 
 ## ONE-PER-BUYER PROMO PRICES ARE VISIBLE IN `product.get`, 2026-09-24. OBSERVED.
 - **Each SKU in `ae_item_sku_info_dtos` can carry `buy_amount_limit_set_by_promotion` and
