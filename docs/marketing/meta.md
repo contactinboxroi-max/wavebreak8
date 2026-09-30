@@ -14,6 +14,15 @@ built, and how a post gets from an idea to Meta.
 Both link to `https://www.ebay.com/usr/wavebreak8`. Never `/str/wavebreak8`: it returns 410
 (found by `pinterest_profile_apply.py`). The Page is managed from the owner's Facebook login. The
 owner's other Pages (KlyraAi, Seasonz) are not the store's and are never posted to.
+**A human helper, since 2026-09-30:** the owner's brother Guy Hugi, added to the business
+portfolio (still named "Sofia Mercer") with Partial (Basic) access to the Wavebreak8 Page and the
+`wavebreak8` Instagram only, no ads and no full control, through Meta Business Suite on his own
+Facebook login. His role: replies to comments and messages, and Stories; any post of his own goes
+through the owner first, so the 3-a-day tests stay readable. Rules passed to him by the owner: only
+what the eBay listing says, only the listed price, no kit posts before 2026-11-15, no boosting,
+order problems go to eBay messages. The API key Claude posts with is the owner's and is unchanged.
+His separate `wavebreak_8` Instagram is not the store's account and is never posted to; whether
+it stays as a placeholder or is deleted is still the owner's open choice.
 
 ## Access: the Meta developer app
 
