@@ -386,7 +386,8 @@ def _ae_read(pid):
                 brand="" if brand.lower() in NO_BRAND else brand, skus=p["skus"],
                 gallery=[u for u in str(A.find(raw, "image_urls") or "").split(";") if u][:6],
                 store=store.get("store_name"), rating=store.get("item_as_described_rating"),
-                sales=base.get("sales_count"), stars=base.get("avg_evaluation_rating"))
+                sales=base.get("sales_count"), stars=base.get("avg_evaluation_rating"),
+                video=[v["media_url"] for v in A.as_list(A.find(raw, "ae_video_d_t_o")) if v.get("media_url")])
 
 
 def delivery(opts):
@@ -474,7 +475,7 @@ def judge(prod, price, evidence, anchor_fps, prod_dist):
         row = dict(pid=prod["pid"], sku=str(s["sku_id"]), props=s["props"], price=cost,
                    listPrice=s["list_price"], stock=stock, promoLimit=s["promo_limit"],
                    image=s.get("image"), gallery0=(prod["gallery"] or [None])[0], dist=dist,
-                   aeTitle=prod.get("title", ""),
+                   aeTitle=prod.get("title", ""), video=prod.get("video") or [],
                    photo="photo-matched" if dist <= SAME else "look-alike",
                    us="united states" in str(s["ships_from"] or "").lower(), fails=[])
         if A.one_per_buyer(s):
@@ -806,7 +807,8 @@ def sheet(o):
                 out.paste(Image.open(io.BytesIO(raw)).convert("RGB").resize((396, 396)), (400 * i, 430 * j))
         d.text((4, 430 * j + 402), f"{j + 1}. eBay {ev['seller']} ${ev['total']:.2f} | AE {r['pid']} "
                f"{', '.join(map(str, r['props'].values()))} ${r['cost']:.2f} | {r['photo']} | "
-               f"nets ${r['nets']['worst']:.2f}", fill="black")
+               f"nets ${r['nets']['worst']:.2f} | supplier video: {'yes' if r.get('video') else 'none'}",
+               fill="black")
         d.text((4, 430 * j + 416), f"eBay title: {ev.get('title', '')}", fill="black")
     path = RUNS / "eye" / f"{o['key']}.jpg"
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -1073,7 +1075,8 @@ def confirm(key, title, price=None, ad=None, pick=1):
     summary = (f"AE {b['pid']} {', '.join(map(str, b['props'].values())) or 'one option'} sku {b['sku']} "
                f"${b['price']:.2f} + ${b['ship']:.2f} from {b['shipFrom']}, {b['days']} days (policy "
                f"{b['policy']}), stock {b['stock']}, {b['photo']}; sells at ${b['sells']:.2f} "
-               f"({ev['seller']} {ev['legacyId']}, {ev['sold']} in {ev['age']} days)")
+               f"({ev['seller']} {ev['legacyId']}, {ev['sold']} in {ev['age']} days); supplier video: "
+               + (", ".join(b.get("video") or []) or "none"))
     card = tickets.propose("NEW_LISTING", key, {"price": price, "cost": b["cost"], "ad": ad, "title": title},
                            summary=summary)
     b["sells"], b["nets"] = price, nets(price, b["cost"])

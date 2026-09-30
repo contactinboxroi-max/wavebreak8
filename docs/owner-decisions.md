@@ -505,3 +505,13 @@ The owner approved the closet hanger Reel ("Video approved"; `compose_video.py r
 `reels/closet_black_reel.mp4`). It takes batch post 6 (2026-10-02 01:00 UTC), which was a photo post
 for mop-holder-6, the listing ended the same day, so `meta_post.py` would have refused it. Reel sound
 is now mastered to -15 LUFS, Instagram's level (the first mix measured -24.7 LUFS).
+
+## 2026-09-30: every new product records its supplier video at the card (owner "Yes 1")
+
+The owner said yes to recording, when a product qualifies, whether its supplier has a video and
+whether that video shows exactly what ships. `scout.py` now reads the clip links from the
+supplier's product reply, puts "supplier video: yes/none" on the eye-check sheet and the clip
+links in the card's summary. `_templates/product.json` has a `supplierVideo` block (urls,
+showsWhatShips, note) that `products.py build` refuses to run past while blank. Still open: part 2
+(building the video as part of publishing) waits on the owner's answer to what "publishing" means,
+and the test of the closet hanger Reel on its eBay listing is not yet approved.

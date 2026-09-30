@@ -16,6 +16,7 @@ but for ~15 facts) and the `buildPlan.readyBlocks` copies in `product data/kits/
 | `money` | price, promotedPct, costBeforeTax (landed is worked out, never written) | the builder, listings.json, the kit json |
 | `honesty` | banned, required and negated phrases, and why | the builder (the copy guard) and prose in notes |
 | `parts`, `cartRule` | each supplier part: url, option we buy, cost, Choice, note | fulfillment.json, the kit json |
+| `supplierVideo` | the supplier's clip links, whether every second used shows what ships, and which seconds are safe (owner, 2026-09-30) | the card's summary |
 | `evidence` | the approval card, the research file, a one-line summary | notes in three files |
 
 The blank stamp, with a note beside each field, is `_templates/product.json`.
