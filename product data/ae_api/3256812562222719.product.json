@@ -1,0 +1,143 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "21.31",
+      "sku_id": "12000059268424673",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.31",
+      "offer_bulk_sale_price": "21.31",
+      "sku_available_stock": 500,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Saf9816c13a1d4d5ba34494af2c435b2a0.jpeg;https://ae01.alicdn.com/kf/Sd67479ae791b41fbbaa04581f297109ar.jpeg;https://ae01.alicdn.com/kf/Se9c0fb6697094a35a3789a738de5e11d0.jpg;https://ae01.alicdn.com/kf/S315e3bf34e4f4aa6a6b281d55329fc6c5.png;https://ae01.alicdn.com/kf/S38707671ce844eb1b7e53fe20a548108E.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 8,
+    "package_length": 20,
+    "gross_weight": "0.600",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012748537471,
+    "sub_product_id": "{\"US\":3256812562222719}"
+   },
+   "ae_item_base_info_dto": {
+    "subject": "Car Jump Starter, 12V Auto Battery Booster, Up to 5.0L Gas/4.0L Diesel Engines, Portable Power Bank with Dual USB Ports, LED Eme",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200043147,
+    "product_id": 3256812562222719,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saf9816c13a1d4d5ba34494af2c435b2a0.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6b20d53fad146f38776e0f5f0657898e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9c0fb6697094a35a3789a738de5e11d0.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd67479ae791b41fbbaa04581f297109ar.jpeg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200258262,
+      "attr_value_id": 202451810,
+      "attr_name": "Battery Capacity(mAh)",
+      "attr_value": "3000 - 5000"
+     },
+     {
+      "attr_name_id": 200384261,
+      "attr_value_id": -1,
+      "attr_name": "Number of Compartments",
+      "attr_value": "1"
+     },
+     {
+      "attr_name_id": 214546378,
+      "attr_value_id": 32698323,
+      "attr_name": "Peak Current",
+      "attr_value": "400 A"
+     },
+     {
+      "attr_name_id": 200258263,
+      "attr_value_id": 202451818,
+      "attr_name": "Conversion Rate",
+      "attr_value": "60%~70%"
+     },
+     {
+      "attr_name_id": 200257261,
+      "attr_value_id": 151,
+      "attr_name": "Number Of Built-in Batteries",
+      "attr_value": "2"
+     },
+     {
+      "attr_name_id": 200000191,
+      "attr_value_id": 200003454,
+      "attr_name": "External Testing Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 129,
+      "attr_value_id": 4002,
+      "attr_name": "Battery Type",
+      "attr_value": "Lithium polymer"
+     },
+     {
+      "attr_name_id": 400085201,
+      "attr_value_id": 23399554847,
+      "attr_name": "Is it with battery",
+      "attr_value": "No"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104563111,
+    "store_name": "Car Guardian Home Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17907678027365846",
+  "_trace_id_": "2102f1cd17907678027352429e10a9"
+ }
+}
