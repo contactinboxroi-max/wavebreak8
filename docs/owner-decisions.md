@@ -430,3 +430,10 @@ Payoneer answers within 3 business days. Next: enter the Payoneer US details on 
 location United States), finish the identity check, then move 2-step codes to an authenticator
 app on the owner's phone. The charter wording for Amazon (goal 8, every Amazon change needs a yes,
 the $1.00 floor with Amazon's fees, no kits before 2026-11-15) still waits for the owner's yes.
+**2026-09-30: AMAZON IN THE CHARTER (owner "yes charter").** Shown first in plain words, then
+committed: goal 8 `amazon-first-sale` (after the eBay goals, which come first; gauge = the
+check-in `amazon-account-live`, due 2026-10-06, until the account is approved; a sales target is
+proposed after the first 28 days of listings); a new `AMAZON` dial at **ask** (every Amazon
+listing, price, copy or buyer reply needs one yes; on the Individual plan Claude prepares it and
+the owner enters it); the $1.00 floor now says it holds on Amazon with Amazon's fees in place of
+eBay's; and `AMAZON` added to the kits freeze, so no kit is listed on Amazon before 2026-11-15.

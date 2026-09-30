@@ -267,6 +267,16 @@
    "repeat_days": null,
    "done": false,
    "goal": "meta-clicks"
+  },
+  {
+   "id": "amazon-account-live",
+   "due": "2026-10-06",
+   "what": "Amazon seller account approved and the deposit account set (goal 8)",
+   "why": "Owner, 2026-09-30: registration paused at the deposit step while Payoneer approves a USD receiving account (up to 3 business days). The due date is a check-in, not a deadline the owner set.",
+   "then": "Not yet: ask the owner where it is stuck (Payoneer, the identity check or the video call) and move due 7 days on. Approved: mark this done, check 2-step codes moved to the owner's authenticator app, then prepare the first Amazon listing from a live non-kit single that clears $1.00 with Amazon's fees, for the owner's yes (AMAZON dial, ask).",
+   "repeat_days": null,
+   "done": false,
+   "goal": "amazon-first-sale"
   }
  ]
 }
