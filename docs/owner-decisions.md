@@ -460,3 +460,13 @@ color, finish or styling differs. Its card is marked "look-alike" and the owner 
 each one is the owner's call. Said before: the eBay sales behind a look-alike are for a slightly
 different item, so they are weaker evidence it will sell. Different items, counts, sizes, brands
 and missing parts still fail. Rule text: `docs/feedback-batch.md` step 3.
+**2026-09-30: THE SEARCH ORDERS ITSELF BY RESULTS (owner "Yes set it up for tomorrow's run, but in
+a way that's adaptable so that if home cleaning and closet storage fails, it knows to pivot").**
+Proposed after a day of 4 passes in 227 checks, all 4 home cleaning and closet storage. The scout
+now scores each eBay category by its own record in the batch log, (passes + head start) / (checked
++ 10): home cleaning and closet storage start highest, signs and car parts lowest, everything else
+in between, and the head start fades as a category is checked. It takes at most 15 products from
+one category before the next gets a turn, and when the list runs out it names the next 20
+categories by the same score to refill from. The list was refilled the same day from 24 cleaning
+and storage categories read 50 deep (1161 listings; 94 new products passed the sales and brand
+filters). No floor, check or rule changed. Rule text: `docs/feedback-batch.md` step 2.

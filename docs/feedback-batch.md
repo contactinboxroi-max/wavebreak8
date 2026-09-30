@@ -42,6 +42,15 @@ rules; the code is how they are applied.
    AliExpress's best-sellers and the reseller shops 6 of 139 then 0 of 51, group A 0 of 11, and
    eBay bars this account from listing US-warehouse stock without its approval
    (`docs/us-suppliers.md` section 6). The groups below stay as the record of why.
+   **SINCE 2026-09-30 THE LIST ORDERS ITSELF BY RESULTS (owner: "set it up for tomorrow's run,
+   but in a way that's adaptable so that if home cleaning and closet storage fails, it knows to
+   pivot").** `scout.cat_scores()` scores each eBay category (passes + head start) / (checked +
+   10) from its own batch log lines. Home cleaning and closet storage (`scout.FOCUS_CATS`) start
+   with the biggest head start, signs and car parts (`LOW_CATS`) the smallest, so a category that
+   keeps failing sinks below untried ones and one that passes rises. The run takes at most 15
+   rows from a category before the next gets a turn, and prints the order it used. When the list
+   is used up, the scout names the next 20 categories by the same score: run the
+   `demand_scan.py --per-cat 50 ...` line it prints, then `scout.py daily --log` again.
    **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
    product from a later group still passes if it clears every check in step 3.
    - **Group A, first:** a product with a US-warehouse option in stock (20 or more units), whatever

@@ -933,14 +933,47 @@ FIRST_CATS = {"34998", "6028", "262266", "3270", "43502", "10033", "259338", "25
               "26677", "20697", "63514", "20652", "20635", "47945", "11854"}
 GATED_CATS = {"45220"}
 READ_BY_HAND = {"demand_scan_2026-09-24.json": 165}
+# Where to look first, and how it pivots (owner, 2026-09-30: "set it up for tomorrow's run, but in
+# a way that's adaptable so that if home cleaning and closet storage fails, it knows to pivot").
+# All 4 passes that day were home cleaning and closet storage; signs (trademarks) and car parts
+# (one model each) failed almost every time. A category's score is (passes + head start) /
+# (checked + 10), from its own lines in the batch log, so the head start fades as a category is
+# checked: one that keeps failing sinks below untried ones, one that passes rises.
+FOCUS_CATS = {"259338", "43502", "20620", "46534", "259341", "259344", "112579", "108412", "29509",
+              "129609", "161648", "260133", "43503", "36024", "43506", "43504", "159897", "159898",
+              "20621", "116743", "43516", "20622", "20624", "122772"}
+LOW_CATS = {"31587", "6028"}
+PER_CAT = 15      # at most this many rows from one category before the next gets a turn
+
+
+def cat_scores():
+    """{category: (score, checked, passed)} from each product's latest verdict in the batch log,
+    for every category a demand_scan file names."""
+    import demand_scan as D
+    cat = {}
+    for path in sorted(DATA.glob("demand_scan_*.json")):
+        for c in json.loads(path.read_text()):
+            for r in c["rows"]:
+                cat[f"ebay-{r['itemId']}"] = c["cat"]
+    last = {}
+    for line in (LOG.read_text(encoding="utf-8").splitlines() if LOG.exists() else []):
+        k, v = re.search(r"\((ebay-\d+)\)", line), re.search(r"\| (PASS|FAIL)\b", line)
+        if k and v and k.group(1) in cat:
+            last[k.group(1)] = v.group(1)
+    out = {}
+    for c in set(cat.values()) | set(D.ALL_CATS):
+        done = [v for k, v in last.items() if cat[k] == c]
+        head = 1.0 if c in FOCUS_CATS else 0.1 if c in LOW_CATS else \
+            0.5 if c in FIRST_CATS or c in D.NEW_CATS else 0.25
+        out[c] = ((done.count("PASS") + head) / (len(done) + 10), len(done), done.count("PASS"))
+    return out
 
 
 def demand_items():
     """eBay's best-seller list: unbranded rows selling 2 or more a month in every demand_scan_*.json,
-    FIRST_CATS and NEW_CATS first, each by sales a month. Skips a row named in the batch log or read
-    in 14 days."""
-    import demand_scan as D
-    first, seen = FIRST_CATS | set(D.NEW_CATS), recent_keys()
+    best-scoring category first (cat_scores), PER_CAT rows from each in turn, then the rest; each
+    category's rows by sales a month. Skips a row named in the batch log or read in 14 days."""
+    seen, score = recent_keys(), cat_scores()
     text = LOG.read_text(encoding="utf-8") if LOG.exists() else ""
     rows = {}
     for path in sorted(DATA.glob("demand_scan_*.json")):
@@ -951,7 +984,16 @@ def demand_items():
             rows.setdefault(str(r["itemId"]), r)
     rows = [r for i, r in rows.items()
             if r["cat"] not in GATED_CATS and i not in text and f"ebay-{i}" not in seen]
-    for r in sorted(rows, key=lambda r: (r["cat"] not in first, -r["perMo"])):
+    by_cat = {}
+    for r in sorted(rows, key=lambda r: -r["perMo"]):
+        by_cat.setdefault(r["cat"], []).append(r)
+    order = sorted(by_cat, key=lambda c: -score.get(c, (0,))[0])
+    print("  categories, best first (score, checked, passed, rows left): " + ", ".join(
+        f"{c} {score.get(c, (0, 0, 0))[0]:.3f}/{score.get(c, (0, 0, 0))[1]}/{score.get(c, (0, 0, 0))[2]}"
+        f"/{len(by_cat[c])}" for c in order[:8]))
+    first = [r for c in order for r in by_cat[c][:PER_CAT]]
+    rest = [r for c in order for r in by_cat[c][PER_CAT:]]
+    for r in first + rest:
         yield {"key": f"ebay-{r['itemId']}", "name": r["title"][:70], "ebay": str(r["itemId"]),
                "source": "silent", "group": "C"}
 
@@ -1298,11 +1340,13 @@ def main():
         f.result()                   # a crash in any product is shown, never swallowed
     run.summary()
     if a.cmd == "daily" and not stopped and not enough():
-        rescanned = [p for p in DATA.glob("demand_scan_*.json") if p.name not in READ_BY_HAND]
-        print("\nTHE eBay BEST-SELLER LIST IS USED UP. "
-              + ("The new categories are read too: tell the owner, and propose where to look next."
-                 if rescanned else "Run `python demand_scan.py --new` once (the categories added "
-                 "2026-09-29), then `python scout.py daily --log` again."))
+        # The refill pivots too: the best-scoring categories not already read today, deeper.
+        done = {c["cat"] for p in DATA.glob(f"demand_scan_{today()}.json") for c in json.loads(p.read_text())}
+        nxt = [c for c, _ in sorted(cat_scores().items(), key=lambda x: -x[1][0])
+               if c not in done and c not in GATED_CATS][:20]
+        print("\nTHE eBay BEST-SELLER LIST IS USED UP. Refill it from the 20 best-scoring categories "
+              f"not read today, then run `python scout.py daily --log` again:\n  python demand_scan.py "
+              f"--per-cat 50 {' '.join(nxt)}")
 
 
 if __name__ == "__main__":
