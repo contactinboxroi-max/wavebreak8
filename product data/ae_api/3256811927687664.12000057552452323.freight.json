@@ -1,0 +1,30 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "Other",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 49,
+      "tracking": false,
+      "shipping_fee_format": "$24.60",
+      "delivery_date_desc": "Nov 08 - 18",
+      "company": "Seller's Shipping Method",
+      "ship_from_country": "CN",
+      "min_delivery_days": 39,
+      "shipping_fee_cent": "24.60"
+     }
+    ]
+   }
+  },
+  "request_id": "212a715417907680044244702",
+  "_trace_id_": "214114e317907680044227116e0edd"
+ }
+}
