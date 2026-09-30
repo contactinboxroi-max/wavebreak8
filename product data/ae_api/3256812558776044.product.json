@@ -1,0 +1,282 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:771#Beige",
+      "offer_sale_price": "22.88",
+      "sku_id": "12000059202243973",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "45.76",
+      "offer_bulk_sale_price": "22.88",
+      "sku_available_stock": 19,
+      "id": "200000182:771#Beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S97b4159356c1466391da76d9ea1307c6w.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Beige",
+         "property_value_id": 771,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:173#Blue",
+      "offer_sale_price": "22.79",
+      "sku_id": "12000059202243972",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "45.58",
+      "offer_bulk_sale_price": "22.79",
+      "sku_available_stock": 19,
+      "id": "200000182:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S2397aea141434292913e5e4c563335cfj.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:10#Red",
+      "offer_sale_price": "23.67",
+      "sku_id": "12000059202243971",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.33",
+      "offer_bulk_sale_price": "23.67",
+      "sku_available_stock": 20,
+      "id": "200000182:10#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdc4fd1bf2e094732a29fbfe3c087e7b3W.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Red",
+         "property_value_id": 10,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:691#Gray",
+      "offer_sale_price": "23.67",
+      "sku_id": "12000059202243970",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.33",
+      "offer_bulk_sale_price": "23.67",
+      "sku_available_stock": 20,
+      "id": "200000182:691#Gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb8cea5723bd7459f98f333c519b19a8eC.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Gray",
+         "property_value_id": 691,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#Black",
+      "offer_sale_price": "23.67",
+      "sku_id": "12000059202243969",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.33",
+      "offer_bulk_sale_price": "23.67",
+      "sku_available_stock": 20,
+      "id": "200000182:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S1402f18970e94f8da6302acac28254c2B.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S67e37a61f8b84a0290b8aed156e28649U.jpg;https://ae01.alicdn.com/kf/S734b68ddbd654c5da3d2ed990636c958B.jpg;https://ae01.alicdn.com/kf/S5b6f819192cc4194ab0e6970e36544b6g.jpg;https://ae01.alicdn.com/kf/S981f0289336347398ec3b53ad024dd0b5.jpg;https://ae01.alicdn.com/kf/Sa87ecf9b32e34913b52ede06ccc5e68fY.jpg;https://ae01.alicdn.com/kf/S521ba8c39bbd4202b4c34366158cafce0.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 10,
+    "package_length": 30,
+    "gross_weight": "0.590",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012745090796,
+    "sub_product_id": "{\"US\":3256812558776044}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2fc5398bb9ec48da8f3b0c6d99b1b9c4P.jpg\",\"style\":{\"width\":1864,\"height\":1498}}},{\"type\":\"text\",\"data\":{\"content\":\"AUTOKING\u00a0Car Seat Covers Set\\n*1.Washable and durable, keep your car always fresh.\\n*2.Easy to install and perfect for all cars and for years of use.\\n*3.Help protect original car seats, anti-scratch and anti-dust.\\n*4.Breathable material for a comfortable feel and a soft experience.\\n*5.Release the fatigue of driving and long trip after driving with our seat covers\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S67e37a61f8b84a0290b8aed156e28649U.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S734b68ddbd654c5da3d2ed990636c958B.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S554ce2349d6c4f4298c46f81f9b8a975c.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S521ba8c39bbd4202b4c34366158cafce0.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc4fd1bf2e094732a29fbfe3c087e7b3W.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2397aea141434292913e5e4c563335cfj.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8cea5723bd7459f98f333c519b19a8eC.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S97b4159356c1466391da76d9ea1307c6w.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1402f18970e94f8da6302acac28254c2B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8c476c3f202f40b4a9b5bfb4b655b7baM.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S309a0c6eeddd42ea80be16eb1f4d0af00.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfb969ec7439d45b48bec093c9ed0b74ah.jpg\",\"style\":{\"width\":1050,\"height\":1575}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27ffb131063a46e6b03295e13991b9ecM.jpg\",\"style\":{\"width\":1050,\"height\":1572}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7578ccabf5e94d768ecb827848828afeK.jpg\",\"style\":{\"width\":1050,\"height\":647}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S150ef992b2fb4be092ecaee02e2eb540w.jpg\",\"style\":{\"width\":1050,\"height\":666}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9a26c180bc4c429abc28066d2766b920W.jpg\",\"style\":{\"width\":1050,\"height\":1565}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3ea727ad167e4e5f89c942f2fd871c7aw.jpg\",\"style\":{\"width\":1050,\"height\":790}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa8839b956454ff3a75bc8098f495c1c5.jpg\",\"style\":{\"width\":1864,\"height\":724}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa5b6328c4f047cda3f07dc3fec14117K.jpg\",\"style\":{\"width\":1864,\"height\":1400}}}]}",
+    "subject": "AUTOKING Plain Fabric Bicolor Stylish Car Seat Cover Fit For Most Car Car Accessories Interior With Airbag Compatible Seat Cover",
+    "evaluation_count": "1",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000206,
+    "product_id": 3256812558776044,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"margin:10px auto 0px;margin-bottom:0px;margin-top:10px;margin-left:auto;margin-right:auto;display:inline-block;max-width:100%\">\n<div><img cke-id=\"img36\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2fc5398bb9ec48da8f3b0c6d99b1b9c4P.jpg\" style=\"width:932px\" width=\"932px\" /></div>\n\n<div style=\"margin-top:-66.95%\">\n<div style=\"margin-top:0%;margin-left:0%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005004664541658.html\" target=\"_blank\"><img cke-id=\"img37\" height=\"312px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b3ab45221f54414a1ade8102f8dc5caC.jpg\" style=\"width:233px;height:312px\" width=\"233px\" /></a></div>\n\n<div style=\"margin-top:-33.48%;margin-left:25%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005004526733295.html\" target=\"_blank\"><img cke-id=\"img38\" height=\"312px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b3ab45221f54414a1ade8102f8dc5caC.jpg\" style=\"width:233px;height:312px\" width=\"233px\" /></a></div>\n\n<div style=\"margin-top:-33.48%;margin-left:50%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005004526714774.html\" target=\"_blank\"><img cke-id=\"img39\" height=\"312px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b3ab45221f54414a1ade8102f8dc5caC.jpg\" style=\"width:233px;height:312px\" width=\"233px\" /></a></div>\n\n<div style=\"margin-top:-33.48%;margin-left:75%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005004526743580.html\" target=\"_blank\"><img cke-id=\"img40\" height=\"312px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b3ab45221f54414a1ade8102f8dc5caC.jpg\" style=\"width:233px;height:312px\" width=\"233px\" /></a></div>\n\n<div style=\"margin-top:0%;margin-left:0%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005004526716106.html\" target=\"_blank\"><img cke-id=\"img41\" height=\"312px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b3ab45221f54414a1ade8102f8dc5caC.jpg\" style=\"width:233px;height:312px\" width=\"233px\" /></a></div>\n\n<div style=\"margin-top:-33.48%;margin-left:25%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005004540542526.html\" target=\"_blank\"><img cke-id=\"img42\" height=\"312px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b3ab45221f54414a1ade8102f8dc5caC.jpg\" style=\"width:233px;height:312px\" width=\"233px\" /></a></div>\n\n<div style=\"margin-top:-33.48%;margin-left:50%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005004526800164.html\" target=\"_blank\"><img cke-id=\"img43\" height=\"312px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b3ab45221f54414a1ade8102f8dc5caC.jpg\" style=\"width:233px;height:312px\" width=\"233px\" /></a></div>\n\n<div style=\"margin-top:-33.48%;margin-left:75%;width:25%\"><a href=\"http://www.aliexpress.com/item/detail/1005004526644925.html\" target=\"_blank\"><img cke-id=\"img44\" height=\"312px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b3ab45221f54414a1ade8102f8dc5caC.jpg\" style=\"width:233px;height:312px\" width=\"233px\" /></a></div>\n</div>\n</div>\n\n<div>\n<div>&nbsp;</div>\n\n<div>&nbsp;</div>\n\n<div>\n<div>\n<div>AUTOKING&nbsp;Car Seat Covers Set</div>\n\n<p align=\"left\" style=\"font-size:13px;font-weight:bold;text-align:left;display:block;width:100%\">*1.Washable and durable, keep your car always fresh.<br />\n*2.Easy to install and perfect for all cars and for years of use.<br />\n*3.Help protect original car seats, anti-scratch and anti-dust.<br />\n*4.Breathable material for a comfortable feel and a soft experience.<br />\n*5.Release the fatigue of driving and long trip after driving with our seat covers<br />\n<br />\n<img cke-id=\"img58\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S67e37a61f8b84a0290b8aed156e28649U.jpg\" /><img cke-id=\"img59\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S734b68ddbd654c5da3d2ed990636c958B.jpg\" /><img cke-id=\"img60\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S554ce2349d6c4f4298c46f81f9b8a975c.jpg\" /><img cke-id=\"img61\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S521ba8c39bbd4202b4c34366158cafce0.jpg\" /><img cke-id=\"img62\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc4fd1bf2e094732a29fbfe3c087e7b3W.jpg\" /><img cke-id=\"img63\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2397aea141434292913e5e4c563335cfj.jpg\" /><img cke-id=\"img64\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8cea5723bd7459f98f333c519b19a8eC.jpg\" /><img cke-id=\"img65\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S97b4159356c1466391da76d9ea1307c6w.jpg\" /><img cke-id=\"img66\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1402f18970e94f8da6302acac28254c2B.jpg\" /><img cke-id=\"img67\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8c476c3f202f40b4a9b5bfb4b655b7baM.jpg\" /><img cke-id=\"img68\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S309a0c6eeddd42ea80be16eb1f4d0af00.jpg\" /></p>\n</div>\n\n<div><img cke-id=\"img53\" class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfb969ec7439d45b48bec093c9ed0b74ah.jpg\" /> <img cke-id=\"img54\" class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27ffb131063a46e6b03295e13991b9ecM.jpg\" /> <img cke-id=\"img55\" class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7578ccabf5e94d768ecb827848828afeK.jpg\" /> <img cke-id=\"img56\" class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S150ef992b2fb4be092ecaee02e2eb540w.jpg\" /> <img cke-id=\"img57\" class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9a26c180bc4c429abc28066d2766b920W.jpg\" /> <img cke-id=\"img-25-69\" class=\"detail-desc-decorate-image\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3ea727ad167e4e5f89c942f2fd871c7aw.jpg\" /></div>\n</div>\n</div>\n\n<div style=\"margin:10px auto 0px;margin-bottom:0px;margin-top:10px;margin-left:auto;margin-right:auto;display:inline-block;max-width:100%\"><img cke-id=\"img-26-70\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa8839b956454ff3a75bc8098f495c1c5.jpg\" style=\"width:932px\" width=\"932px\" /></div>\n\n<div style=\"margin:10px auto 0px;margin-bottom:0px;margin-top:10px;margin-left:auto;margin-right:auto;display:inline-block;max-width:100%\"><img cke-id=\"img-27-71\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa5b6328c4f047cda3f07dc3fec14117K.jpg\" style=\"width:932px\" width=\"932px\" /></div>\n\n<p>&nbsp;</p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 22977168618,
+      "attr_name": "Brand Name",
+      "attr_value": "Autoking cover"
+     },
+     {
+      "attr_name_id": 81,
+      "attr_value_id": -1,
+      "attr_name": "Filling",
+      "attr_value": "sponge"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 400023004,
+      "attr_value_id": 23399620951,
+      "attr_name": "Product application scenarios",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200443303,
+      "attr_value_id": 200010266,
+      "attr_name": "Applicable Season",
+      "attr_value": "Four Seasons"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 5920989,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Tatting"
+     },
+     {
+      "attr_name_id": 214546183,
+      "attr_value_id": 23399620951,
+      "attr_name": "Target Pet",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 200001085,
+      "attr_value_id": 200005943,
+      "attr_name": "Thickness",
+      "attr_value": "Standard"
+     },
+     {
+      "attr_name_id": 200000192,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "21.2"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000502,
+      "attr_name": "Item Type",
+      "attr_value": "Seat Covers & Supports"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": 203185810,
+      "attr_name": "Special Features",
+      "attr_value": "Basic Function"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -2,
+      "attr_name": "Item Width",
+      "attr_value": "21.2"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -3,
+      "attr_name": "Item Weight",
+      "attr_value": "0.75"
+     },
+     {
+      "attr_name_id": 200443302,
+      "attr_value_id": 153,
+      "attr_name": "Set Piece",
+      "attr_value": "4"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102611035,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "AUTO PLUS Car Accessories Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17907668464688121",
+  "_trace_id_": "21013cc017907668464676342e0fc3"
+ }
+}
