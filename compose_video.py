@@ -1050,15 +1050,15 @@ REEL_JOBS = {
         "beats": [
             {"dur": 2.6, "clip": (22.0, 23.9), "say": "Mops always falling over?", "sfx": "pop",
              "at": (250, 1405), "look": (540, 700)},
-            {"dur": 2.6, "clip": (0.8, 2.0), "step": 1, "say": "Wipe the wall clean.", "sfx": "swish",
+            {"dur": 2.6, "clip": (0.8, 2.0), "step": 1, "say": "Wipe the wall clean.", "sfx": "glide",
              "at": (830, 1405), "look": (680, 560)},
-            {"dur": 2.6, "clip": (2.0, 3.8), "step": 2, "say": "Peel off the sticky pad.", "sfx": "swish",
+            {"dur": 2.6, "clip": (2.0, 3.8), "step": 2, "say": "Peel off the sticky pad.", "sfx": "glide",
              "at": (260, 1425), "look": (560, 900)},
-            {"dur": 2.6, "clip": (3.9, 5.0), "step": 3, "say": "Press it on. No bubbles!", "sfx": "swish",
+            {"dur": 2.6, "clip": (3.9, 5.0), "step": 3, "say": "Press it on. No bubbles!", "sfx": "glide",
              "at": (830, 1395), "look": (420, 760)},
-            {"dur": 2.6, "clip": (5.0, 6.9), "step": 4, "say": "Slide the clip onto the pad.", "sfx": "swish",
+            {"dur": 2.6, "clip": (5.0, 6.9), "step": 4, "say": "Slide the clip onto the pad.", "sfx": "glide",
              "at": (270, 1405), "look": (600, 740)},
-            {"dur": 3.2, "clip": (8.0, 11.8), "step": 5, "say": "Push the handle in. Done!", "sfx": "swish",
+            {"dur": 3.2, "clip": (8.0, 11.8), "step": 5, "say": "Push the handle in. Done!", "sfx": "glide",
              "at": (820, 1405), "look": (560, 700)},
             {"dur": 2.6, "clip": (22.0, 23.9), "say": "No drilling. Mops off the floor!", "sfx": "pling",
              "at": (250, 1410), "look": (540, 800), "hops": 3},
@@ -1078,19 +1078,73 @@ def _ease_back(t):
 
 
 def _sfx(kind, pitch=1.0):
-    """A short sound as float samples: pop, swish, pling, or blip (the mascot talking)."""
+    """A short sound as float samples: pop, glide, pling, or blip (the mascot talking)."""
     if kind == "pop":
         t = np.arange(int(SR * 0.09)) / SR
         return 0.55 * np.sin(2 * np.pi * np.cumsum(900 - 6000 * t) / SR) * np.exp(-t * 40)
-    if kind == "swish":
-        n = int(SR * 0.3)
-        noise = np.convolve(np.random.default_rng(8).standard_normal(n), np.ones(10) / 10, "same")
-        return 0.45 * noise * np.sin(np.pi * np.arange(n) / n) ** 2
+    if kind == "glide":
+        # a soft rising "wooo" with a gentle wobble, then two little bubbles: the mascot
+        # gliding in like a wave (owner: the old noise swish sounded like scrubbing)
+        t = np.arange(int(SR * 0.55)) / SR
+        f = 330 + 260 * (t / t[-1]) ** 0.7 + 22 * np.sin(2 * np.pi * 7 * t)
+        env = np.sin(np.pi * t / t[-1]) ** 1.5
+        tone = 0.22 * np.sin(2 * np.pi * np.cumsum(f) / SR) * env
+        for at, fb in ((0.36, 900), (0.45, 1200)):
+            b = np.arange(int(SR * 0.06)) / SR
+            i = int(at * SR)
+            tone[i:i + len(b)] += 0.08 * np.sin(2 * np.pi * np.cumsum(fb + 3000 * b) / SR) * np.exp(-b * 50)
+        return tone
     if kind == "blip":
         t = np.arange(int(SR * 0.035)) / SR
         return 0.07 * np.sin(2 * np.pi * 1450 * pitch * t) * np.sin(np.pi * t / t[-1])
     t = np.arange(int(SR * 0.8)) / SR
     return 0.3 * (np.sin(2 * np.pi * 1318 * pitch * t) + 0.3 * np.sin(2 * np.pi * 2637 * pitch * t)) * np.exp(-t * 5)
+
+
+def _music(seconds):
+    """Soft, happy background music, composed here (no licensed audio): C G Am F at 100 bpm,
+    a marimba-like arpeggio, a warm pad and a light bass, faded in and out. Kept quiet so the
+    talk blips and effects stay on top."""
+    n = int(SR * seconds)
+    out = np.zeros(n + SR)
+    beat = 60 / 100
+    chords = [(60, 64, 67), (55, 59, 62), (57, 60, 64), (53, 57, 60)]        # C G Am F
+    hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+
+    def add(sig, at):
+        i = int(at * SR)
+        if i >= len(out):
+            return
+        j = min(len(out), i + len(sig))
+        out[i:j] += sig[:j - i]
+
+    def mallet(m, amp, dur=0.9):
+        t = np.arange(int(SR * dur)) / SR
+        f = hz(m)
+        return amp * (np.sin(2 * np.pi * f * t) * np.exp(-t * 5)
+                      + 0.2 * np.sin(2 * np.pi * 4 * f * t) * np.exp(-t * 22))
+
+    bar, t0 = 0, 0.0
+    while t0 < seconds:
+        ch = chords[bar % 4]
+        tt = np.arange(int(SR * beat * 4)) / SR                                # pad: the whole bar
+        env = np.minimum(1, tt / 0.6) * np.minimum(1, (tt[-1] - tt) / 0.5 + 0.2)
+        pad = sum(np.sin(2 * np.pi * hz(m - 12) * d * tt) for m in ch for d in (0.997, 1.003))
+        add(0.018 * pad * env, t0)
+        add(mallet(ch[0] - 24, 0.12, 1.4), t0)                                # bass on 1 and 3
+        add(mallet(ch[0] - 24, 0.08, 1.2), t0 + 2 * beat)
+        pattern = [ch[0], ch[1], ch[2], ch[1] + 12, ch[2], ch[1], ch[0] + 12, ch[2]]
+        for i, m in enumerate(pattern):                                         # eighth-note arpeggio
+            add(mallet(m, 0.06 if i % 2 else 0.08), t0 + i * beat / 2)
+        bar += 1
+        t0 += 4 * beat
+    out = out[:n]
+    out *= 0.16 / (np.abs(out).max() + 1e-9)
+    fade = np.ones(n)
+    fi_, fo = int(SR * 0.8), int(SR * 1.6)
+    fade[:fi_] = np.linspace(0, 1, fi_)
+    fade[-fo:] = np.linspace(1, 0, fo)
+    return out * fade
 
 
 def _bez(p0, p1, p2, p3, n=24):
@@ -1412,7 +1466,7 @@ def build_reel(job):
         n = int(round(beat["dur"] * REEL_FPS))
         start, target = pos.copy(), np.array(beat["at"], float)
         if bi:
-            play(beat["sfx"] if beat["sfx"] != "pling" else "swish", fi)
+            play(beat["sfx"] if beat["sfx"] != "pling" else "glide", fi)
         play("pop", fi + ARRIVE, 1.0)
         if beat["sfx"] == "pling":
             play("pling", fi + ARRIVE + 10, 1.0 if bi < len(job["beats"]) - 1 else 1.26)
@@ -1489,7 +1543,9 @@ def build_reel(job):
     writer.close()
     reader.close()
     wav = os.path.join(IMGDIR, "_" + job["out"].replace(".mp4", ".wav"))
-    pcm = (np.clip(audio[:int(fi / REEL_FPS * SR)], -1, 1) * 32000).astype(np.int16)
+    audio = audio[:int(fi / REEL_FPS * SR)]
+    audio += _music(len(audio) / SR)[:len(audio)]
+    pcm = (np.clip(audio, -1, 1) * 32000).astype(np.int16)
     with wave.open(wav, "wb") as w:
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(SR), w.writeframes(pcm.tobytes())
     out = os.path.join(IMGDIR, job["out"])
