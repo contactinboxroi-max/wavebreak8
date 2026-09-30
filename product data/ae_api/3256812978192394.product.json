@@ -1,0 +1,159 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29;200007763:201336106",
+      "offer_sale_price": "13.56",
+      "sku_id": "12000060456876643",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.37",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "13.56",
+      "sku_available_stock": 69,
+      "id": "14:29;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S97c353fe69104e28b4b0b40f86723206I.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193;200007763:201336106",
+      "offer_sale_price": "13.56",
+      "sku_id": "12000060456876642",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.37",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "13.56",
+      "sku_available_stock": 69,
+      "id": "14:193;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S27e61871399e44ceb096bf6f70b13619J.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc414105cbd724e76a97576705297c439V.jpg;https://ae01.alicdn.com/kf/Sc7917e02a5a448728d94138eb172e6b5g.jpg;https://ae01.alicdn.com/kf/Sf3be3aa490f340c4947aa0b98b816b23h.jpg;https://ae01.alicdn.com/kf/S5b88afef5c124a93a507ccc22fcf031eA.jpg;https://ae01.alicdn.com/kf/Seac79ccf358c41a8b48be16d68749b01J.jpg;https://ae01.alicdn.com/kf/S4795dd174a4b42c1803e6d8c10794befs.jpg;https://ae01.alicdn.com/kf/S921eb53c18a74dfb93bd719552c0f272p.jpg;https://ae01.alicdn.com/kf/S64a91b824e874ffea01fc34e8e6ca366J.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.2",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013164507146,
+    "sub_product_id": "{\"US\":3256812978192394}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"A-Frame All-In-One Storage Solution For Closet-Poor Apartments Many US rental apartments and dorms have limited closet space. This A-shape garment rack features a hanging rod plus 2-tier open shelves. You can hang dresses, jackets and coats, while placing folded garments, hats, bags and accessories on lower shelves. It is an ideal substitute for a bulky wardrobe.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sturdy Premium Thickened ABS Structure For Heavy-Duty Use Made of high-quality thickened ABS material, this freestanding clothes rack resists bending and deformation even with heavy winter coats, denim jackets hung on it. It solves the common problem of cheap flimsy racks wobbling or sagging under daily heavy-load use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Lockable Rolling Casters For Easy Mobility & Secure Placement Equipped with 4 smooth-rolling caster wheels. You can effortlessly move this clothing rack between bedroom, laundry room and living room. Two wheels come with locking function to keep the rack stable and prevent unwanted sliding during use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Vertical Space-Saving Design To Tidy Up Messy Bedrooms Take full advantage of vertical space without occupying much floor area. Hanging clothes effectively reduces fabric wrinkles compared to stacking inside drawers. Keep your outfits, footwear and daily accessories neatly organized and off the floor.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Renter-Friendly Simple Assembly & Versatile Application No wall-drilling and extra complicated tools are required for quick assembly. Sleek A-frame look with classic black-and-white color matches most modern American home styles. Perfect for apartments, dorm rooms, bedrooms, laundry areas and temporary retail display. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7917e02a5a448728d94138eb172e6b5g.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seac79ccf358c41a8b48be16d68749b01J.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5b88afef5c124a93a507ccc22fcf031eA.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3be3aa490f340c4947aa0b98b816b23h.jpg\",\"style\":{\"width\":2200,\"height\":2200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64a91b824e874ffea01fc34e8e6ca366J.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S97c353fe69104e28b4b0b40f86723206I.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27e61871399e44ceb096bf6f70b13619J.jpg\",\"style\":{\"width\":2048,\"height\":2048}}}]}",
+    "subject": "A\u2011Frame Rolling Garment Rack With 2\u2011Tier Storage Shelves,Freestanding Clothing Rack With Wheels,Space\u2011Saving Clothes Organizer For Apartment Dorm Bedroom Home Storage",
+    "evaluation_count": "1",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 37034006,
+    "product_id": 3256812978192394,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><ol style=\"list-style-type: decimal;\">\n\t<li>A-Frame All-In-One Storage Solution For Closet-Poor Apartments Many US rental apartments and dorms have limited closet space. This A-shape garment rack features a hanging rod plus 2-tier open shelves. You can hang dresses, jackets and coats, while placing folded garments, hats, bags and accessories on lower shelves. It is an ideal substitute for a bulky wardrobe.</li>\n\t<li>Sturdy Premium Thickened ABS Structure For Heavy-Duty Use Made of high-quality thickened ABS material, this freestanding clothes rack resists bending and deformation even with heavy winter coats, denim jackets hung on it. It solves the common problem of cheap flimsy racks wobbling or sagging under daily heavy-load use.</li>\n\t<li>Lockable Rolling Casters For Easy Mobility &amp; Secure Placement Equipped with 4 smooth-rolling caster wheels. You can effortlessly move this clothing rack between bedroom, laundry room and living room. Two wheels come with locking function to keep the rack stable and prevent unwanted sliding during use.</li>\n\t<li>Vertical Space-Saving Design To Tidy Up Messy Bedrooms Take full advantage of vertical space without occupying much floor area. Hanging clothes effectively reduces fabric wrinkles compared to stacking inside drawers. Keep your outfits, footwear and daily accessories neatly organized and off the floor.</li>\n\t<li>Renter-Friendly Simple Assembly &amp; Versatile Application No wall-drilling and extra complicated tools are required for quick assembly. Sleek A-frame look with classic black-and-white color matches most modern American home styles. Perfect for apartments, dorm rooms, bedrooms, laundry areas and temporary retail display. <img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7917e02a5a448728d94138eb172e6b5g.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seac79ccf358c41a8b48be16d68749b01J.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5b88afef5c124a93a507ccc22fcf031eA.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3be3aa490f340c4947aa0b98b816b23h.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64a91b824e874ffea01fc34e8e6ca366J.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S97c353fe69104e28b4b0b40f86723206I.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27e61871399e44ceb096bf6f70b13619J.jpg\"></li>\n</ol>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200007025,
+      "attr_value_id": 200844187,
+      "attr_name": "Installation Method",
+      "attr_value": "Assembly"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 352913,
+      "attr_name": "Frame Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 2468,
+      "attr_name": "Assembly Required",
+      "attr_value": "Yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105816839,
+    "store_name": "catherine006 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917907669103971642",
+  "_trace_id_": "2102f1cd17907669103966876e0ced"
+ }
+}
