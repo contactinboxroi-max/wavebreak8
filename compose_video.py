@@ -1022,6 +1022,224 @@ def build_supplier(job):
 
 
 # ---------------------------------------------------------------------------
+# Tall Reel (1080x1920) for Facebook and Instagram, owner-approved storyboard
+# 2026-09-30: the supplier's how-to clip framed in a drawn brand scene, one
+# plain walkthrough caption per step, a small original mascot (a wave with
+# eyes), and pop / swish / pling sounds made here in code (no licensed audio).
+# The beats ARE the storyboard: each is a duration, a window of the source clip
+# (or the end card), a step number, a caption and a sound. Captions come from
+# the product's record only. Run: python compose_video.py reel <job>
+# ---------------------------------------------------------------------------
+REEL_W, REEL_H, REEL_FPS, SR = 1080, 1920, 30, 44100
+WIN_X, WIN_Y, WIN = 90, 360, 900          # the clip's framed window
+FLOOR_Y = 1600
+REEL_JOBS = {
+    "mop_grey": {
+        "src": "_reel_mop-holder.mp4", "out": "mop_grey_reel.mp4",
+        "record": "mop-holder-6-colors", "steps": 5,
+        # Clip 12-21s (a water bottle hung and sprayed) is never used: it reads as a
+        # load and a waterproof claim, both banned by the product's record.
+        "beats": [
+            {"dur": 1.5, "clip": (22.0, 23.5), "cap": "Mops always falling over?", "sfx": "pop"},
+            {"dur": 1.0, "clip": (1.0, 2.0), "step": 1, "cap": "Wipe the wall clean", "sfx": "swish"},
+            {"dur": 1.5, "clip": (2.0, 3.5), "step": 2, "cap": "Peel the sticky pad", "sfx": "swish"},
+            {"dur": 1.0, "clip": (4.0, 5.0), "step": 3, "cap": "Press it on. No bubbles.", "sfx": "pop"},
+            {"dur": 2.0, "clip": (5.0, 7.0), "step": 4, "cap": "Slide the clip on", "sfx": "pop"},
+            {"dur": 4.0, "clip": (8.0, 11.8), "step": 5, "cap": "Push the handle in. Done.", "sfx": "pling"},
+            {"dur": 2.0, "clip": (22.0, 23.9), "cap": "No drilling. Off the floor.", "sfx": "pling"},
+            {"dur": 3.0, "end": ["6 clips.", "White or grey."],
+             "small": "Mop and broom not included. Smooth walls only.", "sfx": "pop"},
+        ],
+    },
+}
+
+
+def _sfx(kind):
+    """A short sound as float samples: pop (falling blip), swish (noise sweep), pling (bell)."""
+    if kind == "pop":
+        t = np.arange(int(SR * 0.09)) / SR
+        f = 900 - 6000 * t
+        return 0.6 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 40)
+    if kind == "swish":
+        n = int(SR * 0.28)
+        noise = np.convolve(np.random.default_rng(8).standard_normal(n), np.ones(12) / 12, "same")
+        return 0.5 * noise * np.sin(np.pi * np.arange(n) / n) ** 2
+    t = np.arange(int(SR * 0.7)) / SR
+    return 0.35 * (np.sin(2 * np.pi * 1318 * t) + 0.3 * np.sin(2 * np.pi * 2637 * t)) * np.exp(-t * 6)
+
+
+def _mascot(frame_i, arm, blink):
+    """The store's mascot: a small wave with a curling crest, foam and eyes. Original shapes
+    only. arm is 'point' (towards the clip above) or 'wave' (waving at the end)."""
+    teal, deep, ink = B.rgb(B.col("teal", V)), B.rgb(B.col("deep", V)), B.rgb(B.col("ink", V))
+    im = Image.new("RGBA", (340, 340), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    # Crest: a spiral from the body's top-left, curling forward over the head to a tip.
+    th = np.linspace(np.pi * 0.95, np.pi * 2.35, 40)
+    outer = [(150 + 105 * np.cos(t) * (1 - 0.18 * (t - th[0])), 150 - 95 * np.sin(t) * (1 - 0.18 * (t - th[0])))
+             for t in th]
+    inner = [(150 + 55 * np.cos(t) * (1 - 0.25 * (t - th[0])), 165 - 45 * np.sin(t) * (1 - 0.25 * (t - th[0])))
+             for t in th[::-1]]
+    d.polygon(outer + inner, fill=teal, outline=deep, width=6)
+    d.ellipse([40, 130, 300, 320], fill=teal, outline=deep, width=6)         # body
+    for x in range(70, 280, 34):                                             # foam along the top
+        y = 150 + 0.004 * (x - 170) ** 2
+        d.ellipse([x - 17, y - 17, x + 17, y + 17], fill=(255, 255, 255), outline=deep, width=3)
+    ang = 1.0 if arm == "point" else 0.6 + 0.7 * np.sin(frame_i / 3.0)
+    sx, sy = 285, 235
+    ex, ey = sx + 55 * np.cos(ang), sy - 55 * np.sin(ang)
+    d.line([(sx, sy), (ex, ey)], fill=deep, width=30)
+    d.line([(sx, sy), (ex, ey)], fill=teal, width=20)
+    d.ellipse([ex - 16, ey - 16, ex + 16, ey + 16], fill=teal, outline=deep, width=5)  # hand
+    for eye in (135, 205):                                                    # eyes
+        if blink:
+            d.line([(eye - 20, 222), (eye + 20, 222)], fill=ink, width=6)
+        else:
+            d.ellipse([eye - 22, 196, eye + 22, 250], fill=(255, 255, 255), outline=deep, width=4)
+            d.ellipse([eye - 2, 204, eye + 18, 228], fill=ink)
+    d.arc([140, 240, 210, 292], 20, 160, fill=ink, width=6)                   # smile
+    return im
+
+
+def _fit_lines(d, text, max_w, start, max_h, floor=48):
+    """Split a caption into at most 2 lines at the largest display size that fits the band
+    in width AND height (the first render let a second line hang below the band)."""
+    words = text.split()
+    for size in range(start, floor - 1, -4):
+        f = B.display(size)
+        # one line first, then two-line splits from the most even to the least
+        cuts = [len(words)] + sorted(range(1, len(words)), key=lambda c: abs(
+            d.textlength(" ".join(words[:c]), font=f) - d.textlength(" ".join(words[c:]), font=f)))
+        for cut in cuts:
+            lines = [" ".join(words[:cut])] + ([" ".join(words[cut:])] if cut < len(words) else [])
+            if all(d.textlength(l, font=f) <= max_w for l in lines) and size * 1.05 * len(lines) <= max_h:
+                return f, lines
+    return B.display(floor), [text]
+
+
+def _reel_scene(job, price):
+    """The static scene: the brand band, a tiled wall, the floor and the wordmark."""
+    c = Image.new("RGB", (REEL_W, REEL_H), B.col("sky", V))
+    d = ImageDraw.Draw(c)
+    for x in range(0, REEL_W, 120):
+        d.line([(x, 300), (x, FLOOR_Y)], fill=B.col("sun", V), width=4)
+    for y in range(300, FLOOR_Y, 120):
+        d.line([(0, y), (REEL_W, y)], fill=B.col("sun", V), width=4)
+    d.rectangle([0, 0, REEL_W, 300], fill=B.col("deep", V))
+    d.rectangle([0, FLOOR_Y, REEL_W, REEL_H], fill=B.col("sea", V))
+    d.line([(0, FLOOR_Y), (REEL_W, FLOOR_Y)], fill=B.col("deep", V), width=8)
+    d.text((REEL_W - 40 - d.textlength("wavebreak8", font=B.text(44, True)), REEL_H - 110),
+           "wavebreak8", font=B.text(44, True), fill=B.col("on_dark", V))
+    shadow = Image.new("RGBA", (WIN + 28, WIN + 28), (0, 0, 0, 70))
+    c.paste(shadow, (WIN_X - 4, WIN_Y + 14), shadow)
+    d.rounded_rectangle([WIN_X - 14, WIN_Y - 14, WIN_X + WIN + 14, WIN_Y + WIN + 14], 36,
+                        fill=B.col("surface", V))
+    return c
+
+
+def _band(beat, steps):
+    """The caption band for one beat: the step counter, then the caption."""
+    im = Image.new("RGBA", (REEL_W, 300), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    top = 40
+    if beat.get("step"):
+        B.draw_text(d, REEL_W / 2, top, f"STEP {beat['step']} OF {steps}", B.text(40, True),
+                    B.col("gold", V), 0.08, "center")
+        top = 100
+    f, lines = _fit_lines(d, beat.get("cap", ""), REEL_W - 100, 96 if top == 100 else 110, 300 - top - 40)
+    lh = f.size * 1.05
+    y = top + (300 - top - 20 - lh * len(lines)) / 2
+    for l in lines:
+        B.draw_text(d, REEL_W / 2, y, l, f, B.col("on_dark", V), -0.01, "center")
+        y += lh
+    return im
+
+
+def _end_card(beat, price):
+    """The end card inside the window: both colours, the facts, the price, the link."""
+    card = Image.new("RGB", (WIN, WIN), B.col("surface", V))
+    d = ImageDraw.Draw(card)
+    hero = Image.open(os.path.join(IMGDIR, "mop_colors_hero.png")).convert("RGB").resize((340, 340), Image.LANCZOS)
+    card.paste(hero, ((WIN - 340) // 2, 26))
+    y = 390
+    for l in beat["end"]:
+        B.draw_text(d, WIN / 2, y, l, B.display(80), B.col("deep", V), -0.01, "center")
+        y += 88
+    B.draw_text(d, WIN / 2, y + 4, f"${price} on eBay", B.display(88), B.col("gold", V), -0.01, "center")
+    B.draw_text(d, WIN / 2, y + 130, beat["small"], B.text(34), B.col("ink_soft", V), 0, "center")
+    d.rounded_rectangle([WIN / 2 - 150, y + 196, WIN / 2 + 150, y + 266], 35, fill=B.col("deep", V))
+    B.draw_text(d, WIN / 2, y + 208, "Link in bio", B.text(40, True), B.col("on_dark", V), 0, "center")
+    return card
+
+
+def build_reel(job):
+    """Render the Reel: frames, then the sounds on each beat, joined by ffmpeg into one MP4."""
+    import json, subprocess, wave
+    import imageio_ffmpeg
+    rec = json.load(open(os.path.join(HERE, "product data", "products", job["record"] + ".json")))
+    prices = {x["price"] for x in rec["variants"]["options"]} if rec.get("variants") else {rec["money"]["price"]}
+    if len(prices) != 1:
+        sys.exit(f"the end card shows one price; the record has {sorted(prices)}")
+    price = prices.pop()
+    scene = _reel_scene(job, price)
+    mask = Image.new("L", (WIN, WIN), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, WIN, WIN], 26, fill=255)
+    reader = imageio.get_reader(os.path.join(IMGDIR, job["src"]))
+    sfps = reader.get_meta_data().get("fps", 25) or 25
+    last = reader.count_frames() - 1
+    silent = os.path.join(IMGDIR, "_" + job["out"])
+    writer = imageio.get_writer(silent, fps=REEL_FPS, codec="libx264", quality=8,
+                                macro_block_size=8, ffmpeg_params=["-pix_fmt", "yuv420p"])
+    audio = np.zeros(int(SR * (sum(b["dur"] for b in job["beats"]) + 1)))
+    fi = 0
+    for beat in job["beats"]:
+        n = int(round(beat["dur"] * REEL_FPS))
+        s = _sfx(beat["sfx"])
+        a0 = int(fi / REEL_FPS * SR)
+        audio[a0:a0 + len(s)] += s
+        band = _band(beat, job["steps"])
+        end = _end_card(beat, price) if beat.get("end") else None
+        for k in range(n):
+            c = scene.copy()
+            if end is None:
+                c0, c1 = beat["clip"]
+                t = c0 + (c1 - c0) * k / max(n - 1, 1)
+                fr = Image.fromarray(reader.get_data(min(int(t * sfps), last))).convert("RGB")
+                c.paste(fr.resize((WIN, WIN), Image.LANCZOS), (WIN_X, WIN_Y), mask)
+            else:
+                c.paste(end, (WIN_X, WIN_Y), mask)
+            pop = 1.0 + 0.12 * max(0, 1 - k / 5)                   # the caption pops in
+            b = band if pop == 1.0 else band.resize((int(REEL_W * pop), int(300 * pop)), Image.LANCZOS)
+            c.paste(b, ((REEL_W - b.width) // 2, (300 - b.height) // 2), b)
+            grow = min(1.0, fi / 8) if fi < 8 else 1.0             # the mascot pops in once
+            hop = 18 * max(0, 1 - k / 6) * np.sin(np.pi * min(k, 6) / 6)
+            m = _mascot(fi, "wave" if end is not None else "point", fi % 75 in (0, 1, 2))
+            if grow < 1.0:
+                m = m.resize((max(1, int(340 * grow)), max(1, int(340 * grow))), Image.LANCZOS)
+            bob = 6 * np.sin(fi / 7.0)
+            c.paste(m, (int(70 + (340 - m.width) / 2), int(FLOOR_Y + 30 - m.height - hop + bob)), m)
+            if beat.get("step"):                                    # progress dots
+                dd = ImageDraw.Draw(c)
+                for i in range(job["steps"]):
+                    x = 560 + i * 80
+                    fill = B.col("gold", V) if i < beat["step"] else B.col("surface", V)
+                    dd.ellipse([x, 1400, x + 44, 1444], fill=fill, outline=B.col("deep", V), width=5)
+            writer.append_data(np.asarray(c))
+            fi += 1
+    writer.close()
+    reader.close()
+    wav = os.path.join(IMGDIR, "_" + job["out"].replace(".mp4", ".wav"))
+    pcm = (np.clip(audio[:int(fi / REEL_FPS * SR)], -1, 1) * 32000).astype(np.int16)
+    with wave.open(wav, "wb") as w:
+        w.setnchannels(1), w.setsampwidth(2), w.setframerate(SR), w.writeframes(pcm.tobytes())
+    out = os.path.join(IMGDIR, job["out"])
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", silent, "-i", wav,
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest",
+                    "-movflags", "+faststart", out], check=True)
+    return out, fi / REEL_FPS
+
+
+# ---------------------------------------------------------------------------
 # Contact sheet (the animators' "pencil test"): one timestamped frame per
 # second of an MP4, tiled on one PNG. Claude checks video only as still
 # frames, so this is the check between the render and the owner's watch: read
@@ -1082,6 +1300,14 @@ def main():
         src = sys.argv[2] if os.path.exists(sys.argv[2]) else os.path.join(IMGDIR, sys.argv[2])
         every = float(sys.argv[3]) if len(sys.argv) > 3 else SHEET_EVERY
         print(f"SHEET {contact_sheet(src, every)}")
+        return
+    if mode == "reel":
+        key = sys.argv[2] if len(sys.argv) > 2 else "mop_grey"
+        if key not in REEL_JOBS:
+            sys.exit(f"unknown reel '{key}'. known: {', '.join(REEL_JOBS)}")
+        out, dur = build_reel(REEL_JOBS[key])
+        print(f"WROTE {out}\n  {REEL_W}x{REEL_H}  {dur:.1f}s  {os.path.getsize(out)/1e6:.1f} MB  H.264 + AAC")
+        print(f"SHEET {contact_sheet(out, 0.5)}  (read it before the owner watches)")
         return
     if mode == "split":
         out = os.path.join(IMGDIR, "family_branded.mp4")

@@ -111,8 +111,14 @@ Facebook post's clicks are lifetime, so they land in the 28-day stretch its post
 - `inbox.py` running `meta_post.py check`, so the daily message says when the key stops working;
 - `autonomy.CLASSES` entries for `SOCIAL_POST` and `COMMENT_REPLY` (posting runs on the owner's
   cards, not on autonomy);
-- a tall Reels mode in `compose_video.py`. The listing videos are 1280x720; Reels are 1080x1920.
-  Source clips and finished videos are gitignored, so clips are re-fetched per `docs/video.md`.
+- ~~a tall Reels mode in `compose_video.py`~~ BUILT 2026-09-30 (owner-approved storyboard):
+  `python compose_video.py reel <job>` renders 1080x1920 with sound from `REEL_JOBS`, whose beats
+  are the storyboard (clip window, step, caption, sound). The supplier clip sits in a drawn brand
+  scene with walkthrough captions, the store's mascot (a small wave with eyes, original shapes)
+  and pop / swish / pling sounds generated in code, so no licensed audio. First job `mop_grey`.
+  Source clips and finished videos are gitignored, so clips are re-fetched per `docs/video.md`
+  (the grey clip: `video.aliexpress-media.com/play/4000234312089.mp4`). Whether `meta_post.py`
+  can post a video is not yet checked.
 
 ## How a post is made
 
