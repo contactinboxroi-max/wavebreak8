@@ -62,6 +62,12 @@ rules; the code is how they are applied.
    2026-09-24 (detail in `docs/lanes.md` from "DEMAND FIRST" on):
    - **The eBay lane read as the product actually is** (n=20), photo-matched to the sellers. Read
      `sold` beside listing age: a 2-day-old listing with 1 sale is not a 15-a-month seller.
+     **A good look-alike passes the eye check (owner "Loosen a little so good look-alikes pass",
+     2026-09-30):** the same kind of product, the same count, about the same size (within 10%),
+     and every main part the eBay listing shows, with no brand on it. Color, finish or styling
+     may differ. Its card already says "look-alike" in the summary, and the owner message says
+     so plainly, so the owner decides each one. It still fails if it is a different item, a
+     different count or size, a brand, or is missing a part the eBay listing includes.
    - **The price that actually sells for THIS product**, not the median of look-alikes.
    - **AliExpress search WITHOUT `sortBy` orders** (it hides relevant items), then the exact
      variant through `aliexpress.ds.product.get`, **the option's OWN photo** (the cheap option is

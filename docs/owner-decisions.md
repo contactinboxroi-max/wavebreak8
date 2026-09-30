@@ -452,3 +452,11 @@ changes, and under 10 in the next 28 as well means the channel stops (both as se
 2026-09-28); plus posts made in the last 7 days against those scheduled. No target is set yet:
 that stays the `meta-day-14-targets` check-in, due 2026-10-13. Said before the yes: some of the
 first 10 bio taps may be the owner or the helper testing the link, and Meta does not say who.
+**2026-09-30: GOOD LOOK-ALIKES PASS THE EYE CHECK (owner "Loosen a little so good look-alikes pass").**
+Asked why products were failing on photo differences, the owner chose to loosen the eye check a
+little. A supplier option that is the same kind of product, the same count, about the same size
+(within 10%) and has every main part the eBay listing shows, with no brand, now passes even if its
+color, finish or styling differs. Its card is marked "look-alike" and the owner message says so, so
+each one is the owner's call. Said before: the eBay sales behind a look-alike are for a slightly
+different item, so they are weaker evidence it will sell. Different items, counts, sizes, brands
+and missing parts still fail. Rule text: `docs/feedback-batch.md` step 3.

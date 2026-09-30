@@ -1,0 +1,133 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29;200119265:202018832;200512261:5880",
+      "offer_sale_price": "53.99",
+      "sku_id": "12000059543044610",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "107.98",
+      "offer_bulk_sale_price": "53.99",
+      "sku_available_stock": 499,
+      "id": "14:29;200119265:202018832;200512261:5880",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbec58df3a5c94b93ba94556385790dd7W.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": ">10",
+         "sku_property_name": "No. of Bars",
+         "property_value_id": 202018832,
+         "sku_property_id": 200119265
+        },
+        {
+         "sku_property_value": "16",
+         "sku_property_name": "No. of Pegs",
+         "property_value_id": 5880,
+         "sku_property_id": 200512261
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S76c2fbd8976b4bb0a489c25dbfd3707b3.jpg;https://ae01.alicdn.com/kf/Sbec58df3a5c94b93ba94556385790dd7W.jpg;https://ae01.alicdn.com/kf/Sa869160e7532411f8b58daf83897a182X.jpg;https://ae01.alicdn.com/kf/S06e52e6679954c6ebc6c87483f0101b6H.jpg;https://ae01.alicdn.com/kf/S0ebe601d9c9244a8ba1f44ae03667023d.jpg;https://ae01.alicdn.com/kf/Sa6d2c3da613e40a4ac7433ee1ebd025eH.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 40,
+    "package_height": 30,
+    "package_length": 35,
+    "gross_weight": "10.000",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012847009618,
+    "sub_product_id": "{\"US\":3256812660694866}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Standing Installation\\nThe standing installation type allows for easy placement in any room, making it convenient for drying clothes anywhere in your home.\\n16-Rack Capacity\\nWith a capacity of 16 racks, this drying rack efficiently handles a large load of laundry, reducing drying time and effort.\\nFoldable Feature\\nIts foldable feature enables easy storage when not in use, saving valuable space in your home or apartment.\\nMultifunctional Design\\nThis foldable indoor drying rack combines functionality with space-saving design, perfect for balconies or small apartments.\\nAluminum Material\\nCrafted from durable aluminum, this rack offers longevity and resistance to rust, ensuring it remains a reliable choice for years to come.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S508914b5987340a99940ac360b6aa570X.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc1e6decb0a36424f9d280a737e3401b9i.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5fe3978e54d43498237097889b459b9j.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1742bc6a69f24bcbaf5f80301aa5001dV.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa749148e0df342a5a4c4a7fa7ea401c10.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa6d2c3da613e40a4ac7433ee1ebd025eH.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8714aece9d8f4d178d98e8db763dc78dA.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S92586e72449a41728b90e72cc2eb1c4dO.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8a89126ad151461381519ba43f04106dI.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S759503690a6a41b1813a3173d0542853L.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf056dbaac97f461a95f1b8cc8811511cE.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf7fc253d974b44d9af28132a8378c4e1N.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa763fbc3ac374ac1ace1531132330c5cp.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sba9dabe674914eea92991e300cc0353b3.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7e4c444d0e9643a2ac0957779493de12j.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf8911ef664a4a3b9b14e01ba39d39dfO.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8ae429735bc40d797d0cd4eaa4fdcc19.jpg\",\"style\":{\"width\":0,\"height\":0}}}]}",
+    "subject": "New Folding Clothes Rack Balcony Home Floor Standing Multifunctional Mobile 16 Rack",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202188806,
+    "product_id": 3256812660694866,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><strong>Standing Installation</strong></p><p>The standing installation type allows for easy placement in any room, making it convenient for drying clothes anywhere in your home.</p><p><strong>16-Rack Capacity</strong></p><p>With a capacity of 16 racks, this drying rack efficiently handles a large load of laundry, reducing drying time and effort.</p><p><strong>Foldable Feature</strong></p><p>Its foldable feature enables easy storage when not in use, saving valuable space in your home or apartment.</p><p><strong>Multifunctional Design</strong></p><p>This foldable indoor drying rack combines functionality with space-saving design, perfect for balconies or small apartments.</p><p><strong>Aluminum Material</strong></p><p>Crafted from durable aluminum, this rack offers longevity and resistance to rust, ensuring it remains a reliable choice for years to come.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S87c29130191a46a69ee6780a65edc350F.jpg?width=790&height=1068&hash=1858\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd2a4a7e7a9794b9188d1adf522a2d768n.jpg?width=790&height=1177&hash=1967\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sce38d32de93243c59bf58da41bdff8e40.jpg?width=790&height=1176&hash=1966\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4ca751cf30ed4da9ab815e34146df613S.jpg?width=790&height=1177&hash=1967\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sec5a8adefec94153a05e8b5148b4226bY.jpg?width=790&height=1176&hash=1966\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa6d2c3da613e40a4ac7433ee1ebd025eH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S78edab26ff4840059726a3bb6a74bd9dH.jpg?width=790&height=1176&hash=1966\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S616a16d147bc48ef8341963d068f4b9bS.jpg?width=790&height=1177&hash=1967\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0914d0d7ad694c0794297e601dae61513.jpg?width=790&height=1176&hash=1966\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seb4e92a8b34e441ca87985ad62e6ea50j.jpg?width=790&height=1177&hash=1967\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcd7e7d0e0094d7b98e05587c0df3fc3F.jpg?width=790&height=1176&hash=1966\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5bbdafb9c38c49ffb470db3e3a633bd7j.jpg?width=790&height=1177&hash=1967\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S56fc2b596bcb41b6b9138264e9aefda6U.jpg?width=790&height=1176&hash=1966\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc978738a426d41e4abfa0b05fbd67aces.jpg?width=790&height=1177&hash=1967\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6b0678f4e0cd48b6999e05cfb20ecc60I.jpg?width=790&height=1176&hash=1966\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4cd66bf79e1249a49eb4e30bb7c4988dv.jpg?width=790&height=1177&hash=1967\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S87a54b50dbe8406eb0b794c7668d74eco.jpg?width=790&height=1176&hash=1966\" slate-data-type=\"image\"/></p>\n\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 501,
+      "attr_name": "Material",
+      "attr_value": "PC"
+     },
+     {
+      "attr_name_id": 200510262,
+      "attr_value_id": 349907,
+      "attr_name": "Is Foldable or Not",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200133261,
+      "attr_value_id": 200844581,
+      "attr_name": "Is Extendable or Not",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 244,
+      "attr_name": "Installation Type",
+      "attr_value": "Standing"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105762232,
+    "store_name": "Shop1105763199 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217907680975387265",
+  "_trace_id_": "21013cc017907680975373239e10ca"
+ }
+}
