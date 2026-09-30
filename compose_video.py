@@ -1070,7 +1070,9 @@ REEL_JOBS = {
     },
     "closet_black": {
         "src": "_reel_closet-hanger.mp4", "out": "closet_black_reel.mp4",
-        "record": "closet-hanger-5tier-black", "steps": 3, "hero": "closet_hanger_hero.png",
+        "record": "closet-hanger-5tier-black", "steps": 3,
+        # The end card crops the listing's second photo to what ships (the first shows 2 racks).
+        "hero": ("closet_hanger_value.png", (27, 379, 827, 1179)),
         # Never used: 1.9-3.4s (the supplier's red X and tick graphics), 6.6-9.4s (a version
         # with orange clips, not what ships), 14.7-17.4s (foam close-ups: the record claims no
         # material) and every shot with more than one rack (the pack is 1 hook and 5 hangers).
@@ -1410,14 +1412,16 @@ def _draw_bubble(c, bp, k, chars):
 
 
 def _end_card(beat, price, k, n, hero):
-    """The end card inside the window, built up line by line: the listing's photo (hero), the
-    facts, the price with a gold underline that draws itself, the small print, a pulsing link
-    button."""
+    """The end card inside the window, built up line by line: one of the listing's photos (hero:
+    a file, or a file and a square crop box), the facts, the price with a gold underline that
+    draws itself, the small print, a pulsing link button."""
     card = Image.new("RGB", (WIN, WIN), B.col("surface", V))
     d = ImageDraw.Draw(card)
     hs = int(330 * _ease_back(k / 10))
     if hs > 4:
-        img = Image.open(os.path.join(IMGDIR, hero)).convert("RGB").resize((hs, hs), Image.LANCZOS)
+        name, box = (hero, None) if isinstance(hero, str) else hero
+        img = Image.open(os.path.join(IMGDIR, name)).convert("RGB")
+        img = (img.crop(box) if box else img).resize((hs, hs), Image.LANCZOS)
         card.paste(img, ((WIN - hs) // 2, 30 + (330 - hs) // 2))
     y = 386
     for i, l in enumerate(beat["end"]):
