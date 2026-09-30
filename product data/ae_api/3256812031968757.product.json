@@ -1,0 +1,249 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:1216#40x50cm;14:175#black",
+      "offer_sale_price": "3.13",
+      "sku_id": "12000057808960750",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059600494073,
+      "sku_price": "6.27",
+      "offer_bulk_sale_price": "3.13",
+      "sku_available_stock": 2,
+      "id": "5:1216#40x50cm;14:175#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S222d6079cf39423d8182d92d35672d3al.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "40x50cm",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004167#70x90cm;14:175#black",
+      "offer_sale_price": "5.02",
+      "sku_id": "12000057808960754",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059600494075,
+      "sku_price": "10.05",
+      "offer_bulk_sale_price": "5.02",
+      "sku_available_stock": 100,
+      "id": "5:200004167#70x90cm;14:175#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S222d6079cf39423d8182d92d35672d3al.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "70x90cm",
+         "property_value_id": 200004167,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004166#50x70cm;14:175#black",
+      "offer_sale_price": "3.88",
+      "sku_id": "12000057808960753",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059600494074,
+      "sku_price": "7.77",
+      "offer_bulk_sale_price": "3.88",
+      "sku_available_stock": 98,
+      "id": "5:200004166#50x70cm;14:175#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S222d6079cf39423d8182d92d35672d3al.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "50x70cm",
+         "property_value_id": 200004166,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000581244720.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000581244720,
+       "media_url": "https://video.aliexpress-media.com/play/5000581244720.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S0765e0d228e54504af1b68229279b8a1H.jpg;https://ae01.alicdn.com/kf/S99e45ab3bda14fc480dab8f3cc824b72r.jpg;https://ae01.alicdn.com/kf/S9195b012be7746b287f86690986b8520F.jpg;https://ae01.alicdn.com/kf/Sd4c7735acfca4d6eba186be8ed044b57x.jpg;https://ae01.alicdn.com/kf/Sbea9e20991eb404e960db6f82b1d0d1dN.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 0,
+    "package_height": 0,
+    "package_length": 0,
+    "gross_weight": "0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012218283509,
+    "sub_product_id": "{\"US\":3256812031968757}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sedad1098e45f49fca2eb25288380b3e0e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9978842d75b24dbc9221287f7083669fU.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se70b9364c0ba4fd881621a7d71939d27O.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc30ac0aef97a4849a5a80223969df7eeH.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1cf793ddf0f4477bb21a54659e125d9w.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1 Piece Water-Repellent Oxford Storage Bags with Drawstring 110x140cm Dustproof Big Pouches Home Organizer for Clothes Toys",
+    "evaluation_count": "148",
+    "sales_count": "600+",
+    "sl_related_product_id": 1005012864525389,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 154101,
+    "product_id": 3256812031968757,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p align=\"center\" style=\"text-align:center\"><img cke-id=\"img36\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sedad1098e45f49fca2eb25288380b3e0e.jpg\" /><img cke-id=\"img37\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9978842d75b24dbc9221287f7083669fU.jpg\" /><img cke-id=\"img38\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se70b9364c0ba4fd881621a7d71939d27O.jpg\" /><img cke-id=\"img39\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc30ac0aef97a4849a5a80223969df7eeH.jpg\" /><img cke-id=\"img40\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1cf793ddf0f4477bb21a54659e125d9w.jpg\" /></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 360758,
+      "attr_name": "Material",
+      "attr_value": "Oxford"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 200001619,
+      "attr_value_id": 200012789,
+      "attr_name": "Applicable Space",
+      "attr_value": "Wardrobe"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 350022,
+      "attr_name": "Feature",
+      "attr_value": "Folding"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100014141,
+      "attr_name": "Use",
+      "attr_value": "Multi-Purpose"
+     },
+     {
+      "attr_name_id": 305,
+      "attr_value_id": 200012762,
+      "attr_name": "Product",
+      "attr_value": "Dustproof Cover"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "big-yusanbu"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014107,
+      "attr_name": "Type",
+      "attr_value": "Storage Bags"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717907681602642056",
+  "_trace_id_": "2151fd2c17907681602637942e0e64"
+ }
+}

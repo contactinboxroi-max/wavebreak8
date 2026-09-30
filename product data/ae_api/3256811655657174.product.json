@@ -1,0 +1,124 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#1pc",
+      "offer_sale_price": "6.21",
+      "sku_id": "12000056756719793",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.93",
+      "offer_bulk_sale_price": "6.21",
+      "sku_available_stock": 11,
+      "id": "14:200006151#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S46026b1d13904cf2b4cd7e128d3a4fedO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sb927c124d8474d958a380fbc0d1b3335M.jpg;https://ae01.alicdn.com/kf/S1a53a257d4eb482b8d81a225af3ac913F.jpg;https://ae01.alicdn.com/kf/S46026b1d13904cf2b4cd7e128d3a4fedO.jpg;https://ae01.alicdn.com/kf/S2a1b9b652ef746b69716a81808a5bd72O.jpg;https://ae01.alicdn.com/kf/Sfff954eb250d420a97ea5ecd0ee1713ao.jpg;https://ae01.alicdn.com/kf/Sa07c83dad9a044d8beaa02af77c53e1fk.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 4,
+    "package_length": 36,
+    "gross_weight": "0.187",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011841971926,
+    "sub_product_id": "{\"US\":3256811655657174}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3b604f386d094d84b74773b3206191b3z.jpg\",\"style\":{\"width\":1920,\"height\":1920}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S983d65ccaa3241ff802f2cac48d41178c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf6964c5c338c4612b33ecf92e23bd5e7z.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se116f43250384065b8ddd431de9d5bdfd.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3014dc737c8d4d679f52b8d8ff3a1777O.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scca52902a1cb4308807c2cddafa6d9d29.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sef58e983c5af432db1b5fc995f1f9023a.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1pc Stainless Steel Space-Saving Foldable Pants Hangers for Jeans, Leggings & Trousers - Closet Organizer",
+    "evaluation_count": "8",
+    "sales_count": "82",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200041144,
+    "product_id": 3256811655657174,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S3b604f386d094d84b74773b3206191b3z.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S983d65ccaa3241ff802f2cac48d41178c.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sf6964c5c338c4612b33ecf92e23bd5e7z.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Se116f43250384065b8ddd431de9d5bdfd.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S3014dc737c8d4d679f52b8d8ff3a1777O.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Scca52902a1cb4308807c2cddafa6d9d29.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sef58e983c5af432db1b5fc995f1f9023a.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 23399620951,
+      "attr_name": "Function",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104487181,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.4",
+    "store_name": "Shop1104489173 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117907681698721359",
+  "_trace_id_": "2140da8b17907681698717325e0e76"
+ }
+}
