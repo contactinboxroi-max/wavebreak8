@@ -1,0 +1,129 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#1pc",
+      "offer_sale_price": "9.81",
+      "sku_id": "12000060371192805",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.81",
+      "offer_bulk_sale_price": "9.81",
+      "sku_available_stock": 995,
+      "id": "14:193#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Scd1eb758a11f482fadf116bc25f3ca8bI.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3f5577c219f342dcb40df832f194b57bC.png;https://ae01.alicdn.com/kf/S8202ff8fb2c842aabab3b83523359c49J.jpg;https://ae01.alicdn.com/kf/Se3810b45335943d09c6c10f86541451a8.jpg;https://ae01.alicdn.com/kf/Sa5349c739a99411aa2fb1ab67e55d0c8d.png;https://ae01.alicdn.com/kf/Sb4a22ccb8deb4a71b72eddc17b9066c1h.jpg;https://ae01.alicdn.com/kf/S92af0b0e20e4463a86b3cc1d3116e9759.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.110",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013141420014,
+    "sub_product_id": "{\"US\":3256812955105262}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand New and High Quality\\r\\nName: Handheld Meat Cutter Fat Trimmer\\r\\nType: Manual Meat Cutting Tool\\r\\nMaterial: Plastic And Metal\\r\\nColor: Black\\r\\nSize: 19*9*8cm(7.48*3.54*3.15in)\\n\\nPackage Includes:\\r\\n1PC Handheld Fat Trimmer\\r\\n\\r\\nFeatures:\\r\\n1. Tensioned Cutting Wire: The metal wire is designed to help trim excess fat and meat portions with controlled manual movement\\r\\n2. Ergonomic Handle: The curved plastic handle provides a comfortable grip for convenient handling during meat preparation\\r\\n3. Handheld Design: Compact manual construction allows easy without batteries, cords, or external power\\r\\n4. Wide Application: Suitable for preparing beef, pork, and other meat in home kitchens, butcher shops, and food preparation areas\\r\\n\\r\\nTips:\\r\\n1. Due to the light and monitors effect, colors may have lightly difference\\r\\n2. Please allow slightly size errors due to manual measurement. Thank you for your understanding!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S92af0b0e20e4463a86b3cc1d3116e9759.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S63520686b1fe44e897f6ab6a115114c9F.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sceee89b5421049f4aabf8552dbbe78bfp.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0d0bef08b9774e0ca73a65c195bdcb62N.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S53c1b7d54316413da9664b1f3a866e565.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb4a22ccb8deb4a71b72eddc17b9066c1h.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8f5841573d414a3ba7132f045fd7aae1v.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0edb6c6dff04295b326ff341dc90807g.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se3810b45335943d09c6c10f86541451a8.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8202ff8fb2c842aabab3b83523359c49J.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb3b80a5c45104a4e9d52733853724895X.jpg\",\"style\":{}}}]}",
+    "subject": "New Handheld Fat Trimmer Ergonomic Grip Tensioned Meat Fat Trimmer Metal Cutting Wire Meat Fat Remover For Beef And Pork",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003255,
+    "product_id": 3256812955105262,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Brand New and High Quality<br>Name: Handheld Meat Cutter Fat Trimmer<br>Type: Manual Meat Cutting Tool<br>Material: Plastic And Metal<br>Color: Black<br>Size: 19*9*8cm(7.48*3.54*3.15in)\n\nPackage Includes:<br>1PC Handheld Fat Trimmer<br><br>Features:<br>1. Tensioned Cutting Wire: The metal wire is designed to help trim excess fat and meat portions with controlled manual movement<br>2. Ergonomic Handle: The curved plastic handle provides a comfortable grip for convenient handling during meat preparation<br>3. Handheld Design: Compact manual construction allows easy without batteries, cords, or external power<br>4. Wide Application: Suitable for preparing beef, pork, and other meat in home kitchens, butcher shops, and food preparation areas<br><br>Tips:<br>1. Due to the light and monitors effect, colors may have lightly difference<br>2. Please allow slightly size errors due to manual measurement. Thank you for your understanding!</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S92af0b0e20e4463a86b3cc1d3116e9759.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S63520686b1fe44e897f6ab6a115114c9F.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sceee89b5421049f4aabf8552dbbe78bfp.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0d0bef08b9774e0ca73a65c195bdcb62N.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S53c1b7d54316413da9664b1f3a866e565.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb4a22ccb8deb4a71b72eddc17b9066c1h.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8f5841573d414a3ba7132f045fd7aae1v.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0edb6c6dff04295b326ff341dc90807g.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se3810b45335943d09c6c10f86541451a8.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8202ff8fb2c842aabab3b83523359c49J.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb3b80a5c45104a4e9d52733853724895X.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 232971502,
+      "attr_value_id": 39502852,
+      "attr_name": "Blade shape",
+      "attr_value": "Rectangular"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100004832,
+      "attr_value_id": 100007246,
+      "attr_name": "Meat & Poultry Tools Type",
+      "attr_value": "Poultry Lifters"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105505386,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105503375 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17907678729243659",
+  "_trace_id_": "2141149b17907678729226606e0ef1"
+ }
+}
