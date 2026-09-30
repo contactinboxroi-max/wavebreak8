@@ -1,0 +1,141 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#A",
+      "offer_sale_price": "8.45",
+      "sku_id": "12000046798296959",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.90",
+      "offer_bulk_sale_price": "8.45",
+      "sku_available_stock": 60,
+      "id": "14:200006151#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S47690dbfbd184b979c5001afaa2a4accx.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S92d5b6cbd3d0422795cfb3c7aa6a9f4eV.jpg",
+       "ali_member_id": 6002035321,
+       "media_id": 5000235974533,
+       "media_url": "https://video.aliexpress-media.com/play/5000235974533.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S41afa09962ba49468a157f9a73716afcW.jpg;https://ae01.alicdn.com/kf/S39403a627e5449faaf57db9212789837p.jpg;https://ae01.alicdn.com/kf/S6bd7be9af0dc40d082af3f389185cc975.jpg;https://ae01.alicdn.com/kf/S47690dbfbd184b979c5001afaa2a4accx.jpg;https://ae01.alicdn.com/kf/Sb6ef98cf2a0f471fb2ea2c4304b52d64M.jpg;https://ae01.alicdn.com/kf/Sc0dfa7b3e65047efa2465f342cf0a000M.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 4,
+    "package_length": 13,
+    "gross_weight": "0.154",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008817378600,
+    "sub_product_id": "{\"US\":3256808631063848}"
+   },
+   "ae_item_base_info_dto": {
+    "subject": "1pc Crystal Glass Sun Shade Chakra Color Ball Prism Tree of Life, Window Hanging Decoration Rainbow Sun Catcher",
+    "evaluation_count": "2",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200041143,
+    "product_id": 3256808631063848,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S41afa09962ba49468a157f9a73716afcW.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S47690dbfbd184b979c5001afaa2a4accx.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb6ef98cf2a0f471fb2ea2c4304b52d64M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc0dfa7b3e65047efa2465f342cf0a000M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S39403a627e5449faaf57db9212789837p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1e6df31d72154490a699591c77bce992l.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 346,
+      "attr_name": "Material",
+      "attr_value": "Glass"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200007606,
+      "attr_name": "Style",
+      "attr_value": "Korean Style"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 365584,
+      "attr_name": "Theme",
+      "attr_value": "FAIRY"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 2467,
+      "attr_name": "Assembly Required",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104650827,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.8",
+    "store_name": "Mystic Prism Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17907675278904782",
+  "_trace_id_": "2102f1cd17907675278896436e1046"
+ }
+}

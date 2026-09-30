@@ -1,0 +1,129 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350853#Orange",
+      "offer_sale_price": "6.05",
+      "sku_id": "12000055958252793",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.11",
+      "offer_bulk_sale_price": "6.05",
+      "sku_available_stock": 1,
+      "id": "14:350853#Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S1ec1fb05fc92439a8fb503313232e536q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350686#Blue",
+      "offer_sale_price": "6.17",
+      "sku_id": "12000055958252792",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.34",
+      "offer_bulk_sale_price": "6.17",
+      "sku_available_stock": 10,
+      "id": "14:350686#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S291759f340684a9389400db96524a407e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5cc20625f997470aacb57ae8d453d2c1c.jpg;https://ae01.alicdn.com/kf/S77182513dd4349959425f599b3ad5390D.jpg;https://ae01.alicdn.com/kf/S87b735c0e5c8486390a7c221dcc3344c6.jpg;https://ae01.alicdn.com/kf/S0265c0d308b84b7597a9536584190c09Z.jpg;https://ae01.alicdn.com/kf/Sbc76e86d1fe9468794e9ec3864afb7e5M.jpg;https://ae01.alicdn.com/kf/S0e7a30b20f4145f09f2710dbe9def514e.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 9,
+    "package_length": 18,
+    "gross_weight": "0.188",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011573405219,
+    "sub_product_id": "{\"US\":3256811387090467}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Air Magic Box\u3011This Indoor Air Purification Dust Removal Magic Box requires no power and no operation. The indoor air purification and dust collection box passively absorbs dust from the air, ensuring a cleaner environment and saving you valuable time on daily cleaning\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Indoor Air Purification Dust Removal Magic Box\u3011This multi-functional air purification box uses a natural plant-based formula, Actively draws in and cleans the surrounding air. It works to reduce airborne particles and promote a fresher, more breathable indoor environment for your home or office space\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Air Purification\u3011This indoor air purification and dust collection box is not just a dust collector; it also actively purifies the air, making the air in your home or office fresher\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Long-Lasting Air Freshener\u3011Simply place the unit in your desired location and switch it on. It is designed for continuous, maintenance-free operation, providing consistent performance without requiring daily attention or complex setup\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Widely Applicable\u3011This indoor air purification and dust collection box has a compact and safe design, making it ideal for various indoor spaces, including pet areas, closets, or any place prone to dust accumulation, continuously creating a clean air environment\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5cc20625f997470aacb57ae8d453d2c1c.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S77182513dd4349959425f599b3ad5390D.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S87b735c0e5c8486390a7c221dcc3344c6.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0265c0d308b84b7597a9536584190c09Z.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbc76e86d1fe9468794e9ec3864afb7e5M.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0e7a30b20f4145f09f2710dbe9def514e.jpg\",\"style\":{\"width\":1372,\"height\":1430}}}]}",
+    "subject": "2026 New Air Magic Box Indoor Air Purification Dust Removal Magic Box Long-Lasting Air Freshener Automatic Dust-Sucking",
+    "evaluation_count": "7",
+    "sales_count": "31",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 127884005,
+    "product_id": 3256811387090467,
+    "detail": "<p>Air Magic Box\u3011This Indoor Air Purification Dust Removal Magic Box requires no power and no operation. The indoor air purification and dust collection box passively absorbs dust from the air, ensuring a cleaner environment and saving you valuable time on daily cleaning</p><p>\u3010Indoor Air Purification Dust Removal Magic Box\u3011This multi-functional air purification box uses a natural plant-based formula, Actively draws in and cleans the surrounding air. It works to reduce airborne particles and promote a fresher, more breathable indoor environment for your home or office space</p><p>\u3010Air Purification\u3011This indoor air purification and dust collection box is not just a dust collector; it also actively purifies the air, making the air in your home or office fresher</p><p>\u3010Long-Lasting Air Freshener\u3011Simply place the unit in your desired location and switch it on. It is designed for continuous, maintenance-free operation, providing consistent performance without requiring daily attention or complex setup</p><p>\u3010Widely Applicable\u3011This indoor air purification and dust collection box has a compact and safe design, making it ideal for various indoor spaces, including pet areas, closets, or any place prone to dust accumulation, continuously creating a clean air environment</p><p><br/></p><p><img src=\"https://ae01.alicdn.com/kf/S5cc20625f997470aacb57ae8d453d2c1c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S77182513dd4349959425f599b3ad5390D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S87b735c0e5c8486390a7c221dcc3344c6.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0265c0d308b84b7597a9536584190c09Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sbc76e86d1fe9468794e9ec3864afb7e5M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0e7a30b20f4145f09f2710dbe9def514e.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102891430,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Excellent Choice Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf053b17907675176217735",
+  "_trace_id_": "210152bd17907675176218076e0eb8"
+ }
+}
