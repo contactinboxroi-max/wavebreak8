@@ -86,11 +86,12 @@
    "rank": 7,
    "name": "Facebook and Instagram: fast testing that earns clicks",
    "plain": "Posts go to the Wavebreak8 Facebook Page and Instagram as often as the owner chooses, at most 3 a day: every week's posts are approved in one reply, each post is labelled with the one thing it tests, and posts go out at least 1 hour apart. The work behind it: the number of posts the owner approves each week is that week's target, and the daily check shows posts made in the last 7 days against it. Reels first; photo posts only for products without real footage. The main number is clicks through to eBay listings, with views supporting it, both read from Meta's own statistics. For the first 14 days after the first post the goal only measures; on day 14 Claude proposes targets from what those days showed, for the owner's yes. If 28 days of posting bring fewer than 10 clicks, one thing about the posts changes; if the next 28 days also bring fewer than 10, the channel stops. No kit posts until 2026-11-15, and no paid boosting.",
-   "gauge": "obligation",
-   "obligation": "meta-first-post",
-   "why": "Owner, 2026-09-28: a second outside channel, run for many fast feedback loops. The accounts have no history, so any target set now would be a guess; the first 14 days set the baseline, the way 98 views and 1 click set goal 6's. Until the first post the goal reads as its setup step, and the gauge moves to Meta's statistics when the reader is built.",
+   "gauge": "meta_metrics",
+   "measure_days": 14,
+   "rule": {"clicks": 10, "days": 28},
+   "why": "Owner, 2026-09-28: a second outside channel, run for many fast feedback loops. The accounts have no history, so any target set now would be a guess; the first 14 days set the baseline, the way 98 views and 1 click set goal 6's. Since 2026-09-30 (owner 'Yes') the goal reads Meta's statistics live: clicks (Facebook link clicks plus Instagram bio link taps), each post's views, and posts made in the last 7 days against those scheduled (goals.g_meta_metrics, meta_post.stats).",
    "playbook": "docs/marketing/meta.md",
-   "source": "owner, chat 2026-09-28 (EIGHTH amendment, docs/owner-decisions.md); 3-a-day cap and weekly work target: THIRTEENTH amendment, owner 'At most 3 a day, no minimum', 2026-09-28",
+   "source": "owner, chat 2026-09-28 (EIGHTH amendment, docs/owner-decisions.md); 3-a-day cap and weekly work target: THIRTEENTH amendment, owner 'At most 3 a day, no minimum', 2026-09-28; gauge moved to Meta statistics: owner 'Yes', 2026-09-30",
    "review_on": "2026-11-15"
   },
   {

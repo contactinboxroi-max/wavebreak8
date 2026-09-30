@@ -97,13 +97,20 @@ the daily message must say plainly when a read fails rather than go quiet.
   photo posts for products without it. Its test is time of day (`brand_ab.json`,
   `meta-time-of-day-2026-09`).
 
+## How goal 7 is read (since 2026-09-30, owner "Yes")
+
+`python meta_post.py stats` reads, live from Meta: clicks (Facebook link clicks on the posts plus
+Instagram bio link taps; Instagram counts taps for the whole account, never per post) and views
+(each post's own views on both). `goals.g_meta_metrics` counts from the first post: the first 14
+days only measure, then targets once the owner sets them (`meta-day-14-targets`), the 28-day
+rule, and posts made in the last 7 full days against the batch posts scheduled in them. A
+Facebook post's clicks are lifetime, so they land in the 28-day stretch its post was made in.
+
 ## NOT BUILT YET, on purpose
 
 - `inbox.py` running `meta_post.py check`, so the daily message says when the key stops working;
 - `autonomy.CLASSES` entries for `SOCIAL_POST` and `COMMENT_REPLY` (posting runs on the owner's
   cards, not on autonomy);
-- the Meta statistics gauge (clicks, views, the 14-day measuring period, the 28-day rule). Until
-  the first post, goal 7 reads the calendar item `meta-first-post`;
 - a tall Reels mode in `compose_video.py`. The listing videos are 1280x720; Reels are 1080x1920.
   Source clips and finished videos are gitignored, so clips are re-fetched per `docs/video.md`.
 

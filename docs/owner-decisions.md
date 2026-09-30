@@ -443,3 +443,12 @@ beneficiary in the owner's own name) for Amazon's deposit step: bank location Un
 account holder exactly as Payoneer shows it. None of those numbers were shared in chat. Next, as
 before: finish Amazon's identity check (possibly a video call), then move 2-step codes to the
 owner's authenticator app; the `amazon-account-live` check-in stays due 2026-10-06.
+**2026-09-30: GOAL 7 READS META'S STATISTICS (owner "Yes").** Asked why goal 7 read "Done None: .",
+the owner said "Let's fix it" and, shown the change in plain words, "Yes". Goal 7 no longer reads
+the calendar item `meta-first-post`; its gauge is `meta_metrics`: clicks (Facebook link clicks
+plus Instagram bio link taps) and views, live from Meta, from the first post on 2026-09-29; 14
+days of measuring only; under 10 clicks in the first 28 days means one thing about the posts
+changes, and under 10 in the next 28 as well means the channel stops (both as set on
+2026-09-28); plus posts made in the last 7 days against those scheduled. No target is set yet:
+that stays the `meta-day-14-targets` check-in, due 2026-10-13. Said before the yes: some of the
+first 10 bio taps may be the owner or the helper testing the link, and Meta does not say who.

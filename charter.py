@@ -35,7 +35,7 @@ PATH = HERE / "product data" / "autonomy" / "charter.json"
 
 DIALS = ("auto", "batch", "ask", "never")
 OWNER_ONLY = ("PURCHASE", "TERMS", "CREDENTIAL", "ACCOUNT")
-GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics")
+GAUGES = ("orders", "no_loss", "sales", "manual_read", "obligation", "pin_metrics", "meta_metrics")
 # The fields of a goal's `work`, by gauge, and what each must be.
 WORK = {"orders": {"pay_within_hours": "count"},
         "sales": {"checked_per_day": "count", "pass_rate_days": "count", "pass_rate_floor": "share"},
@@ -84,7 +84,8 @@ def check(c):
                 "sales": ("target", "since", "by", "work"),
                 "manual_read": ("obligation", "target", "max_age_days"),
                 "obligation": ("obligation",),
-                "pin_metrics": ("targets", "since", "by", "work")}.get(g.get("gauge"), ())
+                "pin_metrics": ("targets", "since", "by", "work"),
+                "meta_metrics": ("measure_days", "rule")}.get(g.get("gauge"), ())
         for f in need:
             if g.get(f) in (None, ""):
                 out.append(f"goal {gid} ({g['gauge']}) needs {f}")
