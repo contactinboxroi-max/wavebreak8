@@ -1,0 +1,347 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006153#coffee",
+      "offer_sale_price": "7.57",
+      "sku_id": "12000060698800251",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.15",
+      "offer_bulk_sale_price": "7.57",
+      "sku_available_stock": 0,
+      "id": "14:200006153#coffee",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd0b82bef52d7477d84d820a5bc93aabfB.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "coffee",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#beige",
+      "offer_sale_price": "7.02",
+      "sku_id": "12000060698800250",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.26",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.02",
+      "sku_available_stock": 2,
+      "id": "14:200006152#beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S7e549c6d8cd140a7be1c86a1030577f8B.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "beige",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#black",
+      "offer_sale_price": "7.08",
+      "sku_id": "12000060698800249",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.38",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.08",
+      "sku_available_stock": 2,
+      "id": "14:200006151#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S7ba5c083d6a345fabee86098010f05f9l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#light blue",
+      "offer_sale_price": "6.94",
+      "sku_id": "12000060698800255",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.08",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.94",
+      "sku_available_stock": 2,
+      "id": "14:200004889#light blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S73c64e1ab7fe461aa083cabdcc707429K.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "light blue",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006156#light green",
+      "offer_sale_price": "6.68",
+      "sku_id": "12000060698800254",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.53",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.68",
+      "sku_available_stock": 2,
+      "id": "14:200006156#light green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "plum",
+         "sku_image": "https://ae01.alicdn.com/kf/S884b2f29455c4f85ba4c35f158e36393d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "light green",
+         "property_value_id": 200006156,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006155#dark blue",
+      "offer_sale_price": "6.90",
+      "sku_id": "12000060698800253",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.00",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.90",
+      "sku_available_stock": 2,
+      "id": "14:200006155#dark blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "DARK GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S68e416b9a80542e3b9e02a53fbd170b4x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "dark blue",
+         "property_value_id": 200006155,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006154#camel",
+      "offer_sale_price": "7.54",
+      "sku_id": "12000060698800252",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.08",
+      "offer_bulk_sale_price": "7.54",
+      "sku_available_stock": 0,
+      "id": "14:200006154#camel",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S7b6ad6f6953b445abede2758c19da8ea0.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "camel",
+         "property_value_id": 200006154,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#yellow",
+      "offer_sale_price": "7.27",
+      "sku_id": "12000060698800258",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.79",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.27",
+      "sku_available_stock": 2,
+      "id": "14:200002984#yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Sff0151908b124f10a0ca2b20bc662195J.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "yellow",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#wine red",
+      "offer_sale_price": "7.23",
+      "sku_id": "12000060698800257",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.72",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.23",
+      "sku_available_stock": 2,
+      "id": "14:200003699#wine red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/S2183eb0ddada41fbb420e613454276c5T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "wine red",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004870#pink",
+      "offer_sale_price": "6.93",
+      "sku_id": "12000060698800256",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.06",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.93",
+      "sku_available_stock": 2,
+      "id": "14:200004870#pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "DEEP BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S0f021bd5bd444112a752e50604b28eb5l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "pink",
+         "property_value_id": 200004870,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S54acbebc6eb1486491a2106cebccd6ecT.jpg;https://ae01.alicdn.com/kf/Sbf32d41f8d4c4c1ebf1502dfa3e87a59q.jpg;https://ae01.alicdn.com/kf/S4c4692ebc713460e95a73f1f0c0f661fp.jpg;https://ae01.alicdn.com/kf/S7f3fdc08c68c43d4b666ccbab5215871g.jpg;https://ae01.alicdn.com/kf/S2d8f5a0988f8408282ae8f5e30448bce1.jpg;https://ae01.alicdn.com/kf/S2914f5ca23c14edf90f9f451f04f40cfF.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 26,
+    "package_height": 3,
+    "package_length": 38,
+    "gross_weight": "0.257",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013264116239,
+    "sub_product_id": "{\"US\":3256813077801487}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Brand New, High Quality!\\r\\nMaterial:Satin Silk\\r\\nColor:as the picture\\r\\nSize:Length:38cm(14.96in)\\r\\nQuantity:5PCS\\n\\nDescriptions:\\r\\nThis style satin hanger are soft and durable. They are contoured to keep shirts, dresses, jackets and pants perfectly wrinkle-free. It features a 360 degree chrome swivel rod hook to hang items easily on any closet rod, towel bar or standard size door. It has durable metal construction, which provides strength, reliability and long-lasting beauty. The soft velvet coating is gentle on delicate garments, and provides a non-slip surface that holds fabrics beautifully in place. In addition, it has a slim, space-saving design, which makes the most use of available hanging space.\\r\\n\\r\\nPackage Includes:5PCS x Clothes Hanger\\r\\n\\r\\nNote:\\r\\n1. Please allow 0.5-1cm(0.20-0.39in) error due to manual measurement. \\r\\n2. Due to the difference between different monitors, the picture may not reflect the actual colour of the item. Thanks for your understanding!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb4e44d9e2ff4ea9b0e7ac1b4c0224bbQ.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8d78528a29754a1a9355e4605345b0b6q.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1b8e2f74b2f746ff8d3f10f28db5df79j.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2f2ca0b3779546188774157b162cb806o.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4ca72d1d26dd49f0aded283dec6120bci.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2d8f5a0988f8408282ae8f5e30448bce1.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se7c31a716ab9446a9e3565bcdd612139o.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S71d22de5a6e44934927de2d1b10ac1f3f.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf32d41f8d4c4c1ebf1502dfa3e87a59q.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2198f842511a4f53bf393ea49363b811b.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f3fdc08c68c43d4b666ccbab5215871g.jpg\",\"style\":{}}}]}",
+    "subject": "5PCS Hotel Clothes Jacket Rack Silk Wrapped Sponge Hangers Clothes Hanger Display Hanger",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200041144,
+    "product_id": 3256813077801487,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Brand New, High Quality!<br>Material:Satin Silk<br>Color:as the picture<br>Size:Length:38cm(14.96in)<br>Quantity:5PCS\n\nDescriptions:<br>This style satin hanger are soft and durable. They are contoured to keep shirts, dresses, jackets and pants perfectly wrinkle-free. It features a 360 degree chrome swivel rod hook to hang items easily on any closet rod, towel bar or standard size door. It has durable metal construction, which provides strength, reliability and long-lasting beauty. The soft velvet coating is gentle on delicate garments, and provides a non-slip surface that holds fabrics beautifully in place. In addition, it has a slim, space-saving design, which makes the most use of available hanging space.<br><br>Package Includes:5PCS x Clothes Hanger<br><br>Note:<br>1. Please allow 0.5-1cm(0.20-0.39in) error due to manual measurement. <br>2. Due to the difference between different monitors, the picture may not reflect the actual colour of the item. Thanks for your understanding!</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb4e44d9e2ff4ea9b0e7ac1b4c0224bbQ.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8d78528a29754a1a9355e4605345b0b6q.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1b8e2f74b2f746ff8d3f10f28db5df79j.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2f2ca0b3779546188774157b162cb806o.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4ca72d1d26dd49f0aded283dec6120bci.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2d8f5a0988f8408282ae8f5e30448bce1.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se7c31a716ab9446a9e3565bcdd612139o.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S71d22de5a6e44934927de2d1b10ac1f3f.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf32d41f8d4c4c1ebf1502dfa3e87a59q.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2198f842511a4f53bf393ea49363b811b.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f3fdc08c68c43d4b666ccbab5215871g.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 111932795,
+      "attr_name": "Finish Type",
+      "attr_value": "Polished"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 1472,
+      "attr_name": "Function",
+      "attr_value": "Rust Resistant"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105412319,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.8",
+    "store_name": "Shop1105408374 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17907666219478929",
+  "_trace_id_": "2101611117907666219464483e0fe5"
+ }
+}
