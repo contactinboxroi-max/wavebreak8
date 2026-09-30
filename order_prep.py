@@ -258,6 +258,15 @@ def selftest():
     want("the option is matched by its exact name, the prose after it ignored", s and s["sku_id"] == 1)
     want("two options with one name stop rather than guess", pick_sku(skus, "SET086-10pcs set")[0] is None)
     want("a recorded skuId picks exactly that option", pick_sku(skus, "anything", 3)[0]["sku_id"] == 3)
+    two = [{"sku_id": 7, "attr": "a", "props": {"Emitting Color": "Warm White", "Style": "3x1M 100LEDS"}},
+           {"sku_id": 8, "attr": "b", "props": {"Emitting Color": "Warm White", "Style": "3x3M 300LEDS"}},
+           {"sku_id": 9, "attr": "c", "props": {"Color": "6pcs-Grey"}}]
+    want("two named properties both have to match",
+         pick_sku(two, "Emitting Color: Warm White AND Style: 3x1M 100LEDS (NOT 3x3M)")[0]["sku_id"] == 7)
+    want("'Color: 6pcs-Grey (NOT ...)' reads as the Color property",
+         pick_sku(two, "Color: 6pcs-Grey (NOT 6pcs-White, NOT 4pcs)")[0]["sku_id"] == 9)
+    want("a quoted option inside 'Pick ...' is the name", option_pairs("Pick 'Black Set Mount'.") ==
+         [(None, "black set mount")])
     opts = [{"code": "FAST", "free_shipping": False, "shipping_fee_cent": "5.00", "max_delivery_days": 8},
             {"code": "STD", "free_shipping": False, "shipping_fee_cent": "1.99", "max_delivery_days": 10},
             {"code": "SLOW", "free_shipping": True, "max_delivery_days": 30}]
@@ -360,13 +369,32 @@ def pick_sku(skus, want, sku_id=None):
     if sku_id:
         hits = [s for s in skus if str(s["sku_id"]) == str(sku_id)]
     else:
-        name = re.split(r"\s+\(", want or "")[0].strip().lower()
-        hits = [s for s in skus if name and name in [str(v).strip().lower() for v in s["props"].values()]]
+        wanted = option_pairs(want)
+        low = lambda d: {str(k).strip().lower(): str(v).strip().lower() for k, v in d.items()}
+        hits = [s for s in skus if wanted and all(
+            (low(s["props"]).get(a) == v) if a in low(s["props"]) else v in low(s["props"]).values()
+            for a, v in wanted)]
     if len(hits) == 1:
         return hits[0], None
     return None, (f"{len(hits)} live options match {sku_id or want!r}"
                   + (f": {', '.join(str(s['attr']) for s in hits)}" if hits else "")
                   + ". Record the part's skuId in fulfillment.json")
+
+
+def option_pairs(text):
+    """The (property or None, value) pairs a part's option prose names, lower case. It reads the
+    shapes fulfillment.json uses: "SET086-18pcs set (NOT ...)", "Color: 6pcs-Grey (NOT ...)",
+    "Pick 'Black Set Mount'." and "Emitting Color: Warm White AND Style: 3x1M 100LEDS". Anything
+    else yields pairs that match no live option, and pick_sku then stops."""
+    head = re.split(r"\s+\(", text or "")[0].strip()
+    quoted = re.findall(r"'([^']+)'", head)
+    parts = quoted or re.split(r"\s+AND\s+", head)
+    out = []
+    for part in parts:
+        part = re.sub(r"^pick\s+", "", part.strip(), flags=re.I).rstrip(". ")
+        m = re.match(r"^([A-Za-z][A-Za-z ]*?):\s*(.+)$", part)
+        out.append((m.group(1).lower(), m.group(2).lower()) if m else (None, part.lower()))
+    return [(a, v) for a, v in out if v]
 
 
 def pick_shipping(opts, max_days):
