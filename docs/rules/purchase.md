@@ -19,3 +19,7 @@ From the cloud-capability part of the EXPANDED AUTONOMY rule (`cloud-writes.md`)
     every navigation resets; measured 2026-08-05, details in the cloud-session section). A landed
     cost or cart total cannot be confirmed from a cloud session at all, which trips guardrail 2's
     own "if any guardrail cannot be evaluated, STOP and hand off".
+  - **CORRECTED 2026-10-01 (owner "yes, build it"):** a cloud session CAN now create the order
+    UNPAID through the API (`order_prep.py <buyer> --place`, then `--commit` on an approved
+    SUPPLIER_ORDER card; `docs/fulfillment.md`). It still cannot pay, and the landed total is still
+    confirmed by the owner at payment and recorded with `--cart=`. PURCHASE stays `never`.

@@ -545,3 +545,15 @@ Seller gate and not a seller-level metric, so a miss does not touch Above Standa
 freeze still beats the dial, and the daily cap, the loss-streak circuit breaker and the journal
 all still run on a granted action. `order_guard.auto_upload` asks `autonomy.authorize` rather
 than checking a flag, so there is deliberately no way to force a send past any of them.
+
+## 2026-10-01: an unpaid AliExpress order from the cloud, one yes per order (owner "yes, build it")
+
+Asked whether the cart could be filled from a cloud session, the owner said yes to looking into
+the AliExpress order API, then "run the probe" and "yes, build it". The probe showed this app may
+call `aliexpress.ds.order.create` (docs/aliexpress-api.md). `order_prep.py --place` now shows a
+dry run and proposes a SUPPLIER_ORDER card; `--place --commit` creates the order UNPAID, exactly as
+the approved card showed, and links it to the eBay order. The owner pays it in AliExpress. New
+charter dial `SUPPLIER_ORDER`: `ask` (one yes per order). `PURCHASE` stays `never`. Tested on
+10-15236-15568 as a dry run only (it was already bought): the option, price, shipping and address
+matched the owner's own purchase. That dry run also found the manicure set's supplier now quotes 6
+to 13 days against the 10 it listed on; the listing's shown delivery (latest 20 days) still covers it.

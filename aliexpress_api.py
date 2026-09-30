@@ -298,7 +298,8 @@ def parse_product(pid, reply):
         # 3 times that day, and only its own photo shows it.
         image = next((p.get("sku_image") for p in as_list(s.get("ae_sku_property_dtos"))
                       if p.get("sku_image")), None)
-        skus.append({"sku_id": s.get("sku_id"), "price": s.get("offer_sale_price") or s.get("sku_price"),
+        skus.append({"sku_id": s.get("sku_id"), "attr": s.get("sku_attr"),
+                     "price": s.get("offer_sale_price") or s.get("sku_price"),
                      "list_price": s.get("sku_price"), "stock": s.get("sku_available_stock"),
                      "ships_from": ships, "props": props, "image": image,
                      "promo_limit": int(limit) if limit.isdigit() else None,

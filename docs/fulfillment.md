@@ -141,8 +141,19 @@ outlived the replacement by a day.
 ### Order flow - trigger "get x's order ready to ship" (x = buyer username or name)
 1. `python order_prep.py x` -> resolves buyer's UNSHIPPED eBay order to a prep plan (itemId ->
    fulfillment.json tier -> components; Color+Package Option -> exact AliExpress variant).
-2. Claude drives AliExpress via Chrome MCP: open each supplierUrl, pick variant, Add to Cart,
-   ship-to = buyer address. **STOP at cart. Do NOT pay.**
+2. **From any session, cloud included (since 2026-10-01, owner "yes, build it"):**
+   `python order_prep.py x --place` is a dry run built from live AliExpress reads (the exact
+   option, stock, price, the shipping option inside the listing's promise, the buyer's address
+   with its second line folded into the street line) and proposes a SUPPLIER_ORDER card. On the
+   owner's yes: `python tickets.py approve <card> --quote "..."`, then
+   `python order_prep.py x --place --commit` creates the order UNPAID through
+   `aliexpress.ds.order.create` and links it to the eBay order. **The owner pays it in AliExpress
+   (Orders, Awaiting payment).** Nothing here can pay. It refuses an order already linked, one
+   outside the US, a part whose option name matches more than one live option (record its
+   `skuId`), and anything the approved card did not show. Unproven until the first real one:
+   that it lands unpaid, and the reply's shape (read `product data/ae_api/<order>.order_create.json`).
+   **By hand instead:** Claude drives AliExpress via Chrome MCP from the desktop: open each
+   supplierUrl, pick variant, Add to Cart, ship-to = buyer address. **STOP at cart. Do NOT pay.**
 3. **Before the owner pays (since 2026-09-24, owner go):** `python order_prep.py x --cart=<cart
    total with tax>`. It reads that buyer's real price and sales tax off the eBay order, applies
    eBay's fee rates on price plus tax, and prints the exact net with and without an ad fee. It
