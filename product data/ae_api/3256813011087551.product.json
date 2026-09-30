@@ -1,0 +1,123 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#A 1pcs",
+      "offer_sale_price": "7.26",
+      "sku_id": "12000060532292443",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.88",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.26",
+      "sku_available_stock": 9998,
+      "id": "14:10#A 1pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S3980a76e828f402799dc3b5acefe1a49r.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A 1pcs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000621640517.jpg",
+       "ali_member_id": 6006093902,
+       "media_id": 5000621640517,
+       "media_url": "https://video.aliexpress-media.com/play/5000621640517.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Saeff1ab5dde94bbd88573f62040b31e0m.jpg;https://ae01.alicdn.com/kf/S8e11d79adf9743dcb8f2cf689e31e264z.jpg;https://ae01.alicdn.com/kf/S9b2e52375054438cb96f96e7049c722fp.jpg;https://ae01.alicdn.com/kf/S4d34c00d25c34cef89da5858426a3be2b.jpg;https://ae01.alicdn.com/kf/S51ab4c5df37d442e8738d76a08fad057w.jpg;https://ae01.alicdn.com/kf/S15a72eb155d548768adf48f0975d86d9H.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 3,
+    "package_length": 47,
+    "gross_weight": "0.364",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013197402303,
+    "sub_product_id": "{\"US\":3256813011087551}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product name: Tripod warning sign (small red box)\\nWeight: 350g\\nProduct size: 43*43*43cm (manual measurement, slight error)\\nPacking size: length 44.5*5*3cm\\nProduct features: strong reflective, foldable\\nProduct Introduction:\\nWhen the car is driving on the road, it is inevitable that there will be an emergency stop on the side of the road. At this time, the product can be useful. Whether it is during the day, at night or when the weather is bad, as long as it is placed a few meters away from the car, it can be pre-warned. Vehicles coming from behind, because they are reflective, so the light warning signs at night are very bright and eye-catching, and you can see them from far away. The foldable reflective triangle warning sign can be folded together when not in use, and it is convenient to carry. When you use it, you can open it and place it behind the car. It is a safety thing you need to prepare when driving out.\\nProduct features:\\n1. Made of organic reflective material.\\n2. Strongly reflective within 500 meters.\\nNote:\\n1. Take out the warning signs of the malfunctioning car from the packing box when in use, hold the bottom with your hand, and open the supports on both sides of the bottom respectively. Place the opened sign on the ground, pull up the left and right reflection sheets, and insert the pins on the left reflection sheet into the bottom of the opening groove of the right reflection sheet.\\n2. Place the open reflective surface of the faulty car warning sign towards the direction of the incoming vehicle behind the faulty car, at an angle of 5\u00b0 to the left of the vertical surface of the signboard and the vertical surface of the rear of the car, and place the ordinary road 30-100 meters behind the faulty car The highway is placed 100 meters behind the faulty car.\\n3. When you stop using, retract the left and right reflectors and supporting feet in the reverse order of the aforementioned opening, and then put them in the packaging box. Pay attention to protect the red reflective surface and fluorescent surface when picking up the signs to avoid scratches. When connecting and disassembling the left and right reflectors, push in or pull out along the direction of the groove to avoid damaging the sign.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8e11d79adf9743dcb8f2cf689e31e264z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S51ab4c5df37d442e8738d76a08fad057w.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4d34c00d25c34cef89da5858426a3be2b.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9b2e52375054438cb96f96e7049c722fp.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S70f0e48a231542ddb5777a75075e0a2cB.jpg\",\"style\":{\"width\":790,\"height\":795}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S15a72eb155d548768adf48f0975d86d9H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd82ade95b8284533a7573fc95154bdc1K.jpg\",\"style\":{\"width\":790,\"height\":651}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe9c339211f547b6a03c0f4b4b1478c4z.jpg\",\"style\":{\"width\":790,\"height\":1042}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7dd3673f3bd343b895dcec6b18141bc4e.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc6d90eead253487db959252c08210959j.jpg\",\"style\":{\"width\":750,\"height\":598}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7d1d3dd25d7e49a7a832738e452103cdp.jpg\",\"style\":{\"width\":750,\"height\":539}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb26fbaa3a26445309df862a700d6c4fa2.jpg\",\"style\":{\"width\":750,\"height\":558}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3d7ec761d1434748b3ce9e1d43abf37bf.jpg\",\"style\":{\"width\":750,\"height\":557}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12b366139e8945dc94db4e5611a8863bi.jpg\",\"style\":{\"width\":750,\"height\":538}}}]}",
+    "subject": "Car Triangle Reflective Tripod Emergency Breakdown Warning Reflective Sticker Safety Hazard Foldable Stop Sign Car Accessories",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200002075,
+    "product_id": 3256813011087551,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"margin:10px auto 0px;margin-bottom:0px;margin-top:10px;margin-left:auto;margin-right:auto;display:inline-block;max-width:100%\"><div>\u00a0</div><div style=\"margin-top:-65.45%\"><br/><br/><br/><br/><br/><br/><br/></div></div><div style=\"margin:10px auto 0px;margin-bottom:0px;margin-top:10px;margin-left:auto;margin-right:auto;display:inline-block;max-width:100%\"><div><span style=\"font-size:20px\"><span style=\"font-family:&quot;Trebuchet MS&quot;, Helvetica, sans-serif\">Product name: Tripod warning sign (small red box)<br/> Weight: 350g<br/> Product size: 43*43*43cm (manual measurement, slight error)<br/> Packing size: length 44.5*5*3cm<br/> Product features: strong reflective, foldable</span></span><br/><br/><span style=\"font-size:20px\"><span style=\"font-family:&quot;Trebuchet MS&quot;, Helvetica, sans-serif\"><strong>Product Introduction:</strong></span></span><span style=\"font-size:20px\"><span style=\"font-family:&quot;Trebuchet MS&quot;, Helvetica, sans-serif\"><br/> When the car is driving on the road, it is inevitable that there will be an emergency stop on the side of the road. At this time, the product can be useful. Whether it is during the day, at night or when the weather is bad, as long as it is placed a few meters away from the car, it can be pre-warned. Vehicles coming from behind, because they are reflective, so the light warning signs at night are very bright and eye-catching, and you can see them from far away. The foldable reflective triangle warning sign can be folded together when not in use, and it is convenient to carry. When you use it, you can open it and place it behind the car. It is a safety thing you need to prepare when driving out.</span></span><br/><br/><span style=\"font-size:20px\"><span style=\"font-family:&quot;Trebuchet MS&quot;, Helvetica, sans-serif\"><strong>Product features:</strong></span></span><span style=\"font-size:20px\"><span style=\"font-family:&quot;Trebuchet MS&quot;, Helvetica, sans-serif\"><br/> 1. Made of organic reflective material.<br/> 2. Strongly reflective within 500 meters.</span></span><br/><br/><span style=\"font-size:20px\"><span style=\"font-family:&quot;Trebuchet MS&quot;, Helvetica, sans-serif\"><strong>Note:</strong></span></span><span style=\"font-size:20px\"><span style=\"font-family:&quot;Trebuchet MS&quot;, Helvetica, sans-serif\"><br/> 1. Take out the warning signs of the malfunctioning car from the packing box when in use, hold the bottom with your hand, and open the supports on both sides of the bottom respectively. Place the opened sign on the ground, pull up the left and right reflection sheets, and insert the pins on the left reflection sheet into the bottom of the opening groove of the right reflection sheet.<br/> 2. Place the open reflective surface of the faulty car warning sign towards the direction of the incoming vehicle behind the faulty car, at an angle of 5\u00b0 to the left of the vertical surface of the signboard and the vertical surface of the rear of the car, and place the ordinary road 30-100 meters behind the faulty car The highway is placed 100 meters behind the faulty car.<br/> 3. When you stop using, retract the left and right reflectors and supporting feet in the reverse order of the aforementioned opening, and then put them in the packaging box. Pay attention to protect the red reflective surface and fluorescent surface when picking up the signs to avoid scratches. When connecting and disassembling the left and right reflectors, push in or pull out along the direction of the groove to avoid damaging the sign.</span></span><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8e11d79adf9743dcb8f2cf689e31e264z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S51ab4c5df37d442e8738d76a08fad057w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4d34c00d25c34cef89da5858426a3be2b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9b2e52375054438cb96f96e7049c722fp.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S70f0e48a231542ddb5777a75075e0a2cB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S15a72eb155d548768adf48f0975d86d9H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd82ade95b8284533a7573fc95154bdc1K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe9c339211f547b6a03c0f4b4b1478c4z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7dd3673f3bd343b895dcec6b18141bc4e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc6d90eead253487db959252c08210959j.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7d1d3dd25d7e49a7a832738e452103cdp.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb26fbaa3a26445309df862a700d6c4fa2.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3d7ec761d1434748b3ce9e1d43abf37bf.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S12b366139e8945dc94db4e5611a8863bi.jpg\" slate-data-type=\"image\"/></div></div><div id=\"offer-template-0\"><div>\u00a0</div><div>\u00a0</div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200004624,
+      "attr_name": "Item Type",
+      "attr_value": "reflective strips"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105815949,
+    "store_name": "Shop1105821918 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917907672956346181",
+  "_trace_id_": "212a7b8d17907672956332505e0d0d"
+ }
+}

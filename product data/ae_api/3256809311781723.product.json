@@ -1,0 +1,178 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:200000990#10cm;14:200006152#B",
+      "offer_sale_price": "11.74",
+      "sku_id": "12000049285468432",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.74",
+      "offer_bulk_sale_price": "11.74",
+      "sku_available_stock": 488,
+      "id": "5:200000990#10cm;14:200006152#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S7e7963a1170d49beaadb17bc531e35e2T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "4XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "10cm",
+         "property_value_id": 200000990,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200000990#10cm;14:200006151#A",
+      "offer_sale_price": "11.29",
+      "sku_id": "12000049285468431",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.29",
+      "offer_bulk_sale_price": "11.29",
+      "sku_available_stock": 493,
+      "id": "5:200000990#10cm;14:200006151#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S24550fcd6277485cadadb5ccc56d5d72O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "4XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "10cm",
+         "property_value_id": 200000990,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc3ad39451402498297216ca03d79f6a8l.jpg",
+       "ali_member_id": 2683947504,
+       "media_id": 4000293338179,
+       "media_url": "https://video.aliexpress-media.com/play/4000293338179.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S444afec4099c402fb084f436323d73c6N.jpg;https://ae01.alicdn.com/kf/S26e15dd5777745efbca8a11be10640de4.jpg;https://ae01.alicdn.com/kf/S21766dfbafd147d29b7f3e66dbbdce54n.jpg;https://ae01.alicdn.com/kf/S5f608571590a432e8da2e88608afb455i.jpg;https://ae01.alicdn.com/kf/Sb462f6c772854cfaabea1e808e54bfacw.jpg;https://ae01.alicdn.com/kf/Sd5ddb2e4cf43490983117f102d01f27ex.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.150",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009498096475,
+    "sub_product_id": "{\"US\":3256809311781723}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"2025 Novelty Resin Middle Finger Sculpture Funny Character Parody Desktop Decor Handcrafted Mini Figurine For Office/gift\",\"style\":{\"align\":\"center\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd5ddb2e4cf43490983117f102d01f27ex.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb6f785ca68ae48848849759a1c06e93e9.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdb47b9675f594f0ca31f3fd59260d062W.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S98d16edeaa7b439193eda9d639add00e6.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb079a1e876534a258b13241f4e79a6a33.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa22759097aba41018581d049dbc3d82cB.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4eb7f0a4b8204d16af61f5f0292865b4A.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S490da9312a6744da9fb4b3ec1c6d8a1f7.jpg\",\"style\":{}}}]}",
+    "subject": "2025 Novelty Resin Middle Finger Sculpture Funny Character Parody Desktop Decor Handcrafted Mini Figurine For Office/gift",
+    "evaluation_count": "1",
+    "sales_count": "10",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042147,
+    "product_id": 3256809311781723,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><h3 style=\"text-align:center\" align=\"center\">2025 Novelty Resin Middle Finger Sculpture Funny Character Parody Desktop Decor Handcrafted Mini Figurine For Office/gift</h3><br/><p><img style=\"margin-left:auto;margin-right:auto;display:block\" src=\"https://ae01.alicdn.com/kf/Sd5ddb2e4cf43490983117f102d01f27ex.jpg\" slate-data-type=\"image\"/></p><p><img style=\"margin-left:auto;margin-right:auto;display:block\" src=\"https://ae01.alicdn.com/kf/Sb6f785ca68ae48848849759a1c06e93e9.jpg\" slate-data-type=\"image\"/></p><p><img style=\"margin-left:auto;margin-right:auto;display:block\" src=\"https://ae01.alicdn.com/kf/Sdb47b9675f594f0ca31f3fd59260d062W.jpg\" slate-data-type=\"image\"/></p><p><img style=\"margin-left:auto;margin-right:auto;display:block\" src=\"https://ae01.alicdn.com/kf/S98d16edeaa7b439193eda9d639add00e6.jpg\" slate-data-type=\"image\"/></p><p><img style=\"margin-left:auto;margin-right:auto;display:block\" src=\"https://ae01.alicdn.com/kf/Sb079a1e876534a258b13241f4e79a6a33.jpg\" slate-data-type=\"image\"/></p><p><img style=\"margin-left:auto;margin-right:auto;display:block\" src=\"https://ae01.alicdn.com/kf/Sa22759097aba41018581d049dbc3d82cB.jpg\" slate-data-type=\"image\"/></p><p><img style=\"margin-left:auto;margin-right:auto;display:block\" src=\"https://ae01.alicdn.com/kf/S4eb7f0a4b8204d16af61f5f0292865b4A.jpg\" slate-data-type=\"image\"/></p><p><img style=\"margin-left:auto;margin-right:auto;display:block\" src=\"https://ae01.alicdn.com/kf/S490da9312a6744da9fb4b3ec1c6d8a1f7.jpg\" slate-data-type=\"image\"/></p></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 506,
+      "attr_name": "Material",
+      "attr_value": "Resin"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103669875,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Haven & Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155bd17907672983012915",
+  "_trace_id_": "2140f89017907672982992583e10bd"
+ }
+}
