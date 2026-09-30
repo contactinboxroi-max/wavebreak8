@@ -1056,7 +1056,7 @@ REEL_JOBS = {
              "at": (260, 1425), "look": (560, 900)},
             {"dur": 2.6, "clip": (3.9, 5.0), "step": 3, "say": "Press it on. No bubbles!", "sfx": "swish",
              "at": (830, 1395), "look": (420, 760)},
-            {"dur": 2.6, "clip": (5.0, 7.4), "step": 4, "say": "Slide the clip onto the pad.", "sfx": "swish",
+            {"dur": 2.6, "clip": (5.0, 6.9), "step": 4, "say": "Slide the clip onto the pad.", "sfx": "swish",
              "at": (270, 1405), "look": (600, 740)},
             {"dur": 3.2, "clip": (8.0, 11.8), "step": 5, "say": "Push the handle in. Done!", "sfx": "swish",
              "at": (820, 1405), "look": (560, 700)},
