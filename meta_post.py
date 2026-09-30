@@ -4,7 +4,9 @@ wavebreak8 Instagram (charter goal 7, dial SOCIAL_POST: batch). Playbook: docs/m
 
 One "post" is one product photo with one caption, sent to BOTH accounts: a Facebook photo post
 whose caption carries the eBay link (clickable there), and an Instagram image post whose caption
-points to the bio link (Instagram captions do not make links clickable).
+points to the bio link (Instagram captions do not make links clickable). A post with "video" (and
+"reel_job") is a Reel instead (owner, 2026-09-30): a Facebook Page Reel and an Instagram Reel, both
+uploaded from the file in reels/, made by compose_video.py for that same product.
 
     python meta_post.py check            # read-only: is the key valid, what can it reach
     python meta_post.py plan             # the batch in product data/meta_batch.json, every gate run
@@ -90,8 +92,32 @@ def caption_problems(post, p):
     out += [f"banned: {pat!r} ({why})" for pat, why in autonomy.copy_violations(text, post["key"])]
     out += ["an en or em dash" for d in DASHES if d in text]
     prices = re.findall(r"\$(\d+\.\d\d)", text)
-    if prices != [f"{float(p['money']['price']):.2f}"]:
-        out.append(f"price in caption {prices} is not the price on file ${p['money']['price']}")
+    if prices != [f"{float(price(p)):.2f}"]:
+        out.append(f"price in caption {prices} is not the price on file ${price(p)}")
+    return out
+
+
+def price(p):
+    """The price on file: the record's, or the one price every colour option shares."""
+    opts = (p.get("variants") or {}).get("options") or []
+    got = {x["price"] for x in opts} if opts else {p["money"]["price"]}
+    if len(got) != 1:
+        raise Stop(f"{p['key']} has more than one price {sorted(got)}; a caption states one")
+    return got.pop()
+
+
+def reel_problems(post):
+    """A Reel post must be a file this repo made for this exact product (a compose_video.py
+    REEL_JOBS job whose record is the post's key), in the tracked reels/ folder."""
+    import compose_video
+    job = compose_video.REEL_JOBS.get(post.get("reel_job"))
+    out = []
+    if not job:
+        return [f"reel_job {post.get('reel_job')!r} is not a compose_video.py REEL_JOBS job"]
+    if job["record"] != post["key"]:
+        out.append(f"reel {post['reel_job']} was made for {job['record']}, not {post['key']}")
+    if not (HERE / post["video"]).exists():
+        out.append(f"{post['video']} is not in this checkout")
     return out
 
 
@@ -114,7 +140,9 @@ def gates(post, now, history, need_card=True):
         problems.append(f"{post['key']} is frozen for SOCIAL_POST")
     if charter.dial("SOCIAL_POST")[0] == "never":
         problems.append("the SOCIAL_POST dial reads never")
-    if post.get("image") != photo(p):
+    if post.get("video"):
+        problems += reel_problems(post)
+    elif post.get("image") != photo(p):
         problems.append("the photo is not the listing's first photo")
     problems += caption_problems(post, p)
     problems += schedule_problems(now, history, charter.limit("social_post_min_gap_minutes"),
@@ -132,7 +160,8 @@ def gates(post, now, history, need_card=True):
 
 
 def card_fields(post):
-    return {"when": post["when"], "caption": post["caption"], "image": post["image"]}
+    media = {"video": post["video"]} if post.get("video") else {"image": post["image"]}
+    return {"when": post["when"], "caption": post["caption"], **media}
 
 
 # ------------------------------------------------------------------------------ Meta
@@ -162,14 +191,49 @@ def ig_quota():
     return int(d.get("quota_usage") or 0), int((d.get("config") or {}).get("quota_total") or 0)
 
 
+def upload(url, path):
+    """Send a local video to Meta's upload host in one piece (offset 0, whole file)."""
+    import requests
+    data = Path(path).read_bytes()
+    r = requests.post(url, data=data, timeout=300,
+                      headers={"Authorization": f"OAuth {token()}", "offset": "0",
+                               "file_size": str(len(data))})
+    body = r.json() if r.content else {}
+    if r.status_code >= 400 or "error" in body:
+        raise RuntimeError(f"Meta upload {url.split('/')[2]}: {(body.get('error') or {}).get('message') or r.status_code}")
+
+
+def fb_reel(post, p):
+    """A Facebook Page Reel from the local file: start, upload, finish, then wait for it."""
+    vid = call("POST", f"{PAGE_ID}/video_reels", upload_phase="start")["video_id"]
+    upload(f"https://rupload.facebook.com/video-upload/v21.0/{vid}", HERE / post["video"])
+    call("POST", f"{PAGE_ID}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
+         description=f"{post['caption']}\n\nOn eBay: {link(p)}")
+    for _ in range(60):
+        st = call("GET", vid, fields="status").get("status") or {}
+        if st.get("video_status") in ("ready", "published") or \
+                (st.get("publishing_phase") or {}).get("status") == "complete":
+            return vid
+        if st.get("video_status") == "error":
+            raise RuntimeError(f"Facebook Reel {vid} failed processing: {st}")
+        time.sleep(5)
+    raise RuntimeError(f"Facebook Reel {vid} was still processing after 5 minutes")
+
+
 def send(post, p):
     """Facebook first, then Instagram. Returns the record, read back from Meta."""
-    fb = call("POST", f"{PAGE_ID}/photos", url=post["image"],
-              caption=f"{post['caption']}\n\nOn eBay: {link(p)}")
-    fb_id = fb.get("post_id") or fb["id"]
-    ig = call("POST", f"{IG_ID}/media", image_url=post["image"],
-              caption=f"{post['caption']}\n\nLink in bio: all our items on eBay, newest first.")
-    for _ in range(30):     # the container must finish before it can publish
+    ig_caption = f"{post['caption']}\n\nLink in bio: all our items on eBay, newest first."
+    if post.get("video"):
+        fb_id = fb_reel(post, p)
+        ig = call("POST", f"{IG_ID}/media", media_type="REELS", upload_type="resumable",
+                  caption=ig_caption, share_to_feed="true")
+        upload(f"https://rupload.facebook.com/ig-api-upload/v21.0/{ig['id']}", HERE / post["video"])
+    else:
+        fb = call("POST", f"{PAGE_ID}/photos", url=post["image"],
+                  caption=f"{post['caption']}\n\nOn eBay: {link(p)}")
+        fb_id = fb.get("post_id") or fb["id"]
+        ig = call("POST", f"{IG_ID}/media", image_url=post["image"], caption=ig_caption)
+    for _ in range(60):     # the container must finish before it can publish (a Reel takes longer)
         if call("GET", ig["id"], fields="status_code").get("status_code") == "FINISHED":
             break
         time.sleep(5)
