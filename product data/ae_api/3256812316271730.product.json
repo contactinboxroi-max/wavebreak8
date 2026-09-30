@@ -1,0 +1,210 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29;200007763:201336106;200512261:5881",
+      "offer_sale_price": "18.64",
+      "sku_id": "12000058535743832",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "116.53",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "18.64",
+      "sku_available_stock": 50,
+      "id": "14:29;200007763:201336106;200512261:5881",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S974c58a6bf464a248bb4b2bce1bba922M.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "24",
+         "sku_property_name": "No. of Pegs",
+         "property_value_id": 5881,
+         "sku_property_id": 200512261
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd0c3759104534f04be0064846dcb10494.jpg",
+       "ali_member_id": 6003151453,
+       "media_id": 5000532750336,
+       "media_url": "https://video.aliexpress-media.com/play/5000532750336.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S8f5743c65a6d43d3a367b742d58de9e6O.jpg;https://ae01.alicdn.com/kf/S1cfd061a9888415482631e0800152522M.jpg;https://ae01.alicdn.com/kf/S9b9bb431646848759b7783e92cf1177at.jpg;https://ae01.alicdn.com/kf/S298d9195caaa4af2be313ae1b1848ad7N.jpg;https://ae01.alicdn.com/kf/S6ffe51b0ccb34320ba5bd11cf9ed10fb6.jpg;https://ae01.alicdn.com/kf/Sefa8cb7f38994deca532e5a22f72f1625.jpg;https://ae01.alicdn.com/kf/S2f75174972a744b0b068ac7cc4ffc01ak.jpg;https://ae01.alicdn.com/kf/S974c58a6bf464a248bb4b2bce1bba922M.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 13,
+    "package_length": 49,
+    "gross_weight": "1.5",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012502586482,
+    "sub_product_id": "{\"US\":3256812316271730}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"3-Tier & 24 Clips Laundry Drying Stand, 68.5*170cm Foldable Clothes Drying Rack, 360\u00b0 Rotating Clothes Horse With 5kg Load Capacity For Terrace, Patio, Ventilated Area\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S85f950a9493448d58f70981990a48dd8e.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa56816cefca049089ef7525afc4a2944A.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7b2d18db9e74c73b852e5df328489953.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S45a12778f34e43baa42dd3d8ac41a5a40.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4b8d3210ee67463f9e84c675cb39594dg.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1be5c4db7d154ad0a4a1d086a397666cQ.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: PP, Stainless Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Style: Modern\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: White\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Mount Type: Floorstanding\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Assembly Required: Yes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Number of Tiers: 3\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Number of Sock Clips: 24\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Overall Load Capacity: About 5kg/11.02lbs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Top Hook Height: 20cm/7.9in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Tier Spacing: 40cm/15.7in; 40cm/15.7in; 70cm/27.6in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Hanger Arm Length for Clothes/Socks: \u00a033.5cm/13.2in, 27cm/10.6in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Each Leg Length: 39cm/15.4in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Overall Product Size(L*H): 68.5*170cm/27*67 in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Gross Weight: 1.5kg/3.31 lbs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Net Weight: 1.35kg/2.98 lbs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Size: 49*21*13cm/19.29*8.27*5.12 in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S298d9195caaa4af2be313ae1b1848ad7N.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S974c58a6bf464a248bb4b2bce1bba922M.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5719905d19814f5c986a3db9bbb14aa2B.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Key Features \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\\n\ud83e\udd7cRobust Support:\u00a0Crafted with high-strength materials and a stable three-legged base, this product reliably holds substantial weight (approximately 11.02 lbs), allowing you to confidently place towels and other items on it.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\udde5Spacious Drying:\u00a0Its three-tier design and 24 clips provide ample room to air your baby's towels and socks in organized sections, promoting cleanliness and hygiene.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udc55Vertical Utility:\u00a0The product makes smart use of vertical space and folds conveniently for storage, making it a great space-saving solution for any apartment or small room.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\ude73Versatile Drying:\u00a0This product features a 360-degree rotating design, making hanging and retrieving garments convenient and easy. Its open design also provides easy access to your items.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\udde6A New Way to Dry Clothes: Vertical drying eliminates the hassle of traditional bat-wing clotheslines. This rack is economical, practical, and energy-saving\u2014protecting clothes from tumble dryer heat damage.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Details\\n1. Top-level Hook: The top layer is detachable and can be hung separately anywhere using its hook, adding flexibility to its use.\\n2. Secure-Clip Ends: The ends of the rods are designed with small, integrated clips that gently grip clothing items(not included), preventing them from slipping off even when the rack is moved or bumped.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Application\\nIt can be used to hang scarves, towels, clothes, and socks, etc. You can put it on your outdoor balcony, terrace, patio, ventilated area, specialized drying area, and so on.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S41055da18eaf4a178b96d51b22a846eeI.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included\\n1* Laundry Drying Rack\\n24* Clips\\n1* English Installation Instruction\\nAll Accessories for Assembly\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notes\\n1.Please check the size carefully before ordering.\\n2.Towels, socks, and other items are not included. \\n3.Please do not dry heavy clothes as this may cause instability.\\n4.Please allow the slight color difference caused by the shooting light and a 1-3cm error due to manual measurement, and make sure you do not mind before you order.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb42b8ed5cff4a73b6a16fba3dd2be5dp.png\",\"style\":{\"width\":750,\"height\":390}}}]}",
+    "subject": "3-Tier & 24 Clips Laundry Drying Stand, 68.5*170cm Foldable Clothes Drying Rack, 360\u00b0 Rotating Clothes Horse With 5kg Load Capacity For Terrace, Patio, Ventilated Area",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200375146,
+    "product_id": 3256812316271730,
+    "detail": "<p style=\"text-align:center\" align=\"center\"><span style=\"background-color:rgb(219, 223, 0);color:rgb(0, 0, 0);font-size:15pt;font-family:&quot;Times New Roman&quot;\"><strong>3-Tier &amp; 24 Clips Laundry Drying Stand, 68.5*170cm Foldable Clothes Drying Rack, 360\u00b0 Rotating Clothes Horse With 5kg Load Capacity For Terrace, Patio, Ventilated Area</strong></span></p><p style=\"text-align:left\" class=\"MsoNormal\" align=\"left\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S85f950a9493448d58f70981990a48dd8e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa56816cefca049089ef7525afc4a2944A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7b2d18db9e74c73b852e5df328489953.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S45a12778f34e43baa42dd3d8ac41a5a40.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4b8d3210ee67463f9e84c675cb39594dg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1be5c4db7d154ad0a4a1d086a397666cQ.jpg\" slate-data-type=\"image\"/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:15pt;font-family:&quot;Times New Roman&quot;\">Specifications</span></strong></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Material: PP, Stainless Steel</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Style: Modern</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Color: White</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Mount Type: Floorstanding</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Assembly Required: Yes</span></p><p class=\"MsoNormal\"><span style=\"background-color:rgb(252, 196, 0);color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Number of Tiers: 3</span></p><p class=\"MsoNormal\"><span style=\"background-color:rgb(252, 196, 0);color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Number of Sock Clips: 24</span></p><p class=\"MsoNormal\"><span style=\"background-color:rgb(252, 196, 0);color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Overall Load Capacity: About 5kg/11.02lbs</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Top Hook Height: 20cm/7.9in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Tier Spacing: 40cm/15.7in; 40cm/15.7in; 70cm/27.6in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Hanger Arm Length for Clothes/Socks: \u00a033.5cm/13.2in, 27cm/10.6in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Each Leg Length: 39cm/15.4in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Overall Product Size(L*H): 68.5*170cm/27*67 in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Gross Weight: 1.5kg/3.31 lbs</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Net Weight: 1.35kg/2.98 lbs</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Package Size: 49*21*13cm/19.29*8.27*5.12 in</span></p><p class=\"MsoNormal\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S298d9195caaa4af2be313ae1b1848ad7N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S974c58a6bf464a248bb4b2bce1bba922M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5719905d19814f5c986a3db9bbb14aa2B.jpg\" slate-data-type=\"image\"/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:15pt;font-family:&quot;Times New Roman&quot;\">Key Features \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0</span></strong></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">\ud83e\udd7cRobust Support:</span></strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">\u00a0Crafted with high-strength materials and a stable three-legged base, this product reliably holds substantial weight (approximately 11.02 lbs), allowing you to confidently place towels and other items on it.</span></p><p><br/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">\ud83e\udde5Spacious Drying:</span></strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">\u00a0Its three-tier design and 24 clips provide ample room to air your baby&#x27;s towels and socks in organized sections, promoting cleanliness and hygiene.</span></p><p><br/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">\ud83d\udc55Vertical Utility:</span></strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">\u00a0The product makes smart use of vertical space and folds conveniently for storage, making it a great space-saving solution for any apartment or small room.</span></p><p><br/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">\ud83e\ude73Versatile Drying:</span></strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">\u00a0This product features a 360-degree rotating design, making hanging and retrieving garments convenient and easy. Its open design also provides easy access to your items.</span></p><p><br/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">\ud83e\udde6A New Way to Dry Clothes: </span></strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Vertical drying eliminates the hassle of traditional bat-wing clotheslines. This rack is economical, practical, and energy-saving\u2014protecting clothes from tumble dryer heat damage.</span></p><p><br/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:15pt;font-family:&quot;Times New Roman&quot;\">Details</span></strong></p><p style=\"text-align:left\" class=\"MsoNormal\" align=\"left\"><strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Top-level Hook: </span></strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">The top layer is detachable and can be hung separately anywhere using its hook, adding flexibility to its use.</span></p><p style=\"text-align:left\" class=\"MsoNormal\" align=\"left\"><strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Secure-Clip Ends: </span></strong><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">The ends of the rods are designed with small, integrated clips that gently grip clothing items(not included), preventing them from slipping off even when the rack is moved or bumped.</span></p><p><br/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:15pt;font-family:&quot;Times New Roman&quot;\">Application</span></strong></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">It can be used to hang scarves, towels, clothes, and socks, etc. You can put it on your outdoor balcony, terrace, patio, ventilated area, specialized drying area, and so on.</span></p><p class=\"MsoNormal\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S41055da18eaf4a178b96d51b22a846eeI.jpg\" slate-data-type=\"image\"/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:15pt;font-family:&quot;Times New Roman&quot;\">Package Included</span></strong></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">1* Laundry Drying Rack</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">24* Clips</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">1* English Installation Instruction</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">All Accessories for Assembly</span></p><p><br/></p><p class=\"MsoNormal\"><strong><span style=\"color:rgb(0, 0, 0);font-size:15pt;font-family:&quot;Times New Roman&quot;\">Notes</span></strong></p><p style=\"margin-left:21pt\" class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\"><span>1.\u00a0</span></span><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Please check the size carefully before ordering.</span></p><p style=\"margin-left:21pt\" class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\"><span>2.\u00a0</span></span><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Towels, socks, and other items are not included. </span></p><p style=\"margin-left:21pt\" class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\"><span>3.\u00a0</span></span><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Please do not dry heavy clothes as this may cause instability.</span></p><p style=\"margin-left:21pt\" class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\"><span>4.\u00a0</span></span><span style=\"color:rgb(0, 0, 0);font-size:12pt;font-family:&quot;Times New Roman&quot;\">Please allow the slight color difference caused by the shooting light and a 1-3cm error due to manual measurement, and make sure you do not mind before you order.</span></p><p style=\"text-align:center;margin-left:21pt\" class=\"MsoNormal\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb42b8ed5cff4a73b6a16fba3dd2be5dp.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200133261,
+      "attr_value_id": 200844581,
+      "attr_name": "Is Extendable or Not",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200510262,
+      "attr_value_id": 349907,
+      "attr_name": "Is Foldable or Not",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365789,
+      "attr_name": "Material",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 244,
+      "attr_name": "Installation Type",
+      "attr_value": "Standing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material:",
+      "attr_value": "PP, Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color:",
+      "attr_value": "White"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Mount Type:",
+      "attr_value": "Floorstanding"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Assembly Required:",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Number of Tiers:",
+      "attr_value": "3"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Number of Sock Clips:",
+      "attr_value": "24"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Overall Load Capacity:",
+      "attr_value": "About 5kg/11.02lbs"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Overall Product Size(L*H):",
+      "attr_value": "68.5*170cm/27*67 in"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105051584,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Joyful Shopping888 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a639d17907662834856613",
+  "_trace_id_": "2151fce817907662834843504e0d6c"
+ }
+}

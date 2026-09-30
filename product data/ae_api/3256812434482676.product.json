@@ -1,0 +1,149 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:193;200007763:201336100",
+      "offer_sale_price": "82.64",
+      "sku_id": "12000058857919118",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "110.18",
+      "offer_bulk_sale_price": "82.64",
+      "sku_available_stock": 4,
+      "id": "200000182:193;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb9ee053015bc467ab39acf3414f905aaO.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc760fee0b87d4cefae61e9cedde4f9f6F.jpg;https://ae01.alicdn.com/kf/S50cdd282e59543e2b63d8eba305c6908q.jpg;https://ae01.alicdn.com/kf/S4f5f9ce4d87d4f968c0418f3591faa50W.jpg;https://ae01.alicdn.com/kf/Sd14043c8e33148e580b4b0691da6498e4.jpg;https://ae01.alicdn.com/kf/Sdaf4b2134471483285ffb50061c5a6f9K.jpg;https://ae01.alicdn.com/kf/S71bcb80604e94543b9296043bc0173268.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 10,
+    "package_length": 18,
+    "gross_weight": "0.060",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012620797428,
+    "sub_product_id": "{\"US\":3256812434482676}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"We have a complete supply system, logistics system, after-sales service, quality and quantity, I am happy to serve you.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S695ee27fe2b740e78fdcf77c6a7df010g.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Description:\",\"style\":{\"fontSize\":20,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#ff0000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Plastic\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color:show as pictures\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Part Number: HC3Z-19A387-F\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Placement on Vehicle\uff1aFront\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fitment Type: Direct Replacement\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fitment:\",\"style\":{\"fontSize\":20,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#ff0000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"For Ford F-150 2017-2020\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Include:\",\"style\":{\"fontSize\":20,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#ff0000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1x Upgrade Interface Module\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d0edd83e28442d5b798bda2354993095.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd14043c8e33148e580b4b0691da6498e4.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdaf4b2134471483285ffb50061c5a6f9K.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S631aa12d13194044a292b4751c900894u.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc760fee0b87d4cefae61e9cedde4f9f6F.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S50cdd282e59543e2b63d8eba305c6908q.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S38e8b68f32b84d3fa205adb6230d3d9cE.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sac04a0f2de424ad69aad95226458936dJ.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4f5f9ce4d87d4f968c0418f3591faa50W.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S46a223fe4bd342dd92da5411d1623ff4G.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1a59488a008d401caae00bd86869f43dz.jpg\",\"style\":{}}}]}",
+    "subject": "HC3Z-19A387-F USB Upgrade Interface Module Sync 3 Media Hub For Ford F-150 2017 2018 2019 2020 HC3Z19A387F Car Accessories",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000288,
+    "product_id": 3256812434482676,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size: 20px;\">We have a complete supply system, logistics system, after-sales service, quality and quantity, I am happy to serve you.</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S695ee27fe2b740e78fdcf77c6a7df010g.jpg\" alt=\"304A-1 (1).png\"/></p><div><span style=\"font-size: 20px;\">Description:<br/>Material: Plastic<br/>Color:show as pictures<br/>Part Number: HC3Z-19A387-F<br/>Placement on Vehicle\uff1aFront<br/>Fitment Type: Direct Replacement<br/><br/>Fitment:<br/>For Ford F-150 2017-2020<br/><br/>Package Include:<br/>1x Upgrade Interface Module<br/></span></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d0edd83e28442d5b798bda2354993095.jpg\" style=\"\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd14043c8e33148e580b4b0691da6498e4.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdaf4b2134471483285ffb50061c5a6f9K.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S631aa12d13194044a292b4751c900894u.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc760fee0b87d4cefae61e9cedde4f9f6F.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S50cdd282e59543e2b63d8eba305c6908q.jpg\" style=\"\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S38e8b68f32b84d3fa205adb6230d3d9cE.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sac04a0f2de424ad69aad95226458936dJ.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4f5f9ce4d87d4f968c0418f3591faa50W.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S46a223fe4bd342dd92da5411d1623ff4G.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1a59488a008d401caae00bd86869f43dz.jpg\" style=\"\"/></p><p><br/></p></div></div>\r\n"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400085001,
+      "attr_value_id": 23399554847,
+      "attr_name": "IS It With PCB",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fitment 3",
+      "attr_value": "For Ford F-150 2019"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "OE Part Number",
+      "attr_value": "HC3Z-19A387-F/HC3Z19A387F"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fitment 1",
+      "attr_value": "For Ford F-150 2017"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fitment 2",
+      "attr_value": "For Ford F-150 2018"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fitment 4",
+      "attr_value": "For Ford F-150 2020"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Prpduct Name",
+      "attr_value": "USB Upgrade Interface Module"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102908898,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "RACBOX Automotive Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210171a817907662845407753",
+  "_trace_id_": "21013cc017907662845381230e0ceb"
+ }
+}

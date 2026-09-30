@@ -1,0 +1,100 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "84.09",
+      "sku_id": "12000060276217445",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "161.70",
+      "offer_bulk_sale_price": "84.09",
+      "sku_available_stock": 109,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S282f833b36af4ce581cba200b1f78693X.png;https://ae01.alicdn.com/kf/S023daf8ee04a4e1fa102c680a26640c9T.jpg;https://ae01.alicdn.com/kf/Sf4200101f1be4683bd49306ebc99e4c09.jpg;https://ae01.alicdn.com/kf/S5626496bbe97456eaa2e9599fade3612Q.jpg;https://ae01.alicdn.com/kf/Sc5a90f50b9c34a26a27761cfd42e4ba4Q.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 20,
+    "gross_weight": "0.230",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013114327094,
+    "sub_product_id": "{\"US\":3256812928012342}"
+   },
+   "ae_item_base_info_dto": {
+    "subject": "OEM #HC3Z-19A387-B, for Ford Carplay USB Hub Module Upgrade for Sync 3 Models",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000288,
+    "product_id": 3256812928012342,
+    "detail": "<p>Vehicles that are not Sync 3 equipped already will need to update their sync version for this item to work.</p><p><br/></p><p>* Fits 2016-2019 Ford Taurus Limited , SE , SEL , SHO with Sync 3 from Factory*</p><p><br/></p><p>* Fits 2016-2018 Ford Edge SE , SEL , Sport , Titanium with Sync 3 from Factory*</p><p><br/></p><p>* Fits 2019 Ford Edge SE , SEL , ST , Titanium with Sync 3 from Factory*</p><p><br/></p><p>* Fits 2020-2021 Ford Edge SE , SEL , ST , ST-Line , Titanium with Sync 3 from Factory*</p><p><br/></p><p>* Fits 2017 Ford C-Max Energi SE, Energi Titanium, Hybrid SE, Hybrid Titanium w/ Sync 3 from Factory*</p><p><br/></p><p>* Fits 2018 Ford C-Max Hybrid SE, Hybrid Titanium with Sync 3 from Factory*</p><p><br/></p><p>* Fits 2019-2023 Ford Ranger Lariat , XLT with Sync 3 from Factory*</p><p><br/></p><p>*IF YOU DONT SEE YOUR VEHICLE LISTED, PLEASE CONTACT US WITH YOUR VIN AND WE CAN CHECK COMPATIBILITY!!*</p><p><br/></p><p>\u2219 This is just the trick for unlocking apple carplay in your sync 3 equipped vehicle.</p><p><br/></p><p>\u2219 Requires updating your vehicles sync 3 to its most current update. NOT ALL Vehicles have the same updates!</p><p><br/></p><p>\u2219 Check the Ford website for compatible Sync updates using your VIN</p><p><br/></p><p>\u2219 Designed by Ford Motor Company engineers using proprietary computer aided design data</p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400085001,
+      "attr_value_id": 23399554847,
+      "attr_name": "IS It With PCB",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000761,
+      "attr_name": "Item Type",
+      "attr_value": "Cables, Adapters & Sockets"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105280362,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1105287329 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bafcbae17907662942657809",
+  "_trace_id_": "2141149b17907662942635644e0fc5"
+ }
+}
