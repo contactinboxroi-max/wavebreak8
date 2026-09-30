@@ -1,0 +1,120 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:-2;200007763:201336106",
+      "offer_sale_price": "42.17",
+      "sku_id": "12000060565530103",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "124.03",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "42.17",
+      "sku_available_stock": 19,
+      "id": "14:-2;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Natural wood",
+         "sku_image": "https://ae01.alicdn.com/kf/Sad553dfada8d461d8db0654d162a1219P.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": -2,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S73871fcda14c44d185a580a2275af230q.jpg;https://ae01.alicdn.com/kf/S165d12d0db4945bfbf1d143ee5044857y.jpg;https://ae01.alicdn.com/kf/S54ef859903c047ae821ecd931f151f85U.jpg;https://ae01.alicdn.com/kf/S79c2d225bbe64717a9da5b8bbe50c1fcq.jpg;https://ae01.alicdn.com/kf/S3a2f49f9dcd148438de5c3210dfaae5cs.jpg;https://ae01.alicdn.com/kf/S106f8a827b4243b3a39a8a126c8b4f05s.jpg;https://ae01.alicdn.com/kf/S5cdfcb537c5a4a2f8c3560842150a0198.jpg;https://ae01.alicdn.com/kf/S24ca5c66f5e747f4a370f588c65c53d71.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 59,
+    "package_height": 7,
+    "package_length": 82,
+    "gross_weight": "4.05",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013211324122,
+    "sub_product_id": "{\"US\":3256813025009370}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. EXPANDS KITCHEN COUNTERTOP SPACE\\nSuitable for small apartments, compact kitchens, RVs, and campers. Adds a practical work surface without renovation, for food preparation, tableware placement, and daily storage, making use of idle stove area and improving space utilization.\\n\\n2. 2-IN-1 PROTECTIVE COVER AND LIGHT CUTTING BOARD\\nFunctions as both a stove top protective cover and a light-duty cutting board. The flat surface can be used to cut fruits, vegetables, bread, and other ingredients. It is only suitable for light cutting; do not chop forcefully. When placing hot cookware, always use a heat-insulating mat to protect the wooden surface.\\n\\n3. BUILT-IN HANDLE FOR EASY MOVING\\nFeatures an integrated hidden handle slot for easy and safe lifting and repositioning. Smooth edges help prevent bumps and snags. Easy to wipe clean for daily care. It can be moved between stove, countertop, and sink for various home uses.\\n\\n4. EASY INSTALLATION FOR GAS AND ELECTRIC STOVES\\nSimple installation takes only 2-3 minutes. Before use, make sure the stove has cooled down. Hot cookware must be placed on a heat-insulating mat. Suitable for gas stoves and electric ceramic stovetops.\\n\\n5. IMPORTANT USAGE NOTES AND CARE INSTRUCTIONS\\n\\nDo not chop forcefully to avoid damage or cracking.\\n\\nHot pots and pans must be placed on a heat-insulating mat; do not let them directly touch the wooden board.\\n\\nHand wash only; do not soak or place in a dishwasher.\\n\\nBefore purchase, measure your stove rack dimensions to confirm fit.\\n\\nThe board may deform from heat; do not leave it covering a hot, uncooled stove for a long time.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S73871fcda14c44d185a580a2275af230q.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S54ef859903c047ae821ecd931f151f85U.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S165d12d0db4945bfbf1d143ee5044857y.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79c2d225bbe64717a9da5b8bbe50c1fcq.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a2f49f9dcd148438de5c3210dfaae5cs.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S106f8a827b4243b3a39a8a126c8b4f05s.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5cdfcb537c5a4a2f8c3560842150a0198.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S24ca5c66f5e747f4a370f588c65c53d71.jpg\",\"style\":{\"width\":1601,\"height\":1601}}}]}",
+    "subject": "Wood Stove Top Cover Board 56x76cm Noodles Board 2 in 1 Protective Cover and Light Cutting Board with Built in Handle for Gas Stove Kitchen Countertop",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003283,
+    "product_id": 3256813025009370,
+    "detail": "<div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Product Description</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1. EXPANDS KITCHEN COUNTERTOP SPACE<br/>Suitable for small apartments, compact kitchens, RVs, and campers. Adds a practical work surface without renovation, for food preparation, tableware placement, and daily storage, making use of idle stove area and improving space utilization.<br/><br/>2. 2-IN-1 PROTECTIVE COVER AND LIGHT CUTTING BOARD<br/>Functions as both a stove top protective cover and a light-duty cutting board. The flat surface can be used to cut fruits, vegetables, bread, and other ingredients. It is only suitable for light cutting; do not chop forcefully. When placing hot cookware, always use a heat-insulating mat to protect the wooden surface.<br/><br/>3. BUILT-IN HANDLE FOR EASY MOVING<br/>Features an integrated hidden handle slot for easy and safe lifting and repositioning. Smooth edges help prevent bumps and snags. Easy to wipe clean for daily care. It can be moved between stove, countertop, and sink for various home uses.<br/><br/>4. EASY INSTALLATION FOR GAS AND ELECTRIC STOVES<br/>Simple installation takes only 2-3 minutes. Before use, make sure the stove has cooled down. Hot cookware must be placed on a heat-insulating mat. Suitable for gas stoves and electric ceramic stovetops.<br/><br/>5. IMPORTANT USAGE NOTES AND CARE INSTRUCTIONS<br/><br/>Do not chop forcefully to avoid damage or cracking.<br/><br/>Hot pots and pans must be placed on a heat-insulating mat; do not let them directly touch the wooden board.<br/><br/>Hand wash only; do not soak or place in a dishwasher.<br/><br/>Before purchase, measure your stove rack dimensions to confirm fit.<br/><br/>The board may deform from heat; do not leave it covering a hot, uncooled stove for a long time.</p></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S73871fcda14c44d185a580a2275af230q.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S54ef859903c047ae821ecd931f151f85U.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S165d12d0db4945bfbf1d143ee5044857y.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79c2d225bbe64717a9da5b8bbe50c1fcq.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a2f49f9dcd148438de5c3210dfaae5cs.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S106f8a827b4243b3a39a8a126c8b4f05s.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5cdfcb537c5a4a2f8c3560842150a0198.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S24ca5c66f5e747f4a370f588c65c53d71.jpg\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 1983467009,
+      "attr_name": "Material",
+      "attr_value": "Other Wood"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007476,
+      "attr_name": "Type",
+      "attr_value": "Chopping Blocks"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105476801,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "denjuh Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17907683516083923",
+  "_trace_id_": "2140d36217907683516084679e0ea3"
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004891#6pcs",
+      "offer_sale_price": "7.10",
+      "sku_id": "12000053478767037",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.79",
+      "offer_bulk_sale_price": "7.10",
+      "sku_available_stock": 69,
+      "id": "14:200004891#6pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lavender",
+         "sku_image": "https://ae01.alicdn.com/kf/S07888173b21443d2b935344dbc143c0eE.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "6pcs",
+         "property_value_id": 200004891,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004890#3pcs",
+      "offer_sale_price": "4.75",
+      "sku_id": "12000053478767036",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.91",
+      "offer_bulk_sale_price": "4.75",
+      "sku_available_stock": 74,
+      "id": "14:200004890#3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S553d6edd0a7242b4a1d3437f58d5208bw.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#5PCS",
+      "offer_sale_price": "5.53",
+      "sku_id": "12000053478767038",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.52",
+      "offer_bulk_sale_price": "5.53",
+      "sku_available_stock": 5,
+      "id": "14:200003699#5PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/S611d733e3a0948c0a89474ff513c787ek.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5PCS",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#1pcs",
+      "offer_sale_price": "3.12",
+      "sku_id": "12000053478767035",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.38",
+      "offer_bulk_sale_price": "3.12",
+      "sku_available_stock": 88,
+      "id": "14:200004889#1pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S12bebf0ae14c4bb198865a99e46240f0H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pcs",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/seller/cover/4000112190432.jpg",
+       "ali_member_id": 2674872175,
+       "media_id": 4000112190432,
+       "media_url": "https://video.aliexpress-media.com/play/4000112190432.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S39b22d660f8d4a92a5f38736975e47a0J.jpg;https://ae01.alicdn.com/kf/S9bd1dd21e3db4247b7bf93fe51af088et.jpg;https://ae01.alicdn.com/kf/S34d03254f23a4711b9fef5b4c6517d50B.jpg;https://ae01.alicdn.com/kf/Sa9af7df3ba184c09bdc45055f261414bR.jpg;https://ae01.alicdn.com/kf/Sd5f0ea1f3e7b43c1a693cbf928faa76fz.jpg;https://ae01.alicdn.com/kf/S7bd0d5ebe8ea45ce8f25a0ca97779dd6V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 15,
+    "gross_weight": "0.091",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010778687064,
+    "sub_product_id": "{\"US\":3256810592372312}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2022 Reusable and eco-friendly :These dryer balls are reusable, making them an eco-friendly alternative to disposable dryer sheets.\\n\u2022 Softens clothes without damaging them :The wool material of these balls softens clothes without damaging them, leaving them feeling smooth and comfortable.\\n\u2022 Easy to use :Simply toss the balls in with your laundry and let them do their job. No need for any special instructions or equipment.\\n\u2022 Versatile :These balls can be used in any type of laundry, from clothes to bedding and more.\\nProduct features:\\n1: The fast cleaning technology specially designed for clothes can be cleaned with a little water and foam\\n2: Wool balls have rich fiber holes that can help clothes absorb odors during the drying process without fear of rainy weather\\n3: Adding wool balls according to the amount of clothing can reduce your drying time by up to 20%, with a small amount of 4 for clothes and 6 for thick clothes or bed sheets. Reasonable use can reduce your drying time by up to 20%\\nName: Wool drying ball\\nMaterial: Cotton\\nWeight: 15g per unit\\nSize: diameter 3cm/4cm/5cm\\nColor: White\\nPackaging: OPP bag\\nFunction: Shorten drying time, reduce static electricity, and adsorb yarn\\nInstructions for use:\\n1.Add a dryer/washing and drying integrated machine before drying; (Water needs to be drained and used for drying steps)\\n2.Add a certain amount of wool balls according to the amount of clothing. After use, remove and dry the wool ball before storing it;\\n3.After using the wool ball, it will get stained with the fibers of the clothing, not dirty. It can be used again for a period of time, and the surface of the wool ball will be covered with various threads and hair, which will affect the use effect. At this time, you can trim it and continue using it;\\nNote:\\nOnly suitable for use with a hair dryer. Wool balls will get stained with clothing fibers, threads, and hair after use, and are not dirty. You can trim them and continue using them. Please be aware! Wool roasted sheep balls are handmade and cannot be made into standard round balls.\\nNotice\\n\u2460 The images on this page are for reference only. The actual product may vary slightly due to the resolution of the computer screen, as well as the photographer's photography and image production. But the products are all real photos taken in kind. Please rest assured for customers\\n\u2461 Please stay away from ignition sources. This product is not fireproof and should not be burned. Do not expose the product to excessive sunlight, as the paint on the product may discolor.\\n\u2462 The dimensions of this product are manually measured and may have an error of 1-3cm\\n\u2463 Nice to meet you. I hope you like our products and wish you a happy life\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2a71ebd0d47342368f719bda9674a005K.jpg\",\"style\":{\"width\":458,\"height\":5523}}}]}",
+    "subject": "Nature Wool Dryer Balls Fabric Softener Ball for Sensitive Skin Reusable Softener Laundry Ball Home Washing Machine Accessories",
+    "evaluation_count": "25",
+    "sales_count": "96",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151603,
+    "product_id": 3256810592372312,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><div><div><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Reusable and eco-friendly :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">These dryer balls are reusable, making them an eco-friendly alternative to disposable dryer sheets.</span></p><br/><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Softens clothes without damaging them :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The wool material of these balls softens clothes without damaging them, leaving them feeling smooth and comfortable.</span></p><br/><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Easy to use :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">Simply toss the balls in with your laundry and let them do their job. No need for any special instructions or equipment.</span></p><br/><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Versatile :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">These balls can be used in any type of laundry, from clothes to bedding and more.</span></p><br/></div></div><p class=\"MsoNormal\"><span style=\"font-size:20px;font-family:Calibri\"><strong>Product features: </strong></span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">1: The fast cleaning technology specially designed for clothes can be cleaned with a little water and foam</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">2: Wool balls have rich fiber holes that can help clothes absorb odors during the drying process without fear of rainy weather</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">3: Adding wool balls according to the amount of clothing can reduce your drying time by up to 20%, with a small amount of 4 for clothes and 6 for thick clothes or bed sheets. Reasonable use can reduce your drying time by up to 20%</span></p><br/><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Name: Wool drying ball</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Material: Cotton</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Weight: 15g per unit</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Size: diameter 3cm/4cm/5cm</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Color: White</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Packaging: OPP bag</span></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Function: Shorten drying time, reduce static electricity, and adsorb yarn</span></p><br/><p class=\"MsoNormal\"><strong><span style=\"font-size:16pt;font-family:Calibri\">Instructions for use: </span></strong></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\"><span>1.</span></span><span style=\"font-size:10.5pt;font-family:Calibri\">Add a dryer/washing and drying integrated machine before drying; (Water needs to be drained and used for drying steps)</span></p><p style=\"margin-left:0pt\" class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\"><span>2.</span></span><span style=\"font-size:10.5pt;font-family:Calibri\">Add a certain amount of wool balls according to the amount of clothing. After use, remove and dry the wool ball before storing it;</span></p><p style=\"margin-left:0pt\" class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\"><span>3.</span></span><span style=\"font-size:10.5pt;font-family:Calibri\">After using the wool ball, it will get stained with the fibers of the clothing, not dirty. It can be used again for a period of time, and the surface of the wool ball will be covered with various threads and hair, which will affect the use effect. At this time, you can trim it and continue using it;</span></p><br/><p class=\"MsoNormal\"><strong><span style=\"font-size:16pt;font-family:Calibri\">Note:</span></strong></p><p class=\"MsoNormal\"><span style=\"font-size:10.5pt;font-family:Calibri\">Only suitable for use with a hair dryer. Wool balls will get stained with clothing fibers, threads, and hair after use, and are not dirty. You can trim them and continue using them. Please be aware! Wool roasted sheep balls are handmade and cannot be made into standard round balls.</span></p><br/><p class=\"MsoNormal\"><strong><span style=\"font-size:22pt;font-family:Calibri\">Notice</span></strong><span style=\"font-size:10.5pt;font-family:Calibri\"><br/>\u2460 The images on this page are for reference only. The actual product may vary slightly due to the resolution of the computer screen, as well as the photographer&#x27;s photography and image production. But the products are all real photos taken in kind. Please rest assured for customers<br/>\u2461 Please stay away from ignition sources. This product is not fireproof and should not be burned. Do not expose the product to excessive sunlight, as the paint on the product may discolor.<br/>\u2462 The dimensions of this product are manually measured and may have an error of 1-3cm<br/>\u2463 Nice to meet you. I hope you like our products and wish you a happy life</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2a71ebd0d47342368f719bda9674a005K.jpg\" slate-data-type=\"image\"/></p><p><br/></p></div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365210,
+      "attr_name": "Material",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 213726505,
+      "attr_value_id": 300016663,
+      "attr_name": "Item Form",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100008167,
+      "attr_name": "Use",
+      "attr_value": "SANITARY"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "clothes dryer balls",
+      "attr_value": "Washing Washing Machine accessories"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "dryer ball",
+      "attr_value": "Home Washing Washing Machine accessories"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102923103,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Global Best Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf053b17907683634132346",
+  "_trace_id_": "2140d36217907683634136986e0e1f"
+ }
+}
