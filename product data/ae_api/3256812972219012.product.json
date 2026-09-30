@@ -1,0 +1,135 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#BLUE;400079803:21897913863",
+      "offer_sale_price": "9.76",
+      "sku_id": "12000060392329458",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.71",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.76",
+      "sku_available_stock": 99,
+      "id": "14:173#BLUE;400079803:21897913863",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S37bfbd155ce441d5842ebbd70bc65e13L.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "BLUE",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "No plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 21897913863,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000618322577.jpg",
+       "ali_member_id": 6005880091,
+       "media_id": 5000618322577,
+       "media_url": "https://video.aliexpress-media.com/play/5000618322577.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S37bfbd155ce441d5842ebbd70bc65e13L.jpg;https://ae01.alicdn.com/kf/Sf250e24f5a784bf1aac6b860252d885cd.jpg;https://ae01.alicdn.com/kf/S7819dbd3143f442b856070ee2df89b1ft.jpg;https://ae01.alicdn.com/kf/S0bf7b85b9b87470ab16b86233b50d7637.jpg;https://ae01.alicdn.com/kf/Se6e477a6def94dcc86e4c9aea56a1eaah.jpg;https://ae01.alicdn.com/kf/S86e6ec8c4d4c4842be18dc844df6fcf8E.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 9,
+    "package_length": 20,
+    "gross_weight": "0.562",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013158533764,
+    "sub_product_id": "{\"US\":3256812972219012}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seef34633af61487884868892d83f84cbs.jpg\",\"style\":{\"width\":1000,\"height\":300}}},{\"type\":\"text\",\"data\":{\"content\":\"NEW Household Office Special Window Cleaner Magnetic Glass Window Cleaning Tool Automatic Water Discharge Double-layer Wiper\\nDescription:\\nThe double-sided magnetic glass cleaner with strong internal magnetism locks both sides of cleaning and provides you with comprehensive cleaning anywhere. When you move one side, the other side follows.\\nFeatures:\\n[Useful]The glass cleaner with a powerful internal magnet locking the two cleaning sides together, provide you a comprehensive window cleaning inside outside.\\n[Anti-falling Rope]The window cleaner wiper comes with a 2.5m long safe anti-falling rope. It will be tied to your hand, so the cleaner never falls down.\\n[Durable]The magnet is not easy to demagnetize and the inside cleaning cotton is a replaceable durable window cleaning tool.\\n[Labour-saving]The glass cleaner is designed with a triangular shape with lower friction resistance, flexible rotation, making your hands acid-free and labor-saving.\\n[WIdely Applicable]Suitable for 3-8mm single layer glass windows and is very suitable for cleaning family windows, windows, sliding doors, shower screens.\\nSpecifications:\\nColor: Blue & White\\nMaterial: Plastic, Rubber, Magnet\\nStyle: Practical\\nDesign: Double-side\\nApplicable Glass Thickness: 3-8mm\\nApplication: Window\\nPackage size: 14*14*8cm / 5.51*5.51*3.14inch\\nPackage Weight: 500g / 1.1lb\\nPacking List:\\n1 * Magnetic Glass Wiper (Built-in 2 x Cleaning Cotton, 4 x Buckle, 2 x Adhesive Tapes)\\n1 * 2PCS Cleaning Cotton\\n1 * 4PCS Buckle\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S602440de4e4148ac9ebb6777d8da27ddi.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S86e6ec8c4d4c4842be18dc844df6fcf8E.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7819dbd3143f442b856070ee2df89b1ft.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4c80a806c13742e987ef5c324e47f373k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S85f1c476a87f4605bbd92fc004872667J.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S25fe5284e0734668a2900f4669b3429cV.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8cf4e857cbd34f8d814926dc63f114b6r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2a3341b6cc224e52b0d10be4a2c232420.jpg\",\"style\":{\"width\":906,\"height\":329}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2f02e083b314460bd51f1adfe625b855.jpg\",\"style\":{\"width\":923,\"height\":451}}}]}",
+    "subject": "Household Office Magnetic Window Cleaner Glass Cleaning Tool Automatic Water Discharge Double-Layer Wiper",
+    "evaluation_count": "1",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200386168,
+    "product_id": 3256812972219012,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seef34633af61487884868892d83f84cbs.jpg\" slate-data-type=\"image\"/></p><p><span style=\"color:rgb(0, 0, 0);font-size:20px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong>NEW Household Office Special Window Cleaner Magnetic Glass Window Cleaning Tool Automatic Water Discharge Double-layer Wiper</strong></span></p><div style=\"font-family:Arial, Helvetica, sans-serif;font-size:12px;line-height:150%\"><div>\u00a0</div><p><strong><span style=\"font-size:20px\">Description:</span></strong><span style=\"font-size:20px\"><br/> The double-sided magnetic glass cleaner with strong internal magnetism locks both sides of cleaning and provides you with comprehensive cleaning anywhere. When you move one side, the other side follows.</span><br/> <br/> <strong><span style=\"font-size:20px\">Features:</span></strong><span style=\"font-size:20px\"><br/> [Useful]The glass cleaner with a powerful internal magnet locking the two cleaning sides together, provide you a comprehensive window cleaning inside outside.<br/> [Anti-falling Rope]The window cleaner wiper comes with a 2.5m long safe anti-falling rope. It will be tied to your hand, so the cleaner never falls down.<br/> [Durable]The magnet is not easy to demagnetize and the inside cleaning cotton is a replaceable durable window cleaning tool.<br/> [Labour-saving]The glass cleaner is designed with a triangular shape with lower friction resistance, flexible rotation, making your hands acid-free and labor-saving.<br/> [WIdely Applicable]Suitable for 3-8mm single layer glass windows and is very suitable for cleaning family windows, windows, sliding doors, shower screens.</span><br/> <br/> <strong><span style=\"font-size:20px\">Specifications:</span></strong><span style=\"font-size:20px\"><br/> Color: Blue &amp; White<br/> Material: Plastic, Rubber, Magnet<br/> Style: Practical<br/> Design: Double-side<br/> Applicable Glass Thickness: 3-8mm<br/> Application: Window<br/> Package size: 14*14*8cm / 5.51*5.51*3.14inch<br/> Package Weight: 500g / 1.1lb</span><br/> <br/> <strong><span style=\"font-size:20px\">Packing List:</span></strong><span style=\"font-size:20px\"><br/> 1 * Magnetic Glass Wiper (Built-in 2 x Cleaning Cotton, 4 x Buckle, 2 x Adhesive Tapes)<br/> 1 * 2PCS Cleaning Cotton<br/> 1 * 4PCS Buckle</span></p><div>\u00a0</div><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S602440de4e4148ac9ebb6777d8da27ddi.jpg\" slate-data-type=\"image\"/><br/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S86e6ec8c4d4c4842be18dc844df6fcf8E.jpg\" slate-data-type=\"image\"/><br/> <br/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7819dbd3143f442b856070ee2df89b1ft.jpg\" slate-data-type=\"image\"/><br/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4c80a806c13742e987ef5c324e47f373k.jpg\" slate-data-type=\"image\"/><br/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S85f1c476a87f4605bbd92fc004872667J.jpg\" slate-data-type=\"image\"/><br/> <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S25fe5284e0734668a2900f4669b3429cV.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8cf4e857cbd34f8d814926dc63f114b6r.jpg\" slate-data-type=\"image\"/></p><div style=\"margin-top:6px\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2a3341b6cc224e52b0d10be4a2c232420.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2f02e083b314460bd51f1adfe625b855.jpg\" slate-data-type=\"image\"/></div></div><div>\u00a0</div><br/><br/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1981188439,
+      "attr_name": "Voltage",
+      "attr_value": "110V~240V"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 803,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105826196,
+    "store_name": "Nestled Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517907666835946171",
+  "_trace_id_": "21013cc617907666835932925e0dbe"
+ }
+}

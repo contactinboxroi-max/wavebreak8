@@ -1,0 +1,255 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:1254#Only 1 piece;200007763:201336100",
+      "offer_sale_price": "68.86",
+      "sku_id": "12000041933998029",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "68.86",
+      "offer_bulk_sale_price": "68.86",
+      "sku_available_stock": 9,
+      "id": "200000182:1254#Only 1 piece;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S996a58f62d484f64bbde902d9d25ab9aw.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Only 1 piece",
+         "property_value_id": 1254,
+         "sku_property_id": 200000182
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:347#Only 1 piece;200007763:201336100",
+      "offer_sale_price": "68.86",
+      "sku_id": "12000041933998028",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "68.86",
+      "offer_bulk_sale_price": "68.86",
+      "sku_available_stock": 10,
+      "id": "200000182:347#Only 1 piece;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SILVER",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd9b676ee429d43738c373c1cd57a8f963.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Only 1 piece",
+         "property_value_id": 347,
+         "sku_property_id": 200000182
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#Only 1 piece;200007763:201336100",
+      "offer_sale_price": "68.86",
+      "sku_id": "12000041933998027",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "68.86",
+      "offer_bulk_sale_price": "68.86",
+      "sku_available_stock": 2,
+      "id": "200000182:193#Only 1 piece;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S162aee2220164e93aa28d6dc538faccdV.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Only 1 piece",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd82aa6f2050549fb8c6c24f25e0ed876w.jpg",
+       "ali_member_id": 222130640,
+       "media_id": 5000507470471,
+       "media_url": "https://video.aliexpress-media.com/play/5000507470471.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S162aee2220164e93aa28d6dc538faccdV.jpg;https://ae01.alicdn.com/kf/Sd9b676ee429d43738c373c1cd57a8f963.jpg;https://ae01.alicdn.com/kf/S996a58f62d484f64bbde902d9d25ab9aw.jpg;https://ae01.alicdn.com/kf/S591504d052904163963500d93b4ff315Z.jpg;https://ae01.alicdn.com/kf/S25f42f563a12409a92e66a25cfb7de8eu.jpg;https://ae01.alicdn.com/kf/S2f0376d0a31d4a668643f5082408d893X.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 30,
+    "package_height": 20,
+    "package_length": 40,
+    "gross_weight": "0.700",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007710031180,
+    "sub_product_id": "{\"US\":3256807523716428}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n Customer come from Russia,\u00a0 please provide your full name.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Otherwise you can't pick up your parcel.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Please confirm your require is same with the picture before order .\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S162aee2220164e93aa28d6dc538faccdV.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/HTB1aETuGFXXXXbJXpXXq6xXFXXX9/222130640/HTB1aETuGFXXXXbJXpXXq6xXFXXX9.jpg?size=138100&height=698&width=708&hash=a46397c70f0b3ea1dcef2ff46011ad32\",\"style\":{\"width\":708,\"height\":698}}}]}",
+    "subject": "Plastic Passenger Cover for RAV4",
+    "evaluation_count": "1",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200000490,
+    "product_id": 3256807523716428,
+    "detail": "<div style=\"font-family:&quot;Open Sans&quot;, Arial, Helvetica, sans-serif, Heiti;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:transparent;box-sizing:content-box\" align=\"left\"><span style=\"color:rgb(192, 0, 0)\"><span style=\"font-size:22px\"><span style=\"font-family:arial, helvetica, sans-serif\"><strong>Customer come from Russia,\u00a0 please provide your full name.</strong></span></span></span></div><div style=\"font-family:&quot;Open Sans&quot;, Arial, Helvetica, sans-serif, Heiti;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:transparent;box-sizing:content-box\" align=\"left\"><span style=\"color:rgb(192, 0, 0)\"><span style=\"font-size:22px\"><span style=\"font-family:arial, helvetica, sans-serif\"><strong>Otherwise you can&#x27;t pick up your parcel.</strong></span></span></span></div><div style=\"font-family:&quot;Open Sans&quot;, Arial, Helvetica, sans-serif, Heiti;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:transparent;box-sizing:content-box\" align=\"left\"><span style=\"color:rgb(192, 0, 0)\"><span style=\"font-size:22px\"><span style=\"font-family:arial, helvetica, sans-serif\"><strong>Please confirm your require is same with the picture before order .</strong></span></span></span></div><div style=\"font-family:&quot;Open Sans&quot;, Arial, Helvetica, sans-serif, Heiti;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:transparent;box-sizing:content-box\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/S162aee2220164e93aa28d6dc538faccdV.jpg\" slate-data-type=\"image\"/></div><div style=\"font-family:&quot;Open Sans&quot;, Arial, Helvetica, sans-serif, Heiti;font-size:14px;font-weight:400;letter-spacing:normal;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:transparent;box-sizing:content-box\" align=\"left\"></div><p style=\"font-family:&quot;Open Sans&quot;, Arial, Helvetica, sans-serif, Heiti;font-size:14px;font-weight:400;letter-spacing:normal;line-height:17.99px;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:transparent;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;box-sizing:border-box\" align=\"left\"><img style=\"max-width:944px;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/HTB1aETuGFXXXXbJXpXXq6xXFXXX9/222130640/HTB1aETuGFXXXXbJXpXXq6xXFXXX9.jpg?size=138100&amp;height=698&amp;width=708&amp;hash=a46397c70f0b3ea1dcef2ff46011ad32\" slate-data-type=\"image\"/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202477996,
+      "attr_name": "Brand Name",
+      "attr_value": "XTEUNE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.7"
+     },
+     {
+      "attr_name_id": 200000196,
+      "attr_value_id": -1,
+      "attr_name": "Item Diameter",
+      "attr_value": "60"
+     },
+     {
+      "attr_name_id": 252174973,
+      "attr_value_id": -1,
+      "attr_name": "OEM NO.",
+      "attr_value": "OEM"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "60"
+     },
+     {
+      "attr_name_id": 200000192,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "40"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000645,
+      "attr_name": "Item Type",
+      "attr_value": "Steering Wheels & Steering Wheel Hubs"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Safety"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "30"
+     },
+     {
+      "attr_name_id": 200000187,
+      "attr_value_id": -1,
+      "attr_name": "Model Name",
+      "attr_value": "OEM"
+     },
+     {
+      "attr_name_id": 200000194,
+      "attr_value_id": -1,
+      "attr_name": "Item Height",
+      "attr_value": "20"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Black"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fit For",
+      "attr_value": "PAJERO"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1100975439,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "Micro Auto",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e81a17907666858777956",
+  "_trace_id_": "2141149b17907666858752861e0e3a"
+ }
+}

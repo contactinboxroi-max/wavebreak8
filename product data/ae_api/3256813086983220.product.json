@@ -1,0 +1,144 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:202422806#1pc",
+      "offer_sale_price": "12.35",
+      "sku_id": "12000060690925112",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.17",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "12.35",
+      "sku_available_stock": 10,
+      "id": "14:202422806#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Deep Sapphire",
+         "sku_image": "https://ae01.alicdn.com/kf/S7e7cf00bbfd4406da571ca7f266620a2O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 202422806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S67da1a434ecc48e39c8d232109967615f.jpg",
+       "ali_member_id": 6000024305,
+       "media_id": 5000629354277,
+       "media_url": "https://video.aliexpress-media.com/play/5000629354277.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S4c23122cd89e4472b52ec6d6c79ec2acG.png;https://ae01.alicdn.com/kf/S1887c7fffc3343528921d0c7c5ab24182.png;https://ae01.alicdn.com/kf/S1cfd616cee6c40a2af1eb14fd9784043M.png;https://ae01.alicdn.com/kf/S262525ed8fe542bb8e4251fa6e61beb04.png;https://ae01.alicdn.com/kf/S442b805bb4ef473182de0237e62d74f90.png;https://ae01.alicdn.com/kf/S43a7043adaf34ff9a4182bcdbbab83fbR.png"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 15,
+    "package_length": 15,
+    "gross_weight": "0.215",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013273297972,
+    "sub_product_id": "{\"US\":3256813086983220}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Door Hanger Wooden Pumpkin Artificial Maple Leaves Wood Beads LED Warm String Lights Autumn Hanging Decor with Remote Control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cfCondition: 100% brand new and high quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cfItem Type: Door Hanger\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cfContent: 1pc\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cfShelf life: 3 years\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cfStorage\u00a0method:\u00a0Store\u00a0in\u00a0a\u00a0cool\u00a0dry\u00a0place\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Vintage autumn craft design\uff1afeatures layered wooden pumpkins, vivid maple leaves and plaid bow decoration, creating warm harvest seasonal vibes with rich vertical visual layers. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Remote control LED lights\uff1acomes with adjustable warm LED string lights and handy timer function, supporting multiple lighting modes for day and night decorative display. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Battery powered & easy hanging\uff1abattery operated design without power outlets needed. Pre-tied hanging rope allows simple mounting on front doors, walls and entryways. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Handmade sturdy structure\uff1afirm handmade bonding keeps decorative ornaments from falling off. Pre-assembled, ready to hang right out of the package for fall holiday decor.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"How\u00a0to\u00a0use:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Insert proper batteries into the battery box after unpacking the fall hanging decor. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Use the remote control to power on the LED lights and select your favorite lighting mode. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Hang the ornament on doors or walls conveniently with the pre-made top rope.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Actual\u00a0color\u00a0may\u00a0be\u00a0slightly\u00a0different\u00a0from\u00a0the\u00a0image\u00a0due\u00a0to\u00a0different\u00a0monitor\u00a0and\u00a0light\u00a0effect\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*Please\u00a0allow\u00a01-3cm\u00a0deviation\u00a0due\u00a0to\u00a0manual\u00a0 measurement\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4c23122cd89e4472b52ec6d6c79ec2acG.png\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7e7cf00bbfd4406da571ca7f266620a2O.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1b977660f7574ebbb056b871103a4a87D.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3eadd3a64a7649f2b9aa9d68ebc139b77.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc828ad747df41279601ac00f9681d93Q.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scdb891c7a8a541e196f320d70b1681791.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4995d8b981df4287b7cd9847043e973eV.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se22497d909714b9f8c69a58aa975cab02.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc050092f4da64a019b3057275783e451c.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03ba57c261454208a0d6169e7f667b12e.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd5934c797644ef5a380ac3973e876cfD.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scf2092ce41644359b763d87c3401fb7bY.png\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Door Hanger Wooden Pumpkin Artificial Maple Leaves Wood Beads LED Warm String Lights Autumn Hanging Decor with Remote Control",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200223143,
+    "product_id": 3256813086983220,
+    "detail": "<p><br/></p><p><br/></p><p><span style=\"font-size:26px\"><strong>Door Hanger Wooden Pumpkin Artificial Maple Leaves Wood Beads LED Warm String Lights Autumn Hanging Decor with Remote Control</strong></span></p><p><br/></p><p><br/></p><p><span style=\"font-size:22px\"><strong>Specifications:</strong></span></p><p><span style=\"font-size:18px\">\u25cfCondition: 100% brand new and high quality</span></p><p><span style=\"font-size:18px\">\u25cfItem Type: Door Hanger</span></p><p><span style=\"font-size:18px\">\u25cfContent: 1pc</span></p><p><span style=\"font-size:18px\">\u25cfShelf life: 3 years</span></p><p><span style=\"font-size:18px\">\u25cfStorage\u00a0method:\u00a0Store\u00a0in\u00a0a\u00a0cool\u00a0dry\u00a0place</span><br/></p><p><br/><br/></p><p><span style=\"font-size:22px\"><strong>Features:</strong></span></p><p><span style=\"font-size:18px\">1. Vintage autumn craft design\uff1afeatures layered wooden pumpkins, vivid maple leaves and plaid bow decoration, creating warm harvest seasonal vibes with rich vertical visual layers.</span></p><p><span style=\"font-size:18px\">2. Remote control LED lights\uff1acomes with adjustable warm LED string lights and handy timer function, supporting multiple lighting modes for day and night decorative display.</span></p><p><span style=\"font-size:18px\">3. Battery powered &amp; easy hanging\uff1abattery operated design without power outlets needed. Pre-tied hanging rope allows simple mounting on front doors, walls and entryways.</span></p><p><span style=\"font-size:18px\">4. Handmade sturdy structure\uff1afirm handmade bonding keeps decorative ornaments from falling off. Pre-assembled, ready to hang right out of the package for fall holiday decor.</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:22px\"><strong>How\u00a0to\u00a0use:</strong></span></p><p><span style=\"font-size:18px\">1. Insert proper batteries into the battery box after unpacking the fall hanging decor.</span></p><p><span style=\"font-size:18px\">2. Use the remote control to power on the LED lights and select your favorite lighting mode.</span></p><p><span style=\"font-size:18px\">3. Hang the ornament on doors or walls conveniently with the pre-made top rope.</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:22px\"><strong>Notice:</strong></span></p><p><span style=\"font-size:18px\">*Actual\u00a0color\u00a0may\u00a0be\u00a0slightly\u00a0different\u00a0from\u00a0the\u00a0image\u00a0due\u00a0to\u00a0different\u00a0monitor\u00a0and\u00a0light\u00a0effect</span></p><p><span style=\"font-size:18px\">*Please\u00a0allow\u00a01-3cm\u00a0deviation\u00a0due\u00a0to\u00a0manual\u00a0measurement\u00a0</span></p><p><br/></p><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4c23122cd89e4472b52ec6d6c79ec2acG.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7e7cf00bbfd4406da571ca7f266620a2O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1b977660f7574ebbb056b871103a4a87D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3eadd3a64a7649f2b9aa9d68ebc139b77.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc828ad747df41279601ac00f9681d93Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scdb891c7a8a541e196f320d70b1681791.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4995d8b981df4287b7cd9847043e973eV.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se22497d909714b9f8c69a58aa975cab02.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc050092f4da64a019b3057275783e451c.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03ba57c261454208a0d6169e7f667b12e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd5934c797644ef5a380ac3973e876cfD.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scf2092ce41644359b763d87c3401fb7bY.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2468,
+      "attr_name": "Electronic",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 200661024,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 100002046,
+      "attr_value_id": 2467,
+      "attr_name": "Set Type",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 200419261,
+      "attr_value_id": 4577730436,
+      "attr_name": "Package",
+      "attr_value": "No Gift Box"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103842255,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "EOH Choice Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17907666901065495",
+  "_trace_id_": "214114e317907666901043134e0f82"
+ }
+}

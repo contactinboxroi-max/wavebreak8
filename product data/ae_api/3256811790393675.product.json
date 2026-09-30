@@ -1,0 +1,153 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#7MM",
+      "offer_sale_price": "55.60",
+      "sku_id": "12000058545252235",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "72.21",
+      "offer_bulk_sale_price": "55.60",
+      "sku_available_stock": 90,
+      "id": "14:200006151#7MM",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "7MM",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#10MM",
+      "offer_sale_price": "55.60",
+      "sku_id": "12000058545252236",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "72.21",
+      "offer_bulk_sale_price": "55.60",
+      "sku_available_stock": 90,
+      "id": "14:200006152#10MM",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10MM",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#13MM",
+      "offer_sale_price": "55.60",
+      "sku_id": "12000058545252237",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "72.21",
+      "offer_bulk_sale_price": "55.60",
+      "sku_available_stock": 90,
+      "id": "14:200006153#13MM",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "13MM",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000471524518.jpg",
+       "ali_member_id": 2664650279,
+       "media_id": 5000471524518,
+       "media_url": "https://video.aliexpress-media.com/play/5000471524518.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sec5623a75ffd4283b5797e3b6c73f50co.jpg;https://ae01.alicdn.com/kf/S4dd9082c6e8a45649dc87258565ad574x.jpg;https://ae01.alicdn.com/kf/S4f5620b0b99c469ebd93836fa4c009edA.jpg;https://ae01.alicdn.com/kf/S2334083b598d4e11afb00a3f61197adel.jpg;https://ae01.alicdn.com/kf/S8a6e4fa4fb184a8d9dfb60784f2fb8cdt.jpg;https://ae01.alicdn.com/kf/S4f471d0d75b0472d931b522d40477611c.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 20,
+    "package_length": 50,
+    "gross_weight": "5.000",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011976708427,
+    "sub_product_id": "{\"US\":3256811790393675}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S201a28121342407eb40448b8d0e0402fQ.jpg\",\"style\":{\"width\":800,\"height\":968,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1cc1e722138c4fb99a8b633332520803D.jpg\",\"style\":{\"width\":800,\"height\":968,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb1ea7bff924a43d7be0e19956630abecr.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S131451b3f89a4589a7c3febc73cd4b48w.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4fd37532d3d545379ec9b915b4d4da0dw.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4f87a29c0ed14f3aa64bf1955a2cf86cQ.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7e67103fe84d4de6ab58556f1ec4010ad.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S643410f3242b4db28e31bc28c0d8046fX.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1cc5e0dcb15e4dc19e042df6b8d21201A.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5d6abd191a814f1a94106acde4ec2f94M.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S03e705e0e06a417785c26f7d4a78937di.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4d8db5910cfe4f1792cf60abe1f52638i.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7e10f787ffc447e79affa742f2e99a41n.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf5e73d21e5914b30a4d571e07073c1cbl.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa83d354ee2fa42c38244446b2e9ba802x.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "Multifunctional Vegetable Cutter French Fries Maker, Potato Slicer with Stainless Steel Blades, Home Use  Carrot Chopper",
+    "evaluation_count": "1",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200298148,
+    "product_id": 3256811790393675,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/S201a28121342407eb40448b8d0e0402fQ.jpg?width=800&amp;height=968&amp;hash=1768\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1cc1e722138c4fb99a8b633332520803D.jpg?width=800&amp;height=968&amp;hash=1768\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb1ea7bff924a43d7be0e19956630abecr.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S131451b3f89a4589a7c3febc73cd4b48w.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4fd37532d3d545379ec9b915b4d4da0dw.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4f87a29c0ed14f3aa64bf1955a2cf86cQ.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7e67103fe84d4de6ab58556f1ec4010ad.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S643410f3242b4db28e31bc28c0d8046fX.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1cc5e0dcb15e4dc19e042df6b8d21201A.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5d6abd191a814f1a94106acde4ec2f94M.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S03e705e0e06a417785c26f7d4a78937di.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4d8db5910cfe4f1792cf60abe1f52638i.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7e10f787ffc447e79affa742f2e99a41n.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf5e73d21e5914b30a4d571e07073c1cbl.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa83d354ee2fa42c38244446b2e9ba802x.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></p></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202650806,
+      "attr_name": "Brand Name",
+      "attr_value": "YunlinLi"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102065142,
+    "store_name": "Chi Hang Electric Co Ltd Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217907667463252505",
+  "_trace_id_": "0b8ded7b17907667463243856e1055"
+ }
+}
