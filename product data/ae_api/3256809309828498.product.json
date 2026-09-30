@@ -1,0 +1,228 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350853;200007763:201336342",
+      "offer_sale_price": "47.71",
+      "sku_id": "12000049281577868",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "144.56",
+      "offer_bulk_sale_price": "47.71",
+      "sku_available_stock": 30,
+      "id": "14:350853;200007763:201336342",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S47081ac50c5442b78d264f2960f5de82E.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "france",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336342,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853;200007763:201336106",
+      "offer_sale_price": "35.30",
+      "sku_id": "12000049281577866",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "106.98",
+      "offer_bulk_sale_price": "35.30",
+      "sku_available_stock": 30,
+      "id": "14:350853;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S47081ac50c5442b78d264f2960f5de82E.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853;200007763:201336105",
+      "offer_sale_price": "23.25",
+      "sku_id": "12000049281577867",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "70.45",
+      "offer_bulk_sale_price": "23.25",
+      "sku_available_stock": 30,
+      "id": "14:350853;200007763:201336105",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S47081ac50c5442b78d264f2960f5de82E.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United Kingdom",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336105,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S88eec68e489e4212a51dd9e9d797fc1dB.jpg",
+       "ali_member_id": 6000780072,
+       "media_id": 5000264046337,
+       "media_url": "https://video.aliexpress-media.com/play/5000264046337.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S0eee874306594c758bf18ce2d820fe3do.jpg;https://ae01.alicdn.com/kf/S0630d51f68bc4f108ad28da2b7f5a0cap.jpg;https://ae01.alicdn.com/kf/S32af8346a14540809d836fa553a71e25j.jpg;https://ae01.alicdn.com/kf/S8c8d5424c6124d8cb25fba2ebdb77b0eo.jpg;https://ae01.alicdn.com/kf/S30b8d30be4c64bf798bb72491e391bdeg.jpg;https://ae01.alicdn.com/kf/S2cccf77de5b245bd92b360924e60cff9U.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 23,
+    "package_height": 11,
+    "package_length": 28,
+    "gross_weight": "1.842",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009496143250,
+    "sub_product_id": "{\"US\":3256809309828498}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2699This stainless steel rotary grater safely chops vegetables and grates cheese with five interchangeable blades. Attach it firmly to countertops using the 10.1cm suction base, select a blade, and turn the ergonomic handle for even julienne or slices. The 22.4cm high unit weighs only 0.8kg, features enclosed blades to prevent hand injuries, and is dishwasher safe for quick cleaning. Ideal for nuts, fruits, and meal prep in home or professional kitchens.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8c8d5424c6124d8cb25fba2ebdb77b0eo.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S30b8d30be4c64bf798bb72491e391bdeg.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4c6bd79c879548498b99b5cdb197ffb0R.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2cccf77de5b245bd92b360924e60cff9U.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S79ac2c7e543f4febbeb3eb7e089d094cr.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf8b98bf073964955830fdec760d3ecd3K.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S47081ac50c5442b78d264f2960f5de82E.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se44e68efaea9429491f25b217ef7f116q.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S22ef681060d54a4b88890a480681b29cc.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc74b55795b214becab323d64c608edfbY.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa8d54589435644fd96cb96842b3c0c97x.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sea49a232e4dd44c5b1e1dfd14df9fc9ek.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S871080bcb4204b2b8351dd5a05df08daS.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb9767a7ca1b64eb4b0198ad717c7d278z.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S50e06e848e734830b28202271dfe618eb.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S56f8c1d00ff6429fbe959353b2d41fbfb.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S88c89f386ebc4b4c8efd3d291389bff6x.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Are you still worried about cutting your hands while chopping vegetables? Why not take a look at our stainless steel rotary grater and enhance your kitchen experience? It is equipped with a strong suction cup base, which can be firmly attached to the countertop so that the process of cutting vegetables is safe and worry-free. With five sets of sharp blades, it's easy to cut everything from julienne strips to wide strips, whether you're making salads, stews, or tasty fillings. Get it now and start a new chapter in your creative cooking!\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Application\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"It can be used to chop and slice potatoes, cucumbers, lemons, apples, oranges, and other fruits and a variety of vegetables, as well as grind nuts, chocolate, hard cheese, ginger, garlic, etc. It is suitable for home kitchens, cafeterias, restaurants, hotels, and other places. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: 430 Stainless Steel, TPR, ABS \\nProcess: Forged and Polished\\nStyle: Modern\\nColor: Silver\\nOperation Mode: Manual \\nAssembly Required: Yes\\nMounting Type: Countertop\\nDishwasher Safe: Yes           \\nNumber of Blades: 5\\nEach Blade Size (D*H): 7*8cm/2.76*3.14in\\nEach Blade Total Height: 12cm/4.72in\\nSuction Cup Diameter: 10.1cm/3.97in\\nProduct Total Height: 22.4cm/8.8in\\nPackage Size: 28*12*24cm/11.02*4.72*9.45in\\nGross Weight: 1.44kg/3.17lbs\\nNet Weight: 0.80kg/1.76lbs\\n\\nPackage Included\\n1* Rotary Grater\\n5* Blades(One is Already Installed)\\n1* English Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notes\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Please check the style and size before purchasing.\\n2.Please read the instruction manual completely before installation and use, and pay particular attention to the safety instructions included.\\n3.Please\u00a0air\u00a0dry\u00a0and\u00a0store\u00a0after\u00a0rinsing\u00a0thoroughly.\\n4.Please be careful when hand washing the blades and it is recommended to wear cut-resistant gloves.\\n5.Please note that this product does not contain any vegetables, fruits, and other foods.\\n6.Please allow the slight color difference caused by the shooting light and 1-3cm error due to manual measurement and make sure you do not mind before ordering.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Details\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Thoughtful Turning Handle: You can turn the turn handle on the base to firmly attach the suction cup to a clean or flat countertop, ensuring stability during use.\\n\\nComfortable Grip: The ergonomic handle is very labor-saving to use, and you won't feel fatigued even if you grip it for a long time.\\n\\nEnlarged Entrance: It ensures a smoother entry of the vegetables into the bottom bin to be chopped.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3c85d83c368a4ea7a20f66c99b5a1062q.png\",\"style\":{\"width\":670,\"height\":706}}}]}",
+    "subject": "Rotary Grater W/5 Blades Stainless Steel Manual Grinder Vegetable Slicer Peanut Nuts Grinder Cheese Vegetable Shredder",
+    "evaluation_count": "10",
+    "sales_count": "16",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.1",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003249,
+    "product_id": 3256809309828498,
+    "detail": "<h3 class=\"MsoNormal\"><span style=\"background-color:rgb(251, 158, 0);color:rgb(64, 64, 64);font-size:18px;font-family:georgia, serif\">\u2699This stainless steel rotary grater safely chops vegetables and grates cheese with five interchangeable blades. Attach it firmly to countertops using the 10.1cm suction base, select a blade, and turn the ergonomic handle for even julienne or slices. The 22.4cm high unit weighs only 0.8kg, features enclosed blades to prevent hand injuries, and is dishwasher safe for quick cleaning. Ideal for nuts, fruits, and meal prep in home or professional kitchens.</span><img src=\"https://ae01.alicdn.com/kf/S8c8d5424c6124d8cb25fba2ebdb77b0eo.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S30b8d30be4c64bf798bb72491e391bdeg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4c6bd79c879548498b99b5cdb197ffb0R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2cccf77de5b245bd92b360924e60cff9U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S79ac2c7e543f4febbeb3eb7e089d094cr.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf8b98bf073964955830fdec760d3ecd3K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S47081ac50c5442b78d264f2960f5de82E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se44e68efaea9429491f25b217ef7f116q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S22ef681060d54a4b88890a480681b29cc.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc74b55795b214becab323d64c608edfbY.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa8d54589435644fd96cb96842b3c0c97x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sea49a232e4dd44c5b1e1dfd14df9fc9ek.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S871080bcb4204b2b8351dd5a05df08daS.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb9767a7ca1b64eb4b0198ad717c7d278z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S50e06e848e734830b28202271dfe618eb.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S56f8c1d00ff6429fbe959353b2d41fbfb.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S88c89f386ebc4b4c8efd3d291389bff6x.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(245, 180, 180);font-size:18px;font-family:&quot;Times New Roman&quot;\"><span style=\"font-size:18px;font-family:&quot;Times New Roman&quot;\">Are you still worried about cutting your hands while chopping vegetables? Why not take a look at our stainless steel rotary grater and enhance your kitchen experience? It is equipped with a strong suction cup base, which can be firmly attached to the countertop so that the process of cutting vegetables is safe and worry-free. With five sets of sharp blades, it&#x27;s easy to cut everything from julienne strips to wide strips, whether you&#x27;re making salads, stews, or tasty fillings. Get it now and start a new chapter in your creative cooking!</span></span></h3><p><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\"><strong>Application</strong></span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">It can be used to chop and slice potatoes, cucumbers, lemons, apples, oranges, and other fruits and a variety of vegetables, as well as grind nuts, chocolate, hard cheese, ginger, garlic, etc. It is suitable for home kitchens, cafeterias, restaurants, hotels, and other places. </span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\"><strong>Specification</strong></span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Material: 430 Stainless Steel, TPR, ABS </span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Process: Forged and Polished</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Style: Modern</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Color: Silver</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Operation Mode: Manual </span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Assembly Required: Yes</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Mounting Type: Countertop</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Dishwasher Safe: Yes \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Number of Blades: 5</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Each Blade Size (D*H): 7*8cm/2.76*3.14in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Each Blade Total Height: 12cm/4.72in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Suction Cup Diameter: 10.1cm/3.97in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Product Total Height: 22.4cm/8.8in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Package Size: 28*12*24cm/11.02*4.72*9.45in</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Gross Weight: 1.44kg/3.17lbs</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">Net Weight: 0.80kg/1.76lbs</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\"><strong>Package Included</strong></span></p><p class=\"MsoNormal\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(14, 16, 26);font-size:18px;font-family:&quot;Times New Roman&quot;\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">1*\u00a0Rotary Grater</span></span></p><p class=\"MsoNormal\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(14, 16, 26);font-size:18px;font-family:&quot;Times New Roman&quot;\">5</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(14, 16, 26);font-size:18px;font-family:&quot;Times New Roman&quot;\"><strong>* </strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(14, 16, 26);font-size:18px;font-family:&quot;Times New Roman&quot;\">Blades(One is Already Installed)</span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">1* English Manual</span></p><p><br/><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\"><strong>Notes</strong></span></p><p style=\"text-align:left;margin-left:21pt\" class=\"MsoNormal\" align=\"left\"><span style=\"font-size:18px\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">1.\u00a0Please check the style and size before purchasing.</span></span></p><p style=\"text-align:left;margin-left:21pt\" class=\"MsoNormal\" align=\"left\"><span style=\"font-size:18px\"><span style=\"font-size:18px;font-family:&quot;Times New Roman&quot;\">2.\u00a0Please read the instruction manual completely before installation and use, and pay particular attention to the safety instructions included.</span></span></p><p style=\"text-align:left;margin-left:21pt\" class=\"MsoNormal\" align=\"left\"><span style=\"font-size:18px\"><span style=\"font-size:18px;font-family:&quot;Times New Roman&quot;\">3.\u00a0Please\u00a0air\u00a0dry\u00a0and\u00a0store\u00a0after\u00a0rinsing\u00a0thoroughly.</span></span></p><p style=\"text-align:left;margin-left:21pt\" class=\"MsoNormal\" align=\"left\"><span style=\"font-size:18px\"><span style=\"background-color:rgb(245, 180, 180);font-size:18px;font-family:&quot;Times New Roman&quot;\"><span style=\"font-size:18px;font-family:&quot;Times New Roman&quot;\">4.\u00a0Please be careful when hand washing the blades and it is recommended to wear cut-resistant\u00a0gloves.</span></span></span></p><p style=\"text-align:left;margin-left:21pt\" class=\"MsoNormal\" align=\"left\"><span style=\"font-size:18px\"><span style=\"font-size:18px;font-family:&quot;Times New Roman&quot;\">5.\u00a0Please note that this product does not contain any vegetables, fruits, and other foods.</span></span></p><p style=\"text-align:left;margin-left:21pt\" class=\"MsoNormal\" align=\"left\"><span style=\"font-size:18px\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">6.\u00a0Please allow the slight color difference caused by the shooting light and 1-3cm error due to manual measurement and make sure you do not mind before ordering.</span></span></p><p><br/><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\"><strong>Details</strong></span></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\"><strong>Thoughtful Turning Handle: </strong></span><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">You can turn the turn handle on the base to firmly attach the suction cup to a clean or flat countertop, ensuring stability during use.</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\"><strong>Comfortable Grip: </strong></span><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">The ergonomic handle is very labor-saving to use, and you won&#x27;t feel fatigued even if you grip it for a long time.</span></p><p><br/></p><p class=\"MsoNormal\"><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\"><strong>Enlarged Entrance:</strong></span><span style=\"color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Times New Roman&quot;\">\u00a0It ensures a smoother entry of the vegetables into the bottom bin to be chopped.</span></p><p><br/></p><p class=\"MsoNormal\"><img src=\"https://ae01.alicdn.com/kf/S3c85d83c368a4ea7a20f66c99b5a1062q.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 418,
+      "attr_value_id": 206,
+      "attr_name": "Blade Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 100004828,
+      "attr_value_id": 100007151,
+      "attr_name": "Fruit & Vegetable Tools Type",
+      "attr_value": "Graters"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007150,
+      "attr_name": "Type",
+      "attr_value": "Fruit & Vegetable Tools"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Number of Blades",
+      "attr_value": "5"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Each Blade Size (D*H)",
+      "attr_value": "7*8cm/2.76*3.14in"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Each Blade Total Height",
+      "attr_value": "12cm/4.72in"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suction Cup Diameter",
+      "attr_value": "10.1cm/3.97in"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product Total Height",
+      "attr_value": "22.4cm/8.8in"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104094936,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "SpeedyMerchant Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e81a17907680512418133",
+  "_trace_id_": "212a7b8d17907680512405626e0ce6"
+ }
+}
