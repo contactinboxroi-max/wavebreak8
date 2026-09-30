@@ -1,0 +1,246 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#S hollow out",
+      "offer_sale_price": "36.97",
+      "sku_id": "12000057404707463",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.34",
+      "offer_bulk_sale_price": "36.97",
+      "sku_available_stock": 27,
+      "id": "14:200006152#S hollow out",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S299fe2d466c74352b2ee8b4151739e5b3.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S hollow out",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202010806#M Straw",
+      "offer_sale_price": "42.90",
+      "sku_id": "12000057404707462",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.33",
+      "offer_bulk_sale_price": "42.90",
+      "sku_available_stock": 100,
+      "id": "14:202010806#M Straw",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb59bdb930c4c45419cbc463992ebc2d2F.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "M Straw",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#L hollow out",
+      "offer_sale_price": "45.86",
+      "sku_id": "12000057404707464",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "46.32",
+      "offer_bulk_sale_price": "45.86",
+      "sku_available_stock": 38,
+      "id": "14:200006153#L hollow out",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc214b34d7ec84558b9ede31220bad15a2.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "L hollow out",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000478444047.jpg",
+       "ali_member_id": 246809509,
+       "media_id": 5000478444047,
+       "media_url": "https://video.aliexpress-media.com/play/5000478444047.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sff9efb07fd454a52b12b9ab1b20ed4c6I.jpg;https://ae01.alicdn.com/kf/S5d9cb5fd76e441e08eb473276890a36eZ.jpg;https://ae01.alicdn.com/kf/Sb69566cc45b7499eb608e377d796a99eA.jpg;https://ae01.alicdn.com/kf/Sd4b4666252aa415fac857c40fe119e97s.jpg;https://ae01.alicdn.com/kf/Sb3b5afd0671c488290ca6d32c963c675r.jpg;https://ae01.alicdn.com/kf/S11f8cfbea3e34300b0d74abefdde42f00.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 45,
+    "package_height": 55,
+    "package_length": 45,
+    "gross_weight": "3.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012059637621,
+    "sub_product_id": "{\"US\":3256811873322869}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S752811db815f4660b00c359002cf83c8G.jpg\",\"style\":{\"width\":750,\"height\":1124,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S84c94cfe6e894dbca9f5fca1b9c782faq.jpg\",\"style\":{\"width\":2480,\"height\":4384,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S314075d4aa1045a5a9c560f4f28878fe7.jpg\",\"style\":{\"width\":2480,\"height\":4960,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb9e739e08ee247709f71b663c8b059148.jpg\",\"style\":{\"width\":2480,\"height\":664,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S14b76b70ba59407b831a486d5d918e96j.jpg\",\"style\":{\"width\":800,\"height\":745,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S25d869feb9d842a6a7e7d0b2bd8a45bc7.jpg\",\"style\":{\"width\":750,\"height\":1214,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sde0cd2dfea50450d9ac8e2c87a74da8ei.jpg\",\"style\":{\"width\":750,\"height\":1329,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4deb121594f844bca8783467da694c6aN.jpg\",\"style\":{\"width\":750,\"height\":1336,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0e31a4ecf8ca4835998f35b1e9153055O.jpg\",\"style\":{\"width\":750,\"height\":1328,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9d19e4b07f6c4b458882b9731d2274e89.jpg\",\"style\":{\"width\":750,\"height\":1427,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se6593122a62943fda54caeb1025c51ccD.jpg\",\"style\":{\"width\":750,\"height\":1032,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3ce37b20062544318d55c0af638af8f96.jpg\",\"style\":{\"width\":750,\"height\":1020,\"paddingBottom\":10}}}]}",
+    "subject": "Japanese Wicker Laundry Basket, Rattan Straw Hamper with Handles - Handmade Woven Storage Bin for Clothes, Bathroom",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200379148,
+    "product_id": 3256811873322869,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img cke-id=\"img89\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S752811db815f4660b00c359002cf83c8G.jpg?width=750&height=1124&hash=1874\" width=\"620\"><img cke-id=\"img90\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S84c94cfe6e894dbca9f5fca1b9c782faq.jpg?width=2480&height=4384&hash=6864\" width=\"620\"><img cke-id=\"img91\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S314075d4aa1045a5a9c560f4f28878fe7.jpg?width=2480&height=4960&hash=7440\" width=\"620\"><img cke-id=\"img92\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sb9e739e08ee247709f71b663c8b059148.jpg?width=2480&height=664&hash=3144\" width=\"620\"><img cke-id=\"img93\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S14b76b70ba59407b831a486d5d918e96j.jpg?width=800&height=745&hash=1545\" width=\"620\"><img cke-id=\"img94\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S25d869feb9d842a6a7e7d0b2bd8a45bc7.jpg?width=750&height=1214&hash=1964\" width=\"620\"><img cke-id=\"img95\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sde0cd2dfea50450d9ac8e2c87a74da8ei.jpg?width=750&height=1329&hash=2079\" width=\"620\"><img cke-id=\"img96\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S4deb121594f844bca8783467da694c6aN.jpg?width=750&height=1336&hash=2086\" width=\"620\"><img cke-id=\"img97\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S0e31a4ecf8ca4835998f35b1e9153055O.jpg?width=750&height=1328&hash=2078\" width=\"620\"><img cke-id=\"img98\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S9d19e4b07f6c4b458882b9731d2274e89.jpg?width=750&height=1427&hash=2177\" width=\"620\"><img cke-id=\"img99\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Se6593122a62943fda54caeb1025c51ccD.jpg?width=750&height=1032&hash=1782\" width=\"620\"><img cke-id=\"img100\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S3ce37b20062544318d55c0af638af8f96.jpg?width=750&height=1020&hash=1770\" width=\"620\"></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015204,
+      "attr_name": "CN",
+      "attr_value": "Yunnan"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365510,
+      "attr_name": "Material",
+      "attr_value": "Plant Fiber"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "pop element",
+      "attr_value": "idyllic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "style",
+      "attr_value": "Nordic style"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "applicable population",
+      "attr_value": "Volkswagen"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Is it manual?",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Applicable object",
+      "attr_value": "clothing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "applicable scenario",
+      "attr_value": "Daily gift giving"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Applicable space",
+      "attr_value": "Wardrobe/cloakroom"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Types of laundry baskets",
+      "attr_value": "Straw/wicker"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101577066,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.8",
+    "store_name": "Shop911134194 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e398317907661652782599",
+  "_trace_id_": "210152bd17907661652772916e0e35"
+ }
+}
