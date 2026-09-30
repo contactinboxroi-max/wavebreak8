@@ -1,0 +1,186 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:202622874#30CM-USB;14:29#as shown",
+      "offer_sale_price": "62.02",
+      "sku_id": "12000035981652692",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "88.60",
+      "offer_bulk_sale_price": "62.02",
+      "sku_available_stock": 14,
+      "id": "5:202622874#30CM-USB;14:29#as shown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/A6db1b1e72cec495893a9c686e1c3bc73T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "as shown",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30CM-USB",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202638817#40CM-USB;14:29#as shown",
+      "offer_sale_price": "83.02",
+      "sku_id": "12000035981652693",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "118.60",
+      "offer_bulk_sale_price": "83.02",
+      "sku_available_stock": 18,
+      "id": "5:202638817#40CM-USB;14:29#as shown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/A6db1b1e72cec495893a9c686e1c3bc73T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "as shown",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "20x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "40CM-USB",
+         "property_value_id": 202638817,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#50CM-Plug;14:29#as shown",
+      "offer_sale_price": "118.65",
+      "sku_id": "12000035981652694",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "169.50",
+      "offer_bulk_sale_price": "118.65",
+      "sku_available_stock": 14,
+      "id": "5:361385#50CM-Plug;14:29#as shown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/A6db1b1e72cec495893a9c686e1c3bc73T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "as shown",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "50CM-Plug",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6a2cb36a5dbc4ea5a90765c5d3070104U.jpg",
+       "ali_member_id": 250911711,
+       "media_id": 1100089034121,
+       "media_url": "https://video.aliexpress-media.com/play/1100089034121.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S30b5ad03fd514acbb7e3874e7f022a76O.jpg;https://ae01.alicdn.com/kf/Sc01f2826aea94150a64ba8fe965082ffl.jpg;https://ae01.alicdn.com/kf/Sc89f8c88ffd44429941470124ee47dc0g.jpg;https://ae01.alicdn.com/kf/S264811c300f14c798cad78323e72744cH.jpg;https://ae01.alicdn.com/kf/Sae07b9cd0c11460d8fb8c89c459fd292I.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 6,
+    "package_length": 35,
+    "gross_weight": "1.000",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 10,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005453080784,
+    "sub_product_id": "{\"US\":3256805266766032}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u2728Specifications:\",\"style\":{\"fontSize\":24,\"fontWeight\":\"bold\",\"color\":\"#fa0909\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Input: AC 100-240V 50-60Hz\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Output: DC12V\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Thickness: 1.57\\\"/4cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u2728Size:\",\"style\":{\"fontSize\":24,\"fontWeight\":\"bold\",\"color\":\"#f60404\"}}},{\"type\":\"text\",\"data\":{\"content\":\"12 inches (all light boxes are the same size, 12 inches corresponds to length or width depending on shape and style)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u2728Package includes:\",\"style\":{\"fontSize\":24,\"fontWeight\":\"bold\",\"color\":\"#f60707\"}}},{\"type\":\"text\",\"data\":{\"content\":\"a. 3D printed LED light box\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"b. Accessories (including chains, advertising nails)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"c. Dimmer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"d. Plug(USB interface not included)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u2728Customize:\",\"style\":{\"fontSize\":24,\"fontWeight\":\"bold\",\"color\":\"#f60404\"}}},{\"type\":\"text\",\"data\":{\"content\":\"All our neon lights support customization. Please tell me the following information. \u2666Your text or logo drawing image \u2666Font \u2666Size \u2666Light color (white/warm white/pink/red/blue/ice blue/green/purple/orange/yellow) \u2666Please contact me\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728\u2728 Occasion:\",\"style\":{\"fontSize\":24,\"fontWeight\":\"bold\",\"color\":\"#f80808\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Perfect room decoration/anniversaries, birthdays or loving gifts for family and friends/can be used as table lamps, bedside lamps, wall lamps, etc. in children's room/Acrylic material is drop-resistant, not easy to damage and can be broken, small and light, easy to install\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sae07b9cd0c11460d8fb8c89c459fd292I.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S30b5ad03fd514acbb7e3874e7f022a76O.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc01f2826aea94150a64ba8fe965082ffl.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc89f8c88ffd44429941470124ee47dc0g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S264811c300f14c798cad78323e72744cH.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "LED Lightbox Sign Movie Blockbuster Logo for Desktop Nightlight 3D Printed Light Box Boys Gift Room Signs",
+    "evaluation_count": "4",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 131404,
+    "product_id": 3256805266766032,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><br/><br/></p><p><span style=\"background-color:rgb(255, 255, 255);color:rgb(244, 78, 59);font-size:24px;font-family:arial, helvetica, sans-serif\"><strong>\u2728\u2728Specifications:</strong></span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">Input: AC 100-240V 50-60Hz</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">Output: DC12V</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">Thickness: 1.57&quot;/4cm</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(244, 78, 59);font-size:24px;font-family:arial, helvetica, sans-serif\"><strong>\u2728\u2728Size:</strong></span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">12 inches (all light boxes are the same size, 12 inches corresponds to length or width depending on shape and style)</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(244, 78, 59);font-size:24px;font-family:arial, helvetica, sans-serif\"><strong>\u2728\u2728Package includes:</strong></span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">a. 3D printed LED light box</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">b. Accessories (including chains, advertising nails)</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">c. Dimmer</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">d. Plug(USB interface not included)</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(244, 78, 59);font-size:24px;font-family:arial, helvetica, sans-serif\"><strong>\u2728\u2728Customize:</strong></span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">All our neon lights support customization. Please tell me the following information. \u2666Your text or logo drawing image \u2666Font \u2666Size \u2666Light color (white/warm white/pink/red/blue/ice blue/green/purple/orange/yellow) \u2666Please contact me</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(244, 78, 59);font-size:24px;font-family:arial, helvetica, sans-serif\"><strong>\u2728\u2728 Occasion:</strong></span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(34, 34, 34);font-size:16px;font-family:&quot;Graphik Webfont&quot;, -apple-system, &quot;Helvetica Neue&quot;, &quot;Droid Sans&quot;, Arial, sans-serif\">Perfect room decoration/anniversaries, birthdays or loving gifts for family and friends/can be used as table lamps, bedside lamps, wall lamps, etc. in children&#x27;s room/Acrylic material is drop-resistant, not easy to damage and can be broken, small and light, easy to install</span><br/><img src=\"https://ae01.alicdn.com/kf/Sae07b9cd0c11460d8fb8c89c459fd292I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S30b5ad03fd514acbb7e3874e7f022a76O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc01f2826aea94150a64ba8fe965082ffl.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc89f8c88ffd44429941470124ee47dc0g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S264811c300f14c798cad78323e72744cH.jpg\" slate-data-type=\"image\"/><br/><br/></p><p><br/></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 202622813,
+      "attr_name": "Material",
+      "attr_value": "Acrylic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101669727,
+    "shipping_speed_rating": "4.1",
+    "communication_rating": "4.5",
+    "store_name": "art display factory Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517907658934027321",
+  "_trace_id_": "2151fca717907658934006729e0d1d"
+ }
+}

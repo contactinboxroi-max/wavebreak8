@@ -1,0 +1,256 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#5-Tier;200007763:201336106",
+      "offer_sale_price": "42.40",
+      "sku_id": "12000056161282589",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000052854845361,
+      "sku_price": "84.80",
+      "offer_bulk_sale_price": "42.40",
+      "sku_available_stock": 23,
+      "id": "14:173#5-Tier;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Se2e3fbf23aba4b079c0023d77c51a7a2X.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5-Tier",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#4-Tier;200007763:201336106",
+      "offer_sale_price": "37.72",
+      "sku_id": "12000056161282588",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000052854845360,
+      "sku_price": "75.44",
+      "offer_bulk_sale_price": "37.72",
+      "sku_available_stock": 464,
+      "id": "14:29#4-Tier;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb5163e1c0b9b4e7ab3e584f351827885O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4-Tier",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#3-Tier;200007763:201336106",
+      "offer_sale_price": "32.18",
+      "sku_id": "12000056161282590",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000052854845359,
+      "sku_price": "64.36",
+      "offer_bulk_sale_price": "32.18",
+      "sku_available_stock": 471,
+      "id": "14:10#3-Tier;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S6a1d0ca3a89743afb7159f03ac26b1d8Q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3-Tier",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S480481679fd345859ed931624ba9aa7cl.jpg",
+       "ali_member_id": 6003897797,
+       "media_id": 5000537260875,
+       "media_url": "https://video.aliexpress-media.com/play/5000537260875.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se8c31889fae1425e852e3311ae80a276Z.jpg;https://ae01.alicdn.com/kf/Se2e3fbf23aba4b079c0023d77c51a7a2X.jpg;https://ae01.alicdn.com/kf/Saf096b5cfc004490b4631a0476472394G.jpg;https://ae01.alicdn.com/kf/Sb2e15992d49f46a38bee52f28f29416bY.jpg;https://ae01.alicdn.com/kf/S741f7f377aec4b33abd488d7e59b87bbh.jpg;https://ae01.alicdn.com/kf/S9cbdbf62c32541b2ae2a7975230532f0d.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 35,
+    "package_height": 18,
+    "package_length": 60,
+    "gross_weight": "7.45",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011654237374,
+    "sub_product_id": "{\"US\":3256811467922622}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0abe41008b514a2a9bacc71199ede6f7C.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"About this item\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Heavy-Duty Strength\u3011Our wire rack shelving are built with premium metal, offering unmatched durability and supporting up to 200 lbs per shelf. Whether you're storing heavy tools, appliances, or storage bins, these shelves provide robust and reliable support, making them perfect for garages, kitchens, and more.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Built to Last\u3011Featuring a special protective coating, these metal storage shelves are rustproof, waterproof, and ready for all weather conditions. They withstand moisture, rust, and extreme temperatures, making them ideal for bathrooms, laundry rooms, or even outdoor spaces.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Customizable Design\u3011With adjustable height settings for each tier, heavy duty shelf let you tailor your storage to fit items of any size. From small bins to tall equipment, you can easily create a perfectly organized space that meets your needs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Space-Saving Solution\u3011Designed to maximize vertical storage, these open-tier shelves fit snugly in tight corners or small rooms. Store more without cluttering your floor, and make the most of every inch of your space.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010Quick & Easy Assembly\u3011Setting up your storage rack is a breeze with no tools required. Just follow our clear instructions for a hassle-free setup. And if you ever need help, our dedicated support team is here to ensure a smooth installation process.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se8c31889fae1425e852e3311ae80a276Z.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saf096b5cfc004490b4631a0476472394G.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S741f7f377aec4b33abd488d7e59b87bbh.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se2e3fbf23aba4b079c0023d77c51a7a2X.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9cbdbf62c32541b2ae2a7975230532f0d.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb2e15992d49f46a38bee52f28f29416bY.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb5163e1c0b9b4e7ab3e584f351827885O.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6a1d0ca3a89743afb7159f03ac26b1d8Q.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "JHK 3-5 Tier Metal Wire Storage Shelves Adjustable Storage Racks Heavy Duty Standing Shelf Organizer for Living Room and Kitchen",
+    "evaluation_count": "28",
+    "sales_count": "143",
+    "sl_related_product_id": 1005010571206079,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": true,
+    "category_id": 37034001,
+    "product_id": 3256811467922622,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S0abe41008b514a2a9bacc71199ede6f7C.jpg\" slate-data-type=\"image\"/></p><h1 style=\"font-family:&quot;Amazon Ember&quot;;font-size:1.25rem;font-weight:700;letter-spacing:normal;line-height:24px;text-align:start;white-space:normal;color:rgb(15, 17, 17);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"a-size-base-plus a-text-bold\" align=\"start\">About this item</h1><ul style=\"font-family:&quot;Amazon Ember&quot;, Arial, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 17);background-color:rgb(255, 255, 255);margin:0px 0px 0px 18px;margin-bottom:0px;margin-top:0px;margin-left:18px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"a-unordered-list a-vertical a-spacing-mini\" align=\"start\"><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\u3010Heavy-Duty Strength\u3011Our wire rack shelving are built with premium metal, offering unmatched durability and supporting up to 200 lbs per shelf. Whether you&#x27;re storing heavy tools, appliances, or storage bins, these shelves provide robust and reliable support, making them perfect for garages, kitchens, and more.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\u3010Built to Last\u3011Featuring a special protective coating, these metal storage shelves are rustproof, waterproof, and ready for all weather conditions. They withstand moisture, rust, and extreme temperatures, making them ideal for bathrooms, laundry rooms, or even outdoor spaces.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\u3010Customizable Design\u3011With adjustable height settings for each tier, heavy duty shelf let you tailor your storage to fit items of any size. From small bins to tall equipment, you can easily create a perfectly organized space that meets your needs.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\u3010Space-Saving Solution\u3011Designed to maximize vertical storage, these open-tier shelves fit snugly in tight corners or small rooms. Store more without cluttering your floor, and make the most of every inch of your space.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\u3010Quick &amp; Easy Assembly\u3011Setting up your storage rack is a breeze with no tools required. Just follow our clear instructions for a hassle-free setup. And if you ever need help, our dedicated support team is here to ensure a smooth installation process.</span></p></li></ul><p><img src=\"https://ae01.alicdn.com/kf/Se8c31889fae1425e852e3311ae80a276Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Saf096b5cfc004490b4631a0476472394G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S741f7f377aec4b33abd488d7e59b87bbh.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se2e3fbf23aba4b079c0023d77c51a7a2X.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9cbdbf62c32541b2ae2a7975230532f0d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb2e15992d49f46a38bee52f28f29416bY.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb5163e1c0b9b4e7ab3e584f351827885O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6a1d0ca3a89743afb7159f03ac26b1d8Q.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 21349107885,
+      "attr_name": "Brand Name",
+      "attr_value": "JHK"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 352913,
+      "attr_name": "Frame Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200007025,
+      "attr_value_id": 200844187,
+      "attr_name": "Installation Method",
+      "attr_value": "Assembly"
+     },
+     {
+      "attr_name_id": 20231,
+      "attr_value_id": 349906,
+      "attr_name": "Folded",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200007037,
+      "attr_value_id": 349906,
+      "attr_name": "With Door",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200844099,
+      "attr_name": "Style",
+      "attr_value": "Minimalist Modern"
+     },
+     {
+      "attr_name_id": 100000801,
+      "attr_value_id": 360936,
+      "attr_name": "Specific Use",
+      "attr_value": "Bookcase"
+     },
+     {
+      "attr_name_id": 200007024,
+      "attr_value_id": 200844186,
+      "attr_name": "Finishes Material",
+      "attr_value": "other"
+     },
+     {
+      "attr_name_id": 100001000,
+      "attr_value_id": 360915,
+      "attr_name": "General Use",
+      "attr_value": "Home Furniture"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 20234,
+      "attr_value_id": 888,
+      "attr_name": "Metal Type",
+      "attr_value": "Iron"
+     },
+     {
+      "attr_name_id": 200275261,
+      "attr_value_id": 349906,
+      "attr_name": "With Storage Cabinets",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 100001003,
+      "attr_value_id": 765,
+      "attr_name": "Appearance",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 360927,
+      "attr_name": "Type",
+      "attr_value": "Living Room Furniture"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105246100,
+    "store_name": "Shop1105233629 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17907659011832366",
+  "_trace_id_": "2151fca717907659011813619e0c79"
+ }
+}

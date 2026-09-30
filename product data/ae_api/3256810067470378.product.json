@@ -1,0 +1,130 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#c1",
+      "offer_sale_price": "21.20",
+      "sku_id": "12000051686436739",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.39",
+      "offer_bulk_sale_price": "21.20",
+      "sku_available_stock": 300,
+      "id": "14:200006151#c1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S6b4f8b0d58b8450aa9289cbe7bbd7b57D.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "c1",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S74d1702ca8674586bb05c87a06684b58v.jpg;https://ae01.alicdn.com/kf/S050dbd5dc22844999ad7fd8d42e18abeU.jpg;https://ae01.alicdn.com/kf/S7cd9d619084e43f986f90650f55a0b26l.jpg;https://ae01.alicdn.com/kf/S476c2ba1b82e45d0a2b62d3df816b1acn.jpg;https://ae01.alicdn.com/kf/Se8d8beb5d6584df69671433a2605aa14V.jpg;https://ae01.alicdn.com/kf/S6b4f8b0d58b8450aa9289cbe7bbd7b57D.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 11,
+    "package_length": 23,
+    "gross_weight": "0.474",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010253785130,
+    "sub_product_id": "{\"US\":3256810067470378}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S74d1702ca8674586bb05c87a06684b58v.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S050dbd5dc22844999ad7fd8d42e18abeU.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S163217e8e2d6470eafde46e4d89ca6a4H.jpg\",\"style\":{\"width\":790,\"height\":745}}}]}",
+    "subject": "Handheld Electric Vegetable Cutter Set for Garlic Pepper Chili Onion Celery Ginger Meat with Brush Kitchen Tools",
+    "evaluation_count": "1",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "2.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003249,
+    "product_id": 3256810067470378,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\">&nbsp;</div>\n\n<div style=\"text-align: center;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S74d1702ca8674586bb05c87a06684b58v.jpg\" /></div>\n\n<div style=\"text-align: center;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S050dbd5dc22844999ad7fd8d42e18abeU.jpg\" /></div>\n\n<div style=\"text-align: center;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S163217e8e2d6470eafde46e4d89ca6a4H.jpg\" style=\"width: 790px; height: 745px;\" /></div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 418,
+      "attr_value_id": 206,
+      "attr_name": "Blade Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 100004828,
+      "attr_value_id": 100007200,
+      "attr_name": "Fruit & Vegetable Tools Type",
+      "attr_value": "Garlic Presses"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007150,
+      "attr_name": "Type",
+      "attr_value": "Fruit & Vegetable Tools"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "N2965"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104309340,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1104304346 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417907658649703576",
+  "_trace_id_": "2151fd2c17907658649691138e0d5a"
+ }
+}
