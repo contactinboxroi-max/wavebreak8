@@ -515,3 +515,30 @@ links in the card's summary. `_templates/product.json` has a `supplierVideo` blo
 showsWhatShips, note) that `products.py build` refuses to run past while blank. Still open: part 2
 (building the video as part of publishing) waits on the owner's answer to what "publishing" means,
 and the test of the closet hanger Reel on its eBay listing is not yet approved.
+**AMENDED A FIFTEENTH TIME 2026-10-01: THE FULFILMENT DIAL IS ARMED, DATED, AND THE FIRST UPLOAD
+IS WATCHED.** The owner asked for tracking to reach eBay automatically as soon as the supplier
+issues it, and said yes to the dial change with one condition: **"watch the first one."**
+**THE CHANGE:** `FULFILMENT` moves from `ask` to **`auto` with `until` 2026-10-31**, review the
+same day. Plain words as the owner approved them: upload tracking to eBay as soon as the supplier
+issues it, with no yes for each order; order prep and delivery checks are reads and always run;
+paying is still never.
+**WHY IT IS DATED RATHER THAN OPEN-ENDED, AND THIS IS NOT A DETAIL.** An open-ended `auto` does
+not take effect until `autonomy.ACTIVATION` on 2026-10-17 (`autonomy.dial_allows`, the SUPERVISED
+branch). eBay's ship-by on the order this was built for, 10-15236-15568, is **2026-10-08**, nine
+days earlier, so an undated dial would have read as armed and done nothing for the only order it
+was meant to serve. A dated `auto` works while supervised. The end date also means it lapses back
+to `ask` and the daily message asks the owner to renew it, rather than staying armed by default.
+**WHAT "WATCHED" MEANS IN MECHANISM, NOT INTENT.** Arming the dial does not by itself make
+anything run: only a run carrying `order_guard.py --auto` uploads, and the daily routine does
+**not** carry that flag. So the first upload is driven by hand, with a dry run read first, and
+the flag goes into the scheduled run only after one real upload has succeeded. Removing that
+sentence without wiring the flag in is how this silently becomes a promise nobody kept.
+**THE STATED RISK, ACCEPTED BY THE OWNER.** eBay's `CompleteSale` has never run from this store;
+the first upload is its first live test. Whether eBay validates the carrier name AliExpress gives
+("AliExpress Selection Standard") is also unproven, and validation is what the "tracking uploaded
+on time and validated" metric depends on, which already reads 0 of 1. That metric is a Top Rated
+Seller gate and not a seller-level metric, so a miss does not touch Above Standard.
+**WHAT THE ARMING DOES NOT TOUCH:** PURCHASE, TERMS, CREDENTIAL and ACCOUNT stay `never`, a
+freeze still beats the dial, and the daily cap, the loss-streak circuit breaker and the journal
+all still run on a granted action. `order_guard.auto_upload` asks `autonomy.authorize` rather
+than checking a flag, so there is deliberately no way to force a send past any of them.
