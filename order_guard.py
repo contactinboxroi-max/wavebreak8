@@ -225,7 +225,12 @@ def auto_upload(o, parcels):
                   f"--tracking <CORRECTED NUMBER> --carrier <CARRIER>"))
     if not d.ok:
         return False, f"NOT uploaded: {d.reason}"
-    rc = upload(o["id"], True)
+    # upload() stops with sys.exit on every "not ready" path. Caught here, so one order that
+    # cannot upload does not end the run before the orders after it are read.
+    try:
+        rc = upload(o["id"], True)
+    except SystemExit as e:
+        return False, f"AUTOMATIC UPLOAD STOPPED, nothing sent: {e.code}"
     if rc == 0:
         return True, "uploaded to eBay automatically (charter FULFILMENT dial reads auto)"
     return False, (f"AUTOMATIC UPLOAD FAILED (exit {rc}). A human has to finish it before "
@@ -421,6 +426,13 @@ def selftest():
         globals()["upload"] = _never
         ok, note = auto_upload(o(), [parcel])
         assert ok is False and "test refusal" in note, note
+        # A granted upload that stops (upload's sys.exit) must come back as a failure, not end the run.
+        _auto.authorize = lambda *a, **k: _auto.Decision(True, "test grant", "SUPERVISED", "FULFILMENT", "1")
+        def _stops(*a, **k):
+            sys.exit("Not ready, nothing sent: test")
+        globals()["upload"] = _stops
+        ok, note = auto_upload(o(), [parcel])
+        assert ok is False and "Not ready" in note, note
     finally:
         _auto.authorize, globals()["upload"] = _real_authorize, _real_upload
     print("order_guard selftest: OK")

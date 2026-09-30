@@ -288,6 +288,15 @@
    "then": "For balaclava-hood-black, black-cat-head-figurine, car-circuit-relay-tester-black and heatless-curl-headband-coffee (tests end 2026-10-27), then closet-hanger-5tier-black, pants-hanger-multilayer-white, window-cleaner-magnetic-blue and window-squeegee-2in1-green (end 2026-10-28): skip any that sold (it is KEEP). Compose the extra frames from supplier photos that pass the product's honesty record, show each gallery to the owner as a MEDIA card, and after the change run python lifecycle.py fixed <key> offer \"photos 2 to N\" so its next 28 days start.",
    "repeat_days": null,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "fulfilment-auto-after-first-upload",
+   "due": "2026-10-08",
+   "what": "Watch the first tracking upload by hand, then turn on automatic uploads in the daily routine",
+   "why": "Owner, 2026-10-01 (FIFTEENTH amendment): FULFILMENT is auto until 2026-10-31 on the condition that the first upload is watched. Only a run of `order_guard.py --auto` uploads by itself, and the daily operator routine does not pass that flag, so until someone adds it the dial is armed and nothing uses it. 2026-10-08 is eBay's ship-by for order 10-15236-15568, the first order it serves.",
+   "then": "When python order_guard.py shows 10-15236-15568 as TRACKING READY: run the dry run python order_guard.py upload 10-15236-15568, show it to the owner, and on their yes run it with --commit and read the VERIFIED line. After one VERIFIED upload, change step 4b of the 'wavebreak8 daily operator' routine to run python order_guard.py --auto, and mark this done. If the upload fails (for example eBay refuses the carrier name), do not add --auto: tell the owner what eBay said.",
+   "repeat_days": null,
+   "goal": "orders-arrive"
   }
  ]
 }

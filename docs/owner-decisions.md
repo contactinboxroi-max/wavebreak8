@@ -515,6 +515,9 @@ links in the card's summary. `_templates/product.json` has a `supplierVideo` blo
 showsWhatShips, note) that `products.py build` refuses to run past while blank. Still open: part 2
 (building the video as part of publishing) waits on the owner's answer to what "publishing" means,
 and the test of the closet hanger Reel on its eBay listing is not yet approved.
+
+## 2026-10-01: tracking uploads to eBay armed, dated, first one watched
+
 **AMENDED A FIFTEENTH TIME 2026-10-01: THE FULFILMENT DIAL IS ARMED, DATED, AND THE FIRST UPLOAD
 IS WATCHED.** The owner asked for tracking to reach eBay automatically as soon as the supplier
 issues it, and said yes to the dial change with one condition: **"watch the first one."**
