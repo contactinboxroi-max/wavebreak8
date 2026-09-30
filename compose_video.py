@@ -1039,6 +1039,7 @@ WIN_X, WIN_Y, WIN = 90, 290, 900               # the clip's framed window
 FLOOR_Y = 1650
 MASCOT_T, MASCOT_PAD = 330, 70                  # the mascot's design size, and room for the glow
 MASCOT_SCALE = 1.3                              # drawn size on screen (the first test read too small)
+REEL_LUFS = -15                                 # loudness: Instagram served the first Reel at -14.9
 REEL_JOBS = {
     "mop_grey": {
         "src": "_reel_mop-holder.mp4", "out": "mop_grey_reel.mp4",
@@ -1578,10 +1579,25 @@ def build_reel(job):
     with wave.open(wav, "wb") as w:
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(SR), w.writeframes(pcm.tobytes())
     out = os.path.join(IMGDIR, job["out"])
-    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", silent, "-i", wav,
+    _mux(silent, wav, out)
+    return out, fi / REEL_FPS
+
+
+def _mux(silent, wav, out):
+    """Join the silent video and the sound into the Reel, the sound raised by one fixed gain to
+    REEL_LUFS (the mix and its fades stay as they are) with a limiter holding the few loud
+    clicks under -1.5 dB. The first mix measured -24.7 LUFS, too quiet on a phone speaker
+    (owner, 2026-09-30: "There's no sound")."""
+    import json, subprocess
+    import imageio_ffmpeg
+    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    meas = subprocess.run([ff, "-hide_banner", "-i", wav, "-af", "loudnorm=print_format=json", "-f", "null", "-"],
+                          capture_output=True, text=True, check=True).stderr
+    lufs = float(json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])["input_i"])
+    subprocess.run([ff, "-y", "-loglevel", "error", "-i", silent, "-i", wav,
+                    "-af", f"volume={REEL_LUFS - lufs:.2f}dB,alimiter=limit=0.841:attack=5:release=50:level=disabled",
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest",
                     "-movflags", "+faststart", out], check=True)
-    return out, fi / REEL_FPS
 
 
 # ---------------------------------------------------------------------------
