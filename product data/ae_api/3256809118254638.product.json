@@ -1,0 +1,228 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#6pcs",
+      "offer_sale_price": "11.95",
+      "sku_id": "12000048682703196",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.95",
+      "offer_bulk_sale_price": "11.95",
+      "sku_available_stock": 10000,
+      "id": "14:200006152#6pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S20b7db67e2874dc7bc26ca8d71e22efbC.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "6pcs",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#9pcs",
+      "offer_sale_price": "23.06",
+      "sku_id": "12000048682703197",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.06",
+      "offer_bulk_sale_price": "23.06",
+      "sku_available_stock": 9998,
+      "id": "14:200006153#9pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S913a6c160d57438f92bcd19b69ae36edz.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "9pcs",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006154#12pcs",
+      "offer_sale_price": "28.11",
+      "sku_id": "12000048682703198",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.11",
+      "offer_bulk_sale_price": "28.11",
+      "sku_available_stock": 10000,
+      "id": "14:200006154#12pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S544fb9139f584482adb44a20b8410c01Y.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12pcs",
+         "property_value_id": 200006154,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#3pcs",
+      "offer_sale_price": "6.10",
+      "sku_id": "12000048682703195",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.10",
+      "offer_bulk_sale_price": "6.10",
+      "sku_available_stock": 9997,
+      "id": "14:200006151#3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sce6afd0ebb1f4026ba04ffb7cae11f06p.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S53c7ee42e3cc4ef4aea9c4e2b0694cd8A.jpg",
+       "ali_member_id": 251088029,
+       "media_id": 5000545848391,
+       "media_url": "https://video.aliexpress-media.com/play/5000545848391.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbc39f4b3053e4a2bad325dc1d69b094cB.png;https://ae01.alicdn.com/kf/S963078ba289d43788c7550c5e3d0cb54H.png;https://ae01.alicdn.com/kf/S45fb1762cedd4566b4b84c45844cf6e4n.jpg;https://ae01.alicdn.com/kf/S17c82c20d2894d8bb3ecc5929ad47b25u.png;https://ae01.alicdn.com/kf/S98d844bd0cd74392aa9e8798e24f048aR.png;https://ae01.alicdn.com/kf/Sa33b22c2ece94071a53e429585e25aeci.png"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 7,
+    "package_length": 23,
+    "gross_weight": "0.480",
+    "package_type": false,
+    "product_unit": 100000017
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009304569390,
+    "sub_product_id": "{\"US\":3256809118254638}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Compatible Models\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- For Vileda H2prO\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Before placing an order, please make sure that your device model is the relevant compatible model mentioned on this product page.If you request a refund due to the purchase of the wrong product, you will be responsible for the round-trip shipping.And this product is not original product, it is 100% high quality product. Need to buy original. Please go to other links to buy!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*1.100% brand new and high quality.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*2.It is made of high-quality materials, more durable.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*3.Strong water absorption, disinfection and deodorization functions, immediately dry and dry, strong air permeability.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*4.Powerful and long-lasting cleaning power, it can easily deal with various stains, such as traces, juice residue, oil stains on the floor, etc.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S963078ba289d43788c7550c5e3d0cb54H.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S17c82c20d2894d8bb3ecc5929ad47b25u.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfeacfee7eef44991b19594264b4f5908o.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ce199c9152b432fa122f252ed4551921.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64edabd6569744448041ee6d8b610422E.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd04666c5d91b453594fa34007494f3f49.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2850cd46f2b3480f881785837c8f73f4C.png\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Replacement Rags Fit For Vileda H2prO Flat Mop System , Washable Reusable Microfiber Mop Pad | Safe On Wood Floors, Vinyl, Tile",
+    "evaluation_count": "28",
+    "sales_count": "81",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 100000055,
+    "product_id": 3256809118254638,
+    "detail": "<p><span style=\"font-size:22px\">Compatible Models</span></p><p><br/></p><p><span style=\"color:rgb(159, 5, 0);font-size:26px;font-family:&quot;times new roman&quot;, times, serif\">- For Vileda H2prO</span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:bold;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(208, 2, 27);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:22px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Notice:</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(159, 5, 0);font-size:18px;font-family:arial, helvetica, sans-serif\">Before placing an order, please make sure that your device model is the relevant compatible model mentioned on this product page.If you request a refund due to the purchase of the wrong product, you will be responsible for the round-trip shipping.And this product is not original product, it is 100% high quality product. Need to buy original. Please go to other links to buy!</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:22px;font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\">Product Description:</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Open Sans&quot;, sans-serif\">*1.100% brand new and high quality.</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Open Sans&quot;, sans-serif\">*2.It is made of high-quality materials, more durable.</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Open Sans&quot;, sans-serif\">*3.Strong water absorption, disinfection and deodorization functions, immediately dry and dry, strong air permeability.</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(0, 0, 0);font-size:18px;font-family:&quot;Open Sans&quot;, sans-serif\">*4.Powerful and long-lasting cleaning power, it can easily deal with various stains, such as traces, juice residue, oil stains on the floor, etc.</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S963078ba289d43788c7550c5e3d0cb54H.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S17c82c20d2894d8bb3ecc5929ad47b25u.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfeacfee7eef44991b19594264b4f5908o.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0ce199c9152b432fa122f252ed4551921.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64edabd6569744448041ee6d8b610422E.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd04666c5d91b453594fa34007494f3f49.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2850cd46f2b3480f881785837c8f73f4C.png\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 5591229897,
+      "attr_name": "Brand Name",
+      "attr_value": "Fxaizl"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 100006091,
+      "attr_name": "Material",
+      "attr_value": "Fabric"
+     },
+     {
+      "attr_name_id": 400093206,
+      "attr_value_id": 23399582356,
+      "attr_name": "Form-factor",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 23399582356,
+      "attr_name": "Finish Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "For H2prO"
+     },
+     {
+      "attr_name_id": 200155262,
+      "attr_value_id": 202107819,
+      "attr_name": "Vacuum Part Type",
+      "attr_value": "Mop Cloths"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 351974,
+      "attr_name": "Type",
+      "attr_value": "Vacuum Cleaner Parts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101697321,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "LYNK&CO Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17907672162106879",
+  "_trace_id_": "2151fce817907672162095412e0d49"
+ }
+}

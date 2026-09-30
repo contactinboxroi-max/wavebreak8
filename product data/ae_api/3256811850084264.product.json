@@ -1,0 +1,222 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006156#10 PCS",
+      "offer_sale_price": "10.96",
+      "sku_id": "12000057357842318",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.83",
+      "offer_bulk_sale_price": "10.96",
+      "sku_available_stock": 2,
+      "id": "14:200006156#10 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "plum",
+         "sku_image": "https://ae01.alicdn.com/kf/Sac469d54d6c5465180f4e5f14ce34d07C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10 PCS",
+         "property_value_id": 200006156,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#8 PCS",
+      "offer_sale_price": "10.09",
+      "sku_id": "12000057357842316",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.01",
+      "offer_bulk_sale_price": "10.09",
+      "sku_available_stock": 128,
+      "id": "14:200006153#8 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa23d960748d64e538675c8b39c2043696.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "8 PCS",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006154#6 PCS",
+      "offer_sale_price": "7.52",
+      "sku_id": "12000057357842317",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.66",
+      "offer_bulk_sale_price": "7.52",
+      "sku_available_stock": 5,
+      "id": "14:200006154#6 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S06451d0da0834534b839aee6bd3bcc0f1.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "6 PCS",
+         "property_value_id": 200006154,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#2 PCS",
+      "offer_sale_price": "3.49",
+      "sku_id": "12000057357842314",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.28",
+      "offer_bulk_sale_price": "3.49",
+      "sku_available_stock": 139,
+      "id": "14:200006151#2 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S7134cc5e079a43ddb8e25646825ebc9by.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2 PCS",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#4 PCS",
+      "offer_sale_price": "5.27",
+      "sku_id": "12000057357842315",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.99",
+      "offer_bulk_sale_price": "5.27",
+      "sku_available_stock": 1,
+      "id": "14:200006152#4 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S499af0a4eea34990956b17aef585db60n.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4 PCS",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S84dfdf0d6a1c433baadf599f3b0d93aaG.png;https://ae01.alicdn.com/kf/Scaaaf6ac48e648d59cf8c9b375c13682e.jpg;https://ae01.alicdn.com/kf/Sde7242a08e664a6bbe7e85971295e5e06.png;https://ae01.alicdn.com/kf/Sb96b0ff9a7214b6e8c7c8eeb7a1594d9j.png;https://ae01.alicdn.com/kf/S7e77672935604c3386e4b6864adc637br.jpg;https://ae01.alicdn.com/kf/Sfb434f54636e474e94cb235c89afaa11u.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 12,
+    "package_length": 24,
+    "gross_weight": "0.340",
+    "package_type": false,
+    "product_unit": 100000017
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012036399016,
+    "sub_product_id": "{\"US\":3256811850084264}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Compatible Models\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- For Vileda H2prO\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notice:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Before placing an order, please make sure that your device model is the relevant compatible model mentioned on this product page.If you request a refund due to the purchase of the wrong product, you will be responsible for the round-trip shipping.And this product is not original product, Need to buy original. Please go to other links to buy!\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*1.100% brand new and high quality.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*2.It is made of high-quality materials, more durable.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*3.Strong water absorption, disinfection and deodorization functions, immediately dry and dry, strong air permeability.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"*4.Powerful and long-lasting cleaning power, it can easily deal with various stains, such as traces, juice residue, oil stains on the floor, etc.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf74bee26efce4ca48127ee0bdbc95da75.png\",\"style\":{\"width\":724,\"height\":2172}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sad42d464b3584af698a08bb6cbaa3be1z.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S41025da25458433c8be58d8eef51af1aJ.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4340fe9a97104df2a93a0c34efdb10d0Y.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sea1fd7cabcc44797905b60d49492749bo.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa99ba6ea70b84f50ad89f1699e20be11j.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa256948047ec4eed8f5442ba1a48c7deH.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se27316469309499ea90af9032cf3146cu.png\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Replacement Mop Pads For Vileda H2prO / 0-Cedar H2prO Flat Microfibre Washable Reusable Flat Mop Mopping Head Accessories",
+    "evaluation_count": "32",
+    "sales_count": "399",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100000055,
+    "product_id": 3256811850084264,
+    "detail": "<p><br/></p><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);box-sizing:content-box\" class=\"detailmodule_text\" align=\"start\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin:0px 0px 12px;margin-bottom:12px;margin-top:0px;margin-left:0px;margin-right:0px;text-align:center\" class=\"detail-desc-decorate-content\" align=\"center\"><strong><i><span style=\"font-size:20px\">Compatible Models<br/></span></i></strong><span style=\"color:rgb(244, 78, 59);font-size:24px;font-family:&quot;times new roman&quot;, times, serif\"><i><strong><br/>- For Vileda H2prO<br/>Notice:</strong></i></span><strong><i><span style=\"font-size:20px\"><br/><br/>Before placing an order, please make sure that your device model is the relevant compatible model mentioned on this product page.If you request a refund due to the purchase of the wrong product, you will be responsible for the round-trip shipping.And this product is not original product, Need to buy original. Please go to other links to buy!<br/><br/><br/><br/>Product Description:<br/><br/><br/><br/>*1.100% brand new and high quality.<br/><br/><br/><br/>*2.It is made of high-quality materials, more durable.<br/><br/><br/><br/>*3.Strong water absorption, disinfection and deodorization functions, immediately dry and dry, strong air permeability.<br/><br/><br/><br/>*4.Powerful and long-lasting cleaning power, it can easily deal with various stains, such as traces, juice residue, oil stains on the floor, etc.</span></i></strong><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf74bee26efce4ca48127ee0bdbc95da75.png\" slate-data-type=\"image\"/><strong><i><span style=\"font-size:20px\"></span></i></strong></p></div><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;letter-spacing:normal;line-height:28px;text-align:center;white-space:pre-wrap;color:rgb(0, 0, 0);margin:0px 0px 12px;margin-bottom:12px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"detail-desc-decorate-title\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/Sad42d464b3584af698a08bb6cbaa3be1z.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S41025da25458433c8be58d8eef51af1aJ.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4340fe9a97104df2a93a0c34efdb10d0Y.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sea1fd7cabcc44797905b60d49492749bo.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa99ba6ea70b84f50ad89f1699e20be11j.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa256948047ec4eed8f5442ba1a48c7deH.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se27316469309499ea90af9032cf3146cu.png\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1983126610,
+      "attr_name": "Brand Name",
+      "attr_value": "HIKSIT"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 100006091,
+      "attr_name": "Material",
+      "attr_value": "Fabric"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "LH26040803"
+     },
+     {
+      "attr_name_id": 200155262,
+      "attr_value_id": 202107819,
+      "attr_name": "Vacuum Part Type",
+      "attr_value": "Mop Cloths"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 351974,
+      "attr_name": "Type",
+      "attr_value": "Vacuum Cleaner Parts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102527390,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Clean Parts Expert Outlet Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217907672229401741",
+  "_trace_id_": "2140d36117907672229385240e0cf1"
+ }
+}
