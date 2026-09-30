@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash",
-      "mcp__bf7c680d-5fdc-5ef4-b4a0-abadb619bf0a__add_repo"
+      "mcp__bf7c680d-5fdc-5ef4-b4a0-abadb619bf0a__add_repo",
+      "Bash(python end_listing.py mop-holder-6 --commit)",
+      "Bash(python products.py build mop-holder-6-colors --commit)"
     ]
   },
   "autoMode": {
