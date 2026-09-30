@@ -21,8 +21,9 @@ Facebook login. His role: replies to comments and messages, and Stories; any pos
 through the owner first, so the 3-a-day tests stay readable. Rules passed to him by the owner: only
 what the eBay listing says, only the listed price, no kit posts before 2026-11-15, no boosting,
 order problems go to eBay messages. The API key Claude posts with is the owner's and is unchanged.
-His separate `wavebreak_8` Instagram is not the store's account and is never posted to; whether
-it stays as a placeholder or is deleted is still the owner's open choice.
+His separate `wavebreak_8` Instagram is not the store's account and is never posted to; the owner
+chose on 2026-09-30 to delete it (Guy deletes it from his own Instagram, Accounts Center; Instagram
+finishes a deletion 30 days after the request).
 
 ## Access: the Meta developer app
 
