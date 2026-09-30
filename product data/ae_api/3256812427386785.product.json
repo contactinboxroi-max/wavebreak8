@@ -1,0 +1,150 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:-1;200007763:201336106",
+      "offer_sale_price": "40.77",
+      "sku_id": "12000058835465935",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "145.60",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "40.77",
+      "sku_available_stock": 18,
+      "id": "14:-1;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S322df294c726432c8f914c5fc9c784d6F.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": -1,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdbfb0658683149ac898bee8f68707519d.jpg",
+       "ali_member_id": 6003943509,
+       "media_id": 5000548334015,
+       "media_url": "https://video.aliexpress-media.com/play/5000548334015.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sf84bbb0341e14eacab2e09c490c30e08A.jpg;https://ae01.alicdn.com/kf/Sf50b249b0ea54bde85127e31b18ae919I.jpg;https://ae01.alicdn.com/kf/S3132ec5ca8e44d53b9c79b39bf519aff5.jpg;https://ae01.alicdn.com/kf/S4e87947f965e445391d45ff0eee8c979o.jpg;https://ae01.alicdn.com/kf/S4719965675564656855df65ebffac4eda.jpg;https://ae01.alicdn.com/kf/S6bfd4eb2a0a547cf861a53909a52bfd5Y.jpg;https://ae01.alicdn.com/kf/S841065281e814cd8aa881f954557c947Y.jpg;https://ae01.alicdn.com/kf/Se59bf6d1682547909baa35a030b1d22ev.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 10,
+    "package_length": 86,
+    "gross_weight": "2.2",
+    "package_type": false,
+    "product_unit": 100000017
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012613701537,
+    "sub_product_id": "{\"US\":3256812427386785}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"One-touch Lock Button:For continuous hands-free operation \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With a Button Press:90\u00b0 for versatile cleaning angles\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Additional Handle: Enhance stability \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Home Assistant:Effortlessly clean walls and floors without bending or kneeling. For tough stains, a suitable cleaning solution may be needed.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Cordless & Battery-Free Design This cordless cleaning brush operates without a battery, offering a convenient, eco-friendly solution for daily cleaning tasks. No charging or battery replacements needed\u2014just plug in and clean.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Adjustable Speed for All Surfaces Featuring adjustable speed settings, this brush adapts to different surfaces like kitchen tiles, bathroom fixtures, and floors. Perfect for gentle or deep cleaning with ease.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Quiet Operation at 60dB Designed for quiet performance, this brush runs at only 60dB, making it ideal for use in homes or shared spaces without causing disturbance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Interchangeable Brush Heads Included Comes with multiple interchangeable brush heads for versatile cleaning. Easily switch heads to tackle various surfaces and cleaning challenges efficiently.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"100% Eco-Friendly & Safe Materials Made from plastic with no high-concerned chemicals, this brush is eco-friendly and safe for home use. Designed with sustainability and user safety in mind. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S637382d8c1de441ca79c76db223943c1Z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6bfd4eb2a0a547cf861a53909a52bfd5Y.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf50b249b0ea54bde85127e31b18ae919I.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4e87947f965e445391d45ff0eee8c979o.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3132ec5ca8e44d53b9c79b39bf519aff5.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4719965675564656855df65ebffac4eda.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se59bf6d1682547909baa35a030b1d22ev.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se58f4505d4a449d9b00634b26bfea821m.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S841065281e814cd8aa881f954557c947Y.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf84bbb0341e14eacab2e09c490c30e08A.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb69673b00a554ae8a37eaf2cf69315d9w.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Electric Spin Scrubber Extra Long Foldable Compatible with Makita 21V Battery(Tool Only) for Handheld Cleaning Machine ,Cordless Rechargeable Spin Scrubber,Cordless Cleaning Brush for Bath/Tub/Tile/Floor",
+    "evaluation_count": "1",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151402,
+    "product_id": 3256812427386785,
+    "detail": "<p>One-touch Lock Button:For continuous hands-free operation</p><p>With a Button Press:90\u00b0 for versatile cleaning angles</p><p>Additional Handle:\tEnhance stability</p><p>Home Assistant:Effortlessly clean walls and floors without bending or kneeling. For tough stains, a suitable cleaning solution may be needed.</p><p><br/></p><p>Cordless &amp; Battery-Free Design This cordless cleaning brush operates without a battery, offering a convenient, eco-friendly solution for daily cleaning tasks. No charging or battery replacements needed\u2014just plug in and clean.</p><p><br/></p><br/><p>Adjustable Speed for All Surfaces Featuring adjustable speed settings, this brush adapts to different surfaces like kitchen tiles, bathroom fixtures, and floors. Perfect for gentle or deep cleaning with ease.</p><p><br/></p><br/><p>Quiet Operation at 60dB Designed for quiet performance, this brush runs at only 60dB, making it ideal for use in homes or shared spaces without causing disturbance.</p><p><br/></p><br/><p>Interchangeable Brush Heads Included Comes with multiple interchangeable brush heads for versatile cleaning. Easily switch heads to tackle various surfaces and cleaning challenges efficiently.</p><p><br/></p><p>100% Eco-Friendly &amp; Safe Materials Made from plastic with no high-concerned chemicals, this brush is eco-friendly and safe for home use. Designed with sustainability and user safety in mind.</p><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S637382d8c1de441ca79c76db223943c1Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6bfd4eb2a0a547cf861a53909a52bfd5Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf50b249b0ea54bde85127e31b18ae919I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4e87947f965e445391d45ff0eee8c979o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3132ec5ca8e44d53b9c79b39bf519aff5.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4719965675564656855df65ebffac4eda.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se59bf6d1682547909baa35a030b1d22ev.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se58f4505d4a449d9b00634b26bfea821m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S841065281e814cd8aa881f954557c947Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf84bbb0341e14eacab2e09c490c30e08A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb69673b00a554ae8a37eaf2cf69315d9w.jpg\" slate-data-type=\"image\"/></p><br/><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 988,
+      "attr_value_id": 100017829,
+      "attr_name": "Electric",
+      "attr_value": "Y"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 365210,
+      "attr_name": "Shape",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 256,
+      "attr_name": "Use",
+      "attr_value": "Floor"
+     },
+     {
+      "attr_name_id": 9,
+      "attr_value_id": 845,
+      "attr_name": "Style",
+      "attr_value": "Hand"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105204428,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.6",
+    "store_name": "Janke Living Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517907659876154143",
+  "_trace_id_": "2140da8b17907659876147546e0ed9"
+ }
+}

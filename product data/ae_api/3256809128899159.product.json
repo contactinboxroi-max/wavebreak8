@@ -1,0 +1,137 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#S-5",
+      "offer_sale_price": "56.61",
+      "sku_id": "12000048720398785",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "57.77",
+      "offer_bulk_sale_price": "56.61",
+      "sku_available_stock": 42,
+      "id": "14:10#S-5",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S50121ce4116a4aa2bef4c37cc460e42fC.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S-5",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#S-6",
+      "offer_sale_price": "76.70",
+      "sku_id": "12000048720398783",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "78.26",
+      "offer_bulk_sale_price": "76.70",
+      "sku_available_stock": 47,
+      "id": "14:193#S-6",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S179a037292b84326bc178f4183cad9fa0.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S-6",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S70dbeaefacac4493988bdb165320f984T.jpg",
+       "ali_member_id": 2671922374,
+       "media_id": 4000287110735,
+       "media_url": "https://video.aliexpress-media.com/play/4000287110735.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S35cdcd015d9d443a87d8359c735b2054Z.jpg;https://ae01.alicdn.com/kf/S50121ce4116a4aa2bef4c37cc460e42fC.jpg;https://ae01.alicdn.com/kf/S704ed573755c4628904d1c67c91924121.jpg;https://ae01.alicdn.com/kf/Sfb67c039fb8b459fbfd5a07deb9145f31.jpg;https://ae01.alicdn.com/kf/Sbf17d36a1e6e434fb1ea1a0691955044a.jpg;https://ae01.alicdn.com/kf/S054d58f427fc4451bb99d0f8cb0846e1W.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 16,
+    "package_length": 101,
+    "gross_weight": "3.500",
+    "package_type": false,
+    "product_unit": 100000015,
+    "base_unit": 1
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009315213911,
+    "sub_product_id": "{\"US\":3256809128899159}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S698ec865d75747abb3e11b6261e5e215R.jpg\",\"style\":{\"width\":790,\"height\":1537}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa6a78879668e4da9b7aa9a4035c447e6Q.jpg\",\"style\":{\"width\":790,\"height\":980}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3ff5c57e65a444569c12ab84642dd7f1K.jpg\",\"style\":{\"width\":790,\"height\":1596}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S88c75a507eaa43d6bec1712dfa8747c6j.jpg\",\"style\":{\"width\":790,\"height\":1716}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S196e30ce1c6744d2a4c21d833d9123091.jpg\",\"style\":{\"width\":790,\"height\":1942}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf36042c68f8e4f449c1b902332558a30J.jpg\",\"style\":{\"width\":790,\"height\":1416}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S495bd50ac6a14da2a2e86d54f62b3348j.jpg\",\"style\":{\"width\":790,\"height\":1130}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S386e16a964124d7cbdcfb084c00ca6cbW.jpg\",\"style\":{\"width\":790,\"height\":1311}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5a53ed9a0cfe4097933f8a21d4885d837.jpg\",\"style\":{\"width\":790,\"height\":1310}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1986813faff14e90a47c60114e0d2993E.jpg\",\"style\":{\"width\":790,\"height\":2371}}}]}",
+    "subject": "Electric cleaning brush Bathroom yard sweeper Polishing and polishing Snow sweeping Leaf six-in-one retractable cleaning brush",
+    "evaluation_count": "4",
+    "sales_count": "12",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 127900011,
+    "product_id": 3256809128899159,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><div id=\"offer-template-0\"></div><div style=\"width:790px\"><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S698ec865d75747abb3e11b6261e5e215R.jpg?width=790&amp;height=1537&amp;hash=2327\" useMap=\"#_sdmap_1\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sa6a78879668e4da9b7aa9a4035c447e6Q.jpg?width=790&amp;height=980&amp;hash=1770\" useMap=\"#_sdmap_5\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S3ff5c57e65a444569c12ab84642dd7f1K.jpg?width=790&amp;height=1596&amp;hash=2386\" useMap=\"#_sdmap_6\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S88c75a507eaa43d6bec1712dfa8747c6j.jpg?width=790&amp;height=1716&amp;hash=2506\" useMap=\"#_sdmap_7\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S196e30ce1c6744d2a4c21d833d9123091.jpg?width=790&amp;height=1942&amp;hash=2732\" useMap=\"#_sdmap_8\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sf36042c68f8e4f449c1b902332558a30J.jpg?width=790&amp;height=1416&amp;hash=2206\" useMap=\"#_sdmap_9\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S495bd50ac6a14da2a2e86d54f62b3348j.jpg?width=790&amp;height=1130&amp;hash=1920\" useMap=\"#_sdmap_10\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S386e16a964124d7cbdcfb084c00ca6cbW.jpg?width=790&amp;height=1311&amp;hash=2101\" useMap=\"#_sdmap_11\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S5a53ed9a0cfe4097933f8a21d4885d837.jpg?width=790&amp;height=1310&amp;hash=2100\" useMap=\"#_sdmap_12\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S1986813faff14e90a47c60114e0d2993E.jpg?width=790&amp;height=2371&amp;hash=3161\" useMap=\"#_sdmap_13\" slate-data-type=\"image\"/></div></div></div><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102580040,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "European Shops Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17907660013131872",
+  "_trace_id_": "2151fd2c17907660013121637e0ec7"
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385#4 5 6Inch;14:366#Yellow 3Pcs;200007763:201336100",
+      "offer_sale_price": "23.45",
+      "sku_id": "12000059053596611",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.45",
+      "offer_bulk_sale_price": "23.45",
+      "sku_available_stock": 199,
+      "id": "5:361385#4 5 6Inch;14:366#Yellow 3Pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Scfcc130b4f4342e28403f2f8288306e8N.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow 3Pcs",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "4 5 6Inch",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#4 5 6Inch;14:10#Red 3Pcs;200007763:201336100",
+      "offer_sale_price": "22.29",
+      "sku_id": "12000059053596610",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.29",
+      "offer_bulk_sale_price": "22.29",
+      "sku_available_stock": 200,
+      "id": "5:361385#4 5 6Inch;14:10#Red 3Pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf0975a2af9ef4c48b11c2587c80bcdf9D.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red 3Pcs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "4 5 6Inch",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#4 5 6Inch;14:173#Blue 3Pcs;200007763:201336100",
+      "offer_sale_price": "22.29",
+      "sku_id": "12000059053596612",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.29",
+      "offer_bulk_sale_price": "22.29",
+      "sku_available_stock": 200,
+      "id": "5:361385#4 5 6Inch;14:173#Blue 3Pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf5b9a025849540658b0603a2d05e7c7dU.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue 3Pcs",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "4 5 6Inch",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3514fccad5ba4147b124b0aec18daa87I.png;https://ae01.alicdn.com/kf/Sb4600a7b15394c50a8f74de1f02db704c.png;https://ae01.alicdn.com/kf/S9dff9fd18b7146dfaecc00ebadd3a122Z.png;https://ae01.alicdn.com/kf/S8ae2c4caacf14f49b5687f929baa8774f.png;https://ae01.alicdn.com/kf/S41febe38059f4a0a8261ca722c5ca2f4O.png;https://ae01.alicdn.com/kf/S03ea8a82dda7457f98693b7a592d15fbq.png"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 10,
+    "package_length": 15,
+    "gross_weight": "0.570",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012676280610,
+    "sub_product_id": "{\"US\":3256812489965858}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2022 Power Scrubber Brush :The power scrubber brush is designed to remove stubborn dirt and grime from hard-to-reach areas, making it ideal for cleaning showers, tubs, and bathroom tile grout.\\n\\n\u2022 Drill Scrub Brush :The drill scrub brush is perfect for cleaning carpets and other surfaces that require a deep clean. The brush's bristles are designed to penetrate deep into the fibers, removing dirt and debris.\\n\\n\u2022 Compatible with Drills :This brush attachment set is compatible with most drills, making it easy to use and convenient for any DIY project.\\n\\nSpecification:\\n\\nType: Drill Scrubber Brush\\n\\nMaterial: Nylon\\n\\n\u2022 3pcs Drill Cleaning Brush Attachment Set :This set includes three different brush attachments for your drill, making it versatile and perfect for cleaning various surfaces.\\n\\n\u2022 Power Scrubber Brush :The power scrubber brush is designed to remove stubborn dirt and grime from hard-to-reach areas, making it ideal for cleaning showers, tubs, and bathroom tile grout.\\n\\n\u2022 Drill Scrub Brush :The drill scrub brush is perfect for cleaning carpets and other surfaces that require a deep clean. The brush's bristles are designed to penetrate deep into the fibers, removing dirt and debris.\\n\\n\u2022 Compatible with Drills :This brush attachment set is compatible with most drills, making it easy to use and convenient for any DIY project.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S522493e1c57c4e6fb6345e232c66131cR.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S108dbe5ce3224035b732b0b9cc07273bi.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5d7a207b15b45c291e75008f7ecbde64.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S410d76a1e0ab445aa38754c0eb3ea57e7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6300c01c675340be9fbbb6f06b68ddc4Q.png\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S779eb558f1824a6bb5162b52cb601d12V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1bcc834cdec8455eaae34c1227b05d29W.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sda0901ab70874ce99e17bd64c9b74fb9c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd96b635e88646468650c05f4da3020ei.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb6a919e30e14a72a9a48630fc0d9f9dh.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "4/5/6Inch Electric Scrubber Drill Cleaning Brush Kit M10 Adatper for Carpet Glass Car Tires Nylon Brushes",
+    "evaluation_count": "1",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151402,
+    "product_id": 3256812489965858,
+    "detail": "<div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">\u2022 Power Scrubber Brush :The power scrubber brush is designed to remove stubborn dirt and grime from hard-to-reach areas, making it ideal for cleaning showers, tubs, and bathroom tile grout.<br/><br/>\u2022 Drill Scrub Brush :The drill scrub brush is perfect for cleaning carpets and other surfaces that require a deep clean. The brush&#x27;s bristles are designed to penetrate deep into the fibers, removing dirt and debris.<br/><br/>\u2022 Compatible with Drills :This brush attachment set is compatible with most drills, making it easy to use and convenient for any DIY project.<br/><br/>Specification:<br/><br/>Type: Drill Scrubber Brush<br/><br/>Material: Nylon<br/><br/>\u2022 3pcs Drill Cleaning Brush Attachment Set :This set includes three different brush attachments for your drill, making it versatile and perfect for cleaning various surfaces.<br/><br/>\u2022 Power Scrubber Brush :The power scrubber brush is designed to remove stubborn dirt and grime from hard-to-reach areas, making it ideal for cleaning showers, tubs, and bathroom tile grout.<br/><br/>\u2022 Drill Scrub Brush :The drill scrub brush is perfect for cleaning carpets and other surfaces that require a deep clean. The brush&#x27;s bristles are designed to penetrate deep into the fibers, removing dirt and debris.<br/><br/>\u2022 Compatible with Drills :This brush attachment set is compatible with most drills, making it easy to use and convenient for any DIY project.</p></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S522493e1c57c4e6fb6345e232c66131cR.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S108dbe5ce3224035b732b0b9cc07273bi.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5d7a207b15b45c291e75008f7ecbde64.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S410d76a1e0ab445aa38754c0eb3ea57e7.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S62f0211061f44dcfac7c60f68290f0e0d.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S779eb558f1824a6bb5162b52cb601d12V.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1bcc834cdec8455eaae34c1227b05d29W.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sda0901ab70874ce99e17bd64c9b74fb9c.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfd96b635e88646468650c05f4da3020ei.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb6a919e30e14a72a9a48630fc0d9f9dh.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203500015,
+      "attr_name": "Brand Name",
+      "attr_value": "VIBRATITE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 63,
+      "attr_name": "Material",
+      "attr_value": "Nylon"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 988,
+      "attr_value_id": 23710544761,
+      "attr_name": "Electric",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 353,
+      "attr_name": "Shape",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102762447,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Ai Home Shop Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717907659911071913",
+  "_trace_id_": "2140d36217907659911068652e0dfe"
+ }
+}
