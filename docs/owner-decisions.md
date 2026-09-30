@@ -486,3 +486,15 @@ Send Offers does not work on a multi-option listing; and eBay's documentation do
 single-item listing can become a multi-option one, so the proven route is beach v4's (withdraw
 the old listing, publish the new one straight after), which ends the white listing's test early.
 Found while answering: the count of two-photo listings is 8, not the 7 first told to the owner.
+**2026-09-30: THE FIRST REEL, AND A DUPLICATE POST FOUND (owner "Yes 1, 3", "Replace with the next
+planned photo").** The owner approved the mop holder Reel (`compose_video.py reel mop_grey`, saved
+as `reels/mop_grey_reel.mp4`) and its caption, and chose that it takes the place of the next planned
+photo post: batch post 3 (the knife sharpener, due 2026-09-30 15:00 UTC) is now the Reel, labelled
+with its one test (the first Reel against the week's photo posts, clicks per view). The knife
+sharpener photo does not go out this week. `meta_post.py` now posts Reels to both accounts.
+The owner reported a duplicate: the 15:09 UTC posting run posted post 1 (the remote holder) a
+second time on the Page and on Instagram and saved no record, so post 3 never went out. Its
+checkout most likely held a record from before post 1 was saved (not confirmed: the run's
+transcript is not readable from here). `meta_post.py due` now matches each post against the
+Page's and Instagram's own live posts and never posts a second copy. The owner also said yes to
+moving this session's work to master.

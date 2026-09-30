@@ -23,6 +23,8 @@ EVERY GATE RUNS BEFORE ANY SEND, and a failed gate stops the run with nothing po
   - the kits freeze (charter.frozen on SOCIAL_POST);
   - the caption: no word the product's own record bans, no global ban, no en or em dash, the
     price in the caption equal to the price on file, the eBay link to the product's own item;
+  - not already live: the caption's opening is matched against the Page's and Instagram's own
+    recent posts, so a lost record can never cause a second copy (added 2026-09-30);
   - at least social_post_min_gap_minutes since the last post, at most social_posts_max_per_day
     in one UTC day (both charter limits), and Instagram's own publishing quota read from Meta.
 Posted records go to product data/meta_posted.json and the journal. Commit both to master.
@@ -182,6 +184,21 @@ def call(method, path, **params):
     if r.status_code >= 400 or "error" in body:
         raise RuntimeError(f"Meta {method} {path}: {(body.get('error') or {}).get('message') or r.status_code}")
     return body
+
+
+def _head(text):
+    """A caption's first 60 characters, spaces squeezed: what a live post is matched on."""
+    return " ".join((text or "").split())[:60]
+
+
+def live_heads():
+    """The opening of every recent post actually live on the Page and on Instagram, read from
+    Meta. The posting record alone is not enough: on 2026-09-30 a run posted post 1 a second
+    time and saved no record (its checkout most likely held an old record), so the record
+    said nothing was wrong while two copies were live."""
+    fb = call("GET", f"{PAGE_ID}/posts", fields="message", limit=50).get("data") or []
+    ig = call("GET", f"{IG_ID}/media", fields="caption", limit=50).get("data") or []
+    return {_head(x.get("message")) for x in fb} | {_head(x.get("caption")) for x in ig}
 
 
 def ig_quota():
@@ -348,6 +365,12 @@ def cmd_due(commit):
     done = {h["n"] for h in posted() if h.get("batch") == b.get("id")}
     ready = [x for x in sorted(b["posts"], key=lambda x: x["when"])
              if x["n"] not in done and when(x["when"]) <= now]
+    if ready:
+        live = live_heads()
+        for x in [x for x in ready if _head(x["caption"]) in live]:
+            print(f"ALREADY LIVE on Meta, not posted again: post {x['n']} {x['key']} "
+                  f"(its record is missing from {POSTED.name})")
+        ready = [x for x in ready if _head(x["caption"]) not in live]
     if not ready:
         print("Nothing due.")
         return 0
