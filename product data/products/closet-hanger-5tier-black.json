@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-09-30 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "closet-hanger-5tier-black",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "CLOSET-HANGER-5TIER-BLACK",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "158368615328",
+    "offerId": "287416959011",
     "categoryId": "116743",
     "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
     "quantity": 3,
@@ -36,17 +36,28 @@
       ],
       "Country of Origin": [
         "China"
+      ],
+      "Item Length": [
+        "Does Not Apply"
+      ],
+      "Item Width": [
+        "Does Not Apply"
+      ],
+      "Item Height": [
+        "Does Not Apply"
       ]
     },
     "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
     "gallery": [
       {
         "file": "kit images/closet_hanger_hero.png",
-        "slug": "closet-hanger-hero"
+        "slug": "closet-hanger-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/1tgAAeSw5AlqvPoe/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/closet_hanger_value.png",
-        "slug": "closet-hanger-value"
+        "slug": "closet-hanger-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/sx8AAeSwp0RqvPof/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
