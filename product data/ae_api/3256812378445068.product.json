@@ -1,0 +1,105 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106;200321266:4",
+      "offer_sale_price": "12.67",
+      "sku_id": "12000058744686988",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.64",
+      "offer_bulk_sale_price": "12.67",
+      "sku_available_stock": 9,
+      "id": "200007763:201336106;200321266:4",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Scent Type",
+         "property_value_id": 4,
+         "sku_property_id": 200321266
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S6d3bcfddd7704dc2be96ba060c67deb5g.jpg;https://ae01.alicdn.com/kf/S61fa80b7285f4d37b7335ddb50d8576eL.jpg;https://ae01.alicdn.com/kf/Sfdedd99b18e048039c664ed3550c4a70y.jpg;https://ae01.alicdn.com/kf/S2d11e7846bb8460c81c3c862dc07ff2ab.jpg;https://ae01.alicdn.com/kf/S556f550d07954b618020c93c3b70d3e4i.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "1.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012564759820,
+    "sub_product_id": "{\"US\":3256812378445068}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Fresh scent meets everyday washing with\u00a0 Dish Washing Liquid Detergent right at your sink. A light guava scent adds a pleasant touch to dish time while helping wash away grease from plates, bowls, and cookware you use every day. The liquid builds rich suds that rinse easily, so dishes feel ready for the next meal without extra effort. This refill-size bottle is designed to last through many washes, making it a practical pick for busy kitchens. The easy-pour design helps limit drips when refilling smaller bottles, keeping things neat and simple. With steady performance and a fresh scent that feels inviting,\u00a0 Dish Washing Liquid Detergent fits naturally into your daily routine, so add it to your cart today.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0products provide families with affordable, high-quality grocery and household consumable options. With our wide range of product categories spanning grocery and household consumables, we offer you a variety of products for your family's needs. Our products are conveniently available online and in Walmart stores nationwide, allowing you to stock up and save money at the same time.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" \u00a0 \\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0Dish Washing Liquid Detergent, Guava, 90 fl oz\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Guava-scented dishwashing liquid adds a fresh aroma to everyday dish care\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Formulated to help cut through tough grease on plates, pots, and pans\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Refill-size bottle helps reduce trips to the store and supports frequent use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"90 fl oz bottle offers long-lasting value for busy household kitchens\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Dish Washing Liquid Detergent, Guava, 90 fl oz",
+    "evaluation_count": "0",
+    "sales_count": "10",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 127914008,
+    "product_id": 3256812378445068,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Fresh scent meets everyday washing with&nbsp; Dish Washing Liquid Detergent right at your sink. A light guava scent adds a pleasant touch to dish time while helping wash away grease from plates, bowls, and cookware you use every day. The liquid builds rich suds that rinse easily, so dishes feel ready for the next meal without extra effort. This refill-size bottle is designed to last through many washes, making it a practical pick for busy kitchens. The easy-pour design helps limit drips when refilling smaller bottles, keeping things neat and simple. With steady performance and a fresh scent that feels inviting,&nbsp; Dish Washing Liquid Detergent fits naturally into your daily routine, so add it to your cart today.</p>\n\n<p>&nbsp;products provide families with affordable, high-quality grocery and household consumable options. With our wide range of product categories spanning grocery and household consumables, we offer you a variety of products for your family's needs. Our products are conveniently available online and in Walmart stores nationwide, allowing you to stock up and save money at the same time.</p>\n&nbsp;\n\n<ul>\n\t<li>&nbsp;Dish Washing Liquid Detergent, Guava, 90 fl oz</li>\n\t<li>Guava-scented dishwashing liquid adds a fresh aroma to everyday dish care</li>\n\t<li>Formulated to help cut through tough grease on plates, pots, and pans</li>\n\t<li>Refill-size bottle helps reduce trips to the store and supports frequent use</li>\n\t<li>90 fl oz bottle offers long-lasting value for busy household kitchens</li>\n</ul>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9442295690,
+      "attr_name": "Origin",
+      "attr_value": "US(Origin)"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105327965,
+    "shipping_speed_rating": "3.4",
+    "communication_rating": "3.5",
+    "store_name": "Homotro Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.2"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17907664177817628",
+  "_trace_id_": "2140d36117907664177811096e106c"
+ }
+}
