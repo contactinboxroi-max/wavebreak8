@@ -1,0 +1,136 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#1Pc",
+      "offer_sale_price": "3.92",
+      "sku_id": "12000057735617415",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.84",
+      "offer_bulk_sale_price": "3.92",
+      "sku_available_stock": 83,
+      "id": "14:29#1Pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa958adde38014b15898403585742a2afF.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1Pc",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1875b29e005b417dae57ddf6d42b09eaE.jpg",
+       "ali_member_id": 6004358722,
+       "media_id": 5000496924596,
+       "media_url": "https://video.aliexpress-media.com/play/5000496924596.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbbefb82291f646018c89aefbc30657d9c.jpg;https://ae01.alicdn.com/kf/S6251982e5d28491387b34ae719a350d4r.jpg;https://ae01.alicdn.com/kf/S252a7264b88b4ec28bf6e0c81541ccb2k.jpg;https://ae01.alicdn.com/kf/S22d2c0d2b9eb40988f9079f7f72511aaB.jpg;https://ae01.alicdn.com/kf/S9e8849ce4a5d41e895e00bcf8928bb1fy.jpg;https://ae01.alicdn.com/kf/S50798ef00fbe45ff8c9b2767cd80da80a.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 5,
+    "package_length": 39,
+    "gross_weight": "0.149",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012201544882,
+    "sub_product_id": "{\"US\":3256812015230130}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Stainless Steel + Pvc\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: as Picture\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Package contains:1pc Pants Hanger\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Please note that the photo does not show actual size, please refer to Description for size details.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Please allow differences due to manual measurement, thanks.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Due to the difference between different monitors, the image may not reflect the actual color of the item.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S16c72b099497460a90d0c6052263e941W.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S659ad10c32d64b879f89a4794e87cbaeK.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0188326da5b04dc9916d5aeafadc0a976.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se96bbaf0d4bd44399eeb0fc747db869fL.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa499d953c9414f4c9fc812d2a9c98421e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S315f08f0000d4095a679be3b90706d98H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd3ddbe8249d144c3a4874ee5b9426401q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sccac784434e34f48aad4566d9fd2815fd.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S27257f066c2b4d3f8eea3dfd6f6092e3I.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "7 Layers Stainless Steel Pants Hanger Space Saving Closet Organizer Trousers Rack Non-Slip Wardrobe Storage Clothes Rack",
+    "evaluation_count": "323",
+    "sales_count": "2000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200041144,
+    "product_id": 3256812015230130,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><br></p><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);box-sizing:content-box\" class=\"detailmodule_html\" align=\"start\"><div style=\"box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"color:rgb(225, 60, 57);font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\"><strong>Features:</strong></span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">Space saving design: maximize closet space with a foldable trouser rack, perfect for organizing pants without creases.</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">Dayan\u0131kl\u0131 malzeme: y\u00fcksek kaliteli paslanmaz \u00e7elik ve pvc'den \u00fcretilen bu pantolon ask\u0131s\u0131, uzun \u00f6m\u00fcrl\u00fc kullan\u0131m ve dayan\u0131kl\u0131l\u0131k sa\u011flar.</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">360-degree swivel hook: easily access your wardrobe with a 360-degree swivel hook, providing a clear view of your pants collection.</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">\u00c7ok ama\u00e7l\u0131 depolama: sadece pantolonlar i\u00e7in de\u011fil, bu \u00e7ok y\u00f6nl\u00fc d\u00fczenleyici etekleri, e\u015farplar\u0131 ve kravatlar\u0131 da saklayabilir, dolab\u0131n\u0131z\u0131n i\u015flevselli\u011fini art\u0131r\u0131r.</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">Hafif ve g\u00fc\u00e7l\u00fc: hafif ama g\u00fc\u00e7l\u00fc ask\u0131, a\u011f\u0131r y\u00fckleri deforme olmadan ta\u015f\u0131r ve giysilerinizin \u015feklini korur.</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"color:rgb(225, 60, 57);font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\"><strong>Specifications:</strong></span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">Material: stainless steel + pvc</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">Color: as picture</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"color:rgb(54, 88, 226);font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">Package contains: 1pc pants hanger</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"color:rgb(225, 60, 57);font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\"><strong>Notes:</strong></span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">1. please note that the photo does not show actual size, please refer to the description for size details.</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">2. please allow for differences due to manual measurement, thank you.</span></p><p style=\"line-height:inherit;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"font-size:19px;font-family:\u5fae\u8f6f\u96c5\u9ed1\">3. due to the difference between different monitors, the image may not reflect the actual color of the item.</span></p></div></div><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);box-sizing:content-box\" class=\"detailmodule_image\" align=\"start\"><img style=\"max-width:100%\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S16c72b099497460a90d0c6052263e941W.jpg\" slate-data-type=\"image\"><img style=\"max-width:100%\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S659ad10c32d64b879f89a4794e87cbaeK.jpg\" slate-data-type=\"image\"><img style=\"max-width:100%\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S0188326da5b04dc9916d5aeafadc0a976.jpg\" slate-data-type=\"image\"><img style=\"max-width:100%\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Se96bbaf0d4bd44399eeb0fc747db869fL.jpg\" slate-data-type=\"image\"><img style=\"max-width:100%\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa499d953c9414f4c9fc812d2a9c98421e.jpg\" slate-data-type=\"image\"><img style=\"max-width:100%\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S315f08f0000d4095a679be3b90706d98H.jpg\" slate-data-type=\"image\"><img style=\"max-width:100%\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sd3ddbe8249d144c3a4874ee5b9426401q.jpg\" slate-data-type=\"image\"><img style=\"max-width:100%\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sccac784434e34f48aad4566d9fd2815fd.jpg\" slate-data-type=\"image\"><img style=\"max-width:100%\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S27257f066c2b4d3f8eea3dfd6f6092e3I.jpg\" slate-data-type=\"image\"></div><p><br></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 23399582356,
+      "attr_name": "Finish Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 23399620951,
+      "attr_name": "Function",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105278008,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105274218 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317907681482082961",
+  "_trace_id_": "210152bd17907681482072374e10dc"
+ }
+}

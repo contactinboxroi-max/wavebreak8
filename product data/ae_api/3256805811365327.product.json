@@ -1,0 +1,194 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Green",
+      "offer_sale_price": "7.63",
+      "sku_id": "12000035237157323",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.83",
+      "offer_bulk_sale_price": "7.63",
+      "sku_available_stock": 20,
+      "id": "14:10#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd6f4e7497dd04abc91675dc2c4fd743dF.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Blue",
+      "offer_sale_price": "6.07",
+      "sku_id": "12000035237157322",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.99",
+      "offer_bulk_sale_price": "6.07",
+      "sku_available_stock": 11,
+      "id": "14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S64a3500aa3b5486e99137fbc640ca660B.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Pink",
+      "offer_sale_price": "4.98",
+      "sku_id": "12000035237157321",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.71",
+      "offer_bulk_sale_price": "4.98",
+      "sku_available_stock": 0,
+      "id": "14:29#Pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S0bbba05326cb449db9e3c3af5cf766a3z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5ec8ea26154e4a01b182252d5e0a2b87b.jpg;https://ae01.alicdn.com/kf/S5c0a9958eda04a1a8a3705bfb4848a63J.jpg;https://ae01.alicdn.com/kf/Sd47577959f6f472ca94fdf76fa9813b7H.jpg;https://ae01.alicdn.com/kf/S2c212f40248149a789b0587fdbf90558v.jpg;https://ae01.alicdn.com/kf/Sd321b9aa3e704123a5327687e0b8fe1da.jpg;https://ae01.alicdn.com/kf/Sa5543e08c19c47e893994c5d57f37102n.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 4,
+    "package_length": 48,
+    "gross_weight": "0.179",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005997680079,
+    "sub_product_id": "{\"US\":3256805811365327}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/H3478b23a304844fea0cc9bad9ee17cc2q.jpg\",\"style\":{\"width\":1000,\"height\":50}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Features:\\n   \",\"style\":{\"color\":\"rgb(51, 51, 51)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"100% Brand new and high quality\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Move the wiper from side to side to remove steam from mirror\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Keep mirror steam free as you shave or apply makeup\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Convenient cleaning,can be cleaned by the water\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Specificaion:\\n   \",\"style\":{\"color\":\"rgb(51, 51, 51)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: PP\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Green, Pink, Blue\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: Brush head 20cm, Rod length 50-80cm(Adjustable)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n    Package Included:\\n   \",\"style\":{\"color\":\"rgb(51, 51, 51)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Window Cleaner Brush\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/H06b878ffa32e4a36989c1ed1ad6f8e49b.jpg\",\"style\":{\"width\":1000,\"height\":50}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5ec8ea26154e4a01b182252d5e0a2b87b.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd47577959f6f472ca94fdf76fa9813b7H.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5c0a9958eda04a1a8a3705bfb4848a63J.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S631263e5adc346518bb17dc33d92b266V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf5b18796e9444c95ab1148ccd7210c2ds.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7f37e198490c4b0cb2b232af84d29f66V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3e1532f151f44b3881f333dcc7b4fd88r.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8634a5aa1bd64aabbee9c7b7f19c7b3ce.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf28db63c3e5942d5afdc5da29b3ac7e5z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2c212f40248149a789b0587fdbf90558v.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6374224034c34a6290c73709b4febd45g.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd321b9aa3e704123a5327687e0b8fe1da.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S62cbc170e0334f88940711e33a311c69D.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa9ae5eca30854172a7e39c2508bff4c7f.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa5543e08c19c47e893994c5d57f37102n.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1f032f47bd7a4db2b7f65bab98c88136g.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S204f3c7dcfbc478f982de50630815accf.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S32e9c9ebbae34e8794eec40bbafc550ck.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/Hae9a3f421c844a5ab32d4ec694c38716f.jpg\",\"style\":{\"width\":1000,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"Do dropshipping ?\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yes,we do.If you have any question please contact us. \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Production Material Safety?\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"All products are 100% brand new, workable and checked carefully before sending out. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"When is the parcel sent?\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"We will send out order within 5 workdays. The delivery time will vary according to different countries and will be affected by weather, public holidays and so on. If order doesn't received in declare time, please contact us. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"How about refund?\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Full refund if the item does not match the description or defective.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If there are any other problems , Click on Help\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"https://helppage.aliexpress.com/buyercenter/index.htm#centerhttps://helppage.aliexpress.com/buyercenter/index.htm#center\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "2 In 1 Car Windshield Wiper Foam Washer Brush Mop Window Glass Scraper Cleaner Household Cleaning Squeegee Sponge Telescopic Rod",
+    "evaluation_count": "37",
+    "sales_count": "91",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000271,
+    "product_id": 3256805811365327,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><p><kse:widget data-widget-type=\"customText\" id=\"25157828\" type=\"custom\"></kse:widget><span><br/></span></p><p><img src=\"http://ae01.alicdn.com/kf/H3478b23a304844fea0cc9bad9ee17cc2q.jpg\" slate-data-type=\"image\"/></p><div><br/></div><div style=\"font-family:Arial, Verdana, sans-serif;font-size:12px;white-space:normal;color:rgb(51, 51, 51)\"><span style=\"font-size:small;font-family:arial, helvetica, sans-serif\"><strong><span style=\"color:rgb(0, 0, 0)\">Features:</span></strong></span></div><ul style=\"font-family:Arial, Verdana, sans-serif;font-size:12px;white-space:normal;color:rgb(51, 51, 51)\"><li><p><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\">100% Brand new and high quality</span></p></li><li><p><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\">Move the wiper from side to side to remove steam from mirror</span></p></li><li><p><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\">Keep mirror steam free as you shave or apply makeup</span></p></li><li><p><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\">Convenient cleaning,can be cleaned by the water</span></p></li></ul><div style=\"font-family:Arial, Verdana, sans-serif;font-size:12px;white-space:normal;color:rgb(51, 51, 51)\"><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\"><br/></span></div><div style=\"font-family:Arial, Verdana, sans-serif;font-size:12px;white-space:normal;color:rgb(51, 51, 51)\"><span style=\"font-size:small;font-family:arial, helvetica, sans-serif\"><strong><span style=\"color:rgb(0, 0, 0)\">Specificaion:</span></strong></span></div><ul style=\"font-family:Arial, Verdana, sans-serif;font-size:12px;white-space:normal;color:rgb(51, 51, 51)\"><li><p><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\">Material: PP</span></p></li><li><p><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\">Color: Green, Pink, Blue</span></p></li><li><p><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\">Size: Brush head 20cm, Rod length 50-80cm(Adjustable)</span></p></li></ul><div style=\"font-family:Arial, Verdana, sans-serif;font-size:12px;white-space:normal;color:rgb(51, 51, 51)\"><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\"><br/></span></div><div style=\"font-family:Arial, Verdana, sans-serif;font-size:12px;white-space:normal;color:rgb(51, 51, 51)\"><span style=\"font-size:small;font-family:arial, helvetica, sans-serif\"><strong><span style=\"color:rgb(0, 0, 0)\">Package Included:</span></strong></span></div><ul style=\"font-family:Arial, Verdana, sans-serif;font-size:12px;white-space:normal;color:rgb(51, 51, 51)\"><li><p><span style=\"color:rgb(0, 0, 0);font-size:small;font-family:arial, helvetica, sans-serif\">1 x Window Cleaner Brush</span></p></li></ul><div><br/></div><p><img src=\"http://ae01.alicdn.com/kf/H06b878ffa32e4a36989c1ed1ad6f8e49b.jpg\" slate-data-type=\"image\"/></p><div><br/></div><p><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S5ec8ea26154e4a01b182252d5e0a2b87b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd47577959f6f472ca94fdf76fa9813b7H.jpg\" slate-data-type=\"image\"/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S5c0a9958eda04a1a8a3705bfb4848a63J.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S631263e5adc346518bb17dc33d92b266V.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/Sf5b18796e9444c95ab1148ccd7210c2ds.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S7f37e198490c4b0cb2b232af84d29f66V.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S3e1532f151f44b3881f333dcc7b4fd88r.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S8634a5aa1bd64aabbee9c7b7f19c7b3ce.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/Sf28db63c3e5942d5afdc5da29b3ac7e5z.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S2c212f40248149a789b0587fdbf90558v.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S6374224034c34a6290c73709b4febd45g.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/Sd321b9aa3e704123a5327687e0b8fe1da.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S62cbc170e0334f88940711e33a311c69D.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/Sa9ae5eca30854172a7e39c2508bff4c7f.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/Sa5543e08c19c47e893994c5d57f37102n.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S1f032f47bd7a4db2b7f65bab98c88136g.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S204f3c7dcfbc478f982de50630815accf.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae01.alicdn.com/kf/S32e9c9ebbae34e8794eec40bbafc550ck.jpg\" slate-data-type=\"image\"/><br/></p><p><br/></p><p><img src=\"http://ae01.alicdn.com/kf/Hae9a3f421c844a5ab32d4ec694c38716f.jpg\" slate-data-type=\"image\"/></p><p><span style=\"font-size:16px\"><strong><span style=\"font-family:Arial\">Do dropshipping ?</span></strong></span></p><ul><li><p style=\"text-align:left\" align=\"left\"><span style=\"font-size:16px;font-family:Arial\">Yes,we do.If you have any question please contact us. </span></p></li></ul><p style=\"text-align:left\" align=\"left\"><strong><span style=\"font-size:16px;font-family:Arial\">Production Material Safety?</span></strong></p><ul><li><p><span style=\"font-size:16px;font-family:Arial\">All products are 100% brand new, workable and checked carefully before sending out. </span></p></li></ul><p><strong><span style=\"font-size:16px;font-family:Arial\">When is the parcel sent?</span></strong></p><ul><li><p><span style=\"font-size:16px;font-family:Arial\">We will send out order within 5 workdays. The delivery time will vary according to different countries and will be affected by weather, public holidays and so on. If order doesn&#x27;t received in declare time, please contact us. </span></p></li></ul><p><strong><span style=\"font-size:16px;font-family:Arial\">How about refund?</span></strong></p><ul><li><p><span style=\"font-size:16px;font-family:Arial\">Full refund if the item does not match the description or defective.</span></p></li></ul><p><span style=\"font-size:16px\"><strong><span style=\"font-family:Arial\">If there are any other problems , Click on Help</span></strong></span></p><ul><li><p><a href=\"https://helppage.aliexpress.com/buyercenter/index.htm#centerhttps:/helppage.aliexpress.com/buyercenter/index.htm#center\" target=\"_self\" class=\"\"><span style=\"font-size:16px\"><span style=\"color:rgb(0, 0, 255);font-family:Arial\">https://helppage.aliexpress.com/buyercenter/index.htm#centerhttps://helppage.aliexpress.com/buyercenter/index.htm#center</span></span></a></p></li></ul><p><br/></p><p style=\"line-height:1.75em\"><br/></p></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000661,
+      "attr_name": "Item Type",
+      "attr_value": "Sponges, Cloths & Brushes"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "Hand washing Household Cleaning"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "SKU",
+      "attr_value": "24116"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "A3",
+      "attr_value": "Auto care cartronics interior automobile universal free shipping"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "A2",
+      "attr_value": "car windscreen door window ceilling wash gun"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "A1",
+      "attr_value": "For Caravan Camper RV Van Trailer Truck Off Road 4x4 Automotive"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102725230,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "LEEPEE AUTOS Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117907681419108188",
+  "_trace_id_": "214114e317907681419097138e0ebc"
+ }
+}

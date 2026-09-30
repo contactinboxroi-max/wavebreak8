@@ -1,0 +1,208 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:200004185#90cm X 60cm;14:202010806#A",
+      "offer_sale_price": "4.02",
+      "sku_id": "12000034765918732",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.02",
+      "offer_bulk_sale_price": "4.02",
+      "sku_available_stock": 8648,
+      "id": "5:200004185#90cm X 60cm;14:202010806#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb6cf9801f63248049f0d08b27885a304l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "90cm X 60cm",
+         "property_value_id": 200004185,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004185#90cm X 60cm;14:200006151#B",
+      "offer_sale_price": "4.01",
+      "sku_id": "12000034765918730",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.01",
+      "offer_bulk_sale_price": "4.01",
+      "sku_available_stock": 22,
+      "id": "5:200004185#90cm X 60cm;14:200006151#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S04397414f6664979968be29ecfa4fc5dl.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "90cm X 60cm",
+         "property_value_id": 200004185,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004185#90cm X 60cm;14:200006152#C",
+      "offer_sale_price": "3.56",
+      "sku_id": "12000034765918731",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.56",
+      "offer_bulk_sale_price": "3.56",
+      "sku_available_stock": 8241,
+      "id": "5:200004185#90cm X 60cm;14:200006152#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S90f2c134fd6e4b96bdddf3fdf07a71a4x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "90cm X 60cm",
+         "property_value_id": 200004185,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sb83cb5c71bcd42a8b74ca8a4ac053545B.jpg;https://ae01.alicdn.com/kf/Scbf08b6bb9a04495842b8b96b874bb91A.jpg;https://ae01.alicdn.com/kf/S8d10d9e1d7514fb3b1c39f5a25eb43979.jpg;https://ae01.alicdn.com/kf/S459e77c3bd1f4cbca94c0f048a7d9821j.jpg;https://ae01.alicdn.com/kf/S0d0192578c934f22af4698c8c881c7ceF.jpg;https://ae01.alicdn.com/kf/Scd2cb73430db402e84758100e1f120c8w.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "0.080",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005899334277,
+    "sub_product_id": "{\"US\":3256805713019525}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Large Size Laundry Mesh Bag Solid Color Drawstring Laundry Bag Anti-snagging Anti-deformation Mesh Clothes Washing Bag 60x90cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4eb29b548b2a425aa58f946ef46e7c16X.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Please kindly allow 2-3% difference according to manual measurement. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Please note that slight color difference should be acceptable due to the light and screen. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S78b90d00708c4934b7802af0159fa8589.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Polyester\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 60*90cm/23.62*35.43 inches\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Style: Black refined mesh,black coarse mesh,white coarse mesh\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Elasticity: Standard \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Contents:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Large size solid color drawstring laundry bag\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Promise:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If the product has any quality problems,please feel free to contact us,we will help you solve the problem as quickly as possible.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S89e1643a63c0421fbbd0772e5b9e10dci.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scbf08b6bb9a04495842b8b96b874bb91A.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8d10d9e1d7514fb3b1c39f5a25eb43979.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb11cb647ba1f499ea55521e0be3f2546i.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scad98737669949b88670b720283c366bS.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S55f0bcb517db4fc1bcafa1c12257a581J.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S61701feb007f4e9cbd7d4b63aee1684fO.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0d0192578c934f22af4698c8c881c7ceF.jpg\",\"style\":{}}}]}",
+    "subject": "Large Size Laundry Mesh Bag Solid Color Drawstring Laundry Bag Anti-snagging Anti-deformation Mesh Clothes Washing Bag 60x90cm",
+    "evaluation_count": "211",
+    "sales_count": "900+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200379147,
+    "product_id": 3256805713019525,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><strong><span style=\"font-size:22px\">Large Size Laundry Mesh Bag Solid Color Drawstring Laundry Bag Anti-snagging Anti-deformation Mesh Clothes Washing Bag 60x90cm</span></strong><br/><br/><br/><img src=\"https://ae01.alicdn.com/kf/S4eb29b548b2a425aa58f946ef46e7c16X.jpg\" slate-data-type=\"image\"/><br/><span style=\"font-size:18px\">1. Please kindly allow 2-3% difference according to manual measurement. </span><br/><span style=\"font-size:18px\">2. Please note that slight color difference should be acceptable due to the light and screen. </span><br/><br/><img src=\"https://ae01.alicdn.com/kf/S78b90d00708c4934b7802af0159fa8589.jpg\" slate-data-type=\"image\"/><br/><span style=\"font-size:18px\">Material: Polyester</span><br/><span style=\"font-size:18px\">Size: 60*90cm/23.62*35.43 inches</span><br/><span style=\"font-size:18px\">Style: Black refined mesh,black coarse mesh,white coarse mesh</span><br/><span style=\"font-size:18px\">Elasticity: Standard </span><br/><br/><span style=\"font-size:18px\">Package Contents:</span><br/><span style=\"font-size:18px\">1 x Large size solid color drawstring laundry bag</span><br/><br/><span style=\"font-size:18px\">Promise:</span></div><p><span style=\"font-size:18px\">If the product has any quality problems,please feel free to contact us,we will help you solve the problem as quickly as possible.</span><br/><img src=\"https://ae01.alicdn.com/kf/S89e1643a63c0421fbbd0772e5b9e10dci.jpg\" slate-data-type=\"image\"/></p><p><img title=\"https://ae01.alicdn.com/kf/S49fcfbe3f95943118fd58baa000098b7y.jpg?width=1600&amp;height=1600&amp;hash=3200\" src=\"https://ae01.alicdn.com/kf/Scbf08b6bb9a04495842b8b96b874bb91A.jpg\" slate-data-type=\"image\"/></p><p><img title=\"https://ae01.alicdn.com/kf/Sc039ac38deb24db18774f59a0147f288W.jpg?width=1600&amp;height=1600&amp;hash=3200\" src=\"https://ae01.alicdn.com/kf/S8d10d9e1d7514fb3b1c39f5a25eb43979.jpg\" slate-data-type=\"image\"/></p><p><img title=\"https://ae01.alicdn.com/kf/S63a9d2409d494f8fb2445f976f4eca90Q.jpg?width=1600&amp;height=1600&amp;hash=3200\" src=\"https://ae01.alicdn.com/kf/Sb11cb647ba1f499ea55521e0be3f2546i.jpg\" slate-data-type=\"image\"/></p><p><img title=\"https://ae01.alicdn.com/kf/S1e3fa66a790841259487723987ba9d271.jpg?width=1600&amp;height=1600&amp;hash=3200\" src=\"https://ae01.alicdn.com/kf/Scad98737669949b88670b720283c366bS.jpg\" slate-data-type=\"image\"/></p><p><img title=\"https://ae01.alicdn.com/kf/S9e68d6bc358e48b8a03c5fb02ef4db32S.jpg?width=1600&amp;height=1600&amp;hash=3200\" src=\"https://ae01.alicdn.com/kf/S55f0bcb517db4fc1bcafa1c12257a581J.jpg\" slate-data-type=\"image\"/></p><p><img title=\"https://ae01.alicdn.com/kf/S5ab49da2193745f7aad4dce31da76addl.jpg?width=1600&amp;height=1600&amp;hash=3200\" src=\"https://ae01.alicdn.com/kf/S61701feb007f4e9cbd7d4b63aee1684fO.jpg\" slate-data-type=\"image\"/><span style=\"font-size:18px\"><br/></span><img src=\"https://ae01.alicdn.com/kf/S0d0192578c934f22af4698c8c881c7ceF.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 18832206007,
+      "attr_name": "Brand Name",
+      "attr_value": "jjuanzoe"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 360758,
+      "attr_name": "Material",
+      "attr_value": "Oxford"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102114484,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Wow Jjuanzoe Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217907681462146558",
+  "_trace_id_": "2140d36217907681462142857e0ddd"
+ }
+}
