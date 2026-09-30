@@ -437,3 +437,9 @@ proposed after the first 28 days of listings); a new `AMAZON` dial at **ask** (e
 listing, price, copy or buyer reply needs one yes; on the Individual plan Claude prepares it and
 the owner enters it); the $1.00 floor now says it holds on Amazon with Amazon's fees in place of
 eBay's; and `AMAZON` added to the kits freeze, so no kit is listed on Amazon before 2026-11-15.
+**2026-09-30, later: PAYONEER APPROVED.** The owner's Payoneer USD receiving account was approved
+the same day and the owner found its details (bank, ACH routing number, account number,
+beneficiary in the owner's own name) for Amazon's deposit step: bank location United States,
+account holder exactly as Payoneer shows it. None of those numbers were shared in chat. Next, as
+before: finish Amazon's identity check (possibly a video call), then move 2-step codes to the
+owner's authenticator app; the `amazon-account-live` check-in stays due 2026-10-06.
