@@ -62,7 +62,10 @@ Other tools still read `listings.json` and `fulfillment.json`, and some write th
 2. Then generate listings.json and fulfillment.json from the records, so they stop being hand-kept.
 3. Then the owner can set budgets instead of approving tasks one by one.
 
-Single-SKU listings only. The 4 multi-variation listings (pro-dive, kids, family, beach) refuse
-to import until that shape is added, and most kits' builders were deleted on 2026-09-29, so each
+Colour options (owner, 2026-09-30): a record with `variants` is ONE listing with an option per
+colour, and `build` and `check` handle it as an inventory item group. Each option carries its own
+sku, quantity, price, costBeforeTax, parts and photos; `products.py` `group_shape` says the shape.
+First one: `mop-holder-6-colors.json`. Import is still single-SKU only: the 4 older multi-variation
+listings (pro-dive, kids, family, beach) refuse to import until that shape is added, and most kits' builders were deleted on 2026-09-29, so each
 kit needs its file written by hand from its live listing. One builder stamped before 2026-09-28
 never published: `kiddush_cup_apply.py` (planned). If it goes ahead, write its product file first.

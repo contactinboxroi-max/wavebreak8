@@ -29,7 +29,9 @@ after publish.
 A LIVE product is never rebuilt: --stage and --commit refuse it, because a PUT to a published
 offer revises the live listing at once. A change to a live listing is a fix with its own card.
 
-Single-SKU only. A multi-variation listing refuses to import.
+A record with `variants` is ONE listing with an option per colour (owner 2026-09-30, the mop
+holder pilot): build and check handle it as an inventory item group (see group_shape). Import
+is single-SKU only: a live multi-variation listing still refuses to import.
 """
 import argparse
 import datetime as dt
@@ -110,8 +112,50 @@ def unfilled(x, path=""):
     return [path] if isinstance(x, str) and PLACEHOLDER in x else []
 
 
+def options(r):
+    """The colour options of a group record, else []. See group_shape for the record's shape."""
+    return (r.get("variants") or {}).get("options") or []
+
+
+def as_single(r, x):
+    """Option x of a group record seen as a single-item record, so every single-item check and
+    body builder applies to it unchanged."""
+    s = json.loads(json.dumps({k: v for k, v in r.items() if k != "variants"}))
+    s["ebay"].update(sku=x["sku"], offerId=x.get("offerId", ""), quantity=x["quantity"])
+    s["money"].update(price=x["price"], costBeforeTax=x["costBeforeTax"])
+    s["listing"]["aspects"] = {**r["listing"]["aspects"], r["variants"]["aspect"]: [x["value"]]}
+    s["listing"]["gallery"] = (x.get("gallery") or []) + r["listing"]["gallery"]
+    s["parts"] = x["parts"]
+    return s
+
+
+def group_shape(r):
+    """A group record (owner 2026-09-30, the colour-option pilot): ONE listing, one option per
+    colour. `variants` = {groupKey, aspect ("Color"), options: [{value, sku, offerId, quantity,
+    price, costBeforeTax, parts, gallery}]}. An option's gallery is its own colour's photos,
+    shown first when a buyer picks it; listing.gallery is shared by every option."""
+    v, o, out = r["variants"], options(r), []
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", str(v.get("groupKey") or "")):
+        out.append("variants.groupKey must be letters, digits, - and _ only")
+    if not v.get("aspect"):
+        out.append('variants.aspect names what varies, like "Color"')
+    elif v["aspect"] in r["listing"]["aspects"]:
+        out.append(f"listing.aspects must not carry {v['aspect']}: each option carries its own")
+    if len(o) < 2:
+        out.append("variants.options needs at least 2 options; one option is a single listing")
+    if len({x.get("sku") for x in o}) != len(o) or len({x.get("value") for x in o}) != len(o):
+        out.append("every option needs its own sku and its own value")
+    if len({x.get("price") for x in o}) > 1:
+        out.append("every option has the same price for now: one NEW_LISTING card holds one price")
+    for x in o:
+        out += [f"option {x.get('value')}: {p}" for p in shape(as_single(r, x))]
+    return out
+
+
 def shape(r):
     """[problems] with the kinds of value the build does arithmetic on or sends to eBay."""
+    if options(r):
+        return group_shape(r)
     e, m, out = r["ebay"], r["money"], []
     try:
         if float(m["price"]) <= 0 or not isinstance(m["price"], str):
@@ -185,8 +229,35 @@ def offer(r):
                 "returnPolicyId": L.cfg("EBAY_RETURN_POLICY_ID", required=True)}}
 
 
+def group_body(r, urls):
+    """The inventory item GROUP: shared copy, shared photos, and which aspect the options vary
+    by. aspectsImageVariesBy makes a buyer's colour pick show that colour's own photos."""
+    v = r["variants"]
+    return {"title": r["listing"]["title"], "description": r["listing"]["descriptionHtml"],
+            "aspects": r["listing"]["aspects"], "imageUrls": urls,
+            "variantSKUs": [x["sku"] for x in v["options"]],
+            "variesBy": {"aspectsImageVariesBy": [v["aspect"]],
+                         "specifications": [{"name": v["aspect"],
+                                             "values": [x["value"] for x in v["options"]]}]}}
+
+
 def registry_entries(r, today):
     """The listings.json listing and fulfillment.json block this record stands for."""
+    if options(r):
+        v = r["variants"]
+        each = [(x, registry_entries(as_single(r, x), today)) for x in v["options"]]
+        note = (f"LIVE {today} (offers " + ", ".join(f"{x['value']} {x.get('offerId')}" for x, _ in each)
+                + f"). One listing, an option per {v['aspect'].lower()}. Built by products.py from "
+                  f"product data/products/{r['key']}.json, which holds the copy, the honesty bans "
+                  f"and the evidence ({r['evidence'].get('summary', '')}).")
+        lst = {"key": r["key"], "itemId": r["ebay"]["itemId"], "title": r["listing"]["title"],
+               "groupKey": v["groupKey"], "promotedPct": r["money"]["promotedPct"], "_note": note,
+               "tiers": [dict(s[0]["tiers"][0], tier=x["value"]) for x, s in each]}
+        ful = {"itemId": r["ebay"]["itemId"], "title": r["listing"]["title"], "groupKey": v["groupKey"],
+               "_note": note,
+               "tiers": [dict(s[1]["tiers"][0], tier=f"{x['value']}, ${x['price']}, SKU {x['sku']} "
+                                                     f"(offer {x.get('offerId')})") for x, s in each]}
+        return lst, ful
     e, m = r["ebay"], r["money"]
     note = (f"LIVE {today} (offer {e['offerId']}). Built by products.py from "
             f"product data/products/{r['key']}.json, which holds the copy, the honesty bans "
@@ -360,6 +431,8 @@ def do_check(key):
         for d in probs:
             print(f"  {d}")
         return 10 if left or probs else 0
+    if options(r):
+        return do_check_group(key, r)
     today = dt.date.today()
     diffs = [f"COPY GUARD: {g}" for g in guard(r)] + shape(r)
     want_l, want_f = registry_entries(r, today)
@@ -417,6 +490,75 @@ def do_check(key):
     return 10 if diffs else 0
 
 
+def do_check_group(key, r):
+    """do_check for a live group record: the registry tier by tier, then the live group, and
+    each option's item and offer. Writes nothing."""
+    import list as L
+    import shipping_policy_apply as SP
+    v, o = r["variants"], options(r)
+    diffs = [f"COPY GUARD: {g}" for g in guard(r)] + shape(r)
+    want_l, want_f = registry_entries(r, dt.date.today())
+    have_l = next((x for x in load(LISTINGS)["listings"] if x["key"] == key), None)
+    have_f = next((x for x in load(FULFILLMENT)["products"]
+                   if str(x["itemId"]) == str(r["ebay"]["itemId"])), None)
+
+    def cmp(where, a, b, fields):
+        for f in fields:
+            if a.get(f) != b.get(f):
+                diffs.append(f"{where} {f}: record {a.get(f)!r} vs {b.get(f)!r}")
+    if have_l is None:
+        diffs.append("listings.json has no entry for this key")
+    else:
+        cmp("listings.json", want_l, have_l, ("itemId", "title", "promotedPct", "groupKey"))
+        if len(have_l["tiers"]) != len(o):
+            diffs.append(f"listings.json: record has {len(o)} option(s), registry {len(have_l['tiers'])} tier(s)")
+        for w, h in zip(want_l["tiers"], have_l["tiers"]):
+            cmp(f"listings.json tier {w['tier']}", w, h, ("price", "costBeforeTax", "skus", "offers"))
+    if have_f is None:
+        diffs.append("fulfillment.json has no entry for this itemId")
+    else:
+        if len(have_f["tiers"]) != len(o):
+            diffs.append(f"fulfillment.json: record has {len(o)} option(s), registry {len(have_f['tiers'])} tier(s)")
+        for wt, ht in zip(want_f["tiers"], have_f["tiers"]):
+            for w, h in zip(wt["components"], ht["components"]):
+                cmp(f"fulfillment.json {wt['sku']} part", w, h, ("supplierUrl", "variantPick", "cost"))
+
+    token = L.mint_access_token()
+    ok, grp = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{v['groupKey']}", token)
+    if not ok:
+        print("CHECK COULD NOT READ the live group: not a pass.")
+        return 1
+    want_g = group_body(r, [g["url"] for g in r["listing"]["gallery"]])
+    for f in ("title", "imageUrls", "aspects"):
+        if grp.get(f) != want_g[f]:
+            diffs.append(f"LIVE group {f}: differs")
+    if sorted(grp.get("variantSKUs") or []) != sorted(want_g["variantSKUs"]):
+        diffs.append(f"LIVE group variantSKUs: record {want_g['variantSKUs']} vs live {grp.get('variantSKUs')}")
+    for x in o:
+        s = as_single(r, x)
+        ok_i, item = L.api("GET", f"/sell/inventory/v1/inventory_item/{x['sku']}", token)
+        ok_o, off = L.api("GET", f"/sell/inventory/v1/offer/{x['offerId']}", token)
+        if not (ok_i and ok_o):
+            print(f"CHECK COULD NOT READ option {x['value']}'s item or offer: not a pass.")
+            return 1
+        p, want_i, want_o = item.get("product") or {}, inventory_item(s, [g["url"] for g in s["listing"]["gallery"]]), offer(s)
+        for f, val in want_i["product"].items():
+            if p.get(f) != val:
+                diffs.append(f"LIVE {x['value']} item {f}: differs")
+        for f in ("categoryId", "listingDescription", "pricingSummary", "availableQuantity"):
+            if off.get(f) != want_o[f]:
+                diffs.append(f"LIVE {x['value']} offer {f}: record {str(want_o[f])[:60]!r} vs live {str(off.get(f))[:60]!r}")
+    shown = SP.check_shown(r["ebay"]["itemId"], r["ebay"]["supplierMaxDays"])
+    if shown is False:
+        diffs.append("LIVE delivery promise is sooner than the supplier's own maximum")
+    elif shown is None:
+        diffs.append("LIVE delivery promise could not be read: not a pass")
+    print(f"CHECK {key}: group of {len(o)} option(s) compared (registry and live eBay), {len(diffs)} difference(s)")
+    for d in diffs:
+        print(f"  {d}")
+    return 10 if diffs else 0
+
+
 def do_check_all():
     """check every record. 1 if any could not be read (never "fine"), else 10 if any differ."""
     codes = []
@@ -429,6 +571,154 @@ def do_check_all():
 
 # ------------------------------------------------------------------ build
 
+def put_item(L, token, r):
+    """PUT the record's inventory item, or skip it when eBay already holds exactly that."""
+    e = r["ebay"]
+    want = inventory_item(r, [g["url"] for g in r["listing"]["gallery"]])
+    ok, cur = L.api("GET", f"/sell/inventory/v1/inventory_item/{e['sku']}", token)
+    qty = lambda it: ((it.get("availability") or {}).get("shipToLocationAvailability") or {}).get("quantity")
+    if ok and cur.get("condition") == "NEW" and qty(cur) == e["quantity"] and \
+            all((cur.get("product") or {}).get(k) == v for k, v in want["product"].items()):
+        print(f"ITEM   {e['sku']} already matches, PUT skipped")
+        return
+    ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item/{e['sku']}", token, want)
+    if not ok:
+        sys.exit("Stopped: inventory item PUT failed.")
+
+
+def put_offer(L, token, r):
+    """Create or update the record's offer (skipping a no-op PUT); returns its offerId."""
+    sku = r["ebay"]["sku"]
+    ok, found = L.api("GET", f"/sell/inventory/v1/offer?sku={sku}", token)
+    oid = next((o.get("offerId") for o in (found.get("offers") or []) if o.get("sku") == sku), None) if ok else None
+    want = offer(r)
+    if oid:
+        ok, cur = L.api("GET", f"/sell/inventory/v1/offer/{oid}", token)
+        drift = {k: v for k, v in want.items() if k != "listingPolicies" and cur.get(k) != v} if ok else {"_": 1}
+        if ok and not drift:
+            print(f"OFFER  {oid} already matches, PUT skipped")
+        else:
+            ok, _ = L.api("PUT", f"/sell/inventory/v1/offer/{oid}", token, want)
+    else:
+        ok, resp = L.api("POST", "/sell/inventory/v1/offer", token, want)
+        oid = resp.get("offerId") if ok else None
+    if not ok or not oid:
+        sys.exit("Stopped: offer create/update failed. Re-GET the offer: a 4xx PUT can still write.")
+    return oid
+
+
+def do_build_group(key, r, stage, commit, reupload):
+    """do_build for a group record: the same checks, then each option's item and offer, the
+    group, and ONE publish for the whole group (beach_dry_kit_v4_apply.py's proven order)."""
+    import charter
+    import list as L
+    e, m, v = r["ebay"], r["money"], r["variants"]
+    o = v["options"]
+    if r["status"] == "live" and (stage or commit):
+        sys.exit("Stopped: this product is live. A --stage or --commit would PUT to its published "
+                 "offers, which revises the live listing at once. A change to a live listing is a "
+                 "fix, shown to the owner with its own card, not a rebuild.")
+    galleries = r["listing"]["gallery"] + [g for x in o for g in x.get("gallery") or []]
+    if r["status"] != "live":
+        ls = load(LISTINGS)["listings"]
+        if any(x["key"] == key for x in ls):
+            sys.exit(f"Stopped: {key} is already in listings.json but its record says "
+                     f"{r['status']}: python products.py import {key}")
+        for x in o:
+            owner = next((y["key"] for y in ls for t in y["tiers"] if x["sku"] in t["skus"]), None)
+            if owner:
+                sys.exit(f"Stopped: SKU {x['sku']} belongs to {owner}; a PUT would rewrite that listing.")
+        for g in galleries:
+            if not g.get("url") and not (g.get("file") and (HERE / g["file"]).exists()):
+                sys.exit(f"Missing {g.get('file')}. Compose the gallery first.")
+    mode = "COMMIT (publish LIVE)" if commit else ("STAGE (draft)" if stage else "DRY-RUN")
+    print(f"ENV    {L.env_name()}  mode={mode}  record product data/products/{key}.json")
+    print(f"GROUP  {v['groupKey']}   CAT {e['categoryId']}   varies by {v['aspect']}")
+    print(f"TITLE  ({len(r['listing']['title'])}) {r['listing']['title']}")
+    for x in o:
+        price, cost = float(x["price"]), x["costBeforeTax"]
+        worst = charter.new_product_net(price, cost, m["promotedPct"])
+        best = charter.new_product_net(price, cost, m["promotedPct"], tax=0)
+        print(f"OPTION {x['value']:<8} SKU {x['sku']}  qty {x['quantity']}  ${x['price']}  cost ${cost} "
+              f"(landed ${landed(cost)})  net ${worst:.2f} ({worst / price * 100:.1f}%) to ${best:.2f}  "
+              f"photos {len(x.get('gallery') or [])} own + {len(r['listing']['gallery'])} shared")
+    print(f"GUARD  {len(r['honesty']['banned'])} banned, {len(r['honesty']['required'])} required: clean")
+    if not (stage or commit):
+        print("\nDRY-RUN. Nothing sent." + ("" if r["status"] == "live" else
+              " --stage makes drafts; --commit needs an approved card."))
+        return 0
+
+    card = None
+    if commit:
+        import tickets
+        # One card, one price; its cost is the costliest option's, so the floor is checked at
+        # the worst case.
+        try:
+            card = tickets.check("NEW_LISTING", key, price=o[0]["price"],
+                                 cost=max(x["costBeforeTax"] for x in o), ad=m["promotedPct"],
+                                 title=r["listing"]["title"])
+        except tickets.TicketError as ex:
+            sys.exit(f"Stopped before any write: {ex}")
+        print(f"TICKET card {card['id']}, approved {card['approved']} ({card.get('quote')!r})")
+        r["evidence"]["card"] = card["id"]
+
+    from pro_complete_images_apply import upload_local
+    import shipping_policy_apply as SP
+    token = L.mint_access_token()
+    for g in galleries:
+        if (reupload and g.get("file")) or not g.get("url"):
+            g["url"] = upload_local(HERE / g["file"], g["slug"], token)
+    save(DIR / f"{key}.json", r)
+    for x in o:
+        s = as_single(r, x)
+        put_item(L, token, s)
+        x["offerId"] = put_offer(L, token, s)
+        save(DIR / f"{key}.json", r)
+    shared = [g["url"] for g in r["listing"]["gallery"]]
+    ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item_group/{v['groupKey']}", token,
+                  group_body(r, shared))
+    if not ok:
+        sys.exit("Stopped: group PUT failed. The items and offers are written, nothing is live.")
+    ok, grp = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{v['groupKey']}", token)
+    if not ok or sorted(grp.get("variantSKUs") or []) != sorted(x["sku"] for x in o) or \
+            grp.get("imageUrls") != shared:
+        sys.exit("Stopped: the stored group does not match what was built.")
+    print(f"VERIFY group {v['groupKey']}: {len(o)} options, {len(shared)} shared photos, offers "
+          + ", ".join(f"{x['value']} {x['offerId']}" for x in o))
+    if not commit:
+        print("STAGED as drafts. Nothing is live.")
+        return 0
+
+    ok, pub = L.api("POST", "/sell/inventory/v1/offer/publish_by_inventory_item_group", token,
+                    {"inventoryItemGroupKey": v["groupKey"], "marketplaceId": "EBAY_US"})
+    item_id = pub.get("listingId") if ok else None
+    if not item_id:
+        sys.exit("Stopped: publish refused, the offers are still UNPUBLISHED. A 25002 naming a "
+                 "missing item specific is normal: add it to the record's aspects and re-run.")
+    import tickets
+    tickets.redeem(card["id"])
+    e["itemId"], r["status"] = str(item_id), "live"
+    save(DIR / f"{key}.json", r)
+    lst_entry, ful_entry = registry_entries(r, dt.date.today())
+    ls, fs = load(LISTINGS), load(FULFILLMENT)
+    ls["listings"].append(lst_entry)
+    fs["products"].append(ful_entry)
+    save(LISTINGS, ls)
+    save(FULFILLMENT, fs)
+    print(f"LIVE   ItemID {item_id}. listings.json and fulfillment.json entries written from the record.")
+    if SP.check_shown(item_id, e["supplierMaxDays"]) is False:
+        sys.exit("STOP: live, but buyers are promised delivery sooner than the supplier can manage. "
+                 "Move it with shipping_policy_apply.py before anything else.")
+    print(f"""
+NOT DONE YET. The registry entries are written; these stay by hand:
+  1. python promoted_apply.py "{key}" --commit        add the ad, ADD-ONLY
+  2. a listing this replaces is ended with its own LISTING card (end_listing.py)
+  3. python video_attach.py <job> --commit, then video_audit.py, which is the only proof
+  Then: python verify.py, python coverage_audit.py, python order_path_audit.py and
+        python products.py check {key}""")
+    return 0
+
+
 def do_build(key, stage, commit, reupload):
     import charter
     import list as L
@@ -440,6 +730,8 @@ def do_build(key, stage, commit, reupload):
     problems = [f"COPY GUARD: {g}" for g in guard(r)] + shape(r)
     if problems:
         sys.exit("Stopped: " + "; ".join(problems))
+    if options(r):
+        return do_build_group(key, r, stage, commit, reupload)
     e, m = r["ebay"], r["money"]
     if r["status"] == "live" and (stage or commit):
         sys.exit("Stopped: this product is live. A --stage or --commit would PUT to its published "
@@ -499,31 +791,8 @@ def do_build(key, stage, commit, reupload):
                 sys.exit(f"Missing {g['file']}. Compose the gallery first.")
             g["url"] = upload_local(HERE / g["file"], g["slug"], token)
     save(DIR / f"{key}.json", r)   # the uploaded urls are part of the record from now on
-    want_item = inventory_item(r, [g["url"] for g in r["listing"]["gallery"]])
-    ok, cur = L.api("GET", f"/sell/inventory/v1/inventory_item/{e['sku']}", token)
-    qty = lambda it: ((it.get("availability") or {}).get("shipToLocationAvailability") or {}).get("quantity")
-    if ok and cur.get("condition") == "NEW" and qty(cur) == e["quantity"] and \
-            all((cur.get("product") or {}).get(k) == v for k, v in want_item["product"].items()):
-        print(f"ITEM   {e['sku']} already matches, PUT skipped")
-    else:
-        ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item/{e['sku']}", token, want_item)
-        if not ok:
-            sys.exit("Stopped: inventory item PUT failed.")
-    ok, found = L.api("GET", f"/sell/inventory/v1/offer?sku={e['sku']}", token)
-    oid = next((o.get("offerId") for o in (found.get("offers") or []) if o.get("sku") == e["sku"]), None) if ok else None
-    want = offer(r)
-    if oid:
-        ok, cur = L.api("GET", f"/sell/inventory/v1/offer/{oid}", token)
-        drift = {k: v for k, v in want.items() if k != "listingPolicies" and cur.get(k) != v} if ok else {"_": 1}
-        if ok and not drift:
-            print(f"OFFER  {oid} already matches, PUT skipped")
-        else:
-            ok, _ = L.api("PUT", f"/sell/inventory/v1/offer/{oid}", token, want)
-    else:
-        ok, resp = L.api("POST", "/sell/inventory/v1/offer", token, want)
-        oid = resp.get("offerId") if ok else None
-    if not ok or not oid:
-        sys.exit("Stopped: offer create/update failed. Re-GET the offer: a 4xx PUT can still write.")
+    put_item(L, token, r)
+    oid = put_offer(L, token, r)
     e["offerId"] = oid
     save(DIR / f"{key}.json", r)
     _, it = L.api("GET", f"/sell/inventory/v1/inventory_item/{e['sku']}", token)

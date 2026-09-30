@@ -1,0 +1,174 @@
+{
+  "_note": "Started 2026-09-30 from _templates/product.json. The colour-option pilot (owner, 2026-09-30, docs/owner-decisions.md): ONE listing, white or grey, from the same supplier product as mop-holder-6. A group record: SKU, quantity, price, cost, parts and each colour's own photos live under variants.options (products.py group_shape). Layout: product data/products/CONTEXT.md.",
+  "key": "mop-holder-6-colors",
+  "status": "draft",
+  "ebay": {
+    "itemId": null,
+    "categoryId": "36024",
+    "_categoryNote": "Same leaf as mop-holder-6. Taxonomy (app token, 2026-09-30) lists Color as enabled for variations in 36024.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "The supplier's maximum for both colours, read 2026-09-30 (6 to 13 days, CAINIAO_FULFILLMENT_STD). mop-holder-6 still carries 11 from its 2026-09-25 read."
+  },
+  "listing": {
+    "title": "6 Pack Mop Broom Holder Wall Mount Self Adhesive Grip Clip No Drill White Grey",
+    "descriptionHtml": "<h2>6 Pack Mop and Broom Holder, Wall Mount, White or Grey</h2><p>Get mops and brooms off the floor. Stick a clip to the wall, then push the handle into its roller grip. Six clips in the pack, all in the colour you pick.</p><ul><li>6 clips, each on its own clear self-adhesive pad</li><li>Color: pick white or grey. You get 6 clips of that one colour, on clear pads</li><li>Material: plastic</li><li>No drilling: wipe the wall clean, peel the pad, press it on without bubbles, then slide the clip onto the pad</li><li>For smooth, clean surfaces only. Not for rough surfaces such as stucco, wallpaper or natural marble.</li><li>Each clip weighs about 22 g</li></ul><p>You get 6 clips. Mop and broom not included. See photos for size.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Mounting": [
+        "Wall Mounted"
+      ],
+      "Type": [
+        "Mop Holder"
+      ],
+      "Number in Pack": [
+        "6"
+      ],
+      "Material": [
+        "Plastic"
+      ],
+      "Features": [
+        "Self-Adhesive"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Number of Hooks": [
+        "6"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "gallery": [
+      {
+        "file": "kit images/mop_colors_hero.png",
+        "slug": "mop-colors-hero",
+        "url": null
+      },
+      {
+        "file": "kit images/mop_colors_value.png",
+        "slug": "mop-colors-value",
+        "url": null
+      },
+      {
+        "file": "kit images/mop_colors_in_use.png",
+        "slug": "mop-colors-in-use",
+        "url": null
+      },
+      {
+        "file": "kit images/mop_holder_supplier_install_steps.jpg",
+        "slug": "mop-install-steps",
+        "url": null
+      }
+    ],
+    "_galleryNote": "Shared by both colours. Each option's own photos come first when a buyer picks it (aspectsImageVariesBy Color)."
+  },
+  "money": {
+    "promotedPct": 0.02,
+    "_note": "The ad is the listing's; each option's price and cost are under variants.options."
+  },
+  "honesty": {
+    "banned": [
+      "heavy duty",
+      "pounds",
+      " lbs",
+      "load",
+      "waterproof",
+      "no marks",
+      "traceless",
+      "damage",
+      "residue",
+      "universal",
+      "fits all",
+      "stainless",
+      "metal",
+      "steel",
+      "rust",
+      "command"
+    ],
+    "required": [
+      "6 clips",
+      "mop and broom not included",
+      "smooth",
+      "6 clips of that one colour"
+    ],
+    "negated": [],
+    "why": "mop-holder-6's guard, minus grey and gray (grey is now a colour sold), plus a line that the pack is one colour, so nobody expects a mixed pack or 12 clips."
+  },
+  "cartRule": "One Choice cart, one item: $3.61 (white) or $3.91 (grey) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "evidence": {
+    "card": null,
+    "research": "product data/kits/mop_holder_6.json (mop-holder-6's research; same supplier product)",
+    "summary": "The colour-option pilot (owner, 2026-09-30): mop-holder-6's product in white or grey, so the supplier's grey demo video shows a colour the store sells. $11.99 at a 2% promoted bid, same as the white listing."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "variants": {
+    "groupKey": "mop-holder-6-colors-grp",
+    "aspect": "Color",
+    "options": [
+      {
+        "value": "White",
+        "sku": "MOP-HOLD-6C-WHITE",
+        "offerId": null,
+        "quantity": 2,
+        "price": "11.99",
+        "costBeforeTax": 5.6,
+        "parts": [
+          {
+            "name": "Wall mop and broom holder, 6 clips, WHITE clips on clear pads",
+            "supplierUrl": "https://www.aliexpress.us/item/1005008059797629.html",
+            "option": "Color: 6pcs-White (NOT 6pcs-Grey, NOT 4pcs)",
+            "cost": 3.61,
+            "isChoice": true,
+            "note": "Global Best Store, sku 12000043492002147. Stock 26; freight $1.99, 6 to 13 days; read 2026-09-30."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/mop_holder_hero.png",
+            "slug": "mop-white-hero",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/wL8AAeSwoZtqtjhk/$_12.PNG?set_id=880000500F"
+          },
+          {
+            "file": "kit images/mop_holder_in_use.png",
+            "slug": "mop-white-in-use",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/teAAAeSwq7tqtjhm/$_12.PNG?set_id=880000500F"
+          }
+        ]
+      },
+      {
+        "value": "Grey",
+        "sku": "MOP-HOLD-6C-GREY",
+        "offerId": null,
+        "quantity": 2,
+        "price": "11.99",
+        "costBeforeTax": 5.9,
+        "parts": [
+          {
+            "name": "Wall mop and broom holder, 6 clips, GREY clips on clear pads",
+            "supplierUrl": "https://www.aliexpress.us/item/1005008059797629.html",
+            "option": "Color: 6pcs-Grey (NOT 6pcs-White, NOT 4pcs)",
+            "cost": 3.91,
+            "isChoice": true,
+            "note": "Global Best Store, sku 12000043492002146. Stock 16 (under the daily batch's 20); freight $1.99, 6 to 13 days; read 2026-09-30."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/mop_grey_hero.png",
+            "slug": "mop-grey-hero",
+            "url": null
+          },
+          {
+            "file": "kit images/mop_grey_in_use.png",
+            "slug": "mop-grey-in-use",
+            "url": null
+          }
+        ]
+      }
+    ]
+  }
+}
