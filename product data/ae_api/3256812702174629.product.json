@@ -1,0 +1,216 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#16 inch;200007763:201336106",
+      "offer_sale_price": "43.09",
+      "sku_id": "12000059630895814",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "126.73",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "43.09",
+      "sku_available_stock": 49,
+      "id": "14:29#16 inch;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S9b6465b64c0a48e4823854c13d85c69ak.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "16 inch",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#18 inch;200007763:201336106",
+      "offer_sale_price": "63.44",
+      "sku_id": "12000059630895815",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "186.60",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "63.44",
+      "sku_available_stock": 50,
+      "id": "14:173#18 inch;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S3e690d0ab2f2473faa0cdd8e5b63ae01l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "18 inch",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#12 inch;200007763:201336106",
+      "offer_sale_price": "36.17",
+      "sku_id": "12000059630895813",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "106.39",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "36.17",
+      "sku_available_stock": 49,
+      "id": "14:10#12 inch;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S096eb84713dd4ec8a9e59dea1c0f2d5d6.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12 inch",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S23fc610fede04a87ba0128a2d0c7d4366.jpg;https://ae01.alicdn.com/kf/S6860738d16aa4c6ab5f9cb9a15a13603x.jpg;https://ae01.alicdn.com/kf/S137370b611754ba6a12be3ddd76db30cT.jpg;https://ae01.alicdn.com/kf/Sb29bcf4513324696aef5fbb926133785Q.jpg;https://ae01.alicdn.com/kf/S9b56c39702f3451badcc2524d63dd731y.jpg;https://ae01.alicdn.com/kf/Saaf144731a5a4140ac9eec32c554dbc5X.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 51,
+    "gross_weight": "0.6",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012888489381,
+    "sub_product_id": "{\"US\":3256812702174629}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6269827989074fc68bb9cc8ec6b677fak.jpg\",\"style\":{\"width\":790,\"height\":1378}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6a38027fc2f34a67924beec1f637abc9h.jpg\",\"style\":{\"width\":790,\"height\":1346}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sba2e8bf92e3b4c93b1193bf4faf90330N.jpg\",\"style\":{\"width\":790,\"height\":974}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90668518e57f4d4facdd3688d17f71a01.jpg\",\"style\":{\"width\":790,\"height\":1752}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbfe5c8124d2c4f11915f424b01d57c26a.jpg\",\"style\":{\"width\":790,\"height\":1014}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se5544fd8a048419cb0e63f734325ff1dB.jpg\",\"style\":{\"width\":790,\"height\":941}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3464a4ceac224f2ba8e91b8ac486e836e.jpg\",\"style\":{\"width\":790,\"height\":1039}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S40f166b4954b4e7699b32bc80d81ea55Q.jpg\",\"style\":{\"width\":790,\"height\":2065}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd804815c90c445688e6406629ced700dw.jpg\",\"style\":{\"width\":790,\"height\":1801}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S45475535b99f4aec83603562483a7b38L.jpg\",\"style\":{\"width\":790,\"height\":1555}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd1c3e1a496a74cd285be14b21308bf14D.jpg\",\"style\":{\"width\":790,\"height\":1745}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0cbc45465f7424583cf11032cc3c8e3u.jpg\",\"style\":{\"width\":790,\"height\":1517}}}]}",
+    "subject": "FINDKING New Design Powerful Magnetic Knife Strip Handmade Ash Wood Knives Holder Wall Mount Block  3pcs 12' 16' 18 inch Rack",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003269,
+    "product_id": 3256812702174629,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6269827989074fc68bb9cc8ec6b677fak.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6a38027fc2f34a67924beec1f637abc9h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sba2e8bf92e3b4c93b1193bf4faf90330N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90668518e57f4d4facdd3688d17f71a01.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbfe5c8124d2c4f11915f424b01d57c26a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se5544fd8a048419cb0e63f734325ff1dB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3464a4ceac224f2ba8e91b8ac486e836e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S40f166b4954b4e7699b32bc80d81ea55Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd804815c90c445688e6406629ced700dw.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S45475535b99f4aec83603562483a7b38L.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd1c3e1a496a74cd285be14b21308bf14D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0cbc45465f7424583cf11032cc3c8e3u.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201547925,
+      "attr_name": "Brand Name",
+      "attr_value": "findking"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "FKXSMDT"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007475,
+      "attr_name": "Type",
+      "attr_value": "Blocks & Roll Bags"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 350383,
+      "attr_name": "Material",
+      "attr_value": "Wood"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item",
+      "attr_value": "magnatic knife rack"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "material",
+      "attr_value": "Ash wood"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "size",
+      "attr_value": "12 16 18 inch"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103812487,
+    "store_name": "FINDKING Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742e9b117907672529558883",
+  "_trace_id_": "21013cc017907672529542611e0edc"
+ }
+}
