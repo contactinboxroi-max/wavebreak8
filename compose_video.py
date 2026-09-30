@@ -1026,7 +1026,8 @@ def build_supplier(job):
 # 2026-09-30, rebuilt the same day on the owner's notes (the mascot must read as
 # a wave, steps were too quick, the mascot should SAY the captions, more depth).
 # The supplier's how-to clip sits in a drawn brand scene; the store's mascot, a
-# three stacked wavy lines with a face (original), says each step in a speech
+# the store's sun over three 3D wavy lines with a face between them (original),
+# moves to each step's action and says the step in a speech
 # bubble that types itself out while its mouth moves; pop / swish / pling and
 # soft talk blips are generated in code (no licensed audio). The beats ARE the
 # storyboard: duration, a window of the source clip (or the end card), a step
@@ -1036,25 +1037,35 @@ def build_supplier(job):
 REEL_W, REEL_H, REEL_FPS, SR = 1080, 1920, 30, 44100
 WIN_X, WIN_Y, WIN = 90, 290, 900               # the clip's framed window
 FLOOR_Y = 1650
-BUBBLE = (330, 1232, 1046, 1532)               # the speech bubble's box
-MASCOT_X, MASCOT_T = 18, 330                   # the mascot's left edge and size
+MASCOT_T, MASCOT_PAD = 330, 70                  # the mascot's design size, and room for the glow
+MASCOT_SCALE = 1.3                              # drawn size on screen (the first test read too small)
 REEL_JOBS = {
     "mop_grey": {
         "src": "_reel_mop-holder.mp4", "out": "mop_grey_reel.mp4",
         "record": "mop-holder-6-colors", "steps": 5,
         # Clip 12-21s (a water bottle hung and sprayed) is never used: it reads as a
         # load and a waterproof claim, both banned by the product's record.
+        # "at" is where the mascot's centre goes; "look" is the point on screen it looks at,
+        # read off the clip's contact sheet (where the hand, pad or handle is in each window).
         "beats": [
-            {"dur": 2.6, "clip": (22.0, 23.9), "say": "Mops always falling over?", "sfx": "pop"},
-            {"dur": 2.6, "clip": (0.8, 2.0), "step": 1, "say": "Wipe the wall clean.", "sfx": "swish"},
-            {"dur": 2.6, "clip": (2.0, 3.8), "step": 2, "say": "Peel off the sticky pad.", "sfx": "swish"},
-            {"dur": 2.6, "clip": (3.9, 5.0), "step": 3, "say": "Press it on. No bubbles!", "sfx": "swish"},
-            {"dur": 2.6, "clip": (5.0, 7.4), "step": 4, "say": "Slide the clip onto the pad.", "sfx": "swish"},
-            {"dur": 3.2, "clip": (8.0, 11.8), "step": 5, "say": "Push the handle in. Done!", "sfx": "swish"},
-            {"dur": 2.6, "clip": (22.0, 23.9), "say": "No drilling. Mops off the floor!", "sfx": "pling"},
+            {"dur": 2.6, "clip": (22.0, 23.9), "say": "Mops always falling over?", "sfx": "pop",
+             "at": (250, 1405), "look": (540, 700)},
+            {"dur": 2.6, "clip": (0.8, 2.0), "step": 1, "say": "Wipe the wall clean.", "sfx": "swish",
+             "at": (830, 1405), "look": (680, 560)},
+            {"dur": 2.6, "clip": (2.0, 3.8), "step": 2, "say": "Peel off the sticky pad.", "sfx": "swish",
+             "at": (260, 1425), "look": (560, 900)},
+            {"dur": 2.6, "clip": (3.9, 5.0), "step": 3, "say": "Press it on. No bubbles!", "sfx": "swish",
+             "at": (830, 1395), "look": (420, 760)},
+            {"dur": 2.6, "clip": (5.0, 7.4), "step": 4, "say": "Slide the clip onto the pad.", "sfx": "swish",
+             "at": (270, 1405), "look": (600, 740)},
+            {"dur": 3.2, "clip": (8.0, 11.8), "step": 5, "say": "Push the handle in. Done!", "sfx": "swish",
+             "at": (820, 1405), "look": (560, 700)},
+            {"dur": 2.6, "clip": (22.0, 23.9), "say": "No drilling. Mops off the floor!", "sfx": "pling",
+             "at": (250, 1410), "look": (540, 800), "hops": 3},
             {"dur": 4.0, "end": ["6 clips.", "White or grey."],
              "small": "Mop and broom not included. Smooth walls only.",
-             "say": "Pick white or grey. Link in bio!", "sfx": "pling"},
+             "say": "Pick white or grey. Link in bio!", "sfx": "pling", "at": (250, 1410),
+             "look": (540, 900), "rock": True},
         ],
     },
 }
@@ -1088,50 +1099,99 @@ def _bez(p0, p1, p2, p3, n=24):
     return list(map(tuple, (1 - t) ** 3 * P[0] + 3 * (1 - t) ** 2 * t * P[1] + 3 * (1 - t) * t ** 2 * P[2] + t ** 3 * P[3]))
 
 
-_SHADOW = []
+_LIGHT = np.array([-0.45, -0.65, 0.62]) / np.linalg.norm([-0.45, -0.65, 0.62])
+_HALF = (_LIGHT + [0, 0, 1.0]) / np.linalg.norm(_LIGHT + [0, 0, 1.0])
+_MCACHE = {}
 
 
-def _mascot_frame(fi, face):
-    """The store's mascot, drawn fresh every frame at 2x (owner, 2026-09-30, with a reference
-    of simple line-drawn waves): three thick wavy lines stacked on top of each other, each
-    rippling a beat behind the one above (the idle movement), with eyes and a mouth floating
-    over the top line and bobbing with it. Original shapes. face: open, blink or talk."""
-    S, T = 2, MASCOT_T
-    im = Image.new("RGBA", (T * S, T * S), (0, 0, 0, 0))
+def _tube(pts, radius, rgb, n):
+    """An RGBA layer (n x n) of a lit 3D tube along pts: each pixel's distance to the line
+    gives a surface normal, shaded with a top-left light, a soft floor of ambient light and a
+    specular shine."""
+    P = np.array(pts, float)
+    x0, y0 = np.floor(P.min(0) - radius - 2).astype(int).clip(0)
+    x1, y1 = np.ceil(P.max(0) + radius + 2).astype(int).clip(max=n)
+    yy, xx = np.mgrid[y0:y1, x0:x1].astype(float)
+    Q = np.stack([xx.ravel(), yy.ravel()], 1)
+    A, D = P[:-1], P[1:] - P[:-1]
+    t = np.clip(((Q[:, None, :] - A[None]) * D[None]).sum(2) / (D ** 2).sum(1)[None], 0, 1)
+    dv = Q[:, None, :] - (A[None] + t[..., None] * D[None])
+    dist = np.hypot(dv[..., 0], dv[..., 1])
+    k = dist.argmin(1)
+    ar = np.arange(len(Q))
+    d = dist[ar, k]
+    nrm = np.concatenate([dv[ar, k] / radius, np.sqrt(np.clip(1 - (d / radius) ** 2, 0, 1))[:, None]], 1)
+    col = np.array(rgb, float)[None] * (0.38 + 0.72 * np.clip(nrm @ _LIGHT, 0, 1)[:, None]) \
+        + 255 * 0.55 * (np.clip(nrm @ _HALF, 0, 1) ** 40)[:, None]
+    alpha = np.clip(radius - d + 0.5, 0, 1) * 255
+    out = np.zeros((n, n, 4), np.uint8)
+    out[y0:y1, x0:x1] = np.concatenate([np.clip(col, 0, 255), alpha[:, None]], 1) \
+        .reshape(y1 - y0, x1 - x0, 4).astype(np.uint8)
+    return Image.fromarray(out, "RGBA")
+
+
+def _mascot_frame(fi, face, look=(0.0, 0.0)):
+    """The store's mascot (owner's design, 2026-09-30): the sun from the store's profile picture
+    on top, then three stacked wavy lines drawn as lit 3D tubes that ripple all the time (each
+    a beat behind the one above), with the face between the top two waves riding the ripple.
+    Original shapes. face is open, blink or talk; look is a direction for the pupils. Returns
+    an RGBA image MASCOT_T + 2 x MASCOT_PAD square; the design sits in the middle."""
+    S, T, P = 2, MASCOT_T, MASCOT_PAD
+    n = (T + 2 * P) * S
+    im = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+    cx, cy, r = (165 + P) * S, (52 + P) * S, 30 * S
+    q = int(round(6 * np.sin(fi / 8.0)))                  # the glow pulses; 13 cached steps
+    if ("glow", q) not in _MCACHE:
+        g = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+        gr = r * 2.3 * (1 + 0.08 * q / 6)
+        ImageDraw.Draw(g).ellipse([cx - gr, cy - gr, cx + gr, cy + gr], fill=B.rgba(B.col("gold", V), 150))
+        _MCACHE[("glow", q)] = g.filter(ImageFilter.GaussianBlur(r * 0.9))
+    im.alpha_composite(_MCACHE[("glow", q)])
+    if "disc" not in _MCACHE:
+        dsc = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+        dd = ImageDraw.Draw(dsc)
+        dd.ellipse([cx - r - 3 * S, cy - r - 3 * S, cx + r + 3 * S, cy + r + 3 * S], fill=(120, 110, 60, 200))
+        dd.ellipse([cx - r, cy - r, cx + r, cy + r], fill=B.rgba(B.col("sun", V), 255))
+        _MCACHE["disc"] = dsc.filter(ImageFilter.GaussianBlur(1.5 * S))
+    im.alpha_composite(_MCACHE["disc"])
+    lines = ((122, 70, 260, "teal", 12), (250, 40, 290, "sea", 13), (298, 14, 316, "deep", 15))
+    wave = lambda j, x: lines[j][0] + lines[j][4] * np.sin(2 * np.pi * x / 118 - fi * 0.16 - j * 0.9)
+    for j, (y, xa, xb, role, amp) in enumerate(lines):
+        tb = _tube([((x + P) * S, (wave(j, x) + P) * S) for x in np.linspace(xa, xb, 40)],
+                   11 * S, B.rgb(B.col(role, V)), n)
+        sh = tb.split()[3].filter(ImageFilter.GaussianBlur(6 * S)).point(lambda a: a * 0.35)
+        layer = Image.new("RGBA", (n, n), B.col("deep", V))
+        layer.putalpha(sh)
+        im.alpha_composite(layer, (5 * S, 9 * S))
+        im.alpha_composite(tb)
     d = ImageDraw.Draw(im)
-    lines = ((175, 78, 252, "teal", 15), (232, 44, 286, "sea", 17), (289, 16, 314, "deep", 19))
-    for j, (y, x0, x1, role, amp) in enumerate(lines):
-        xs = np.linspace(x0, x1, 70)
-        ys = y + amp * np.sin(2 * np.pi * xs / 118 - fi * 0.16 - j * 0.9)
-        pts = [(x * S, v * S) for x, v in zip(xs, ys)]
-        colr = B.col(role, V)
-        d.line(pts, fill=colr, width=20 * S, joint="curve")
-        for px, py in (pts[0], pts[-1]):
-            d.ellipse([px - 10 * S, py - 10 * S, px + 10 * S, py + 10 * S], fill=colr)
-    bob = 7 * np.sin(-fi * 0.16 + 2 * np.pi * 165 / 118)
+    bob = 0.5 * ((wave(0, 165) - 122) + (wave(1, 165) - 250))
+    lx, ly = look
     ink, deep = B.col("ink", V), B.col("deep", V)
-    for ex in (138, 192):
-        ey = 100 + bob
+    Z = lambda v: (v + P) * S
+    for ex in (140, 190):
+        ey = 170 + bob
         if face == "blink":
-            d.arc([(ex - 18) * S, (ey - 6) * S, (ex + 18) * S, (ey + 18) * S], 200, 340, fill=ink, width=6 * S)
-        else:
-            d.ellipse([(ex - 19) * S, (ey - 24) * S, (ex + 19) * S, (ey + 24) * S], fill=(255, 255, 255),
-                      outline=deep, width=4 * S)
-            d.ellipse([(ex - 7) * S, (ey - 12) * S, (ex + 11) * S, (ey + 12) * S], fill=ink)
-            d.ellipse([(ex - 3) * S, (ey - 8) * S, (ex + 3) * S, (ey - 2) * S], fill=(255, 255, 255))
-    for chx in (110, 220):
-        d.ellipse([(chx - 14) * S, (128 + bob) * S, (chx + 14) * S, (142 + bob) * S], fill=(244, 114, 182, 110))
-    my = 132 + bob
+            d.arc([Z(ex - 15), Z(ey - 6), Z(ex + 15), Z(ey + 14)], 200, 340, fill=ink, width=5 * S)
+            continue
+        for rr, shade in ((15, 225), (12, 238), (9, 250)):
+            d.ellipse([Z(ex - rr), Z(ey - rr * 1.26), Z(ex + rr), Z(ey + rr * 1.26)], fill=(shade, shade, shade + 3))
+        d.ellipse([Z(ex - 15), Z(ey - 19), Z(ex + 15), Z(ey + 19)], outline=deep, width=3 * S)
+        px, py = ex + 2 + 5 * lx, ey + 6 * ly
+        d.ellipse([Z(px - 7), Z(py - 9), Z(px + 7), Z(py + 9)], fill=ink)
+        d.ellipse([Z(px - 4), Z(py - 6), Z(px + 1), Z(py - 1)], fill=(255, 255, 255))
+    for chx in (114, 216):
+        d.ellipse([Z(chx - 12), Z(190 + bob), Z(chx + 12), Z(202 + bob)], fill=(244, 114, 182, 110))
+    my = 205 + bob
     if face == "talk":
-        d.ellipse([151 * S, (my - 6) * S, 179 * S, (my + 22) * S], fill=deep)
-        d.ellipse([158 * S, (my + 8) * S, 172 * S, (my + 20) * S], fill=(244, 114, 182))
+        d.ellipse([Z(153), Z(my - 8), Z(177), Z(my + 14)], fill=deep)
+        d.ellipse([Z(159), Z(my + 3), Z(171), Z(my + 13)], fill=(244, 114, 182))
     else:
-        d.arc([145 * S, (my - 14) * S, 185 * S, (my + 14) * S], 20, 160, fill=ink, width=6 * S)
-    if not _SHADOW:
-        sh = Image.new("L", (T + 60, 60), 0)
-        ImageDraw.Draw(sh).ellipse([40, 18, T + 20, 42], fill=80)
-        _SHADOW.append(sh.filter(ImageFilter.GaussianBlur(9)))
-    return im.resize((T, T), Image.LANCZOS)
+        d.arc([Z(148), Z(my - 12), Z(182), Z(my + 10)], 20, 160, fill=ink, width=5 * S)
+    return im.resize((T + 2 * P, T + 2 * P), Image.LANCZOS)
+
+
+_SHADOW_FLOOR = []
 
 
 def _soft_shadow(size, radius, blur, alpha):
@@ -1202,30 +1262,33 @@ def _band_frame(c, beat, steps, k, prev_step):
             d.ellipse([x - r, 172 - r, x + r, 172 + r], fill=B.col("gold", V))
 
 
-def _bubble_parts(text):
-    """The speech bubble for one line: the bubble (drawn at 2x), its shadow, and the text laid
-    out once so the typewriter never reflows."""
-    x0, y0, x1, y1 = BUBBLE
-    w, h = x1 - x0, y1 - y0
-    tip = (MASCOT_X + 200 - x0, FLOOR_Y + 6 - MASCOT_T + 140 - y0)   # the mascot's mouth
-    S = 2
-    ox, oy = 140, 20
-    big = Image.new("RGBA", ((w + ox + 30) * S, (h + 60) * S), (0, 0, 0, 0))
+def _bubble_parts(text, at):
+    """The speech bubble for one beat, beside the mascot at `at` (its centre), on the side with
+    room, its tail pointing at the mouth. Drawn at 2x; the text is laid out once so the
+    typewriter never reflows. Returns the pieces _draw_bubble needs, in screen pixels."""
+    w, h, M, S = 570, 230, 200, 2
+    mouth = (at[0], at[1] + 40 * MASCOT_SCALE)
+    right = at[0] < REEL_W / 2
+    x0 = at[0] + 205 if right else at[0] - 205 - w
+    x0 = int(min(max(x0, 24), REEL_W - 24 - w))
+    y0 = int(min(max(at[1] - 170, WIN_Y + WIN + 30), FLOOR_Y + 60 - h))
+    tip = (mouth[0] + (75 if right else -75) - x0, mouth[1] - y0)
+    ex = 0 if right else w                                   # the edge the tail leaves from
+    big = Image.new("RGBA", ((w + 2 * M) * S, (h + 2 * M) * S), (0, 0, 0, 0))
     bd = ImageDraw.Draw(big)
-    tail = [((ox + 12) * S, (oy + h * 0.52) * S), ((ox + 12) * S, (oy + h * 0.80) * S),
-            ((ox + tip[0]) * S, (oy + tip[1]) * S)]
-    bd.polygon(tail, fill=B.col("deep", V))
-    bd.rounded_rectangle([ox * S, oy * S, (ox + w) * S, (oy + h) * S], 56 * S, fill=B.col("deep", V))
-    inset = 6 * S
-    tail_in = [((ox + 20) * S, (oy + h * 0.55) * S), ((ox + 20) * S, (oy + h * 0.77) * S),
-               ((ox + tip[0] + 16) * S, (oy + tip[1] - 2) * S)]
-    bd.polygon(tail_in, fill=B.col("surface", V))
-    bd.rounded_rectangle([ox * S + inset, oy * S + inset, (ox + w) * S - inset, (oy + h) * S - inset],
-                         50 * S, fill=B.col("surface", V))
-    bubble = big.resize((w + ox + 30, h + 60), Image.LANCZOS)
+    Zp = lambda pts: [((x + M) * S, (y + M) * S) for x, y in pts]
+    ty0, ty1 = min(max(tip[1] - 70, 30), h - 90), min(max(tip[1] - 10, 90), h - 30)
+    sgn = 1 if right else -1
+    bd.polygon(Zp([(ex + 14 * sgn, ty0), (ex + 14 * sgn, ty1), tip]), fill=B.col("deep", V))
+    bd.rounded_rectangle([M * S, M * S, (M + w) * S, (M + h) * S], 56 * S, fill=B.col("deep", V))
+    bd.polygon(Zp([(ex + 22 * sgn, ty0 + 7), (ex + 22 * sgn, ty1 - 7),
+                   (tip[0] + 14 * sgn, tip[1] - 6)]), fill=B.col("surface", V))
+    bd.rounded_rectangle([(M + 6) * S, (M + 6) * S, (M + w - 6) * S, (M + h - 6) * S], 50 * S,
+                         fill=B.col("surface", V))
+    bubble = big.resize((w + 2 * M, h + 2 * M), Image.LANCZOS)
     shadow = bubble.split()[3].point(lambda a: a * 0.35).filter(ImageFilter.GaussianBlur(14))
     probe = ImageDraw.Draw(Image.new("L", (1, 1)))
-    for size in range(64, 38, -2):
+    for size in range(60, 36, -2):
         f = B.text(size, bold=True)
         lines, cur = [], ""
         for word in text.split():
@@ -1236,33 +1299,33 @@ def _bubble_parts(text):
                 lines.append(cur)
                 cur = word
         lines.append(cur)
-        if len(lines) <= 3 and size * 1.25 * len(lines) <= h - 60:
+        if len(lines) <= 3 and size * 1.25 * len(lines) <= h - 50:
             break
-    return {"img": bubble, "shadow": shadow, "font": f, "lines": lines, "off": (ox, oy), "w": w, "h": h,
-            "anchor": (ox + tip[0], oy + tip[1])}
+    return {"img": bubble, "shadow": shadow, "font": f, "lines": lines, "M": M, "w": w, "h": h,
+            "origin": (x0 - M, y0 - M), "anchor": (tip[0] + M, tip[1] + M)}
 
 
 def _draw_bubble(c, bp, k, chars):
     """Paste the bubble with a springy pop anchored at its tail, and the first `chars` letters."""
+    if k < 0:
+        return
     img = bp["img"].copy()
     d = ImageDraw.Draw(img)
-    f, lines = bp["font"], bp["lines"]
+    f, lines, M = bp["font"], bp["lines"], bp["M"]
     lh = f.size * 1.25
-    ty = bp["off"][1] + (bp["h"] - lh * len(lines)) / 2
+    ty = M + (bp["h"] - lh * len(lines)) / 2
     left = chars
     for l in lines:
-        shown = l[:max(0, left)]
+        d.text((M + 45, ty), l[:max(0, left)], font=f, fill=B.col("ink", V))
         left -= len(l) + 1
-        d.text((bp["off"][0] + 46, ty), shown, font=f, fill=B.col("ink", V))
         ty += lh
     s = max(0.05, _ease_back(k / 9))
     ax, ay = bp["anchor"]
-    gx, gy = BUBBLE[0] - bp["off"][0] + ax, BUBBLE[1] - bp["off"][1] + ay
+    gx, gy = bp["origin"][0] + ax, bp["origin"][1] + ay
+    sh = bp["shadow"]
     if s != 1.0:
         img = img.resize((max(1, int(img.width * s)), max(1, int(img.height * s))), Image.LANCZOS)
-        sh = bp["shadow"].resize(img.size, Image.LANCZOS)
-    else:
-        sh = bp["shadow"]
+        sh = sh.resize(img.size, Image.LANCZOS)
     px, py = int(gx - ax * s), int(gy - ay * s)
     c.paste(Image.new("RGB", sh.size, B.col("deep", V)), (px, py + 12), sh)
     c.paste(img, (px, py), img)
@@ -1309,6 +1372,10 @@ def build_reel(job):
         sys.exit(f"the end card shows one price; the record has {sorted(prices)}")
     price = prices.pop()
     scene = _reel_scene()
+    if not _SHADOW_FLOOR:
+        sh = Image.new("L", (460, 60), 0)
+        ImageDraw.Draw(sh).ellipse([30, 18, 430, 42], fill=90)
+        _SHADOW_FLOOR.append(sh.filter(ImageFilter.GaussianBlur(9)))
     mask = Image.new("L", (WIN * 2, WIN * 2), 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, WIN * 2 - 1, WIN * 2 - 1], 64, fill=255)
     mask = mask.resize((WIN, WIN), Image.LANCZOS)
@@ -1339,14 +1406,17 @@ def build_reel(job):
         audio[a0:a0 + len(s)] += s
 
     fi, prev_win, prev_step = 0, None, None
+    pos = np.array([job["beats"][0]["at"][0], REEL_H + 260.0])   # rises from below the frame
+    ARRIVE = 14                                                    # frames to reach a new spot
     for bi, beat in enumerate(job["beats"]):
         n = int(round(beat["dur"] * REEL_FPS))
+        start, target = pos.copy(), np.array(beat["at"], float)
         if bi:
             play(beat["sfx"] if beat["sfx"] != "pling" else "swish", fi)
-        play("pop", fi + 3, 1.0)
+        play("pop", fi + ARRIVE, 1.0)
         if beat["sfx"] == "pling":
-            play("pling", fi + 12, 1.0 if bi < len(job["beats"]) - 1 else 1.26)
-        bp = _bubble_parts(beat["say"])
+            play("pling", fi + ARRIVE + 10, 1.0 if bi < len(job["beats"]) - 1 else 1.26)
+        bp = _bubble_parts(beat["say"], beat["at"])
         total = len(beat["say"])
         for k in range(n):
             c = scene.copy()
@@ -1372,28 +1442,46 @@ def build_reel(job):
             if prev_win is not None and k < 7:                  # crossfade from the last beat
                 win = Image.blend(prev_win, win, k / 7)
             c.paste(win, (WIN_X, WIN_Y), mask)
-            chars = int(max(0, k - 6) * 1.25)
-            typing = chars < total
-            if typing and chars % 3 == 0 and k >= 6 and int(max(0, k - 7) * 1.25) != chars:
+            # the mascot glides to its spot (eased), then floats; hops when it lands
+            u = min(1.0, k / ARRIVE)
+            e = u * u * (3 - 2 * u)
+            prev_pos = pos.copy()
+            pos = start + (target - start) * e
+            hop = 0.0
+            if k >= ARRIVE:
+                kk = k - ARRIVE
+                hops = beat.get("hops", 1)
+                if kk < 10 * hops:
+                    hop = 30 * abs(np.sin(np.pi * kk / 10))
+            float_y = 8 * np.sin(fi / 11.0)
+            vel = (pos - prev_pos)[0]
+            lean = float(np.clip(-vel * 0.5, -12, 12))
+            if beat.get("rock"):
+                lean += 6 * np.sin(fi / 5.0)
+            lv = np.array(beat["look"], float) - pos
+            look = tuple(lv / (np.linalg.norm(lv) + 1e-6))
+            chars = int(max(0, k - ARRIVE - 4) * 1.25)
+            typing = k >= ARRIVE + 4 and chars < total
+            if typing and chars % 3 == 0 and int(max(0, k - ARRIVE - 5) * 1.25) != chars:
                 play("blip", fi, 1.0 + 0.08 * ((chars // 3) % 3))
-            _draw_bubble(c, bp, k, chars)
-            # the mascot: breathes, hops on each new line, talks while the text types, blinks,
-            # and rocks side to side on the end card
-            hop = 26 * np.sin(np.pi * min(k, 10) / 10) if k < 10 else 0
-            breathe = 0.025 * np.sin(fi / 9.0)
             face = "talk" if typing and (k // 3) % 2 == 0 else ("blink" if fi % 84 in (0, 1, 2, 3) else "open")
-            body = _mascot_frame(fi, face)
-            sx, sy = 1 + breathe, 1 - breathe
-            if k < 10:
-                sx, sy = sx - 0.06 * np.sin(np.pi * k / 10), sy + 0.08 * np.sin(np.pi * k / 10)
-            mb = body.resize((int(MASCOT_T * sx), int(MASCOT_T * sy)), Image.LANCZOS)
-            if beat.get("end"):
-                mb = mb.rotate(6 * np.sin(fi / 5.0), resample=Image.BICUBIC, expand=True)
-            sh0 = _SHADOW[0]
-            shs = sh0.resize((int(sh0.width * (1 - hop / 160)), sh0.height), Image.LANCZOS)
-            c.paste(Image.new("RGB", shs.size, B.col("deep", V)),
-                    (int(MASCOT_X + MASCOT_T / 2 - shs.width / 2), FLOOR_Y - 34), shs)
-            c.paste(mb, (int(MASCOT_X + (MASCOT_T - mb.width) / 2), int(FLOOR_Y + 6 - mb.height - hop)), mb)
+            mb = _mascot_frame(fi, face, look)
+            sq = 0.05 * np.sin(np.pi * min(1, hop / 30)) if hop else 0.0
+            mb = mb.resize((int(mb.width * MASCOT_SCALE * (1 - sq)), int(mb.height * MASCOT_SCALE * (1 + sq))),
+                           Image.LANCZOS)
+            if abs(lean) > 0.3:
+                mb = mb.rotate(lean, resample=Image.BICUBIC, expand=True)
+            cx, cy = pos[0], pos[1] - hop + float_y
+            bottom = cy + 166 * MASCOT_SCALE                    # the lowest wave, above the floor
+            gap = max(0.0, FLOOR_Y - bottom)
+            if gap < 700:
+                sh0 = _SHADOW_FLOOR[0]
+                sc = max(0.35, 1 - gap / 500)
+                shs = sh0.resize((max(2, int(sh0.width * sc)), sh0.height), Image.LANCZOS)
+                shs = shs.point(lambda v: v * sc)
+                c.paste(Image.new("RGB", shs.size, B.col("deep", V)), (int(cx - shs.width / 2), FLOOR_Y - 30), shs)
+            c.paste(mb, (int(cx - mb.width / 2), int(cy - mb.height / 2)), mb)
+            _draw_bubble(c, bp, k - ARRIVE, chars)
             writer.append_data(np.asarray(c))
             fi += 1
         prev_win = win
