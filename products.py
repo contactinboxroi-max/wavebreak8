@@ -45,6 +45,9 @@ LISTINGS = HERE / "listings.json"
 FULFILLMENT = HERE / "fulfillment.json"
 TEMPLATE = HERE / "_templates" / "product.json"
 PLACEHOLDER = "REPLACE-ME"
+# Owner 2026-09-30: new listings get 5 to 6 photos (two was a script habit, never a decision).
+# Live listings are exempt: a photo change inside a 28-day test blurs its read (lifecycle.py).
+MIN_NEW_PHOTOS = 5
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -124,6 +127,9 @@ def shape(r):
             out.append(f"ebay.{f} {e[f]!r} must be a whole number above 0")
     if not r["listing"]["gallery"]:
         out.append("listing.gallery is empty")
+    elif r.get("status") != "live" and len(r["listing"]["gallery"]) < MIN_NEW_PHOTOS:
+        out.append(f"listing.gallery has {len(r['listing']['gallery'])} photo(s); a new listing "
+                   f"carries at least {MIN_NEW_PHOTOS} (owner, 2026-09-30)")
     if not r["parts"]:
         out.append("parts is empty: nothing to order")
     out += [f"parts[{i}].cost {p.get('cost')!r} must be a number" for i, p in enumerate(r["parts"])

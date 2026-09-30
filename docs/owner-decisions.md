@@ -470,3 +470,19 @@ one category before the next gets a turn, and when the list runs out it names th
 categories by the same score to refill from. The list was refilled the same day from 24 cleaning
 and storage categories read 50 deep (1161 listings; 94 new products passed the sales and brand
 filters). No floor, check or rule changed. Rule text: `docs/feedback-batch.md` step 2.
+**2026-09-30: MORE PHOTOS, AND A SECOND COLOUR WHERE THE SUPPLIER SELLS IT (owner "yes to your
+suggestion").** Asked why new listings have one colour and only 2 photos, the owner chose the
+suggestion as shown: (1) **new listings carry 5 to 6 photos** from the next batch; `products.py`
+refuses a new record with fewer than 5 (`MIN_NEW_PHOTOS`), and live listings are exempt.
+(2) **The 8 two-photo listings get photos as their first fix, when their 28-day test ends**, not
+now, so the test reads clean: balaclava, cat figurine, circuit tester and curl headband (live
+2026-09-29, test ends 2026-10-27), closet hanger, pants hanger, window cleaner and squeegee (live
+2026-09-30, ends 2026-10-28). Calendar item `two-photo-listings-photo-fix`, due 2026-10-27.
+(3) **A colour-option pilot on the mop holder**: white and grey 6-packs in one listing, so the
+supplier's grey demo video shows a colour the store sells. It needs multi-colour support in
+`products.py` (single-item only until now) and is published only from a card the owner approves.
+Said before the yes: the supplier showed 16 grey 6-packs in stock, under the batch's 20; eBay's
+Send Offers does not work on a multi-option listing; and eBay's documentation does not say a live
+single-item listing can become a multi-option one, so the proven route is beach v4's (withdraw
+the old listing, publish the new one straight after), which ends the white listing's test early.
+Found while answering: the count of two-photo listings is 8, not the 7 first told to the owner.

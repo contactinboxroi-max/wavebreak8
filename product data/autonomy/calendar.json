@@ -279,6 +279,15 @@
    "repeat_days": null,
    "done": false,
    "goal": "amazon-first-sale"
+  },
+  {
+   "id": "two-photo-listings-photo-fix",
+   "due": "2026-10-27",
+   "what": "Add photos (to 5 or 6) to the 8 listings that went live with 2, as each one's first fix",
+   "why": "Owner, 2026-09-30 (\"yes to your suggestion\"): new listings get 5 to 6 photos, and the 8 two-photo listings get theirs when their 28-day test ends, so the test reads clean. docs/owner-decisions.md, same day.",
+   "then": "For balaclava-hood-black, black-cat-head-figurine, car-circuit-relay-tester-black and heatless-curl-headband-coffee (tests end 2026-10-27), then closet-hanger-5tier-black, pants-hanger-multilayer-white, window-cleaner-magnetic-blue and window-squeegee-2in1-green (end 2026-10-28): skip any that sold (it is KEEP). Compose the extra frames from supplier photos that pass the product's honesty record, show each gallery to the owner as a MEDIA card, and after the change run python lifecycle.py fixed <key> offer \"photos 2 to N\" so its next 28 days start.",
+   "repeat_days": null,
+   "goal": "feedback-runway"
   }
  ]
 }
