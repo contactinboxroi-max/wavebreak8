@@ -20,6 +20,30 @@ it (base64 the URL to dodge the harness cookie/query-string filter when returnin
 clean URL (strip query, optionally append `?definition=h264`) with a Mozilla UA + aliexpress Referer.
 ALWAYS check page source for a video FIRST before falling back to component reuse or showcase.
 
+## The pipeline in one table (added 2026-09-30, owner asked)
+
+One command per step, the file it makes, and the check before the next step starts. A problem
+caught in a job dict or a still frame is cheaper than one caught in a finished or attached video.
+
+| Step | Command | Makes | Checked by, before the next step |
+|---|---|---|---|
+| 1. Source | PDP page-source regex (above); `python compose_video.py sheet <raw clip>` | clip or photos in `kit images`, a sheet of the raw clip | Claude: the footage shows exactly what ships (`docs/listings/KITS.md` block); the sheet's timestamps give each clip's `start`/`dur` |
+| 2. Job | edit `SHOWCASE_JOBS` / `HYBRID_JOBS` | one beat per item, a caption each | Claude: every caption true to the record; a caption too long for the band stops the render with an error |
+| 3. Render | `python compose_video.py showcase\|hybrid <job>` | the MP4 and `_sheet_<name>.png` beside it | Claude reads the sheet: cut-off or overlapping text, watermarks, black or wrong frames |
+| 4. Watch | none | none | the owner watches the whole video; notes go back to step 2 |
+| 5. Attach | `video_upload.py <job> --stage`, then `video_attach.py <job>` | the video on the listing | the GetItem verify line (below), never the 2xx |
+
+Where this came from: Jake Van Clief's "How to Make AI Videos That Don't Feel Like AI Slop"
+(YouTube `EhWlGingCl0`, read 2026-09-30). His five stages are voice, word timing, a text
+storyboard, animation checked on a contact sheet of stills, and render, with a person checking
+between each. **Taken:** the contact sheet read by Claude before a person watches, and the one
+table. **Not taken, and why:** a cloned voice (ElevenLabs is an account, terms and payment, all
+the owner's, and a voiceover is a test to propose, not a default); Whisper word timing (it only
+matters once there is a voice); a separate storyboard file (the job dicts already are the
+storyboard, and a render here takes about 20 seconds, so a pre-render timing table saves little);
+a tall phone copy (that is the Reels mode `docs/marketing/meta.md` leaves unbuilt until a single
+has real footage).
+
 SHAKE FIX (2026-07-27, applies to ALL kb_landscape videos): Ken-Burns zoom must use a SUB-PIXEL float
 crop box (`base.resize((W,H), LANCZOS, box=(l,t,r,b))` with float l/t/r/b), NOT integer numpy slicing.
 Integer crop offsets snap to whole pixels and jump non-monotonically as the zoom ramps -> crop window

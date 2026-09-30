@@ -124,7 +124,8 @@ Facebook post's clicks are lifetime, so they land in the 28-day stretch its post
    in-use against on its own, length, time of day). Register the test the way the pin tests are
    (`docs/brand-testing.md`, `product data/brand_ab.json`) and read it by the same rules.
 4. **The weekly batch.** Claude shows every post (picture or Reel, caption, which account, when);
-   the owner watches the Reels, since Claude checks video as still frames only; one reply
+   the owner watches the Reels, since Claude checks video as still frames only (the contact sheet
+   `compose_video.py` writes beside every render, `docs/video.md` step 3); one reply
    approves the batch (`SOCIAL_POST`, batch). Posts go out at least
    `social_post_min_gap_minutes` apart, at most `social_posts_max_per_day` a day and never past
    Meta's own daily limit, which is read from Meta and never assumed. The approved number is

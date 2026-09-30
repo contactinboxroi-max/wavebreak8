@@ -8,6 +8,9 @@ Encoder = ffmpeg bundled with imageio-ffmpeg (no system ffmpeg needed).
 Frames built with Pillow/numpy. Run from project root.
 
     python compose_video.py            # builds Pro Dive prototype
+    python compose_video.py sheet <file.mp4> [secs]   # contact sheet of any video
+
+Every build also writes a contact sheet (_sheet_<name>.png) beside the video.
 """
 
 import os
@@ -204,6 +207,10 @@ def overlay_lower_third(frame_arr, caption):
     fc = load_font(34, bold=False)
     d.text((28, LAND_H - 74), BRAND, font=fb, fill=(94, 214, 255, 255))
     cb = d.textbbox((0, 0), caption, font=fc)
+    # Stop before the render, not after it: a long caption would print over the
+    # brand name, and a fix in the job dict is cheaper than a re-read of a finished video.
+    if LAND_W - (cb[2] - cb[0]) - 28 < 28 + d.textbbox((0, 0), BRAND, font=fb)[2] + 24:
+        raise ValueError(f"caption too long for the lower third, shorten it: {caption!r}")
     d.text((LAND_W - (cb[2] - cb[0]) - 28, LAND_H - 70), caption,
            font=fc, fill=(255, 255, 255, 255))
     return np.asarray(im.convert("RGB"))
@@ -291,8 +298,7 @@ def build_split(out_path):
             writer.append_data(fr)
         prev_tail = seq[-1]
     writer.close()
-    n = len(all_seqs)
-    dur = INTRO_SEC + len(SPLIT_PAIRS) * SPLIT_HOLD + OUTRO_SEC - (n - 1) * SPLIT_XF
+    dur = INTRO_SEC + len(SPLIT_PAIRS) * SPLIT_HOLD + OUTRO_SEC
     return out_path, dur
 
 
@@ -367,8 +373,7 @@ def build_colors(job):
             writer.append_data(fr)
         prev_tail = seq[-1]
     writer.close()
-    n = len(all_seqs)
-    dur = INTRO_SEC + len(job["slides"]) * SPLIT_HOLD + OUTRO_SEC - (n - 1) * SPLIT_XF
+    dur = INTRO_SEC + len(job["slides"]) * SPLIT_HOLD + OUTRO_SEC
     return out_path, dur
 
 
@@ -456,8 +461,7 @@ def build_stills(job):
             writer.append_data(fr)
         prev_tail = seq[-1]
     writer.close()
-    n = len(all_seqs)
-    dur = INTRO_SEC + len(job["imgs"]) * STILL_HOLD + OUTRO_SEC - (n - 1) * SPLIT_XF
+    dur = INTRO_SEC + len(job["imgs"]) * STILL_HOLD + OUTRO_SEC
     return out_path, dur
 
 
@@ -656,8 +660,9 @@ def build_showcase(job):
             writer.append_data(fr)
         prev_tail = seq[-1]
     writer.close()
-    n = len(all_seqs)
-    dur = INTRO_SEC + (len(all_seqs) - 2) * SHOW_PER + OUTRO_SEC - (n - 1) * SPLIT_XF
+    # No crossfade subtraction: a crossfade overwrites the first frames of the
+    # next beat, it does not overlap two beats (330 frames counted, 2026-09-30).
+    dur = INTRO_SEC + (len(all_seqs) - 2) * SHOW_PER + OUTRO_SEC
     return out_path, dur
 
 
@@ -1016,8 +1021,68 @@ def build_supplier(job):
     return out_path, INTRO_SEC + trim + OUTRO_SEC
 
 
+# ---------------------------------------------------------------------------
+# Contact sheet (the animators' "pencil test"): one timestamped frame per
+# second of an MP4, tiled on one PNG. Claude checks video only as still
+# frames, so this is the check between the render and the owner's watch: read
+# the sheet for a caption cut off at an edge, text over text, a supplier
+# watermark, a black or frozen stretch, or a beat showing something the
+# product's record does not. Fix the job, re-render, re-read, then hand over.
+# Run it on a RAW supplier clip too: the timestamps are how a HYBRID_JOBS
+# clip's start/dur window gets picked without guessing.
+# Source: Jake Van Clief's five-stage video pipeline (YouTube EhWlGingCl0).
+# ---------------------------------------------------------------------------
+SHEET_EVERY = 1.0        # seconds between sampled frames
+SHEET_COLS = 4
+SHEET_TILE_W = 400
+
+
+def contact_sheet(mp4_path, every=SHEET_EVERY):
+    reader = imageio.get_reader(mp4_path)
+    fps = reader.get_meta_data().get("fps", 30) or 30
+    step = max(int(round(every * fps)), 1)
+    label_font = load_font(22)
+    tiles, i, fr = [], -1, None
+
+    def tile(frame, sec):
+        im = Image.fromarray(frame).convert("RGB")
+        im = im.resize((SHEET_TILE_W, round(im.height * SHEET_TILE_W / im.width)),
+                       Image.LANCZOS)
+        out = Image.new("RGB", (im.width, im.height + 30), (14, 32, 48))
+        out.paste(im, (0, 0))
+        ImageDraw.Draw(out).text((8, im.height + 3), f"{sec:.1f}s",
+                                 font=label_font, fill=(255, 255, 255))
+        return out
+
+    for i, fr in enumerate(reader):
+        if i % step == 0:
+            tiles.append(tile(fr, i / fps))
+    reader.close()
+    if fr is None:
+        raise ValueError(f"no frames in {mp4_path}")
+    if i % step:                      # the last frame (the outro card) always shows
+        tiles.append(tile(fr, i / fps))
+    tw, th = tiles[0].size
+    rows = -(-len(tiles) // SHEET_COLS)
+    sheet = Image.new("RGB", (SHEET_COLS * tw, rows * th), (0, 0, 0))
+    for n, t in enumerate(tiles):
+        sheet.paste(t, ((n % SHEET_COLS) * tw, (n // SHEET_COLS) * th))
+    stem = os.path.splitext(os.path.basename(mp4_path))[0]
+    # "_" prefix: kit images/_* is gitignored, so sheets never get committed.
+    out = os.path.join(os.path.dirname(os.path.abspath(mp4_path)), f"_sheet_{stem}.png")
+    sheet.save(out)
+    return out
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "slideshow"
+    if mode == "sheet":
+        if len(sys.argv) < 3:
+            sys.exit("usage: python compose_video.py sheet <file.mp4> [seconds between frames]")
+        src = sys.argv[2] if os.path.exists(sys.argv[2]) else os.path.join(IMGDIR, sys.argv[2])
+        every = float(sys.argv[3]) if len(sys.argv) > 3 else SHEET_EVERY
+        print(f"SHEET {contact_sheet(src, every)}")
+        return
     if mode == "split":
         out = os.path.join(IMGDIR, "family_branded.mp4")
         out, dur = build_split(out)
@@ -1076,10 +1141,11 @@ def main():
     else:
         out = os.path.join(IMGDIR, "pro_dive_video.mp4")
         build(PRO_DIVE, out)
-        dur = (len(PRO_DIVE) + 1) * HOLD - len(PRO_DIVE) * XFADE
+        dur = (len(PRO_DIVE) + 1) * HOLD
         print(f"WROTE {out}")
         print(f"  {SIZE}x{SIZE}  ~{dur:.1f}s  "
               f"{os.path.getsize(out)/1e6:.1f} MB  H.264/yuv420p")
+    print(f"SHEET {contact_sheet(out)}  (read it before the owner watches)")
 
 
 if __name__ == "__main__":
