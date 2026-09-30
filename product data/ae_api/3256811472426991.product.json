@@ -1,0 +1,198 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#1pc new",
+      "offer_sale_price": "7.78",
+      "sku_id": "12000060380559666",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.56",
+      "offer_bulk_sale_price": "7.78",
+      "sku_available_stock": 3,
+      "id": "14:175#1pc new",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S786106dcdfbd4ad492d617e37dae44eat.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc new",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1202#2PCS Blue",
+      "offer_sale_price": "7.75",
+      "sku_id": "12000056172968425",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.50",
+      "offer_bulk_sale_price": "7.75",
+      "sku_available_stock": 0,
+      "id": "14:1202#2PCS Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S1cceafeb32084ea6ad87fbcfa2e088fdt.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS Blue",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#1PC Blue",
+      "offer_sale_price": "5.88",
+      "sku_id": "12000056172968424",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.76",
+      "offer_bulk_sale_price": "5.88",
+      "sku_available_stock": 7,
+      "id": "14:173#1PC Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S2a54bf9fe8f14fb1ac8098d550567f12z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350686#2PCS Orange",
+      "offer_sale_price": "8.09",
+      "sku_id": "12000056172968423",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.18",
+      "offer_bulk_sale_price": "8.09",
+      "sku_available_stock": 0,
+      "id": "14:350686#2PCS Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S3449c033ff744c978fe2f1d7908cc6ceW.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS Orange",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#1PC Orange",
+      "offer_sale_price": "10.12",
+      "sku_id": "12000056172968422",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.24",
+      "offer_bulk_sale_price": "10.12",
+      "sku_available_stock": 3,
+      "id": "14:366#1PC Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S3a8bab6395fa45d3ae2a49b5e8db5f85M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC Orange",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S7a1ded3c7e324769bd5dcd72916ac9b7D.png;https://ae01.alicdn.com/kf/Se37db65a89f54c19894425acc3ed90911.jpg;https://ae01.alicdn.com/kf/S2d4ab2f7cf544a45834a9a7963acd23a5.jpg;https://ae01.alicdn.com/kf/Sc0212d68309d49e3aa7a09f93d4033f96.jpg;https://ae01.alicdn.com/kf/S2669479ff37f40f589c533e463da4bbbO.jpg;https://ae01.alicdn.com/kf/S9482d9ed93c54720b3011800fcf574c7F.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 8,
+    "package_length": 11,
+    "gross_weight": "0.35",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011658741743,
+    "sub_product_id": "{\"US\":3256811472426991}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1. Highly efficient air purifier, effectively removing dust, pollen, and allergens to create a healthy breathing environment.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Innovative box design, compact and portable, easily integrating into various settings such as home and office.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. 24-hour continuous purification, improving air quality while ensuring a comfortable life.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. No consumables required, low-power and environmentally friendly design, low operating costs, and more economical in the long run.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Provides comprehensive clean protection.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package includes: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1/2 pcs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dear buyer,Welcome to our store. You can contact with us to get more detail of the goods .we will be ready to reply you ASAP.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a8bab6395fa45d3ae2a49b5e8db5f85M.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3449c033ff744c978fe2f1d7908cc6ceW.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7a1ded3c7e324769bd5dcd72916ac9b7D.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0212d68309d49e3aa7a09f93d4033f96.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8d9c2fe049c542c69c887e581ae5769fg.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "2026 1/2pcs  Multi Functional Air-Magic Box Indoor Airs Purification Dust Removal Magics Box Strong Suction Dust Remover Magics",
+    "evaluation_count": "235",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 127884005,
+    "product_id": 3256811472426991,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">1. Highly efficient air purifier, effectively removing dust, pollen, and allergens to create a healthy breathing environment.<br/><br/>2. Innovative box design, compact and portable, easily integrating into various settings such as home and office.<br/><br/>3. 24-hour continuous purification, improving air quality while ensuring a comfortable life.<br/><br/>4. No consumables required, low-power and environmentally friendly design, low operating costs, and more economical in the long run.<br/><br/>5. Provides comprehensive clean protection.<br/><br/>Package includes: <br/>1/2 pcs<br/></p><div><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a8bab6395fa45d3ae2a49b5e8db5f85M.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3449c033ff744c978fe2f1d7908cc6ceW.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7a1ded3c7e324769bd5dcd72916ac9b7D.png\" slate-data-type=\"image\"/><br/><br/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0212d68309d49e3aa7a09f93d4033f96.jpg\" slate-data-type=\"image\"/><br/><br/><br/><br/><br/><br/><br/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8d9c2fe049c542c69c887e581ae5769fg.jpg\" slate-data-type=\"image\"/><br/></div><div><br/></div></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105137787,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105137786 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a639d17907675019405480",
+  "_trace_id_": "0b8ded7b17907675019388890e0d60"
+ }
+}
