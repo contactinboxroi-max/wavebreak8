@@ -8,6 +8,10 @@ parcel was. Both lifetime negatives are delivery failures ("Never got it", and a
 this is the check that protects the feedback badge.
 
     python order_guard.py                       # daily check, read-only
+    python order_guard.py --auto                # same check, and puts tracking on eBay the
+                                                # moment the supplier issues it, IF the owner's
+                                                # charter dial for FULFILMENT reads 'auto'.
+                                                # When it does not, it says so and sends nothing.
     python order_guard.py link <eBay order> <AliExpress order> [<AliExpress order> ...]
     python order_guard.py upload <eBay order>            # DRY RUN: the tracking it would add
     python order_guard.py upload <eBay order> --commit   # adds it on eBay. Owner's go first.
@@ -118,21 +122,48 @@ def ae_track(ae_id, tok):
         if str(res.get("code")) == "1001":   # observed on a made-up order, 2026-09-24
             return [{"none": f"AliExpress {ae_id}: no tracking yet"}]
         return [{"error": f"AliExpress {ae_id}: {res.get('code')} {res.get('msg')}"}]
-    shape = [{"error": f"AliExpress {ae_id}: unexpected reply, read {raw.relative_to(HERE)}"}]
+    parcels = parse_parcels(res, f"AliExpress {ae_id}")
+    return parcels or [
+        {"error": f"AliExpress {ae_id}: unexpected reply, read {raw.relative_to(HERE)}"}]
+
+
+def parse_parcels(res, label):
+    """A tracking reply's `result` -> parcel dicts, or [] when the shape is not one we know.
+
+    The pure half of ae_track, split out so a reply shape can be asserted without a live call.
+
+    THE FIELD IS `mail_no`, NOT `logistics_no`. The original name was a guess written before any
+    real reply existed, and it made every real order read as an unexpected shape. `logistics_no`
+    is still accepted in case some replies use it.
+
+    AN EMPTY `mail_no` IS "NOT SHIPPED YET", NOT A FAILED READ. A parcel record appears as soon
+    as the order is paid and carries no number until the seller hands it to a carrier, so
+    treating that as unreadable would print COULD NOT CHECK every day until dispatch. A warning
+    that fires on the normal case teaches the reader to ignore it, and then the real unreadable
+    reply goes past unnoticed. Docstring rule at the top of this file: an unexpected shape stops
+    instead of guessing, and this shape is no longer unexpected.
+    """
+    import aliexpress_api as AE
     lines = AE.as_list(AE.find(res, "tracking_detail_line_list"))
     parcels = []
     for ln in lines:
-        if not isinstance(ln, dict) or not ln.get("logistics_no"):
-            return shape
+        if not isinstance(ln, dict):
+            return []
         nodes = [n for n in AE.as_list(ln.get("detail_node_list")) if isinstance(n, dict)]
         new = max(nodes, key=lambda n: when(n.get("time_stamp")) or EPOCH) if nodes else {}
         text = " ".join(str(new.get(k) or "") for k in ("tracking_name", "tracking_detail_desc"))
+        text = text.strip()
+        number = str(ln.get("mail_no") or ln.get("logistics_no") or "").strip()
+        if not number:
+            parcels.append({"none": f"{label}: not shipped yet"
+                                    + (f" ({text})" if text else "")})
+            continue
         parcels.append({
-            "number": str(ln["logistics_no"]), "carrier": str(ln.get("carrier_name") or ""),
-            "last": text.strip(), "at": when(new.get("time_stamp")),
+            "number": number, "carrier": str(ln.get("carrier_name") or ""),
+            "last": text, "at": when(new.get("time_stamp")),
             "delivered": bool(DELIVERED.search(text)) and not NOT_DELIVERED.search(text),
         })
-    return parcels or shape
+    return parcels
 
 
 def classify(o, parcels, now):
@@ -177,11 +208,35 @@ def classify(o, parcels, now):
     return "IN TRANSIT", False, f"due by {day(latest)}. Last scan: {last}"
 
 
+def auto_upload(o, parcels):
+    """Put tracking on eBay with no per-order yes. Returns (sent, plain words).
+
+    THE GATE IS THE OWNER'S CHARTER, NOT THIS FLAG. `--auto` only asks the question;
+    autonomy.authorize answers it, so a freeze, the daily cap, the loss-streak circuit breaker
+    and the FULFILMENT dial all still apply, and a refusal is journalled. There is deliberately
+    no way to force a send from here: the flag cannot outvote the charter.
+    """
+    import autonomy
+    numbers = ", ".join(p["number"] for p in parcels if p.get("number"))
+    d = autonomy.authorize(
+        "FULFILMENT", o["id"],
+        f"upload tracking {numbers} to eBay order {o['id']}",
+        reversal=(f"python order_guard.py upload {o['id']} --commit "
+                  f"--tracking <CORRECTED NUMBER> --carrier <CARRIER>"))
+    if not d.ok:
+        return False, f"NOT uploaded: {d.reason}"
+    rc = upload(o["id"], True)
+    if rc == 0:
+        return True, "uploaded to eBay automatically (charter FULFILMENT dial reads auto)"
+    return False, (f"AUTOMATIC UPLOAD FAILED (exit {rc}). A human has to finish it before "
+                   f"eBay's ship-by, and the order is still counted as needing action.")
+
+
 def load_links():
     return json.loads(LINKS.read_text()) if LINKS.exists() else {}
 
 
-def check():
+def check(auto=False):
     now = datetime.now(timezone.utc)
     try:
         orders = ebay_orders()
@@ -205,21 +260,30 @@ def check():
                 parcels = [{"error": f"AliExpress read failed: {e}"}]
         verdict = classify(o, parcels, now)
         if verdict:
-            rows.append((o, *verdict))
+            rows.append((o, parcels, *verdict))
 
     if not rows:
         print(f"No bought orders to watch in the last {WINDOW_DAYS} days.")
         return 0
     counts = {}
-    for _, state, _, _ in rows:
+    for _, _, state, _, _ in rows:
         counts[state] = counts.get(state, 0) + 1
     print(f"{len(rows)} bought order(s): " + ", ".join(f"{n} {s}" for s, n in counts.items()))
-    for o, state, needs, text in rows:
+    sent = set()
+    for o, parcels, state, needs, text in rows:
         mark = "  <-- ACTION" if needs else ("  <-- COULD NOT CHECK" if needs is None else "")
         print(f"  {o['id']}  {o['buyer']}  {state}{mark}\n      {text}")
-    if any(r[2] is None for r in rows):
+        if auto and state in ("TRACKING READY", "TRACKING NOT ON EBAY"):
+            ok, note = auto_upload(o, parcels)
+            print(f"      {note}")
+            if ok:
+                sent.add(o["id"])
+    # A row this run just finished is no longer an action. A row it FAILED to finish still is,
+    # which is why `sent` holds only the successes.
+    left = [r for r in rows if r[0]["id"] not in sent]
+    if any(r[3] is None for r in left):
         return 1
-    return 10 if any(r[2] for r in rows) else 0
+    return 10 if any(r[3] for r in left) else 0
 
 
 def link(order_id, ae_ids):
@@ -324,6 +388,41 @@ def selftest():
     assert DELIVERED.search("Delivered") and not DELIVERED.search("Undelivered")
     assert NOT_DELIVERED.search("Delivery attempted")
     assert when("1790271122557") and when("2026-07-04T09:15:20.000Z") and when("") is None
+    # THE SHAPE OF A REAL REPLY, recorded 2026-10-01 off AliExpress order 1122992483096963
+    # (the manicure set for eBay 10-15236-15568). A parcel record exists from the moment the
+    # order is paid and `mail_no` stays empty until the seller hands it to a carrier.
+    node = {"detail_node_list": {"detail_node": [
+        {"time_stamp": 1790805214820, "tracking_name": "Package in preparation",
+         "tracking_detail_desc": "Your package is being prepared"}]}}
+    reply = lambda no: {"ret": True, "code": "", "msg": "", "data": {
+        "tracking_detail_line_list": {"tracking_detail": [
+            {"carrier_name": "AliExpress Selection Standard", "mail_no": no, **node}]}}}
+    waiting = parse_parcels(reply(""), "AE x")
+    assert len(waiting) == 1 and "none" in waiting[0] and "error" not in waiting[0], waiting
+    assert state(o(), waiting) == "WAITING"
+    ready = parse_parcels(reply("LP00123456789"), "AE x")
+    assert ready[0]["number"] == "LP00123456789", ready
+    assert ready[0]["carrier"] == "AliExpress Selection Standard", ready
+    assert state(o(), ready) == "TRACKING READY"
+    # A shape nobody has seen must still stop rather than guess.
+    assert parse_parcels({"ret": True, "data": {"tracking_detail_line_list": {
+        "tracking_detail": ["surprise"]}}}, "AE x") == []
+
+    # --auto must never send when the gate refuses, and the refusal must reach the reader.
+    # Both sides are stubbed so this asserts auto_upload's own wiring rather than the charter's
+    # current value, which is the owner's to change without breaking a test.
+    import autonomy as _auto
+    _real_authorize, _real_upload = _auto.authorize, globals()["upload"]
+    def _never(*a, **k):
+        raise AssertionError("upload ran despite a refusal")
+    try:
+        _auto.authorize = lambda *a, **k: _auto.Decision(
+            False, "test refusal", "SUPERVISED", "FULFILMENT", "1")
+        globals()["upload"] = _never
+        ok, note = auto_upload(o(), [parcel])
+        assert ok is False and "test refusal" in note, note
+    finally:
+        _auto.authorize, globals()["upload"] = _real_authorize, _real_upload
     print("order_guard selftest: OK")
     return 0
 
@@ -340,7 +439,7 @@ def main():
         return upload(words[1], "--commit" in argv, flag("--tracking"), flag("--carrier"))
     if words:
         sys.exit(__doc__.split("THE LINK")[0])
-    return check()
+    return check("--auto" in argv)
 
 
 if __name__ == "__main__":
