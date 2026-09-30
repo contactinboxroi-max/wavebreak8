@@ -1042,7 +1042,7 @@ MASCOT_SCALE = 1.3                              # drawn size on screen (the firs
 REEL_JOBS = {
     "mop_grey": {
         "src": "_reel_mop-holder.mp4", "out": "mop_grey_reel.mp4",
-        "record": "mop-holder-6-colors", "steps": 5,
+        "record": "mop-holder-6-colors", "steps": 5, "hero": "mop_colors_hero.png",
         # Clip 12-21s (a water bottle hung and sprayed) is never used: it reads as a
         # load and a waterproof claim, both banned by the product's record.
         # "at" is where the mascot's centre goes; "look" is the point on screen it looks at,
@@ -1065,6 +1065,30 @@ REEL_JOBS = {
             {"dur": 4.0, "end": ["6 clips.", "White or grey."],
              "small": "Mop and broom not included. Smooth walls only.",
              "say": "Pick white or grey. Link in bio!", "sfx": "pling", "at": (250, 1410),
+             "look": (540, 900), "rock": True},
+        ],
+    },
+    "closet_black": {
+        "src": "_reel_closet-hanger.mp4", "out": "closet_black_reel.mp4",
+        "record": "closet-hanger-5tier-black", "steps": 3, "hero": "closet_hanger_hero.png",
+        # Never used: 1.9-3.4s (the supplier's red X and tick graphics), 6.6-9.4s (a version
+        # with orange clips, not what ships), 14.7-17.4s (foam close-ups: the record claims no
+        # material) and every shot with more than one rack (the pack is 1 hook and 5 hangers).
+        "beats": [
+            {"dur": 2.6, "clip": (0.05, 1.82), "say": "Closet rod packed full?", "sfx": "pop",
+             "at": (250, 1405), "look": (390, 600)},
+            {"dur": 2.6, "clip": (21.5, 22.22), "say": "One hook, five hangers!", "sfx": "glide",
+             "at": (830, 1405), "look": (500, 800)},
+            {"dur": 3.0, "clip": (23.4, 26.4), "step": 1, "say": "Slide a shirt onto each hanger.",
+             "sfx": "glide", "at": (260, 1425), "look": (715, 890)},
+            {"dur": 2.6, "clip": (26.4, 28.3), "step": 2, "say": "Fill all five, bottom to top.",
+             "sfx": "glide", "at": (830, 1395), "look": (600, 520)},
+            {"dur": 2.6, "clip": (29.68, 30.75), "step": 3, "say": "Hang the hook on the rod. Done!",
+             "sfx": "glide", "at": (270, 1405), "look": (650, 380)},
+            {"dur": 2.6, "clip": (30.8, 32.75), "say": "Five shirts in the space of one!", "sfx": "pling",
+             "at": (820, 1405), "look": (540, 750), "hops": 3},
+            {"dur": 4.0, "end": ["1 hook, 5 hangers.", "In black."], "small": "Clothes not included.",
+             "say": "Free up your closet. Link in bio!", "sfx": "pling", "at": (250, 1410),
              "look": (540, 900), "rock": True},
         ],
     },
@@ -1385,15 +1409,16 @@ def _draw_bubble(c, bp, k, chars):
     c.paste(img, (px, py), img)
 
 
-def _end_card(beat, price, k, n):
-    """The end card inside the window, built up line by line: both colours, the facts, the
-    price with a gold underline that draws itself, the small print, a pulsing link button."""
+def _end_card(beat, price, k, n, hero):
+    """The end card inside the window, built up line by line: the listing's photo (hero), the
+    facts, the price with a gold underline that draws itself, the small print, a pulsing link
+    button."""
     card = Image.new("RGB", (WIN, WIN), B.col("surface", V))
     d = ImageDraw.Draw(card)
     hs = int(330 * _ease_back(k / 10))
     if hs > 4:
-        hero = Image.open(os.path.join(IMGDIR, "mop_colors_hero.png")).convert("RGB").resize((hs, hs), Image.LANCZOS)
-        card.paste(hero, ((WIN - hs) // 2, 30 + (330 - hs) // 2))
+        img = Image.open(os.path.join(IMGDIR, hero)).convert("RGB").resize((hs, hs), Image.LANCZOS)
+        card.paste(img, ((WIN - hs) // 2, 30 + (330 - hs) // 2))
     y = 386
     for i, l in enumerate(beat["end"]):
         if k >= 8 + 6 * i:
@@ -1481,7 +1506,7 @@ def build_reel(job):
                 d.ellipse([xv - mr, yv - mr, xv + mr, yv + mr], outline=B.col("surface", V), width=3)
             _band_frame(c, beat, job["steps"], k, prev_step)
             if beat.get("end"):
-                win = _end_card(beat, price, k, n)
+                win = _end_card(beat, price, k, n, job["hero"])
             else:
                 c0, c1 = beat["clip"]
                 t = c0 + (c1 - c0) * k / max(n - 1, 1)
