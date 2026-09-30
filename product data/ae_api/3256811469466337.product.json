@@ -1,0 +1,137 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#White",
+      "offer_sale_price": "24.11",
+      "sku_id": "12000056164085461",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "66.97",
+      "offer_bulk_sale_price": "24.11",
+      "sku_available_stock": 3000,
+      "id": "14:29#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Seb4bfbff8c244358975e01e144d0d618v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Seb4bfbff8c244358975e01e144d0d618v.jpg;https://ae01.alicdn.com/kf/S139cff171432488b806344582138037e3.jpg;https://ae01.alicdn.com/kf/S52e7f15cf5c9478e95fd118a005b9845G.jpg;https://ae01.alicdn.com/kf/Sc41af4a411144b898cbf7ec7692afb35G.jpg;https://ae01.alicdn.com/kf/S682c9facfa1144f19dabea84e5591a1ds.jpg;https://ae01.alicdn.com/kf/Sf0bd1c7382714231a6f7f5d182c896c17.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 10,
+    "package_length": 20,
+    "gross_weight": "1.010",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011655781089,
+    "sub_product_id": "{\"US\":3256811469466337}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"mobileDetail\":[{\"content\":\"Versatile Kitchen Helper: The Electric Peeler is your go-to for peeling everything from robust potatoes and carrots to delicate grapes and cherries. It ensures quick peeling of tough skins and gentle removal of soft skins without damaging the fruit.\",\"type\":\"text\"},{\"content\":\"\",\"type\":\"text\"},{\"content\":\"Safety & Durability: Crafted from food-grade materials, the peeler features a sharp, stainless steel blade that peels smoothly and evenly. It minimizes waste by only removing the outer skin and is designed to resist rust and wear for reliable long-term use.\",\"type\":\"text\"},{\"content\":\"\",\"type\":\"text\"},{\"content\":\"Convenient Wireless Operation: With a built-in rechargeable battery, this peeler offers cord-free convenience, perfect for use anywhere from kitchen counters to outdoor picnics. It fully charges for continuous operation, making it ideal for any setting.\",\"type\":\"text\"},{\"content\":\"\",\"type\":\"text\"},{\"content\":\"User-Friendly Design: Suitable for users of all ages, this peeler operates with a simple one-button control. Place your ingredient, press the button, and watch as it peels automatically, simplifying your kitchen tasks and saving time.\",\"type\":\"text\"},{\"content\":\"\",\"type\":\"text\"},{\"content\":\"Easy Cleaning & Storage: Post-use, the blade and chamber can be easily cleaned under running water or wiped with a damp cloth. Its compact design ensures it fits neatly in kitchen drawers or cabinets, maintaining an organized and tidy kitchen space.\",\"type\":\"text\"},{\"content\":\"\",\"type\":\"text\"},{\"content\":\"Color: White / Blue  \",\"type\":\"text\"},{\"content\":\"Material: ABS  \",\"type\":\"text\"},{\"content\":\"\",\"type\":\"text\"},{\"content\":\"Package Contents:  \",\"type\":\"text\"},{\"content\":\"1*peeling machine 1*power cord  \",\"type\":\"text\"},{\"content\":\"\",\"type\":\"text\"},{\"content\":\"Only the above package content, other products are not included.\",\"type\":\"text\"},{\"content\":\"Note: Light reflection and different displays may cause the color of the item in the picture a little different from the real thing. The measurement allowed error is +/- 1-3cm.\",\"type\":\"text\"},{\"col\":1,\"images\":[{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/Seb4bfbff8c244358975e01e144d0d618v.jpg\",\"targetUrl\":\"null\",\"width\":800},{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/Sc41af4a411144b898cbf7ec7692afb35G.jpg\",\"targetUrl\":\"null\",\"width\":800},{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/S139cff171432488b806344582138037e3.jpg\",\"targetUrl\":\"null\",\"width\":800},{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/S52e7f15cf5c9478e95fd118a005b9845G.jpg\",\"targetUrl\":\"null\",\"width\":800},{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/S682c9facfa1144f19dabea84e5591a1ds.jpg\",\"targetUrl\":\"null\",\"width\":800},{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/Sd9f754eb928c40f4a4b47c5cbdee2ce3n.jpg\",\"targetUrl\":\"null\",\"width\":800},{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/S1b2f5107d535498aabf28ecb6e818e4fj.jpg\",\"targetUrl\":\"null\",\"width\":800},{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/S4d2be2a4dd1e48efaf7afa00bd5e7b917.jpg\",\"targetUrl\":\"null\",\"width\":800},{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/Sad07067ec6a543d5b29286fdcec010d5T.jpg\",\"targetUrl\":\"null\",\"width\":800},{\"height\":800,\"imgUrl\":\"https://ae01.alicdn.com/kf/Sf0bd1c7382714231a6f7f5d182c896c17.jpg\",\"targetUrl\":\"null\",\"width\":800}],\"type\":\"image\"}],\"version\":\"1.0\",\"versionNum\":1}",
+    "subject": "\u3010EXCLUSIVE\u3011Electric Peeler, Automatic Grape Garlic Peeler Machine, Fruit And Vegetable Skin Remover For Home Kitchen Use White",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201346602,
+    "product_id": 3256811469466337,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div data-v-8c70c628=\"\" style=\"width: 100%; height: 100%;\">\n <div id=\"description\">\n  <div class=\"ui-box-body\">\n   <p><img src=\"http://www.imctop.com/Uploadfile/KindEditor/image/20210929/62_8179_2021092915395166.jpg\" alt=\"\"></p>\n   <p><br></p>\n   <p><strong><strong>Support dropshipping and wholesaling.<br></strong></strong></p>\n   <p><strong><strong>We offer discount for large quantity. Welcome to contact with us !</strong><br></strong></p>\n   <p><strong>\u3010EXCLUSIVE\u3011Electric Peeler, Automatic Grape Garlic Peeler Machine, Fruit And Vegetable Skin Remover For Home Kitchen Use White</strong></p>\n   <p></p>\n   <div>\n    Versatile Kitchen Helper: The Electric Peeler is your go-to for peeling everything from robust potatoes and carrots to delicate grapes and cherries. It ensures quick peeling of tough skins and gentle removal of soft skins without damaging the fruit.\n    <br>\n    <br>Safety &amp; Durability: Crafted from food-grade materials, the peeler features a sharp, stainless steel blade that peels smoothly and evenly. It minimizes waste by only removing the outer skin and is designed to resist rust and wear for reliable long-term use.\n    <br>\n    <br>Convenient Wireless Operation: With a built-in rechargeable battery, this peeler offers cord-free convenience, perfect for use anywhere from kitchen counters to outdoor picnics. It fully charges for continuous operation, making it ideal for any setting.\n    <br>\n    <br>User-Friendly Design: Suitable for users of all ages, this peeler operates with a simple one-button control. Place your ingredient, press the button, and watch as it peels automatically, simplifying your kitchen tasks and saving time.\n    <br>\n    <br>Easy Cleaning &amp; Storage: Post-use, the blade and chamber can be easily cleaned under running water or wiped with a damp cloth. Its compact design ensures it fits neatly in kitchen drawers or cabinets, maintaining an organized and tidy kitchen space.\n    <br>\n    <br>Color: White / Blue \n    <br>Material: ABS \n    <br>\n    <br>Package Contents: \n    <br>1*peeling machine 1*power cord \n    <br>\n    <br>Only the above package content, other products are not included.\n    <br>Note: Light reflection and different displays may cause the color of the item in the picture a little different from the real thing. The measurement allowed error is +/- 1-3cm.\n   </div>\n   <p></p>\n   <p><br></p>\n   <p><img src=\"http://www.imctop.com/Uploadfile/KindEditor/image/20211008/860_8179_2021100813572726.jpg\" alt=\"\"></p>\n   <p><strong></strong></p>\n   <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width: 100.0%;\">\n    <tbody>\n<tr> \n <td style=\"margin: 0 auto; text-align: center;\"><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/Seb4bfbff8c244358975e01e144d0d618v.jpg\"></p><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/Sc41af4a411144b898cbf7ec7692afb35G.jpg\"></p><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/S139cff171432488b806344582138037e3.jpg\"></p><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/S52e7f15cf5c9478e95fd118a005b9845G.jpg\"></p><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/S682c9facfa1144f19dabea84e5591a1ds.jpg\"></p><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/Sd9f754eb928c40f4a4b47c5cbdee2ce3n.jpg\"></p><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/S1b2f5107d535498aabf28ecb6e818e4fj.jpg\"></p><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/S4d2be2a4dd1e48efaf7afa00bd5e7b917.jpg\"></p><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/Sad07067ec6a543d5b29286fdcec010d5T.jpg\"></p><p><img border=\"0\" src=\"https://ae01.alicdn.com/kf/Sf0bd1c7382714231a6f7f5d182c896c17.jpg\"></p></td>\n</tr>\n    </tbody>\n   </table>\n   <p></p>\n   <p><br></p>\n   <p><br></p>\n   <p><br></p>\n   <br>\n  </div>\n </div>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 3454635,
+      "attr_name": "Voltage",
+      "attr_value": "220V"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Specification 1",
+      "attr_value": "electric potato peeler"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Specification 2",
+      "attr_value": "potato peeler electric"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Specification 3",
+      "attr_value": "automatic potato peeler"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Specification 4",
+      "attr_value": "potato peeler machine"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Specification 5",
+      "attr_value": "automatic peeler"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103749187,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.5",
+    "store_name": "Shop1103754167 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17907661278836989",
+  "_trace_id_": "2140d36217907661278822548e0dfe"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#Blue",
+      "offer_sale_price": "22.61",
+      "sku_id": "12000060406731608",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "61.11",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "22.61",
+      "sku_available_stock": 64,
+      "id": "14:200006151#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S337d9a2ae070483e9c8f303d842062f8F.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#White",
+      "offer_sale_price": "22.75",
+      "sku_id": "12000060406731609",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "61.48",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "22.75",
+      "sku_available_stock": 13,
+      "id": "14:200006152#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf94cd076fe9d48fcaa41bebbcda99ca07.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S51e629dce7134d499811b00e257a57e4F.jpeg;https://ae01.alicdn.com/kf/S51482bd4d3984674a4a9270504c6c39fa.jpeg;https://ae01.alicdn.com/kf/Sde87465e4e094c20b132e20af430f498M.jpeg;https://ae01.alicdn.com/kf/S7f6d51565b8347c9b887d14a0bdffb41m.jpeg;https://ae01.alicdn.com/kf/Sf61a6c9f4fe44f328021b70111995da2K.jpeg;https://ae01.alicdn.com/kf/Sda157c971e75427d8db16c28cec0916cx.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 17,
+    "package_length": 21,
+    "gross_weight": "0.952",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013174860812,
+    "sub_product_id": "{\"US\":3256812988546060}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\\n* for Versatile Peeling: This electric peeler effortlessly handles a variety of fruits and vegetables, including tough-skinned potatoes and delicate grapes, making it an essential kitchen tool for diverse peeling needs.\\n*for Construction: Crafted with astainless steel , it ensures efficient peeling while minimizing waste and resisting rust, providing long-lasting performance for all your peeling tasks.\\n*Convenient Wireless : Featuring a rechargeable /, this peeler allows for cordless use, making it perfect for both indoor kitchen tasks and outdoor food preparation during camping or picnics.\\n*Simple for One-Button Control: Designed for users of all ages, its intuitive one-button makes peeling quick and easy\u2014just place the ingredient and press the button to start.\\n*Effortless Cleanup and Compact Design: The peeler is easy to clean under running water or with a damp cloth, and its compact size ensures it fits neatly in drawers or cabinets, keeping your kitchen organized.\\n\\n\\nSpecifications:\\n*Part Name:Electric Potato Peeler\\n*Material:abs\\n*Size:29.2*28.3cm\\n*Color:As picture\\n\\n\\nPackage Content:\\nElectric Potato Peeler*1pcs\\n\\n\\nNote:\\n1. The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.\\n2. Please allow slight manual measurement deviation for the data.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdef062322c8a40db8f7c022aaa50a149W.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5179e66ec94e4ee89555766ead19cb65g.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S406840f8fef644ddb240ce98fe8ed795o.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se2312a1b216c4ef9bce3d7e1437c6eaey.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S492a91ce0f7c4951b58fcc026c4d2c81l.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S069c3a38884b4069aad59753d31a7da30.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4a744bbf78648a6b7cdeb5e8d595caaW.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79c8120b36564c01ae8771f04c6f360cS.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sde87465e4e094c20b132e20af430f498M.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f6d51565b8347c9b887d14a0bdffb41m.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfeebf7f6c8d64e64af2bf93b6c07e923M.jpeg\"}}]}",
+    "subject": "1Pc Rechargeable Cordless Fruit Vegetable Peeling Machine With Stainless Steel Blade One-Button Operation For Kitchen Camping",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003249,
+    "product_id": 3256812988546060,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><strong><span style=\"font-family: times new roman; font-size: 20px;\"><span style=\"font-size: 20px; font-family: &quot;times new roman&quot;;\"></span>Features:</span></strong></p><p><span style=\"font-family: times new roman; font-size: 20px;\">* for Versatile Peeling: This electric peeler effortlessly handles a variety of fruits and vegetables, including tough-skinned potatoes and delicate grapes, making it an essential kitchen tool for diverse peeling needs.</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*for&nbsp;<span style=\"color: rgb(0, 0, 0);\"></span> Construction: Crafted with a&nbsp;stainless steel , it ensures efficient peeling while minimizing waste and resisting rust, providing long-lasting performance for all your peeling tasks.</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Convenient Wireless : Featuring a rechargeable /, this peeler allows for cordless use, making it perfect for both indoor kitchen tasks and outdoor food preparation during camping or picnics.</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Simple &nbsp;for One-Button Control: Designed for users of all ages, its intuitive one-button &nbsp;makes peeling quick and easy\u2014just place the ingredient and press the button to start.</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Effortless Cleanup and Compact Design: The peeler is easy to clean under running water or with a damp cloth, and its compact size ensures it fits neatly in drawers or cabinets, keeping your kitchen organized.</span></p><p><br/></p><p><strong><span style=\"font-family: times new roman; font-size: 20px;\">Specifications:</span></strong></p><p><span style=\"font-family: times new roman; font-size: 20px;\"><span style=\"color: rgb(0, 0, 0);\">*Part Name:Electric Potato Peeler</span></span></p><p><span style=\"font-family: times new roman; font-size: 20px;\"><span style=\"color: rgb(0, 0, 0);\">*Material:abs</span></span></p><p><span style=\"font-family: times new roman; font-size: 20px;\"><span style=\"color: rgb(0, 0, 0);\">*Size:29.2*28.3cm</span></span></p><p><span style=\"font-family: times new roman; font-size: 20px;\"><span style=\"color: rgb(0, 0, 0);\">*Color:As picture</span></span></p><p><br/></p><p><strong><span style=\"font-size: 20px; font-family: times new roman;\">Package Content:</span></strong></p><p><strong><span style=\"font-size: 20px; font-family: times new roman;\">Electric Potato Peeler*1pcs</span></strong></p><p><span style=\"font-size: 20px; font-family: times new roman;\"></span></p><p><br/><strong><span style=\"font-size: 20px; font-family: times new roman;\">Note:</span></strong></p><p><span style=\"font-size: 20px; font-family: times new roman;\">1. The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.<br/>2. Please allow slight manual measurement deviation for the data.</span></p><div><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdef062322c8a40db8f7c022aaa50a149W.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5179e66ec94e4ee89555766ead19cb65g.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S406840f8fef644ddb240ce98fe8ed795o.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se2312a1b216c4ef9bce3d7e1437c6eaey.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S492a91ce0f7c4951b58fcc026c4d2c81l.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S069c3a38884b4069aad59753d31a7da30.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4a744bbf78648a6b7cdeb5e8d595caaW.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79c8120b36564c01ae8771f04c6f360cS.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sde87465e4e094c20b132e20af430f498M.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f6d51565b8347c9b887d14a0bdffb41m.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfeebf7f6c8d64e64af2bf93b6c07e923M.jpeg\" /></div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 19538478878,
+      "attr_name": "Brand Name",
+      "attr_value": "LEENKEA"
+     },
+     {
+      "attr_name_id": 418,
+      "attr_value_id": 206,
+      "attr_name": "Blade Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 100004828,
+      "attr_value_id": 100007206,
+      "attr_name": "Fruit & Vegetable Tools Type",
+      "attr_value": "Peelers & Zesters"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105464322,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1105460310 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101694617907661194406748",
+  "_trace_id_": "2140d36217907661194406526e0e40"
+ }
+}
