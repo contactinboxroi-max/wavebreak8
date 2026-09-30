@@ -1,0 +1,198 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:29#24V ",
+      "offer_sale_price": "3.34",
+      "sku_id": "12000060228940044",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.34",
+      "offer_bulk_sale_price": "3.34",
+      "sku_available_stock": 99,
+      "id": "200000182:29#24V ",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa6fdeb082f4d4d76ae704f2f817ea8fdr.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "24V ",
+         "property_value_id": 29,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:10#Can be lit",
+      "offer_sale_price": "3.34",
+      "sku_id": "12000060228940041",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.34",
+      "offer_bulk_sale_price": "3.34",
+      "sku_available_stock": 99,
+      "id": "200000182:10#Can be lit",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S4d98e88b2800428bb392528631aa0673m.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Can be lit",
+         "property_value_id": 10,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:691#12V ",
+      "offer_sale_price": "3.19",
+      "sku_id": "12000060228940043",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.19",
+      "offer_bulk_sale_price": "3.19",
+      "sku_available_stock": 99,
+      "id": "200000182:691#12V ",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa93609e82d644994bbf5d4a9fb4ad9b6x.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "12V ",
+         "property_value_id": 691,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#No smoking allowed",
+      "offer_sale_price": "3.28",
+      "sku_id": "12000060228940042",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.28",
+      "offer_bulk_sale_price": "3.28",
+      "sku_available_stock": 99,
+      "id": "200000182:193#No smoking allowed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4d98e88b2800428bb392528631aa0673m.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "No smoking allowed",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9416c596802e43d3bbfdff0095dbacd4O.jpg;https://ae01.alicdn.com/kf/Sa5f26e26d81747d08fff367749088c0fj.jpg;https://ae01.alicdn.com/kf/Sa7f782dd3a7a4270a22ccff1d0bf6a14a.jpg;https://ae01.alicdn.com/kf/S7fbda1ce3e834af1ae4cad4f2eadf805q.jpg;https://ae01.alicdn.com/kf/S9c193125fbac4b77b27ce519d2de5413c.jpg;https://ae01.alicdn.com/kf/Saa89233b3c704c64a8b00f2ca86dcd48R.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 3,
+    "package_height": 3,
+    "package_length": 3,
+    "gross_weight": "0.025",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013083454811,
+    "sub_product_id": "{\"US\":3256812897140059}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9ca0eb4aca2b4ddd854724a277f455a77.jpg\",\"style\":{\"width\":508,\"height\":350,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005012421064533.html\"}},{\"type\":\"text\",\"data\":{\"content\":\"Upgraded ceramic core clip-on cigarette lighter socket, dual-purpose power and socket.\\nSuitable for vehicles: 12V - 24V motorcycles, electric vehicles, cars, and trucks.\\n12V/24V automotive modification power socket, charging cigarette lighter socket, 24V large truck automotive modification power socket, GPS socket, cigarette lighter socket, waterproof, GPS charging, vehicle audio, in-vehicle vacuum cleaner power supply, in-vehicle tire inflation power supply, etc.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9416c596802e43d3bbfdff0095dbacd4O.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5f26e26d81747d08fff367749088c0fj.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7f782dd3a7a4270a22ccff1d0bf6a14a.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7fbda1ce3e834af1ae4cad4f2eadf805q.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9c193125fbac4b77b27ce519d2de5413c.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa89233b3c704c64a8b00f2ca86dcd48R.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "12V 24V Car Cigarette Lighter Socket Power Outlet Charging Port Panel Mount Adapter for Vehicle",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200000288,
+    "product_id": 3256812897140059,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"><span style=\"font-family:Verdana,Geneva,sans-serif;\"><span style=\"font-size:16px;\">Upgraded ceramic core clip-on cigarette lighter socket, dual-purpose power and socket.<br>\nSuitable for vehicles: 12V - 24V motorcycles, electric vehicles, cars, and trucks.<br>\n<br>\n12V/24V automotive modification power socket, charging cigarette lighter socket, 24V large truck automotive modification power socket, GPS socket, cigarette lighter socket, waterproof, GPS charging, vehicle audio, in-vehicle vacuum cleaner power supply, in-vehicle tire inflation power supply, etc.</span></span><br>\n<img cke-id=\"img99\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9416c596802e43d3bbfdff0095dbacd4O.jpg\"><img cke-id=\"img100\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5f26e26d81747d08fff367749088c0fj.jpg\"><img cke-id=\"img101\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7f782dd3a7a4270a22ccff1d0bf6a14a.jpg\"><img cke-id=\"img102\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7fbda1ce3e834af1ae4cad4f2eadf805q.jpg\"><img cke-id=\"img103\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9c193125fbac4b77b27ce519d2de5413c.jpg\"><img cke-id=\"img104\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa89233b3c704c64a8b00f2ca86dcd48R.jpg\"></div>\n\n<p>&nbsp;</p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400085001,
+      "attr_value_id": 24097551176,
+      "attr_name": "IS It With PCB",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model",
+      "attr_value": "Lightable cigarette base"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "type",
+      "attr_value": "Car igniter"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101341332,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Automobiles & Motorcycles 077 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517907675668655204",
+  "_trace_id_": "2140d36217907675668647366e0dfe"
+ }
+}
