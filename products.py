@@ -129,6 +129,14 @@ def as_single(r, x):
     return s
 
 
+def own_photos(s, x):
+    """The option's item as eBay must hold it: ONLY its own colour's photos. With
+    aspectsImageVariesBy each photo on an item belongs to that colour, so the shared photos
+    (already on the group) on every item made publish answer 25604 "Product not found"
+    (2026-09-30). The kids snorkel set, the store's working colour listing, is built this way."""
+    return dict(s, listing=dict(s["listing"], gallery=x.get("gallery") or []))
+
+
 def group_shape(r):
     """A group record (owner 2026-09-30, the colour-option pilot): ONE listing, one option per
     colour. `variants` = {groupKey, aspect ("Color"), options: [{value, sku, offerId, quantity,
@@ -541,7 +549,8 @@ def do_check_group(key, r):
         if not (ok_i and ok_o):
             print(f"CHECK COULD NOT READ option {x['value']}'s item or offer: not a pass.")
             return 1
-        p, want_i, want_o = item.get("product") or {}, inventory_item(s, [g["url"] for g in s["listing"]["gallery"]]), offer(s)
+        own = own_photos(s, x)
+        p, want_i, want_o = item.get("product") or {}, inventory_item(own, [g["url"] for g in own["listing"]["gallery"]]), offer(s)
         for f, val in want_i["product"].items():
             if p.get(f) != val:
                 diffs.append(f"LIVE {x['value']} item {f}: differs")
@@ -671,14 +680,21 @@ def do_build_group(key, r, stage, commit, reupload):
     save(DIR / f"{key}.json", r)
     for x in o:
         s = as_single(r, x)
-        put_item(L, token, s)
+        put_item(L, token, own_photos(s, x))
         x["offerId"] = put_offer(L, token, s)
         save(DIR / f"{key}.json", r)
     shared = [g["url"] for g in r["listing"]["gallery"]]
-    ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item_group/{v['groupKey']}", token,
-                  group_body(r, shared))
-    if not ok:
-        sys.exit("Stopped: group PUT failed. The items and offers are written, nothing is live.")
+    want_g = group_body(r, shared)
+    ok, cur = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{v['groupKey']}", token)
+    # Skip a no-op group PUT: publishing straight after one answered 25604 "Product not found"
+    # (2026-09-30), eBay still settling the write it had just taken.
+    if ok and all(cur.get(k) == want_g[k] for k in ("title", "description", "aspects", "imageUrls", "variesBy")) \
+            and sorted(cur.get("variantSKUs") or []) == sorted(want_g["variantSKUs"]):
+        print(f"GROUP  {v['groupKey']} already matches, PUT skipped")
+    else:
+        ok, _ = L.api("PUT", f"/sell/inventory/v1/inventory_item_group/{v['groupKey']}", token, want_g)
+        if not ok:
+            sys.exit("Stopped: group PUT failed. The items and offers are written, nothing is live.")
     ok, grp = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{v['groupKey']}", token)
     if not ok or sorted(grp.get("variantSKUs") or []) != sorted(x["sku"] for x in o) or \
             grp.get("imageUrls") != shared:

@@ -1,9 +1,9 @@
 {
   "_note": "Started 2026-09-30 from _templates/product.json. The colour-option pilot (owner, 2026-09-30, docs/owner-decisions.md): ONE listing, white or grey, from the same supplier product as mop-holder-6. A group record: SKU, quantity, price, cost, parts and each colour's own photos live under variants.options (products.py group_shape). Layout: product data/products/CONTEXT.md.",
   "key": "mop-holder-6-colors",
-  "status": "draft",
+  "status": "live",
   "ebay": {
-    "itemId": null,
+    "itemId": "158370028128",
     "categoryId": "36024",
     "_categoryNote": "Same leaf as mop-holder-6. Taxonomy (app token, 2026-09-30) lists Color as enabled for variations in 36024.",
     "supplierMaxDays": 13,
@@ -100,7 +100,7 @@
   "cartRule": "One Choice cart, one item: $3.61 (white) or $3.91 (grey) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
   "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
   "evidence": {
-    "card": null,
+    "card": "4149128d",
     "research": "product data/kits/mop_holder_6.json (mop-holder-6's research; same supplier product)",
     "summary": "The colour-option pilot (owner, 2026-09-30): mop-holder-6's product in white or grey, so the supplier's grey demo video shows a colour the store sells. $11.99 at a 2% promoted bid, same as the white listing."
   },

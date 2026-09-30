@@ -1,7 +1,7 @@
 {
   "_note": "ONE product, ONE file. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "mop-holder-6",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "MOP-HOLD-6-WHITE",
     "itemId": "158336386141",
@@ -121,5 +121,6 @@
   "migratedFrom": {
     "builder": "mop_holder_apply.py",
     "date": "2026-09-28"
-  }
+  },
+  "_endedNote": "Ended 2026-09-30 15:19 UTC (GetItem ListingStatus Ended, 1 watcher, no sale) by end_listing.py, owner \"yes 1 and 2\": replaced by mop-holder-6-colors (item 158370028128), the same product in white or grey. Kept as the record of what this listing was."
 }
