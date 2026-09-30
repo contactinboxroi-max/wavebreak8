@@ -1,0 +1,172 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:4182#As shown;14:1052#M Size",
+      "offer_sale_price": "25.92",
+      "sku_id": "12000060149585905",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.92",
+      "offer_bulk_sale_price": "25.92",
+      "sku_available_stock": 1000,
+      "id": "5:4182#As shown;14:1052#M Size",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa0004c54e5584c0b8641d6eff5bf393bJ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "M Size",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "As shown",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:4182#As shown;14:29#L Size",
+      "offer_sale_price": "27.86",
+      "sku_id": "12000060149585906",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.86",
+      "offer_bulk_sale_price": "27.86",
+      "sku_available_stock": 1000,
+      "id": "5:4182#As shown;14:29#L Size",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf40d90d23be1434b9c2bf24814fba71c1.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "L Size",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "As shown",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000606450364.jpg",
+       "ali_member_id": 2680995010,
+       "media_id": 5000606450364,
+       "media_url": "https://video.aliexpress-media.com/play/5000606450364.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sa279e0402a704032af1d5764ba403558P.jpg;https://ae01.alicdn.com/kf/Se0c1b09450804e9b96917f57ef0e7baav.jpg;https://ae01.alicdn.com/kf/S2c4ea03e8df24039be3eb91555fdecd7V.jpg;https://ae01.alicdn.com/kf/Se69a62841800464a87e1e9572cb09e0ce.jpg;https://ae01.alicdn.com/kf/S65e451bcb9e046db856a6a87d98177a16.jpg;https://ae01.alicdn.com/kf/Sc42ca70fb8284917a14cf6d23cd10f78b.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 4,
+    "package_length": 50,
+    "gross_weight": "0.400",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013070566626,
+    "sub_product_id": "{\"US\":3256812884251874}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd2a Product Name: TUPI | Butchery Pro Sharpening Rod \u2013 Your Knife\u2019s Best Friend \ud83e\udd69\u2728\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udfed Production Process:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u26a1 1000 wire diameter ultra-dense fine lines \u2013 for a razor-sharp edge every time!\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\uddf1 Material:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High-carbon steel + solid wood \u2013 tough, sturdy, and nice to hold \ud83c\udf33\ud83d\udee0\ufe0f\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Applicable:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Perfect for sharpening all types of knives\u2026 except serrated blades & ceramic knives \ud83d\ude45\u200d\u2642\ufe0f\ud83d\udd2a\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udccf Specifications:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Total Length: 44 cm/ 40 cm\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Handle Length: 13.5 cm/ 14 cm\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rod Body Length: 30.5 cm/ 26 cm\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2728 Product Features:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\ude80 Super efficient sharpening \u2013 gets your blades deadly sharp in no time\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd90\ufe0f Ergonomic handle \u2013 feels comfy even during long butchery sessions\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\udd69 Specially designed for butchery \u2013 because butchers deserve the best\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udca7 Way more efficient than water stones \u2013 save time & effort\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udee1\ufe0f Reduces the risk of damaging your knife edge \u2013 safe and precise\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\uddec Advanced 1000\u2011wire ultra\u2011dense fine lines \u2013 technology you can fee\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udcdd Usage Instructions (easy as 1-2-3-4):\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.\ud83e\uddd1\u200d\ud83c\udf73 Hold the rod \u2013 Grip the handle with your left hand, place the rod flat on a table. Hold the knife with your right hand.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.\u26a1 Sharpen the knife \u2013 Lean the blade against the rod at a 20\u00b0\u201325\u00b0 angle. Gently glide in an arc from the blade tail to the tip. Light pressure only \u2013 don't force it!\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.\ud83d\udd04 Alternate sides \u2013 Don\u2019t be a one\u2011sided sharpener! \ud83d\ude24 Keep the rod still, switch the knife to the other side of the rod, and repeat. Keep switching to grind both sides evenly.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.\ud83e\uddfc Clean & store \u2013 Wipe the rod clean with a dry cloth (no water! \ud83d\udeab\ud83d\udca7). Store in a dry, ventilated place.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u26a0\ufe0f Important Notice:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\uddd8 Keep the rod stable while sharpening\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udeb8 Keep out of reach of children\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udccf Manual measurement alert: please allow 2%\u20133% error \u2013 thanks for your understanding! \ud83d\ude4f\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udfa8 Due to lighting, the actual color may vary slightly from the photos\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc560eaf0c597472bbd8ddbf09c20ffd6y.jpg\",\"style\":{\"width\":1200,\"height\":2530,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S46d7cd765e284659875e11f32982be43V.jpg\",\"style\":{\"width\":1200,\"height\":2531,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd937c4c279f648efbc89340bce3ba417l.jpg\",\"style\":{\"width\":1200,\"height\":2530,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2887de9efce24d7a8864ba63565fbc2fJ.jpg\",\"style\":{\"width\":1200,\"height\":2531,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3671533be304df89c1f0a263962f6cfC.jpg\",\"style\":{\"width\":1200,\"height\":2530,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6290d4dbedf342dbbfe03c1828f7b1547.jpg\",\"style\":{\"width\":1200,\"height\":2531,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7ba8509026844516bbbd476c41c0a99bM.jpg\",\"style\":{\"width\":1200,\"height\":2530,\"paddingBottom\":10}}}]}",
+    "subject": "Sharpener Rod Professional Carbon Steel Knife Durable Knife Grinder With Wood Handle Sharpening Blade Rod Knife Kitchen Tool",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003286,
+    "product_id": 3256812884251874,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><html>\n <head></head>\n <body>\n  <p>\ud83d\udd2a Product Name: TUPI | Butchery Pro Sharpening Rod \u2013 Your Knife\u2019s Best Friend \ud83e\udd69\u2728</p> \n  <p>&nbsp;</p> \n  <p>\ud83c\udfed Production Process:</p> \n  <p>\u26a1 1000 wire diameter ultra-dense fine lines \u2013 for a razor-sharp edge every time!</p> \n  <p>\ud83e\uddf1 Material:</p> \n  <p>High-carbon steel + solid wood \u2013 tough, sturdy, and nice to hold \ud83c\udf33\ud83d\udee0\ufe0f</p> \n  <p>\u2705 Applicable:</p> \n  <p>Perfect for sharpening all types of knives\u2026 except serrated blades &amp; ceramic knives \ud83d\ude45\u200d\u2642\ufe0f\ud83d\udd2a</p> \n  <p>\ud83d\udccf Specifications:</p> \n  <p>Total Length: 44 cm/ 40 cm</p> \n  <p>Handle Length: 13.5 cm/ 14 cm</p> \n  <p>Rod Body Length: 30.5 cm/ 26 cm</p> \n  <p>\u2728 Product Features:</p> \n  <p>\ud83d\ude80 Super efficient sharpening \u2013 gets your blades deadly sharp in no time</p> \n  <p>\ud83d\udd90\ufe0f Ergonomic handle \u2013 feels comfy even during long butchery sessions</p> \n  <p>\ud83e\udd69 Specially designed for butchery \u2013 because butchers deserve the best</p> \n  <p>\ud83d\udca7 Way more efficient than water stones \u2013 save time &amp; effort</p> \n  <p>\ud83d\udee1\ufe0f Reduces the risk of damaging your knife edge \u2013 safe and precise</p> \n  <p>\ud83e\uddec Advanced 1000\u2011wire ultra\u2011dense fine lines \u2013 technology you can fee</p> \n  <p>\ud83d\udcdd Usage Instructions (easy as 1-2-3-4):</p> \n  <p>1.\ud83e\uddd1\u200d\ud83c\udf73 Hold the rod \u2013 Grip the handle with your left hand, place the rod flat on a table. Hold the knife with your right hand.</p> \n  <p>2.\u26a1 Sharpen the knife \u2013 Lean the blade against the rod at a 20\u00b0\u201325\u00b0 angle. Gently glide in an arc from the blade tail to the tip. Light pressure only \u2013 don't force it!</p> \n  <p>3.\ud83d\udd04 Alternate sides \u2013 Don\u2019t be a one\u2011sided sharpener! \ud83d\ude24 Keep the rod still, switch the knife to the other side of the rod, and repeat. Keep switching to grind both sides evenly.</p> \n  <p>4.\ud83e\uddfc Clean &amp; store \u2013 Wipe the rod clean with a dry cloth (no water! \ud83d\udeab\ud83d\udca7). Store in a dry, ventilated place.</p> \n  <p>&nbsp;</p> \n  <p>\u26a0\ufe0f Important Notice:</p> \n  <p>\ud83e\uddd8 Keep the rod stable while sharpening</p> \n  <p>\ud83d\udeb8 Keep out of reach of children</p> \n  <p>\ud83d\udccf Manual measurement alert: please allow 2%\u20133% error \u2013 thanks for your understanding! \ud83d\ude4f</p> \n  <p>\ud83c\udfa8 Due to lighting, the actual color may vary slightly from the photos</p> \n  <p style=\"text-align:left;margin:0;\"><img cke-id=\"img47\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf711751a264942c797c91826bf941d6fo.jpg?width=1200&height=2530&hash=3730\"><img cke-id=\"img48\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbabe385551864a099ea80e30a523c105p.jpg?width=1200&height=2531&hash=3731\"><img cke-id=\"img49\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc60b8c5978d740abb232f51aaead64653.jpg?width=1200&height=2530&hash=3730\"><img cke-id=\"img50\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S74995fe8414f4f02a98cf6984fae58ac2.jpg?width=1200&height=2531&hash=3731\"><img cke-id=\"img51\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S319c10fff5194ba3878021da9e47858dT.jpg?width=1200&height=2530&hash=3730\"><img cke-id=\"img52\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7db199be9a644d3fae4e13711fcc84ddN.jpg?width=1200&height=2531&hash=3731\"><img cke-id=\"img53\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0fe604ce599742089088a5b2ae163a46G.jpg?width=1200&height=2530&hash=3730\"></p>\n </body>\n</html></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 44720524,
+      "attr_name": "Brand Name",
+      "attr_value": "TUPI"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007478,
+      "attr_name": "Type",
+      "attr_value": "Knives"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 1445,
+      "attr_name": "Material",
+      "attr_value": "Carbon Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103475581,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "TUPI International Specialty Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817907664523117665",
+  "_trace_id_": "2140da8b17907664523107847e0d4a"
+ }
+}

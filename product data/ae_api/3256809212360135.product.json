@@ -1,0 +1,178 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:4182#M size;14:29#1 PCS",
+      "offer_sale_price": "18.44",
+      "sku_id": "12000048980513213",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.44",
+      "offer_bulk_sale_price": "18.44",
+      "sku_available_stock": 998,
+      "id": "5:4182#M size;14:29#1 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S457fbd73bc9a402c83fea4297cc90ed9D.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 PCS",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "M size",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014066#L size;14:29#1 PCS",
+      "offer_sale_price": "21.35",
+      "sku_id": "12000048980513214",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.35",
+      "offer_bulk_sale_price": "21.35",
+      "sku_available_stock": 990,
+      "id": "5:100014066#L size;14:29#1 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S457fbd73bc9a402c83fea4297cc90ed9D.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 PCS",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XS\uff08old\uff09",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "L size",
+         "property_value_id": 100014066,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3417aabeb628422c90e9d9b85b8ab53dG.jpg",
+       "ali_member_id": 2680995010,
+       "media_id": 5000564582510,
+       "media_url": "https://video.aliexpress-media.com/play/5000564582510.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S7d37638dfdf04fe98e423f7cc45e371aw.jpg;https://ae01.alicdn.com/kf/S182caf54b3734fc18a6ba2a08ec04b481.jpg;https://ae01.alicdn.com/kf/Sf557ffb216974c4fba08b2637f0daca42.jpg;https://ae01.alicdn.com/kf/S6b9a14b537424ba9a40789e5afc09eceh.jpg;https://ae01.alicdn.com/kf/Sf222bd0ae7074fefb44585106c52ed32g.jpg;https://ae01.alicdn.com/kf/S764c3f98d7444426be9f14eed7a37853k.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 4,
+    "package_length": 50,
+    "gross_weight": "0.400",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009398674887,
+    "sub_product_id": "{\"US\":3256809212360135}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd2a THE BUTCHER'S SECRET: INDUSTRIAL-STRENGTH EDGE REVIVAL!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Tired of flimsy rods failing on bone-crusted cleavers? Forged for meat lockers and artisan butchers, our 1000-wire sharpening rod shatters steel fatigue in 5 strokes, handles frozen carcasses, and out-muscles whetstones \u2013 delivering razor aggression where delicate tools fear to tread.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u26a1REASONS THIS ROD RULES THE BLOCK:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\uddb4 BUTCHER-BRED BRUTALITY\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1000-wire ultra-dense lines (3x coarser than chef rods!) \u2013 eats steel to repair bone-shattered edges\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High-carbon core withstands cleaver impacts that snap chrome rods\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udf32 SOLID WOOD GRIP = LIFE-SAVING CONTROL\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"13.5cm/14cm ergonomic\uff0c locks into greasy hands\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2696\ufe0f DUAL-SIZE DOMINANCE\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"LONG WARRIOR (44cm) - Full sweeps for scimitars & breaking knives\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"COMPACT SAVAGE (40cm) - Precision control for boning & skinning blades\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udccfTECH SPECS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Total length: 44cm\u300140cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Handle length: 13.5cm\u300114cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rod body length: 30.5cm\u300126cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u26a0\ufe0f BUTCHER'S COMMANDMENTS:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 DO: Store upright in ventilated place\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u274c NEVER: Soak in water \u2192 wood swells!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u274c NEVER: Use on frozen blades \u2192 micro-fractures edges\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udc49 [ADD TO CART] TO ARM YOUR BLADES FOR CARNAGE!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u26a0\ufe0f Warning: Blades sharpened with this rod may cause unintentional meat dissection of nearby objects!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u26a0\ufe0f NOTE:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow slight tolerances in size due to manual measurement, and lighting in photography may result in a difference in color than in real.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0bad4a3162044d48b9e5a68beb350509l.jpg\",\"style\":{\"width\":1200,\"height\":17713}}}]}",
+    "subject": "Butcher's Round Rod Knife Sharpener - Wooden Handle Honing Steel for Chef & Home|Sharpening Stick for Kitchen Blades",
+    "evaluation_count": "2",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003286,
+    "product_id": 3256809212360135,
+    "detail": "<p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\ud83d\udd2a THE BUTCHER&#x27;S SECRET: INDUSTRIAL-STRENGTH EDGE REVIVAL!</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Tired of flimsy rods failing on bone-crusted cleavers? Forged for meat lockers and artisan butchers, our 1000-wire sharpening rod shatters steel fatigue in 5 strokes, handles frozen carcasses, and out-muscles whetstones \u2013 delivering razor aggression where delicate tools fear to tread.</span></p><p><br/><br/></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\u26a1REASONS THIS ROD RULES THE BLOCK:</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\ud83e\uddb4 BUTCHER-BRED BRUTALITY</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">1000-wire ultra-dense lines (3x coarser than chef rods!) \u2013 eats steel to repair bone-shattered edges</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">High-carbon core withstands cleaver impacts that snap chrome rods</span></p><p><br/><br/></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\ud83c\udf32 SOLID WOOD GRIP = LIFE-SAVING CONTROL</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">13.5cm/14cm ergonomic\uff0c locks into greasy hands</span></p><p><br/><br/></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\u2696\ufe0f DUAL-SIZE DOMINANCE</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">LONG WARRIOR (44cm) - Full sweeps for scimitars &amp; breaking knives</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">COMPACT SAVAGE (40cm) - Precision control for boning &amp; skinning blades</span></p><p><br/><br/></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\ud83d\udccfTECH SPECS</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Total length: 44cm\u300140cm</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Handle length: 13.5cm\u300114cm</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Rod body length: 30.5cm\u300126cm</span></p><p><br/><br/></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\u26a0\ufe0f BUTCHER&#x27;S COMMANDMENTS:</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\u2705 DO: Store upright in ventilated place</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\u274c NEVER: Soak in water \u2192 wood swells!</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\u274c NEVER: Use on frozen blades \u2192 micro-fractures edges</span></p><p><br/><br/></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\ud83d\udc49 [ADD TO CART] TO ARM YOUR BLADES FOR CARNAGE!</span></p><p><br/><br/></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\u26a0\ufe0f Warning: Blades sharpened with this rod may cause unintentional meat dissection of nearby objects!</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">\u26a0\ufe0f NOTE:</span></p><p><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">Please allow slight tolerances in size due to manual measurement, and lighting in photography may result in a difference in color than in real.</span></p><p><img src=\"https://ae01.alicdn.com/kf/S0bad4a3162044d48b9e5a68beb350509l.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 44720524,
+      "attr_name": "Brand Name",
+      "attr_value": "TUPI"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 100009342,
+      "attr_name": "Material",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400093401,
+      "attr_value_id": -1,
+      "attr_name": "Item model number",
+      "attr_value": "knife sharpener"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007479,
+      "attr_name": "Type",
+      "attr_value": "Sharpeners"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103475581,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "TUPI International Specialty Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017907664611228083",
+  "_trace_id_": "21013cc017907664611212424e0fc3"
+ }
+}
