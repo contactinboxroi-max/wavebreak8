@@ -1,0 +1,100 @@
+{
+  "_note": "Started 2026-09-30 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "closet-hanger-5tier-black",
+  "status": "draft",
+  "ebay": {
+    "sku": "CLOSET-HANGER-5TIER-BLACK",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": null,
+    "offerId": null,
+    "categoryId": "116743",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "5 Tier Space Saving Closet Hanger Rack with Hook, 5 Hangers for Shirts Coats",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>5 Tier Closet Hanger, Black</h2><p>Hang five shirts or coats in the space of one. The hook goes on the closet rod and the five hangers clip on one below another. Lift any hanger off when you need it.</p><ul><li>In the pack: 1 hook and 5 hangers</li><li>Color: black</li><li>For shirts, sweaters, T-shirts, coats and jackets</li></ul>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Multi-Tier Hanger"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Number in Pack": [
+        "5"
+      ],
+      "Features": [
+        "Space Saving"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "gallery": [
+      {
+        "file": "kit images/closet_hanger_hero.png",
+        "slug": "closet-hanger-hero"
+      },
+      {
+        "file": "kit images/closet_hanger_value.png",
+        "slug": "closet-hanger-value"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "18.75",
+    "promotedPct": 0.02,
+    "costBeforeTax": 9.43,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "stainless",
+      "rust free",
+      "rust-free",
+      "iron",
+      "eva",
+      "sponge",
+      "non-slip",
+      "non slip",
+      "heavy duty",
+      "high quality",
+      "premium"
+    ],
+    "required": [
+      "in the pack: 1 hook and 5 hangers"
+    ],
+    "negated": [],
+    "why": "the supplier's spec says Material Stainless Steel while its own frames say rust-free iron and EVA sponge, so no material is claimed at all; 'non-slip' appears only in a frame caption.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "5 tier closet hanger, black",
+      "supplierUrl": "https://www.aliexpress.us/item/3256810260056519.html",
+      "option": "5pcs",
+      "cost": 7.44,
+      "note": "Shop1104558021 Store (store 1104556028), item described 4.5, shipping 4.7. Choice item. Option 5pcs, sku 12000052437354856, $7.44 (list $14.89), stock 45, no one-per-buyer limit, freight $1.99 from CN 6 to 13 days, read 2026-09-30. The item has 1000+ sales and 216 reviews (4.9). Its gallery photo is the selling eBay listing's photo.",
+      "isChoice": true
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item, $7.44 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "evidence": {
+    "card": "5fa2304b",
+    "research": "product data/batch_log.md (2026-09-30, ebay-800542479020)",
+    "summary": "Single product from the daily feedback batch, card 5fa2304b (owner: 'Yes all 4 cards'), in the 2% arm of the ad test. A 5 tier closet hanger (1 hook, 5 hangers), category 116743 Clothes Hangers, as the seller csa-store 800542479020 lists it (4 sold in 40 days at $18.75). Found by scout.py on 2026-09-30."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}
