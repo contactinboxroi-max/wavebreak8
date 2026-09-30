@@ -1,0 +1,424 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#34L",
+      "offer_sale_price": "31.98",
+      "sku_id": "12000053552826639",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.98",
+      "offer_bulk_sale_price": "31.98",
+      "sku_available_stock": 5,
+      "id": "14:173#34L",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S84cd6e6bdf854eb08f7b4175169bf148C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "34L",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#28L",
+      "offer_sale_price": "25.95",
+      "sku_id": "12000053552826638",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.95",
+      "offer_bulk_sale_price": "25.95",
+      "sku_available_stock": 9,
+      "id": "14:10#28L",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S52e4e4ec9a3d4171b9692e787b1c441fK.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "28L",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#17L",
+      "offer_sale_price": "14.39",
+      "sku_id": "12000053552826637",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.39",
+      "offer_bulk_sale_price": "14.39",
+      "sku_available_stock": 19,
+      "id": "14:175#17L",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S615f238d09dd4fc289750c8328da2e4bt.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "17L",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#9L",
+      "offer_sale_price": "12.05",
+      "sku_id": "12000053552826636",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.05",
+      "offer_bulk_sale_price": "12.05",
+      "sku_available_stock": 9,
+      "id": "14:193#9L",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd7c121f2ba2d4250912b01d52a57b6daZ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "9L",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#air pump",
+      "offer_sale_price": "14.26",
+      "sku_id": "12000053552826641",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.26",
+      "offer_bulk_sale_price": "14.26",
+      "sku_available_stock": 6,
+      "id": "14:1052#air pump",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd5f788c49aba48c5aad4694125b07096K.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "air pump",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#41L",
+      "offer_sale_price": "31.38",
+      "sku_id": "12000053552826640",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.38",
+      "offer_bulk_sale_price": "31.38",
+      "sku_available_stock": 4,
+      "id": "14:366#41L",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S052c285e4a2d401d82b839c3711dda41A.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "41L",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S315a9df8e31c425daa85926eea8347fcI.jpg",
+       "ali_member_id": 6000050600,
+       "media_id": 5000528142182,
+       "media_url": "https://video.aliexpress-media.com/play/5000528142182.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se639a6d228044d108f89726c32ff32ecQ.png;https://ae01.alicdn.com/kf/Sac787f94a3e94b238da862be63ce3705n.png;https://ae01.alicdn.com/kf/Sb086fb4d765d42bbba72a0e38d3f0b0eu.png;https://ae01.alicdn.com/kf/Sc5b7feb13e8243afbb2a9b4f6f0a3c7eF.png;https://ae01.alicdn.com/kf/S26c6916a6a244bf18cead45172c35191V.png;https://ae01.alicdn.com/kf/Sd0367951a55d4555b8d1edc9e2307f83R.png"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 12,
+    "package_length": 30,
+    "gross_weight": "0.417",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010796715422,
+    "sub_product_id": "{\"US\":3256810610400670}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"media\",\"data\":{\"mediaId\":5000552498993,\"previewImage\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sef52bf299e9d40e09189dbf18f01c9dch.jpg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9e7af6c2a98457f9120faad7ac94de9T.png\",\"style\":{\"width\":2320,\"height\":2848}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description\",\"style\":{\"color\":\"rgb(65, 117, 5)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2026991dd37949d18e1e41496dca4ca6R.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"text\",\"data\":{\"content\":\"Pack 3x More for Your Next Adventure\",\"style\":{\"color\":\"rgb(74, 144, 226)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"A single GIGA vacuum bag compresses multiple outfits from a bulky stack into a slim, suitcase-ready package. Save up to 60% more space and bring everything you need without the extra bulk.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa9c91bcd63534697b33f92c749bf714e1.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable & Tear-Resistant\",\"style\":{\"color\":\"rgb(74, 144, 226)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made from premium nylon, the GIGA vacuum storage bag set is built for long-lasting use and resists tearing over time. Strong enough to handle repeated compression cycles without losing performance.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1992765b1068447cb3754bdf5ec9a20dO.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Waterproof & Travel-Ready\",\"style\":{\"color\":\"rgb(65, 117, 5)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed with a waterproof coating and upgraded double-seal zipper to keep moisture out. The hydrophobic fabric causes water to bead up and roll off, keeping your clothes dry even in wet travel conditions. Separate wet and dry items with confidence.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9b5cc8ce06244fb9b0962d9006d98469G.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"text\",\"data\":{\"content\":\"Upgraded Airtight Seal\",\"style\":{\"color\":\"rgb(74, 144, 226)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The double-zip seal locks in compression and blocks dust and odors, keeping your clothes fresh and protected throughout your journey. Simply seal and pump for a vacuum-tight closure that lasts.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se9d4684a738549cb87aa028e0b9459aaY.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"text\",\"data\":{\"content\":\"Reusable & Durable Design\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Strong structure for repeated use and travel. Every component engineered for reliability\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S916c9179b2ba499cbe7c9148c794e2e2R.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"text\",\"data\":{\"content\":\"3 Simple Steps:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Place Clothes Neatly Into The Bag \u2014 Fold and arrange your garments inside the compression bag.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Seal For Fresh & Clean Storage \u2014 Close the double-zip seal firmly and press out excess air.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Use the Cordless Portable Vacuum Pump \u2014 Attach the pump to the one-way valve and power on for full compression.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S25c6ee5047e74f329a491576fbcc847fO.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"text\",\"data\":{\"content\":\"Pack Light & Travel Free\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed for solo travel, making packing simple, light, and effortless. Whether you are motorcycle touring across mountain ranges or backpacking through new cities, GIGA keeps your gear compact and organized.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9235c64fbdcf4c4dba3c8587682ccc2aK.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"text\",\"data\":{\"content\":\"Maximize Packing Space\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Compress bulky winter gear \u2014 thick jackets, snow pants, thermal layers \u2014 to fit more in your suitcase. Make the most of every inch, whether heading to the slopes or packing for a cold-weather expedition.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb23dded54b934dc18d6679e272020e54q.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"text\",\"data\":{\"content\":\"Sealed Against Moisture\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"The double-zip seal keeps moisture out and your clothes dry in wet conditions. Perfect for beach trips, surfing getaways, kayaking adventures, or any destination where water is part of the experience.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}}]}",
+    "subject": "TPU Vacuum Storage Bags Waterproof Travel Flight Bag Durable Tear-Resistant Compression Seal Cube for Clothes Vacation Essential",
+    "evaluation_count": "132",
+    "sales_count": "700+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 154101,
+    "product_id": 3256810610400670,
+    "detail": "<p><br/></p><div><div><div class=\"detailmodule_media\"><div class=\"video-container-5000552498993\"><div class=\"detail-video\" id=\"5000552498993\" data-previewUrl=\"https://ae-pic-a1.aliexpress-media.com/kf/Sef52bf299e9d40e09189dbf18f01c9dch.jpg\"></div></div></div></dada-widget:video></div></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd9e7af6c2a98457f9120faad7ac94de9T.png\" slate-data-type=\"image\"/><br/></p><div class=\"detailmodule_text\"><p style=\"font-size:28px;font-weight:bold;text-align:center;color:rgb(65, 117, 5);display:block;width:100%\" align=\"center\">Product Description</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2026991dd37949d18e1e41496dca4ca6R.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-size:20px;text-align:center;color:rgb(74, 144, 226);display:block;width:100%\" align=\"center\">Pack 3x More for Your Next Adventure</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">A single GIGA vacuum bag compresses multiple outfits from a bulky stack into a slim, suitcase-ready package. Save up to 60% more space and bring everything you need without the extra bulk.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa9c91bcd63534697b33f92c749bf714e1.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-weight:bold;text-align:center;color:rgb(74, 144, 226);display:block;width:100%\" align=\"center\">Durable &amp; Tear-Resistant</p><p style=\"text-align:left;display:block;width:100%\" align=\"left\">Made from premium nylon, the GIGA vacuum storage bag set is built for long-lasting use and resists tearing over time. Strong enough to handle repeated compression cycles without losing performance.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1992765b1068447cb3754bdf5ec9a20dO.png\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-size:20px;font-weight:bold;text-align:center;color:rgb(65, 117, 5);display:block;width:100%\" align=\"center\">Waterproof &amp; Travel-Ready</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Designed with a waterproof coating and upgraded double-seal zipper to keep moisture out. The hydrophobic fabric causes water to bead up and roll off, keeping your clothes dry even in wet travel conditions. Separate wet and dry items with confidence.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9b5cc8ce06244fb9b0962d9006d98469G.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-weight:bold;text-align:center;color:rgb(74, 144, 226);display:block;width:100%\" align=\"center\">Upgraded Airtight Seal</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">The double-zip seal locks in compression and blocks dust and odors, keeping your clothes fresh and protected throughout your journey. Simply seal and pump for a vacuum-tight closure that lasts.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9d4684a738549cb87aa028e0b9459aaY.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"text-align:center;color:rgb(0, 0, 0);display:block;width:100%\" align=\"center\">Reusable &amp; Durable Design</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Strong structure for repeated use and travel. Every component engineered for reliability</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S916c9179b2ba499cbe7c9148c794e2e2R.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">3 Simple Steps:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1.Place Clothes Neatly Into The Bag \u2014 Fold and arrange your garments inside the compression bag.<br/><br/>2.Seal For Fresh &amp; Clean Storage \u2014 Close the double-zip seal firmly and press out excess air.<br/><br/>3.Use the Cordless Portable Vacuum Pump \u2014 Attach the pump to the one-way valve and power on for full compression.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S25c6ee5047e74f329a491576fbcc847fO.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"text-align:center;display:block;width:100%\" align=\"center\">Pack Light &amp; Travel Free</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Designed for solo travel, making packing simple, light, and effortless. Whether you are motorcycle touring across mountain ranges or backpacking through new cities, GIGA keeps your gear compact and organized.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9235c64fbdcf4c4dba3c8587682ccc2aK.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"text-align:center;display:block;width:100%\" align=\"center\">Maximize Packing Space</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Compress bulky winter gear \u2014 thick jackets, snow pants, thermal layers \u2014 to fit more in your suitcase. Make the most of every inch, whether heading to the slopes or packing for a cold-weather expedition.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb23dded54b934dc18d6679e272020e54q.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"text-align:center;display:block;width:100%\" align=\"center\">Sealed Against Moisture</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">The double-zip seal keeps moisture out and your clothes dry in wet conditions. Perfect for beach trips, surfing getaways, kayaking adventures, or any destination where water is part of the experience.</p></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981348821,
+      "attr_name": "Brand Name",
+      "attr_value": "NoEnName_Null"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 361776,
+      "attr_name": "Material",
+      "attr_value": " PU"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 1982204617,
+      "attr_name": "Function",
+      "attr_value": "Resealable"
+     },
+     {
+      "attr_name_id": 200001619,
+      "attr_value_id": 200012789,
+      "attr_name": "Applicable Space",
+      "attr_value": "Wardrobe"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 350022,
+      "attr_name": "Feature",
+      "attr_value": "Folding"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 2615,
+      "attr_name": "Shape",
+      "attr_value": "Rectangular"
+     },
+     {
+      "attr_name_id": 100002012,
+      "attr_value_id": 48,
+      "attr_name": "Fabric Type",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 158,
+      "attr_value_id": 202529823,
+      "attr_name": "Thickness",
+      "attr_value": "20 wire"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200012791,
+      "attr_name": "Pattern Type",
+      "attr_value": "Three-dimensional Type"
+     },
+     {
+      "attr_name_id": 26,
+      "attr_value_id": 200006903,
+      "attr_name": "Capacity",
+      "attr_value": "200ml"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100014141,
+      "attr_name": "Use",
+      "attr_value": "Multi-Purpose"
+     },
+     {
+      "attr_name_id": 305,
+      "attr_value_id": 200012763,
+      "attr_name": "Product",
+      "attr_value": "Dual-purpose Refrigerator Dust Cover"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014107,
+      "attr_name": "Type",
+      "attr_value": "Storage Bags"
+     },
+     {
+      "attr_name_id": 1594,
+      "attr_value_id": 200012791,
+      "attr_name": "Form",
+      "attr_value": "Three-dimensional Type"
+     },
+     {
+      "attr_name_id": 183,
+      "attr_value_id": 200008218,
+      "attr_name": "Specification",
+      "attr_value": "40*40*100cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "tear-resistant"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "waterproof"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "eco-friendly"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "IP67"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "lightweight"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "portable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "durable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "foldable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "reusable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "space-saving"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "LEAK-PROOF"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "Vacuum Sealed"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Characteristics",
+      "attr_value": "Adjustable Size"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103847882,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Smvp Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717907670098773921",
+  "_trace_id_": "212a7b8d17907670098764263e0ca9"
+ }
+}

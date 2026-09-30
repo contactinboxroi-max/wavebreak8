@@ -1,0 +1,249 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:4522#GRAY",
+      "offer_sale_price": "24.04",
+      "sku_id": "12000060566078668",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "57.24",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "24.04",
+      "sku_available_stock": 5,
+      "id": "200000182:4522#GRAY",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "dark blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb8b19ce54ac94e07b6a4ab9bea5d60f8x.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "GRAY",
+         "property_value_id": 4522,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:4602#BLUE",
+      "offer_sale_price": "24.04",
+      "sku_id": "12000060566078669",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "57.24",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "24.04",
+      "sku_available_stock": 5,
+      "id": "200000182:4602#BLUE",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "camel",
+         "sku_image": "https://ae01.alicdn.com/kf/S0752e74a3fd7497891250155f41d6fe1v.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "BLUE",
+         "property_value_id": 4602,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#BLACK",
+      "offer_sale_price": "24.04",
+      "sku_id": "12000060566078670",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "57.24",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "24.04",
+      "sku_available_stock": 5,
+      "id": "200000182:193#BLACK",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa1799f88e4d94417a4a72351e1086f1eH.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "BLACK",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:4812#RED",
+      "offer_sale_price": "23.18",
+      "sku_id": "12000060566078667",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.19",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "23.18",
+      "sku_available_stock": 5,
+      "id": "200000182:4812#RED",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "CRIMSON",
+         "sku_image": "https://ae01.alicdn.com/kf/Scb41d660a19f4294868bc5d2c926c838U.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "RED",
+         "property_value_id": 4812,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Scb41d660a19f4294868bc5d2c926c838U.jpg;https://ae01.alicdn.com/kf/Sa9d1e87c09f0441fa1019ee94d110fb6H.jpg;https://ae01.alicdn.com/kf/S2535dca5ad1946759ce9369028373148K.jpg;https://ae01.alicdn.com/kf/S125f02f6dcb645e1837f7e11c18c5ffbe.jpg;https://ae01.alicdn.com/kf/Sb874edc48c6e43fdadac4e3cbf4400e4f.jpg;https://ae01.alicdn.com/kf/Sf651076818af4cf0b6cc791150049272H.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 30,
+    "package_height": 10,
+    "package_length": 30,
+    "gross_weight": "0.7",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013199119576,
+    "sub_product_id": "{\"US\":3256813012804824}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scb41d660a19f4294868bc5d2c926c838U.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa9d1e87c09f0441fa1019ee94d110fb6H.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2535dca5ad1946759ce9369028373148K.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S125f02f6dcb645e1837f7e11c18c5ffbe.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb874edc48c6e43fdadac4e3cbf4400e4f.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf651076818af4cf0b6cc791150049272H.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Universal Car Seat Covers Full Set Vehicle Interior Decoration Universal Fit Car Seat Cushions",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000206,
+    "product_id": 3256813012804824,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scb41d660a19f4294868bc5d2c926c838U.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa9d1e87c09f0441fa1019ee94d110fb6H.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2535dca5ad1946759ce9369028373148K.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S125f02f6dcb645e1837f7e11c18c5ffbe.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb874edc48c6e43fdadac4e3cbf4400e4f.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf651076818af4cf0b6cc791150049272H.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201549210,
+      "attr_name": "Brand Name",
+      "attr_value": "AUTOYOUTH"
+     },
+     {
+      "attr_name_id": 81,
+      "attr_value_id": 361899,
+      "attr_name": "Filling",
+      "attr_value": "PE Foam"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 400023004,
+      "attr_value_id": 23399620951,
+      "attr_name": "Product application scenarios",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200443303,
+      "attr_value_id": 200010266,
+      "attr_name": "Applicable Season",
+      "attr_value": "Four Seasons"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 5920989,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Tatting"
+     },
+     {
+      "attr_name_id": 214546183,
+      "attr_value_id": 23399620951,
+      "attr_name": "Target Pet",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 200001085,
+      "attr_value_id": 200005943,
+      "attr_name": "Thickness",
+      "attr_value": "Standard"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000502,
+      "attr_name": "Item Type",
+      "attr_value": "Seat Covers & Supports"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.70"
+     },
+     {
+      "attr_name_id": 200443302,
+      "attr_value_id": 1394,
+      "attr_name": "Set Piece",
+      "attr_value": "6"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102471100,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "AUTOYOUTH Global Choice Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a80e17907669798012115",
+  "_trace_id_": "2102f1cd17907669798006791e0f5f"
+ }
+}
