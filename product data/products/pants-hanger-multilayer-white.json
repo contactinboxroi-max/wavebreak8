@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-09-30 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "pants-hanger-multilayer-white",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "PANTS-HANGER-MULTILAYER-WHITE",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "158368670254",
+    "offerId": "287444237011",
     "categoryId": "116743",
     "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403.",
     "quantity": 3,
@@ -54,11 +54,13 @@
     "gallery": [
       {
         "file": "kit images/pants_hanger_hero.png",
-        "slug": "pants-hanger-hero"
+        "slug": "pants-hanger-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/8GkAAeSwmE1qvPyF/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/pants_hanger_value.png",
-        "slug": "pants-hanger-value"
+        "slug": "pants-hanger-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/k6wAAeSwEhdqvPyG/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
