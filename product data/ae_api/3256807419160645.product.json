@@ -1,0 +1,169 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#20pcs",
+      "offer_sale_price": "5.46",
+      "sku_id": "12000041478526220",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.46",
+      "offer_bulk_sale_price": "5.46",
+      "sku_available_stock": 5,
+      "id": "14:200006152#20pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S5932b6ac808247199da3eef748bc3e15M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "20pcs",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#10Pcs",
+      "offer_sale_price": "3.70",
+      "sku_id": "12000041478526219",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.70",
+      "offer_bulk_sale_price": "3.70",
+      "sku_available_stock": 5,
+      "id": "14:200006151#10Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S75b4a1ea44564c60b26c80490ca886c97.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10Pcs",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202010806#5Pcs",
+      "offer_sale_price": "2.78",
+      "sku_id": "12000041478526218",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.78",
+      "offer_bulk_sale_price": "2.78",
+      "sku_available_stock": 2,
+      "id": "14:202010806#5Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/S850b187208634facb12285ba0db9aacaN.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5Pcs",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S06e67a9ce9734a52b11d9010e2bed7b2i.jpg;https://ae01.alicdn.com/kf/S660200450b3d47cea095963da5db1ea5b.jpg;https://ae01.alicdn.com/kf/S3f5628b851de458f91f996fd8dec704b0.jpg;https://ae01.alicdn.com/kf/S0dfb7c90800d4e6095ae8ef22f000fd74.jpg;https://ae01.alicdn.com/kf/Sbe9f459dfff84c66ad3795534be7b7bbG.jpg;https://ae01.alicdn.com/kf/S547dd5e55f6d42c1aeb7376c76bdf9b1E.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 15,
+    "package_length": 20,
+    "gross_weight": "0.120",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007605475397,
+    "sub_product_id": "{\"US\":3256807419160645}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Bold and strong load-bearing capacity, easy to use. Quick and easy to use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High-quality stainless steel, durable and not easy to rust. Solid round steel, smooth surface.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy to clean, after use, just put it in the dishwasher for cleaning.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The hook is food safe and suitable for hanging meat, game and fish.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"It is very suitable for hanging any household items. The S-shaped hook can be used universally, such as in the kitchen, in the garden, in the closet, and in the studio.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material:Stainless Steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color:Silver\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: Approx. 12.5x5 cm/4.92x1.96 inches\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5/10/20 Pcs Meat Hook\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Please allow 0-2cm errors due to manual measurement, make sure that you do not mind before you order.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Due to the difference between different monitors, the picture may not reflect the actual color of the item.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Other parts are not included.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Thanks for your understanding.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S93a331039703449ca4af66f031679715K.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7267ff78d8c0479bb51b9264f066664aa.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb9fde62ed26f4346a2c7ffd9bedf1decS.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1e6e156427dc467aaa84a34310c8d6b8z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdc6fecb600da46a2a2975b45d7891eb8Q.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Stainless Steel S-hook With Pointed Tip Meat Hanger Hook Baking Tools for Butcher Shop Kitchen Hooks Home Storage Organization",
+    "evaluation_count": "314",
+    "sales_count": "700+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200376146,
+    "product_id": 3256807419160645,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><p>Features:</p><p>Bold and strong load-bearing capacity, easy to use. Quick and easy to use.</p><p>High-quality stainless steel, durable and not easy to rust. Solid round steel, smooth surface.</p><p>Easy to clean, after use, just put it in the dishwasher for cleaning.</p><p>The hook is food safe and suitable for hanging meat, game and fish.</p><p>It is very suitable for hanging any household items. The S-shaped hook can be used universally, such as in the kitchen, in the garden, in the closet, and in the studio.</p><p>Specification:</p><p>Material:Stainless Steel</p><p>Color:Silver</p><p>Size: Approx. 12.5x5 cm/4.92x1.96 inches</p><p>Package Includes:</p><p>5/10/20 Pcs Meat Hook</p><p>Note:</p><p>1.Please allow 0-2cm errors due to manual measurement, make sure that you do not mind before you order.</p><p>2.Due to the difference between different monitors, the picture may not reflect the actual color of the item.</p><p>3.Other parts are not included.</p><p>Thanks for your understanding.</p><p><img src=\"https://ae01.alicdn.com/kf/S93a331039703449ca4af66f031679715K.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S7267ff78d8c0479bb51b9264f066664aa.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sb9fde62ed26f4346a2c7ffd9bedf1decS.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/S1e6e156427dc467aaa84a34310c8d6b8z.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sdc6fecb600da46a2a2975b45d7891eb8Q.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/></p></div></div><br/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103183941,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "DDMM Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717907656559168272",
+  "_trace_id_": "2101611117907656559153382e0fe5"
+ }
+}

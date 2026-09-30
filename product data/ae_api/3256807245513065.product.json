@@ -1,0 +1,169 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10",
+      "offer_sale_price": "16.35",
+      "sku_id": "12000040732493003",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "48.08",
+      "offer_bulk_sale_price": "16.35",
+      "sku_available_stock": 12,
+      "id": "14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Se310c429b16d43b98cbc00267222b2e0a.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175",
+      "offer_sale_price": "28.15",
+      "sku_id": "12000040732493002",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "80.45",
+      "offer_bulk_sale_price": "28.15",
+      "sku_available_stock": 5,
+      "id": "14:175",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Se0c3c0ec224e4adbbafcfe0c1af04b11F.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S165cc85e390b40a59a02e1f12cf43566B.jpg;https://ae01.alicdn.com/kf/S453c38add29940f9bed599d7643527d8I.jpg;https://ae01.alicdn.com/kf/Sf2fb11b33d074e2da555d406f732992dz.jpg;https://ae01.alicdn.com/kf/S37d777379e084ed2bdf6f26c4a3e96dby.jpg;https://ae01.alicdn.com/kf/S70143c10791940229b9b21c91cc0cfc1t.jpg;https://ae01.alicdn.com/kf/Sb20e7d8afb4742cca1e91ae4cf1d9162A.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 11,
+    "package_length": 27,
+    "gross_weight": "0.604",
+    "package_type": false,
+    "product_unit": 100000017
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007431827817,
+    "sub_product_id": "{\"US\":3256807245513065}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Parts List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Peeler\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Stand\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Instruction Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Key Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Quickly Peel: This apple peels a variety of fruits quickly and easily. The blade swings flexibly to fit various sized fruits.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"User Friendly: Just secure it to a countertop or table, adjust the components, and you're ready to peel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Apple Peeler\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Green, Red\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Stainless Steel (green); Aluminum Alloy Zinc Gold+Plastic (red)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 25cm in length\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Highlight Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Easy to Operate] This apple peeler is easy to operate, firstly fix the corer on the table, secondly fix the fruits and finally crank the handle to peel.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S863ae3a556ca43458541974a4ef4a518e.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"[Effortless Cleaning] The apple corer's shaft is made of stainless steel, thick material, not easy to damage, effortless cleaning.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S70143c10791940229b9b21c91cc0cfc1t.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"[Stable and Non Slip] This fruit peeler features tool free installation, and its simple screw system makes setup a breeze: just secure it to a countertop or table, adjust the components, and you're ready to peel.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5614d731f0d040b484e42d66b0780c99k.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"[Save Time and Effort] The apple peeler is designed with a hand crank handle, which is ergonomic, comfortable to grip and light to use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S37d777379e084ed2bdf6f26c4a3e96dby.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"[Multifunctional] This peeler can be used for a wide range of foods, oranges, apples, pears and more. It is widely used and is a good helper in the kitchen.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb20e7d8afb4742cca1e91ae4cf1d9162A.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. There may be slight differences between the picture and the actual color of the commodity. We will try our best to show you the exact color.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Please allow slight dimension difference due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Stainless Steel Fruit Vegatable Peeler 3in1 Slicer Corer Manual Labor-Saving Fruit Peeler with Hand Crank Handle Kitchen Gadgets",
+    "evaluation_count": "14",
+    "sales_count": "50",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.1",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003249,
+    "product_id": 3256807245513065,
+    "detail": "<p><u><span style=\"background-color:rgb(211, 49, 21);font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Parts List:</strong></span></u></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">1 x Peeler</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">1 x Stand</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">1 x Instruction Manual</span></p><p><u><span style=\"background-color:rgb(211, 49, 21);font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Key Features:</strong></span></u></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Quickly Peel: This apple peels a variety of fruits quickly and easily. The blade swings flexibly to fit various sized fruits.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">User Friendly: Just secure it to a countertop or table, adjust the components, and you&#x27;re ready to peel</span></p><p><u><span style=\"background-color:rgb(211, 49, 21);font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Specification:</strong></span></u></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Product Name: Apple Peeler</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Color: Green, Red</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Material: Stainless Steel (green); Aluminum Alloy Zinc Gold+Plastic (red)</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">Size: 25cm in length</span></p><p><u><span style=\"background-color:rgb(211, 49, 21);font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Highlight Description:</strong></span></u></p><p><br/></p><p><strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">[Easy to Operate] </span></strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">This apple peeler is easy to operate, firstly fix the corer on the table, secondly fix the fruits and finally crank the handle to peel.</span></p><p><img src=\"https://ae01.alicdn.com/kf/S863ae3a556ca43458541974a4ef4a518e.jpg\" slate-data-type=\"image\"/></p><p><strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">[Effortless Cleaning]</span></strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> The apple corer&#x27;s shaft is made of stainless steel, thick material, not easy to damage, effortless cleaning.</span></p><p><img src=\"https://ae01.alicdn.com/kf/S70143c10791940229b9b21c91cc0cfc1t.jpg\" slate-data-type=\"image\"/></p><p><strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">[Stable and Non Slip] </span></strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">This fruit peeler features tool free installation, and its simple screw system makes setup a breeze: just secure it to a countertop or table, adjust the components, and you&#x27;re ready to peel.</span></p><p><img src=\"https://ae01.alicdn.com/kf/S5614d731f0d040b484e42d66b0780c99k.jpg\" slate-data-type=\"image\"/></p><p><strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">[Save Time and Effort]</span></strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> The apple peeler is designed with a hand crank handle, which is ergonomic, comfortable to grip and light to use.</span></p><p><img src=\"https://ae01.alicdn.com/kf/S37d777379e084ed2bdf6f26c4a3e96dby.jpg\" slate-data-type=\"image\"/></p><p><strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">[Multifunctional]</span></strong><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"> This peeler can be used for a wide range of foods, oranges, apples, pears and more. It is widely used and is a good helper in the kitchen.</span></p><p><img src=\"https://ae01.alicdn.com/kf/Sb20e7d8afb4742cca1e91ae4cf1d9162A.jpg\" slate-data-type=\"image\"/></p><p><u><span style=\"background-color:rgb(211, 49, 21);font-size:20px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Note:</strong></span></u></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">1. There may be slight differences between the picture and the actual color of the commodity.  We will try our best to show you the exact color.</span></p><p><span style=\"font-size:20px;font-family:&quot;times new roman&quot;, times, serif\">2. Please allow slight dimension difference due to manual measurement.</span></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203550091,
+      "attr_name": "Brand Name",
+      "attr_value": "willstar"
+     },
+     {
+      "attr_name_id": 418,
+      "attr_value_id": 206,
+      "attr_name": "Blade Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 100004828,
+      "attr_value_id": 100007206,
+      "attr_name": "Fruit & Vegetable Tools Type",
+      "attr_value": "Peelers & Zesters"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007150,
+      "attr_name": "Type",
+      "attr_value": "Fruit & Vegetable Tools"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007065,
+      "attr_name": "Certification",
+      "attr_value": "CE / EU"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102982464,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Yuns Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717907654387946563",
+  "_trace_id_": "21013cc617907654387924253e0e1a"
+ }
+}

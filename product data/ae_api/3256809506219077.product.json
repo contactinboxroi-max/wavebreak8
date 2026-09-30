@@ -1,0 +1,106 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#NTG4.5",
+      "offer_sale_price": "83.19",
+      "sku_id": "12000049872649067",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "166.38",
+      "offer_bulk_sale_price": "83.19",
+      "sku_available_stock": 1,
+      "id": "14:193#NTG4.5",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S52831528e562433aaf1fde60b30f59a1s.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "NTG4.5",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S196065b651d044a3a2072052b4cd68b6R.jpg;https://ae01.alicdn.com/kf/Sc7b9feefd5d840f3b027c7604750cf7a3.jpg;https://ae01.alicdn.com/kf/Sae1aec0af27348818eb41a7a1a0bfbcd7.jpg;https://ae01.alicdn.com/kf/See0d07b8a59746a095a811bbc42cb924k.jpg;https://ae01.alicdn.com/kf/S1fb7e87fdede4c739600a2f0775e5743p.jpg;https://ae01.alicdn.com/kf/S52831528e562433aaf1fde60b30f59a1s.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 6,
+    "package_length": 23,
+    "gross_weight": "0.249",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009692533829,
+    "sub_product_id": "{\"US\":3256809506219077}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"CARABC Wireless Carplay Suitable For Mercedes Benz A B C E CLA GLA GLK ML Sprinter NTG4.5 Becker Module Android Auto Navigation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Wired/Wireless CarPlay\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Wired/wireless Android Auto\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Screen mirroring function (Apple, Android)\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705USB multimedia playback\uff08supports lossless audio, 720P video and picture playback\uff09\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Support original car\u2019s rear-viewing camera, after-sale rear-viewing camera\uff08CVBS/AHD),front-viewing camera (can be set up) or DVR\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Support to expand and after-sale 360 panorama (CVBS/AHD)\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Support audio EQ adjustment, music & navigation volume button adjustment separately\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Support the original car MIC (reserved installation MIC), and support the automatic correction function of calling for the calling cord.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Support the original Bluetooth call function\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Support AUX in function, which can expand digital TV\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Support wired baidu Car life (needs to open in the factory settings, password :0301)\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf575bcf031ef404bb8c6ee2a72b0beacR.jpg\",\"style\":{\"width\":1020,\"height\":3040}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S84ea3a4d510e42f59159dd1a85a2f08db.jpg\",\"style\":{\"width\":4167,\"height\":7566}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S44994989f65041f0a9c5fffe52c91e15k.jpg\",\"style\":{\"width\":4168,\"height\":4055}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb077f9f9a3704dae84b6a5fed4b8b864g.jpg\",\"style\":{\"width\":4168,\"height\":6677}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S05fe8d5d1b7844a29e03de151c1f5b3cU.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6b1366e267764b8d81cca2ed7142ccb2b.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9b8ca987fcce4e46b88ad42980a8944cp.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S514ac23fd145454594e786ecd8d76cf3Y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S56b452c8f8294b48b961dc1a13189ba30.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S27c494e32046440ebb9348e50cb5a2f4W.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdc79939e3e1d48418ee1ceedb10d0ef1L.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S364c1a4eff394651a1e39686f6c9e1e1N.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scef5bc2f56e94ba7a5f4e8e3485b6a9bW.jpg\",\"style\":{\"width\":750,\"height\":975}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S32bb72614e9c474d9f5ffc4d47b03abb2.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3edd3a5d6a40462a81efc362f37d7498w.jpg\",\"style\":{\"width\":1000,\"height\":300}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seda20df07eca493eb5dabda2367293f4b.jpg\",\"style\":{\"width\":1000,\"height\":700}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S187014d5e2bd484391f7106180d6d7019.jpg\",\"style\":{\"width\":1000,\"height\":700}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9a81bf8eb1ca4132b3ddfc295cc9dcd2G.jpg\",\"style\":{\"width\":1019,\"height\":6231}}}]}",
+    "subject": "CARABC Wireless Carplay Suitable For Mercedes Benz A B C E CLA GLA GLK ML Sprinter NTG4.5 Becker Module Android Auto Navigation",
+    "evaluation_count": "106",
+    "sales_count": "58",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201673901,
+    "product_id": 3256809506219077,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">CARABC Wireless Carplay Suitable For Mercedes Benz A B C E CLA GLA GLK ML Sprinter NTG4.5 Becker Module Android Auto Navigation</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">\u2705Wired/Wireless CarPlay</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705Wired/wireless Android Auto</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705Screen mirroring function (Apple, Android)</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705USB multimedia playback\uff08supports lossless audio, 720P video and picture playback\uff09</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705Support original car\u2019s rear-viewing camera, after-sale rear-viewing camera\uff08CVBS/AHD),front-viewing camera (can be set up) or DVR</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705Support to expand and after-sale 360 panorama (CVBS/AHD)</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705Support audio EQ adjustment, music &amp; navigation volume button adjustment separately</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705Support the original car MIC (reserved installation MIC), and support the automatic correction function of calling for the calling cord.</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705Support the original Bluetooth call function</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705Support AUX in function, which can expand digital TV</p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(0, 0, 0)\">\u2705Support wired baidu Car life (needs to open in the factory settings, password :0301)</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf575bcf031ef404bb8c6ee2a72b0beacR.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S84ea3a4d510e42f59159dd1a85a2f08db.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S44994989f65041f0a9c5fffe52c91e15k.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sb077f9f9a3704dae84b6a5fed4b8b864g.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S05fe8d5d1b7844a29e03de151c1f5b3cU.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S6b1366e267764b8d81cca2ed7142ccb2b.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S9b8ca987fcce4e46b88ad42980a8944cp.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S514ac23fd145454594e786ecd8d76cf3Y.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S56b452c8f8294b48b961dc1a13189ba30.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S27c494e32046440ebb9348e50cb5a2f4W.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sdc79939e3e1d48418ee1ceedb10d0ef1L.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S364c1a4eff394651a1e39686f6c9e1e1N.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Scef5bc2f56e94ba7a5f4e8e3485b6a9bW.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S32bb72614e9c474d9f5ffc4d47b03abb2.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S3edd3a5d6a40462a81efc362f37d7498w.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Seda20df07eca493eb5dabda2367293f4b.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S187014d5e2bd484391f7106180d6d7019.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S9a81bf8eb1ca4132b3ddfc295cc9dcd2G.jpg\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 2671780163,
+      "attr_name": "Brand Name",
+      "attr_value": "CARABC"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103777310,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.5",
+    "store_name": "CARABC Online Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217907652519962239",
+  "_trace_id_": "21013cc017907652519953724e0f1e"
+ }
+}

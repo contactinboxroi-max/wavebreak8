@@ -1,0 +1,129 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:100013775;200007763:201336106",
+      "offer_sale_price": "52.69",
+      "sku_id": "12000060646249760",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "125.45",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "52.69",
+      "sku_available_stock": 17,
+      "id": "14:100013775;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S67c01fa5a7364509b0e8436789b52f09v.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 100013775,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S67c01fa5a7364509b0e8436789b52f09v.jpg;https://ae01.alicdn.com/kf/S39d486208b064b0fa715ad26f6506106G.jpg;https://ae01.alicdn.com/kf/S698d790c383b48fda28fa9d1df1a9027r.jpg;https://ae01.alicdn.com/kf/S85be27732fdb47e6a1bec4e67e28e8ea2.jpg;https://ae01.alicdn.com/kf/S7474c0c80863433aa8f86a31f32506d2i.jpg;https://ae01.alicdn.com/kf/S9068936f6ff3498b932e511ff621ca55a.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 32,
+    "package_height": 36,
+    "package_length": 48,
+    "gross_weight": "5.4",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013253167941,
+    "sub_product_id": "{\"US\":3256813066853189}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Upgrade Your Home Organization with a Multi-Tier Plastic Drawer Storage Cabinet\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Space-Saving & Compact: With a slim footprint (84.5 cm for 5-drawer), it fits seamlessly into tight spaces\u2014beside beds, under desks, next to sofas, or in corners\u2014making it ideal for apartments and small rooms.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Modern & Elegant Design: The contemporary fluted drawer fronts and clean cream white color bring style to any d\u00e9cor, from minimalist to traditional. Smooth surfaces are easy to wipe clean, supporting effortless maintenance for busy households.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: quality plastic\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Drawer Quantity: 5 drawers\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wheels: 4 compatible casters\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Cream White (as shown)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Installation: Floor-standing\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dimensions: 5-drawer: 48 \u00d7 30 \u00d7 84.5 cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight: 5.4 kg (5-drawer\uff09\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "5 Drawers Plastic Storage Drawer Cart, Chest with Pull-Out Drawers, Multi-Purpose Cabinet, Space-Saving Tall Storage Unit, for Bedroom, Living Room, Bathroom",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 37032006,
+    "product_id": 3256813066853189,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"text-align: start;\"><strong>Upgrade Your Home Organization with a Multi-Tier Plastic Drawer Storage Cabinet</strong></p><ul><li style=\"text-align: start;\"><strong>Space-Saving &amp; Compact:</strong> With a slim footprint (84.5 cm for 5-drawer), it fits seamlessly into tight spaces\u2014beside beds, under desks, next to sofas, or in corners\u2014making it ideal for apartments and small rooms.</li><li style=\"text-align: start;\"><strong>Modern &amp; Elegant Design:</strong> The contemporary fluted drawer fronts and clean cream white color bring style to any d\u00e9cor, from minimalist to traditional. Smooth surfaces are easy to wipe clean, supporting effortless maintenance for busy households.</li></ul><p style=\"text-align: start;\"><strong>Specifications:</strong><br>Material: quality plastic<br>Drawer Quantity: 5 drawers<br>Wheels: 4 compatible casters<br>Color: Cream White (as shown)<br>Installation: Floor-standing<br>Dimensions: 5-drawer: 48 \u00d7 30 \u00d7 84.5 cm<br>Weight: 5.4 kg (5-drawer\uff09</p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984209617,
+      "attr_name": "Brand Name",
+      "attr_value": "GAOMON"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 124,
+      "attr_name": "Frame Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400092614,
+      "attr_value_id": -1,
+      "attr_name": "Base to top distance",
+      "attr_value": "33.3in"
+     },
+     {
+      "attr_name_id": 100001003,
+      "attr_value_id": 12160521285,
+      "attr_name": "Appearance",
+      "attr_value": "Modern Morocco"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 361901,
+      "attr_name": "Shape",
+      "attr_value": "Rectangle"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105834129,
+    "store_name": "Lumiola Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d42a17907656792763103",
+  "_trace_id_": "210152bd17907656792754847e0e13"
+ }
+}

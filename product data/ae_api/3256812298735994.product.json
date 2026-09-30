@@ -1,0 +1,153 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004890#Carbon Fiber",
+      "offer_sale_price": "9.45",
+      "sku_id": "12000058518042976",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.69",
+      "offer_bulk_sale_price": "9.45",
+      "sku_available_stock": 6,
+      "id": "14:200004890#Carbon Fiber",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc5f3e063932a407d9b063a492df0717aW.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Carbon Fiber",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#Black",
+      "offer_sale_price": "5.66",
+      "sku_id": "12000058518042975",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.55",
+      "offer_bulk_sale_price": "5.66",
+      "sku_available_stock": 6,
+      "id": "14:200004889#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S905381639af64b0c9fe7c3954299d853W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S39e1075dd26e45d6ae9a06c629c992bfo.jpg",
+       "ali_member_id": 6004507250,
+       "media_id": 5000531300473,
+       "media_url": "https://video.aliexpress-media.com/play/5000531300473.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S669d9f78f8eb4bf29d7b7927721dbeb1s.png;https://ae01.alicdn.com/kf/S4aef897e9e3941bfaa83ea13fe57de0fW.png;https://ae01.alicdn.com/kf/S41675abac3144b3aad7e17bc3ae4a926o.png;https://ae01.alicdn.com/kf/S9c3e8177d43f4737a9d140799cc04e5cF.png;https://ae01.alicdn.com/kf/S8a3855cc2ad24f5aa8696134022a36e6t.png;https://ae01.alicdn.com/kf/S8ebd5d38c8e2462ab948e0db5cdbf8bac.png"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 5,
+    "package_length": 47,
+    "gross_weight": "0.203",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012485050746,
+    "sub_product_id": "{\"US\":3256812298735994}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Designed as a car side skirt lip guard to help reduce drag and improve driving stability.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Compatible with Chrysler 300, 200, and 300C models from 2005-2023.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Brushed exterior finish adds a sleek and sporty look to the vehicle.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Helps protect the car body side and bumper from scratches and minor collision marks.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Universal fit design for easy integration with the vehicle\u2019s body lines.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item Type: Car Side Skirt Lip Guard\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Black, Carbon Fiber\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 45 x 15 x 4 cm / 17.72 x 5.91 x 1.57 inches\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight: 0.20 kg\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2pc*Car Side Skirt Lip Guard\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S526f23dbb163469f935c024369d0a411e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4aef897e9e3941bfaa83ea13fe57de0fW.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbcc5c56437c14036a768fbb6989f66cfC.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd195de88c5ac4056b99efcf7130bd30f3.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f5f10c6c6954ada861e6f4d46427dddd.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se69cacf5b1494d7f8116547b522018124.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3024dfd766a348039557656d40c28d7fx.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Car Front Rear Bumper Strip Lip Spoiler Diffuser Splitter Scratch Protector Carbon Fiber Winglets Side Skirt Extension Universal",
+    "evaluation_count": "32",
+    "sales_count": "284",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000453,
+    "product_id": 3256812298735994,
+    "detail": "<p><strong>Features:</strong></p><p>* Designed as a car side skirt lip guard to help reduce drag and improve driving stability.</p><p>* Compatible with Chrysler 300, 200, and 300C models from 2005-2023.</p><p>* Brushed exterior finish adds a sleek and sporty look to the vehicle.</p><p>* Helps protect the car body side and bumper from scratches and minor collision marks.</p><p>* Universal fit design for easy integration with the vehicle\u2019s body lines.</p><p><br/></p><p><strong>Specification:</strong></p><p>Item Type: Car Side Skirt Lip Guard</p><p>Color: Black, Carbon Fiber</p><p>Size: 45 x 15 x 4 cm / 17.72 x 5.91 x 1.57 inches</p><p>Weight: 0.20 kg</p><p><br/></p><p><strong>Package List:</strong></p><p>2pc*Car Side Skirt Lip Guard</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S526f23dbb163469f935c024369d0a411e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4aef897e9e3941bfaa83ea13fe57de0fW.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbcc5c56437c14036a768fbb6989f66cfC.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd195de88c5ac4056b99efcf7130bd30f3.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f5f10c6c6954ada861e6f4d46427dddd.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se69cacf5b1494d7f8116547b522018124.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3024dfd766a348039557656d40c28d7fx.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400070415,
+      "attr_value_id": 12556030,
+      "attr_name": "Auto Part Position",
+      "attr_value": "Rear"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000540,
+      "attr_name": "Item Type",
+      "attr_value": "Bumpers"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105364810,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "MotoVault Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817907652921044314",
+  "_trace_id_": "2140f88817907652921012223e0f7e"
+ }
+}

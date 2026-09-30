@@ -1,0 +1,426 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:173#warm white;249:200002598#30x28cm",
+      "offer_sale_price": "33.28",
+      "sku_id": "12000050428886242",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "69.34",
+      "offer_bulk_sale_price": "33.28",
+      "sku_available_stock": 23,
+      "id": "136:173#warm white;249:200002598#30x28cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd5c8fa7ad8004d44b6c47a57e9d67d58a.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "warm white",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "1w",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "30x28cm",
+         "property_value_id": 200002598,
+         "sku_property_id": 249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:201455535#cold white;249:200002598#30x28cm",
+      "offer_sale_price": "33.28",
+      "sku_id": "12000050428886243",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "69.34",
+      "offer_bulk_sale_price": "33.28",
+      "sku_available_stock": 46,
+      "id": "136:201455535#cold white;249:200002598#30x28cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Natural Light",
+         "sku_image": "https://ae01.alicdn.com/kf/S36505499ef60495a99dfca1cf49b0e4fC.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "cold white",
+         "property_value_id": 201455535,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "1w",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "30x28cm",
+         "property_value_id": 200002598,
+         "sku_property_id": 249
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5a657dd2a8f84bd8abdc796a627d7b28g.jpg",
+       "ali_member_id": 2668105841,
+       "media_id": 5000498488516,
+       "media_url": "https://video.aliexpress-media.com/play/5000498488516.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S829fc8437ae24b2991a1aee717630111R.jpg;https://ae01.alicdn.com/kf/Sb6ec1ac9750c4ee0bf1b9b8cccbf5000P.jpg;https://ae01.alicdn.com/kf/S15afe14789cd42409f24703592a38173n.jpg;https://ae01.alicdn.com/kf/S61eea96696b24d3d94700d0deaf458fcJ.jpg;https://ae01.alicdn.com/kf/S36505499ef60495a99dfca1cf49b0e4fC.jpg;https://ae01.alicdn.com/kf/S810eaa35d2e34643a6271707dca99617S.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "0.700",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009871049513,
+    "sub_product_id": "{\"US\":3256809684734761}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"This is a customized product. Please remember to leave a customized message when placing an order\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Leave a Message Custom Neon Sign - USB-Powered LED Table Stand Sign for Guest Book Telephone Decor Party Office Use with Stand\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25c6 SPECIFICATION:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- Product Item: Custom LED Neon Sign\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- Light Power: 5V USB\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- Plug Style: USB Plug\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- Material: LED Neon Light Strip + 5mm Acrylic base plate\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- Installation: Wall mountable or free standing\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x LED neon sign\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x USB Plug\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Hanging Chain and some screws\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x instruction\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u270dNotes:\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"-Due to colors on your phone or computer monitor may differ slightly from actual product colors\uff0cPlease allow reasonable color difference.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S829fc8437ae24b2991a1aee717630111R.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S36505499ef60495a99dfca1cf49b0e4fC.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S810eaa35d2e34643a6271707dca99617S.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S15afe14789cd42409f24703592a38173n.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S61eea96696b24d3d94700d0deaf458fcJ.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4db9b666784b42f796b3e7f9b3f3613aP.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfa70d2a827ee4044bd471a7416ab701a3.jpg\",\"style\":{\"width\":1050,\"height\":1050}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5b5d5fac45a34d9dbf6514ff8fcba05fI.png\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4eed7b17e1c44dca8260c36ce30dca1aG.jpg\",\"style\":{\"width\":1050,\"height\":1050}}},{\"type\":\"text\",\"data\":{\"content\":\"Q&A\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.How to contact you if I have special requirement?\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Our factory support customization, you could leave us messages online, or by email neon@signvia.com, or +86 18589252597(Whats app & We chat).\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. How long to get the sign?\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Our factory have the best lead time, 1-3 days for production, then 10-25 days for shipping. If need expedited shipping(3-7 days), please consult us the extra freight cost.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Standard plug for any country?\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"USB power supply: The neon signs can connect to the mobile power supply, the laptop computer, or any power supply with a USB port.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.What\u2019s the warranty?\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Our LED neon sign are made of high quality LED and materials, we provide 1 year warranty. During the warranty time, if any quality problem we will fix it or even replace for you free.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5.If I order again, or introduce to friends, can I have bonus?\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yes, if you order again, or if you introduce to friends, both of you and your friends could get bonus.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"6.If we have installation or colors queries, how to contact you?\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Colors maybe a little difference as the camera and display issue. Any installation or other queries, welcome to leave us online messages at any time, or contact us via email neon@signvia.com, or contact us by +86 18589252597(Whats app & We chat).\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"neon name signs\uff0cd\u00e9coration chambre,open Neon Sign Custom Neon Sign,Led Light\u00a0\u00a0supermarket\u00a0\u00a0custom neon light,neon personalizado,letrero neon,customized in bars,neon name\u00a0'Leave A Message'\u00a0Leave a Message Custom Neon Sign - USB-Powered LED Table Stand Sign for Guest Book Telephone Decor Party Office Use with Stand\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}}]}",
+    "subject": "Leave a Message Custom Neon Sign - USB-Powered LED Table Stand Sign for Guest Book Telephone Decor Party Office Use with Stand",
+    "evaluation_count": "4",
+    "sales_count": "16",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 390405,
+    "product_id": 3256809684734761,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"color:rgb(208, 2, 27)\"><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\"><strong>This is a customized product. Please remember to leave a customized message when placing an order</strong></span></p><div class=\"detailmodule_text\"><p><strong>Leave a Message Custom Neon Sign - USB-Powered LED Table Stand Sign for Guest Book Telephone Decor Party Office Use with Stand</strong></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><br/><span style=\"background-color:rgb(254, 146, 0)\"><strong>\u25c6 SPECIFICATION:</strong></span><strong><br/>- Product Item: Custom LED Neon Sign<br/><br/>- Light Power: 5V USB<br/><br/>- Plug Style: USB Plug<br/><br/>- Material: LED Neon Light Strip + 5mm Acrylic base plate<br/><br/>- Installation: Wall mountable or free standing</strong><br/><br/><span style=\"background-color:rgb(254, 146, 0)\"><strong>Package:</strong></span><br/><strong>1 x LED neon sign<br/>1 x USB Plug<br/>1 x Hanging Chain and some screws<br/>1 x instruction<br/><br/>\u270dNotes:<br/><br/>-Due to colors on your phone or computer monitor may differ slightly from actual product colors\uff0cPlease allow reasonable color difference.</strong></p><div><br/></div><div><p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;display:block;width:100%\"><img src=\"https://ae01.alicdn.com/kf/S829fc8437ae24b2991a1aee717630111R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S36505499ef60495a99dfca1cf49b0e4fC.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S810eaa35d2e34643a6271707dca99617S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S15afe14789cd42409f24703592a38173n.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S61eea96696b24d3d94700d0deaf458fcJ.jpg\" slate-data-type=\"image\"/></p></div></div><div class=\"detailmodule_image\"><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/S4db9b666784b42f796b3e7f9b3f3613aP.png?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfa70d2a827ee4044bd471a7416ab701a3.jpg?width=1050&amp;height=1050&amp;hash=2100\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5b5d5fac45a34d9dbf6514ff8fcba05fI.png?width=1200&amp;height=1200&amp;hash=2400\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4eed7b17e1c44dca8260c36ce30dca1aG.jpg?width=1050&amp;height=1050&amp;hash=2100\" slate-data-type=\"image\"/></p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\"><strong>Q&amp;A</strong></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"background-color:rgb(115, 216, 255)\"><strong>1.How to contact you if I have special requirement?</strong></span><br/><strong><br/>Our factory support customization, you could leave us messages online, or by email neon@signvia.com, or +86 18589252597(Whats app &amp; We chat).</strong><br/><br/><span style=\"background-color:rgb(115, 216, 255)\"><strong>2. How long to get the sign?</strong></span><br/><strong><br/>Our factory have the best lead time, 1-3 days for production, then 10-25 days for shipping. If need expedited shipping(3-7 days), please consult us the extra freight cost.</strong><br/><br/><span style=\"background-color:rgb(115, 216, 255)\"><strong>3.Standard plug for any country?</strong></span><br/><strong><br/>USB power supply: The neon signs can connect to the mobile power supply, the laptop computer, or any power supply with a USB port. </strong><br/><br/><span style=\"background-color:rgb(115, 216, 255)\"><strong>4.What\u2019s the warranty?</strong></span><br/><strong><br/>Our LED neon sign are made of high quality LED and materials, we provide 1 year warranty. During the warranty time, if any quality problem we will fix it or even replace for you free. </strong><br/><br/><span style=\"background-color:rgb(115, 216, 255)\"><strong>5.If I order again, or introduce to friends, can I have bonus?</strong></span><br/><strong><br/>Yes, if you order again, or if you introduce to friends, both of you and your friends could get bonus.</strong><br/><br/><span style=\"background-color:rgb(115, 216, 255)\"><strong>6.If we have installation or colors queries, how to contact you?</strong></span><br/><strong><br/>Colors maybe a little difference as the camera and display issue. Any installation or other queries, welcome to leave us online messages at any time, or contact us via email neon@signvia.com, or contact us by +86 18589252597(Whats app &amp; We chat).</strong></p></div><div class=\"detailmodule_text\"><p style=\"color:rgb(255, 255, 255)\"><span style=\"color:rgb(255, 255, 255)\"><strong>neon name signs\uff0cd\u00e9coration chambre,open Neon Sign Custom Neon Sign,Led Light\u00a0\u00a0supermarket\u00a0\u00a0custom neon light,neon personalizado,letrero neon,customized in bars,neon name\u00a0&#x27;Leave A Message&#x27;</strong></span><strong>Leave a Message Custom Neon Sign - USB-Powered LED Table Stand Sign for Guest Book Telephone Decor Party Office Use with Stand</strong></p><div><br/></div></div><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 23743195590,
+      "attr_name": "Brand Name",
+      "attr_value": "INSNEnN"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 135,
+      "attr_name": "Power Source",
+      "attr_value": "DC"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204835,
+      "attr_name": "Luminous Flux",
+      "attr_value": "249-2000"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002588,
+      "attr_name": "Item Type",
+      "attr_value": "Neon Bulbs"
+     },
+     {
+      "attr_name_id": 200000520,
+      "attr_value_id": -1,
+      "attr_name": "Warranty",
+      "attr_value": "1year"
+     },
+     {
+      "attr_name_id": 139,
+      "attr_value_id": 365417,
+      "attr_name": "Application",
+      "attr_value": "Commercial"
+     },
+     {
+      "attr_name_id": 139,
+      "attr_value_id": 200002563,
+      "attr_name": "Application",
+      "attr_value": "Engineering"
+     },
+     {
+      "attr_name_id": 139,
+      "attr_value_id": 176,
+      "attr_name": "Application",
+      "attr_value": "Indoor"
+     },
+     {
+      "attr_name_id": 139,
+      "attr_value_id": 6149,
+      "attr_name": "Application",
+      "attr_value": "Professional"
+     },
+     {
+      "attr_name_id": 139,
+      "attr_value_id": 200002564,
+      "attr_name": "Application",
+      "attr_value": "SAILING"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 180,
+      "attr_value_id": 200002571,
+      "attr_name": "Color Temperature",
+      "attr_value": "Warm White (2700-3500K)"
+     },
+     {
+      "attr_name_id": 200000522,
+      "attr_value_id": -1,
+      "attr_name": "Average Life (hrs)",
+      "attr_value": "50000"
+     },
+     {
+      "attr_name_id": 200000523,
+      "attr_value_id": -1,
+      "attr_name": "Beam Angle(\u00b0)",
+      "attr_value": "180"
+     },
+     {
+      "attr_name_id": 200000519,
+      "attr_value_id": 200002536,
+      "attr_name": "Base Type",
+      "attr_value": "Wedge"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": -1,
+      "attr_name": "Features",
+      "attr_value": "Custom Neon Sign"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Leave A Message Neon Sign"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 200003946,
+      "attr_name": "Voltage",
+      "attr_value": "85-265V"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "custom neon led sign"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "custom name neon"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "neon light wall decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 4",
+      "attr_value": "neon lamp"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 5",
+      "attr_value": "custom neon lights"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 6",
+      "attr_value": "Leave A Message neon sign light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 7",
+      "attr_value": "party neon led sign"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 8",
+      "attr_value": "coffee shop decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 9",
+      "attr_value": "neon led sign"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 10",
+      "attr_value": "Leave A Message decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 11",
+      "attr_value": "restaurant decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 12",
+      "attr_value": "Leave A Message custom neon lights"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 13",
+      "attr_value": "neon shop sign"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 14",
+      "attr_value": "restaurant pinterest room decor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 15",
+      "attr_value": "Leave A Message wall light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 16",
+      "attr_value": "home decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 17",
+      "attr_value": "bedroom decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 18",
+      "attr_value": "coffee shop costom neon sign"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 19",
+      "attr_value": "Neon"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 20",
+      "attr_value": "wall light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 21",
+      "attr_value": "led lights"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 22",
+      "attr_value": "night light"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 23",
+      "attr_value": "business lights decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 24",
+      "attr_value": "coffee shop neon wall lamp"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Power supply",
+      "attr_value": "USB"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Acrylic,LED"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "30*28cm"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102672069,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "5.0",
+    "store_name": "InsNeon Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210171a817907656056288894",
+  "_trace_id_": "210152bd17907656056281713e1003"
+ }
+}

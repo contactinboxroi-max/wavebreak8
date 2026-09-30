@@ -1,0 +1,162 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193;200007763:201336106",
+      "offer_sale_price": "29.57",
+      "sku_id": "12000060677922355",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "118.27",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "29.57",
+      "sku_available_stock": 20,
+      "id": "14:193;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/A2af28f48f59e44eab96acea08c884673g.png",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29;200007763:201336106",
+      "offer_sale_price": "29.57",
+      "sku_id": "12000060677922356",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "118.27",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "29.57",
+      "sku_available_stock": 20,
+      "id": "14:29;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Ac83fa9aedb0049f9ae157f3d645a616et.png",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/A0b103fbc9dbc4cae865c59513ec089940.png;https://ae01.alicdn.com/kf/A41d7e9a4ba3248cbbf6cb86be912bbd9f.png;https://ae01.alicdn.com/kf/Ae309a52bfa514b46bd101a834efb5df4d.png;https://ae01.alicdn.com/kf/A2372e9fc30384791a5a37a2bc342e765K.png;https://ae01.alicdn.com/kf/A4f1adbbe867a4d38b49b1e3679101ae56.png"
+   },
+   "package_info_dto": {
+    "package_width": 30,
+    "package_height": 30,
+    "package_length": 43,
+    "gross_weight": "0.46",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013254708639,
+    "sub_product_id": "{\"US\":3256813068393887}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"This 2-tier dish drying rack is an all-in-one countertop kitchen organizer for your daily dish storage. Featuring a clean white appearance, it blends seamlessly with modern kitchen styles.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The double-tier structure provides ample storage space for dinner plates, bowls, mugs and glass cups. The side compartments offer separate slots for knives, chopsticks, spoons and cutting boards, so all kitchenware stays organized instead of piling messily on the counter.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Built with high-quality carbon steel and anti-rust coating, this dish rack guarantees long-lasting service. The detachable drain tray with rotating water spout guides residual water straight into your sink, preventing wet countertops. Every part can be disassembled effortlessly for washing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"No extra tools required for assembly. It is a space-saving must-have for home kitchens, small apartments and rental homes, helping you transform cluttered countertops into clean and orderly cooking spaces.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A79ef5658ff7147259dcde1f31a48a51ad.png\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A41d7e9a4ba3248cbbf6cb86be912bbd9f.png\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A2372e9fc30384791a5a37a2bc342e765K.png\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A4f1adbbe867a4d38b49b1e3679101ae56.png\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A2af28f48f59e44eab96acea08c884673g.png\",\"style\":{\"width\":2048,\"height\":2048}}}]}",
+    "subject": "`2-Tier Detachable Carbon Steel Dish Drying Rack, Multifunctional Countertop Dish Organizer with Drainboard & Utensil Holder`",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200044148,
+    "product_id": 3256813068393887,
+    "detail": "<p>This 2-tier dish drying rack is an all-in-one countertop kitchen organizer for your daily dish storage. Featuring a clean white appearance, it blends seamlessly with modern kitchen styles.</p><p>The double-tier structure provides ample storage space for dinner plates, bowls, mugs and glass cups. The side compartments offer separate slots for knives, chopsticks, spoons and cutting boards, so all kitchenware stays organized instead of piling messily on the counter.</p><p>Built with high-quality carbon steel and anti-rust coating, this dish rack guarantees long-lasting service. The detachable drain tray with rotating water spout guides residual water straight into your sink, preventing wet countertops. Every part can be disassembled effortlessly for washing.</p><p>No extra tools required for assembly. It is a space-saving must-have for home kitchens, small apartments and rental homes, helping you transform cluttered countertops into clean and orderly cooking spaces.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A79ef5658ff7147259dcde1f31a48a51ad.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A41d7e9a4ba3248cbbf6cb86be912bbd9f.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A2372e9fc30384791a5a37a2bc342e765K.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A4f1adbbe867a4d38b49b1e3679101ae56.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A2af28f48f59e44eab96acea08c884673g.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203018885,
+      "attr_name": "Brand Name",
+      "attr_value": "COBASPORT"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105237024,
+    "shipping_speed_rating": "4.3",
+    "communication_rating": "3.9",
+    "store_name": "Simply Refined Store",
+    "store_country_code": "US",
+    "item_as_described_rating": "3.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bafcbae17907654126091837",
+  "_trace_id_": "0b8ded7b17907654126081577e0e03"
+ }
+}

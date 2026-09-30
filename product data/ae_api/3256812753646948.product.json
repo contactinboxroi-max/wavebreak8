@@ -1,0 +1,123 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#black;200007763:201336106",
+      "offer_sale_price": "19.51",
+      "sku_id": "12000059794739594",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "75.04",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "19.51",
+      "sku_available_stock": 52,
+      "id": "14:193#black;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "black",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sccb9567170df4893a38e760d95b3e2d4Y.jpg;https://ae01.alicdn.com/kf/Sca6dbc2850e845a58cf8aece8bb8c98fA.jpg;https://ae01.alicdn.com/kf/S13995f3d3cc64a988482f170a12c32a33.jpg;https://ae01.alicdn.com/kf/Sa7ed08c0eef9455cae0843414ed6814aG.jpg;https://ae01.alicdn.com/kf/Scd5d4abf030e4296bad70ec262edf1e8J.jpg;https://ae01.alicdn.com/kf/Se8719cd38e2842a49d630eba3e80bbccO.jpg;https://ae01.alicdn.com/kf/S65732b0f306e4d10a5e1c16d5771586a1.jpg;https://ae01.alicdn.com/kf/S19f3e79773264d0eb719aa82504ad93bP.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 7,
+    "package_length": 30,
+    "gross_weight": "0.469",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012939961700,
+    "sub_product_id": "{\"US\":3256812753646948}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Comprehensive Set: This 7-piece set of sanding blocks offers various shapes and sizes, making it convenient for handling complex curves and flat surfaces.\\n\\nMulti-Purpose Use: Suitable for automotive, woodworking, and various DIY tasks, these manual sanding blocks can adapt to the needs of different projects.\\n\\nEVA Foam Material: Made of durable EVA foam, these sanding blocks provide flat and contoured surfaces, achieving even pressure distribution.\\n\\nDry and Wet Use: Suitable for dry or wet sanding, these blocks allow precise control and reduce dust.\\n\\n&nbsp;\\n\\n\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc48d4f74f6b4aac8124741fd2d89cc7D.jpg\",\"style\":{\"width\":922,\"height\":902}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6b08d777052a485a9d194769bb3a00a7D.jpg\",\"style\":{\"width\":902,\"height\":897}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff971d5f9cf24299811a3ea579420e8a2.jpg\",\"style\":{\"width\":895,\"height\":889}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa61be6fe056449debc784bc0c568e1b8U.jpg\",\"style\":{\"width\":897,\"height\":898}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3523809d011c4cfba94fb7a50c7b9506w.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09b049fef5bb4b1b882e62c73407a52fd.jpg\",\"style\":{\"width\":896,\"height\":895}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n\\n\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b364b36722742188657c4880f874f02H.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff971d5f9cf24299811a3ea579420e8a2.jpg\",\"style\":{\"width\":895,\"height\":889}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa61be6fe056449debc784bc0c568e1b8U.jpg\",\"style\":{\"width\":897,\"height\":898}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3523809d011c4cfba94fb7a50c7b9506w.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09b049fef5bb4b1b882e62c73407a52fd.jpg\",\"style\":{\"width\":896,\"height\":895}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n\\n\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b364b36722742188657c4880f874f02H.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff971d5f9cf24299811a3ea579420e8a2.jpg\",\"style\":{\"width\":895,\"height\":889}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3c6000a36c1b40549ec6cb8e5257a0eb3.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3523809d011c4cfba94fb7a50c7b9506w.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09b049fef5bb4b1b882e62c73407a52fd.jpg\",\"style\":{\"width\":896,\"height\":895}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n\\n\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b364b36722742188657c4880f874f02H.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff971d5f9cf24299811a3ea579420e8a2.jpg\",\"style\":{\"width\":895,\"height\":889}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3c6000a36c1b40549ec6cb8e5257a0eb3.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3523809d011c4cfba94fb7a50c7b9506w.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09b049fef5bb4b1b882e62c73407a52fd.jpg\",\"style\":{\"width\":896,\"height\":895}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n\\n\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b364b36722742188657c4880f874f02H.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff971d5f9cf24299811a3ea579420e8a2.jpg\",\"style\":{\"width\":895,\"height\":889}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3c6000a36c1b40549ec6cb8e5257a0eb3.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3523809d011c4cfba94fb7a50c7b9506w.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09b049fef5bb4b1b882e62c73407a52fd.jpg\",\"style\":{\"width\":896,\"height\":895}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n\"}}]}",
+    "subject": "7 PCS EVA Sanding Blocks Set Flexible EVA Foam Wet or Dry Autobody Hand Sanding Blocks Kit For Woodworking Bodywork Auto Car",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 4204,
+    "product_id": 3256812753646948,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Comprehensive Set: This 7-piece set of sanding blocks offers various shapes and sizes, making it convenient for handling complex curves and flat surfaces.</p>\n<p>Multi-Purpose Use: Suitable for automotive, woodworking, and various DIY tasks, these manual sanding blocks can adapt to the needs of different projects.</p>\n<p>EVA Foam Material: Made of durable EVA foam, these sanding blocks provide flat and contoured surfaces, achieving even pressure distribution.</p>\n<p>Dry and Wet Use: Suitable for dry or wet sanding, these blocks allow precise control and reduce dust.</p>\n<p>&nbsp;</p>\n<p><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581224943721_1969.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581297668193_1969.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581271172292_1969.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/1776158134613164_1969.jpg\"><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813059680.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581408433036_1969.jpg\"></p>\n<p><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813878398.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581271172292_1969.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/1776158134613164_1969.jpg\"><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813059680.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581408433036_1969.jpg\"></p>\n<p><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813878398.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581271172292_1969.jpg\"><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813366608.jpg\"><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813059680.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581408433036_1969.jpg\"></p>\n<p><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813878398.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581271172292_1969.jpg\"><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813366608.jpg\"><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813059680.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581408433036_1969.jpg\"></p>\n<p><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813878398.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581271172292_1969.jpg\"><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813366608.jpg\"><img src=\"https://third-1253952653.cos.ap-guangzhou.myqcloud.com/upfile/20260813/20260813059680.jpg\"><img src=\"https://imgyywcn-1253952653.cos.ap-guangzhou.myqcloud.com/20260414/1969/17761581408433036_1969.jpg\"></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 4386,
+      "attr_name": "Type",
+      "attr_value": "Abrasive Block"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 6864,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Woodworking"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 23399620951,
+      "attr_name": "Material",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105778953,
+    "store_name": "Premium Local Delivery Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210171a817907654593484634",
+  "_trace_id_": "2140d36217907654593483546e0ea3"
+ }
+}
