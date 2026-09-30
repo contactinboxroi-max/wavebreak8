@@ -418,3 +418,15 @@ whether the new one could be treated as a duplicate; the instruction to register
 record. The old registration holds no ID or bank documents and must never be finished. Next: the
 owner gets a new email and a phone number of their own, then registers as "None, I am an
 individual".
+**2026-09-30: AMAZON SIGN-UP, SECOND REGISTRATION, PAUSED AT THE DEPOSIT STEP.** The owner
+registered again as "None, I am an individual" with a new email and a phone number never used on
+Amazon (the owner's brother's), store name **Wavebreak8** (shown as available), UPCs "No", brand
+owner "No". Address proof: a bank statement, at the address the bank holds, where the owner
+confirmed they still receive mail. Amazon lists no Israeli bank for deposits, so payouts go
+through the owner's existing Payoneer account (in the owner's own name, already receiving eBay
+payouts). It had no USD receiving account; the owner requested one on 2026-09-30 (USD, from USA,
+retail household and outdoors, store page www.ebay.com/usr/wavebreak8, lowest volume bands).
+Payoneer answers within 3 business days. Next: enter the Payoneer US details on Amazon (bank
+location United States), finish the identity check, then move 2-step codes to an authenticator
+app on the owner's phone. The charter wording for Amazon (goal 8, every Amazon change needs a yes,
+the $1.00 floor with Amazon's fees, no kits before 2026-11-15) still waits for the owner's yes.
