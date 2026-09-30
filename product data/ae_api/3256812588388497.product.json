@@ -1,0 +1,118 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:-2;200007763:201336106",
+      "offer_sale_price": "16.74",
+      "sku_id": "12000059300011608",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "49.70",
+      "offer_bulk_sale_price": "16.74",
+      "sku_available_stock": 18,
+      "id": "14:-2;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "1PC",
+         "sku_image": "https://ae01.alicdn.com/kf/S257167ee7ac34f0f83c009504d48500cQ.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": -2,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S50c69b4ee217473a8f10e7532273f4599.jpg;https://ae01.alicdn.com/kf/S257167ee7ac34f0f83c009504d48500cQ.jpg;https://ae01.alicdn.com/kf/S94c1fc3b3bdf4b2f8ef5628231ee4f4fN.jpg;https://ae01.alicdn.com/kf/S59b80cc9e8c049b184533373e572513ca.jpg;https://ae01.alicdn.com/kf/Sf1e46e5a65ca45feb92154e05649df56m.jpg;https://ae01.alicdn.com/kf/Sfabec85d907549638d3c2e87d525ce4aa.jpg;https://ae01.alicdn.com/kf/S135dc9a960974ce9b0f7a498f568d0aar.jpg;https://ae01.alicdn.com/kf/S5c992e8251dc4374aac6130e07126ea7W.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 3,
+    "package_length": 25,
+    "gross_weight": "0.337",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012774703249,
+    "sub_product_id": "{\"US\":3256812588388497}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Universal Fit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" This cover is versatile and fits most washing machines and dryers available in the market, offering a perfect fit for your appliance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy Installation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" With its user-friendly design, this washing machine cover can be easily installed, providing quick protection for your appliance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dustproof Protection\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" The dustproof feature of this cover keeps your washing machine free from dust, maintaining its cleanliness and extending its lifespan.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sun Protection\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Designed to shield your washing machine from sunlight, this cover helps prevent heat-related damage and discoloration.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Waterproof Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Crafted from high-quality cloth, this washing machine cover ensures complete waterproofing, protecting your appliance from moisture damage.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Washing Machine & Dryer Cover, Waterproof Dustproof Sun Protection Outdoor Protective Cover, Fits Most Standard Washers and Dryers",
+    "evaluation_count": "1",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200034155,
+    "product_id": 3256812588388497,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f9c12f5954a445ca7df0a14146c86f1s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3e4ad0fb763e48de8d208f0ce42ed6e1V.jpg\" slate-data-type=\"image\"/><strong>Universal Fit</strong></p><p>This cover is versatile and fits most washing machines and dryers available in the market, offering a perfect fit for your appliance.</p><p><strong>Easy Installation</strong></p><p>With its user-friendly design, this washing machine cover can be easily installed, providing quick protection for your appliance.</p><p><strong>Dustproof Protection</strong></p><p>The dustproof feature of this cover keeps your washing machine free from dust, maintaining its cleanliness and extending its lifespan.</p><p><strong>Sun Protection</strong></p><p>Designed to shield your washing machine from sunlight, this cover helps prevent heat-related damage and discoloration.</p><p><strong>Waterproof Material</strong></p><p>Crafted from high-quality cloth, this washing machine cover ensures complete waterproofing, protecting your appliance from moisture damage.</p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 200010725,
+      "attr_name": "Material",
+      "attr_value": "Blending"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105715825,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.3",
+    "store_name": "ZenDrive Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.2"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717907679534524449",
+  "_trace_id_": "2140d36217907679534528553e0e40"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#one size",
+      "offer_sale_price": "5.00",
+      "sku_id": "12000060338947541",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.70",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.00",
+      "sku_available_stock": 88,
+      "id": "14:200006151#one size",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S9b16d14b8f2c448a9d36f1cb94274ec5z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "one size",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfec4e8f22d6c40ca9d6cfc164c65cc30u.jpg",
+       "ali_member_id": 6005796262,
+       "media_id": 5000616056500,
+       "media_url": "https://video.aliexpress-media.com/play/5000616056500.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S140e9d9c94eb40d8bd932352f4a2d27bl.jpg;https://ae01.alicdn.com/kf/S887116ae801344bb86efd9d614962976s.jpg;https://ae01.alicdn.com/kf/Sd297af231ce146ca89f88ec672c233486.jpg;https://ae01.alicdn.com/kf/Sf2ffa8eb182c4c2f92bb7644a7838bb64.jpg;https://ae01.alicdn.com/kf/S5e2c19578b1c4cb6b1d92cecbf26b863O.jpg;https://ae01.alicdn.com/kf/Se684c02f6ad246b298dde71d3af1d6b8S.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 5,
+    "package_length": 21,
+    "gross_weight": "0.238",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013149128641,
+    "sub_product_id": "{\"US\":3256812962813889}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Feature:\\n1. Humanized design: The design of the manual garlic Cutter takes into account the humanization and convenience. It only needs a simple pressing action to quickly cut the garlic powder, saving time and effort.\\n2. Excellent material: High-quality stainless steel material, corrosion resistance, easy to clean, to ensure the service life of the garlic cutter and the health and safety of the garlic cutting structure.\\n3. Fine garlic powder: The garlic cutter adopts precise cutting equipment, which can easily cut out garlic powder without worrying about the problem of too large or too small garlic powder, thus ensuring the taste and beauty of the dishes.\\n4. Easy to clean: simple structure, easy to disassemble, easy to clean, avoid garlic residue, and ensure the cleanliness and hygiene of each cutting.\\n5. Multi-functional application: In addition to effectively shredding garlic, it can also quickly cut various small foods such as ginger and chili. It has multiple functions and high practicability.\\nSpecification:\\n100% brand new quality\\nMaterial:Plastic+Stainless Iron\\nColor:As shown in the figure\\nSize:As shown in the figure\\nPackage includes:\\n1*Garlic Press Chopper\\n\ufeff\\nNote:\\n1.Due to differences in display and lighting effects, the actual color may differ slightly from the picture.\\n2.Due to manual measurement, please allow for measurement errors ranging from 1 cm/0.39\\\"- /1.18\\\".\\n\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf2ffa8eb182c4c2f92bb7644a7838bb64.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5e2c19578b1c4cb6b1d92cecbf26b863O.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saba83dcb06164c1492adf5b2bb7c1905o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S552ab37d02ff4459a93501a7925a7f32T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc217bfa9a5c646639f586b1f9ca92e0ed.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa89f4368df764e0d8a37fa0c4df761c49.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se684c02f6ad246b298dde71d3af1d6b8S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd297af231ce146ca89f88ec672c233486.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb348178d27ca42bcb9278db8856a00752.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9b16d14b8f2c448a9d36f1cb94274ec5z.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "304 Stainless Steel Garlic Press Crusher Onion Cutter Kitchen Tool Hand Manual Mincer Garlic Press Chopper Vegetable Slicer",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003249,
+    "product_id": 3256812962813889,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size: 16px; font-family: Verdana;\">Feature:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1. Humanized design: The design of the manual garlic Cutter takes into account the humanization and convenience. It only needs a simple pressing action to quickly cut the garlic powder, saving time and effort.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">2. Excellent material: High-quality stainless steel material, corrosion resistance, easy to clean, to ensure the service life of the garlic cutter and the health and safety of the garlic cutting structure.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">3. Fine garlic powder: The garlic cutter adopts precise cutting equipment, which can easily cut out garlic powder without worrying about the problem of too large or too small garlic powder, thus ensuring the taste and beauty of the dishes.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">4. Easy to clean: simple structure, easy to disassemble, easy to clean, avoid garlic residue, and ensure the cleanliness and hygiene of each cutting.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">5. Multi-functional application: In addition to effectively shredding garlic, it can also quickly cut various small foods such as ginger and chili. It has multiple functions and high practicability.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Specification:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">100% brand new quality</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Material:Plastic+Stainless Iron</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Color:As shown in the figure</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Size:As shown in the figure</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Package includes:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1*Garlic Press Chopper</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\"> </span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">Note:</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">1.Due to differences in display and lighting effects, the actual color may differ slightly from the picture.</span></p><p><span style=\"font-size: 16px; font-family: Verdana;\">2.Due to manual measurement, please allow for measurement errors ranging from 1 cm/0.39\"- /1.18\".</span></p></div></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf2ffa8eb182c4c2f92bb7644a7838bb64.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5e2c19578b1c4cb6b1d92cecbf26b863O.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saba83dcb06164c1492adf5b2bb7c1905o.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S552ab37d02ff4459a93501a7925a7f32T.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc217bfa9a5c646639f586b1f9ca92e0ed.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa89f4368df764e0d8a37fa0c4df761c49.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se684c02f6ad246b298dde71d3af1d6b8S.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd297af231ce146ca89f88ec672c233486.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb348178d27ca42bcb9278db8856a00752.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9b16d14b8f2c448a9d36f1cb94274ec5z.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 418,
+      "attr_value_id": 206,
+      "attr_name": "Blade Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 100004828,
+      "attr_value_id": 100007206,
+      "attr_name": "Fruit & Vegetable Tools Type",
+      "attr_value": "Peelers & Zesters"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105748716,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Shop1105758165 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517907678797358216",
+  "_trace_id_": "2151fce817907678797345105e0fbd"
+ }
+}

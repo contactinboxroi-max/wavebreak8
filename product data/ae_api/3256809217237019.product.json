@@ -1,0 +1,222 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#24PCS",
+      "offer_sale_price": "11.10",
+      "sku_id": "12000048992899411",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.10",
+      "offer_bulk_sale_price": "11.10",
+      "sku_available_stock": 2,
+      "id": "14:200006151#24PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S91fb9f8d7c894f818377050d4ddd3cd8Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "24PCS",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202419806#12PCS",
+      "offer_sale_price": "5.97",
+      "sku_id": "12000048992899410",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.97",
+      "offer_bulk_sale_price": "5.97",
+      "sku_available_stock": 54,
+      "id": "14:202419806#12PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Olive",
+         "sku_image": "https://ae01.alicdn.com/kf/S251fd2bde1b2466e8cf0ddbfcb1e32baC.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12PCS",
+         "property_value_id": 202419806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202422807#6PCS",
+      "offer_sale_price": "4.04",
+      "sku_id": "12000048992899409",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.04",
+      "offer_bulk_sale_price": "4.04",
+      "sku_available_stock": 9995,
+      "id": "14:202422807#6PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Fluorescence Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S24aa8c841b694200881c1733a5072edf0.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "6PCS",
+         "property_value_id": 202422807,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202422806#1PC",
+      "offer_sale_price": "2.22",
+      "sku_id": "12000048992899408",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.22",
+      "offer_bulk_sale_price": "2.22",
+      "sku_available_stock": 9999,
+      "id": "14:202422806#1PC",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Deep Sapphire",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb4d0176696884f5aa389d4c34d8b5ad81.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC",
+         "property_value_id": 202422806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S050773b5c8ed49b6bf2ec2ebfacf780cy.jpg",
+       "ali_member_id": 248242185,
+       "media_id": 4000289830084,
+       "media_url": "https://video.aliexpress-media.com/play/4000289830084.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S719ce5e3ebeb4b14b5c9d35413ec86c9U.jpg;https://ae01.alicdn.com/kf/Scdefb3cf312146e69692a4c32bbbec94r.jpg;https://ae01.alicdn.com/kf/Se48f862ea9c1475d95fba83c4e2af487z.jpg;https://ae01.alicdn.com/kf/S804fed4a82f04cbbb12e0ede11e82580s.jpg;https://ae01.alicdn.com/kf/Sd250946fab4e4cdd8e9784d2705efe9ck.jpg;https://ae01.alicdn.com/kf/S5f2cf6264c264178b02a8984ecdd5b25C.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 3,
+    "package_length": 16,
+    "gross_weight": "0.141",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009403551771,
+    "sub_product_id": "{\"US\":3256809217237019}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4a7421ba2da4499eb2b9494dfe9227e2v.jpg\",\"style\":{\"width\":900,\"height\":50}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Plastic\\nShape: Pumpkin\\nSize: 5*4.5cm\\nApplicable: Holiday pendants\\nFeatures: Excellent quality, decorate for Halloween, Thanksgiving\\nPackage includes: 1/6/12/24 * pumpkin pendant\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd2ca5f873d834eab9657aae431ed327fT.jpg\",\"style\":{\"width\":900,\"height\":50}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9b22299e816c49578d6eee881c034a14l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd985496c18524fd29d9df9c890a23cc2T.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S02f6a6689421410fa4597d6f16fbd593i.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sabc76015d28b4cf49953ad8d5afee63f7.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9dd0a943fc564376a9320cf51e94cbe6z.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0dbf2c5cb68943d18f33f38deb7d360aP.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8510e3f25c744a2e9ed9adaba78561d9H.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scad553504b0541618701230af1654d34D.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9224bca628664006a5fbb2b527875812i.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sef56db4171894e37b3e86aba4eb90edaM.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "1-24Pcs Pumpkin Hanging Ornaments Autumn Thanksgiving Pumpkin Ball Hanging Pendants Halloween Tree Party Home Decorations Set",
+    "evaluation_count": "5",
+    "sales_count": "23",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200220143,
+    "product_id": 3256809217237019,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><span style=\"font-size:24px;\"></span>\n<p style=\"text-align:left;margin:0;\"><img data-id=\"ckeditor_img19\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S4a7421ba2da4499eb2b9494dfe9227e2v.jpg?width=900&height=50&hash=950\"></p>\n<span style=\"font-size:24px;\">Material: Plastic<br>\nShape: Pumpkin<br>\nSize: 5*4.5cm<br>\nApplicable: Holiday pendants<br>\nFeatures: Excellent quality, decorate for Halloween, Thanksgiving<br>\nPackage includes: 1/6/12/24 * pumpkin pendant<br>\n<img data-id=\"ckeditor_img20\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sd2ca5f873d834eab9657aae431ed327fT.jpg?width=900&height=50&hash=950\"></span>\n\n<p style=\"text-align:left;margin:0;\"><img data-id=\"ckeditor_img21\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S9b22299e816c49578d6eee881c034a14l.jpg?width=800&height=800&hash=1600\" width=\"800px;\"><img data-id=\"ckeditor_img22\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sd985496c18524fd29d9df9c890a23cc2T.jpg?width=1500&height=1500&hash=3000\" width=\"800px;\"><img data-id=\"ckeditor_img23\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S02f6a6689421410fa4597d6f16fbd593i.jpg?width=1500&height=1500&hash=3000\" width=\"800px;\"><img data-id=\"ckeditor_img24\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sabc76015d28b4cf49953ad8d5afee63f7.jpg?width=1500&height=1500&hash=3000\" width=\"800px;\"><img data-id=\"ckeditor_img25\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S9dd0a943fc564376a9320cf51e94cbe6z.jpg?width=1500&height=1500&hash=3000\" width=\"800px;\"><img data-id=\"ckeditor_img26\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S0dbf2c5cb68943d18f33f38deb7d360aP.jpg?width=1500&height=1500&hash=3000\" width=\"800px;\"><img data-id=\"ckeditor_img27\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S8510e3f25c744a2e9ed9adaba78561d9H.jpg?width=1500&height=1500&hash=3000\" width=\"800px;\"><img data-id=\"ckeditor_img28\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Scad553504b0541618701230af1654d34D.jpg?width=1500&height=1500&hash=3000\" width=\"800px;\"><img data-id=\"ckeditor_img29\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S9224bca628664006a5fbb2b527875812i.jpg?width=1500&height=1500&hash=3000\" width=\"800px;\"><img data-id=\"ckeditor_img30\" referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sef56db4171894e37b3e86aba4eb90edaM.jpg?width=1000&height=1000&hash=2000\" width=\"800px;\"></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 1856,
+      "attr_name": "Occasion",
+      "attr_value": "Halloween"
+     },
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101578344,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Yilia Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17907679114648311",
+  "_trace_id_": "2102f1cd17907679114632482e0f5f"
+ }
+}

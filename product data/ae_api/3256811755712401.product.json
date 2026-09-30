@@ -1,0 +1,816 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:1070#14mm;14:760#Natural color",
+      "offer_sale_price": "27.62",
+      "sku_id": "12000057090859224",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.25",
+      "offer_bulk_sale_price": "27.62",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:760#Natural color",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pine",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfc2c806ecbbf4cd194bbf717904a962cV.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Natural color",
+         "property_value_id": 760,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:933#Dark Green",
+      "offer_sale_price": "27.62",
+      "sku_id": "12000057090859225",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.25",
+      "offer_bulk_sale_price": "27.62",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:933#Dark Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Coffee",
+         "sku_image": "https://ae01.alicdn.com/kf/S1ba73b9b73904c92bcc92a05d3f91d85l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark Green",
+         "property_value_id": 933,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:1122#Dark Green",
+      "offer_sale_price": "27.62",
+      "sku_id": "12000057090859226",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.25",
+      "offer_bulk_sale_price": "27.62",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:1122#Dark Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Matt White",
+         "sku_image": "https://ae01.alicdn.com/kf/S1bdb39907c904947b38fa398fc4f5433E.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark Green",
+         "property_value_id": 1122,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:1202#Light green",
+      "offer_sale_price": "27.62",
+      "sku_id": "12000057090859227",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.25",
+      "offer_bulk_sale_price": "27.62",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:1202#Light green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/Sce7a45d2660241dda3b97a561faa4ba2p.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Light green",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:1537#Light Orange",
+      "offer_sale_price": "27.62",
+      "sku_id": "12000057090859228",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.25",
+      "offer_bulk_sale_price": "27.62",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:1537#Light Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "CORAL",
+         "sku_image": "https://ae01.alicdn.com/kf/S0b037e87c62a4035b552fe14712b2bdeJ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Light Orange",
+         "property_value_id": 1537,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:1606#Pink",
+      "offer_sale_price": "27.62",
+      "sku_id": "12000057090859229",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.25",
+      "offer_bulk_sale_price": "27.62",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:1606#Pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beech",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbd70ffcf2799400cb566c2dfd46bd488F.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 1606,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:1608#Purple 1",
+      "offer_sale_price": "13.88",
+      "sku_id": "12000057090859230",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.76",
+      "offer_bulk_sale_price": "13.88",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:1608#Purple 1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ELM",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdf4b8ac3f0ba440fbddb0da197f69ad2N.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Purple 1",
+         "property_value_id": 1608,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:1617#Red 1",
+      "offer_sale_price": "13.88",
+      "sku_id": "12000057090859231",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.76",
+      "offer_bulk_sale_price": "13.88",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:1617#Red 1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rubber Wood",
+         "sku_image": "https://ae01.alicdn.com/kf/S43a7e0d7d56f402bb19e5dfee3d79e91D.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red 1",
+         "property_value_id": 1617,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:115#Dark Red",
+      "offer_sale_price": "27.62",
+      "sku_id": "12000057090859221",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.25",
+      "offer_bulk_sale_price": "27.62",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:115#Dark Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Linen",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb2b8998c62124ebb8a52d91710ed69c7K.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark Red",
+         "property_value_id": 115,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:371#Ink Black",
+      "offer_sale_price": "27.62",
+      "sku_id": "12000057090859222",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.25",
+      "offer_bulk_sale_price": "27.62",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:371#Ink Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "STONE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfea4e5158de847bbae0eb762f9d436bbn.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Ink Black",
+         "property_value_id": 371,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:757#Violet",
+      "offer_sale_price": "27.62",
+      "sku_id": "12000057090859223",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.25",
+      "offer_bulk_sale_price": "27.62",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:757#Violet",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Maple",
+         "sku_image": "https://ae01.alicdn.com/kf/S7dfcdfc7ae194553adbbe3d828819e39R.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Violet",
+         "property_value_id": 757,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:29#White",
+      "offer_sale_price": "25.72",
+      "sku_id": "12000057090859240",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.45",
+      "offer_bulk_sale_price": "25.72",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:29#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S08c1ac56329b4404ac1269abfe35117aH.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:173#blue",
+      "offer_sale_price": "25.72",
+      "sku_id": "12000057090859241",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.45",
+      "offer_bulk_sale_price": "25.72",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:173#blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sea85aa79844a459796edd32a9624a894k.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:175#Green",
+      "offer_sale_price": "25.72",
+      "sku_id": "12000057090859242",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.45",
+      "offer_bulk_sale_price": "25.72",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:175#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd9371e10f9d5436ba440f281ac2df822y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:366#Yellow",
+      "offer_sale_price": "25.72",
+      "sku_id": "12000057090859243",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.45",
+      "offer_bulk_sale_price": "25.72",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:366#Yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfd6cf558e58041bfb9ea49328872f5854.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:1630#Green 1",
+      "offer_sale_price": "13.88",
+      "sku_id": "12000057090859232",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.76",
+      "offer_bulk_sale_price": "13.88",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:1630#Green 1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Teak",
+         "sku_image": "https://ae01.alicdn.com/kf/S0624a690060d4fb498c871ad607729afE.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green 1",
+         "property_value_id": 1630,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:2369#Orange 1",
+      "offer_sale_price": "13.88",
+      "sku_id": "12000057090859233",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.76",
+      "offer_bulk_sale_price": "13.88",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:2369#Orange 1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "FireBrick",
+         "sku_image": "https://ae01.alicdn.com/kf/S1442ab24d4e64685a9fbe723f360d16dm.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange 1",
+         "property_value_id": 2369,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:3300#blue1",
+      "offer_sale_price": "13.88",
+      "sku_id": "12000057090859234",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.76",
+      "offer_bulk_sale_price": "13.88",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:3300#blue1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WALNUT",
+         "sku_image": "https://ae01.alicdn.com/kf/S3ade90b8880c4790868076273bffa93ff.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blue1",
+         "property_value_id": 3300,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:3427#Yellow 1",
+      "offer_sale_price": "13.88",
+      "sku_id": "12000057090859235",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.76",
+      "offer_bulk_sale_price": "13.88",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:3427#Yellow 1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pear",
+         "sku_image": "https://ae01.alicdn.com/kf/S00aa3781dd5b4bc685a281ac5053f44aU.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow 1",
+         "property_value_id": 3427,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:4873#10 pieces (mixed)",
+      "offer_sale_price": "318.69",
+      "sku_id": "12000057090859236",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "637.39",
+      "offer_bulk_sale_price": "318.69",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:4873#10 pieces (mixed)",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "CHERRY",
+         "sku_image": "https://ae01.alicdn.com/kf/S0e81430f7b254c0a8417183da0fd0ee7l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10 pieces (mixed)",
+         "property_value_id": 4873,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:352967#Dark Blue",
+      "offer_sale_price": "25.72",
+      "sku_id": "12000057090859237",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.45",
+      "offer_bulk_sale_price": "25.72",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:352967#Dark Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Camphor",
+         "sku_image": "https://ae01.alicdn.com/kf/S8664f6bef3b14d0896978d1246c99d4bI.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark Blue",
+         "property_value_id": 352967,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:350852#Orange",
+      "offer_sale_price": "25.72",
+      "sku_id": "12000057090859238",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.45",
+      "offer_bulk_sale_price": "25.72",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:350852#Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc20730aa2b5646a6862d13f55c4ea35aJ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1070#14mm;14:10#Red",
+      "offer_sale_price": "25.72",
+      "sku_id": "12000057090859239",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.45",
+      "offer_bulk_sale_price": "25.72",
+      "sku_available_stock": 5,
+      "id": "5:1070#14mm;14:10#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S25c104320bef44bcba51b5c52f2b5172Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "14mm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "14mm",
+         "property_value_id": 1070,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc304f5b7a6ea4af2a16bf6c4e364bd88q.jpg;https://ae01.alicdn.com/kf/Sbe9f4ce759374e45b5187a1f5a7c764et.jpg;https://ae01.alicdn.com/kf/S9255cacaba774800a3f8d73e48d269dfI.jpg;https://ae01.alicdn.com/kf/Sb07228ceda1e4883b5adf329b8baa0d9n.jpg;https://ae01.alicdn.com/kf/Sb5f56c54e0914bfd9dd08dba7bff5e62p.jpg;https://ae01.alicdn.com/kf/S82f766afcee7494b97ff923aade3b70aR.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 15,
+    "package_length": 20,
+    "gross_weight": "1.000",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011942027153,
+    "sub_product_id": "{\"US\":3256811755712401}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\". Product description { Position:Relative; Maximum width:944px; Overflow:Hidden; } Product description span { max-width: 100%; word-break: split }  Product description image { Maximum width: 100%; Vertical alignment: Center; } Product description p { margin: 0; line-height: inherit; }  Product description front section { White space:pre; Blank:space before line break; Line break:character break; } Product Description Video container details { Content alignment mode: Center alignment; } Alignment item: Center; } Product description div { box-sizing: content-box; }  Product description list { List style type: Dots; } Product description ol { List style type: Numeric; }  Product description list, product description ol { margin-block-start: 1em; margin-block-end:1em; margin-align-start:0px; margin-align-end:0px; margin-start:40px; }Dimensions: Length 2500 mm, Width 20 mm, Thickness 0.5 mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Our 100% natural wood veneer is made from high-quality timber sourced from sustainable forests. It has been carefully processed and crafted to preserve the authenticity and beauty of natural wood\\r\\nOur wood veneers come in a variety of materials to choose from, such as oak, maple, cherry, and walnut, allowing you to select the perfect finish for your project. Each panel is carefully cut and polished to ensure a smooth and even surface\\r\\nNatural wood veneer can be used in a variety of applications, including furniture, cabinets, wall panels, and decorative accessories. Its thin and flexible properties make it easy to apply, creating a seamless and natural appearance\\r\\nBy choosing our 100% natural wood veneer, you can bring the warmth, elegance, and unique charm of solid wood to your spaceElevate the aesthetic appeal of your project with our high-quality wood veneers\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S62a1f7c3bc7e483db2753a0e52968758S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S55582edd3618407192781d74a3ea3bbf0.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2a272a450f714572961dd1b8cc0daa3bU.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se999bb18e6ee44aaac8cc94f777ff70fP.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S57264b5cf5ee4a4cabe88b35936279c8B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdf4b8ac3f0ba440fbddb0da197f69ad2N.jpg\",\"style\":{\"width\":751,\"height\":721}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S43a7e0d7d56f402bb19e5dfee3d79e91D.jpg\",\"style\":{\"width\":727,\"height\":678}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0624a690060d4fb498c871ad607729afE.jpg\",\"style\":{\"width\":726,\"height\":708}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1442ab24d4e64685a9fbe723f360d16dm.jpg\",\"style\":{\"width\":721,\"height\":703}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3ade90b8880c4790868076273bffa93ff.jpg\",\"style\":{\"width\":774,\"height\":696}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S00aa3781dd5b4bc685a281ac5053f44aU.jpg\",\"style\":{\"width\":737,\"height\":655}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0e81430f7b254c0a8417183da0fd0ee7l.jpg\",\"style\":{\"width\":1104,\"height\":982}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: 100% natural maple veneer   Dimensions: Length 2500 mm, Width 20 mm, Thickness 0.45 mm   Customizable: Yes   Environmental impact: None   Veneer type: Wood   Uses: Furniture accessories, skateboard decks, guitar veneers |   Maple veneer skateboard deck |   Maple veneer skateboard |   Maple wood skateboard deck |   Exquisite craftsmanship and realism: Our natural maple veneer is a testament to the beauty and durability of natural wood Each veneer is sourced from sustainable forests and meticulously crafted to preserve the unique texture and color variations of maple veneer, making it a popular choice among furniture enthusiasts and skateboarders The thin and flexible nature of the veneer makes it easy to install, ensuring a seamless blend with your existing furniture or skateboard deck Multifunctional design and application: Whether you want to enhance the aesthetic appeal of your furniture or add a unique style to a skateboard or guitar, our maple veneer can meet the needs of various creative projects Its smooth and even surface makes it ideal for applications that require a neat, professional appearance From cabinets to wall panels, our maple veneer offers unlimited adaptability Durable and eco-friendly**Our maple veneer not only has an attractive appearance, but is also extremely durable, thanks to its 0 45 millimeters thick and without disc reading speed, indicating its resistance to wear and tear In addition, our commitment to sustainable development is reflected in 105 \u2103 No volatile organic compounds (VOCs) were emitted \u00b0   C, ensure a healthy environment for users and the planet Our natural maple veneer perfectly blends elegance with environmental awareness, satisfying the pursuit of aesthetic excellence without sacrificing the concept of sustainable development\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Natural 0.5mm Maple Dyed Wood Veneer Furniture Skateboard Decoration Guitar panel veneer2.5x0.2meters",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 3712,
+    "product_id": 3256811755712401,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n<div>\n<div>\n<div>\n<div>&nbsp;</div>\n<div>&nbsp;</div>\n<div>&nbsp;</div>\n<p  align=\"center\"><strong>Dimensions: Length 2500 mm, Width 20 mm, Thickness 0.5 mm</strong></p>\n<p  align=\"center\"><strong>Product Description</strong></p>\n<p>Our 100% natural wood veneer is made from high-quality timber sourced from sustainable forests.It has been carefully processed and crafted to preserve the authenticity and beauty of natural wood</p>\n<p>Our wood veneers come in a variety of materials to choose from, such as oak, maple, cherry, and walnut, allowing you to select the perfect finish for your project.Each panel is carefully cut and polished to ensure a smooth and even surface</p>\n<p>Natural wood veneer can be used in a variety of applications, including furniture, cabinets, wall panels, and decorative accessories.Its thin and flexible properties make it easy to apply, creating a seamless and natural appearance</p>\n<p>By choosing our 100% natural wood veneer, you can bring the warmth, elegance, and unique charm of solid wood to your spaceElevate the aesthetic appeal of your project with our high-quality wood veneers</p>\n<p><img src=\"https://ae01.alicdn.com/kf/S62a1f7c3bc7e483db2753a0e52968758S.jpg\"><img src=\"https://ae01.alicdn.com/kf/S55582edd3618407192781d74a3ea3bbf0.jpg\"><img src=\"https://ae01.alicdn.com/kf/S2a272a450f714572961dd1b8cc0daa3bU.jpg\"><img src=\"https://ae01.alicdn.com/kf/Se999bb18e6ee44aaac8cc94f777ff70fP.jpg\"><img src=\"https://ae01.alicdn.com/kf/S57264b5cf5ee4a4cabe88b35936279c8B.jpg\"></p>\n<p><br><img src=\"https://ae01.alicdn.com/kf/Sdf4b8ac3f0ba440fbddb0da197f69ad2N.jpg\"><img src=\"https://ae01.alicdn.com/kf/S43a7e0d7d56f402bb19e5dfee3d79e91D.jpg\"><img src=\"https://ae01.alicdn.com/kf/S0624a690060d4fb498c871ad607729afE.jpg\"><img src=\"https://ae01.alicdn.com/kf/S1442ab24d4e64685a9fbe723f360d16dm.jpg\"><img src=\"https://ae01.alicdn.com/kf/S3ade90b8880c4790868076273bffa93ff.jpg\"><img src=\"https://ae01.alicdn.com/kf/S00aa3781dd5b4bc685a281ac5053f44aU.jpg\"></p>\n<div>&nbsp;</div>\n<p><img src=\"https://ae01.alicdn.com/kf/S0e81430f7b254c0a8417183da0fd0ee7l.jpg\"></p>\n<div>&nbsp;</div>\n</div>\n</div>\n<div>&nbsp;</div>\n</div>\n</div>\n<div>Material: 100% natural maple veneer Dimensions: Length 2500 mm, Width 20 mm, Thickness 0.45 mm Customizable: Yes Environmental impact: None Veneer type: Wood Uses: Furniture accessories, skateboard decks, guitar veneers |   Maple veneer skateboard deck |   Maple veneer skateboard |   Maple wood skateboard deck | Exquisite craftsmanship and realism: Our natural maple veneer is a testament to the beauty and durability of natural wood Each veneer is sourced from sustainable forests and meticulously crafted to preserve the unique texture and color variations of maple veneer, making it a popular choice among furniture enthusiasts and skateboarders The thin and flexible nature of the veneer makes it easy to install, ensuring a seamless blend with your existing furniture or skateboard deck Multifunctional design and application: Whether you want to enhance the aesthetic appeal of your furniture or add a unique style to a skateboard or guitar, our maple veneer can meet the needs of various creative projects Its smooth and even surface makes it ideal for applications that require a neat, professional appearance From cabinets to wall panels, our maple veneer offers unlimited adaptability Durable and eco-friendly**Our maple veneer not only has an attractive appearance, but is also extremely durable, thanks to its 0 45 millimeters thick and without disc reading speed, indicating its resistance to wear and tear In addition, our commitment to sustainable development is reflected in 105 \u2103 No volatile organic compounds (VOCs) were emitted &deg; C, ensure a healthy environment for users and the planet Our natural maple veneer perfectly blends elegance with environmental awareness, satisfying the pursuit of aesthetic excellence without sacrificing the concept of sustainable development</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 1610,
+      "attr_name": "Type",
+      "attr_value": "Veneer"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 408,
+      "attr_name": "Material",
+      "attr_value": "Wood"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 794,
+      "attr_name": "Shape",
+      "attr_value": "U"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Highly Concerned Chemical Substances",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Wood"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Shape",
+      "attr_value": "Rectangular"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Type",
+      "attr_value": "Veneer"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105325559,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.9",
+    "store_name": "Shop1105325558 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517907679283796872",
+  "_trace_id_": "2140f88817907679283772828e0efa"
+ }
+}
