@@ -1,0 +1,96 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "15.60",
+      "sku_id": "12000060223229485",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.06",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "15.60",
+      "sku_available_stock": 1,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Scfe88a3682d14a35880b1cfa2fc4e3a82.jpg;https://ae01.alicdn.com/kf/S09a8d469887e49fe80a8c14ea5dc75b76.jpg;https://ae01.alicdn.com/kf/S5aae6d6990a4484d9dc415c1c8d5638eo.jpg;https://ae01.alicdn.com/kf/Sb4f70ff813bc4ef7b7a4fbf7a330ad45a.jpg;https://ae01.alicdn.com/kf/Sfcb2400070b64a57932fe0e5fc50e3cf2.jpg;https://ae01.alicdn.com/kf/S473d86b44dff45e3ad1ab6091d3f52e2E.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 9,
+    "package_length": 18,
+    "gross_weight": "0.188",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013100788841,
+    "sub_product_id": "{\"US\":3256812914474089}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8c64bee99c5d4ee591ac63df6e5c90799.jpg\",\"style\":{\"width\":800,\"height\":57}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\\n1, The DG94-00520A Gas Oven Igniter solves critical issues like oven failure to heat, gas odor, or erratic burner ignition.\\n2, Designed as a direct replacement for Samsung, GE, Whirlpool, Hotpoint, Kenmore, and Norton models, this high-performance igniter ensures reliable temperature control and extended appliance lifespan.\\n3, Fits Samsung Models: NX58H5600SS/AA, NX58F5500SS/AA, NX58H9500WS/AC, FX510BGS/XAA, NX58K3310SS/AA, and more.\\n4, Replaces: AP5577941, Norton 501A, WB13K21, 5303935066, W10918546, 2692271, DG94-01441A, PS4241428.\\n5, Safety Tip: If connectors mismatch, cut the existing wire and splice with included nuts (tools: screwdriver only).\\n6, Solves Critical Issues: Oven not heating/igniting, Burner fails to light after glowing, Gas odor during operation, Requires stove burner activation to start oven.\\n7, Total length: 32cm/12.6inch approx.\\nPackage list:\\n1 x DG94-00520A Gas Range Oven Igniter\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1ba0a53e1b34464080cb492d44a185a7u.jpg\",\"style\":{\"width\":800,\"height\":57}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09a8d469887e49fe80a8c14ea5dc75b76.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5aae6d6990a4484d9dc415c1c8d5638eo.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0c6890ec2704c3db51aedd23dff0aff5.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb4f70ff813bc4ef7b7a4fbf7a330ad45a.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcb2400070b64a57932fe0e5fc50e3cf2.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S473d86b44dff45e3ad1ab6091d3f52e2E.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1bb2b8357194bc8ac53569239604fb3N.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2060e1569a3445188835320b10d09a0al.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se4ba387ec4634f20b5ee7612d9c0c9beP.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7379aab519340289cbe8e06595416d9c.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S07bbbde304974f8b8e5a0635095ffb9dJ.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scfe88a3682d14a35880b1cfa2fc4e3a82.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "1Pc 32cm DG94-00520A Gas Range Oven Igniter Replaces AP5577941 Norton 501A WB13K21 Fit for Samsung GE Whirlpool Hotpoint Kenmore",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100000093,
+    "product_id": 3256812914474089,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img cke-id=\"img43\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8c64bee99c5d4ee591ac63df6e5c90799.jpg\" /></p>\n\n<div><span style=\"font-size:20px\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\">Features:</span></span><br />\n<span style=\"font-family:Times New Roman,Times,serif;\"><span style=\"font-size:20px;\">1, The DG94-00520A Gas Oven Igniter solves critical issues like oven failure to heat, gas odor, or erratic burner ignition.<br />\n2, Designed as a direct replacement for Samsung, GE, Whirlpool, Hotpoint, Kenmore, and Norton models, this high-performance igniter ensures reliable temperature control and extended appliance lifespan.<br />\n3, Fits Samsung Models: NX58H5600SS/AA, NX58F5500SS/AA, NX58H9500WS/AC, FX510BGS/XAA, NX58K3310SS/AA, and more.<br />\n4, Replaces: AP5577941, Norton 501A, WB13K21, 5303935066, W10918546, 2692271, DG94-01441A, PS4241428.<br />\n5, Safety Tip: If connectors mismatch, cut the existing wire and splice with included nuts (tools: screwdriver only).<br />\n6, Solves Critical Issues: Oven not heating/igniting, Burner fails to light after glowing, Gas odor during operation, Requires stove burner activation to start oven.<br />\n7, Total length: 32cm/12.6inch approx.<br />\n<br />\nPackage list:<br />\n1 x DG94-00520A Gas Range Oven Igniter</span></span></div>\n\n<p><img cke-id=\"img44\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1ba0a53e1b34464080cb492d44a185a7u.jpg\" /><br />\n<img cke-id=\"img46\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09a8d469887e49fe80a8c14ea5dc75b76.jpg\" width=\"800px;\" /><img cke-id=\"img47\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5aae6d6990a4484d9dc415c1c8d5638eo.jpg\" width=\"800px;\" /><img cke-id=\"img48\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0c6890ec2704c3db51aedd23dff0aff5.jpg\" width=\"800px;\" /><img cke-id=\"img49\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb4f70ff813bc4ef7b7a4fbf7a330ad45a.jpg\" width=\"800px;\" /><img cke-id=\"img50\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfcb2400070b64a57932fe0e5fc50e3cf2.jpg\" width=\"800px;\" /><img cke-id=\"img51\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S473d86b44dff45e3ad1ab6091d3f52e2E.jpg\" width=\"800px;\" /><img cke-id=\"img52\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1bb2b8357194bc8ac53569239604fb3N.jpg\" width=\"800px;\" /><img cke-id=\"img53\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2060e1569a3445188835320b10d09a0al.jpg\" width=\"800px;\" /><img cke-id=\"img54\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se4ba387ec4634f20b5ee7612d9c0c9beP.jpg\" width=\"800px;\" /><img cke-id=\"img55\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7379aab519340289cbe8e06595416d9c.jpg\" width=\"800px;\" /><img cke-id=\"img56\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07bbbde304974f8b8e5a0635095ffb9dJ.jpg\" width=\"800px;\" /><img cke-id=\"img57\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scfe88a3682d14a35880b1cfa2fc4e3a82.jpg\" width=\"800px;\" /></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102939416,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Magicdigitals Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517907682424966080",
+  "_trace_id_": "2141149b17907682424952920e1007"
+ }
+}

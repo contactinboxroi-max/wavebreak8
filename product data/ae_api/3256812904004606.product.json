@@ -1,0 +1,96 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "15.64",
+      "sku_id": "12000060271344589",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.16",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "15.64",
+      "sku_available_stock": 3,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S7376ec9382ea47f5b4933b97bff7665a5.jpg;https://ae01.alicdn.com/kf/S88e71e562cee47e9a15dc168a0f379bda.jpg;https://ae01.alicdn.com/kf/S8341eb04fbbb40bd8e310b95e2f6989ce.jpg;https://ae01.alicdn.com/kf/S727afc3100744d79a1b6eeb3c5244dc6j.jpg;https://ae01.alicdn.com/kf/Sabf31fdaa6a6471ab5cde3ea091d8cb4V.jpg;https://ae01.alicdn.com/kf/S91c82f6e928d495089df4beb886e707cf.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 9,
+    "package_length": 16,
+    "gross_weight": "0.192",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013090319358,
+    "sub_product_id": "{\"US\":3256812904004606}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8c64bee99c5d4ee591ac63df6e5c90799.jpg\",\"style\":{\"width\":800,\"height\":57}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\\n1, The WB13K21 Gas Oven Igniter solves stubborn issues like oven failure to heat, gas burner ignition delays, or erratic temperature control.\\n2, Designed for Samsung, GE, Kenmore, Hotpoint, Norton, and more, this upgraded igniter ensures precise burner activation and extended appliance lifespan.\\n3, Fits Models: Samsung NX58H5600SS, NX58H9500WS; GE Gas Ranges; Kenmore 790/970 series; Hotpoint Norton-501A.\\n4, Direct Replacements: WB2X9998, IG9998, AP2020569, PS11720750, DG94-00520A,WB13T10045,WB13K0012/13/14/21.\\n5, Safety First: Disconnect power/gas supply. If connectors mismatch, splice wires with included porcelain nuts.\\n6, Solves Critical Issues: Oven won\u2019t heat or ignite, Requires turning on stove burners to activate oven, Weak/no glow from igniter, Frequent burner shutdowns.\\n7, Total length: 38.5cm/15inch approx.\\nPackage list:\\n1 x WB13K21 Gas Range Oven Igniter\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1ba0a53e1b34464080cb492d44a185a7u.jpg\",\"style\":{\"width\":800,\"height\":57}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S88e71e562cee47e9a15dc168a0f379bda.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S02fc239cf02343eba2c3a247ee6c3d91Z.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8341eb04fbbb40bd8e310b95e2f6989ce.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S727afc3100744d79a1b6eeb3c5244dc6j.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sabf31fdaa6a6471ab5cde3ea091d8cb4V.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S91c82f6e928d495089df4beb886e707cf.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S67b27e747e6c422dbdd1930686e97e26e.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6a4c7b5832454891a84ecabfd5b20224y.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09885c01f0214ef783e60cde84dc32b5p.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sef410cc7570c4cf097c4aa7df1072ee7Z.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0d97f3ebbea141acaa73e4169ecec6a0S.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7376ec9382ea47f5b4933b97bff7665a5.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "1Pc WB13K21 Gas Range Oven Igniter for Samsung GE Kenmore Hotpoint Replaces WB2X9998 IG9998 AP2020569 38.5cm Oven Accessories",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100000093,
+    "product_id": 3256812904004606,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img cke-id=\"img48\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8c64bee99c5d4ee591ac63df6e5c90799.jpg\" /></p>\n\n<div><span style=\"font-size:20px\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\">Features:</span></span><br />\n<span style=\"font-family:Times New Roman,Times,serif;\"><span style=\"font-size:20px;\">1, The WB13K21 Gas Oven Igniter solves stubborn issues like oven failure to heat, gas burner ignition delays, or erratic temperature control.<br />\n2, Designed for Samsung, GE, Kenmore, Hotpoint, Norton, and more, this upgraded igniter ensures precise burner activation and extended appliance lifespan.<br />\n3, Fits Models: Samsung NX58H5600SS, NX58H9500WS; GE Gas Ranges; Kenmore 790/970 series; Hotpoint Norton-501A.<br />\n4, Direct Replacements: WB2X9998, IG9998, AP2020569, PS11720750, DG94-00520A,WB13T10045,WB13K0012/13/14/21.<br />\n5, Safety First: Disconnect power/gas supply. If connectors mismatch, splice wires with included porcelain nuts.<br />\n6, Solves Critical Issues: Oven won&rsquo;t heat or ignite, Requires turning on stove burners to activate oven, Weak/no glow from igniter, Frequent burner shutdowns.<br />\n7, Total length: 38.5cm/15inch approx.<br />\n<br />\nPackage list:<br />\n1 x WB13K21 Gas Range Oven Igniter</span></span></div>\n\n<p><img cke-id=\"img49\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1ba0a53e1b34464080cb492d44a185a7u.jpg\" /><br />\n<img cke-id=\"img51\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S88e71e562cee47e9a15dc168a0f379bda.jpg\" width=\"800px;\" /><img cke-id=\"img52\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S02fc239cf02343eba2c3a247ee6c3d91Z.jpg\" width=\"800px;\" /><img cke-id=\"img53\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8341eb04fbbb40bd8e310b95e2f6989ce.jpg\" width=\"800px;\" /><img cke-id=\"img54\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S727afc3100744d79a1b6eeb3c5244dc6j.jpg\" width=\"800px;\" /><img cke-id=\"img55\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sabf31fdaa6a6471ab5cde3ea091d8cb4V.jpg\" width=\"800px;\" /><img cke-id=\"img56\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S91c82f6e928d495089df4beb886e707cf.jpg\" width=\"800px;\" /><img cke-id=\"img57\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S67b27e747e6c422dbdd1930686e97e26e.jpg\" width=\"800px;\" /><img cke-id=\"img58\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6a4c7b5832454891a84ecabfd5b20224y.jpg\" width=\"800px;\" /><img cke-id=\"img59\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09885c01f0214ef783e60cde84dc32b5p.jpg\" width=\"800px;\" /><img cke-id=\"img60\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sef410cc7570c4cf097c4aa7df1072ee7Z.jpg\" width=\"800px;\" /><img cke-id=\"img61\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0d97f3ebbea141acaa73e4169ecec6a0S.jpg\" width=\"800px;\" /><img cke-id=\"img62\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7376ec9382ea47f5b4933b97bff7665a5.jpg\" width=\"800px;\" /></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102939416,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Magicdigitals Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83c70d17907682480563491",
+  "_trace_id_": "2151fd3a17907682480565030e101c"
+ }
+}
