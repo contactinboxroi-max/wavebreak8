@@ -20,7 +20,13 @@ portfolio (still named "Sofia Mercer") with Partial (Basic) access to the Wavebr
 Facebook login. His role: replies to comments and messages, and Stories; any post of his own goes
 through the owner first, so the 3-a-day tests stay readable. Rules passed to him by the owner: only
 what the eBay listing says, only the listed price, no kit posts before 2026-11-15, no boosting,
-order problems go to eBay messages. The API key Claude posts with is the owner's and is unchanged.
+order problems go to eBay messages. The API key Claude posts with is the owner's and is unchanged. On 2026-09-30 the owner also chose to sign
+Guy in to the `wavebreak8` Instagram app on his phone, for native Story editing (Business Suite
+lacks it): the owner types the password, two-factor codes stay on the owner's phone, and Guy does
+not touch the password, bio or bio link, the Professional account type, the linked Facebook Page
+or connected apps. **If Claude's Instagram posting ever fails with a permission or account-type
+error, check those settings first.** The owner can sign his phone out from Accounts Center,
+Password and security, Where you're logged in.
 His separate `wavebreak_8` Instagram is not the store's account and is never posted to; the owner
 chose on 2026-09-30 to delete it (Guy deletes it from his own Instagram, Accounts Center; Instagram
 finishes a deletion 30 days after the request).
