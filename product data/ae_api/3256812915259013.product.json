@@ -1,0 +1,106 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1254#Natural Wood White;200007763:201336106",
+      "offer_sale_price": "68.73",
+      "sku_id": "12000060248747236",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "274.89",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "68.73",
+      "sku_available_stock": 5,
+      "id": "14:1254#Natural Wood White;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S86952b1714a5480a947c830553e291a77.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Natural Wood White",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S86952b1714a5480a947c830553e291a77.jpg;https://ae01.alicdn.com/kf/Se1a9ac8f775c467fb15a122a7ff97594s.jpg;https://ae01.alicdn.com/kf/S23e5e7dd277547468ebbb3ac97b7b40bk.jpg;https://ae01.alicdn.com/kf/Sada6da8dc81747bd9a75962d7ec3805ee.jpg;https://ae01.alicdn.com/kf/S7b55573ced9f4351a550d63f313a7007S.jpg;https://ae01.alicdn.com/kf/Sd0baecea442e406a9f24368232aebd95t.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 111,
+    "package_height": 121,
+    "package_length": 111,
+    "gross_weight": "2.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013101573765,
+    "sub_product_id": "{\"US\":3256812915259013}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n  Item Specifics : \\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material:Acrylonitrile Butadiene Styrene, Beech Wood, Metal\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Dimensions:44\\\"D x 44\\\"W x 48\\\"H\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Recommended Uses For Product:Clothing\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Mounting Type:Floor Mount\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item Weight:6.6 pounds\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weight Limit:50 pounds\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Special Feature:Collapsible, Foldable, Portable, Roll-Up, Space Saving\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item Highlight:Stable Tripod Base, 50 lbs Heavy Duty, Portable & Compact, Indoor Laundry Room, Balcony\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Description : \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010 Reinforced Tripod Base, Even with Heavy Laundry \u3011: This upgraded clothes drying rack uses a reinforced tripod base to stay firmly in place, even when fully loaded. A reliable laundry drying rack that holds up to 50 lbs\u2014perfect for jeans, towels, and bulky bedding.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010 Expands Instantly to Fit Any Laundry Load \u3011: From a few shirts to a full wash, this drying rack clothing design adapts in seconds. The adjustable arms create flexible space like multiple laundry racks for drying clothes, helping you dry more while saving valuable room in apartments or small homes.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010 Real Solid Wood \u2013 Stronger, Better, Longer Lasting \u3011: Unlike cheap plastic or thin metal racks, this premium clothes rack is crafted from solid beech wood for superior strength and stability. This durable clothing drying rack won\u2019t bend, warp, or rust\u2014built to last for years.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010 Folds Flat in Seconds \u2013 Perfect for Small Spaces \u3011: Need space back fast? This clothes drying rack foldable design collapses quickly without tools. Use it when needed, store it anywhere. A smart drying rack solution for bedrooms, balconies, or laundry rooms with limited space.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010 Faster Drying with 360\u00b0 Airflow Design \u3011: Stop waiting hours for clothes to dry. This open laundry drying rack allows air to circulate freely around every item, reducing drying time. Use it fully or partially as a drying rack clothing system for everything from large garments to delicate pieces.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S86952b1714a5480a947c830553e291a77.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se1a9ac8f775c467fb15a122a7ff97594s.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S23e5e7dd277547468ebbb3ac97b7b40bk.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sada6da8dc81747bd9a75962d7ec3805ee.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7b55573ced9f4351a550d63f313a7007S.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0baecea442e406a9f24368232aebd95t.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "Rotary Clothes Drying Stand with 16 Adjustable Arms, Reinforced Tripod Base, Solid Beech Wood & ABS Construction, Foldable Space",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201218919,
+    "product_id": 3256812915259013,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">Item Specifics : <br>Material:Acrylonitrile Butadiene Styrene, Beech Wood, Metal<br>Product Dimensions:44\"D x 44\"W x 48\"H<br>Recommended Uses For Product:Clothing<br>Mounting Type:Floor Mount<br>Item Weight:6.6 pounds<br>Weight Limit:50 pounds<br>Special Feature:Collapsible, Foldable, Portable, Roll-Up, Space Saving<br>Item Highlight:Stable Tripod Base, 50 lbs Heavy Duty, Portable & Compact, Indoor Laundry Room, Balcony<br>Description : <br>\u3010 Reinforced Tripod Base, Even with Heavy Laundry \u3011: This upgraded clothes drying rack uses a reinforced tripod base to stay firmly in place, even when fully loaded. A reliable laundry drying rack that holds up to 50 lbs\u2014perfect for jeans, towels, and bulky bedding.<br>\u3010 Expands Instantly to Fit Any Laundry Load \u3011: From a few shirts to a full wash, this drying rack clothing design adapts in seconds. The adjustable arms create flexible space like multiple laundry racks for drying clothes, helping you dry more while saving valuable room in apartments or small homes.<br>\u3010 Real Solid Wood \u2013 Stronger, Better, Longer Lasting \u3011: Unlike cheap plastic or thin metal racks, this premium clothes rack is crafted from solid beech wood for superior strength and stability. This durable clothing drying rack won\u2019t bend, warp, or rust\u2014built to last for years.<br>\u3010 Folds Flat in Seconds \u2013 Perfect for Small Spaces \u3011: Need space back fast? This clothes drying rack foldable design collapses quickly without tools. Use it when needed, store it anywhere. A smart drying rack solution for bedrooms, balconies, or laundry rooms with limited space.<br>\u3010 Faster Drying with 360\u00b0 Airflow Design \u3011: Stop waiting hours for clothes to dry. This open laundry drying rack allows air to circulate freely around every item, reducing drying time. Use it fully or partially as a drying rack clothing system for everything from large garments to delicate pieces.<img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S86952b1714a5480a947c830553e291a77.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se1a9ac8f775c467fb15a122a7ff97594s.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S23e5e7dd277547468ebbb3ac97b7b40bk.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sada6da8dc81747bd9a75962d7ec3805ee.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7b55573ced9f4351a550d63f313a7007S.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd0baecea442e406a9f24368232aebd95t.jpg\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105763467,
+    "store_name": "Vinmopun2 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117907674347997976",
+  "_trace_id_": "21013cc017907674347983645e0f60"
+ }
+}

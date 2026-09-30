@@ -1,0 +1,205 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#transparent black",
+      "offer_sale_price": "8.91",
+      "sku_id": "12000060448710247",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.79",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.91",
+      "sku_available_stock": 998,
+      "id": "14:175#transparent black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S142e21a763224e70ba38e8b2de7ff3ee4.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "transparent black",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Transparent",
+      "offer_sale_price": "8.91",
+      "sku_id": "12000060448710246",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.79",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.91",
+      "sku_available_stock": 999,
+      "id": "14:193#Transparent",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S9a19b48c13cb4785a7c246f36eca2620m.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Transparent",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5636403a2e3a41e3936666dc4497489bV.jpg",
+       "ali_member_id": 6003787354,
+       "media_id": 5000618080199,
+       "media_url": "https://video.aliexpress-media.com/play/5000618080199.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5b28bb0da92f4225bbff3a2eb208c6dfi.jpg;https://ae01.alicdn.com/kf/S2b6263d7654d43edbb8f08296382c648I.jpg;https://ae01.alicdn.com/kf/Sda830d0b1f5446c8a957d3671f094b9dV.jpg;https://ae01.alicdn.com/kf/Sb8ffe74c64d44454b0fb7eb650da4af4W.jpg;https://ae01.alicdn.com/kf/Sdfc330e457884dd9956476226068ee61C.jpg;https://ae01.alicdn.com/kf/Se69713b4d4024848a665d1a59d003f93d.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 6,
+    "package_length": 33,
+    "gross_weight": "0.472",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013155981277,
+    "sub_product_id": "{\"US\":3256812969666525}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Dustproof Protection\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This storage box is dustproof, protecting your CDs, DVDs, and games from dust and debris, keeping them in pristine condition.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Stackable Feature\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The stackable design allows you to maximize space by stacking multiple boxes on top of each other, keeping your items organized and accessible.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Lightweight & Portable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Its lightweight design makes it easy to move around, allowing you to organize your space wherever you need.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy Assembly\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Includes all assembly tools, making it easy to set up and start organizing your items right away.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multi-functional Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This storage box is designed to hold CDs, DVDs, games, and files, making it a versatile addition to any desk or shelf.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sda830d0b1f5446c8a957d3671f094b9dV.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdfc330e457884dd9956476226068ee61C.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2b6263d7654d43edbb8f08296382c648I.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5b28bb0da92f4225bbff3a2eb208c6dfi.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se69713b4d4024848a665d1a59d003f93d.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8ffe74c64d44454b0fb7eb650da4af4W.jpg\",\"style\":{\"width\":1340,\"height\":1340}}}]}",
+    "subject": "1pc Multi functional Transparent PS Material CD Desktop Storage Box Stackable Dustproof Album DVD Game CD File Organizing Box \ufeff",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 154102,
+    "product_id": 3256812969666525,
+    "detail": "<p><strong>Dustproof Protection</strong></p><p>This storage box is dustproof, protecting your CDs, DVDs, and games from dust and debris, keeping them in pristine condition.</p><p><strong>Stackable Feature</strong></p><p>The stackable design allows you to maximize space by stacking multiple boxes on top of each other, keeping your items organized and accessible.</p><p><strong>Lightweight &amp; Portable</strong></p><p>Its lightweight design makes it easy to move around, allowing you to organize your space wherever you need.</p><p><strong>Easy Assembly</strong></p><p>Includes all assembly tools, making it easy to set up and start organizing your items right away.</p><p><strong>Multi-functional Design</strong></p><p>This storage box is designed to hold CDs, DVDs, games, and files, making it a versatile addition to any desk or shelf.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sda830d0b1f5446c8a957d3671f094b9dV.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdfc330e457884dd9956476226068ee61C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b6263d7654d43edbb8f08296382c648I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5b28bb0da92f4225bbff3a2eb208c6dfi.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se69713b4d4024848a665d1a59d003f93d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8ffe74c64d44454b0fb7eb650da4af4W.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 1203,
+      "attr_value_id": 365789,
+      "attr_name": "Plastic Type",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": 400093610,
+      "attr_value_id": 24097551176,
+      "attr_name": "Includes all assembly tools",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400094202,
+      "attr_value_id": -1,
+      "attr_name": "Maximum recommended load",
+      "attr_value": "100"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 350177,
+      "attr_name": "Function",
+      "attr_value": "Stackable"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 124,
+      "attr_name": "Frame Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100007864,
+      "attr_name": "Use",
+      "attr_value": "Sundries"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014110,
+      "attr_name": "Type",
+      "attr_value": "Storage Boxes & Bins"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 1600,
+      "attr_name": "Shape",
+      "attr_value": "Rectangle"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105193422,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Shop1105201202 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17907674635521758",
+  "_trace_id_": "2140f88817907674635501817e1044"
+ }
+}
