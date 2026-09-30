@@ -1,0 +1,181 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1202#Mesh",
+      "offer_sale_price": "5.72",
+      "sku_id": "12000060480067792",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.72",
+      "sku_available_stock": 300,
+      "id": "14:1202#Mesh",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S351c3861d20d4d8a8908137d65d2bd24S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Mesh",
+         "property_value_id": 1202,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:504#Velvet",
+      "offer_sale_price": "5.72",
+      "sku_id": "12000060480067791",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.60",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.72",
+      "sku_available_stock": 300,
+      "id": "14:504#Velvet",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb22e24ebe2204f9eafaa92b979fb53aad.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Velvet",
+         "property_value_id": 504,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:33#Ice gel",
+      "offer_sale_price": "6.92",
+      "sku_id": "12000060480067790",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.32",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.92",
+      "sku_available_stock": 300,
+      "id": "14:33#Ice gel",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Olive",
+         "sku_image": "https://ae01.alicdn.com/kf/S2d8ed3fbc08048868ce89ba588057171G.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Ice gel",
+         "property_value_id": 33,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3f2d4c8a9a414b8c995020de48999bcdq.jpg;https://ae01.alicdn.com/kf/Sb121de870a3541c1bcd1c7b65908c44cD.jpg;https://ae01.alicdn.com/kf/Sc64b7bc4111b475aa8c05ba939927e51y.jpg;https://ae01.alicdn.com/kf/S571df2f1a2634a1d9c12dff101e1ab34W.jpg;https://ae01.alicdn.com/kf/S62144ef1e77c4ca8814af38894bf4c31t.jpg;https://ae01.alicdn.com/kf/S2d8ed3fbc08048868ce89ba588057171G.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 3,
+    "package_length": 18,
+    "gross_weight": "0.050",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013196964975,
+    "sub_product_id": "{\"US\":3256813010650223}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3f2d4c8a9a414b8c995020de48999bcdq.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb121de870a3541c1bcd1c7b65908c44cD.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc64b7bc4111b475aa8c05ba939927e51y.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S571df2f1a2634a1d9c12dff101e1ab34W.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S62144ef1e77c4ca8814af38894bf4c31t.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2d8ed3fbc08048868ce89ba588057171G.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "Replacement Mesh Fabric Ear Pads For Sennheiser RS TR HDR 100 110 115 117 119 120 120II 135 Headphones Earmuffs Repair Parts",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001619,
+    "product_id": 3256813010650223,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img cke-id=\"img43\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3f2d4c8a9a414b8c995020de48999bcdq.jpg\"><img cke-id=\"img44\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb121de870a3541c1bcd1c7b65908c44cD.jpg\"><img cke-id=\"img45\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc64b7bc4111b475aa8c05ba939927e51y.jpg\"><img cke-id=\"img46\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S571df2f1a2634a1d9c12dff101e1ab34W.jpg\"><img cke-id=\"img47\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S62144ef1e77c4ca8814af38894bf4c31t.jpg\"><img cke-id=\"img48\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2d8ed3fbc08048868ce89ba588057171G.jpg\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1983132283,
+      "attr_name": "Brand Name",
+      "attr_value": "YAYINCC"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200003693,
+      "attr_name": "Item Type",
+      "attr_value": "Ear Pads"
+     },
+     {
+      "attr_name_id": 200000941,
+      "attr_value_id": 350216,
+      "attr_name": "Package",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 366111,
+      "attr_name": "Material",
+      "attr_value": "Memory Foam"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105619979,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "XIYIN Mic/Audio Cables Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a640e17907673299653649",
+  "_trace_id_": "2141315917907673299633313e0f81"
+ }
+}
