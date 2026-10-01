@@ -193,17 +193,30 @@ def allowed(kind, key, **fields):
         return False, f"FROZEN until {fz['until']} by the owner ({fz['id']}): {fz['plain']}", None
     try:
         return True, "an approved card covers it", check(kind, key, **fields)
-    except TicketError as e:
-        why = str(e)
+    except TicketError:
+        pass
+    want = {k: _norm(v) for k, v in fields.items()}
+
+    def waiting(reason):
+        """A refusal that needs the owner's yes leaves a card to say it to, so the yes has
+        exactly one thing to attach to: `python tickets.py approve <card> --quote "..."`."""
+        open_ = next((c for c in cards() if c["kind"] == kind and c["key"] == key
+                      and c["fields"] == want and c["state"] == "proposed"), None)
+        try:
+            open_ = open_ or propose(kind, key, fields, f"Waiting for the owner's yes ({kind}).")
+            reason += f" Card {open_['id']} waits for the owner's yes."
+        except TicketError as e:
+            reason += f" (no card could be proposed: {e})"
+        return False, reason, None
+
     if value != "auto":
-        return False, f"the charter dial for {kind} reads '{value}', so it needs the owner's yes: {why}", None
+        return waiting(f"the charter dial for {kind} reads '{value}', so it needs the owner's yes.")
     auto_quote = f"charter dial {kind}=auto"
     if (entry or {}).get("after_first_yes") and not any(
             c["kind"] == kind and c["state"] == "redeemed" and c.get("quote") != auto_quote
             for c in cards()):
-        return False, (f"the {kind} dial is auto after the first yes, and no {kind} has gone "
-                       f"through on the owner's yes yet: {why}"), None
-    want = {k: _norm(v) for k, v in fields.items()}
+        return waiting(f"the {kind} dial is auto only after the first one goes through on the "
+                       f"owner's yes, and none has yet.")
     try:
         c = next((c for c in cards() if c["kind"] == kind and c["key"] == key
                   and c["fields"] == want and c["state"] == "proposed"), None) \
@@ -289,8 +302,11 @@ def selftest():
         (Path(td) / "charter.json").write_text(json.dumps(ch), encoding="utf-8")
         os.environ["WAVEBREAK_CHARTER"] = str(Path(td) / "charter.json")
         f = dict(price=9.99)
-        want("an 'ask' dial with no card refuses", not allowed("PRICING", "k", **f)[0])
-        approve(propose("PRICING", "k", f)["id"], "yes")
+        ok_, why, _ = allowed("PRICING", "k", **f)
+        waiting = [c for c in cards() if c["kind"] == "PRICING" and c["state"] == "proposed"]
+        want("an 'ask' dial with no card refuses, and leaves one card for the owner's yes",
+             not ok_ and len(waiting) == 1 and waiting[0]["id"] in why)
+        approve(waiting[0]["id"], "yes")
         want("an 'ask' dial with a matching approved card allows", allowed("PRICING", "k", **f)[0])
         ok_, _, card = allowed("MEDIA", "k", video="v1")
         want("an 'auto' dial allows, and records a card approved by the dial",
@@ -299,7 +315,7 @@ def selftest():
         want("'never' always refuses", not allowed("PURCHASE", "cart", total=9)[0])
         want("after_first_yes refuses before the first owner-approved order",
              not allowed("SUPPLIER_ORDER", "o1", items="a")[0])
-        first = propose("SUPPLIER_ORDER", "o1", {"items": "a"})
+        first = next(c for c in cards() if c["kind"] == "SUPPLIER_ORDER" and c["state"] == "proposed")
         approve(first["id"], "yes")
         redeem(first["id"])
         ok_, _, card = allowed("SUPPLIER_ORDER", "o2", items="b")
