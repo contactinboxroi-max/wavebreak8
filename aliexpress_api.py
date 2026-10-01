@@ -273,13 +273,61 @@ def one_per_buyer(sku):
     return sku.get("promo_limit") is not None and sku["promo_limit"] < REPEAT_QTY
 
 
-def product(pid, tok):
+# ONE SUPPLIER READ A DAY, SHARED (owner, 2026-10-01: "do all 4", item 4). Every live read is
+# stamped in read_dates.json; a later product() call reuses a read younger than FRESH_HOURS
+# instead of asking AliExpress again. The daily supplier check (suppliers.py --live, which reads
+# live) commits its reads and the stamps, so every session that day reads the same answer. Two
+# callers always read live: suppliers.py (that is its job) and order_prep.py (money at order
+# time), by passing max_age_hours=0. A transient failure (no 3-digit AliExpress code) is never
+# stamped, so it is never reused.
+READ_DATES = RAW_DIR / "read_dates.json"
+FRESH_HOURS = 20
+_DATES_LOCK = __import__("threading").Lock()
+
+
+def _read_dates():
+    try:
+        return json.loads(READ_DATES.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def read_age_hours(pid):
+    """Hours since this product was last read live, or None."""
+    import datetime as _dt
+    at = _read_dates().get(str(pid))
+    if not at:
+        return None
+    return (_dt.datetime.now(_dt.timezone.utc) - _dt.datetime.fromisoformat(at)).total_seconds() / 3600
+
+
+def product(pid, tok, max_age_hours=FRESH_HOURS):
+    raw = RAW_DIR / f"{pid}.product.json"
+    age = read_age_hours(pid)
+    if max_age_hours and raw.exists() and age is not None and age < max_age_hours:
+        try:
+            return parse_product(pid, json.loads(raw.read_text()))
+        except ValueError:
+            pass   # an unreadable saved reply: read live instead
     reply = call("aliexpress.ds.product.get", {"product_id": pid, "ship_to_country": "US",
                                               "target_currency": "USD", "target_language": "en"},
                  session=tok)
     RAW_DIR.mkdir(parents=True, exist_ok=True)
-    (RAW_DIR / f"{pid}.product.json").write_text(json.dumps(reply, indent=1) + "\n")
-    return parse_product(pid, reply)
+    raw.write_text(json.dumps(reply, indent=1) + "\n")
+    if "_http" in reply:   # not JSON from AliExpress at all: a failed read, never "no options"
+        return None, f"HTTP {reply['_http']}: {str(reply.get('_text', ''))[:80]}"
+    parsed = parse_product(pid, reply)
+    # AliExpress's own answer (a product, or a business code such as 482) is stamped; a gateway
+    # or network failure ("_http", "error_response") is not, so it is read again next time.
+    if parsed[1] is None or ("_http" not in reply and "error_response" not in reply):
+        import datetime as _dt
+        with _DATES_LOCK:
+            d = _read_dates()
+            d[str(pid)] = _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds")
+            tmp = READ_DATES.with_suffix(".tmp")
+            tmp.write_text(json.dumps(d, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+            tmp.replace(READ_DATES)
+    return parsed
 
 
 def parse_product(pid, reply):

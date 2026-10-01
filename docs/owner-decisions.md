@@ -632,3 +632,17 @@ social posts and diary in line. A listing joining the volume discount stays behi
 (it changes a buyer's price for 2 or more); dropping an ended one does not. Found on the first run:
 two diary items still named ended listings (updated), and products.py now checks a colour
 listing's shipping policy when eBay shows it no dates.
+
+## 2026-10-01: one daily consistency check; one supplier read a day (owner "do all 4", items 3 and 4)
+
+`reconcile.py` runs the checks that each compared one place with the records (verify, coverage
+audit, products check, order path audit, suppliers, cross-links, registry, social posts, videos)
+side by side and answers per listing: "matches everywhere", or what is off and where. Exit 1 when
+a check could not run (never read as clean), 10 when something is off. First run: 36 of 37 live
+listings match everywhere; the manicure set's quantity (record 3, eBay 2 after the sale); two live
+eBay listings no record knows about (sunglasses 157162832377, neck fan 156815585795, the owner's
+call); the two Pinterest pins to remove by hand. title_apply.py and promoted_bid_ab.py now write
+their listings.json changes through registry.py, so a rebuild cannot lose them.
+`aliexpress_api.product()` reuses a supplier read under 20 hours old (`read_dates.json`); the
+06:24 supplier check makes the day's read and commits it, and every other tool that day reuses it.
+Placing an order and the supplier check itself always read live. A failed read is never reused.

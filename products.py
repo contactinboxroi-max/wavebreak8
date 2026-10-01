@@ -485,7 +485,7 @@ def do_check(key):
     ok_i, item = L.api("GET", f"/sell/inventory/v1/inventory_item/{r['ebay']['sku']}", token)
     ok_o, off = L.api("GET", f"/sell/inventory/v1/offer/{r['ebay']['offerId']}", token)
     if not (ok_i and ok_o):
-        print("CHECK COULD NOT READ the live item or offer: not a pass.")
+        print(f"CHECK {key}: COULD NOT READ the live item or offer, not a pass.")
         return 1
     urls = [g["url"] for g in r["listing"]["gallery"]]
     want_i, want_o = inventory_item(r, urls), offer(r)
@@ -548,7 +548,7 @@ def do_check_group(key, r):
     token = L.mint_access_token()
     ok, grp = L.api("GET", f"/sell/inventory/v1/inventory_item_group/{v['groupKey']}", token)
     if not ok:
-        print("CHECK COULD NOT READ the live group: not a pass.")
+        print(f"CHECK {key}: COULD NOT READ the live group, not a pass.")
         return 1
     want_g = group_body(r, [g["url"] for g in r["listing"]["gallery"]])
     for f in ("title", "imageUrls", "aspects"):
@@ -561,7 +561,7 @@ def do_check_group(key, r):
         ok_i, item = L.api("GET", f"/sell/inventory/v1/inventory_item/{x['sku']}", token)
         ok_o, off = L.api("GET", f"/sell/inventory/v1/offer/{x['offerId']}", token)
         if not (ok_i and ok_o):
-            print(f"CHECK COULD NOT READ option {x['value']}'s item or offer: not a pass.")
+            print(f"CHECK {key}: COULD NOT READ option {x['value']}'s item or offer, not a pass.")
             return 1
         own = own_photos(s, x)
         p, want_i, want_o = item.get("product") or {}, inventory_item(own, [g["url"] for g in own["listing"]["gallery"]]), offer(s)

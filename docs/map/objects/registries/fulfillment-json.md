@@ -2,7 +2,7 @@
 type: object
 cluster: registries
 universe: live
-status: verified
+status: stale
 verified: 2026-08-16
 entity: fulfillment.json
 ---
@@ -37,6 +37,8 @@ Citations: `order_prep.py:24`, `order_prep.py:149`, `verify.py:460`, `verify.py:
 ## Connected to
 
 - **owns:** the bill of materials, the supplier links, and the variant instructions.
+- **owned-by:** the product files, since 2026-10-01 (each record's `registry` field);
+  `registry.py` builds this file from them.
 - **joins:** `listings-json` on `itemId`; the AliExpress product ids inside `supplierUrl`.
 - **looks-like-but-is-not:** `product data/kits/*.json`, which is build-time input, not reorder
   truth. See `kit-json.md`.
@@ -56,7 +58,7 @@ Citations: `order_prep.py:24`, `order_prep.py:149`, `verify.py:460`, `verify.py:
 |---|---|
 | `order_prep.py` | read, the main consumer |
 | 26 root scripts | read |
-| kit builders | append a block per new listing, by hand |
+| `registry.py build` | the only writer since 2026-10-01; a new listing's block comes from its product file |
 | owner | reads at cart time |
 
 ## See

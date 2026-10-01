@@ -136,7 +136,7 @@ def read_live(ids):
         # A second failure still records UNREADABLE, which is still not a pass.
         for attempt in (1, 2):
             try:
-                p, err = A.product(pid, tok)
+                p, err = A.product(pid, tok, max_age_hours=0)   # the daily live read
             except Exception as e:  # network, auth: a failed read, never a pass
                 p, err = None, f"{type(e).__name__}: {e}"
             status, reason, stock = verdict(p, err)

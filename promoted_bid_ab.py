@@ -282,7 +282,8 @@ def sync_registry(bid, keys=None):
             row["promotedPct"] = frac
             n += 1
     if n:
-        p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        import registry  # the product files own the rows (2026-10-01); this rebuilds listings.json
+        registry.save_listings(d)
     print(f"  listings.json: {n} promotedPct values synced to {bid}%")
 
 

@@ -252,7 +252,8 @@ def sync_registry(item_id, new):
     if not hit:
         print(f"  WARN ItemID {item_id} not in listings.json, registry NOT updated.")
         return
-    p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    import registry  # the product files own the rows (2026-10-01); this rebuilds listings.json
+    registry.save_listings(d)
     print("  listings.json updated.")
 
 

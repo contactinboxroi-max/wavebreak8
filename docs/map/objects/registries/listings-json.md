@@ -2,7 +2,7 @@
 type: object
 cluster: registries
 universe: live
-status: verified
+status: stale
 verified: 2026-08-16
 entity: listings.json
 ---
@@ -39,7 +39,9 @@ Citations: `verify.py:74`, `verify.py:347`, `verify.py:384`, `list.py:143`.
 
 - **owns:** the tier ladder, and the price and landed figures every margin in the repo is computed
   from.
-- **owned-by:** nothing. This file is the top of the offline chain.
+- **owned-by:** the product files, since 2026-10-01. Each row lives in its record's `registry`
+  field (`product data/products/<key>.json`) and `registry.py` builds this file from them; a
+  hand edit here is reported by `registry.py check` and lost on the next build.
 - **joins:** `fulfillment-json` on `itemId`; `promoted-bid-ab-json` on `key`; the eBay side on
   `itemId`, `offers`, `skus`, `groupKey`.
 - **looks-like-but-is-not:** `inventory.json`, which is a different, near-dead file. See its card.
@@ -62,6 +64,7 @@ Citations: `verify.py:74`, `verify.py:347`, `verify.py:384`, `list.py:143`.
 |---|---|
 | 44 root scripts | read |
 | `title_apply.sync_registry` (`title_apply.py:186`), `promoted_bid_ab.sync_registry` (`promoted_bid_ab.py:253`) | write back |
+| `registry.py build` (via `registry.save_listings`) | the only writer since 2026-10-01: the write-backs above go through it |
 | `verify.py` | checks price, title, bid, sku, groupKey, fees, landed floor against live |
 | owner | reads for prices; the root CLAUDE.md says trust this file over its own prose |
 

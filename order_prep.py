@@ -440,7 +440,7 @@ def place_plan(o, plan):
             pid = LINE.search(c["supplierUrl"] or "")
             if not pid:
                 sys.exit(f"Not placing: no product id in {c['supplierUrl']!r}")
-            p, err = AE.product(pid.group(1), tok)
+            p, err = AE.product(pid.group(1), tok, max_age_hours=0)   # live: money at order time
             if err:
                 sys.exit(f"Not placing: AliExpress product {pid.group(1)} could not be read: {err}")
             s, why = pick_sku(p["skus"], c["variant"], c.get("skuId"))
