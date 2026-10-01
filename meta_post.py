@@ -281,11 +281,18 @@ def stats(since, until):
         if not since <= dt.datetime.fromisoformat(h["at"]).date() < until:
             continue
         n += 1
-        fb = {x["name"]: x["values"][0]["value"] for x in call(
-            "GET", f"{h['facebook']['id']}/insights",
-            metric="post_clicks_by_type,post_media_view")["data"]}
-        fb_clicks += int((fb.get("post_clicks_by_type") or {}).get("link clicks") or 0)
-        fb_views += int(fb.get("post_media_view") or 0)
+        if "/reel/" in h["facebook"].get("url", ""):
+            # A Facebook Reel is a video object: its numbers are video_insights, and a Reel
+            # carries no link to click (2026-10-01: /insights on it read "(#100) nonexisting field").
+            fb = {x["name"]: x["values"][0]["value"] for x in call(
+                "GET", f"{h['facebook']['id']}/video_insights")["data"]}
+            fb_views += int(fb.get("fb_reels_total_plays") or 0)
+        else:
+            fb = {x["name"]: x["values"][0]["value"] for x in call(
+                "GET", f"{h['facebook']['id']}/insights",
+                metric="post_clicks_by_type,post_media_view")["data"]}
+            fb_clicks += int((fb.get("post_clicks_by_type") or {}).get("link clicks") or 0)
+            fb_views += int(fb.get("post_media_view") or 0)
         ig = call("GET", f"{h['instagram']['id']}/insights", metric="views")["data"]
         ig_views += int(ig[0]["values"][0]["value"] or 0)
     bio, day = 0, since
@@ -364,7 +371,7 @@ def cmd_due(commit):
     now = dt.datetime.now(dt.timezone.utc)
     done = {h["n"] for h in posted() if h.get("batch") == b.get("id")}
     ready = [x for x in sorted(b["posts"], key=lambda x: x["when"])
-             if x["n"] not in done and when(x["when"]) <= now]
+             if x["n"] not in done and when(x["when"]) <= now and not x.get("dropped")]
     if ready:
         live = live_heads()
         for x in [x for x in ready if _head(x["caption"]) in live]:

@@ -616,3 +616,8 @@ product's post needs to be removed." `social_sync.py` compares every post made o
 batch and posted records, the Pinterest records) with listings.json, and `inbox.py` puts one line
 per post about a product no longer live into the daily message. It removes nothing. First read:
 planned post 15 (the ended circuit tester) and two pins (kayak seat, the white mop holder).
+Same day, the owner: "a dead product's post doesn't need my approval to be removed".
+`social_sync.py --commit` (the daily routine) deletes the Facebook post and drops a planned post,
+under the SOCIAL_POST dial through tickets.allowed. Instagram (no API delete) and Pinterest (no API
+access yet; a removed pin cannot be told apart from the cloud) stay as lines in the daily message:
+the Instagram line goes by itself once the post is gone, a pin's when the owner replies "pin removed".
