@@ -51,6 +51,13 @@ rules; the code is how they are applied.
    rows from a category before the next gets a turn, and prints the order it used. When the list
    is used up, the scout names the next 20 categories by the same score: run the
    `demand_scan.py --per-cat 50 ...` line it prints, then `scout.py daily --log` again.
+   **SINCE 2026-10-01 SLOW SELLERS GO FIRST (owner "yes" to Claude's proposal under goal 3's
+   rule).** In the 7 days to 2026-09-30 only 22 of 674 passed. Of the list's rows checked to
+   2026-10-01, those whose eBay listing delivers in 10 days or more passed 5 of 74; those
+   delivering faster passed 3 of 372 (the slow ones ship from China, so AliExpress has the same
+   item at a cost that fits). `scout.demand_items` takes every row with `shipDays` of
+   `scout.SLOW_DAYS` (10) or more first, in the category order above, then the rest as before.
+   5 of 74 is a small sample: calendar `slow-sellers-readout` reads it again on 2026-10-08.
    **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
    product from a later group still passes if it clears every check in step 3.
    - **Group A, first:** a product with a US-warehouse option in stock (20 or more units), whatever

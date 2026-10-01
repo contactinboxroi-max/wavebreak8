@@ -946,6 +946,7 @@ FOCUS_CATS = {"259338", "43502", "20620", "46534", "259341", "259344", "112579",
               "20621", "116743", "43516", "20622", "20624", "122772"}
 LOW_CATS = {"31587", "6028"}
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
+SLOW_DAYS = 10    # demand_items reads listings delivered in this many days or more first
 
 
 def cat_scores():
@@ -995,7 +996,12 @@ def demand_items():
         f"/{len(by_cat[c])}" for c in order[:8]))
     first = [r for c in order for r in by_cat[c][:PER_CAT]]
     rest = [r for c in order for r in by_cat[c][PER_CAT:]]
-    for r in first + rest:
+    # Slow sellers first (owner yes, 2026-10-01): a listing delivered in SLOW_DAYS or more ships
+    # from China, so AliExpress has it. To that day 5 of 74 such rows passed, 3 of 372 faster ones.
+    # A preference, never a check: the faster rows still follow in the same order.
+    slow = [r for r in first + rest if (r.get("shipDays") or 0) >= SLOW_DAYS]
+    print(f"  slow sellers ({SLOW_DAYS}+ days) first: {len(slow)} of {len(first + rest)} rows")
+    for r in slow + [r for r in first + rest if r not in slow]:
         yield {"key": f"ebay-{r['itemId']}", "name": r["title"][:70], "ebay": str(r["itemId"]),
                "source": "silent", "group": "C"}
 
