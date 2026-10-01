@@ -238,7 +238,10 @@ live list is the routines tool's answer (`list_triggers`), never this paragraph.
   `order_guard.py`), buyer mail drafts, `feedback_prep.py`, Sundays `watchers_prep.py`, Mondays
   `scorecard.py`, `cross_links_audit.py`, the new-product batch (`docs/feedback-batch.md`), then
   `inbox.py --owner` sent unchanged plus what it cannot know. It still stops before any write
-  without the owner's yes, and buys nothing.
+  without the owner's yes, and buys nothing. Since 2026-10-01 it also runs
+  `listing_events.py sync` (the registry, volume discount, social posts and diary follow the
+  product files) and `reconcile.py` (one consistency line per listing), and a dead-supplier end
+  runs its own follow-ups.
 - PAUSED (enabled=false, reversible, prompts kept): `wavebreak8-unshipped-order-check`
   trig_01AMZJBHW1RR2JvPxhU38KyR, `wavebreak8-feedback-request` trig_011vmunzmXPAbe23emMCD3B7,
   `wavebreak8-crosslink-inject` trig_01A5FiuH1cSSB7xJhv5nixnB, `wavebreak8-watchers-offer`
@@ -304,6 +307,9 @@ rather than as a healthy store.
   **CHANGED A THIRD TIME 2026-09-28, owner "yes":** it also runs `products.py check all`, which
   compares each product file with the registry and live eBay and writes nothing; the report names
   any product with a difference.
+  **CHANGED 2026-10-01 (owner "do all 4"):** `products.py check all` moved to the operator's
+  `reconcile.py`. It now commits its AliExpress reads (`product data/ae_api/*.product.json` and
+  `read_dates.json`): that is the day's one supplier read, reused by every tool for 20 hours.
   **CREATED THROUGH THE TOOL, SO IT STORES NO REPOSITORY** (same as the token routine's first two
   fires): until the owner attaches `contactinboxroi-max/wavebreak8` in the routine's settings on
   claude.ai, a run can only report "the repository is not attached". It also reports, and stops,
