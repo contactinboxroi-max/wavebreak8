@@ -1,0 +1,79 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "fishing-tool-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "fishing-tool-kit",
+      "itemId": "158144109700",
+      "title": "4 Piece Fishing Pliers Kit Lip Gripper Braid Line Scissors Zinger Retractor Set",
+      "groupKey": "",
+      "_note": "LIVE 2026-08-01 (offer 221971246011). NEW single-SKU 4-piece ANGLER HAND-TOOL kit: stainless pliers + 304 stainless folding lip gripper + U-shape braid scissors + zinger retractor. COUNT IS 4 AND WAS CORRECTED DOWN FROM 6 ON 2026-07-31: the supplier title claims a sheath and lanyard, the gallery shows neither, so neither is advertised. Category 179997 (Fishing > Fishing Equipment > Pliers & Hook Removers), FIRST listing in this tree for the account. Persona = shore/bank/pier/kayak angler. Landed 11.59 (ONE pooled Choice cart, all four Choice, subtotal $10.78 clears $10 US free-ship, +~7.5% tax). PRICED $24.99, a deliberate velocity play 17% under the $30.14 comp avg. Net $6.63 / 26.5% @12% promoted, ~34.5% @4% mature. Downside no-pool 22.0% is the floor; do NOT reprice below $24.99. First FISHING listing in the store; cross-links the Kayak Deck Bag Kit 158124606956 (kayak anglers) without cannibalizing it. Built by fishing_tool_kit_apply.py. Video = own-photo SHOWCASE (strip-safe). REMIND owner: enroll Promoted General @ 12% + volume pricing + attach video via Seller Hub. RECONFIRM cart pooling at first order (only $0.78 of headroom over the threshold). PUBLISHED CLEAN on the FIRST commit: no 25019, so the Fishing tree is NOT gated for this account, and no 25002, so cat 179997 genuinely has no required item specifics beyond what we sent. Both were open risks on the build. GALLERY IS 100% OWN-COMPOSED (6 EPS PNGs, zero raw supplier mirrors), a deliberate break from every prior kit forced by the image-integrity audit. NO packageWeightAndSize (FLAT_RATE free ship -> 25101).",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "24.99",
+          "landed": 11.59,
+          "costBeforeTax": 10.78,
+          "skus": [
+            "KIT-fishing-tool-kit"
+          ],
+          "offers": [
+            "221971246011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: subtotal 10.78, free ship by $0.78 (cartRule); under $10 it would add ~1.99."
+    },
+    "listingsOrder": 15,
+    "fulfillment": {
+      "itemId": "158144109700",
+      "title": "4 Piece Fishing Pliers Kit Lip Gripper Braid Line Scissors Zinger Retractor Set",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "sku": "KIT-fishing-tool-kit",
+          "components": [
+            {
+              "name": "Stainless steel fishing pliers multitool, black grips (PLIERS ONLY, no sheath, no lanyard)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809319525846.html",
+              "cost": 4.1,
+              "isChoice": true,
+              "variantPick": "Color: black",
+              "note": "MAIN. Choice. Supplies 1 of the 4 advertised pieces. Seller 94.9%. Supplier title falsely claims sheath + lanyard; gallery-verified they do not ship. POOLS in ONE Choice cart toward $10 US free-ship."
+            },
+            {
+              "name": "304 stainless steel folding fish lip gripper",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806718406668.html",
+              "cost": 3.2,
+              "isChoice": true,
+              "variantPick": "Color: E",
+              "note": "Choice. Seller rating did not render on scrape - VERIFY at cart. POOLS in ONE Choice cart."
+            },
+            {
+              "name": "U-shape mini fishing scissors with cap (braid / PE cutter)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256805826801205.html",
+              "cost": 1.6,
+              "isChoice": true,
+              "variantPick": "Default single variant",
+              "note": "Choice. Seller 98.0%. POOLS in ONE Choice cart."
+            },
+            {
+              "name": "Retractable zinger retractor with quick-release clip (1pc)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807377911459.html",
+              "cost": 1.88,
+              "isChoice": true,
+              "variantPick": "Color: 1pc (NOT a multi-pack variant)",
+              "note": "Choice. Seller 94.3%. Picking 2/3/4pc silently raises landed cost. POOLS in ONE Choice cart."
+            }
+          ],
+          "cartRule": "ONE pooled Choice cart, all four components Choice, four DIFFERENT sellers (cross-seller pooling has precedent: Cruise Essentials, cart-tax verified 2026-07-26). Subtotal $10.78 clears the $10 US free-ship threshold by only $0.78 -> FREE ship (landed ~$11.59 w/ tax). If any component drops out or drifts and the subtotal falls under $10, accept ~$1.99 flat ship (landed ~$12.73, still 27.6%) or add a tiny 4th-seller Choice filler. Ship-to = eBay buyer address. STOP at cart, owner pays. RECONFIRM pooling + free-ship at first order."
+        }
+      ]
+    },
+    "fulfillmentOrder": 15
+  }
+}

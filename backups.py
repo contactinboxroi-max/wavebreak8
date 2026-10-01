@@ -71,6 +71,12 @@ def load(path):
 
 
 def save(path, data):
+    """The two registry files go through registry.py: each row lives in its product file."""
+    import registry
+    if path == FULFILLMENT:
+        return registry.save_fulfillment(data)
+    if path == LISTINGS:
+        return registry.save_listings(data)
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 

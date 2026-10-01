@@ -1,0 +1,63 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "surf-changing-mat-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "surf-changing-mat-kit",
+      "itemId": "158128630249",
+      "title": "Surf Wetsuit Changing Mat Waterproof Carry Bag + Floating Phone Pouch Kit",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-28 (offer 218495412011). NEW single-SKU 2-piece SURF/DIVE CHANGING bundle: 70cm waterproof-lined wetsuit changing mat that drawstrings into a carry bag (Blue Camo) + floating waterproof phone pouch (reused Cruise component). Category 87089 (reused proven Beach/Adventure/Kayak leaf). Persona = surfer/open-water swimmer/triathlete/diver at the changing moment. Landed 11.15 (ONE pooled Choice cart, both Choice: mat $7.52 + pouch $2.15, clears $10 US free-ship, +~7.5% tax). Net $7.07 / 28.3% @12% promoted, ~36.3% @4% mature. Owns THE CHANGING MOMENT - distinct from Beach Dry / Adventure Dry Bag / Kayak Deck Bag / Scuba Mesh Gear Bag. 5 EPS imgs (hero+value+3 raw). Built by surf_changing_mat_kit_apply.py. Video = own-photo SHOWCASE (strip-safe). REMIND owner: enroll Promoted General @ 12% + volume pricing + attach video via Seller Hub. RECONFIRM cart pooling at first order.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "24.99",
+          "landed": 11.15,
+          "costBeforeTax": 10.15,
+          "skus": [
+            "KIT-surf-changing-mat"
+          ],
+          "offers": [
+            "218495412011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: ~10.15 at the US-ship price, free ship (cartRule); if the cart lands under $10 it is 9.67 + 1.99 = 11.66."
+    },
+    "listingsOrder": 13,
+    "fulfillment": {
+      "itemId": "158128630249",
+      "title": "Surf Wetsuit Changing Mat Waterproof Carry Bag + Floating Phone Pouch Kit",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "sku": "KIT-surf-changing-mat",
+          "components": [
+            {
+              "name": "70cm waterproof-lined wetsuit changing mat / carry bag (Blue Camo)",
+              "supplierUrl": "https://www.aliexpress.us/item/1005006186892429.html",
+              "cost": 7.52,
+              "isChoice": true,
+              "variantPick": "Only variant '1 Piece', Blue Camo, 70cm",
+              "note": "MAIN. Choice. POOLS with the pouch in ONE Choice cart toward $10 US free-ship. Seller OutdoorExplore 97.1%. Reconfirm stock/swatch."
+            },
+            {
+              "name": "Floating airbag waterproof phone pouch (Black)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806677515929.html",
+              "cost": 2.15,
+              "isChoice": true,
+              "variantPick": "Black",
+              "note": "Reused Cruise/Swim-Buoy/Kayak component. Choice. POOLS with the mat in ONE Choice cart."
+            }
+          ],
+          "cartRule": "ONE pooled Choice cart (both components Choice). Subtotal ~$9.67 floor / ~$10.15 at US-ship price -> aim to clear the $10 US free-ship threshold for FREE ship (landed ~$11.15 w/ tax). If it lands under $10, accept ~$1.99 flat ship. Ship-to = eBay buyer address. STOP at cart, owner pays. RECONFIRM pooling + free-ship at first order."
+        }
+      ]
+    },
+    "fulfillmentOrder": 13
+  }
+}

@@ -49,6 +49,7 @@ def main():
     ap = argparse.ArgumentParser(description="End ONE Inventory-API listing")
     ap.add_argument("key", help="listings.json key, e.g. kayak-seat-kit")
     ap.add_argument("--commit", action="store_true", help="actually end it. IRREVERSIBLE.")
+    ap.add_argument("--reason", help="why it ended, recorded in its product file")
     ap.add_argument("--dead-supplier", action="store_true",
                     help="the reason is a dead supplier with no backup (charter dial "
                          "LISTING_END_DEAD_SUPPLIER); otherwise the LISTING dial decides")
@@ -113,9 +114,12 @@ def main():
     if status != "Ended":
         sys.exit(f"WARN: offer withdrawn but the LISTING reads {status!r}, not Ended. "
                  f"Check Seller Hub before assuming this worked.")
-    print("\nENDED. Now remove the entry from listings.json, or verify.py will report it as "
-          "drift, and re-run volume_pricing_apply.py so the ended id is PRUNED from the "
-          "volume promo.")
+    # Every follow-up (registry rows, volume discount, social posts, diary) in one step.
+    import listing_events
+    reason = a.reason or ("the supplier is dead and no backup exists" if a.dead_supplier else "ended")
+    print("\nENDED. Follow-ups:")
+    for line in listing_events.ended(a.key, reason):
+        print(f"  {line}")
 
 
 if __name__ == "__main__":

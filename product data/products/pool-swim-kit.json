@@ -1,0 +1,75 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "pool-swim-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "pool-swim-kit",
+      "itemId": "158119731817",
+      "title": "Swim Training Kit Anti-Fog Goggles Silicone Cap Ear Plugs Nose Clip Mesh Bag",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-26 (offer 216545555011). NEW single-SKU 4-piece counter-seasonal indoor-pool/lap-swim bundle: anti-fog mirrored goggles + silicone swim cap + ear plugs & nose clip set (w/ case) + quick-dry drawstring mesh gear bag. Category 74051 (Swimming > Goggles), validated via GetItem on 8 comparables. 6 EPS imgs (hero+value+4 raw). Built by pool_swim_kit_apply.py. Landed 14.28 (BOM subtotal $13.28 US-ship Choice + ~7.5% tax; free ship >$10). THIN margin ~15.8% @12% / 23.8% @4% mature. Promoted @12% LIVE (campaign 92119803014). Video live 2026-07-26.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "24.99",
+          "landed": 14.28,
+          "costBeforeTax": 13.28,
+          "skus": [
+            "KIT-pool-swim-kit"
+          ],
+          "offers": [
+            "216545555011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: subtotal 13.28, free ship (product note)."
+    },
+    "listingsOrder": 7,
+    "fulfillment": {
+      "itemId": "158119731817",
+      "title": "Swim Training Kit ($24.99) - anti-fog mirrored goggles + silicone swim cap + ear plugs & nose clip set (w/ case) + quick-dry drawstring mesh gear bag",
+      "groupKey": "",
+      "_note": "Single-SKU 4-piece indoor-pool/lap-swim bundle, LIVE 2026-07-26 (offer 216545555011). Order ALL 4 as ONE Choice cart (US PDP prices, subtotal $13.28 > $10 -> FREE Choice ship). + est US buyer-state sales tax ~7.5% -> landed ~$14.28. LOW STOCK at lock 2026-07-26: goggle 'Only 5 left', cap 'Only 3 left', bag 'Only 2 left' - reconfirm exact in-stock variant at order-time (2-day handling rule). Ship-to = eBay buyer address. STOP at cart, owner pays.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($24.99, offer 216545555011, SKU KIT-pool-swim-kit)",
+          "components": [
+            {
+              "name": "Anti-fog mirrored/electroplated adult swim goggles (HERO)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807121837230.html",
+              "cost": 5.04,
+              "isChoice": true,
+              "note": "Pick 'Black electroplate'. Mirrored/tinted anti-fog + anti-UV. $5.04 US-ship (SuperDeals; base $10.50). 4.9 star, 1545 reviews, 10k+ sold. Standalone (no ear/nose bundle). Stock 'Only 5 left' at lock - reconfirm."
+            },
+            {
+              "name": "Silicone swim cap, adult, solid black",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806808835010.html",
+              "cost": 3.04,
+              "isChoice": true,
+              "note": "Pick 'YM300 Black, One Size'. $3.04 US-ship (SuperDeals; base $6.34). 4.9 star, 4k+ sold. Matches hero. Stock 'Only 3 left' at lock - reconfirm."
+            },
+            {
+              "name": "Ear plugs + nose clip 2-in-1 set with carry case",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807158813616.html",
+              "cost": 2.47,
+              "isChoice": true,
+              "note": "Pick a dark color variant (default shows Blue). Silicone earplugs + nose clip WITH case. $2.47 US-ship. 4.9 star, 3k+ sold."
+            },
+            {
+              "name": "Quick-dry drawstring mesh swim gear bag (ventilated, drains)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807068512988.html",
+              "cost": 2.73,
+              "isChoice": true,
+              "note": "Pick Default (black mesh). SINGLE-unit $2.73 (SuperDeals; base $4.79; $2.59 is the >=2pc tier - do NOT assume 2.59). 4.6 star, 1k+ sold. Stock 'Only 2 left' at lock - reconfirm."
+            }
+          ],
+          "note": "Order ALL 4 as ONE Choice cart. Subtotal $13.28 > $10 US free-ship threshold -> Shipping FREE. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$14.28). Cart-tax test skipped (tax not shown in cart; free-ship obvious >$10; per-item PDP prices authoritative to the cent). Ship-to = eBay buyer address (dropship). STOP at cart, owner pays."
+        }
+      ]
+    },
+    "fulfillmentOrder": 7
+  }
+}

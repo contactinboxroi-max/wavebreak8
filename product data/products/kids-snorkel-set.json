@@ -1,0 +1,57 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "kids-snorkel-set",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "kids-snorkel-set",
+      "itemId": "158091394019",
+      "title": "Kids Snorkel Set Diving Mask Dry Snorkel Anti-Fog Boys Girls Youth Swim Goggles",
+      "groupKey": "kids-snorkel-set-grp",
+      "tiers": [
+        {
+          "tier": "By Color",
+          "price": "19.99",
+          "landed": 7.36,
+          "costBeforeTax": 6.88,
+          "skus": [
+            "kids-snorkel-v01",
+            "kids-snorkel-v02",
+            "kids-snorkel-v03",
+            "kids-snorkel-v04"
+          ],
+          "offers": [
+            "209403447011",
+            "209403471011",
+            "209403491011",
+            "209403508011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: item 4.94 - 0.05 + 1.99 ship (component note, confirmed 2026-07-17)."
+    },
+    "listingsOrder": 2,
+    "fulfillment": {
+      "itemId": "158091394019",
+      "title": "Kids Snorkel Set ($19.99) - anti-fog mask + dry-top snorkel, 4 colors",
+      "groupKey": "kids-snorkel-set-grp",
+      "tiers": [
+        {
+          "tier": "By color (SKUs kids-snorkel-v01 Green / v02 Yellow / v03 Red / v04 Blue; offers 209403447011/209403471011/209403491011/209403508011)",
+          "components": [
+            {
+              "name": "Kids snorkel set (mask + dry snorkel)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 7.36,
+              "isChoice": true,
+              "note": "Pick matching color code: Green=G, Yellow=YY, Red=R, Blue=L. Landed confirmed 2026-07-17 (item 4.94 - 0.05 + 1.99 ship + 0.48 tax). Standalone item $4.94 < $10 so pays ship."
+            }
+          ]
+        }
+      ]
+    },
+    "fulfillmentOrder": 2
+  }
+}

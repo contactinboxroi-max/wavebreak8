@@ -127,5 +127,55 @@
     ],
     "showsWhatShips": false,
     "note": "Filled 2026-10-01 from the saved supplier read. Clip checked 2026-09-30: it does not show exactly what ships, so no video (owner's rule 2026-10-01)."
+  },
+  "registry": {
+    "listing": {
+      "key": "remote-organizer-4",
+      "itemId": "158334005127",
+      "title": "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand",
+      "groupKey": "",
+      "_note": "LIVE 2026-09-24 (offer 275508837011). First SINGLE PRODUCT under the 2026-09-23 pivot override (not a kit, not in the 10-16 readout). 4-slot PP plastic remote rack, IVORY only, category 159897 Storage Boxes. Owner-approved $7.99 at a 2% promoted bid, accepting 16.8% (under the 20% bar) for a shot at feedback; this exact rack sells about once a month lane-wide at $5.80-7.99. Landed $4.85 = $2.52 + $1.99 ship + 7.5% tax (owner's signed-in cart read $2.14 on a limited deal, $4.40). Required aspects surfaced one per publish attempt: Type, then Item Height ('See photos', no height is documented). Honesty bans in product data/products/remote-organizer-4.json: never 'white', no height, no 'fits all remotes', no 'stain'. Built by remote_organizer_apply.py (deleted 2026-09-28); research record product data/kits/remote_organizer_4.json.",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "7.99",
+          "landed": 4.85,
+          "costBeforeTax": 4.51,
+          "skus": [
+            "RC-ORG-4-IVORY"
+          ],
+          "offers": [
+            "275508837011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: ivory 2.52 + 1.99 flat ship (product note)."
+    },
+    "listingsOrder": 16,
+    "fulfillment": {
+      "itemId": "158334005127",
+      "title": "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand",
+      "groupKey": "",
+      "_note": "Single product, LIVE 2026-09-24 (offer 275508837011). ONE item, ONE Choice cart. $2.52 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Ship-to = eBay buyer address, US context. STOP at cart, owner pays. FIRST ORDER: this is the cart check the owner chose (2026-09-24) instead of a pre-listing one. If the cart price is above $2.52, say so and reprice.",
+      "tiers": [
+        {
+          "tier": "Single, $7.99, SKU RC-ORG-4-IVORY (offer 275508837011)",
+          "sku": "RC-ORG-4-IVORY",
+          "components": [
+            {
+              "name": "4 Compartment Remote Control Organizer, PP plastic, IVORY (the supplier calls it 'White')",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809719667266.html",
+              "cost": 2.52,
+              "isChoice": true,
+              "variantPick": "Color: White (its photo is cream / ivory)",
+              "note": "HomelyChef Store, 4.3 stars on 3,754 reviews. Same product as AliExpress 1005009905982018, sku 12000050538451517. Do NOT pick black: the listing sells ivory."
+            }
+          ],
+          "cartRule": "One Choice cart, one item, $1.99 flat shipping (under $10). Plus ~7% buyer-state sales tax at checkout."
+        }
+      ]
+    },
+    "fulfillmentOrder": 17
   }
 }

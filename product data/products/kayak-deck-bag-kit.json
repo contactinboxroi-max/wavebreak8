@@ -1,0 +1,63 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "kayak-deck-bag-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "kayak-deck-bag-kit",
+      "itemId": "158124606956",
+      "title": "Kayak SUP Paddleboard Deck Storage Bag Mesh Net + Floating Phone Pouch Kit",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-27 (offer 217606946011). NEW single-SKU 2-piece KAYAK/SUP DECK bundle: black mesh bungee-mount deck storage bag (37.5x29.5cm, 4 carabiners, one-size) + floating waterproof phone pouch (reused Cruise component). Category 87089 (reused proven Beach/Adventure leaf). DATA-DECIDED over 7 candidates on Terapeak (19 sellers LOW comp, avg sold $34.53, 73% free-ship). Persona = recreational kayaker/SUP paddler. Distinct from Adventure Dry Bag (mesh quick-access on-deck vs sealed dry-sack). Landed 16.97 (TWO Choice carts, different sellers: bag $9.66+$1.99 ship, pouch $2.15+$1.99 ship, +~7.5% tax). Net $8.70 / 24.9% @12% promoted (OWNER-ACCEPTED velocity play at market avg), ~32.9% @4% mature. 5 EPS imgs (hero+value+3 raw). Built by kayak_deck_bag_kit_apply.py. Video kayak_deck_bag_branded.mp4 = HYBRID (reused Cruise pouch clip + KB deck-bag stills), attach via Seller Hub. REMIND owner: enroll 158124606956 in Promoted General @ 12%.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "34.99",
+          "landed": 16.97,
+          "costBeforeTax": 15.79,
+          "skus": [
+            "KIT-kayak-deck-bag"
+          ],
+          "offers": [
+            "217606946011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: two carts, each under $10: 9.66 + 1.99 and 2.15 + 1.99 (cartRule)."
+    },
+    "listingsOrder": 11,
+    "fulfillment": {
+      "itemId": "158124606956",
+      "title": "Kayak SUP Paddleboard Deck Storage Bag Mesh Net + Floating Phone Pouch Kit",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "sku": "KIT-kayak-deck-bag",
+          "components": [
+            {
+              "name": "Mesh kayak/SUP deck storage bag (Black, base 'Large' size)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812583154471.html",
+              "cost": 9.66,
+              "isChoice": true,
+              "variantPick": "Base 'Large' 37.5x29.5cm, Black (NOT the $12.07 XL)",
+              "note": "MAIN. OWN Choice cart (seller Five gogogo), under $10 -> +$1.99 flat ship. Reconfirm stock/swatch."
+            },
+            {
+              "name": "Floating airbag waterproof phone pouch (Black)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806677515929.html",
+              "cost": 2.15,
+              "isChoice": true,
+              "variantPick": "Black",
+              "note": "Reused Cruise/Swim-Buoy component. SEPARATE Choice cart (different seller), under $10 -> +$1.99 flat ship."
+            }
+          ],
+          "cartRule": "TWO SEPARATE Choice carts (different sellers). Neither subtotal clears $10 US free-ship -> each pays ~$1.99 flat ship (baked into landed). Ship-to = eBay buyer address. STOP at cart, owner pays."
+        }
+      ]
+    },
+    "fulfillmentOrder": 11
+  }
+}

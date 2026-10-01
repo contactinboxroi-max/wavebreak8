@@ -70,3 +70,20 @@ First one: `mop-holder-6-colors.json`. Import is still single-SKU only: the 4 ol
 listings (pro-dive, kids, family, beach) refuse to import until that shape is added, and most kits' builders were deleted on 2026-09-29, so each
 kit needs its file written by hand from its live listing. One builder stamped before 2026-09-28
 never published: `kiddush_cup_apply.py` (planned). If it goes ahead, write its product file first.
+
+## Since 2026-10-01: the product file is the only record (registry.py, listing_events.py)
+
+Owner "do all 4". Every listing, kits included, has a product file here, and each carries its
+own two registry rows under `registry` (its listings.json row and its fulfillment.json row, with
+their positions). `listings.json` and `fulfillment.json` are BUILT from these files
+(`python registry.py build`); their headers live in `product data/registry_head.json`. The 16
+kits' files are of kind `kit`: they hold only the rows (their copy stays with their builders).
+- **Ending a listing** is one change: `python listing_events.py ended <key> --reason "..."` (which
+  `end_listing.py` calls itself) sets status "ended", the rows drop out, and every follow-up runs:
+  the volume discount drops it, its social posts go, its video diary item closes, and any other
+  diary item still naming it is reported.
+- **Writers** (products.py, backups.py, lifecycle.py, pro_dive_reprice_apply.py) save through
+  `registry.save_listings()` / `save_fulfillment()`; a row left out is refused, never dropped.
+- **A hand edit** to listings.json or fulfillment.json shows in `python registry.py check`;
+  `python registry.py split` absorbs it into the product files.
+- `python listing_events.py sync` (daily) brings everything that follows the product files in line.

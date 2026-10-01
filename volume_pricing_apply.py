@@ -230,7 +230,7 @@ def existing(token):
     return (r.get("promotions") or []), None
 
 
-def sync_listings(pid, token, commit):
+def sync_listings(pid, token, commit, add=True):
     """Reconcile an existing promotion against the computed target set.
 
     eBay's updateItemPromotion is a full PUT: the body must carry the WHOLE promotion,
@@ -282,6 +282,12 @@ def sync_listings(pid, token, commit):
             print(f"  ? {i}  (ACTIVE but not in listings.json -> KEPT, no landed cost to "
                   f"judge it)")
 
+    if not add and missing:
+        # listing_events.py prunes on its own: removing an ENDED listing changes no buyer's
+        # price. Adding one does, so it waits for the PRICING dial (owner, 2026-10-01).
+        print(f"  (not adding {len(missing)} here: adding a listing to the volume discount is a "
+              f"price change, behind the charter's PRICING dial)")
+        missing = []
     if not missing and not ended:
         print("\nTarget set already matches the promotion. Nothing to do.")
         return

@@ -1,0 +1,63 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "ski-snowboard-travel-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "ski-snowboard-travel-kit",
+      "itemId": "158137955003",
+      "title": "Ski Bag 182cm Snowboard Travel Carry Case Waterproof + 2 Ski Fastener Straps",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-31 (offer 220093532011). NEW single-SKU 2-piece SKI/SNOWBOARD TRANSPORT bundle: 182cm unpadded waterproof polyester carry bag (Black) + 2 ski fastener straps (Black). Category 21229 (Snow Sports > Skiing, Snowboarding & Snowshoeing > Accessories > Bags & Backpacks) - FIRST listing this account has placed in Snow Sports, NOT gated, publish confirmed it. Leaf resolved by Trading GetItem against 25 live comps, 25 of 25 returned 21229; every documented lookup route is dead on this account (GetSuggestedCategories/GetCategories are Akamai-blocked, Browse and Taxonomy 403). Persona = skier/snowboarder who already owns the gear and needs to move it car-to-mountain. MOAT IS HONESTY: the bag is an UNPADDED sleeve and we say so on the hero image, in the value panel and in bullet 1 of the description, because 7 of 79 supplier reviews flag 'thin material' and the lane is full of listings implying airline-grade protection on this exact bag. Do NOT soften that copy and do NOT add the word 'padded'. Landed 18.64 (TWO separate Choice carts, different sellers: bag $15.07 free-ship + straps $2.27). Net $10.75 / 26.9% @12% promoted, ~34.9% @4% mature. Aspects Color=Black, Material=Polyester, Sport/Activity=Skiing (cat 21229 caps that aspect at ONE value, a 2-value list 25002s on publish; snowboard reach rides in the title and Type). 5 EPS imgs (hero+value+3 raw). Built by ski_snowboard_travel_kit_apply.py. NO video, deliberate. SEASONAL: listed into a lane whose data window is Nov-Feb, so near-zero traffic until ~October is EXPECTED. Do NOT reprice, re-title or end it on the Aug-4 read or any read before ~November. Parked on purpose. v2 idea: bag length (155/182cm) x color multi-var, cat confirmed VariationsEnabled=true.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "39.99",
+          "landed": 18.64,
+          "costBeforeTax": 17.34,
+          "skus": [
+            "KIT-ski-travel"
+          ],
+          "offers": [
+            "220093532011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: bag 15.07 + straps 2.27 pooled, free ship (cartRule); if the straps do not pool, + 1.99 = 19.33."
+    },
+    "listingsOrder": 14,
+    "fulfillment": {
+      "itemId": "158137955003",
+      "title": "Ski Bag 182cm Snowboard Travel Carry Case Waterproof + 2 Ski Fastener Straps",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "sku": "KIT-ski-travel",
+          "components": [
+            {
+              "name": "182cm waterproof polyester ski / snowboard carry bag, zippered, carry handles (Black)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256810086129447.html",
+              "cost": 15.07,
+              "isChoice": true,
+              "variantPick": "Color: Black (only listed color). Reconfirm swatch + stock at cart.",
+              "note": "MAIN. Choice. Seller OutdoorExplore 97.1%, the same known-good counterparty as the Surf Changing Mat mat. FREE SHIP ON ITS OWN: $15.07 clears the $10 US Choice threshold without pooling, so this component is never at freight risk. Supplier lists brand 'MARJAQE' - keep it out of our title, aspects and photos, generic listing only. Ships 30x24x6cm / 0.325kg folded flat, which is the whole reason this lane survived. HONESTY: unpadded sleeve, 7 of 79 reviews flag 'thin material'. Never describe it as padded."
+            },
+            {
+              "name": "2 ski fastener straps / adjustable wraps (Black)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256810386577265.html",
+              "cost": 2.27,
+              "isChoice": true,
+              "variantPick": "Color: Black. Reconfirm swatch + stock at cart.",
+              "note": "Choice, 'Free shipping over $10.00' badge. DIFFERENT SELLER (Stone Fully Managed, 4.9 on 246 reviews) so it may not pool with the bag. STOCK WARNING: only 20 units at lock time 2026-07-30, reconfirm before ordering. If dead, fall back to the 4pcs nylon straps at $5.26 (landed ~$21.85, margin 21.4%) - still above floor."
+            }
+          ],
+          "cartRule": "TWO separate Choice carts expected, different sellers. Bag $15.07 free-ships alone (clears $10 US threshold by itself), so only the $2.27 straps are exposed. Best case both pool: subtotal $17.34 + ~7.5% US buyer-state tax -> landed ~$18.64 (26.9% @12%). Worst realistic case straps pay ~$1.99 flat ship -> landed ~$20.78 -> 21.5%, still above floor. NO scenario in this BOM breaks the margin floor, so this is the lowest-freight-risk kit in the store. Ship-to = eBay buyer address. STOP at cart, owner pays. RECONFIRM to the cent in a clean US-context cart at first order."
+        }
+      ]
+    },
+    "fulfillmentOrder": 14
+  }
+}

@@ -106,5 +106,54 @@
     "urls": [],
     "showsWhatShips": null,
     "note": "Filled 2026-10-01 from the saved supplier read. The supplier has no clip, so no video."
+  },
+  "registry": {
+    "listing": {
+      "key": "window-squeegee-2in1-green",
+      "itemId": "158368631452",
+      "title": "2 in 1 Window Squeegee and Sponge with Telescopic Pole, Glass Cleaning Tool",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "14.99",
+          "landed": 9.3,
+          "costBeforeTax": 8.19,
+          "skus": [
+            "WINDOW-SQUEEGEE-2IN1-GREEN"
+          ],
+          "offers": [
+            "287435529011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-30 (offer 287435529011). Built by products.py from product data/products/window-squeegee-2in1-green.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 740c800d (owner: 'Yes all 4 cards'), out of the ad test at 2%. A 2 in 1 window squeegee on an adjustable pole, category 112579 Squeegees & Window Cleaning, a look-alike of ragazabionda 237062418795 (4 sold in 19 days at $14.99). Found by scout.py on 2026-09-30; passed under the owner's look-alike rule of that day.)."
+    },
+    "listingsOrder": 33,
+    "fulfillment": {
+      "itemId": "158368631452",
+      "title": "2 in 1 Window Squeegee and Sponge with Telescopic Pole, Glass Cleaning Tool",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $14.99, SKU WINDOW-SQUEEGEE-2IN1-GREEN (offer 287435529011)",
+          "sku": "WINDOW-SQUEEGEE-2IN1-GREEN",
+          "components": [
+            {
+              "name": "2 in 1 window squeegee, green",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812769494405.html",
+              "isChoice": true,
+              "variantPick": "green",
+              "cost": 6.2,
+              "note": "NICEYARD Global Store (store 1102836057), item described 4.6, shipping 4.8. Choice item. Option green, sku 12000059883732096, $6.20 (list $12.40), stock 21, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 2 sales and 0 reviews. A look-alike of the selling eBay listing (same 2 in 1 head and pole, green not blue), approved as such."
+            }
+          ],
+          "cartRule": "One Choice cart, one item, $6.20 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout. Stock was 21 on 2026-09-30, so check it before each order."
+        }
+      ],
+      "_note": "LIVE 2026-09-30 (offer 287435529011). Built by products.py from product data/products/window-squeegee-2in1-green.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 740c800d (owner: 'Yes all 4 cards'), out of the ad test at 2%. A 2 in 1 window squeegee on an adjustable pole, category 112579 Squeegees & Window Cleaning, a look-alike of ragazabionda 237062418795 (4 sold in 19 days at $14.99). Found by scout.py on 2026-09-30; passed under the owner's look-alike rule of that day.)."
+    },
+    "fulfillmentOrder": 34
   }
 }

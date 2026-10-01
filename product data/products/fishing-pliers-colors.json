@@ -177,5 +177,81 @@
         "offerId": "289435497011"
       }
     ]
+  },
+  "registry": {
+    "listing": {
+      "key": "fishing-pliers-colors",
+      "itemId": "158373481301",
+      "title": "Fishing Pliers Stainless Steel Split Ring Hook Remover Line Cutter Black Blue",
+      "groupKey": "fishing-pliers-colors-grp",
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-01 (offers Black 289435337011, Blue 289435497011). One listing, an option per color. Built by products.py from product data/products/fishing-pliers-colors.json, which holds the copy, the honesty bans and the evidence (Black or blue, pliers only, replacing fishing-pliers (owner, 2026-10-01): the old photos showed a lanyard the text said was not included, and the supplier's blue clip qualifies for a video.).",
+      "tiers": [
+        {
+          "tier": "Black",
+          "price": "14.99",
+          "landed": 6.27,
+          "costBeforeTax": 5.52,
+          "skus": [
+            "FISH-PLIERS-C-BLACK"
+          ],
+          "offers": [
+            "289435337011"
+          ]
+        },
+        {
+          "tier": "Blue",
+          "price": "14.99",
+          "landed": 6.15,
+          "costBeforeTax": 5.42,
+          "skus": [
+            "FISH-PLIERS-C-BLUE"
+          ],
+          "offers": [
+            "289435497011"
+          ]
+        }
+      ]
+    },
+    "listingsOrder": 36,
+    "fulfillment": {
+      "itemId": "158373481301",
+      "title": "Fishing Pliers Stainless Steel Split Ring Hook Remover Line Cutter Black Blue",
+      "groupKey": "fishing-pliers-colors-grp",
+      "_note": "LIVE 2026-10-01 (offers Black 289435337011, Blue 289435497011). One listing, an option per color. Built by products.py from product data/products/fishing-pliers-colors.json, which holds the copy, the honesty bans and the evidence (Black or blue, pliers only, replacing fishing-pliers (owner, 2026-10-01): the old photos showed a lanyard the text said was not included, and the supplier's blue clip qualifies for a video.).",
+      "tiers": [
+        {
+          "tier": "Black, $14.99, SKU FISH-PLIERS-C-BLACK (offer 289435337011)",
+          "sku": "FISH-PLIERS-C-BLACK",
+          "components": [
+            {
+              "name": "Stainless steel fishing pliers, black handle, pliers only (no lanyard)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
+              "isChoice": true,
+              "variantPick": "Color: N05 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
+              "cost": 3.53,
+              "note": "Same store as fishing-pliers. sku 12000059227188229, stock 29, freight $1.99, 6 to 12 days, read 2026-10-01."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $3.53 (black) or $3.43 (blue) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        },
+        {
+          "tier": "Blue, $14.99, SKU FISH-PLIERS-C-BLUE (offer 289435497011)",
+          "sku": "FISH-PLIERS-C-BLUE",
+          "components": [
+            {
+              "name": "Stainless steel fishing pliers, blue handle, pliers only (no lanyard)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
+              "isChoice": true,
+              "variantPick": "Color: N06 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
+              "cost": 3.43,
+              "note": "Same store as fishing-pliers. sku 12000059227188230, stock 13, freight $1.99, 6 to 12 days, read 2026-10-01."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $3.53 (black) or $3.43 (blue) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ]
+    },
+    "fulfillmentOrder": 37
   }
 }

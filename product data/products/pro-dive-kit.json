@@ -1,0 +1,101 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "pro-dive-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "pro-dive-kit",
+      "itemId": "157159947957",
+      "title": "Adult Snorkel Set Diving Mask Dry Snorkel GoPro Mount Anti-Fog Mesh Bag Kit",
+      "groupKey": "dive-mask-and-snorkel-set-with-grp",
+      "tiers": [
+        {
+          "tier": "Complete Pro Dive Kit",
+          "price": "54.99",
+          "landed": 35.65,
+          "costBeforeTax": 33.3,
+          "skus": [
+            "dive-mask-and-snorkel-set-with-v05",
+            "dive-mask-and-snorkel-set-with-v06",
+            "dive-mask-and-snorkel-set-with-v07",
+            "dive-mask-and-snorkel-set-with-v08"
+          ],
+          "offers": [
+            "208971920011",
+            "208971918011",
+            "208971923011",
+            "208971916011"
+          ]
+        },
+        {
+          "tier": "Mask + Mount Only",
+          "price": "36.99",
+          "landed": 23.81,
+          "costBeforeTax": 22.18,
+          "skus": [
+            "dive-mask-and-snorkel-set-with-v01",
+            "dive-mask-and-snorkel-set-with-v02",
+            "dive-mask-and-snorkel-set-with-v03",
+            "dive-mask-and-snorkel-set-with-v04"
+          ],
+          "offers": [
+            "208971921011",
+            "208971919011",
+            "208971917011",
+            "208971922011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: Complete: set 28.98 - 0.58 + anti-fog 2.25 + mesh bag 2.65, free ship; Mask + Mount: 22.18, free ship (component notes, confirmed 2026-07-17)."
+    },
+    "listingsOrder": 0,
+    "fulfillment": {
+      "itemId": "157159947957",
+      "title": "Pro Dive Kit - Snorkel Set + Anti-Fog + Mesh Bag (was Dive Mask & Snorkel Set)",
+      "groupKey": "dive-mask-and-snorkel-set-with-grp",
+      "tiers": [
+        {
+          "tier": "COMPLETE PRO DIVE KIT (Package Option 'Complete Pro Dive Kit'; $59.99; offers 208971920011/918011/923011/916011; SKUs dive-mask-and-snorkel-set-with-v05, dive-mask-and-snorkel-set-with-v06, dive-mask-and-snorkel-set-with-v07, dive-mask-and-snorkel-set-with-v08)",
+          "components": [
+            {
+              "name": "Mask + dry-snorkel + GoPro mount SET (base)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick matching color '*Set Mount' variant: Black/White/Blue/Yellow Set Mount. Landed confirmed 2026-07-17 (item 28.98 - 0.58 + free ship + 1.99 tax)"
+            },
+            {
+              "name": "Anti-fog spray 20ml",
+              "supplierUrl": "https://www.aliexpress.us/item/3256808266481523.html",
+              "cost": 2.42,
+              "isChoice": true,
+              "note": "20ml. Landed in >$10 Choice cart = item 2.25 + tax 0.17, ship FREE. (Alone = $4.52 w/ 1.99 ship.)"
+            },
+            {
+              "name": "Mesh quick-dry carry/drain bag",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809198370250.html",
+              "cost": 2.84,
+              "isChoice": true,
+              "note": "Black. Landed in >$10 Choice cart = item 2.65 + tax 0.19, ship FREE."
+            }
+          ]
+        },
+        {
+          "tier": "MASK + MOUNT ONLY (Package Option 'Mask + Mount Only'; $39.99 as of 2026-07-17 reprice, was $41.99; offers 208971921011/919011/917011/922011; SKUs dive-mask-and-snorkel-set-with-v01, dive-mask-and-snorkel-set-with-v02, dive-mask-and-snorkel-set-with-v03, dive-mask-and-snorkel-set-with-v04)",
+          "components": [
+            {
+              "name": "Mask + GoPro mount (no snorkel add-ons)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 23.81,
+              "isChoice": false,
+              "note": "Pick matching color '*Mask Mount' variant. Landed confirmed 2026-07-17 (item 22.18 + tax 1.63, free ship)"
+            }
+          ]
+        }
+      ]
+    },
+    "fulfillmentOrder": 0
+  }
+}

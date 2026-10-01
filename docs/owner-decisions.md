@@ -621,3 +621,14 @@ Same day, the owner: "a dead product's post doesn't need my approval to be remov
 under the SOCIAL_POST dial through tickets.allowed. Instagram (no API delete) and Pinterest (no API
 access yet; a removed pin cannot be told apart from the cloud) stay as lines in the daily message:
 the Instagram line goes by itself once the post is gone, a pin's when the owner replies "pin removed".
+
+## 2026-10-01: the product file is the only record; one step when a listing changes (owner "do all 4")
+
+`registry.py`: every listing (the 16 kits too) has a product file carrying its own listings.json
+and fulfillment.json rows; those two files are built from the product files, byte for byte the
+same as before on the first build. `listing_events.py`: ending a listing is one call (end_listing.py
+makes it) that drops its rows and runs every follow-up; `sync` (daily) keeps the volume discount,
+social posts and diary in line. A listing joining the volume discount stays behind the PRICING dial
+(it changes a buyer's price for 2 or more); dropping an ended one does not. Found on the first run:
+two diary items still named ended listings (updated), and products.py now checks a colour
+listing's shipping policy when eBay shows it no dates.

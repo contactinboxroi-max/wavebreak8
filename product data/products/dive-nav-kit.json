@@ -1,0 +1,67 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "dive-nav-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "dive-nav-kit",
+      "itemId": "158112804122",
+      "title": "Scuba Diving Navigation Kit Wrist Compass + Slate + Pencil + Coil Gear Lanyard",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-23 (offer 214653726011). NEW single-SKU 3-piece: luminous wrist compass + writing slate w/ pencil + quick-release coil lanyard. Category 1300. 5 EPS imgs (hero+value+3 raw). Built by dive_nav_kit_apply.py. Landed 19.80 = REAL US-ship prices (compass $10.19 + slate $3.96 + lanyard $4.28 = $18.43 + ~7.5% US tax; free Choice ship, cart >$10). Thinnest-margin listing (~17% @ 12% promoted). REMIND owner: enroll 158112804122 in Promoted General @ 12%.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "34.99",
+          "landed": 19.8,
+          "costBeforeTax": 18.43,
+          "skus": [
+            "KIT-dive-nav-kit"
+          ],
+          "offers": [
+            "214653726011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 10.19 + 3.96 + 4.28, one cart over $10, free ship (product and component notes)."
+    },
+    "listingsOrder": 5,
+    "fulfillment": {
+      "itemId": "158112804122",
+      "title": "Dive Navigation Kit ($34.99) - luminous wrist compass + writing slate w/ pencil + coil gear lanyard",
+      "groupKey": "",
+      "_note": "Single-SKU 3-piece bundle, LIVE 2026-07-23 (offer 214653726011). Order ALL 3 as ONE Choice cart (US PDP prices, subtotal $18.43 > $10 -> FREE Choice ship). + est US buyer-state sales tax ~7.5% -> landed ~$19.80. Reconfirm exact in-stock variant at order-time.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($34.99, offer 214653726011, SKU KIT-dive-nav-kit)",
+          "components": [
+            {
+              "name": "Luminous wrist dive compass",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807881346615.html",
+              "cost": 10.95,
+              "isChoice": true,
+              "note": "Single 'Wristband Compass' variant (4.4 star, 333 sold). US price $10.19 + ~$0.76 tax, free ship in >$10 cart. .com ID 1005008067661367 resolves here under US ship-to."
+            },
+            {
+              "name": "Underwater writing slate + attached pencil",
+              "supplierUrl": "https://www.aliexpress.us/item/3256805913911437.html",
+              "cost": 4.26,
+              "isChoice": true,
+              "note": "Pick the '1 Page' base slate WITH pencil ($3.96 + ~$0.30 tax). 4.5 star, 1,000+ sold. .com ID 1005006100226189 resolves here."
+            },
+            {
+              "name": "Quick-release coil gear lanyard",
+              "supplierUrl": "https://www.aliexpress.us/item/1005010426720784.html",
+              "cost": 4.6,
+              "isChoice": true,
+              "note": "Coil tether w/ quick-release buckle ($4.28 + ~$0.32 tax). 4.6 star, 370 sold. Clips compass+slate to BCD D-ring."
+            }
+          ]
+        }
+      ]
+    },
+    "fulfillmentOrder": 5
+  }
+}

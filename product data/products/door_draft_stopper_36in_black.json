@@ -131,5 +131,54 @@
     "urls": [],
     "showsWhatShips": null,
     "note": "Filled 2026-10-01 from the saved supplier read. The supplier has no clip, so no video."
+  },
+  "registry": {
+    "listing": {
+      "key": "door_draft_stopper_36in_black",
+      "itemId": "158343288196",
+      "title": "Under Door Draft Stopper 36.6 in Fabric Blocker Noise and Light Guard Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "8.98",
+          "landed": 4.51,
+          "costBeforeTax": 3.97,
+          "skus": [
+            "DOOR-DRAFT-STOPPER-36IN"
+          ],
+          "offers": [
+            "277311055011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-26 (offer 277311055011). Single product from the daily feedback batch, card edfc5987 (owner: 'yes 1 and 2'). One fabric covered twin foam tube stopper, 93 cm (36.6 in), black, category 36022 Home & Garden: Decorative Accessories: Doorstops, published on the first attempt (no missing aspect). $13.79 at a 2% promoted bid: nets $6.24 for a buyer at the highest US tax, $7.09 with none; clears the floor at $8.98 too ($2.35). The lane is quiet: 9.3 units a month across 20 sampled sellers. Supplier AE 1005008219029146 option C (its own option photo says Black; the option name mislabels it chocolate) $1.98 + $1.99, stock 88 on 2026-09-26. Honesty bans in product data/products/door_draft_stopper_36in_black.json: no pest or insect claim, no warmth, cold or sound rating, no soundproofing wording; the buyer measures the door and the gap; the size is the supplier's own chart. Research record product data/kits/door_draft_stopper_36in.json. REPRICED 2026-09-26 13.79 -> 8.98 by door_draft_stopper_reprice_apply.py, card 54bec866: the one-product push; nets $2.35 at the highest US tax."
+    },
+    "listingsOrder": 20,
+    "fulfillment": {
+      "itemId": "158343288196",
+      "title": "Under Door Draft Stopper 36.6 in Fabric Blocker Noise and Light Guard Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $13.79, SKU DOOR-DRAFT-STOPPER-36IN (offer 277311055011)",
+          "sku": "DOOR-DRAFT-STOPPER-36IN",
+          "components": [
+            {
+              "name": "Under door draft stopper, twin foam tube in a fabric cover, black, 93 cm",
+              "supplierUrl": "https://www.aliexpress.us/item/1005008219029146.html",
+              "cost": 1.98,
+              "isChoice": true,
+              "variantPick": "option C (colour name 'chocolate', its own option photo says Black)",
+              "note": "Shop1104036979 Store, 2,000 evaluations at 4.5 stars, 3,000+ orders. Stock was 88 on 2026-09-26. Brown (option A) is $1.79 with stock 527 if black runs out, but the listing says black."
+            }
+          ],
+          "cartRule": "One Choice cart, one item, $1.98 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-09-26 (offer 277311055011). Single product from the daily feedback batch, card edfc5987 (owner: 'yes 1 and 2'). $13.79 at a 2% promoted bid: nets $6.24 for a buyer at the highest US tax, $7.09 with none. 36022 Doorstops. Supplier AE 1005008219029146 option C $1.98 + $1.99. Honesty bans in product data/products/door_draft_stopper_36in_black.json: no pest or insect claim, no warmth, cold or sound rating, no soundproofing wording; the size is the supplier's own chart and the buyer measures first. Research record product data/kits/door_draft_stopper_36in.json."
+    },
+    "fulfillmentOrder": 21
   }
 }

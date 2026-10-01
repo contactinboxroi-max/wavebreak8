@@ -116,5 +116,54 @@
     "urls": [],
     "showsWhatShips": null,
     "note": "Filled 2026-10-01 from the saved supplier read. The supplier has no clip, so no video."
+  },
+  "registry": {
+    "listing": {
+      "key": "balaclava-hood-black",
+      "itemId": "158362744091",
+      "title": "Balaclava Hood Full Face Ski Mask Winter Warm Neck Cap for Men Women Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "12.99",
+          "landed": 8.33,
+          "costBeforeTax": 7.34,
+          "skus": [
+            "BALACLAVA-HOOD-BLACK"
+          ],
+          "offers": [
+            "285160214011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-29 (offer 285160214011). Built by products.py from product data/products/balaclava-hood-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 573eeced (owner: 'yes 1 to 3'). A black polyester balaclava hood, category 62175 Winter Sports Hats & Headwear, as the seller md.asifpa-0 366023202134 lists it (its black option sold 111, of 283 across 8 colors, in 305 days at $12.99). Found by scout.py on 2026-09-29 from eBay's best-seller list.)."
+    },
+    "listingsOrder": 30,
+    "fulfillment": {
+      "itemId": "158362744091",
+      "title": "Balaclava Hood Full Face Ski Mask Winter Warm Neck Cap for Men Women Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $12.99, SKU BALACLAVA-HOOD-BLACK (offer 285160214011)",
+          "sku": "BALACLAVA-HOOD-BLACK",
+          "components": [
+            {
+              "name": "Balaclava hood, black",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812851394270.html",
+              "isChoice": true,
+              "variantPick": "Black",
+              "cost": 5.35,
+              "note": "Ugood Accessories Store (store 1103845571), item described 4.4 of 5, shipping 4.5. Choice item. Option Black, sku 12000060091573875, $5.35 (a sale price; list $10.69), stock 998, no one-per-buyer limit, freight $1.99 from CN 8 to 14 days, read 2026-09-29. The item has 2 sales and 0 reviews; its option photo is the selling eBay listing's black photo."
+            }
+          ],
+          "cartRule": "One Choice cart, one item, $5.35 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-09-29 (offer 285160214011). Built by products.py from product data/products/balaclava-hood-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 573eeced (owner: 'yes 1 to 3'). A black polyester balaclava hood, category 62175 Winter Sports Hats & Headwear, as the seller md.asifpa-0 366023202134 lists it (its black option sold 111, of 283 across 8 colors, in 305 days at $12.99). Found by scout.py on 2026-09-29 from eBay's best-seller list.)."
+    },
+    "fulfillmentOrder": 31
   }
 }

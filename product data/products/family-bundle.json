@@ -1,0 +1,144 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "family-bundle",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "family-bundle",
+      "itemId": "158092139802",
+      "title": "Family Snorkel Set Bundle Adult Kids 2 Pack Diving Mask Dry Snorkel GoPro Mount",
+      "groupKey": "family-snorkel-bundle-grp",
+      "_note": "v2 LIVE 2026-07-17. Multi-variation (Adult Color x Kids Color), 5 curated combos. Replaced v1 single-SKU 158092018890 (ended). SKU prefix KIT-fam2-.",
+      "tiers": [
+        {
+          "tier": "Color Combos (5)",
+          "price": "64.99",
+          "landed": 35.76,
+          "costBeforeTax": 33.29,
+          "skus": [
+            "KIT-fam2-blk-blu",
+            "KIT-fam2-blu-blu",
+            "KIT-fam2-blk-red",
+            "KIT-fam2-ylw-ylw",
+            "KIT-fam2-wht-blu"
+          ],
+          "offers": [
+            "209542440011",
+            "209542452011",
+            "209542468011",
+            "209542517011",
+            "209542537011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: adult set 28.40 before tax (same supplier item as pro-dive) + kids set 4.89 before tax (same item as kids-snorkel-set), one cart over $10, free ship."
+    },
+    "listingsOrder": 3,
+    "fulfillment": {
+      "itemId": "158092139802",
+      "title": "Family Snorkel Bundle v2 ($64.99) - adult dive set + kids snorkel set, 5 color combos (Adult Color x Kids Color)",
+      "groupKey": "family-snorkel-bundle-grp",
+      "_note": "Replaced v1 single-SKU 158092018890 (ended 2026-07-17). Buyer's chosen combo (Adult Color + Kids Color) maps to ONE row below. Order BOTH items as ONE Choice cart (>$10 -> ships FREE).",
+      "tiers": [
+        {
+          "tier": "Black + Blue [KIT-fam2-blk-blu, offer 209542440011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'Black Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code L (Blue)."
+            }
+          ]
+        },
+        {
+          "tier": "Blue + Blue [KIT-fam2-blu-blu, offer 209542452011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'Blue Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code L (Blue)."
+            }
+          ]
+        },
+        {
+          "tier": "Black + Red [KIT-fam2-blk-red, offer 209542468011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'Black Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code R (Red)."
+            }
+          ]
+        },
+        {
+          "tier": "Yellow + Yellow [KIT-fam2-ylw-ylw, offer 209542517011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'Yellow Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code YY (Yellow)."
+            }
+          ]
+        },
+        {
+          "tier": "White + Blue [KIT-fam2-wht-blu, offer 209542537011]",
+          "components": [
+            {
+              "name": "Adult base set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256804453967780.html",
+              "cost": 30.39,
+              "isChoice": false,
+              "note": "Pick 'White Set Mount'."
+            },
+            {
+              "name": "Kids snorkel set",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807148383180.html",
+              "cost": 5.37,
+              "isChoice": true,
+              "note": "Pick color code L (Blue)."
+            }
+          ]
+        }
+      ]
+    },
+    "fulfillmentOrder": 3
+  }
+}

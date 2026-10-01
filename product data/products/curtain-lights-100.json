@@ -144,5 +144,54 @@
     ],
     "showsWhatShips": false,
     "note": "Filled 2026-10-01 from the saved supplier read. Clip checked 2026-09-30: it does not show exactly what ships, so no video (owner's rule 2026-10-01)."
+  },
+  "registry": {
+    "listing": {
+      "key": "curtain-lights-100",
+      "itemId": "158336408318",
+      "title": "100 LED Curtain Fairy String Lights USB Remote 8 Modes Warm White 9.8 x 3.3 ft",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "8.99",
+          "landed": 5.48,
+          "costBeforeTax": 4.83,
+          "skus": [
+            "CURTAIN-100-WW"
+          ],
+          "offers": [
+            "276092871011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-25 (offer 276092871011). Single product from the daily feedback batch, card 7598698d (owner: 'Yes 1 and 2'). 100 warm white LEDs, 3 m wide x 1 m drop, USB with remote, category 116022 String Lights, Fairy Lights, published on the first attempt. $8.99 at a 2% promoted bid: nets $1.38 for a buyer at the highest US tax, $2.34 with none; do not reprice under $8.49 ($1.08). Thin demand: 2 sales in 100 days for the only seller of this size. Supplier AE 1005009559134196 Warm White 3x1M 100LEDS $2.84 + $1.99, stock 315 on 2026-09-25. Honesty bans in product data/products/curtain-lights-100.json: the short size is said on the hero and in the copy (supplier photos show a floor-length curtain); no UL, waterproof, brightness or timer; remote battery and USB adapter not included. Research record product data/kits/curtain_lights_100.json."
+    },
+    "listingsOrder": 17,
+    "fulfillment": {
+      "itemId": "158336408318",
+      "title": "100 LED Curtain Fairy String Lights USB Remote 8 Modes Warm White 9.8 x 3.3 ft",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $8.99, SKU CURTAIN-100-WW (offer 276092871011)",
+          "sku": "CURTAIN-100-WW",
+          "components": [
+            {
+              "name": "LED curtain string lights 3x1M 100 LEDs, WARM WHITE, USB with remote",
+              "supplierUrl": "https://www.aliexpress.us/item/1005009559134196.html",
+              "cost": 2.84,
+              "isChoice": true,
+              "variantPick": "Emitting Color: Warm White AND Style: 3x1M 100LEDS (NOT 3x3M 300LEDS, NOT White)",
+              "note": "VZLTXN YJW Store, sku 12000049461606740. Stock was 315 on 2026-09-25."
+            }
+          ],
+          "cartRule": "One Choice cart, one item, $2.84 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-09-25 (offer 276092871011). Single product from the daily feedback batch, card 7598698d (owner: 'Yes 1 and 2'). 100 warm white LEDs, 3 m wide x 1 m drop, USB with remote, category 116022 String Lights, Fairy Lights, published on the first attempt. $8.99 at a 2% promoted bid: nets $1.38 for a buyer at the highest US tax, $2.34 with none; do not reprice under $8.49 ($1.08). Thin demand: 2 sales in 100 days for the only seller of this size. Supplier AE 1005009559134196 Warm White 3x1M 100LEDS $2.84 + $1.99, stock 315 on 2026-09-25. Honesty bans in product data/products/curtain-lights-100.json: the short size is said on the hero and in the copy (supplier photos show a floor-length curtain); no UL, waterproof, brightness or timer; remote battery and USB adapter not included. Research record product data/kits/curtain_lights_100.json."
+    },
+    "fulfillmentOrder": 18
   }
 }

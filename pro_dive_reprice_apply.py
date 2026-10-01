@@ -150,7 +150,7 @@ def main():
 
     for name, new in target.items():
         tiers[name]["price"] = new
-    REGISTRY.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    __import__("registry").save_listings(data)   # rows live in the product files
     print("listings.json updated. Next: python verify.py and python video_audit.py")
 
 

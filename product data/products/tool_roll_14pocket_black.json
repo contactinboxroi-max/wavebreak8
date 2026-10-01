@@ -113,5 +113,54 @@
     "urls": [],
     "showsWhatShips": null,
     "note": "Filled 2026-10-01 from the saved supplier read. The supplier has no clip, so no video."
+  },
+  "registry": {
+    "listing": {
+      "key": "tool_roll_14pocket_black",
+      "itemId": "158348214966",
+      "title": "14 Pocket Wrench Roll Organizer Bag, Roll Up Tool Storage, Tools Not Included",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "9.69",
+          "landed": 4.88,
+          "costBeforeTax": 4.3,
+          "skus": [
+            "TOOL-ROLL-14POCKET"
+          ],
+          "offers": [
+            "279806251011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-27 (offer 279806251011). Single product from the daily feedback batch, card 8a322476 (owner: 'Yes 1 and 2'). An empty 14 pocket fabric wrench roll, black with red trim, pockets printed 8 to 24 mm, category 42362 Tool Bags, Belts & Pouches (40 of 40 comps), published on the first attempt. $9.69 at a 2% promoted bid: nets $2.55 for a buyer at the highest US tax, $3.45 with none; $1.45 at 12%. Demand for the exact roll is thin (3 sold in 56 days at the photo-matched seller). Supplier AE 1005011810126437 black $2.31 + $1.99, stock 137, CN 6-10 days, Expedited. Honesty bans in product data/products/tool_roll_14pocket_black.json: tools not included in the title, copy and third image; no canvas, Oxford, waterproof or size. Research record product data/kits/tool_roll_14pocket.json."
+    },
+    "listingsOrder": 23,
+    "fulfillment": {
+      "itemId": "158348214966",
+      "title": "14 Pocket Wrench Roll Organizer Bag, Roll Up Tool Storage, Tools Not Included",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $9.69, SKU TOOL-ROLL-14POCKET (offer 279806251011)",
+          "sku": "TOOL-ROLL-14POCKET",
+          "components": [
+            {
+              "name": "14 pocket wrench roll, black with red trim, empty",
+              "supplierUrl": "https://www.aliexpress.us/item/1005011810126437.html",
+              "isChoice": true,
+              "variantPick": "black",
+              "cost": 2.31,
+              "note": "Shop1105002131 Store, 10,000+ sold, rating 4.2 of 5. Choice item. Stock 137 on 2026-09-27."
+            }
+          ],
+          "cartRule": "One Choice cart, one item, $2.31 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-09-27 (offer 279806251011). Single product from the daily feedback batch, card 8a322476 (owner: 'Yes 1 and 2'). $9.69 at a 2% promoted bid: nets $2.55 for a buyer at the highest US tax, $3.45 with none. Category 42362. Supplier AE 1005011810126437 black $2.31 + $1.99. The buyer gets the EMPTY roll: order the roll only, no wrenches. Research record product data/kits/tool_roll_14pocket.json."
+    },
+    "fulfillmentOrder": 24
   }
 }

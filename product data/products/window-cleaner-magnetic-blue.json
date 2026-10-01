@@ -112,5 +112,54 @@
     ],
     "showsWhatShips": false,
     "note": "Filled 2026-10-01 from the saved supplier read. Clip checked 2026-09-30: it does not show exactly what ships, so no video (owner's rule 2026-10-01)."
+  },
+  "registry": {
+    "listing": {
+      "key": "window-cleaner-magnetic-blue",
+      "itemId": "158368606307",
+      "title": "Double Sided Magnetic Window Cleaner Glass Wiper for 3-8mm Single Pane Glass",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "29.99",
+          "landed": 17.21,
+          "costBeforeTax": 15.16,
+          "skus": [
+            "WINDOW-CLEANER-MAGNETIC-BLUE"
+          ],
+          "offers": [
+            "287403512011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-09-30 (offer 287403512011). Built by products.py from product data/products/window-cleaner-magnetic-blue.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the seller coherentone 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30.)."
+    },
+    "listingsOrder": 31,
+    "fulfillment": {
+      "itemId": "158368606307",
+      "title": "Double Sided Magnetic Window Cleaner Glass Wiper for 3-8mm Single Pane Glass",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $29.99, SKU WINDOW-CLEANER-MAGNETIC-BLUE (offer 287403512011)",
+          "sku": "WINDOW-CLEANER-MAGNETIC-BLUE",
+          "components": [
+            {
+              "name": "Magnetic window cleaner, blue",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807384204491.html",
+              "isChoice": true,
+              "variantPick": "Blue",
+              "cost": 13.17,
+              "note": "Onenewgate Store (store 1103925228), item described 4.5, shipping 4.7. Choice item. Option Blue, sku 12000041336501972, $13.17 (list $36.19), stock 93, no one-per-buyer limit, freight $1.99 from CN 7 to 14 days, read 2026-09-30. The item has 3 sales and 3 reviews (4.7). Photo check by Claude: the same triangle cleaner as the selling eBay listing."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. The freight read charged $1.99 on this $13.17 item although the store lists a $10 free-ship threshold, so the cost carries the $1.99. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-09-30 (offer 287403512011). Built by products.py from product data/products/window-cleaner-magnetic-blue.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 9f58fcdf (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A double sided magnetic window cleaner, category 112579 Squeegees & Window Cleaning, as the seller coherentone 820091163834 lists it (5 sold in 24 days at $29.99). Found by scout.py on 2026-09-30.)."
+    },
+    "fulfillmentOrder": 32
   }
 }

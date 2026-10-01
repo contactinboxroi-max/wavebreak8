@@ -1,0 +1,33 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "kayak-seat-kit",
+  "status": "ended",
+  "kind": "kit",
+  "registry": {
+    "fulfillment": {
+      "itemId": "158306856637",
+      "title": "Kayak Seat ($39.99) - green strap-on seat with adjustable backrest + storage bag [ENDED 2026-09-22]",
+      "groupKey": "",
+      "_note": "**ENDED 2026-09-22. Kept as the record of how it was built, NOT as a live plan. DO NOT BUILD THIS CART.** Offer 269565438011 withdrawn, GetItem confirmed ListingStatus=Ended at 2026-09-22T10:35:45Z, 0 watchers at the end. The cause was measured, not assumed: the supplier price nearly doubled (Green $32.70 / Grey $26.47 against $17.98 recorded, which was an EXPIRED PROMO) and its delivery moved to Nov 06 - 14, outside the 13-33 day estimate our listings render. That is a negative margin AND a late-shipment defect, on the two things that have actually hurt this account. The replacement options were real but none matched the advertised product: black seats WITHOUT a storage bag run $16.14-$19.62 (22-31%) and deliver Sep 29 - Oct 13, while green WITH a bag costs $51.70-$61.82. Rebuilding as a black bagless seat is a live decision for after the 2026-10-16 readout, not a fix to slip in during the freeze.",
+      "tiers": [
+        {
+          "tier": "SINGLE SEAT ($39.99, offer 269565438011, SKU KIT-kayak-seat)",
+          "sku": "KIT-kayak-seat",
+          "components": [
+            {
+              "name": "Kayak seat with adjustable backrest and storage bag (Green)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806944049999.html?shipTo=US",
+              "cost": 32.7,
+              "isChoice": false,
+              "variantPick": "Green",
+              "note": "**THE $17.98 RECORDED HERE WAS AN EXPIRED PROMO AND IS NO LONGER REAL. RE-MEASURED 2026-09-22 BY CLICKING EACH SWATCH ON THE RENDERED PAGE, because a single page read shows only the DEFAULT variant's price, which is not the one we buy.** Actual prices today: **Green $32.70** (the variant the listing's photos show), **Grey $26.47**. Both are roughly double the recorded cost. At the $39.99 asking price: Green nets **-$4.12 (NEGATIVE)** and Grey nets $2.11 (5.3%), against a 12% floor and the 20% lane gate this listing was built on. **THE DELIVERY WINDOW IS THE SECOND HALF AND IT IS INDEPENDENT OF PRICE: the page reads Nov 06 - 14 (45-53 days) and carries NO 'Fast delivery' tag, where known-good store suppliers read Sep 28 - Oct 3 WITH the tag. Our eBay estimate renders 13-33 days store-wide, so this supplier would MISS it and produce late-shipment defects.** STOP: do not build this cart. Options measured 2026-09-22: black seats WITHOUT a storage bag are fast and viable ($16.14 = 31%, $19.54 = 23%, $19.62 = 22%, all delivering Sep 29 - Oct 13), but none matches the advertised green-plus-bag product, so re-sourcing means changing what the buyer receives. Green WITH a bag exists at $51.70/$61.82, which is unviable."
+            }
+          ],
+          "cartRule": "**DO NOT BUILD THIS CART. Broken 2026-09-22: the Green variant costs $32.70 against a $39.99 price, which is a $4.12 LOSS per sale, and the supplier ships in 45-53 days against a 13-33 day promise. The old note here said free shipping with a +$1.99 fallback and 21.5% margin; that arithmetic assumed $17.98 and is now void.**"
+        }
+      ]
+    },
+    "fulfillmentOrder": 16,
+    "keepFulfillment": true
+  }
+}

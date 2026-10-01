@@ -123,5 +123,54 @@
     "urls": [],
     "showsWhatShips": null,
     "note": "Filled 2026-10-01 from the saved supplier read. The supplier has no clip, so no video."
+  },
+  "registry": {
+    "listing": {
+      "key": "knife_sharpener_4stage_red",
+      "itemId": "158343684528",
+      "title": "4 Stage Kitchen Knife Sharpener Handheld Non Slip Base Red and Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "7.99",
+          "landed": 4.36,
+          "costBeforeTax": 3.84,
+          "skus": [
+            "KNIFE-SHARPENER-4STAGE"
+          ],
+          "offers": [
+            "277449190011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-26 (offer 277449190011). Single product from the daily feedback batch, card 775ac93f (owner: 'Yes 1, 2 and 3.'). A hand-held 4 slot kitchen knife sharpener with an anti-slip base, red and black, category 116005 Sharpeners, published on the first attempt. $7.99 at a 2% promoted bid: nets $1.80 for a buyer at the highest US tax, $2.50 with none; $2.23 at the lane's usual sold price of $8.52 and $1.23 at the $6.99 seller, but it loses $1.19 at the $4.99 the cheapest moving sellers ask. Supplier AE 1005007062364830 Red $1.85 + $1.99, stock 2,209 on 2026-09-26. Honesty bans in product data/products/knife_sharpener_4stage_red.json: no metal named (its spec says Material Other and Metal Type Aluminum alloy while the photos show steel coloured cutters), no slot function, no tungsten, ceramic or diamond, no angle guide, no 'sharpens every knife', no Eco-Friendly and no dimensions. Research record product data/kits/knife_sharpener_4stage.json."
+    },
+    "listingsOrder": 22,
+    "fulfillment": {
+      "itemId": "158343684528",
+      "title": "4 Stage Kitchen Knife Sharpener Handheld Non Slip Base Red and Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $7.99, SKU KNIFE-SHARPENER-4STAGE (offer 277449190011)",
+          "sku": "KNIFE-SHARPENER-4STAGE",
+          "components": [
+            {
+              "name": "4 stage kitchen knife sharpener, hand held, red and black, anti-slip base",
+              "supplierUrl": "https://www.aliexpress.us/item/1005007062364830.html",
+              "cost": 1.85,
+              "isChoice": true,
+              "variantPick": "Red",
+              "note": "Shop1103515678 Store, 9,309 evaluations at 4.4 stars, 10,000+ orders. Stock was 2,209 on 2026-09-26."
+            }
+          ],
+          "cartRule": "One Choice cart, one item, $1.85 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-09-26 (offer 277449190011). Single product from the daily feedback batch, card 775ac93f (owner: 'Yes 1, 2 and 3.'). $7.99 at a 2% promoted bid: nets $1.80 for a buyer at the highest US tax, $2.50 with none. Category 116005. Supplier AE 1005007062364830 Red $1.85 + $1.99. Honesty bans in product data/products/knife_sharpener_4stage_red.json: no metal, no slot function, no tungsten, ceramic or diamond, no angle guide, no dimensions. Research record product data/kits/knife_sharpener_4stage.json."
+    },
+    "fulfillmentOrder": 23
   }
 }

@@ -177,5 +177,81 @@
     ],
     "showsWhatShips": true,
     "note": "The supplier's grey demo clip; the mascot Reel built from it (reels/mop_grey_reel.mp4) is on the listing since 2026-10-01."
+  },
+  "registry": {
+    "listing": {
+      "key": "mop-holder-6-colors",
+      "itemId": "158370028128",
+      "title": "6 Pack Mop Broom Holder Wall Mount Self Adhesive Grip Clip No Drill White Grey",
+      "groupKey": "mop-holder-6-colors-grp",
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-30 (offers White 287859392011, Grey 287859559011). One listing, an option per color. Built by products.py from product data/products/mop-holder-6-colors.json, which holds the copy, the honesty bans and the evidence (The colour-option pilot (owner, 2026-09-30): mop-holder-6's product in white or grey, so the supplier's grey demo video shows a colour the store sells. $11.99 at a 2% promoted bid, same as the white listing.).",
+      "tiers": [
+        {
+          "tier": "White",
+          "price": "11.99",
+          "landed": 6.36,
+          "costBeforeTax": 5.6,
+          "skus": [
+            "MOP-HOLD-6C-WHITE"
+          ],
+          "offers": [
+            "287859392011"
+          ]
+        },
+        {
+          "tier": "Grey",
+          "price": "11.99",
+          "landed": 6.7,
+          "costBeforeTax": 5.9,
+          "skus": [
+            "MOP-HOLD-6C-GREY"
+          ],
+          "offers": [
+            "287859559011"
+          ]
+        }
+      ]
+    },
+    "listingsOrder": 35,
+    "fulfillment": {
+      "itemId": "158370028128",
+      "title": "6 Pack Mop Broom Holder Wall Mount Self Adhesive Grip Clip No Drill White Grey",
+      "groupKey": "mop-holder-6-colors-grp",
+      "_note": "LIVE 2026-09-30 (offers White 287859392011, Grey 287859559011). One listing, an option per color. Built by products.py from product data/products/mop-holder-6-colors.json, which holds the copy, the honesty bans and the evidence (The colour-option pilot (owner, 2026-09-30): mop-holder-6's product in white or grey, so the supplier's grey demo video shows a colour the store sells. $11.99 at a 2% promoted bid, same as the white listing.).",
+      "tiers": [
+        {
+          "tier": "White, $11.99, SKU MOP-HOLD-6C-WHITE (offer 287859392011)",
+          "sku": "MOP-HOLD-6C-WHITE",
+          "components": [
+            {
+              "name": "Wall mop and broom holder, 6 clips, WHITE clips on clear pads",
+              "supplierUrl": "https://www.aliexpress.us/item/1005008059797629.html",
+              "isChoice": true,
+              "variantPick": "Color: 6pcs-White (NOT 6pcs-Grey, NOT 4pcs)",
+              "cost": 3.61,
+              "note": "Global Best Store, sku 12000043492002147. Stock 26; freight $1.99, 6 to 13 days; read 2026-09-30."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $3.61 (white) or $3.91 (grey) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        },
+        {
+          "tier": "Grey, $11.99, SKU MOP-HOLD-6C-GREY (offer 287859559011)",
+          "sku": "MOP-HOLD-6C-GREY",
+          "components": [
+            {
+              "name": "Wall mop and broom holder, 6 clips, GREY clips on clear pads",
+              "supplierUrl": "https://www.aliexpress.us/item/1005008059797629.html",
+              "isChoice": true,
+              "variantPick": "Color: 6pcs-Grey (NOT 6pcs-White, NOT 4pcs)",
+              "cost": 3.91,
+              "note": "Global Best Store, sku 12000043492002146. Stock 16 (under the daily batch's 20); freight $1.99, 6 to 13 days; read 2026-09-30."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $3.61 (white) or $3.91 (grey) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ]
+    },
+    "fulfillmentOrder": 36
   }
 }

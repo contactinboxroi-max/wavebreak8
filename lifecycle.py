@@ -242,8 +242,7 @@ def read_live(today):
                      "last_sale": str(sales[iid]) if iid in sales else None,
                      "last28": last28[iid], "watchers": wc, "fixes": len(fixes), "snap": snap}
     if found:
-        LISTINGS.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-                            encoding="utf-8")
+        __import__("registry").save_listings(data)   # rows live in the product files
         print(f"Recorded a fix found by comparing with the last read: {', '.join(found)}")
     STATE.write_text(json.dumps({
         "_note": "WRITTEN BY lifecycle.py --live, never by hand. Read it with python lifecycle.py.",
@@ -287,7 +286,7 @@ def fixed(key, kind, what, today):
     x.setdefault("lifecycle", {}).setdefault("fixes", []).append(
         {"date": str(today), "kind": kind, "what": what, "before": before,
          "before_window": f"{start}..{y}"})
-    LISTINGS.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    __import__("registry").save_listings(data)   # rows live in the product files
     print(f"Recorded a {kind} fix on {key} ({what}). Before: {before}. Its 28 days start today.")
     return 0
 

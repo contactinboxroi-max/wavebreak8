@@ -1,0 +1,109 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "cruise-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "cruise-kit",
+      "itemId": "158117343063",
+      "title": "Cruise Essentials Kit Floating Phone Pouch Magnetic Hooks RFID Passport Lanyard",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-25 (offer 215442472011). NEW single-SKU 5-piece counter-seasonal cruise bundle: floating phone pouch + magnetic cabin hooks (3pc) + RFID passport wallet + cruise lanyard w/ waterproof holder + retractable badge reel. Category 93839 (Other Travel Accessories). Category odyssey: 33697 parent -> 25005; 169271 ID-holders -> 25019 acct-not-approved (gated); 93839 mainstream leaf listed OK. Swap-cheap BOM keeps $29.99. 7 EPS imgs (hero+value+5 raw). Built by cruise_kit_apply.py. Landed 13.88 (subtotal ~$12.57 + ~7.5% US tax; free Choice ship needs cart >$10, the US threshold confirmed 2026-07-26). **THE RFID WALLET SUPPLIER WAS REPLACED 2026-09-22 because the original went DEAD; see fulfillment.json. The replacement is $0.38 more, so the margin is $0.38 thinner. The gallery needed no change: the replacement uses the same hero image the composed frame already shows.** Run verify.py for the live profit table rather than quoting a margin from this line.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "29.99",
+          "landed": 13.88,
+          "costBeforeTax": 12.57,
+          "skus": [
+            "KIT-cruise-kit"
+          ],
+          "offers": [
+            "215442472011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: planned subtotal 12.57 of 5 parts, over $10, free ship (tier note). Pooling across sellers not yet cart-verified for the replacement wallet."
+    },
+    "listingsOrder": 6,
+    "fulfillment": {
+      "itemId": "158117343063",
+      "title": "Cruise Essentials Kit ($29.99) - floating phone pouch + magnetic cabin hooks 3pc + RFID passport wallet + cruise lanyard + retractable badge reel",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($29.99, offer 215442472011, SKU KIT-cruise-kit)",
+          "components": [
+            {
+              "name": "Floating airbag waterproof phone pouch (black)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806677515929.html",
+              "cost": 2.18,
+              "isChoice": true,
+              "note": "Pick BLACK. Keeps phone dry + floats if dropped overboard. **API re-read 2026-09-23: BLACK is $2.41 with only 13 in stock** (white and blue ~$3.23, ~1000 each). This pouch sits in SIX kits, so black stock is the store's biggest single-part risk. If black runs out, the Adventure kit's pouch 3256811891315035 is a live black airbag pouch with a lanyard ($2.49, 887 in stock), but it is an equivalent design, not the one photographed, so a swap is an owner call."
+            },
+            {
+              "name": "Magnetic cruise hooks, heavy-duty, 3pc",
+              "supplierUrl": "https://www.aliexpress.us/item/1005006912748007.html",
+              "cost": 3.06,
+              "isChoice": true,
+              "note": "Pick 3pc BLACK variant. Steel cabin walls -> hang wet swimsuits/hats/keys."
+            },
+            {
+              "name": "RFID-blocking waterproof faux-leather passport wallet",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806728408611.html",
+              "cost": 3.32,
+              "isChoice": true,
+              "note": "**REPLACED 2026-09-22. THE PREVIOUS SUPPLIER 1005007038227129 IS DEAD AND MUST NOT BE RE-ORDERED.** Re-confirmed live on 2026-09-22 with `supplier_check.py --backend local --id 1005007038227129` -> DEAD, 'page says no longer available'. The 2026-09-21 finding stands. THIS REPLACEMENT was read on a RENDERED PDP the same day: title 'Pure Chic Passport Wallet Faux Leather Lightweight Waterproof Rfid Blocking Slim Vaccine Card Holder', **$3.32**, classifier ALIVE, variants Black / Pink / Green / Blue / BROWN / White. **Pick BLACK.** Free shipping over $10, so it still pools. **THE GALLERY NEEDS NO CHANGE, AND THAT IS MEASURED RATHER THAN ASSUMED: this replacement's own first gallery image is byte-identical to the one the composed frame already uses** (both `S9b9ceecd36c94dabb70207bfcebab3227.jpg`, compared 2026-09-22), so the published photo still shows what ships. All four claims hold: faux leather, waterproof, RFID-blocking, passport-sized. Reconfirm swatch + stock at order-time."
+            },
+            {
+              "name": "Cruise lanyard with waterproof ID card holder",
+              "supplierUrl": "https://www.aliexpress.us/item/1005004373438103.html",
+              "cost": 2.18,
+              "isChoice": true,
+              "note": "Pick solid dark color (dark blue used in 07-26 test, $1.60, 'Only 2 left'). Neck lanyard + waterproof sleeve for cruise card/room key. **API re-read 2026-09-23: dark blue $1.63, stock 5, and its US freight quote FAILED (506).** The listing's lanyard photo shows six colours, so any solid colour matches it: fall back to blue $1.57 (stock 469) or orange / yellow / green (475 to 491). Avoid 'pink', which is photographed RED and has 1 left."
+            },
+            {
+              "name": "Black retractable badge reel set w/ lobster clasp + waterproof holder",
+              "supplierUrl": "https://www.aliexpress.us/item/1005008715647741.html",
+              "cost": 1.83,
+              "isChoice": true,
+              "note": "Pick BLACK. Clip-on reel for cruise card at gangway scan-out.",
+              "backups": [
+                {
+                  "supplierItem": "3256807986539061",
+                  "supplierUrl": "https://www.aliexpress.us/item/3256807986539061.html",
+                  "option": {
+                    "Color": "1 Set"
+                  },
+                  "skuId": "12000044100091429",
+                  "cost": 2.42,
+                  "stock": 37,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 10
+                    }
+                  ],
+                  "read": "2026-09-28",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "Shop1103203386 Store",
+                  "sharesStock": true
+                }
+              ]
+            }
+          ],
+          "note": "**REPAIRED 2026-09-22: the dead RFID wallet has been replaced with a live one, so this cart CAN be built again. It could NOT between 2026-09-21 and 2026-09-22.** Order ALL 5 as ONE Choice cart. Free ship needs subtotal >$10 (US threshold, confirmed 2026-07-26 cart-tax test; earlier $12 was IL-context, irrelevant). Planned cart US-ship: subtotal $12.57 (pouch 2.18 + hooks 3.06 + RFID 3.32 + lanyard 2.18 + badge 1.83) -> clears the threshold by $2.57, so shipping should be FREE. The replacement wallet is $0.38 more than the dead one, so the margin is $0.38 thinner, not broken. Tax added at checkout, buyer-state dependent (~7.5% -> landed ~$13.88). LOW STOCK at the 07-26 test: lanyard dark blue 'Only 2 left' - reconfirm at order-time. Ship-to = eBay buyer address (dropship). STOP at cart, owner pays. **API re-read 2026-09-23, all 5 parts alive and quoting US delivery in 6 to 13 days:** pouch black $2.41 (stock 13), hooks 3pc black '3pcs-D16-hei' $3.12 (58), RFID wallet black $3.31 (12), lanyard blue $1.57 (469; dark blue 5 left, freight quote failed), badge reel $2.12 (49). Subtotal ~$12.53, still over $10, landed ~$13.47, so the recorded $13.88 stays conservative. Wallet and pouch stock are both low."
+        }
+      ]
+    },
+    "fulfillmentOrder": 6
+  }
+}

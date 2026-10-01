@@ -333,6 +333,11 @@ def do_import(key):
     t = lst["tiers"][0]
     path = DIR / f"{key}.json"
     old = load(path) if path.exists() else None
+    # A kit record (registry.py) holds only its registry rows: import treats it as a first
+    # import and keeps the rows.
+    reg = (old or {}).get("registry")
+    if old is not None and old.get("kind") == "kit":
+        old = None
     mod = b = None
     if old is not None:
         if old.get("status") != "live":
@@ -409,6 +414,8 @@ def do_import(key):
                     for c in comps]
     rec["cartRule"] = ful["tiers"][0].get("cartRule", "") if ful else ""
     DIR.mkdir(parents=True, exist_ok=True)
+    if reg and "registry" not in rec:
+        rec["registry"] = reg
     save(path, rec)
     if old is None:
         print(f"Wrote product data/products/{key}.json: live eBay for the listing, {b.name} for the "
@@ -430,9 +437,16 @@ def do_check(key):
     """Every field the record shares with the registry or live eBay, compared. Writes nothing."""
     import list as L
     r = record(key)
+    if r.get("kind") == "kit":
+        print(f"CHECK {key}: a kit record (registry rows only, registry.py); its listing is checked "
+              f"by verify.py, not here.")
+        return 0
     if r.get("status") != "live":
         left = unfilled(r)
-        probs = ([] if left else [f"COPY GUARD: {g}" for g in guard(r)] + shape(r))
+        # An ended record is history: the draft rules (blanks, guard, 5 photos) are not its.
+        probs = ([] if left or r.get("status") == "ended"
+                 else [f"COPY GUARD: {g}" for g in guard(r)] + shape(r))
+        left = [] if r.get("status") == "ended" else left
         print(f"CHECK {key}: a {r.get('status')} record, not on eBay, so nothing to compare. "
               f"{len(left)} blank(s) left" + (": " + ", ".join(left) if left else "") +
               f"; {len(probs)} problem(s)")
@@ -558,6 +572,22 @@ def do_check_group(key, r):
             if off.get(f) != want_o[f]:
                 diffs.append(f"LIVE {x['value']} offer {f}: record {str(want_o[f])[:60]!r} vs live {str(off.get(f))[:60]!r}")
     shown = SP.check_shown(r["ebay"]["itemId"], r["ebay"]["supplierMaxDays"])
+    if shown is None:
+        # A multi-option listing shows buyers no dates to read (2026-10-01, both colour
+        # listings), but its offers carry the shipping policy: check that it is the one
+        # policy_for() picks for the supplier's own maximum.
+        want_pol = SP.policy_for(int(r["ebay"]["supplierMaxDays"]))
+        pols = {x["value"]: ((L.api("GET", f"/sell/inventory/v1/offer/{x['offerId']}", token)[1]
+                              or {}).get("listingPolicies") or {}).get("fulfillmentPolicyId")
+                for x in options(r)}
+        if all(str(v) == str(want_pol) for v in pols.values()):
+            shown = True
+            print(f"SHIPPING CHECK OK by policy: every option on {want_pol}, the policy for "
+                  f"{r['ebay']['supplierMaxDays']} supplier days")
+        else:
+            diffs.append(f"LIVE shipping policy {pols} is not {want_pol}, the one for "
+                         f"{r['ebay']['supplierMaxDays']} supplier days")
+            shown = True
     if shown is False:
         diffs.append("LIVE delivery promise is sooner than the supplier's own maximum")
     elif shown is None:
@@ -715,14 +745,18 @@ def do_build_group(key, r, stage, commit, reupload):
     e["itemId"], r["status"] = str(item_id), "live"
     save(DIR / f"{key}.json", r)
     lst_entry, ful_entry = registry_entries(r, dt.date.today())
-    ls, fs = load(LISTINGS), load(FULFILLMENT)
-    ls["listings"].append(lst_entry)
-    fs["products"].append(ful_entry)
-    save(LISTINGS, ls)
-    save(FULFILLMENT, fs)
-    print(f"LIVE   ItemID {item_id}. listings.json and fulfillment.json entries written from the record.")
+    # The record is the only home of its registry rows (registry.py); the two files are rebuilt.
+    import registry
+    r["registry"] = {"listing": lst_entry, "listingsOrder": registry.next_order("listingsOrder"),
+                     "fulfillment": ful_entry,
+                     "fulfillmentOrder": registry.next_order("fulfillmentOrder")}
+    save(DIR / f"{key}.json", r)
+    registry.build()
+    print(f"LIVE   ItemID {item_id}. Its registry rows are in its product file; listings.json and fulfillment.json rebuilt.")
     video_due(key, r)
     ad_after_publish(item_id, m["promotedPct"])
+    for line in __import__("listing_events").sync():   # the volume discount, social, diary
+        print(f"SYNC   {line}")
     if SP.check_shown(item_id, e["supplierMaxDays"]) is False:
         sys.exit("STOP: live, but buyers are promised delivery sooner than the supplier can manage. "
                  "Move it with shipping_policy_apply.py before anything else.")
@@ -865,14 +899,18 @@ def do_build(key, stage, commit, reupload):
     save(DIR / f"{key}.json", r)
     today = dt.date.today()
     lst_entry, ful_entry = registry_entries(r, today)
-    ls, fs = load(LISTINGS), load(FULFILLMENT)
-    ls["listings"].append(lst_entry)
-    fs["products"].append(ful_entry)
-    save(LISTINGS, ls)
-    save(FULFILLMENT, fs)
-    print(f"LIVE   ItemID {item_id}. listings.json and fulfillment.json entries written from the record.")
+    # The record is the only home of its registry rows (registry.py); the two files are rebuilt.
+    import registry
+    r["registry"] = {"listing": lst_entry, "listingsOrder": registry.next_order("listingsOrder"),
+                     "fulfillment": ful_entry,
+                     "fulfillmentOrder": registry.next_order("fulfillmentOrder")}
+    save(DIR / f"{key}.json", r)
+    registry.build()
+    print(f"LIVE   ItemID {item_id}. Its registry rows are in its product file; listings.json and fulfillment.json rebuilt.")
     video_due(key, r)
     ad_after_publish(item_id, m["promotedPct"])
+    for line in __import__("listing_events").sync():   # the volume discount, social, diary
+        print(f"SYNC   {line}")
     if SP.check_shown(item_id, e["supplierMaxDays"]) is False:
         sys.exit("STOP: live, but buyers are promised delivery sooner than the supplier can manage. "
                  "Move it with shipping_policy_apply.py before anything else.")

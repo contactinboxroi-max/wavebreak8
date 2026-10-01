@@ -165,12 +165,17 @@
   {
    "id": "expedited-4day-readout",
    "due": "2026-10-16",
-   "what": "Read the Expedited setting (policy 426049561022, 4 handling days) on the 4 single-product listings now on it: curtain lights 158336408318 (since 2026-09-25, the test), and remote organizer 158334005127, mop holder 158336386141 and fuse kit 158337861157 (moved the same evening on the owner's yes). Did any order arrive after the latest date eBay promised? Did clicks move against fishing pliers 158307060803, the one single still on Standard?",
+   "what": "Read the Expedited setting (policy 426049561022, 4 handling days) on the single-product listings on it: curtain lights 158336408318 (since 2026-09-25, the test), remote organizer 158334005127 and fuse kit 158337861157 (moved the same evening on the owner's yes), and fishing pliers black or blue 158373481301 (published on it 2026-10-01). Did any order arrive after the latest date eBay promised? UPDATED 2026-10-01 by listing_events.py's diary check: the mop holder 158336386141 ended 2026-09-30 (its colour listing 158370028128 is on policy 424678066022), and fishing pliers 158307060803, the one single on Standard used as the comparison, ended 2026-10-01; compare against the singles on 424678066022 instead.",
    "why": "On 2026-09-25 Expedited at 2 handling days showed buyers 11 to 13 days, inside real China transit, and was reverted in the same minute. At 4 handling days it showed 2026-10-09 to 2026-10-14 (19 days at most), inside the roughly 20-day band where delivery stops mattering (docs/delivery.md) and still with margin over the supplier's 6 to 11 days plus up to 2 days to order. One listing is a thin base: read clicks and any late delivery, not impressions.",
    "then": "Pull the PL report and python analytics_report.py --all --days 30 (the same pull as the kit readout). If no late delivery and clicks are no worse, propose moving the other single-product listings (not the kits until their verdict is called) to Expedited, one yes each. If an order arrived late, move curtain lights back with python shipping_policy_apply.py curtain-lights-100 --expedited --revert --commit on the owner's yes.",
    "repeat_days": null,
    "done": false,
-   "goal": "feedback-runway"
+   "goal": "feedback-runway",
+   "endedChecked": [
+    "158336386141",
+    "158307060803",
+    "mop-holder-6"
+   ]
   },
   {
    "id": "candidate-groups-readout",
@@ -283,9 +288,9 @@
   {
    "id": "two-photo-listings-photo-fix",
    "due": "2026-10-27",
-   "what": "Add photos (to 5 or 6) to the 8 listings that went live with 2, as each one's first fix",
-   "why": "Owner, 2026-09-30 (\"yes to your suggestion\"): new listings get 5 to 6 photos, and the 8 two-photo listings get theirs when their 28-day test ends, so the test reads clean. docs/owner-decisions.md, same day.",
-   "then": "For balaclava-hood-black, black-cat-head-figurine, car-circuit-relay-tester-black and heatless-curl-headband-coffee (tests end 2026-10-27), then closet-hanger-5tier-black, pants-hanger-multilayer-white, window-cleaner-magnetic-blue and window-squeegee-2in1-green (end 2026-10-28): skip any that sold (it is KEEP). Compose the extra frames from supplier photos that pass the product's honesty record, show each gallery to the owner as a MEDIA card, and after the change run python lifecycle.py fixed <key> offer \"photos 2 to N\" so its next 28 days start.",
+   "what": "Add photos (to 5 or 6) to the 7 live listings that went live with 2, as each one's first fix",
+   "why": "Owner, 2026-09-30 (\"yes to your suggestion\"): new listings get 5 to 6 photos, and the 8 two-photo listings get theirs when their 28-day test ends, so the test reads clean. docs/owner-decisions.md, same day. The circuit tester, one of the 8, ended 2026-10-01 (dead supplier).",
+   "then": "For balaclava-hood-black, black-cat-head-figurine and heatless-curl-headband-coffee (tests end 2026-10-27), then closet-hanger-5tier-black, pants-hanger-multilayer-white, window-cleaner-magnetic-blue and window-squeegee-2in1-green (end 2026-10-28): skip any that sold (it is KEEP). Compose the extra frames from supplier photos that pass the product's honesty record, show each gallery to the owner as a MEDIA card, and after the change run python lifecycle.py fixed <key> offer \"photos 2 to N\" so its next 28 days start.",
    "repeat_days": null,
    "goal": "feedback-runway"
   },

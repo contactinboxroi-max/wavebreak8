@@ -1,0 +1,68 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "adventure-drybag-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "adventure-drybag-kit",
+      "itemId": "158121294734",
+      "title": "Waterproof Dry Bag Set 20L + 5 Nesting Floating Phone Pouch Kayak Ski Snowboard",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-26 (offer 216897180011). NEW single-SKU 3-piece OUTDOOR dry-bag SYSTEM: heavy-duty 20L roll-top main bag + 5PC nesting dry bag set (2/5/10/15/20L) + IPX8 floating phone pouch. Category 87089 (reused proven leaf from Beach Dry Set v3, not gated). DISTINCT from Beach (outdoor kayak/fishing/camping vs beach/valuables) - do NOT cannibalize Beach's live traffic + Aug-4 CVR window. Landed 16.73 (BOM subtotal $15.56 US-ship Choice: bag $8.95 + nested $4.06 + pouch $2.55, clears $10 free ship ONE cart, + ~7.5% tax). **THE POUCH SUPPLIER WAS REPLACED 2026-09-22 because the original went DEAD; see fulfillment.json. The replacement is $0.56 more, so the margin is $0.56 thinner. THE PUBLISHED GALLERY STILL SHOWS THE DEAD PART'S PHOTO and has NOT been re-rendered or republished.** 5 EPS imgs (hero+value+3 raw). Built by adventure_drybag_kit_apply.py. Main bag = Blue (matches photo). Color aspect Multicolor. Video NOT built (own-composed stills only per moderation lesson - supplier footage gets stripped). Reconfirm to-the-cent landed at first order. **LANDED 16.73 -> 18.64 ON 2026-09-23.** The 5PC set had been costed at $4.06, which is the price of the supplier's 'Only 1pc bag' variant; a real set is $13.46 to $14.11 there. Re-sourced to a cheaper seller of the identical set ($9.23) and the sky-blue 20L to a seller that still has it ($5.62, the old one reads stock 0). Net at $34.99 is ~$6.31 (18.0%). Detail in fulfillment.json. SEPARATE, OPEN: the set's own size chart reads 1.5L to 6L while this listing says 2-20L (docs/listings/KITS.md). **LIVE COPY FIXED 2026-09-23 (owner go, third freeze override):** description and gallery [0] [1] [3] now state the set's real sizes and show the one mixed set that ships. adventure_size_fix.py, journal 6f0d9b1600f6.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "34.99",
+          "landed": 18.64,
+          "costBeforeTax": 17.34,
+          "skus": [
+            "KIT-adv-drybag"
+          ],
+          "offers": [
+            "216897180011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: planned subtotal 17.34 (5.62 + 9.23 + 2.49), free ship (tier note, re-sourced 2026-09-23)."
+    },
+    "listingsOrder": 8,
+    "fulfillment": {
+      "itemId": "158121294734",
+      "title": "Adventure Dry Bag Kit ($34.99) - heavy-duty 20L roll-top bag + 5PC nesting dry bag set (2/5/10/15/20L) + IPX8 floating phone pouch",
+      "groupKey": "",
+      "_note": "Single-SKU 3-piece OUTDOOR dry-bag system, LIVE 2026-07-26 (offer 216897180011). Order ALL 3 as ONE Choice cart (US PDP prices, subtotal $15.00 > $10 -> FREE Choice ship). + est ~7.5% US buyer-state sales tax -> landed ~$16.13. Confirm all 3 are Choice-eligible in the same cart. Ship-to = eBay buyer address. STOP at cart, owner pays.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($34.99, offer 216897180011, SKU KIT-adv-drybag)",
+          "components": [
+            {
+              "name": "Heavy-duty roll-top dry bag 20L",
+              "supplierUrl": "https://www.aliexpress.us/item/3256805820950973.html",
+              "cost": 5.62,
+              "isChoice": true,
+              "note": "**RE-SOURCED 2026-09-23. THE PREVIOUS SUPPLIER 3256811634940679 CAN NO LONGER SUPPLY THE BAG THE LISTING SHOWS.** Read through the AliExpress API (`aliexpress_api.py`, product + freight, US ship-to) and by laying every variant's swatch photo beside the listing's own photos. The listing's hero shows a SKY-BLUE 20L bag. On the old supplier that is variant code **L3**, and it read **stock 0, freight 505 DELIVERY_NOT_AVAILABLE**. Its codes are opaque (L/Z/O/G = colour family, the digit = size), and the API's 'Color' names are WRONG for them (Z3 is magenta but reads 'Blue'), so the swatch PHOTO is the only reliable key; each swatch prints its size. THIS supplier (Perfect-Sports Store, 700+ sold, 4.6 stars, 108 reviews) sells the SAME bag (same photos, same 'FeelNature Outdoors' logo, same code scheme). **Pick L3 = sky blue 20L, $5.62, stock 1 on 2026-09-23, CAINIAO_FULFILLMENT_STD 6-11 days, $1.99 alone (the same method and fee as the known-Choice parts, so it should pool free over $10; Choice status itself is NOT in the API, the cart confirms it).** BACKUP: 3256808473859930 variant L3, sky blue 20L, $5.27, stock 1, but its US freight quote FAILED (506 DELIVERY_SERVICE_EXCEPTION), so it is unproven. **SKY-BLUE 20L SUPPLY IS THIN: 2 units found across the market, and the listing's quantity is 2.** If both are gone at order time, STOP and ask the owner: other colours of the same 20L bag are in stock ($6.09 to $6.60), but the hero shows sky blue, so shipping another colour is an owner call (message the buyer first), never a silent swap. The old $8.95 figure is superseded; no 20L variant on any of these listings costs that today."
+            },
+            {
+              "name": "5PC nesting dry bag set (2/5/10/15/20L)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806958014542.html",
+              "cost": 9.23,
+              "isChoice": true,
+              "note": "**RE-SOURCED 2026-09-23, AND THE OLD COST WAS WRONG BY 3.4x.** The recorded $4.06 was the price of the old supplier's cheapest variant, **'BS', whose own swatch photo reads 'Only 1pc bag'**. A real 5-piece set on that listing (3256811634580798) costs **$13.46 to $14.11** (assorted 'C' $13.84, stock 11). Same trap as the kayak seat: a single read shows the DEFAULT variant's price. So this kit had been costed with one bag where the buyer is promised five. THIS supplier (Outdoor-Sporting Store, 3000+ sold, 4.6 stars, 712 reviews) sells the IDENTICAL set: its gallery carries the same two photos our listing uses (the five single-colour sets, and the assorted set with the size chart). **Pick 'mixed 5pcs' (one each: navy, black, green, orange, red), $9.23, stock 12, CAINIAO_FULFILLMENT_STD 6-10 days.** Its own 'only 1pc' variant exists here too ($3.65): DO NOT pick it. BACKUPS: HOMEFISH 3256807891116211 'mixed 5pcs' $11.25 (stock 5); the old supplier's 'C' $13.84. **HONESTY FLAG, OPEN, OWNER DECISION:** both suppliers' own size chart reads **1.5L (W 21cm H 19cm) / 2.5L (W 30cm D 24cm) / 3.5L (W 37cm D 24cm) / 4.5L (W 39.5cm D 27.5cm) / 6L (W 43cm D 33cm)**. The listing says **2L / 5L / 10L / 15L / 20L**, copied from the supplier's TITLE. See docs/listings/KITS.md."
+            },
+            {
+              "name": "IPX8 floating waterproof phone pouch w/ lanyard",
+              "supplierUrl": "https://www.aliexpress.us/item/3256811891315035.html",
+              "cost": 2.49,
+              "isChoice": true,
+              "note": "**REPLACED 2026-09-22. THE PREVIOUS SUPPLIER 3256809762426441 IS DEAD AND MUST NOT BE RE-ORDERED.** Re-confirmed live on 2026-09-22 with `supplier_check.py --backend local --id 3256809762426441` -> DEAD, 'page says can not be found'. The 2026-09-21 finding stands; nothing here reverses it. THIS REPLACEMENT was read on a RENDERED PDP the same day: title 'Floating Waterproof Phone Pouch with Soft Lanyard, IPX8 Transparent Touch Screen Case Airbag for Swimming Diving Beach', **$2.55**, classifier ALIVE, variants Pink / WHITE / Blue / black. **Pick BLACK.** Free shipping over $10, so it still pools with the other two components in ONE cart. TWO CAVEATS, both real: (1) this is a PAGE read, so the CART is still the authority on price and shipping; (2) the composed gallery frame still shows the OLD pouch's photo, which is an equivalent design but not an identical one. Every claim the listing copy makes about this part (IPX8, floats, clear touch-through window, lanyard) still holds for the replacement. Reconfirm swatch + stock at order-time. **API re-read 2026-09-23:** black $2.49, stock 887, CAINIAO_FULFILLMENT_STD 7-12 days, alive (Shop1105222693 Store, 23 sold, 4.0 stars, 4 reviews: a thin record, so re-check it at order time)."
+            }
+          ],
+          "note": "**RE-SOURCED 2026-09-23 (20L bag and 5PC set), on top of the 2026-09-22 pouch repair.** Order ALL 3 as ONE cart. Planned subtotal **$17.34** (20L sky blue $5.62 + 5PC mixed $9.23 + pouch black $2.49) clears the $10 US free-ship threshold. + ~7.5% tax -> **landed ~$18.64**. At $34.99 and 12% promoted that nets **~$6.31 (18.0%)**, NOT the $8.22 (23.5%) the old record implied, because the old record costed the 5PC set at a single bag's price. Had nothing been re-sourced, today's cart on the old suppliers would be ~$22.93 (20L in another colour $6.60 + 5PC 'C' $13.84 + pouch $2.49) -> landed ~$24.65 -> **~$0.30 net (0.9%)**. API prices are CANDIDATE costs read signed out through the Open Platform; the cart is the authority on price, pooling and shipping. STOP at cart, owner pays. PREVIOUS NOTE (2026-09-22), kept for the record: REPAIRED 2026-09-22: the dead IPX8 pouch has been replaced with a live one, so this cart CAN be built again. Subtotal $15.56 > $10 -> free shipping, landed ~$16.73."
+        }
+      ]
+    },
+    "fulfillmentOrder": 8
+  }
+}

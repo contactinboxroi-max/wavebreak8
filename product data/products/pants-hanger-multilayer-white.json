@@ -115,5 +115,54 @@
     ],
     "showsWhatShips": false,
     "note": "Filled 2026-10-01 from the saved supplier read. Clip checked 2026-09-30: it does not show exactly what ships, so no video (owner's rule 2026-10-01)."
+  },
+  "registry": {
+    "listing": {
+      "key": "pants-hanger-multilayer-white",
+      "itemId": "158368670254",
+      "title": "Multi Layer Folding Pants Hanger, Space Saving Closet Trouser Rack, White",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "12.05",
+          "landed": 5.98,
+          "costBeforeTax": 5.27,
+          "skus": [
+            "PANTS-HANGER-MULTILAYER-WHITE"
+          ],
+          "offers": [
+            "287444237011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-09-30 (offer 287444237011). Built by products.py from product data/products/pants-hanger-multilayer-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card a8cd088e (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A white 7 bar folding pants hanger, category 116743 Clothes Hangers, a look-alike of householditems06 306457269651 (32 sold in 406 days at $12.05). Found by scout.py on 2026-09-30.)."
+    },
+    "listingsOrder": 34,
+    "fulfillment": {
+      "itemId": "158368670254",
+      "title": "Multi Layer Folding Pants Hanger, Space Saving Closet Trouser Rack, White",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $12.05, SKU PANTS-HANGER-MULTILAYER-WHITE (offer 287444237011)",
+          "sku": "PANTS-HANGER-MULTILAYER-WHITE",
+          "components": [
+            {
+              "name": "Multi layer pants hanger, white",
+              "supplierUrl": "https://www.aliexpress.us/item/3256811875605872.html",
+              "isChoice": true,
+              "variantPick": "WHITE",
+              "cost": 3.28,
+              "note": "Shop1105274218 Store (store 1105278008), item described 4.6, shipping 4.7. Choice item. Option WHITE, sku 12000057401397454, $3.28, stock 83, no one-per-buyer limit, freight $1.99 from CN 6 to 13 days, read 2026-09-30. The item has 10000+ sales and 1529 reviews (4.6). A look-alike of the selling eBay listing (same white 7 bar folding hanger), approved as such."
+            }
+          ],
+          "cartRule": "One Choice cart, one item, $3.28 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-09-30 (offer 287444237011). Built by products.py from product data/products/pants-hanger-multilayer-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card a8cd088e (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A white 7 bar folding pants hanger, category 116743 Clothes Hangers, a look-alike of householditems06 306457269651 (32 sold in 406 days at $12.05). Found by scout.py on 2026-09-30.)."
+    },
+    "fulfillmentOrder": 35
   }
 }

@@ -113,5 +113,82 @@
     "urls": [],
     "showsWhatShips": null,
     "note": "Filled 2026-10-01 from the saved supplier read. The supplier has no clip, so no video."
+  },
+  "registry": {
+    "listing": {
+      "key": "manicure_set_18pc_green",
+      "itemId": "158343614922",
+      "title": "18 Piece Manicure Pedicure Set Stainless Steel Nail Clippers Kit Green Case",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "16.99",
+          "landed": 10.11,
+          "costBeforeTax": 8.91,
+          "skus": [
+            "MANICURE-SET-18PC"
+          ],
+          "offers": [
+            "277432825011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-09-26 (offer 277432825011). Single product from the daily feedback batch, card 4c746ccd (owner: 'Yes 1, 2 and 3.'). 18 stainless steel nail care tools in a hinged case with elastic straps, green case, category 11872 Manicure & Pedicure Tools & Kits, published on the first attempt. $16.99 at a 2% promoted bid: nets $3.22 for a buyer at the highest US tax, $4.81 with none; $1.08 at the lane's usual sold price of $13.97. The lane is quiet (median seller 0.3 a month). Supplier AE 1005007456970647 option SET086-18pcs set $6.92 + $1.99, stock 180 on 2026-09-26. Honesty bans in product data/products/manicure_set_18pc_green.json: no brand, no Germany or German steel, no sterilisation, no professional or salon claim, no rust proofing, no weight. The supplier's option name says Red while its own option photo is a green case (the photo is the authority, same call as door_draft_stopper_36in_black), and its gallery carries an OURINER brand mark and a German flag, neither of which is used. Research record product data/kits/manicure_set_18pc.json."
+    },
+    "listingsOrder": 21,
+    "fulfillment": {
+      "itemId": "158343614922",
+      "title": "18 Piece Manicure Pedicure Set Stainless Steel Nail Clippers Kit Green Case",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $16.99, SKU MANICURE-SET-18PC (offer 277432825011)",
+          "sku": "MANICURE-SET-18PC",
+          "components": [
+            {
+              "name": "18 piece manicure and pedicure set, stainless steel tools, green case",
+              "supplierUrl": "https://www.aliexpress.us/item/1005007456970647.html",
+              "cost": 6.92,
+              "isChoice": true,
+              "variantPick": "SET086-18pcs set (NOT SET086-7pcs, NOT SET086-10pcs, NOT SET086-12pcs)",
+              "note": "OURINER High-Quality Store, 8,216 evaluations at 4.5 stars, 10,000+ orders. Stock was 180 on 2026-09-26.",
+              "backups": [
+                {
+                  "supplierItem": "3256806718425574",
+                  "supplierUrl": "https://www.aliexpress.us/item/3256806718425574.html",
+                  "option": {
+                    "Color": "SET086-18pcs set"
+                  },
+                  "skuId": "12000060725731804",
+                  "cost": 7.11,
+                  "stock": 157,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 10
+                    }
+                  ],
+                  "read": "2026-09-28",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "Stone's Store",
+                  "sharesStock": true
+                }
+              ]
+            }
+          ],
+          "cartRule": "One Choice cart, one item, $6.92 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-09-26 (offer 277432825011). Single product from the daily feedback batch, card 4c746ccd (owner: 'Yes 1, 2 and 3.'). $16.99 at a 2% promoted bid: nets $3.22 for a buyer at the highest US tax, $4.81 with none. Category 11872. Supplier AE 1005007456970647 option SET086-18pcs set $6.92 + $1.99. Honesty bans in product data/products/manicure_set_18pc_green.json: no brand, no Germany, no sterilisation, no professional or salon claim, no rust proofing, no weight. Research record product data/kits/manicure_set_18pc.json."
+    },
+    "fulfillmentOrder": 22
   }
 }

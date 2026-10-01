@@ -1,0 +1,143 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "beach-dry-set-v4",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "beach-dry-set-v4",
+      "itemId": "158144213253",
+      "title": "Waterproof Beach Dry Set Roll-Top Bag + Floating Phone Pouch + Waist Pack Kayak",
+      "groupKey": "beach-dry-set-v4-grp",
+      "_note": "v4 LIVE 2026-08-02. REPLACED v3 (ItemID 158106701694 / offer 212826159011 withdrawn same run). FIRST multi-variation Beach: SIZE-ONLY, 3 SKUs (Capacity 6L/12L/24L), colour is the v5 idea. Category 87089, variations confirmed 2026-08-02 by _probe_87089_vars.py (GetItem tally of 30 live comps: 28 in-cat, 21 with <Variations>) because GetCategoryFeatures is Akamai-blocked on this account. 6 EPS imgs (hero+workflow+sizes+3 raw), a NEW set: v3's gallery could not be reused because layer 3 physically changed from a pink card pouch to a black PVC waist pack. Built by beach_dry_kit_v4_apply.py. TWO reasons v4 exists: (1) v3 was the worst-performing kit of its age cohort (7 impressions / 0 views at 10 days), an invisibility problem, and size is the axis buyers actually type; (2) the v3 BOM BROKE, 2 of 3 components unbuyable on the 2026-08-02 re-read. LANDED IS NOT MONOTONIC: 24L lands CHEAPER than 12L because the bigger bag tips the Choice cart over the $10 US free-ship line, so 24L is the fattest tier and the one to push. 12L beats v3 on margin (28.4% vs 26.9%) at a dollar LOWER price. No video.",
+      "tiers": [
+        {
+          "tier": "6L",
+          "price": "23.99",
+          "landed": 11.09,
+          "costBeforeTax": 10.39,
+          "skus": [
+            "KIT-beach4-6l"
+          ],
+          "offers": [
+            "221997134011"
+          ]
+        },
+        {
+          "tier": "12L",
+          "price": "26.99",
+          "landed": 12.05,
+          "costBeforeTax": 11.28,
+          "skus": [
+            "KIT-beach4-12l"
+          ],
+          "offers": [
+            "221997141011"
+          ]
+        },
+        {
+          "tier": "24L",
+          "price": "29.99",
+          "landed": 10.88,
+          "costBeforeTax": 10.05,
+          "skus": [
+            "KIT-beach4-24l"
+          ],
+          "offers": [
+            "221997163011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: items 3.48/4.37/5.13 + 2.06 + 2.86; 6L and 12L are under $10 so + 1.99 ship, 24L ($10.05) ships free (product note)."
+    },
+    "listingsOrder": 4,
+    "fulfillment": {
+      "itemId": "158144213253",
+      "title": "Beach Dry Set v4 ($23.99 / $26.99 / $29.99) - roll-top dry bag 6L/12L/24L + floating phone pouch + PVC waist pack",
+      "groupKey": "beach-dry-set-v4-grp",
+      "_note": "v4 multi-variation (SIZE only), LIVE 2026-08-02. REPLACED v3 (ItemID 158106701694 / offer 212826159011 withdrawn same run) whose BOM had BROKEN: 2 of its 3 components went unbuyable between 2026-07-22 and the 2026-08-02 re-read (floating pouch DEAD under US ship-to, cash/card pouch lost Pink and doubled to $7.12). Both replacements are CHEAPER than the parts they replace, which is why v4 out-margins v3 at a lower price. Order ALL 3 items as ONE Choice cart, ship-to = eBay buyer address, US context (force with ?shipTo=US, top-nav flag must read US). ONLY THE 24L CART CLEARS the $10 US free-ship threshold ($10.05). 6L ($8.40) and 12L ($9.29) do NOT, so both take ~$1.99 flat ship. That is why 24L lands CHEAPER than 12L. Landed incl ~8.3% est US buyer-state sales tax: 6L ~$11.09 / 12L ~$12.05 / 24L ~$10.88. STOP AT CART, owner pays. Reconfirm stock at order-time: the pouch read 'Only 5 left' on 2026-08-02.",
+      "tiers": [
+        {
+          "tier": "6L ($23.99, offer 221997134011, SKU KIT-beach4-6l)",
+          "components": [
+            {
+              "name": "Waterproof roll-top dry bag 6L",
+              "supplierUrl": "https://www.aliexpress.us/item/3256805854917781.html",
+              "cost": 3.48,
+              "isChoice": true,
+              "note": "Pick Color Blue (code L), Size 6L. Re-read live 2026-08-02 under US ship-to: Blue 6L $3.48 / 12L $4.37 / 24L $5.13. Sizes offered are 6L, 12L, 24L ONLY. Colors R, Y, L, O, G. Store: Arrowhunt. The ONLY v3 component that survived the re-read intact, and it drifted cheaper."
+            },
+            {
+              "name": "Floating waterproof phone pouch w/ neck strap",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806677515929.html",
+              "cost": 2.06,
+              "isChoice": true,
+              "note": "Black. REPLACES the DEAD v3 pouch 3256811467458989 and is $2.10 cheaper. Same pouch already used by 5 other kits (Cruise, Swim Buoy, Kayak Deck Bag, Scuba Gear Bag, Surf Changing Mat), so it is the most-proven part in the store. .com ID 1005006863830681 redirects here. Seller HassleFreeFulfill, 90-day free returns. Read 'Only 5 left' at lock, reconfirm."
+            },
+            {
+              "name": "PVC waterproof waist pack (clear window, webbing belt)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256808830355571.html",
+              "cost": 2.86,
+              "isChoice": true,
+              "note": "Black. REPLACES the v3 cash/card pouch 3256811824788746 (Pink gone, $3.32 -> $7.12) and is $0.46 cheaper. Full-size gallery photo downloaded and ACTUALLY OPENED 2026-08-02: PVC waist pack, adjustable webbing belt, two side-release buckles, fold-over clamp closure, clear front window. Verified against a photo, not against the title. 1000+ sold, 4.6 star, 16 colors."
+            }
+          ]
+        },
+        {
+          "tier": "12L ($26.99, offer 221997141011, SKU KIT-beach4-12l)",
+          "components": [
+            {
+              "name": "Waterproof roll-top dry bag 12L",
+              "supplierUrl": "https://www.aliexpress.us/item/3256805854917781.html",
+              "cost": 4.37,
+              "isChoice": true,
+              "note": "Pick Color Blue (code L), Size 12L. Same PDP as the other two tiers, size is the only difference."
+            },
+            {
+              "name": "Floating waterproof phone pouch w/ neck strap",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806677515929.html",
+              "cost": 2.06,
+              "isChoice": true,
+              "note": "Black. Identical to the 6L tier."
+            },
+            {
+              "name": "PVC waterproof waist pack (clear window, webbing belt)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256808830355571.html",
+              "cost": 2.86,
+              "isChoice": true,
+              "note": "Black. Identical to the 6L tier."
+            }
+          ]
+        },
+        {
+          "tier": "24L ($29.99, offer 221997163011, SKU KIT-beach4-24l) - the ONLY tier that gets FREE ship",
+          "components": [
+            {
+              "name": "Waterproof roll-top dry bag 24L",
+              "supplierUrl": "https://www.aliexpress.us/item/3256805854917781.html",
+              "cost": 5.13,
+              "isChoice": true,
+              "note": "Pick Color Blue (code L), Size 24L. This is the size that tips the cart subtotal to $10.05 and triggers FREE Choice shipping, which is why 24L lands cheaper than 12L. If the bag price ever drops below ~$5.08 the cart falls back under $10 and the whole ladder needs recomputing."
+            },
+            {
+              "name": "Floating waterproof phone pouch w/ neck strap",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806677515929.html",
+              "cost": 2.06,
+              "isChoice": true,
+              "note": "Black. Identical to the 6L tier."
+            },
+            {
+              "name": "PVC waterproof waist pack (clear window, webbing belt)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256808830355571.html",
+              "cost": 2.86,
+              "isChoice": true,
+              "note": "Black. Identical to the 6L tier."
+            }
+          ]
+        }
+      ]
+    },
+    "fulfillmentOrder": 4
+  }
+}

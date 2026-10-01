@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""listing_events.py - one step for "a listing changed" (owner, 2026-10-01: "do all 4", item 1).
+
+Ending a listing used to mean six follow-ups by hand (two registry files, the product file, the
+volume discount, social posts, diary items), and on 2026-10-01 three listings ended and two of
+those follow-ups slipped. Now:
+
+    python listing_events.py ended <key> --reason "..."   # end_listing.py calls this itself
+    python listing_events.py sync                          # the daily routine, and after any change
+
+ended(): the product file's status becomes "ended" (registry.py then drops its rows from
+listings.json and fulfillment.json), then sync().
+sync(), everything that follows the product files, each only as far as the owner's charter allows:
+  1. the registry files are rebuilt, or a hand edit to them is reported (registry.py check)
+  2. the volume discount drops listings eBay reports as ended (no buyer's price changes); a listing
+     that could join it waits behind the PRICING dial (tickets.allowed), so it is only reported
+  3. social posts about products no longer live are removed (social_sync.py, SOCIAL_POST dial)
+  4. a listing's video diary item closes when the listing is no longer live, and any other open
+     diary item still naming an ended listing is reported, never rewritten (it needs judgement)
+Publishing already does its own part (products.py: rows, ad, video diary) and then calls sync().
+Returns plain lines for the owner's message. It never ends a listing itself: end_listing.py does.
+"""
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).parent
+CAL = HERE / "product data" / "autonomy" / "calendar.json"
+
+
+def _read(p):
+    return json.loads(Path(p).read_text(encoding="utf-8"))
+
+
+def ended(key, reason, keep_fulfillment=False):
+    """The product file says ended; sync() does the rest. [plain lines]."""
+    import registry
+    path = registry.DIR / f"{key}.json"
+    if not path.exists():
+        raise SystemExit(f"No product file for {key}")
+    r = _read(path)
+    r["status"] = "ended"
+    r["_endedNote"] = f"Ended {dt.date.today()}: {reason}"
+    if keep_fulfillment:
+        r.setdefault("registry", {})["keepFulfillment"] = True
+    registry._write(path, r)
+    registry.build()
+    return [f"{key} recorded as ended; its rows left listings.json and fulfillment.json."] + sync()
+
+
+def diary(live_keys, live_items, today=None, write=True):
+    """Close video-<key> items of listings no longer live; report other open items naming an
+    ended listing. [plain lines]"""
+    import registry
+    today = today or dt.date.today().isoformat()
+    gone = {k: r for k, r in registry.records().items() if r.get("status") != "live"}
+    gone_items = {str((r.get("registry") or {}).get("listing", {}).get("itemId") or
+                      (r.get("ebay") or {}).get("itemId") or "") for r in gone.values()} - {""} - live_items
+    cal = _read(CAL)
+    out, changed = [], False
+    for o in cal["obligations"]:
+        if o.get("done"):
+            continue
+        if o["id"].startswith("video-") and o["id"][6:] not in live_keys:
+            o["done"], o["last_result"] = today, "Closed: the listing is no longer live."
+            changed = True
+            out.append(f"Closed diary item {o['id']}: the listing is no longer live.")
+            continue
+        text = " ".join(str(o.get(f, "")) for f in ("what", "why", "then"))
+        # "endedChecked" lists names someone already looked at (kept on purpose, as history).
+        named = sorted(({k for k in gone if k in text} | {i for i in gone_items if i in text})
+                       - set(o.get("endedChecked") or []))
+        if named:
+            out.append(f"Diary item {o['id']} (due {o['due']}) still names ended listing(s) "
+                       f"{', '.join(named)}: it needs a look.")
+    if changed and write:
+        CAL.write_text(json.dumps(cal, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return out
+
+
+def volume(commit=True):
+    """Prune ended listings from the volume discount; report the ones that could join. [lines]"""
+    import io
+    import contextlib
+    import list as L
+    import volume_pricing_apply as V
+    token = L.mint_access_token()
+    promos, err = V.existing(token)
+    if err is not None:
+        return ["Could not read the volume discount; nothing pruned."]
+    p = next((p for p in promos if p.get("name") == V.PROMO_NAME), None)
+    if not p:
+        return []
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        V.sync_listings(p["promotionId"], token, commit, add=False)
+    text = buf.getvalue()
+    import re
+    out = [f"Volume discount: {'pruned' if commit else 'would prune'} {i} (no longer active on eBay)."
+           for i in re.findall(r"^\s+- (\d{9,})\s+\(no longer ACTIVE", text, re.M)]
+    adds = re.findall(r"^\s+\+ (\d{9,})\s*$", text, re.M)
+    if adds:
+        out.append(f"Volume discount: {len(adds)} live listing(s) could join it ({', '.join(adds)}); "
+                   f"joining changes a buyer's price for 2 or more, so it follows the PRICING dial: "
+                   f"python volume_pricing_apply.py --commit after the owner's yes.")
+    return out
+
+
+def sync(commit=True):
+    """Everything that follows the product files, brought in line. [plain lines]"""
+    import registry
+    import social_sync
+    out = registry.check()
+    if not out:
+        registry.build()
+    lst = _read(registry.LISTINGS)["listings"]
+    live_keys = {l["key"] for l in lst}
+    live_items = {str(l["itemId"]) for l in lst}
+    for step in (lambda: volume(commit), lambda: social_sync.commit() if commit else [],
+                 lambda: diary(live_keys, live_items, write=commit)):
+        try:
+            out += step()
+        except Exception as e:  # noqa: BLE001, one failed follow-up never hides the others
+            out.append(f"A follow-up could not run: {e}")
+    return out
+
+
+def selftest():
+    import tempfile
+    global CAL
+    ok = True
+    saved = CAL
+    with tempfile.TemporaryDirectory() as td:
+        CAL = Path(td) / "cal.json"
+        CAL.write_text(json.dumps({"obligations": [
+            {"id": "video-gone-kit", "due": "2026-10-04", "what": "x"},
+            {"id": "video-live-one", "due": "2026-10-04", "what": "x"},
+            {"id": "readout", "due": "2026-10-16", "what": "read mop-holder-6 and 158336386141"},
+            {"id": "old", "due": "2026-09-01", "what": "mop-holder-6", "done": "2026-09-02"}]}))
+        try:
+            lines = diary({"live-one"}, set(), today="2026-10-01")
+            cal = json.loads(CAL.read_text())["obligations"]
+            checks = [
+                ("a dead listing's video item closes", cal[0].get("done") == "2026-10-01"),
+                ("a live listing's video item stays open", not cal[1].get("done")),
+                ("an open item naming an ended listing is reported",
+                 any("readout" in l and "mop-holder-6" in l for l in lines)),
+                ("a done item is left alone", not any("'old'" in l or " old " in l for l in lines)),
+            ]
+        finally:
+            CAL = saved
+    for label, c in checks:
+        print(f"  {label} {'OK' if c else 'FAIL'}")
+        ok = ok and c
+    return ok
+
+
+def main():
+    a = sys.argv[1:]
+    if "--selftest" in a:
+        return 0 if selftest() else 1
+    if a[:1] == ["ended"] and len(a) > 1:
+        reason = a[a.index("--reason") + 1] if "--reason" in a else "ended"
+        lines = ended(a[1], reason, keep_fulfillment="--keep-fulfillment" in a)
+    elif a[:1] == ["sync"]:
+        lines = sync(commit="--dry-run" not in a)
+    else:
+        print(__doc__)
+        return 1
+    print("\n".join(lines) if lines else "Everything follows the product files.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

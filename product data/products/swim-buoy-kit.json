@@ -1,0 +1,95 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "swim-buoy-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "swim-buoy-kit",
+      "itemId": "158124328784",
+      "title": "Open Water Swim Buoy Tow Float Dry Bag + Floating Phone Pouch + Whistle Kit",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-27 (offer 217562603011). NEW single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle: hi-vis orange tow buoy w/ dry compartment + waist belt + floating phone pouch (reused Cruise component) + emergency whistle. Category 79801 (Swimming > Inflatable Floats & Tubes, breadcrumb-confirmed on comparable sold listing). DATA-DECIDED over 5 candidates on Terapeak (26 sellers low-comp, avg sold ~$24.75). Persona = open-water swimmer/triathlete, hi-vis orange, one-size buoy (no fit-return risk). Landed 13.36 (BOM subtotal $12.43 US-ship Choice: buoy 8.73 + pouch 2.18 + whistle 1.52, clears $10 free ship ONE cart, + ~7.5% tax). Net $8.58 / 28.6% @12% promoted, ~36.6% @4% mature. 5 EPS imgs (hero+value+3 raw). Built by swim_buoy_kit_apply.py. Video swim_buoy_branded.mp4 = own-composed stills (strip-safe), attach via Seller Hub. REMIND owner: enroll 158124328784 in Promoted General @ 12%.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "29.99",
+          "landed": 15.57,
+          "costBeforeTax": 14.48,
+          "skus": [
+            "KIT-swim-buoy"
+          ],
+          "offers": [
+            "217562603011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-28 after the buoy re-source (owner yes): subtotal 14.48 (buoy 10.78 + pouch 2.18 + whistle 1.52), landed 15.57 at the same ~7.5% tax. Free ship: the new buoy's freight read shows a $10.00 free-shipping threshold, which it clears alone. Was 12.43 / 13.36 on the old buoy 3256807159301515."
+    },
+    "listingsOrder": 9,
+    "fulfillment": {
+      "itemId": "158124328784",
+      "title": "Open Water Swim Buoy Kit ($29.99) - hi-vis orange tow buoy + waist belt + floating phone pouch + emergency whistle",
+      "groupKey": "",
+      "_note": "**BUOY RE-SOURCED 2026-09-28 (see the buoy's note): planned subtotal now $14.48 (buoy 10.78 + pouch 2.18 + whistle 1.52), + ~7.5% tax -> landed ~$15.57. The new buoy's freight read shows free shipping over $10.00, which it clears alone; the cart is still the authority.** PREVIOUS NOTE: Single-SKU 3-piece OPEN-WATER SWIM SAFETY bundle, LIVE 2026-07-27 (offer 217562603011). Order ALL 3 as ONE Choice cart (US PDP prices, subtotal $12.43 > $10 -> FREE Choice ship). + est ~7.5% US buyer-state sales tax -> landed ~$13.36. BUOY LOW STOCK at lock: Only 3 left - reconfirm stock/swatch at order-time; alt buoy sellers plentiful. Ship-to = eBay buyer address. STOP at cart, owner pays.",
+      "tiers": [
+        {
+          "tier": "SINGLE BUNDLE ($29.99, offer 217562603011, SKU KIT-swim-buoy)",
+          "components": [
+            {
+              "name": "Open water swim buoy / tow float (hi-vis, dry compartment, waist belt)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812260722068.html",
+              "cost": 10.78,
+              "isChoice": null,
+              "note": "**REPLACED 2026-09-28, owner yes. THE PREVIOUS SUPPLIER 3256807159301515 (Stone's Store) READ 482 SHIP_TO_COUNTRY_PROHIBITED ON THE 2026-09-28 WEEKLY API READ AND MUST NOT BE RE-ORDERED** (it read ALIVE with stock 2 on 2026-09-24 to 09-26). THIS REPLACEMENT is the same product: its six image_urls are byte-for-byte the same image files as the old listing's, so the gallery and copy stay honest with no listing edit. API read 2026-09-28 (product.get, US, USD): ONE option, Color orange, $10.78 (list $22.47), stock 2, onSelling, delivery_time 7, Shop1105436025 Store, 4.8 stars, 134 reviews, 1000+ sold. Freight read 2026-09-28 (freight.query, 1 unit, US): CAINIAO_FULFILLMENT_STD from CN, 6-10 days, $1.99 under a $10.00 free-shipping threshold, which the buoy alone ($10.78) clears. Whether it is Choice was NOT read, so isChoice is null until a cart says. Pick ORANGE, the only option. Stock 2 is thin, same as the old supplier showed: reconfirm stock at order-time. Backup if it dies: 3256812333166540 (Stone's Store, 1pc-orange $9.28, stock 5, different photos, not yet compared to the listing).",
+              "backups": [
+                {
+                  "supplierItem": "3256812333166540",
+                  "supplierUrl": "https://www.aliexpress.us/item/3256812333166540.html",
+                  "option": {
+                    "Color": "1pc-orange"
+                  },
+                  "skuId": "12000058591511262",
+                  "cost": 9.28,
+                  "stock": 5,
+                  "photoMatch": "different",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-09-28",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "Stone's Store",
+                  "sharesStock": false
+                }
+              ]
+            },
+            {
+              "name": "Floating airbag waterproof phone pouch",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806677515929.html",
+              "cost": 2.18,
+              "isChoice": true,
+              "note": "Pick BLACK. Reused Cruise component (10k+ sold, 4.9 star). $2.18 US-ship."
+            },
+            {
+              "name": "Emergency safety whistle",
+              "supplierUrl": "https://www.aliexpress.us/item/3256802388918891.html",
+              "cost": 1.52,
+              "isChoice": true,
+              "note": "Pick Orange 1PC (single unit, NOT 2PC). $1.52 US-ship. 4.7 star, 66+ sold."
+            }
+          ]
+        }
+      ]
+    },
+    "fulfillmentOrder": 9
+  }
+}

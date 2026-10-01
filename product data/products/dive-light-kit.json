@@ -1,0 +1,64 @@
+{
+  "_note": "Kit record made 2026-10-01 by registry.py: it holds only this listing's two registry rows. The kit's copy and gallery stay with its builder and Seller Hub (docs/listings/KITS.md).",
+  "key": "dive-light-kit",
+  "status": "live",
+  "kind": "kit",
+  "registry": {
+    "listing": {
+      "key": "dive-light-kit",
+      "itemId": "158124480574",
+      "title": "Underwater Scuba Diving Flashlight IP68 100M Waterproof Dive Torch + LED Strobe",
+      "groupKey": "",
+      "_note": "LIVE 2026-07-27 (offer 217583260011). NEW single-SKU 2-piece DIVE LIGHT SAFETY SET: IP68 100M rechargeable 18650 dive torch (battery + hand rope incl) + water-activated clip-on LED marker strobe (300hr, carabiner). Category 29575 (Scuba & Snorkeling > Lights, GetItem-confirmed on 4 live comps). Persona = safety-minded recreational diver (night/wreck/spearfishing). Differentiator = honest IP68/100M spec + backup marker strobe vs fake-300000LM single-torch junk. ELECTRONICS risk (lithium 18650) owner-accepted. Landed 18.50 (torch 12.40 free-ship own cart + strobe 2.82 +~1.99 ship own cart = ~17.21 + ~7.5% tax; TWO carts not one). Net 10.89 / 27.2% @12% promoted, ~35.2% @4% mature. 4 EPS imgs (hero+value+2 raw). Built by dive_light_kit_apply.py. Video = showcase (strip-safe). REMIND owner: enroll Promoted General @ 12% + attach dive_light_branded.mp4 via Seller Hub.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "price": "39.99",
+          "landed": 18.5,
+          "costBeforeTax": 17.21,
+          "skus": [
+            "KIT-dive-light"
+          ],
+          "offers": [
+            "217583260011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_costNote": "costBeforeTax (item + shipping, before sales tax), read off fulfillment.json 2026-09-24: two carts: torch 12.40 free ship; strobe 2.82 + 1.99 ship (cartRule)."
+    },
+    "listingsOrder": 10,
+    "fulfillment": {
+      "itemId": "158124480574",
+      "title": "Scuba Diving Flashlight Kit ($39.99) - IP68 100M rechargeable 18650 dive torch (battery + hand rope) + water-activated clip-on LED marker strobe (300hr)",
+      "groupKey": "",
+      "_note": "Single-SKU 2-piece DIVE LIGHT SAFETY SET, LIVE 2026-07-27 (offer 217583260011). TWO separate Choice carts (different sellers): torch $12.40 clears $10 US free-ship alone; strobe $2.82 pays ~$1.99 flat ship. + est ~7.5% US buyer-state tax -> landed ~$18.50. Ship-to = eBay buyer address. STOP at cart, owner pays. Reconfirm torch battery-included variant + strobe stock at order-time.",
+      "tiers": [
+        {
+          "tier": "Single Bundle",
+          "sku": "KIT-dive-light",
+          "components": [
+            {
+              "name": "IP68 dive torch (18650 battery pkg + hand rope)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807182295197.html",
+              "cost": 12.4,
+              "isChoice": true,
+              "variantPick": "Battery-included package (2600mA); reconfirm base-vs-battery variant + price at cart",
+              "note": "MAIN. >$10 -> free Choice ship, OWN cart."
+            },
+            {
+              "name": "Water-activated clip-on LED marker strobe (300hr)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256803541471682.html",
+              "cost": 2.82,
+              "isChoice": true,
+              "variantPick": "Default single unit; reconfirm swatch/stock",
+              "note": "SIGNAL piece. <$10 -> OWN cart +~$1.99 ship."
+            }
+          ],
+          "cartRule": "TWO separate Choice carts (different sellers): torch $12.40 clears $10 free-ship alone; strobe $2.82 pays ~$1.99 flat ship. Ship-to = eBay buyer address. STOP at cart, owner pays."
+        }
+      ]
+    },
+    "fulfillmentOrder": 10
+  }
+}
