@@ -662,12 +662,11 @@ def do_build_group(key, r, stage, commit, reupload):
         import tickets
         # One card, one price; its cost is the costliest option's, so the floor is checked at
         # the worst case.
-        try:
-            card = tickets.check("NEW_LISTING", key, price=o[0]["price"],
-                                 cost=max(x["costBeforeTax"] for x in o), ad=m["promotedPct"],
-                                 title=r["listing"]["title"])
-        except tickets.TicketError as ex:
-            sys.exit(f"Stopped before any write: {ex}")
+        ok_, why, card = tickets.allowed("NEW_LISTING", key, price=o[0]["price"],
+                                         cost=max(x["costBeforeTax"] for x in o), ad=m["promotedPct"],
+                                         title=r["listing"]["title"])
+        if not ok_:
+            sys.exit(f"Stopped before any write: {why}")
         print(f"TICKET card {card['id']}, approved {card['approved']} ({card.get('quote')!r})")
         r["evidence"]["card"] = card["id"]
 
@@ -723,17 +722,26 @@ def do_build_group(key, r, stage, commit, reupload):
     save(FULFILLMENT, fs)
     print(f"LIVE   ItemID {item_id}. listings.json and fulfillment.json entries written from the record.")
     video_due(key, r)
+    ad_after_publish(item_id, m["promotedPct"])
     if SP.check_shown(item_id, e["supplierMaxDays"]) is False:
         sys.exit("STOP: live, but buyers are promised delivery sooner than the supplier can manage. "
                  "Move it with shipping_policy_apply.py before anything else.")
     print(f"""
 NOT DONE YET. The registry entries are written; these stay by hand:
-  1. python promoted_apply.py "{key}" --commit        add the ad, ADD-ONLY
-  2. a listing this replaces is ended with its own LISTING card (end_listing.py)
-  3. the video: its diary item above (video_attach.py, then video_audit.py, the only proof)
+  1. a listing this replaces is ended with its own LISTING card (end_listing.py)
+  2. the video: its diary item above (video_attach.py, then video_audit.py, the only proof)
   Then: python verify.py, python coverage_audit.py, python order_path_audit.py and
         python products.py check {key}""")
     return 0
+
+
+def ad_after_publish(item_id, pct):
+    """The ad goes on with the listing: the NEW_LISTING card the owner approved already showed
+    its rate, so one yes covers both (owner, 2026-10-01). A failure is printed, never fatal: the
+    listing is live either way, and promoted_apply.py adds the ad later."""
+    import promoted_apply as PA
+    ok, text = PA.add_ad(L.mint_access_token(), item_id, pct)
+    print(f"AD     {text}" if ok else f"AD     NOT ADDED ({text}): python promoted_apply.py <key> --commit")
 
 
 def video_due(key, r):
@@ -814,11 +822,10 @@ def do_build(key, stage, commit, reupload):
     card = None
     if commit:
         import tickets
-        try:
-            card = tickets.check("NEW_LISTING", key, price=m["price"], cost=cost,
-                                 ad=m["promotedPct"], title=r["listing"]["title"])
-        except tickets.TicketError as ex:
-            sys.exit(f"Stopped before any write: {ex}")
+        ok_, why, card = tickets.allowed("NEW_LISTING", key, price=m["price"], cost=cost,
+                                         ad=m["promotedPct"], title=r["listing"]["title"])
+        if not ok_:
+            sys.exit(f"Stopped before any write: {why}")
         print(f"TICKET card {card['id']}, approved {card['approved']} ({card.get('quote')!r})")
         if r["evidence"].get("card") != card["id"]:
             print(f"NOTE   evidence.card {r['evidence'].get('card')!r} is not the matched card; "
@@ -865,14 +872,14 @@ def do_build(key, stage, commit, reupload):
     save(FULFILLMENT, fs)
     print(f"LIVE   ItemID {item_id}. listings.json and fulfillment.json entries written from the record.")
     video_due(key, r)
+    ad_after_publish(item_id, m["promotedPct"])
     if SP.check_shown(item_id, e["supplierMaxDays"]) is False:
         sys.exit("STOP: live, but buyers are promised delivery sooner than the supplier can manage. "
                  "Move it with shipping_policy_apply.py before anything else.")
     print(f"""
 NOT DONE YET. The registry entries are written; these stay by hand:
-  1. python promoted_apply.py "{key}" --commit        add the ad, ADD-ONLY
-  2. python volume_pricing_apply.py                    read the SENT vs STORED verify line
-  3. the video: its diary item above (video_attach.py, then video_audit.py, the only proof)
+  1. python volume_pricing_apply.py                    read the SENT vs STORED verify line
+  2. the video: its diary item above (video_attach.py, then video_audit.py, the only proof)
   Then: python verify.py, python coverage_audit.py, python order_path_audit.py and
         python products.py check {key}""")
     return 0

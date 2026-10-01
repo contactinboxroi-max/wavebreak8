@@ -340,7 +340,9 @@ def selftest():
     want("a new product is not in the kit freeze", frozen("remote-organizer-4", "COPY", "2026-10-01") is None)
 
     want("MEDIA reads auto inside its window", dial("MEDIA", "2026-10-01")[0] == "auto")
-    want("MEDIA reads ask once its window ends", dial("MEDIA", "2026-10-17")[0] == "ask")
+    # The day after MEDIA's own `until`, read from the charter: the owner moves that date.
+    after = (_date(load()["dials"]["MEDIA"]["until"]) + dt.timedelta(days=1)).isoformat()
+    want("MEDIA reads ask once its window ends", dial("MEDIA", after)[0] == "ask")
     want("an unknown kind reads ask", dial("NO_SUCH_KIND")[0] == "ask")
     want("PURCHASE reads never", dial("PURCHASE")[0] == "never")
 

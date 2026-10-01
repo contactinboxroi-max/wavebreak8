@@ -135,7 +135,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("target", help="video key, itemId, videoId or listings.json key")
     ap.add_argument("--commit", action="store_true",
-                    help="actually PUT. Owner runs this, never Claude.")
+                    help="actually PUT, when the owner's charter allows it (dial MEDIA).")
     ap.add_argument("--replace", metavar="OLD_VIDEO_ID",
                     help="allow replacing the listing's current video, but ONLY if it is "
                          "exactly this id")
@@ -274,12 +274,20 @@ def main():
         print(extra)
 
     if not a.commit:
-        print("\nDRY RUN. Nothing sent. Owner re-runs with --commit.")
+        print("\nDRY RUN. Nothing sent. --commit sends it when the owner's charter allows (dial MEDIA).")
         print("NOTE: this is the FIRST test of the Inventory-API attach path on this "
               "account. If it works it replaces the Seller Hub manual step for every "
               "future listing. If eBay accepts the PUT but GetItem still shows no video, "
               "say so and go back to Seller Hub, do NOT retry blindly.")
         return
+
+    # The owner's charter decides (tickets.allowed, dial MEDIA). Since 2026-10-01 the owner's
+    # yes after watching a video is that yes, and MEDIA reads auto until its date.
+    import tickets
+    allowed, why, card = tickets.allowed("MEDIA", row.get("key") or key, video=video_id, itemId=item_id)
+    if not allowed:
+        sys.exit(f"Not attached: {why}")
+    print(f"allowed: {why}")
 
     p = requests.put(res_url,
                      headers={"Authorization": f"Bearer {token}",
@@ -297,6 +305,7 @@ def main():
     # A 2xx is NOT proof. Same lesson as updateItemPromotion returning 200 while eBay
     # silently stored 16 of 17 ids. Only GetItem settles it.
     now, _ = item_facts(item_id, token)
+    tickets.redeem(card["id"])
     if now == video_id:
         print(f"\nverify: GetItem reports {now}. ATTACHED. The Inventory-API path WORKS, "
               f"update docs/video.md and CLAUDE.md.")

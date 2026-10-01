@@ -173,6 +173,47 @@ def check(kind, key, **fields):
                       + ". A changed price, title, cost or ad needs a new yes.")
 
 
+def allowed(kind, key, **fields):
+    """(ok, reason, card): THE gate every live --commit asks (owner, 2026-10-01: the charter alone
+    decides every yes, so one word in charter.json adds or removes one).
+
+    Allowed when an approved, unexpired, unused card matches `fields` exactly, or when the
+    charter dial for `kind` reads 'auto'. An 'auto' dial with "after_first_yes": true still waits
+    until one card of that kind, approved by the owner's own words, has been redeemed. An 'auto'
+    action is recorded as a card approved with the quote "charter dial <KIND>=auto", so every
+    write leaves the same trail. 'never', a freeze or an unreadable charter always refuses."""
+    try:
+        value, entry = charter.dial(kind)
+        fz = charter.frozen(key, kind)
+    except charter.CharterError as e:
+        return False, f"the charter could not be read ({e}); refusing rather than guessing", None
+    if value == "never":
+        return False, f"{kind} is the owner's alone (charter dial 'never')", None
+    if fz:
+        return False, f"FROZEN until {fz['until']} by the owner ({fz['id']}): {fz['plain']}", None
+    try:
+        return True, "an approved card covers it", check(kind, key, **fields)
+    except TicketError as e:
+        why = str(e)
+    if value != "auto":
+        return False, f"the charter dial for {kind} reads '{value}', so it needs the owner's yes: {why}", None
+    auto_quote = f"charter dial {kind}=auto"
+    if (entry or {}).get("after_first_yes") and not any(
+            c["kind"] == kind and c["state"] == "redeemed" and c.get("quote") != auto_quote
+            for c in cards()):
+        return False, (f"the {kind} dial is auto after the first yes, and no {kind} has gone "
+                       f"through on the owner's yes yet: {why}"), None
+    want = {k: _norm(v) for k, v in fields.items()}
+    try:
+        c = next((c for c in cards() if c["kind"] == kind and c["key"] == key
+                  and c["fields"] == want and c["state"] == "proposed"), None) \
+            or propose(kind, key, fields, f"Under the charter dial {kind}=auto.")
+        approve(c["id"], auto_quote)
+        return True, auto_quote, check(kind, key, **fields)
+    except TicketError as e:
+        return False, str(e), None
+
+
 def redeem(cid):
     """Use the ticket up. Call it only after the action has landed."""
     c = next((c for c in cards() if c["id"] == cid), None)
@@ -234,7 +275,37 @@ def selftest():
             propose("NEW_LISTING", f"k{i}", good)
         want("a 6th NEW_LISTING card in one day is refused",
              raises(propose, "NEW_LISTING", "k5", good))
-        for k in ("WAVEBREAK_TICKETS", "WAVEBREAK_FAKE_TODAY"):
+
+        # allowed(): the one gate, against a copy of the live charter with test dials.
+        os.environ["WAVEBREAK_TICKETS"] = str(Path(td) / "gate.jsonl")
+        ch = json.loads(charter.PATH.read_text(encoding="utf-8"))
+        ch["dials"]["PRICING"].update(dial="ask")
+        ch["dials"]["MEDIA"] = dict(ch["dials"]["MEDIA"], dial="auto")
+        ch["dials"]["MEDIA"].pop("until", None)
+        ch["dials"]["SUPPLIER_ORDER"] = dict(ch["dials"]["SUPPLIER_ORDER"], dial="auto",
+                                             after_first_yes=True)
+        ch["freezes"] = [dict(ch["freezes"][0], keys=["frozen-kit"], classes=["MEDIA"],
+                              until="2026-12-31")]
+        (Path(td) / "charter.json").write_text(json.dumps(ch), encoding="utf-8")
+        os.environ["WAVEBREAK_CHARTER"] = str(Path(td) / "charter.json")
+        f = dict(price=9.99)
+        want("an 'ask' dial with no card refuses", not allowed("PRICING", "k", **f)[0])
+        approve(propose("PRICING", "k", f)["id"], "yes")
+        want("an 'ask' dial with a matching approved card allows", allowed("PRICING", "k", **f)[0])
+        ok_, _, card = allowed("MEDIA", "k", video="v1")
+        want("an 'auto' dial allows, and records a card approved by the dial",
+             ok_ and card["quote"] == "charter dial MEDIA=auto")
+        want("a freeze refuses even an 'auto' dial", not allowed("MEDIA", "frozen-kit", video="v1")[0])
+        want("'never' always refuses", not allowed("PURCHASE", "cart", total=9)[0])
+        want("after_first_yes refuses before the first owner-approved order",
+             not allowed("SUPPLIER_ORDER", "o1", items="a")[0])
+        first = propose("SUPPLIER_ORDER", "o1", {"items": "a"})
+        approve(first["id"], "yes")
+        redeem(first["id"])
+        ok_, _, card = allowed("SUPPLIER_ORDER", "o2", items="b")
+        want("after_first_yes allows once the first went through on the owner's yes",
+             ok_ and card["quote"] == "charter dial SUPPLIER_ORDER=auto")
+        for k in ("WAVEBREAK_TICKETS", "WAVEBREAK_FAKE_TODAY", "WAVEBREAK_CHARTER"):
             os.environ.pop(k, None)
     return ok
 

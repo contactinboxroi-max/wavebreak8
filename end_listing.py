@@ -49,6 +49,9 @@ def main():
     ap = argparse.ArgumentParser(description="End ONE Inventory-API listing")
     ap.add_argument("key", help="listings.json key, e.g. kayak-seat-kit")
     ap.add_argument("--commit", action="store_true", help="actually end it. IRREVERSIBLE.")
+    ap.add_argument("--dead-supplier", action="store_true",
+                    help="the reason is a dead supplier with no backup (charter dial "
+                         "LISTING_END_DEAD_SUPPLIER); otherwise the LISTING dial decides")
     a = ap.parse_args()
 
     data = __import__("json").loads((HERE / "listings.json").read_text(encoding="utf-8"))
@@ -87,6 +90,15 @@ def main():
               "unpromote.py afterwards.")
         return
 
+    # The owner's charter decides (tickets.allowed): LISTING normally asks; a dead supplier with
+    # no backup has its own dial (owner, 2026-10-01).
+    import tickets
+    kind = "LISTING_END_DEAD_SUPPLIER" if a.dead_supplier else "LISTING"
+    allowed, why, card = tickets.allowed(kind, a.key, action="end", itemId=item_id)
+    if not allowed:
+        sys.exit(f"Not ended: {why}")
+    print(f"allowed: {why}")
+
     ok, resp = L.api("POST", f"/sell/inventory/v1/offer/{offer_id}/withdraw", token)
     print(f"\nwithdraw {'OK' if ok else 'FAIL'}")
     if not ok:
@@ -97,6 +109,7 @@ def main():
     xml = trading("GetItem", token, f"<ItemID>{item_id}</ItemID>")
     status = tag(xml, "ListingStatus")
     print(f"verify: GetItem ListingStatus = {status!r}   EndTime {tag(xml, 'EndTime')!r}")
+    tickets.redeem(card["id"])
     if status != "Ended":
         sys.exit(f"WARN: offer withdrawn but the LISTING reads {status!r}, not Ended. "
                  f"Check Seller Hub before assuming this worked.")

@@ -14,7 +14,7 @@ this is the check that protects the feedback badge.
                                                 # When it does not, it says so and sends nothing.
     python order_guard.py link <eBay order> <AliExpress order> [<AliExpress order> ...]
     python order_guard.py upload <eBay order>            # DRY RUN: the tracking it would add
-    python order_guard.py upload <eBay order> --commit   # adds it on eBay. Owner's go first.
+    python order_guard.py upload <eBay order> --commit   # adds it on eBay when the charter allows (FULFILMENT).
         add  --tracking NUMBER --carrier NAME  when the AliExpress read fails or is wrong
     python order_guard.py --selftest
 
@@ -345,11 +345,20 @@ def upload(order_id, commit, tracking=None, carrier=None):
             + "</Shipment>")
     if not commit:
         print("DRY RUN. Nothing sent. eBay emails the buyer the tracking itself once it lands.")
-        print(f"To send, with the owner's go: python order_guard.py upload {order_id} --commit"
+        print(f"To send (the owner's charter decides, dial FULFILMENT): python order_guard.py upload {order_id} --commit"
               + (f" --tracking {tracking}" if tracking else "")
               + (f" --carrier {carrier}" if carrier else ""))
         return 0
+    # The owner's charter decides (tickets.allowed, dial FULFILMENT). Its "after_first_yes" is
+    # the owner's "watch the first one" (FIFTEENTH amendment): the first upload waits for a yes.
+    import tickets
+    allowed, why, card = tickets.allowed("FULFILMENT", order_id,
+                                         tracking=",".join(sorted(ours)))
+    if not allowed:
+        sys.exit(f"Not sent: {why}")
+    print(f"allowed: {why}")
     xml = A.trading("CompleteSale", L.mint_access_token(), body)
+    tickets.redeem(card["id"])
     ack = OP.tagval("Ack", xml)
     print(f"CompleteSale Ack: {ack or 'none'}")
     for m in re.findall(r"<LongMessage>(.*?)</LongMessage>", xml, re.S):

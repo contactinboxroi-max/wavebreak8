@@ -499,10 +499,10 @@ def place(o, plan, commit):
               f"    python tickets.py approve {cid} --quote \"<their words>\"\n"
               f"    python order_prep.py {o['buyer']} --place --commit")
         return 0
-    try:
-        card = tickets.check("SUPPLIER_ORDER", o["orderId"], **fields)
-    except tickets.TicketError as e:
-        sys.exit(f"Not placing: {e}")
+    ok, why, card = tickets.allowed("SUPPLIER_ORDER", o["orderId"], **fields)
+    if not ok:
+        sys.exit(f"Not placing: {why}")
+    print(f"  allowed: {why}")
     import aliexpress_api as AE
     raw = AE.RAW_DIR / f"{o['orderId']}.order_create.json"
     # The card is used up BEFORE the call. If the reply is lost (a timeout, a crash), a second

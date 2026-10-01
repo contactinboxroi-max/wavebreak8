@@ -13,7 +13,7 @@ ads under a campaign). If none exists, create one in Seller Hub first, or pass
 --create-campaign to make a bare one here.
 
 SAFE BY DEFAULT: dry-run prints the campaign + the exact ad plan (listingId -> bid%),
-writes nothing. Live create only with --commit, then GET-verifies. Owner runs --commit.
+writes nothing. Live create only with --commit, when the owner's charter allows it (dial PROMO), then GET-verifies.
 
     python promoted_apply.py                        # dry-run: all listings, auto campaign
     python promoted_apply.py "Cruise"               # dry-run: one listing
@@ -78,6 +78,25 @@ def get_ad_listing_ids(token, cid):
     if not ok:
         return set()
     return {str(a.get("listingId")) for a in (r.get("ads") or []) if a.get("listingId")}
+
+
+def add_ad(token, item_id, pct):
+    """One ad on one listing, in the store's one COST_PER_SALE campaign. (ok, text). products.py
+    calls it right after publishing, under the NEW_LISTING card that already showed the ad rate
+    (owner, 2026-10-01: one yes covers the listing and its ad)."""
+    cps = [c for c in (get_campaigns(token) or []) if cost_per_sale(c)]
+    if len(cps) != 1:
+        return False, f"{len(cps)} COST_PER_SALE campaigns; add it with promoted_apply.py --campaign <id>"
+    cid = cps[0]["campaignId"]
+    if str(item_id) in get_ad_listing_ids(token, cid):
+        return True, "already advertised"
+    body = {"requests": [{"listingId": str(item_id), "bidPercentage": f"{float(pct) * 100:.1f}"}]}
+    ok, resp = L.api("POST", f"/sell/marketing/v1/ad_campaign/{cid}/bulk_create_ads_by_listing_id",
+                     token, body)
+    r = (resp.get("responses") or [{}])[0] if ok else {}
+    if ok and str(r.get("statusCode")) == "201":
+        return True, f"adId {r.get('adId')} at {float(pct):.0%}"
+    return False, f"refused: {r.get('errors') or resp}"
 
 
 def create_campaign(token, commit):
@@ -186,6 +205,18 @@ def main():
         print("\nDRY-RUN. Nothing created. Re-run with --commit.")
         return
 
+    # The owner's charter decides (tickets.allowed, dial PROMO); a refused listing is skipped.
+    import tickets
+    cards = {}
+    for t in list(plan):
+        ok_, why, card = tickets.allowed("PROMO", t["name"], listing=t["itemId"], bid=t["bid"])
+        print(f"  {t['name']}: {'allowed, ' + why if ok_ else 'NOT added: ' + why}")
+        if ok_:
+            cards[t["itemId"]] = card
+        else:
+            plan.remove(t)
+    if not plan:
+        return
     body = {"requests": [{"listingId": t["itemId"], "bidPercentage": t["bid"]} for t in plan]}
     ok, resp = L.api("POST",
                      f"/sell/marketing/v1/ad_campaign/{cid}/bulk_create_ads_by_listing_id",
@@ -196,6 +227,8 @@ def main():
     for r in (resp.get("responses") or []):
         print(f"  {r.get('listingId')}: {r.get('statusCode')} adId={r.get('adId')} "
               f"{r.get('errors') or ''}")
+        if str(r.get("statusCode")) == "201" and str(r.get("listingId")) in cards:
+            tickets.redeem(cards[str(r.get("listingId"))]["id"])
     print("OK. Verify in Seller Hub -> Advertising.")
 
 

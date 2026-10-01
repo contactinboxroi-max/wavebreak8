@@ -729,7 +729,9 @@ def selftest():
               authorize("MEDIA", "remote-organizer-4", action="x", reversal="u"), True)
         check("the MEDIA dial still loses to the kit freeze",
               authorize("MEDIA", "dive-nav-kit", action="x", reversal="u"), False)
-        os.environ["WAVEBREAK_FAKE_TODAY"] = (ACTIVATION + dt.timedelta(days=1)).isoformat()
+        # The day after MEDIA's own `until`, read from the charter: the owner moves that date.
+        os.environ["WAVEBREAK_FAKE_TODAY"] = (dt.date.fromisoformat(
+            charter.load()["dials"]["MEDIA"]["until"]) + dt.timedelta(days=1)).isoformat()
         check("the MEDIA dial is closed after its until date",
               authorize("MEDIA", "remote-organizer-4", action="x", reversal="u"), False)
         (Path(td) / "broken.json").write_text("{", encoding="utf-8")

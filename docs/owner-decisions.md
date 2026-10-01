@@ -595,3 +595,16 @@ same day (day 12 of its test, no sales). The blue mascot video is built for the 
 The same "Yes" asked for four approval-setting changes (unpaid orders without a yes after the first,
 the card's ad without a separate yes, MEDIA to 2026-11-15, tracking after the first): the session's
 safety check refused Claude changing its own approval settings, so they are not made.
+
+## 2026-10-01: the charter decides every yes (owner: "Give me the higher abstraction solution", then "Go")
+
+One word in `product data/autonomy/charter.json` now adds or removes a yes, with no code or routine
+change. Every live `--commit` asks one gate, `tickets.allowed(kind, key, ...)`: it allows when the
+dial reads `auto` (or an approved card matches), refuses on `never`, a freeze or an unreadable
+charter, and records an `auto` action as a card approved "charter dial <KIND>=auto". A dial with
+`"after_first_yes": true` waits for one owner-approved action of its kind first: set on
+SUPPLIER_ORDER (the first unpaid order confirms it lands unpaid) and FULFILMENT (the owner's
+"watch the first one"). Behind the gate: order_prep.py --place, products.py build (which now also
+adds the ad at the card's rate after publishing), end_listing.py (LISTING, or
+LISTING_END_DEAD_SUPPLIER with --dead-supplier), video_attach.py (MEDIA), promoted_apply.py (PROMO)
+and order_guard.py upload (FULFILMENT). No dial's value changed.
