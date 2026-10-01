@@ -72,6 +72,12 @@ def needs_owner(today, results):
                 for q in queue if q.get("status") == "pending"]
     except (OSError, ValueError):
         out.append("Could not read the desktop queue (product data/desktop_queue.json).")
+    # Posts about products no longer live (owner, 2026-10-01): Facebook, Instagram, Pinterest.
+    try:
+        import social_sync
+        out += social_sync.read()
+    except Exception as e:  # a failed read is said, never read as "nothing to remove"
+        out.append(f"Could not check the social posts against the live listings: {e}")
     for section, name, date in charter.due_for_review(today):
         out.append(f"Review the {section} '{name}' (due {date}): keep, change or drop?")
     return out

@@ -608,3 +608,11 @@ SUPPLIER_ORDER (the first unpaid order confirms it lands unpaid) and FULFILMENT 
 adds the ad at the card's rate after publishing), end_listing.py (LISTING, or
 LISTING_END_DEAD_SUPPLIER with --dead-supplier), video_attach.py (MEDIA), promoted_apply.py (PROMO)
 and order_guard.py upload (FULFILMENT). No dial's value changed.
+
+## 2026-10-01: social posts follow the live listings (owner)
+
+"Facebook, Instagram and Pinterest synced with the live listings on eBay, and notify me if a dead
+product's post needs to be removed." `social_sync.py` compares every post made or planned (meta
+batch and posted records, the Pinterest records) with listings.json, and `inbox.py` puts one line
+per post about a product no longer live into the daily message. It removes nothing. First read:
+planned post 15 (the ended circuit tester) and two pins (kayak seat, the white mop holder).
