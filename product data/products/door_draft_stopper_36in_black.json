@@ -180,5 +180,10 @@
       "_note": "LIVE 2026-09-26 (offer 277311055011). Single product from the daily feedback batch, card edfc5987 (owner: 'yes 1 and 2'). $13.79 at a 2% promoted bid: nets $6.24 for a buyer at the highest US tax, $7.09 with none. 36022 Doorstops. Supplier AE 1005008219029146 option C $1.98 + $1.99. Honesty bans in product data/products/door_draft_stopper_36in_black.json: no pest or insect claim, no warmth, cold or sound rating, no soundproofing wording; the size is the supplier's own chart and the buyer measures first. Research record product data/kits/door_draft_stopper_36in.json."
     },
     "fulfillmentOrder": 21
+  },
+  "restock": {
+    "at": 1,
+    "to": 3,
+    "source": "owner, chat 2026-10-01: \"keep stock at 2. Restock when it reaches 1\", then \"yes, same rule for all\""
   }
 }

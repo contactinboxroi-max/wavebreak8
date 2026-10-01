@@ -658,3 +658,12 @@ removed": recorded with `social_sync.py pin-removed`. "Keep stock at 2. Restock 
 under a new charter dial RESTOCK; Claude's safety check refused Claude adding the dial itself, so
 until the owner adds it each restock waits for a yes on its card. Same day, the owner (in Ask
 mode): "add the restock dial". RESTOCK is now auto: the restock runs without a yes.
+
+## 2026-10-01: the restock rule for every listing (owner: "yes, same rule for all, show me the kit numbers")
+
+Every live single product and colour listing (21) now carries `restock` {at 1, to its starting
+stock} in its product file: back to 3, or to 2 for the curtain lights, fuse kit, remote organizer,
+manicure set and both mop holder colours. `listing_events.py sync` checks each option daily and
+sets it back under the RESTOCK dial. The rule moved from `ebay.restock` to the top of the file so
+colour listings and kits use the same field. The 16 kits were read live and shown to the owner;
+they get the rule only after the owner's yes on those numbers.

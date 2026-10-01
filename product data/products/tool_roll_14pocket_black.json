@@ -162,5 +162,10 @@
       "_note": "LIVE 2026-09-27 (offer 279806251011). Single product from the daily feedback batch, card 8a322476 (owner: 'Yes 1 and 2'). $9.69 at a 2% promoted bid: nets $2.55 for a buyer at the highest US tax, $3.45 with none. Category 42362. Supplier AE 1005011810126437 black $2.31 + $1.99. The buyer gets the EMPTY roll: order the roll only, no wrenches. Research record product data/kits/tool_roll_14pocket.json."
     },
     "fulfillmentOrder": 24
+  },
+  "restock": {
+    "at": 1,
+    "to": 3,
+    "source": "owner, chat 2026-10-01: \"keep stock at 2. Restock when it reaches 1\", then \"yes, same rule for all\""
   }
 }

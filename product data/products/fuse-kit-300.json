@@ -187,5 +187,10 @@
       "_note": "LIVE 2026-09-25 (offer 276470391011). Single product from the daily feedback batch, card b2fe6dd7 (owner: 'yes 1'). 300 blade fuses (160 mini, 90 standard, 50 low-profile mini) in a labeled case, category 50551 Fuses & Fuse Holders, published on the first attempt (no missing aspect). $15.99 at a 2% promoted bid: nets $1.49 for a buyer at the highest US tax, $3.17 with none; loses $0.32 at a 12% ad for a buyer at the highest tax. Supplier AE 1005010593119574 300B $7.73 + $1.99, stock 31 on 2026-09-25. Honesty bans in product data/products/fuse-kit-300.json: micro-size means low-profile mini (11 x 10 mm), not Micro2 or Micro3; no puller promised; no aluminum, heat, voltage, certification, fuse-standard or fits-all claim. Research record product data/kits/fuse_kit_300.json."
     },
     "fulfillmentOrder": 19
+  },
+  "restock": {
+    "at": 1,
+    "to": 2,
+    "source": "owner, chat 2026-10-01: \"keep stock at 2. Restock when it reaches 1\", then \"yes, same rule for all\""
   }
 }
