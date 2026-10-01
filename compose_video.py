@@ -1095,6 +1095,35 @@ REEL_JOBS = {
              "say": "Pick white or grey. Link in bio!", "sfx": "pling", "at": (250, 1410),
              "look": (540, 900), "rock": True},
         ],
+    },    # The eBay copy of mop_grey (owner 2026-10-01): the same beats, the end card's button and line
+    # say what to do on eBay instead of "Link in bio".
+    "mop_grey_ebay": {
+        "src": "_reel_mop-holder.mp4", "out": "mop_grey_ebay_reel.mp4",
+        "record": "mop-holder-6-colors", "steps": 5, "hero": "mop_colors_hero.png",
+        # Clip 12-21s (a water bottle hung and sprayed) is never used: it reads as a
+        # load and a waterproof claim, both banned by the product's record.
+        # "at" is where the mascot's centre goes; "look" is the point on screen it looks at,
+        # read off the clip's contact sheet (where the hand, pad or handle is in each window).
+        "beats": [
+            {"dur": 2.6, "clip": (22.0, 23.9), "say": "Mops always falling over?", "sfx": "pop",
+             "at": (250, 1405), "look": (540, 700)},
+            {"dur": 2.6, "clip": (0.8, 2.0), "step": 1, "say": "Wipe the wall clean.", "sfx": "glide",
+             "at": (830, 1405), "look": (680, 560)},
+            {"dur": 2.6, "clip": (2.0, 3.8), "step": 2, "say": "Peel off the sticky pad.", "sfx": "glide",
+             "at": (260, 1425), "look": (560, 900)},
+            {"dur": 2.6, "clip": (3.9, 5.0), "step": 3, "say": "Press it on. No bubbles!", "sfx": "glide",
+             "at": (830, 1395), "look": (420, 760)},
+            {"dur": 2.6, "clip": (5.0, 6.9), "step": 4, "say": "Slide the clip onto the pad.", "sfx": "glide",
+             "at": (270, 1405), "look": (600, 740)},
+            {"dur": 3.2, "clip": (8.0, 11.8), "step": 5, "say": "Push the handle in. Done!", "sfx": "glide",
+             "at": (820, 1405), "look": (560, 700)},
+            {"dur": 2.6, "clip": (22.0, 23.9), "say": "No drilling. Mops off the floor!", "sfx": "pling",
+             "at": (250, 1410), "look": (540, 800), "hops": 3},
+            {"dur": 4.0, "end": ["6 clips.", "White or grey."],
+             "small": "Mop and broom not included. Smooth walls only.",
+             "say": "Pick white or grey!", "sfx": "pling", "at": (250, 1410),
+             "look": (540, 900), "rock": True, "cta": "Pick a colour"},
+        ],
     },
     "closet_black": {
         "src": "_reel_closet-hanger.mp4", "out": "closet_black_reel.mp4",

@@ -248,3 +248,8 @@ f669a46b1a00ab8f5185ff8dffff52b7 (status LIVE in 3 polls, so eBay takes a tall v
 to mop-holder-6-colors 158370028128 through the GROUP path; GetItem confirmed it. Open: whether
 eBay's moderation strips it in the first day (it holds the supplier's grey demo clip). A check is
 scheduled for 2026-10-02 07:45 UTC.
+Same day: the blue pliers Reel (`pliers_blue`, reels/pliers_blue_reel.mp4) went onto
+fishing-pliers-colors 158373481301 as f6c2cec01a00ab8e4243137affff50aa after the owner watched it,
+and the mop holder's video was replaced by its eBay copy (`mop_grey_ebay`: "Pick a colour" instead
+of "Link in bio") as f6cc59cf1a00a64d5dc4b0a7ffff4ca8, `video_attach.py --replace`. Both
+GetItem-confirmed. A Reel for an eBay listing sets the end beat's `cta`; "Link in bio" is for Meta.

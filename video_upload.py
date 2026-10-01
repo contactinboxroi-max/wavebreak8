@@ -69,8 +69,12 @@ VIDEO_MAP = {
                          "title": "Adventure Dry Bag Kit"},
     # ADDED 2026-10-01: the first mascot Reel on an eBay listing (owner "test on mop holder color
     # listing"). The owner-approved tall 1080x1920 Reel, kept in reels/ rather than kit images/.
-    "mop_colors": {"mp4": "../reels/mop_grey_reel.mp4", "key": "mop-holder-6-colors",
+    # REPLACED 2026-10-01 by its eBay copy (mop_grey_ebay: "Pick a colour" instead of "Link in bio").
+    "mop_colors": {"mp4": "../reels/mop_grey_ebay_reel.mp4", "key": "mop-holder-6-colors",
                    "title": "Mop Holder White or Grey"},
+    # ADDED 2026-10-01: the blue pliers Reel, approved by the owner after watching ("yes fishing pliers video").
+    "pliers_colors": {"mp4": "../reels/pliers_blue_reel.mp4", "key": "fishing-pliers-colors",
+                      "title": "Fishing Pliers Black or Blue"},
 }
 
 
