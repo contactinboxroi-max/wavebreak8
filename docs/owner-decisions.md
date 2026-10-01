@@ -656,4 +656,5 @@ removed": recorded with `social_sync.py pin-removed`. "Keep stock at 2. Restock 
 (the manicure set): its product file reads quantity 2 with `ebay.restock` {at 1, to 2}, and
 `listing_events.py sync` (daily) sets eBay back to 2 when a sale brings it to 1. That write runs
 under a new charter dial RESTOCK; Claude's safety check refused Claude adding the dial itself, so
-until the owner adds it each restock waits for a yes on its card.
+until the owner adds it each restock waits for a yes on its card. Same day, the owner (in Ask
+mode): "add the restock dial". RESTOCK is now auto: the restock runs without a yes.
