@@ -584,3 +584,14 @@ is true; docs/video.md and the daily routine build only mascot Reels. Every live
 file now records its supplier clip and whether it qualifies. Of the 21 listings with no video, only
 the closet hanger qualifies (the fishing pliers clip, checked the same day, shows blue pliers; the
 listing sells black). Its reminder is due 2026-10-28, the day its 28-day test ends.
+
+## 2026-10-01: fishing pliers in black or blue, pliers only (owner "Yes")
+
+The single black listing 158307060803 showed the supplier's N01 option (pliers on a coiled lanyard
+with a carabiner) in every photo while its text said "no lanyard", and the supplier's video shows
+the blue pliers alone. Replaced by fishing-pliers-colors 158373481301 (card d6a7de16): black N05 or
+blue N06, pliers only, $14.99, 2% ad, 8 new photos (none with a lanyard). The old listing ended the
+same day (day 12 of its test, no sales). The blue mascot video is built for the owner to watch.
+The same "Yes" asked for four approval-setting changes (unpaid orders without a yes after the first,
+the card's ad without a separate yes, MEDIA to 2026-11-15, tracking after the first): the session's
+safety check refused Claude changing its own approval settings, so they are not made.

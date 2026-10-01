@@ -806,29 +806,6 @@
       ]
     },
     {
-      "itemId": "158307060803",
-      "title": "Fishing Pliers ($14.99) - stainless split ring / hook remover / braid line cutter",
-      "groupKey": "",
-      "_note": "Single item, LIVE 2026-09-18 (offer 269588429011). No pooling needed. Supplier cost re-read 2026-09-27: $3.74 + $1.99 = $5.73 (API), stock 13; see cartRule for the stop line.",
-      "tiers": [
-        {
-          "tier": "SINGLE PLIER ($14.99, offer 269588429011, SKU KIT-fishing-pliers)",
-          "sku": "KIT-fishing-pliers",
-          "components": [
-            {
-              "name": "Stainless steel fishing pliers (Black, variant N01)",
-              "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html?shipTo=US",
-              "cost": 5.74,
-              "isChoice": true,
-              "variantPick": "N01",
-              "note": "RE-READ 2026-09-27 (AliExpress API, US ship-to): N01 black $3.74 + $1.99 shipping = $5.73, 6 to 11 days, stock 13. Was PAGE-VERIFIED $6.66 with free shipping 2026-09-18. Variants are coded N01-N08, NOT named by colour: N01 is the black one (swatch #1c1b1f vs hero frame #19181b). STOP at cart if N01 is missing or out of stock. SIGNED-IN CART READ by the owner 2026-09-27, US ship-to: N01 $3.75 (list $7.49, a 'Reduced price' discount of $3.74), shipping $1.99, delivery Oct 02-07, 'Almost sold out', seller Minzhiyue Global Life Store. $5.74 before tax, matching the API read. IF THE DISCOUNT ENDS the cost is $7.49 + $1.99 = $9.48, which LOSES $0.75 at $14.99 and a 12% ad for a buyer at the highest US tax (the $7.94 stop line catches it)."
-            }
-          ],
-          "cartRule": "ONE item, N01. Expected about $3.74 + $1.99 shipping = $5.73 before tax (API read 2026-09-27); that nets $3.51 at $14.99 and a 12% ad for a buyer at the highest US tax. STOP and report if N01 is missing or out of stock, or if the cart is above $7.94 before tax, where the net falls under $1.00."
-        }
-      ]
-    },
-    {
       "itemId": "158334005127",
       "title": "Remote Control Holder 4 Compartment Desk Organizer Ivory Plastic TV Remote Stand",
       "groupKey": "",
@@ -1328,6 +1305,44 @@
             }
           ],
           "cartRule": "One Choice cart, one item: $3.61 (white) or $3.91 (grey) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ]
+    },
+    {
+      "itemId": "158373481301",
+      "title": "Fishing Pliers Stainless Steel Split Ring Hook Remover Line Cutter Black Blue",
+      "groupKey": "fishing-pliers-colors-grp",
+      "_note": "LIVE 2026-10-01 (offers Black 289435337011, Blue 289435497011). One listing, an option per color. Built by products.py from product data/products/fishing-pliers-colors.json, which holds the copy, the honesty bans and the evidence (Black or blue, pliers only, replacing fishing-pliers (owner, 2026-10-01): the old photos showed a lanyard the text said was not included, and the supplier's blue clip qualifies for a video.).",
+      "tiers": [
+        {
+          "tier": "Black, $14.99, SKU FISH-PLIERS-C-BLACK (offer 289435337011)",
+          "sku": "FISH-PLIERS-C-BLACK",
+          "components": [
+            {
+              "name": "Stainless steel fishing pliers, black handle, pliers only (no lanyard)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
+              "isChoice": true,
+              "variantPick": "Color: N05 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
+              "cost": 3.53,
+              "note": "Same store as fishing-pliers. sku 12000059227188229, stock 29, freight $1.99, 6 to 12 days, read 2026-10-01."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $3.53 (black) or $3.43 (blue) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        },
+        {
+          "tier": "Blue, $14.99, SKU FISH-PLIERS-C-BLUE (offer 289435497011)",
+          "sku": "FISH-PLIERS-C-BLUE",
+          "components": [
+            {
+              "name": "Stainless steel fishing pliers, blue handle, pliers only (no lanyard)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
+              "isChoice": true,
+              "variantPick": "Color: N06 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
+              "cost": 3.43,
+              "note": "Same store as fishing-pliers. sku 12000059227188230, stock 13, freight $1.99, 6 to 12 days, read 2026-10-01."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $3.53 (black) or $3.43 (blue) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
         }
       ]
     }

@@ -182,5 +182,118 @@ def main():
         print(f"  {name:26} {Image.open(p).size}  {p.stat().st_size // 1024} KB")
 
 
+# --colors (owner 2026-10-01): ONE listing, black or blue, PLIERS ONLY. The single listing above
+# showed the N01 option (pliers on a coiled lanyard with a carabiner) while its text said "no
+# lanyard". These frames use the supplier's pliers-only options, N05 black and N06 blue, and its
+# close-up collage, so no frame shows a lanyard, carabiner or split ring set that does not ship.
+# Left out: the yellow in-hand frame (a colour not sold) and the collage panel with the
+# supplier's red "lock" text.
+COLOR_SRC = {
+    "black": (OUT_DIR / "_pliers_n05.jpg", "https://ae01.alicdn.com/kf/Sef0689582f3a4a9c87528bf566a7ec294.jpg"),
+    "blue": (OUT_DIR / "_pliers_n06.jpg", "https://ae01.alicdn.com/kf/Sf76cfd1fec9b414c9acb903ecad9895bw.jpg"),
+    "closeups": (OUT_DIR / "_pliers_closeups.jpg", "https://ae01.alicdn.com/kf/S9b2f63f906f44a5da82f42471f57c057T.jpg"),
+}
+
+
+def color_src(key):
+    """Fetched with curl and a browser agent: the supplier CDN refuses python-requests."""
+    import subprocess
+    path, url = COLOR_SRC[key]
+    if not path.exists():
+        subprocess.run(["curl", "-sS", "-A", "Mozilla/5.0", "--retry", "2", "-o", str(path), url],
+                       check=True)
+    return path
+
+
+def colors():
+    on_dark = B.rgba(B.col("on_dark", V), 255)
+    black, blue = load_clean(color_src("black")), load_clean(color_src("blue"))
+    shots = Image.open(color_src("closeups")).convert("RGB")
+    q = shots.width // 2
+    cut, ring, ring_open = (shots.crop((q, 0, 2 * q, q)), shots.crop((0, q, q, 2 * q)),
+                            shots.crop((q, q, 2 * q, 2 * q)))
+
+    # ---------- per option: the option's own photo, NO text, then its jaw close-up ----------
+    for name, im in (("black", black), ("blue", blue)):
+        c = Image.new("RGB", (W, H), B.col("surface", V))
+        paste_center(c, fit(im, 1180, 1420), W / 2, H / 2 + 10)
+        c.save(OUT_DIR / f"pliers_{name}_hero.png")
+        c = Image.new("RGB", (W, H), B.col("surface", V))
+        d = ImageDraw.Draw(c)
+        ctext(d, W / 2, 44, "THE BUSINESS END", B.display(96), B.col("deep", V), -1.9)
+        paste_center(c, fit(im.crop((0, 0, im.width, int(im.height * 0.45))), 1240, 900), W / 2, 780)
+        ctext(d, W / 2, 1300, "Split ring tip, cutting jaw, hook remover", B.text(50, bold=True),
+              B.col("ink", V))
+        ctext(d, W / 2, 1380, f"Zoomed from the {name} option's own photo.", B.text(38),
+              B.col("ink_soft", V))
+        c.save(OUT_DIR / f"pliers_{name}_detail.png")
+
+    # ---------- shared HERO: both colours, an OR between them ----------
+    c = Image.new("RGB", (W, H), B.col("surface", V))
+    d = ImageDraw.Draw(c)
+    paste_center(c, fit(black, 640, 1300), W / 4 + 10, H / 2)
+    paste_center(c, fit(blue, 640, 1300), 3 * W / 4 - 10, H / 2)
+    d.ellipse([W / 2 - 90, H / 2 - 90, W / 2 + 90, H / 2 + 90], fill=B.col("deep", V))
+    ctext(d, W / 2, H / 2 - 62, "OR", B.display(90), on_dark, -1.0)
+    c.save(OUT_DIR / "pliers_colors_hero.png")
+
+    # ---------- shared VALUE: the four jobs ----------
+    c = Image.new("RGB", (W, H), B.col("surface", V))
+    d = ImageDraw.Draw(c)
+    band(c, 0, 250, "deep")
+    ctext(d, W / 2, 28, "FISHING PLIERS", B.display(100), on_dark, -2.0)
+    ctext(d, W / 2, 168, "black or blue  -  one tool, four jobs", B.text(42, bold=True), on_dark)
+    paste_center(c, fit(blue, 620, 900), 430, 800)
+    rows = [
+        ("SPLIT RING TIP", "change trebles without your fingernails"),
+        ("LINE CUTTER", "cut braid and mono at the jaw"),
+        ("HOOK REMOVER", "back a hook out of a jaw"),
+        ("STAINLESS STEEL", "rinse it after saltwater and it keeps going"),
+    ]
+    fx, fy = 810, 400
+    for i, (title, use) in enumerate(rows):
+        y = fy + i * 210
+        check(d, fx, y, 54, B.col("gold", V))
+        d.text((fx + 84, y - 16), title, font=B.display(46), fill=B.col("deep", V))
+        d.text((fx + 84, y + 46), use, font=B.text(29), fill=B.col("ink_soft", V))
+    band(c, H - 140, H, "deep")
+    ctext(d, W / 2, H - 116, "PICK BLACK OR BLUE. THE TOOL IS THE SAME.", B.text(44, bold=True), on_dark)
+    c.save(OUT_DIR / "pliers_colors_value.png")
+
+    # ---------- shared CLOSE-UPS: the supplier's own detail frames ----------
+    c = Image.new("RGB", (W, H), B.col("surface", V))
+    d = ImageDraw.Draw(c)
+    ctext(d, W / 2, 44, "AT WORK", B.display(96), B.col("deep", V), -1.9)
+    for i, (im, label) in enumerate(((cut, "Cuts line at the jaw"), (ring, "Split ring tip"),
+                                     (ring_open, "Opens a split ring"))):
+        cx = 280 + i * 520
+        paste_center(c, fit(im, 470, 470), cx, 700)
+        ctext(d, cx, 980, label, B.text(36, bold=True), B.col("ink", V))
+    ctext(d, W / 2, 1200, "Line and split rings are shown for scale and are not included.",
+          B.text(38), B.col("ink_soft", V))
+    c.save(OUT_DIR / "pliers_colors_closeups.png")
+
+    # ---------- shared IN THE BOX: what ships, and what does not ----------
+    c = Image.new("RGB", (W, H), B.col("surface", V))
+    d = ImageDraw.Draw(c)
+    band(c, 0, 236, "deep")
+    ctext(d, W / 2, 24, "IN THE BOX", B.display(90), on_dark, -1.8)
+    ctext(d, W / 2, 150, "1 pair of fishing pliers, in the colour you pick", B.text(40, bold=True), on_dark)
+    paste_center(c, fit(black, 520, 820), W / 2 - 300, 760)
+    paste_center(c, fit(blue, 520, 820), W / 2 + 300, 760)
+    ctext(d, W / 2 - 300, 1200, "BLACK", B.text(52, bold=True), B.col("ink", V))
+    ctext(d, W / 2 + 300, 1200, "BLUE", B.text(52, bold=True), B.col("ink", V))
+    ctext(d, W / 2, 1330, "Pliers only. No lanyard, no carabiner, no sheath.", B.text(44, bold=True),
+          B.col("ink", V))
+    c.save(OUT_DIR / "pliers_colors_box.png")
+
+    for name in ("pliers_colors_hero.png", "pliers_colors_value.png", "pliers_colors_closeups.png",
+                 "pliers_colors_box.png", "pliers_black_hero.png", "pliers_black_detail.png",
+                 "pliers_blue_hero.png", "pliers_blue_detail.png"):
+        p = OUT_DIR / name
+        print(f"  {name:30} {Image.open(p).size}  {p.stat().st_size // 1024} KB")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    colors() if "--colors" in sys.argv else main()

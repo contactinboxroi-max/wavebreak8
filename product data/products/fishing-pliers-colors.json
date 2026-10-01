@@ -1,0 +1,181 @@
+{
+  "_note": "Started 2026-10-01 from _templates/product.json. Owner 2026-10-01 (\"Yes\"): ONE listing, black or blue, PLIERS ONLY, replacing fishing-pliers 158307060803, whose photos showed the N01 option (pliers on a coiled lanyard with a carabiner) while its text said no lanyard. A group record (products.py group_shape).",
+  "key": "fishing-pliers-colors",
+  "status": "live",
+  "ebay": {
+    "itemId": "158373481301",
+    "categoryId": "179997",
+    "_categoryNote": "Same leaf as fishing-pliers 158307060803.",
+    "supplierMaxDays": 12,
+    "_supplierMaxDaysNote": "Both options read 6 to 12 days, CAINIAO_FULFILLMENT_STD, 2026-10-01."
+  },
+  "listing": {
+    "title": "Fishing Pliers Stainless Steel Split Ring Hook Remover Line Cutter Black Blue",
+    "descriptionHtml": "<h2>Stainless Fishing Pliers, Black or Blue - split rings, hooks and braid in one pocket tool</h2><p>The three jobs your hands should not do on a bank or a kayak: opening a split ring, backing a hook out of a jaw, and cutting braid that nail clippers will only chew. One tool, one pocket, no box to carry.</p><ul><li><b>Split ring tip:</b> change trebles and swap lures without your fingernails.</li><li><b>Line cutter at the jaw:</b> cuts braid and PE line, which ordinary scissors and clippers will not do cleanly.</li><li><b>Hook remover:</b> reach in and back the hook out instead of digging for it.</li><li><b>Stainless steel:</b> rinse it after a saltwater session and it will keep going. We will not tell you it cannot rust, because no stainless tool at this price can promise that.</li><li><b>Colour:</b> pick black or blue. The colour is the handle only; the tool is identical either way.</li><li><b>Straight talk:</b> this is one tool, not a kit. You get 1 pair of pliers. No sheath, no lanyard, no carabiner, no split rings in the box. If you want the whole hand-tool layer, our Angler Tool Kit carries it; this listing is for the angler who wants the pliers and nothing else.</li></ul><p><b>Why this one:</b> at $14.99 it sits under the branded pliers in this category and above the throwaway ones. It is the tool that lives in your pocket and gets used every trip.</p><p><b>30 day guarantee:</b> not happy within 30 days? Full refund, and we cover return shipping. Zero risk.</p><p>Tracked shipping. wavebreak8 - outdoor gear that just works.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Fishing Pliers"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Material": [
+        "Stainless Steel"
+      ],
+      "Features": [
+        "Split Ring Tool",
+        "Line Cutter",
+        "Hook Remover",
+        "Corrosion Resistant"
+      ],
+      "Country/Region of Manufacture": [
+        "China"
+      ]
+    },
+    "gallery": [
+      {
+        "file": "kit images/pliers_colors_hero.png",
+        "slug": "pliers-colors-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/sX4AAeSw~C5qvhaY/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/pliers_colors_value.png",
+        "slug": "pliers-colors-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/FfUAAeSwgRpqvhaZ/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/pliers_colors_closeups.png",
+        "slug": "pliers-colors-closeups",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fBIAAeSwEVFqvhaa/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/pliers_colors_box.png",
+        "slug": "pliers-colors-box",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/7uAAAeSw3i9qvhab/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Shared by both colours (compose_pliers_images.py --colors). Each option's own two photos come first when a buyer picks it."
+  },
+  "money": {
+    "promotedPct": 0.02,
+    "_note": "The ad is the listing's; each option's price and cost are under variants.options."
+  },
+  "honesty": {
+    "banned": [
+      "rustproof",
+      "rust proof",
+      "saltwater proof",
+      "waterproof",
+      "aircraft grade",
+      "420 steel",
+      "440 steel",
+      "hardened",
+      "titanium",
+      "fits all",
+      "fits every",
+      "sheath",
+      "lanyard",
+      "carabiner",
+      "4 piece",
+      "5 piece",
+      "6 piece",
+      "fast"
+    ],
+    "required": [
+      "pick black or blue",
+      "1 pair of pliers"
+    ],
+    "negated": [
+      "no sheath",
+      "no lanyard",
+      "no carabiner",
+      "no split rings"
+    ],
+    "why": "fishing_pliers_apply.py's guard, with 'ships black' replaced by the two-colour line, carabiner added (the old photos showed one), and 'fast' banned (6 to 12 days from China)."
+  },
+  "cartRule": "One Choice cart, one item: $3.53 (black) or $3.43 (blue) is under the $10 US free-shipping threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/4000179154310.mp4"
+    ],
+    "showsWhatShips": true,
+    "note": "The supplier's clip shows the BLUE pliers only (checked 2026-10-01, frame sheet). Use the seconds of the pliers alone (about 6 to 11 s); leave out the fish, the line spool and the hook box, which do not ship, and the supplier's Chinese captions."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "d6a7de16",
+    "research": "product data/kits/fishing_pliers.json (fishing-pliers' research; same supplier product)",
+    "summary": "Black or blue, pliers only, replacing fishing-pliers (owner, 2026-10-01): the old photos showed a lanyard the text said was not included, and the supplier's blue clip qualifies for a video."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "variants": {
+    "groupKey": "fishing-pliers-colors-grp",
+    "aspect": "Color",
+    "options": [
+      {
+        "value": "Black",
+        "sku": "FISH-PLIERS-C-BLACK",
+        "quantity": 3,
+        "price": "14.99",
+        "costBeforeTax": 5.52,
+        "parts": [
+          {
+            "name": "Stainless steel fishing pliers, black handle, pliers only (no lanyard)",
+            "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
+            "option": "Color: N05 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
+            "cost": 3.53,
+            "isChoice": true,
+            "note": "Same store as fishing-pliers. sku 12000059227188229, stock 29, freight $1.99, 6 to 12 days, read 2026-10-01."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/pliers_black_hero.png",
+            "slug": "pliers-black-hero",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ROUAAeSwIVdqvhac/$_12.PNG?set_id=880000500F"
+          },
+          {
+            "file": "kit images/pliers_black_detail.png",
+            "slug": "pliers-black-detail",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/xUMAAeSwrz1qvhad/$_12.PNG?set_id=880000500F"
+          }
+        ],
+        "offerId": "289435337011"
+      },
+      {
+        "value": "Blue",
+        "sku": "FISH-PLIERS-C-BLUE",
+        "quantity": 3,
+        "price": "14.99",
+        "costBeforeTax": 5.42,
+        "parts": [
+          {
+            "name": "Stainless steel fishing pliers, blue handle, pliers only (no lanyard)",
+            "supplierUrl": "https://www.aliexpress.us/item/3256812556642215.html",
+            "option": "Color: N06 (pliers only; NOT N01 to N04, which add a coiled lanyard and carabiner)",
+            "cost": 3.43,
+            "isChoice": true,
+            "note": "Same store as fishing-pliers. sku 12000059227188230, stock 13, freight $1.99, 6 to 12 days, read 2026-10-01."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/pliers_blue_hero.png",
+            "slug": "pliers-blue-hero",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LpIAAeSwNG5qvhaf/$_12.PNG?set_id=880000500F"
+          },
+          {
+            "file": "kit images/pliers_blue_detail.png",
+            "slug": "pliers-blue-detail",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/JakAAeSwQ6Vqvhag/$_12.PNG?set_id=880000500F"
+          }
+        ],
+        "offerId": "289435497011"
+      }
+    ]
+  }
+}
