@@ -1,6 +1,12 @@
 # Listing video (compose_video.py)
 
-## DEFAULT RULE (owner-set, do not regress)
+## THE RULE SINCE 2026-10-01 (owner): NO QUALIFIED SUPPLIER CLIP, NO VIDEO
+A listing gets a video only when its supplier has a clip that shows exactly what ships (the product
+file's `supplierVideo.showsWhatShips` is true), and that video is a mascot Reel
+(`compose_video.py reel`). Photo showcases are out of the plan: none is built for any listing from
+now on. Videos already live on the kits stay as they are. The rule below is history.
+
+## DEFAULT RULE (owner-set 2026-07, SUPERSEDED for new videos by the rule above)
 A listing video MUST show the real products, ideally in motion. Ranked, pick the HIGHEST buildable:
   1. MOTION / HYBRID (`hybrid` -> build_multiclip / build_beach_hybrid) - real demo clip of the
      product in use + Ken-Burns real photos for any component with no clip. BEST.

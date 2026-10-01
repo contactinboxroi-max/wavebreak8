@@ -107,5 +107,12 @@
     "research": "product data/batch_log.md (2026-09-30, ebay-800542479020)",
     "summary": "Single product from the daily feedback batch, card 5fa2304b (owner: 'Yes all 4 cards'), in the 2% arm of the ad test. A 5 tier closet hanger (1 hook, 5 hangers), category 116743 Clothes Hangers, as the seller csa-store 800542479020 lists it (4 sold in 40 days at $18.75). Found by scout.py on 2026-09-30."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000388108403.mp4"
+    ],
+    "showsWhatShips": true,
+    "note": "Filled 2026-10-01 from the saved supplier read. Frames checked 2026-09-30: the clip shows what ships."
+  }
 }

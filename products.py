@@ -738,16 +738,19 @@ NOT DONE YET. The registry entries are written; these stay by hand:
 
 def video_due(key, r):
     """The listing goes live first and its video follows (owner, 2026-10-01): a dated diary item,
-    due 3 days after publishing, keeps it in the daily message until it is attached. The record's
-    supplierVideo answer picks the kind."""
+    due 3 days after publishing, keeps it in the daily message until it is attached. Only a
+    listing whose record says its supplier clip shows exactly what ships gets one."""
     cal_path = HERE / "product data" / "autonomy" / "calendar.json"
     cal = load(cal_path)
     oid = f"video-{key}"
     if any(o["id"] == oid for o in cal["obligations"]):
         return
     sv = r.get("supplierVideo") or {}
-    kind = ("a mascot video (compose_video.py reel) from the supplier clip it records"
-            if sv.get("showsWhatShips") is True else "a showcase of its own photos (compose_video.py showcase)")
+    # No qualified supplier clip, no video at all (owner, 2026-10-01): no photo showcase.
+    if sv.get("showsWhatShips") is not True:
+        print("VIDEO  none: no supplier clip that shows exactly what ships (owner's rule, 2026-10-01).")
+        return
+    kind = "a mascot video (compose_video.py reel) from the supplier clip it records"
     cal["obligations"].append({
         "id": oid, "due": (dt.date.today() + dt.timedelta(days=3)).isoformat(),
         "what": f"Build and attach {key}'s listing video",

@@ -297,6 +297,15 @@
    "then": "When python order_guard.py shows 10-15236-15568 as TRACKING READY: run the dry run python order_guard.py upload 10-15236-15568, show it to the owner, and on their yes run it with --commit and read the VERIFIED line. After one VERIFIED upload, change step 4b of the 'wavebreak8 daily operator' routine to run python order_guard.py --auto, and mark this done. If the upload fails (for example eBay refuses the carrier name), do not add --auto: tell the owner what eBay said.",
    "repeat_days": null,
    "goal": "orders-arrive"
+  },
+  {
+   "id": "video-closet-hanger-5tier-black",
+   "due": "2026-10-28",
+   "what": "Attach the closet hanger's mascot Reel to its listing (closet-hanger-5tier-black)",
+   "why": "Owner, 2026-10-01: of the 21 listings with no video, only the closet hanger's supplier clip shows exactly what ships. Due the day its 28-day test ends (same day as its photo fix, two-photo-listings-photo-fix), because the owner chose on 2026-09-30 to keep those tests clean.",
+   "then": "The owner already approved reels/closet_black_reel.mp4 (2026-09-30), which is also the yes to attach it: add a video_upload.py job for it, then video_upload.py <job> --stage and video_attach.py <job> --commit, read the GetItem verify line, and mark this done.",
+   "repeat_days": null,
+   "goal": "orders-arrive"
   }
  ]
 }

@@ -108,5 +108,12 @@
     "research": "product data/batch_log.md (2026-09-30, ebay-306457269651)",
     "summary": "Single product from the daily feedback batch, card a8cd088e (owner: 'Yes all 4 cards'), in the 12% arm of the ad test. A white 7 bar folding pants hanger, category 116743 Clothes Hangers, a look-alike of householditems06 306457269651 (32 sold in 406 days at $12.05). Found by scout.py on 2026-09-30."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000482860020.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "Filled 2026-10-01 from the saved supplier read. Clip checked 2026-09-30: it does not show exactly what ships, so no video (owner's rule 2026-10-01)."
+  }
 }

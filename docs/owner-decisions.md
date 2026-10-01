@@ -575,3 +575,12 @@ dial `LISTING_END_DEAD_SUPPLIER`: auto; a kits freeze still wins. First use the 
 circuit tester 158362742748 (supplier 482, only same-model listing red and a loss) was ended.
 (2) "The yes for approving a video is also the yes for uploading it": written into the MEDIA dial
 and docs/video.md step 4. The mop holder Reel went onto mop-holder-6-colors under it.
+
+## 2026-10-01: no qualified supplier clip, no video (owner)
+
+"Remove photo showcase videos from the plan. From now on, no qualified supplier video = no video at
+all." `products.py` writes a video diary item only when the record's `supplierVideo.showsWhatShips`
+is true; docs/video.md and the daily routine build only mascot Reels. Every live single's product
+file now records its supplier clip and whether it qualifies. Of the 21 listings with no video, only
+the closet hanger qualifies (the fishing pliers clip, checked the same day, shows blue pliers; the
+listing sells black). Its reminder is due 2026-10-28, the day its 28-day test ends.
