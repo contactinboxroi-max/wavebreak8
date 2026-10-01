@@ -113,7 +113,7 @@
         "value": "White",
         "sku": "MOP-HOLD-6C-WHITE",
         "offerId": "287859392011",
-        "quantity": 2,
+        "quantity": 3,
         "price": "11.99",
         "costBeforeTax": 5.6,
         "parts": [
@@ -143,7 +143,7 @@
         "value": "Grey",
         "sku": "MOP-HOLD-6C-GREY",
         "offerId": "287859559011",
-        "quantity": 2,
+        "quantity": 3,
         "price": "11.99",
         "costBeforeTax": 5.9,
         "parts": [
@@ -256,7 +256,7 @@
   },
   "restock": {
     "at": 1,
-    "to": 2,
-    "source": "owner, chat 2026-10-01: \"keep stock at 2. Restock when it reaches 1\", then \"yes, same rule for all\""
+    "to": 3,
+    "source": "owner, chat 2026-10-01: \"yes kits, set all at 3 with a restock at 1\", then \"all listings at 3\""
   }
 }

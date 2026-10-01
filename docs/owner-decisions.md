@@ -667,3 +667,11 @@ manicure set and both mop holder colours. `listing_events.py sync` checks each o
 sets it back under the RESTOCK dial. The rule moved from `ebay.restock` to the top of the file so
 colour listings and kits use the same field. The 16 kits were read live and shown to the owner;
 they get the rule only after the owner's yes on those numbers.
+
+## 2026-10-01: every listing at 3, restocked at 1 (owner: "yes kits, set all at 3 with a restock at 1", then "all listings at 3")
+
+Set live on eBay the same day: the 16 kits (32 options, including pro-dive from 10 each and the
+snorkel care kit from 5) and the five listings that were at 2 (curtain lights, fuse kit, manicure
+set, remote organizer, both mop holder colours). Read back: all 55 options on 37 listings show 3.
+Every live product file carries `restock` {at 1, to 3}; `listing_events.py sync` restores 3 daily
+under the RESTOCK dial.
