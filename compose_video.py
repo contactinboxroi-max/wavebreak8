@@ -1041,6 +1041,33 @@ MASCOT_T, MASCOT_PAD = 330, 70                  # the mascot's design size, and 
 MASCOT_SCALE = 1.3                              # drawn size on screen (the first test read too small)
 REEL_LUFS = -15                                 # loudness: Instagram served the first Reel at -14.9
 REEL_JOBS = {
+    # The first Reel made for an eBay listing first (owner 2026-10-01): fishing-pliers-colors,
+    # from the supplier's clip of the BLUE pliers (a colour the listing sells). The end card's
+    # button says what to do on eBay, not "Link in bio".
+    # Never used: 0-5.9s (a fish lifted by the pliers: a lip-grip use the record does not
+    # claim), every window with the supplier's Chinese caption tags (6-7.9s, 10.25-10.5s, 12.25-23.9s,
+    # 25.75-26.75s; checked on a 4-frames-a-second sheet)
+    # and the knot tying (17-24s). Line, hooks and lure are props and the end card says so.
+    "pliers_blue": {
+        "src": "_reel_pliers-blue.mp4", "out": "pliers_blue_reel.mp4",
+        "record": "fishing-pliers-colors", "steps": 3, "hero": "pliers_colors_hero.png",
+        "beats": [
+            {"dur": 2.6, "clip": (8.0, 9.9), "say": "One tool for the fiddly jobs?", "sfx": "pop",
+             "at": (250, 1405), "look": (540, 700)},
+            {"dur": 2.8, "clip": (10.8, 12.0), "step": 1, "zoom": 1.3, "ya": 1.0, "say": "Snip braid right at the jaw.",
+             "sfx": "glide", "at": (830, 1405), "look": (600, 650)},
+            {"dur": 2.8, "clip": (24.0, 25.5), "step": 2, "zoom": 1.3, "ya": 1.0, "say": "Trim the tag end clean.",
+             "sfx": "glide", "at": (260, 1425), "look": (700, 800)},
+            {"dur": 2.8, "clip": (27.0, 28.2), "step": 3, "zoom": 1.3, "ya": 1.0, "say": "Open a split ring with the tip.",
+             "sfx": "glide", "at": (830, 1395), "look": (500, 700)},
+            {"dur": 2.6, "clip": (8.0, 9.9), "say": "Stainless steel. Fits a pocket!", "sfx": "pling",
+             "at": (250, 1410), "look": (540, 750), "hops": 3},
+            {"dur": 4.0, "end": ["1 pair of pliers.", "Black or blue."],
+             "small": "Line, hooks and lures not included.",
+             "say": "Pick black or blue!", "sfx": "pling", "at": (250, 1410),
+             "look": (540, 900), "rock": True, "cta": "Pick a colour"},
+        ],
+    },
     "mop_grey": {
         "src": "_reel_mop-holder.mp4", "out": "mop_grey_reel.mp4",
         "record": "mop-holder-6-colors", "steps": 5, "hero": "mop_colors_hero.png",
@@ -1442,7 +1469,7 @@ def _end_card(beat, price, k, n, hero):
         cy = y + 232
         d.rounded_rectangle([WIN / 2 - pw / 2, cy - ph / 2, WIN / 2 + pw / 2, cy + ph / 2], ph / 2,
                             fill=B.col("deep", V))
-        B.draw_text(d, WIN / 2, cy - 26, "Link in bio", B.text(44, True), B.col("on_dark", V), 0, "center")
+        B.draw_text(d, WIN / 2, cy - 26, beat.get("cta", "Link in bio"), B.text(44, True), B.col("on_dark", V), 0, "center")
     return card
 
 
@@ -1519,9 +1546,12 @@ def build_reel(job):
                 i0 = int(f)
                 a = f - i0
                 fr = Image.blend(src(i0), src(i0 + 1), a) if a > 0.05 else src(i0)
-                z = 1.0 + 0.06 * k / n                         # slow push-in
+                z = beat.get("zoom", 1.0) + 0.06 * k / n       # slow push-in
                 sw = fr.width / z
-                box = ((fr.width - sw) / 2, (fr.height - sw) / 2, (fr.width + sw) / 2, (fr.height + sw) / 2)
+                # "ya" anchors the crop vertically: 1.0 keeps the bottom and drops the top strip,
+                # where a supplier's caption tags sit (pliers_blue, 2026-10-01).
+                top = (fr.height - sw) * beat.get("ya", 0.5)
+                box = ((fr.width - sw) / 2, top, (fr.width + sw) / 2, top + sw)
                 win = fr.resize((WIN, WIN), Image.LANCZOS, box=box)
             if prev_win is not None and k < 7:                  # crossfade from the last beat
                 win = Image.blend(prev_win, win, k / 7)
