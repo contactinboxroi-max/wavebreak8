@@ -1,0 +1,126 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#1pcs",
+      "offer_sale_price": "8.64",
+      "sku_id": "12000060707099133",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.74",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.64",
+      "sku_available_stock": 1000,
+      "id": "14:10#1pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S32ebad296c404956ad1dc2a83d3455eaR.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pcs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6bf130b08c7c40be9bd03bf6e3b3d8aej.jpg",
+       "ali_member_id": 6005834711,
+       "media_id": 5000629868041,
+       "media_url": "https://video.aliexpress-media.com/play/5000629868041.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sdd4c97a280e5452d809350260dcd80d3L.png;https://ae01.alicdn.com/kf/S002be10be9124ae181cc11268c3ef1e41.png;https://ae01.alicdn.com/kf/Seab302aff0e844a79d0b64efe1ea036dk.png;https://ae01.alicdn.com/kf/Sdc24418ef41843c88671636b3c541d6bG.png;https://ae01.alicdn.com/kf/Sc940693d70714376ae3660fee21ce34e0.png;https://ae01.alicdn.com/kf/S1a03ae6507be4bdda16c35b3ae164108B.png"
+   },
+   "package_info_dto": {
+    "package_width": 33,
+    "package_height": 5,
+    "package_length": 45,
+    "gross_weight": "0.57",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013288298812,
+    "sub_product_id": "{\"US\":3256813101984060}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4d896fdd7f2e41ceb02931fac3eecd22w.png\",\"style\":{\"width\":1500,\"height\":200}}},{\"type\":\"text\",\"data\":{\"content\":\">Material: Made of hard plastic and is bright and reflective.Bright & visable in daylight or dark. These heavy duty triangles with long, sturdy, weighted, metal legs on all four sides that help the triangle deal with wind and wind gusts from passing cars.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\">Easy to use: Can be used during roadside breakdowns or in other emergencies, foldable design for quick unfold and set up. Size: 43 * 43 * 43cm.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\">Clip Design: Warning triangle is easy to snap in and does not require screws. Folding design, easy to set up, no else tools required, which remind the passing vehicles to drive slowly.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\">Wide Application: Our Triangle Car Warning Sign is perfect use for road construction, work trucks, tractors, trailers, maintenance vehicles and other safety equipment. Great to use while waiting for roadside assistance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\">Package including: 1pcs Foldable Reflective Safety Warning Sign with Case\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Please allow 1-3 cm differs due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Due to the different display and different light, the picture may not show the actual color of the item. Thanks for your understanding\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S002be10be9124ae181cc11268c3ef1e41.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seab302aff0e844a79d0b64efe1ea036dk.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc24418ef41843c88671636b3c541d6bG.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc940693d70714376ae3660fee21ce34e0.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1a03ae6507be4bdda16c35b3ae164108B.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S98bb703249f84d3e8b873746b9d1f4bcQ.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37681d31c2764eada7d8630fb194a6460.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sba9d2713654e456b8a4f5316500f12cdC.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03b39a401ff948a094aed41f1dfdfed6s.png\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1f6331f112884496bc355d6ae586b142J.png\",\"style\":{\"width\":800,\"height\":539}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S73fcb29ac0564a1290553e1abae688f9l.png\",\"style\":{\"width\":800,\"height\":702}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9f36eddaa8d84f3582097ca3cdb39f7bQ.png\",\"style\":{\"width\":1500,\"height\":800}}}]}",
+    "subject": "Reflective Triple Triangle Emergency Warning Sign Foldable Car Safety Hazard Breakdown Board Roadside Signal Sticker Stop Sign",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200002075,
+    "product_id": 3256813101984060,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4d896fdd7f2e41ceb02931fac3eecd22w.png\" slate-data-type=\"image\"/></p><p><br/><br/><br/></p><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">&gt;Material: Made of hard plastic and is bright and reflective.Bright &amp; visable in daylight or dark. These heavy duty triangles with long, sturdy, weighted, metal legs on all four sides that help the triangle deal with wind and wind gusts from passing cars.</span></p><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">&gt;Easy to use: Can be used during roadside breakdowns or in other emergencies, foldable design for quick unfold and set up. Size: 43 * 43 * 43cm.</span></p><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">&gt;Clip Design: Warning triangle is easy to snap in and does not require screws. Folding design, easy to set up, no else tools required, which remind the passing vehicles to drive slowly.</span></p><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">&gt;Wide Application: Our Triangle Car Warning Sign is perfect use for road construction, work trucks, tractors, trailers, maintenance vehicles and other safety equipment. Great to use while waiting for roadside assistance.</span></p><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">&gt;Package including: 1pcs Foldable Reflective Safety Warning Sign with Case</span></p><p><br/><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><span style=\"background-color:rgb(0, 0, 0);color:rgb(255, 255, 255);font-size:14px;font-family:arial, helvetica, sans-serif\"><strong>Note:</strong></span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">1.Please allow 1-3 cm differs due to manual measurement.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">2.Due to the different display and different light, the picture may not show the actual color of the item. Thanks for your understand</span><span style=\"font-size:16px;font-family:arial, helvetica, sans-serif\">ing</span></p><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S002be10be9124ae181cc11268c3ef1e41.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seab302aff0e844a79d0b64efe1ea036dk.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdc24418ef41843c88671636b3c541d6bG.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc940693d70714376ae3660fee21ce34e0.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1a03ae6507be4bdda16c35b3ae164108B.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S98bb703249f84d3e8b873746b9d1f4bcQ.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37681d31c2764eada7d8630fb194a6460.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sba9d2713654e456b8a4f5316500f12cdC.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03b39a401ff948a094aed41f1dfdfed6s.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1f6331f112884496bc355d6ae586b142J.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S73fcb29ac0564a1290553e1abae688f9l.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9f36eddaa8d84f3582097ca3cdb39f7bQ.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200004624,
+      "attr_name": "Item Type",
+      "attr_value": "reflective strips"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105763078,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "Shop1105767060 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e398317908656185178206",
+  "_trace_id_": "2140da8b17908656184932788e0e55"
+ }
+}

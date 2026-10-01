@@ -1,0 +1,94 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "47.60",
+      "sku_id": "12000059854591543",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "95.20",
+      "offer_bulk_sale_price": "47.60",
+      "sku_available_stock": 100,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5073f569d2934a93b989b33fe7c41c98z.jpg;https://ae01.alicdn.com/kf/Sc0cc98fcbf2942ffadf09ef2a6ef216a5.jpg;https://ae01.alicdn.com/kf/Sdad76d46b16d4eef97dd911adda8ab39l.jpg;https://ae01.alicdn.com/kf/S1729f29ea2cb4a6a942306f7df89e975P.jpg;https://ae01.alicdn.com/kf/Sa6dd41ba648a404a9ec64bdacda3efd5N.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 12,
+    "package_length": 26,
+    "gross_weight": "1.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012960069033,
+    "sub_product_id": "{\"US\":3256812773754281}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Complies with automotive cable safety standards\uff0cFlame-retardant and short-circuit resistant\uff0cSuitable for household carsSUV\uff0cand various types of vans\uff0cAudio modification is required\uff0cAs well as specialized cables for replacing original factory vehicles and upgrading audio systems\u3002\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0d084850839a47f18a9f9062fbcd1978l.jpg\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S493b0cd1df344f7597bc5e19e6bf9b51d.jpg\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1165a9e1415e47f1af5f7e430dbfef26e.jpg\",\"style\":{\"width\":1254,\"height\":1254}}}]}",
+    "subject": "Car audio amplifier wiring harness kit\uff0cCopperCCA OFCCable\uff0cUsed for subwoofer amplifier installation\uff0cCar audio modification acces",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000296,
+    "product_id": 3256812773754281,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>Complies with automotive cable safety standards, is flame-retardant and short-circuit resistant, suitable for home cars, SUVs, and various types of vans. It is a specialized cable for audio modification, replacement of original vehicle components, and upgrading audio systems.</div><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0d084850839a47f18a9f9062fbcd1978l.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S493b0cd1df344f7597bc5e19e6bf9b51d.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1165a9e1415e47f1af5f7e430dbfef26e.jpg\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105364546,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.4",
+    "store_name": "Shop1105366485 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417908654645691665",
+  "_trace_id_": "0b8ded7b17908654645676404e0e45"
+ }
+}

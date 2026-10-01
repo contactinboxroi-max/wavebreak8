@@ -1,0 +1,176 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#Red",
+      "offer_sale_price": "6.93",
+      "sku_id": "12000060158146295",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.44",
+      "offer_bulk_sale_price": "6.93",
+      "sku_available_stock": 30,
+      "id": "14:200006152#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc052466fb80643f8986af042046bdedcs.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#Clear",
+      "offer_sale_price": "6.65",
+      "sku_id": "12000060158146294",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.85",
+      "offer_bulk_sale_price": "6.65",
+      "sku_available_stock": 28,
+      "id": "14:200006151#Clear",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S27a25d2106a14a26912a46771e771fdc7.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Clear",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#Blue",
+      "offer_sale_price": "6.93",
+      "sku_id": "12000060158146296",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.44",
+      "offer_bulk_sale_price": "6.93",
+      "sku_available_stock": 30,
+      "id": "14:200006153#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S55082892221d44d0bc85d20baf308498h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S70e8141ea2034fa69b6353ac8d3952a7K.jpg;https://ae01.alicdn.com/kf/Sd393a2d0304c452a8c66cd9d467e9547Q.jpg;https://ae01.alicdn.com/kf/S319444be58734c27922c1ab07bf61fd0W.jpg;https://ae01.alicdn.com/kf/S27ce743da09d4b2caadd39d6ff52f196K.jpg;https://ae01.alicdn.com/kf/Se361c7ff46954e02a4b98e0e50f449cdm.jpg;https://ae01.alicdn.com/kf/Sac8a232bd54e49db817043f44a29812cx.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 23,
+    "package_height": 1,
+    "package_length": 34,
+    "gross_weight": "0.19",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013052678849,
+    "sub_product_id": "{\"US\":3256812866364097}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Aufbewahrungstasche, Steppdecke aus Baumwolle, Umzugstasche f\u00fcr Kleidung, wasserdichte und feuchtigkeitsbest\u00e4ndige Steppdecke mit gro\u00dfem Fassungsverm\u00f6gen\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S70e8141ea2034fa69b6353ac8d3952a7K.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd393a2d0304c452a8c66cd9d467e9547Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S319444be58734c27922c1ab07bf61fd0W.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27ce743da09d4b2caadd39d6ff52f196K.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se361c7ff46954e02a4b98e0e50f449cdm.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sac8a232bd54e49db817043f44a29812cx.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"text\",\"data\":{\"content\":\"position: relative;\\noverflow: hidden;\\n}\\n.aplus-v2 .container-with-background-image {\\nwidth: 100%;\\nheight: 100%;\\nbackground-repeat: no-repeat;\\nbackground-size: cover;\\n}\\npadding-right: 0.1rem;\\n}\\npadding-right: 0.1rem;\\n}\\npadding-right: 0.1rem;\\n}\\npadding-right: 0.1rem;\\n}\\npadding-right: 0.1rem;\\n}\\npadding-right: 0.1rem;\\n}\\npadding-right: 0.1rem;\\n}\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}}]}",
+    "subject": "Clear Moving Bags, Oversized Totes with Reinforced Handles, Heavy-Duty for Clothes/Dorm, Back to School",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200043146,
+    "product_id": 3256812866364097,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"a-section a-spacing-large bucket\" id=\"aplus\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;\">Aufbewahrungstasche, Steppdecke aus Baumwolle, Umzugstasche f&uuml;r Kleidung, wasserdichte und feuchtigkeitsbest&auml;ndige Steppdecke mit gro&szlig;em Fassungsverm&ouml;gen</span><br />\n<img cke-id=\"img232\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S70e8141ea2034fa69b6353ac8d3952a7K.jpg\" /><img cke-id=\"img233\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd393a2d0304c452a8c66cd9d467e9547Q.jpg\" /><img cke-id=\"img234\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S319444be58734c27922c1ab07bf61fd0W.jpg\" /><img cke-id=\"img235\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27ce743da09d4b2caadd39d6ff52f196K.jpg\" /><img cke-id=\"img236\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se361c7ff46954e02a4b98e0e50f449cdm.jpg\" /><img cke-id=\"img237\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sac8a232bd54e49db817043f44a29812cx.jpg\" /></div>\n<style type=\"text/css\">.aplus-v2 .aplus-content-wrapper {\n        position: relative;\n        overflow: hidden;\n    }\n\n    .aplus-v2 .container-with-background-image {\n        width: 100%;\n        height: 100%;\n        background-repeat: no-repeat;\n        background-size: cover;\n    }\n</style>\n<style type=\"text/css\">.aplus-v2 .aplus-review-right-padding {\n        padding-right: 0.1rem;\n    }\n</style>\n<style type=\"text/css\">.aplus-v2 .aplus-review-right-padding {\n        padding-right: 0.1rem;\n    }\n</style>\n<style type=\"text/css\">.aplus-v2 .aplus-review-right-padding {\n        padding-right: 0.1rem;\n    }\n</style>\n<style type=\"text/css\">.aplus-v2 .aplus-review-right-padding {\n        padding-right: 0.1rem;\n    }\n</style>\n<style type=\"text/css\">.aplus-v2 .aplus-review-right-padding {\n        padding-right: 0.1rem;\n    }\n</style>\n<style type=\"text/css\">.aplus-v2 .aplus-review-right-padding {\n        padding-right: 0.1rem;\n    }\n</style>\n<style type=\"text/css\">.aplus-v2 .aplus-review-right-padding {\n        padding-right: 0.1rem;\n    }\n</style>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 23399620951,
+      "attr_name": "Function",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 200012757,
+      "attr_name": "Material",
+      "attr_value": "PET+PE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105355733,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "DuoDuomi Shop Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317908655583783401",
+  "_trace_id_": "21013cc017908655583772904e0f60"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "UPS_GROUND_US",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 8,
+      "tracking": true,
+      "delivery_date_desc": "Oct 04 - 09",
+      "company": "UPS Ground",
+      "ship_from_country": "US",
+      "min_delivery_days": 3
+     },
+     {
+      "code": "FEDEX_GROUND_US",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 12,
+      "tracking": true,
+      "delivery_date_desc": "Oct 03 - 13",
+      "company": "FedEx Ground",
+      "ship_from_country": "US",
+      "min_delivery_days": 2
+     },
+     {
+      "code": "USPS",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 13,
+      "tracking": true,
+      "delivery_date_desc": "Oct 05 - 14",
+      "company": "USPS",
+      "ship_from_country": "US",
+      "min_delivery_days": 4
+     },
+     {
+      "code": "GOFO_US_EXP",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 8,
+      "tracking": true,
+      "delivery_date_desc": "Oct 04 - 09",
+      "company": "GOFO Express",
+      "ship_from_country": "US",
+      "min_delivery_days": 3
+     }
+    ]
+   }
+  },
+  "request_id": "2140d6a517908657245966012",
+  "_trace_id_": "2140f89017908657245946674e105a"
+ }
+}

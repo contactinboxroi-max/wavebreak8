@@ -1,0 +1,214 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Black;200007763:201336100",
+      "offer_sale_price": "59.44",
+      "sku_id": "12000060197090747",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "132.10",
+      "offer_bulk_sale_price": "59.44",
+      "sku_available_stock": 30,
+      "id": "14:10#Black;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S86af64c7dec447768e9b1dc19f77cc2fl.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#White;200007763:201336100",
+      "offer_sale_price": "59.44",
+      "sku_id": "12000060197090750",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "132.10",
+      "offer_bulk_sale_price": "59.44",
+      "sku_available_stock": 30,
+      "id": "14:29#White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S5438ce57d48c4dcb8fb6ea3dc88e34ccV.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850;200007763:201336100",
+      "offer_sale_price": "59.44",
+      "sku_id": "12000060197090749",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "132.10",
+      "offer_bulk_sale_price": "59.44",
+      "sku_available_stock": 27,
+      "id": "14:350850;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S94d570ea1f2a4601ae06e0110f0ffbffm.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#Chrome;200007763:201336100",
+      "offer_sale_price": "56.46",
+      "sku_id": "12000060197090748",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "125.47",
+      "offer_bulk_sale_price": "56.46",
+      "sku_available_stock": 30,
+      "id": "14:200006151#Chrome;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S9806d96589b048bcbc0c6a4d83e6945eP.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Chrome",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S86af64c7dec447768e9b1dc19f77cc2fl.jpg;https://ae01.alicdn.com/kf/Sd94a9bd075864d16a71aacec0c626fd51.jpg;https://ae01.alicdn.com/kf/S6627e92d761e4db28e3b767d08a71bf91.jpg;https://ae01.alicdn.com/kf/Scecdc681ef574109b7d13a7c75e536eaT.jpg;https://ae01.alicdn.com/kf/S4cf9ed593a224904a8aba5622d75948fM.jpg;https://ae01.alicdn.com/kf/Sd23d449ff4ec4cdaacb0795eb0ec7283v.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "10.000",
+    "package_type": false,
+    "product_unit": 100000000
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013061269190,
+    "sub_product_id": "{\"US\":3256812874954438}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"About this item\\n\u3010450LB Heavy-Duty Capacity for All Your Wardrobe\u3011 Engineered with a reinforced E-frame structure and thick-gauge steel tubing, this garment rack delivers serious strength\u2014supporting up to 450 pounds without bending or buckling. Load it with 180+ coats, or your heaviest winter parkas; the robust frame holds firm where flimsy racks collapse. Built for real-world use, not just photo shoots\\n\u3010Wobble-Free Stability with Reinforced E-Frame\u3011 Unlike cheap racks that shake and sway under weight, our clothes rack features E-frame design that locks everything into solid alignment. The 1-inch metal crossbar stays straight even when fully loaded, so no sagging bars, no tipping hazards, and no messy collapses\u2014just reliable, everyday stability you can count on.\\n\u3010Customize Width & Height to Fit Your Space\u3011 Dimension: 46-71\\\" L x 20\\\"D x 64-69\\\" H.Adjust the width from 46 to 71 inches and the height from 64 to 69 inches to perfectly match your space and garments. Hang floor-length dresses, tailored suits, or children's clothes with equal ease\u2014this rack adapts to you, not the other way around\\n\u3010Effortless Mobility with Lockable 360\u00b0 Casters\u3011 Navigate tight corners and doorways with four oversized 360\u00b0 swivel wheels that roll smoothly across hardwood, tile, and carpet. Two integrated foot brakes let you lock the rack securely in place when you need it stationary\u2014whether you're loading clothes or displaying merchandise.\\n\u30105-Minute Tool-Free Assembly + Smart Storage\u3011 No tools, no frustration. Simply snap together the clearly labeled parts and you're ready to go. The pull-out side arms extend for 55% more hanging space, while the sturdy bottom shelf keeps shoes, bins, and folded items organized and off the floor\u2014a complete storage solution in one compact package.\\n\u203a\\nSee more product details\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S86af64c7dec447768e9b1dc19f77cc2fl.jpg\",\"style\":{\"width\":500,\"height\":500,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd94a9bd075864d16a71aacec0c626fd51.jpg\",\"style\":{\"width\":500,\"height\":500,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6627e92d761e4db28e3b767d08a71bf91.jpg\",\"style\":{\"width\":500,\"height\":500,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scecdc681ef574109b7d13a7c75e536eaT.jpg\",\"style\":{\"width\":500,\"height\":500,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4cf9ed593a224904a8aba5622d75948fM.jpg\",\"style\":{\"width\":500,\"height\":500,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd23d449ff4ec4cdaacb0795eb0ec7283v.jpg\",\"style\":{\"width\":500,\"height\":500,\"paddingBottom\":10}}}]}",
+    "subject": "Clothes Rack 450LBS Adjustable Garment Rack with Wheels, Black, Customized",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 37034006,
+    "product_id": 3256812874954438,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"celwidget\" data-cel-widget=\"featurebullets_feature_div\" data-csa-c-asin=\"B0F6CB5KTB\" data-csa-c-content-id=\"featurebullets_nonPets\" data-csa-c-id=\"axdias-38atr1-z3fah1-6lpvuc\" data-csa-c-is-in-initial-active-row=\"false\" data-csa-c-slot-id=\"featurebullets_feature_div\" data-csa-c-type=\"widget\" data-feature-name=\"featurebullets_nonPets\" id=\"featurebullets_feature_div\" style=\"\">\n <div class=\"a-section a-spacing-medium a-spacing-top-small\" id=\"feature-bullets\">\n  <hr aria-hidden=\"true\" class=\"a-divider-normal\">\n  <h1 class=\"a-size-base-plus a-text-bold\">About this item</h1>\n  <ul class=\"a-unordered-list a-vertical a-spacing-mini\">\n   <li class=\"a-spacing-mini\"><span class=\"a-list-item\">\u3010450LB Heavy-Duty Capacity for All Your Wardrobe\u3011 Engineered with a reinforced E-frame structure and thick-gauge steel tubing, this garment rack delivers serious strength\u2014supporting up to 450 pounds without bending or buckling. Load it with 180+ coats, or your heaviest winter parkas; the robust frame holds firm where flimsy racks collapse. Built for real-world use, not just photo shoots</span></li>\n   <li class=\"a-spacing-mini\"><span class=\"a-list-item\">\u3010Wobble-Free Stability with Reinforced E-Frame\u3011 Unlike cheap racks that shake and sway under weight, our clothes rack features E-frame design that locks everything into solid alignment. The 1-inch metal crossbar stays straight even when fully loaded, so no sagging bars, no tipping hazards, and no messy collapses\u2014just reliable, everyday stability you can count on.</span></li>\n   <li class=\"a-spacing-mini\"><span class=\"a-list-item\">\u3010Customize Width &amp; Height to Fit Your Space\u3011 Dimension: 46-71\" L x 20\"D x 64-69\" H.Adjust the width from 46 to 71 inches and the height from 64 to 69 inches to perfectly match your space and garments. Hang floor-length dresses, tailored suits, or children's clothes with equal ease\u2014this rack adapts to you, not the other way around</span></li>\n   <li class=\"a-spacing-mini\"><span class=\"a-list-item\">\u3010Effortless Mobility with Lockable 360\u00b0 Casters\u3011 Navigate tight corners and doorways with four oversized 360\u00b0 swivel wheels that roll smoothly across hardwood, tile, and carpet. Two integrated foot brakes let you lock the rack securely in place when you need it stationary\u2014whether you're loading clothes or displaying merchandise.</span></li>\n   <li class=\"a-spacing-mini\"><span class=\"a-list-item\">\u30105-Minute Tool-Free Assembly + Smart Storage\u3011 No tools, no frustration. Simply snap together the clearly labeled parts and you're ready to go. The pull-out side arms extend for 55% more hanging space, while the sturdy bottom shelf keeps shoes, bins, and folded items organized and off the floor\u2014a complete storage solution in one compact package.</span></li>\n  </ul>\n  <div class=\"a-section\" id=\"product-details-jumplink\">\n   <span class=\"caretnext\">\u203a</span>\n   <a class=\"a-link-normal\" href=\"\" id=\"seeMoreDetailsLink\">See more product details</a>\n  </div>\n </div>\n</div> \n<p style=\"text-align:left;margin:0;\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S86af64c7dec447768e9b1dc19f77cc2fl.jpg\"></p> \n<p style=\"text-align:left;margin:0;\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd94a9bd075864d16a71aacec0c626fd51.jpg\"></p> \n<p style=\"text-align:left;margin:0;\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6627e92d761e4db28e3b767d08a71bf91.jpg\"></p> \n<p style=\"text-align:left;margin:0;\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scecdc681ef574109b7d13a7c75e536eaT.jpg\"></p> \n<p style=\"text-align:left;margin:0;\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4cf9ed593a224904a8aba5622d75948fM.jpg\"></p> \n<p style=\"text-align:left;margin:0;\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd23d449ff4ec4cdaacb0795eb0ec7283v.jpg\"></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9442295690,
+      "attr_name": "Origin",
+      "attr_value": "US(Origin)"
+     },
+     {
+      "attr_name_id": 200007025,
+      "attr_value_id": 200844187,
+      "attr_name": "Installation Method",
+      "attr_value": "Assembly"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 1954509359,
+      "attr_name": "Frame Material",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 23399554847,
+      "attr_name": "Assembly Required",
+      "attr_value": "No"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105796407,
+    "store_name": "Velvet Haven Furniture Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617908657904133330",
+  "_trace_id_": "2151fd2c17908657904112718e10d8"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106;400079803:1983473477",
+      "offer_sale_price": "22.69",
+      "sku_id": "12000060738414417",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "87.26",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "22.69",
+      "sku_available_stock": 99,
+      "id": "200007763:201336106;400079803:1983473477",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "100V-240V US Plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 1983473477,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Seee68feae7a441bca0ddaef270a5f82ft.png;https://ae01.alicdn.com/kf/Sb74805c7d75a4d02a4441c56667d8598z.png;https://ae01.alicdn.com/kf/S13c225497ea6442c8bbbfc817fc87519K.png;https://ae01.alicdn.com/kf/Se48d7571963f4ccca7924f4a2b83a253t.png;https://ae01.alicdn.com/kf/S2fe2ee0670a84cfd8eda569a8614e9d8i.png;https://ae01.alicdn.com/kf/S7aca180844de408fb8decc45fe19e165U.png;https://ae01.alicdn.com/kf/S918a27fc78954fcba0809418e5e18a0eN.png"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 24,
+    "package_length": 19,
+    "gross_weight": "0.92",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013271131942,
+    "sub_product_id": "{\"US\":3256813084817190}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This portable electric lunch box supports 65W heating power, with a capacity of 1.3-1.5L.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Adopts detachable 304 stainless steel liner, food-grade PP outer shell, safe for food contact.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Built-in PTC heating plate for cycle heating, it heats food within 15-30 minutes after power on.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Simple button control design, easy to clean and carry, ideal for home and office use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comes with a 25*25cm cleaning rag, available in grey and white colors.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rated Voltage: 220V\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rated Power: 65W\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Capacity: 1.3-1.5L\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Food Grade PP Shell + 304 Stainless Steel Liner\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Grey, White\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Accessories: 25*25cm Cleaning Rag\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S13c225497ea6442c8bbbfc817fc87519K.png\",\"style\":{\"width\":1536,\"height\":1536}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7aca180844de408fb8decc45fe19e165U.png\",\"style\":{\"width\":1536,\"height\":1536}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb74805c7d75a4d02a4441c56667d8598z.png\",\"style\":{\"width\":1536,\"height\":1536}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seee68feae7a441bca0ddaef270a5f82ft.png\",\"style\":{\"width\":1536,\"height\":1536}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se48d7571963f4ccca7924f4a2b83a253t.png\",\"style\":{\"width\":1536,\"height\":1536}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2fe2ee0670a84cfd8eda569a8614e9d8i.png\",\"style\":{\"width\":1536,\"height\":1536}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S918a27fc78954fcba0809418e5e18a0eN.png\",\"style\":{\"width\":1536,\"height\":1536}}}]}",
+    "subject": "Portable Gray 65W Electric Lunch Box Heater 1.3-1.5L 304 Stainless Steel Detachable Liner PP Food Grade Housing PTC Cycle Heating 220V Powered Easy Clean Home Office With 25*25cm Cleaning Rag",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201339304,
+    "product_id": 3256813084817190,
+    "detail": "<h3><strong><span style=\"font-size:20px\">Description</span></strong></h3><ul><li><p>This portable electric lunch box supports 65W heating power, with a capacity of 1.3-1.5L.</p></li><li><p>Adopts detachable 304 stainless steel liner, food-grade PP outer shell, safe for food contact.</p></li><li><p>Built-in PTC heating plate for cycle heating, it heats food within 15-30 minutes after power on.</p></li><li><p>Simple button control design, easy to clean and carry, ideal for home and office use.</p></li><li><p>Comes with a 25*25cm cleaning rag, available in grey and white colors.</p></li></ul><h3><strong><span style=\"font-size:20px\">Specifications</span></strong></h3><ul><li><p>Rated Voltage: 220V</p></li><li><p>Rated Power: 65W</p></li><li><p>Capacity: 1.3-1.5L</p></li><li><p>Material: Food Grade PP Shell + 304 Stainless Steel Liner</p></li><li><p>Color: Grey, White</p></li><li><p>Accessories: 25*25cm Cleaning Rag</p></li></ul><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S13c225497ea6442c8bbbfc817fc87519K.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7aca180844de408fb8decc45fe19e165U.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb74805c7d75a4d02a4441c56667d8598z.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seee68feae7a441bca0ddaef270a5f82ft.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se48d7571963f4ccca7924f4a2b83a253t.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2fe2ee0670a84cfd8eda569a8614e9d8i.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S918a27fc78954fcba0809418e5e18a0eN.png\" slate-data-type=\"image\"/></p><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 3454635,
+      "attr_name": "Voltage",
+      "attr_value": "220V"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104557842,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "BlissCart Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717908651267336024",
+  "_trace_id_": "2102f1cd17908651267316479e10a9"
+ }
+}

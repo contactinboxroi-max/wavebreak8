@@ -1,0 +1,102 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336100",
+      "offer_sale_price": "21.12",
+      "sku_id": "12000053489597176",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "36.41",
+      "offer_bulk_sale_price": "21.12",
+      "sku_available_stock": 999,
+      "id": "200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Se20445b0835a4d0399fbb04e7dc0c69fJ.jpeg;https://ae01.alicdn.com/kf/S4103d6dea8d448e393c92638cce4e2967.jpeg;https://ae01.alicdn.com/kf/Sbea858d79b2f4eb1abc3383022668029o.jpeg;https://ae01.alicdn.com/kf/Sbb964b5d0cb848698f993d15ccd1121cy.jpeg;https://ae01.alicdn.com/kf/Scac45952f6864c87bd9aae2c5028f181z.jpeg;https://ae01.alicdn.com/kf/S0275172457c54e05970daa00e0dd8848h.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 2,
+    "package_length": 30,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010780549762,
+    "sub_product_id": "{\"US\":3256810594235010}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\\n*Large 320mm Panel:This shower head features a large panel measuring 300mm, providing wide coverage for an immersive shower experience.\\n*Supercharge Shower:With its high flow rate, this shower head delivers a supercharged shower experience,  a powerful and invigorating water flow.\\n*Sturdy Material:Made from ABS plastic, this shower head is built to last. The chrome-polished treatment adds a sleek and modern touch to your bathroom.\\n*Easy Installation:Designed with a standard interface of 2cm, this shower head can be easily installed in your bathroom without the need for additional tools or professional assistance.\\n\\n\\nSpecifications:\\n*Product Name:Shower Head\\n*Material:ABS Plastic\\n*Size:300*200mm\\n*Color:Black\\n\\n\\nPackage Content:\\n1*Shower Head\\n\\n\\nNote:\\n1. The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.\\n2. Please allow slight manual measurement deviation for the data.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0275172457c54e05970daa00e0dd8848h.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1fb7847600014aac970cd17ae03673e0X.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9a79ed3aa6a14951aacc59d271d96428x.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1121dab0cd23433599d255decc45b172H.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2052733445384b93bb286fd3c3a5abe0q.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4a92207c12874ff18e44d8fcbcee89adF.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sea9a43951d1e46e29d4f8f51514e9628F.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1342727707f748adb37ac988445b1466W.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5a32a0dce75a4c23abf0a40f62d26327C.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0275172457c54e05970daa00e0dd8848h.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scac45952f6864c87bd9aae2c5028f181z.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb83a9014ca8b48fcaadb6fffa280ba4bM.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf2cd8cceb62a44aa8628fe59a5aabafbC.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbb964b5d0cb848698f993d15ccd1121cy.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbea858d79b2f4eb1abc3383022668029o.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See9985a36f974e529e300ae9567a1df9D.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4103d6dea8d448e393c92638cce4e2967.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se4e323463f52492ea3b3db12bf10e949x.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se20445b0835a4d0399fbb04e7dc0c69fJ.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8972904277d24e75aebf75bcb9980e86b.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc20dd5c12a45404cbc6d847455599cd7p.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3df32571f65841f188714267eae92153V.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S33f9b34732d841c99f1a18b7f6c2a54et.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf499bea595fc44b8a9c871cdf036e6b4k.jpeg\"}}]}",
+    "subject": "Bathroom Upgrade Daily Shower Rainfall Shower Head ABS Plastic Chrome-Polished Immersive Experience Large Panel",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001750,
+    "product_id": 3256810594235010,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><strong><span style=\"font-family: times new roman; font-size: 20px;\">Features:</span></strong></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Large 320mm Panel:This shower head features a large panel measuring 300mm, providing wide coverage for an immersive shower experience.</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Supercharge Shower:With its high flow rate, this shower head delivers a supercharged shower experience,  a powerful and invigorating water flow.</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Sturdy Material:Made from ABS plastic, this shower head is built to last. The chrome-polished treatment adds a sleek and modern touch to your bathroom.</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Easy Installation:Designed with a standard interface of 2cm, this shower head can be easily installed in your bathroom without the need for additional tools or professional assistance.</span></p><p><br/></p><p><strong><span style=\"font-family: times new roman; font-size: 20px;\">Specifications:</span></strong></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Product Name:Shower Head</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Material:ABS Plastic</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Size:300*200mm</span></p><p><span style=\"font-family: times new roman; font-size: 20px;\">*Color:Black</span></p><p><br/></p><p><strong><span style=\"font-size: 20px; font-family: times new roman;\">Package Content:</span></strong></p><p><span style=\"font-size: 20px; font-family: times new roman;\">1*<span style=\"font-family:&quot;times new roman&quot;; font-size: 20px; text-wrap: wrap;\">Shower Head</span></span></p><p><span style=\"font-size: 20px; font-family: times new roman;\"></span></p><p><br/><strong><span style=\"font-size: 20px; font-family: times new roman;\">Note:</span></strong></p><p><span style=\"font-size: 20px; font-family: times new roman;\">1. The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.<br/>2. Please allow slight manual measurement deviation for the data.</span></p><div><img src=\"https://ae01.alicdn.com/kf/S0275172457c54e05970daa00e0dd8848h.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S1fb7847600014aac970cd17ae03673e0X.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S9a79ed3aa6a14951aacc59d271d96428x.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S1121dab0cd23433599d255decc45b172H.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S2052733445384b93bb286fd3c3a5abe0q.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S4a92207c12874ff18e44d8fcbcee89adF.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sea9a43951d1e46e29d4f8f51514e9628F.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S1342727707f748adb37ac988445b1466W.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S5a32a0dce75a4c23abf0a40f62d26327C.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S0275172457c54e05970daa00e0dd8848h.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Scac45952f6864c87bd9aae2c5028f181z.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sb83a9014ca8b48fcaadb6fffa280ba4bM.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sf2cd8cceb62a44aa8628fe59a5aabafbC.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sbb964b5d0cb848698f993d15ccd1121cy.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sbea858d79b2f4eb1abc3383022668029o.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/See9985a36f974e529e300ae9567a1df9D.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S4103d6dea8d448e393c92638cce4e2967.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Se4e323463f52492ea3b3db12bf10e949x.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Se20445b0835a4d0399fbb04e7dc0c69fJ.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S8972904277d24e75aebf75bcb9980e86b.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sc20dd5c12a45404cbc6d847455599cd7p.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S3df32571f65841f188714267eae92153V.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S33f9b34732d841c99f1a18b7f6c2a54et.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sf499bea595fc44b8a9c871cdf036e6b4k.jpeg\" /></div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352061,
+      "attr_name": "Material",
+      "attr_value": "Brass"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101338143,
+    "store_name": "Warm Day Life Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17908657135125009",
+  "_trace_id_": "2151fd2c17908657135107467e0fae"
+ }
+}

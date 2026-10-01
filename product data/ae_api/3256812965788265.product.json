@@ -1,0 +1,521 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:1216#S;14:100018786#2PCS-Blue-5",
+      "offer_sale_price": "6.63",
+      "sku_id": "12000060425836368",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.63",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:100018786#2PCS-Blue-5",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Clear",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3aced9d90e146e38e7e7b3698f080f4x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS-Blue-5",
+         "property_value_id": 100018786,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:200002984#2PCS-Blue-6",
+      "offer_sale_price": "6.63",
+      "sku_id": "12000060425836369",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.63",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:200002984#2PCS-Blue-6",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3aced9d90e146e38e7e7b3698f080f4x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS-Blue-6",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:175#1PC-Blue-2",
+      "offer_sale_price": "4.20",
+      "sku_id": "12000060425836370",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.34",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.20",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:175#1PC-Blue-2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S266bbdb83813408ca109b5ebc9c9269c9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC-Blue-2",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:10#1PC-Blue-3",
+      "offer_sale_price": "4.20",
+      "sku_id": "12000060425836371",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.34",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.20",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:10#1PC-Blue-3",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S266bbdb83813408ca109b5ebc9c9269c9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC-Blue-3",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:173#1PC-Blue-1",
+      "offer_sale_price": "4.20",
+      "sku_id": "12000060425836372",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.34",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.20",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:173#1PC-Blue-1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S266bbdb83813408ca109b5ebc9c9269c9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC-Blue-1",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:29#2PCS-Blue-4",
+      "offer_sale_price": "6.63",
+      "sku_id": "12000060425836373",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.63",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:29#2PCS-Blue-4",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3aced9d90e146e38e7e7b3698f080f4x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS-Blue-4",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:366#1PC-Blue-4",
+      "offer_sale_price": "4.20",
+      "sku_id": "12000060425836374",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.34",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.20",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:366#1PC-Blue-4",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S266bbdb83813408ca109b5ebc9c9269c9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC-Blue-4",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:1052#1PC-Blue-6",
+      "offer_sale_price": "4.20",
+      "sku_id": "12000060425836363",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.34",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.20",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:1052#1PC-Blue-6",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S266bbdb83813408ca109b5ebc9c9269c9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC-Blue-6",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:496#1PC-Blue-5",
+      "offer_sale_price": "4.20",
+      "sku_id": "12000060425836364",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.34",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.20",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:496#1PC-Blue-5",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/S266bbdb83813408ca109b5ebc9c9269c9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC-Blue-5",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:365458#2PCS-Blue-1",
+      "offer_sale_price": "6.63",
+      "sku_id": "12000060425836365",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.63",
+      "sku_available_stock": 19,
+      "id": "5:1216#S;14:365458#2PCS-Blue-1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3aced9d90e146e38e7e7b3698f080f4x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS-Blue-1",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:350852#2PCS-Blue-2",
+      "offer_sale_price": "6.63",
+      "sku_id": "12000060425836366",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.63",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:350852#2PCS-Blue-2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3aced9d90e146e38e7e7b3698f080f4x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS-Blue-2",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#S;14:200003699#2PCS-Blue-3",
+      "offer_sale_price": "6.63",
+      "sku_id": "12000060425836367",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.63",
+      "sku_available_stock": 20,
+      "id": "5:1216#S;14:200003699#2PCS-Blue-3",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3aced9d90e146e38e7e7b3698f080f4x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2PCS-Blue-3",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "S",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa30f73fdc4f64c669e01dc930938b2eag.jpg",
+       "ali_member_id": 6005933095,
+       "media_id": 5000619076503,
+       "media_url": "https://video.aliexpress-media.com/play/5000619076503.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sa9a4d2b306e04021a5c255d3b090733cc.jpg;https://ae01.alicdn.com/kf/S1db075abd85c4fd5bd1448fa12ae156fz.jpg;https://ae01.alicdn.com/kf/Sf68475e47c1d42f5bcfe3354b8bdbb86F.jpg;https://ae01.alicdn.com/kf/S24635fec8f19448ca3200b134e6ed298Z.jpg;https://ae01.alicdn.com/kf/S95cb7f095e2a4d9a9ea803abf93df5d8Q.jpg;https://ae01.alicdn.com/kf/S8ebc0410dcf9430f8ceed008e4b88891k.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 6,
+    "package_length": 34,
+    "gross_weight": "0.003",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013152103017,
+    "sub_product_id": "{\"US\":3256812965788265}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Extra Large Heavy Duty Moving Bags Waterproof Storage Totes with Handles &amp; Zippers Foldable for College Dorm &amp; Home Storage\\r\\nLARGE CAPACITY, HOLDS 50LBS: large size holds up to 50lbs and 24 gallons of items to maximize storage; perfect for moving, travel, transportation and extra storage; bags easily hold variety of items including bulky blankets, towels, clothes, holiday d&eacute; color and more\\r\\nWATER AND PUNCTURE RESISTANT PROTECTION: Durably constructed with thick woven, puncture and water-resistant material that is built to protect all your items from dust, dirt, and moisture.\\r\\nREINFORCED STITCHING, WRAP AROUND HANDLES: strong and reinforced stitching on wrap around and side handles; straps make it easy and comfortable for either one or two people to carry from place to place.\\r\\nEASY ACCESS LABELS: designed with clear front pockets to add labels to the front of bags; makes finding all your stored away items quick and convenient.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se3e3f08b541e49ff8e36a89c05a9d918t.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S594cc89ef946403cb2381fe33c5b75aaz.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf36bdf933016487f90a3b0fbc2e5c1a3S.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S60cd9162c1eb463f9b7cd6cdc3b1cee6u.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8943ca732e254ecc8401137435f67b53b.jpg\",\"style\":{\"width\":970,\"height\":600}}}]}",
+    "subject": "Extra Large Heavy Duty Moving Bags Waterproof Storage Totes with Handles & Zippers Foldable for College Dorm & Home Storage",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 154101,
+    "product_id": 3256812965788265,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<ul class=\"a-unordered-list a-vertical a-spacing-mini\">\n<li class=\"a-spacing-mini\"><span class=\"a-list-item\">Extra Large Heavy Duty Moving Bags Waterproof Storage Totes with Handles&amp; Zippers Foldable for College Dorm&amp; Home Storage</span></li>\n<li class=\"a-spacing-mini\">\n<p><span class=\"a-list-item\">LARGE CAPACITY, HOLDS 50LBS: large size holds up to 50lbs and 24 gallons of items to maximize storage;perfect for moving, travel, transportation and extra storage;bags easily hold variety of items including bulky blankets, towels, clothes, holiday d&eacute;color and more</span></p>\n</li>\n<li class=\"a-spacing-mini\">\n<p><span class=\"a-list-item\">WATER AND PUNCTURE RESISTANT PROTECTION: Durably constructed with thick woven, puncture and water-resistant material that is built to protect all your items from dust, dirt, and moisture.</span></p>\n</li>\n<li class=\"a-spacing-mini\">\n<p><span class=\"a-list-item\">REINFORCED STITCHING, WRAP AROUND HANDLES: strong and reinforced stitching on wrap around and side handles; straps make it easy and comfortable for either one or two people to carry from place to place.</span></p>\n</li>\n<li class=\"a-spacing-mini\">\n<p><span class=\"a-list-item\">EASY ACCESS LABELS: designed with clear front pockets to add labels to the front of bags; makes finding all your stored away items quick and convenient.</span></p>\n</li>\n</ul>\n<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se3e3f08b541e49ff8e36a89c05a9d918t.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S594cc89ef946403cb2381fe33c5b75aaz.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf36bdf933016487f90a3b0fbc2e5c1a3S.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S60cd9162c1eb463f9b7cd6cdc3b1cee6u.jpg\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8943ca732e254ecc8401137435f67b53b.jpg\"></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9442295690,
+      "attr_name": "Origin",
+      "attr_value": "US(Origin)"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 2615,
+      "attr_name": "Shape",
+      "attr_value": "Rectangular"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100014141,
+      "attr_name": "Use",
+      "attr_value": "Multi-Purpose"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014107,
+      "attr_name": "Type",
+      "attr_value": "Storage Bags"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105784271,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105780666 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e398317908655446311723",
+  "_trace_id_": "21013cc017908655446307127e0ced"
+ }
+}

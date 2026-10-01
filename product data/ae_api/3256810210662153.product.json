@@ -1,0 +1,193 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1254#17x25cm 20x30cm",
+      "offer_sale_price": "21.53",
+      "sku_id": "12000052278696200",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "45.81",
+      "offer_bulk_sale_price": "21.53",
+      "sku_available_stock": 14,
+      "id": "14:1254#17x25cm 20x30cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "SKY BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd0f016841549405f81c817e27dcb12f1Q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "17x25cm 20x30cm",
+         "property_value_id": 1254,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#12x20cm 15x20cm",
+      "offer_sale_price": "9.72",
+      "sku_id": "12000052278696198",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.67",
+      "offer_bulk_sale_price": "9.72",
+      "sku_available_stock": 53,
+      "id": "14:193#12x20cm 15x20cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdf3956945fd546b3a1cdb3fb503ea248f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12x20cm 15x20cm",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#15x20cm 20x25cm",
+      "offer_sale_price": "13.99",
+      "sku_id": "12000052278696199",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.16",
+      "offer_bulk_sale_price": "13.99",
+      "sku_available_stock": 0,
+      "id": "14:173#15x20cm 20x25cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S2a546a20b3154adf930975127b122e3bC.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "15x20cm 20x25cm",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771#10x15cm 15x20cm",
+      "offer_sale_price": "8.68",
+      "sku_id": "12000052278696197",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.46",
+      "offer_bulk_sale_price": "8.68",
+      "sku_available_stock": 46,
+      "id": "14:771#10x15cm 15x20cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S9a3482b01b064969a72bfc5480310089u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10x15cm 15x20cm",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1c9a0269224e40d2aa243e26f7965f4aV.jpg",
+       "ali_member_id": 6003585719,
+       "media_id": 5000381722863,
+       "media_url": "https://video.aliexpress-media.com/play/5000381722863.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sb4406e1646114cecbc09901a6538c2dcd.jpg;https://ae01.alicdn.com/kf/Sf0f965b33e294efa8fc0785465f6a5fbx.jpg;https://ae01.alicdn.com/kf/S89bde003897449539dde102dc8f0c978h.png;https://ae01.alicdn.com/kf/Sab7ff0de8a1741d592d7a710c7296f9bH.jpg;https://ae01.alicdn.com/kf/S981b011718db461e900c4840de2cb7e9K.png;https://ae01.alicdn.com/kf/Sd7945ac9367d49c68725117db415d520x.png"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 5,
+    "package_length": 32,
+    "gross_weight": "0.732",
+    "package_type": false,
+    "product_unit": 100000000
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010396976905,
+    "sub_product_id": "{\"US\":3256810210662153}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9f841b1f681c42fcb8e26b7382ff595eW.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb4406e1646114cecbc09901a6538c2dcd.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5ae66b61ef0041cba266b41c59fd5859l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se7e3ebaca9fb4ef4b4eeb2857748a17eu.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc1b980ef50c3404ab608db5086dba9f4T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7cb98b0646f54490ba2a864b35c3fa06n.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdd2cb032f9084ee9b6c1f132607ea2d6T.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7d887529f2c4087aa60902cc972bab3r.png\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "50Pcs + 50Pcs Vacuum Sealer Bags (100 Total), Airtight Food Storage, Heavy-Duty Commercial Grade, BPA-Free",
+    "evaluation_count": "17",
+    "sales_count": "29",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201336704,
+    "product_id": 3256810210662153,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9f841b1f681c42fcb8e26b7382ff595eW.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb4406e1646114cecbc09901a6538c2dcd.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5ae66b61ef0041cba266b41c59fd5859l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se7e3ebaca9fb4ef4b4eeb2857748a17eu.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc1b980ef50c3404ab608db5086dba9f4T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7cb98b0646f54490ba2a864b35c3fa06n.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdd2cb032f9084ee9b6c1f132607ea2d6T.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7d887529f2c4087aa60902cc972bab3r.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 4781640336,
+      "attr_name": "Brand Name",
+      "attr_value": "AGASHE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 100009342,
+      "attr_name": "Voltage",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105155191,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "AGASHE Direct Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17908651625076166",
+  "_trace_id_": "2151fd3a17908651625072686e101b"
+ }
+}

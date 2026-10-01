@@ -1,0 +1,229 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#100pcs",
+      "offer_sale_price": "11.37",
+      "sku_id": "12000044285948043",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "34.47",
+      "offer_bulk_sale_price": "11.37",
+      "sku_available_stock": 6,
+      "id": "14:200006152#100pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S52a4a751cdcb46a8a7c32ed30c856c60O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "100pcs",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#50pcs",
+      "offer_sale_price": "6.78",
+      "sku_id": "12000044285948042",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.54",
+      "offer_bulk_sale_price": "6.78",
+      "sku_available_stock": 9,
+      "id": "14:200006151#50pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S6781dc6b37d947a69942531bddec7ad7B.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "50pcs",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006154#300pcs",
+      "offer_sale_price": "31.98",
+      "sku_id": "12000044285948045",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "99.94",
+      "offer_bulk_sale_price": "31.98",
+      "sku_available_stock": 10,
+      "id": "14:200006154#300pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Khaki",
+         "sku_image": "https://ae01.alicdn.com/kf/S1d978aab3ed54c3390cb7d302615d3ff4.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "300pcs",
+         "property_value_id": 200006154,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#200pcs",
+      "offer_sale_price": "23.51",
+      "sku_id": "12000044285948044",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "73.48",
+      "offer_bulk_sale_price": "23.51",
+      "sku_available_stock": 11,
+      "id": "14:200006153#200pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S509b36e94b0f42adbcc24dacf06664aez.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "200pcs",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S60adfb63c6ec4d98b63e4f9e76bc99c7F.jpg",
+       "ali_member_id": 2678211314,
+       "media_id": 5000489572395,
+       "media_url": "https://video.aliexpress-media.com/play/5000489572395.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sde534bf8121343cc82365ff747f9eea7p.jpg;https://ae01.alicdn.com/kf/S149a93d5d5954f249e6f64b206ecad4eo.jpg;https://ae01.alicdn.com/kf/S335f2f3a805646d6ae6d20229658976aw.jpg;https://ae01.alicdn.com/kf/Sa873eff2b32d48148083dfac19f767952.jpg;https://ae01.alicdn.com/kf/Sa3bd2e4d8b49426a930aa6a3632b095de.jpg;https://ae01.alicdn.com/kf/Scbfdd2d6e04244b0a9f36b7e528319bc7.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 9,
+    "package_length": 21,
+    "gross_weight": "0.400",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008223011374,
+    "sub_product_id": "{\"US\":3256808036696622}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S78952cd0f4644f368817357700ed8feex.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9a452c420708424a9e60b5e4b3844894n.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S149a93d5d5954f249e6f64b206ecad4eo.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S335f2f3a805646d6ae6d20229658976aw.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdde9f5f434224adeab6ca427b37a2b3eJ.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa873eff2b32d48148083dfac19f767952.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "50/100/300pcs 5g Transparent Cosmetic Bottles Containers Pot Sample Clear Cream Jar For Nail Arts Small Clear Can Tin For Balm",
+    "evaluation_count": "56",
+    "sales_count": "463",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001320,
+    "product_id": 3256808036696622,
+    "detail": "<div class=\"detailmodule_text-image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S78952cd0f4644f368817357700ed8feex.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9a452c420708424a9e60b5e4b3844894n.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S149a93d5d5954f249e6f64b206ecad4eo.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S335f2f3a805646d6ae6d20229658976aw.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdde9f5f434224adeab6ca427b37a2b3eJ.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa873eff2b32d48148083dfac19f767952.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000912,
+      "attr_value_id": 23399582356,
+      "attr_name": "Material Feature",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200000912,
+      "attr_value_id": 5159,
+      "attr_name": "Material Feature",
+      "attr_value": "Recyclable"
+     },
+     {
+      "attr_name_id": 200000912,
+      "attr_value_id": 24138954189,
+      "attr_name": "Material Feature",
+      "attr_value": "Leak proof"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": 202228813,
+      "attr_name": "Size",
+      "attr_value": "2ml"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": -1,
+      "attr_name": "Number of Pieces",
+      "attr_value": "COMBO"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Cosmetic Bottles"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200003426,
+      "attr_name": "Item Type",
+      "attr_value": "Refillable Bottles"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102954002,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "XG Beauty Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17908656506644506",
+  "_trace_id_": "2140d36217908656506633986e0f49"
+ }
+}

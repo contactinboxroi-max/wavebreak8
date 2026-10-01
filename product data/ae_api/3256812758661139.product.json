@@ -1,0 +1,143 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200002984#UK;294728270:390340105#China Mainland",
+      "offer_sale_price": "13.70",
+      "sku_id": "12000059850424807",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.15",
+      "offer_bulk_sale_price": "13.70",
+      "sku_available_stock": 4,
+      "id": "14:200002984#UK;294728270:390340105#China Mainland",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S7535a52537734c6f9ad5196e3ccbe8c3N.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "UK",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "G9/16",
+         "sku_property_name": "Pipe Size",
+         "property_value_definition_name": "China Mainland",
+         "property_value_id": 390340105,
+         "sku_property_id": 294728270
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3ab0f7360ef348dab75275bad2283339z.jpg;https://ae01.alicdn.com/kf/S7535a52537734c6f9ad5196e3ccbe8c3N.png;https://ae01.alicdn.com/kf/S174fa136ac9449d1a6542e1d66408f9eO.png;https://ae01.alicdn.com/kf/S938e68ed0d6b4bd8b71629830b880b59e.jpg;https://ae01.alicdn.com/kf/S17be4263b1854b48b03b5af4e3138b01z.jpg;https://ae01.alicdn.com/kf/Sdcd31c46cab14f0ca3633dc58ebc5c4dO.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 7,
+    "package_length": 20,
+    "gross_weight": "0.520",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012944975891,
+    "sub_product_id": "{\"US\":3256812758661139}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"High\u2011Pressure Handheld Sprayer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Powerful concentrated water flow for thorough cleaning, great for toilet washing, bidet rinsing, floor cleaning, pet bathing and watering plants.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Complete Accessory Kit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comes with spray gun, stainless steel hose, brass T\u2011adapter, hook bracket, rubber gaskets, plumber tape and mounting screws. All parts for quick installation are included.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Solid Brass Diverter Valve\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable brass three\u2011way diverter, switches water flow easily. Standard 1/2\\\" thread fits most toilet water supply lines.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Flexible Stainless Steel Hose\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sturdy double\u2011lock metal hose, bend\u2011resistant, anti\u2011twist, durable for daily frequent use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Two Installation Options\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Can be hung on toilet tank or wall\u2011mounted. Tool\u2011enabled simple installation, suitable for bathroom multi\u2011purpose cleaning.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S938e68ed0d6b4bd8b71629830b880b59e.jpg\",\"style\":{\"width\":790,\"height\":804}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S17be4263b1854b48b03b5af4e3138b01z.jpg\",\"style\":{\"width\":725,\"height\":725}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S174fa136ac9449d1a6542e1d66408f9eO.png\",\"style\":{\"width\":769,\"height\":784}}}]}",
+    "subject": "Handheld Toilet Bidet Sprayer Set Kit Stainless Steel Hand Bidet Faucet for Bathroom Hand Sprayer Shower Head Self Cleaning",
+    "evaluation_count": "1",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "1.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 130113,
+    "product_id": 3256812758661139,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><strong>High\u2011Pressure Handheld Sprayer</strong></p><p>Powerful concentrated water flow for thorough cleaning, great for toilet washing, bidet rinsing, floor cleaning, pet bathing and watering plants.</p><p><strong>Complete Accessory Kit</strong></p><p>Comes with spray gun, stainless steel hose, brass T\u2011adapter, hook bracket, rubber gaskets, plumber tape and mounting screws. All parts for quick installation are included.</p><p><strong>Solid Brass Diverter Valve</strong></p><p>Durable brass three\u2011way diverter, switches water flow easily. Standard 1/2&quot; thread fits most toilet water supply lines.</p><p><strong>Flexible Stainless Steel Hose</strong></p><p>Sturdy double\u2011lock metal hose, bend\u2011resistant, anti\u2011twist, durable for daily frequent use.</p><p><strong>Two Installation Options</strong></p><p>Can be hung on toilet tank or wall\u2011mounted. Tool\u2011enabled simple installation, suitable for bathroom multi\u2011purpose cleaning.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S938e68ed0d6b4bd8b71629830b880b59e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S17be4263b1854b48b03b5af4e3138b01z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S174fa136ac9449d1a6542e1d66408f9eO.png\" slate-data-type=\"image\"/></p><p><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984046057,
+      "attr_name": "Brand Name",
+      "attr_value": "HTMCK"
+     },
+     {
+      "attr_name_id": 200001219,
+      "attr_value_id": 100013671,
+      "attr_name": "Tap hole",
+      "attr_value": "2 Holes"
+     },
+     {
+      "attr_name_id": 100004646,
+      "attr_value_id": 100013353,
+      "attr_name": "Spary Type",
+      "attr_value": "Vertical"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 100013239,
+      "attr_name": "Installation Type",
+      "attr_value": "Wall Mounted"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200001301,
+      "attr_value_id": 100013671,
+      "attr_name": "Faucet Tapping",
+      "attr_value": "2 Holes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105427689,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Dream Star Perfect Decoration Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717908656901197442",
+  "_trace_id_": "2151fce817908656901197821e1082"
+ }
+}

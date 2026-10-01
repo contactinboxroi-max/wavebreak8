@@ -1,0 +1,128 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "14.99",
+      "sku_id": "12000060538034080",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "59.97",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "14.99",
+      "sku_available_stock": 199,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S620eba3066b84d778b3e0c4acaf81de66.jpg;https://ae01.alicdn.com/kf/Sfb043ca8fa6c41d8a0e5354ce6b9c01dx.jpg;https://ae01.alicdn.com/kf/S9e6ce9486358424181148bcefda0bb98Z.jpg;https://ae01.alicdn.com/kf/Se889f4401e78452789f980eaebedc563F.jpg;https://ae01.alicdn.com/kf/Seb4b422f14784de394fb975486c4947bg.jpg;https://ae01.alicdn.com/kf/S9439f804719c46559cf9fe91bc085a7bJ.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 10,
+    "package_length": 30,
+    "gross_weight": "1.4",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013200030167,
+    "sub_product_id": "{\"US\":3256813013715415}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Easy to Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" The lids of these containers are designed for easy opening and closing, making them convenient for everyday use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Construction\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Made from high-quality plastic, these containers are durable and built to last, ensuring long-term use in your kitchen.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Transparent Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" The clear plastic material allows you to easily see the contents, making it simple to identify and access your food items.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Reusable & Eco-friendly\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" These reusable containers are an eco-friendly alternative to single-use packaging, reducing waste and saving money.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Airtight Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" The airtight design of these cereal containers prevents moisture and pests, keeping your food fresh longer.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Tyrixma Cereal Containers Storage with Lids - Airtight Kitchen Dry Food Storage Containers & Cereal Dispenser For Pantry Organizer And Storage (Clear, 120OZ)",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042149,
+    "product_id": 3256813013715415,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S620eba3066b84d778b3e0c4acaf81de66.jpg\" slate-data-type=\"image\"/><strong>Easy to Use</strong></p><p>The lids of these containers are designed for easy opening and closing, making them convenient for everyday use.</p><p><strong>Durable Construction</strong></p><p>Made from high-quality plastic, these containers are durable and built to last, ensuring long-term use in your kitchen.</p><p><strong>Transparent Material</strong></p><p>The clear plastic material allows you to easily see the contents, making it simple to identify and access your food items.</p><p><strong>Reusable &amp; Eco-friendly</strong></p><p>These reusable containers are an eco-friendly alternative to single-use packaging, reducing waste and saving money.</p><p><strong>Airtight Design</strong></p><p>The airtight design of these cereal containers prevents moisture and pests, keeping your food fresh longer.</p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400076013,
+      "attr_value_id": 24097551176,
+      "attr_name": "Require Food Contact",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 2615,
+      "attr_name": "Shape",
+      "attr_value": "Rectangular"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105818496,
+    "store_name": "Colorminxx Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155bd17908651686651787",
+  "_trace_id_": "2140d36117908651686648936e0f64"
+ }
+}

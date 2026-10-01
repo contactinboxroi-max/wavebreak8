@@ -5,14 +5,12 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:1052#Transparent-M",
-      "offer_sale_price": "5.01",
+      "offer_sale_price": "7.51",
       "sku_id": "12000060472923186",
-      "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "15.66",
-      "buy_amount_limit_set_by_promotion": "1",
-      "offer_bulk_sale_price": "5.01",
+      "sku_price": "15.65",
+      "offer_bulk_sale_price": "7.51",
       "sku_available_stock": 3,
       "id": "14:1052#Transparent-M",
       "ae_sku_property_dtos": {
@@ -30,13 +28,13 @@
      },
      {
       "sku_attr": "14:496#Transparent-L",
-      "offer_sale_price": "8.42",
+      "offer_sale_price": "8.08",
       "sku_id": "12000060472923187",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "16.84",
-      "offer_bulk_sale_price": "8.42",
-      "sku_available_stock": 0,
+      "sku_price": "16.83",
+      "offer_bulk_sale_price": "8.08",
+      "sku_available_stock": 40,
       "id": "14:496#Transparent-L",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -75,7 +73,7 @@
    "ae_item_base_info_dto": {
     "subject": "1pc Transparent Storage Bag - Large Capacity / Waterproof and Damp-proof - Ideal for Sorting Autumn/Winter Clothes",
     "evaluation_count": "0",
-    "sales_count": "10",
+    "sales_count": "12",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "0.0",
     "separated_listing": false,
@@ -154,7 +152,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "0baf014817907664317453327",
-  "_trace_id_": "2140da8b17907664317441814e0f9f"
+  "request_id": "2101521417908655342817594",
+  "_trace_id_": "2140f88817908655342797634e0e76"
  }
 }

@@ -1,0 +1,282 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:200004166#2pcs;14:193",
+      "offer_sale_price": "20.12",
+      "sku_id": "12000059367403159",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.12",
+      "offer_bulk_sale_price": "20.12",
+      "sku_available_stock": 9998,
+      "id": "5:200004166#2pcs;14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S48dbc21c73a64f239eb773597e47850fF.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 200004166,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#1pc;14:100018786",
+      "offer_sale_price": "11.07",
+      "sku_id": "12000059367403158",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.07",
+      "offer_bulk_sale_price": "11.07",
+      "sku_available_stock": 9994,
+      "id": "5:1216#1pc;14:100018786",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Clear",
+         "sku_image": "https://ae01.alicdn.com/kf/Scc0ae089b06a4ebaa5151e537908183bF.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 100018786,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#1pc;14:193",
+      "offer_sale_price": "10.82",
+      "sku_id": "12000059367403157",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.82",
+      "offer_bulk_sale_price": "10.82",
+      "sku_available_stock": 10000,
+      "id": "5:1216#1pc;14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S48dbc21c73a64f239eb773597e47850fF.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004166#2pcs;14:100018786",
+      "offer_sale_price": "19.57",
+      "sku_id": "12000059367403160",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.57",
+      "offer_bulk_sale_price": "19.57",
+      "sku_available_stock": 9993,
+      "id": "5:200004166#2pcs;14:100018786",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Clear",
+         "sku_image": "https://ae01.alicdn.com/kf/Scc0ae089b06a4ebaa5151e537908183bF.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 100018786,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 200004166,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S698a1a52d0704a14a274c2f07f8e5f3ez.jpg;https://ae01.alicdn.com/kf/Sd9187c6134de492fa2437ec4e5371825j.jpg;https://ae01.alicdn.com/kf/S61bcf09cd7674652b9a8fded8fffa769f.jpg;https://ae01.alicdn.com/kf/S94ccdc9bcffa445baddc15d57e3bc3edA.jpg;https://ae01.alicdn.com/kf/Sc492d94f04024eb28f2c989aeb94f158Z.jpg;https://ae01.alicdn.com/kf/Sbc90cfe37d854ec2bb72b28c9f3d5db9q.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 5,
+    "package_length": 30,
+    "gross_weight": "0.300",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012798245143,
+    "sub_product_id": "{\"US\":3256812611930391}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3652c525aab147be85672ea10139c5d1o.jpg\",\"style\":{\"width\":738,\"height\":70,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"*Material: PP\\n*Size: 69X35X38CM\\n*Color: Transparent, Black\\n*Quantity: 1 piece\\n*Product includes: 1 * bag\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa717cd4856bd478586de3ecf1cc84fc7H.jpg\",\"style\":{\"width\":738,\"height\":70,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12e7c0750f8c4d818ac8b3df4ee21c0cN.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S73f0a5424fe2431b8e553b9ae5b50dacQ.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S050f0dd9af724fd683f54033740ca0e7y.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S306daaa70e6b4f08be6bf80ce6673e4ao.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S92c0016f299343ac9c37f34f20f3265d4.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8e817ad8d5f49aa948ab80c256c0844X.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se770f6ed03754f83bec6da58282c11b6w.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5631e1db8c714e1b8300429f67965937V.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S737c5068946f4ba095c0094754f214c1n.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S84dc1da46f7848e0a6a00f2bd908b6adY.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S488712a7c4344071ba92ea71e6ee161dK.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfb45b28977244efaab690a91e08ee4ce4.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se0887290e4354606bb3aab6b4bcce793c.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd52906364da245baae6ee9f6583a1f44u.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0941c2e10fb4a4c870aaa501bf12e6da.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "Heavy Duty Storage Bags Large Waterproof Moving Boxes with Zipper Handles Transparent Foldable Travel Clothes Storage Handbags",
+    "evaluation_count": "1",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 154101,
+    "product_id": 3256812611930391,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"text-align:left;margin:0;\"><img cke-id=\"img72\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1725159d25e146bbbbe66f58a9ae2f8ck.jpg?width=738&height=70&hash=808\"><br>\n<span style=\"font-size:28px;\">*Material: PP<br>\n*Size: 69X35X38CM<br>\n*Color: Transparent, Black<br>\n*Quantity: 1 piece<br>\n*Product includes: 1 * bag</span><br>\n<img cke-id=\"img73\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6f4d92c635044798bdd4ba5fed87bdab0.jpg?width=738&height=70&hash=808\"><br>\n<img cke-id=\"img41\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S82f2e7690a714110943481ce3d2e12e3e.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img42\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb289ed4fab73495fb6277f952b8b429eM.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img43\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79b54fa1b4284dc49eea47b601f8aafeK.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img44\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0bf32731ce364be49ded25aed182c7e37.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img45\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S262080a36c59440391c6a55a911a5581X.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img46\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa6fa4f5603ea4dadbec6923152da33986.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img47\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6e6889b045d3470bbc8b45b40cf6d907t.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img48\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09de3d02684d496897348cb33fe708b9w.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img49\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S715cdc2d2f4e4725812347938bf54aa16.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img50\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb15677e7b4924e4d80bbc1e967e500026.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img51\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S294fea3f25244ed6b13bfbb08d5a69adp.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img52\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf22ce21f04a84752b79e902a6f162282S.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img53\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sab29b885b5d04006b945fb5f008b2c0de.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img54\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S312e499fef1c403ea3d2ca23b10c837bY.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"><img cke-id=\"img55\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S638c04558bc8449e92a65fbaad8b9e8bv.jpg?width=800&height=800&hash=1600\" style=\"width: 800px; height: 800px;\"></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 438,
+      "attr_name": "Material",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 200001619,
+      "attr_value_id": 200012789,
+      "attr_name": "Applicable Space",
+      "attr_value": "Wardrobe"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 350022,
+      "attr_name": "Feature",
+      "attr_value": "Folding"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 539,
+      "attr_name": "Shape",
+      "attr_value": "SQUARE"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100007864,
+      "attr_name": "Use",
+      "attr_value": "Sundries"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "/"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014107,
+      "attr_name": "Type",
+      "attr_value": "Storage Bags"
+     },
+     {
+      "attr_name_id": 1594,
+      "attr_value_id": 200012792,
+      "attr_name": "Form",
+      "attr_value": "Bag Compression Type"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101502514,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Life-Designer Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101521417908655389138431",
+  "_trace_id_": "2140d36117908655389137804e0e7d"
+ }
+}

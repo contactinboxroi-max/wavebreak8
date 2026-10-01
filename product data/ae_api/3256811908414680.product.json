@@ -1,0 +1,827 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:100010514#21x30cm;14:200006151#2pcs Black Framed",
+      "offer_sale_price": "24.63",
+      "sku_id": "12000057496881781",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.30",
+      "offer_bulk_sale_price": "24.63",
+      "sku_available_stock": 998,
+      "id": "5:100010514#21x30cm;14:200006151#2pcs Black Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfed3ddbaba2e41d09fd2d1dfcce9a0bbM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs Black Framed",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010514#21x30cm;14:366#2pc Walnut Framed",
+      "offer_sale_price": "24.51",
+      "sku_id": "12000058990553853",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "50.01",
+      "offer_bulk_sale_price": "24.51",
+      "sku_available_stock": 0,
+      "id": "5:100010514#21x30cm;14:366#2pc Walnut Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S359753de87ef44b0947010281d3e905ev.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pc Walnut Framed",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:496#2pcs Wood Framed",
+      "offer_sale_price": "32.78",
+      "sku_id": "12000057496881780",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "66.90",
+      "offer_bulk_sale_price": "32.78",
+      "sku_available_stock": 999,
+      "id": "5:100010516#30x40cm;14:496#2pcs Wood Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sffe17c9e9c7c4c0782b36e4e10d3957c9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs Wood Framed",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:29#1pc Walnut Framed",
+      "offer_sale_price": "17.33",
+      "sku_id": "12000058990553852",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "35.37",
+      "offer_bulk_sale_price": "17.33",
+      "sku_available_stock": 0,
+      "id": "5:100010516#30x40cm;14:29#1pc Walnut Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S46992a911e7f4ce29a6d0ddb795573cfC.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc Walnut Framed",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010514#21x30cm;14:175#3pcs Wood Framed",
+      "offer_sale_price": "32.48",
+      "sku_id": "12000057496881783",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "67.66",
+      "offer_bulk_sale_price": "32.48",
+      "sku_available_stock": 999,
+      "id": "5:100010514#21x30cm;14:175#3pcs Wood Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S199e5b49f6684f72806a7d80ce39b40ae.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs Wood Framed",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010514#21x30cm;14:193#3pc Walnut Framed",
+      "offer_sale_price": "33.15",
+      "sku_id": "12000058990553855",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "67.66",
+      "offer_bulk_sale_price": "33.15",
+      "sku_available_stock": 0,
+      "id": "5:100010514#21x30cm;14:193#3pc Walnut Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb2e647dfdb7f4af79b2c7842867f90e8q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pc Walnut Framed",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:200006151#2pcs Black Framed",
+      "offer_sale_price": "27.07",
+      "sku_id": "12000057496881782",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "56.39",
+      "offer_bulk_sale_price": "27.07",
+      "sku_available_stock": 997,
+      "id": "5:100010516#30x40cm;14:200006151#2pcs Black Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfed3ddbaba2e41d09fd2d1dfcce9a0bbM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs Black Framed",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:366#2pc Walnut Framed",
+      "offer_sale_price": "32.78",
+      "sku_id": "12000058990553854",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "66.90",
+      "offer_bulk_sale_price": "32.78",
+      "sku_available_stock": 0,
+      "id": "5:100010516#30x40cm;14:366#2pc Walnut Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S359753de87ef44b0947010281d3e905ev.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pc Walnut Framed",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010514#21x30cm;14:200002984#1pc Black Framed",
+      "offer_sale_price": "13.18",
+      "sku_id": "12000057496881777",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.45",
+      "offer_bulk_sale_price": "13.18",
+      "sku_available_stock": 996,
+      "id": "5:100010514#21x30cm;14:200002984#1pc Black Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S2059f0c24a3949ce83869e07bc60a036D.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc Black Framed",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:10#1pc Wood Framed",
+      "offer_sale_price": "17.89",
+      "sku_id": "12000057496881776",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.26",
+      "offer_bulk_sale_price": "17.89",
+      "sku_available_stock": 987,
+      "id": "5:100010516#30x40cm;14:10#1pc Wood Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd5e8b0517d4d483fa529b28701b265e71.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc Wood Framed",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010514#21x30cm;14:496#2pcs Wood Framed",
+      "offer_sale_price": "24.65",
+      "sku_id": "12000057496881779",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.35",
+      "offer_bulk_sale_price": "24.65",
+      "sku_available_stock": 998,
+      "id": "5:100010514#21x30cm;14:496#2pcs Wood Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sffe17c9e9c7c4c0782b36e4e10d3957c9.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs Wood Framed",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010514#21x30cm;14:29#1pc Walnut Framed",
+      "offer_sale_price": "12.60",
+      "sku_id": "12000058990553851",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.26",
+      "offer_bulk_sale_price": "12.60",
+      "sku_available_stock": 0,
+      "id": "5:100010514#21x30cm;14:29#1pc Walnut Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S46992a911e7f4ce29a6d0ddb795573cfC.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc Walnut Framed",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:200002984#1pc Black Framed",
+      "offer_sale_price": "17.89",
+      "sku_id": "12000057496881778",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.26",
+      "offer_bulk_sale_price": "17.89",
+      "sku_available_stock": 994,
+      "id": "5:100010516#30x40cm;14:200002984#1pc Black Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S2059f0c24a3949ce83869e07bc60a036D.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc Black Framed",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:1063#Woodx1 Blackx1",
+      "offer_sale_price": "32.78",
+      "sku_id": "12000057496881788",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "66.90",
+      "offer_bulk_sale_price": "32.78",
+      "sku_available_stock": 999,
+      "id": "5:100010516#30x40cm;14:1063#Woodx1 Blackx1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S47418c2114f44faab6c047f4fc080df9J.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Woodx1 Blackx1",
+         "property_value_id": 1063,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010514#21x30cm;14:173#3pcs Black Framed",
+      "offer_sale_price": "32.48",
+      "sku_id": "12000057496881785",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "67.66",
+      "offer_bulk_sale_price": "32.48",
+      "sku_available_stock": 999,
+      "id": "5:100010514#21x30cm;14:173#3pcs Black Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sab144495c9294064a0ad4820ff52d363O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs Black Framed",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:175#3pcs Wood Framed",
+      "offer_sale_price": "31.50",
+      "sku_id": "12000057496881784",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "65.62",
+      "offer_bulk_sale_price": "31.50",
+      "sku_available_stock": 996,
+      "id": "5:100010516#30x40cm;14:175#3pcs Wood Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S199e5b49f6684f72806a7d80ce39b40ae.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs Wood Framed",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010514#21x30cm;14:1063#Woodx1 Blackx1",
+      "offer_sale_price": "24.00",
+      "sku_id": "12000057496881787",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "50.01",
+      "offer_bulk_sale_price": "24.00",
+      "sku_available_stock": 999,
+      "id": "5:100010514#21x30cm;14:1063#Woodx1 Blackx1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S47418c2114f44faab6c047f4fc080df9J.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Woodx1 Blackx1",
+         "property_value_id": 1063,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:173#3pcs Black Framed",
+      "offer_sale_price": "31.50",
+      "sku_id": "12000057496881786",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "65.62",
+      "offer_bulk_sale_price": "31.50",
+      "sku_available_stock": 997,
+      "id": "5:100010516#30x40cm;14:173#3pcs Black Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sab144495c9294064a0ad4820ff52d363O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs Black Framed",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010514#21x30cm;14:10#1pc Wood Framed",
+      "offer_sale_price": "12.60",
+      "sku_id": "12000057496881775",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.26",
+      "offer_bulk_sale_price": "12.60",
+      "sku_available_stock": 998,
+      "id": "5:100010514#21x30cm;14:10#1pc Wood Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd5e8b0517d4d483fa529b28701b265e71.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc Wood Framed",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "21x30cm",
+         "property_value_id": 100010514,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100010516#30x40cm;14:193#3pc Walnut Framed",
+      "offer_sale_price": "44.88",
+      "sku_id": "12000058990553856",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "91.59",
+      "offer_bulk_sale_price": "44.88",
+      "sku_available_stock": 0,
+      "id": "5:100010516#30x40cm;14:193#3pc Walnut Framed",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb2e647dfdb7f4af79b2c7842867f90e8q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pc Walnut Framed",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "7 inch",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "30x40cm",
+         "property_value_id": 100010516,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S55d8fcceb45944fab545f1e8d27b1344H.jpg;https://ae01.alicdn.com/kf/S47418c2114f44faab6c047f4fc080df9J.jpg;https://ae01.alicdn.com/kf/Sc81ea6c911fe4ee3af44543d3dec53fcw.jpg;https://ae01.alicdn.com/kf/Sc81b24ea5d67412e972c6cbcd174f204H.jpg;https://ae01.alicdn.com/kf/S0f209e246ed44277818f58bb28c5a6b7T.jpg;https://ae01.alicdn.com/kf/S2b65abce3ea048f2add6aa00baef745dr.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 28,
+    "package_height": 7,
+    "package_length": 40,
+    "gross_weight": "0.900",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012094729432,
+    "sub_product_id": "{\"US\":3256811908414680}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Products Detail\\r\\n1. Material: Eco-Friendly Cotton Canvas-Waterproof ,Never Fade, Can Wipe\\r\\n2. Packaging: use high-strength and tough PVC environmental protection plastic tube packaging\\r\\n3. Home Decor: Living Room ,Kids Room, Bedroom, Kitchen, Dining Room,Study Room ,Office , Bar and so on\\r\\n4. Note:no poster edge by default, please contact customer service if need\\r\\nService Detail\\r\\n1. Consumer Big Four Safeguard=Assure Shopping\\r\\nIf there are any < Packing Damage> < Size Error> etc, please contact us for refund or replacement, as long as you are satisfied, nothing is a problem\\r\\n2. I regularly send you logistics information, Always make sure that you can know the situation of the goods\\r\\n3. The customer's Feedback(Great Feedback Rate is greater than 99% ) is the proof of our actual actions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sba7092324de14647a4b71548b41acb56q.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6af48e0f33454086b8f242ce2054d405R.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sac053ad3671647afa39878d7a5df42a0d.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S848d7722691c452ea71219702962b5ban.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S498ba639b7134581b185b8050a633722V.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S47c32166c7084254afbf638081163afdT.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S147f8aad71ff4f45af4aa216f5d5de09W.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf54fbe94af8c489ba7b2be9ccb11f596t.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0cb601ed9214e5482bbbbccfe3036fch.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb9e49eebfe6c401fa47a83927e2cb5d1N.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0a44d85d4c14c59a0cb569da9742de6e.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S28a53eb79be9407a9cc7917b99dfee19q.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sddb866309a3140b3b6854e3638d9b0bdm.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"text\",\"data\":{\"content\":\"Shipping\\r\\nAll the package will be shipped with tracking Number in 1~2 business days(Short handling time and free shipping), Standard Shipping is our default service,please contact with us if you want the express delivery. Note:\\r\\n- Please make sure your address is correct or complete before place order;\\r\\n- The expected delivery date will be affected by customs, weather etc., sometimes it may take a little bit longer to receive the package,please contact with us to extend your order protection time\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S63224e9e3cf64b4785f9d56ec3f9377cD.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S527bf9e5afc841ce9817020571e80e0fV.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdffa61d4fd3d4b96adf0ad8412bc9914w.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3b7b8d0c6be84e55833bdfcd94358bf05.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2278cd0c4ad04f4d80834ba5babc1178Z.jpg\",\"style\":{},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa46b1e3ad7654e98afbf3f9a60a05992H.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "A4 30x40cm Modern Wooden / Black Photo Frames For Wall Print Canvas Painting Poster for Pictures Photo Decor Commemorative Gift",
+    "evaluation_count": "2",
+    "sales_count": "23",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001768,
+    "product_id": 3256811908414680,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\u00a0</div><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" class=\"detail-desc-decorate-title\">Products Detail</p><p style=\"line-height:20px;margin-bottom:12px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" class=\"detail-desc-decorate-content\"><span style=\"font-family:OpenSans\"><span>1. Material: Eco-Friendly Cotton Canvas-Waterproof ,Never Fade, Can Wipe</span></span><br/><br/><span style=\"font-family:OpenSans\"><span>2. Packaging: use high-strength and tough PVC environmental protection plastic tube packaging</span></span><br/><br/><span style=\"font-family:OpenSans\"><span>3. Home Decor: Living Room ,Kids Room, Bedroom, Kitchen, Dining Room,Study Room ,Office , Bar and so on</span></span><br/><br/><span style=\"font-family:OpenSans\"><span>4. Note:no poster edge by default, please contact customer service if need</span></span></p></div><p><br/></p><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;margin-bottom:12px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" class=\"detail-desc-decorate-title\">Service Detail</p><p style=\"font-family:OpenSans;line-height:20px;white-space:pre-wrap;margin-bottom:12px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\" class=\"detail-desc-decorate-content\">1. Consumer Big Four Safeguard=Assure Shopping<br/><br/>If there are any &lt; Packing Damage&gt; &lt; Size Error&gt; etc, please contact us for refund or replacement, as long as you are satisfied, nothing is a problem<br/><br/>2. I regularly send you logistics information, Always make sure that you can know the situation of the goods<br/><br/>3. The customer&#x27;s Feedback(Great Feedback Rate is greater than 99% ) is the proof of our actual actions.</p><p><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sba7092324de14647a4b71548b41acb56q.jpg\" slate-data-type=\"image\"/></p><div><br/></div><div><p><img style=\"width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6af48e0f33454086b8f242ce2054d405R.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sac053ad3671647afa39878d7a5df42a0d.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S848d7722691c452ea71219702962b5ban.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S498ba639b7134581b185b8050a633722V.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S47c32166c7084254afbf638081163afdT.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S147f8aad71ff4f45af4aa216f5d5de09W.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf54fbe94af8c489ba7b2be9ccb11f596t.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0cb601ed9214e5482bbbbccfe3036fch.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb9e49eebfe6c401fa47a83927e2cb5d1N.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0a44d85d4c14c59a0cb569da9742de6e.jpg\" slate-data-type=\"image\"/></p><p><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S28a53eb79be9407a9cc7917b99dfee19q.jpg\" slate-data-type=\"image\"/></p></div><p><br/></p><div><p><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sddb866309a3140b3b6854e3638d9b0bdm.jpg\" slate-data-type=\"image\"/></p></div><div><br/></div><p><br/></p><h4><strong>Shipping\u00a0</strong></h4><p>All the package will be shipped with tracking Number in 1~2 business days(Short handling time and free shipping),\u00a0Standard Shipping is our default service,please contact with us if you want the express delivery.\u00a0</p><h4><strong>Note:\u00a0</strong></h4><p>- Please make sure your address is correct or complete before place order;\u00a0</p><p>- The expected delivery date will be affected by customs, weather etc., sometimes it may take a little bit longer to receive the package,please contact with us to extend your order protection time\u00a0</p><p><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S63224e9e3cf64b4785f9d56ec3f9377cD.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S527bf9e5afc841ce9817020571e80e0fV.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdffa61d4fd3d4b96adf0ad8412bc9914w.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3b7b8d0c6be84e55833bdfcd94358bf05.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2278cd0c4ad04f4d80834ba5babc1178Z.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px\" width=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa46b1e3ad7654e98afbf3f9a60a05992H.jpg\" slate-data-type=\"image\"/></p><div><br/><br/><br/></div><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 1983467009,
+      "attr_name": "Material",
+      "attr_value": "Other Wood"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "framed"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable1",
+      "attr_value": "Interior"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable2",
+      "attr_value": "Living room"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable3",
+      "attr_value": "Bedroom"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable4",
+      "attr_value": "Kids roon"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Suitable5",
+      "attr_value": "Wall"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Application1",
+      "attr_value": "wall decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Application2",
+      "attr_value": "home decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function1",
+      "attr_value": "decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function2",
+      "attr_value": "room decor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function3",
+      "attr_value": "wall decor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function4",
+      "attr_value": "wall art"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature1",
+      "attr_value": "decorative picture"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature2",
+      "attr_value": "pictures for wall"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature3",
+      "attr_value": "decorative prints wall painting"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature4",
+      "attr_value": "decoration pictures room wall"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature5",
+      "attr_value": "wall decoration posters"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature6",
+      "attr_value": "wall paintings"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature7",
+      "attr_value": "picture on the wall"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature8",
+      "attr_value": "canvas painting"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature9",
+      "attr_value": "decorative paintings"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature10",
+      "attr_value": "interior paintings"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105444535,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105435560 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bafcbae17908653497837117",
+  "_trace_id_": "2151fca717908653497825237e0fc8"
+ }
+}

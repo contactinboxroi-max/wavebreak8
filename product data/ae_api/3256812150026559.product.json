@@ -1,0 +1,278 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#1PCS blue-4L",
+      "offer_sale_price": "13.93",
+      "sku_id": "12000058134794626",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.93",
+      "offer_bulk_sale_price": "13.93",
+      "sku_available_stock": 6,
+      "id": "14:175#1PCS blue-4L",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S5a7f00f3e409495eb98a166741d7340fg.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PCS blue-4L",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#1PCS blue-2.5L",
+      "offer_sale_price": "9.62",
+      "sku_id": "12000058134794625",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.62",
+      "offer_bulk_sale_price": "9.62",
+      "sku_available_stock": 5,
+      "id": "14:193#1PCS blue-2.5L",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S525bdb15a94d4aaea5105d9d26919929q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PCS blue-2.5L",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S037f2cc06e0e4d7db35d7520bcd002cfm.jpg",
+       "ali_member_id": 6004168922,
+       "media_id": 5000521296247,
+       "media_url": "https://video.aliexpress-media.com/play/5000521296247.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3130a0c25e5d414b92728063a99ecf037.jpg;https://ae01.alicdn.com/kf/S7ebec32fe2e64693821846031e3a6fbdu.jpg;https://ae01.alicdn.com/kf/S5629f46d0adf4f66a173259cc90752adW.jpg;https://ae01.alicdn.com/kf/S3a3747280dff404f87118a3dbc2f5bd2I.jpg;https://ae01.alicdn.com/kf/Se678555108134765a257e8e3aeb4da2d2.jpg;https://ae01.alicdn.com/kf/S109e022ed28d41de9182fea8948f5a4ez.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "0.367",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012336341311,
+    "sub_product_id": "{\"US\":3256812150026559}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seb281e7e01dd4b259c57241fe946cf46y.jpg\",\"style\":{\"width\":1815,\"height\":2310,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2d40c093547474ea84a89f631675e76A.jpg\",\"style\":{\"width\":1831,\"height\":2288,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbab26e68d61c4c57bce9619da6454721v.jpg\",\"style\":{\"width\":1753,\"height\":2390,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7120253d23c44e9be94d0abb68d04b03.jpg\",\"style\":{\"width\":1672,\"height\":2508,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S10394389c94d4f7fadefe1881246d3a6Y.jpg\",\"style\":{\"width\":1394,\"height\":3004,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S294f83068a804d41b3ae31f67fba1e4dJ.jpg\",\"style\":{\"width\":1420,\"height\":1500,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S63da2ed4db964875bcdcee738e26486ag.jpg\",\"style\":{\"width\":1500,\"height\":1500,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Secde37a5316544bb913551f18cba1647y.jpg\",\"style\":{\"width\":800,\"height\":778,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7f2bca648f44c54a4dc28cc24fdfa5fi.jpg\",\"style\":{\"width\":790,\"height\":2212,\"paddingBottom\":10}}}]}",
+    "subject": "4L Sealed Food Storage Box Transparent Plastic Sealed Moisture-proof and Leak Proof Kitchen Storage Bucket Organization Shelf",
+    "evaluation_count": "1",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 154102,
+    "product_id": 3256812150026559,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"><img cke-id=\"img42\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc0d6e2a2d159451981549d75189820edw.jpg?width=1815&height=2310&hash=4125\"><br>\n<img cke-id=\"img43\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3c1d71740ea8488a85227df1dc00f40bu.jpg?width=1831&height=2288&hash=4119\"><br>\n<img cke-id=\"img44\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa506039b8b134a4e930c6aaca9b98c87c.jpg?width=1753&height=2390&hash=4143\"><br>\n<img cke-id=\"img45\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sef88c024958046eab6f227ac70d50fceh.jpg?width=1672&height=2508&hash=4180\"><br>\n<br>\n<img cke-id=\"img46\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S96bee47e53464748a8d1f8f07bd43effm.jpg?width=1394&height=3004&hash=4398\"><br>\n<br>\n<br>\n<img cke-id=\"img47\" height=\"834.5070422535211\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S89e3e6be4e4e4effa1ab552c0f60e346t.jpg?width=1420&height=1500&hash=2920\" width=\"790\"><br>\n<img cke-id=\"img48\" height=\"789.9999999999999\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sebae64636bd940b095e2eea553868511s.jpg?width=1500&height=1500&hash=3000\" width=\"790\"><br>\n<br>\n<img cke-id=\"img49\" height=\"768.2750000000001\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9d775fd3c5f54cf790d178fdc8b33404V.jpg?width=800&height=778&hash=1578\" width=\"790\"><br>\n<img cke-id=\"img50\" height=\"2212px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S17a846152b944cc39a45ac9a07a83dabk.jpg?width=790&height=2212&hash=3002\" style=\"width:790px;height:2212px\" width=\"790px\"></div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981806424,
+      "attr_name": "Brand Name",
+      "attr_value": "SMHXIANGQIANJIN"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365789,
+      "attr_name": "Material",
+      "attr_value": "PP"
+     },
+     {
+      "attr_name_id": 400093610,
+      "attr_value_id": 23399554847,
+      "attr_name": "Includes all assembly tools",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400094202,
+      "attr_value_id": -1,
+      "attr_name": "Maximum recommended load",
+      "attr_value": "4"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 124,
+      "attr_name": "Frame Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100007864,
+      "attr_name": "Use",
+      "attr_value": "Sundries"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014110,
+      "attr_name": "Type",
+      "attr_value": "Storage Boxes & Bins"
+     },
+     {
+      "attr_name_id": 232974681,
+      "attr_value_id": 396598399,
+      "attr_name": "Door style",
+      "attr_value": "Flat panel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "For1",
+      "attr_value": "Grains"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "For2",
+      "attr_value": "Rice"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "For3",
+      "attr_value": "Pasta"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "For4",
+      "attr_value": "Tea"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "For5",
+      "attr_value": "Nuts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "For6",
+      "attr_value": "Dry Goods"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "For7",
+      "attr_value": "Flour Sugar"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature1",
+      "attr_value": "Lunch Boxes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature2",
+      "attr_value": "Organizing and Storing"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature3",
+      "attr_value": "Containers with Lids"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature4",
+      "attr_value": "Lunch Boxes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature5",
+      "attr_value": "Organizing and Storing Grains"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "use1",
+      "attr_value": "Rice, Pasta, Tea, Nuts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105266568,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Shop1105269434 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c11517908651573481546",
+  "_trace_id_": "21013cc017908651573476073e0edc"
+ }
+}

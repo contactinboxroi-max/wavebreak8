@@ -1,0 +1,247 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#WHITE-3M",
+      "offer_sale_price": "13.13",
+      "sku_id": "12000059245521039",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.79",
+      "offer_bulk_sale_price": "13.13",
+      "sku_available_stock": 8,
+      "id": "14:29#WHITE-3M",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc5bdc53c6ee749998781ee9ac6b9db5ae.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "WHITE-3M",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#BLACK-5M",
+      "offer_sale_price": "18.00",
+      "sku_id": "12000059245521042",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.51",
+      "offer_bulk_sale_price": "18.00",
+      "sku_available_stock": 10,
+      "id": "14:200002984#BLACK-5M",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S76cf07935e984a168d02e823b537b165y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "BLACK-5M",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#BLACK-3M",
+      "offer_sale_price": "12.92",
+      "sku_id": "12000059245521041",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.36",
+      "offer_bulk_sale_price": "12.92",
+      "sku_available_stock": 10,
+      "id": "14:10#BLACK-3M",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sad5bb64621f8453d8397cb3ac03d497du.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "BLACK-3M",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#WHITE-5M",
+      "offer_sale_price": "20.03",
+      "sku_id": "12000059245521040",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.87",
+      "offer_bulk_sale_price": "20.03",
+      "sku_available_stock": 4,
+      "id": "14:366#WHITE-5M",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S9eea2ee2f1d0441083e5984a92aa9348B.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "WHITE-5M",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8e23ed02a87447c3aeb14ce7c0256e36I.jpg",
+       "ali_member_id": 6000120132,
+       "media_id": 5000258972315,
+       "media_url": "https://video.aliexpress-media.com/play/5000258972315.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sc052f441d18b46f08de0bc52720c33b1i.jpg;https://ae01.alicdn.com/kf/S94b2bd171b164e01bf71328d1589036d1.jpg;https://ae01.alicdn.com/kf/Sbec3996ed75f4da39862cbaa9257a716a.jpg;https://ae01.alicdn.com/kf/S30d52a773052474386bce7d5c87086daF.jpg;https://ae01.alicdn.com/kf/Sc5bdc53c6ee749998781ee9ac6b9db5ae.jpg;https://ae01.alicdn.com/kf/S9eea2ee2f1d0441083e5984a92aa9348B.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 28,
+    "package_height": 4,
+    "package_length": 29,
+    "gross_weight": "0.654",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012737846014,
+    "sub_product_id": "{\"US\":3256812551531262}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"3/5M Flexible Bendable Curtain Track Bedrooms Balconies Bathrooms Room Divider Ceiling Silent Track Home Window Decor Accessories\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Introduction\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package includes: you will receive a curtain track, enough pieces of rollers, mounting brackets, screws, plastic drywall anchors, end cap complete accessories set for most situation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multiple applications: the flexible ceiling curtain track looks nice in any setting, such as bay window, room divider curtains, shower spaces, trailers, backdrop, holiday decoration and so on, which can bend at any angle and in any shape, meeting you a plenty of using needs\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Convenient to install: it is easy to install the bendable ceiling curtain track by yourself, please carefully bend it into shape at one time, and there is practical design to reduce the noise when sliding the carriers, you can bend it where you want and stretch it to the entire length of the room\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Reliable materials: the shower curtain track is made of quality ABS, metal and plastic\u3002\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Flexible and bendable: the bendable and straight room divider curtain track fits for any shapes and sizes of window without using other tools, and the curtain track can be cut into the length you want with a fine-tooth hacksaw\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbec3996ed75f4da39862cbaa9257a716a.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sec6d6a2adf994264a9841a330fa79785Y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S30d52a773052474386bce7d5c87086daF.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4ee64b8862f0401aa04a85387619f579x.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc5bdc53c6ee749998781ee9ac6b9db5ae.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9eea2ee2f1d0441083e5984a92aa9348B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7d48781cbba5498f9553d2dd624e76eaW.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S430836cfb26a445c94854f6e01c50d79e.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8759c7bcaa7d4be881aab7c7a1e4e969Q.png\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Flexible Bendable Ceiling Curtain Track, Mount for Rail with Curtain Tracks System, Room Divider, Curtains Rod, RV Ceiling Track",
+    "evaluation_count": "4",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100004554,
+    "product_id": 3256812551531262,
+    "detail": "<p>3/5M Flexible Bendable Curtain Track Bedrooms Balconies Bathrooms Room Divider Ceiling Silent Track Home Window Decor Accessories</p><p><br/></p><p>Product Introduction</p><p><br/></p><p>Package includes: you will receive a curtain track, enough pieces of rollers, mounting brackets, screws, plastic drywall anchors, end cap complete accessories set for most situation</p><p><br/></p><p>Multiple applications: the flexible ceiling curtain track looks nice in any setting, such as bay window, room divider curtains, shower spaces, trailers, backdrop, holiday decoration and so on, which can bend at any angle and in any shape, meeting you a plenty of using needs</p><p><br/></p><p>Convenient to install: it is easy to install the bendable ceiling curtain track by yourself, please carefully bend it into shape at one time, and there is practical design to reduce the noise when sliding the carriers, you can bend it where you want and stretch it to the entire length of the room</p><p><br/></p><p>Reliable materials: the shower curtain track is made of quality ABS, metal and plastic\u3002</p><p><br/></p><p>Flexible and bendable: the bendable and straight room divider curtain track fits for any shapes and sizes of window without using other tools, and the curtain track can be cut into the length you want with a fine-tooth hacksaw</p><p><img src=\"https://ae01.alicdn.com/kf/Sbec3996ed75f4da39862cbaa9257a716a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sec6d6a2adf994264a9841a330fa79785Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S30d52a773052474386bce7d5c87086daF.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4ee64b8862f0401aa04a85387619f579x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc5bdc53c6ee749998781ee9ac6b9db5ae.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9eea2ee2f1d0441083e5984a92aa9348B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7d48781cbba5498f9553d2dd624e76eaW.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S430836cfb26a445c94854f6e01c50d79e.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8759c7bcaa7d4be881aab7c7a1e4e969Q.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 23399582356,
+      "attr_name": "Finish Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 100002012,
+      "attr_value_id": 353117,
+      "attr_name": "Fabric Type",
+      "attr_value": "Synthetic Hair"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001248,
+      "attr_name": "Pattern Type",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007883,
+      "attr_name": "Type",
+      "attr_value": "Curtain Poles, Tracks & Accessories"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 100004715,
+      "attr_value_id": -1,
+      "attr_name": "Fabric Type",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "WG-T"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103877207,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "MAKA Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101694617908653422022514",
+  "_trace_id_": "2140d36117908653422008057e0cf1"
+ }
+}

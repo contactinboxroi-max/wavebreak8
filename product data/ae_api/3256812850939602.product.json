@@ -1,0 +1,151 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:-2;200007763:201336106",
+      "offer_sale_price": "18.56",
+      "sku_id": "12000060114530154",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.04",
+      "offer_bulk_sale_price": "18.56",
+      "sku_available_stock": 44,
+      "id": "14:-2;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "US Standard",
+         "sku_image": "https://ae01.alicdn.com/kf/S7bc95c775dcf4e6caea5fda10aed8ddbo.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": -2,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S08416233aada4392875b92be3ea745d1V.jpg",
+       "ali_member_id": 6649315170,
+       "media_id": 5000602432751,
+       "media_url": "https://video.aliexpress-media.com/play/5000602432751.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sc4bcf154ef2940bf84b96c3909443a1c9.jpg;https://ae01.alicdn.com/kf/S3aa58eae5331402eb6ddc9005006424dh.jpg;https://ae01.alicdn.com/kf/S96c3efe9589141a392860834bdac1eb5M.jpg;https://ae01.alicdn.com/kf/S83418d7488b845bd8959ead1ac71ba516.jpg;https://ae01.alicdn.com/kf/S043b00f2f32d444d9912ecfd62508cdbf.jpg;https://ae01.alicdn.com/kf/Sbd7393e61cdc4298aebd50d40b6d8fcfA.jpg;https://ae01.alicdn.com/kf/S3cff3657f6ff42df818feaeb305f80d5Q.jpg;https://ae01.alicdn.com/kf/S8c7cd0638e8540f18c8def0456136060e.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 6,
+    "package_length": 26,
+    "gross_weight": "0.515",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013037254354,
+    "sub_product_id": "{\"US\":3256812850939602}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"HIGH QUALITY:\u00a0Our toilet bidet nozzles are made of 304 stainless steel with fine workmanship to improve durability and resistance to oxidation and corrosion, all edges are smooth enough to resist rust, durable and easy to clean.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"MULTIPURPOSE SPRAYER: Handheld bidet sprayers are not only ideal for personal hygiene, they are also great for the whole family and can be used for pet cleaning, baby diaper sprays, muslin showers, women during pregnancy, floor cleaning and more, especially for pregnancy Gentle and thorough cleansing for women who are menstruating.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"EASY TO INSTALL:\u00a0No professional plumber is required, there are two methods (wall mount or toilet mount) to easily install the bidet spray onto your existing toilet, when installing this unit, make sure the water supply valve next to the toilet is fully closed, and No water flow/leakage before removing any plumbing components from the toilet.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"ADJUSTABLE PRESSURE:\u00a0The toilet bidet sprayer with 18 water outlets has two water pressure modes, jet and soft jet mode, one key to control the water, tap to control the water pressure, the pressure can be adjusted according to the distance you press the class Adjust, you will like the strength of the water when the handle is fully pressed.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comfortable Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"More and more people pay attention to health, and everyone's personal hygiene starts with the bathroom. Start improving your healthy life with a small handheld bidet sprayer.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Diaper Sprayer We are committed to bringing you a reliable jet spray.We have chosen to use top quality materials to create our diaper sprayer kit. The sprayer, hose and hanger are all made from stainless steel for a durable and sturdy product.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Installation Tips:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Connect T-valve to water supply hose.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Connect water line and hose to T-adapter.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Connect another end of the shower hose to the bidets sprayer.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Screw wall bracket to wall or screw bracket to hook then mount on the tank.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\u00a0In order to ensure the life of the equipment and reduce the risk of water leakage, please close the T-Valve after using. Please use plumbers tape only when you connect the pipes inside the walls.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy Personal Hygienic and Clean\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"According to research, the use of bidet spray can greatly reduce paper use for hygiene and cleanliness. As it is very convenient for a variety of washing activities, it allows you to perform precise flushing on comfortable occasions, you can reduce the use of toilet paper and save money if you use the handheld bidet set instead. Dual thumb controls also allow you to easily flush up or down by simply flipping the sprayer. Also, it's particularly ideal for women during pregnancy and menstrual cycles.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"T-valve with Brass Inside\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The body of our T-valve adapter is made of high quality brass, We also have used brass as the core of the T-valve adapter! This makes it a very strong inner core and more durable than ceramic core T valve.\u00a0American standard,Other countries need to install their own converters.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Hose Designed for Bidet Sprayers\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"304 Stainless Steel hose with brass hose is specifically designed to be used with bidets and stay totally flexible under pressure.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7bc95c775dcf4e6caea5fda10aed8ddbo.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3cff3657f6ff42df818feaeb305f80d5Q.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3aa58eae5331402eb6ddc9005006424dh.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S96c3efe9589141a392860834bdac1eb5M.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S83418d7488b845bd8959ead1ac71ba516.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S043b00f2f32d444d9912ecfd62508cdbf.jpg\",\"style\":{\"width\":1601,\"height\":1601}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbd7393e61cdc4298aebd50d40b6d8fcfA.jpg\",\"style\":{\"width\":1601,\"height\":1601}}}]}",
+    "subject": "Handheld Bidet Sprayer for Toilet - Bidets for Existing Toilets Adjustable Water Pressure with Bidet Hose for Feminine Wash, Stainless Steel Muslim Shower Jet Spray for Toilet",
+    "evaluation_count": "2",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 130113,
+    "product_id": 3256812850939602,
+    "detail": "<p><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>HIGH QUALITY:</strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong><span>\u00a0</span></strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\">Our toilet bidet nozzles are made of 304 stainless steel with fine workmanship to improve durability and resistance to oxidation and corrosion, all edges are smooth enough to resist rust, durable and easy to clean.<br/>MULTIPURPOSE SPRAYER: Handheld bidet sprayers are not only ideal for personal hygiene, they are also great for the whole family and can be used for pet cleaning, baby diaper sprays, muslin showers, women during pregnancy, floor cleaning and more, especially for pregnancy Gentle and thorough cleansing for women who are menstruating.</span></span><br/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>EASY TO INSTALL:</strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong><span>\u00a0</span></strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\">No professional plumber is required, there are two methods (wall mount or toilet mount) to easily install the bidet spray onto your existing toilet, when installing this unit, make sure the water supply valve next to the toilet is fully closed, and No water flow/leakage before removing any plumbing components from the toilet.</span></span><br/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>ADJUSTABLE PRESSURE:</strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong><span>\u00a0</span></strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\">The toilet bidet sprayer with 18 water outlets has two water pressure modes, jet and soft jet mode, one key to control the water, tap to control the water pressure, the pressure can be adjusted according to the distance you press the class Adjust, you will like the strength of the water when the handle is fully pressed.</span></span><br/><br/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>Comfortable Use</strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><br/>More and more people pay attention to health, and everyone&#x27;s personal hygiene starts with the bathroom. Start improving your healthy life with a small handheld bidet sprayer.<br/><br/>Diaper Sprayer We are committed to bringing you a reliable jet spray.We have chosen to use top quality materials to create our diaper sprayer kit. The sprayer, hose and hanger are all made from stainless steel for a durable and sturdy product.</span></span><br/><br/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>Installation Tips:</strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><br/>1. Connect T-valve to water supply hose.<br/>2. Connect water line and hose to T-adapter.<br/>3. Connect another end of the shower hose to the bidets sprayer.<br/>4. Screw wall bracket to wall or screw bracket to hook then mount on the tank.</span></span><br/><br/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>Note:</strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span>\u00a0</span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\">In order to ensure the life of the equipment and reduce the risk of water leakage, please close the T-Valve after using. Please use plumbers tape only when you connect the pipes inside the walls.</span></span><br/><br/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>Easy Personal Hygienic and Clean</strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><br/>According to research, the use of bidet spray can greatly reduce paper use for hygiene and cleanliness. As it is very convenient for a variety of washing activities, it allows you to perform precise flushing on comfortable occasions, you can reduce the use of toilet paper and save money if you use the handheld bidet set instead. Dual thumb controls also allow you to easily flush up or down by simply flipping the sprayer. Also, it&#x27;s particularly ideal for women during pregnancy and menstrual cycles.</span></span><br/><br/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>T-valve with Brass Inside</strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><br/>The body of our T-valve adapter is made of high quality brass, We also have used brass as the core of the T-valve adapter! This makes it a very strong inner core and more durable than ceramic core T valve.</span></span><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span>\u00a0</span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><span style=\"color:rgb(231, 76, 60)\">American standard,Other countries need to install their own converters.</span></span></span><br/><br/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><strong>Hose Designed for Bidet Sprayers</strong></span></span><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"><br/>304 Stainless Steel hose with brass hose is specifically designed to be used with bidets and stay totally flexible under pressure.</span></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7bc95c775dcf4e6caea5fda10aed8ddbo.jpg\" slate-data-type=\"image\"/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"></span></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3cff3657f6ff42df818feaeb305f80d5Q.jpg\" slate-data-type=\"image\"/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"></span></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3aa58eae5331402eb6ddc9005006424dh.jpg\" slate-data-type=\"image\"/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"></span></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S96c3efe9589141a392860834bdac1eb5M.jpg\" slate-data-type=\"image\"/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"></span></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S83418d7488b845bd8959ead1ac71ba516.jpg\" slate-data-type=\"image\"/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"></span></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S043b00f2f32d444d9912ecfd62508cdbf.jpg\" slate-data-type=\"image\"/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"></span></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbd7393e61cdc4298aebd50d40b6d8fcfA.jpg\" slate-data-type=\"image\"/><span style=\"color:rgb(34, 34, 34);font-size:18px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\"></span></span></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200001219,
+      "attr_value_id": 100013227,
+      "attr_name": "Tap hole",
+      "attr_value": "Single Hole"
+     },
+     {
+      "attr_name_id": 100004646,
+      "attr_value_id": 100013352,
+      "attr_name": "Spary Type",
+      "attr_value": "Horizontal"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 100013239,
+      "attr_name": "Installation Type",
+      "attr_value": "Wall Mounted"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200001301,
+      "attr_value_id": 100013227,
+      "attr_name": "Faucet Tapping",
+      "attr_value": "Single Hole"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Handheld Bidet Sprayer"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105772198,
+    "store_name": "AGOGO4U Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83c70d17908656846163434",
+  "_trace_id_": "214114e317908656846153100e108a"
+ }
+}

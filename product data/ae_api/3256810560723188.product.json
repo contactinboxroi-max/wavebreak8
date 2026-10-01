@@ -1,0 +1,210 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#20cm-5pc",
+      "offer_sale_price": "14.98",
+      "sku_id": "12000053382214513",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.95",
+      "offer_bulk_sale_price": "14.98",
+      "sku_available_stock": 5,
+      "id": "14:29#20cm-5pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S4e82488abefc4c40946f59b166b14bcdH.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "20cm-5pc",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#30cm-5pc",
+      "offer_sale_price": "30.45",
+      "sku_id": "12000053382214512",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "60.90",
+      "offer_bulk_sale_price": "30.45",
+      "sku_available_stock": 188,
+      "id": "14:10#30cm-5pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S7eb67c7dfbff48d794e826859ed27795f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30cm-5pc",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#25cm-5pc",
+      "offer_sale_price": "27.37",
+      "sku_id": "12000053382214511",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "54.74",
+      "offer_bulk_sale_price": "27.37",
+      "sku_available_stock": 188,
+      "id": "14:350850#25cm-5pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S1c31c12210f74ceab8143290f95d180cx.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "25cm-5pc",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#15cm-5pc",
+      "offer_sale_price": "15.29",
+      "sku_id": "12000053382214510",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "30.57",
+      "offer_bulk_sale_price": "15.29",
+      "sku_available_stock": 191,
+      "id": "14:193#15cm-5pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S6165d107dfdb43b8b0d7227a7cf17b75b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "15cm-5pc",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:771#12cm-5pc",
+      "offer_sale_price": "14.16",
+      "sku_id": "12000053382214509",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.32",
+      "offer_bulk_sale_price": "14.16",
+      "sku_available_stock": 190,
+      "id": "14:771#12cm-5pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S05011f8800c6486cbc2d477e24fd926aM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12cm-5pc",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S07eb870823b747c0b834adbb5bfc840cU.jpg;https://ae01.alicdn.com/kf/S9f8c921b06484b56918ff2baee48f826S.jpg;https://ae01.alicdn.com/kf/S1d720ca7693b43928143f17036c905a0d.jpg;https://ae01.alicdn.com/kf/Sfa179a943c16485f8732306ffb26b6a2O.jpg;https://ae01.alicdn.com/kf/S063e8db6729748f5be6ed05a0c2639e4N.jpg;https://ae01.alicdn.com/kf/Se53cddf0d8924d0e84ba56715f537f71X.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 4,
+    "package_length": 23,
+    "gross_weight": "0.499",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010747037940,
+    "sub_product_id": "{\"US\":3256810560723188}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa1a7a9eac7514a7397e466f9f6b81252M.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se2f1a6d3b7e44e28b746076fe8dffb415.jpg\",\"style\":{\"width\":1466,\"height\":1329}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3b8e0ef983a24f72ae1ee5e34525420bJ.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1a5430a206aa4215b09a9b3348b80002r.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9f8c921b06484b56918ff2baee48f826S.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1d720ca7693b43928143f17036c905a0d.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfa179a943c16485f8732306ffb26b6a2O.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S063e8db6729748f5be6ed05a0c2639e4N.jpg\",\"style\":{\"width\":1468,\"height\":1441}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se53cddf0d8924d0e84ba56715f537f71X.jpg\",\"style\":{\"width\":1500,\"height\":1466}}}]}",
+    "subject": "Kitchen Bags For Vacuum Food Vacuum Sealer Bag Sous Vide Storage Sealer bag Vacuum Packaging 12/15/20/25/30 cm*500 cm",
+    "evaluation_count": "22",
+    "sales_count": "124",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201336704,
+    "product_id": 3256810560723188,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_image\"><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/Sa1a7a9eac7514a7397e466f9f6b81252M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se2f1a6d3b7e44e28b746076fe8dffb415.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3b8e0ef983a24f72ae1ee5e34525420bJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1a5430a206aa4215b09a9b3348b80002r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9f8c921b06484b56918ff2baee48f826S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1d720ca7693b43928143f17036c905a0d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfa179a943c16485f8732306ffb26b6a2O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S063e8db6729748f5be6ed05a0c2639e4N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se53cddf0d8924d0e84ba56715f537f71X.jpg\" slate-data-type=\"image\"/></p></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203344831,
+      "attr_name": "Brand Name",
+      "attr_value": "chcyus"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1983482821,
+      "attr_name": "Voltage",
+      "attr_value": "\uff1c20V"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "KC Certification Information",
+      "attr_value": "Unavailable (seller does not provide)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103946416,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103938483 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e81a17908650710823534",
+  "_trace_id_": "2141315917908650710803202e1026"
+ }
+}

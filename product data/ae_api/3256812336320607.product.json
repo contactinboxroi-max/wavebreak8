@@ -1,0 +1,211 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#Pink-4 in 1",
+      "offer_sale_price": "3.60",
+      "sku_id": "12000058600597999",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.51",
+      "offer_bulk_sale_price": "3.60",
+      "sku_available_stock": 100,
+      "id": "14:175#Pink-4 in 1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S94bcea15bd374626a476e6a522e59ce8z.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Pink-4 in 1",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Blue-Double Sided",
+      "offer_sale_price": "3.05",
+      "sku_id": "12000058600597998",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.34",
+      "offer_bulk_sale_price": "3.05",
+      "sku_available_stock": 98,
+      "id": "14:193#Blue-Double Sided",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Saec06922a7b7470299fe1416db8fca4df.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue-Double Sided",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Gray-Double Sided",
+      "offer_sale_price": "3.58",
+      "sku_id": "12000058600597997",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.47",
+      "offer_bulk_sale_price": "3.58",
+      "sku_available_stock": 100,
+      "id": "14:29#Gray-Double Sided",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa00db713efc74bb6baa8e9ee5f460c2fE.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gray-Double Sided",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#Blue-4 in 1",
+      "offer_sale_price": "3.60",
+      "sku_id": "12000058600598000",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.51",
+      "offer_bulk_sale_price": "3.60",
+      "sku_available_stock": 100,
+      "id": "14:10#Blue-4 in 1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/See3651078cfd459b8b8189bc107d4b4bz.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue-4 in 1",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc3dba8afab6a47e0b6f0ac7b38c424c12.jpg",
+       "ali_member_id": 6005306590,
+       "media_id": 5000536222902,
+       "media_url": "https://video.aliexpress-media.com/play/5000536222902.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbeb1b77fe2c44dfeb27e95e1e9f0d9b39.jpg;https://ae01.alicdn.com/kf/Sdb6672a2164042879df6fa33078ba015Q.jpg;https://ae01.alicdn.com/kf/Sc50ea231f35445b19946c80e8ac02857U.jpg;https://ae01.alicdn.com/kf/Sac4d4fb9ecb44df292c48e6c63a1e624W.jpg;https://ae01.alicdn.com/kf/Scadbc0793d9544ae88491a73b6086156R.jpg;https://ae01.alicdn.com/kf/S54d38d8e912444c0a87f029bd04eead59.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 5,
+    "package_length": 35,
+    "gross_weight": "0.1",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012522635359,
+    "sub_product_id": "{\"US\":3256812336320607}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Featuring a comfortable grip and high efficiency multifunctional mechanism, this lint remover is easy to carry and perfect for quick clean.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"It can be reused multiple time, reducing waste while ensuring your garments remain clean.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"It helps effortlessly removing pet hair and dust from clothing and furniture.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Perfect for everyday outfit cleaning, quick office tidying, or maintaining garment neatness during travel.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Batteries and electricity are not required.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Please allow 1-2cm errors due to manual measurement, make sure that you donot mind before you order.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Due to the differences between different monitors, the picture may not reflect the actual color of the item.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb6672a2164042879df6fa33078ba015Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc50ea231f35445b19946c80e8ac02857U.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa00db713efc74bb6baa8e9ee5f460c2fE.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saec06922a7b7470299fe1416db8fca4df.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S94bcea15bd374626a476e6a522e59ce8z.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/See3651078cfd459b8b8189bc107d4b4bz.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbeb1b77fe2c44dfeb27e95e1e9f0d9b39.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sac4d4fb9ecb44df292c48e6c63a1e624W.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scadbc0793d9544ae88491a73b6086156R.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S54d38d8e912444c0a87f029bd04eead59.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1PC Double-Sided Pet Hair Remover Manual Electrostatic Sticky Lint Brush for Pet Cat, Clothing, Sofa, Furniture, Carpet Cleaning",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003710,
+    "product_id": 3256812336320607,
+    "detail": "<p>Features:</p><p>Featuring a comfortable grip and high efficiency multifunctional mechanism, this lint remover is easy to carry and perfect for quick clean.</p><p>It can be reused multiple time, reducing waste while ensuring your garments remain clean.</p><p>It helps effortlessly removing pet hair and dust from clothing and furniture.</p><p>Perfect for everyday outfit cleaning, quick office tidying, or maintaining garment neatness during travel.</p><p>Batteries and electricity are not required.</p><p><br/></p><p>Note:</p><p>1.Please allow 1-2cm errors due to manual measurement, make sure that you donot mind before you order.</p><p>2.Due to the differences between different monitors, the picture may not reflect the actual color of the item.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb6672a2164042879df6fa33078ba015Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc50ea231f35445b19946c80e8ac02857U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa00db713efc74bb6baa8e9ee5f460c2fE.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saec06922a7b7470299fe1416db8fca4df.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S94bcea15bd374626a476e6a522e59ce8z.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/See3651078cfd459b8b8189bc107d4b4bz.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbeb1b77fe2c44dfeb27e95e1e9f0d9b39.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sac4d4fb9ecb44df292c48e6c63a1e624W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scadbc0793d9544ae88491a73b6086156R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S54d38d8e912444c0a87f029bd04eead59.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 100007986,
+      "attr_name": "Item Type",
+      "attr_value": "Brushes"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100002012,
+      "attr_value_id": 23399582356,
+      "attr_name": "Fabric Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100013847,
+      "attr_name": "Type",
+      "attr_value": "cats"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105641930,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1105640982 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17908657556992701",
+  "_trace_id_": "2151fca717908657556988454e0eeb"
+ }
+}

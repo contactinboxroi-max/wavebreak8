@@ -1,0 +1,195 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:3501#10GA",
+      "offer_sale_price": "18.19",
+      "sku_id": "12000041103557708",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.12",
+      "offer_bulk_sale_price": "18.19",
+      "sku_available_stock": 14,
+      "id": "5:3501#10GA",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "9\"",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "10GA",
+         "property_value_id": 3501,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1954509310#8GA",
+      "offer_sale_price": "24.78",
+      "sku_id": "12000041103557707",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "50.57",
+      "offer_bulk_sale_price": "24.78",
+      "sku_available_stock": 21,
+      "id": "5:1954509310#8GA",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "8\"",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "8GA",
+         "property_value_id": 1954509310,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004881#6GA",
+      "offer_sale_price": "27.44",
+      "sku_id": "12000041103557706",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.99",
+      "offer_bulk_sale_price": "27.44",
+      "sku_available_stock": 3,
+      "id": "5:200004881#6GA",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "7\"",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "6GA",
+         "property_value_id": 200004881,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200000287#4GA",
+      "offer_sale_price": "32.45",
+      "sku_id": "12000041103557705",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "64.89",
+      "offer_bulk_sale_price": "32.45",
+      "sku_available_stock": 16,
+      "id": "5:200000287#4GA",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "6.5",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "4GA",
+         "property_value_id": 200000287,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S189f6429e98b467187c6a5f194a0cc62a.jpg",
+       "ali_member_id": 2674539011,
+       "media_id": 5000481938154,
+       "media_url": "https://video.aliexpress-media.com/play/5000481938154.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Scea1549c50c3406e8023ccd0cd686c1b0.jpg;https://ae01.alicdn.com/kf/S5a7c3fdb1f5b4b86942d900a541d892d9.jpg;https://ae01.alicdn.com/kf/S3de04b73eb344a32abdb346f5924dcecw.png;https://ae01.alicdn.com/kf/Sbaeac8bc395048279e614faabba2fed4F.jpg;https://ae01.alicdn.com/kf/S4b4fe50cc9094bf09816ed5ca08cd5f5T.png;https://ae01.alicdn.com/kf/Sba1757390a1a4e6699fa2a7c4629c6f3V.png"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 7,
+    "package_length": 25,
+    "gross_weight": "0.621",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007516635270,
+    "sub_product_id": "{\"US\":3256807330320518}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product specifications and parameters(non-standard):\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4GA:1050*0.12mm core:11mm\u00b2 OD:9.8mm 25m/roll\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"6GA:550*0.12mm core:6.22mm\u00b2 OD:7.5mm 45m/roll\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"8GA:350*0.12mm core:3.9mm\u00b2 OD:6.8mm 45m/roll\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"10GA: 154*0.12mm core:1.74mm\u00b2 OD: 5.7mm 45m/roll\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Aluminum coated copper (ACC)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scea1549c50c3406e8023ccd0cd686c1b0.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3de04b73eb344a32abdb346f5924dcecw.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5a7c3fdb1f5b4b86942d900a541d892d9.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4b4fe50cc9094bf09816ed5ca08cd5f5T.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sba1757390a1a4e6699fa2a7c4629c6f3V.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf6e4f83e627449e095453b617d67b1a78.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8b2c80f0bd3a41ceac1cecd92922e8a2g.png\",\"style\":{\"width\":750,\"height\":1000}}}]}",
+    "subject": "10/8/6/4 GA Car Amplifier Wiring Kit Car Amplifier Cable Set 60Amp Fuse Holder Set Subwoofer Modification Connection Cable Kit",
+    "evaluation_count": "32",
+    "sales_count": "62",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200025145,
+    "product_id": 3256807330320518,
+    "detail": "<p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Product specifications and parameters(non-standard):</strong></span></span></span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong>4GA:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">1050*0.12mm</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> core:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">11mm\u00b2</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> OD:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">9.8mm</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> 25m/roll</strong></span></span></span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong>6GA:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">550*0.12mm</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> core:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">6.22mm\u00b2</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> OD:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">7.5mm</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> 45m/roll</strong></span></span></span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong>8GA:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">350*0.12mm</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> core:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">3.9mm\u00b2</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> OD:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">6.8mm</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> 45m/roll</strong></span></span></span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong>10GA: </strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">154*0.12mm</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> core:</strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">1.74mm\u00b2</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> OD: </strong></span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">5.7mm</span></span></span><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong> 45m/roll</strong></span></span></span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"><strong>Material:</strong></span></span></span></p><p><br/></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\"> Aluminum coated copper (ACC)</span></span></span></p><p><br/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/Scea1549c50c3406e8023ccd0cd686c1b0.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S3de04b73eb344a32abdb346f5924dcecw.png\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S5a7c3fdb1f5b4b86942d900a541d892d9.jpg\" slate-data-type=\"image\"/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S4b4fe50cc9094bf09816ed5ca08cd5f5T.png\" slate-data-type=\"image\"/></p><p><br/></p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/Sba1757390a1a4e6699fa2a7c4629c6f3V.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf6e4f83e627449e095453b617d67b1a78.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8b2c80f0bd3a41ceac1cecd92922e8a2g.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200009043,
+      "attr_value_id": 201541807,
+      "attr_name": "Type",
+      "attr_value": "Horn Line"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Copper Clad Aluminum"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102701098,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "For CutePerson Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17908654670001153",
+  "_trace_id_": "2141315917908654669998438e0d50"
+ }
+}
