@@ -30,7 +30,7 @@ caught in a job dict or a still frame is cheaper than one caught in a finished o
 | 1. Source | PDP page-source regex (above); `python compose_video.py sheet <raw clip>` | clip or photos in `kit images`, a sheet of the raw clip | Claude: the footage shows exactly what ships (`docs/listings/KITS.md` block); the sheet's timestamps give each clip's `start`/`dur` |
 | 2. Job | edit `SHOWCASE_JOBS` / `HYBRID_JOBS` | one beat per item, a caption each | Claude: every caption true to the record; a caption too long for the band stops the render with an error |
 | 3. Render | `python compose_video.py showcase\|hybrid <job>` | the MP4 and `_sheet_<name>.png` beside it | Claude reads the sheet: cut-off or overlapping text, watermarks, black or wrong frames |
-| 4. Watch | none | none | the owner watches the whole video; notes go back to step 2 |
+| 4. Watch | none | none | the owner watches the whole video; notes go back to step 2. **The owner's yes here is also the yes to upload and attach it** (owner, 2026-10-01: "why do I need to say it twice"): step 5 follows with no second ask |
 | 5. Attach | `video_upload.py <job> --stage`, then `video_attach.py <job>` | the video on the listing | the GetItem verify line (below), never the 2xx |
 
 Where this came from: Jake Van Clief's "How to Make AI Videos That Don't Feel Like AI Slop"
@@ -236,3 +236,9 @@ earlier checks only asked whether a video was ATTACHED.
 - **A video is a snapshot of the gallery it was built from.** Any gallery or copy fix on a
   listing with a video is unfinished until the served video has been checked frame by frame.
 
+## FIRST MASCOT REEL ON AN EBAY LISTING, 2026-10-01
+`mop_colors` (reels/mop_grey_reel.mp4, 1080x1920 tall, 22.8 s, 3.6 MB, with sound) staged as
+f669a46b1a00ab8f5185ff8dffff52b7 (status LIVE in 3 polls, so eBay takes a tall video) and attached
+to mop-holder-6-colors 158370028128 through the GROUP path; GetItem confirmed it. Open: whether
+eBay's moderation strips it in the first day (it holds the supplier's grey demo clip). A check is
+scheduled for 2026-10-02 07:45 UTC.

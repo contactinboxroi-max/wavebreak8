@@ -67,6 +67,10 @@ VIDEO_MAP = {
     # replace (video_attach.py --replace <old id>), never an automatic one.
     "adventure_drybag": {"mp4": "adventure_drybag_branded.mp4", "key": "adventure-drybag-kit",
                          "title": "Adventure Dry Bag Kit"},
+    # ADDED 2026-10-01: the first mascot Reel on an eBay listing (owner "test on mop holder color
+    # listing"). The owner-approved tall 1080x1920 Reel, kept in reels/ rather than kit images/.
+    "mop_colors": {"mp4": "../reels/mop_grey_reel.mp4", "key": "mop-holder-6-colors",
+                   "title": "Mop Holder White or Grey"},
 }
 
 

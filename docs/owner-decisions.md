@@ -566,3 +566,12 @@ supplier clip shows exactly what ships, a showcase of its own photos otherwise).
 daily message until the video is attached and `video_audit.py` shows it. The owner also chose the
 mop holder colour listing (158370028128) for the first eBay test of a mascot video; the attach is
 not yet done.
+
+## 2026-10-01: a dead supplier with no backup ends the listing; one yes per video
+
+Two standing rules from the owner. (1) "From now on, for every live listing: if there's a problem
+with the supplier and you can't find a backup, you have permission to stop the listing." Charter
+dial `LISTING_END_DEAD_SUPPLIER`: auto; a kits freeze still wins. First use the same day: the
+circuit tester 158362742748 (supplier 482, only same-model listing red and a loss) was ended.
+(2) "The yes for approving a video is also the yes for uploading it": written into the MEDIA dial
+and docs/video.md step 4. The mop holder Reel went onto mop-holder-6-colors under it.
