@@ -722,6 +722,7 @@ def do_build_group(key, r, stage, commit, reupload):
     save(LISTINGS, ls)
     save(FULFILLMENT, fs)
     print(f"LIVE   ItemID {item_id}. listings.json and fulfillment.json entries written from the record.")
+    video_due(key, r)
     if SP.check_shown(item_id, e["supplierMaxDays"]) is False:
         sys.exit("STOP: live, but buyers are promised delivery sooner than the supplier can manage. "
                  "Move it with shipping_policy_apply.py before anything else.")
@@ -729,10 +730,33 @@ def do_build_group(key, r, stage, commit, reupload):
 NOT DONE YET. The registry entries are written; these stay by hand:
   1. python promoted_apply.py "{key}" --commit        add the ad, ADD-ONLY
   2. a listing this replaces is ended with its own LISTING card (end_listing.py)
-  3. python video_attach.py <job> --commit, then video_audit.py, which is the only proof
+  3. the video: its diary item above (video_attach.py, then video_audit.py, the only proof)
   Then: python verify.py, python coverage_audit.py, python order_path_audit.py and
         python products.py check {key}""")
     return 0
+
+
+def video_due(key, r):
+    """The listing goes live first and its video follows (owner, 2026-10-01): a dated diary item,
+    due 3 days after publishing, keeps it in the daily message until it is attached. The record's
+    supplierVideo answer picks the kind."""
+    cal_path = HERE / "product data" / "autonomy" / "calendar.json"
+    cal = load(cal_path)
+    oid = f"video-{key}"
+    if any(o["id"] == oid for o in cal["obligations"]):
+        return
+    sv = r.get("supplierVideo") or {}
+    kind = ("a mascot video (compose_video.py reel) from the supplier clip it records"
+            if sv.get("showsWhatShips") is True else "a showcase of its own photos (compose_video.py showcase)")
+    cal["obligations"].append({
+        "id": oid, "due": (dt.date.today() + dt.timedelta(days=3)).isoformat(),
+        "what": f"Build and attach {key}'s listing video",
+        "why": "Owner, 2026-10-01: a new listing goes live before its video, and the video is added when it is made.",
+        "then": f"Make {kind}, read its contact sheet, have the owner watch it, then video_upload.py <job> --stage "
+                f"and video_attach.py <job> --commit (docs/video.md). video_audit.py is the only proof. Mark this done.",
+        "repeat_days": None, "goal": "orders-arrive"})
+    cal_path.write_text(json.dumps(cal, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"VIDEO  due {cal['obligations'][-1]['due']} in the diary ({oid}).")
 
 
 def do_build(key, stage, commit, reupload):
@@ -837,6 +861,7 @@ def do_build(key, stage, commit, reupload):
     save(LISTINGS, ls)
     save(FULFILLMENT, fs)
     print(f"LIVE   ItemID {item_id}. listings.json and fulfillment.json entries written from the record.")
+    video_due(key, r)
     if SP.check_shown(item_id, e["supplierMaxDays"]) is False:
         sys.exit("STOP: live, but buyers are promised delivery sooner than the supplier can manage. "
                  "Move it with shipping_policy_apply.py before anything else.")
@@ -844,7 +869,7 @@ def do_build(key, stage, commit, reupload):
 NOT DONE YET. The registry entries are written; these stay by hand:
   1. python promoted_apply.py "{key}" --commit        add the ad, ADD-ONLY
   2. python volume_pricing_apply.py                    read the SENT vs STORED verify line
-  3. python video_attach.py <job> --commit, then video_audit.py, which is the only proof
+  3. the video: its diary item above (video_attach.py, then video_audit.py, the only proof)
   Then: python verify.py, python coverage_audit.py, python order_path_audit.py and
         python products.py check {key}""")
     return 0

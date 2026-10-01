@@ -557,3 +557,12 @@ charter dial `SUPPLIER_ORDER`: `ask` (one yes per order). `PURCHASE` stays `neve
 10-15236-15568 as a dry run only (it was already bought): the option, price, shipping and address
 matched the owner's own purchase. That dry run also found the manicure set's supplier now quotes 6
 to 13 days against the 10 it listed on; the listing's shown delivery (latest 20 days) still covers it.
+
+## 2026-10-01: a new listing goes live before its video (owner "go live before the video and add it when it's made")
+
+`products.py build --commit` now writes a diary item `video-<key>`, due 3 days after publishing,
+naming the kind of video from the record's `supplierVideo` answer (a mascot video when the
+supplier clip shows exactly what ships, a showcase of its own photos otherwise). It stays in the
+daily message until the video is attached and `video_audit.py` shows it. The owner also chose the
+mop holder colour listing (158370028128) for the first eBay test of a mascot video; the attach is
+not yet done.
