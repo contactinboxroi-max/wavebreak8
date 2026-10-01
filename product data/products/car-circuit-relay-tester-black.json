@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-09-29 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "car-circuit-relay-tester-black",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "CIRCUIT-RELAY-TESTER-BLACK",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -100,5 +100,6 @@
     "research": "product data/batch_log.md (2026-09-29, ebay-336760071597)",
     "summary": "Single product from the daily feedback batch, card b496bb70 (owner: 'yes 1 to 3'). A 2 in 1 automotive circuit and relay tester, black, category 126406 Electrical Testers, as the photo-matched seller deano6942 336760071597 lists it (12 sold in 35 days at $39.42, blue, red and black). Found by scout.py on 2026-09-29 from eBay's best-seller list."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "_endedNote": "Ended 2026-10-01 07:38 UTC (GetItem ListingStatus Ended, 1 watcher, no sale) by end_listing.py, under the owner's standing permission of 2026-10-01: the supplier 3256812977783675 reads 482 SHIP_TO_COUNTRY_PROHIBITED and no backup exists (the only same-model listing, DW833 from Stone's Store 3256812854217545, sells red only, at $32.13 + $1.99, a loss). Kept as the record of what this listing was."
 }
