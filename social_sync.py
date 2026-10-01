@@ -94,7 +94,12 @@ SCHEDULE = "product data/pin_schedule.json"
 
 
 def _save(rel, data):
-    (HERE / rel).write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    """Written back in the file's own indent (the meta files use 1, the Pinterest files 2), so a
+    one-field change stays a one-line diff."""
+    old = (HERE / rel).read_text(encoding="utf-8") if (HERE / rel).exists() else ""
+    ind = len(old.split("\n")[1]) - len(old.split("\n")[1].lstrip(" ")) if old.count("\n") > 1 else 1
+    (HERE / rel).write_text(json.dumps(data, indent=ind or 1, ensure_ascii=False) + "\n",
+                            encoding="utf-8")
 
 
 def commit():

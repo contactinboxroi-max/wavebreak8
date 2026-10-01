@@ -7,8 +7,13 @@
     "itemId": "158343614922",
     "offerId": "277432825011",
     "categoryId": "11872",
-    "quantity": 3,
-    "supplierMaxDays": 10
+    "quantity": 2,
+    "supplierMaxDays": 10,
+    "restock": {
+      "at": 1,
+      "to": 2,
+      "source": "owner, chat 2026-10-01: \"keep stock at 2. Restock when it reaches 1\""
+    }
   },
   "listing": {
     "title": "18 Piece Manicure Pedicure Set Stainless Steel Nail Clippers Kit Green Case",

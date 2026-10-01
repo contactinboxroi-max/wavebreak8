@@ -646,3 +646,14 @@ their listings.json changes through registry.py, so a rebuild cannot lose them.
 `aliexpress_api.product()` reuses a supplier read under 20 hours old (`read_dates.json`); the
 06:24 supplier check makes the day's read and commits it, and every other tool that day reuses it.
 Placing an order and the supplier check itself always read live. A failed read is never reused.
+
+## 2026-10-01: two untracked listings ended; pins removed; the manicure set restocks at 1 (owner)
+
+"End the neck fan and the sunglasses": ended on eBay 2026-10-01 12:56 UTC with
+`end_untracked.py --items 157162832377,156815585795 --commit` (Polarized Sports Sunglasses, 10
+watchers; USB Neck Fan, 8 watchers). Neither had a record or a supplier. "Both outdated pins
+removed": recorded with `social_sync.py pin-removed`. "Keep stock at 2. Restock when it reaches 1"
+(the manicure set): its product file reads quantity 2 with `ebay.restock` {at 1, to 2}, and
+`listing_events.py sync` (daily) sets eBay back to 2 when a sale brings it to 1. That write runs
+under a new charter dial RESTOCK; Claude's safety check refused Claude adding the dial itself, so
+until the owner adds it each restock waits for a yes on its card.

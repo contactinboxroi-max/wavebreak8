@@ -15,7 +15,9 @@ sync(), everything that follows the product files, each only as far as the owner
   2. the volume discount drops listings eBay reports as ended (no buyer's price changes); a listing
      that could join it waits behind the PRICING dial (tickets.allowed), so it is only reported
   3. social posts about products no longer live are removed (social_sync.py, SOCIAL_POST dial)
-  4. a listing's video diary item closes when the listing is no longer live, and any other open
+  4. a listing whose product file sets a restock rule gets its eBay stock set back after a sale
+     lowered it (RESTOCK dial)
+  5. a listing's video diary item closes when the listing is no longer live, and any other open
      diary item still naming an ended listing is reported, never rewritten (it needs judgement)
 Publishing already does its own part (products.py: rows, ad, video diary) and then calls sync().
 Returns plain lines for the owner's message. It never ends a listing itself: end_listing.py does.
@@ -107,6 +109,47 @@ def volume(commit=True):
     return out
 
 
+def restock(commit=True):
+    """A live listing whose product file sets ebay.restock {at, to}: when a sale has lowered its
+    eBay stock to `at` or below, set it back to `to` (owner, 2026-10-01, the manicure set:
+    "keep stock at 2. Restock when it reaches 1"). Quantity only, under the RESTOCK dial."""
+    import list as L
+    import registry
+    import tickets
+    out, token = [], None
+    for key, r in sorted(registry.records().items()):
+        e = r.get("ebay") or {}
+        rule = e.get("restock")
+        if r.get("status") != "live" or not rule or not e.get("offerId"):
+            continue
+        token = token or L.mint_access_token()
+        ok, off = L.api("GET", f"/sell/inventory/v1/offer/{e['offerId']}", token)
+        have = off.get("availableQuantity") if ok else None
+        if have is None:
+            out.append(f"Restock: could not read {key}'s stock on eBay; nothing changed.")
+            continue
+        if have > rule["at"]:
+            continue
+        if not commit:
+            out.append(f"Restock: {key} is at {have} on eBay; would set it back to {rule['to']}.")
+            continue
+        allowed, why, card = tickets.allowed("RESTOCK", key, itemId=e["itemId"], quantity=rule["to"])
+        if not allowed:
+            out.append(f"Restock: {key} is at {have} on eBay and waits: {why}")
+            continue
+        ok, res = L.api("POST", "/sell/inventory/v1/bulk_update_price_quantity", token, {"requests": [{
+            "sku": e["sku"], "shipToLocationAvailability": {"quantity": rule["to"]},
+            "offers": [{"offerId": e["offerId"], "availableQuantity": rule["to"]}]}]})
+        codes = [x.get("statusCode") for x in (res or {}).get("responses", [])] if ok else []
+        if ok and codes and all(c == 200 for c in codes):
+            if card:
+                tickets.redeem(card["id"])
+            out.append(f"Restock: {key} was at {have} on eBay; set back to {rule['to']}.")
+        else:
+            out.append(f"Restock: {key} could not be set back to {rule['to']} ({str(res)[:120]}).")
+    return out
+
+
 def sync(commit=True):
     """Everything that follows the product files, brought in line. [plain lines]"""
     import registry
@@ -117,7 +160,7 @@ def sync(commit=True):
     lst = _read(registry.LISTINGS)["listings"]
     live_keys = {l["key"] for l in lst}
     live_items = {str(l["itemId"]) for l in lst}
-    for step in (lambda: volume(commit), lambda: social_sync.commit() if commit else [],
+    for step in (lambda: restock(commit), lambda: volume(commit), lambda: social_sync.commit() if commit else [],
                  lambda: diary(live_keys, live_items, write=commit)):
         try:
             out += step()
