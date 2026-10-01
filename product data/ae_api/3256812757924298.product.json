@@ -1,0 +1,217 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:365458#Double layer",
+      "offer_sale_price": "5.12",
+      "sku_id": "12000059847490111",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.67",
+      "offer_bulk_sale_price": "5.12",
+      "sku_available_stock": 97,
+      "id": "14:365458#Double layer",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S714d926618bb4f0bae044b2690e9368cY.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Double layer",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202010806#Single-layer shelf",
+      "offer_sale_price": "4.81",
+      "sku_id": "12000059847490110",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.02",
+      "offer_bulk_sale_price": "4.81",
+      "sku_available_stock": 98,
+      "id": "14:202010806#Single-layer shelf",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd1973ff3bcd44f078d821ee9904df4e9z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Single-layer shelf",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#White hat bag",
+      "offer_sale_price": "3.39",
+      "sku_id": "12000059847490113",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.07",
+      "offer_bulk_sale_price": "3.39",
+      "sku_available_stock": 99,
+      "id": "14:193#White hat bag",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S785e721761aa4fc4ac0905722fa93ef6s.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White hat bag",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#Double layer rack",
+      "offer_sale_price": "6.89",
+      "sku_id": "12000059847490112",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.35",
+      "offer_bulk_sale_price": "6.89",
+      "sku_available_stock": 97,
+      "id": "14:29#Double layer rack",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S87b250e8e319417c88ffbf74852a7752v.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Double layer rack",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000543628874.jpg",
+       "ali_member_id": 6001116249,
+       "media_id": 5000543628874,
+       "media_url": "https://video.aliexpress-media.com/play/5000543628874.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S82e5fd2d20bf40c68dbc45b4020c73f8S.jpg;https://ae01.alicdn.com/kf/S7d6a6ebfb22342f08169527414bf6881e.jpg;https://ae01.alicdn.com/kf/S168f34a79f6549eda33fa060e7377f3f1.jpg;https://ae01.alicdn.com/kf/S06f9365ef2a746a3802d704419a232b9k.jpg;https://ae01.alicdn.com/kf/Sbbd3921b173442a2b88a399804ffcec79.jpg;https://ae01.alicdn.com/kf/S5a7f6a150a7e485ba1b836c100e295deh.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 29,
+    "package_height": 4,
+    "package_length": 36,
+    "gross_weight": "0.121",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012944239050,
+    "sub_product_id": "{\"US\":3256812757924298}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4a3e45371ec463b80b2184d6371f955E.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se4f342a8f85c4e3ca337a4929666af51L.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc11e1662ad346c9a5b00fd23d18d739i.jpg\",\"style\":{\"width\":1500,\"height\":1495}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd407cb76bb3f4f348b2c2c9e50ecdecbe.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scfcef5a60c854ef9b9b6df45a17d08c9t.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8ee846134751454fbe0ea599b110fc811.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3acf1f44358b4ab8a9c457f8ff601659o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf6a47b749548418682cb7ac3a831777dl.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5e3ef07103c4f9f8c76155323bb57ffw.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Upgraded Double Layer Detachable Hat Washer for Washing Machine, Anti-Deformation Baseball Cap Cleaning Bag with Fixed Bracket",
+    "evaluation_count": "1",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200379147,
+    "product_id": 3256812757924298,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img cke-id=\"img91\" height=\"900\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4a3e45371ec463b80b2184d6371f955E.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"900\" /><img cke-id=\"img92\" height=\"800\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se4f342a8f85c4e3ca337a4929666af51L.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"800\" /><img cke-id=\"img93\" height=\"1495\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfc11e1662ad346c9a5b00fd23d18d739i.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img94\" height=\"900\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd407cb76bb3f4f348b2c2c9e50ecdecbe.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"900\" /><img cke-id=\"img95\" height=\"900\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scfcef5a60c854ef9b9b6df45a17d08c9t.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"900\" /><img cke-id=\"img96\" height=\"900\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8ee846134751454fbe0ea599b110fc811.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"900\" /><img cke-id=\"img97\" height=\"800\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3acf1f44358b4ab8a9c457f8ff601659o.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"800\" /><img cke-id=\"img98\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf6a47b749548418682cb7ac3a831777dl.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img99\" height=\"800\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5e3ef07103c4f9f8c76155323bb57ffw.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"800\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 23399620951,
+      "attr_name": "Function",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104265086,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Magical Factory Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717908622710968179",
+  "_trace_id_": "2151fd3a17908622710956389e0f55"
+ }
+}

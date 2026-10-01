@@ -1,0 +1,47 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "AE_US_SAVER",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "30",
+      "max_delivery_days": 12,
+      "tracking": true,
+      "shipping_fee_format": "$2.99",
+      "delivery_date_desc": "Oct 04 - 13",
+      "company": "US AliExpress\u00a0Delivery-Saver",
+      "ship_from_country": "US",
+      "min_delivery_days": 3,
+      "available_stock": "18",
+      "shipping_fee_cent": "2.99"
+     },
+     {
+      "code": "USPS",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "20",
+      "max_delivery_days": 13,
+      "tracking": true,
+      "shipping_fee_format": "$2.99",
+      "delivery_date_desc": "Oct 05 - 14",
+      "company": "USPS",
+      "ship_from_country": "US",
+      "min_delivery_days": 4,
+      "available_stock": "18",
+      "shipping_fee_cent": "2.99"
+     }
+    ]
+   }
+  },
+  "request_id": "2140c5a217908622753092878",
+  "_trace_id_": "21013cc617908622753081370e0fa7"
+ }
+}

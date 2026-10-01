@@ -1,0 +1,197 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:200844590#Default Style;14:771#Style 1",
+      "offer_sale_price": "2.75",
+      "sku_id": "12000060726397959",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.58",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.75",
+      "sku_available_stock": 10,
+      "id": "5:200844590#Default Style;14:771#Style 1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Beige",
+         "sku_image": "https://ae01.alicdn.com/kf/S65df60cea61d4a2cbba9a428f07b0fc4i.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Style 1",
+         "property_value_id": 771,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "1300*800*700MM",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "Default Style",
+         "property_value_id": 200844590,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200844590#Default Style;14:193#Style 2",
+      "offer_sale_price": "3.84",
+      "sku_id": "12000060726397960",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.75",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.84",
+      "sku_available_stock": 10,
+      "id": "5:200844590#Default Style;14:193#Style 2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S81ebb9d44340437fa35dc38aa28f499fA.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Style 2",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "1300*800*700MM",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "Default Style",
+         "property_value_id": 200844590,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200844590#Default Style;14:173#Combo - 2PCS",
+      "offer_sale_price": "8.23",
+      "sku_id": "12000060726397961",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.42",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.23",
+      "sku_available_stock": 10,
+      "id": "5:200844590#Default Style;14:173#Combo - 2PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S4b0bb055633e476491795d4fa4a24ab7K.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Combo - 2PCS",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "1300*800*700MM",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "Default Style",
+         "property_value_id": 200844590,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8271bd03dcb94f51bc6f5ff0873caabac.jpg",
+       "ali_member_id": 2682360052,
+       "media_id": 5000630762307,
+       "media_url": "https://video.aliexpress-media.com/play/5000630762307.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S9bf4a96167ce4fd0a84d6f209998dd24K.png;https://ae01.alicdn.com/kf/S5975d36e46c9464bbf5fa27e17d56c83R.jpg;https://ae01.alicdn.com/kf/S81b256d3edae47a3a9081d3c9aa1c743R.jpg;https://ae01.alicdn.com/kf/S9bfbe7e9551c4bbe89d952b96a2af3aft.jpg;https://ae01.alicdn.com/kf/S0e903acef67c49b9ae92b935e53c9f8eI.png;https://ae01.alicdn.com/kf/Sfec704727cc242fb8c820bbb9e442207H.png"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 7,
+    "package_length": 10,
+    "gross_weight": "0.075",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013283983047,
+    "sub_product_id": "{\"US\":3256813097668295}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"A Ghost Appearing Through Your Window! \uff1a\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Create a spooky 3D Halloween atmosphere in seconds.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0e903acef67c49b9ae92b935e53c9f8eI.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"text\",\"data\":{\"content\":\"Real 3D Illusion Effect\uff1a\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Not a flat sticker.\\nThe raised 3D design creates a realistic flying ghost illusion.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfff9d2c8c04a4cfbaa6a5b4e80f33f99d.jpg\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"text\",\"data\":{\"content\":\"Looks Like It Is Coming Through The Glass\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"A fun surprise for family and guests.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1b07e38178446d09d8c41b6fcb5d1dfi.jpg\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S36716ed8b6e34dc68159207f4375ecb2U.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9bfbe7e9551c4bbe89d952b96a2af3aft.jpg\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S757e4f581d1341c08e2d6a6bbf8c8e82X.jpg\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"text\",\"data\":{\"content\":\"Premium 3D Printed Design \uff1a\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- Detailed texture\\n- Lightweight\\n- Reusable\\n- Unique design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se2777fd44e0540388ff58deee99b4d5bp.jpg\",\"style\":{\"width\":720,\"height\":720}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c87817e5ce640f5a9ed3e3c39975409J.jpg\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5975d36e46c9464bbf5fa27e17d56c83R.jpg\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Size\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Length : 15.8cm / 6.22 inch\\nMaterial : 3D printed plastic\\nPackage : 1 \u00d7 Halloween Ghost Decoration\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S357dc0c7cfb142b4933621cab2a52e623.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2ab0b6448d424bcc8fb11a55a2858546u.jpg\",\"style\":{\"width\":594,\"height\":594}}}]}",
+    "subject": "Funny Halloween Ghost Decoration 3D Illusion Window Sticker Creative Home Party Decor Gift",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201401304,
+    "product_id": 3256813097668295,
+    "detail": "<div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">A Ghost Appearing Through Your Window! \uff1a</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Create a spooky 3D Halloween atmosphere in seconds.</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0e903acef67c49b9ae92b935e53c9f8eI.png\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Real 3D Illusion Effect\uff1a</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Not a flat sticker.<br/>The raised 3D design creates a realistic flying ghost illusion.</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfff9d2c8c04a4cfbaa6a5b4e80f33f99d.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Looks Like It Is Coming Through The Glass</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">A fun surprise for family and guests.</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1b07e38178446d09d8c41b6fcb5d1dfi.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S36716ed8b6e34dc68159207f4375ecb2U.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9bfbe7e9551c4bbe89d952b96a2af3aft.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S757e4f581d1341c08e2d6a6bbf8c8e82X.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Premium 3D Printed Design \uff1a</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">- Detailed texture<br/>- Lightweight<br/>- Reusable<br/>- Unique design</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se2777fd44e0540388ff58deee99b4d5bp.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c87817e5ce640f5a9ed3e3c39975409J.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5975d36e46c9464bbf5fa27e17d56c83R.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Product Size</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Length : 15.8cm / 6.22 inch<br/>Material : 3D printed plastic<br/>Package : 1 \u00d7 Halloween Ghost Decoration</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S357dc0c7cfb142b4933621cab2a52e623.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2ab0b6448d424bcc8fb11a55a2858546u.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400048409,
+      "attr_value_id": 13905553,
+      "attr_name": "Recommend\u00a0age",
+      "attr_value": "14+"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103739944,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "LifeOrganize Shop Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717908627932538846",
+  "_trace_id_": "2140da8b17908627932526102e0f7e"
+ }
+}

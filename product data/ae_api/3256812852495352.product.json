@@ -1,0 +1,271 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "43:201336267#4 PCS",
+      "offer_sale_price": "11.35",
+      "sku_id": "12000060071595550",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.65",
+      "offer_bulk_sale_price": "11.35",
+      "sku_available_stock": 100,
+      "id": "43:201336267#4 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Leave-In",
+         "sku_image": "https://ae01.alicdn.com/kf/S0f7d2ef27714493e86c9ac1dca7f4fec1.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "4 PCS",
+         "property_value_id": 201336267,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336264#2 PCS",
+      "offer_sale_price": "6.36",
+      "sku_id": "12000060071595548",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.25",
+      "offer_bulk_sale_price": "6.36",
+      "sku_available_stock": 98,
+      "id": "43:201336264#2 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Smoothing & Straightening",
+         "sku_image": "https://ae01.alicdn.com/kf/Sec4f381d80f24789b1e0b3eddb7c0b551.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "2 PCS",
+         "property_value_id": 201336264,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336265#3 PCS",
+      "offer_sale_price": "8.82",
+      "sku_id": "12000060071595549",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.37",
+      "offer_bulk_sale_price": "8.82",
+      "sku_available_stock": 100,
+      "id": "43:201336265#3 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Damage Repaired",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb986b1e59af54a18919074dc43682b20f.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "3 PCS",
+         "property_value_id": 201336265,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "43:201336259#1 PCS",
+      "offer_sale_price": "4.01",
+      "sku_id": "12000060071595547",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.35",
+      "offer_bulk_sale_price": "4.01",
+      "sku_available_stock": 96,
+      "id": "43:201336259#1 PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Nourishing",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf9cd2f2ea53b4dd49cf600acd2fd9099m.jpg",
+         "sku_property_name": "Function",
+         "property_value_definition_name": "1 PCS",
+         "property_value_id": 201336259,
+         "sku_property_id": 43
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S468e1b1f9a404245aacce1104010fef4P.jpg",
+       "ali_member_id": 6002762518,
+       "media_id": 5000602566756,
+       "media_url": "https://video.aliexpress-media.com/play/5000602566756.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sa28fc4c387744bb6b27ba1bb16c0b14dp.jpg;https://ae01.alicdn.com/kf/S886e015cfca0487b8cc5340961ca2bc1j.jpg;https://ae01.alicdn.com/kf/S4e91e2e6d4634b79a175df5d639888b3k.jpg;https://ae01.alicdn.com/kf/S6488a79a83bb419e85885bb4928cde45b.jpg;https://ae01.alicdn.com/kf/Sd6781e18918a4d8caca5b07ef93792abc.jpg;https://ae01.alicdn.com/kf/S0b677241a34f4b21a463086f5201c0a1M.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 4,
+    "package_height": 16,
+    "package_length": 11,
+    "gross_weight": "0.32",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013038810104,
+    "sub_product_id": "{\"US\":3256812852495352}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Feature: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udf3fPowerful Batana & Rosemary Blend: Enriched with pure Batana Oil and Rosemary Leaf Oil. Deeply nourishes hair, smooths frizz, and supports stronger-looking roots for bouncy, shiny hair. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udca7Scalp Nourishing & Strengthening: Gently nourishes scalp and follicles, helping strands look more resilient and reducing the appearance of breakage and damage. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udcaaBoosts Visible Volume & Dimension: Lightweight texture transforms flat, fine hair into a fuller, more three-dimensional look with added density for easier styling. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\udeb6Lightweight, Non-Greasy & Easy to Use: Clear, fine texture absorbs without heavy residue. Precise dropper allows targeted application and gentle massage. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udce61/2/3/4 PCS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc7ddd93d4524451a8ce288f69498afax.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95c06b7c6f4d4965ad19966d0540346fc.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se6a67889a193406c89ce82d96eb000d0U.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sedf63786f17049e9bf48dc7623cec7c5o.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S00eda659636f45ad98c854249eda743c7.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S082808de8aa74e6881b7d76693eb03a65.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6781e18918a4d8caca5b07ef93792abc.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "Batana Hair Oil Rosemary Extract Nourish Scalp Strengthen Roots Boost Volume Smooth Frizz Lightweight Care for Men Women 50ml",
+    "evaluation_count": "0",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001170,
+    "product_id": 3256812852495352,
+    "detail": "<p><strong>Feature:</strong>\r</p><p>\ud83c\udf3fPowerful Batana &amp; Rosemary Blend: Enriched with pure Batana Oil and Rosemary Leaf Oil. Deeply nourishes hair, smooths frizz, and supports stronger-looking roots for bouncy, shiny hair.\r</p><p>\r</p><p>\ud83d\udca7Scalp Nourishing &amp; Strengthening: Gently nourishes scalp and follicles, helping strands look more resilient and reducing the appearance of breakage and damage.\r</p><p>\r</p><p>\ud83d\udcaaBoosts Visible Volume &amp; Dimension: Lightweight texture transforms flat, fine hair into a fuller, more three-dimensional look with added density for easier styling.\r</p><p>\r</p><p>\ud83e\udeb6Lightweight, Non-Greasy &amp; Easy to Use: Clear, fine texture absorbs without heavy residue. Precise dropper allows targeted application and gentle massage.\r</p><p>\r</p><p><strong>Package:</strong>\r</p><p>\ud83d\udce61/2/3/4 PCS</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc7ddd93d4524451a8ce288f69498afax.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95c06b7c6f4d4965ad19966d0540346fc.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se6a67889a193406c89ce82d96eb000d0U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sedf63786f17049e9bf48dc7623cec7c5o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S00eda659636f45ad98c854249eda743c7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S082808de8aa74e6881b7d76693eb03a65.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd6781e18918a4d8caca5b07ef93792abc.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400041025,
+      "attr_value_id": 23399582356,
+      "attr_name": "Tabletop thickness",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 200007788,
+      "attr_value_id": 201336270,
+      "attr_name": "Hair Type",
+      "attr_value": "All"
+     },
+     {
+      "attr_name_id": 340865805,
+      "attr_value_id": 21349534918,
+      "attr_name": "Period After Opening",
+      "attr_value": "12 months"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 1982299871,
+      "attr_name": "Certification",
+      "attr_value": "CPNP"
+     },
+     {
+      "attr_name_id": 200000581,
+      "attr_value_id": -1,
+      "attr_name": "NET WT",
+      "attr_value": "50ml"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200307299,
+      "attr_name": "Item Type",
+      "attr_value": "Conditioner"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Batana hair oil"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature1",
+      "attr_value": "Rosemary extract hair serum"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature2",
+      "attr_value": "Strengthen roots hair oil"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature3",
+      "attr_value": "Nourish scalp essential oil"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature4",
+      "attr_value": "Lightweight hair care 50ml"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature5",
+      "attr_value": "Natural plant hair essence"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104902237,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.5",
+    "store_name": "Shop1104910206 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17908629201857211",
+  "_trace_id_": "2140d36217908629201846333e0d9b"
+ }
+}

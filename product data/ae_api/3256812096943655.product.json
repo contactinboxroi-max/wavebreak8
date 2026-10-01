@@ -1,0 +1,221 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200002130#white 4-story",
+      "offer_sale_price": "19.04",
+      "sku_id": "12000057950741147",
+      "ean_code": "6955810661740",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "38.86",
+      "offer_bulk_sale_price": "19.04",
+      "sku_available_stock": 12,
+      "id": "14:200002130#white 4-story",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Ivory",
+         "sku_image": "https://ae01.alicdn.com/kf/S097d6697c4474e5db8166e8148dd2fec3.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "white 4-story",
+         "property_value_id": 200002130,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#White 5th layer",
+      "offer_sale_price": "26.16",
+      "sku_id": "12000057950741146",
+      "ean_code": "6955810661757",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "52.33",
+      "offer_bulk_sale_price": "26.16",
+      "sku_available_stock": 4,
+      "id": "14:29#White 5th layer",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S89d7938fb7344439881cd24e93bbb0f1e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White 5th layer",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#Black 4 layers",
+      "offer_sale_price": "25.47",
+      "sku_id": "12000057950741145",
+      "ean_code": "6955810661740",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "50.94",
+      "offer_bulk_sale_price": "25.47",
+      "sku_available_stock": 4,
+      "id": "14:200003699#Black 4 layers",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/S2d8f7307cbb14d5a91258de01468d011r.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black 4 layers",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black 5 layers",
+      "offer_sale_price": "26.32",
+      "sku_id": "12000057950741144",
+      "ean_code": "6955810661757",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "52.64",
+      "offer_bulk_sale_price": "26.32",
+      "sku_available_stock": 9991,
+      "id": "14:193#Black 5 layers",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S42a788bd990a4c1b828cca6e2f07d642a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black 5 layers",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1ff62c7f34f04be9b7a02045ecf449fdQ.jpg",
+       "ali_member_id": 2676458597,
+       "media_id": 5000503408435,
+       "media_url": "https://video.aliexpress-media.com/play/5000503408435.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S169a288a38dd405381db329242572028V.jpg;https://ae01.alicdn.com/kf/S42a788bd990a4c1b828cca6e2f07d642a.jpg;https://ae01.alicdn.com/kf/S96c43e652d60456c96eb4b4f6be372c0W.jpg;https://ae01.alicdn.com/kf/S57d746ae618146d5b04484a822e32cd7E.jpg;https://ae01.alicdn.com/kf/Sc526bf4ad16e49a7b7e987e481905f62O.jpg;https://ae01.alicdn.com/kf/S9854a5a2346a4d53a335e164b6da6c50B.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 28,
+    "package_height": 10,
+    "package_length": 54,
+    "gross_weight": "1.550",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012283258407,
+    "sub_product_id": "{\"US\":3256812096943655}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S169a288a38dd405381db329242572028V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S42a788bd990a4c1b828cca6e2f07d642a.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2d8f7307cbb14d5a91258de01468d011r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S96c43e652d60456c96eb4b4f6be372c0W.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S57d746ae618146d5b04484a822e32cd7E.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc526bf4ad16e49a7b7e987e481905f62O.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S638c5c98665244ea87ba03d074314c59u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9854a5a2346a4d53a335e164b6da6c50B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S58fbf6083a4c4b84916249f5c16b90d85.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8eb1205f4b8340fd8dedd5c082251a3bP.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3d668930a5e4ad3a2dfdb70f6c30944D.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Multi Story Storage Shelves In The Kitchen, Designed With 4/5 Floors, Used For Kitchen, Dormitory, And Bathroom Storage Cabinets",
+    "evaluation_count": "4",
+    "sales_count": "34",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.3",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200044148,
+    "product_id": 3256812096943655,
+    "detail": "<p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S169a288a38dd405381db329242572028V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S42a788bd990a4c1b828cca6e2f07d642a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2d8f7307cbb14d5a91258de01468d011r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S96c43e652d60456c96eb4b4f6be372c0W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S57d746ae618146d5b04484a822e32cd7E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc526bf4ad16e49a7b7e987e481905f62O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S638c5c98665244ea87ba03d074314c59u.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9854a5a2346a4d53a335e164b6da6c50B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S58fbf6083a4c4b84916249f5c16b90d85.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8eb1205f4b8340fd8dedd5c082251a3bP.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3d668930a5e4ad3a2dfdb70f6c30944D.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 1983457662,
+      "attr_name": "Function",
+      "attr_value": "No-Fuss Installation"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 400049002,
+      "attr_value_id": 23710544761,
+      "attr_name": "If with drawers",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103057606,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103051651 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155f117908624567012876",
+  "_trace_id_": "210152bd17908624567002332e1087"
+ }
+}

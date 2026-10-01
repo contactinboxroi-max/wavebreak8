@@ -1,0 +1,200 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006152#beige",
+      "offer_sale_price": "11.96",
+      "sku_id": "12000060494445118",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.46",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "11.96",
+      "sku_available_stock": 1000,
+      "id": "14:200006152#beige",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/Scbbd794f832d421db7d56844e47f60837.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "beige",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006159#black",
+      "offer_sale_price": "11.96",
+      "sku_id": "12000060494445116",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.46",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "11.96",
+      "sku_available_stock": 997,
+      "id": "14:200006159#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Mixed Color",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa2420a55d3ea48778b806bf3caed7ce50.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 200006159,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#gray",
+      "offer_sale_price": "11.96",
+      "sku_id": "12000060494445117",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.46",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "11.96",
+      "sku_available_stock": 999,
+      "id": "14:200006151#gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S63283aa197d34494b36ec832f6b8f518H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "gray",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000622162482.jpg",
+       "ali_member_id": 6005097703,
+       "media_id": 5000622162482,
+       "media_url": "https://video.aliexpress-media.com/play/5000622162482.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S30b6237167344317ae5f1a5a7426cc8b0.jpg;https://ae01.alicdn.com/kf/Sd7f4c5c0f43449bda7a65b90222e6b7ff.jpg;https://ae01.alicdn.com/kf/Sba6200392e8d4f32b33b2ab2aba00453t.jpg;https://ae01.alicdn.com/kf/See83268ddf374cf7b8d7a747f6de7bebO.jpg;https://ae01.alicdn.com/kf/S1fce3e607d8f4015a05c9e8f61c567b5x.jpg;https://ae01.alicdn.com/kf/S66187bb2f32b4d2a993675a31d1e978fU.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 32,
+    "package_height": 4,
+    "package_length": 44,
+    "gross_weight": "0.560",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013193401319,
+    "sub_product_id": "{\"US\":3256813007086567}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2420a55d3ea48778b806bf3caed7ce50.jpg\",\"style\":{\"width\":1412,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3c139072f3eb47b1977293055f1fbaccm.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1fce3e607d8f4015a05c9e8f61c567b5x.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S66187bb2f32b4d2a993675a31d1e978fU.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4f2bc34d13c46e9b24195455f463cccJ.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scbbd794f832d421db7d56844e47f60837.jpg\",\"style\":{\"width\":1421,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S63283aa197d34494b36ec832f6b8f518H.jpg\",\"style\":{\"width\":1415,\"height\":1500}}}]}",
+    "subject": "12 Grid Foldable Shoe Storage Box with Transparent Window Zipper Shoe Box and Handle for Home Wardrobe Storage Box",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100004488,
+    "product_id": 3256813007086567,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img cke-id=\"img88\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2420a55d3ea48778b806bf3caed7ce50.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1412\" /><img cke-id=\"img89\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3c139072f3eb47b1977293055f1fbaccm.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img90\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1fce3e607d8f4015a05c9e8f61c567b5x.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img91\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S66187bb2f32b4d2a993675a31d1e978fU.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img92\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4f2bc34d13c46e9b24195455f463cccJ.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img93\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scbbd794f832d421db7d56844e47f60837.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1421\" /><img cke-id=\"img94\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S63283aa197d34494b36ec832f6b8f518H.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1415\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 124,
+      "attr_name": "Frame Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 365414,
+      "attr_name": "Function",
+      "attr_value": "Foldable"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 361777,
+      "attr_name": "Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100009902,
+      "attr_name": "Type",
+      "attr_value": "Shoe Hanger"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Foldable Shoe Organizer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105524619,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "JUSEPU Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101521417908625400695583",
+  "_trace_id_": "2101611117908625400691095e0fa3"
+ }
+}

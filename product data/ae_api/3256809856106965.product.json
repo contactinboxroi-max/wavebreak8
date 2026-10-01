@@ -1,0 +1,239 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350850#E0531-v2",
+      "offer_sale_price": "42.66",
+      "sku_id": "12000050923533473",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "61.83",
+      "offer_bulk_sale_price": "42.66",
+      "sku_available_stock": 9962,
+      "id": "14:350850#E0531-v2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S342183a30ce341d69d30320dd04aa299B.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "E0531-v2",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S53fa2049943440528751921e547f2510f.jpg",
+       "ali_member_id": 230188882,
+       "media_id": 5000339346894,
+       "media_url": "https://video.aliexpress-media.com/play/5000339346894.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S342183a30ce341d69d30320dd04aa299B.jpg;https://ae01.alicdn.com/kf/Sd4256ae1c3cf4c278a37ff878438a732M.jpg;https://ae01.alicdn.com/kf/S6b4ce77fc4cc40ce86fce7254656e792y.jpg;https://ae01.alicdn.com/kf/Se100719a62e04d5ea87ab4265fe5357bz.jpg;https://ae01.alicdn.com/kf/Sf362010749524d19b962868f58c0557aQ.jpg;https://ae01.alicdn.com/kf/S84b35ed97f7b49b5b66c7bc6a2db6fd6S.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 5,
+    "package_length": 5,
+    "gross_weight": "0.400",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010042421717,
+    "sub_product_id": "{\"US\":3256809856106965}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sab6076643ff941f4a8da4b87ee474a6el.jpg\",\"style\":{\"width\":1000,\"height\":415},\"targetUrl\":\"http://www.aliexpress.com/item/1005006152148806.html\"}},{\"type\":\"text\",\"data\":{\"content\":\"8.5 Inch Weather Station Digital DCF Wall Table Atomic Alarm Clock Calendar Hygrometer Thermometer 3 Forecast Sensors -40\u00b0C.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Weather Forecast icon\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"12~24 Hour Forecast Based on Changing Air Pressure and Temperature.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Indoor Temperature and Humidity Reading with Trend Indicator\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Outdoor Temperature and Humidity Reading with Trend Indicator\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Radio Controlled Clock by Signal DCF77 (Manual Setting Possible)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Digital Time, Date and Day of the Week, Moon Phase\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Atmospheric Pressure Meter\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Outdoor Temperature High / Low Alert Function\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Frost Alert for Outdoor Channel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Max / Min Memory Records (24 hours)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dual Alarm, Snooze Function\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Indoor Temperature Range: -9.9\u00b0C to +50\u00b0C\u00b0C.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Outdoor Temperature Range: -40\u00b0C to +70\u00b0C\u00b0C.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Indoor and Outdoor Humidity Range: 20% to 95% RH\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"12/24 Hours Selectable Format\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Temperature Display with\u00b0C/\u00b0F Selectable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Desktop or Wall Mountable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Low Battery Indicators (for Main Unit and Outdoor Sensor)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Support up to 3 sensors\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Function Auto Scrolling Measured Data of All Three Outdoor Sensors\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Transmission Between Main Unit and Sensor up to 80 m (in Open Area)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Transmission Frequency Sensor: 433.92 MHz\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power of Station: 3 x 1.5 V Type AA (Batteries Not Included)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power of Sensor: 2 x 1.5 V Type AA (Batteries Not Included)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package List\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Weather Station Main Unit\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3 x Remote Sensors.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x User Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sab29ec57e8374c37b00146d947db4469S.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd2e875af18af4c61bcdf8422de4bd07fy.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S01290f905c3945768525111208a4c9fcV.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9479598380fd49f6802227843abfe579F.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S74cd3a152f534275b84d22b00062fbb2v.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S016dbc0934f54a899da88db164299aebX.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4a3a0fe1754410eaaf80b872f27e654i.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd89240da79a64b319e6c42fc20ed9a72u.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S93b19fa1763e45a1971a1c6ebfe705ab5.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9dee1ec44ae946ebab98fd10ab73b89d9.jpg\",\"style\":{\"width\":993,\"height\":74}}},{\"type\":\"text\",\"data\":{\"content\":\"Welcome to choose JOEKOL Gardening Store!\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"You can search our other products and our new store with our brand names JOEKOL\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Shipment\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"We will choose the shipping ways accoring to your choosing.Sometimes,we need to make some changes accoring to your order. But please dot not worry, we must choose a better way to ship your order.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Normally, the Free Shipping Ways are Standard shipping way\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"If you need the items urgently, please kindly contact us, Or You can choose the fast Express, Like DHL,EMS...... and so on.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Tracking information:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"All packages we send have tracking information,This way the package can arrive quickly, and you can track the package at any time.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"we do not send with Economic Shipping Way,Because it is slow and the packages are often lost.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"After Service\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"You have 7 days to contact us and 30 days to return it from the date it was received. If this item is in your possession more than 7 days, it is considered used and WE WILL NOT ISSUE YOU A REFUND OR REPLACEMENT. There are NO EXCEPTIONS! Shipping cost is bear by both seller and buyer in half.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"All returned items MUST BE in the original packaging and you MUST PROVIDE us with the shipping tracking number, specific reason for the return, and your po#.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"We will refund YOUR FULL WINNING BID AMOUNT, upon receipt of the item in its original condition and packaging with all components and accessories included, AFTER BOTH Buyer and Seller cancel the transaction from aliexpress. OR, you may choose to have a replacement.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"We will bear all the shipping cost if the product(s) is (are) not as advertised.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Feedback\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If you meet any questions or problem during the order processing time. Please do not hesitate to contact us for solutions .\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Our working time:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Monday to Saturday\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"am 8 :00 to am 11:30 (Beijing Time)\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"pm 13:00 to pm 18:00 (Beijing Time)\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"If we are not on the working time,please leave message to us, we must give you feedback as soon as possible. And give you satisfied solutions.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Anyway, if there is any wrong, please do not give us bad review immediately(Bad review means: 3 stars 2 stars 1 star )\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Of course, we hope your 5 stars. Thank you so much.\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4e1708d809e9496886708efcaf5a6119X.jpg\",\"style\":{\"width\":1000,\"height\":677}}}]}",
+    "subject": "8.5 Inch Weather Station Digital DCF Wall Table Atomic Alarm Clock Calendar Hygrometer Thermometer 3 Forecast Sensors -40 \u00b0 C.",
+    "evaluation_count": "4",
+    "sales_count": "27",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 153709,
+    "product_id": 3256809856106965,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse;width:100%\" border=\"0\" cellPadding=\"-1\" cellSpacing=\"-1\"><tbody><tr><td><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td style=\"padding:0px\"><p><a href=\"http://www.aliexpress.com/item/1005006152148806.html\" target=\"_blank\" class=\"\"><img style=\"display:inherit\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sab6076643ff941f4a8da4b87ee474a6el.jpg\" slate-data-type=\"image\"/></a></p></td></tr></tbody></table></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"text-align:initial;padding:10px;padding-bottom:10px;padding-top:10px;padding-left:10px;padding-right:10px\" align=\"initial\"><div><br/></div><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">8.5 Inch Weather Station Digital DCF Wall Table Atomic Alarm Clock Calendar Hygrometer Thermometer 3 Forecast Sensors -40\u00b0C.</p></div></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"text-align:initial;padding:10px;padding-bottom:10px;padding-top:10px;padding-left:10px;padding-right:10px\" align=\"initial\"><p><br/></p><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Features:</p><p><br/></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Weather Forecast icon</p><p>12~24 Hour Forecast Based on Changing Air Pressure and Temperature.</p><p>Indoor Temperature and Humidity Reading with Trend Indicator</p><p>Outdoor Temperature and Humidity Reading with Trend Indicator</p><p>Radio Controlled Clock by Signal DCF77 (Manual Setting Possible)</p><p>Digital Time, Date and Day of the Week, Moon Phase</p><p>Atmospheric Pressure Meter</p><p>Outdoor Temperature High / Low Alert Function</p><p>Frost Alert for Outdoor Channel</p><p>Max / Min Memory Records (24 hours)</p><p>Dual Alarm, Snooze Function</p><p>Indoor Temperature Range: -9.9\u00b0C to +50\u00b0C\u00b0C.</p><p>Outdoor Temperature Range: -40\u00b0C to +70\u00b0C\u00b0C.</p><p>Indoor and Outdoor Humidity Range: 20% to 95% RH</p><p>12/24 Hours Selectable Format</p><p>Temperature Display with\u00b0C/\u00b0F Selectable</p><p>Desktop or Wall Mountable</p><p>Low Battery Indicators (for Main Unit and Outdoor Sensor)</p><p>Support up to 3 sensors</p><p>Function Auto Scrolling Measured Data of All Three Outdoor Sensors</p><p>Transmission Between Main Unit and Sensor up to 80 m (in Open Area)</p><p>Transmission Frequency Sensor: 433.92 MHz</p><p>Power of Station: 3 x 1.5 V Type AA (Batteries Not Included)</p><p>Power of Sensor: 2 x 1.5 V Type AA (Batteries Not Included)</p><p><br/></p><p><br/></p><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Package List</p><p><br/></p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1 x Weather Station Main Unit</p><p>3 x Remote Sensors.</p><p>1 x User Manual</p></div></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sab29ec57e8374c37b00146d947db4469S.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd2e875af18af4c61bcdf8422de4bd07fy.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S01290f905c3945768525111208a4c9fcV.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9479598380fd49f6802227843abfe579F.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S74cd3a152f534275b84d22b00062fbb2v.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S016dbc0934f54a899da88db164299aebX.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4a3a0fe1754410eaaf80b872f27e654i.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd89240da79a64b319e6c42fc20ed9a72u.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr><td><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S93b19fa1763e45a1971a1c6ebfe705ab5.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse;width:100%\" border=\"0\" cellPadding=\"-1\" cellSpacing=\"-1\"><tbody><tr><td><div class=\"detailmodule_html\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"detail-desc-decorate-richtext\"><table style=\"border-collapse:collapse\" cellPadding=\"0\" cellSpacing=\"0\"><tbody><tr class=\"firstRow\"><td><p style=\"line-height:inherit;box-sizing:border-box\"><img style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9dee1ec44ae946ebab98fd10ab73b89d9.jpg\" slate-data-type=\"image\"/></p></td></tr></tbody></table></div></div><div class=\"detailmodule_html\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" class=\"detail-desc-decorate-richtext\"><div style=\"text-align:initial;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:10px;padding-bottom:10px;padding-top:10px;padding-left:10px;padding-right:10px\" align=\"initial\"><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:24px\">Welcome to choose JOEKOL Gardening Store!</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:24px\">You can search our other products and our new store with our brand names JOEKOL</span></p><div><br/></div><h2 style=\"font-family:inherit;font-size:2em;font-weight:400;line-height:1;color:rgb(34, 34, 34);margin:0px 0px 0.75em;margin-bottom:0.75em;margin-top:0px;margin-left:0px;margin-right:0px;box-sizing:border-box\"><span style=\"color:rgb(0, 176, 240);font-size:inherit;font-family:inherit\">Shipment</span></h2><div><br/><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">We will choose the shipping ways accoring to your choosing.Sometimes,we need to make some changes accoring to your order. But please dot not worry, we must choose a better way to ship your order.</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">Normally, the Free Shipping Ways are Standard shipping way</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">If you need the items urgently, please kindly contact us, Or You can choose the fast Express, Like DHL,EMS...... and so on.</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:24px\">Tracking information:</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">All packages we send have tracking information,This way the package can arrive quickly, and you can track the package at any time.</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">we do not send with Economic Shipping Way,Because it is slow and the packages are often lost.</span></p><div><br/></div><h3 style=\"font-family:inherit;font-size:1.5em;font-weight:400;line-height:1;color:rgb(34, 34, 34);margin:0px 0px 1em;margin-bottom:1em;margin-top:0px;margin-left:0px;margin-right:0px;box-sizing:border-box\"><span style=\"color:rgb(0, 176, 240);font-size:inherit;font-family:inherit\">After Service</span></h3><p style=\"font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\">You have 7 days to contact us and 30 days to return it from the date it was received. If this item is in your possession more than 7 days, it is considered used and WE WILL NOT ISSUE YOU A REFUND OR REPLACEMENT. There are NO EXCEPTIONS! Shipping cost is bear by both seller and buyer in half.</span></p><div><br/></div><p style=\"font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\">All returned items MUST BE in the original packaging and you MUST PROVIDE us with the shipping tracking number, specific reason for the return, and your po#.</span></p><div><br/></div><p style=\"font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\">We will refund YOUR FULL WINNING BID AMOUNT, upon receipt of the item in its original condition and packaging with all components and accessories included, AFTER BOTH Buyer and Seller cancel the transaction from aliexpress. OR, you may choose to have a replacement.</span></p><div><br/></div><p style=\"font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px;font-family:arial, helvetica, sans-serif\">We will bear all the shipping cost if the product(s) is (are) not as advertised.</span></p><div><br/></div><h3 style=\"font-family:inherit;font-size:1.5em;font-weight:400;line-height:1;color:rgb(34, 34, 34);margin:0px 0px 1em;margin-bottom:1em;margin-top:0px;margin-left:0px;margin-right:0px;box-sizing:border-box\"><span style=\"color:rgb(0, 176, 240);font-size:inherit;font-family:inherit\">Feedback</span></h3><div><br/><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">If you meet any questions or problem during the order processing time. Please do not hesitate to contact us for solutions .</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">Our working time:</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">Monday to Saturday</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">am 8 :00 to am 11:30 (Beijing Time)</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">pm 13:00 to pm 18:00 (Beijing Time)</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">If we are not on the working time,please leave message to us, we must give you feedback as soon as possible. And give you satisfied solutions.</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">Anyway, if there is any wrong, please do not give us bad review immediately(Bad review means: 3 stars 2 stars 1 star )</span></p><div><br/></div><p style=\"line-height:inherit;box-sizing:border-box\"><span style=\"font-size:20px\">Of course, we hope your 5 stars. Thank you so much.</span></p></div></div></div><div class=\"detailmodule_image\"><img style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;max-width:100%;box-sizing:border-box\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4e1708d809e9496886708efcaf5a6119X.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_html\"></div><p><br/></p></td></tr></tbody></table></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202463875,
+      "attr_name": "Brand Name",
+      "attr_value": "JOEKOL"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electronic",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 293,
+      "attr_value_id": 1878606880,
+      "attr_name": "Theory",
+      "attr_value": "Thermometer Hygrometer"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400086809,
+      "attr_value_id": 23399554847,
+      "attr_name": "Semi-finishedproduct",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200057263,
+      "attr_value_id": 201719816,
+      "attr_name": "Max Measuring Temperature",
+      "attr_value": "49\u00b0C & Under"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 176,
+      "attr_name": "Use",
+      "attr_value": "Indoor"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 360587,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351628,
+      "attr_name": "Certification",
+      "attr_value": "RoHS"
+     },
+     {
+      "attr_name_id": 355,
+      "attr_value_id": 201721806,
+      "attr_name": "Style",
+      "attr_value": "Handheld"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 202843819,
+      "attr_name": "Power Source",
+      "attr_value": "AA Battery"
+     },
+     {
+      "attr_name_id": 200000555,
+      "attr_value_id": 200007635,
+      "attr_name": "Cable length",
+      "attr_value": "5m"
+     },
+     {
+      "attr_name_id": 400062001,
+      "attr_value_id": 23399554847,
+      "attr_name": "Data Record",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "E0531WST2H2R-V7"
+     },
+     {
+      "attr_name_id": 232977856,
+      "attr_value_id": 1983133416,
+      "attr_name": "Humidity accuracy",
+      "attr_value": "\u00b15%RH"
+     },
+     {
+      "attr_name_id": 231316988,
+      "attr_value_id": 4652,
+      "attr_name": "Measure Type",
+      "attr_value": "E"
+     },
+     {
+      "attr_name_id": 200000233,
+      "attr_value_id": 201718821,
+      "attr_name": "Display Size",
+      "attr_value": "7 Inches & Above"
+     },
+     {
+      "attr_name_id": 997,
+      "attr_value_id": 202843819,
+      "attr_name": "Power Type",
+      "attr_value": "AA Battery"
+     },
+     {
+      "attr_name_id": 227692588,
+      "attr_value_id": 21960893,
+      "attr_name": "Screw",
+      "attr_value": "M6*1"
+     },
+     {
+      "attr_name_id": 905,
+      "attr_value_id": 6993,
+      "attr_name": "Display Type",
+      "attr_value": "ANALOG"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101234660,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "JOEKOL Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217908630305254439",
+  "_trace_id_": "2140d33617908630305255246e10dc"
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#random;183:360652",
+      "offer_sale_price": "4.11",
+      "sku_id": "12000033910944242",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.46",
+      "offer_bulk_sale_price": "4.11",
+      "sku_available_stock": 141,
+      "id": "14:10#random;183:360652",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/H935d1f50eb104b11b204e8eff882d529d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "random",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "10pcs",
+         "sku_property_name": "Specification",
+         "property_value_id": 360652,
+         "sku_property_id": 183
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://img.alicdn.com/imgextra/i4/6000000002883/O1CN01D2WD0q1XASYlE9hzG_!!6000000002883-0-tbvideo.jpg",
+       "ali_member_id": 2671946323,
+       "media_id": 322690316760,
+       "media_url": "https://video.aliexpress-media.com/play/322690316760.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbbbe3cd8e93d46c4823660bda059e1b26.jpg;https://ae01.alicdn.com/kf/Hc71f77c56f094a9fa2b3103755e340fdv.jpg;https://ae01.alicdn.com/kf/Hfe76f576209c44f0991ec627bc586701h.jpg;https://ae01.alicdn.com/kf/H54e2e56e257a4c869d19ac2872bd11e6m.jpg;https://ae01.alicdn.com/kf/H7a7842ca3e2a4772b2b0801ec83c9eafY.jpg;https://ae01.alicdn.com/kf/H295adcfa640c41ca8bbc32095380157a2.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 3,
+    "package_length": 25,
+    "gross_weight": "0.113",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005656405957,
+    "sub_product_id": "{\"US\":3256805470091205}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hebc1c673784f492995d67b27fe37ce451.jpg?width=1001&height=594&hash=1595\",\"style\":{\"width\":1001,\"height\":594}}},{\"type\":\"text\",\"data\":{\"content\":\"Features\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Super absorbent double-sided dish cloth, no oil, clean and comfortable\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Thick and environmentally friendly coral fleece material, soft and comfortable, no fading and lint\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Dry and wet, good decontamination; wiping clean, easy to clean, easy to wash away stains\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifics\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Microfiber cloth\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Double-sided color,Purple Gray,Pink Green,Pink Grey,Green Grey\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shape:Square\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:27*16cm\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Include: 10 pcs dishcloths\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H0b9779d9d8d3455d94369eaf67f8e1a0O.jpg?width=1001&height=619&hash=1620\",\"style\":{\"width\":1001,\"height\":619}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H9bbc2c35ce17425f89604c013c112e159.jpg?width=1001&height=500&hash=1501\",\"style\":{\"width\":1001,\"height\":500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hd8707b5aca064cf8b8d5db58b1a4d314r.jpg?width=1001&height=494&hash=1495\",\"style\":{\"width\":1001,\"height\":494}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/He44b00d5cea24873a469d9e491d66032s.jpg?width=1001&height=781&hash=1782\",\"style\":{\"width\":1001,\"height\":781}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H1d8e415b4053451a90c41031fada621ef.jpg?width=1001&height=619&hash=1620\",\"style\":{\"width\":1001,\"height\":619}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hf6508879bf1b4794ad52a12c40db92ecj.jpg?width=1001&height=1000&hash=2001\",\"style\":{\"width\":1001,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H6d4cdcf091f2483b882e4c9e7b9553c6z.jpg?width=1001&height=950&hash=1951\",\"style\":{\"width\":1001,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H44e6369ad7e0432382caee7a706a8593L.jpg?width=1001&height=1001&hash=2002\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H233332a26a514a0b9b4899bf3d511c7ca.jpg?width=1001&height=993&hash=1994\",\"style\":{\"width\":1001,\"height\":993}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Ha9fe218d0352455eb6ae95e6a90f4288q.jpg?width=1001&height=1005&hash=2006\",\"style\":{\"width\":1001,\"height\":1005}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H9006b0dbb66048e3b574b98c79b8a3aek.jpg?width=1001&height=1000&hash=2001\",\"style\":{\"width\":1001,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Habc9f569ad7948f09fe83a7a473a1652z.jpg?width=1001&height=1001&hash=2002\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Ha15cca663c79455fa3b3bb9be4b69a92K.jpg?width=1001&height=1010&hash=2011\",\"style\":{\"width\":1001,\"height\":1010}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hd565ab1598194b9992cda0bc28b44c2eH.jpg?width=1001&height=1001&hash=2002\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hea9cf5282de7428ebcdd67147eee5f2dm.jpg?width=1001&height=1008&hash=2009\",\"style\":{\"width\":1001,\"height\":1008}}},{\"type\":\"text\",\"data\":{\"content\":\"Shipping and Returns\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- Your order address MUST MATCH your shipping address (If ordering from Russia, please include your full name with your order).\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- Items will be shipped within 3 business days from purchase.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- Worldwide shipping via ePacket/China Post/UPS/FEDEX/DHL/EMS.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- Remote delivery addresses may incur additional shipping fees.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- Contact us concerning any damaged deliveries within 5 days of receipt. Concerning defective products, contact us within 7 days of receipt. Please provide photos of the damage or defect. Free replacement parts or accessories with free shipping will be provided up to 3 months after purchase. Beyond 3 months, replacements will include a shipping fee.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Warranty\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- 1-year manufacturer's warranty\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Payment\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- We accept common payment methods such as the following: credit card, VISA, bank-to-bank wire transfers and Western Union.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- All payments made on AliExpress are processed by Alipay.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Feedback\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- We appreciate any feedback. If you're satisfied with our service or products, please leave us 5 stars. If you have any questions, please reach out to us and we will respond quickly. \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Contact Us\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- If you are placing a large wholesale order, feel free to contact us.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- Also, contact us for information about quantity discounts.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Additional Charges\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"- For items delivered from outside the European Union, you may be subject to additional charges for VAT and, when applicable, customs duties in your country. If AliExpress is obliged by law to collect VAT, you will see the VAT-inclusive price at checkout. For more information about these costs, please contact the tax and customs authorities in your country.\",\"style\":{}}}]}",
+    "subject": "10pcs Super Absorbent Microfiber Kitchen Dish Cloth High-efficiency Tableware Household Cleaning Towel Kitchen Tools Gadgets",
+    "evaluation_count": "9",
+    "sales_count": "17",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151403,
+    "product_id": 3256805470091205,
+    "detail": "<p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/Hebc1c673784f492995d67b27fe37ce451.jpg?width=1001&amp;height=594&amp;hash=1595\" slate-data-type=\"image\"/></p><div><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Features</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1.Super absorbent double-sided dish cloth, no oil, clean and comfortable<br/>2.Thick and environmentally friendly coral fleece material, soft and comfortable, no fading and lint<br/>3.Dry and wet, good decontamination; wiping clean, easy to clean, easy to wash away stains</p></div><div><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Specifics</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Material: Microfiber cloth<br/>Color: Double-sided color,Purple Gray,Pink Green,Pink Grey,Green Grey<br/>Shape:Square<br/>Size:27*16cm<br/>Package Include: 10 pcs dishcloths</p></div><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><br/><img src=\"https://ae01.alicdn.com/kf/H0b9779d9d8d3455d94369eaf67f8e1a0O.jpg?width=1001&amp;height=619&amp;hash=1620\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H9bbc2c35ce17425f89604c013c112e159.jpg?width=1001&amp;height=500&amp;hash=1501\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hd8707b5aca064cf8b8d5db58b1a4d314r.jpg?width=1001&amp;height=494&amp;hash=1495\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/He44b00d5cea24873a469d9e491d66032s.jpg?width=1001&amp;height=781&amp;hash=1782\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H1d8e415b4053451a90c41031fada621ef.jpg?width=1001&amp;height=619&amp;hash=1620\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hf6508879bf1b4794ad52a12c40db92ecj.jpg?width=1001&amp;height=1000&amp;hash=2001\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H6d4cdcf091f2483b882e4c9e7b9553c6z.jpg?width=1001&amp;height=950&amp;hash=1951\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H44e6369ad7e0432382caee7a706a8593L.jpg?width=1001&amp;height=1001&amp;hash=2002\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H233332a26a514a0b9b4899bf3d511c7ca.jpg?width=1001&amp;height=993&amp;hash=1994\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Ha9fe218d0352455eb6ae95e6a90f4288q.jpg?width=1001&amp;height=1005&amp;hash=2006\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/H9006b0dbb66048e3b574b98c79b8a3aek.jpg?width=1001&amp;height=1000&amp;hash=2001\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Habc9f569ad7948f09fe83a7a473a1652z.jpg?width=1001&amp;height=1001&amp;hash=2002\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Ha15cca663c79455fa3b3bb9be4b69a92K.jpg?width=1001&amp;height=1010&amp;hash=2011\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hd565ab1598194b9992cda0bc28b44c2eH.jpg?width=1001&amp;height=1001&amp;hash=2002\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Hea9cf5282de7428ebcdd67147eee5f2dm.jpg?width=1001&amp;height=1008&amp;hash=2009\" slate-data-type=\"image\"/></p><p style=\"border:medium none\" class=\"normal\"><strong><span style=\"font-size:18pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">Shipping and Returns</span></span></span></span></span></strong></p><p style=\"border:medium none\" class=\"normal\"><span style=\"font-size:10pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">- Your order address MUST MATCH your shipping address (If ordering from Russia, please include your full name with your order).<br/>- Items will be shipped within 3 business days from purchase.<br/>- Worldwide shipping via ePacket/China Post/UPS/FEDEX/DHL/EMS.<br/>- Remote delivery addresses may incur additional shipping fees.<br/>- Contact us concerning any damaged deliveries within 5 days of receipt. Concerning defective products, contact us within 7 days of receipt. Please provide photos of the damage or defect. Free replacement parts or accessories with free shipping will be provided up to 3 months after purchase. Beyond 3 months, replacements will include a shipping fee.</span></span></span></span></span><br/></p><p><br/></p><p style=\"border:medium none\" class=\"normal\"><strong><span style=\"font-size:18pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">Warranty</span></span></span></span></span></strong></p><p style=\"border:medium none\" class=\"normal\"><span style=\"font-size:10pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">- 1-year manufacturer&#x27;s warranty</span></span></span></span></span><br/></p><p><br/></p><p style=\"border:medium none\" class=\"normal\"><strong><span style=\"font-size:18pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">Payment</span></span></span></span></span></strong></p><p style=\"border:medium none\" class=\"normal\"><span style=\"font-size:10pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">- We accept common payment methods such as the following: credit card, VISA, bank-to-bank wire transfers and Western Union.<br/>- All payments made on AliExpress are processed by Alipay.</span></span></span></span></span></p><p><br/><br/><br/></p><p style=\"border:medium none\" class=\"normal\"><strong><span style=\"font-size:18pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">Feedback</span></span></span></span></span></strong></p><p style=\"border:medium none\" class=\"normal\"><span style=\"font-size:10pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">- We appreciate any feedback. If you&#x27;re satisfied with our service or products, please leave us 5 stars. If you have any questions, please reach out to us and we will respond quickly. </span></span></span></span></span></p><p><br/><br/><br/></p><p style=\"border:medium none\" class=\"normal\"><strong><span style=\"font-size:18pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">Contact Us</span></span></span></span></span></strong></p><p style=\"border:medium none\" class=\"normal\"><span style=\"font-size:10pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">- If you are placing a large wholesale order, feel free to contact us.<br/>- Also, contact us for information about quantity discounts.</span></span></span></span></span></p><p><br/><br/><br/></p><p style=\"border:medium none\" class=\"normal\"><strong><span style=\"font-size:18pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">Additional Charges</span></span></span></span></span></strong></p><p style=\"border:medium none\" class=\"normal\"><span style=\"font-size:10pt\"><span style=\"background-color:white\"><span><span style=\"font-family:&quot;Helvetica Neue&quot;\"><span style=\"color:black\">- For items delivered from outside the European Union, you may be subject to additional charges for VAT and, when applicable, customs duties in your country. If AliExpress is obliged by law to collect VAT, you will see the VAT-inclusive price at checkout. For more information about these costs, please contact the tax and customs authorities in your country.</span></span></span></span></span></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 8634799434,
+      "attr_name": "Brand Name",
+      "attr_value": "FECDITIVE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 866,
+      "attr_name": "Material",
+      "attr_value": "Viscose"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 12,
+      "attr_value_id": 100008167,
+      "attr_name": "Usage",
+      "attr_value": "SANITARY"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 100005862,
+      "attr_value_id": 200012923,
+      "attr_name": "Production",
+      "attr_value": "Scouring Pad"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "CJ001"
+     },
+     {
+      "attr_name_id": 200000064,
+      "attr_value_id": 200013375,
+      "attr_name": "Item Weight",
+      "attr_value": "20g"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102538262,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Homesgoods Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17908631326211021",
+  "_trace_id_": "2141315917908631326201367e0efd"
+ }
+}

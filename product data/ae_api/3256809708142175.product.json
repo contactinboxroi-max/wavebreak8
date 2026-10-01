@@ -1,0 +1,196 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Magnetic;200007763:201336100",
+      "offer_sale_price": "15.77",
+      "sku_id": "12000050504366685",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.51",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "15.77",
+      "sku_available_stock": 497,
+      "id": "14:29#Magnetic;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf038ec8b99bf4e28a9d1fa49dab1e4cad.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Magnetic",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#randomly selected;200007763:201336100",
+      "offer_sale_price": "16.42",
+      "sku_id": "12000050504366688",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.20",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "16.42",
+      "sku_available_stock": 500,
+      "id": "14:10#randomly selected;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S84e92de759ae4b0db53450c320acd03eP.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "randomly selected",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#B NOT Magnetic;200007763:201336100",
+      "offer_sale_price": "12.14",
+      "sku_id": "12000050504366690",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.94",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "12.14",
+      "sku_available_stock": 500,
+      "id": "14:366#B NOT Magnetic;200007763:201336100",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Sba16b2f4c2684199a661fcefb150c3e43.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B NOT Magnetic",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sef85ea2a9f4d4e64bb272100ca0ac561q.jpg",
+       "ali_member_id": 6001248157,
+       "media_id": 5000315768657,
+       "media_url": "https://video.aliexpress-media.com/play/5000315768657.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sc45f8176fc04494cb2d970a13ed33141W.jpg;https://ae01.alicdn.com/kf/Sddc76e0e39c14765a4f188f17709fd4br.jpg;https://ae01.alicdn.com/kf/Sfd166c454e604e78bd5e938c6bb33017W.jpg;https://ae01.alicdn.com/kf/Sc6b4251fac904386ba1ce7f9a761dfc42.jpg;https://ae01.alicdn.com/kf/Sf88e72e23e134fb9b57ff449d481c41fV.jpg;https://ae01.alicdn.com/kf/S7a1949ce747c4a2785232ab4e472d163E.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "0.164",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009894456927,
+    "sub_product_id": "{\"US\":3256809708142175}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sea08330cae144b19ac04934a8541c583X.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"randomly selected\\nMagnetic LCD Digital Protractor Inclinometer Gauge with LCD Backlight Protractor Inclinometer Bevel Box Level Angle Measurement Tool for Miter Saw Automobile Test and Repair and EctFeatures:1.Dual Functionality - Level and Angle Finder:\u00a0Experience precise measurement of level, vertical, and angle with this versatile tool, designed to cater to various tasks. It's not just a level; it's your complete for angle finder solution.2.One-Touch Unit Switch & Relative/Absolute Mode:\u00a0Seamlessly switch between angle and slope measurement units with one touch. The instrument supports both relative and absolute measurement modes, enhancing flexibility and accuracy for any project using protractor inclinometer gauge.3.Auto Shut-Off & Clear LCD Display:\u00a0The LCD display automatically flips for easy reading in any direction and powers down after 30 seconds of inactivity, conserving battery life and boosting energy efficiency in level angle gauge.4.Magnetic Feature & Precise Measurement:\u00a0Equipped with built-in magnets, it effortlessly adheres to metal surfaces, ensuring stable and accurate measurements for all your level and angle needs, making it as a protractor inclinometer bevel box.5.TYPE-C Charging Port & Sturdy Construction:\u00a0With a Type-C charging port for quick power-ups, this tool is made from\u00a0sturdy\u00a0materials for long-lasting performance, compact and lightweight for here or on-the-go use in level angle measurement tool.\\nSpecification:\\n\\nOrigin: Mainland China\\n\\nFrame material: Aluminum alloy\\n\\nType: Digital angle measuring instrument\\n\\nMagnet type: Double-sided magnet\\n\\nAccuracy: \u00c2\u00b10.2\u00c2\u00b0\\n\\nBattery: 3.7V 400mA\\n\\nCharger interface: DC5V (Type-C)\\n\\n\\nProduct size: about 61.00x61.00x31.00mm/2.4x2.4x1.22inch\\n\\n\\nThe two appearances are new and old styles, which are shipped randomly and do not affect the use.\\n\\n\\nB NOT Magnetic\\nDigital Angle Finder Wear Resist 4-Side Magnetic Angle Gauge Table Saw Miter Protractor Angle Measuring Instrument LevelFeatures:1.High-Precision Measurement:\u00a0This digital angle finder offers ultra-precise readings with 4x90\u00c2\u00b0 full coverage, making it easy to measure absolute or relative angles and inclinations in any situation. Trust this for accurate digital layout every time.2.Large, Clear Display:\u00a0The oversized LED screen of this 4-side magnetic angle gauge ensures real-time data viewing, even under sunlight. Effortlessly boost your efficiency for both indoor and outdoor projects by reading measurements at a glance.3.Magnetic Base Design:\u00a0The precision cube inclinometer features a strong magnetic bottom that securely attaches to metal surfaces, allowing for completely hands-free, multi-angle alignment. It won't slip or shift while you work.4.Battery-Powered Convenience:\u00a0Includes data hold and an auto-off function after three minutes, extending battery longevity. This table saw miter protractor is suit for on-site use, delivering reliable performance session after session.5.Solid\u00a0& User-Friendly Build:\u00a0Crafted with a sturdy shell to withstand impact and daily wear, this hanging level box is easy to operate. Intuitive buttons:\u00a0short press to power on, long press to power off, and ZERO to reset the angle.\\nSpecification:\\nMain Material: PlasticDimensions: 57.00 x 57.00 x 25.00 mm (2.24 x 2.24 x 0.98 inches)Measuring Range: 4 x 90\u00c2\u00b0Resolution: 0.05\u00c2\u00b0Error: \u00c2\u00b10.5\u00c2\u00b0Repeatability: 0.1\u00c2\u00b0Battery: NO.7 AAA (not included)\\nMagnetic\\n4-Sided Magnetic Inclinometer USB Charging Digital Angle Measure Instrument Table Saw Miter Protractor Hanging Level BoxFeatures:1.High Precision Measurement:\u00a0Achieve ultra-accurate readings at 4x90\u00c2\u00b0 coverage for precise absolute or relative angle and tilt detection in any circumstance with this 4-sided magnetic inclinometer, making all your projects more reliable.2.Easy-to-Read Display:\u00a0Features a big, clear LED screen that allows for instant data viewing, even under direct sunlight,\u00a0enhancing work efficiency both indoors and outdoors with any digital angle measure instrument.3.Powerful Magnetic Base:\u00a0With magnetic surfaces on all four sides, this table saw miter protractor securely attaches to metal surfaces for hands-free use and stable multi-angle alignment, no sliding or shifting needed.4.USB Rechargeable & Auto-Off:\u00a0The built-in battery is USB rechargeable and includes a data hold function plus an auto shut-off after three minutes, making this slope measuring meter suit for field use and battery longevity.5.Sturdy & User-Friendly:\u00a0The rugged case resists impacts and daily wear, while simple controls make the digital angle gauge easy to operate:\u00a0short press to power on, long press to\\nSpecification:Material: Aluminum AlloyDimensions: 60 x 60 x 30 mm / 2.34 x 2.34 x 1.17 inResolution: 0.05\u00c2\u00b0Accuracy: \u00c2\u00b10.2\u00c2\u00b0Magnetic Attachment: Magnetic on all four sidesPower Supply: USB Rechargeable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0fe82e6ec4af4366ae718abeb1b00045B.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"randomly selected:\\n1PC\u00a01 x Inclinometer1 x Usb Cable\\n\\nB NOT Magnetic:\\n1 x Instrument\\n\\n\\n1 x Screwdriver\\n\\n\\n1 x Instruction\\n\\nMagnetic:\\n1 x 4-Sided Magnetic Inclinometer1 x USB Charging Cable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S509dd7f95bcb48e897b2fa5d568139364.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc45f8176fc04494cb2d970a13ed33141W.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0531d333fde240e08a54f81a43258b2cA.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S249d43bd3cf04e139b614d39d49f1f44s.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S51521351a6a24a31b796b703cb06d9311.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa6c79175d6f94cc38ed8322a6afb297fw.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc6b4251fac904386ba1ce7f9a761dfc42.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6e0211e996ca4b4185c06ac6f403cc57x.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1cb6bf9dfdea4334aabc5f27b6a1e209U.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa6fd340cfa0241c3869adcc7c1d6785a6.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S82df52a057c943a4b8f62065c3b929e8S.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfd166c454e604e78bd5e938c6bb33017W.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7fdb2a64df9b45519b4843664a09f71bL.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb0b98493814c4fe2924e2b314c4827e9i.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf06a9008693b48f09c1922c977629b2eX.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S28b91257c79a4c72b7c38198d0e41140b.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7a1949ce747c4a2785232ab4e472d163E.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb802b276cd6a496ab7e19816ae57a90a9.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdfab343894eb4d20996c33c3488692d1U.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/H2a8d40f1bd8747169def12e6b9c568f5x.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/Ha62101cb2ff944f5a661971935195d25G.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/H58583f7706d645c8ad8781d645e1821av.jpg\",\"style\":{}}}]}",
+    "subject": "Digital Angle Finder Gauge Ruler 360\u00b0 LCD Electronic Protractor Mini Inclinometer Measuri",
+    "evaluation_count": "70",
+    "sales_count": "168",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200083149,
+    "product_id": 3256809708142175,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">\n<div style=\"border:1px solid #AEAEAE;padding:15px;padding-bottom:15px;padding-top:15px;padding-left:15px;padding-right:15px;\">\n\t<table class=\"ke-zeroborder\" width=\"100%\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-collapse:collapse;width:100%;\">\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>\n\t\t\t\t\t<div>\n\t\t\t\t\t\t<img width=\"960\" height=\"80\" src=\"https://ae01.alicdn.com/kf/Sea08330cae144b19ac04934a8541c583X.jpg\" slate-data-type=\"image\" /> <span><br />\n</span> \n\t\t\t\t\t</div>\n\t\t\t\t\t<div>\n\t\t\t\t\t\t<span><br />\n</span> \n\t\t\t\t\t</div>\n\t\t\t\t\t<div style=\"border:1px solid #AEAEAE;padding:15px;padding-bottom:15px;padding-top:15px;padding-left:15px;padding-right:15px;\">\n\t\t\t\t\t\t<span> <span style=\"color:#E53333;font-size:16px;\">randomly selected</span><br />\n<span style=\"white-space:normal;\">Magnetic LCD Digital Protractor Inclinometer Gauge with LCD Backlight Protractor Inclinometer Bevel Box Level Angle Measurement Tool for Miter Saw Automobile Test and Repair and Ect</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">Features:</b><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">1.Dual Functionality - Level and Angle Finder:</b><span style=\"white-space:normal;\">&nbsp;Experience precise measurement of level, vertical, and angle with this versatile tool, designed to cater to various tasks. It's not just a level; it's your complete for angle finder solution.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">2.One-Touch Unit Switch &amp; Relative/Absolute Mode:</b><span style=\"white-space:normal;\">&nbsp;Seamlessly switch between angle and slope measurement units with one touch. The instrument supports both relative and absolute measurement modes, enhancing flexibility and accuracy for any project using protractor inclinometer gauge.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">3.Auto Shut-Off &amp; Clear LCD Display:</b><span style=\"white-space:normal;\">&nbsp;The LCD display automatically flips for easy reading in any direction and powers down after 30 seconds of inactivity, conserving battery life and boosting energy efficiency in level angle gauge.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">4.Magnetic Feature &amp; Precise Measurement:</b><span style=\"white-space:normal;\">&nbsp;Equipped with built-in magnets, it effortlessly adheres to metal surfaces, ensuring stable and accurate measurements for all your level and angle needs, making it as a protractor inclinometer bevel box.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">5.TYPE-C Charging Port &amp; Sturdy Construction:</b><span style=\"white-space:normal;\">&nbsp;With a Type-C charging port for quick power-ups, this tool is made from&nbsp;</span><span style=\"white-space:normal;\">s</span><span style=\"white-space:normal;\">turdy&nbsp;</span><span style=\"white-space:normal;\">materials for long-lasting performance, compact and lightweight for here or on-the-go use in level angle measurement tool.</span><br />\n<span style=\"white-space:normal;\"><strong>Specification:</strong><br />\nOrigin: Mainland China<br />\nFrame material: Aluminum alloy<br />\nType: Digital angle measuring instrument<br />\nMagnet type: Double-sided magnet<br />\nAccuracy: \u00b10.2\u00b0<br />\nBattery: 3.7V 400mA<br />\nCharger interface: DC5V (Type-C)<br />\n</span><span style=\"white-space:normal;\"></span>\n\t\t\t\t\t\t<p style=\"white-space:normal;\">\n\t\t\t\t\t\t\tProduct size: about 61.00x61.00x31.00mm/2.4x2.4x1.22inch\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t<p style=\"white-space:normal;\">\n\t\t\t\t\t\t\t<span style=\"background-color:#E56600;\">The two appearances are new and old styles, which are shipped randomly and do not affect the use.</span>\n\t\t\t\t\t\t</p>\n<br />\n<span style=\"color:#E53333;font-size:16px;\">B NOT Magnetic</span><br />\n<span style=\"white-space:normal;\">Digital Angle Finder Wear Resist 4-Side Magnetic Angle Gauge Table Saw Miter Protractor Angle Measuring Instrument Level</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">Features:</b><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">1.High-Precision Measurement:</b><span style=\"white-space:normal;\">&nbsp;This digital angle finder offers ultra-precise readings with 4x90\u00b0 full coverage, making it easy to measure absolute or relative angles and inclinations in any situation. Trust this for accurate digital layout every time.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">2.Large, Clear Display:</b><span style=\"white-space:normal;\">&nbsp;The oversized LED screen of this 4-side magnetic angle gauge ensures real-time data viewing, even under sunlight. Effortlessly boost your efficiency for both indoor and outdoor projects by reading measurements at a glance.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">3.Magnetic Base Design:</b><span style=\"white-space:normal;\">&nbsp;The precision cube inclinometer features a strong magnetic bottom that securely attaches to metal surfaces, allowing for completely hands-free, multi-angle alignment. It won't slip or shift while you work.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">4.Battery-Powered Convenience:</b><span style=\"white-space:normal;\">&nbsp;Includes data hold and an auto-off function after three minutes, extending battery longevity. This table saw miter protractor is suit for on-site use, delivering reliable performance session after session.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">5.Solid&nbsp;&amp; User-Friendly Build:</b><span style=\"white-space:normal;\">&nbsp;Crafted with a sturdy shell to withstand impact and daily wear, this hanging level box is easy to operate. Intuitive buttons</span><span style=\"white-space:normal;\">:&nbsp;</span><span style=\"white-space:normal;\">short press to power on, long press to power off, and ZERO to reset the angle.</span><br />\n<span style=\"white-space:normal;\"><strong>Specification:<br />\n</strong></span><span style=\"white-space:normal;\">Main Material: Plastic</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Dimensions: 57.00 x 57.00 x 25.00 mm (2.24 x 2.24 x 0.98 inches)</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Measuring Range: 4 x 90\u00b0</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Resolution: 0.05\u00b0</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Error: \u00b10.5\u00b0</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Repeatability: 0.1\u00b0</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Battery: NO.7 AAA (not included)</span><br style=\"white-space:normal;\" />\n<br />\n<span style=\"color:#E53333;font-size:16px;\">Magnetic</span><br />\n<span style=\"white-space:normal;\">4-Sided Magnetic Inclinometer USB Charging Digital Angle Measure Instrument Table Saw Miter Protractor Hanging Level Box</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">Features:</b><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">1.High Precision Measurement:</b><span style=\"white-space:normal;\">&nbsp;Achieve ultra-accurate readings at 4x90\u00b0 coverage for precise absolute or relative angle and tilt detection in any circumstance with this 4-sided magnetic inclinometer, making all your projects more reliable.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">2.Easy-to-Read Display:</b><span style=\"white-space:normal;\">&nbsp;Features a big, clear LED screen that allows for instant data viewing, even under direct sunlight</span><span style=\"white-space:normal;\">,&nbsp;</span><span style=\"white-space:normal;\">enhancing work efficiency both indoors and outdoors with any digital angle measure instrument.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">3.Powerful Magnetic Base:</b><span style=\"white-space:normal;\">&nbsp;With magnetic surfaces on all four sides, this table saw miter protractor securely attaches to metal surfaces for hands-free use and stable multi-angle alignment, no sliding or shifting needed.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">4.USB Rechargeable &amp; Auto-Off:</b><span style=\"white-space:normal;\">&nbsp;The built-in battery is USB rechargeable and includes a data hold function plus an auto shut-off after three minutes, making this slope measuring meter suit for field use and battery longevity.</span><br style=\"white-space:normal;\" />\n<b style=\"white-space:normal;\">5.Sturdy &amp; User-Friendly:</b><span style=\"white-space:normal;\">&nbsp;The rugged case resists impacts and daily wear, while simple controls make the digital angle gauge easy to operate</span><span style=\"white-space:normal;\">:&nbsp;</span><span style=\"white-space:normal;\">short press to power on, long press to</span><br />\n<span style=\"white-space:normal;\"><strong>Specification:</strong></span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\"></span><span style=\"white-space:normal;\">Material: Aluminum Alloy</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Dimensions: 60 x 60 x 30 mm / 2.34 x 2.34 x 1.17 in</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Resolution: 0.05\u00b0</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Accuracy: \u00b10.2\u00b0</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Magnetic Attachment: Magnetic on all four sides</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">Power Supply: USB Rechargeable</span></span>\n\t\t\t\t\t</div>\n\t\t\t\t\t<div>\n\t\t\t\t\t\t<img width=\"960\" height=\"80\" src=\"https://ae01.alicdn.com/kf/S0fe82e6ec4af4366ae718abeb1b00045B.jpg\" slate-data-type=\"image\" /> <span><br />\n</span> \n\t\t\t\t\t</div>\n\t\t\t\t\t<div style=\"border:1px solid #AEAEAE;padding:15px;padding-bottom:15px;padding-top:15px;padding-left:15px;padding-right:15px;\">\n\t\t\t\t\t\t<span> <span style=\"white-space:normal;color:#E53333;font-size:16px;\">randomly selected:<br />\n</span>1PC&nbsp;<span style=\"white-space:normal;\">1 x Inclinometer</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">1 x Usb Cable</span><br />\n\t\t\t\t\t\t<p style=\"white-space:normal;\">\n\t\t\t\t\t\t\t<span style=\"color:#E53333;font-size:16px;white-space:normal;\">B NOT Magnetic:<br />\n</span>1 x Instrument\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t<p style=\"white-space:normal;\">\n\t\t\t\t\t\t\t1 x Screwdriver\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t<p style=\"white-space:normal;\">\n\t\t\t\t\t\t\t1 x Instruction<br />\n\t\t\t\t\t\t</p>\n<span style=\"color:#E53333;font-size:16px;white-space:normal;\">Magnetic:<br />\n</span><span style=\"white-space:normal;\">1 x 4-Sided Magnetic Inclinometer</span><br style=\"white-space:normal;\" />\n<span style=\"white-space:normal;\">1 x USB Charging Cable</span><br />\n</span> \n\t\t\t\t\t</div>\n\t\t\t\t\t<p>\n\t\t\t\t\t\t<img width=\"960\" height=\"80\" src=\"https://ae01.alicdn.com/kf/S509dd7f95bcb48e897b2fa5d568139364.jpg\" slate-data-type=\"image\" />\n\t\t\t\t\t</p>\n\t\t\t\t\t<p>\n\t\t\t\t\t\t<span><br />\n</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t<div style=\"text-align:center;\" align=\"center\">\n\t\t\t\t\t\t<img width=\"auto\" src=\"https://ae01.alicdn.com/kf/Sc45f8176fc04494cb2d970a13ed33141W.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/S0531d333fde240e08a54f81a43258b2cA.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/S249d43bd3cf04e139b614d39d49f1f44s.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/S51521351a6a24a31b796b703cb06d9311.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/Sa6c79175d6f94cc38ed8322a6afb297fw.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/Sc6b4251fac904386ba1ce7f9a761dfc42.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/S6e0211e996ca4b4185c06ac6f403cc57x.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/S1cb6bf9dfdea4334aabc5f27b6a1e209U.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/Sa6fd340cfa0241c3869adcc7c1d6785a6.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/S82df52a057c943a4b8f62065c3b929e8S.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/Sfd166c454e604e78bd5e938c6bb33017W.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/S7fdb2a64df9b45519b4843664a09f71bL.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/Sb0b98493814c4fe2924e2b314c4827e9i.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/Sf06a9008693b48f09c1922c977629b2eX.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/S28b91257c79a4c72b7c38198d0e41140b.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/S7a1949ce747c4a2785232ab4e472d163E.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/Sb802b276cd6a496ab7e19816ae57a90a9.jpg\" slate-data-type=\"image\" /> <span> </span> <img width=\"auto\" src=\"https://ae01.alicdn.com/kf/Sdfab343894eb4d20996c33c3488692d1U.jpg\" slate-data-type=\"image\" /> \n\t\t\t\t\t</div>\n\t\t\t\t\t<p>\n\t\t\t\t\t\t<img src=\"http://ae01.alicdn.com/kf/H2a8d40f1bd8747169def12e6b9c568f5x.jpg\" slate-data-type=\"image\" />\n\t\t\t\t\t</p>\n\t\t\t\t\t<p>\n\t\t\t\t\t\t<img src=\"http://ae01.alicdn.com/kf/Ha62101cb2ff944f5a661971935195d25G.jpg\" slate-data-type=\"image\" /><span><br />\n</span>\n\t\t\t\t\t</p>\n<br />\n\t\t\t\t\t<p>\n\t\t\t\t\t\t<img src=\"http://ae01.alicdn.com/kf/H58583f7706d645c8ad8781d645e1821av.jpg\" slate-data-type=\"image\" /><span><br />\n</span>\n\t\t\t\t\t</p>\n\t\t\t\t</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>\n<br /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104338725,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Global Goods Hub Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17908630366958690",
+  "_trace_id_": "0b8ded7b17908630366933829e1097"
+ }
+}

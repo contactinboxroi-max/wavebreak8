@@ -1,0 +1,168 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350852#1 SET",
+      "offer_sale_price": "9.23",
+      "sku_id": "12000051053969899",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.83",
+      "offer_bulk_sale_price": "9.23",
+      "sku_available_stock": 2873,
+      "id": "14:350852#1 SET",
+      "sku_bulk_order": 3,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd1a99694a68f4e578ffc0a291ddd4d409.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 SET",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3c9a31986348464e94f1a519b4f6c312v.jpg;https://ae01.alicdn.com/kf/S70ca9ad27a764abbba1048b449b43486h.jpg;https://ae01.alicdn.com/kf/S4b6fd01fee8b4b6c85aeebfaae29aa887.jpg;https://ae01.alicdn.com/kf/Sc302934764454d05b1ee0d3e57f5c499e.jpg;https://ae01.alicdn.com/kf/S86ba9a5899da4a6bb3fd426618658d341.jpg;https://ae01.alicdn.com/kf/Sb1a5d51836134d1595e6c05f69a357d6F.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 3,
+    "package_length": 16,
+    "gross_weight": "0.240",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008258019714,
+    "sub_product_id": "{\"US\":3256808071704962}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"LCD Digital Thermometer Clock Wireless 0\u2103~50\u2103 Indoor/-30\u2103~70\u2103 Outdoor Temperature Detect Meter Clock With Transmitter \u2103/\u2109\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. time function: not only can accurately display temperature and humidity but also time, placed in the home or office\\n2. Indoor Temperature Monitoring: It can monitor the indoor temperature changes in real time and provide accurate temperature readings.\\n3. outdoor temperature monitoring: with outdoor temperature monitoring function, it can remotely monitor outdoor temperature changes through wireless sensor or data line connection.\\n4. Minimum/Maximum Temperature Value Memory: Built-in minimum/maximum temperature value memory function, able to record the highest and lowest temperatures within a period of time.\\n5. Wide range of applications: suitable for a variety of scenarios, including home, office, laboratory, refrigerator, freezer, etc.\\n\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Indoor temperature detection range: 0\u2103- 50\u2103 (32\u2109- 122\u2109)\\nOutdoor temperature detection range: -30\u2103- 70\u2103 (-4\u2109- 158\u2109)\\nIndoor temperature detection cycle: half a minute\\nOutdoor temperature detection synchronization cycle: 1 minute\\nResolution: 1\u2103/1\u2109\\nMain unit size: 150*86*23mm\\nTransmitter size: 130*40*22mm\\nPower supply: (shipped without battery)\\nTwo No.7 for main unit and two No.5 for transmitter.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Time setting mode: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Long press \\\"SET/\u2103/\u2109\\\" key in standard mode to enter time setting mode.\\nThe set item will flash at 1HZ.\\nThe setting sequence is: 12/24\u2192hour\u2192minute\u2192offset\u2192exit.\\nPress \\\"SET/\u00b0C/\u00b0F\\\" to confirm the setting result.\\nSingle press \\\"+/MAX/MIN\\\" key, the setting value will increase by one step, long press this key for more than 2 seconds, then the setting value will advance at the rate of 8 steps per second.\\nWhen the key is not operated within 30 seconds, it will exit the setting mode automatically and the set value will be saved.\\n\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package include: Host *1 Transmitter*1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2c4dc3c9277e46fb9d10bea69acaade3f.jpg\",\"style\":{\"width\":1000,\"height\":1000},\"targetUrl\":\"null\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3c9a31986348464e94f1a519b4f6c312v.jpg\",\"style\":{\"width\":1000,\"height\":1000},\"targetUrl\":\"null\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8b1d519bce0c4dddb3eaec914e7e46daO.jpg\",\"style\":{\"width\":1000,\"height\":1000},\"targetUrl\":\"null\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S096884748db54bd58d655d908aabc2d3Y.jpg\",\"style\":{\"width\":1000,\"height\":1000},\"targetUrl\":\"null\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7cc066dbe67e48eab4f822a8d5e5e36fO.jpg\",\"style\":{\"width\":1000,\"height\":1000},\"targetUrl\":\"null\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4b6fd01fee8b4b6c85aeebfaae29aa887.jpg\",\"style\":{\"width\":1000,\"height\":1000},\"targetUrl\":\"null\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S70ca9ad27a764abbba1048b449b43486h.jpg\",\"style\":{\"width\":1000,\"height\":1000},\"targetUrl\":\"null\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc302934764454d05b1ee0d3e57f5c499e.jpg\",\"style\":{\"width\":1000,\"height\":1000},\"targetUrl\":\"null\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S86ba9a5899da4a6bb3fd426618658d341.jpg\",\"style\":{\"width\":1000,\"height\":1000},\"targetUrl\":\"null\"}}]}",
+    "subject": "LCD Digital Thermometer Clock Wireless 0\u2103~50\u2103 Indoor/-30\u2103~70\u2103 Outdoor Temperature Detect Meter Clock With Transmitter \u2103/\u2109",
+    "evaluation_count": "13",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 153709,
+    "product_id": 3256808071704962,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\"></span></strong></span><kse:widget data-widget-type=\"customText\" id=\"1005000019058005\" type=\"custom\"></kse:widget><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\"></span></strong></span></p><p><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">LCD Digital Thermometer Clock Wireless 0\u2103~50\u2103 Indoor/-30\u2103~70\u2103 Outdoor Temperature Detect Meter Clock With Transmitter \u2103/\u2109</span></strong></span><br/><br/><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Features:</span></strong></span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">1. time function: not only can accurately display temperature and humidity but also time, placed in the home or office</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">2. Indoor Temperature Monitoring: It can monitor the indoor temperature changes in real time and provide accurate temperature readings.</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">3. outdoor temperature monitoring: with outdoor temperature monitoring function, it can remotely monitor outdoor temperature changes through wireless sensor or data line connection.</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">4. Minimum/Maximum Temperature Value Memory: Built-in minimum/maximum temperature value memory function, able to record the highest and lowest temperatures within a period of time.</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">5. Wide range of applications: suitable for a variety of scenarios, including home, office, laboratory, refrigerator, freezer, etc.</span></p><br/><p><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Specification:</span></strong></span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Indoor temperature detection range: 0\u2103- 50\u2103 (32\u2109- 122\u2109)</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Outdoor temperature detection range: -30\u2103- 70\u2103 (-4\u2109- 158\u2109)</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Indoor temperature detection cycle: half a minute</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Outdoor temperature detection synchronization cycle: 1 minute</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Resolution: 1\u2103/1\u2109</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Main unit size: 150*86*23mm</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Transmitter size: 130*40*22mm</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Power supply: (shipped without battery)</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Two No.7 for main unit and two No.5 for transmitter.</span></p><br/><p><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Time setting mode: </span></strong></span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Long press \u201cSET/\u2103/\u2109\u201d key in standard mode to enter time setting mode.</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">The set item will flash at 1HZ.</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">The setting sequence is: 12/24\u2192hour\u2192minute\u2192offset\u2192exit.</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Press \u201cSET/\u00b0C/\u00b0F\u201d to confirm the setting result.</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Single press \u201c+/MAX/MIN\u201d key, the setting value will increase by one step, long press this key for more than 2 seconds, then the setting value will advance at the rate of 8 steps per second.</span><br/><span style=\"font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">When the key is not operated within 30 seconds, it will exit the setting mode automatically and the set value will be saved.</span></p><br/><p><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Package include:</span></strong></span><br/><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Host *1</span></strong></span><br/><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\">Transmitter*1<br/></span></strong></span><img class=\"wscnph\" src=\"https://ae01.alicdn.com/kf/S2c4dc3c9277e46fb9d10bea69acaade3f.jpg\" slate-data-type=\"image\"/><img class=\"wscnph\" src=\"https://ae01.alicdn.com/kf/S3c9a31986348464e94f1a519b4f6c312v.jpg\" slate-data-type=\"image\"/><img class=\"wscnph\" src=\"https://ae01.alicdn.com/kf/S8b1d519bce0c4dddb3eaec914e7e46daO.jpg\" slate-data-type=\"image\"/><img class=\"wscnph\" src=\"https://ae01.alicdn.com/kf/S096884748db54bd58d655d908aabc2d3Y.jpg\" slate-data-type=\"image\"/><img class=\"wscnph\" src=\"https://ae01.alicdn.com/kf/S7cc066dbe67e48eab4f822a8d5e5e36fO.jpg\" slate-data-type=\"image\"/><img class=\"wscnph\" src=\"https://ae01.alicdn.com/kf/S4b6fd01fee8b4b6c85aeebfaae29aa887.jpg\" slate-data-type=\"image\"/><img class=\"wscnph\" src=\"https://ae01.alicdn.com/kf/S70ca9ad27a764abbba1048b449b43486h.jpg\" slate-data-type=\"image\"/><img class=\"wscnph\" src=\"https://ae01.alicdn.com/kf/Sc302934764454d05b1ee0d3e57f5c499e.jpg\" slate-data-type=\"image\"/><img class=\"wscnph\" src=\"https://ae01.alicdn.com/kf/S86ba9a5899da4a6bb3fd426618658d341.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(0, 255, 255)\"><strong><span style=\"background-color:rgb(0, 255, 255);font-size:20px;font-family:tahoma, arial, helvetica, sans-serif\"><br/></span></strong></span></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203541198,
+      "attr_name": "Brand Name",
+      "attr_value": "Gaqqee"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electronic",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 293,
+      "attr_value_id": 7852936356,
+      "attr_name": "Theory",
+      "attr_value": "Multifunctional Thermometer"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200057263,
+      "attr_value_id": 201719817,
+      "attr_name": "Max Measuring Temperature",
+      "attr_value": "50\u00b0C  - 69\u00b0C"
+     },
+     {
+      "attr_name_id": 999,
+      "attr_value_id": 201719821,
+      "attr_name": "Display Type",
+      "attr_value": "DIGITAL"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 201,
+      "attr_name": "Use",
+      "attr_value": "Household"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 355,
+      "attr_value_id": 201720817,
+      "attr_name": "Style",
+      "attr_value": "Standing Station"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "LCD Digital Thermometer Clock"
+     },
+     {
+      "attr_name_id": 200000233,
+      "attr_value_id": 201721818,
+      "attr_name": "Display Size",
+      "attr_value": "1.9 Inches & Under"
+     },
+     {
+      "attr_name_id": 997,
+      "attr_value_id": 201721821,
+      "attr_name": "Power Type",
+      "attr_value": "Button Battery"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102811552,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Electronics Tools Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742e9b117908629938217015",
+  "_trace_id_": "2140d36217908629938201971e0fcd"
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350853#1PCS",
+      "offer_sale_price": "14.56",
+      "sku_id": "12000060632342250",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.64",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "14.56",
+      "sku_available_stock": 13,
+      "id": "14:350853#1PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S3a1011e2eb9f4fc78176e0e9368a96b5W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PCS",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8ebdffa0996442149e1fc8ebdfb797daN.png;https://ae01.alicdn.com/kf/S50486ba853634fd1b8d8c4df00b577b8V.jpg;https://ae01.alicdn.com/kf/Sf10580afe1874161a85279752babe968h.jpg;https://ae01.alicdn.com/kf/S98e781111ae0401792b6ebcc9e4e2320C.jpg;https://ae01.alicdn.com/kf/Sdab8ff435aa4451aa176fa1acad10c9c7.jpg;https://ae01.alicdn.com/kf/S222d70c0c18a4f2c8e389d6bc6dc1423h.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 11,
+    "package_length": 32,
+    "gross_weight": "0.253",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013228159233,
+    "sub_product_id": "{\"US\":3256813041844481}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1. 4 Heat Levels & 4 Timers Dual Adjustable - Choose from 4 precise temperatures (30\u00b0C/35\u00b0C/45\u00b0C/55\u00b0C) and 4 timer settings (15/30/45/60 min). Auto power-off when time is up for worry-free use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Crystal Ultra-Soft Cloud-Like Comfort - Crafted with crystal ultra-soft fabric that feels cloud-like against your skin. Exceptional comfort and superior warmth for your feet during cold winter days.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. USB Powered & Portable Anywhere - Powered by 5V2A USB, compatible with power banks, adapters, and car chargers. Enjoy warmth at home, under-desk office, or while traveling.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Multi-Purpose Warming Mat - Works as foot warmer, hand warmer, or heated seat cushion. Perfect for home, office, or car use with enhanced practicality.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Fast Heating & Even Heat Distribution - Rapid heat-up with even warmth across the surface. 10W low power for efficient everyday use without high energy consumption.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d1ff168f6e146dd80579442da9bc1a7m.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S382a9beb9bef41778b8d43d0ac777f8ci.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S50486ba853634fd1b8d8c4df00b577b8V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf10580afe1874161a85279752babe968h.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S98e781111ae0401792b6ebcc9e4e2320C.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S222d70c0c18a4f2c8e389d6bc6dc1423h.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdab8ff435aa4451aa176fa1acad10c9c7.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8ba6573de7df49ec8cfb01caea705612V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7eb581ede2004d30826703696baac806W.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S17853549363a40cfb0720d2f1e1b4395G.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Q1: What is the maximum temperature? Does it have auto power-off?\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"A: Yes, 4 heat settings: 30\u00b0C/35\u00b0C/45\u00b0C/55\u00b0C. 4 timer settings (15/30/45/60 min) with automatic shutdown. Auto power-off prevents overheating for worry-free use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a1011e2eb9f4fc78176e0e9368a96b5W.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Q2: What power source does it need? Can I use a power bank?\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"A: Yes, uses USB 5V 2A input with 10W power. Compatible with power banks, adapters, car chargers, and laptops. Note: below 5V 2A won't power the product.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Q3: How do I choose the right heat level? What timer options are available?\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"A: Press button to cycle through 4 levels. Timer options: 15/30/45/60 minutes. Auto power-off when time is up. Recommended: 15-30 minutes per session.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Q4: Is it easy to clean? How do I maintain it?\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"A: Wipe the surface with a damp cloth. Crystal ultra-soft fabric is durable and easy to maintain. Do not immerse in water. Air dry flat before reuse.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Q5: Can I use it at the office, in bed, or while traveling?\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"A: Yes! Perfect as under-desk warmer at the office, cozy foot mat in bed, or travel companion. USB power works with any adapter or power bank. Multi-purpose: also warms hands and as seat cushion.\",\"style\":{}}}]}",
+    "subject": "Foot Warmer USB Electric Foot Warmer 4 Heat Levels 4 Timers Crystal Ultra-Soft Under Desk Warming Mat for Bed Office Home Gray",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200038144,
+    "product_id": 3256813041844481,
+    "detail": "<p>1. 4 Heat Levels &amp; 4 Timers Dual Adjustable - Choose from 4 precise temperatures (30\u00b0C/35\u00b0C/45\u00b0C/55\u00b0C) and 4 timer settings (15/30/45/60 min). Auto power-off when time is up for worry-free use.</p><br/><p>2. Crystal Ultra-Soft Cloud-Like Comfort - Crafted with crystal ultra-soft fabric that feels cloud-like against your skin. Exceptional comfort and superior warmth for your feet during cold winter days.</p><br/><p>3. USB Powered &amp; Portable Anywhere - Powered by 5V2A USB, compatible with power banks, adapters, and car chargers. Enjoy warmth at home, under-desk office, or while traveling.</p><br/><p>4. Multi-Purpose Warming Mat - Works as foot warmer, hand warmer, or heated seat cushion. Perfect for home, office, or car use with enhanced practicality.</p><br/><p>5. Fast Heating &amp; Even Heat Distribution - Rapid heat-up with even warmth across the surface. 10W low power for efficient everyday use without high energy consumption.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d1ff168f6e146dd80579442da9bc1a7m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S382a9beb9bef41778b8d43d0ac777f8ci.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S50486ba853634fd1b8d8c4df00b577b8V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf10580afe1874161a85279752babe968h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S98e781111ae0401792b6ebcc9e4e2320C.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S222d70c0c18a4f2c8e389d6bc6dc1423h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdab8ff435aa4451aa176fa1acad10c9c7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8ba6573de7df49ec8cfb01caea705612V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7eb581ede2004d30826703696baac806W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S17853549363a40cfb0720d2f1e1b4395G.jpg\" slate-data-type=\"image\"/><strong><span>Q1: What is the maximum temperature? Does it have auto power-off?</span></strong><br/><span>A: Yes, 4 heat settings: 30\u00b0C/35\u00b0C/45\u00b0C/55\u00b0C. 4 timer settings (15/30/45/60 min) with automatic shutdown. Auto power-off prevents overheating for worry-free use.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a1011e2eb9f4fc78176e0e9368a96b5W.jpg\" slate-data-type=\"image\"/></p><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>Q2: What power source does it need? Can I use a power bank?</span></strong><br/><span>A: Yes, uses USB 5V 2A input with 10W power. Compatible with power banks, adapters, car chargers, and laptops. Note: below 5V 2A won&#x27;t power the product.</span></p><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>Q3: How do I choose the right heat level? What timer options are available?</span></strong><br/><span>A: Press button to cycle through 4 levels. Timer options: 15/30/45/60 minutes. Auto power-off when time is up. Recommended: 15-30 minutes per session.</span></p><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>Q4: Is it easy to clean? How do I maintain it?</span></strong><br/><span>A: Wipe the surface with a damp cloth. Crystal ultra-soft fabric is durable and easy to maintain. Do not immerse in water. Air dry flat before reuse.</span></p><p style=\"font-family:quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif;font-size:16px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 21);background-color:rgb(255, 255, 255);margin:16px 0px;margin-bottom:16px;margin-top:16px;margin-left:0px;margin-right:0px\" class=\"ds-markdown-paragraph\" align=\"start\"><strong><span>Q5: Can I use it at the office, in bed, or while traveling?</span></strong><br/><span>A: Yes! Perfect as under-desk warmer at the office, cozy foot mat in bed, or travel companion. USB power works with any adapter or power bank. Multi-purpose: also warms hands and as seat cushion.</span></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1969351278,
+      "attr_name": "Brand Name",
+      "attr_value": "AFDEAL"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 19261,
+      "attr_value_id": 201572806,
+      "attr_name": "Power (W)",
+      "attr_value": "50W & Under"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 7772,
+      "attr_name": "Material",
+      "attr_value": "synthetic fiber"
+     },
+     {
+      "attr_name_id": 200001353,
+      "attr_value_id": 201572811,
+      "attr_name": "Heat Preservation Duration",
+      "attr_value": "15 Hours & Up"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "4 Heat Levels",
+      "attr_value": "30\u00b0C/35\u00b0C/45\u00b0C/55\u00b0C"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "4 timer settings",
+      "attr_value": "15/30/45/60 min"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature1",
+      "attr_value": "Auto power-off when time is up for worry-free use"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature2",
+      "attr_value": "Crystal Ultra-Soft Cloud-Like Comfort"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature3",
+      "attr_value": "Crafted with crystal ultra-soft fabric that feels cloud-like against your skin"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature4",
+      "attr_value": "Exceptional comfort and superior warmth for your feet during cold winter days"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature5",
+      "attr_value": "USB Powered & Portable Anywhere"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature6",
+      "attr_value": "Powered by 5V2A USB"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature7",
+      "attr_value": "compatible with power banks, adapters, and car chargers"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature8",
+      "attr_value": "Multi-Purpose Warming Mat"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature9",
+      "attr_value": "Works as foot warmer, hand warmer, or heated seat cushion. Perfect for home, office, or car use with enhanced practicality"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature10",
+      "attr_value": "Fast Heating & Even Heat Distribution"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature11",
+      "attr_value": "Christmas gifts for women"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature12",
+      "attr_value": "Christmas gifts for men"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature13",
+      "attr_value": "Dropshipping"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103297180,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Moajaza Personal Care Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517908629735697120",
+  "_trace_id_": "0b8ded7b17908629735654016e1013"
+ }
+}

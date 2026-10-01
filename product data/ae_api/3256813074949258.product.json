@@ -1,0 +1,114 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#1PCS",
+      "offer_sale_price": "3.36",
+      "sku_id": "12000060638963228",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.35",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.36",
+      "sku_available_stock": 3,
+      "id": "14:29#1PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd621a1d2c46249e88497c7749888a682T.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PCS",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sd621a1d2c46249e88497c7749888a682T.png;https://ae01.alicdn.com/kf/Scfdf2d4d8923468faf5e3ed3592e2e16g.png;https://ae01.alicdn.com/kf/S85a094ec23ce4a569c571d94010b85275.png;https://ae01.alicdn.com/kf/S32bd471b4d9f43a0aa0d1e1dd3ef623fd.png;https://ae01.alicdn.com/kf/Sca40fd96c2ff47f2b463836fb9a5ea5aN.png;https://ae01.alicdn.com/kf/S31f2b214c5ee4c9896b3eb89c730375eL.png"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 7,
+    "package_length": 16,
+    "gross_weight": "0.050",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013261264010,
+    "sub_product_id": "{\"US\":3256813074949258}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd621a1d2c46249e88497c7749888a682T.png\",\"style\":{\"width\":1080,\"height\":1080}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sca40fd96c2ff47f2b463836fb9a5ea5aN.png\",\"style\":{\"width\":1080,\"height\":1080}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S85a094ec23ce4a569c571d94010b85275.png\",\"style\":{\"width\":1080,\"height\":1080}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scfdf2d4d8923468faf5e3ed3592e2e16g.png\",\"style\":{\"width\":1080,\"height\":1080}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S32bd471b4d9f43a0aa0d1e1dd3ef623fd.png\",\"style\":{\"width\":1080,\"height\":1080}}}]}",
+    "subject": "1pc 3D Ghost Window Decoration, Halloween Ornament, Home Party Wall Decor, Holiday Gift for Halloween, Thanksgiving, Christmas",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200376144,
+    "product_id": 3256813074949258,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd621a1d2c46249e88497c7749888a682T.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sca40fd96c2ff47f2b463836fb9a5ea5aN.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S85a094ec23ce4a569c571d94010b85275.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scfdf2d4d8923468faf5e3ed3592e2e16g.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S32bd471b4d9f43a0aa0d1e1dd3ef623fd.png\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105412400,
+    "shipping_speed_rating": "4.3",
+    "communication_rating": "4.0",
+    "store_name": "Shop1105403478 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155f117908627870615933",
+  "_trace_id_": "210152bd17908627870602419e0d4c"
+ }
+}

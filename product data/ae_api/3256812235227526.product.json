@@ -1,0 +1,129 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29;200007763:201336106",
+      "offer_sale_price": "16.29",
+      "sku_id": "12000058314573725",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000056194976939,
+      "sku_price": "32.57",
+      "offer_bulk_sale_price": "16.29",
+      "sku_available_stock": 27,
+      "id": "14:29;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/A9fc52e2211974355b1153bb36c1c6033W.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7b362b98351452e9d9e1dea4fd0894an.jpg",
+       "ali_member_id": 6003897797,
+       "media_id": 5000439266536,
+       "media_url": "https://video.aliexpress-media.com/play/5000439266536.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/A30bc4680c5c74d6787fab3b0f500aadad.jpg;https://ae01.alicdn.com/kf/A0598e8b148c14b8f9b884d5803db4b44M.jpg;https://ae01.alicdn.com/kf/Ae876968c70494203bc945f273956ec30o.jpg;https://ae01.alicdn.com/kf/A5983f00b026d4ccdb723a30f61089b46l.jpg;https://ae01.alicdn.com/kf/A208f75b39c67482ab89bf0b4a86400c9s.jpg;https://ae01.alicdn.com/kf/A70b0756eadab48f99d8849aa4fb31319k.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 23,
+    "package_height": 7,
+    "package_length": 25,
+    "gross_weight": "0.67",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012421542278,
+    "sub_product_id": "{\"US\":3256812235227526}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Versatile Sizes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Available in multiple sizes (S/M/L), these vacuum bags cater to various storage needs, from small clothes to large blankets.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Made of PA+PE material, these bags are durable and long-lasting, ensuring they can withstand regular use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Efficient Electric Pump\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Equipped with an electric pump, these bags offer efficient vacuum sealing, saving you time and effort.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Space-Saving Solution\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" These air vacuum bags are perfect for saving space in your closet, making your storage area more organized and tidy.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Vacuum Storage Bags with Electric Pumps That Save Space, Available in Multiple Sizes (S/M/L), Made of PA+PE Material, Featuring",
+    "evaluation_count": "165",
+    "sales_count": "403",
+    "sl_related_product_id": 1005011664356633,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 201239407,
+    "product_id": 3256812235227526,
+    "detail": "<p><strong>Versatile Sizes</strong></p><p>Available in multiple sizes (S/M/L), these vacuum bags cater to various storage needs, from small clothes to large blankets.</p><p><strong>Durable Material</strong></p><p>Made of PA+PE material, these bags are durable and long-lasting, ensuring they can withstand regular use.</p><p><strong>Efficient Electric Pump</strong></p><p>Equipped with an electric pump, these bags offer efficient vacuum sealing, saving you time and effort.</p><p><strong>Space-Saving Solution</strong></p><p>These air vacuum bags are perfect for saving space in your closet, making your storage area more organized and tidy.</p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984062830,
+      "attr_name": "Brand Name",
+      "attr_value": "HATISAN"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 1981395217,
+      "attr_name": "Function",
+      "attr_value": "LEAK-PROOF"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105246100,
+    "store_name": "Shop1105233629 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a639d17908623085272231",
+  "_trace_id_": "0b8ded7b17908623085255776e10de"
+ }
+}

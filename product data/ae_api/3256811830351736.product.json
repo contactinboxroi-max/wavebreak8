@@ -1,0 +1,107 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350686#one",
+      "offer_sale_price": "39.07",
+      "sku_id": "12000057299204422",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "54.27",
+      "offer_bulk_sale_price": "39.07",
+      "sku_available_stock": 10,
+      "id": "14:350686#one",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S27ba6e1dd5684ba1b3342031c0ddb258R.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "one",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sad602d4d29bc4d5db9ebc83f8ce8c810z.jpg;https://ae01.alicdn.com/kf/Sd01046a894004b93b5476946997f42f94.jpg;https://ae01.alicdn.com/kf/S37555bba51dc4298a47dcd33a8310f71x.jpg;https://ae01.alicdn.com/kf/Sdaffa15ea99a41ddae7f905dc2d8f47ee.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 8,
+    "package_length": 18,
+    "gross_weight": "0.380",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012016666488,
+    "sub_product_id": "{\"US\":3256811830351736}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf85deaffca994ddda7c2b29750db0c0aR.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf2ee5c642e7d44f0a2f3fef8dd17b463N.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S356a964e2dd745568f3aa2b6e14c14fa8.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0cae0696ac914bbeb8116a9ddbcad19aS.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "Digital LCD Wireless Thermometer Clock Indoor Outdoor Temperature Meter Desktop & Wall Mount Weather Station",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100007204,
+    "product_id": 3256811830351736,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sf85deaffca994ddda7c2b29750db0c0aR.jpg?width=800&height=800&hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sf2ee5c642e7d44f0a2f3fef8dd17b463N.jpg?width=800&height=800&hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S356a964e2dd745568f3aa2b6e14c14fa8.jpg?width=800&height=800&hash=1600\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S0cae0696ac914bbeb8116a9ddbcad19aS.jpg?width=800&height=800&hash=1600\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400074001,
+      "attr_value_id": 24097551176,
+      "attr_name": "Charge Status",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105392423,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.5",
+    "store_name": "Everyday General Store Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17908629914153475",
+  "_trace_id_": "2101611117908629914142810e0d32"
+ }
+}

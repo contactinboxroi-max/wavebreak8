@@ -1,0 +1,215 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350686#5PCS",
+      "offer_sale_price": "2.32",
+      "sku_id": "12000042606270343",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "2.32",
+      "offer_bulk_sale_price": "2.32",
+      "sku_available_stock": 2,
+      "id": "14:350686#5PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S33b6115e257f466091b42cfedca7d20cg.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5PCS",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202642826#1PC",
+      "offer_sale_price": "1.22",
+      "sku_id": "12000042606270342",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "1.22",
+      "offer_bulk_sale_price": "1.22",
+      "sku_available_stock": 5,
+      "id": "14:202642826#1PC",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "COLORLESS",
+         "sku_image": "https://ae01.alicdn.com/kf/S3ce32c45731c4b118b531b56ee3780056.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1PC",
+         "property_value_id": 202642826,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#20PCS",
+      "offer_sale_price": "6.30",
+      "sku_id": "12000042606270345",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.30",
+      "offer_bulk_sale_price": "6.30",
+      "sku_available_stock": 3,
+      "id": "14:350852#20PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc9cc42698be148fa870bb82a2787325cM.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "20PCS",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#10PCS",
+      "offer_sale_price": "3.58",
+      "sku_id": "12000042606270344",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.58",
+      "offer_bulk_sale_price": "3.58",
+      "sku_available_stock": 8,
+      "id": "14:350850#10PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S2368928fe5af46ccb024c0fdfcc7d61fL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10PCS",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853#50PCS",
+      "offer_sale_price": "13.85",
+      "sku_id": "12000042606270346",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.85",
+      "offer_bulk_sale_price": "13.85",
+      "sku_available_stock": 2,
+      "id": "14:350853#50PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S8e0d2c1c2dd24bc6a112f9534f1b39dcs.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "50PCS",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S934947516ff24cef8003d90fb857d36bE.jpg;https://ae01.alicdn.com/kf/S4ae03984daf547d580260d9145de3eeex.jpg;https://ae01.alicdn.com/kf/S00b8432c43964571817cae2cdda3a7b0c.jpg;https://ae01.alicdn.com/kf/S5da0e0a538654bcba0fdd467828f2fd50.jpg;https://ae01.alicdn.com/kf/Sadf7e489c18a4808a9967dbe7b7b7e76C.jpg;https://ae01.alicdn.com/kf/S82e82f986593430688c6c776d01cc607O.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 15,
+    "gross_weight": "0.200",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007865973372,
+    "sub_product_id": "{\"US\":3256807679658620}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa9b21b25bd274861b931b2dddafb2f47W.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0aa8de89b39d41e2a7e7557c5ecc6026k.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sacd0a8675d2c45d08e4cbcbd09408cdcJ.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa21ed4433dee414a8f4f4fee88204d63e.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scd7a16c133fe4fecbae616b3584330bcw.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S31c43859407245d2a99e0b25c02de016D.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S97c20e9b55764c4ab7441bd207c8fd06r.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}}]}",
+    "subject": "Thicken Microfiber Cleaning Cloths Lint Free Microfiber Cleaning Towel Cloths Reusable Cleaning Towels Absorbent for Car Window",
+    "evaluation_count": "343",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200212146,
+    "product_id": 3256807679658620,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"text-align: left;margin:0;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sa9b21b25bd274861b931b2dddafb2f47W.jpg?width=800&height=800&hash=1600\" style=\"width:800px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S4cb99db0959049359ab82bc1b1ff74b3x.jpg?width=800&height=800&hash=1600\" style=\"width:800px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sacd0a8675d2c45d08e4cbcbd09408cdcJ.jpg?width=800&height=800&hash=1600\" style=\"width:800px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S80bd1029b6e14ff29fdfc5e603b00e5eN.jpg?width=800&height=800&hash=1600\" style=\"width:800px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Scd7a16c133fe4fecbae616b3584330bcw.jpg?width=800&height=800&hash=1600\" style=\"width:800px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S31c43859407245d2a99e0b25c02de016D.jpg?width=800&height=800&hash=1600\" style=\"width:800px;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sf948d3b9f5ee4adf8304b5a034d87246n.jpg?width=800&height=800&hash=1600\" style=\"width:800px;\"></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "123"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102713475,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "HY Car Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83c70d17908631776287908",
+  "_trace_id_": "2151fca717908631776272937e0c55"
+ }
+}

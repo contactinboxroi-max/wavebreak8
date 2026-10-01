@@ -1,0 +1,195 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "19.80",
+      "sku_id": "12000057587703753",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.59",
+      "offer_bulk_sale_price": "19.80",
+      "sku_available_stock": 9990,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S43078dee6b7e44539e74044e5956172cn.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5c62bb79e0874e2280b291d661535165m.jpg;https://ae01.alicdn.com/kf/S8ce30afe6eb94729be9e49d3995ec062m.jpg;https://ae01.alicdn.com/kf/Sa42e5a66518b4bddb2e693741deaa916D.jpg;https://ae01.alicdn.com/kf/Scfca18fbaa1642248e6ef963abb2fb02k.jpg;https://ae01.alicdn.com/kf/S3b65c70121b14405a46b96419ffb7174G.jpg;https://ae01.alicdn.com/kf/S43078dee6b7e44539e74044e5956172cn.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 23,
+    "package_height": 7,
+    "package_length": 46,
+    "gross_weight": "1.717",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012135918278,
+    "sub_product_id": "{\"US\":3256811949603526}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Eco-friendly Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Made without high-concerned chemicals, this shoe rack offers a safe and eco-friendly storage option for your home.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy Installation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"As a floor-type installation, this shoe rack is easy to set up, requiring no special tools or complex assembly, saving you time and effort.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sturdy Construction\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from durable metal and robust plastic, this shoe rack ensures longevity and stability, supporting heavy footwear without wobbling.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile Use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed for multiple uses, this shoe rack is not just for shoes but also perfect for storing entrance bags, enhancing its utility in living spaces.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Compact Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Its narrow design allows for efficient use of space, making it ideal for small living rooms or entryways.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5c62bb79e0874e2280b291d661535165m.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8ce30afe6eb94729be9e49d3995ec062m.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa42e5a66518b4bddb2e693741deaa916D.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scfca18fbaa1642248e6ef963abb2fb02k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S43078dee6b7e44539e74044e5956172cn.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3b65c70121b14405a46b96419ffb7174G.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9e93577acba14d6aa473aa19965f6ebfD.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "10 Layer Shoe Rack, Capable Of Storing About 20 Pairs Of Boots, Narrow Shoe Rack For Storing Entrance Shoes And Bags",
+    "evaluation_count": "1",
+    "sales_count": "9",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003887,
+    "product_id": 3256811949603526,
+    "detail": "<p><strong>Eco-friendly Material</strong></p><p>Made without high-concerned chemicals, this shoe rack offers a safe and eco-friendly storage option for your home.</p><p><strong>Easy Installation</strong></p><p>As a floor-type installation, this shoe rack is easy to set up, requiring no special tools or complex assembly, saving you time and effort.</p><p><strong>Sturdy Construction</strong></p><p>Crafted from durable metal and robust plastic, this shoe rack ensures longevity and stability, supporting heavy footwear without wobbling.</p><p><strong>Versatile Use</strong></p><p>Designed for multiple uses, this shoe rack is not just for shoes but also perfect for storing entrance bags, enhancing its utility in living spaces.</p><p><strong>Compact Design</strong></p><p>Its narrow design allows for efficient use of space, making it ideal for small living rooms or entryways.</p><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5c62bb79e0874e2280b291d661535165m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8ce30afe6eb94729be9e49d3995ec062m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa42e5a66518b4bddb2e693741deaa916D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scfca18fbaa1642248e6ef963abb2fb02k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S43078dee6b7e44539e74044e5956172cn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3b65c70121b14405a46b96419ffb7174G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9e93577acba14d6aa473aa19965f6ebfD.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400093608,
+      "attr_value_id": 23399554847,
+      "attr_name": "Is stain resistant",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 352913,
+      "attr_name": "Frame Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100007862,
+      "attr_name": "Use",
+      "attr_value": "Shoes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 1203,
+      "attr_value_id": -1,
+      "attr_name": "Plastic Type",
+      "attr_value": "pp"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 2468,
+      "attr_name": "Assembly Required",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 200009217,
+      "attr_name": "Installation Type",
+      "attr_value": "Floor Type"
+     },
+     {
+      "attr_name_id": 220,
+      "attr_value_id": 200012914,
+      "attr_name": "Classification",
+      "attr_value": "Non-folding Rack"
+     },
+     {
+      "attr_name_id": 19253,
+      "attr_value_id": 200012912,
+      "attr_name": "No. of Tiers",
+      "attr_value": "Five Layers and Above"
+     },
+     {
+      "attr_name_id": 200001619,
+      "attr_value_id": 352026,
+      "attr_name": "Applicable Space",
+      "attr_value": "Living room"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": 200004186,
+      "attr_name": "Size",
+      "attr_value": "XXL"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014112,
+      "attr_name": "Type",
+      "attr_value": "Storage Holders & Racks"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103316590,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Shop1103309648 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d42a17908624529432458",
+  "_trace_id_": "2101611117908624529428510e0f1f"
+ }
+}

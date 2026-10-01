@@ -1,0 +1,326 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29;200007763:201336103",
+      "offer_sale_price": "17.20",
+      "sku_id": "12000019016869520",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.00",
+      "offer_bulk_sale_price": "17.20",
+      "sku_available_stock": 0,
+      "id": "14:29;200007763:201336103",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/H01f3efd5953c4d1a9080007864e3a88cs.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Russian Federation",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336103,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193;200007763:201336103",
+      "offer_sale_price": "17.20",
+      "sku_id": "12000019016869518",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.00",
+      "offer_bulk_sale_price": "17.20",
+      "sku_available_stock": 0,
+      "id": "14:193;200007763:201336103",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/H5cd74aff57f6410fb3e760f5595d08a59.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Russian Federation",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336103,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29;200007763:201336100",
+      "offer_sale_price": "20.28",
+      "sku_id": "12000019016869519",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "50.71",
+      "offer_bulk_sale_price": "20.28",
+      "sku_available_stock": 33,
+      "id": "14:29;200007763:201336100",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/H01f3efd5953c4d1a9080007864e3a88cs.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193;200007763:201336100",
+      "offer_sale_price": "20.28",
+      "sku_id": "12000019016869517",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "50.71",
+      "offer_bulk_sale_price": "20.28",
+      "sku_available_stock": 25,
+      "id": "14:193;200007763:201336100",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/H5cd74aff57f6410fb3e760f5595d08a59.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/H3d0fdd457bc541068bc1a504b75331299.jpg;https://ae01.alicdn.com/kf/H2e65d5c2d35e4a40b561de33ea080026D.jpg;https://ae01.alicdn.com/kf/H1fe950e7b4f5444391c246f5d63393b2T.jpg;https://ae01.alicdn.com/kf/H2339a18a9e02475096c0d425a30827daO.jpg;https://ae01.alicdn.com/kf/H0470d4c4e7a34870950fb7524eebe5e5x.jpg;https://ae01.alicdn.com/kf/Hc695f623d1af4913ac93af71a7ee519eE.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 13,
+    "package_length": 19,
+    "gross_weight": "0.240",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 5,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 32947934227,
+    "sub_product_id": "{\"US\":2251832761619475}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Functions:\\n 1. Weather Forecast;\\n 2. DCF Radio Control Clock;\\n 3. Time in optional 12 24 hour format;\\n 4. Daily Alarm with Snooze Function;\\n 5. Minimum/maximum display for air humidity and temperature; \\n 6. Indoor/Outdoor temperature ( C or F ) and humidity;\\n 7. 8 seconds Backlight by touch the LIGHT button;\\n 8. This product has small size and use battery only, it is easy to \\n place everywhere (living room and bedroom as well as in the \\n kitchen, in the office.\\n\\nWireless Remote Sensor:\\n 1. Wall Mount or Table Stand\\n 2. One Wireless Thermo Sensor Included\\n 3. 433.92MHz RF transmitting frequency\\n 4. 60 meter transmission range in an open area.\\n\\nPower Supply:\\n Weather Station: 2 x AA Battery\\n Wireless Remote Sensor: 2 x AAA Battery.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae01.alicdn.com/kf/H29cba206677342248318a27b2a249087x.jpg\",\"style\":{\"width\":1000,\"height\":997}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae01.alicdn.com/kf/Hc802ddb6af054448b52c6dc9d647f56dD.jpg\",\"style\":{\"width\":1000,\"height\":743}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae01.alicdn.com/kf/H291713f2d8264d128523e09e3c2dc477G.jpg\",\"style\":{\"width\":1000,\"height\":819}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae01.alicdn.com/kf/H2ad584cf70244d2ab1e1d4fe398fdf9fq.jpg\",\"style\":{\"width\":1000,\"height\":686}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae01.alicdn.com/kf/H489367c60cfa4465a82cd733e249802bT.jpg\",\"style\":{\"width\":1000,\"height\":812}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae01.alicdn.com/kf/He7aa5a749d384aa4a10f8d6a7068b802F.jpg\",\"style\":{\"width\":1000,\"height\":720}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae01.alicdn.com/kf/Hf30525eb05094fa3b84d441a57f4be29c.jpg\",\"style\":{\"width\":1000,\"height\":546}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae01.alicdn.com/kf/H9d2bc7980f1c4d67bff4584ba30837fcg.jpg\",\"style\":{\"width\":1000,\"height\":677}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae01.alicdn.com/kf/Hbf1e7bfd54fd45968523be7677f19f07r.jpg\",\"style\":{\"width\":1000,\"height\":666}}},{\"type\":\"text\",\"data\":{\"content\":\"Note: The product will have measurement errors during a period of time when the product has just started to work. We recommend that you let the product work for more than 24 hours. Because sensors are produced in different batches, they may have small errors. The product belongs to normal operation within the standard error range: temperature \u00b1 2 \u2103, humidity \u00b1 10%. The weather forecast is calculated based on sensors and software, and there may be errors with professional weather data. We recommend that you take the data from professional weather forecast websites as the standard. You can contact us for any questions about the product, and we will do our best to help you solve it.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "FanJu FJ3364 Digital Alarm Clock Weather Station Wireless Sensor Hygrometer Thermometer Watch LCD Time Desktop Table Clocks",
+    "evaluation_count": "16",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 153709,
+    "product_id": 2251832761619475,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Product Functions:<br/> 1. Weather Forecast;<br/> 2. DCF Radio Control Clock;<br/> 3. Time in optional 12 24 hour format;<br/> 4. Daily Alarm with Snooze Function;<br/> 5. Minimum/maximum display for air humidity and temperature; <br/> 6. Indoor/Outdoor temperature ( C or F ) and humidity;<br/> 7. 8 seconds Backlight by touch the LIGHT button;<br/> 8. This product has small size and use battery only, it is easy to <br/> place everywhere (living room and bedroom as well as in the <br/> kitchen, in the office.<br/><br/>Wireless Remote Sensor:<br/> 1. Wall Mount or Table Stand<br/> 2. One Wireless Thermo Sensor Included<br/> 3. 433.92MHz RF transmitting frequency<br/> 4. 60 meter transmission range in an open area.<br/><br/>Power Supply:<br/> Weather Station: 2 x AA Battery<br/> Wireless Remote Sensor: 2 x AAA Battery.<br/><br/> All- in -One Functions: weather forecast and alarm clock; indoor/outdoor temperature and humidity; MAX/MIN temperature and humidity display; Daily alarm and snooze function; Battery operated only.<br/><br/> Easy- to -Read Display: all information easy to read with any angle of view. Indoor/outdoor temperature and humidity shows with clear big digital number display. Weather forecast calculated based on air pressure with outdoor wireless remote sensor (Range up to 200 feet).<br/><br/> Thermometer, Hygrometer and Ice Alert ----- Indoor/outdoor temperature and humidity display in optional C or F. Min/Max display for humidity and temperature. outdoor ice alert sounds when the outside temperature is -1 C to 2.8 C.<br/><br/> Alarm Clock with Snooze Function: Manually time set or DCF automatic time setting; Time also in optional 12/24; Daily alarm easy turn ON/OFF with snooze function.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H29cba206677342248318a27b2a249087x.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Hc802ddb6af054448b52c6dc9d647f56dD.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H291713f2d8264d128523e09e3c2dc477G.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H2ad584cf70244d2ab1e1d4fe398fdf9fq.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H489367c60cfa4465a82cd733e249802bT.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/He7aa5a749d384aa4a10f8d6a7068b802F.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Hf30525eb05094fa3b84d441a57f4be29c.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H9d2bc7980f1c4d67bff4584ba30837fcg.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Hbf1e7bfd54fd45968523be7677f19f07r.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Note: The product will have measurement errors during a period of time when the product has just started to work. We recommend that you let the product work for more than 24 hours. Because sensors are produced in different batches, they may have small errors. The product belongs to normal operation within the standard error range: temperature \u00b1 2 \u2103, humidity \u00b1 10%. The weather forecast is calculated based on sensors and software, and there may be errors with professional weather data. We recommend that you take the data from professional weather forecast websites as the standard. You can contact us for any questions about the product, and we will do our best to help you solve it.</p></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203079938,
+      "attr_name": "Brand Name",
+      "attr_value": "FanJu"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electronic",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 293,
+      "attr_value_id": 2013,
+      "attr_name": "Theory",
+      "attr_value": "Temperature Sensor"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200057263,
+      "attr_value_id": 201719816,
+      "attr_name": "Max Measuring Temperature",
+      "attr_value": "49\u00b0C & Under"
+     },
+     {
+      "attr_name_id": 999,
+      "attr_value_id": 201719821,
+      "attr_name": "Display Type",
+      "attr_value": "DIGITAL"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": -1,
+      "attr_name": "Use",
+      "attr_value": "Household,Indoor,Outdoor"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 360587,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 355,
+      "attr_value_id": 201720817,
+      "attr_name": "Style",
+      "attr_value": "Standing Station"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "FJ3364"
+     },
+     {
+      "attr_name_id": 200000797,
+      "attr_value_id": 1297,
+      "attr_name": "Cable Length",
+      "attr_value": "1m"
+     },
+     {
+      "attr_name_id": 200000233,
+      "attr_value_id": 201721819,
+      "attr_name": "Display Size",
+      "attr_value": "2.0 - 3.9 Inches"
+     },
+     {
+      "attr_name_id": 997,
+      "attr_value_id": 202843819,
+      "attr_name": "Power Type",
+      "attr_value": "AA Battery"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name",
+      "attr_value": "Multifunctional digital alarm clock weather station"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function",
+      "attr_value": "DCF Radio control time function"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Humidity measurable range",
+      "attr_value": "20%RH ~ 95%RH"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Indoor temperature measurement",
+      "attr_value": "-9.9\u00b0C (14.2\u00b0F) ~ 50\u00b0C (122\u00b0F)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Outdoor temperature measurement",
+      "attr_value": "-25\u00b0C (-13\u00b0F) ~ 50\u00b0C (122\u00b0F)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Black, White"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Packing list",
+      "attr_value": "Clock, Wireless sensor, User manual"
+     },
+     {
+      "attr_name_id": 400086809,
+      "attr_value_id": 23399554847,
+      "attr_name": "Semi-finishedproduct",
+      "attr_value": "No"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101268120,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "FanJu Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101521417908630515392975",
+  "_trace_id_": "2140da8b17908630515383598e0df2"
+ }
+}

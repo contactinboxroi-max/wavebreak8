@@ -1,0 +1,161 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Color random;183:360652#10pcs",
+      "offer_sale_price": "2.96",
+      "sku_id": "12000040558808905",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.71",
+      "offer_bulk_sale_price": "2.96",
+      "sku_available_stock": 155,
+      "id": "14:10#Color random;183:360652#10pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S9a5b22edafd04fd481d3ef0fa0b966d6a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Color random",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "10pcs",
+         "sku_property_name": "Specification",
+         "property_value_definition_name": "10pcs",
+         "property_value_id": 360652,
+         "sku_property_id": 183
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S66896164940b476ca9d328d49097f5e1Q.jpg;https://ae01.alicdn.com/kf/S3437c58e23d44e43bceace5bdcd9cc6bh.jpg;https://ae01.alicdn.com/kf/Sa6e6fff487d94e459e9f13356d452c805.jpg;https://ae01.alicdn.com/kf/S8d4c25657a964ee78a15e3d7fe21ffb0l.jpg;https://ae01.alicdn.com/kf/Sbcdacb67c6a948299d07e23a471868a3A.jpg;https://ae01.alicdn.com/kf/Sc19b4f6073a249aeaf661a561e8245c2A.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 6,
+    "package_length": 13,
+    "gross_weight": "0.082",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007391713701,
+    "sub_product_id": "{\"US\":3256807205398949}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Ultra-soft microfiber material for gentle cleaning\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Super absorbent for efficient drying\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Machine washable for easy care\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multipurpose use in kitchen, bathroom, car, and windows\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile cleaning supplies for various tasks\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Pack of 10 for convenience and value\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S66896164940b476ca9d328d49097f5e1Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0d2c23b984c64e539335aed0cbaa35abq.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8d4c25657a964ee78a15e3d7fe21ffb0l.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3437c58e23d44e43bceace5bdcd9cc6bh.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa93613ebf0994c17bca5c7a7637c8104p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa6e6fff487d94e459e9f13356d452c805.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb1c57fc221a4aa49cc9d90392434635y.jpg\",\"style\":{\"width\":1024,\"height\":1024}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbcdacb67c6a948299d07e23a471868a3A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc19b4f6073a249aeaf661a561e8245c2A.jpg\",\"style\":{\"width\":879,\"height\":879}}}]}",
+    "subject": "10pcs Microfiber Dish Cloths Multi Purpose Dishwashing Towels For Tableware Double Sided Cleaning Rags Kitchen Accessories",
+    "evaluation_count": "2282",
+    "sales_count": "4000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151403,
+    "product_id": 3256807205398949,
+    "detail": "<p>Ultra-soft microfiber material for gentle cleaning<br/>Super absorbent for efficient drying<br/>Machine washable for easy care<br/>Multipurpose use in kitchen, bathroom, car, and windows<br/>Versatile cleaning supplies for various tasks<br/>Pack of 10 for convenience and value</p><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S66896164940b476ca9d328d49097f5e1Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0d2c23b984c64e539335aed0cbaa35abq.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8d4c25657a964ee78a15e3d7fe21ffb0l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3437c58e23d44e43bceace5bdcd9cc6bh.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa93613ebf0994c17bca5c7a7637c8104p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa6e6fff487d94e459e9f13356d452c805.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb1c57fc221a4aa49cc9d90392434635y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbcdacb67c6a948299d07e23a471868a3A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc19b4f6073a249aeaf661a561e8245c2A.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 365210,
+      "attr_name": "Shape",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 4388665,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Knit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 520,
+      "attr_name": "Use",
+      "attr_value": "Kitchen"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200003024,
+      "attr_name": "Item Type",
+      "attr_value": "Wet wipes"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "G2981A"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102992039,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1102999009 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17908631279244783",
+  "_trace_id_": "2140da8b17908631279237830e0f1b"
+ }
+}

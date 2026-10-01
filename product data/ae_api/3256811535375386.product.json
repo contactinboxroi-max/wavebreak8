@@ -1,0 +1,158 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#2pcs;200007763:201336100",
+      "offer_sale_price": "11.41",
+      "sku_id": "12000056355022989",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.13",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "11.41",
+      "sku_available_stock": 999,
+      "id": "14:10#2pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S33a21ac3e9b244219f9ebd9fb6b069db0.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#3pcs;200007763:201336100",
+      "offer_sale_price": "15.15",
+      "sku_id": "12000056355022990",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.05",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "15.15",
+      "sku_available_stock": 999,
+      "id": "14:173#3pcs;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdfe21edf5f0546a9952e1d3de1f9ce4fs.jpeg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sd89e6302663b42bdb4fd8af271eb91a05.jpeg;https://ae01.alicdn.com/kf/Sdfe21edf5f0546a9952e1d3de1f9ce4fs.jpeg;https://ae01.alicdn.com/kf/S9600f8efca894dd48f215ddb50752b5eb.jpeg;https://ae01.alicdn.com/kf/S33a21ac3e9b244219f9ebd9fb6b069db0.jpeg;https://ae01.alicdn.com/kf/Sfdbc856d7ada4806900da032b44ecd2cw.jpeg;https://ae01.alicdn.com/kf/S0786ea5561b14c69a18635ebf0e7b26ao.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 5,
+    "package_length": 17,
+    "gross_weight": "0.180",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011721690138,
+    "sub_product_id": "{\"US\":3256811535375386}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description\uff1a\\n*Made of   material,  and practical to use.\\n*Solid and , long service life.\\n*Easy to install and reliable to use.\\n*2 Pack Washable Replacement Cleaning Pads for SharkS3501 S3601 S3550 S3901\\n\\n\\nSpecification:\\n*Color\uff1aAs the picture show\\n*Material\uff1acloth\\n*Suitable for: for SharkS3501 S3601 S3550 S3901\\n\\n\\nPackage includes:\\n2*Cleaning Pads\\n\\n\\nNote:\\n1. The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.\\n2. Please allow slight manual measurement deviation for the data.\\n\\n\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9600f8efca894dd48f215ddb50752b5eb.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfdbc856d7ada4806900da032b44ecd2cw.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S33a21ac3e9b244219f9ebd9fb6b069db0.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0786ea5561b14c69a18635ebf0e7b26ao.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S76ef64b2232b40bbb3e3fbc4b3949fbeo.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2b31517bee3d4b31bf9038fb80a51bf06.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saadf8b8c44364686a3034fca0116e539A.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S51932cc7f05b4e3ca145d0d192bc5e7fS.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S66bdd41328394e229f473ecec5e706294.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2abff10ce08947a79e2f159569f94074G.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd994f1200b8f4ccd8dbf15814d64b14bE.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S46e3aaf4e18d4fa5a3cac974a3bb6c03j.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S51984781e46542a7a5ca6d62cc53ea76Q.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Saaa1a4b8e24f42adaa47505c84c4282cm.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd89e6302663b42bdb4fd8af271eb91a05.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdfe21edf5f0546a9952e1d3de1f9ce4fs.jpeg\"}}]}",
+    "subject": "Set of 2 Washable Replacement Cleaning Pads for Shark S3501 S3601 S3550 S3901 Reliable and Long Lasting Cloth Pads",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151403,
+    "product_id": 3256811535375386,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detail-extend\" style=\"max-width: 984px; width: 100%; margin: 0px auto;\"><!--  \u01b7\u0579\u02be--><div class=\"product_c product_display\"><!--<div class=\"product-title\">PRODUCTS DISPLAY</div>--></div><!--Product Description--><p style=\"text-align:center\"><img src=\"http://ae01.alicdn.com/kf/HTB1pILrai_1gK0jSZFqq6ApaXXay.jpg\" alt=\"Product Description\"/></p><p><p><strong><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">Description\uff1a</span></strong></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">*Made of   material,  and practical to use.</span></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">*Solid and , long service life.</span></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">*Easy to install and reliable to use.</span></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">*2 Pack Washable Replacement Cleaning Pads for Shark&nbsp;S3501 S3601 S3550 S3901</span></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\"><br/></span></p><p><strong><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">Specification:</span></strong></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">*Color\uff1aAs the picture show</span></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">*Material\uff1acloth</span></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">*Suitable for: for Shark&nbsp;S3501 S3601 S3550 S3901</span></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\"><br/></span></p><p><strong><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">Package includes:</span></strong></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">2*Cleaning Pads</span></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\"><br/></span></p><p><strong><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">Note:</span></strong></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">1. The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.</span></p><p><span style=\"text-wrap: nowrap; font-family: &quot;times new roman&quot;; font-size: 20px;\">2. Please allow slight manual measurement deviation for the data.</span></p><p><br/></p></p><!--Detail Display--><div class=\"product_c detail_display\"><!--<div class=\"product-title\">DETAIL DISPLAY</div>--><div><p style=\"text-align:center\"><img src=\"http://ae01.alicdn.com/kf/HTB1NRPpamf2gK0jSZFPq6xsopXac.jpg\" alt=\"Detail Display\"/></p></div><div><div><img src=\"https://ae01.alicdn.com/kf/S9600f8efca894dd48f215ddb50752b5eb.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sfdbc856d7ada4806900da032b44ecd2cw.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S33a21ac3e9b244219f9ebd9fb6b069db0.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S0786ea5561b14c69a18635ebf0e7b26ao.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S76ef64b2232b40bbb3e3fbc4b3949fbeo.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S2b31517bee3d4b31bf9038fb80a51bf06.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Saadf8b8c44364686a3034fca0116e539A.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S51932cc7f05b4e3ca145d0d192bc5e7fS.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S66bdd41328394e229f473ecec5e706294.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S2abff10ce08947a79e2f159569f94074G.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sd994f1200b8f4ccd8dbf15814d64b14bE.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S46e3aaf4e18d4fa5a3cac974a3bb6c03j.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/S51984781e46542a7a5ca6d62cc53ea76Q.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Saaa1a4b8e24f42adaa47505c84c4282cm.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sd89e6302663b42bdb4fd8af271eb91a05.jpeg\" /><img src=\"https://ae01.alicdn.com/kf/Sdfe21edf5f0546a9952e1d3de1f9ce4fs.jpeg\" /></div></div></div><!--Shipping--><div class=\"product_c shipping\"><!--<div class=\"product-title\">SHIPPING</div>--></div><p><br/></p><div class=\"product_c our_story\"></div></div><!--!doctype--></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203500015,
+      "attr_name": "Brand Name",
+      "attr_value": "VIBRATITE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 104727278,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Non-Woven"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103039012,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103037015 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e398317908631237268477",
+  "_trace_id_": "2140d33617908631237254600e0e06"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:865#Family Double Roll;200007763:201336106",
+      "offer_sale_price": "26.92",
+      "sku_id": "12000058897921176",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "76.90",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "26.92",
+      "sku_available_stock": 82,
+      "id": "14:865#Family Double Roll;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sddb02615684b4017ad6aa1107d886716Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Family Double Roll",
+         "property_value_id": 865,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sddb02615684b4017ad6aa1107d886716Z.jpg;https://ae01.alicdn.com/kf/S7c70b61604d54d8caf89837320882f0bf.jpg;https://ae01.alicdn.com/kf/Sbbe123bc43854afaa3ec80e9785e5dd6V.jpg;https://ae01.alicdn.com/kf/S461e6eb71984465aa883ed164f9180e5d.jpg;https://ae01.alicdn.com/kf/S942a3649b2384e13a99f4e9b62926c10v.jpg;https://ae01.alicdn.com/kf/S4e9fdec843ad438bbb3776862feaf583k.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 2,
+    "package_length": 10,
+    "gross_weight": "0.2",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012642234714,
+    "sub_product_id": "{\"US\":3256812455919962}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n  Item Specifics : \\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sheet Count:1904\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Ply Rating:1-Ply\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Special Feature:High Absorbent\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:119 Sheets (Pack of 16)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Description : \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"WHAT\u2019S INCLUDED \u2014 16 Family Double Rolls of Paper Towels, 119 sheets per roll\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"GET THE JOB DONE FAST \u2014 Each paper towel has deep-cleaning ridges for fast and easy cleaning\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"VIRTUALLY LINT FREE \u2014 leaves surfaces virtually lint free for a simple, efficient clean\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"EVERYDAY CLEANING \u2014 Choose-A-Sheet allows you to choose the right sheet size for any task\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"FOR WHEN LIFE GETS MESSY \u2014 Whatever mess life throws at you, you can count on for a clean you can trust\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product and packaging may vary\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sddb02615684b4017ad6aa1107d886716Z.jpg\",\"style\":{\"width\":1500,\"height\":1045}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c70b61604d54d8caf89837320882f0bf.jpg\",\"style\":{\"width\":1500,\"height\":1403}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbe123bc43854afaa3ec80e9785e5dd6V.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S461e6eb71984465aa883ed164f9180e5d.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S942a3649b2384e13a99f4e9b62926c10v.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4e9fdec843ad438bbb3776862feaf583k.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Paper Towels Task Size 16 Family Double Rolls 119 Sheets Per Roll",
+    "evaluation_count": "3",
+    "sales_count": "16",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151305,
+    "product_id": 3256812455919962,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">Item Specifics : <br>Sheet Count:1904<br>Ply Rating:1-Ply<br>Special Feature:High Absorbent<br>Size:119 Sheets (Pack of 16)<br>Description : <br>WHAT\u2019S INCLUDED \u2014 16 Family Double Rolls of Paper Towels, 119 sheets per roll<br>GET THE JOB DONE FAST \u2014 Each paper towel has deep-cleaning ridges for fast and easy cleaning<br>VIRTUALLY LINT FREE \u2014 leaves surfaces virtually lint free for a simple, efficient clean<br>EVERYDAY CLEANING \u2014 Choose-A-Sheet allows you to choose the right sheet size for any task<br>FOR WHEN LIFE GETS MESSY \u2014 Whatever mess life throws at you, you can count on for a clean you can trust<br>Product and packaging may vary<img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sddb02615684b4017ad6aa1107d886716Z.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c70b61604d54d8caf89837320882f0bf.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbe123bc43854afaa3ec80e9785e5dd6V.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S461e6eb71984465aa883ed164f9180e5d.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S942a3649b2384e13a99f4e9b62926c10v.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4e9fdec843ad438bbb3776862feaf583k.jpg\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9442295690,
+      "attr_name": "Origin",
+      "attr_value": "US(Origin)"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105678007,
+    "shipping_speed_rating": "4.1",
+    "communication_rating": "4.0",
+    "store_name": "OIUYFHJO Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017908631465837714",
+  "_trace_id_": "210152bd17908631465824063e1044"
+ }
+}

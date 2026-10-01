@@ -1,0 +1,265 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004890#20pcs",
+      "offer_sale_price": "1.47",
+      "sku_id": "12000035370634154",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.44",
+      "offer_bulk_sale_price": "1.47",
+      "sku_available_stock": 32,
+      "id": "14:200004890#20pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/H205f227a10fe49e8923d9ce9c483ed6fw.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "20pcs",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004891#50pcs",
+      "offer_sale_price": "3.88",
+      "sku_id": "12000035370634155",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.42",
+      "offer_bulk_sale_price": "3.88",
+      "sku_available_stock": 40,
+      "id": "14:200004891#50pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lavender",
+         "sku_image": "https://ae01.alicdn.com/kf/H3b47adb771dc4bf894bad3e0163647a9R.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "50pcs",
+         "property_value_id": 200004891,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#100Pcs",
+      "offer_sale_price": "6.35",
+      "sku_id": "12000035423820938",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.68",
+      "offer_bulk_sale_price": "6.35",
+      "sku_available_stock": 10,
+      "id": "14:200003699#100Pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdbf6d78661ff4996a81505055a7b9ce4P.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "100Pcs",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004889#10pcs",
+      "offer_sale_price": "2.16",
+      "sku_id": "12000035370634156",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.34",
+      "offer_bulk_sale_price": "2.16",
+      "sku_available_stock": 7,
+      "id": "14:200004889#10pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/H5b4669412fbc4756b6b02c66b23e3cb99.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10pcs",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1a734db3e4834f37bd8bccbf3d8ab94cw.jpg",
+       "ali_member_id": 2671056820,
+       "media_id": 1100187558517,
+       "media_url": "https://video.aliexpress-media.com/play/1100187558517.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S466e31c4421f4bd5b9e721cf35fe47dcg.jpg;https://ae01.alicdn.com/kf/S50e2f1330b0e452aa0a765939937f614G.jpg;https://ae01.alicdn.com/kf/S0e4ec19f08424469b12e6f14d4f68343G.jpg;https://ae01.alicdn.com/kf/S8bb5fad1bd1e441097a302bff06c8cd3u.jpg;https://ae01.alicdn.com/kf/S1c8abdbec3794f4e8418316a56b209a4d.jpg;https://ae01.alicdn.com/kf/Sac5f01bcb6d8415c8fb82c449d965673X.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 7,
+    "package_length": 23,
+    "gross_weight": "0.026",
+    "package_type": false,
+    "product_unit": 100000017
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006024401779,
+    "sub_product_id": "{\"US\":3256805838087027}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scbde83ea15f24f8d92b654a664914b0dg.jpg\",\"style\":{\"width\":900,\"height\":420,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008476754487.html\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S42b605da4cf7451794af5cc42bb86e33c.jpg\",\"style\":{\"width\":900,\"height\":450,\"paddingBottom\":10},\"targetUrl\":\"https://www.aliexpress.com/item/1005008089557375.html\"}},{\"type\":\"text\",\"data\":{\"content\":\"10x6x2cm Melamine Sponge Magic Sponge Household Sponge Eraser\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" How to use:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" 1. Soak the sponge in water and squeeze out a little water;\\n2. Gently wipe the stain area;\\n3. Warm water may be more helpful for cleaning;\\n4. After use, rinse the dirty sponge with cold water and let it dry for the next use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item Information\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Type: \\nKitchen Products\\nMaterial: Sponge\\nOccasion: Home Kitchen\\nSize (specification): 10cm*6cm*2cm(3.94\\\\'\\\\'*2.36\\\\'\\\\'*0.79\\\\'\\\\')\\nColor: white\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"10 /20/ 50/ 100pcs cleaning Sponges\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H1f2cbfed5828405392b23cfa3793fea5S.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/Hb1bef87dd9c64c808260b1a5716be264h.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H20e74dad89694e0784a0598a1407704bh.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/Hc0b3fa9163b34570bd78d524ef81c7bfQ.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/Hd6fd1b118ef84b2493d0fef78be09457h.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/Hade026f702b84eb7846b6474bffb9da82.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/H3ed22fa2f110434d9a91795035788466u.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/Ha670974d8c2340609e680637cd7c5526X.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/H1f613c4a1ab946458c88fc325ddd29a2g.jpg\",\"style\":{\"paddingBottom\":10}}}]}",
+    "subject": "10/20/50/100Pcs Melamine Sponge Magic Sponge Eraser Eraser Cleaner Cleaning Sponges for Kitchen Bathroom Cleaning Tools 10*6*2cm",
+    "evaluation_count": "4132",
+    "sales_count": "5000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151409,
+    "product_id": 3256805838087027,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">10x6x2cm Melamine Sponge Magic Sponge Household Sponge Eraser</p><div><br/></div></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">How to use:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1. Soak the sponge in water and squeeze out a little water;<br/>2. Gently wipe the stain area;<br/>3. Warm water may be more helpful for cleaning;<br/>4. After use, rinse the dirty sponge with cold water and let it dry for the next use.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Item Information</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Product Type: <br/>Kitchen Products<br/>Material: Sponge<br/>Occasion: Home Kitchen<br/>Size (specification): 10cm*6cm*2cm(3.94\\&#x27;\\&#x27;*2.36\\&#x27;\\&#x27;*0.79\\&#x27;\\&#x27;)<br/>Color: white</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Packing List:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">10 /20/ 50pcs cleaning Sponges</p></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/H1f2cbfed5828405392b23cfa3793fea5S.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S0e4ec19f08424469b12e6f14d4f68343G.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S50e2f1330b0e452aa0a765939937f614G.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S8bb5fad1bd1e441097a302bff06c8cd3u.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" width=\"1000\" height=\"1136\" src=\"http://ae01.alicdn.com/kf/Hd6fd1b118ef84b2493d0fef78be09457h.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"></div><div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S1b9b6921a2084dcebe10812c88667216R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S81a9bfff80434870b580d33ddb15151eX.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" width=\"1000\" height=\"1107\" src=\"http://ae01.alicdn.com/kf/Ha670974d8c2340609e680637cd7c5526X.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" width=\"1000\" height=\"1000\" src=\"http://ae01.alicdn.com/kf/H1f613c4a1ab946458c88fc325ddd29a2g.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201871862,
+      "attr_name": "Brand Name",
+      "attr_value": "Meltset"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 848,
+      "attr_name": "Material",
+      "attr_value": "Sponge"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Melamine Sponge 100pcs"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 520,
+      "attr_name": "Use",
+      "attr_value": "Kitchen"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "10x6x2cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Melamine"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "White"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Magic sponges",
+      "attr_value": "melamine sponge"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Kitchen tools",
+      "attr_value": "Melamine sponges"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Magic sponge cleaning",
+      "attr_value": "Sponges for washing dishes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "SKU",
+      "attr_value": "CV8972"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102528008,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Fancyhome Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17908628425692240",
+  "_trace_id_": "2141149b17908628425665833e1008"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "17.21",
+      "sku_id": "12000059094242655",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "30.20",
+      "offer_bulk_sale_price": "17.21",
+      "sku_available_stock": 9999,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S4e7347c2a5f645c0a68deb30b96264dc8.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc4d0228eedbf4561880548e05e681976b.jpg;https://ae01.alicdn.com/kf/Sce4d3cac86b34097bcf0bd0d090c38f1x.jpg;https://ae01.alicdn.com/kf/S1fb479dd5f424deeaa943c09780905b5z.jpg;https://ae01.alicdn.com/kf/S85b9389ca2374b37a289bca542a6e917U.png;https://ae01.alicdn.com/kf/S0630b99475364b1aaae1e7831b389181i.png;https://ae01.alicdn.com/kf/S8629e818f0ac4f6ebe9ddad42485aa35D.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.215",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012686917927,
+    "sub_product_id": "{\"US\":3256812500603175}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Large Digit Display: This LCD thermometer clock features large temperature digits for easier reading, making it practical for daily indoor and outdoor temperature checking in home and routine monitoring tasks.\\r\\nIndoor Outdoor Display: This temperature meter can display indoor and outdoor temperature at the same time, making daily climate checking more convenient during regular home or office use.\\r\\nWireless Transmitter: Designed with a wireless transmitter, this thermometer receives outdoor temperature data from the included sensor, making routine indoor and outdoor monitoring tasks more practical.\\r\\nMinimum Maximum Record: This indoor display records high and low temperature values for both indoor and outdoor conditions, making comparison during routine climate checking more convenient during use.\\r\\nUnit Switch Design: This digital thermometer clock allows switching between Celsius and Fahrenheit using the set button, making it practical for everyday indoor and outdoor temperature monitoring tasks.\\n\\nSpecification:\\r\\nMaterial: ABS\\r\\nColor: Black\\r\\nThermometerSize: Approx. 150 x 86 x 20mm / 5.9 x 3.4 x 0.8in\\r\\nSensor Size: Approx. 130 x 40 x 21mm / 5.1 x 1.6 x 0.9in\\r\\nThermometer Battery: 2 x AA batteries(Not Included)\\r\\nSensor Battery: 2 x AA batteries(Not Included)\\r\\nPackage Weight: Approx. 215g\\r\\n\\r\\nPackage Included:\\r\\n1 x Indoor Display Thermometer\\r\\n1 x Outdoor Sensor\\r\\n\\r\\nNotes:\\r\\n1.The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.\\r\\n2. Please allow slight manual measurement deviation for the data.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8629e818f0ac4f6ebe9ddad42485aa35D.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S85b9389ca2374b37a289bca542a6e917U.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0630b99475364b1aaae1e7831b389181i.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S207c86b3b4444ed6a2c5415222ba5de88.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7b052546bd74723a1e4a6a07a9102deJ.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sce4d3cac86b34097bcf0bd0d090c38f1x.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd903000eda8b4a73a51ee6774b143055X.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1db4642d8584f79bc3ecf992d7a2943B.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1fb479dd5f424deeaa943c09780905b5z.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc103c4d65aa451dac6cfff24d0bd586h.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S807499c4d6fa4f668bf43d566681eec8G.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S642577dfe4924dea9fb091ffcbc622bbN.jpg\",\"style\":{}}}]}",
+    "subject": "Durable Plastic Indoor Outdoor Thermometer Universal Black Wireless Thermometer LCD Display Wireless Transmitter Weather Station",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100004782,
+    "product_id": 3256812500603175,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Large Digit Display: This LCD thermometer clock features large temperature digits for easier reading, making it practical for daily indoor and outdoor temperature checking in home and routine monitoring tasks.<br>Indoor Outdoor Display: This temperature meter can display indoor and outdoor temperature at the same time, making daily climate checking more convenient during regular home or office use.<br>Wireless Transmitter: Designed with a wireless transmitter, this thermometer receives outdoor temperature data from the included sensor, making routine indoor and outdoor monitoring tasks more practical.<br>Minimum Maximum Record: This indoor display records high and low temperature values for both indoor and outdoor conditions, making comparison during routine climate checking more convenient during use.<br>Unit Switch Design: This digital thermometer clock allows switching between Celsius and Fahrenheit using the set button, making it practical for everyday indoor and outdoor temperature monitoring tasks.\n\nSpecification:<br>Material: ABS<br>Color: Black<br>ThermometerSize: Approx. 150 x 86 x 20mm / 5.9 x 3.4 x 0.8in<br>Sensor Size: Approx. 130 x 40 x 21mm / 5.1 x 1.6 x 0.9in<br>Thermometer Battery: 2 x AA batteries(Not Included)<br>Sensor Battery: 2 x AA batteries(Not Included)<br>Package Weight: Approx. 215g<br><br>Package Included:<br>1 x Indoor Display Thermometer<br>1 x Outdoor Sensor<br><br>Notes:<br>1.The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.<br>2. Please allow slight manual measurement deviation for the data.</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8629e818f0ac4f6ebe9ddad42485aa35D.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S85b9389ca2374b37a289bca542a6e917U.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0630b99475364b1aaae1e7831b389181i.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S207c86b3b4444ed6a2c5415222ba5de88.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7b052546bd74723a1e4a6a07a9102deJ.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sce4d3cac86b34097bcf0bd0d090c38f1x.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd903000eda8b4a73a51ee6774b143055X.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1db4642d8584f79bc3ecf992d7a2943B.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1fb479dd5f424deeaa943c09780905b5z.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc103c4d65aa451dac6cfff24d0bd586h.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S807499c4d6fa4f668bf43d566681eec8G.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S642577dfe4924dea9fb091ffcbc622bbN.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 100002308,
+      "attr_value_id": 100008395,
+      "attr_name": "Thermometer Type",
+      "attr_value": "Digital"
+     },
+     {
+      "attr_name_id": 400050001,
+      "attr_value_id": 1954460430,
+      "attr_name": "Smart Home Ecosystem Types",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101849316,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "LJTSKY2021 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217908629968602019",
+  "_trace_id_": "214114e317908629968605315e0d52"
+ }
+}

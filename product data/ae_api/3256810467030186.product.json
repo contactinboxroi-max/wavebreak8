@@ -1,0 +1,196 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#60 H Black;200007763:201336106",
+      "offer_sale_price": "39.84",
+      "sku_id": "12000053098606560",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "132.79",
+      "offer_bulk_sale_price": "39.84",
+      "sku_available_stock": 8045,
+      "id": "14:193#60 H Black;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb730368a91764e5c831b948a85ff9a75u.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "60 H Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#72 H Black;200007763:201336106",
+      "offer_sale_price": "46.23",
+      "sku_id": "12000053098606561",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "154.08",
+      "offer_bulk_sale_price": "46.23",
+      "sku_available_stock": 7196,
+      "id": "14:365458#72 H Black;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S14e974cdd809421d9b4d7b9b6f8b30a5A.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "72 H Black",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sb730368a91764e5c831b948a85ff9a75u.png;https://ae01.alicdn.com/kf/S6ebb6ed807b84e7db8cef78e964b74d6h.jpg;https://ae01.alicdn.com/kf/Sa89622e56dfc48f4801d4f7d8c88a118P.jpg;https://ae01.alicdn.com/kf/Se9e9a0544a624c908eaa2efc1cd91f55Q.png;https://ae01.alicdn.com/kf/S413bdb016abc4a6f9359baac0df4cf0b7.jpg;https://ae01.alicdn.com/kf/S9d8433a3a2a0434c9688b679e17fb1a7Q.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 45,
+    "package_height": 6,
+    "package_length": 100,
+    "gross_weight": "14.74",
+    "package_type": false,
+    "product_unit": 100078587
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010653344938,
+    "sub_product_id": "{\"US\":3256810467030186}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2705UNMATCHED 2000LB CAPACITY- Commercial-grade steel construction holds up to 400lbsper shelf(5 shelves total). Supports car parts, toolboxes, storage bins with zero sag.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705SPACE-MAXIMIZING DIMENSIONS- 72\\\"(L) x 35.55\\\"(D) x 16\\\"(H) per shelf. Fits 55-gallon drums sideways or 4x large storage totes per tier.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705INDUSTRIAL-GRADE BUILD- 1.2mm thick powder-coated steel frames + reinforced cross-bracing. Matte black finish resists scratches, grease & corrosion.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705TOOL-FREE ASSEMBLY- Boltless design snaps together in <20 mins. Adjustable shelf heights (1\\\" increments) for oversized items.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705GARAGE/WORKSHOP READY- Non-slip end caps & 2\\\" leg levelers stabilize on uneven concrete.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Tired of wobbly shelves that buckle under weight? Meet your ultimate storage solution: The industrial-grade 5-Tier Shelving Unit engineered forextreme 2000lb capacity. Whether organizing garage tools, warehouse inventory, or home storage, this beast transforms chaotic spaces into optimized systems.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "72\"/60\"H Garage Shelving Storage Shelves\uff0c2000LBS Capacity Heavy Duty Adjustable Storage Shelve For Closet",
+    "evaluation_count": "879",
+    "sales_count": "3000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003887,
+    "product_id": 3256810467030186,
+    "detail": "<p><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\"><strong>2000LB CAPACITY</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">- Commercial-grade steel construction holds up to 400lbs</span>per shelf<span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">(5 shelves total). Supports car parts, toolboxes, storage bins with zero sag.</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">\u2705</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\"><strong>SPACE-MAXIMIZING DIMENSIONS</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">- 72&quot;(L) x 35.55&quot;(D) x 16&quot;(H) per shelf. Fits 55-gallon drums sideways or 4x large storage totes per tier.</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">\u2705</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\"><strong>INDUSTRIAL-GRADE BUILD</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">- 1.2mm thick powder-coated steel frames + reinforced cross-bracing. Matte black finish resists scratches, grease &amp; corrosion.</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">\u2705</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\"><strong>TOOL-FREE ASSEMBLY</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">- Boltless design snaps together in &lt;20 mins. Adjustable shelf heights (1&quot; increments) for oversized items.</span><br/><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">\u2705</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\"><strong>GARAGE/WORKSHOP READY</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">- Non-slip end caps &amp; 2&quot; leg levelers stabilize on uneven concrete.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">Tired of wobbly shelves that buckle under weight? Meet your ultimate storage solution: The industrial-grade 5-Tier Shelving Unit engineered for</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\"><strong>extreme 2000lb capacity</strong></span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">. Whether organizing garage tools, warehouse inventory, or home storage, this beast transforms chaotic spaces into optimized systems.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa89622e56dfc48f4801d4f7d8c88a118P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S413bdb016abc4a6f9359baac0df4cf0b7.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6ebb6ed807b84e7db8cef78e964b74d6h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9fc2fd80d5f04bc0abce606695ff733bt.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9d8433a3a2a0434c9688b679e17fb1a7Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9e9a0544a624c908eaa2efc1cd91f55Q.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S77c2bbbfe6354c23b98208ac9bfa9ff5Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbd0e5585bf1c4f97a523e684eebfb2ffr.jpg\" slate-data-type=\"image\"/><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\">\u2705</span><span style=\"background-color:rgb(255, 255, 255);color:rgb(64, 64, 64);font-size:16.002px;font-family:quote-cjk-patch, Inter, system-ui, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans&quot;, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, Oxygen, &quot;Open Sans&quot;, sans-serif\"><strong>UNMATCHED </strong></span><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984094660,
+      "attr_name": "Brand Name",
+      "attr_value": "SARENZOON"
+     },
+     {
+      "attr_name_id": 400093608,
+      "attr_value_id": 24097551176,
+      "attr_name": "Is stain resistant",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 1472,
+      "attr_name": "Function",
+      "attr_value": "Rust Resistant"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 352913,
+      "attr_name": "Frame Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100007864,
+      "attr_name": "Use",
+      "attr_value": "Sundries"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 888,
+      "attr_name": "Material",
+      "attr_value": "Iron"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 2468,
+      "attr_name": "Assembly Required",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 200009217,
+      "attr_name": "Installation Type",
+      "attr_value": "Floor Type"
+     },
+     {
+      "attr_name_id": 19253,
+      "attr_value_id": 200012912,
+      "attr_name": "No. of Tiers",
+      "attr_value": "Five Layers and Above"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014112,
+      "attr_name": "Type",
+      "attr_value": "Storage Holders & Racks"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105286463,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "HAGOO Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17908628293081399",
+  "_trace_id_": "2151fca717908628293088506e0eeb"
+ }
+}

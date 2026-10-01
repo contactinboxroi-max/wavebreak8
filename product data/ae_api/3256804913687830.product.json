@@ -1,0 +1,121 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#Q;200007763:201336100",
+      "offer_sale_price": "23.41",
+      "sku_id": "12000031658381812",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "33.44",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "23.41",
+      "sku_available_stock": 443,
+      "id": "14:175#Q;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S67818bd1271a445287cba895f5db1d7dK.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Q",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc92466e4869c48d987f5728e652c22eeB.jpg;https://ae01.alicdn.com/kf/S1254a13e35b2405796feaa66914ae4feA.jpg;https://ae01.alicdn.com/kf/S782be53882fa4efbb7577863ca93d4c2B.jpg;https://ae01.alicdn.com/kf/S4a4fc232117242569ff238f04072ad09F.jpg;https://ae01.alicdn.com/kf/S2845b98ffe624c26977a0aaa0150f996T.jpg;https://ae01.alicdn.com/kf/S7b43d925be6d4d86be5a6f3af0ac06621.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 9,
+    "package_length": 3,
+    "gross_weight": "0.520",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 5,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005100002582,
+    "sub_product_id": "{\"US\":3256804913687830}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Bullet Points:\\n1\u3001\u3010High-Quality Material\u3011These Heated Rechargeable Socks are made of Selected high-quality combed cotton, soft and comfortable, also the high elasticity makes them unisex. \\n2\u3001\u3010Temperature Adjust Design\u3011Gear adjustment is achieved these Battery Heated Socks. According to needs, you can easily adjust to different temperatures, with 3 levels of 45\u2103/35\u2103/25\u2103(113\u2109/95\u2109/77\u2109).\\n3\u3001\u3010Remote Control for Convenience\u3011With the convenient rechargeable battery of these Remote Control Heated socks, you can enjoy 360\u00b0 warmth wherever you go, easily achieved with this remote control design.\\n4\u3001\u3010Durable &amp; Washable\u3011Why are our Heated Socks durable? Because they are washable. When you need to wash these Heated Socks, remember to remove the battery and apply some waterproofing the power interface to prevent liquid from entering the heating area. \\n5\u3001\u3010Warm Your Feet in Winter\u3011These Electric Heated Rechargeable Socks are suitable for cold weather sports or winter outdoor activities like skiing, camping, riding motorcycles, etc. Keeping your feet warm is important! \\nDescription: \\nBattery-powered electric heated socks with remote control, designed with 3 gears of temperature adjustment, suitable for winter outdoor activities and cold weather.\\nSpecification:\\nName: Heated socks with Remote Control\\nMaterial: Cotton\\nSize: Free Size\\nTemperature Gears: About 45\u2103(113\u2109\uff09for High Temperature, About 35\u2103(95\u2109) for Medium Temperature; About 25\u2103(77\u2109) for Low Temperature\\nBattery Voltage: 3.7V\\nBattery Capacity: About 4000mAh\\nWeight: About 450g\\nSize: About 19.3*11*7.6cm/7.6*4.4*3inch\\nPacking List:\\n1*A Pair of Heated Socks\\n1*Remote controller\\n2*Batteries\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf2405887f18846d38886a62d5bdc77beI.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc98a9530f2fb4043a9f4835bed7086f91.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf89928a214f947d4a1c70629dfa34ecep.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa4cf35d9b6964bbda9d6fe58bba4c9d1a.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6eb3d2a68d3e45838e778148c1716518o.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S756f0eb4326640b9aaf1c78fd7b4f410d.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se638c71bd53549d5a3c1709a3d0f0723t.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sac52b508534c467099ca82ffb23748024.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seb657ab85fb943ffa8c72bb0cc0177885.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Winter Heated Sock Rechargeable Battery Stocking Women Electric Heating Ski Socks Sports Man Thermal with Warmer Foot",
+    "evaluation_count": "2",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 201518101,
+    "product_id": 3256804913687830,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">Bullet Points:<br/>1\u3001\u3010High-Quality Material\u3011These Heated Rechargeable Socks are made of Selected high-quality combed cotton, soft and comfortable, also the high elasticity makes them unisex. <br/>2\u3001\u3010Temperature Adjust Design\u3011Gear adjustment is achieved these Battery Heated Socks. According to needs, you can easily adjust to different temperatures, with 3 levels of 45\u2103/35\u2103/25\u2103(113\u2109/95\u2109/77\u2109).<br/>3\u3001\u3010Remote Control for Convenience\u3011With the convenient rechargeable battery of these Remote Control Heated socks, you can enjoy 360\u00b0 warmth wherever you go, easily achieved with this remote control design.<br/>4\u3001\u3010Durable &amp; Washable\u3011Why are our Heated Socks durable? Because they are washable. When you need to wash these Heated Socks, remember to remove the battery and apply some waterproofing the power interface to prevent liquid from entering the heating area. <br/>5\u3001\u3010Warm Your Feet in Winter\u3011These Electric Heated Rechargeable Socks are suitable for cold weather sports or winter outdoor activities like skiing, camping, riding motorcycles, etc. Keeping your feet warm is important! <br/>Description: <br/>Battery-powered electric heated socks with remote control, designed with 3 gears of temperature adjustment, suitable for winter outdoor activities and cold weather.<br/>Specification:<br/>Name: Heated socks with Remote Control<br/>Material: Cotton<br/>Size: Free Size<br/>Temperature Gears: About 45\u2103(113\u2109\uff09for High Temperature, About 35\u2103(95\u2109) for Medium Temperature; About 25\u2103(77\u2109) for Low Temperature<br/>Battery Voltage: 3.7V<br/>Battery Capacity: About 4000mAh<br/>Weight: About 450g<br/>Size: About 19.3*11*7.6cm/7.6*4.4*3inch<br/>Packing List:<br/>1*A Pair of Heated Socks<br/>1*Remote controller<br/>2*Batteries<br/><img src=\"https://ae01.alicdn.com/kf/Sf2405887f18846d38886a62d5bdc77beI.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc98a9530f2fb4043a9f4835bed7086f91.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf89928a214f947d4a1c70629dfa34ecep.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa4cf35d9b6964bbda9d6fe58bba4c9d1a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6eb3d2a68d3e45838e778148c1716518o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S756f0eb4326640b9aaf1c78fd7b4f410d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se638c71bd53549d5a3c1709a3d0f0723t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sac52b508534c467099ca82ffb23748024.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Seb657ab85fb943ffa8c72bb0cc0177885.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 48,
+      "attr_name": "Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015210,
+      "attr_name": "CN",
+      "attr_value": "Shanghai"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101301058,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "5.0",
+    "store_name": "Keep Dynamic Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17908629550914513",
+  "_trace_id_": "2140f89017908629550893362e0f31"
+ }
+}

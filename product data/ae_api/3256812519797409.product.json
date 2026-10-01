@@ -1,0 +1,163 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "8.03",
+      "sku_id": "12000059123662692",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.40",
+      "offer_bulk_sale_price": "8.03",
+      "sku_available_stock": 47,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S74e07f91191a4d9d94bb0cbe8261ea66v.png",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100018786",
+      "offer_sale_price": "11.56",
+      "sku_id": "12000059123662693",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.58",
+      "offer_bulk_sale_price": "11.56",
+      "sku_available_stock": 50,
+      "id": "14:100018786",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Clear",
+         "sku_image": "https://ae01.alicdn.com/kf/S05d49642b19d40fa94794efb7aecf652n.png",
+         "sku_property_name": "Color",
+         "property_value_id": 100018786,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S34cf1cd72f424a8186982a3373027fb7E.jpg",
+       "ali_member_id": 6004725717,
+       "media_id": 5000559162014,
+       "media_url": "https://video.aliexpress-media.com/play/5000559162014.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S0efeb4055ace440bbc61e9cc989a1b58r.jpg;https://ae01.alicdn.com/kf/S8bee996d3cc741a58f67626db779dbd3p.png;https://ae01.alicdn.com/kf/S0617472de94a4c2ba51dd7560557b0b2q.jpg;https://ae01.alicdn.com/kf/S6f6abc591a6c44b5a3ccc04bbfa829e3J.png;https://ae01.alicdn.com/kf/S83f91b3be7484956ba390de6ecba0078z.jpg;https://ae01.alicdn.com/kf/Sdd38f8cda7a142e4985595db3864f204Y.png"
+   },
+   "package_info_dto": {
+    "package_width": 24,
+    "package_height": 3,
+    "package_length": 25,
+    "gross_weight": "0.068",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012706112161,
+    "sub_product_id": "{\"US\":3256812519797409}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0efeb4055ace440bbc61e9cc989a1b58r.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0617472de94a4c2ba51dd7560557b0b2q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S83f91b3be7484956ba390de6ecba0078z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S01e017d0149648c0969b49fd47c3783fy.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a2ed7b6473649fd9854b6131835d50ek.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S17013e77c9914a4f8204557e72f33625Z.jpg\",\"style\":{\"width\":800,\"height\":1066}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se4e94ca36ed040aa92d4b8d2698fcd44S.jpg\",\"style\":{\"width\":800,\"height\":1066}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se74cee7cdec64bfe95cbdcefdd19327d6.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27132ef9e0cb47feab845c4463d6b8edU.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Washing Machine Hat Wash Protector Cap Cleaner Laundry Bag Small Clothes Wash Bag Anti-Deformation Mesh Organizer Zip Bags",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200379147,
+    "product_id": 3256812519797409,
+    "detail": "<p><img width=\"800\" height=\"800\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0efeb4055ace440bbc61e9cc989a1b58r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0617472de94a4c2ba51dd7560557b0b2q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S83f91b3be7484956ba390de6ecba0078z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S01e017d0149648c0969b49fd47c3783fy.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a2ed7b6473649fd9854b6131835d50ek.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"1066\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S17013e77c9914a4f8204557e72f33625Z.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"1066\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se4e94ca36ed040aa92d4b8d2698fcd44S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se74cee7cdec64bfe95cbdcefdd19327d6.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27132ef9e0cb47feab845c4463d6b8edU.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 197844131,
+      "attr_name": "Brand Name",
+      "attr_value": "NoEnName_Null"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 8858,
+      "attr_name": "Material",
+      "attr_value": "Non-Woven Fabric"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105400307,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "MZ Luck Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317908628462952765",
+  "_trace_id_": "21013cc617908628462942027e0e1a"
+ }
+}

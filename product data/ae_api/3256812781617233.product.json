@@ -1,0 +1,112 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:201456271#4 Rolls;200007763:201336106",
+      "offer_sale_price": "16.75",
+      "sku_id": "12000059882947270",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.86",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "16.75",
+      "sku_available_stock": 16,
+      "id": "14:201456271#4 Rolls;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Multi Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S192d28c4883f4d98bfbe0d113a589c477.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4 Rolls",
+         "property_value_id": 201456271,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S192d28c4883f4d98bfbe0d113a589c477.jpg;https://ae01.alicdn.com/kf/S386285e358814c9eb6c601e6fbb4e93d0.jpg;https://ae01.alicdn.com/kf/S6844bb6f9f0248d4b85520b4ae1be7dfi.jpg;https://ae01.alicdn.com/kf/Sd092c612113e4837bb64140e7b92b51cN.jpg;https://ae01.alicdn.com/kf/S1c830c6508504e8cad5f7d2eb541c253w.jpg;https://ae01.alicdn.com/kf/S82fc92b849e84475b278a5198d5f270bw.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "1.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012967931985,
+    "sub_product_id": "{\"US\":3256812781617233}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S192d28c4883f4d98bfbe0d113a589c477.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S82fc92b849e84475b278a5198d5f270bw.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c830c6508504e8cad5f7d2eb541c253w.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S989cfb1e3b08455b92ba9866e0f79041E.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b96136433e54af5b7863ef3b08dfa52K.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "36 Rolls Bathroom Tissue Paper, Long Lasting Household Paper Supply, Soft White Toilet Paper Rolls, Large Pack Everyday Home Essentials, Convenient Storage Bath Tissue For Family Use, High Quantity Paper Rolls For Bathroom Supplies",
+    "evaluation_count": "1",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "1.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151304,
+    "product_id": 3256812781617233,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S192d28c4883f4d98bfbe0d113a589c477.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S82fc92b849e84475b278a5198d5f270bw.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c830c6508504e8cad5f7d2eb541c253w.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S989cfb1e3b08455b92ba9866e0f79041E.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8b96136433e54af5b7863ef3b08dfa52K.jpg\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441845303,
+      "attr_name": "Origin",
+      "attr_value": "De(origin)"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Style Type",
+      "attr_value": "4 Rolls"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105407352,
+    "store_name": "gfgfkjhy Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117908631425663895",
+  "_trace_id_": "2151fce817908631425642610e0d8d"
+ }
+}
