@@ -12,7 +12,7 @@ but for ~15 facts) and the `buildPlan.readyBlocks` copies in `product data/kits/
 |---|---|---|
 | `key`, `status` | the listing key; draft or live | the builder's KIT_KEY |
 | `ebay` | sku, itemId, offerId, categoryId, quantity, supplierMaxDays | the builder, listings.json, the kit json |
-| `listing` | title, descriptionHtml, aspects, gallery (file, slug, and the eBay photo url once uploaded) | the builder |
+| `listing` | title, descriptionHtml, aspects, aspectsSkipped (eBay-recommended item specifics the record cannot prove, each with why; owner 2026-10-02), gallery (file, slug, and the eBay photo url once uploaded) | the builder |
 | `money` | price, promotedPct, costBeforeTax (landed is worked out, never written) | the builder, listings.json, the kit json |
 | `honesty` | banned, required and negated phrases, and why | the builder (the copy guard) and prose in notes |
 | `parts`, `cartRule` | each supplier part: url, option we buy, cost, Choice, note | fulfillment.json, the kit json |

@@ -50,6 +50,10 @@ PLACEHOLDER = "REPLACE-ME"
 # Owner 2026-09-30: new listings get 5 to 6 photos (two was a script habit, never a decision).
 # Live listings are exempt: a photo change inside a 28-day test blurs its read (lifecycle.py).
 MIN_NEW_PHOTOS = 5
+# Owner 2026-10-02: a new listing carries every item specific eBay recommends for its category that
+# its record can prove, because a buyer's search filter only shows listings that set it. Live
+# listings are exempt, as with photos. This call needs only an application token.
+TAXONOMY = "https://api.ebay.com/commerce/taxonomy/v1/category_tree/0/get_item_aspects_for_category"
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -187,6 +191,26 @@ def shape(r):
     out += [f"parts[{i}].cost {p.get('cost')!r} must be a number" for i, p in enumerate(r["parts"])
             if not isinstance(p.get("cost"), (int, float))]
     return out
+
+
+def aspect_gaps(r):
+    """eBay's RECOMMENDED item specifics for the record's category that it neither sets nor names
+    in listing.aspectsSkipped with the reason. A read that fails is a problem, never a pass."""
+    import requests
+    import list as L
+    try:
+        res = requests.get(TAXONOMY, params={"category_id": r["ebay"]["categoryId"]},
+                           headers={"Authorization": f"Bearer {L.app_token()}"}, timeout=60)
+        res.raise_for_status()
+        rec = [a["localizedAspectName"] for a in res.json().get("aspects", [])
+               if (a.get("aspectConstraint") or {}).get("aspectUsage") == "RECOMMENDED"]
+    except (Exception, SystemExit) as e:
+        return [f"could not read eBay's recommended item specifics, not a pass: {e}"]
+    have = set(r["listing"]["aspects"]) | set(r["listing"].get("aspectsSkipped") or {})
+    if r.get("variants"):
+        have.add(r["variants"]["aspect"])
+    return [f"eBay recommends item specific {n!r}: set it from the record, or put it in "
+            f"listing.aspectsSkipped with why the record cannot prove it" for n in rec if n not in have]
 
 
 # ------------------------------------------------------------------ new
@@ -445,7 +469,7 @@ def do_check(key):
         left = unfilled(r)
         # An ended record is history: the draft rules (blanks, guard, 5 photos) are not its.
         probs = ([] if left or r.get("status") == "ended"
-                 else [f"COPY GUARD: {g}" for g in guard(r)] + shape(r))
+                 else [f"COPY GUARD: {g}" for g in guard(r)] + shape(r) + aspect_gaps(r))
         left = [] if r.get("status") == "ended" else left
         print(f"CHECK {key}: a {r.get('status')} record, not on eBay, so nothing to compare. "
               f"{len(left)} blank(s) left" + (": " + ", ".join(left) if left else "") +
@@ -814,6 +838,8 @@ def do_build(key, stage, commit, reupload):
         sys.exit(f"NOT FILLED: {len(left)} REPLACE-ME left in product data/products/{key}.json: "
                  + ", ".join(left))
     problems = [f"COPY GUARD: {g}" for g in guard(r)] + shape(r)
+    if r["status"] != "live":
+        problems += aspect_gaps(r)
     if problems:
         sys.exit("Stopped: " + "; ".join(problems))
     if options(r):

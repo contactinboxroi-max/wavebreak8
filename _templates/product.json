@@ -22,6 +22,8 @@
       "Brand": ["Unbranded"]
     },
     "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
     "gallery": [
       {"file": "kit images/REPLACE-ME_hero.png", "slug": "hero", "url": null},
       {"file": "kit images/REPLACE-ME_value.png", "slug": "value", "url": null}

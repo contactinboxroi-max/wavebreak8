@@ -157,7 +157,9 @@ rules; the code is how they are applied.
    the research, `python products.py build <key>` (dry run), then `--commit`. **5 to 6 photos**
    (owner, 2026-09-30; the build refuses fewer than 5): the product photo, what is in the pack,
    size, in use, and supplier photos that pass the honesty record (no colour, part or count we
-   do not ship, no watermark). The commit writes
+   do not ship, no watermark). **Every item specific eBay recommends for the category** (owner,
+   2026-10-02; the build lists the ones missing): set it when the supplier record or live comps
+   prove the value, else name it in `listing.aspectsSkipped` with why. Never invent one. The commit writes
    the `listings.json` and `fulfillment.json` entries itself. Then promote at the approved ad %,
    `volume_pricing_apply.py` (dry run first), `verify.py`, `order_path_audit.py` and
    `python products.py check <key>`. After publish the build reads the dates buyers are

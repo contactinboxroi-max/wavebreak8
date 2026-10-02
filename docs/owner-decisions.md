@@ -772,3 +772,17 @@ only. Said before the choice: the 28-day rule counts clicks, so if buyers tap St
 the bio, the count can fall while real clicks rise. Same day, `meta_post.py plan` stopped re-running
 dropped and already-made posts (it had refused four live posts over a dropped one in the same slot;
 `due` already skipped them).
+
+## 2026-10-02, night: new listings carry every item specific eBay recommends (owner: "Yes")
+
+Asked how to be recommended by AI agents for free, then whether it helps the sales goal. Answered:
+AI recommendation will not move goal 3 by 2026-11-15; eBay's own search will a little, since a
+buyer's filter shows only listings that set the matching item specific (eBay Seller Center). The
+free AI routes were closed or not ours (Google free listings need a claimed domain; ChatGPT's
+merchant program is US-only and 100 products; Walmart does not take sellers based in Israel; eBay's
+robots.txt blocks PerplexityBot and meta-externalagent, and allows OAI-SearchBot, ChatGPT-User and
+Google on item pages). The rule: `products.py build` (and `check` on a draft) reads eBay's
+RECOMMENDED item specifics for the category (Taxonomy API, application token) and stops a NEW
+listing until each is set from the record or named in `listing.aspectsSkipped` with why. Live
+listings are exempt (their 28-day test, lifecycle.py); adding item specifics stays one fix option
+when a test ends without a sale. A failed read stops the build, never passes it.

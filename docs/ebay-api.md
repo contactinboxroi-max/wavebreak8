@@ -99,6 +99,10 @@ Cruise-kit odyssey (2026-07-25): 33697 (parent, 25005) -> 169271 (leaf but 25019
   returns videoIds only when the API set it, never for a Seller-Hub attach. See docs/video.md.
 
 ## Blocked / working from this env
+- CORRECTED 2026-10-02: Taxonomy `get_item_aspects_for_category` WORKS with the application token
+  (`list.app_token()`), HTTP 200 for category 116743; `products.py` uses it to list eBay's
+  RECOMMENDED item specifics before a new listing builds. The category SUGGESTION path is what
+  stays blocked.
 - BLOCKED: Taxonomy API 403 (no commerce.taxonomy scope); Trading GetSuggestedCategories +
   GetCategories edge-blocked ("Service Unavailable - Zero size object"); Fulfillment API 403 (no
   sell.fulfillment).
