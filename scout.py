@@ -951,7 +951,7 @@ FOCUS_CATS = {"259338", "43502", "20620", "46534", "259341", "259344", "112579",
 # failed as brands or licences), and skip disc sets and named brands before any check (TITLE_SKIP).
 LOW_CATS = {"31587", "6028", "170090", "16086"}
 TITLE_SKIP = re.compile(r"\b(dvd|blu-?ray|\d+-?bd|\d+-?discs?|season|series|region ?1|pokemon|disney|"
-                        r"marvel|star wars|great value|needoh|keurig|force factor|nfl|nba)\b", re.I)
+                        r"marvel|star wars|great value|needoh|keurig|force factor|nfl|nba|mickey|chiefs|department of sanitation)\b", re.I)
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
 SLOW_DAYS = 10    # demand_items reads listings delivered in this many days or more first
 

@@ -1,0 +1,184 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "19.92",
+      "sku_id": "12000049661812208",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "36.21",
+      "offer_bulk_sale_price": "19.92",
+      "sku_available_stock": 165,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S26078a1a83364d2aa8869fc61898bc0aO.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7899185c8da34a6fbc01e1c820b8af48y.jpg",
+       "ali_member_id": 2675834025,
+       "media_id": 5000269382197,
+       "media_url": "https://video.aliexpress-media.com/play/5000269382197.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S2572e1628d604234a7f838b1727bd71cI.jpg;https://ae01.alicdn.com/kf/S72d2d2ff77824b37b05a583a64fdc575t.jpg;https://ae01.alicdn.com/kf/Sb31b46b258c94651a75a88afa7e3f25ca.jpg;https://ae01.alicdn.com/kf/S62aae4333b6f49e3a3c0029da2cb3fdd8.jpg;https://ae01.alicdn.com/kf/Sce1ce1a0db91468da8429a5b317f94e8g.jpg;https://ae01.alicdn.com/kf/S26078a1a83364d2aa8869fc61898bc0aO.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 14,
+    "package_length": 20,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009621772116,
+    "sub_product_id": "{\"US\":3256809435457364}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"[Novelty Design]: The hollowed cat wizard candle holder design candleholder adds a creative, and scary touch to the tabletop, and accentuates your unique type and artistic flair.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Premium and Reliable]: The tealight candle holder is made of resin material, which is sturdy, fadeless, stable, and modern for a long time.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Save Space]: Without overwhelming the space. the candlestick is suitable for tealight, diner candles, pillar candles, and votive candles.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Application]: Halloween black cat candlestick is suitable for home decorations, holiday gifts, parties, festivals, fireplace mantels, sideboards, prayer tables, Photo Props, and holiday hotels must be necessary.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"[Ideal Gift]: The Halloween candle holder is ideal for table centerpieces, birthdays, parties, and Halloween.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Resin\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Black\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"16.5cmx10cmx12cm/6.50inchx3.94inchx4.72inch\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 Halloween Tea Light Candle Holder\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow slightly errors due to manual measurement and different monitors.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2572e1628d604234a7f838b1727bd71cI.jpg\",\"style\":{\"width\":960,\"height\":960}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sce1ce1a0db91468da8429a5b317f94e8g.jpg\",\"style\":{\"width\":960,\"height\":960}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S26078a1a83364d2aa8869fc61898bc0aO.jpg\",\"style\":{\"width\":960,\"height\":960}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb31b46b258c94651a75a88afa7e3f25ca.jpg\",\"style\":{\"width\":960,\"height\":960}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S72d2d2ff77824b37b05a583a64fdc575t.jpg\",\"style\":{\"width\":960,\"height\":960}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S62aae4333b6f49e3a3c0029da2cb3fdd8.jpg\",\"style\":{\"width\":960,\"height\":960}}}]}",
+    "subject": "Halloween Magic Cat Candle Holder Ghost Witch Statue Desktop Candlestick for Halloween Haunting Party Festival Home Decor Gift",
+    "evaluation_count": "6",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.2",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 1706,
+    "product_id": 3256809435457364,
+    "detail": "<p>[Novelty Design]: The hollowed cat wizard candle holder design candleholder adds a creative, and scary touch to the tabletop, and accentuates your unique type and artistic flair.</p><br/><p>[Premium and Reliable]: The tealight candle holder is made of resin material, which is sturdy, fadeless, stable, and modern for a long time.</p><br/><p>[Save Space]: Without overwhelming the space. the candlestick is suitable for tealight, diner candles, pillar candles, and votive candles.</p><br/><p>[Application]: Halloween black cat candlestick is suitable for home decorations, holiday gifts, parties, festivals, fireplace mantels, sideboards, prayer tables, Photo Props, and holiday hotels must be necessary.</p><br/><p>[Ideal Gift]: The Halloween candle holder is ideal for table centerpieces, birthdays, parties, and Halloween.</p><br/><p>Specification:</p><br/><p>Material: Resin</p><br/><p>Color: Black</p><p>16.5cmx10cmx12cm/6.50inchx3.94inchx4.72inch</p><br/><p>Package Includes:</p><p>1 Halloween Tea Light Candle Holder</p><br/><p>Note:</p><p>Please allow slightly errors due to manual measurement and different monitors.<img src=\"https://ae01.alicdn.com/kf/S2572e1628d604234a7f838b1727bd71cI.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sce1ce1a0db91468da8429a5b317f94e8g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S26078a1a83364d2aa8869fc61898bc0aO.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb31b46b258c94651a75a88afa7e3f25ca.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S72d2d2ff77824b37b05a583a64fdc575t.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S62aae4333b6f49e3a3c0029da2cb3fdd8.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 12160625237,
+      "attr_name": "Brand Name",
+      "attr_value": "andralyn"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 8009,
+      "attr_name": "Use",
+      "attr_value": "Home Decoration"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 200011255,
+      "attr_name": "Function",
+      "attr_value": "Matching Block Candle"
+     },
+     {
+      "attr_name_id": 200001521,
+      "attr_value_id": 200011248,
+      "attr_name": "Matching Candle",
+      "attr_value": "Small Tealight"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365443,
+      "attr_name": "Material",
+      "attr_value": "Polyresin"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 365450,
+      "attr_name": "Type",
+      "attr_value": "Tea Light Holder"
+     },
+     {
+      "attr_name_id": 275073778,
+      "attr_value_id": 2467,
+      "attr_name": "Candle Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 20639,
+      "attr_value_id": 349907,
+      "attr_name": "Handmade",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name",
+      "attr_value": "Candle holder, Candlestick"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Occasion",
+      "attr_value": "Home decor, Halloween party decor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Resin"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Black"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Element",
+      "attr_value": "Cat, Magic cat, witch cat, Black Fairy Tale"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102914728,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Fancy Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817909674682986350",
+  "_trace_id_": "2101611117909674682962630e0f1f"
+ }
+}
