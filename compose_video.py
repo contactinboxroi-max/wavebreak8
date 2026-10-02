@@ -1152,6 +1152,12 @@ REEL_JOBS = {
         ],
     },
 }
+# The Meta copy of pliers_blue (owner 2026-10-02, "yes make the reels"): the same beats, the end
+# card says "Link in bio" instead of an eBay button, as mop_grey does.
+REEL_JOBS["pliers_blue_meta"] = dict(REEL_JOBS["pliers_blue"], out="pliers_blue_meta_reel.mp4", beats=[
+    *REEL_JOBS["pliers_blue"]["beats"][:-1],
+    {k: v for k, v in REEL_JOBS["pliers_blue"]["beats"][-1].items() if k != "cta"}
+    | {"say": "Pick black or blue. Link in bio!"}])
 
 
 def _ease_back(t):
