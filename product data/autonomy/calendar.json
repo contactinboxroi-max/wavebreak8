@@ -47,9 +47,9 @@
   },
   {
    "id": "fee-model-remeasure",
-   "due": "2026-10-01",
-   "what": "Re-measure the fee model once kit orders have landed",
-   "why": "fvfPct 0.1554 was measured across 55 orders that were mostly pre-rehab $9.97 singles, and NONE of the 16 current kits had sold. It is not evidence about the categories the store now sells in. The tax component is a property of the BUYER's state, so a shift in where buyers live moves it without anything being wrong.",
+   "due": "2026-11-15",
+   "what": "Re-measure the fee model once orders from the current single-product listings have landed",
+   "why": "fvfPct 0.1554 was measured across 55 orders that were mostly pre-rehab $9.97 singles, and NONE of the 16 current kits had sold. It is not evidence about the categories the store now sells in. The tax component is a property of the BUYER's state, so a shift in where buyers live moves it without anything being wrong. CHECKED 2026-10-02: Sell Finances has 56 sales, one new since the 55 it was measured on: order 10-15236-15568 (manicure set 158343614922, a daily-batch single, not a kit) on 2026-09-30, $16.99, tax $0.90, charged $3.06 (FVF $2.43 = 13.58% of the $17.89 basis, international $0.23 = 1.29%, per-order $0.40); the model predicts $3.04. verify.py fee check: all OK, 17.48% modelled vs 17.38% charged over 56 orders. No change to fvfPct. No kit has sold, and kits are frozen after the pivot, so the re-measure now waits on singles: due 2026-11-15, the end of the 20-sale window.",
    "then": "python verify.py reads live Sell Finances and flags fee drift. Re-derive fvfPct if the measured share of price has moved.",
    "repeat_days": 120,
    "done": false,
