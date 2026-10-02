@@ -331,6 +331,15 @@
    "then": "Join every batch_log line with an (ebay-<id>) key dated 2026-10-01 or later to its demand_scan row: pass rate for shipDays 10 or more against the rest. If the slow rows pass under 1 in 20, tell the owner and propose the next change; else say so in one line. Mark this done.",
    "repeat_days": null,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "ebay-growth-check-reply",
+   "due": "2026-10-09",
+   "what": "Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems)",
+   "why": "Owner submitted it 2026-10-02 in the developer portal (Support, Application Growth Check, purpose Increase My Call Limit, 25,000 a day asked). The daily batch stops at eBay's 5,000 Browse reads (4,960 used 2026-10-02), about 140 products checked a day, which caps goal 3's new listings. Not yet confirmed: whether the app is subscribed to Marketplace Account Deletion notifications, which the form says is required.",
+   "then": "Ask the owner what eBay replied (developer portal, Support, My Tickets). Read the limit live: GET /developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy (scout.check_quota). If raised, say the new limit; if eBay asked questions, draft the answers for the owner. Mark this done.",
+   "repeat_days": null,
+   "goal": "feedback-runway"
   }
  ]
 }
