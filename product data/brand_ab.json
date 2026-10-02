@@ -92,6 +92,7 @@
       "registeredOn": "2026-09-28",
       "readAfter": "2026-10-19",
       "readRule": "14 days after the last week 1 post (2026-10-05), the end of goal 7's measuring period.",
+      "week2_note": "Posts 18 to 31 (2026-10-05 to 2026-10-09, written 2026-10-02 after the owner's yes to keep posting at 3 a day) repeat 11 week 1 products with the arms rotated (morning to afternoon, afternoon to evening, evening to morning) plus 3 new products, so product and time are less mixed. Read them with week 1 on 2026-10-19 and say which week each click came from.",
       "question": "Which posting time earns more clicks through to eBay per view: 11am, 4pm or 9pm Eastern?",
       "one_variable": "THE POSTING TIME ONLY. Every post is one product photo and one caption to both accounts; each product is posted once, alternating morning and evening, with an afternoon slot added 2026-09-29 (owner: 3 a day starting now) (product data/meta_batch.json, batch meta-2026-09-29).",
       "arms": [
@@ -148,7 +149,14 @@
       ],
       "win_rule": "12% wins only if its pooled impressions per listing-day is at least 1.5 times the 2% arm's. Products differ between arms, so a win is a lead, not a finding.",
       "kill_condition": "Fewer than 3 listings in either arm by 2026-10-06: report NOT ENOUGH LISTINGS and name no winner.",
-      "listing_set": [],
+      "listing_set": [
+        {"key": "window-cleaner-magnetic-blue", "arm": "ad12", "itemId": "158368606307"},
+        {"key": "closet-hanger-5tier-black", "arm": "ad2", "itemId": "158368615328"},
+        {"key": "pants-hanger-multilayer-white", "arm": "ad12", "itemId": "158368670254"},
+        {"key": "peacock-figurine-metal", "arm": "ad2", "itemId": "960003223263"},
+        {"key": "parrot-eggs-5pc-white", "arm": "ad12", "itemId": "960003421015"}
+      ],
+      "listing_set_note": "Filled 2026-10-02 from the cards (tickets.jsonl) and each product's worst-case net at 12% (charter.new_product_net), in the order proposed: 12, 2, 12, 2, 12. Out of the test, at 2%: window-squeegee-2in1-green ($0.72 at 12%) and the solar dragon card d8f513f0 (-$2.19 at 12%, not published). The 2% arm has 2 of the 3 the kill condition needs: the next in-test card proposed by 2026-10-06 goes at 2%.",
       "results": null
     }
   ],

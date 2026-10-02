@@ -74,18 +74,21 @@ rules; the code is how they are applied.
    product is the $1.00 floor and on-time delivery, both already checked in step 3.
    **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
    product from a later group still passes if it clears every check in step 3.
-   - **Group A, first:** a product with a US-warehouse option in stock (20 or more units), whatever
-     its category (`aliexpress_api.product`: a variant whose "Ships From" is the United States).
-     It removes the store's biggest weakness, the delivery date.
-   - **Group B, next:** a category where a seller shipping from OUTSIDE the US already sells
+   - **Group B, first:** a category where a seller shipping from OUTSIDE the US already sells
      (`lane_deep.read_lane`: `nonUSSelling` of 1 or more), or a holiday item people buy ahead of
      time (gifts, decorations, lights), the latter only until 2026-12-05, when a 19-day promise
      stops landing before Christmas.
-   - **Group C, then everything else,** in the old order: the 2026-09-24 near-misses in
+   - **Group C, next, everything else,** in the old order: the 2026-09-24 near-misses in
      `docs/lanes.md` that failed 20% but may clear $1 at a 2% ad; winners in
      `product data/demand_scan_2026-09-24.json` not yet in the log; new eBay categories not yet
      read (`demand_scan.py`).
-   Why: winning sellers mostly deliver in 4 to 9 days from the US, so where only they sell our
+   - **Group A, last since 2026-10-02 (owner "yes, all three", `docs/owner-decisions.md`):** a
+     product with a US-warehouse option in stock (20 or more units), whatever its category
+     (`aliexpress_api.product`: a variant whose "Ships From" is the United States). 0 of 82 such
+     options passed 2026-09-25 to 2026-10-02: the US-warehouse cost sat at or above the eBay
+     price. `scout.rank` now puts profit before the US warehouse. Titles naming disc sets or a
+     brand are skipped before any check (`scout.TITLE_SKIP`).
+   Why (written for the old order, A first): winning sellers mostly deliver in 4 to 9 days from the US, so where only they sell our
    later date loses; where slow shippers already sell, it matters less. The 2026-10-09 read of the
    groups against each other (calendar `candidate-groups-readout`) was settled early, 2026-09-29.
 3. Every candidate gets ALL of these checks. Each one exists because it caught a bad product on
