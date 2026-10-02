@@ -791,7 +791,7 @@ when a test ends without a sale. A failed read stops the build, never passes it.
 
 eBay's account deletion notices need action only when the store holds that user's data, and the
 store kept other sellers' usernames. Done: no tool writes them into the kept records any more
-(list and two small exceptions in `docs/ebay-api.md`, Marketplace Account Deletion). Not done: the names already written in old records (my scan found 1,131
+(list and one exception, a command run by hand, in `docs/ebay-api.md`, Marketplace Account Deletion). Not done: the names already written in old records (my scan found 1,131
 in batch_log.md, 26 in tickets.jsonl, more in product and research files), and the shop list scout
 searches. A bulk rewrite of those files was stopped by the session's safety check as a mass
 change to past records, so it waits for the owner's own decision. Git history keeps every old

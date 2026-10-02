@@ -115,8 +115,8 @@ the whole site: from `cloudflare/pages`, `npx wrangler pages deploy public --pro
 data, so seller names are kept out of the records. Since 2026-10-02 the tools no longer save them: scout.py
 (its log line, card summary and eye sheet name the item number instead; `shop_learn` removed), demand_scan.py,
 lane_deep.py, competitor_inputs.py, and competitor_scout.py and seller_profile.py (their JSON names other stores
-"store N"). Two exceptions: scout's per-run scratch file (`product data/scout/`, git-ignored, gone with the
-container) still holds the raw search rows, names included, and `scout.py shop <name>` writes the name it is given.
+"store N"); scout's per-run file (`product data/scout/`) is written through `no_names`. One exception:
+`scout.py shop <name>` writes the name it is given.
 Still open, for the owner: the names already in the old records (batch_log.md, tickets.jsonl
 summaries, product files, research JSON) and the hand-kept shop list `product data/scout_shops.json`, which
 `scout.py shops` still searches.

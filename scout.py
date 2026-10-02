@@ -839,7 +839,7 @@ class Run:
             with SEEN.open("a") as f:
                 f.write(json.dumps({"date": today(), "key": o["key"], "verdict": o["verdict"]}) + "\n")
         self.path.write_text(json.dumps(dict(started=self.t0, seconds=round(time.time() - self.t0),
-                                             rows=self.rows), indent=1) + "\n", encoding="utf-8")
+                                             rows=no_names(self.rows)), indent=1) + "\n", encoding="utf-8")
         tail = ""
         if o["verdict"] == "SURVIVOR":
             tail = f"  eye sheet: {sheet(o).relative_to(HERE)}"
@@ -1019,6 +1019,16 @@ def demand_items():
 def _load(path, empty):
     return json.loads(path.read_text()) if path.exists() else empty
 
+
+
+def no_names(x):
+    """A copy with every eBay seller's username left out: the store keeps no other user's name
+    (owner, 2026-10-02, eBay Marketplace Account Deletion)."""
+    if isinstance(x, dict):
+        return {k: no_names(v) for k, v in x.items() if k != "seller"}
+    if isinstance(x, list):
+        return [no_names(v) for v in x]
+    return x
 
 
 def watch_add(o):
