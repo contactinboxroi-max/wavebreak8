@@ -818,4 +818,6 @@ out of 92 files (first pass 78 files, 11,666 edits; second pass 44 files, 414 na
 found only in prose). Beside an item number a name was dropped; elsewhere it reads "seller N",
 numbered within each file. The reseller shop list and its two scout commands were retired. Brands
 that share a word with a seller (uxcell, gardeneeds) were left. Old copies stay in git history,
-which was not rewritten (told to the owner before the yes).
+which was not rewritten (told to the owner before the yes). Then the privacy page went live exactly
+as shown (`cloudflare/pages/public/privacy.html`, deployed 2026-10-02 21:20 UTC; the live page
+matches the file byte for byte, the home page is unchanged, and the eBay endpoint still answers).
