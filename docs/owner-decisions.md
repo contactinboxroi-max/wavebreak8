@@ -796,3 +796,14 @@ in batch_log.md, 26 in tickets.jsonl, more in product and research files), and t
 searches. A bulk rewrite of those files was stopped by the session's safety check as a mass
 change to past records, so it waits for the owner's own decision. Git history keeps every old
 copy either way.
+
+## 2026-10-02, night: the Amazon preparation uses no eBay API data (owner: "c")
+
+Checked: no Amazon listing, file or tool exists yet; the account still waits on an English proof
+of address. So nothing on Amazon uses eBay API data today. The risk was the planned first listing,
+built from a live product's file: those files mix the supplier record and our own work (allowed)
+with eBay API data, above all the price, which was set from other sellers' eBay prices and sales
+counts. The `amazon-account-live` check-in now says what the first Amazon listing may be built
+from and what it may not (eBay API License Agreement: no eBay content to build or augment a
+service competitive to eBay). The Amazon price comes from Amazon's own data, the supplier's cost
+and Amazon's fees.
