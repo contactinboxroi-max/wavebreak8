@@ -703,3 +703,18 @@ $2.99). Read back: 34 listings in the promotion, RUNNING, none of the three. The
 refuses all three, so `listing_events.py sync` will not add them back. This is the only change to
 the frozen kits: no price, copy, photo, bid or anything else, and the freeze otherwise stands to
 2026-11-15.
+
+## 2026-10-02: where the daily batch looks, changed under goal 3's 1 in 20 rule (owner: "yes, all three")
+
+22 of 832 products checked passed in the 7 days to 2026-10-01. In the week's log, about 183
+failures were brands or licences, and 0 of 82 US-warehouse options passed. Three changes to
+`scout.py`, none to the $1.00 floor:
+1. Titles naming disc sets (DVD, Blu-ray, BD, discs, season, series, Region 1) or a brand seen
+   failing that week are skipped before any check (`TITLE_SKIP`). The disc sets came in under
+   party supply, so a category block alone missed them. Holiday decor 170090 and party supply 16086
+   sink to `LOW_CATS` (1 pass in 82 checks, 40 failed as brands or licences).
+2. A US-warehouse option now ranks after profit, not before it (`rank`). Group A moves from first
+   to last in `docs/feedback-batch.md` step 2.
+3. The categories the week's 24 passes came from join `FOCUS_CATS`: garden decor 20498, hair care
+   11854, measuring tools 29523, winter sports 36259, sculptures and figurines 36025 (squeegees
+   112579 and clothes hangers 116743 were already there).

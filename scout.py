@@ -537,9 +537,10 @@ def own_photo(r):
 
 
 def rank(r):
-    """Closest option first: fewest failed checks, photo evidence, US warehouse, most profit."""
-    return (len(r["fails"]), r["photo"] == "look-alike", r["photo"] != "photo-matched", not r["us"],
-            -r["nets"]["worst"])
+    """Closest option first: fewest failed checks, photo evidence, most profit, then US warehouse
+    (last since 2026-10-02, owner yes: 0 of 82 US-warehouse options passed in the week before)."""
+    return (len(r["fails"]), r["photo"] == "look-alike", r["photo"] != "photo-matched",
+            -r["nets"]["worst"], not r["us"])
 
 
 def follow(anchor, lane_rows, text_ids, seed_ids=()):
@@ -943,8 +944,14 @@ READ_BY_HAND = {"demand_scan_2026-09-24.json": 165}
 # checked: one that keeps failing sinks below untried ones, one that passes rises.
 FOCUS_CATS = {"259338", "43502", "20620", "46534", "259341", "259344", "112579", "108412", "29509",
               "129609", "161648", "260133", "43503", "36024", "43506", "43504", "159897", "159898",
-              "20621", "116743", "43516", "20622", "20624", "122772"}
-LOW_CATS = {"31587", "6028"}
+              "20621", "116743", "43516", "20622", "20624", "122772",
+              "20498", "11854", "29523", "36259", "36025"}
+# Owner yes, 2026-10-02 (goal 3, 22 of 832 passed in 7 days): look first where the week's 24
+# passes came from (added above), sink holiday decor and party supply (1 pass in 82 checks, 40
+# failed as brands or licences), and skip disc sets and named brands before any check (TITLE_SKIP).
+LOW_CATS = {"31587", "6028", "170090", "16086"}
+TITLE_SKIP = re.compile(r"\b(dvd|blu-?ray|\d+-?bd|\d+-?discs?|season|series|region ?1|pokemon|disney|"
+                        r"marvel|star wars|great value|needoh|keurig|force factor|nfl|nba)\b", re.I)
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
 SLOW_DAYS = 10    # demand_items reads listings delivered in this many days or more first
 
@@ -986,7 +993,8 @@ def demand_items():
         for r in scan[READ_BY_HAND.get(path.name, 0):]:
             rows.setdefault(str(r["itemId"]), r)
     rows = [r for i, r in rows.items()
-            if r["cat"] not in GATED_CATS and i not in text and f"ebay-{i}" not in seen]
+            if r["cat"] not in GATED_CATS and not TITLE_SKIP.search(r["title"])
+            and i not in text and f"ebay-{i}" not in seen]
     by_cat = {}
     for r in sorted(rows, key=lambda r: -r["perMo"]):
         by_cat.setdefault(r["cat"], []).append(r)
