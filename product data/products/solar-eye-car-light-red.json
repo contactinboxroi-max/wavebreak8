@@ -1,0 +1,191 @@
+{
+  "_note": "Started 2026-10-02 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "solar-eye-car-light-red",
+  "status": "live",
+  "ebay": {
+    "sku": "SOLAR-EYE-CAR-LIGHT-RED",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960004471801",
+    "offerId": "293723022011",
+    "categoryId": "71536",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. 71536 Car Lighting, read 2026-10-02: for 'solar eye led car window light' 29 of 50 results sat there (7 in 172517 and 6 in 263309, both Light Bulbs & LEDs).",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 15,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Solar Eye LED Car Window Light Red Evil Eyes Suction Cup Mount USB-C Charging",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Solar Eye LED Car Window Light, Red</h2><p>A pair of glowing red eyes for the inside of a car window. It holds on with suction cups, so there is nothing to drill or wire, and it charges in the sun through its solar panel or from a USB-C port.</p><ul><li>In the pack: 1 light</li><li>Eyes: red, with white and yellow LED dots</li><li>Size about 13.5 x 4.5 x 1.5 cm (5.3 x 1.8 x 0.6 in), the supplier's measurement</li><li>Material: ABS and acrylic, the supplier's spec</li><li>Charging: solar panel or USB-C. The supplier's pack list names only the light, so no charging cable is promised.</li><li>Light sensor: the supplier says it responds to the light around it</li></ul><p>A decoration. Some US states restrict extra lights on a car that is being driven, especially red lights or lights that face forward: check your state's rules before you drive with it lit.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Bulb Type": [
+        "LED"
+      ],
+      "Color": [
+        "Red"
+      ],
+      "Lighting Type": [
+        "Window Light"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/solar_eye_hero.png",
+        "slug": "solar-eye-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QFUAAeSw-ndqwAQc/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/solar_eye_value.png",
+        "slug": "solar-eye-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/RukAAeSweRZqwAQd/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/solar_eye_lit.png",
+        "slug": "solar-eye-lit",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/OPkAAeSwCFxqwAQf/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/solar_eye_rear.png",
+        "slug": "solar-eye-rear",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/B9EAAeSwqWZqwAQh/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/solar_eye_side.png",
+        "slug": "solar-eye-side",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rE8AAeSw-wtqwAQi/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/solar_eye_jeep.png",
+        "slug": "solar-eye-jeep",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QrIAAeSw-vZqwAQk/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "13.42",
+    "promotedPct": 0.02,
+    "costBeforeTax": 5.8,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "waterproof",
+      "street legal",
+      "road legal",
+      "dot approved",
+      "front windshield",
+      "cable included",
+      "with cable",
+      "usb cable",
+      "brake light",
+      "turn signal",
+      "remote",
+      "bluetooth",
+      "app control",
+      "dynamic",
+      "animated",
+      "durable",
+      "high quality",
+      "premium",
+      "brightest",
+      "lumens",
+      "mah"
+    ],
+    "required": [
+      "in the pack: 1 light",
+      "no charging cable is promised",
+      "check your state's rules"
+    ],
+    "negated": [],
+    "why": "the supplier's pack list says '1PC Solar LED Warning Light' while its red option photo also shows a USB cable and 3 loose suction cups, so no cable is claimed; its description says 'dynamic' eyes, 'durable' and suggests the front windshield, none shown by the record or safe to repeat (red lights facing forward are restricted in many US states). Material, size, solar and Type-C charging and the light sensor are the supplier's own description.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "solar eye LED car window light, red",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812377206294.html",
+      "option": "1",
+      "cost": 3.81,
+      "isChoice": true,
+      "note": "BeRyily Store, rated 4.5; the item shows 0 sales and no reviews. Choice item. Option Color 1 (the red eyes, the option photo checked by eye), sku 12000058740222982, $3.81, stock 499, no one-per-buyer limit, freight $1.99 from CN 11 to 15 days, read 2026-10-02. Spec: Brand Name NONE, Item Type Angel Eyes, Origin Mainland China; description: ABS+Acrylic, 13.5x4.5x1.5cm, Charging Solar+Type-C, Package Includes 1PC Solar LED Warning Light."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $3.81 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no video (scout read 2026-10-02), so the listing gets none."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "9aed4ea6",
+    "research": "product data/batch_log.md (2026-10-02, ebay-407062854670) and product data/scout/2026-10-02_185723.json",
+    "summary": "Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the seller fiorker 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "solar-eye-car-light-red",
+      "itemId": "960004471801",
+      "title": "Solar Eye LED Car Window Light Red Evil Eyes Suction Cup Mount USB-C Charging",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "13.42",
+          "landed": 6.58,
+          "costBeforeTax": 5.8,
+          "skus": [
+            "SOLAR-EYE-CAR-LIGHT-RED"
+          ],
+          "offers": [
+            "293723022011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-02 (offer 293723022011). Built by products.py from product data/products/solar-eye-car-light-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the seller fiorker 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02.)."
+    },
+    "listingsOrder": 39,
+    "fulfillment": {
+      "itemId": "960004471801",
+      "title": "Solar Eye LED Car Window Light Red Evil Eyes Suction Cup Mount USB-C Charging",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $13.42, SKU SOLAR-EYE-CAR-LIGHT-RED (offer 293723022011)",
+          "sku": "SOLAR-EYE-CAR-LIGHT-RED",
+          "components": [
+            {
+              "name": "solar eye LED car window light, red",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812377206294.html",
+              "isChoice": true,
+              "variantPick": "1",
+              "cost": 3.81,
+              "note": "BeRyily Store, rated 4.5; the item shows 0 sales and no reviews. Choice item. Option Color 1 (the red eyes, the option photo checked by eye), sku 12000058740222982, $3.81, stock 499, no one-per-buyer limit, freight $1.99 from CN 11 to 15 days, read 2026-10-02. Spec: Brand Name NONE, Item Type Angel Eyes, Origin Mainland China; description: ABS+Acrylic, 13.5x4.5x1.5cm, Charging Solar+Type-C, Package Includes 1PC Solar LED Warning Light."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $3.81 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-02 (offer 293723022011). Built by products.py from product data/products/solar-eye-car-light-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the seller fiorker 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02.)."
+    },
+    "fulfillmentOrder": 40
+  }
+}
