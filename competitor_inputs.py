@@ -67,7 +67,6 @@ def main():
             if not d or not d["ageDays"] or d["sold"] is None:
                 continue
             d["lane"] = key
-            d["seller"] = r["seller"]
             d["title"] = r["title"]
             d["price"] = r["total"]
             d["titleLen"] = len(r["title"])

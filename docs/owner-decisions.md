@@ -786,3 +786,13 @@ RECOMMENDED item specifics for the category (Taxonomy API, application token) an
 listing until each is set from the record or named in `listing.aspectsSkipped` with why. Live
 listings are exempt (their 28-day test, lifecycle.py); adding item specifics stays one fix option
 when a test ends without a sale. A failed read stops the build, never passes it.
+
+## 2026-10-02, night: other sellers' names no longer saved (owner: "go")
+
+eBay's account deletion notices need action only when the store holds that user's data, and the
+store kept other sellers' usernames. Done: no tool saves them any more (list in `docs/ebay-api.md`,
+Marketplace Account Deletion). Not done: the names already written in old records (my scan found 1,131
+in batch_log.md, 26 in tickets.jsonl, more in product and research files), and the shop list scout
+searches. A bulk rewrite of those files was stopped by the session's safety check as a mass
+change to past records, so it waits for the owner's own decision. Git history keeps every old
+copy either way.

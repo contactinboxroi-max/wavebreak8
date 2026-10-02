@@ -75,7 +75,7 @@ def read_lane(tok, key, n, use_jev=True):
         if not d or not d["price"]:
             continue
         per_mo = round(d["sold"] * 30.0 / d["ageDays"], 1) if d["sold"] and d["ageDays"] else 0.0
-        items.append(dict(itemId=r["legacyId"], title=r["title"][:70], seller=r["seller"],
+        items.append(dict(itemId=r["legacyId"], title=r["title"][:70],
                           fbScore=r["fbScore"], price=d["price"], freeShip=r["freeShip"],
                           country=d["country"], shipDays=d["shipDays"],
                           brand=d["brand"], branded=d["brand"].lower() not in NO_BRAND,

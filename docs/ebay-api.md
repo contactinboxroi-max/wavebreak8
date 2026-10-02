@@ -112,7 +112,12 @@ dashboard, Workers & Pages, wavebreak8, Settings), never in the repo or chat. Th
 July brand page and the Pinterest app's privacy page, both unchanged) MUST be in every deployment, which replaces
 the whole site: from `cloudflare/pages`, `npx wrangler pages deploy public --project-name wavebreak8 --branch main`
 (wrangler finds `functions/` in the folder it runs from). A notice needs action only if the store holds that user's
-data, so seller names are to be kept out of the records (follow-up, not done yet).
+data, so seller names are kept out of the records. Since 2026-10-02 the tools no longer save them: scout.py
+(its log line, card summary and eye sheet name the item number instead; `shop_learn` removed), demand_scan.py,
+lane_deep.py, competitor_inputs.py, and competitor_scout.py and seller_profile.py (their JSON names other stores
+"store N"). Still open, for the owner: the names already in the old records (batch_log.md, tickets.jsonl
+summaries, product files, research JSON) and the hand-kept shop list `product data/scout_shops.json`, which
+`scout.py shops` still searches.
 
 ## Blocked / working from this env
 - CORRECTED 2026-10-02: Taxonomy `get_item_aspects_for_category` WORKS with the application token

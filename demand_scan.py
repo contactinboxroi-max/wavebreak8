@@ -94,7 +94,7 @@ def scan(tok, cat, per_cat):
         per_mo = round(d["sold"] * 30.0 / d["ageDays"], 1) if d["sold"] and d["ageDays"] else 0.0
         out.append(dict(cat=cat, catName=ALL_CATS[cat], itemId=r["legacyId"], title=r["title"],
                         price=d["price"], shipCost=round(r["total"] - r["price"], 2),
-                        seller=r["seller"], fbScore=r["fbScore"], fbPct=r["fbPct"],
+                        fbScore=r["fbScore"], fbPct=r["fbPct"],
                         country=d["country"], shipDays=d["shipDays"], brand=d["brand"],
                         branded=d["brand"].lower() not in LD.NO_BRAND, sold=d["sold"] or 0,
                         ageDays=d["ageDays"], perMo=per_mo, images=d["images"],

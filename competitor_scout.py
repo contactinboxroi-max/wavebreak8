@@ -316,7 +316,6 @@ def lane_demand(tok, lanes, keys, n, ours):
         for r in head:
             d = detail(tok, r["itemId"])
             if d:
-                d["seller"] = r["seller"]
                 d["title"] = r["title"]
                 d["price"] = r["total"]
                 dets.append(d)
@@ -338,7 +337,7 @@ def lane_demand(tok, lanes, keys, n, ours):
             "usShare": round(sum(d["country"] == "US" for d in dets) / len(dets), 2),
             "sample": len(dets),
             "top": sorted(
-                ({"seller": d["seller"], "price": d["price"], "title": d["title"][:60],
+                ({"price": d["price"], "title": d["title"][:60],
                   "soldPerMonth": round(d["sold"] / d["ageDays"] * 30, 2)}
                  for d in dets if d["ageDays"] and d["sold"] is not None),
                 key=lambda x: -x["soldPerMonth"])[:3],
@@ -453,13 +452,14 @@ def main():
     if args.json:
         Path(args.json).write_text(json.dumps(
             {"generatedUtc": dt.datetime.now(dt.timezone.utc).isoformat(),
-             "profiles": profiles,
+             "profiles": [dict(p, seller=p["seller"] if p["seller"] == "wavebreak8" else f"store {i}")
+                          for i, p in enumerate(profiles, 1)],
              "demand": demand,
              "lanes": {k: {"total": v["total"], "fetched": v["fetched"],
                            "kept": len(v["kept"]), "dropped": v["dropped"],
                            "mine": v["mine"],
                            "prices": sorted(r["total"] for r in v["kept"]),
-                           "sellers": sorted({r["seller"] for r in v["kept"]})}
+                           "sellers": len({r["seller"] for r in v["kept"]})}
                        for k, v in lanes.items()}}, indent=1), encoding="utf-8")
         print(f"\nwrote {args.json}")
 

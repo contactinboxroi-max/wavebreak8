@@ -188,7 +188,8 @@ def main():
               f"{us['medPrice']:>8.2f} {us['brandedShare']*100:>5.0f}%")
 
     if args.json:
-        Path(args.json).write_text(json.dumps(profs, indent=1, default=str), encoding="utf-8")
+        Path(args.json).write_text(json.dumps([dict(p, seller=p["seller"] if p["seller"] == US else f"store {i}")
+                                                for i, p in enumerate(profs, 1)], indent=1, default=str), encoding="utf-8")
         print(f"\nwrote {args.json}")
 
     print(f"\n{'='*96}")

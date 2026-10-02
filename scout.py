@@ -415,7 +415,7 @@ def nets(price, cost):
 
 def compact(rows):
     """The eBay listings a price rests on, cheapest first, as the log line and the card show them."""
-    return [dict(seller=r["seller"], legacyId=r["legacyId"], title=r["title"][:90], total=round(r["total"], 2), sold=r["sold"],
+    return [dict(legacyId=r["legacyId"], title=r["title"][:90], total=round(r["total"], 2), sold=r["sold"],
                  age=r["age"], options=r.get("options"), image=(r["imageUrls"] or [None])[0],
                  brand="" if (r.get("brand") or "").strip().lower() in NO_BRAND else r["brand"].strip())
             for r in sorted(rows, key=lambda r: r["total"])]
@@ -753,7 +753,7 @@ def line(o, verdict=None, day=None):
         sells = (f"${b['sells']:.2f}, lowest of {len(ev)} listing{'s' * (len(ev) != 1)} of "
                  + ("the option's own photo" if b["photo"] == "own photo sells" else "the same photo")
                  + f" with {MIN_SALES_30D}+ sales in 30 days; " + ", ".join(
-                     f"{r['seller']} {r['legacyId']} ${r['total']:.2f} ({r['sold']} in {r['age']} days"
+                     f"{r['legacyId']} ${r['total']:.2f} ({r['sold']} in {r['age']} days"
                      + (", has options" if r.get("options") else "")
                      + (f", brand {r['brand']}" if r.get("brand") else "") + ")" for r in ev[:3]))
     elif o.get("lane"):
@@ -806,7 +806,7 @@ def sheet(o):
             raw = fetch(u) if u else None
             if raw:
                 out.paste(Image.open(io.BytesIO(raw)).convert("RGB").resize((396, 396)), (400 * i, 430 * j))
-        d.text((4, 430 * j + 402), f"{j + 1}. eBay {ev['seller']} ${ev['total']:.2f} | AE {r['pid']} "
+        d.text((4, 430 * j + 402), f"{j + 1}. eBay {ev['legacyId']} ${ev['total']:.2f} | AE {r['pid']} "
                f"{', '.join(map(str, r['props'].values()))} ${r['cost']:.2f} | {r['photo']} | "
                f"nets ${r['nets']['worst']:.2f} | supplier video: {'yes' if r.get('video') else 'none'}",
                fill="black")
@@ -851,8 +851,6 @@ class Run:
             append_log(o["line"])
         if self.log and o["verdict"] == "FAIL":
             watch_add(o)
-        if self.log:
-            shop_learn(o)
         return o
 
     def summary(self):
@@ -1022,20 +1020,6 @@ def _load(path, empty):
     return json.loads(path.read_text()) if path.exists() else empty
 
 
-def shop_learn(o):
-    """A fast listing whose photo is a supplier's, delivered in 6 to 16 days: its seller resells
-    AliExpress items and sells well, so the shop joins the list (plan item 1)."""
-    d = _load(SHOPS, {"shops": {}})
-    for f in o.get("followed", []):
-        a = f.get("anchor") or {}
-        matched = any(r["photo"] == "photo-matched" for r in f.get("options", [])) or any(
-            p.get("dist", 256) <= SAME for p in f.get("products", []))
-        if matched and a.get("fast") and 6 <= (a.get("shipDays") or 0) <= 16 and a["seller"] not in d["shops"]:
-            d["shops"][a["seller"]] = {"added": today(), "why": f"{a['legacyId']} sells {a['per30']} a month, "
-                                       f"{a['shipDays']} days, photo matches AliExpress (scout)"}
-            print(f"    shop list: added {a['seller']}")
-    SHOPS.write_text(json.dumps(d, indent=1) + "\n")
-
 
 def watch_add(o):
     """A photo-matched option that failed ONLY on stock is re-read daily (plan item 6)."""
@@ -1091,7 +1075,7 @@ def confirm(key, title, price=None, ad=None, pick=1):
     summary = (f"AE {b['pid']} {', '.join(map(str, b['props'].values())) or 'one option'} sku {b['sku']} "
                f"${b['price']:.2f} + ${b['ship']:.2f} from {b['shipFrom']}, {b['days']} days (policy "
                f"{b['policy']}), stock {b['stock']}, {b['photo']}; sells at ${b['sells']:.2f} "
-               f"({ev['seller']} {ev['legacyId']}, {ev['sold']} in {ev['age']} days); supplier video: "
+               f"({ev['legacyId']}, {ev['sold']} in {ev['age']} days); supplier video: "
                + (", ".join(b.get("video") or []) or "none"))
     card = tickets.propose("NEW_LISTING", key, {"price": price, "cost": b["cost"], "ad": ad, "title": title},
                            summary=summary)
