@@ -350,6 +350,7 @@ def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
         state, words = worst(vs, cs), f"views {vw}; clicks {cw}"
     else:
         state, words = OK, f"{words}; targets not set yet"
+    words += MP.gone_note(t)
     if batch is None:
         batch = MP.load(MP.BATCH, {"posts": []})
     end = today - dt.timedelta(days=1)
@@ -358,7 +359,7 @@ def g_meta_metrics(goal, today, read=None, posted=None, batch=None):
         return state, f"{words}. Posts: the count starts tomorrow"
     made = sum(start <= d <= end for d in days)
     due = sum(start <= dt.datetime.fromisoformat(x["when"].replace("Z", "+00:00")).date() <= end
-              for x in batch.get("posts", []))
+              for x in batch.get("posts", []) if not x.get("dropped"))
     return (worst(state, OK if made >= due else BEHIND),
             f"{words}. Posts made {start} to {end}: {made} (scheduled {due})")
 
@@ -599,6 +600,9 @@ def selftest():
          st == OK and "day 3 of 14" in words and "2 (scheduled 2)" in words)
     st, words = g_meta_metrics(g7, d(2026, 10, 1), few, [at(29)], sched)
     want("a scheduled post not made reads behind", st == BEHIND)
+    dropped = {"posts": [sched["posts"][0], dict(sched["posts"][1], dropped="listing ended")]}
+    want("a dropped post is not counted as scheduled",
+         g_meta_metrics(g7, d(2026, 10, 1), few, [at(29)], dropped)[0] == OK)
     st, words = g_meta_metrics(g7, d(2026, 10, 28), few, [at(29)], {"posts": []})
     want(f"under 10 clicks in 28 days asks for one change ({words})", st == BEHIND and "change one" in words)
     st, words = g_meta_metrics(g7, d(2026, 11, 25), few, [at(29)], {"posts": []})
@@ -607,6 +611,9 @@ def selftest():
     want("10 or more clicks in 28 days reads ok",
          g_meta_metrics(g7, d(2026, 10, 28), many, [at(29)], {"posts": []})[0] == OK)
     want("no post yet reads ok", g_meta_metrics(g7, d(2026, 10, 1), few, [], sched)[0] == OK)
+    gone = lambda a, b: {"clicks": 3, "views": 50, "gone": 1}
+    want("a removed post left out of the numbers is said, never hidden", "1 removed post not counted"
+         in g_meta_metrics(g7, d(2026, 10, 1), gone, [at(29), at(30)], sched)[1])
 
     saved = dict(GAUGES)     # stub every gauge, so this test never touches the network
     GAUGES.update({k: (lambda g, t: (OK, "stub")) for k in GAUGES})

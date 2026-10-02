@@ -280,13 +280,19 @@ def stats(since, until):
     clicks: link clicks on the Facebook posts made in those days, plus the Instagram bio link
     taps in those days (Instagram captions carry no link, so the bio is its only click).
     views: each of those posts' own views, Facebook and Instagram. A Facebook post's clicks are
-    lifetime, so a click lands in the window its post was made in, not the day it happened."""
-    fb_clicks = fb_views = ig_views = n = 0
+    lifetime, so a click lands in the window its post was made in, not the day it happened.
+    gone: posts marked removed (`deleted` on Facebook, `instagram_gone` on Instagram). Meta keeps
+    no numbers for a removed post, and one read of it made goal 7 unreadable (Instagram post 7,
+    2026-10-02), so it is skipped and counted here, never guessed."""
+    fb_clicks = fb_views = ig_views = n = gone = 0
     for h in posted():
         if not since <= dt.datetime.fromisoformat(h["at"]).date() < until:
             continue
         n += 1
-        if "/reel/" in h["facebook"].get("url", ""):
+        gone += bool(h.get("deleted")) + bool(h.get("instagram_gone"))
+        if h.get("deleted"):
+            pass
+        elif "/reel/" in h["facebook"].get("url", ""):
             # A Facebook Reel is a video object: its numbers are video_insights, and a Reel
             # carries no link to click (2026-10-01: /insights on it read "(#100) nonexisting field").
             fb = {x["name"]: x["values"][0]["value"] for x in call(
@@ -298,8 +304,9 @@ def stats(since, until):
                 metric="post_clicks_by_type,post_media_view")["data"]}
             fb_clicks += int((fb.get("post_clicks_by_type") or {}).get("link clicks") or 0)
             fb_views += int(fb.get("post_media_view") or 0)
-        ig = call("GET", f"{h['instagram']['id']}/insights", metric="views")["data"]
-        ig_views += int(ig[0]["values"][0]["value"] or 0)
+        if not h.get("instagram_gone"):
+            ig = call("GET", f"{h['instagram']['id']}/insights", metric="views")["data"]
+            ig_views += int(ig[0]["values"][0]["value"] or 0)
     bio, day = 0, since
     while day < until:          # Meta reads at most 30 days per call
         end = min(day + dt.timedelta(days=30), until)
@@ -308,7 +315,15 @@ def stats(since, until):
         bio += int(d[0]["total_value"]["value"] or 0)
         day = end
     return {"posts": n, "clicks": fb_clicks + bio, "views": fb_views + ig_views,
-            "fb_clicks": fb_clicks, "bio_taps": bio, "fb_views": fb_views, "ig_views": ig_views}
+            "fb_clicks": fb_clicks, "bio_taps": bio, "fb_views": fb_views, "ig_views": ig_views,
+            "gone": gone}
+
+
+def gone_note(s):
+    """The words that go beside any total that leaves out a removed post."""
+    n = s.get("gone") or 0
+    return (f" ({n} removed post{'s' if n > 1 else ''} not counted: Meta keeps no numbers for a "
+            f"removed post)") if n else ""
 
 
 def first_post():
@@ -326,7 +341,7 @@ def cmd_stats(since=None):
     s = stats(since, dt.datetime.now(dt.timezone.utc).date() + dt.timedelta(days=1))
     print(f"Since {since}, {s['posts']} post(s): {s['clicks']} clicks ({s['fb_clicks']} Facebook "
           f"link, {s['bio_taps']} Instagram bio link), {s['views']} views ({s['fb_views']} "
-          f"Facebook, {s['ig_views']} Instagram)")
+          f"Facebook, {s['ig_views']} Instagram){gone_note(s)}")
     return 0
 
 
@@ -468,6 +483,26 @@ def selftest():
         want("no approved card means no post", False)
     except Stop as e:
         want("no approved card means no post", "card" in str(e))
+    import unittest.mock as um
+    recs = [{"at": "2026-10-02T15:08:08+00:00", "facebook": {"id": "fb7", "url": "p"},
+             "instagram": {"id": "ig7"}, "instagram_gone": "2026-10-02"},
+            {"at": "2026-10-02T16:00:00+00:00", "facebook": {"id": "fb8", "url": "p"},
+             "instagram": {"id": "ig8"}, "deleted": "2026-10-02"}]
+    asked = []
+
+    def meta(method, path, **k):
+        asked.append(path)
+        if path.startswith(IG_ID):
+            return {"data": [{"total_value": {"value": 0}}]}
+        if path.startswith("fb"):
+            return {"data": [{"name": "post_media_view", "values": [{"value": 4}]}]}
+        return {"data": [{"values": [{"value": 5}]}]}
+    me = sys.modules[__name__]
+    with um.patch.object(me, "posted", return_value=recs), um.patch.object(me, "call", side_effect=meta):
+        s = stats(dt.date(2026, 10, 2), dt.date(2026, 10, 3))
+    want("a removed post's numbers are never asked for, and the total says it is left out",
+         "ig7/insights" not in asked and "fb8/insights" not in asked and s["gone"] == 2
+         and (s["fb_views"], s["ig_views"]) == (4, 5) and "2 removed posts not counted" in gone_note(s))
     return ok
 
 
