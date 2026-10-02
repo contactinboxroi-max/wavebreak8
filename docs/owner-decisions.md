@@ -693,3 +693,13 @@ That morning the batch read slow-delivery listings only (owner "Yes, run it now"
 licensed copies, and only 4 slow rows in 960 everyday listings. The owner's test replaced it the
 same afternoon: slow rows first, then the rest; a product passes on the $1.00 floor and a delivery
 the shipping policy can promise. `docs/feedback-batch.md` step 2 and `scout.demand_items`.
+
+## 2026-10-02: three kits leave the volume discount, an exception to the kits freeze (owner: "remove the three losing kits from the volume discount")
+
+Removed live the same day: pool-swim-kit 158119731817, pro-dive-kit 157159947957 and dive-nav-kit
+158112804122. At 10% off for 3, for a buyer at the highest US tax, pro-dive-kit's units netted
+-$3.41 each, and the other two's 3-unit orders netted less than one sale ($1.25 vs $1.89, $2.47 vs
+$2.99). Read back: 34 listings in the promotion, RUNNING, none of the three. The volume guard
+refuses all three, so `listing_events.py sync` will not add them back. This is the only change to
+the frozen kits: no price, copy, photo, bid or anything else, and the freeze otherwise stands to
+2026-11-15.
