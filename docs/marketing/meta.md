@@ -105,6 +105,10 @@ Instagram bio link taps; Instagram counts taps for the whole account, never per 
 days only measure, then targets once the owner sets them (`meta-day-14-targets`), the 28-day
 rule, and posts made in the last 7 full days against the batch posts scheduled in them. A
 Facebook post's clicks are lifetime, so they land in the 28-day stretch its post was made in.
+Since 2026-10-02 (owner "mark it as gone"): a post marked removed in `meta_posted.json`
+(`deleted` on Facebook, `instagram_gone` on Instagram) is skipped, because Meta keeps no numbers
+for it and one read of it made the whole goal unreadable; the goal's line says how many were
+left out. A dropped batch post does not count as scheduled.
 
 ## NOT BUILT YET, on purpose
 
