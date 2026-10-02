@@ -62,9 +62,14 @@ def product(key):
     return p
 
 
+def photos(p):
+    """The listing's own photos as eBay's full-size JPEG (Instagram takes JPEG only). A post may
+    use any of them (owner, 2026-10-02), so our explainer card can go out, not the catalog photo."""
+    return [g["url"].split("$_")[0] + "$_57.JPG" for g in p["listing"]["gallery"]]
+
+
 def photo(p):
-    """The listing's first photo as eBay's full-size JPEG (Instagram takes JPEG only)."""
-    return p["listing"]["gallery"][0]["url"].split("$_")[0] + "$_57.JPG"
+    return photos(p)[0]
 
 
 def link(p):
@@ -144,8 +149,8 @@ def gates(post, now, history, need_card=True):
         problems.append("the SOCIAL_POST dial reads never")
     if post.get("video"):
         problems += reel_problems(post)
-    elif post.get("image") != photo(p):
-        problems.append("the photo is not the listing's first photo")
+    elif post.get("image") not in photos(p):
+        problems.append("the photo is not one of the listing's own photos")
     problems += caption_problems(post, p)
     problems += schedule_problems(now, history, charter.limit("social_post_min_gap_minutes"),
                                   charter.limit("social_posts_max_per_day"))
@@ -452,6 +457,11 @@ def selftest():
     three = [{"at": f"2026-09-29T0{h}:00:00+00:00"} for h in (1, 3, 5)]
     want("a fourth post in one day is refused", schedule_problems(at, three, 60, 3) != [])
     want("the photo is the listing's first photo as a JPEG", photo(p).endswith("$_57.JPG"))
+    try:
+        gates(dict(good, image="https://x/y.jpg"), at, [], need_card=False)
+        want("a photo that is not the listing's own is refused", False)
+    except Stop as e:
+        want("a photo that is not the listing's own is refused", "own photos" in str(e))
     try:
         gates(good, at, [], need_card=True)
         want("no approved card means no post", False)
