@@ -1,0 +1,117 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "38.79",
+      "sku_id": "12000060303220481",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.16",
+      "offer_bulk_sale_price": "38.79",
+      "sku_available_stock": 999,
+      "id": "",
+      "sku_bulk_order": 3
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se1f8460a701e4263873afd64f93b264bZ.jpg",
+       "ali_member_id": 6005853685,
+       "media_id": 5000610832823,
+       "media_url": "https://video.aliexpress-media.com/play/5000610832823.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S82893940e3c24608be62fcd966bf40e0S.jpg;https://ae01.alicdn.com/kf/S1b04964d1f7e4181940a561deebac203d.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 10,
+    "package_length": 15,
+    "gross_weight": "0.100",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013114094638,
+    "sub_product_id": "{\"US\":3256812927779886}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S952d20dd3e5c4870b677e18aa481faf9z.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"text\",\"data\":{\"content\":\" Contact us\\nPlease contact us by Trademanager or leaving messages on Aliexpress or sending us emails. We will get back to you within 24 business hours.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Chilling Adventures of Sabrina Seasons 1-4 Blu-ray 8-Disc Box Set HD YIHUI",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001125,
+    "product_id": 3256812927779886,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"\"><div class=\"\"><p><img cke-id=\"img40\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f62f72bffea4de7bef78571334d929bJ.jpg?width=1488&height=1406&hash=2894\"></p>\n</div></div>\r\n\n\nContact us<br/>Please contact us by Trademanager or leaving messages on Aliexpress or sending us emails. We will get back to you within 24 business hours.</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Blu-ray"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Fineness",
+      "attr_value": "brand new"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name",
+      "attr_value": "YIHUI"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105822124,
+    "store_name": "Shop1105817114 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517909403094896059",
+  "_trace_id_": "2151fd3a17909403094885783e0c80"
+ }
+}

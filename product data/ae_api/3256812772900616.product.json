@@ -1,0 +1,89 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "15.48",
+      "sku_id": "12000059849251267",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.83",
+      "offer_bulk_sale_price": "15.48",
+      "sku_available_stock": 998,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Se562b8f280724bc9b0461524fe2e48cbp.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012959215368,
+    "sub_product_id": "{\"US\":3256812772900616}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se562b8f280724bc9b0461524fe2e48cbp.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "The Gorge (2025) Blu-ray Disc (Movie) 1080 CD Box with Chinese and English subtitles BD",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201154806,
+    "product_id": 3256812772900616,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"display:mangofig\">\n <div style=\"height:0;overflow:hidden;\">\n  modname=ckeditor\n </div>\n <div>\n  <div style=\"display:mangofig\">\n   <div style=\"height:0;overflow:hidden;\">\n    modname=ckeditor\n   </div>\n   <div>\n    <div>\n     <div>\n      <p style=\"margin:0;display: block;width: 100%;\">&nbsp;</p>\n     </div>\n    </div>\n   </div>\n  </div>\n </div>\n</div>\n<div style=\"display:mangofig\">\n <div style=\"height:0;overflow:hidden;\">\n  modname=images&amp;cols=1&amp;colspace=10&amp;rowspace=10&amp;align=center\n </div>\n <div>\n  <div style=\"display: flex;\">\n   <div style=\"width: 100%; flex: 1 1 0px; text-align: center;\">\n    <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se562b8f280724bc9b0461524fe2e48cbp.jpg\">\n   </div>\n  </div>\n </div>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105792121,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.8",
+    "store_name": "Shop1105792120 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917909403010233501",
+  "_trace_id_": "2141315917909403010214512e0d51"
+ }
+}

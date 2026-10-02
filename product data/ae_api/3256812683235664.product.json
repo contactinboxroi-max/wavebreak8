@@ -1,0 +1,108 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193;200007763:201336106",
+      "offer_sale_price": "81.89",
+      "sku_id": "12000059596068925",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "209.98",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "81.89",
+      "sku_available_stock": 44,
+      "id": "14:193;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/A638d54c01e8946eab64e2abb73016240l.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/A638d54c01e8946eab64e2abb73016240l.jpg;https://ae01.alicdn.com/kf/A3dd4ca6d353542c69ecc879c2dac1e51q.jpg;https://ae01.alicdn.com/kf/A96f3b9128bdd45f3be2eb0d5e10dc383n.jpg;https://ae01.alicdn.com/kf/A90ae62ed678b422899d276a2fe13e72cA.jpg;https://ae01.alicdn.com/kf/A3a4e71d2a6544b4ab3f31c6b90224b29S.jpg;https://ae01.alicdn.com/kf/A542add689f4145e6b101f56418a640321.jpg;https://ae01.alicdn.com/kf/Ae139a353382e44b28bc1ba74ff937d399.jpg;https://ae01.alicdn.com/kf/Aab72ab98be9049c9bab5214b23f19154R.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 12,
+    "package_length": 50,
+    "gross_weight": "5.45",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012869550416,
+    "sub_product_id": "{\"US\":3256812683235664}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udfcb\ufe0f Heavy Duty Cast Iron Construction for Maximum Durability Built from thick cast iron with a rust-resistant powder-coated finish, this 5 gallon water jug holder withstands daily use without corrosion, rust, or water damage. The upgraded reinforced X-shaped rear frame adds extra stability and load-bearing capacity, keeping your water bottles safe and secure at all times. Far stronger and more balanced than flimsy single-tray designs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udce6 5-Tier Holds 5 Water Jugs Maximize your storage with this detachable water bottle rack that holds up to 5 standard 5-gallon water jugs across 5 tiers. Perfect for high-traffic spaces where multiple water bottles are needed.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83e\uddf9 Space-Saving Organization for Any Space Keep bulky water bottles neatly organized and off the floor with this vertical water jug storage rack. Its compact footprint optimizes floor space while maintaining easy access. With a sleek modern look, it's the ideal organizing solution for kitchens, garages, office break rooms, gyms, restaurants, classrooms, and fitness centers.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udee0\ufe0f Quick & Easy Assembly \u2014 All Tools Included No special tools or skills needed! This 5 gallon water bottle stand comes with clear step-by-step instructions and a full set of installation hardware, so you can set it up in minutes. The fewer-parts design and pre-drilled holes save you time and effort while ensuring a rock-solid stable structure.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udee1\ufe0f Adjustable Rubber Feet Protect Your Floors Equipped with 4 adjustable threaded rubber feet, this water jug rack stays stable even on uneven surfaces \u2014 tile, wood, concrete, or carpet. The non-slip rubber base prevents scratches, scuffs, and floor damage while keeping your water bottles elevated and away from dirt and moisture.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A638d54c01e8946eab64e2abb73016240l.jpg\",\"style\":{\"width\":1500,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A542add689f4145e6b101f56418a640321.jpg\",\"style\":{\"width\":1500,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ae139a353382e44b28bc1ba74ff937d399.jpg\",\"style\":{\"width\":1500,\"height\":2000}}}]}",
+    "subject": "5 Gallon Water Bottle Holder for 5 Bottles,5 Tiers Single Row,Black | Water Cooler Jug Holder, Detachable Heavy Duty Water Jug Stand, Space Saving Water Jug Rack for Office, Kitchen, Garages",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 202217217,
+    "product_id": 3256812683235664,
+    "detail": "<ul style=\"font-family:&quot;Amazon Ember&quot;, Arial, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(15, 17, 17);background-color:rgb(255, 255, 255);margin:0px 0px 0px 18px;margin-bottom:0px;margin-top:0px;margin-left:18px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"a-unordered-list a-vertical a-spacing-mini\" align=\"start\"><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\ud83c\udfcb\ufe0f Heavy Duty Cast Iron Construction for Maximum Durability Built from thick cast iron with a rust-resistant powder-coated finish, this 5 gallon water jug holder withstands daily use without corrosion, rust, or water damage. The upgraded reinforced X-shaped rear frame adds extra stability and load-bearing capacity, keeping your water bottles safe and secure at all times. Far stronger and more balanced than flimsy single-tray designs.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\ud83d\udce6 5-Tier Holds 5 Water Jugs Maximize your storage with this detachable water bottle rack that holds up to 5 standard 5-gallon water jugs across 5 tiers. Perfect for high-traffic spaces where multiple water bottles are needed.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\ud83e\uddf9 Space-Saving Organization for Any Space Keep bulky water bottles neatly organized and off the floor with this vertical water jug storage rack. Its compact footprint optimizes floor space while maintaining easy access. With a sleek modern look, it&#x27;s the ideal organizing solution for kitchens, garages, office break rooms, gyms, restaurants, classrooms, and fitness centers.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\ud83d\udee0\ufe0f Quick &amp; Easy Assembly \u2014 All Tools Included No special tools or skills needed! This 5 gallon water bottle stand comes with clear step-by-step instructions and a full set of installation hardware, so you can set it up in minutes. The fewer-parts design and pre-drilled holes save you time and effort while ensuring a rock-solid stable structure.</span></p></li><li style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;list-style:disc;box-sizing:border-box\" class=\"a-spacing-mini\"><p><span class=\"a-list-item\" style=\"color:rgb(15, 17, 17)\">\ud83d\udee1\ufe0f Adjustable Rubber Feet Protect Your Floors Equipped with 4 adjustable threaded rubber feet, this water jug rack stays stable even on uneven surfaces \u2014 tile, wood, concrete, or carpet. The non-slip rubber base prevents scratches, scuffs, and floor damage while keeping your water bottles elevated and away from dirt and moisture.</span></p></li></ul><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A638d54c01e8946eab64e2abb73016240l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A542add689f4145e6b101f56418a640321.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ae139a353382e44b28bc1ba74ff937d399.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 23399554847,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105599728,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.4",
+    "store_name": "LEISULIF H Store",
+    "store_country_code": "US",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17909393652815136",
+  "_trace_id_": "214114e317909393652808374e0edd"
+ }
+}

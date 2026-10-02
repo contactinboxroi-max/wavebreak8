@@ -1,0 +1,159 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:-1;200007763:201336106;200034261:201572813",
+      "offer_sale_price": "7.97",
+      "sku_id": "12000060719974894",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.89",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.97",
+      "sku_available_stock": 9999,
+      "id": "14:-1;200007763:201336106;200034261:201572813",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Black-1PC",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbae49d5621d64146a8f88f87b912383cE.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": -1,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "2-tier",
+         "sku_property_name": "Number of Tiers",
+         "property_value_id": 201572813,
+         "sku_property_id": 200034261
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:-2;200007763:201336106;200034261:201572813",
+      "offer_sale_price": "13.04",
+      "sku_id": "12000060719974895",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "52.15",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "13.04",
+      "sku_available_stock": 9999,
+      "id": "14:-2;200007763:201336106;200034261:201572813",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Black-2PCS",
+         "sku_image": "https://ae01.alicdn.com/kf/S7764b45b11cc4cdaa283c3c2688267b9p.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": -2,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "2-tier",
+         "sku_property_name": "Number of Tiers",
+         "property_value_id": 201572813,
+         "sku_property_id": 200034261
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S2bf4c1fb6326424b93339eb7f54aba29b.jpg;https://ae01.alicdn.com/kf/Sa97bbf82d4b44e47b923ed50e62d64fc3.jpg;https://ae01.alicdn.com/kf/S97ee588c7728459e8fff3423fe20862cu.jpg;https://ae01.alicdn.com/kf/S2657d693e4514119a9bd1104350e9516V.jpg;https://ae01.alicdn.com/kf/S3b24bd2e570e4a59ac8c821729839b37O.jpg;https://ae01.alicdn.com/kf/S071ba558800c46feb5b542c9be73a5e2H.jpg;https://ae01.alicdn.com/kf/Sa96befd2f619481a931e11d699b9e4282.jpg;https://ae01.alicdn.com/kf/S6f2fb457460144f1a6d910ff1f33e19aX.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 10,
+    "package_length": 25,
+    "gross_weight": "1.3",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013262869798,
+    "sub_product_id": "{\"US\":3256813076555046}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se6be398a6b68487cb751fd9d1882fcc8r.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4789fe82abe647b7994fd064f496ac02U.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S71c213e086124b0389066ab0e7d3cccfd.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S014f9f221bb04f6e9a3b31c44eaeb0e4n.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S11e009b92b5949fb9f0f4e1720334883l.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd66923b4c01c486a864877b47b078812W.jpg\",\"style\":{\"width\":970,\"height\":600}}}]}",
+    "subject": "Black 2-Tier Pull-Out Sliding Under Sink Organizer with 4 Hanging Hooks, Dual-Use Home Storage Rack for Kitchen Cleaning Sprays, Spice Sauces, Bathroom Vanity Items, Compact Counter & Pantry Holder",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042150,
+    "product_id": 3256813076555046,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Product description</p>\n<img height=\"600\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se6be398a6b68487cb751fd9d1882fcc8r.jpg\" width=\"970\"><img height=\"600\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4789fe82abe647b7994fd064f496ac02U.jpg\" width=\"970\"><img height=\"600\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S71c213e086124b0389066ab0e7d3cccfd.jpg\" width=\"970\"><img height=\"600\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S014f9f221bb04f6e9a3b31c44eaeb0e4n.jpg\" width=\"970\"><img height=\"600\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S11e009b92b5949fb9f0f4e1720334883l.jpg\" width=\"970\"><img height=\"600\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd66923b4c01c486a864877b47b078812W.jpg\" width=\"970\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105839280,
+    "store_name": "Valnoro Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317909393353634925",
+  "_trace_id_": "2140d36217909393353634823e0f07"
+ }
+}

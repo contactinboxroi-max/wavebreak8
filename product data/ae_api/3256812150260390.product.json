@@ -1,0 +1,89 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "15.50",
+      "sku_id": "12000058134948949",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.15",
+      "offer_bulk_sale_price": "15.50",
+      "sku_available_stock": 999,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sad63d1b6607b47e8aea529effc2c2460Z.jpg;https://ae01.alicdn.com/kf/Sccf893480f22494c96e42c73c12c0e883.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012336575142,
+    "sub_product_id": "{\"US\":3256812150260390}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9862dfd66f0b4d91a1af0aeeb405222cW.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "Love Death & Robots Season 4 (2025)BD 1-Disc All Region New Box Set High Definition BD",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201154806,
+    "product_id": 3256812150260390,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"display:mangofig\">\n <div style=\"height:0;overflow:hidden;\">\n  modname=ckeditor\n </div>\n <div>\n  <div style=\"display:mangofig\">\n   <div style=\"height:0;overflow:hidden;\">\n    modname=ckeditor\n   </div>\n   <div>\n    <div style=\"display:mangofig\">\n     <div style=\"height:0;overflow:hidden;\">\n      modname=ckeditor\n     </div>\n     <div>\n      <br>\n      <br>\n      <br>\n      <div>\n       <br>\n       <div>\n        <br>\n        <p align=\"left\" style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><img cke-id=\"img32\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S07376ae4959c4d2791eb892c7c4df633f.jpg\"></p>\n        <br>\n       </div>\n       <br>\n      </div>\n      <br>\n      <br>\n      <br>\n     </div>\n    </div>\n   </div>\n  </div>\n </div>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105517248,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.5",
+    "store_name": "Shop1105521231 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c5a217909405489971466",
+  "_trace_id_": "21013cc017909405489966542e0e37"
+ }
+}

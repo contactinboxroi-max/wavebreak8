@@ -1,0 +1,90 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "31.99",
+      "sku_id": "12000059773911233",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.49",
+      "offer_bulk_sale_price": "31.99",
+      "sku_available_stock": 464,
+      "id": "",
+      "sku_bulk_order": 3
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S4524931bcbc34c7ca2a26503cffe4802D.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 5,
+    "package_length": 15,
+    "gross_weight": "0.100",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012940830673,
+    "sub_product_id": "{\"US\":3256812754515921}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf989b351ae88459ca9fd196a94a9880dg.jpg\",\"style\":{\"width\":0,\"height\":0}}}]}",
+    "subject": "Fargo Season 1-5\u200e  Blu-ray Disc",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001125,
+    "product_id": 3256812754515921,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"\"><div class=\"\"><p style=\"margin:0;display: block;width: 100%;\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb41a269a409143f28d490e141e1ac3e6o.jpg?width=750&height=1000&hash=1750\"></p>\n</div></div>\r\n\n\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105782982,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "5.0",
+    "store_name": "World Of Audio And Video Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517909403715462131",
+  "_trace_id_": "212a7b8d17909403715452176e0fe3"
+ }
+}

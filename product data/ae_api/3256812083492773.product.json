@@ -1,0 +1,89 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "36.85",
+      "sku_id": "12000057927137420",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.20",
+      "offer_bulk_sale_price": "36.85",
+      "sku_available_stock": 990,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8673f4b6a4244831b579317bcfd1962ch.jpg;https://ae01.alicdn.com/kf/Sed8b8d3fc22c4c30b015d72fed9e53fba.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012269807525,
+    "sub_product_id": "{\"US\":3256812083492773}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Note:100% Brand New and Sealed and Top Quality Audio:\u00a0English\u00a0 \u00a0Japonais Subtitle:\u00a0English\u00a0| Chinese\u00a0 \u00a0\u00a0Japonais Number of Discs: 6 Package: 1 Set\\n\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8c20e3bd4de74f14be19524895db777cn.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "Fargo Complete Series 1-5 2023 Edition All Region 6-Disc Set New BLU-RAY Disc",
+    "evaluation_count": "1",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "1.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201154806,
+    "product_id": 3256812083492773,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"display:mangofig\">\n <div style=\"height:0;overflow:hidden;\">\n  modname=ckeditor\n </div>\n <div>\n  <div style=\"display:mangofig\">\n   <div style=\"height:0;overflow:hidden;\">\n    modname=ckeditor\n   </div>\n   <div>\n    <br>\n    <br>\n    <br>\n    <div>\n     <br>\n     <div>\n      <br>\n      <p style=\"text-align:left;color:#434649;font-size:13px;font-weight:normal;\">Note:100% Brand New and Sealed and Top Quality<br><br><br><br>\n        Audio:&nbsp;English&nbsp; &nbsp;Japonais<br><br><br>\n        Subtitle:&nbsp;English&nbsp;| Chinese&nbsp; &nbsp;&nbsp;Japonais<br><br><br>\n        Number of Discs: 6<br><br><br>\n        Package: 1 Set</p><img height=\"1000\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se0ceb6e78b5e49dfb0353642f4a96434z.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"750\">\n      <br>\n     </div>\n     <br>\n    </div>\n    <br>\n    <br>\n    <br>\n   </div>\n  </div>\n </div>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105517248,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.5",
+    "store_name": "Shop1105521231 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17909403758852398",
+  "_trace_id_": "2141315917909403758847567e0dd3"
+ }
+}

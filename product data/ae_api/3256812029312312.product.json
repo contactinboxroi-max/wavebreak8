@@ -1,0 +1,89 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "29.60",
+      "sku_id": "12000057799342026",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "32.18",
+      "offer_bulk_sale_price": "29.60",
+      "sku_available_stock": 199,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8a16a69547674336897b4d19af801ce0A.jpg;https://ae01.alicdn.com/kf/S262d315f7d09449c9c927fad655811e6c.jpg;https://ae01.alicdn.com/kf/S7a57efc71db84a07a1161005011d1a88w.jpg;https://ae01.alicdn.com/kf/Sb86cd70e850748a8bedc5110192d575dB.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 10,
+    "package_length": 15,
+    "gross_weight": "0.210",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012215627064,
+    "sub_product_id": "{\"US\":3256812029312312}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Audio: English\\r\\n\\r\\nSubtitle: English | Chinese\\r\\n\\r\\nNumber of Discs: 4\\r\\n\\r\\nPackage: 1 Set\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64341007b61940aca0a60ebc0952f589M.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}}]}",
+    "subject": "Monarch Legacy of Monsters Seasons 1 & 2 Bluray Coverart/Case (Audio: English) Blu-ray disc",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001928,
+    "product_id": 3256812029312312,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p class=\"word-break white-space mt-10\" style=\"text-align:left;color:#434649;font-size:13px;font-weight:normal;\">Audio: English<br>\n<br>\nSubtitle: English | Chinese<br>\n<br>\nNumber of Discs: 4<br>\n<br>\nPackage: 1 Set</p>\n<img height=\"1000\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64341007b61940aca0a60ebc0952f589M.jpg?width=1000&height=1000&hash=2000\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1000\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105149298,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105146314 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517909403476188803",
+  "_trace_id_": "21013cc617909403476163699e10ae"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006159#50pcs",
+      "offer_sale_price": "1.62",
+      "sku_id": "12000052343740551",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.37",
+      "offer_bulk_sale_price": "1.62",
+      "sku_available_stock": 7,
+      "id": "14:200006159#50pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Mixed Color",
+         "sku_image": "https://ae01.alicdn.com/kf/S1042e36cc4dc49ca8ded8f12e939e06fU.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "50pcs",
+         "property_value_id": 200006159,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8b6cdec012e540339c50974659de75f0Q.jpg;https://ae01.alicdn.com/kf/S2113aad89e384f7684328fb27cd6419cT.jpg;https://ae01.alicdn.com/kf/S49385a36ccd84c4b99150a2100e56ea5K.jpg;https://ae01.alicdn.com/kf/S56a73d2283a34ddca5985838f7d2c9dcq.jpg;https://ae01.alicdn.com/kf/S325ec18567454707a8a6e7126cb0cea8Y.jpg;https://ae01.alicdn.com/kf/S970eb74da6024623bf593de3cdc37b12I.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 1,
+    "package_length": 12,
+    "gross_weight": "0.026",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010417788067,
+    "sub_product_id": "{\"US\":3256810231473315}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S024ef3ac70454e5db00b342cebdd8852Z.jpg\",\"style\":{\"width\":1000,\"height\":300}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Name\uff1aStickers\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Vinyl (PVC)\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: As the picture show.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: single sticker: 3-8cm\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Small and delicate: Waterproof,No trimming required,All pre-cut,easy to use.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Description:Sun protection and Waterproof !Never faded out !Repeated Used almost without Leaving Adhesive.If leaving a little,easily clean up.Easily peel off and stick on other place.Totally worth various and great quality stickers.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Suitable for: Laptop, Guitar, Bicycle, Motorcycle, Water Bottle, Skateboard, Car, Bumper, Hoverboard, Snowboard, Helmet, Luggage, Fridge, Trunk, Wall, Floor, Washbasin, Glass, Cup, Pencil case,and Other smooth surface's thing.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\u00a0\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Due to the light and screen difference, the item's color may be slightly different from the pictures. \",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Please allow 1mm-1cm differences due to manual measurement.\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Includes:Stickers(50pcs)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8b6cdec012e540339c50974659de75f0Q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2113aad89e384f7684328fb27cd6419cT.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S56a73d2283a34ddca5985838f7d2c9dcq.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S49385a36ccd84c4b99150a2100e56ea5K.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S65663fe0f3e74b0d8e688ddbcb086ec4e.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1042e36cc4dc49ca8ded8f12e939e06fU.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S325ec18567454707a8a6e7126cb0cea8Y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S970eb74da6024623bf593de3cdc37b12I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6066e59f0c6e4a3594eff3a14356e0f6L.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S84f822a84e5840ea99bfd124b4b1fcc5i.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5a7a5c29ee7c4e92894725f0ed348a406.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "50pcs Cartoon TV Show Gilmore Stickers Decals For Laptop Scrapbook Skateboard Helmet Guitar DIY Aesthetic Waterproof Stickers",
+    "evaluation_count": "2",
+    "sales_count": "20",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200004276,
+    "product_id": 3256810231473315,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S024ef3ac70454e5db00b342cebdd8852Z.jpg\" slate-data-type=\"image\"/></p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\">Specifications:</span></p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p class=\"p\"><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Product Name\uff1aStickers</span></p><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Material: Vinyl (PVC)</span></p><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Color: As the picture show.</span></p><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Size: single sticker: 3-8cm</span></p><div><span style=\"font-family:&quot;comic sans ms&quot;, cursive\"><br/></span></div><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\">Features:</span></p><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Small and delicate: Waterproof,No trimming required,All pre-cut,easy to use.</span></p><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Description:Sun protection and Waterproof !Never faded out !Repeated Used almost without Leaving Adhesive.If leaving a little,easily clean up.Easily peel off and stick on other place.Totally worth various and great quality stickers.</span></p><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Suitable for: Laptop, Guitar, Bicycle, Motorcycle, Water Bottle, Skateboard, Car, Bumper, Hoverboard, Snowboard, Helmet, Luggage, Fridge, Trunk, Wall, Floor, Washbasin, Glass, Cup, Pencil case,and Other smooth surface&#x27;s thing.</span></p><div><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"><br/></span></div><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\">Note:\u00a0</span></p><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">1.Due to the light and screen difference, the item&#x27;s color may be slightly different from the pictures. </span></p><p style=\"margin:0pt;margin-bottom:0pt;margin-top:0pt;margin-left:0pt;margin-right:0pt;padding:0pt 0pt 0pt 0em;padding-bottom:0pt;padding-top:0pt;padding-right:0pt\" class=\"p\"><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">2.Please allow 1mm-1cm differences due to manual measurement.</span></p><div><span style=\"font-family:&quot;comic sans ms&quot;, cursive\"><br/></span></div><p class=\"MsoNormal\"><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\">Package Includes:Stickers(50pcs)</span><img src=\"https://ae01.alicdn.com/kf/S8b6cdec012e540339c50974659de75f0Q.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S2113aad89e384f7684328fb27cd6419cT.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S56a73d2283a34ddca5985838f7d2c9dcq.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S49385a36ccd84c4b99150a2100e56ea5K.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S65663fe0f3e74b0d8e688ddbcb086ec4e.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S1042e36cc4dc49ca8ded8f12e939e06fU.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S325ec18567454707a8a6e7126cb0cea8Y.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S970eb74da6024623bf593de3cdc37b12I.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S6066e59f0c6e4a3594eff3a14356e0f6L.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S84f822a84e5840ea99bfd124b4b1fcc5i.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span><img src=\"https://ae01.alicdn.com/kf/S5a7a5c29ee7c4e92894725f0ed348a406.jpg\" slate-data-type=\"image\"/><span style=\"font-size:28px;font-family:&quot;comic sans ms&quot;, cursive\"></span></p></div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 436,
+      "attr_name": "Material",
+      "attr_value": "Paper"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "YCK228"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104342019,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "HIHI Bookmark Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21410da317909401153328891",
+  "_trace_id_": "214114e317909401153315293e108a"
+ }
+}

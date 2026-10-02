@@ -1,0 +1,265 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006153#C",
+      "offer_sale_price": "11.75",
+      "sku_id": "12000060558679325",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "24.48",
+      "offer_bulk_sale_price": "11.75",
+      "sku_available_stock": 102,
+      "id": "14:200006153#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd7672259007243048de9a638cc8b8f02a.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202418806#B",
+      "offer_sale_price": "9.29",
+      "sku_id": "12000060558679324",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.95",
+      "offer_bulk_sale_price": "9.29",
+      "sku_available_stock": 104,
+      "id": "14:202418806#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MINT GREEN",
+         "sku_image": "https://ae01.alicdn.com/kf/Seabfc59fff9745229d395c92f6cbaba1V.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 202418806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004870#D 3CM",
+      "offer_sale_price": "2.21",
+      "sku_id": "12000060558679326",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.51",
+      "offer_bulk_sale_price": "2.21",
+      "sku_available_stock": 110,
+      "id": "14:200004870#D 3CM",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "DEEP BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S8e90a5c023ae4708bd674e9749c65409J.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "D 3CM",
+         "property_value_id": 200004870,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#A",
+      "offer_sale_price": "13.04",
+      "sku_id": "12000060558679323",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.60",
+      "offer_bulk_sale_price": "13.04",
+      "sku_available_stock": 109,
+      "id": "14:200006151#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf7a756b490044f328d0a1de3026872cfL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S775a46536c4e440e950383f829842a8d6.jpg",
+       "ali_member_id": 6005647273,
+       "media_id": 5000619986271,
+       "media_url": "https://video.aliexpress-media.com/play/5000619986271.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se8075c754e374d2581f3f03770935949F.jpg;https://ae01.alicdn.com/kf/S319fadb93ee54eeb9b0e3b945230cf5et.jpg;https://ae01.alicdn.com/kf/Sab9ca1ee6be24c0e80365753ed1cbdf1H.jpg;https://ae01.alicdn.com/kf/S2c20a99d60a7406ba9b388c1738ffddfj.jpg;https://ae01.alicdn.com/kf/S477d5fa4c9a34ce0a8f4ceebd99e45bba.jpg;https://ae01.alicdn.com/kf/S238f451f8d3146e6841eab52aa53040es.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 4,
+    "package_length": 22,
+    "gross_weight": "0.345",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013232568984,
+    "sub_product_id": "{\"US\":3256813046254232}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S276f383eb90448d69b56b7ddf03c784dP.jpg\",\"style\":{\"width\":1280,\"height\":1280}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc77934fbdb124e07bbebc619762ff1e83.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79ed87d7082542258602b6af5a5736ccH.jpg\",\"style\":{\"width\":1280,\"height\":1280}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S20330699d37c4896bbd1298c9875a8cb8.jpg\",\"style\":{\"width\":1199,\"height\":1199}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9f5222b6e67d4f1b8306afe19d69f7d7W.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd91c7a59c54f41b788ecd937167bdafbh.jpg\",\"style\":{\"width\":1199,\"height\":1199}}}]}",
+    "subject": "Surprise Blind Box Needoh Advent Calendar Gift For Children 13/24 Day Countdown New Year Family Friends Blind Box Party Toy Gift",
+    "evaluation_count": "0",
+    "sales_count": "14",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202229017,
+    "product_id": 3256813046254232,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S276f383eb90448d69b56b7ddf03c784dP.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc77934fbdb124e07bbebc619762ff1e83.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79ed87d7082542258602b6af5a5736ccH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S20330699d37c4896bbd1298c9875a8cb8.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9f5222b6e67d4f1b8306afe19d69f7d7W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd91c7a59c54f41b788ecd937167bdafbh.jpg\" slate-data-type=\"image\"/></p></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 22545653961,
+      "attr_name": "Brand Name",
+      "attr_value": "NEEDOH"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 15573778,
+      "attr_name": "Recommend Age",
+      "attr_value": "18+"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 385160229,
+      "attr_name": "Recommend Age",
+      "attr_value": "14+y"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 290649687,
+      "attr_value_id": 482,
+      "attr_name": "Occasion",
+      "attr_value": "Party"
+     },
+     {
+      "attr_name_id": 290649687,
+      "attr_value_id": 544,
+      "attr_name": "Occasion",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 290649687,
+      "attr_value_id": 1856,
+      "attr_name": "Occasion",
+      "attr_value": "Halloween"
+     },
+     {
+      "attr_name_id": 290649687,
+      "attr_value_id": 6739,
+      "attr_name": "Occasion",
+      "attr_value": "Birthday"
+     },
+     {
+      "attr_name_id": 290649687,
+      "attr_value_id": 6827,
+      "attr_name": "Occasion",
+      "attr_value": "anniversary"
+     },
+     {
+      "attr_name_id": 290649687,
+      "attr_value_id": 4487,
+      "attr_name": "Occasion",
+      "attr_value": "Easter"
+     },
+     {
+      "attr_name_id": 290649687,
+      "attr_value_id": 11472505772,
+      "attr_name": "Occasion",
+      "attr_value": "New Year's"
+     },
+     {
+      "attr_name_id": 290649687,
+      "attr_value_id": 21349304414,
+      "attr_name": "Occasion",
+      "attr_value": "Carnival"
+     },
+     {
+      "attr_name_id": 290649687,
+      "attr_value_id": 6738,
+      "attr_name": "Occasion",
+      "attr_value": "Spring Festival"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105768586,
+    "shipping_speed_rating": "4.0",
+    "communication_rating": "4.0",
+    "store_name": "Shop1105767549 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17909394095266186",
+  "_trace_id_": "2151fca717909394095253189e0da1"
+ }
+}

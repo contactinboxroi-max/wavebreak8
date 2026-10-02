@@ -1,0 +1,98 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "35.65",
+      "sku_id": "12000060749776604",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.61",
+      "offer_bulk_sale_price": "35.65",
+      "sku_available_stock": 999,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a04a8e012a54d01b555809eb40322edb.jpg",
+       "ali_member_id": 6006201898,
+       "media_id": 5000629140004,
+       "media_url": "https://video.aliexpress-media.com/play/5000629140004.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sc352e61d6203415783a3f299323404087.jpg;https://ae01.alicdn.com/kf/S43a2eda296424c90b6b44dae4832afd4R.jpg;https://ae01.alicdn.com/kf/Sed4d460e064f4371854a9c00fbdc7a0fU.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 5,
+    "package_length": 8,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013275199023,
+    "sub_product_id": "{\"US\":3256813088884271}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"https://m.media-amazon.com/images/I/81qZvXwY7eL._AC_SL1500_.jpg\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4e6720e5cd8d461f8a8935335cd17e645.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7e4715da47cb4134bc4b0aeb7a8bbd418.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seddcf8ae30254a2da6325f78179615ddg.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "Star Trek Strange New World Season 1-2 American Action Sci-Fi TV Series Blu-ray BD High Definition 4 Disc",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001125,
+    "product_id": 3256813088884271,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">https://m.media-amazon.com/images/I/81qZvXwY7eL._AC_SL1500_.jpg<br /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4e6720e5cd8d461f8a8935335cd17e645.jpg?width=770&height=995&hash=1765\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7e4715da47cb4134bc4b0aeb7a8bbd418.jpg?width=750&height=852&hash=1602\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seddcf8ae30254a2da6325f78179615ddg.jpg?width=750&height=840&hash=1590\"/></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105882194,
+    "store_name": "Shop1105881164 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a640e17909394950297740",
+  "_trace_id_": "2151fca717909394950288622e0d5f"
+ }
+}

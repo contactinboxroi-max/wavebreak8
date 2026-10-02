@@ -1,0 +1,204 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:202422806#A;200007763:201441035#CN",
+      "offer_sale_price": "9.76",
+      "sku_id": "12000059631437877",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.75",
+      "offer_bulk_sale_price": "9.76",
+      "sku_available_stock": 9991,
+      "id": "14:202422806#A;200007763:201441035#CN",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Deep Sapphire",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf33e700257ee40b8b9e9c00ddfbf4bbbd.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 202422806,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_definition_name": "CN",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3b1fb0bf0ef643988d07f37654398641I.jpg;https://ae01.alicdn.com/kf/Sb8d5186b217a46509a8ed5732f86931bj.jpg;https://ae01.alicdn.com/kf/S01c121cbf64f4608b3d6fd35a2731231v.jpg;https://ae01.alicdn.com/kf/Sa2b01c0ea8d5457b8bd5227199bbcf0eW.jpg;https://ae01.alicdn.com/kf/S2cf58c182fe9496584a31102a48db13d6.jpg;https://ae01.alicdn.com/kf/S8ea2f62879924471ba18915a9e45af4cD.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.103",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012888899401,
+    "sub_product_id": "{\"US\":3256812702584649}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Material: PU leather and stainless steel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 3 cm / 1.18\\\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010STAINLESS STEEL QUALITY\u3011Constructed from robust stainless steel and enclosed in a PU leather pouch with a secure button closure, this 3 cm pendant withstands daily friction without losing its pristine look.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010ROMANTIC HUSBAND GIFT\u3011This PU leather keychain is the ideal pocket token for a loving husband to surprise his wife during an anniversary dinner, fitting smoothly onto her daily car keys or handbag.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010PROTECTIVE LEATHER SLEEVE\u3011Our tailored PU leather sleeve protects the stainless steel token from sharp keys, ensuring the engraved details remain clear and scratch-free while hanging from a daily backpack loop.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010PORTABLE POCKET KEEPSAKE\u3011Crafted for long-distance couples and daily commuters, this compact 3 cm/1.18in accessory slips into any small coin purse or pocket, keeping warm love close during lonely business travels.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010NIGHTSTAND VALET DECOR\u3011Ideal for placing on a bedroom nightstand tray or office desk, this small brown token serves as a constant daily reminder of deep love and devotion for busy working wives.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Gift Set\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf33e700257ee40b8b9e9c00ddfbf4bbbd.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S01c121cbf64f4608b3d6fd35a2731231v.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se7b6453fca29467882061386d893cc15n.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8d5186b217a46509a8ed5732f86931bj.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se7f285a06e9f4b5f99e20fbcc6e3c599d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2cf58c182fe9496584a31102a48db13d6.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2b01c0ea8d5457b8bd5227199bbcf0eW.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sace544c2ba874740b852fe77e24cdf51g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4bfcacbc87e476ab6dec4cfca60606ct.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa983a0c114742be936a2b8d55010505V.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Customized Pocket Hug Token Gifts For Men Boyfriend Girlfriend Inspirational Gift For Son Daughter Brother With Leather Keychain",
+    "evaluation_count": "1",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200222143,
+    "product_id": 3256812702584649,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Material: PU leather and stainless steel<br>Size: 3 cm / 1.18\"<br>\u3010STAINLESS STEEL QUALITY\u3011Constructed from robust stainless steel and enclosed in a  PU leather pouch with a secure button closure, this 3 cm pendant withstands daily friction without losing its pristine look.<br>\u3010ROMANTIC HUSBAND GIFT\u3011This  PU leather keychain is the ideal pocket token for a loving husband to surprise his wife during an anniversary dinner, fitting smoothly onto her daily car keys or handbag.<br>\u3010PROTECTIVE LEATHER SLEEVE\u3011Our tailored  PU leather sleeve protects the stainless steel token from sharp keys, ensuring the engraved details remain clear and scratch-free while hanging from a daily backpack loop.<br>\u3010PORTABLE POCKET KEEPSAKE\u3011Crafted for long-distance couples and daily commuters, this compact 3 cm/1.18in accessory slips into any small coin purse or pocket, keeping warm love close during lonely business travels.<br>\u3010NIGHTSTAND VALET DECOR\u3011Ideal for placing on a bedroom nightstand tray or office desk, this small brown token serves as a constant daily reminder of deep love and devotion for busy working wives.<br>Package list:<br>1*Gift Set<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf33e700257ee40b8b9e9c00ddfbf4bbbd.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S01c121cbf64f4608b3d6fd35a2731231v.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se7b6453fca29467882061386d893cc15n.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb8d5186b217a46509a8ed5732f86931bj.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se7f285a06e9f4b5f99e20fbcc6e3c599d.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2cf58c182fe9496584a31102a48db13d6.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2b01c0ea8d5457b8bd5227199bbcf0eW.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sace544c2ba874740b852fe77e24cdf51g.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4bfcacbc87e476ab6dec4cfca60606ct.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa983a0c114742be936a2b8d55010505V.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\"></p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 15573778,
+      "attr_name": "Recommend Age",
+      "attr_value": "18+"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349907,
+      "attr_name": "is_customized",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1343,
+      "attr_value_id": 1981568652,
+      "attr_name": "Scent",
+      "attr_value": "No smell"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 23399582356,
+      "attr_name": "Finish Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 340062610,
+      "attr_value_id": 23399582356,
+      "attr_name": "Mounting Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 2467,
+      "attr_name": "Assembly Required",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 202622853,
+      "attr_name": "Occasion",
+      "attr_value": "Wedding & Engagement"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 200660996,
+      "attr_name": "Occasion",
+      "attr_value": "Birthday Party"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 365514,
+      "attr_name": "Occasion",
+      "attr_value": "Chinese New Year"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 365517,
+      "attr_name": "Occasion",
+      "attr_value": "Thanksgiving"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 482,
+      "attr_name": "Occasion",
+      "attr_value": "Party"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 544,
+      "attr_name": "Occasion",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101445342,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Cost-effective-home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217909402200978041",
+  "_trace_id_": "2140f88817909402200955161e0e55"
+ }
+}

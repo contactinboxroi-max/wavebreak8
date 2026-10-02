@@ -1,0 +1,86 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "19.39",
+      "sku_id": "12000060057275037",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.08",
+      "offer_bulk_sale_price": "19.39",
+      "sku_available_stock": 996,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S497d8c7460534e2c85cf67c02e1b1dffA.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013024031199,
+    "sub_product_id": "{\"US\":3256812837716447}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4f0290a820b4495b923bdcd12a5d0225w.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "Alien: Earth Season 1 (2025) Blu-ray Disc DVD",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201154806,
+    "product_id": 3256812837716447,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"display:mangofig\">\n <div style=\"height:0;overflow:hidden;\">\n  modname=ckeditor\n </div>\n <div>\n  <div style=\"display:mangofig\">\n   <div style=\"height:0;overflow:hidden;\">\n    modname=ckeditor\n   </div>\n   <div>\n    <br>\n    <br>\n    <br>\n    <div>\n     <br>\n     <div>\n      <br>\n      <p><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S88d79f97a48a4a68b888823ef0ebcbf7t.jpg\"></p>\n      <br>\n     </div>\n     <br>\n    </div>\n    <br>\n    <br>\n    <br>\n   </div>\n  </div>\n </div>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105787650,
+    "store_name": "Shop1105788723 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155bd17909405198917267",
+  "_trace_id_": "2101611117909405198894157e1069"
+ }
+}

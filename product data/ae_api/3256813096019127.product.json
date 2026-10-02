@@ -1,0 +1,157 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#2pcs",
+      "offer_sale_price": "19.80",
+      "sku_id": "12000060721073606",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.15",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "19.80",
+      "sku_available_stock": 1000,
+      "id": "14:29#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc3c8e5165b424c18abcae9f2874a30f45.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#1pcs",
+      "offer_sale_price": "6.97",
+      "sku_id": "12000060721073605",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.33",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.97",
+      "sku_available_stock": 996,
+      "id": "14:10#1pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S22dc614c9613400490d31ba9aeeaccd4M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pcs",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S75056dd315fd43398454683d70b0b7f3a.jpg",
+       "ali_member_id": 6004670404,
+       "media_id": 5000630454967,
+       "media_url": "https://video.aliexpress-media.com/play/5000630454967.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S27960a0d0fd94e13a3736d848d0cfba7d.jpg;https://ae01.alicdn.com/kf/Sf4e16389a4b44116934b54bfd43f1225T.jpg;https://ae01.alicdn.com/kf/S582d99cb54e546cb8f184bb33c482df1m.jpg;https://ae01.alicdn.com/kf/S88087a9813ca4bf18869c3dc1e28ffa2q.jpg;https://ae01.alicdn.com/kf/S68993fdb79744a47bb8b0046987065f1V.jpg;https://ae01.alicdn.com/kf/S6867352792d04a1c8f2b038c0eeb0128P.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 26,
+    "package_height": 6,
+    "package_length": 32,
+    "gross_weight": "0.46",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013282333879,
+    "sub_product_id": "{\"US\":3256813096019127}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Dear friends, welcome to our store!\\r\\n\\r\\nThere are more series in the store, and we invite you to explore them!\\r\\n\\r\\nDon't hesitate to choose the product you want!\\r\\n\\r\\nI wish you a pleasant shopping experience!\\r\\n\\r\\nPay attention to my store, there will be new products every day!\\r\\n\\r\\npay attention to\\r\\n\\r\\n1. The product is not food, please don't eat it.\\r\\n\\r\\n2. Due to the influence of lighting, screen color difference and personal understanding of color, there is inevitably a certain degree of color difference between the actual object and the image. Thank you for your understanding.\\r\\n\\r\\n3. Due to many uncertain factors in international long-distance transportation, the package may be deformed, but this will not affect the user experience of the product. Buyers who are sensitive to this should be cautious when buying.\\r\\nThere may be some slight defects in this product, so perfectionists should buy it carefully.\\r\\n\\r\\nPlease give us a five-star rating if you are satisfied with our products. thank you\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S27960a0d0fd94e13a3736d848d0cfba7d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4e16389a4b44116934b54bfd43f1225T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S582d99cb54e546cb8f184bb33c482df1m.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S88087a9813ca4bf18869c3dc1e28ffa2q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S68993fdb79744a47bb8b0046987065f1V.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6867352792d04a1c8f2b038c0eeb0128P.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "2026 NeeDoh Advent Calendar Gift 24 Day 3D PVC Sensory Squeeze Dolls Countdown Christmas 2027 New Year Surprise Gifts",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202223807,
+    "product_id": 3256813096019127,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S27960a0d0fd94e13a3736d848d0cfba7d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4e16389a4b44116934b54bfd43f1225T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S582d99cb54e546cb8f184bb33c482df1m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S88087a9813ca4bf18869c3dc1e28ffa2q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S68993fdb79744a47bb8b0046987065f1V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6867352792d04a1c8f2b038c0eeb0128P.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 22545653961,
+      "attr_name": "Brand Name",
+      "attr_value": "NEEDOH"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 385160229,
+      "attr_name": "Recommend Age",
+      "attr_value": "14+y"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 8707,
+      "attr_name": "Item Type",
+      "attr_value": "Model"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105408835,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Lin Jie Toy Store 3 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17909394032552018",
+  "_trace_id_": "2140d33617909394032552784e10fd"
+ }
+}

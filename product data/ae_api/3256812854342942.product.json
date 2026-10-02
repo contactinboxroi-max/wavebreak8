@@ -1,0 +1,86 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "23.91",
+      "sku_id": "12000060149082342",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.16",
+      "offer_bulk_sale_price": "23.91",
+      "sku_available_stock": 999,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S0863c39d47e64fbaa68d36ab148fae82H.jpg;https://ae01.alicdn.com/kf/Sa12786d9a6b541a1a0b3e3d513e78fe8J.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 5,
+    "package_length": 8,
+    "gross_weight": "0.600",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013040657694,
+    "sub_product_id": "{\"US\":3256812854342942}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"https://m.media-amazon.com/images/I/81qZ+5vXJyL._AC_SL1500_.jpg\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ff6b3bdb8e54d00b7e154a7783a5c3bM.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4af4cab3637d403d8d1d9a268ef0299ei.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "Canyon New BD Blu-ray Unopened Box Collector's Edition Movie Duration 127 Minutes",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001125,
+    "product_id": 3256812854342942,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">https://m.media-amazon.com/images/I/81qZ+5vXJyL._AC_SL1500_.jpg<br /><img alt=\"\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0ff6b3bdb8e54d00b7e154a7783a5c3bM.jpg?width=1440&height=1920&hash=3360\"/><img alt=\"\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4af4cab3637d403d8d1d9a268ef0299ei.jpg?width=1440&height=1920&hash=3360\"/></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105804352,
+    "store_name": "Shop1105798766 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517909402991436611",
+  "_trace_id_": "2101611117909402991424751e10ed"
+ }
+}

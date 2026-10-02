@@ -1,0 +1,98 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "36.87",
+      "sku_id": "12000060002043285",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.38",
+      "offer_bulk_sale_price": "36.87",
+      "sku_available_stock": 998,
+      "id": ""
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S915ccea845d9499d81dee2b32edc93ddR.jpg",
+       "ali_member_id": 6005755365,
+       "media_id": 5000598870879,
+       "media_url": "https://video.aliexpress-media.com/play/5000598870879.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sff4fa2b38e0d4f9082af9b3ed5a08f30C.jpg;https://ae01.alicdn.com/kf/Sba357d5b1a344337b56f289f95121e12R.jpg;https://ae01.alicdn.com/kf/S3180ee42b4e649c79f14eee21c94cdadS.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 5,
+    "package_length": 8,
+    "gross_weight": "0.600",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013014832542,
+    "sub_product_id": "{\"US\":3256812828517790}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"https://m.media-amazon.com/images/I/81qJ+5Z7XyL._AC_SL1500_.jpg\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S76281bed4fed4dcbabed4a81ae6bb618O.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8479d25195ba42ec8868684f88546f68k.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se8c2f46f574543eb96d5639c7430d753u.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10}}}]}",
+    "subject": "Special Operations Lioness Season 1 and 2 Complete Blu-ray Box Set",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001125,
+    "product_id": 3256812828517790,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">https://m.media-amazon.com/images/I/81qJ+5Z7XyL._AC_SL1500_.jpg<br /><img alt=\"\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S76281bed4fed4dcbabed4a81ae6bb618O.jpg?width=1920&height=1440&hash=3360\"/><img alt=\"\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8479d25195ba42ec8868684f88546f68k.jpg?width=1920&height=1440&hash=3360\"/><img alt=\"\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se8c2f46f574543eb96d5639c7430d753u.jpg?width=1440&height=1920&hash=3360\"/></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105793730,
+    "store_name": "Shop1105788867 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "214125d717909395150644767",
+  "_trace_id_": "212a7b8d17909395150636049e0e6f"
+ }
+}

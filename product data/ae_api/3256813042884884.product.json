@@ -1,0 +1,133 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:4182#OTHER;14:10#A",
+      "offer_sale_price": "7.30",
+      "sku_id": "12000060583527415",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.84",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.30",
+      "sku_available_stock": 8,
+      "id": "5:4182#OTHER;14:10#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sae7ab83a835b478bbb9a235cf524b3e37.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "OTHER",
+         "property_value_id": 4182,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S98f81cd1e2804ad7a3e11c54c129ba86b.jpg;https://ae01.alicdn.com/kf/S4cf47e801b7b454a817ed2e86c9620afx.jpg;https://ae01.alicdn.com/kf/S3f82a4423d524a1f96ed980379eb469a3.jpg;https://ae01.alicdn.com/kf/S19585d37f25b4c51a0856e27b52fe8cdK.jpg;https://ae01.alicdn.com/kf/Saee4628d77344ca6a1481b0f3ea2e5d8D.jpg;https://ae01.alicdn.com/kf/S5be3520355784b6783903fa1e8d3ac93e.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 26,
+    "package_height": 4,
+    "package_length": 33,
+    "gross_weight": "0.215",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013229199636,
+    "sub_product_id": "{\"US\":3256813042884884}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"This 24 days Christmas calendar features a cute 2D cat ornament, ideal for holiday party display. Put it on a door, tree, or wall to add festive cat charm to any home display. This 24 days Christmas calendar offers a cheerful countdown, making the cat ornament a delightful Christmas decoration for your home.\\nSpecification\\nMaterial: acrylic\\nProduct size: about 26x18x3cm/10.24x7.09x1.18 inches\\nProduct weight: 200g\\nList\\nChristmas Countdown Calendar*1 piece ( the actual object is a 2D flat )\\nBullet Points:\\n1.Eye-Catching Cat Countdown: Featuring 24 acrylic cat pendants, this eye-catching holiday decor is a Christmas countdown calendar that doubles as a Christmas decoration, helping you boost cute conversation at festive family gatherings\\n2.Wide Applicability: This cat countdown calendar is crafted for cat fans and adds playful winter charm to any home. As a versatile home accent, it is great for shelf or window display, turning the space into a warm cat-themed mark while making each day more delightful\\n3.Meaningful Present: A cat ornament countdown calendar turns waiting into a daily celebration, works as a great present for friends who adore cats, spreads warm festive feelings in shared rooms, and becomes a memorable holiday choice for all\\n4.Boosts Holiday Spirit: This Christmas ornament countdown calendar is an interactive countdown calendar that builds joyful anticipation, as children place a new ornament. It creates memorable family moments, during your evening countdown\\n5.Easy to Clean: This Christmas cat countdown calendar is made of strong smooth acrylic, so it is easy to clean. It wipes clean with minimal effort, and it stays reusable for many winter seasons, making holiday countdown care simple\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbab171d8a8bb496fa0922b931f24f1eeN.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1e029019ea004f89aca0daa46dbbf449r.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6df3ff75f1b349cb8f324a90f1aacae08.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S50c6b8944cc64f3dbd15e66eeca3d8824.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff9a1140a8da4ac19a3cbd3631860d96R.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se36f9529b66e412898c4289543bc60c9W.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1d47868e32174cdfb65776a775a3abccA.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saee4628d77344ca6a1481b0f3ea2e5d8D.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Christmas Cat Countdown Calendar 24 Days 2D Acrylic Ornament  Christmas Advent Calendar Decorations Tree Pendants Holiday Gift",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200217145,
+    "product_id": 3256813042884884,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><span style=\"font-size:16px;\">This 24 days Christmas calendar features a cute 2D cat ornament, ideal for holiday party display. Put it on a door, tree, or wall to add festive cat charm to any home display. This 24 days Christmas calendar offers a cheerful countdown, making the cat ornament a delightful Christmas decoration for your home.</span><br /><br /><span style=\"font-size:16px;\">Specification</span><br /><span style=\"font-size:16px;\">Material: acrylic</span><br /><span style=\"font-size:16px;\">Product size: about 26x18x3cm/10.24x7.09x1.18 inches</span><br /><span style=\"font-size:16px;\">Product weight: 200g</span><br /><br /><span style=\"font-size:16px;\">List</span><br /><span style=\"font-size:16px;\">Christmas Countdown Calendar*1 piece ( the actual object is a 2D flat )</span><br /><br /><span style=\"text-wrap:wrap;font-size:16px;\">Bullet Points:</span><br style=\"text-wrap:wrap;\" /><span style=\"text-wrap:wrap;font-size:16px;\">1.Eye-Catching Cat Countdown: Featuring 24 acrylic cat pendants, this eye-catching holiday decor is a Christmas countdown calendar that doubles as a Christmas decoration, helping you boost cute conversation at festive family gatherings</span><br style=\"text-wrap:wrap;\" /><span style=\"text-wrap:wrap;font-size:16px;\">2.Wide Applicability: This cat countdown calendar is crafted for cat fans and adds playful winter charm to any home. As a versatile home accent, it is great for shelf or window display, turning the space into a warm cat-themed mark while making each day more delightful</span><br style=\"text-wrap:wrap;\" /><span style=\"text-wrap:wrap;font-size:16px;\">3.Meaningful Present: A cat ornament countdown calendar turns waiting into a daily celebration, works as a great present for friends who adore cats, spreads warm festive feelings in shared rooms, and becomes a memorable holiday choice for all</span><br style=\"text-wrap:wrap;\" /><span style=\"text-wrap:wrap;font-size:16px;\">4.Boosts Holiday Spirit: This Christmas ornament countdown calendar is an interactive countdown calendar that builds joyful anticipation, as children place a new ornament. It creates memorable family moments, during your evening countdown</span><br style=\"text-wrap:wrap;\" /><span style=\"text-wrap:wrap;font-size:16px;\">5.Easy to Clean: This Christmas cat countdown calendar is made of strong smooth acrylic, so it is easy to clean. It wipes clean with minimal effort, and it stays reusable for many winter seasons, making holiday countdown care simple</span><br style=\"text-wrap:wrap;\" /><span style=\"font-size:16px;\"></span<br /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbab171d8a8bb496fa0922b931f24f1eeN.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1e029019ea004f89aca0daa46dbbf449r.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6df3ff75f1b349cb8f324a90f1aacae08.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S50c6b8944cc64f3dbd15e66eeca3d8824.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sff9a1140a8da4ac19a3cbd3631860d96R.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se36f9529b66e412898c4289543bc60c9W.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1d47868e32174cdfb65776a775a3abccA.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saee4628d77344ca6a1481b0f3ea2e5d8D.jpg\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 200326262,
+      "attr_value_id": 100009859,
+      "attr_name": "Theme Pattern",
+      "attr_value": "christmas tree"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104394323,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Welcome To Shopping Shme Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17909401061806237",
+  "_trace_id_": "2151fd3a17909401061794479e0eb1"
+ }
+}
