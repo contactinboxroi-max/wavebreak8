@@ -336,7 +336,7 @@
    "id": "ebay-growth-check-reply",
    "due": "2026-10-09",
    "what": "Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems)",
-   "why": "Owner submitted it 2026-10-02 in the developer portal (Support, Application Growth Check, purpose Increase My Call Limit, 25,000 a day asked). The daily batch stops at eBay's 5,000 Browse reads (4,960 used 2026-10-02), about 140 products checked a day, which caps goal 3's new listings. Since the same night the app is SUBSCRIBED to Marketplace Account Deletion notifications (endpoint https://wavebreak8.pages.dev/ebay-deletion), no longer exempt; the form says this is required.",
+   "why": "Owner submitted it 2026-10-02 in the developer portal (eBay incident 261002-000054, answer promised in 1 to 2 business days, reply by email to _EDP_CSPORTAL@dts.ebay.com between the marker lines) (Support, Application Growth Check, purpose Increase My Call Limit, 25,000 a day asked). The daily batch stops at eBay's 5,000 Browse reads (4,960 used 2026-10-02), about 140 products checked a day, which caps goal 3's new listings. Since the same night the app is SUBSCRIBED to Marketplace Account Deletion notifications (endpoint https://wavebreak8.pages.dev/ebay-deletion), no longer exempt; the form says this is required.",
    "then": "Ask the owner what eBay replied (developer portal, Support, My Tickets). Read the limit live: GET /developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy (scout.check_quota). If raised, say the new limit; if eBay asked questions, draft the answers for the owner. Mark this done.",
    "repeat_days": null,
    "goal": "feedback-runway"
