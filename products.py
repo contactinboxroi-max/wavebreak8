@@ -773,6 +773,7 @@ def ad_after_publish(item_id, pct):
     """The ad goes on with the listing: the NEW_LISTING card the owner approved already showed
     its rate, so one yes covers both (owner, 2026-10-01). A failure is printed, never fatal: the
     listing is live either way, and promoted_apply.py adds the ad later."""
+    import list as L
     import promoted_apply as PA
     ok, text = PA.add_ad(L.mint_access_token(), item_id, pct)
     print(f"AD     {text}" if ok else f"AD     NOT ADDED ({text}): python promoted_apply.py <key> --commit")
