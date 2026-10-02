@@ -5,14 +5,12 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:193#Black;200007763:201336100",
-      "offer_sale_price": "9.66",
+      "offer_sale_price": "9.17",
       "sku_id": "12000059326030256",
-      "limit_strategy": "create_order_fail",
       "price_include_tax": false,
       "currency_code": "USD",
       "sku_price": "12.07",
-      "buy_amount_limit_set_by_promotion": "999",
-      "offer_bulk_sale_price": "9.66",
+      "offer_bulk_sale_price": "9.17",
       "sku_available_stock": 499,
       "id": "14:193#Black;200007763:201336100",
       "ae_sku_property_dtos": {
@@ -119,15 +117,15 @@
    "ae_store_info": {
     "store_id": 1101300664,
     "shipping_speed_rating": "4.4",
-    "communication_rating": "4.4",
+    "communication_rating": "4.3",
     "store_name": "Five gogogo Store",
     "store_country_code": "CN",
-    "item_as_described_rating": "4.3"
+    "item_as_described_rating": "4.2"
    }
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "0baf053b17905873499606793",
-  "_trace_id_": "2101611117905873499604724e0d31"
+  "request_id": "212a73a517909224757038181",
+  "_trace_id_": "2141149b17909224757018901e0f42"
  }
 }
