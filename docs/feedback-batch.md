@@ -58,6 +58,16 @@ rules; the code is how they are applied.
    item at a cost that fits). `scout.demand_items` takes every row with `shipDays` of
    `scout.SLOW_DAYS` (10) or more first, in the category order above, then the rest as before.
    5 of 74 is a small sample: calendar `slow-sellers-readout` reads it again on 2026-10-08.
+   **SINCE 2026-10-02 SLOW-DELIVERY ROWS ONLY (owner "Yes, run it now" to Claude's proposal under
+   goal 3's rule).** 2026-09-29 to 2026-10-02 the slow rows passed 6 of 90, the faster rows 3 of
+   469; on 2026-10-01 the slow rows ran out after 22 and the run checked 140 faster rows for 0
+   passes. `scout.demand_items` now yields only rows with `shipDays` of `SLOW_DAYS` or more. When
+   they run out, scan deeper with `python demand_scan.py --per-cat 100 <cats>`, the categories
+   where slow rows cluster first (party supply 16086 and holiday decor 170090: 17 and 14 of 25),
+   never faster rows. All 6 passes were US-located sellers with long delivery; China-located rows
+   passed 0 of 10, so the filter is the delivery promise, not the country. The day's 40 can fall
+   short when slow rows run out, and a deep scan uses eBay's 5,000 daily reads. The 2026-10-08
+   readout reads this too.
    **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
    product from a later group still passes if it clears every check in step 3.
    - **Group A, first:** a product with a US-warehouse option in stock (20 or more units), whatever
