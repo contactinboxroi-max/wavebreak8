@@ -139,6 +139,22 @@ Facebook post's clicks are lifetime, so they land in the 28-day stretch its post
 5. **Kits wait.** `charter.frozen(key, "SOCIAL_POST")` refuses the 16 kits while their freeze runs.
 6. **Comments.** Each reply is one yes (`COMMENT_REPLY`, ask). Never paid boosting, bought
    followers or engagement, or any incentivised review.
+7. **Since 2026-10-02 (owner "Yes to all"): one topic, about 1 a day, our own pictures.** Only
+   the 9 home products are posted (mop holder, closet hanger, pants hanger, magnetic window
+   cleaner, window squeegee, door draft stopper, remote holder, curtain lights, knife sharpener),
+   at 15:00 UTC (11am Eastern, 18:00 Israel). A photo post uses the listing's own explainer card
+   (its `-value` image, the curtain lights' `-modes`), not the supplier's catalog photo:
+   `meta_post.py` accepts any of the listing's own photos. A Reel is the full-screen cut
+   (`compose_video.py reel <job>_full`): the footage fills the screen with the words on it and the
+   mascot only on the end card; the eBay listing videos keep the framed look. Why: Instagram
+   leaves accounts that mostly post other people's content out of recommendations (since
+   2026-04-30, as reported), and an account with one topic gives it one audience to find.
+8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
+   the store's posts came from the owner, Guy, Guy's second account or family, and two read as
+   customer testimonials no order backs (deleted the same day, journal). A testimonial that
+   misstates someone's experience, or comes from the business's own people without a disclosure,
+   breaks the FTC rule on reviews and testimonials (16 CFR 465.2 and 465.5, in force since
+   2024-10-21). Guy answers real people; nobody from the store likes or comments as a buyer.
 
 ## Links that work
 

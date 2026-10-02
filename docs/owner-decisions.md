@@ -738,3 +738,26 @@ offered to a seller based in Israel, Meta's follower requirement). Of four optio
    to that product's own eBay item, so a tap lands on the product instead of the bio's list of all
    items. Story link taps are NOT in goal 7's click count: Meta keeps a Story's numbers for 24
    hours only, and returns none under 5 viewers. Counting them is a new daily read, not built.
+
+## 2026-10-02, later: Facebook and Instagram, four changes (owner: "Yes to all")
+
+Asked whether the posts give value and reach the right people, the answer read from Meta the same
+day was no: 9 posts, Instagram reach 5 to 11 accounts a photo post (views 3 to 5 times reach, the
+same few people), the mop Reel 24; 1 share, 2 saves, 1 follow; all 9 comments from the owner, Guy,
+Guy's second account (wavebreak_8) or family. The owner said yes to all four proposals:
+1. **Two comments deleted** through the API, read back gone, journal: on the remote holder
+   (hugiguy, "A great product, highly recommended...") and on the balaclava (wavebreak_8, "Finally,
+   a reliable product that actually works; I ordered it..."). No order in the store's records backs
+   either (the only sale since 2026-09-24, 10-15236-15568 on 2026-09-30, was the manicure set).
+   16 CFR 465.2 and 465.5. The owner asks the family not to like or comment as customers.
+2. **Full-screen Reels** for Instagram: `compose_video.py` jobs `mop_grey_full` and
+   `closet_black_full` (reels/), footage at 1440 pixels with its own blurred copy behind it, words
+   on the footage, the mascot only on the end card, crf 22. Queued only after the owner watches
+   them. The pliers Reel is not re-cut: fishing pliers are not a home product (item 4).
+3. **Our own pictures**: a photo post uses the listing's own explainer card. `meta_post.py`
+   accepts any of the listing's own photos; the SOCIAL_POST dial wording says so.
+4. **One topic**: only the 9 home products, about 1 a day at 15:00 UTC. The 25 remaining queued
+   posts (8 to 35) were dropped; posts 36 to 42 (2026-10-03 to 2026-10-11) replace them. The
+   posting-time test reads week 1 only; the new test is `meta-card-vs-full-reel-2026-10`.
+Said before the yes: these numbers are small (9 posts over 4 days), and Meta does not publish how
+it ranks; the originality rule is from Meta's announcement as industry sources report it.

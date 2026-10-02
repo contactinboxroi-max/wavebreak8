@@ -94,6 +94,7 @@
       "readRule": "14 days after the last week 1 post (2026-10-05), the end of goal 7's measuring period.",
       "week2_note": "Posts 18 to 31 (2026-10-05 to 2026-10-09, written 2026-10-02 after the owner's yes to keep posting at 3 a day) repeat 11 week 1 products with the arms rotated (morning to afternoon, afternoon to evening, evening to morning) plus 3 new products, so product and time are less mixed. Read them with week 1 on 2026-10-19 and say which week each click came from.",
       "stories_note": "From the day Guy starts (owner yes 2026-10-02; expected 2026-10-03, not confirmed) Guy shares each new Instagram post to a Story with a link sticker to its own eBay item. Posts from then get extra exposure, and the 01:00 UTC (04:00 Israel) evening posts are shared hours later than the others, so the evening arm gets less help from Stories. Story link taps are not in the click count. Read the arms with this caveat.",
+      "ended_early": "2026-10-02 (owner 'Yes to all'): the week 2 posts (18 to 35) were dropped before any went out: Instagram and Facebook now post only 9 home products, about 1 a day at 15:00 UTC, with our own photos. Read on 2026-10-19 with the 9 week 1 posts made 2026-09-29 to 2026-10-02 only; with 11 clicks in all, expect NOT ENOUGH EXPOSURE.",
       "question": "Which posting time earns more clicks through to eBay per view: 11am, 4pm or 9pm Eastern?",
       "one_variable": "THE POSTING TIME ONLY. Every post is one product photo and one caption to both accounts; each product is posted once, alternating morning and evening, with an afternoon slot added 2026-09-29 (owner: 3 a day starting now) (product data/meta_batch.json, batch meta-2026-09-29).",
       "arms": [
@@ -128,6 +129,23 @@
         "emotional-support-turtle",
         "heatless-curl-headband-coffee"
       ]
+    },
+    {
+      "id": "meta-card-vs-full-reel-2026-10",
+      "status": "REGISTERED",
+      "surface": "facebook and instagram",
+      "registeredOn": "2026-10-02",
+      "readAfter": "2026-10-25",
+      "readRule": "14 days after the last post of the first home-only round (2026-10-11).",
+      "question": "On the home products, does a full-screen Reel reach more people per post than a photo post of our own explainer card?",
+      "why": "Owner, 2026-10-02, 'Yes to all'. Week 1 read the same day: the framed mop Reel reached 24 Instagram accounts in 44 hours, photo posts of the same age or older 8 to 11; 1 share and 2 saves in 9 posts.",
+      "one_variable": "THE FORMAT ONLY: a photo post of the listing's own explainer card (posts 36 to 42) against a full-screen Reel (compose_video.py mop_grey_full, closet_black_full, queued once the owner has watched them). Same 9 home products, same time (15:00 UTC), same caption style.",
+      "arms": ["card", "full_reel"],
+      "primary_metric": "Instagram reach per post at 72 hours (Meta's per-post 'reach')",
+      "secondary_metrics": ["Instagram views, shares and saves per post", "Reel average watch time against its length", "Facebook views per post", "Instagram bio taps per day, account-wide, read beside the posts made that day"],
+      "win_rule": "An arm wins only if its median reach per post is at least 1.5 times the other's. 7 card posts against at most 2 Reels, and the Reels are different products: a win is a lead, not a finding.",
+      "kill_condition": "Fewer than 2 Reels posted by 2026-10-11: report NOT ENOUGH REELS and name no winner.",
+      "results": null
     },
     {
       "id": "ebay-ad-rate-new-singles-2026-09",

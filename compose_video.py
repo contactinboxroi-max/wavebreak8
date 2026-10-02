@@ -1158,6 +1158,16 @@ REEL_JOBS["pliers_blue_meta"] = dict(REEL_JOBS["pliers_blue"], out="pliers_blue_
     *REEL_JOBS["pliers_blue"]["beats"][:-1],
     {k: v for k, v in REEL_JOBS["pliers_blue"]["beats"][-1].items() if k != "cta"}
     | {"say": "Pick black or blue. Link in bio!"}])
+# Full-screen Instagram copies (owner 2026-10-02, "Yes to all"): the footage fills the screen with
+# the words on it, the mascot only on the end card, and the first second shows the fix done.
+# Step 1 uses 0.1-1.15s, where the cloth is on the wall the whole time (0.8-2.0s is mostly bare wall).
+REEL_JOBS["mop_grey_full"] = dict(REEL_JOBS["mop_grey"], out="mop_grey_full_reel.mp4", full=True,
+                                  beats=[REEL_JOBS["mop_grey"]["beats"][0],
+                                         dict(REEL_JOBS["mop_grey"]["beats"][1], clip=(0.1, 1.15)),
+                                         *REEL_JOBS["mop_grey"]["beats"][2:]])
+REEL_JOBS["closet_black_full"] = dict(REEL_JOBS["closet_black"], out="closet_black_full_reel.mp4", full=True,
+                                      beats=[dict(REEL_JOBS["closet_black"]["beats"][0], clip=(30.8, 32.75)),
+                                             *REEL_JOBS["closet_black"]["beats"][1:]])
 
 
 def _ease_back(t):
@@ -1508,6 +1518,65 @@ def _end_card(beat, price, k, n, hero):
     return card
 
 
+FULL_SIDE = 1440     # a square clip's size in a full-screen Reel: a 1920-tall crop of a 640-pixel
+                     # source is 3 times enlarged and blurry, and cuts more of the product off
+
+
+def _full_frame(fr, zoom, ya):
+    """A full-screen Reel frame: the clip as large as it stays sharp, its sides trimmed, and its
+    own blurred, darkened copy filling the bands above and below."""
+    s = REEL_H / fr.height
+    bg = fr.resize((max(1, int(fr.width * s / 10)), REEL_H // 10), Image.BILINEAR)
+    bg = bg.filter(ImageFilter.GaussianBlur(4)).resize((int(fr.width * s), REEL_H), Image.BILINEAR)
+    x = (bg.width - REEL_W) // 2
+    bg = bg.crop((x, 0, x + REEL_W, REEL_H)).point(lambda v: int(v * 0.55))
+    sw = fr.width / zoom
+    top = (fr.height - sw) * ya
+    im = fr.resize((FULL_SIDE, FULL_SIDE), Image.LANCZOS, box=((fr.width - sw) / 2, top, (fr.width + sw) / 2, top + sw))
+    x = (FULL_SIDE - REEL_W) // 2
+    bg.paste(im.crop((x, 0, x + REEL_W, FULL_SIDE)), (0, (REEL_H - FULL_SIDE) // 2))
+    return bg
+
+
+def _full_words(c, beat, steps):
+    """The beat's words on the footage, whole from its first frame so the hook reads at once, on
+    a dark plate inside Instagram's safe area (clear of the top bar, the caption and the side
+    buttons); the step count near the top."""
+    lay = Image.new("RGBA", c.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(lay)
+    d = ImageDraw.Draw(c)
+    deep = B.rgb(B.col("deep", V))
+    for size in range(72, 46, -2):
+        f = B.text(size, bold=True)
+        lines, cur = [], ""
+        for word in beat["say"].split():
+            trial = (cur + " " + word).strip()
+            if d.textlength(trial, font=f) <= 820:
+                cur = trial
+            else:
+                lines.append(cur)
+                cur = word
+        lines.append(cur)
+        if len(lines) <= 2:
+            break
+    lh = f.size * 1.25
+    h = lh * len(lines) + 56
+    y0 = 1390 - h / 2
+    w = max(d.textlength(l, font=f) for l in lines) + 90
+    ld.rounded_rectangle([REEL_W / 2 - w / 2, y0, REEL_W / 2 + w / 2, y0 + h], 40, fill=(*deep, 215))
+    if beat.get("step"):
+        t = f"STEP {beat['step']} OF {steps}"
+        tw = d.textlength(t, font=B.display(60)) + 70
+        ld.rounded_rectangle([REEL_W / 2 - tw / 2, 270, REEL_W / 2 + tw / 2, 370], 34, fill=(*deep, 215))
+    c.paste(lay, (0, 0), lay)
+    if beat.get("step"):
+        B.draw_text(d, REEL_W / 2, 280, f"STEP {beat['step']} OF {steps}", B.display(60), B.col("gold", V), 0.03, "center")
+    y = y0 + 28
+    for l in lines:
+        B.draw_text(d, REEL_W / 2, y, l, f, B.col("on_dark", V), 0, "center")
+        y += lh
+
+
 def build_reel(job):
     """Render the Reel: frames, then every sound at its frame, joined by ffmpeg into one MP4."""
     import json, subprocess, wave
@@ -1542,7 +1611,9 @@ def build_reel(job):
     motes = [(rng.uniform(30, REEL_W - 30), rng.uniform(0, 1), rng.uniform(5, 14), rng.uniform(0.6, 1.4))
              for _ in range(18)]
     silent = os.path.join(IMGDIR, "_" + job["out"])
-    writer = imageio.get_writer(silent, fps=REEL_FPS, codec="libx264", quality=8,
+    # quality 8 is crf 10, near lossless: cheap for flat drawn frames, about 25 MB for 20 seconds of
+    # full-screen footage. Full Reels use crf 22 (quality 5.5); Instagram re-encodes every upload.
+    writer = imageio.get_writer(silent, fps=REEL_FPS, codec="libx264", quality=5.5 if job.get("full") else 8,
                                 macro_block_size=8, ffmpeg_params=["-pix_fmt", "yuv420p"])
     audio = np.zeros(int(SR * (sum(b["dur"] for b in job["beats"]) + 2)))
 
@@ -1551,20 +1622,41 @@ def build_reel(job):
         a0 = int(frame / REEL_FPS * SR)
         audio[a0:a0 + len(s)] += s
 
+    def clip_frame(beat, k, n):
+        c0, c1 = beat["clip"]
+        t = c0 + (c1 - c0) * k / max(n - 1, 1)
+        f = t * sfps
+        i0 = int(f)
+        a = f - i0
+        return Image.blend(src(i0), src(i0 + 1), a) if a > 0.05 else src(i0)
+
+    full, prev_full = job.get("full"), None
     fi, prev_win, prev_step = 0, None, None
     pos = np.array([job["beats"][0]["at"][0], REEL_H + 260.0])   # rises from below the frame
     ARRIVE = 14                                                    # frames to reach a new spot
     for bi, beat in enumerate(job["beats"]):
         n = int(round(beat["dur"] * REEL_FPS))
+        bare = full and not beat.get("end")             # full screen: footage and words only
+        if bare:                                        # the mascot waits below, for the end card
+            pos = np.array([beat["at"][0], REEL_H + 260.0])
         start, target = pos.copy(), np.array(beat["at"], float)
         if bi:
             play(beat["sfx"] if beat["sfx"] != "pling" else "glide", fi)
-        play("pop", fi + ARRIVE, 1.0)
+        play("pop", fi + (0 if bare else ARRIVE), 1.0)
         if beat["sfx"] == "pling":
             play("pling", fi + ARRIVE + 10, 1.0 if bi < len(job["beats"]) - 1 else 1.26)
         bp = _bubble_parts(beat["say"], beat["at"])
         total = len(beat["say"])
         for k in range(n):
+            if bare:                                    # fade the footage only, so no old words show
+                foot = _full_frame(clip_frame(beat, k, n), beat.get("zoom", 1.0) + 0.06 * k / n, beat.get("ya", 0.5))
+                if prev_full is not None and k < 7:
+                    foot = Image.blend(prev_full, foot, k / 7)
+                c = foot.copy()
+                _full_words(c, beat, job["steps"])
+                writer.append_data(np.asarray(c))
+                fi += 1
+                continue
             c = scene.copy()
             d = ImageDraw.Draw(c)
             for mx, my0, mr, sp in motes:                       # bubbles drifting up the wall
@@ -1575,12 +1667,7 @@ def build_reel(job):
             if beat.get("end"):
                 win = _end_card(beat, price, k, n, job["hero"])
             else:
-                c0, c1 = beat["clip"]
-                t = c0 + (c1 - c0) * k / max(n - 1, 1)
-                f = t * sfps
-                i0 = int(f)
-                a = f - i0
-                fr = Image.blend(src(i0), src(i0 + 1), a) if a > 0.05 else src(i0)
+                fr = clip_frame(beat, k, n)
                 z = beat.get("zoom", 1.0) + 0.06 * k / n       # slow push-in
                 sw = fr.width / z
                 # "ya" anchors the crop vertically: 1.0 keeps the bottom and drops the top strip,
@@ -1631,9 +1718,14 @@ def build_reel(job):
                 c.paste(Image.new("RGB", shs.size, B.col("deep", V)), (int(cx - shs.width / 2), FLOOR_Y - 30), shs)
             c.paste(mb, (int(cx - mb.width / 2), int(cy - mb.height / 2)), mb)
             _draw_bubble(c, bp, k - ARRIVE, chars)
+            if full and prev_full is not None and k < 7:  # from the last footage into the end card
+                c = Image.blend(prev_full, c, k / 7)
             writer.append_data(np.asarray(c))
             fi += 1
-        prev_win = win
+        if bare:
+            prev_full = foot
+        else:
+            prev_win, prev_full = win, None
         prev_step = beat.get("step")
     writer.close()
     reader.close()
