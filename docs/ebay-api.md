@@ -102,11 +102,16 @@ Cruise-kit odyssey (2026-07-25): 33697 (parent, 25005) -> 169271 (leaf but 25019
 The production keys were marked EXEMPT ("I do not persist eBay data"; "App only creates product listings via the
 Inventory API... Order fulfillment handled manually outside the app"), which stopped being true: the scout keeps
 competitors' listings, prices and seller names, and order_prep.py reads buyers' names and addresses to create the
-supplier order. eBay's Growth Check form also requires a subscription. The fix (owner, 2026-10-02): a Cloudflare
-Worker on the owner's free account, `cloudflare/ebay_deletion_worker.js`, answers eBay's challenge and acknowledges
-each notice; the owner switches the exemption off and enters the endpoint and a verification token (a Worker secret,
-never in the repo or chat). A notice needs action only if the store holds that user's data, so seller names are
-to be kept out of the records (follow-up, not done yet).
+supplier order. eBay's Growth Check form also requires a subscription. The fix (owner, 2026-10-02): a Pages Function
+on the existing Cloudflare Pages project `wavebreak8` (free plan; the CLOUDFLARE_API_TOKEN in the environment can
+deploy Pages, not Workers). Endpoint: `https://wavebreak8.pages.dev/ebay-deletion`, code
+`cloudflare/pages/functions/ebay-deletion.js`; it answers eBay's challenge and acknowledges each notice with 204,
+tested live 2026-10-02. The verification token is the project's production variable VERIFICATION_TOKEN (Cloudflare
+dashboard, Workers & Pages, wavebreak8, Settings), never in the repo or chat. The site's two pages (`public/`: the
+July brand page and the Pinterest app's privacy page, both unchanged) MUST be in every deployment, which replaces
+the whole site: from `cloudflare/pages`, `npx wrangler pages deploy public --project-name wavebreak8 --branch main`
+(wrangler finds `functions/` in the folder it runs from). A notice needs action only if the store holds that user's
+data, so seller names are to be kept out of the records (follow-up, not done yet).
 
 ## Blocked / working from this env
 - CORRECTED 2026-10-02: Taxonomy `get_item_aspects_for_category` WORKS with the application token
