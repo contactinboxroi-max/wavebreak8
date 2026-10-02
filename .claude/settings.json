@@ -11,7 +11,8 @@
     "allow": [
       "$defaults",
     "Running this repository's eBay apply scripts with --commit against the live production store (verify.py, list.py, promoted_apply.py, unpromote.py, promoted_bid_ab.py, volume_pricing_apply.py, title_apply.py, aspects_apply.py, video_attach.py, video_upload.py, watchers_send.py, end_untracked.py dive_nav_gallery_revise.py and the per-kit *_apply.py builders). The owner is the sole operator of the wavebreak8 eBay store, owns the account and the funds involved, and has explicitly authorized these writes from this device.",
-    "Running python meta_post.py due --commit to publish Facebook and Instagram posts to the store's own Wavebreak8 Page and wavebreak8 Instagram. It posts only a post the owner approved on its own SOCIAL_POST card, and the script checks that itself. The owner owns both accounts and has authorized these posts (owner yes, 2026-09-29)."
+    "Running python meta_post.py due --commit to publish Facebook and Instagram posts to the store's own Wavebreak8 Page and wavebreak8 Instagram. It posts only a post the owner approved on its own SOCIAL_POST card, and the script checks that itself. The owner owns both accounts and has authorized these posts (owner yes, 2026-09-29).",
+    "Running python scout.py confirm and python tickets.py propose to record a new-product card for the owner's approval. It writes only to this repository's own files (product data/batch_log.md and product data/autonomy/tickets.jsonl), never to eBay or any other live service; nothing is published until the owner says yes to that card. The owner authorized this on 2026-10-02."
     ]
   },
   "hooks": {
