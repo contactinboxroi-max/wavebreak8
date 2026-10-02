@@ -352,7 +352,7 @@ def cmd_plan(propose):
             continue
         sim.append({"at": post["when"]})
         print(f"[{post['n']}] {at:%a %d %b %H:%M} UTC  {post['key']}  tests: {post.get('tests')}\n"
-              f"    {post['caption']}\n    photo {post['image']}\n    link  {link(p)}")
+              f"    {post['caption']}\n    {'video ' + post['video'] if post.get('video') else 'photo ' + post['image']}\n    link  {link(p)}")
     if bad:
         print("\nREFUSED:\n  " + "\n  ".join(bad))
         return 1
