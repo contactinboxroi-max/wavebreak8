@@ -210,6 +210,7 @@
  ],
  "dials": {
   "PRICING": {"dial": "ask", "plain": "Change a live listing's price or volume-pricing tiers.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-11-15"},
+  "VOLUME_JOIN": {"dial": "auto", "plain": "Add a live listing to the existing buy-more-save-more volume discount, without a yes, when the volume guard passes it (at 10% off for 3, each unit still nets at least $0.50 and the order nets at least as much as one sale, for a buyer at the highest US tax). Joining only: never removing a listing, never changing the discount's tiers, never any other price. Reported after it runs. A freeze on PRICING still wins.", "source": "owner, chat 2026-10-02: \"it seems unnecessary for me to 'yes' volume listings. make it automatic\"", "review_on": "2026-11-15"},
   "PROMO": {"dial": "ask", "plain": "Change a promoted bid, or enrol or remove an ad.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-11-15"},
   "COPY": {"dial": "ask", "plain": "Rewrite a live title, aspect, description or cross-link.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-11-15"},
   "LISTING": {"dial": "ask", "plain": "End, republish or change the policy on a live listing.", "source": "docs/rules/every-write.md, per-action confirm", "review_on": "2026-11-15"},

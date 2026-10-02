@@ -12,8 +12,9 @@ ended(): the product file's status becomes "ended" (registry.py then drops its r
 listings.json and fulfillment.json), then sync().
 sync(), everything that follows the product files, each only as far as the owner's charter allows:
   1. the registry files are rebuilt, or a hand edit to them is reported (registry.py check)
-  2. the volume discount drops listings eBay reports as ended (no buyer's price changes); a listing
-     that could join it waits behind the PRICING dial (tickets.allowed), so it is only reported
+  2. the volume discount drops listings eBay reports as ended (no buyer's price changes), and adds
+     a listing the volume guard passes under the VOLUME_JOIN dial (tickets.allowed, auto since
+     2026-10-02); one under a PRICING freeze is only reported
   3. social posts about products no longer live are removed (social_sync.py, SOCIAL_POST dial)
   4. a listing whose product file sets a restock rule gets its eBay stock set back after a sale
      lowered it (RESTOCK dial)
@@ -102,9 +103,32 @@ def volume(commit=True):
     out = [f"Volume discount: {'pruned' if commit else 'would prune'} {i} (no longer active on eBay)."
            for i in re.findall(r"^\s+- (\d{9,})\s+\(no longer ACTIVE", text, re.M)]
     adds = re.findall(r"^\s+\+ (\d{9,})\s*$", text, re.M)
+    if adds and commit:
+        # Joining needs no yes since 2026-10-02 (charter dial VOLUME_JOIN, owner "make it
+        # automatic"). sync_listings adds only what the volume guard passes; a PRICING freeze
+        # on a listing still wins.
+        import charter
+        import tickets
+        keys = {str(r["itemId"]): r.get("key") for r in
+                json.loads((Path(__file__).parent / "listings.json").read_text())["listings"]}
+        ok = [i for i in adds if not charter.frozen(keys.get(i) or i, "PRICING")]
+        gates = [tickets.allowed("VOLUME_JOIN", keys.get(i) or i, itemId=i) for i in ok]
+        if ok and all(g[0] for g in gates):
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                V.sync_listings(p["promotionId"], token, True, add=True)
+            if "all wanted listings enrolled" in buf.getvalue():
+                for _, _, card in gates:
+                    if card:
+                        tickets.redeem(card["id"])
+                out.append(f"Volume discount: added {', '.join(ok)} (charter dial VOLUME_JOIN=auto).")
+                adds = [i for i in adds if i not in ok]
+            else:
+                out.append(f"Volume discount: adding {', '.join(ok)} did not verify; read "
+                           f"python volume_pricing_apply.py.")
     if adds:
         out.append(f"Volume discount: {len(adds)} live listing(s) could join it ({', '.join(adds)}); "
-                   f"joining changes a buyer's price for 2 or more, so it follows the PRICING dial: "
+                   f"not added here (a PRICING freeze, or the VOLUME_JOIN dial refused): "
                    f"python volume_pricing_apply.py --commit after the owner's yes.")
     return out
 

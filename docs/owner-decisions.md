@@ -675,3 +675,21 @@ snorkel care kit from 5) and the five listings that were at 2 (curtain lights, f
 set, remote organizer, both mop holder colours). Read back: all 55 options on 37 listings show 3.
 Every live product file carries `restock` {at 1, to 3}; `listing_events.py sync` restores 3 daily
 under the RESTOCK dial.
+
+## 2026-10-02: new listings join the volume discount without a yes (owner: "it seems unnecessary for me to 'yes' volume listings. make it automatic")
+
+New charter dial `VOLUME_JOIN`, auto, review 2026-11-15. `listing_events.py sync` (run after every
+publish and daily) adds a live listing to the existing buy-more-save-more discount (buy 2 = 5% off,
+buy 3+ = 10% off) when `volume_pricing_apply.wanted_ids` passes it: at 10% off for 3, each unit
+nets at least $0.50 and the order nets at least as much as one sale, for a buyer at the highest US
+tax. Joining only. Removing a listing, changing the tiers and any other price stay under PRICING
+(ask), and a PRICING freeze still wins. Each join is recorded as a card approved "charter dial
+VOLUME_JOIN=auto". First use the same day: the parrot eggs 960003421015.
+
+## 2026-10-02: the daily batch looks for profit and on-time delivery (owner: "Just find profitable listings that we can deliver on time")
+
+That morning the batch read slow-delivery listings only (owner "Yes, run it now"): 1 pass in 84
+(the peacock figurine), the slow rows in party, holiday and sign categories mostly branded or
+licensed copies, and only 4 slow rows in 960 everyday listings. The owner's test replaced it the
+same afternoon: slow rows first, then the rest; a product passes on the $1.00 floor and a delivery
+the shipping policy can promise. `docs/feedback-batch.md` step 2 and `scout.demand_items`.
