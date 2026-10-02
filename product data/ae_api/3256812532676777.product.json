@@ -1,0 +1,139 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106;200116262:202637878",
+      "offer_sale_price": "15.95",
+      "sku_id": "12000059172794113",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "83.96",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "15.95",
+      "sku_available_stock": 30,
+      "id": "200007763:201336106;200116262:202637878",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "50pcs",
+         "sku_property_name": "Number of Pcs",
+         "property_value_id": 202637878,
+         "sku_property_id": 200116262
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200007763:201336106;200116262:202637882",
+      "offer_sale_price": "21.90",
+      "sku_id": "12000059172794114",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "115.25",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "21.90",
+      "sku_available_stock": 25,
+      "id": "200007763:201336106;200116262:202637882",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "100pcs",
+         "sku_property_name": "Number of Pcs",
+         "property_value_id": 202637882,
+         "sku_property_id": 200116262
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc06619a022c54da087cc1ff14faea677R.jpeg;https://ae01.alicdn.com/kf/S77544805f5df434fa8c37e12d1873064w.jpeg;https://ae01.alicdn.com/kf/S2831aa3e35ee4071bd4dda061baff184n.jpg;https://ae01.alicdn.com/kf/Sf43a85f31ff3482da71b0dd03360851a8.jpg;https://ae01.alicdn.com/kf/Sbe7d9370292a40c4bbd8216a6d0fe89de.jpg;https://ae01.alicdn.com/kf/S25719dc2d3934886a82eb94683868d15Q.jpg;https://ae01.alicdn.com/kf/S3407ac8ea428425b972f836f15bba031C.jpg;https://ae01.alicdn.com/kf/S5dfa0153889243e6ba467426d3b8360b4.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 26,
+    "package_height": 9,
+    "package_length": 35,
+    "gross_weight": "5.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012718991529,
+    "sub_product_id": "{\"US\":3256812532676777}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc06619a022c54da087cc1ff14faea677R.jpeg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S77544805f5df434fa8c37e12d1873064w.jpeg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfda7b738b9614af39a7e65af69829d02V.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sde0a980c404f479da52ea61d783b961a8.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5a3cdb40191b46fe9462b6f82d0fb808l.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5fb7bd072274da3b09e437f808ac27b4.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S96b310b3b9024ee6a8b7b44166bc00e8a.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37f54f07e4074bc7ba079828392fccbby.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "50pcs Blue Plastic Plates - Gold Rimmed Disposable, Hammered, Heavy-duty Dinnerware Set Suitable for 50 Guests, 10.25\" Dinner Plates for Party & Wedding",
+    "evaluation_count": "2",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 127878009,
+    "product_id": 3256812532676777,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc06619a022c54da087cc1ff14faea677R.jpeg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S77544805f5df434fa8c37e12d1873064w.jpeg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfda7b738b9614af39a7e65af69829d02V.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sde0a980c404f479da52ea61d783b961a8.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5a3cdb40191b46fe9462b6f82d0fb808l.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5fb7bd072274da3b09e437f808ac27b4.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S96b310b3b9024ee6a8b7b44166bc00e8a.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37f54f07e4074bc7ba079828392fccbby.jpg\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105579128,
+    "store_name": "GreenGather Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17909496726047259",
+  "_trace_id_": "2140d33617909496726032965e109a"
+ }
+}

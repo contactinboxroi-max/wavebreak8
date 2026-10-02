@@ -1,0 +1,229 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#10 day",
+      "offer_sale_price": "5.13",
+      "sku_id": "12000060661893086",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.27",
+      "offer_bulk_sale_price": "5.13",
+      "sku_available_stock": 996,
+      "id": "14:29#10 day",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S97e2921ca3a546bdbef5338eba3c72e6O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10 day",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#24 day",
+      "offer_sale_price": "10.14",
+      "sku_id": "12000060661893087",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.29",
+      "offer_bulk_sale_price": "10.14",
+      "sku_available_stock": 999,
+      "id": "14:173#24 day",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S8c89176d08fe43b38ea64086a31dc74bL.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "24 day",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#13 day",
+      "offer_sale_price": "10.98",
+      "sku_id": "12000060661893085",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "21.96",
+      "offer_bulk_sale_price": "10.98",
+      "sku_available_stock": 996,
+      "id": "14:10#13 day",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S2118068ec0f64f019a08670232b32785p.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "13 day",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#24 day A",
+      "offer_sale_price": "11.06",
+      "sku_id": "12000060661893088",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.12",
+      "offer_bulk_sale_price": "11.06",
+      "sku_available_stock": 1000,
+      "id": "14:175#24 day A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd30ef9b53324455eb73f327c34238f2fZ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "24 day A",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sbf661684fdee46c99339b57536f5d5e3E.jpg;https://ae01.alicdn.com/kf/Sefed3a944b2e4b778187798827c2bd62S.jpg;https://ae01.alicdn.com/kf/Sd718aca31b4841289e2397696465938d0.jpg;https://ae01.alicdn.com/kf/S3d341e662a2349899bddcf752698bb16D.jpg;https://ae01.alicdn.com/kf/Sfeee1012b6114c66aa7a18d1a1ea766cn.jpg;https://ae01.alicdn.com/kf/S712751f114c8454da1c51ebe6cd874afJ.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 33,
+    "package_height": 6,
+    "package_length": 34,
+    "gross_weight": "0.11",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013260439237,
+    "sub_product_id": "{\"US\":3256813074124485}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3d341e662a2349899bddcf752698bb16D.jpg\",\"style\":{\"width\":1280,\"height\":1280}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2118068ec0f64f019a08670232b32785p.jpg\",\"style\":{\"width\":1500,\"height\":1119}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sefed3a944b2e4b778187798827c2bd62S.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfeee1012b6114c66aa7a18d1a1ea766cn.jpg\",\"style\":{\"width\":1500,\"height\":1443}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd718aca31b4841289e2397696465938d0.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Needoh 13-Day Halloween Advent Calendar Funky Frights Theme Spooky Squishy Slow Rise Stress Relief Toys Countdown Gift Box",
+    "evaluation_count": "0",
+    "sales_count": "6",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202223807,
+    "product_id": 3256813074124485,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"> <p><img cke-id=\"img36\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3d341e662a2349899bddcf752698bb16D.jpg\" width=\"750\" /><img cke-id=\"img37\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2118068ec0f64f019a08670232b32785p.jpg\" width=\"750\" /><img cke-id=\"img38\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sefed3a944b2e4b778187798827c2bd62S.jpg\" width=\"750\" /><img cke-id=\"img39\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfeee1012b6114c66aa7a18d1a1ea766cn.jpg\" width=\"750\" /><img cke-id=\"img40\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd718aca31b4841289e2397696465938d0.jpg\" width=\"750\" /></p> <p>&nbsp;</p> </div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 22545653961,
+      "attr_name": "Brand Name",
+      "attr_value": "NEEDOH"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 15573778,
+      "attr_name": "Recommend Age",
+      "attr_value": "18+"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 8707,
+      "attr_name": "Item Type",
+      "attr_value": "Model"
+     },
+     {
+      "attr_name_id": 200000630,
+      "attr_value_id": 8707,
+      "attr_name": "Puppets Type",
+      "attr_value": "Model"
+     },
+     {
+      "attr_name_id": 200001477,
+      "attr_value_id": 100016672,
+      "attr_name": "Commodity Attribute",
+      "attr_value": "Finished Goods"
+     },
+     {
+      "attr_name_id": 200001478,
+      "attr_value_id": 100016672,
+      "attr_name": "Completion Degree",
+      "attr_value": "Finished Goods"
+     },
+     {
+      "attr_name_id": 200009166,
+      "attr_value_id": 201447133,
+      "attr_name": "Original Package",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 19073,
+      "attr_value_id": 200010560,
+      "attr_name": "Version Type",
+      "attr_value": "First Edition"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 439,
+      "attr_name": "Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 200011180,
+      "attr_name": "Theme",
+      "attr_value": "Folk Custom"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105785062,
+    "shipping_speed_rating": "4.2",
+    "communication_rating": "4.1",
+    "store_name": "Shop1105772918 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17909496012883793",
+  "_trace_id_": "21013cc617909496012867635e0fe8"
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#30;200007763:201441035",
+      "offer_sale_price": "3.46",
+      "sku_id": "12000058528484173",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.32",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "3.46",
+      "sku_available_stock": 8888,
+      "id": "14:29#30;200007763:201441035",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S76be8b37b1834d1cad22ca02b3a98dbcu.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:7506782#20;200007763:201441035",
+      "offer_sale_price": "3.16",
+      "sku_id": "12000058528484174",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.95",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "3.16",
+      "sku_available_stock": 8888,
+      "id": "14:7506782#20;200007763:201441035",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "apple green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc3667df441e2442da9d6a9ed1806fdbf3.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "20",
+         "property_value_id": 7506782,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S08f922807dd348a39e81d7d52c7cfd921.jpg;https://ae01.alicdn.com/kf/Sc3667df441e2442da9d6a9ed1806fdbf3.jpg;https://ae01.alicdn.com/kf/S76be8b37b1834d1cad22ca02b3a98dbcu.jpg;https://ae01.alicdn.com/kf/S6d278b2dbd3f4baca3a077ee69042c8er.jpg;https://ae01.alicdn.com/kf/S5696ebcc5072487aa054da30ae59fac5D.jpg;https://ae01.alicdn.com/kf/Sa352cd0747634af2946da28db030c75ew.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 10,
+    "package_length": 20,
+    "gross_weight": "0.153",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012488704238,
+    "sub_product_id": "{\"US\":3256812302389486}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\\nHumorous Welcome Sign: This \\\"This Is My Happy Place\\\" metal Plaques features retro quotes like \\\"Do not ruin it!\\\" In vintage styles, adding playful charm to space with its circular metal styles and humor words.\\nVersatile Indoor/Outdoor Decor: Perfect for patios, pools, gardens, doors, or interiors like apartments, offices, and kitchens. The 20x20cm/30x30cm metal sign works as wall art, door decor, or address Plaques, fitting farmhouse and vintage themed spaces.\\nFarmhouse Gift: for housewarming parties, birthdays, or holidays, this funny metal sign adds humor to home decor. Its welcome message sparks conversation while enhancing porches, or dining areas.\\nDurability Iron Construction: Made with sturdy metal with a weather resistant finish, ensuring long lasted vibrancy for both indoor and outdoor use. The retro inspired lettering maintain readability in sunlight or shaded spots.\\nEasy Installation &amp; Styling: Light yet durability, this decorative Plaques includes pre drilled holes for simple wall mounting on fences, gate, or interior wall. Its neutral metallic tone blends seamlessly with various decor styles.\\nSpecifications:\\nComponent: Iron\\nColor: As pictures shown.\\nOptional Diameter: 20cm/7.87in; 30cm/11.81in\\nPackage Includes:\\n1pc Metal Welcome Sign\\nNote:\\nPlease allow 1-3cm error due to manual measurement. please make sure you not mind before you bid.\\nDue to the differences between different monitors, the picture may not reflect the item actual color.\\n\\n\\n\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S08f922807dd348a39e81d7d52c7cfd921.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3667df441e2442da9d6a9ed1806fdbf3.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S76be8b37b1834d1cad22ca02b3a98dbcu.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d278b2dbd3f4baca3a077ee69042c8er.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5696ebcc5072487aa054da30ae59fac5D.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa352cd0747634af2946da28db030c75ew.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6a49479e905f482ab9c43f2ca1c4c3a7w.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd2c5347115e14cc98cda7262a417d9f9B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1aed05e65b14241b250e493cfad9dcau.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5b8ba44a6c9147f0b9d76bad95c37f29d.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Humorous Garden Metal Sign This Is My Happy Place Do Not Ruin It Hanging Plaque 0XXB",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 131404,
+    "product_id": 3256812302389486,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-size: 18px;\"><b>Features:</b><br><span style=\"background: white; color: #fff;\">OOTDTY</span> &nbsp;<br>Humorous Welcome Sign: This \"This Is My Happy Place\" metal Plaques features retro quotes like \"Do not ruin it!\" In vintage styles, adding playful charm to space with its circular metal styles and humor words.<br>Versatile Indoor/Outdoor Decor: Perfect for patios, pools, gardens, doors, or interiors like apartments, offices, and kitchens. The 20x20cm/30x30cm metal sign works as wall art, door decor, or address Plaques, fitting farmhouse and vintage themed spaces.<br>Farmhouse Gift: for housewarming parties, birthdays, or holidays, this funny metal sign adds humor to home decor. Its welcome message sparks conversation while enhancing porches, or dining areas.<br>Durability Iron Construction: Made with sturdy metal with a weather resistant finish, ensuring long lasted vibrancy for both indoor and outdoor use. The retro inspired lettering maintain readability in sunlight or shaded spots.<br>Easy Installation &amp; Styling: Light yet durability, this decorative Plaques includes pre drilled holes for simple wall mounting on fences, gate, or interior wall. Its neutral metallic tone blends seamlessly with various decor styles.<br><br><b>Specifications:</b><br>Component: Iron<br>Color: As pictures shown.<br>Optional Diameter: 20cm/7.87in; 30cm/11.81in<br><br><b>Package Includes:</b><br>1pc Metal Welcome Sign<br><br><b>Note:</b><br>Please allow 1-3cm error due to manual measurement. please make sure you not mind before you bid.<br>Due to the differences between different monitors, the picture may not reflect the item actual color.<br><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S08f922807dd348a39e81d7d52c7cfd921.jpg\" style=\"width:800px;\"><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc3667df441e2442da9d6a9ed1806fdbf3.jpg\" style=\"width:800px;\"><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S76be8b37b1834d1cad22ca02b3a98dbcu.jpg\" style=\"width:800px;\"><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d278b2dbd3f4baca3a077ee69042c8er.jpg\" style=\"width:800px;\"><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5696ebcc5072487aa054da30ae59fac5D.jpg\" style=\"width:800px;\"><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa352cd0747634af2946da28db030c75ew.jpg\" style=\"width:800px;\"><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6a49479e905f482ab9c43f2ca1c4c3a7w.jpg\" style=\"width:800px;\"><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd2c5347115e14cc98cda7262a417d9f9B.jpg\" style=\"width:800px;\"><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1aed05e65b14241b250e493cfad9dcau.jpg\" style=\"width:800px;\"><br><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5b8ba44a6c9147f0b9d76bad95c37f29d.jpg\" style=\"width:800px;\">\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 888,
+      "attr_name": "Material",
+      "attr_value": "Iron"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400093404,
+      "attr_value_id": 23399554847,
+      "attr_name": "Is dishwasher safe",
+      "attr_value": "No"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104436109,
+    "store_name": "Shop1104436108 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17909497422286805",
+  "_trace_id_": "2140f88817909497422266683e112b"
+ }
+}

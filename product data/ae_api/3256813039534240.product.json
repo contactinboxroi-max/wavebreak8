@@ -1,0 +1,220 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:100014064;14:202422807#B",
+      "offer_sale_price": "13.77",
+      "sku_id": "12000060594344701",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.55",
+      "offer_bulk_sale_price": "13.77",
+      "sku_available_stock": 499,
+      "id": "5:100014064;14:202422807#B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Fluorescence Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S04809f0d91cd4499a1f6afe0c463061fo.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B",
+         "property_value_id": 202422807,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064;14:202422806#A",
+      "offer_sale_price": "14.22",
+      "sku_id": "12000060594344700",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.45",
+      "offer_bulk_sale_price": "14.22",
+      "sku_available_stock": 499,
+      "id": "5:100014064;14:202422806#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Deep Sapphire",
+         "sku_image": "https://ae01.alicdn.com/kf/S7bd6c5c79eb04d08bf350f43bcd09991j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 202422806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064;14:29#D",
+      "offer_sale_price": "13.70",
+      "sku_id": "12000060594344703",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.41",
+      "offer_bulk_sale_price": "13.70",
+      "sku_available_stock": 498,
+      "id": "5:100014064;14:29#D",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S5dbc600623a44b739c7131f3ec810caaT.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "D",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064;14:202419806#C",
+      "offer_sale_price": "15.90",
+      "sku_id": "12000060594344702",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.80",
+      "offer_bulk_sale_price": "15.90",
+      "sku_available_stock": 500,
+      "id": "5:100014064;14:202419806#C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Olive",
+         "sku_image": "https://ae01.alicdn.com/kf/S23cc92ec3e5d4060b36074e1a687d84fo.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C",
+         "property_value_id": 202419806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Scd1ddd65a9394c928b1fba3b854bdd9fp.jpg;https://ae01.alicdn.com/kf/S161f560c71304728ab14205a36c25d34F.jpg;https://ae01.alicdn.com/kf/Sff430525bf9c4ad3b07c5389fc5cf02c1.jpg;https://ae01.alicdn.com/kf/Sf41dbfd58365473fbc1dac2555106be0R.jpg;https://ae01.alicdn.com/kf/Se46b56082bb94cc3bb1f52d4b646b2e85.jpg;https://ae01.alicdn.com/kf/Sd79be29b8f4b475e954473d36a4ddd61V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 3,
+    "package_length": 28,
+    "gross_weight": "0.410",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013225848992,
+    "sub_product_id": "{\"US\":3256813039534240}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"position: relative;\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"overflow: hidden;\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"}\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\".aplus-v2 .container-with-background-image {\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"width: 100%;\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"height: 100%;\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"background-repeat: no-repeat;\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"background-size: cover;\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"}\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product description\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb9208cccb9924221b70a34f574b9d14cy.jpg\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S966c35b8390f4bb8a743132c6f1406b9F.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95d00f9cfc52442489d937356e79a21cd.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S058a09d6772441e99892d3452d7bee15m.jpg\",\"style\":{\"width\":1498,\"height\":1100}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S04809f0d91cd4499a1f6afe0c463061fo.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12ff7cee602748ee854148705edb26fdo.jpg\",\"style\":{\"width\":1199,\"height\":1199}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se973c18798104bd98a099c5694d6b12fw.jpg\",\"style\":{\"width\":1497,\"height\":1468}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S779a307cce3a42b8b1c26b3d7ee11b0bq.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S297154d401b044eabd8c2deb08bfb0ee9.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa840b4560975461fbaa899fc30733529u.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2240004529d14ff38087faa2acbe2a57J.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7e5a2ff0ecf64adf92f214659898459bN.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seae3072b4b70451eaac2c05d89b6e1eb8.jpg\",\"style\":{\"width\":414,\"height\":414}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5feb92bce77442b78671e82221a515efW.jpg\",\"style\":{\"width\":1178,\"height\":1178}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9d1ad424308246d2ac377ea323075d190.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37b70a801b684611bcb83ff068436732i.jpg\",\"style\":{\"width\":1706,\"height\":1279}}}]}",
+    "subject": "@2026 Christmas Squishy Advent Calendar Fidget Countdown Surprises Sensory Gift for Adult Party Favors Toy",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200217145,
+    "product_id": 3256813039534240,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>.aplus-v2 .aplus-content-wrapper {<br/>   position: relative;<br/>   overflow: hidden;<br/>    }<br/><br/>    .aplus-v2 .container-with-background-image {<br/>   width: 100%;<br/>   height: 100%;<br/>   background-repeat: no-repeat;<br/>   background-size: cover;<br/>    }</div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"aplus\" class=\"a-section a-spacing-large bucket\"><hr class=\"bucketDivider\"/><h2>Product description</h2><div><div class=\"aplus-v2 desktop celwidget\"><div class=\"aplus-content-wrapper\"><div class=\"celwidget aplus-module 3p-module-b aplus-standard\"><div class=\"aplus-module-wrapper aplus-3p-fixed-width\"></div></div><div class=\"celwidget aplus-module 3p-module-b aplus-standard\"><div class=\"aplus-module-wrapper aplus-3p-fixed-width\"></div></div><div class=\"celwidget aplus-module 3p-module-b aplus-standard\"><div class=\"aplus-module-wrapper aplus-3p-fixed-width\"></div></div><div class=\"celwidget aplus-module 3p-module-b aplus-standard\"><div class=\"aplus-module-wrapper aplus-3p-fixed-width\"></div></div><div class=\"celwidget aplus-module 3p-module-b aplus-standard\"><div class=\"aplus-module-wrapper aplus-3p-fixed-width\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb9208cccb9924221b70a34f574b9d14cy.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S966c35b8390f4bb8a743132c6f1406b9F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95d00f9cfc52442489d937356e79a21cd.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S058a09d6772441e99892d3452d7bee15m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S04809f0d91cd4499a1f6afe0c463061fo.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S12ff7cee602748ee854148705edb26fdo.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se973c18798104bd98a099c5694d6b12fw.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S779a307cce3a42b8b1c26b3d7ee11b0bq.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S297154d401b044eabd8c2deb08bfb0ee9.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa840b4560975461fbaa899fc30733529u.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2240004529d14ff38087faa2acbe2a57J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7e5a2ff0ecf64adf92f214659898459bN.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seae3072b4b70451eaac2c05d89b6e1eb8.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5feb92bce77442b78671e82221a515efW.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9d1ad424308246d2ac377ea323075d190.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37b70a801b684611bcb83ff068436732i.jpg\" slate-data-type=\"image\"/></div></div></div></div></div></div></div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 200326262,
+      "attr_value_id": 100009859,
+      "attr_name": "Theme Pattern",
+      "attr_value": "christmas tree"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105711153,
+    "store_name": "Shop1105710144 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17909496113436205",
+  "_trace_id_": "2101611117909496113426492e0f40"
+ }
+}

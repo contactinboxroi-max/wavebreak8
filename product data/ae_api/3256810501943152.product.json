@@ -1,0 +1,611 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:202622874#20x30cm;14:173#17",
+      "offer_sale_price": "6.04",
+      "sku_id": "12000053196705732",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.59",
+      "offer_bulk_sale_price": "6.04",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:173#17",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf7b60ac8104d482e9e360325f6d54a71N.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "17",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:496#14",
+      "offer_sale_price": "6.01",
+      "sku_id": "12000053196705729",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.53",
+      "offer_bulk_sale_price": "6.01",
+      "sku_available_stock": 199,
+      "id": "5:202622874#20x30cm;14:496#14",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc9ffc0b29e424edaa4a98a381b9dfa71y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "14",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:200002984#13",
+      "offer_sale_price": "7.68",
+      "sku_id": "12000053196705728",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.68",
+      "offer_bulk_sale_price": "7.68",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:200002984#13",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/S064d37d16ca4407898e004f74f00c93fD.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "13",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:175#16",
+      "offer_sale_price": "5.90",
+      "sku_id": "12000053196705731",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.29",
+      "offer_bulk_sale_price": "5.90",
+      "sku_available_stock": 199,
+      "id": "5:202622874#20x30cm;14:175#16",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S2665a9db680545419c6adad4e34a2e80n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "16",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:200006151#15",
+      "offer_sale_price": "7.68",
+      "sku_id": "12000053196705730",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.68",
+      "offer_bulk_sale_price": "7.68",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:200006151#15",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfebc388405ec4697a2aec2ad6e511f54O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "15",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:7506782#02",
+      "offer_sale_price": "5.99",
+      "sku_id": "12000053196705717",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.48",
+      "offer_bulk_sale_price": "5.99",
+      "sku_available_stock": 188,
+      "id": "5:202622874#20x30cm;14:7506782#02",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "apple green",
+         "sku_image": "https://ae01.alicdn.com/kf/S81568c8ad7be4940bbd0eb53c70a7b064.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "02",
+         "property_value_id": 7506782,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:29#01",
+      "offer_sale_price": "5.97",
+      "sku_id": "12000053196705716",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.45",
+      "offer_bulk_sale_price": "5.97",
+      "sku_available_stock": 199,
+      "id": "5:202622874#20x30cm;14:29#01",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf7040a891d944960940cd00a7d0be37ct.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "01",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:100018814#04",
+      "offer_sale_price": "6.04",
+      "sku_id": "12000053196705719",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.59",
+      "offer_bulk_sale_price": "6.04",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:100018814#04",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Golden",
+         "sku_image": "https://ae01.alicdn.com/kf/S3ba28edc3fb042beb3e374cc1a0be5c2M.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "04",
+         "property_value_id": 100018814,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:67318203#03",
+      "offer_sale_price": "7.68",
+      "sku_id": "12000053196705718",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.68",
+      "offer_bulk_sale_price": "7.68",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:67318203#03",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose Golden",
+         "sku_image": "https://ae01.alicdn.com/kf/S9fc38ef7703e41978e847871b5179757i.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "03",
+         "property_value_id": 67318203,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:23507977186#10",
+      "offer_sale_price": "5.97",
+      "sku_id": "12000053196705725",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.45",
+      "offer_bulk_sale_price": "5.97",
+      "sku_available_stock": 199,
+      "id": "5:202622874#20x30cm;14:23507977186#10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Apple Golden",
+         "sku_image": "https://ae01.alicdn.com/kf/S89321ede3b6b4f848749dc9712f49eb3T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10",
+         "property_value_id": 23507977186,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:1378744574#09",
+      "offer_sale_price": "5.97",
+      "sku_id": "12000053196705724",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.43",
+      "offer_bulk_sale_price": "5.97",
+      "sku_available_stock": 199,
+      "id": "5:202622874#20x30cm;14:1378744574#09",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Reddish Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sef7b959da6ec42adbff0bc504ebdf208S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "09",
+         "property_value_id": 1378744574,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:10#12",
+      "offer_sale_price": "6.04",
+      "sku_id": "12000053196705727",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.59",
+      "offer_bulk_sale_price": "6.04",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:10#12",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S878086343c6843a5a54f9a3e0ea75e5cU.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:366#11",
+      "offer_sale_price": "6.04",
+      "sku_id": "12000053196705726",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.59",
+      "offer_bulk_sale_price": "6.04",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:366#11",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S968bb2207fbf4c499c040339ad5273a47.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "11",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:201671809#06",
+      "offer_sale_price": "6.04",
+      "sku_id": "12000053196705721",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.59",
+      "offer_bulk_sale_price": "6.04",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:201671809#06",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sca1892a182834999b4593bd5e5d48d5bG.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "06",
+         "property_value_id": 201671809,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:200070701#05",
+      "offer_sale_price": "6.04",
+      "sku_id": "12000053196705720",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.59",
+      "offer_bulk_sale_price": "6.04",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:200070701#05",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "ROSE RED",
+         "sku_image": "https://ae01.alicdn.com/kf/Sda090d1400784472820e23a4ef3177b65.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "05",
+         "property_value_id": 200070701,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:943652851#08",
+      "offer_sale_price": "6.04",
+      "sku_id": "12000053196705723",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.59",
+      "offer_bulk_sale_price": "6.04",
+      "sku_available_stock": 200,
+      "id": "5:202622874#20x30cm;14:943652851#08",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WATER GREEN",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa8b27d21586c48878604b5cad58aea6fm.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "08",
+         "property_value_id": 943652851,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:203196826#07",
+      "offer_sale_price": "5.97",
+      "sku_id": "12000053196705722",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.43",
+      "offer_bulk_sale_price": "5.97",
+      "sku_available_stock": 199,
+      "id": "5:202622874#20x30cm;14:203196826#07",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Magenta",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa59d795453e2437481ccabfd76a0cafbP.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "07",
+         "property_value_id": 203196826,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S81568c8ad7be4940bbd0eb53c70a7b064.jpg;https://ae01.alicdn.com/kf/S7fbf39265d394d409465d4ac34c9dab4X.jpg;https://ae01.alicdn.com/kf/Sa4e7f32ace9a456dac911ff4e5d08af7A.jpg;https://ae01.alicdn.com/kf/S534be2f862d043f0b349cb10b48a81eeg.jpg;https://ae01.alicdn.com/kf/S791cca3eb53043f2bcf7ba7da268188bY.jpg;https://ae01.alicdn.com/kf/Sf10ddfa5c6ba45f1a04a374271ed799bM.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 22,
+    "package_height": 5,
+    "package_length": 35,
+    "gross_weight": "0.165",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010688257904,
+    "sub_product_id": "{\"US\":3256810501943152}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\\n1.Superior Quality & Exquisite Craftsmanship\\nOur metal art is crafted from high-quality aluminum alloy and printed with modern UV printing technology.\\nIt features crystal-clear images, vibrant and long-lasting colors, scratch-resistant and waterproof surface, ensuring no fading over time.\\nWith smooth edges and perfect details, it offers an exceptional artistic experience.\\n2. Size Options\\n20x30cm (approx. 8\\\"x12\\\").\\n3. versatile Uses & Perfect D\u00e9cor\\nThis metal art is the perfect accent piece for both modern home and commercial spaces.\\nHome D\u00e9cor: Ideal for living rooms, bedrooms, dining areas, and hallways to enhance your style.\\nCommercial Use: Adds a contemporary and stylish touch to offices, hotels, cafes, and restaurants.\\nPerfect Gift: A unique and meaningful gift for weddings, birthdays, housewarming parties.\\n4 . Secure & Sturdy Packaging\\nWe understand the importance of safe shipping. Each panel is carefully wrapped in soft foam. This ensures your art arrives in perfect condition.\\n5.Worry-Free Purchase Promise\\nWe take pride in our product quality. If you receive a damaged item, please contact us immediately for a satisfactory solution. Your satisfaction is our top priority!\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7fbf39265d394d409465d4ac34c9dab4X.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa4e7f32ace9a456dac911ff4e5d08af7A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S534be2f862d043f0b349cb10b48a81eeg.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S791cca3eb53043f2bcf7ba7da268188bY.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf10ddfa5c6ba45f1a04a374271ed799bM.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "2D Flat No Peeing Sign - 8x12 Inch Vintage Iron Metal Decor, Retro Wall Art for Garage/Yard/Farmhouse, Outdoor & Room Use",
+    "evaluation_count": "4",
+    "sales_count": "18",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 131404,
+    "product_id": 3256810501943152,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">Description:<br />\n1.Superior Quality &amp; Exquisite Craftsmanship<br />\nOur metal art is crafted from high-quality aluminum alloy and printed with modern UV printing technology.<br />\nIt features crystal-clear images, vibrant and long-lasting colors, scratch-resistant and waterproof surface, ensuring no fading over time.&nbsp;<br />\nWith smooth edges and perfect details, it offers an exceptional artistic experience.<br />\n2. Size Options<br />\n20x30cm (approx. 8&quot;x12&quot;).<br />\n3. versatile Uses &amp; Perfect D&eacute;cor<br />\nThis metal art is the perfect accent piece for both modern home and commercial spaces.<br />\nHome D&eacute;cor: Ideal for living rooms, bedrooms, dining areas, and hallways to enhance your style.<br />\nCommercial Use: Adds a contemporary and stylish touch to offices, hotels, cafes, and restaurants.<br />\nPerfect Gift: A unique and meaningful gift for weddings, birthdays, housewarming parties.<br />\n4 . Secure &amp; Sturdy Packaging<br />\nWe understand the importance of safe shipping. Each panel is carefully wrapped in soft foam. This ensures your art arrives in perfect condition.<br />\n5.Worry-Free Purchase Promise<br />\nWe take pride in our product quality. If you receive a damaged item, please contact us immediately for a satisfactory solution. Your satisfaction is our top priority!\n<p style=\"text-align:left;margin:0;\"><img src=\"https://ae01.alicdn.com/kf/S7fbf39265d394d409465d4ac34c9dab4X.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sa4e7f32ace9a456dac911ff4e5d08af7A.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S534be2f862d043f0b349cb10b48a81eeg.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S791cca3eb53043f2bcf7ba7da268188bY.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sf10ddfa5c6ba45f1a04a374271ed799bM.jpg\" /></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 1906,
+      "attr_name": "Style",
+      "attr_value": "Europe"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 2468,
+      "attr_name": "is_customized",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105260477,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Simple Style0 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517909497910972753",
+  "_trace_id_": "2151fce817909497910953342e0d6c"
+ }
+}

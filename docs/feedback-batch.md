@@ -67,7 +67,11 @@ rules; the code is how they are applied.
    never faster rows. All 6 passes were US-located sellers with long delivery; China-located rows
    passed 0 of 10, so the filter is the delivery promise, not the country. The day's 40 can fall
    short when slow rows run out, and a deep scan uses eBay's 5,000 daily reads. The 2026-10-08
-   readout reads this too.
+   readout reads this too. **ENDED THE SAME DAY (owner, 2026-10-02: "Just find profitable listings that
+   we can deliver on time"):** the slow-only run found 1 pass in 84 (the slow rows in party, holiday
+   and sign categories were mostly branded or licensed copies) and the everyday categories held
+   only 4 slow rows in 960 read. Back to slow rows FIRST, then the faster ones; the test of a
+   product is the $1.00 floor and on-time delivery, both already checked in step 3.
    **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
    product from a later group still passes if it clears every check in step 3.
    - **Group A, first:** a product with a US-warehouse option in stock (20 or more units), whatever

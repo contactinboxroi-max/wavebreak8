@@ -1,0 +1,203 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385#1 BOX;14:1052#C-1 BOX",
+      "offer_sale_price": "13.55",
+      "sku_id": "12000060388207311",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.65",
+      "offer_bulk_sale_price": "13.55",
+      "sku_available_stock": 498,
+      "id": "5:361385#1 BOX;14:1052#C-1 BOX",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S27ad9b04d97440ba9877abd8aab48348y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C-1 BOX",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1 BOX",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#1 BOX;14:193#B-1 BOX",
+      "offer_sale_price": "12.80",
+      "sku_id": "12000060388207310",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.12",
+      "offer_bulk_sale_price": "12.80",
+      "sku_available_stock": 499,
+      "id": "5:361385#1 BOX;14:193#B-1 BOX",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfe9209f005924de3bbfad920cc925b313.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B-1 BOX",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1 BOX",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#1 BOX;14:10#A-1 BOX",
+      "offer_sale_price": "12.31",
+      "sku_id": "12000060388207309",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "25.12",
+      "offer_bulk_sale_price": "12.31",
+      "sku_available_stock": 490,
+      "id": "5:361385#1 BOX;14:10#A-1 BOX",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc9221c73d8cd407f81043c01a3aee927u.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A-1 BOX",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1 BOX",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S10c8e6cd567b4d0b9a9c806b0d0a3944H.jpg",
+       "ali_member_id": 6005592124,
+       "media_id": 5000618206437,
+       "media_url": "https://video.aliexpress-media.com/play/5000618206437.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S67e87f0dde97413c8401ead20019d1837.jpg;https://ae01.alicdn.com/kf/S7b2e127b998e4948a40d889a3780eab3F.jpg;https://ae01.alicdn.com/kf/S92fdba2a75764d489e9485d7f88279d2w.jpg;https://ae01.alicdn.com/kf/S05740e3e4ec0410aaec7fc8fbc964e4ep.jpg;https://ae01.alicdn.com/kf/S78f0186681c44c42abc349c8920fa953h.jpg;https://ae01.alicdn.com/kf/Sad96803b93d447c3bc36ba3ba13b719eT.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 18,
+    "package_height": 3,
+    "package_length": 28,
+    "gross_weight": "0.446",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013167292200,
+    "sub_product_id": "{\"US\":3256812980977448}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"christmas advent calendar, squishy toy, dumpling fidget toy, 24 days countdown blind box, stress relief squeeze toy, christmas stocking stuffer, holiday surprise gift, sensory toy for kids adults\\n1.Items from different batches may have slight differences in colors and styles, while most designs stay consistent, bringing you more fun of blind box surprise.\\n2.The surface of the toy is slightly tacky by material design. It may attract dust during use, which is a normal feature and not a product defect. You can simply rinse it with clean water to clean.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90cd515f5ebc48118083bd34113718b0Y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8600d6e8cb384ce095778a0aa6139fb1r.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S321b2bcedc174672b3286181268137c4E.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4902cd299d841e88979db3b36781259t.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7b2e127b998e4948a40d889a3780eab3F.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S39122ec589c043de93ac56556a6f5b03Z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc552a96a6993469483bdba13060d5d38e.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Christmas Dumpling Squishy Advent Calendar 2026 24 Day Countdown Mystery Box Slow Rising Squeeze Sensory Fidget Surprise Gift*",
+    "evaluation_count": "0",
+    "sales_count": "11",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200217145,
+    "product_id": 3256812980977448,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><strong>christmas advent calendar, squishy toy, dumpling fidget toy, 24 days countdown blind box, stress relief squeeze toy, christmas stocking stuffer, holiday surprise gift, sensory toy for kids adults</strong><br/> 1.Items from different batches may have slight differences in colors and styles, while most designs stay consistent, bringing you more fun of blind box surprise.<br/> 2.The surface of the toy is slightly tacky by material design. It may attract dust during use, which is a normal feature and not a product defect. You can simply rinse it with clean water to clean.<img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90cd515f5ebc48118083bd34113718b0Y.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8600d6e8cb384ce095778a0aa6139fb1r.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S321b2bcedc174672b3286181268137c4E.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4902cd299d841e88979db3b36781259t.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7b2e127b998e4948a40d889a3780eab3F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S39122ec589c043de93ac56556a6f5b03Z.jpg\" slate-data-type=\"image\"/><img style=\"width:800px;height:800px\" width=\"800px\" height=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc552a96a6993469483bdba13060d5d38e.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 200326262,
+      "attr_value_id": 202644831,
+      "attr_name": "Theme Pattern",
+      "attr_value": "Christmas Hat"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105760041,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "3.8",
+    "store_name": "Shop1105756940 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "3.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217909496240072918",
+  "_trace_id_": "2151fd2c17909496240064097e0e43"
+ }
+}

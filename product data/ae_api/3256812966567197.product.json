@@ -1,0 +1,223 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385;14:202422807#Box-B",
+      "offer_sale_price": "13.94",
+      "sku_id": "12000060378069419",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.45",
+      "offer_bulk_sale_price": "13.94",
+      "sku_available_stock": 762,
+      "id": "5:361385;14:202422807#Box-B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Fluorescence Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S79d9da8e109445a39d1e22549ad001bfo.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Box-B",
+         "property_value_id": 202422807,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:202422806#Box-A",
+      "offer_sale_price": "19.82",
+      "sku_id": "12000060378069418",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.64",
+      "offer_bulk_sale_price": "19.82",
+      "sku_available_stock": 789,
+      "id": "5:361385;14:202422806#Box-A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Deep Sapphire",
+         "sku_image": "https://ae01.alicdn.com/kf/S64d8aa9ef7984eb68f3073e40e0f9481S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Box-A",
+         "property_value_id": 202422806,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:202418806#2Box",
+      "offer_sale_price": "33.47",
+      "sku_id": "12000060378069421",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "66.95",
+      "offer_bulk_sale_price": "33.47",
+      "sku_available_stock": 7,
+      "id": "5:361385;14:202418806#2Box",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MINT GREEN",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd5c3438946104e4fbb68177870882dcfd.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2Box",
+         "property_value_id": 202418806,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:202419806#Box-C",
+      "offer_sale_price": "19.39",
+      "sku_id": "12000060378069420",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "38.78",
+      "offer_bulk_sale_price": "19.39",
+      "sku_available_stock": 781,
+      "id": "5:361385;14:202419806#Box-C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Olive",
+         "sku_image": "https://ae01.alicdn.com/kf/S1d66cf6fcf7143ac85226e471a342a3dI.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Box-C",
+         "property_value_id": 202419806,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8b4165f18abc45969f022e7cabed5d9c4.jpg;https://ae01.alicdn.com/kf/S25eb1076f4ba4973a49e3502665a72aeL.jpg;https://ae01.alicdn.com/kf/Se0ddfe3475224f04b9862e90ce7ac39eI.jpg;https://ae01.alicdn.com/kf/S7be59c2e9d704252869c7a60ad7bf54bn.jpg;https://ae01.alicdn.com/kf/Sd70f9c69092442f38b30e19fb0e8b4ebx.jpg;https://ae01.alicdn.com/kf/S4b29a9bc098147de915f0c953d00819cO.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 3,
+    "package_length": 28,
+    "gross_weight": "0.393",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013152881949,
+    "sub_product_id": "{\"US\":3256812966567197}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Happy Christmas! Welcome to my store!\\nChoose your favorite gift to your heart's content!\\n1.The toys inside the Christmas gift package are random, which adds to the surprise.Because it is a blind box, the figures in it may not be all the same as the pictures. But most of them are the same.\\n2.Due to factors such as lighting, display color deviation, and personal understanding of colors, there is inevitably a certain degree of color difference between the actual object and the picture. Some of the pictures are real photos for reference only.\\n3.Manual measurement may have an error of 1-2cm.\\n4.Toys from different batches may have slight defects. Perfectionists, please choose carefully.\\nThanks for your understanding. Have a nice day!\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S71379e45398846faba293b59fab697a3i.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4cb8d0c8d8f54a039094fa6914429253f.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90dbad8c88f841a787c11ef076e1e4ecE.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbd6712894cd74c65abf06eeb49e7bc39e.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S94efdae9a4b347d990aa549ced6e5479b.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd67cd04dcdbc4cc8a44e5f1dbe1845e9H.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se369a05d1672425ca6339f981f7157a8z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3c061af657774bda841f094642f8e51c2.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Christmas Dumpling Squishy Advent Calendar 2026 24 Days Countdown Slow Rebound Squeeze Fidget Toys Sensory Ornament Holiday Gift",
+    "evaluation_count": "1",
+    "sales_count": "83",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200217145,
+    "product_id": 3256812966567197,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"position:relative\"><span>Happy Christmas! Welcome to my store!</span></div><div style=\"position:relative\"><span>Choose your favorite gift to your heart&#x27;s content!</span></div><div style=\"position:relative\"><span>1.The toys inside the Christmas gift package are random, which adds to the surprise.Because it is a blind box, the figures in it may not be all the same as the pictures. But most of them are the same.</span></div><div style=\"position:relative\"><span>2.Due to factors such as lighting, display color deviation, and personal understanding of colors, there is inevitably a certain degree of color difference between the actual object and the picture.</span><span class=\"hover-sent\"><span> Some of the pictures are real photos for reference only.</span></span></div><div style=\"position:relative\"><span>3.Manual measurement may have an error of 1-2cm.</span></div><div style=\"position:relative\"><span>4.Toys from different batches may have slight defects. Perfectionists, please choose carefully.</span></div><div style=\"position:relative\"><span>Thanks for your understanding. Have a nice day!</span><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S71379e45398846faba293b59fab697a3i.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4cb8d0c8d8f54a039094fa6914429253f.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90dbad8c88f841a787c11ef076e1e4ecE.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbd6712894cd74c65abf06eeb49e7bc39e.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S94efdae9a4b347d990aa549ced6e5479b.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd67cd04dcdbc4cc8a44e5f1dbe1845e9H.jpg\" slate-data-type=\"image\"/><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se369a05d1672425ca6339f981f7157a8z.jpg\" slate-data-type=\"image\"/></div><p><img style=\"width:1000px;height:1000px\" width=\"1000px\" height=\"1000px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3c061af657774bda841f094642f8e51c2.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 200326262,
+      "attr_value_id": 202644831,
+      "attr_name": "Theme Pattern",
+      "attr_value": "Christmas Hat"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105399417,
+    "shipping_speed_rating": "4.2",
+    "communication_rating": "4.1",
+    "store_name": "Shop1105411319 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17909496086534834",
+  "_trace_id_": "2151fca717909496086511002e0e87"
+ }
+}

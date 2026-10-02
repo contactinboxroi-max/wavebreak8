@@ -1,0 +1,244 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:202622874#20x30cm;14:67318203#03",
+      "offer_sale_price": "4.59",
+      "sku_id": "12000060711464006",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.39",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.59",
+      "sku_available_stock": 1000,
+      "id": "5:202622874#20x30cm;14:67318203#03",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rose Golden",
+         "sku_image": "https://ae01.alicdn.com/kf/Se49609e123df4f7587d6a563fbccdfcaO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "03",
+         "property_value_id": 67318203,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:100018814#04",
+      "offer_sale_price": "5.50",
+      "sku_id": "12000060711464007",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.48",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "5.50",
+      "sku_available_stock": 1000,
+      "id": "5:202622874#20x30cm;14:100018814#04",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Golden",
+         "sku_image": "https://ae01.alicdn.com/kf/S49af82e21f77467897741bfdb0d70d97k.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "04",
+         "property_value_id": 100018814,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:29#01",
+      "offer_sale_price": "4.59",
+      "sku_id": "12000060711464004",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.39",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.59",
+      "sku_available_stock": 1000,
+      "id": "5:202622874#20x30cm;14:29#01",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Scf66fec1372547adba7dd2c4a40da4a6H.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "01",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:202622874#20x30cm;14:7506782#02",
+      "offer_sale_price": "4.59",
+      "sku_id": "12000060711464005",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.39",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.59",
+      "sku_available_stock": 1000,
+      "id": "5:202622874#20x30cm;14:7506782#02",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "apple green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc6ed638b49444828a65863e706ea8e1fh.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "02",
+         "property_value_id": 7506782,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "40x30cm",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "20x30cm",
+         "property_value_id": 202622874,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S399afad9ddbd472daa3004467d7682acO.jpg;https://ae01.alicdn.com/kf/S633bf919e1904d09a7ce8d4e73189d2b7.jpg;https://ae01.alicdn.com/kf/S303a0d5433ad4a62b297f551e104eb5bh.jpg;https://ae01.alicdn.com/kf/Sa1ffec0dff1f484ca1d8a5f2cbaea666B.jpg;https://ae01.alicdn.com/kf/Sa2239d77de404e71aeda53ebc1bdf805X.jpg;https://ae01.alicdn.com/kf/S2e146614a1534effa90c2c22b1eae6163.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 22,
+    "package_height": 5,
+    "package_length": 35,
+    "gross_weight": "0.22",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013258675590,
+    "sub_product_id": "{\"US\":3256813072360838}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\\nVintage Metal Tin Sign \u2013 20x30cm Wall Art Decor\\nElevate your space with this 20x30cm premium tin sign, crafted from high-quality tinplate with eco-friendly UV printing. Features vibrant, fade-resistant colors and a retro nostalgic design, adding a unique industrial charm to any room. Lightweight yet durable, waterproof and easy to clean, pre-drilled holes for effortless hanging. Perfect decor for home, living room, bedroom, garage, cafe, bar, pub or office. Ideal gift for art lovers. 100% quality guaranteed\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S633bf919e1904d09a7ce8d4e73189d2b7.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S303a0d5433ad4a62b297f551e104eb5bh.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1ffec0dff1f484ca1d8a5f2cbaea666B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2239d77de404e71aeda53ebc1bdf805X.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2e146614a1534effa90c2c22b1eae6163.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1pc Metal Sign \"No Trespassing\"\"Private Property\"Warning Tin Signs,Aluminum Sign,Durable Weatherproof Up,For Outdoor Or Home",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 131404,
+    "product_id": 3256813072360838,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">\nDescription:<br /> <br /> Vintage Metal Tin Sign \u2013 20x30cm Wall Art Decor<br /> Elevate your space with this 20x30cm premium tin sign, crafted from high-quality tinplate with eco-friendly UV printing. Features vibrant, fade-resistant colors and a retro nostalgic design, adding a unique industrial charm to any room. Lightweight yet durable, waterproof and easy to clean, pre-drilled holes for effortless hanging. Perfect decor for home, living room, bedroom, garage, cafe, bar, pub or office. Ideal gift for art lovers. 100% quality guaranteed<img cke-id=\"img83\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S633bf919e1904d09a7ce8d4e73189d2b7.jpg\" /><img cke-id=\"img84\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S303a0d5433ad4a62b297f551e104eb5bh.jpg\" /><img cke-id=\"img85\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1ffec0dff1f484ca1d8a5f2cbaea666B.jpg\" /><img cke-id=\"img86\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2239d77de404e71aeda53ebc1bdf805X.jpg\" /><img cke-id=\"img87\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2e146614a1534effa90c2c22b1eae6163.jpg\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400093404,
+      "attr_value_id": 23399554847,
+      "attr_name": "Is dishwasher safe",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 764,
+      "attr_name": "Style",
+      "attr_value": "Classic Style"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "1"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 1600,
+      "attr_name": "Shape",
+      "attr_value": "Rectangle"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105846602,
+    "store_name": "Shop1105848599 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117909497991082234",
+  "_trace_id_": "2101611117909497991076067e10db"
+ }
+}

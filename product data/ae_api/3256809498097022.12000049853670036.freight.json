@@ -1,0 +1,45 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "SF_EPARCEL",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 29,
+      "tracking": false,
+      "shipping_fee_format": "$2.18",
+      "delivery_date_desc": "Oct 23 - 31",
+      "company": "SF eParcel",
+      "ship_from_country": "CN",
+      "min_delivery_days": 21,
+      "shipping_fee_cent": "2.18"
+     },
+     {
+      "code": "DHL",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 27,
+      "tracking": true,
+      "shipping_fee_format": "$47.53",
+      "delivery_date_desc": "Oct 18 - 29",
+      "company": "DHL",
+      "ship_from_country": "CN",
+      "min_delivery_days": 16,
+      "shipping_fee_cent": "47.53"
+     }
+    ]
+   }
+  },
+  "request_id": "0b8deea517909494446835442",
+  "_trace_id_": "214114e317909494446792863e0e7a"
+ }
+}

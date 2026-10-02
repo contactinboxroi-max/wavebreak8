@@ -1,0 +1,123 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "6.98",
+      "sku_id": "12000053404314835",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.96",
+      "offer_bulk_sale_price": "6.98",
+      "sku_available_stock": 6,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc3ca14a23d7d4089a1e18d3abd9bbd71a.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S95b92cf5a08d4f3f9131342847ef5e354.jpg;https://ae01.alicdn.com/kf/Sf430ca1ba6b643fda685eb143d05f685T.jpg;https://ae01.alicdn.com/kf/Sa466c2a30c724ec08c20a9ca0cebe691n.jpg;https://ae01.alicdn.com/kf/S039d9d795f0741b8bcc9e413539a721cR.jpg;https://ae01.alicdn.com/kf/S39c92e2edc874cb88391b3bd6b2f8266s.jpg;https://ae01.alicdn.com/kf/S4633132d1fac46fab460552d69602a636.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 2,
+    "package_length": 25,
+    "gross_weight": "0.367",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010754576192,
+    "sub_product_id": "{\"US\":3256810568261440}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"10inch Rotating Platform Display Rotating 360 Degree Turntable Rotating Base Stand For Monitor TV Hot\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S06fce8cfc1d242a2814600b3f56e8549n.png\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\\nFeatures:\\n1. The rotating bearings stand rotates 360 degrees on internal dual ring ball bearings, swiveling smoothly,you can manually adjust the displayed goods.\u00a0\\n2. Adopting non-scratch grooves, the rotating bearings stand is non skid, non scratch, which will not hurt your cherished collection, antiques, or other precious crafts.\\n3. Made of high quality of rubber and internal dual ring ball bearings, smooth rotation.\\n4. The rotating bearings stand is great for for display collection, TV LCD monitor, or any arts or crafts projects, etc.\u00a0\\n5. Double sided available,diameter is 10inch and color is black.\\n1 multipurpose\u00a0 turntable\\n50 kg/110 lbs capacity\\nRotates 360 degrees on internal dual ring ball bearings\\nMultipurpose\\nGreat for Tv's, monitors, speakers, house plants, kitchen, and more\\nHandy in the kitchen, office, garage, retail environment etc.\\nNon skid, non scratch rubber pads\\nMeasures 10\\\" in diameter x .75\\\" height\\nColor: black\\nPackage includes:\\n1pcs\u00a0Rotating Stand\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4b48b99a930b4d279b3827b7fa45ef27Z.png\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf430ca1ba6b643fda685eb143d05f685T.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa466c2a30c724ec08c20a9ca0cebe691n.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4633132d1fac46fab460552d69602a636.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S039d9d795f0741b8bcc9e413539a721cR.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S39c92e2edc874cb88391b3bd6b2f8266s.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8df3cd99c2164213a25546645c40b90e3.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S36e02f0d929f4d2f8cbdbed4283064fdR.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S55f6aa01919844ae8449c4bd71c75b0ap.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3654c4e31ee24e1e9a0c2c4ccc0dedab1.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4478deea3854feba3d8c16d23912265y.png\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scf7c1a532d98465a8215cdd5a22d0036a.png\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5d1e55b4d9214575b4bb5568f28bb72bs.png\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc052c82af48a41a9a0b9aff61a6326c8R.png\",\"style\":{\"width\":900,\"height\":900}}}]}",
+    "subject": "10inch Rotating Platform Display Rotating 360 Degree Turntable Rotating Base Stand For Monitor TV Hot",
+    "evaluation_count": "12",
+    "sales_count": "84",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001025,
+    "product_id": 3256810568261440,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"desc\">\n <h2 id=\"ceytb\">10inch Rotating Platform Display Rotating 360 Degree Turntable Rotating Base Stand For Monitor TV Hot</h2>\n <p><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S06fce8cfc1d242a2814600b3f56e8549n.png\" slate-data-type=\"image\"></p>\n <div style=\"font-size:16px\">\n  <p><strong>Specification:</strong></p>\n  <div>\n   Features:\n   <br>1. The rotating bearings stand rotates 360 degrees on internal dual ring ball bearings, swiveling smoothly,you can manually adjust the displayed goods.&nbsp;\n   <br>2. Adopting non-scratch grooves, the rotating bearings stand is non skid, non scratch, which will not hurt your cherished collection, antiques, or other precious crafts.\n   <br>3. Made of high quality of rubber and internal dual ring ball bearings, smooth rotation.\n   <br>4. The rotating bearings stand is great for for display collection, TV LCD monitor, or any arts or crafts projects, etc.&nbsp;\n   <br>5. Double sided available,diameter is 10inch and color is black.\n   <br>1 multipurpose&nbsp; turntable\n   <br>50 kg/110 lbs capacity\n   <br>Rotates 360 degrees on internal dual ring ball bearings\n   <br>Multipurpose\n   <br>Great for Tv's, monitors, speakers, house plants, kitchen, and more\n   <br>Handy in the kitchen, office, garage, retail environment etc.\n   <br>Non skid, non scratch rubber pads\n   <br>Measures 10\" in diameter x .75\" height\n   <br>Color: black\n   <br>Package includes:\n   <br>1pcs&nbsp;Rotating Stand\n   <br>\n  </div>\n  <p><br></p>\n </div>\n <p><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4b48b99a930b4d279b3827b7fa45ef27Z.png\" slate-data-type=\"image\"></p>\n <p><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf430ca1ba6b643fda685eb143d05f685T.jpg\" slate-data-type=\"image\"><img style=\"font-size:var(--yb-ui-font-size-default);color:var(--w-e-textarea-color);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa466c2a30c724ec08c20a9ca0cebe691n.jpg\" slate-data-type=\"image\"><img style=\"font-size:var(--yb-ui-font-size-default);color:var(--w-e-textarea-color);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4633132d1fac46fab460552d69602a636.jpg\" slate-data-type=\"image\"><img style=\"font-size:var(--yb-ui-font-size-default);color:var(--w-e-textarea-color);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S039d9d795f0741b8bcc9e413539a721cR.jpg\" slate-data-type=\"image\"><img style=\"font-size:var(--yb-ui-font-size-default);color:var(--w-e-textarea-color);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S39c92e2edc874cb88391b3bd6b2f8266s.jpg\" slate-data-type=\"image\"><img style=\"font-size:var(--yb-ui-font-size-default);color:var(--w-e-textarea-color);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8df3cd99c2164213a25546645c40b90e3.jpg\" slate-data-type=\"image\"><img style=\"font-size:var(--yb-ui-font-size-default);color:var(--w-e-textarea-color);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S36e02f0d929f4d2f8cbdbed4283064fdR.jpg\" slate-data-type=\"image\"><img style=\"font-size:var(--yb-ui-font-size-default);color:var(--w-e-textarea-color);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S55f6aa01919844ae8449c4bd71c75b0ap.jpg\" slate-data-type=\"image\"><img style=\"font-size:var(--yb-ui-font-size-default);color:var(--w-e-textarea-color);max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3654c4e31ee24e1e9a0c2c4ccc0dedab1.jpg\" slate-data-type=\"image\"><br></p>\n <p><br></p>\n <p><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf4478deea3854feba3d8c16d23912265y.png\" slate-data-type=\"image\"></p>\n <p><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scf7c1a532d98465a8215cdd5a22d0036a.png\" slate-data-type=\"image\"></p>\n <p><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5d1e55b4d9214575b4bb5568f28bb72bs.png\" slate-data-type=\"image\"></p>\n <p><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc052c82af48a41a9a0b9aff61a6326c8R.png\" slate-data-type=\"image\"></p>\n</div><br></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 360998,
+      "attr_name": "Type",
+      "attr_value": "Swivel Plate"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Rotating Stand"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103734033,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Home Products 01 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917909495209074849",
+  "_trace_id_": "214114e317909495209047179e0edd"
+ }
+}

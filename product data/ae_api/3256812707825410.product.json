@@ -1,0 +1,101 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201441035",
+      "offer_sale_price": "107.88",
+      "sku_id": "12000059668014217",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "308.24",
+      "buy_amount_limit_set_by_promotion": "2",
+      "offer_bulk_sale_price": "107.88",
+      "sku_available_stock": 20,
+      "id": "200007763:201441035",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "CN",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201441035,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sea175575f8964c9fa356bf61a2f450e70.jpg;https://ae01.alicdn.com/kf/Sb3d097b2a920414e90c9e0a06825cb67C.jpg;https://ae01.alicdn.com/kf/Scabf36e3e849455d98bccfaca96e752bW.jpg;https://ae01.alicdn.com/kf/S3f7a062acb1341ef84cc7042694e101cJ.jpg;https://ae01.alicdn.com/kf/S18d3ef5be3a04275a26f0240914212c5W.jpg;https://ae01.alicdn.com/kf/Sd7fa874c30cb48df87df0c00f28aeaecj.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 50,
+    "package_height": 50,
+    "package_length": 50,
+    "gross_weight": "10.000",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012894140162,
+    "sub_product_id": "{\"US\":3256812707825410}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"47.2 in Bakers Rack with Power Outlet & LED Light, Coffee Bar with Coffee Pod Holder for Vetuo, Kitchen Microwave Stand with Storage Shelves, Paper Holder, Cabinet, Wire Basket, 8 Hooks (Rustic Brown)\\n_______________________________________________________\\nMaterial\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Engineered Wood\\nColor\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Rustic Brown\\nSpecial Feature\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Durable\\nProduct Dimensions\u00a0\u00a0\u00a0\u00a015.7\\\"D x 47.2\\\"W x 67.3\\\"H\\nShelf Type\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Cubby Shelf\\n_______________________________________________________\\nAbout this item\\n\u3010Power Outlets & LED Light \u3011The bakers rack with power outlet has 2 AC outlets and 2 USB sockets, which can meet the simultaneous power needs of multiple appliances such as microwave ovens, coffee machines. The RGB LED light has more than 60,000 colors and 29 flashing modes, which can be controlled by APP or buttons.\\n\u3010Practical Design\u3011The coffee capsule holder has a solid metal structure, which is more durable and can easily hold about 24 Vetuo pods. It is a good choice for coffee lovers. Our towel rack can be fixed on any metal tube of the baker rack. Practical design not only reduces clutter but also makes it easier to use.\\n\u3010Ample Storage Space\u3011Its integrated structure includes 8-s hooks, 10 open storage shelves, coffee pods holder, cabinet, wine rack, towel holder, pull-out wire basket. It meets the needs of product classification and storage while efficiently utilizing storage space.\\n\u3010Sturdy & Reversible Coffee Bar\u3011This coffee bar is made of engineered wood and a metal frame that can provide more support. Adjustable feet and anti-tip device keep the table stable even on uneven floors. The kitchen storage cabinet has two flexible installation methods, left and right, to meet different house types and placement needs.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Secb35cb4a26f40c1a5227d59ad91f213Z.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S06d5b14ddb0d4e6fa218683c63be0c331.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seacdf02a05994540bc754aead29580d2S.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scc3a165d97e74b099954be66311a542fQ.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S94927a48f71e45ae9b4eda7dbff7d73eD.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc4ce3758f4584bb2930da3badb02a1731.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "Hot salesHigh-End 47.2 In Bakers Rack With Power Outlet & LED Light, Coffee Bar With Coffee Pod Holder For Vetuo, Kitchen Microw",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201232314,
+    "product_id": 3256812707825410,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><strong>47.2 in Bakers Rack with Power Outlet &amp; LED Light, Coffee Bar with Coffee Pod Holder for Vetuo, Kitchen Microwave Stand with Storage Shelves, Paper Holder, Cabinet, Wire Basket, 8 Hooks (Rustic Brown)</strong></span></span> \n<br> _______________________________________________________ \n<br> Material&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Engineered Wood \n<br> Color&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rustic Brown \n<br> Special Feature&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durable \n<br> Product Dimensions&nbsp;&nbsp;&nbsp;&nbsp;15.7\"D x 47.2\"W x 67.3\"H \n<br> Shelf Type&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cubby Shelf \n<br> _______________________________________________________ \n<br> \n<span style=\"font-size:18px;\"><strong>About this item</strong></span> \n<ul> \n <li>\u3010Power Outlets &amp; LED Light \u3011The bakers rack with power outlet has 2 AC outlets and 2 USB sockets, which can meet the simultaneous power needs of multiple appliances such as microwave ovens, coffee machines. The RGB LED light has more than 60,000 colors and 29 flashing modes, which can be controlled by APP or buttons.</li> \n <li>\u3010Practical Design\u3011The coffee capsule holder has a solid metal structure, which is more durable and can easily hold about 24 Vetuo pods. It is a good choice for coffee lovers. Our towel rack can be fixed on any metal tube of the baker rack. Practical design not only reduces clutter but also makes it easier to use.</li> \n <li>\u3010Ample Storage Space\u3011Its integrated structure includes 8-s hooks, 10 open storage shelves, coffee pods holder, cabinet, wine rack, towel holder, pull-out wire basket. It meets the needs of product classification and storage while efficiently utilizing storage space.</li> \n <li>\u3010Sturdy &amp; Reversible Coffee Bar\u3011This coffee bar is made of engineered wood and a metal frame that can provide more support. Adjustable feet and anti-tip device keep the table stable even on uneven floors. The kitchen storage cabinet has two flexible installation methods, left and right, to meet different house types and placement needs.</li> \n <li><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f244199e2884fc7a5d00db712e7d5653.jpg?width=1500&height=1500&hash=3000\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8f9ae0a3a3d414cb8d4a3ff6201a9f2w.jpg?width=1500&height=1500&hash=3000\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0f725b215a2342369783b4cb1d72c2e5Z.jpg?width=1500&height=1500&hash=3000\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc40d195e442f495abf124db21a7be879l.jpg?width=1500&height=1500&hash=3000\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdf216e9f3c524e0c9b4f9e67c7e6c964m.jpg?width=1500&height=1500&hash=3000\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S236e55991a3f46ed8668feb67f9a0ba2C.jpg?width=1500&height=1500&hash=3000\"></li> \n</ul></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9442295690,
+      "attr_name": "Origin",
+      "attr_value": "US(Origin)"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105778579,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "5.0",
+    "store_name": "LumiCraft Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17909495293785937",
+  "_trace_id_": "21013cc617909495293777103e0e5c"
+ }
+}

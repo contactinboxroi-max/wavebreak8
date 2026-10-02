@@ -1,0 +1,173 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385#58x44cm;14:193#grey",
+      "offer_sale_price": "19.48",
+      "sku_id": "12000058502978717",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "38.97",
+      "offer_bulk_sale_price": "19.48",
+      "sku_available_stock": 96,
+      "id": "5:361385#58x44cm;14:193#grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S5ee77428322c406ca7133810ea6d4627h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "grey",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "58x44cm",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#58x44cm;14:10#black",
+      "offer_sale_price": "20.19",
+      "sku_id": "12000058502978716",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.39",
+      "offer_bulk_sale_price": "20.19",
+      "sku_available_stock": 100,
+      "id": "5:361385#58x44cm;14:10#black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S8dce81468ee94d1b9da72e665a3284b4r.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "58x44cm",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sa1f1094d9e934168b08f8856cfc0dd3bA.jpg;https://ae01.alicdn.com/kf/Sb48f277b307145ef8d4873b790112a06b.jpg;https://ae01.alicdn.com/kf/S954618662b31448f98f964107ed8d50d2.jpg;https://ae01.alicdn.com/kf/S34984f5629994d4f8bc1c40f9511ebe8j.jpg;https://ae01.alicdn.com/kf/S0e8c9730d75d452a8d430e7138901566q.jpg;https://ae01.alicdn.com/kf/S8ef8431fa89a484d8f9e1ad5620f831eV.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 27,
+    "package_height": 3,
+    "package_length": 31,
+    "gross_weight": "0.486",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012475203459,
+    "sub_product_id": "{\"US\":3256812288888707}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Due to the different displays of the product, there may be certain color differences caused by the lighting during shooting. Please purchase based on your specific needs.\\nDue to transportation requirements, we ship by folding. Please lay the goods flat for one to two days after receiving them, and the creases will disappear\\nSize: 58x44cm (22.83x17.32in)\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1f1094d9e934168b08f8856cfc0dd3bA.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb48f277b307145ef8d4873b790112a06b.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S954618662b31448f98f964107ed8d50d2.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S34984f5629994d4f8bc1c40f9511ebe8j.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0e8c9730d75d452a8d430e7138901566q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8ef8431fa89a484d8f9e1ad5620f831eV.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95293019659e4a128d6d1e1d47dac699c.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seb3033ba359b41b8bdab416ce2305381P.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S17c62206515a4f17a633a778db7799b8w.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2f6ea6950931493d87a5452b0798b1696.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S976215d63ced4914bc49af92b4c77388f.jpg\",\"style\":{\"width\":790,\"height\":790}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3dd8e8fb308d45dea3a6d2898ff2b396j.jpg\",\"style\":{\"width\":1279,\"height\":1279}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sff08440d223f49678fef353974a136f79.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S266de94c300142cdb05d8240f49813aer.jpg\",\"style\":{\"width\":1280,\"height\":1280}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69d36fd851ff4af89ddc9c30ae2ccdcfH.jpg\",\"style\":{\"width\":1280,\"height\":1280}}}]}",
+    "subject": "Silicone Diamond Shaped Kitchen Sink Mat Waterproof Oil Proof Stain Resistant Draining Pad For Kitchen Cabinet Sink",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003327,
+    "product_id": 3256812288888707,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\"><div><br/><span style=\"font-size:28px\"><span style=\"color:rgb(231, 76, 60)\">Due to the different displays of the product, there may be certain color differences caused by the lighting during shooting. Please purchase based on your specific needs.</span></span></div><div><span style=\"font-size:28px\"><span style=\"color:rgb(231, 76, 60)\">Due to transportation requirements, we ship by folding. Please lay the goods flat for one to two days after receiving them, and the creases will disappear</span></span></div><div><span style=\"font-size:28px\"><span style=\"color:rgb(231, 76, 60)\"><br/>Size: 58x44cm (22.83x17.32in)</span></span></div><div><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1f1094d9e934168b08f8856cfc0dd3bA.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb48f277b307145ef8d4873b790112a06b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S954618662b31448f98f964107ed8d50d2.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S34984f5629994d4f8bc1c40f9511ebe8j.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0e8c9730d75d452a8d430e7138901566q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8ef8431fa89a484d8f9e1ad5620f831eV.jpg\" slate-data-type=\"image\"/><br/><br/><img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95293019659e4a128d6d1e1d47dac699c.jpg\" useMap=\"#_sdmap_4\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seb3033ba359b41b8bdab416ce2305381P.jpg\" useMap=\"#_sdmap_5\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S17c62206515a4f17a633a778db7799b8w.jpg\" useMap=\"#_sdmap_6\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2f6ea6950931493d87a5452b0798b1696.jpg\" useMap=\"#_sdmap_7\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S976215d63ced4914bc49af92b4c77388f.jpg\" useMap=\"#_sdmap_8\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3dd8e8fb308d45dea3a6d2898ff2b396j.jpg\" useMap=\"#_sdmap_9\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sff08440d223f49678fef353974a136f79.jpg\" useMap=\"#_sdmap_10\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S266de94c300142cdb05d8240f49813aer.jpg\" useMap=\"#_sdmap_11\" slate-data-type=\"image\"/> <img style=\"display:block;width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69d36fd851ff4af89ddc9c30ae2ccdcfH.jpg\" useMap=\"#_sdmap_12\" slate-data-type=\"image\"/></div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 765,
+      "attr_name": "Style",
+      "attr_value": "Modern Style"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 539,
+      "attr_name": "Shape",
+      "attr_value": "SQUARE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100004846,
+      "attr_value_id": 100007578,
+      "attr_name": "Table Decoration u0026 Accessories Type",
+      "attr_value": "Mats & Pads"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 399,
+      "attr_name": "Material",
+      "attr_value": "Silicone"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104134165,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Mark01 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e398317909494904233041",
+  "_trace_id_": "2101611117909494904227794e1006"
+ }
+}

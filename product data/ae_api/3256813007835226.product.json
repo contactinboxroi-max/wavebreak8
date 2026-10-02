@@ -1,0 +1,217 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385;14:202422807#A-1BOX",
+      "offer_sale_price": "14.14",
+      "sku_id": "12000060547190237",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.46",
+      "offer_bulk_sale_price": "14.14",
+      "sku_available_stock": 45,
+      "id": "5:361385;14:202422807#A-1BOX",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Fluorescence Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbfff6ce5cd664d7bb326afcab1a0e0b1y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A-1BOX",
+         "property_value_id": 202422807,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:202422806#random 1pcs",
+      "offer_sale_price": "8.70",
+      "sku_id": "12000060547190236",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.39",
+      "offer_bulk_sale_price": "8.70",
+      "sku_available_stock": 50,
+      "id": "5:361385;14:202422806#random 1pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Deep Sapphire",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf924947de800407abe36676e2c3d1a1do.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "random 1pcs",
+         "property_value_id": 202422806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:202418806#C-1BOX",
+      "offer_sale_price": "19.46",
+      "sku_id": "12000060547190239",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.54",
+      "offer_bulk_sale_price": "19.46",
+      "sku_available_stock": 50,
+      "id": "5:361385;14:202418806#C-1BOX",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "MINT GREEN",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa0df1ff82ab04842acdd0a19e316fbb9g.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "C-1BOX",
+         "property_value_id": 202418806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:202419806#B-1BOX",
+      "offer_sale_price": "19.48",
+      "sku_id": "12000060547190238",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.57",
+      "offer_bulk_sale_price": "19.48",
+      "sku_available_stock": 49,
+      "id": "5:361385;14:202419806#B-1BOX",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Olive",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc702ca96cb3b40c2b6761df9d08b89e4f.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B-1BOX",
+         "property_value_id": 202419806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sd91535f17d134c199567244ee254ca4fg.jpg;https://ae01.alicdn.com/kf/Sb2d9b7b6091943b4985074ae620987a3w.jpg;https://ae01.alicdn.com/kf/S9e05a0ab29e54d8dbb0856a24409688bq.jpg;https://ae01.alicdn.com/kf/Secc3dc5fa6094dd5832e1c6c5f267416h.jpg;https://ae01.alicdn.com/kf/S5514133ffc0341519d094c68d98a1e76l.jpg;https://ae01.alicdn.com/kf/Sbfff6ce5cd664d7bb326afcab1a0e0b1y.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 3,
+    "package_length": 28,
+    "gross_weight": "0.386",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013194149978,
+    "sub_product_id": "{\"US\":3256813007835226}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Gift Set\\nThis gift set includes 24 dumpling ornaments, making it a delightful surprise for friends and family.\\n24-Day Countdown\\nCount down to Christmas with this 24-day advent calendar, perfect for spreading holiday joy day by day.\\nDesktop Decor\\nDecorate your desk or mantelpiece with these charming dumpling ornaments, creating a cozy holiday atmosphere.\\nChristmas Hat Theme\\nEmbrace the festive spirit with the Christmas Hat theme, adding a touch of holiday cheer to your countdown.\\nFestive Party Favor\\nThese dumpling ornaments make ideal party favors, enhancing your festive gatherings with a fun twist.\\nBecause it is a blind box, the products inside may not be exactly the same as the pictures. But most of them are the same.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9862ecfedf004b799149e8204f9de181Q.jpg\",\"style\":{\"width\":959,\"height\":959}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8575d49253a54467971a35a309ef0d4dw.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S860962d5ed7d4219888823c7f9bdd782q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7716172c13ed4cbe8454692d9913297bA.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf58992c22c34420788f878dd43b6af83w.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S577c1d7d1476414eb03b42cee6610a5ev.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1c108f4ea474b21adb276ff5d9cf4581.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "24\u2011Days Christmas Gift Dumpling Advent Calendar Gift Set, Holiday Countdown Ornaments, Desktop Decor, Festive Party Favor Gifts",
+    "evaluation_count": "0",
+    "sales_count": "6",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200217145,
+    "product_id": 3256813007835226,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:18px\"><strong>Gift Set</strong></span></p>\n\n<p><span style=\"font-size:18px\">This gift set includes 24 dumpling ornaments, making it a delightful surprise for friends and family.</span></p>\n\n<p><span style=\"font-size:18px\"><strong>24-Day Countdown</strong></span></p>\n\n<p><span style=\"font-size:18px\">Count down to Christmas with this 24-day advent calendar, perfect for spreading holiday joy day by day.</span></p>\n\n<p><span style=\"font-size:18px\"><strong>Desktop Decor</strong></span></p>\n\n<p><span style=\"font-size:18px\">Decorate your desk or mantelpiece with these charming dumpling ornaments, creating a cozy holiday atmosphere.</span></p>\n\n<p><span style=\"font-size:18px\"><strong>Christmas Hat Theme</strong></span></p>\n\n<p><span style=\"font-size:18px\">Embrace the festive spirit with the Christmas Hat theme, adding a touch of holiday cheer to your countdown.</span></p>\n\n<p><span style=\"font-size:18px\"><strong>Festive Party Favor</strong></span></p>\n\n<p><span style=\"font-size:18px\">These dumpling ornaments make ideal party favors, enhancing your festive gatherings with a fun twist.</span><br />\n<span style=\"font-size:18px\"><span><span style=\"background-color:rgb(241, 196, 15)\">Because it is a blind box, the products inside may not be exactly the same as the pictures. But most of them are the same.</span></span></span><br />\n<img cke-id=\"img53\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9862ecfedf004b799149e8204f9de181Q.jpg\" /></p>\n\n<p><img cke-id=\"img54\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8575d49253a54467971a35a309ef0d4dw.jpg\" /><img cke-id=\"img55\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S860962d5ed7d4219888823c7f9bdd782q.jpg\" /><img cke-id=\"img56\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7716172c13ed4cbe8454692d9913297bA.jpg\" /><img cke-id=\"img57\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf58992c22c34420788f878dd43b6af83w.jpg\" /><img cke-id=\"img58\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S577c1d7d1476414eb03b42cee6610a5ev.jpg\" /><img cke-id=\"img59\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1c108f4ea474b21adb276ff5d9cf4581.jpg\" /></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 200326262,
+      "attr_value_id": 202644831,
+      "attr_name": "Theme Pattern",
+      "attr_value": "Christmas Hat"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105405344,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.4",
+    "store_name": "Shop1105403361 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.2"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83fe6a17909496028573969",
+  "_trace_id_": "2151fd3a17909496028563001e0d04"
+ }
+}
