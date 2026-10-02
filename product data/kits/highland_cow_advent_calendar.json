@@ -4,11 +4,11 @@
  "sku": "COW-ADVENT-24",
  "status": "DROPPED",
  "categoryId": "156813",
- "_categoryNote": "Browse 2026-09-29, 50 results for 'highland cow advent calendar': 42 of the 47 matching in 156813 Home & Garden: Holiday & Seasonal Decor: Advent Calendars, including all three photo-matched or look-alike sellers (sixtrader 398433699415, lalika111 168703455053, ropeiner 800601012686).",
+ "_categoryNote": "Browse 2026-09-29, 50 results for 'highland cow advent calendar': 42 of the 47 matching in 156813 Home & Garden: Holiday & Seasonal Decor: Advent Calendars, including all three photo-matched or look-alike sellers (398433699415, 168703455053, 800601012686).",
  "buildStructure": "Single-SKU, the 'multicolor, One Size' option only.",
  "persona": {
   "who": "A US Highland cow fan, or someone buying for one, who wants a Christmas countdown that is not chocolate.",
-  "derivedFrom": "The Highland cow advent calendar lane read 2026-09-29: sixtrader 2 in 2 days at $24.49, lalika111 3 in 8 days at $23.99, ropeiner 7 in 26 days at $24.47.",
+  "derivedFrom": "The Highland cow advent calendar lane read 2026-09-29: seller 1 2 in 2 days at $24.49, seller 2 3 in 8 days at $23.99, seller 3 7 in 26 days at $24.47.",
   "painPoints": [
    "Chocolate calendars are the same every year"
   ],
@@ -50,7 +50,7 @@
    "buyerTax": 0
   }
  },
- "_priceNote": "Card price at a 2% ad: the photo-matched seller sixtrader 398433699415 sells this box at $24.49 (2 in 2 days).",
+ "_priceNote": "Card price at a 2% ad: the photo-matched listing 398433699415 sells this box at $24.49 (2 in 2 days).",
  "costBeforeTax": 12.72,
  "_costNote": "AliExpress API read 2026-09-29: option 'multicolor, One Size' sku 12000060357727685 $10.73 (list $21.45: a 50% sale price that could end), no one-per-buyer limit, freight $1.99, CN 7 to 14 days, stock 30.",
  "landedTotalEst": 14.44,
@@ -102,7 +102,7 @@
   "publish": "products.py build highland-cow-advent-calendar, dry run, then --commit."
  },
  "laneEvidence": {
-  "photoMatched": "sixtrader 398433699415, $24.49, 2 sold in 2 days, '24 Days of 3D Highland Cow Magic Advent Calendar 2026 Christmas'",
+  "photoMatched": "398433699415, $24.49, 2 sold in 2 days, '24 Days of 3D Highland Cow Magic Advent Calendar 2026 Christmas'",
   "readBy": "scout.py, run product data/scout/2026-09-29_064704.json"
  },
  "listed": null,

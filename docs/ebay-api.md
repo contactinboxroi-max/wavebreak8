@@ -109,17 +109,17 @@ deploy Pages, not Workers). Endpoint: `https://wavebreak8.pages.dev/ebay-deletio
 tested live 2026-10-02; the owner switched the exemption OFF and saved the endpoint the same night (eBay validates it
 on save) and eBay's test notification was sent. The verification token is the project's production variable VERIFICATION_TOKEN (Cloudflare
 dashboard, Workers & Pages, wavebreak8, Settings), never in the repo or chat. The site's two pages (`public/`: the
-July brand page and the Pinterest app's privacy page, both unchanged) MUST be in every deployment, which replaces
+July brand page, and the privacy page, which since 2026-10-02 also covers the eBay tools) MUST be in every deployment, which replaces
 the whole site: from `cloudflare/pages`, `npx wrangler pages deploy public --project-name wavebreak8 --branch main`
 (wrangler finds `functions/` in the folder it runs from). A notice needs action only if the store holds that user's
-data, so seller names are kept out of the records. Since 2026-10-02 the tools no longer save them: scout.py
-(its log line, card summary and eye sheet name the item number instead; `shop_learn` removed), demand_scan.py,
-lane_deep.py, competitor_inputs.py, and competitor_scout.py and seller_profile.py (their JSON names other stores
-"store N"); scout's per-run file (`product data/scout/`) is written through `no_names`. One exception:
-`scout.py shop <name>` writes the name it is given.
-Still open, for the owner: the names already in the old records (batch_log.md, tickets.jsonl
-summaries, product files, research JSON) and the hand-kept shop list `product data/scout_shops.json`, which
-`scout.py shops` still searches.
+data, so no eBay user's username is kept. Since 2026-10-02 the tools no longer save them: scout.py (its log line,
+card summary and eye sheet name the item number instead; `shop_learn` removed), demand_scan.py, lane_deep.py,
+competitor_inputs.py, and competitor_scout.py and seller_profile.py (their JSON names other stores "store N");
+scout's per-run file (`product data/scout/`) is written through `no_names`. The same day (owner "yes clean,
+publish") the names came out of the old records: beside an item number the name was dropped, elsewhere it reads
+"seller N", numbered within each file; the reseller shop list (`scout_shops.json`, `scout.py shops` and `shop`)
+was retired. Old copies remain in git history, which was not rewritten. The privacy page says publicly that no
+username is kept: a change that saves one makes that page false.
 
 ## Blocked / working from this env
 - CORRECTED 2026-10-02: Taxonomy `get_item_aspects_for_category` WORKS with the application token

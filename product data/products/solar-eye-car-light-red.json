@@ -136,7 +136,7 @@
   "evidence": {
     "card": "9aed4ea6",
     "research": "product data/batch_log.md (2026-10-02, ebay-407062854670) and product data/scout/2026-10-02_185723.json",
-    "summary": "Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the seller fiorker 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02."
+    "summary": "Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the listing 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02."
   },
   "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
   "registry": {
@@ -160,7 +160,7 @@
         }
       ],
       "promotedPct": 0.02,
-      "_note": "LIVE 2026-10-02 (offer 293723022011). Built by products.py from product data/products/solar-eye-car-light-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the seller fiorker 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02.)."
+      "_note": "LIVE 2026-10-02 (offer 293723022011). Built by products.py from product data/products/solar-eye-car-light-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the listing 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02.)."
     },
     "listingsOrder": 39,
     "fulfillment": {
@@ -184,7 +184,7 @@
           "cartRule": "One Choice cart, one item. $3.81 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
         }
       ],
-      "_note": "LIVE 2026-10-02 (offer 293723022011). Built by products.py from product data/products/solar-eye-car-light-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the seller fiorker 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02.)."
+      "_note": "LIVE 2026-10-02 (offer 293723022011). Built by products.py from product data/products/solar-eye-car-light-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the listing 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02.)."
     },
     "fulfillmentOrder": 40
   }

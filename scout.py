@@ -4,8 +4,8 @@ step 3 as a code check. Owner asked for it 2026-09-28 (plan: handoff/scout-build
 claude/system-steering-guidance-onnw3n).
 
 READ-ONLY toward eBay and AliExpress: it buys nothing and lists nothing. It writes batch_log.md lines
-(only with --log, or through confirm/reject), its run file in product data/scout/, the shop list
-and the watch list. A pass still needs Claude's eye on the photos and the owner's yes on a card.
+(only with --log, or through confirm/reject), its run file in product data/scout/ and the
+watch list. A pass still needs Claude's eye on the photos and the owner's yes on a card.
 
 ONE PRODUCT, START TO END
   1. eBay listings of it, each with its sold count and age. SPEED FILTER (owner, 2026-09-28): a
@@ -40,11 +40,9 @@ candidate file in the winner_match.py format. When the list is used up it says s
 `python demand_scan.py --new` refills it. Why: to 2026-09-29, 14 of 275 products passed; the list
 gave 3 of 13, AliExpress's best-sellers and the reseller shops 6 of 139 then 0 of 51, and the
 US-warehouse feed 0 of 11 (eBay also bars this account from listing US stock without its
-approval). Those three stay readable by hand:
+approval). Two stay readable by hand (the third, the saved reseller shops, was a list of other
+sellers' usernames and was retired on 2026-10-02):
   A  AliExpress's US-warehouse feed ("AEB_US Local Items", read 2026-09-28: about 200,000 items)
-  B  the newest listings of the saved reseller shops (product data/scout_shops.json), which grows
-     by itself: a fast listing whose photo is an AliExpress item, delivered in 6 to 16 days, adds
-     its seller
   C  AliExpress's top-seller feed under $20
 
 NO MODEL IS CALLED. Same-product is decided by photo fingerprint, which is arithmetic, so route.py
@@ -52,14 +50,12 @@ has nothing to do here; copy and money never go to it anyway.
 
     python scout.py lanes "product data/winner_candidates_2026-09-28.json" [key ...] [--log]
     python scout.py item 800601014252 [--log]      # one eBay listing (12 digits) or AE item
-    python scout.py shops [--per 20] [--log]       # group B
     python scout.py feed us [--limit 20] [--log]   # group A (us) or C (top), one page
     python scout.py daily [--candidates FILE] [--log]   # the list, then FILE, to 5 photo matches
                                                    # any read: --workers N products side by side (default 3)
     python scout.py watch                          # near misses, one read each
     python scout.py confirm <key> --title "..." [--pick N] [--price P] [--ad 0.02]
     python scout.py reject <key> "what the eye saw"
-    python scout.py shop add <seller> "why"
     python scout.py --selftest                     # offline
 """
 import argparse
@@ -86,7 +82,6 @@ HERE = Path(__file__).parent
 DATA = HERE / "product data"
 LOG = DATA / "batch_log.md"
 RUNS = DATA / "scout"
-SHOPS = DATA / "scout_shops.json"
 WATCH = DATA / "scout_watch.json"
 SEEN = DATA / "scout_seen.jsonl"   # one line per product read: a cloud session starts fresh, so
                                    # this, not the run files, is what stops a re-read within 14 days
@@ -882,26 +877,6 @@ def load_candidates(path, keys=()):
     return out
 
 
-def shop_items(per):
-    """Group B: each saved shop's recent listings, 7 to 90 days old (eBay has no best-selling sort;
-    a listing that young with sales is the shop's current winner, and one under 7 days has had no
-    time to sell: all 6 of ropeiner's newest read 0 or 1 on 2026-09-29). One search call per 200."""
-    shops = json.loads(SHOPS.read_text())["shops"] if SHOPS.exists() else {}
-    seen, now = recent_keys(), dt.datetime.now(dt.timezone.utc)
-    age = lambda r: (now - dt.datetime.fromisoformat(r["created"].replace("Z", "+00:00"))).days
-    for name in shops:
-        picked = []
-        for offset in range(0, 1000, 200):
-            _, rows = CS.search(ebay_tok(), cat="0", seller=name, limit=200, offset=offset, sort="newlyListed")
-            rows = [r for r in rows if r.get("created")]
-            picked += [r for r in rows if 7 <= age(r) <= 90 and f"ebay-{r['legacyId']}" not in seen]
-            if len(picked) >= per or not rows or age(rows[-1]) > 90:
-                break
-        for r in picked[:per]:
-            yield {"key": f"ebay-{r['legacyId']}", "name": r["title"][:70], "ebay": r["legacyId"], "row": r,
-                   "source": "silent", "group": "B"}
-
-
 def feed_items(name, limit, pages=5):
     """Group A or C: an AliExpress feed, best-selling first, skipping items read in 14 days."""
     seen = recent_keys()
@@ -1014,7 +989,7 @@ def demand_items():
                "source": "silent", "group": "C"}
 
 
-# ---------- shop list and watch list ----------
+# ---------- watch list ----------
 
 def _load(path, empty):
     return json.loads(path.read_text()) if path.exists() else empty
@@ -1278,7 +1253,6 @@ def main():
     ap.add_argument("cmd", nargs="?", default="--help")
     ap.add_argument("args", nargs="*")
     ap.add_argument("--log", action="store_true", help="write each FAIL, SKIPPED or NOT EVALUATED line")
-    ap.add_argument("--per", type=int, default=20)
     ap.add_argument("--limit", type=int, default=20)
     ap.add_argument("--candidates")
     ap.add_argument("--title")
@@ -1300,12 +1274,7 @@ def main():
         return confirm(a.args[0], a.title, a.price, a.ad, a.pick)
     if a.cmd == "reject":
         return reject(a.args[0], " ".join(a.args[1:]))
-    if a.cmd == "shop":
-        d = _load(SHOPS, {"shops": {}})
-        d["shops"][a.args[1]] = {"added": today(), "why": " ".join(a.args[2:]) or "added by hand"}
-        SHOPS.write_text(json.dumps(d, indent=1) + "\n")
-        return print(f"{a.args[1]} is on the shop list ({len(d['shops'])} shops)")
-    if a.cmd not in ("lanes", "item", "shops", "feed", "daily"):
+    if a.cmd not in ("lanes", "item", "feed", "daily"):
         return ap.print_help()
     run = Run(a.log)
     print(f"eBay reads left today: {check_quota()}")
@@ -1314,8 +1283,6 @@ def main():
     elif a.cmd == "item":
         sources = [("item", [{"key": f"{'ebay' if len(x) <= 13 else 'ae'}-{x}", "source": "file",
                               ("ebay" if len(x) <= 13 else "ae"): x} for x in a.args])]
-    elif a.cmd == "shops":
-        sources = [("B", shop_items(a.per))]
     elif a.cmd == "feed":
         sources = [(a.args[0], feed_items(a.args[0], a.limit))]
     else:

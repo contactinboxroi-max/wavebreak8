@@ -126,7 +126,7 @@
   "evidence": {
     "card": "901519b0",
     "research": "product data/batch_log.md (2026-10-02, ebay-397488341855) and product data/scout/2026-10-02_135537.json",
-    "summary": "Single product from the daily feedback batch, card 901519b0 (owner: 'Yes 1'), in the 12% arm of the ad test. 5 artificial parrot eggs, category 3211 Other Bird Supplies, a look-alike of the seller batya_store_1 397488341855 (84 sold in 262 days at $17.50). Found by scout.py on 2026-10-02."
+    "summary": "Single product from the daily feedback batch, card 901519b0 (owner: 'Yes 1'), in the 12% arm of the ad test. 5 artificial parrot eggs, category 3211 Other Bird Supplies, a look-alike of the listing 397488341855 (84 sold in 262 days at $17.50). Found by scout.py on 2026-10-02."
   },
   "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
   "registry": {
@@ -150,7 +150,7 @@
         }
       ],
       "promotedPct": 0.12,
-      "_note": "LIVE 2026-10-02 (offer 293096038011). Built by products.py from product data/products/parrot-eggs-5pc-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 901519b0 (owner: 'Yes 1'), in the 12% arm of the ad test. 5 artificial parrot eggs, category 3211 Other Bird Supplies, a look-alike of the seller batya_store_1 397488341855 (84 sold in 262 days at $17.50). Found by scout.py on 2026-10-02.)."
+      "_note": "LIVE 2026-10-02 (offer 293096038011). Built by products.py from product data/products/parrot-eggs-5pc-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 901519b0 (owner: 'Yes 1'), in the 12% arm of the ad test. 5 artificial parrot eggs, category 3211 Other Bird Supplies, a look-alike of the listing 397488341855 (84 sold in 262 days at $17.50). Found by scout.py on 2026-10-02.)."
     },
     "listingsOrder": 38,
     "fulfillment": {
@@ -174,7 +174,7 @@
           "cartRule": "One Choice cart, one item. $0.81 is far under the $10 US free-ship threshold, so the supplier's $6.71 freight applies. Plus the buyer-state sales tax at checkout."
         }
       ],
-      "_note": "LIVE 2026-10-02 (offer 293096038011). Built by products.py from product data/products/parrot-eggs-5pc-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 901519b0 (owner: 'Yes 1'), in the 12% arm of the ad test. 5 artificial parrot eggs, category 3211 Other Bird Supplies, a look-alike of the seller batya_store_1 397488341855 (84 sold in 262 days at $17.50). Found by scout.py on 2026-10-02.)."
+      "_note": "LIVE 2026-10-02 (offer 293096038011). Built by products.py from product data/products/parrot-eggs-5pc-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 901519b0 (owner: 'Yes 1'), in the 12% arm of the ad test. 5 artificial parrot eggs, category 3211 Other Bird Supplies, a look-alike of the listing 397488341855 (84 sold in 262 days at $17.50). Found by scout.py on 2026-10-02.)."
     },
     "fulfillmentOrder": 39
   }

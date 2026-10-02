@@ -41,13 +41,13 @@ The recurring shape is a catalogue dropshipper:
 
 | seller | lanes | sporting-goods listings | feedback | ship days | promoted |
 |---|---|---|---|---|---|
-| etermaesuly | 2 | 7484 | 100.0% | 20 | 20% |
-| tomn-24 | 2 | 2770 | 99.9% | 8 | 0% |
-| best-invest4u | 2 | 2639 | 99.8% | 8 | 0% |
-| cockadoodledoo | 2 | 2500 | 99.8% | 4 | 100% |
-| shippedbysuzie | 2 | 2313 | 99.3% | 7 | 100% |
-| outdoorcampingshop | 2 | 2002 | 100.0% | 4 | 100% |
-| greatstar_official_store | 2 | 519 | 99.7% (39,976) | 7 | 100% |
+| seller 1 | 2 | 7484 | 100.0% | 20 | 20% |
+| seller 2 | 2 | 2770 | 99.9% | 8 | 0% |
+| seller 3 | 2 | 2639 | 99.8% | 8 | 0% |
+| seller 4 | 2 | 2500 | 99.8% | 4 | 100% |
+| seller 5 | 2 | 2313 | 99.3% | 7 | 100% |
+| seller 6 | 2 | 2002 | 100.0% | 4 | 100% |
+| seller 7 | 2 | 519 | 99.7% (39,976) | 7 | 100% |
 | **wavebreak8** | **12** | **15** | **81.8% (23)** | **52** | **100%** |
 
 We are last on every column that a buyer can see.
@@ -57,7 +57,7 @@ We are last on every column that a buyer can see.
 `sellerItemRevision` divided by listing age is the closest available measurement of a
 competitor's ongoing manual input. Median across 323 sampled listings is **1.6 to 1.9
 revisions per listing per month**, about one edit every 17 days. The outliers give
-themselves away: cockadoodledoo runs 17.3 revisions per listing per month across ~2500
+themselves away: seller 4 runs 17.3 revisions per listing per month across ~2500
 listings, which is roughly 43,000 edits a month and therefore a repricer, not a person.
 
 **So the median competitor's per-listing daily input is close to zero.** Their operation
@@ -138,12 +138,12 @@ Best selling listing at the head of each lane, by units per month:
 
 | lane | winner | price | units/mo | ours |
 |---|---|---|---|---|
-| dive-light | masterlion88 "90000LMS ... 80M" | $19.95 | 9.9 | $39.99 |
-| scuba-mesh | onestopproductz "Oceanic Mesh Backpack 82L" | $38.95 | 6.4 | $34.99 |
-| adventure-drybag | skywaysinc "Dry Bag Roll Top" | $18.43 | 4.3 | $34.99 |
-| beach-dry | eperfect2012 "2 Pcs Floating Phone Pouch" | $11.99 | 3.9 | $23.99 |
-| snorkel-care | getwetstore "GearAid Sea Drops" | $15.90 | 3.1 | $23.95 |
-| fishing-tool | beyondbraid "Beyond Fishing 5-Pc Kit" | $24.99 | 3.1 | $24.99 |
+| dive-light | seller 8 "90000LMS ... 80M" | $19.95 | 9.9 | $39.99 |
+| scuba-mesh | seller 9 "Oceanic Mesh Backpack 82L" | $38.95 | 6.4 | $34.99 |
+| adventure-drybag | seller 10 "Dry Bag Roll Top" | $18.43 | 4.3 | $34.99 |
+| beach-dry | seller 11 "2 Pcs Floating Phone Pouch" | $11.99 | 3.9 | $23.99 |
+| snorkel-care | seller 12 "GearAid Sea Drops" | $15.90 | 3.1 | $23.95 |
+| fishing-tool | seller 13 "Beyond Fishing 5-Pc Kit" | $24.99 | 3.1 | $24.99 |
 
 Two patterns, both against the store's founding strategy:
 
@@ -333,15 +333,15 @@ sold, against 70% for the US stores. Lower, and a real business.
 
 | store | sold share | delivery | catalogue | feedback |
 |---|---|---|---|---|
-| cozyhomeshop | 90% | 19d | 1,702 | 412 |
-| nourhurshid | 70% | 16d | 2,974 | 2,847 |
-| mederice_28 | 60% | 13d | 2,101 | 138 |
-| wasith_stores | 50% | 7d | 989 | 283 |
-| gardensupplies_online17 | 40% | 14d | 1,294 | 16,149 |
-| etermaesuly | 30% | 37d | 7,484 | 1,769 |
-| dvdv01 | 30% | 13d | 586 | 2,676 |
-| svish_store | 10% | 7d | 1,034 | 391 |
-| leosportry | 10% | 26d | 5,972 | 1,343 |
+| seller 14 | 90% | 19d | 1,702 | 412 |
+| seller 15 | 70% | 16d | 2,974 | 2,847 |
+| seller 16 | 60% | 13d | 2,101 | 138 |
+| seller 17 | 50% | 7d | 989 | 283 |
+| seller 18 | 40% | 14d | 1,294 | 16,149 |
+| seller 1 | 30% | 37d | 7,484 | 1,769 |
+| seller 19 | 30% | 13d | 586 | 2,676 |
+| seller 20 | 10% | 7d | 1,034 | 391 |
+| seller 21 | 10% | 26d | 5,972 | 1,343 |
 
 The successful ones ship in 13 to 19 days and carry 586 to 2,974 listings. The two slowest,
 at 26 and 37 days, are the two weakest. With n=9 that is suggestive rather than

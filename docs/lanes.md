@@ -532,11 +532,11 @@ $9.90:**
   kiddush stem + plate         82.96     11.82 (14.2%) 16.61 (20.0%)  23.81 (28.7%)
 ```
 The kiddush match is by title only ("Silver Plated KIDDUSH CUP ... Goblet & Saucer Jerusalem",
-linoygift, 44 sold over about 10 years, 0.37/mo); the photos were NOT compared.
+seller 1, 44 sold over about 10 years, 0.37/mo); the photos were NOT compared.
 **Demand, pre-registered rule stated before the read (40%+ sell, $20+ typical, 20% profit at
 aJudaica price less 10% plus $5.90 minimum shipping), n=30:** acrylic tallit 56.7% sold, 5.8
 units/mo, typical $34.99, led by US-shipped 24"x72" shawls; tzitzit 70.0%, 6.8/mo, $24.99, 81 of
-97 listings Israel-located, one Israeli seller (ellasvision) at $24.99 about 3.8/mo across 5
+97 listings Israel-located, one Israeli seller (seller 2) at $24.99 about 3.8/mo across 5
 sizes, and aJudaica's matching vest is $20.95, so it LOSES $4.05 at 10% off; Dead Sea mud mask
 66.7%, 11.7/mo, typical $17.97, fails the $20 bar. **The other six (Dead Sea salt, challah cover,
 havdalah set, dreidel, kippah, tallit bag) were NOT read: the Browse quota ran out (5,040 of
@@ -773,7 +773,7 @@ usual $69.99; Elikliv 4.3-inch 1,871 sold at $39.60 over 3.5 years), but the sel
 AliExpress store asks **$84.12** for the DM9 that eBay sells at $69; unbranded AE 7-inch units are $54.89 to $56.87,
 4.3-inch $28.61+, both losses at the eBay price. (2) **Deluxe rummy sets**: US sellers at $29.95 to $33.95 sell 1 to
 2.4 a month. (3) **China-located eBay sellers with long, steady sales** (read off every lane file on disk, age 60+
-days, 10+ sold): the standout, a dash-cam GPS mount at 343 sold in 140 days, is **`vantrue_official_store`**, the
+days, 10+ sold): the standout, a dash-cam GPS mount at 343 sold in 140 days, is **`seller 3`**, the
 brand itself; the rest are brand batteries (DJI, Energizer), Pokemon, a HOND-A emblem, and Japanese brand tools.
 Nothing a supplier we can reach would sell us.
 **CJ all-warehouse (China included), same near-misses, 2026-09-24:** 3-head solar light $19.88, 300 LED solar curtain
@@ -786,16 +786,16 @@ Handoff candidate 1 (`docs/handoff-2026-09-24.md`), re-read live. Supplier AliEx
 gallery: 18 cm x 7 cm (7.09 x 2.76 in). Spec: plastic (PP), no brand. **Option trap: the "White" option's own
 photo is CREAM / IVORY, not white.** A listing must call it ivory or cream.
 **Photo match against every eBay seller in the "4 compartment" lane (Browse, 361 active):**
-- The $7.50 "leader" (snow_cart 398334544795, 3 sold in 26 days) and blazeglobe2026 $11.99 are a CLEAR ACRYLIC
+- The $7.50 "leader" (398334544795, 3 sold in 26 days) and seller 4 $11.99 are a CLEAR ACRYLIC
   BOX, a different product. The $12.99 and $13.99 "[4/5 Compartments]" caddies are metal or leather. Not ours.
-- The SAME wavy plastic rack sells at: snow_cart 398309358984 **$5.80 / $6.00, 1 sold in 34 days**;
-  baba_distribution 800170771799 **$7.99, 1 sold in 103 days**; fandi_store 366403987459 **$13.29, 0 in 135 days**.
+- The SAME wavy plastic rack sells at: 398309358984 **$5.80 / $6.00, 1 sold in 34 days**;
+  800170771799 **$7.99, 1 sold in 103 days**; 366403987459 **$13.29, 0 in 135 days**.
 - So the real price for this exact item is **$6 to $8**, at roughly **one sale a month across all sellers**.
 Profit (fees 15.54% + $0.40, ivory landed $4.51 / black $4.97), ad 0% / 2% / 5% / 12%:
 - $7.99 ivory: $1.84 (23.0%) / $1.68 (21.0%) / $1.44 (18.0%) / $0.88 (11.0%). Black: 17.3% / 15.3% / 12.3% / 5.3%.
 - $6.99 ivory: 14.2% / 12.2% / 9.2% / 2.2%. Black loses money at 12% ad.
 **Verdict: weak. Clears 20% only as ivory at $7.99 with 0-2% ad, for under $2 a sale, in a lane that sells about
-one unit a month.** Adjacent demand that IS real: futureonestop 193460164756, a black 5-compartment desktop caddy,
+one unit a month.** Adjacent demand that IS real: 193460164756, a black 5-compartment desktop caddy,
 $9.99, 1,584 sold (20.4/mo); two copycats at $7.47 and $7.85 sold 2-3 each in their first 3 weeks. Not sourced yet.
 
 ## THE AliExpress SEARCH SORT WAS HIDING PRODUCTS. (2026-09-24, second session)
@@ -807,7 +807,7 @@ A "nothing on AliExpress" verdict from that sweep is therefore weaker than it lo
 rank by orders yourself.
 
 ## 5-COMPARTMENT REMOTE CADDY: A LOSS. (2026-09-24, second session)
-The eBay winner (futureonestop 193460164756, $9.99, 1,584 sold) is the **Fintie** brand faux-leather caddy, MPN
+The eBay winner (193460164756, $9.99, 1,584 sold) is the **Fintie** brand faux-leather caddy, MPN
 ASAD007FOS; copies at $7.47 and $7.85 sold 2-3 each in their first 3 weeks. AliExpress has the generic PU version,
 read per variant with freight: the ones with real sales and $1.99 shipping land at **$11.25** (Focus On 3C
 1005010806515341, $9.26 + $1.99, 600+ sold, 4.8 stars) and **$10.99** (Zhumi Factory 1005008476763828, $9.00 + $1.99,

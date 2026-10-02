@@ -4,7 +4,7 @@
   "sku": "CAR-SEAT-GAP-FILLER-2PC",
   "status": "PLANNED",
   "categoryId": "9887",
-  "_categoryNote": "Trading GetItem on the exact selling comps, 2026-09-26: wheresthesales 287121994504 sits in 63690, gtautohaus 176789819370 in 9887 and imna_2886 406884914563 in 33701, three different leaves for the same product. _probe_cat.py over 15 comps: 9887 4/15 and 66693 4/15 (66693 is Baby: Car Safety Seats, wrong for a strip), 33702 2/15, 33701 2/15, 63690 2/15. Chose 9887 Other Interior Parts & Accessories, the catch-all where the most comps sit. None of the three comps carries any NameValueList, so no aspect is proven required by the lane.",
+  "_categoryNote": "Trading GetItem on the exact selling comps, 2026-09-26: 287121994504 sits in 63690, 176789819370 in 9887 and 406884914563 in 33701, three different leaves for the same product. _probe_cat.py over 15 comps: 9887 4/15 and 66693 4/15 (66693 is Baby: Car Safety Seats, wrong for a strip), 33702 2/15, 33701 2/15, 63690 2/15. Chose 9887 Other Interior Parts & Accessories, the catch-all where the most comps sit. None of the three comps carries any NameValueList, so no aspect is proven required by the lane.",
   "buildStructure": "Single-SKU, the black option only.",
   "persona": {
     "who": "A US driver losing coins, keys, cards and a phone into the gap between the front seat and the center console. Price-led, buys on the shape of the strip in the photo.",
@@ -164,7 +164,7 @@
         "sellShare": 0.45,
         "unitsPerMonthInSample": 12.3,
         "usualSoldPrice": 14.49,
-        "exactMatch": "wheresthesales 287121994504 $9.31 (19 sold in 233 days); gtautohaus 176789819370 $12.99 (48 in 620 days); imna_2886 406884914563 $14.49 (11 in 153 days)",
+        "exactMatch": "287121994504 $9.31 (19 sold in 233 days); 176789819370 $12.99 (48 in 620 days); 406884914563 $14.49 (11 in 153 days)",
         "verdict": "PASS at $12.99"
       }
     ],

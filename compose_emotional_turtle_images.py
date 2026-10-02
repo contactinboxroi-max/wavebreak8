@@ -13,7 +13,7 @@ THREE FRAMES:
 
 NOT CLAIMED: glass, recycled, handmade or hand blown. The supplier's title says "Handmade Craft
 Glass", its description says "high-quality glass", and the printed card reads "I used to be a
-mason jar", but its material spec says Resin, and the photo-matched eBay seller (ropeiner
+mason jar", but its material spec says Resin, and the photo-matched eBay seller (seller 1
 800604452910) also sells it as resin. No figurine size either: the supplier gives only the pack
 size, 13 x 12 cm. No claim that it relieves stress or anxiety.
 

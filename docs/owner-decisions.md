@@ -807,3 +807,15 @@ counts. The `amazon-account-live` check-in now says what the first Amazon listin
 from and what it may not (eBay API License Agreement: no eBay content to build or augment a
 service competitive to eBay). The Amazon price comes from Amazon's own data, the supplier's cost
 and Amazon's fees.
+
+## 2026-10-02, night: other sellers' names out of the old records (owner: "yes clean, publish")
+
+Shown first: the eBay section for wavebreak8.pages.dev/privacy and the cleanup it depends on (its
+lines say no eBay username is kept). The session's safety check blocked the cleanup twice; it ran
+after the owner's "go ahead", the next step was blocked again, and the owner took the session off
+Auto mode ("continue") so each remaining step is approved by hand. Done: other sellers' names came
+out of 92 files (first pass 78 files, 11,666 edits; second pass 44 files, 414 names, 16 of them
+found only in prose). Beside an item number a name was dropped; elsewhere it reads "seller N",
+numbered within each file. The reseller shop list and its two scout commands were retired. Brands
+that share a word with a seller (uxcell, gardeneeds) were left. Old copies stay in git history,
+which was not rewritten (told to the owner before the yes).

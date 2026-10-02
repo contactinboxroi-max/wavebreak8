@@ -3,7 +3,7 @@
 
 SOURCE FRAME is the supplier's own Coffee option photo (AliExpress 3256812591969415, let us into
 Store), read 2026-09-29: a model wrapping hair around the band, beside the band laid flat. The
-photo-matched eBay seller (gem_4389 206549424414) uses the same photos.
+photo-matched eBay seller (206549424414) uses the same photos.
 
 TWO FRAMES:
   _hero   the option photo on white. No text of ours.

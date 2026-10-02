@@ -4,7 +4,7 @@
   "sku": "DOOR-DRAFT-STOPPER-36IN",
   "status": "PLANNED",
   "categoryId": "36022",
-  "_categoryNote": "Trading GetItem on the selling comps, 2026-09-26: dayztech-1 377193805002 (the photo-matched one, $13.79, 6 sold in 130 days) and the MAXTID comp 168617812721 both sit in 36022 Home & Garden: Home Decor: Decorative Accessories: Doorstops; the Tuffen comp 256280007183 sits in 20593 Other Door Hardware and is the only one carrying an item specific (Size). 36022 is where the comps sit and it has no proven required aspect.",
+  "_categoryNote": "Trading GetItem on the selling comps, 2026-09-26: 377193805002 (the photo-matched one, $13.79, 6 sold in 130 days) and the MAXTID comp 168617812721 both sit in 36022 Home & Garden: Home Decor: Decorative Accessories: Doorstops; the Tuffen comp 256280007183 sits in 20593 Other Door Hardware and is the only one carrying an item specific (Size). 36022 is where the comps sit and it has no proven required aspect.",
   "buildStructure": "Single-SKU, option C only (the black one).",
   "persona": {
     "who": "A US homeowner closing the gap under a door in a cold or noisy room. Buys on the size in the photo, because doors and gaps differ.",
@@ -163,7 +163,7 @@
         "sellShare": 0.55,
         "unitsPerMonthInSample": 9.3,
         "usualSoldPrice": 15.34,
-        "exactMatch": "dayztech-1 377193805002 $13.79 (6 sold in 130 days), photo-matched; 256280007183 Tuffen $29.99 (92 in 1,058 days); 158077799258 uxcell $18.59; 168617812721 MAXTID $15.34",
+        "exactMatch": "377193805002 $13.79 (6 sold in 130 days), photo-matched; 256280007183 Tuffen $29.99 (92 in 1,058 days); 158077799258 uxcell $18.59; 168617812721 MAXTID $15.34",
         "verdict": "PASS at $13.79"
       },
       {
@@ -176,7 +176,7 @@
         "verdict": "different product: the adhesive weather-strip sweep, not a fabric stopper"
       }
     ],
-    "methodNote": "Photo-matched: the black double-roll stopper in the supplier's option C photo against dayztech-1 377193805002. The first query's head is the adhesive strip, so the fabric stopper was read as its own lane."
+    "methodNote": "Photo-matched: the black double-roll stopper in the supplier's option C photo against 377193805002. The first query's head is the adhesive strip, so the fabric stopper was read as its own lane."
   },
   "listed": false,
   "liveItemId": null,

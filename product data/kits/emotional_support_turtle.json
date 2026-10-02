@@ -4,7 +4,7 @@
  "sku": "TURTLE-RESIN-CARD",
  "status": "LIVE",
  "categoryId": "36025",
- "_categoryNote": "Browse 2026-09-29: the photo-matched seller ropeiner 800604452910 lists it in 36025 Home & Garden: Home Decor: Sculptures & Figurines, and so do 3 of the 4 results for 'emotional support turtle figurine card' (the fourth is in 26385 Favors). The wider 'emotional support turtle' search (42 matching) spreads over 19 categories, 36025 among the top two.",
+ "_categoryNote": "Browse 2026-09-29: the photo-matched listing 800604452910 lists it in 36025 Home & Garden: Home Decor: Sculptures & Figurines, and so do 3 of the 4 results for 'emotional support turtle figurine card' (the fourth is in 26385 Favors). The wider 'emotional support turtle' search (42 matching) spreads over 19 categories, 36025 among the top two.",
  "buildStructure": "Single-SKU, the 'Style-3' option only.",
  "persona": {
   "who": "A US buyer looking for a small, kind gift for a friend or coworker having a hard time.",
@@ -50,7 +50,7 @@
    "buyerTax": 0
   }
  },
- "_priceNote": "Card price at a 2% ad: the photo-matched seller ropeiner 800604452910 sells this pack at $16.19 (4 in 26 days).",
+ "_priceNote": "Card price at a 2% ad: the photo-matched listing 800604452910 sells this pack at $16.19 (4 in 26 days).",
  "costBeforeTax": 7.87,
  "_costNote": "AliExpress API read 2026-09-29: option 'Style-3' (named Olive, the turtle) sku 12000059986454838 $5.88, no one-per-buyer limit, freight $1.99, CN 8 to 14 days, stock 499.",
  "landedTotalEst": 8.93,
@@ -99,7 +99,7 @@
   "publish": "products.py build emotional-support-turtle, dry run, then --commit."
  },
  "laneEvidence": {
-  "photoMatched": "ropeiner 800604452910, $16.19, 4 sold in 26 days, 'Emotional Support Turtle Resin Figurine Encouragement Gift with Greeting Card'",
+  "photoMatched": "800604452910, $16.19, 4 sold in 26 days, 'Emotional Support Turtle Resin Figurine Encouragement Gift with Greeting Card'",
   "readBy": "scout.py, run product data/scout/2026-09-29_064704.json"
  },
  "listed": "2026-09-29",
