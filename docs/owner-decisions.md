@@ -718,3 +718,23 @@ failures were brands or licences, and 0 of 82 US-warehouse options passed. Three
 3. The categories the week's 24 passes came from join `FOCUS_CATS`: garden decor 20498, hair care
    11854, measuring tools 29523, winter sports 36259, sculptures and figurines 36025 (squeegees
    112579 and clothes hangers 116743 were already there).
+
+## 2026-10-02: Facebook and Instagram, more Reels and Story links (owner: "yes 1 and 2")
+
+The owner asked for native selling on Facebook and Instagram, for AI agents such as Meta's Muse to
+recommend the products, and for the marketing to level up. Answered first: Meta ended checkout
+inside Facebook and Instagram in June to August 2025 (every Shop now sends buyers to the seller's
+own website); Muse (US launch 2026-09-08) buys from Shopify stores and named retailers, not eBay;
+a Shopify store was weighed and not recommended now ($39 a month, Shopify Payments and Shop Pay not
+offered to a seller based in Israel, Meta's follower requirement). Of four options the owner chose:
+1. **More Reels.** Checked the same day: of the 23 live singles, 3 have a supplier clip that shows
+   what ships and all 3 have Reels (mop and closet posted, pliers queued for 2026-10-10); 6 have
+   clips that do not show what ships; 14 have no supplier video (the saved AliExpress API reads
+   hold photos only). Under the 2026-10-01 rule no further Reel can be made now. New products
+   with a qualifying clip get one: scout.py already prints "supplier video: yes/none" on each card.
+   The first Instagram reads favour Reels, on small numbers: the mop Reel reached 24 accounts in
+   44 hours, photo posts of the same age or older 8 to 11.
+2. **Story links through Guy.** Guy shares each new Instagram post to a Story with a link sticker
+   to that product's own eBay item, so a tap lands on the product instead of the bio's list of all
+   items. Story link taps are NOT in goal 7's click count: Meta keeps a Story's numbers for 24
+   hours only, and returns none under 5 viewers. Counting them is a new daily read, not built.
