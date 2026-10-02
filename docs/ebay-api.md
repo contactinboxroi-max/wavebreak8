@@ -98,6 +98,16 @@ Cruise-kit odyssey (2026-07-25): 33697 (parent, 25005) -> 169271 (leaf but 25019
 - **A group PUT is a full replace, so it will drop `videoIds` unless the body carries it.** The GET
   returns videoIds only when the API set it, never for a Seller-Hub attach. See docs/video.md.
 
+## Marketplace Account Deletion (2026-10-02)
+The production keys were marked EXEMPT ("I do not persist eBay data"; "App only creates product listings via the
+Inventory API... Order fulfillment handled manually outside the app"), which stopped being true: the scout keeps
+competitors' listings, prices and seller names, and order_prep.py reads buyers' names and addresses to create the
+supplier order. eBay's Growth Check form also requires a subscription. The fix (owner, 2026-10-02): a Cloudflare
+Worker on the owner's free account, `cloudflare/ebay_deletion_worker.js`, answers eBay's challenge and acknowledges
+each notice; the owner switches the exemption off and enters the endpoint and a verification token (a Worker secret,
+never in the repo or chat). A notice needs action only if the store holds that user's data, so seller names are
+to be kept out of the records (follow-up, not done yet).
+
 ## Blocked / working from this env
 - CORRECTED 2026-10-02: Taxonomy `get_item_aspects_for_category` WORKS with the application token
   (`list.app_token()`), HTTP 200 for category 116743; `products.py` uses it to list eBay's
