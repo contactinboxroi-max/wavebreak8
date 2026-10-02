@@ -346,7 +346,8 @@ def cmd_plan(propose):
     b = load(BATCH, None)
     if not b:
         raise Stop(f"no batch at {BATCH.relative_to(HERE)}")
-    posts = sorted(b["posts"], key=lambda x: x["when"])
+    done = {h["n"] for h in posted()}       # as cmd_due: dropped and already-made posts are not re-run
+    posts = sorted((x for x in b["posts"] if x["n"] not in done and not x.get("dropped")), key=lambda x: x["when"])
     sim, bad = list(posted()), []
     for post in posts:
         at = when(post["when"])

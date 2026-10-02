@@ -761,3 +761,14 @@ Guy's second account (wavebreak_8) or family. The owner said yes to all four pro
    posting-time test reads week 1 only; the new test is `meta-card-vs-full-reel-2026-10`.
 Said before the yes: these numbers are small (9 posts over 4 days), and Meta does not publish how
 it ranks; the originality rule is from Meta's announcement as industry sources report it.
+
+## 2026-10-02, evening: the full-screen Reels approved; Story taps not counted (owner: "yes reels", "don't count story link taps toward goal 7")
+
+The owner watched `reels/mop_grey_full_reel.mp4` and `reels/closet_black_full_reel.mp4` and said
+yes. Queued with new captions (the earlier ones would match the posts already live): post 43, the
+mop holder, 2026-10-08 15:00 UTC, and post 44, the closet hanger, 2026-10-10 15:00 UTC. Story link
+taps stay out of goal 7's click count, which keeps Facebook link clicks and Instagram bio taps
+only. Said before the choice: the 28-day rule counts clicks, so if buyers tap Stories instead of
+the bio, the count can fall while real clicks rise. Same day, `meta_post.py plan` stopped re-running
+dropped and already-made posts (it had refused four live posts over a dropped one in the same slot;
+`due` already skipped them).
