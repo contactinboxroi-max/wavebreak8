@@ -106,7 +106,8 @@ supplier order. eBay's Growth Check form also requires a subscription. The fix (
 on the existing Cloudflare Pages project `wavebreak8` (free plan; the CLOUDFLARE_API_TOKEN in the environment can
 deploy Pages, not Workers). Endpoint: `https://wavebreak8.pages.dev/ebay-deletion`, code
 `cloudflare/pages/functions/ebay-deletion.js`; it answers eBay's challenge and acknowledges each notice with 204,
-tested live 2026-10-02. The verification token is the project's production variable VERIFICATION_TOKEN (Cloudflare
+tested live 2026-10-02; the owner switched the exemption OFF and saved the endpoint the same night (eBay validates it
+on save) and eBay's test notification was sent. The verification token is the project's production variable VERIFICATION_TOKEN (Cloudflare
 dashboard, Workers & Pages, wavebreak8, Settings), never in the repo or chat. The site's two pages (`public/`: the
 July brand page and the Pinterest app's privacy page, both unchanged) MUST be in every deployment, which replaces
 the whole site: from `cloudflare/pages`, `npx wrangler pages deploy public --project-name wavebreak8 --branch main`
