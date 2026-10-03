@@ -19,6 +19,13 @@ box; the supplier says they are not included, and the gallery says so on the ima
 option (3 m), the wire's thickness the supplier's description (approx 2.3 mm), the 3 modes its
 description of the 3V battery box (fast flash, slow flash, constant light).
 
+SINCE CARD 883c4642 (owner "yes", 2026-10-03) the same wire is ONE listing in 7 colours, the 7 the
+copied eBay listing sells: blue, green, red, white, pink, purple, orange. Each colour's own option
+photo (the lit coil on black, no text) is that option's first photo, written el_colors_<colour>.png.
+The shared photos name no colour: el_colors_hero (the 7 coils), el_colors_value, el_colors_pack and
+el_wire_box. el_wire_unlit shows the blue wire, so only the blue option carries it. The blue-only
+frames (el_wire_value, el_wire_pack) stay for the ended single listing's record.
+
     python compose_el_wire_images.py
 """
 from PIL import Image, ImageDraw
@@ -33,7 +40,37 @@ C.SOURCES.update({
     "el_box": ("_el_power.jpg", "Sf6fd0cb70bd942369abd4b854f863e42H.jpg", (356, 650, 756, 948)),
     "el_pack": ("_el_pack.png", None, None),        # written by pack() below, never fetched
     "el_unlit": ("_el_unlit.png", None, None),      # written by unlit() below, never fetched
+    "el_grid": ("_el_grid.png", None, None),        # written by grid() below, never fetched
+    "el_cpack": ("_el_cpack.png", None, None),      # written by grid() below, never fetched
 })
+# Each colour's own option photo (Battery Box / 3m), read 2026-10-03.
+COLOURS = {
+    "blue": "S81573df742bd4d22a2b5533bd65572211.jpg",
+    "green": "Sa3d098184a3d4c8188f231ef90a6944cP.jpg",
+    "red": "Sdfceaa16b874411d835a755be39d610dD.jpg",
+    "white": "S03eeb182249546669b15dde1c62c93aam.jpg",
+    "pink": "Sfc9176556d0149adb62d1f6e2e9ba0e7i.jpg",
+    "purple": "S7c5e10f51fbf4093bc1f9d1aa9b478b8P.jpg",
+    "orange": "S0fe6d715818548878755bf96b7769d8bU.jpg",
+}
+C.SOURCES.update({f"el_{c}": (f"_el_{c}.jpg", f, None) for c, f in COLOURS.items()})
+# The white photo has a 3 px white line down its left edge: cropped off.
+C.SOURCES["el_white"] = ("_el_white.jpg", COLOURS["white"], (4, 0, 800, 800))
+
+
+def grid():
+    """The 7 coils on black, 4 over 3, and the same 7 beside the battery box for the pack photo."""
+    tiles = [C.source(f"el_{c}") for c in COLOURS]
+    g = Image.new("RGB", (1600, 820), (0, 0, 0))
+    for i, t in enumerate(tiles):
+        row, col = divmod(i, 4)
+        x = 200 + col * 400 if row == 0 else 400 + col * 400
+        C.paste_center(g, C.fit(t, 390, 390), x, 205 + row * 410)
+    g.save(C.OUT_DIR / "_el_grid.png")
+    c = Image.new("RGB", (1000, 1000), (0, 0, 0))
+    C.paste_center(c, C.fit(g, 960, 560), 500, 300)
+    C.paste_center(c, C.fit(C.source("el_box"), 800, 380), 500, 790)
+    c.save(C.OUT_DIR / "_el_cpack.png")
 
 
 def pack():
@@ -89,7 +126,25 @@ def main():
                 ("ON", "the whole wire glows blue"),
                 ("2.3 MM", "about, the supplier's size"),
             ], "3 m (9.8 ft) of wire in the pack")
-    for p in sorted(C.OUT_DIR.glob("el_wire_*.png")):
+    grid()
+    C.hero("el_grid", "el_colors_hero.png")
+    C.value("el_grid", "el_colors_value.png", "GLOWING EL WIRE",
+            "3 m (9.8 ft), battery powered, 7 colours", [
+                ("3 M / 9.8 FT", "of wire, about 2.3 mm thick"),
+                ("7 COLOURS", "pick one: each pack is one colour"),
+                ("3 MODES", "steady, slow flash, fast flash"),
+                ("BATTERY BOX", "takes 2 AA batteries"),
+            ], "In the pack: 1 wire + battery box",
+            note="2 AA batteries not included.")
+    C.value("el_cpack", "el_colors_pack.png", "IN THE PACK",
+            "1 wire and 1 battery box", [
+                ("1 x EL WIRE", "3 m (9.8 ft), the colour you pick"),
+                ("1 x BATTERY BOX", "3V, takes 2 AA"),
+                ("NO BATTERIES", "2 AA needed, not included"),
+            ], "One colour per pack. Batteries not included.")
+    for c in COLOURS:
+        C.hero(f"el_{c}", f"el_colors_{c}.png")
+    for p in sorted([*C.OUT_DIR.glob("el_wire_*.png"), *C.OUT_DIR.glob("el_colors_*.png")]):
         print(f"  {p.name:24} {Image.open(p).size}  {p.stat().st_size // 1024} KB")
 
 

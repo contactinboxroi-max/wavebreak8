@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-03 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "el-wire-3m-blue-battery",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "EL-WIRE-3M-BLUE-BATT",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -231,5 +231,6 @@
       "_note": "LIVE 2026-10-03 (offer 296070829011). Built by products.py from product data/products/el-wire-3m-blue-battery.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 6362dda3 (owner: 'yes 1'), in the 2% arm of the ad test. EL wire, 3 m, blue, with a 3V battery box, category 116022 String Lights, Fairy Lights, a look-alike of the listing 281113937872 (its 9 ft battery pack option at $12.99). Found by scout.py on 2026-10-03 in last year's Christmas sellers (Terapeak, christmas decorations, 155 sold Oct 4 to Nov 15 2025).)."
     },
     "fulfillmentOrder": 43
-  }
+  },
+  "_endedNote": "Ended 2026-10-03: replaced by the 7-colour listing 960009429264 (card 883c4642, owner 'yes')"
 }

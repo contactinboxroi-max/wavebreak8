@@ -1037,26 +1037,98 @@
       "_note": "LIVE 2026-10-03 (offer 295232472011). Built by products.py from product data/products/shoe-boxes-12pk-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 6e326999 (owner: 'Yes 2'; card 2029fa4e voided only to re-key it), out of the ad test at 2%. 12 clear stackable shoe boxes with a front door, black frame, from an AliExpress US warehouse, a look-alike of the listing 377520889065 (2 sold in 8 days at $48.99). Found by scout.py on 2026-10-03.)."
     },
     {
-      "key": "el-wire-3m-blue-battery",
-      "itemId": "960009205239",
-      "title": "EL Wire Neon Glow Light String 3m 9.8ft Blue with Battery Box Car Party Decor",
-      "groupKey": "",
+      "key": "el-wire-3m-7-colors",
+      "itemId": "960009429264",
+      "title": "EL Wire Neon Glow Light String 3m 9.8ft Battery Box Car Party Decor 7 Colors",
+      "groupKey": "el-wire-3m-7-colors-grp",
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-03 (offers Blue 296262897011, Green 296262955011, Red 296262993011, White 296263042011, Pink 296263083011, Purple 296263131011, Orange 296263173011). One listing, an option per color. Built by products.py from product data/products/el-wire-3m-7-colors.json, which holds the copy, the honesty bans and the evidence (EL wire, 3 m, with a 3V battery box, in the 7 colours the copied listing 281113937872 sells on its 9 ft battery pack (blue 3,261 sold, green 2,049, red 2,019, white 1,976, pink 1,336, purple 1,133, orange 852). Card 883c4642 (owner: 'yes'), replacing the blue-only listing 960009205239 (card 6362dda3), in the 2% arm of the ad test in its place. Found by scout.py on 2026-10-03 in last year's Christmas sellers.).",
       "tiers": [
         {
-          "tier": "Single",
+          "tier": "Blue",
           "price": "12.99",
           "landed": 6.99,
           "costBeforeTax": 6.16,
           "skus": [
-            "EL-WIRE-3M-BLUE-BATT"
+            "EL-WIRE-3M-7C-BLUE"
           ],
           "offers": [
-            "296070829011"
+            "296262897011"
+          ]
+        },
+        {
+          "tier": "Green",
+          "price": "12.99",
+          "landed": 6.93,
+          "costBeforeTax": 6.11,
+          "skus": [
+            "EL-WIRE-3M-7C-GREEN"
+          ],
+          "offers": [
+            "296262955011"
+          ]
+        },
+        {
+          "tier": "Red",
+          "price": "12.99",
+          "landed": 7.0,
+          "costBeforeTax": 6.17,
+          "skus": [
+            "EL-WIRE-3M-7C-RED"
+          ],
+          "offers": [
+            "296262993011"
+          ]
+        },
+        {
+          "tier": "White",
+          "price": "12.99",
+          "landed": 6.99,
+          "costBeforeTax": 6.16,
+          "skus": [
+            "EL-WIRE-3M-7C-WHITE"
+          ],
+          "offers": [
+            "296263042011"
+          ]
+        },
+        {
+          "tier": "Pink",
+          "price": "12.99",
+          "landed": 7.14,
+          "costBeforeTax": 6.29,
+          "skus": [
+            "EL-WIRE-3M-7C-PINK"
+          ],
+          "offers": [
+            "296263083011"
+          ]
+        },
+        {
+          "tier": "Purple",
+          "price": "12.99",
+          "landed": 7.0,
+          "costBeforeTax": 6.17,
+          "skus": [
+            "EL-WIRE-3M-7C-PURPLE"
+          ],
+          "offers": [
+            "296263131011"
+          ]
+        },
+        {
+          "tier": "Orange",
+          "price": "12.99",
+          "landed": 6.98,
+          "costBeforeTax": 6.15,
+          "skus": [
+            "EL-WIRE-3M-7C-ORANGE"
+          ],
+          "offers": [
+            "296263173011"
           ]
         }
-      ],
-      "promotedPct": 0.02,
-      "_note": "LIVE 2026-10-03 (offer 296070829011). Built by products.py from product data/products/el-wire-3m-blue-battery.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 6362dda3 (owner: 'yes 1'), in the 2% arm of the ad test. EL wire, 3 m, blue, with a 3V battery box, category 116022 String Lights, Fairy Lights, a look-alike of the listing 281113937872 (its 9 ft battery pack option at $12.99). Found by scout.py on 2026-10-03 in last year's Christmas sellers (Terapeak, christmas decorations, 155 sold Oct 4 to Nov 15 2025).)."
+      ]
     }
   ]
 }

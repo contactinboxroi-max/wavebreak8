@@ -1,0 +1,565 @@
+{
+  "_note": "Started 2026-10-03 from _templates/product.json. Card 883c4642 (owner 'yes', 2026-10-03): the EL wire of el-wire-3m-blue-battery as ONE listing in 7 colours, replacing that blue-only listing. A group record: SKU, quantity, price, cost, parts and each colour's own photos live under variants.options (products.py group_shape). Layout: product data/products/CONTEXT.md.",
+  "key": "el-wire-3m-7-colors",
+  "status": "live",
+  "ebay": {
+    "itemId": "960009429264",
+    "categoryId": "116022",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. 116022 String Lights, Fairy Lights, read 2026-10-03: for 'el wire neon light battery' 48 of 50 results sat there (1 in 371, 1 in 117413). Taxonomy (app token, 2026-10-03) lists Color as enabled for variations in 116022, single value; Light Color takes several values.",
+    "supplierMaxDays": 15,
+    "_supplierMaxDaysNote": "The supplier's maximum for all 7 colours, read 2026-10-03 (10 to 15 days, CAINIAO_FULFILLMENT_STD, $1.99)."
+  },
+  "listing": {
+    "title": "EL Wire Neon Glow Light String 3m 9.8ft Battery Box Car Party Decor 7 Colors",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>EL Wire Neon Glow Light, 3 m (9.8 ft), with Battery Box, 7 Colours</h2><p>A thin wire that glows along its whole length when it is switched on. It bends into curves and shapes, so it can outline a car dashboard, a costume, a bike, a Christmas tree or a party table. It runs from a small battery box, so it needs no wall outlet.</p><ul><li>In the pack: 1 EL wire, 3 m (9.8 ft) long, and 1 battery box</li><li>Colour: pick blue, green, red, white, pink, purple or orange. You get one wire in one colour</li><li>Wire about 2.3 mm thick, the supplier's size</li><li>Battery box: takes 2 AA batteries</li><li>3 modes: steady, slow flash and fast flash, as the supplier describes the battery box</li></ul><p>2 AA batteries are not included. This is EL (electroluminescent) wire: the light comes from the whole wire, not from separate bulbs or dots.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Light Color": [
+        "Blue",
+        "Green",
+        "Red",
+        "White",
+        "Pink",
+        "Purple",
+        "Orange"
+      ],
+      "Length": [
+        "9.8 ft"
+      ],
+      "Number of Settings": [
+        "3"
+      ],
+      "Power Source": [
+        "Battery"
+      ],
+      "Light Source": [
+        "Neon/Electroluminescent Wire"
+      ],
+      "Light Shape": [
+        "Rope"
+      ],
+      "Shape": [
+        "Rope/Wire"
+      ],
+      "Controller Type": [
+        "Battery Box"
+      ],
+      "Occasion": [
+        "Christmas"
+      ],
+      "Installation Area": [
+        "Indoor"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Type": [
+        "EL Wire"
+      ],
+      "Lighting Technology": [
+        "Electroluminescent"
+      ],
+      "Cord Color": [
+        "Black"
+      ],
+      "Features": [
+        "Battery Operated",
+        "Flexible"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Sensor Type": "the supplier names no sensor; the competitor's 'Light' sensor is not in this product's record",
+      "Theme": "a plain glowing wire with no theme of its own",
+      "LED String/Strip Type": "not an LED product: the supplier's description says EL wire",
+      "Energy Star": "no energy rating in the record",
+      "Control Style": "the supplier says the battery box has 3 modes but not how they are chosen; its photo shows a button with no text naming it",
+      "Department": "the record names no department for a wire light",
+      "EC Range": "no EU energy class in the record"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/el_colors_hero.png",
+        "slug": "el-colors-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/JiMAAeSwp1NqwXSq/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/el_colors_value.png",
+        "slug": "el-colors-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/H1cAAeSwnBtqwXS2/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/el_colors_pack.png",
+        "slug": "el-colors-pack",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/8fYAAeSwgA5qwXTJ/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/el_wire_box.png",
+        "slug": "el-wire-box",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Xg8AAeSw5etqwXTN/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Shared by all 7 colours and names none. Each option's own photos come first when a buyer picks it (aspectsImageVariesBy Color); the blue option also carries the unlit blue wire."
+  },
+  "money": {
+    "promotedPct": 0.02,
+    "_note": "The ad is the listing's; each option's price and cost are under variants.options."
+  },
+  "honesty": {
+    "banned": [
+      " led ",
+      " leds",
+      "led light",
+      "led strip",
+      "waterproof",
+      "water resistant",
+      "water-resistant",
+      "cut to",
+      "any length",
+      "lumens",
+      "brightest",
+      "hours",
+      "batteries included",
+      "with batteries",
+      "usb",
+      "cigarette",
+      "12v",
+      "12 v",
+      "remote",
+      "sound",
+      "music",
+      "ice blue",
+      "durable",
+      "high quality",
+      "premium"
+    ],
+    "required": [
+      "in the pack: 1 el wire",
+      "2 aa batteries are not included",
+      "one wire in one colour"
+    ],
+    "negated": [],
+    "why": "The supplier's title calls it 'Neon LED' but its own description and pictures say EL wire ('cold light emission line', a phosphor-coated copper wire), so LED is not said. Its description also says 'flexible and water resistant, can be cut into any length' and '>12,000 hours': none is shown by the record or safe with a battery box, so none is claimed. The battery box photo shows 2 AA batteries in it, and the supplier says 'Excluding batteries', so the copy and the gallery say they are not included. USB, cigarette and sound drivers are other options that do not ship. The 3 modes are the supplier's description of the 3V battery box (fast flash, slow flash, constant light); 2.3 mm is its 'Wire diameter: approx 2.3mm'. The product spec's 'Voltage 12 V' belongs to the wiring and cigarette drivers; 2 AA cells make 3 V, which the supplier's battery box picture also says. For the 7 colours: each pack is one wire in one colour, said in the copy and on the photos, so nobody expects a set; ice blue, yellow and fluorescent green are supplier options that are not sold here."
+  },
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item: $4.12 to $4.30 by colour is under the $10 US free-shipping threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000507300530.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "Watched 2026-10-03 (30 s, frames every 2 s): each of the 10 colours in turn, unlit then lit, with Chinese captions, and the red wire on a battery box at about 12 to 15 s. Only about 18 to 20 s shows the blue wire, under a Chinese caption, so no second shows only what ships. One still (18.5 s, the unlit blue wire, the lit inset painted out, the caption cropped off) is in the gallery as el_wire_unlit.png. Read again 2026-10-03 for the 7 colours, every half second: every lit shot is a corner picture under the supplier's Chinese caption; the clean seconds show only the wire switched off. No video (owner told the same day)."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "883c4642",
+    "research": "product data/batch_log.md (2026-10-03, ebay-281113937872), product data/scout/2026-10-03_194304.json, and product data/products/el-wire-3m-blue-battery.json",
+    "summary": "EL wire, 3 m, with a 3V battery box, in the 7 colours the copied listing 281113937872 sells on its 9 ft battery pack (blue 3,261 sold, green 2,049, red 2,019, white 1,976, pink 1,336, purple 1,133, orange 852). Card 883c4642 (owner: 'yes'), replacing the blue-only listing 960009205239 (card 6362dda3), in the 2% arm of the ad test in its place. Found by scout.py on 2026-10-03 in last year's Christmas sellers."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "variants": {
+    "groupKey": "el-wire-3m-7-colors-grp",
+    "aspect": "Color",
+    "options": [
+      {
+        "value": "Blue",
+        "sku": "EL-WIRE-3M-7C-BLUE",
+        "offerId": "296262897011",
+        "quantity": 3,
+        "price": "12.99",
+        "costBeforeTax": 6.16,
+        "parts": [
+          {
+            "name": "EL wire 3 m, blue, with battery box",
+            "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+            "option": "Emitting Color: Blue AND Color: Battery Box AND Wattage: 3m (sku 12000048786364521)",
+            "cost": 4.17,
+            "isChoice": true,
+            "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Blue / 3m, sku 12000048786364521, $4.17 (a sale price: the list price is $8.51; at the list price this option loses money at $12.99), stock 982, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/el_colors_blue.png",
+            "slug": "el-colors-blue",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/W08AAeSwQ6JqwXTd/$_12.PNG?set_id=880000500F"
+          },
+          {
+            "file": "kit images/el_wire_unlit.png",
+            "slug": "el-wire-unlit",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/INcAAeSwnBtqwXTg/$_12.PNG?set_id=880000500F"
+          }
+        ]
+      },
+      {
+        "value": "Green",
+        "sku": "EL-WIRE-3M-7C-GREEN",
+        "offerId": "296262955011",
+        "quantity": 3,
+        "price": "12.99",
+        "costBeforeTax": 6.11,
+        "parts": [
+          {
+            "name": "EL wire 3 m, green, with battery box",
+            "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+            "option": "Emitting Color: Green AND Color: Battery Box AND Wattage: 3m (sku 12000048786364601)",
+            "cost": 4.12,
+            "isChoice": true,
+            "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Green / 3m, sku 12000048786364601, $4.12 (a sale price: the list price is $8.40; at the list price this option loses money at $12.99), stock 999, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/el_colors_green.png",
+            "slug": "el-colors-green",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Qo8AAeSw3P1qwXTo/$_12.PNG?set_id=880000500F"
+          }
+        ]
+      },
+      {
+        "value": "Red",
+        "sku": "EL-WIRE-3M-7C-RED",
+        "offerId": "296262993011",
+        "quantity": 3,
+        "price": "12.99",
+        "costBeforeTax": 6.17,
+        "parts": [
+          {
+            "name": "EL wire 3 m, red, with battery box",
+            "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+            "option": "Emitting Color: Red AND Color: Battery Box AND Wattage: 3m (sku 12000048786364641)",
+            "cost": 4.18,
+            "isChoice": true,
+            "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Red / 3m, sku 12000048786364641, $4.18 (a sale price: the list price is $8.54; at the list price this option loses money at $12.99), stock 997, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/el_colors_red.png",
+            "slug": "el-colors-red",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/1x8AAeSw2LhqwXTr/$_12.PNG?set_id=880000500F"
+          }
+        ]
+      },
+      {
+        "value": "White",
+        "sku": "EL-WIRE-3M-7C-WHITE",
+        "offerId": "296263042011",
+        "quantity": 3,
+        "price": "12.99",
+        "costBeforeTax": 6.16,
+        "parts": [
+          {
+            "name": "EL wire 3 m, white, with battery box",
+            "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+            "option": "Emitting Color: White AND Color: Battery Box AND Wattage: 3m (sku 12000048786364561)",
+            "cost": 4.17,
+            "isChoice": true,
+            "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / White / 3m, sku 12000048786364561, $4.17 (a sale price: the list price is $8.51; at the list price this option loses money at $12.99), stock 999, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/el_colors_white.png",
+            "slug": "el-colors-white",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/kz0AAeSwdhJqwXTy/$_12.PNG?set_id=880000500F"
+          }
+        ]
+      },
+      {
+        "value": "Pink",
+        "sku": "EL-WIRE-3M-7C-PINK",
+        "offerId": "296263083011",
+        "quantity": 3,
+        "price": "12.99",
+        "costBeforeTax": 6.29,
+        "parts": [
+          {
+            "name": "EL wire 3 m, pink, with battery box",
+            "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+            "option": "Emitting Color: Pink AND Color: Battery Box AND Wattage: 3m (sku 12000048786364461)",
+            "cost": 4.3,
+            "isChoice": true,
+            "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Pink / 3m, sku 12000048786364461, $4.30 (a sale price: the list price is $8.78; at the list price this option loses money at $12.99), stock 1000, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/el_colors_pink.png",
+            "slug": "el-colors-pink",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LUsAAeSw7tFqwXT2/$_12.PNG?set_id=880000500F"
+          }
+        ]
+      },
+      {
+        "value": "Purple",
+        "sku": "EL-WIRE-3M-7C-PURPLE",
+        "offerId": "296263131011",
+        "quantity": 3,
+        "price": "12.99",
+        "costBeforeTax": 6.17,
+        "parts": [
+          {
+            "name": "EL wire 3 m, purple, with battery box",
+            "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+            "option": "Emitting Color: Purple AND Color: Battery Box AND Wattage: 3m (sku 12000048786364501)",
+            "cost": 4.18,
+            "isChoice": true,
+            "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Purple / 3m, sku 12000048786364501, $4.18 (a sale price: the list price is $8.52; at the list price this option loses money at $12.99), stock 996, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/el_colors_purple.png",
+            "slug": "el-colors-purple",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/0kAAAeSwMtRqwXT4/$_12.PNG?set_id=880000500F"
+          }
+        ]
+      },
+      {
+        "value": "Orange",
+        "sku": "EL-WIRE-3M-7C-ORANGE",
+        "offerId": "296263173011",
+        "quantity": 3,
+        "price": "12.99",
+        "costBeforeTax": 6.15,
+        "parts": [
+          {
+            "name": "EL wire 3 m, orange, with battery box",
+            "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+            "option": "Emitting Color: Orange AND Color: Battery Box AND Wattage: 3m (sku 12000048786364621)",
+            "cost": 4.16,
+            "isChoice": true,
+            "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Orange / 3m, sku 12000048786364621, $4.16 (a sale price: the list price is $8.49; at the list price this option loses money at $12.99), stock 998, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+          }
+        ],
+        "gallery": [
+          {
+            "file": "kit images/el_colors_orange.png",
+            "slug": "el-colors-orange",
+            "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/9mMAAeSwuP5qwXT7/$_12.PNG?set_id=880000500F"
+          }
+        ]
+      }
+    ]
+  },
+  "registry": {
+    "listing": {
+      "key": "el-wire-3m-7-colors",
+      "itemId": "960009429264",
+      "title": "EL Wire Neon Glow Light String 3m 9.8ft Battery Box Car Party Decor 7 Colors",
+      "groupKey": "el-wire-3m-7-colors-grp",
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-03 (offers Blue 296262897011, Green 296262955011, Red 296262993011, White 296263042011, Pink 296263083011, Purple 296263131011, Orange 296263173011). One listing, an option per color. Built by products.py from product data/products/el-wire-3m-7-colors.json, which holds the copy, the honesty bans and the evidence (EL wire, 3 m, with a 3V battery box, in the 7 colours the copied listing 281113937872 sells on its 9 ft battery pack (blue 3,261 sold, green 2,049, red 2,019, white 1,976, pink 1,336, purple 1,133, orange 852). Card 883c4642 (owner: 'yes'), replacing the blue-only listing 960009205239 (card 6362dda3), in the 2% arm of the ad test in its place. Found by scout.py on 2026-10-03 in last year's Christmas sellers.).",
+      "tiers": [
+        {
+          "tier": "Blue",
+          "price": "12.99",
+          "landed": 6.99,
+          "costBeforeTax": 6.16,
+          "skus": [
+            "EL-WIRE-3M-7C-BLUE"
+          ],
+          "offers": [
+            "296262897011"
+          ]
+        },
+        {
+          "tier": "Green",
+          "price": "12.99",
+          "landed": 6.93,
+          "costBeforeTax": 6.11,
+          "skus": [
+            "EL-WIRE-3M-7C-GREEN"
+          ],
+          "offers": [
+            "296262955011"
+          ]
+        },
+        {
+          "tier": "Red",
+          "price": "12.99",
+          "landed": 7.0,
+          "costBeforeTax": 6.17,
+          "skus": [
+            "EL-WIRE-3M-7C-RED"
+          ],
+          "offers": [
+            "296262993011"
+          ]
+        },
+        {
+          "tier": "White",
+          "price": "12.99",
+          "landed": 6.99,
+          "costBeforeTax": 6.16,
+          "skus": [
+            "EL-WIRE-3M-7C-WHITE"
+          ],
+          "offers": [
+            "296263042011"
+          ]
+        },
+        {
+          "tier": "Pink",
+          "price": "12.99",
+          "landed": 7.14,
+          "costBeforeTax": 6.29,
+          "skus": [
+            "EL-WIRE-3M-7C-PINK"
+          ],
+          "offers": [
+            "296263083011"
+          ]
+        },
+        {
+          "tier": "Purple",
+          "price": "12.99",
+          "landed": 7.0,
+          "costBeforeTax": 6.17,
+          "skus": [
+            "EL-WIRE-3M-7C-PURPLE"
+          ],
+          "offers": [
+            "296263131011"
+          ]
+        },
+        {
+          "tier": "Orange",
+          "price": "12.99",
+          "landed": 6.98,
+          "costBeforeTax": 6.15,
+          "skus": [
+            "EL-WIRE-3M-7C-ORANGE"
+          ],
+          "offers": [
+            "296263173011"
+          ]
+        }
+      ]
+    },
+    "listingsOrder": 43,
+    "fulfillment": {
+      "itemId": "960009429264",
+      "title": "EL Wire Neon Glow Light String 3m 9.8ft Battery Box Car Party Decor 7 Colors",
+      "groupKey": "el-wire-3m-7-colors-grp",
+      "_note": "LIVE 2026-10-03 (offers Blue 296262897011, Green 296262955011, Red 296262993011, White 296263042011, Pink 296263083011, Purple 296263131011, Orange 296263173011). One listing, an option per color. Built by products.py from product data/products/el-wire-3m-7-colors.json, which holds the copy, the honesty bans and the evidence (EL wire, 3 m, with a 3V battery box, in the 7 colours the copied listing 281113937872 sells on its 9 ft battery pack (blue 3,261 sold, green 2,049, red 2,019, white 1,976, pink 1,336, purple 1,133, orange 852). Card 883c4642 (owner: 'yes'), replacing the blue-only listing 960009205239 (card 6362dda3), in the 2% arm of the ad test in its place. Found by scout.py on 2026-10-03 in last year's Christmas sellers.).",
+      "tiers": [
+        {
+          "tier": "Blue, $12.99, SKU EL-WIRE-3M-7C-BLUE (offer 296262897011)",
+          "sku": "EL-WIRE-3M-7C-BLUE",
+          "components": [
+            {
+              "name": "EL wire 3 m, blue, with battery box",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: Blue AND Color: Battery Box AND Wattage: 3m (sku 12000048786364521)",
+              "cost": 4.17,
+              "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Blue / 3m, sku 12000048786364521, $4.17 (a sale price: the list price is $8.51; at the list price this option loses money at $12.99), stock 982, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $4.12 to $4.30 by colour is under the $10 US free-shipping threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        },
+        {
+          "tier": "Green, $12.99, SKU EL-WIRE-3M-7C-GREEN (offer 296262955011)",
+          "sku": "EL-WIRE-3M-7C-GREEN",
+          "components": [
+            {
+              "name": "EL wire 3 m, green, with battery box",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: Green AND Color: Battery Box AND Wattage: 3m (sku 12000048786364601)",
+              "cost": 4.12,
+              "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Green / 3m, sku 12000048786364601, $4.12 (a sale price: the list price is $8.40; at the list price this option loses money at $12.99), stock 999, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $4.12 to $4.30 by colour is under the $10 US free-shipping threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        },
+        {
+          "tier": "Red, $12.99, SKU EL-WIRE-3M-7C-RED (offer 296262993011)",
+          "sku": "EL-WIRE-3M-7C-RED",
+          "components": [
+            {
+              "name": "EL wire 3 m, red, with battery box",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: Red AND Color: Battery Box AND Wattage: 3m (sku 12000048786364641)",
+              "cost": 4.18,
+              "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Red / 3m, sku 12000048786364641, $4.18 (a sale price: the list price is $8.54; at the list price this option loses money at $12.99), stock 997, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $4.12 to $4.30 by colour is under the $10 US free-shipping threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        },
+        {
+          "tier": "White, $12.99, SKU EL-WIRE-3M-7C-WHITE (offer 296263042011)",
+          "sku": "EL-WIRE-3M-7C-WHITE",
+          "components": [
+            {
+              "name": "EL wire 3 m, white, with battery box",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: White AND Color: Battery Box AND Wattage: 3m (sku 12000048786364561)",
+              "cost": 4.17,
+              "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / White / 3m, sku 12000048786364561, $4.17 (a sale price: the list price is $8.51; at the list price this option loses money at $12.99), stock 999, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $4.12 to $4.30 by colour is under the $10 US free-shipping threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        },
+        {
+          "tier": "Pink, $12.99, SKU EL-WIRE-3M-7C-PINK (offer 296263083011)",
+          "sku": "EL-WIRE-3M-7C-PINK",
+          "components": [
+            {
+              "name": "EL wire 3 m, pink, with battery box",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: Pink AND Color: Battery Box AND Wattage: 3m (sku 12000048786364461)",
+              "cost": 4.3,
+              "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Pink / 3m, sku 12000048786364461, $4.30 (a sale price: the list price is $8.78; at the list price this option loses money at $12.99), stock 1000, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $4.12 to $4.30 by colour is under the $10 US free-shipping threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        },
+        {
+          "tier": "Purple, $12.99, SKU EL-WIRE-3M-7C-PURPLE (offer 296263131011)",
+          "sku": "EL-WIRE-3M-7C-PURPLE",
+          "components": [
+            {
+              "name": "EL wire 3 m, purple, with battery box",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: Purple AND Color: Battery Box AND Wattage: 3m (sku 12000048786364501)",
+              "cost": 4.18,
+              "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Purple / 3m, sku 12000048786364501, $4.18 (a sale price: the list price is $8.52; at the list price this option loses money at $12.99), stock 996, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $4.12 to $4.30 by colour is under the $10 US free-shipping threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        },
+        {
+          "tier": "Orange, $12.99, SKU EL-WIRE-3M-7C-ORANGE (offer 296263173011)",
+          "sku": "EL-WIRE-3M-7C-ORANGE",
+          "components": [
+            {
+              "name": "EL wire 3 m, orange, with battery box",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: Orange AND Color: Battery Box AND Wattage: 3m (sku 12000048786364621)",
+              "cost": 4.16,
+              "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold. Choice item. Option Battery Box / Orange / 3m, sku 12000048786364621, $4.16 (a sale price: the list price is $8.49; at the list price this option loses money at $12.99), stock 998, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03."
+            }
+          ],
+          "cartRule": "One Choice cart, one item: $4.12 to $4.30 by colour is under the $10 US free-shipping threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        }
+      ]
+    },
+    "fulfillmentOrder": 44
+  }
+}
