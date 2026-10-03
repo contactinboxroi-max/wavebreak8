@@ -1,0 +1,235 @@
+{
+  "_note": "Started 2026-10-03 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "el-wire-3m-blue-battery",
+  "status": "live",
+  "ebay": {
+    "sku": "EL-WIRE-3M-BLUE-BATT",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960009205239",
+    "offerId": "296070829011",
+    "categoryId": "116022",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. 116022 String Lights, Fairy Lights, read 2026-10-03: for 'el wire neon light battery' 48 of 50 results sat there (1 in 371, 1 in 117413).",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 15,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "EL Wire Neon Glow Light String 3m 9.8ft Blue with Battery Box Car Party Decor",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>EL Wire Neon Glow Light, 3 m (9.8 ft), Blue, with Battery Box</h2><p>A thin wire that glows blue along its whole length when it is switched on. It bends into curves and shapes, so it can outline a car dashboard, a costume, a bike, a Christmas tree or a party table. It runs from a small battery box, so it needs no wall outlet.</p><ul><li>In the pack: 1 EL wire, 3 m (9.8 ft) long, and 1 battery box</li><li>Light colour: blue</li><li>Wire about 2.3 mm thick, the supplier's size</li><li>Battery box: takes 2 AA batteries</li><li>3 modes: steady, slow flash and fast flash, as the supplier describes the battery box</li></ul><p>2 AA batteries are not included. This is EL (electroluminescent) wire: the light comes from the whole wire, not from separate bulbs or dots.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Color": [
+        "Blue"
+      ],
+      "Light Color": [
+        "Blue"
+      ],
+      "Length": [
+        "9.8 ft"
+      ],
+      "Number of Settings": [
+        "3"
+      ],
+      "Power Source": [
+        "Battery"
+      ],
+      "Light Source": [
+        "Neon/Electroluminescent Wire"
+      ],
+      "Light Shape": [
+        "Rope"
+      ],
+      "Shape": [
+        "Rope/Wire"
+      ],
+      "Controller Type": [
+        "Battery Box"
+      ],
+      "Occasion": [
+        "Christmas"
+      ],
+      "Installation Area": [
+        "Indoor"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Type": [
+        "EL Wire"
+      ],
+      "Lighting Technology": [
+        "Electroluminescent"
+      ],
+      "Cord Color": [
+        "Black"
+      ],
+      "Features": [
+        "Battery Operated",
+        "Flexible"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Sensor Type": "the supplier names no sensor; the competitor's 'Light' sensor is not in this product's record",
+      "Theme": "a plain glowing wire with no theme of its own",
+      "LED String/Strip Type": "not an LED product: the supplier's description says EL wire",
+      "Energy Star": "no energy rating in the record",
+      "Control Style": "the supplier says the battery box has 3 modes but not how they are chosen; its photo shows a button with no text naming it",
+      "Department": "the record names no department for a wire light",
+      "EC Range": "no EU energy class in the record"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/el_wire_hero.png",
+        "slug": "el-wire-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/wbcAAeSwTMVqwWC2/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/el_wire_value.png",
+        "slug": "el-wire-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/xFEAAeSwpG5qwWC3/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/el_wire_pack.png",
+        "slug": "el-wire-pack",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/nIUAAeSwbd5qwWC4/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/el_wire_box.png",
+        "slug": "el-wire-box",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/dNcAAeSwPolqwWC5/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/el_wire_unlit.png",
+        "slug": "el-wire-unlit",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/wLcAAeSw-ftqwWC6/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "12.99",
+    "promotedPct": 0.02,
+    "costBeforeTax": 6.16,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      " led ",
+      " leds",
+      "led light",
+      "led strip",
+      "waterproof",
+      "water resistant",
+      "water-resistant",
+      "cut to",
+      "any length",
+      "lumens",
+      "brightest",
+      "hours",
+      "batteries included",
+      "with batteries",
+      "usb",
+      "cigarette",
+      "12v",
+      "12 v",
+      "remote",
+      "sound",
+      "music",
+      "ice blue",
+      "durable",
+      "high quality",
+      "premium"
+    ],
+    "required": [
+      "in the pack: 1 el wire",
+      "2 aa batteries are not included"
+    ],
+    "negated": [],
+    "why": "The supplier's title calls it 'Neon LED' but its own description and pictures say EL wire ('cold light emission line', a phosphor-coated copper wire), so LED is not said. Its description also says 'flexible and water resistant, can be cut into any length' and '>12,000 hours': none is shown by the record or safe with a battery box, so none is claimed. The battery box photo shows 2 AA batteries in it, and the supplier says 'Excluding batteries', so the copy and the gallery say they are not included. USB, cigarette and sound drivers are other options that do not ship. The 3 modes are the supplier's description of the 3V battery box (fast flash, slow flash, constant light); 2.3 mm is its 'Wire diameter: approx 2.3mm'. The product spec's 'Voltage 12 V' belongs to the wiring and cigarette drivers; 2 AA cells make 3 V, which the supplier's battery box picture also says."
+  },
+  "parts": [
+    {
+      "name": "EL wire 3 m, blue, with battery box",
+      "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+      "option": "Emitting Color: Blue AND Color: Battery Box AND Wattage: 3m (shown as Crystal Blue on the page; sku 12000048786364521)",
+      "cost": 4.17,
+      "isChoice": true,
+      "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold and 109 reviews. Choice item. Option Battery Box / Blue (Crystal Blue) / 3m, sku 12000048786364521, $4.17 (a sale price: the list price is $8.51; at the list price this listing loses money), stock 982, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03. Spec: Brand Name NONE, Origin Mainland China, Size 3M; description: EL wire, approx 2.3 mm, the 3V battery box has fast flash, slow flash and constant light; batteries excluded."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $4.17 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000507300530.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "Watched 2026-10-03 (30 s, frames every 2 s): each of the 10 colours in turn, unlit then lit, with Chinese captions, and the red wire on a battery box at about 12 to 15 s. Only about 18 to 20 s shows the blue wire, under a Chinese caption, so no second shows only what ships. One still (18.5 s, the unlit blue wire, the lit inset painted out, the caption cropped off) is in the gallery as el_wire_unlit.png."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "6362dda3",
+    "research": "product data/batch_log.md (2026-10-03, ebay-281113937872) and product data/scout/2026-10-03_194304.json",
+    "summary": "Single product from the daily feedback batch, card 6362dda3 (owner: 'yes 1'), in the 2% arm of the ad test. EL wire, 3 m, blue, with a 3V battery box, category 116022 String Lights, Fairy Lights, a look-alike of the listing 281113937872 (its 9 ft battery pack option at $12.99). Found by scout.py on 2026-10-03 in last year's Christmas sellers (Terapeak, christmas decorations, 155 sold Oct 4 to Nov 15 2025)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "el-wire-3m-blue-battery",
+      "itemId": "960009205239",
+      "title": "EL Wire Neon Glow Light String 3m 9.8ft Blue with Battery Box Car Party Decor",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "12.99",
+          "landed": 6.99,
+          "costBeforeTax": 6.16,
+          "skus": [
+            "EL-WIRE-3M-BLUE-BATT"
+          ],
+          "offers": [
+            "296070829011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-03 (offer 296070829011). Built by products.py from product data/products/el-wire-3m-blue-battery.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 6362dda3 (owner: 'yes 1'), in the 2% arm of the ad test. EL wire, 3 m, blue, with a 3V battery box, category 116022 String Lights, Fairy Lights, a look-alike of the listing 281113937872 (its 9 ft battery pack option at $12.99). Found by scout.py on 2026-10-03 in last year's Christmas sellers (Terapeak, christmas decorations, 155 sold Oct 4 to Nov 15 2025).)."
+    },
+    "listingsOrder": 42,
+    "fulfillment": {
+      "itemId": "960009205239",
+      "title": "EL Wire Neon Glow Light String 3m 9.8ft Blue with Battery Box Car Party Decor",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $12.99, SKU EL-WIRE-3M-BLUE-BATT (offer 296070829011)",
+          "sku": "EL-WIRE-3M-BLUE-BATT",
+          "components": [
+            {
+              "name": "EL wire 3 m, blue, with battery box",
+              "supplierUrl": "https://www.aliexpress.us/item/3256809147556752.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: Blue AND Color: Battery Box AND Wattage: 3m (shown as Crystal Blue on the page; sku 12000048786364521)",
+              "cost": 4.17,
+              "note": "PwwQmm Factory Store (store 1102810554), item described 4.7, the item rated 4.5 with 278 sold and 109 reviews. Choice item. Option Battery Box / Blue (Crystal Blue) / 3m, sku 12000048786364521, $4.17 (a sale price: the list price is $8.51; at the list price this listing loses money), stock 982, no one-per-buyer limit, freight $1.99 from CN 10 to 15 days, read 2026-10-03. Spec: Brand Name NONE, Origin Mainland China, Size 3M; description: EL wire, approx 2.3 mm, the 3V battery box has fast flash, slow flash and constant light; batteries excluded."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $4.17 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-03 (offer 296070829011). Built by products.py from product data/products/el-wire-3m-blue-battery.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 6362dda3 (owner: 'yes 1'), in the 2% arm of the ad test. EL wire, 3 m, blue, with a 3V battery box, category 116022 String Lights, Fairy Lights, a look-alike of the listing 281113937872 (its 9 ft battery pack option at $12.99). Found by scout.py on 2026-10-03 in last year's Christmas sellers (Terapeak, christmas decorations, 155 sold Oct 4 to Nov 15 2025).)."
+    },
+    "fulfillmentOrder": 43
+  }
+}
