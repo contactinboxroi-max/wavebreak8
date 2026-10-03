@@ -35,6 +35,7 @@ seller can already see.
 USAGE
     python sold_scout.py --login              # one time: sign in, profile is remembered
     python sold_scout.py --probe              # which routes are readable right now
+    python sold_scout.py --selftest           # the payload reader, no browser
     python sold_scout.py "dry bag"            # one lane
     python sold_scout.py --lanes              # the 7 shortlisted lanes, one at a time
     python sold_scout.py "dry bag" --headless # after the profile is warm
@@ -52,6 +53,7 @@ import re
 import sys
 import time
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).parent
 PROFILE = HERE / "product data" / "ebay_profile"
@@ -196,124 +198,60 @@ def is_blocked(page):
     return False
 
 
-def parse_research_table(page):
-    """Parse the Seller Hub research table into sold rows.
+def payload_rows(payloads):
+    """The sold rows out of Terapeak's OWN GraphQL response, which the page already fetches.
 
-    THE COLUMNS, read off the live header row 2026-09-18 (8 `th`, and 8 `td` per data row):
-        Listing | Actions | Avg sold price | Avg shipping | Total sold | Item sales | Bids |
-        Date last sold
+    WHY NOT THE RENDERED TABLE, which this parsed until 2026-10-03. With the account registered
+    in Israel, the table prints the SHEKEL SIGN on amounts that are already dollars: the payload
+    says `avgSoldPrice {amount: "6.14", currency: "USD"}` and the cell renders "₪6.14", the same
+    digits, no conversion. The old price reader took only a "$", so all 50 rows lost their price
+    and the tool reported NO SOLD ROWS on a full page of real sales.
 
-    A REAL DATA ROW, verbatim, so the shape is on the record:
-        ", preview full size image | Purina Kit & Kaboodle ..., 30 lb Bag |  | Edit |  |
-         $18.99 | Fixed price |  | $0.00 | 100% Free shipping |  | 81 |  | $1,538.19 |  | - |  |
-         Sep 18, 2026"
+    READING THE PAYLOAD MAKES THE CURRENCY A FIELD RATHER THAN A GLYPH, so a non-USD row can be
+    refused instead of guessed at. That is the whole reason this is not a one-character fix to
+    the price regex: if eBay ever starts converting for real, a regex that accepts the shekel
+    sign would record shekels as dollars and the number would look entirely plausible.
 
-    TWO TRAPS THIS PARSER HAD TO BE FIXED FOR, both found by dumping the DOM rather than guessing:
-
-    1. THE TITLE IS NOT THE FIRST LINE OF ITS CELL. The Listing cell's inner_text starts with the
-       hidden thumbnail alt text, ", preview full size image", and the product title is on the
-       SECOND line. Taking line 0 produced an empty string after stripping, so EVERY row was
-       discarded and the tool reported "NO SOLD ROWS" on a page that was rendering 100 of them.
-       It now takes the first non-empty line after removing the alt text.
-
-    2. COLUMN POSITIONS ARE TAKEN FROM THE HEADER, not from a fixed index, because the Actions
-       column and the "Fixed price" format label sit between the values and shift them.
+    It also retires the two DOM traps the old parser carried (the title hidden behind the
+    thumbnail alt text, and column positions that shift with the Actions column), and the
+    "policy violation" string match: an admin-ended listing is `itemOnHold`, and its payload
+    carries the item number where the title should be.
     """
-    rows = page.query_selector_all("tr")
     out = []
-    header = None
-    for r in rows:
-        try:
-            cells = [c.inner_text().strip() for c in r.query_selector_all("td, th")]
-        except Exception:
-            continue
-        if not cells:
-            continue
-
-        # The header row is the one whose first cell is literally "Listing". Record its column
-        # names so the value columns can be found by name below.
-        if cells[0].lower().startswith("listing"):
-            header = [c.lower() for c in cells]
-            continue
-
-        title = _title_from_cell(cells[0])
-        if not title or "policy violation" in title.lower():
-            continue
-
-        price_idx = _col(header, "avg sold price")
-        sold_idx = _col(header, "total sold")
-        date_idx = _col(header, "date last sold")
-
-        avg_price = _money(cells[price_idx]) if price_idx is not None else None
-        if avg_price is None:
-            # Fallback when the header did not name the column: first money cell after Listing.
-            for c in cells[1:]:
-                avg_price = _money(c)
-                if avg_price is not None:
-                    break
-        if avg_price is None:
-            continue
-
-        total_sold = None
-        if sold_idx is not None and sold_idx < len(cells):
-            total_sold = _int(cells[sold_idx])
-
-        dm = None
-        if date_idx is not None and date_idx < len(cells):
-            dm = re.search(r"([A-Z][a-z]{2}\s+\d{1,2},\s+\d{4})", cells[date_idx])
-        if not dm:
-            dm = re.search(r"([A-Z][a-z]{2}\s+\d{1,2},\s+\d{4})", " ".join(cells))
-
-        # The listing number, so a row can go to scout.py as a candidate.
-        try:
-            link = r.query_selector("a[href*='/itm/']")
-            im = re.search(r"/itm/(?:[^/?]*/)?(\d{9,})", link.get_attribute("href") or "") if link else None
-        except Exception:
-            im = None
-
-        out.append({
-            "title": title,
-            "avg_sold_price": avg_price,
-            "total_sold": total_sold,
-            "date_last_sold": dm.group(1) if dm else None,
-            "itemId": im.group(1) if im else None,
-        })
+    for payload in payloads:
+        listings = ((((payload.get("data") or {}).get("soldSearchResults") or {})
+                     .get("listingMetrics") or {}).get("listings")) or []
+        for row in listings:
+            if row.get("itemOnHold"):
+                continue
+            price = row.get("avgSoldPrice") or {}
+            if price.get("currency") != "USD":
+                raise ValueError(f"Terapeak returned {price.get('currency')!r}, not USD. "
+                                 "No price is recorded.")
+            listing = row.get("listing") or {}
+            out.append({
+                "title": (listing.get("title") or "")[:120],
+                "avg_sold_price": float(price["amount"]),
+                "total_sold": int(row["itemSoldCount"]) if row.get("itemSoldCount") else None,
+                "date_last_sold": _pacific(row.get("lastSoldDateTime")),
+                "itemId": listing.get("id"),
+            })
     return out
 
 
-def _col(header, name):
-    """Index of a named column, or None. Header cells carry tooltip text, so match loosely."""
-    if not header:
-        return None
-    for i, h in enumerate(header):
-        if h.startswith(name):
-            return i
-    return None
+def _pacific(ts):
+    """Terapeak's "Date last sold", which is PACIFIC, from the UTC the payload carries.
 
-
-def _title_from_cell(cell):
-    """The product title, which is NOT the first line of the Listing cell.
-
-    Line 0 is the hidden thumbnail alt text (", preview full size image"), so it is removed and
-    the first remaining non-empty line is the title. See the docstring above: reading line 0
-    silently discarded every row on the page.
+    THE WINDOW CHECK DEPENDS ON THIS ONE LINE. The top row of the 2026-10-03 read last sold at
+    2025-11-16T06:20:00Z and the table renders it "Nov 15, 2025", because Terapeak reports on
+    America/Los_Angeles. Comparing the raw UTC date against a window ending 2025-11-15 puts that
+    row one day outside, and outside() would then fail a read that is perfectly good. The string
+    format is the table's, so everything downstream reads the same shape it always did.
     """
-    cleaned = re.sub(r"^,?\s*preview full size image\s*", "", cell or "").strip()
-    for ln in cleaned.split("\n"):
-        ln = ln.strip(" ,")
-        if ln:
-            return ln[:120]
-    return ""
-
-
-def _money(s):
-    m = re.search(r"\$\s?([\d,]+\.\d{2})", s or "")
-    return float(m.group(1).replace(",", "")) if m else None
-
-
-def _int(s):
-    s = (s or "").strip().replace(",", "")
-    return int(s) if re.fullmatch(r"\d+", s) else None
+    if not ts:
+        return None
+    utc = dt.datetime.fromisoformat(ts.replace("Z", "+00:00"))
+    return utc.astimezone(ZoneInfo("America/Los_Angeles")).strftime("%b %d, %Y")
 
 
 def filter_rows(rows, must_any, must_not):
@@ -401,6 +339,22 @@ def read_route(page, name, url, settle=6000, must_any=None, must_not=(), query=N
     print(f"\n  {name}")
     out = {"route": name, "url": url, "blocked": False, "rows": [], "dropped": [],
            "date_axis": None, "result_count": None, "note": ""}
+
+    # The page's own data call, caught on the way in. Letting the PAGE make the request keeps
+    # eBay's operation name, variables and CSRF headers eBay's problem: replaying the endpoint by
+    # hand would break silently the day they change any of the three. Routes B and C never fire
+    # it, so they simply collect nothing, exactly as they parsed nothing before.
+    payloads = []
+
+    def grab(resp):
+        if "/sh/research/graphql" not in resp.url:
+            return
+        try:
+            payloads.append(resp.json())
+        except Exception:  # noqa: BLE001
+            pass
+
+    page.on("response", grab)
     try:
         page.goto(url, timeout=60000, wait_until="domcontentloaded")
         page.wait_for_timeout(settle)
@@ -419,14 +373,26 @@ def read_route(page, name, url, settle=6000, must_any=None, must_not=(), query=N
         # The rendered window. Terapeak's dayRange silently serves ~30 days unless the window is
         # explicit, so the axis is READ BACK and stored, never assumed. Measured 2026-09-18: with
         # dayRange=90 the page reads "Last 90 days", so the trap did not fire on this route.
-        ax = re.search(r"(Last \d+ days|Past \d+ days|\d+ days)", text)
+        # THE RENDERED RANGE COMES FIRST, because the fallback pattern below is a liar on a dated
+        # read: "Last 30 days" is the filter dropdown's resting label and it sits in the page text
+        # whatever window was served. The 2026-10-03 Christmas read printed "window: Last 30 days"
+        # over a table that really covered Oct 4 to Nov 15.
+        ax = (re.search(r"([A-Z][a-z]{2} \d{1,2}, \d{4}\s*[^\w\s]\s*[A-Z][a-z]{2} \d{1,2}, \d{4})",
+                        text)
+              or re.search(r"(Last \d+ days|Past \d+ days|\d+ days)", text))
         if ax:
-            out["date_axis"] = ax.group(1)
+            # eBay renders the range with an en dash, which this repo does not keep in anything
+            # it writes down. The two dates are the measurement; the separator is not, so the
+            # range is rebuilt from the dates rather than having its punctuation substituted.
+            ends = re.findall(r"[A-Z][a-z]{2} \d{1,2}, \d{4}", ax.group(1))
+            out["date_axis"] = " to ".join(ends) if len(ends) == 2 else ax.group(1)
         cnt = re.search(r"([\d,]+)\+?\s+results?\b", text)
         if cnt:
             out["result_count"] = int(cnt.group(1).replace(",", ""))
 
-        rows = parse_research_table(page)
+        rows = payload_rows(payloads)
+        if not payloads:
+            out["note"] = "no Terapeak data call was seen on this route"
         kept, dropped = filter_rows(rows, must_any, must_not)
         out["rows"], out["dropped"] = kept, dropped
 
@@ -455,13 +421,17 @@ def read_route(page, name, url, settle=6000, must_any=None, must_not=(), query=N
             if out["date_axis"]:
                 print(f"    window: {out['date_axis']}")
         else:
-            out["note"] = "rendered, but NO sold rows parsed"
-            print(f"    NO SOLD ROWS ({len(text)} chars, {page.title()!r})")
+            out["note"] = out["note"] or "rendered, but NO sold rows in the data call"
+            print(f"    NO SOLD ROWS ({len(text)} chars, {page.title()!r}): {out['note']}")
         return out
     except Exception as e:  # noqa: BLE001
         out["note"] = f"{type(e).__name__}: {str(e)[:140]}"
         print(f"    FAILED: {out['note']}")
         return out
+    finally:
+        # read_route runs several times on ONE page object (three routes, then the next lane), so
+        # a listener left behind would pile another copy of every payload onto the next read.
+        page.remove_listener("response", grab)
 
 
 def open_ctx(p, headless):
@@ -788,6 +758,53 @@ def list_fees():
     return _list.fees_model()
 
 
+def selftest():
+    ok = True
+
+    def want(label, cond):
+        nonlocal ok
+        print(f"  {label} {'OK' if cond else 'FAIL'}")
+        ok = ok and bool(cond)
+
+    # Verbatim rows from the "christmas decorations" payload of 2026-10-03, the read that caught
+    # the shekel sign. Row 1 is the admin-ended listing whose title is its own item number.
+    payload = {"data": {"soldSearchResults": {"listingMetrics": {"listings": [
+        {"itemSoldCount": "273", "itemOnHold": False, "lastSoldDateTime": "2025-11-16T06:09:00Z",
+         "listing": {"id": "146034201015",
+                     "title": "24 PCS Grinch Christmas Tree Ornaments, Hanging Xmas Grinch Wooden Decorations"},
+         "avgSoldPrice": {"amount": "6.14", "currency": "USD"}},
+        {"itemSoldCount": "361", "itemOnHold": True, "lastSoldDateTime": "2025-11-16T06:20:00Z",
+         "listing": {"id": "306486901970", "title": "306486901970"},
+         "avgSoldPrice": {"amount": "55.84", "currency": "USD"}},
+    ]}}}}
+    rows = payload_rows([payload])
+    want("the admin-ended listing is dropped on itemOnHold, not on a page string", len(rows) == 1)
+    want("the price is the payload's own number", rows[0]["avg_sold_price"] == 6.14)
+    want("the title and the item number come straight out of the payload",
+         (rows[0]["title"].startswith("24 PCS Grinch"), rows[0]["itemId"]) == (True, "146034201015"))
+    want("units survive as an int", rows[0]["total_sold"] == 273)
+
+    # THE ONE THAT WOULD HAVE FAILED EVERY READ. 06:09Z on Nov 16 is Nov 15 in Pacific, which is
+    # the date Terapeak prints and the last day of the Christmas window.
+    want("a UTC timestamp past midnight is dated in Pacific, as the table dates it",
+         rows[0]["date_last_sold"] == "Nov 15, 2025")
+    window = (dt.date(2025, 10, 4), dt.date(2025, 11, 15))
+    want("so the last day of the window reads as inside it", outside(rows, window) == [])
+    want("October rows are dated on the other side of the daylight-saving change",
+         _pacific("2025-10-05T07:30:00Z") == "Oct 05, 2025")
+
+    # The reason this reads the payload at all rather than widening the price regex.
+    ils = json.loads(json.dumps(payload).replace('"USD"', '"ILS"'))
+    try:
+        payload_rows([ils])
+        want("a non-USD payload is refused", False)
+    except ValueError as e:
+        want("a non-USD payload is refused rather than recorded", "not USD" in str(e))
+
+    want("no data call means no rows, and no exception", payload_rows([]) == [])
+    return ok
+
+
 def main():
     global USE_JEV
     args = sys.argv[1:]
@@ -799,7 +816,9 @@ def main():
             sys.exit("--from needs --to (YYYY-MM-DD)")
         window = tuple(dt.date.fromisoformat(args[args.index(f) + 1]) for f in ("--from", "--to"))
     cands = args[args.index("--candidates") + 1] if "--candidates" in args else None
-    if "--login" in args:
+    if "--selftest" in args:
+        sys.exit(0 if selftest() else 1)
+    elif "--login" in args:
         cmd_login(headless)
     elif "--probe" in args:
         cmd_probe(headless)

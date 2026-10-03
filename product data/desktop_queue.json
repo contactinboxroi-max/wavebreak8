@@ -74,6 +74,16 @@
       "A FAILED READ line means Terapeak served another window: look at one page by eye before changing anything.",
       "Commit product data/candidates/christmas_2025.json and product data/sold_scout.json to master, push, and mark this entry read with the number of candidates filed."
     ],
-    "status": "pending"
+    "status": "read",
+    "read": "2026-10-03",
+    "result": {
+      "by": "this computer, signed-in chromium profile, sold_scout.py dated read",
+      "reads": "26 of 26 returned rows, none failed: 13 keywords over Oct 4 to Nov 15 2025, the same 13 over Nov 16 to Dec 5 2025",
+      "filed": "906 listings filed as group B candidates in product data/candidates/christmas_2025.json",
+      "units": "18,570 units sold across the first window, 20,431 across the second (sum of Total sold over the rows each read returned)",
+      "rows": "585 rows in the first window, 590 in the second, after the title filters",
+      "biggest": "christmas lights, christmas decorations and christmas ornaments carry almost all the volume in both windows. The storage keywords (ornament storage, christmas tree storage bag, wrapping paper storage) sell in the low hundreds or less, but at the highest medians, and ornament storage is the only keyword whose median rose between the windows ($20.00 to $24.75)",
+      "note": "The first attempt reported FAILED READ on every keyword and the cause was NOT the window: Terapeak served Oct 4 to Nov 15 correctly. With the account registered in Israel the table printed the shekel sign on amounts that were already dollars (the page's own data call says currency USD and the same digits), so the old price reader, which took only a '$', discarded every row. sold_scout.py now reads the rows out of that data call, where the currency is a field it can refuse, instead of scraping the rendered table. The owner's eBay ship-to setting was changed to the United States during the diagnosis and made no difference; it was never the cause"
+    }
   }
 ]
