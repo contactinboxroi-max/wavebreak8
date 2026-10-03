@@ -97,13 +97,13 @@
   {
    "id": "amazon-first-sale",
    "rank": 8,
-   "name": "Amazon: the store opens and makes its first sale",
-   "plain": "A Wavebreak8 store on Amazon US, on the free Individual plan, opens and makes its first sale, with the same products and the same AliExpress suppliers as eBay (risk accepted by the owner, 2026-09-29). The eBay goals come first, and Amazon work must not slow them. On the Individual plan Claude prepares each listing and the owner enters it by hand in Seller Central. A sales target is proposed after the first 28 days of listings, from what they show, for the owner's yes.",
+   "name": "Amazon: parked until 2026-11-15",
+   "plain": "Amazon is parked until 2026-11-15. No Amazon listing is prepared or entered before then, so the selling work goes to the eBay goals. Finishing the account paperwork (the English proof of address Amazon asked for by 2026-10-11) is the owner's choice and not required. On 2026-11-15 the owner decides in one reply whether Amazon starts, with goal 3's result in hand. If it starts: the free Individual plan, the same products and AliExpress suppliers as eBay (risk accepted by the owner, 2026-09-29), Claude prepares each listing and the owner enters it by hand in Seller Central, and a sales target is proposed after the first 28 days of listings.",
    "gauge": "obligation",
    "obligation": "amazon-account-live",
-   "why": "Owner, 2026-09-29: sell on Amazon as well, for free to start. Nothing can be measured until the account is approved, so until then the goal reads as its setup step.",
-   "playbook": "docs/owner-decisions.md (Amazon entries, 2026-09-29 and 2026-09-30)",
-   "source": "owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries)",
+   "why": "Owner, 2026-09-29: sell on Amazon as well, for free to start. Parked 2026-10-03 after Hormozi's talk: a new marketplace is worth entering only when the store is far better than what is already there, and Amazon would carry the same products from the same suppliers under a dropshipping policy risk; a new opportunity also takes attention from the problem in front of the store, goal 3 at 1 of 20 sales with 43 days left.",
+   "playbook": "docs/owner-decisions.md (Amazon entries, 2026-09-29, 2026-09-30 and 2026-10-03)",
+   "source": "owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries); parked to 2026-11-15: owner chose 'Park Amazon to Nov 15', chat 2026-10-03",
    "review_on": "2026-11-15"
   }
  ],

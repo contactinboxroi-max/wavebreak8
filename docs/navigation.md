@@ -107,8 +107,9 @@ warnings attached to each route. Read the entry for the work at hand, not the wh
   questions (can I see it, can it be checked, could only we say it) and his working habits, mapped
   onto this store. Craft habits, not rules: the product record and every existing rule win.
 - "Why do the listings not get clicked", or "is the hero image the problem", or "what raises the
-  feedback badge", or "what would Hormozi do for free external traffic" -> READ
-  `docs/marketing/hormozi-frameworks.md` (added 2026-09-18; a fourth block added 2026-09-26).
+  feedback badge", or "what would Hormozi do for free external traffic", or "where does the store
+  disagree with Hormozi" -> READ `docs/marketing/hormozi-frameworks.md` (added 2026-09-18; a
+  fourth block added 2026-09-26; a fifth, his advice talk and Amazon parked, 2026-10-03).
   Frameworks mapped onto problems this store ALREADY measured: the hook (the primary image plus the
   title, which is the same hypothesis the 2026-09-16 dive-nav hero test is running), the value
   equation (which independently predicts the feedback deadline), and the proof checklist (whose

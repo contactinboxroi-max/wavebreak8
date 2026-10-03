@@ -910,3 +910,21 @@ only from the owner's signed-in computer, so the read waits in the desktop queue
 2026-11-15, so this may help the badge in December more than the 20 sales by 2026-11-15.
 Left for later, no yes yet: aiming the search by sales per listing once the first 28-day tests read (about
 2026-10-23), pricing multi-packs, and eBay's Sourcing Insights (needs a paid eBay Store plan).
+
+## 2026-10-03, night: Amazon parked until 2026-11-15 (owner chose "Park Amazon to Nov 15")
+The owner pasted a transcript of an Alex Hormozi video of business advice and asked where the
+store conflicts with it, and to fix it. Three changes were shown with their exact wording, and
+the owner chose one. **Goal 8 now reads:** "Amazon is parked until 2026-11-15. No Amazon listing
+is prepared or entered before then, so the selling work goes to the eBay goals. Finishing the
+account paperwork (the English proof of address Amazon asked for by 2026-10-11) is the owner's
+choice and not required. On 2026-11-15 the owner decides in one reply whether Amazon starts, with
+goal 3's result in hand. If it starts: the free Individual plan, the same products and AliExpress
+suppliers as eBay (risk accepted by the owner, 2026-09-29), Claude prepares each listing and the
+owner enters it by hand in Seller Central, and a sales target is proposed after the first 28 days
+of listings." The check-in `amazon-account-live` moves from 2026-10-06 to 2026-11-15. The reasons
+come from two of his points: enter a new marketplace only when you are far better than what is
+there, and a new opportunity takes attention from the problem in front of you (goal 3: 1 of 20
+sales, 43 days left). The AMAZON dial and the kits freeze are unchanged.
+**Shown and not chosen, so nothing changed:** holding new channel ideas until 2026-11-15, and a
+note to each buyer, sent the day tracking goes up, giving eBay's delivery window. The full reading
+is in `docs/marketing/hormozi-frameworks.md`, 2026-10-03 block.

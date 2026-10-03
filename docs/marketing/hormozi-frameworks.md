@@ -229,3 +229,66 @@ spam, and any incentivised review.
   2026-09-26 the owner moved prepared Pinterest pins off the owner-only list instead, as a
   supervised batch rule in `docs/marketing/growth_sop.md`. A channel with no measurement is the
   change-with-no-readout pattern this repo already refuses to re-litigate.
+
+---
+
+## Added 2026-10-03: his business advice talk, and where the store disagrees with it
+
+Source: a transcript of a Hormozi YouTube video that the owner pasted into chat on 2026-10-03.
+The video opens with about a minute of one-line rules and then answers questions about focus,
+triage, strategy, risk, content, AI and which business to start. The transcript is not stored.
+Everything below is this repo's own wording, as in the blocks above. The owner asked for the
+conflicts and a fix. Changes to the charter were shown in exact wording, and the owner chose one.
+
+**Changed with the owner's yes: Amazon is parked until 2026-11-15** (charter goal 8, check-in
+`amazon-account-live`, `docs/owner-decisions.md` 2026-10-03). It conflicts with two of his points.
+First, a new marketplace is worth entering only when you are an order of magnitude better than
+what is already there. On Amazon the store would sell the same products from the same AliExpress
+suppliers, with the dropshipping policy risk the owner accepted on 2026-09-29. Second, the
+problems in front of you are the real opportunities, and a new opportunity takes attention from
+them while bringing problems of its own. His test is to ask: is this a problem that exists, or a
+missed opportunity that exists only in our heads? The problem is goal 3, with 1 of 20 sales and 43
+days left.
+
+**Shown, and not chosen by the owner, so nothing changed:**
+- Holding every new channel idea until 2026-11-15, with a one-line answer instead of research.
+  Two days before this reading, TikTok, Shopify, Meta's Muse and AI shopping agents were all
+  looked into.
+- A note to each buyer the day tracking goes up, giving eBay's delivery window and asking them to
+  message the store if the parcel has not arrived by the last date. His example is a train
+  platform: a countdown to the next train makes the same wait feel shorter. Both of the store's
+  lifetime negatives are delivery complaints (`docs/account-standing.md`).
+
+**Conflicts left in place on purpose:**
+- *Sell to the rich first, because the middle is where you get killed.* The $1.00 floor lets in
+  singles that net very little at the highest US tax. From `verify.py` on 2026-10-03: the remote
+  organizer nets $1.04, the nail liner $1.10, the black cat figurine $1.14 and the shoe boxes $1.48
+  on a $48.99 price. One refunded order wipes out the profit of many sales. It stays because the
+  floor feeds goal 3, the one problem with a date on it, and his own triage says to fix that
+  first. The floor's review date is already 2026-11-15, so weigh his point then.
+- *One exceptional thing beats a hundred mediocre ones.* Compare the daily batch: 133 products
+  checked on 2026-10-02, up to 5 new listings a day, and nearly every single still in the first
+  week of its 28-day test. It stays because none of those tests has ended yet (the first ends
+  about 2026-10-23), and his other point, a hundred small wins rather than one big bet, fits this
+  stage. Read it again when the tests end.
+- *Content: real demonstration and proof that AI cannot fake, filmed as part of the daily work
+  (before, during, after).* The store never holds a product. Its Reels use supplier clips, and on
+  2026-10-02, 14 of the 23 live singles had no supplier video at all. The only fix is to buy a
+  unit and film it, and paying is the owner's decision. This is offered as an idea, not proposed.
+- *More content wins.* The store posts about once a day under a cap of 3, and goal 7's first
+  14-day read is still running. Nothing changes during a read, so his point is attached to
+  `meta-day-14-targets` (2026-10-13).
+- *Pay more for whatever moves you forward.* The store runs on free plans only: Metricool's free
+  plan, Amazon Individual, and no paid eBay Store (needed for Sourcing Insights, 2026-10-03).
+  Spending is the owner's call, so this is only noted.
+- *Lots of rules mean low standards; growing bigger brings bloat; you lack priorities, not
+  information.* The repo has 186 top-level Python files with 47,838 lines, for a store with 1 sale
+  toward its 20. The root `CLAUDE.md` already answers this: no new tool, rule or test until
+  2026-11-15, and delete old code. That is why this reading was added to this file instead of a
+  new one.
+
+**Where the store already agrees with him:** state the facts and promise nothing you cannot keep
+(the honesty bar, and the two family comments deleted on 2026-10-02); what customers experience
+outweighs anything the store says (goal 1, orders arriving, comes first in the owner's order); and
+use the tools to do far more work rather than the same work faster (the daily batch checks
+products by code).
