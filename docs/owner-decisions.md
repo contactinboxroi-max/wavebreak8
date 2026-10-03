@@ -940,3 +940,19 @@ did post 2 or 3 a day from 2026-09-29 to 2026-10-02. The owner's "Yes to all" on
 4, one topic) cut it to the 9 home products, about 1 a day at 15:00 UTC. Told that 3 a day is the
 charter's ceiling and not a target, the owner chose to keep 1 a day. Nothing changes before the
 2026-10-13 targets proposal (`meta-day-14-targets`).
+
+## 2026-10-03, night, latest: the daily batch favours suppliers of 12 days or fewer (owner chose "12 days or fewer")
+The owner asked for the business's bottleneck. Claude's read of eBay's traffic report for
+2026-09-18 to 2026-10-02: 43 listings were shown 1,957 times in search (about 3 a day each), drew
+112 views (5.7%) and 1 sale, so the binding step is being shown, not the click or the checkout.
+The likeliest cause named, not proven by the store's own data: every single ships from China, and
+buyers see about 2 to 3 weeks (Expedited) or 4 to 5 (Standard) against about 4 days from the US
+sellers copied. The owner said yes to favouring products of 14 days or fewer; Claude then
+corrected its own number before building anything: since 2026-09-29 Expedited covers only a
+supplier of 12 days or fewer (`docs/delivery.md`), so 13 and 14 days still land on Standard.
+Asked again, the owner chose 12. **The rule, a preference and never a check:** the faster freight
+option is taken when it still nets the $1.00 floor, an option on Expedited ranks ahead of a slower
+one after the photo evidence, and when more than 5 pass in a day the Expedited ones become cards
+first (`docs/feedback-batch.md` step 3; `scout.delivery`, `scout.add_freight`, `scout.rank`). The
+profit floor is unchanged. Of the 31 passes logged to that night, 15 had suppliers of 12 days or
+fewer, 10 of 13 or 14, and 6 of 15 or more.

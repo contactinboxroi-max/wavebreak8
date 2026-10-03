@@ -167,9 +167,18 @@ rules; the code is how they are applied.
      12% test, 2% test, or out. Never change the ad on a listing after it is live.
    - **Delivery:** the supplier's own MAX days for the variant sold, from the freight read. It goes
      in the builder as `SUPPLIER_MAX_DAYS` and decides the shipping (since 2026-09-25, owner "build
-     it"): `shipping_policy_apply.policy_for` picks Expedited, which buyers are shown as up to 19
-     days, when max + 2 days to buy + 3 days margin fits, else Standard (up to 32 days). A supplier
-     slower than that fails. Write the max days in the log line.
+     it"): `shipping_policy_apply.policy_for` picks Expedited, which buyers are shown as up to 17
+     days since 2026-09-29 (`docs/delivery.md`), when max + 2 days to buy + 3 days margin fits, so
+     a supplier of 12 days or fewer, else Standard (up to 32 days). A supplier slower than that
+     fails. Write the max days in the log line.
+     **SINCE 2026-10-03, 12 DAYS OR FEWER IS FAVOURED (owner chose "12 days or fewer" after
+     Claude's read that eBay shows the listings too rarely: 1,957 showings and 112 views across 43
+     listings in the 14 days to 2026-10-02, 1 sale).** A preference, never a check: when a supplier
+     quotes a freight option that fits Expedited and the option still nets the $1.00 floor with
+     it, `scout.add_freight` takes it over a cheaper, slower one; `scout.rank` puts an option on
+     Expedited ahead of a slower one after the photo evidence and before profit; and when more
+     than 5 products pass in a day, the ones on Expedited become cards first. A slower supplier
+     still passes if it clears every check.
    Anything that cannot be evaluated does not pass.
 4. **Log every product checked**, pass or fail, one line each, in `product data/batch_log.md`:
    date, product, supplier id and option, price that sells, cost before tax, profit (worst to best

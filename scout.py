@@ -388,17 +388,19 @@ def _ae_read(pid):
 
 
 def delivery(opts):
-    """(option, policy id, None) for the cheapest freight option whose max days fit a shipping
-    policy, else (fastest option, None, reason)."""
+    """[(option, policy id)] the freight options worth trying, the faster promise first (owner,
+    2026-10-03, "12 days or fewer"): the cheapest option that fits Expedited, then the cheapest
+    that fits any policy. [] when none fits."""
     import shipping_policy_apply as SP
     fee = lambda o: 0.0 if o.get("free_shipping") else float(o.get("shipping_fee_cent") or 1e9)
+    fits = []
     for o in sorted(opts, key=fee):
         try:
-            return o, SP.policy_for(int(o.get("max_delivery_days") or 999)), None
+            fits.append((o, SP.policy_for(int(o.get("max_delivery_days") or 999))))
         except (SystemExit, ValueError):
             continue
-    fast = min(opts, key=lambda o: int(o.get("max_delivery_days") or 999))
-    return fast, None, f"the supplier's {fast.get('max_delivery_days')}-day delivery fits no shipping policy"
+    tries = [x for x in fits if x[1] == SP.EXPEDITED][:1] + fits[:1]
+    return [x for i, x in enumerate(tries) if x not in tries[:i]]
 
 
 # ---------- the checks ----------
@@ -500,14 +502,21 @@ def add_freight(r):
     if err or not opts:
         r["fails"].append(["freight", f"freight not readable ({err or 'no option'})"])
         return
-    o, policy, why = delivery(opts)
-    ship = 0.0 if o.get("free_shipping") else float(o.get("shipping_fee_cent") or 0)
-    r.update(ship=ship, shipFrom=o.get("ship_from_country"), maxDays=o.get("max_delivery_days"),
-             days=f"{o.get('min_delivery_days')}-{o.get('max_delivery_days')}", policy=policy,
-             cost=round(r["price"] + ship, 2))
-    if why:
-        r["fails"].append(["delivery", why])
-    reprice(r, r["sells"], r["evidence"], charter.limit("new_product_min_net_usd"))
+    tries = delivery(opts)
+    if not tries:
+        fast = min(opts, key=lambda o: int(o.get("max_delivery_days") or 999))
+        tries = [(fast, None)]
+        r["fails"].append(["delivery", f"the supplier's {fast.get('max_delivery_days')}-day delivery "
+                                       f"fits no shipping policy"])
+    # The faster promise is kept only while it still clears the floor; else the cheapest option.
+    for o, policy in tries:
+        ship = 0.0 if o.get("free_shipping") else float(o.get("shipping_fee_cent") or 0)
+        r.update(ship=ship, shipFrom=o.get("ship_from_country"), maxDays=o.get("max_delivery_days"),
+                 days=f"{o.get('min_delivery_days')}-{o.get('max_delivery_days')}", policy=policy,
+                 cost=round(r["price"] + ship, 2))
+        reprice(r, r["sells"], r["evidence"], charter.limit("new_product_min_net_usd"))
+        if not any(f[0] == "net" for f in r["fails"]):
+            break
 
 
 def own_photo(r):
@@ -534,10 +543,13 @@ def own_photo(r):
 
 
 def rank(r):
-    """Closest option first: fewest failed checks, photo evidence, most profit, then US warehouse
-    (last since 2026-10-02, owner yes: 0 of 82 US-warehouse options passed in the week before)."""
+    """Closest option first: fewest failed checks, photo evidence, the faster delivery promise
+    (since 2026-10-03, owner "12 days or fewer": an option whose freight fits Expedited, which
+    buyers see as about 2 to 3 weeks against 4 to 5), most profit, then US warehouse (last since
+    2026-10-02, owner yes: 0 of 82 US-warehouse options passed in the week before)."""
+    import shipping_policy_apply as SP
     return (len(r["fails"]), r["photo"] == "look-alike", r["photo"] != "photo-matched",
-            -r["nets"]["worst"], not r["us"])
+            r.get("policy") != SP.EXPEDITED, -r["nets"]["worst"], not r["us"])
 
 
 def follow(anchor, lane_rows, text_ids, seed_ids=()):
