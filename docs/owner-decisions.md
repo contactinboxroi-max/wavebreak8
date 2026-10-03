@@ -837,3 +837,15 @@ board, link, title, description and alt text as shown (`docs/marketing/pinterest
 **This is one approved pin, not a new standing route.** The rule in
 `docs/marketing/growth_sop.md` (nothing posts until Pinterest grants Standard access) and goal
 6's work line are unchanged until the owner says yes to their new wording.
+
+## 2026-10-03, later: pins through Metricool until Pinterest's approval (owner: "yes to both changes")
+Shown first in plain words. **1. The pin rule** (`docs/marketing/growth_sop.md`): until Pinterest
+grants the store's app Standard access, pins may go out through Metricool under the same
+supervised-batch guardrails (the batch shown first and the owner's one reply covering exactly it;
+one pin at a time, each read back for board and link before the next; at most 3 a day; the honesty
+bar), at most 20 a month on Metricool's free plan. **2. Goal 6's wording** (charter
+`pin-attention`): "Until Pinterest grants access, pins can also go out through Metricool (free
+plan, at most 20 a month)." **Unchanged:** the 2-a-day work target and its daily count still wait
+on Pinterest's approval (20 a month is under 1 a day); Metricool pins count toward the 5,000 views
+and 50 clicks like any pin. The header of `docs/marketing/pinterest_pins.md` (and its generator)
+and the diary item `pinterest-standard-access-check` now say the same.

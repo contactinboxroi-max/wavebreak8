@@ -164,7 +164,8 @@ and cannot be pre-authorized away in a file - each send gets its own explicit go
 
 CHANGED 2026-09-26 (owner-authorized): posting prepared Pinterest pins moved OUT of this list,
 SUPERVISED BATCHES ONLY. Claude may run the pin posting script under these guardrails (the API
-script, `marketing_pins_post.py`, once Standard access is granted; until then, nothing posts, owner 2026-09-26), all of
+script, `marketing_pins_post.py`, once Standard access is granted; until then, through Metricool,
+at most 20 a month on its free plan, owner 2026-10-03 "yes to both changes"), all of
 which bind: a dry run showing the batch first, and the owner's go covers exactly that batch; pins
 publish one at a time; every pin is read back (board AND destination) before the next; any warning,
 captcha, wrong board or failed read-back STOPS the run and hands off; at most 2 to 3 pins a day; a

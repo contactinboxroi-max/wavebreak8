@@ -69,7 +69,7 @@
    "id": "pin-attention",
    "rank": 6,
    "name": "The pin channel earns attention",
-   "plain": "The pin channel earns its first 5,000 views and 50 clicks through to listings, counted from 2026-09-26. A view is what Pinterest calls an impression, read through the API. If views stay under 500 across a full 28 days once batches are running, the verdict is about the pins themselves (hooks, images) and the fix is better pins, not a new platform. The work behind it: 2 pins a day once Pinterest grants access (the existing limit of 3 a day stays). The daily check shows pins posted in the last 7 days against 14. Until access is granted, it says the pins are waiting on Pinterest's approval instead of only \"behind\".",
+   "plain": "The pin channel earns its first 5,000 views and 50 clicks through to listings, counted from 2026-09-26. A view is what Pinterest calls an impression, read through the API. If views stay under 500 across a full 28 days once batches are running, the verdict is about the pins themselves (hooks, images) and the fix is better pins, not a new platform. The work behind it: 2 pins a day once Pinterest grants access (the existing limit of 3 a day stays). The daily check shows pins posted in the last 7 days against 14. Until access is granted, it says the pins are waiting on Pinterest's approval instead of only \"behind\". Until Pinterest grants access, pins can also go out through Metricool (free plan, at most 20 a month).",
    "gauge": "pin_metrics",
    "work": {"pins_per_day": 2, "waits_on": "pinterest-standard-access-check"},
    "targets": {"views": 5000, "clicks": 50},
@@ -78,7 +78,7 @@
    "floor": {"views": 500, "days": 28},
    "why": "Owner, 2026-09-26: the external channel gets its goal now, not at approval; approval gates posting volume, not intent. Baseline pulled the same day: the four pins with readable metrics held 98 impressions and 1 outbound click between them, about 2 to 3 impressions per pin per day. The target asks those rates to hold as volume grows.",
    "playbook": "docs/marketing/growth_sop.md",
-   "source": "owner, chat 2026-09-26 (SEVENTH amendment, docs/owner-decisions.md); 2 pins a day: THIRTEENTH amendment, owner 'yes 1, 6 and 7', 2026-09-28",
+   "source": "owner, chat 2026-09-26 (SEVENTH amendment, docs/owner-decisions.md); 2 pins a day: THIRTEENTH amendment, owner 'yes 1, 6 and 7', 2026-09-28; pins through Metricool until access: owner 'yes to both changes', 2026-10-03",
    "review_on": "2026-11-15"
   },
   {
