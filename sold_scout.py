@@ -39,9 +39,14 @@ USAGE
     python sold_scout.py --lanes              # the 7 shortlisted lanes, one at a time
     python sold_scout.py "dry bag" --headless # after the profile is warm
     python sold_scout.py "dry bag" --no-jev   # skip the logged Jev second opinion
+    python sold_scout.py "christmas lights" --from 2025-10-04 --to 2025-11-15 \
+        --candidates "product data/candidates/christmas_2025.json"
+                                              # a past window (route A only), its listings filed
+                                              # as scout.py candidates (owner yes, 2026-10-03)
 
 NO em dashes anywhere (project rule).
 """
+import datetime as dt
 import json
 import re
 import sys
@@ -140,7 +145,7 @@ BLOCK_MARKERS = ("error page", "security measure", "captcha", "pardon our interr
                  "request blocked", "access denied")
 
 
-def routes(query):
+def routes(query, window=None):
     """(name, url) for the query, in the order they should be tried.
 
     ROUTE A IS THE ONE THAT MATTERS AND IT IS PROVEN. Measured 2026-09-18 with a signed-in
@@ -151,6 +156,19 @@ def routes(query):
     """
     import urllib.parse
     q = urllib.parse.quote_plus(query)
+    if window:
+        # A past window (owner yes, 2026-10-03: last year's Christmas, docs/feedback-batch.md step
+        # 2). The form was read off a live research link: dayRange is the length in days, and
+        # startDate and endDate are epoch milliseconds at midnight Pacific. 08:00 UTC is midnight
+        # or 1 am Pacific, the same day either way. Only route A carries dates, so B and C would
+        # answer a different question and are left out.
+        a, b = window
+        ms = lambda d: int(dt.datetime(d.year, d.month, d.day, 8, tzinfo=dt.timezone.utc)
+                           .timestamp() * 1000)
+        return [("A. Seller Hub Product Research (Terapeak), dated",
+                 f"https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords={q}"
+                 f"&dayRange={(b - a).days}&endDate={ms(b)}&startDate={ms(a)}&categoryId=0"
+                 f"&offset=0&limit=50&tabName=SOLD&tz=America%2FLos_Angeles")]
     return [
         ("A. Seller Hub Product Research (Terapeak)",
          f"https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords={q}"
@@ -246,11 +264,19 @@ def parse_research_table(page):
         if not dm:
             dm = re.search(r"([A-Z][a-z]{2}\s+\d{1,2},\s+\d{4})", " ".join(cells))
 
+        # The listing number, so a row can go to scout.py as a candidate.
+        try:
+            link = r.query_selector("a[href*='/itm/']")
+            im = re.search(r"/itm/(?:[^/?]*/)?(\d{9,})", link.get_attribute("href") or "") if link else None
+        except Exception:
+            im = None
+
         out.append({
             "title": title,
             "avg_sold_price": avg_price,
             "total_sold": total_sold,
             "date_last_sold": dm.group(1) if dm else None,
+            "itemId": im.group(1) if im else None,
         })
     return out
 
@@ -313,6 +339,44 @@ def filter_rows(rows, must_any, must_not):
         else:
             kept.append(r)
     return kept, dropped
+
+
+def outside(rows, window):
+    """Rows whose last sale is not inside the window, or has no date. Any one means Terapeak served
+    another window (the dayRange trap in its dated form), so the read is failed, never kept as the
+    window's sales. If every dated read fails here, look at one page by eye before changing this."""
+    a, b = window
+    bad = []
+    for r in rows:
+        try:
+            d = dt.datetime.strptime(r["date_last_sold"], "%b %d, %Y").date()
+        except (TypeError, ValueError):
+            d = None
+        if not d or not a <= d <= b:
+            bad.append(r)
+    return bad
+
+
+def add_candidates(path, rows, label):
+    """File each row's listing as a scout.py candidate (scout.py lanes FILE --log), best sellers
+    first, skipping listings already in the file or named in the batch log. Group B: a holiday item
+    people buy ahead of time (docs/feedback-batch.md step 2)."""
+    path = Path(path)
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    logged = (HERE / "product data" / "batch_log.md").read_text(encoding="utf-8")
+    have = {c["key"] for c in old}
+    new = {}
+    for r in sorted(rows, key=lambda x: -(x["total_sold"] or 0)):
+        key = f"ebay-{r.get('itemId')}"
+        if r.get("itemId") and key not in have and r["itemId"] not in logged:
+            new.setdefault(key, {"key": key, "ebay": r["itemId"], "name": r["title"][:70],
+                                 "group": "B", "why": f"Terapeak {label}: {r['total_sold']} sold "
+                                 f"at ${r['avg_sold_price']:.2f}"})
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(old + list(new.values()), indent=1) + "\n", encoding="utf-8")
+    nolink = sum(1 for r in rows if not r.get("itemId"))
+    print(f"  {len(new)} new candidates added to {path} ({len(old)} already there"
+          + (f"; {nolink} rows carried no listing number" if nolink else "") + ")")
 
 
 def summarize(rows):
@@ -601,7 +665,7 @@ def cmd_lanes(headless, only=None):
     print(f"\nWrote {OUT}")
 
 
-def cmd_one(query, headless):
+def cmd_one(query, headless, window=None, cands=None):
     """Read ONE lane. Also PERSISTS it, which the first version did not.
 
     WHY THE SAVE MATTERS: `--lanes` wrote every result to product data/sold_scout.json, but this
@@ -615,6 +679,7 @@ def cmd_one(query, headless):
     lane = next((l for l in LANES if query.lower() in l["q"].lower()), None)
     must_any = lane["must_any"] if lane else None
     must_not = lane["must_not"] if lane else ()
+    label = f"{query} ({window[0]} to {window[1]})" if window else query
     best = None
     with sync_playwright() as p:
         ctx = open_ctx(p, headless)
@@ -624,9 +689,15 @@ def cmd_one(query, headless):
         print(f"LANE: {query}")
         if lane:
             print(f"  proxy claim : {lane['claim']}")
-        for name, url in routes(query):
+        for name, url in routes(query, window):
             r = read_route(page, name, url, must_any=must_any, must_not=must_not,
                            query=query)
+            bad = outside(r["rows"], window) if window else []
+            if bad:
+                print(f"\n  FAILED READ: {len(bad)} of {len(r['rows'])} rows were last sold outside "
+                      f"{window[0]} to {window[1]} (first: {bad[0]['date_last_sold']}), so Terapeak "
+                      "did not serve that window. Nothing is saved.")
+                continue
             if r["rows"]:
                 best = dict(r, route=name)
                 print("\n  Top rows by units sold:")
@@ -649,17 +720,20 @@ def cmd_one(query, headless):
             prior = json.loads(OUT.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, OSError):
             prior = []
-    rec = {"lane": query, "claim": (lane or {}).get("claim", "(ad hoc query, no proxy claim)"),
+    rec = {"lane": label, "claim": (lane or {}).get("claim", "(ad hoc query, no proxy claim)"),
            "ts": int(time.time()),
            "route": best["route"] if best else None,
-           "window": best["date_axis"] if best else None,
+           "window": (f"{window[0]} to {window[1]}, every row's last sale inside it" if window
+                      else best["date_axis"]) if best else None,
            "rows": best["rows"] if best else [],
            "dropped_count": len(best["dropped"]) if best else 0,
            "summary": summarize(best["rows"]) if best else None,
            "note": "" if best else "no route returned sold rows"}
-    prior = [x for x in prior if x.get("lane") != query] + [rec]
+    prior = [x for x in prior if x.get("lane") != label] + [rec]
     OUT.write_text(json.dumps(prior, indent=2) + "\n", encoding="utf-8")
     print(f"\nwrote {OUT}")
+    if cands and best:
+        add_candidates(cands, best["rows"], label)
     if not best:
         print("NO ROUTE RETURNED SOLD ROWS. That is a FAILED READ, not an empty lane.")
 
@@ -719,6 +793,12 @@ def main():
     args = sys.argv[1:]
     USE_JEV = "--no-jev" not in args
     headless = "--headless" in args
+    window = None
+    if "--from" in args:
+        if "--to" not in args:
+            sys.exit("--from needs --to (YYYY-MM-DD)")
+        window = tuple(dt.date.fromisoformat(args[args.index(f) + 1]) for f in ("--from", "--to"))
+    cands = args[args.index("--candidates") + 1] if "--candidates" in args else None
     if "--login" in args:
         cmd_login(headless)
     elif "--probe" in args:
@@ -729,7 +809,7 @@ def main():
     elif "--gate" in args:
         cmd_gate()
     elif args and not args[0].startswith("--"):
-        cmd_one(args[0], headless)
+        cmd_one(args[0], headless, window, cands)
     else:
         print(__doc__)
 

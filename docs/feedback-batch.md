@@ -13,10 +13,10 @@ count against it every morning, so log every product (step 4) or it does not cou
 Run by the routine `wavebreak8 daily listing batch` (see `docs/environments.md`), or by hand.
 
 **`scout.py` runs steps 2 to 4 as code** (built 2026-09-28, owner "build it"; its docstring has
-the method). `python scout.py daily --log` reads eBay's best-seller list (since 2026-09-29, owner
-yes: the unbranded listings selling 2 or more a month in `product data/demand_scan_*.json`, car,
-home, and nail and beauty first), then a candidate file given with `--candidates`, until 5
-survivors are exact photo matches or eBay's reads run low. The day's 40 is a minimum, never a stop
+the method). `python scout.py daily --log` reads a candidate file given with `--candidates` first
+(since 2026-10-03: last year's Christmas sellers, step 2), then eBay's best-seller list (since
+2026-09-29, owner yes: the unbranded listings selling 2 or more a month in
+`product data/demand_scan_*.json`, car, home, and nail and beauty first), until 5 survivors are exact photo matches or eBay's reads run low. The day's 40 is a minimum, never a stop
 (owner, 2026-09-29). When the list is used up it says so: run `python demand_scan.py --new` once,
 then `python scout.py daily --log` again. It adds one rule
 the owner set that day: **an eBay listing with fewer than 2 sales in the last 30 days is skipped
@@ -85,6 +85,27 @@ rules; the code is how they are applied.
    (CN, HK); `--anywhere` reads every country again. **Stop rule:** if the rows read this way do
    not beat 2.4% (the week to 2026-10-02) after 100 products checked, go back and tell the owner
    (calendar `china-sellers-readout`). 48 is a small sample.
+   **SINCE 2026-10-03, LAST YEAR'S CHRISTMAS SELLERS ARE READ FIRST (owner "Yes" to Claude's
+   proposal under goal 3's rule).** The list above reads the last 30 days of sales, so it cannot
+   see products that sell mainly in November and December. Terapeak keeps up to 3 years of eBay
+   sales and reads only from the owner's signed-in computer (`docs/environments.md`), so a desktop
+   session reads it (desktop queue `terapeak-christmas-2025`, which lists the keywords):
+   `python sold_scout.py "<keyword>" --from <date> --to <date> --candidates "product
+   data/candidates/christmas_2025.json" --no-jev`, first for 2025-10-04 to 2025-11-15 (the part of
+   last year that matches what is left before goal 3's date), then 2025-11-16 to 2025-12-05 (the
+   rest of the time a 19-day promise lands before Christmas). A read whose rows were last sold
+   outside its window is a failed read and files nothing. Once that file exists, run
+   `python scout.py daily --log --candidates "product data/candidates/christmas_2025.json"`: its
+   listings, best sellers first, go through every check in step 3 unchanged as group B, and the
+   list follows in the same run. Halloween is too late to start, and branded or licensed Christmas
+   items fail as before. The speed filter averages an older listing's sales over its whole life, so
+   a listing that sold well last December clears it now even if it sells little in October; the
+   price that sells is still read from today's listings. **Ends 2026-12-05** with group B's holiday
+   clause: drop `--candidates` then. **Stop rule:** if 100 of these products are checked and the
+   pass rate is not above 2.4%, stop and tell the owner (calendar `christmas-readout`).
+   **Expected, to be checked against the two windows' sold counts:** most Christmas buying comes
+   after 2026-11-15, so this may help the badge in December (8 positives expire 2026-11-27 to
+   2026-12-30) more than the count of 20 sales by 2026-11-15.
    **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
    product from a later group still passes if it clears every check in step 3.
    - **Group B, first:** a category where a seller shipping from OUTSIDE the US already sells

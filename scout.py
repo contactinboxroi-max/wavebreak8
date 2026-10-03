@@ -35,9 +35,10 @@ ONE PRODUCT, START TO END
      refused while any supplier picture did not load) or `reject` (FAIL line). Every other
      product is one FAIL line naming what failed on its closest option, or NOT EVALUATED when it could not be read (the laptop stand's filter kept nothing).
 
-SOURCES. `daily` reads eBay's best-seller list (owner yes, 2026-09-29): the unbranded listings that
-sell 2 or more a month in demand_scan.py's reads, car, home, and nail and beauty first, then a
-candidate file in the winner_match.py format. When the list is used up it says so, and
+SOURCES. `daily` reads a candidate file given with --candidates first (since 2026-10-03, owner yes:
+last year's Christmas sellers from sold_scout.py, which have a deadline), then eBay's best-seller
+list (owner yes, 2026-09-29): the unbranded listings that sell 2 or more a month in demand_scan.py's
+reads, car, home, and nail and beauty first. When the list is used up it says so, and
 `python demand_scan.py --new` refills it. Why: to 2026-09-29, 14 of 275 products passed; the list
 gave 3 of 13, AliExpress's best-sellers and the reseller shops 6 of 139 then 0 of 51, and the
 US-warehouse feed 0 of 11 (eBay also bars this account from listing US stock without its
@@ -52,7 +53,7 @@ has nothing to do here; copy and money never go to it anyway.
     python scout.py lanes "product data/winner_candidates_2026-09-28.json" [key ...] [--log]
     python scout.py item 800601014252 [--log]      # one eBay listing (12 digits) or AE item
     python scout.py feed us [--limit 20] [--log]   # group A (us) or C (top), one page
-    python scout.py daily [--candidates FILE] [--log]   # the list, then FILE, to 5 photo matches
+    python scout.py daily [--candidates FILE] [--log]   # FILE, then the list, to 5 photo matches
                                                    # any read: --workers N products side by side (default 3)
     python scout.py watch                          # near misses, one read each
     python scout.py confirm <key> --name <product-key> --title "..." [--pick N] [--price P] [--ad 0.02]
@@ -1357,9 +1358,9 @@ def main():
     elif a.cmd == "feed":
         sources = [(a.args[0], feed_items(a.args[0], a.limit))]
     else:
-        sources = [("C", demand_items())]
-        if a.candidates:
-            sources.append(("C", load_candidates(a.candidates)))
+        # A given file first (owner yes, 2026-10-03): last year's Christmas sellers have a deadline,
+        # 2026-12-05. Its products carry their own group; logged ones are skipped either way.
+        sources = ([("file", load_candidates(a.candidates))] if a.candidates else []) + [("C", demand_items())]
     cap = charter.limit("new_listings_per_day")
     # Stop at `cap` survivors that are exact photo matches, at eBay's read reserve (Quota) or when
     # the list is used up. The day's 40 is a minimum, never a stop (owner, 2026-09-29): at 3 passes

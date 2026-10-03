@@ -59,5 +59,21 @@
       "note": "Owner read the 3x1M 100LEDS size, not the queued 3x3M 300LEDS. Page prices matched the API to the cent on all 5 colours (Pink 3.60, Purple 3.55, Blue 3.55, Multicolor 3.56, White 3.55). Cart White 3x1M: $3.55 - 0.04 + 1.99 ship + 0.39 tax (7.09%) = $5.89. Page: 'Free shipping over $10.00', delivery Sep 30 - Oct 05. Still open: the 3x3M 300LEDS price and the Warm White / White stock in that size."
     },
     "dropped": "2026-09-24: owner dropped the 3x3M 300LEDS size (16-18% at $12.99 against $9.97 US-stock sellers). The 3x1M 100LEDS size gets an eBay lane read instead; no cart check needed under the 2026-09-24 rule."
+  },
+  {
+    "id": "terapeak-christmas-2025",
+    "name": "last year's Christmas sales on eBay's research tool (start Claude on your computer, signed in to eBay)",
+    "added": "2026-10-03",
+    "why": "Owner \"Yes\", 2026-10-03, to reading last year's Christmas sellers as a second source for the daily batch (docs/feedback-batch.md step 2). Terapeak reads only from a signed-in computer; a cloud session cannot.",
+    "questions": [
+      "Needs the dated read in sold_scout.py (--from, --to, --candidates), added 2026-10-03; pull it first.",
+      "If Seller Hub is not signed in on this computer: python sold_scout.py --login once, then python sold_scout.py --probe.",
+      "For each keyword, first window: python sold_scout.py \"<keyword>\" --from 2025-10-04 --to 2025-11-15 --candidates \"product data/candidates/christmas_2025.json\" --no-jev --headless",
+      "Then the same keywords with --from 2025-11-16 --to 2025-12-05.",
+      "Keywords: christmas decorations; christmas lights; christmas ornaments; ornament storage; christmas tree storage bag; wrapping paper storage; christmas window decorations; christmas table decorations; christmas car decorations; christmas nail art; stocking stuffers; christmas gifts for women; christmas gifts for men.",
+      "A FAILED READ line means Terapeak served another window: look at one page by eye before changing anything.",
+      "Commit product data/candidates/christmas_2025.json and product data/sold_scout.json to master, push, and mark this entry read with the number of candidates filed."
+    ],
+    "status": "pending"
   }
 ]

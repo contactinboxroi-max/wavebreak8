@@ -891,3 +891,22 @@ in the country it thinks the account is in, here Israel.
 registered, so TikTok waits: no posts, no charter line, no tool. The account stays as renamed;
 cleaning its old bio and adding a password were suggested to the owner. Raise TikTok again only if
 the owner asks.
+
+## 2026-10-03, night: last year's Christmas sellers, read first in the daily batch (owner: "Yes")
+The owner asked how to find more and better products. Claude's read of the batch log: in the 7 days
+to 2026-10-02, 22 of 917 products passed; by a rough word count of the reasons (code, not
+`route.py`), more than half failed because the closest AliExpress item costs more than the eBay
+price, and about 3 in 10 because AliExpress lacks the same item, count or size. No trait of the
+eBay seller predicted a pass beyond the two already in use (slow delivery, China sellers), so the
+proposal was a new place to look. Of four suggestions, the owner said yes to the first: **last
+year's Christmas sellers from Terapeak, read first in the daily batch until 2026-12-05**, through
+every existing check and the $1.00 floor (`docs/feedback-batch.md` step 2). The daily list only
+sees the last 30 days of sales, so it misses products that sell mainly in November and December.
+Built the same day: `sold_scout.py` reads a past window (`--from`, `--to`) and files its listings
+as candidates (`--candidates`); `scout.py daily` reads that file before the list. Terapeak reads
+only from the owner's signed-in computer, so the read waits in the desktop queue
+(`terapeak-christmas-2025`). Stop rule: not above 2.4% after 100 checked (calendar
+`christmas-readout`, 2026-10-17). Told to the owner with the build: most Christmas buying is expected after
+2026-11-15, so this may help the badge in December more than the 20 sales by 2026-11-15.
+Left for later, no yes yet: aiming the search by sales per listing once the first 28-day tests read (about
+2026-10-23), pricing multi-packs, and eBay's Sourcing Insights (needs a paid eBay Store plan).
