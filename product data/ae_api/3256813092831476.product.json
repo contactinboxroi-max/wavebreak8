@@ -1,0 +1,104 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "90.97",
+      "sku_id": "12000060680297374",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "363.89",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "90.97",
+      "sku_available_stock": 98,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9d030f990c6a4b56a2ddb35d1e5067c5I.jpg;https://ae01.alicdn.com/kf/Sce8e17ba99c841868a3a1bca6de6b3cax.jpg;https://ae01.alicdn.com/kf/S202deea795f54d478db2864d9cdd3863B.jpg;https://ae01.alicdn.com/kf/S9433d703af6546e1ba53e5ff03a2c3329.jpg;https://ae01.alicdn.com/kf/Scbd0f28ed2374ad39a36a29963ff1591w.jpg;https://ae01.alicdn.com/kf/S1b40fc1970774a2da56beff157605b03a.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 28,
+    "package_height": 25,
+    "package_length": 105,
+    "gross_weight": "9.25",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013279146228,
+    "sub_product_id": "{\"US\":3256813092831476}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Pencil Christmas Tree (Slim & Tall) \u2013 Big Holiday Style for Small Spaces\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Create warm, picture-perfect Christmas moments with a space-saving pencil tree designed to look elegant in apartments, offices, and boutique displays. Its narrow, tapered silhouette adds visual height while leaving more floor space for gifts and gatherings.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Why you\u2019ll love it\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Space-smart pencil shape: Slim profile with an approx. 43-inch width\u2014ideal for corners, entryways, deskside decor, and commercial setups.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Minimalist, modern look: A clean Nordic/modern style that\u2019s easy to dress up or keep simple.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy to decorate: Compact locations look polished with a pre-installed warm white LED light string and just a few ornaments.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Realistic mixed suggestions: Made with PE + PVC simulated locations and needles for a fuller, natural appearance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Stable support: Durable metal bracket helps keep the tree steady through the season.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Style it your way\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Classic: Warm white lights + matching ornaments (gold/silver or haze blue).\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Nordic: Felt stars, wooden ornaments, and faux pine cones.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Luxury: Crystal accents, pearl ribbon, and a metal tree-top star.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Perfect for Apartment living room corners, office reception areas, boutique windows, hotel corridors, Christmas tabletop displays, and stair landings\u2014wherever you want cozy light and refined holiday d\u00e9cor.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Light it up year after year and let this Christmas tree become part of your family tradition\u2014bringing warmth, love, and unforgettable holiday memories.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Pre-Lit Pencil Christmas Tree, 6.5-7.5 ft Slim Artificial Xmas Tree - 240-300 Warm White Lights (8 Modes) - Auto-Hinged Divisions, PE & PVC Suggestions",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200217143,
+    "product_id": 3256813092831476,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><strong>Pencil Christmas Tree (Slim & Tall) \u2013 Big Holiday Style for Small Spaces</strong></p><p>Create warm, picture-perfect Christmas moments with a space-saving pencil tree designed to look elegant in apartments, offices, and boutique displays. Its narrow, tapered silhouette adds visual height while leaving more floor space for gifts and gatherings.</p><p><strong>Why you\u2019ll love it</strong></p><ul><li><strong>Space-smart pencil shape:</strong> Slim profile with an approx. <strong>43-inch width</strong>\u2014ideal for corners, entryways, deskside decor, and commercial setups.</li><li><strong>Minimalist, modern look:</strong> A clean Nordic/modern style that\u2019s easy to dress up or keep simple.</li><li><strong>Easy to decorate:</strong> Compact locations look polished with a <strong>pre-installed warm white LED light string</strong> and just a few ornaments.</li><li><strong>Realistic mixed suggestions:</strong> Made with <strong>PE + PVC</strong> simulated locations and needles for a fuller, natural appearance.</li><li><strong>Stable support:</strong> Durable <strong>metal bracket</strong> helps keep the tree steady through the season.</li></ul><p><strong>Style it your way</strong></p><ul><li><strong>Classic:</strong> Warm white lights + matching ornaments (gold/silver or haze blue).</li><li><strong>Nordic:</strong> Felt stars, wooden ornaments, and faux pine cones.</li><li><strong>Luxury:</strong> Crystal accents, pearl ribbon, and a metal tree-top star.</li></ul><p><strong>Perfect for</strong> Apartment living room corners, office reception areas, boutique windows, hotel corridors, Christmas tabletop displays, and stair landings\u2014wherever you want cozy light and refined holiday d\u00e9cor.</p><p>Light it up year after year and let this Christmas tree become part of your family tradition\u2014bringing warmth, love, and unforgettable holiday memories.</p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984209617,
+      "attr_name": "Brand Name",
+      "attr_value": "GAOMON"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1984038666,
+      "attr_name": "Voltage",
+      "attr_value": "NO AC/DC"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105834129,
+    "store_name": "Lumiola Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c11517910566556445771",
+  "_trace_id_": "2140d36217910566556434860e0ddd"
+ }
+}

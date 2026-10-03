@@ -1,0 +1,185 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#RGB;136:173#24Key 2M",
+      "offer_sale_price": "3.22",
+      "sku_id": "12000058273678605",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.45",
+      "offer_bulk_sale_price": "3.22",
+      "sku_available_stock": 97,
+      "id": "14:29#RGB;136:173#24Key 2M",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S16cf0870a4f04cc5bf2bfc23d0a14cbbS.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "24Key 2M",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "WHITE",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "RGB",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#RGB;136:9131245839#44Key 2M",
+      "offer_sale_price": "4.12",
+      "sku_id": "12000058273678606",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.25",
+      "offer_bulk_sale_price": "4.12",
+      "sku_available_stock": 98,
+      "id": "14:29#RGB;136:9131245839#44Key 2M",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Emitting Color2",
+         "sku_image": "https://ae01.alicdn.com/kf/Sae7ad7b750d648e3a4ddc2b16cb51214B.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "44Key 2M",
+         "property_value_id": 9131245839,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "WHITE",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "RGB",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5cba1e6be69b4988865e0b513fa773dbc.jpg;https://ae01.alicdn.com/kf/Sa6063fc380e84389bdb0fcde432085ca5.jpg;https://ae01.alicdn.com/kf/S3b28c97d0be442a78722ac3cbb03468dj.jpg;https://ae01.alicdn.com/kf/Sb6279f7282e442d8adf577dc2cad9d98m.jpg;https://ae01.alicdn.com/kf/Sb83e2bfb7e8a4548a632ddbad2fce319v.png;https://ae01.alicdn.com/kf/Sf8cc71c9b2994092aeca6d7fb7eedc80V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 2,
+    "package_length": 16,
+    "gross_weight": "0.054",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012392286071,
+    "sub_product_id": "{\"US\":3256812205971319}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Multicolor RGB TV Backlight\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This LED light with USB plug is a versatile multicolor RGB TV backlight, adding a vibrant touch to your television viewing experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Remote Control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With 24 /44 keys, this LED strip offers extensive control over its color and brightness, allowing you to customize the atmosphere of any room.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"USB Powered\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The LED strip is powered by a USB plug, making it convenient and easy to use in most rooms of your house or at parties.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile Decoration\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Perfect for game rooms, family parties, or as a night light, this LED strip adds a fun and colorful touch to any event or setting.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Durable Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Originating from Mainland China, this LED strip is made from durable materials, ensuring long-lasting use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1b0f69cb938d4a04808f45bb0cfbea917.png\",\"style\":{\"width\":800,\"height\":32}}},{\"type\":\"text\",\"data\":{\"content\":\"Features\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power supply: USB interface\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Voltage: DC5V\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Current: 2A\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Installation method: Tear off the adhesive and paste it\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Control method: 24-key infrared remote control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S92f3365798aa4928baa1200ae4e508923.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S380435e5d86d4c1d95fe95f661ebf88bN.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf8665b23a2ca4f1da87518b1dbf754d6f.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See4228b9e1e1417f8100d82b3a9ae5e1k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa15b0f7fffc946ab8af2dbe266d7fd62d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0f2df7e4d33e464cadc15270b02a3780D.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "2M RGB Strip Light 24-Key Remote USB Plug Christmas Decorative Lighting for TV Background Game Room Family Party Atmosphere",
+    "evaluation_count": "2",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001051,
+    "product_id": 3256812205971319,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Multicolor RGB TV Backlight</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">This LED light with USB plug is a versatile multicolor RGB TV backlight, adding a vibrant touch to your television viewing experience.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">24-Key Control</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">With 24 keys, this LED strip offers extensive control over its color and brightness, allowing you to customize the atmosphere of any room.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">USB Powered</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">The LED strip is powered by a USB plug, making it convenient and easy to use in most rooms of your house or at parties.</p></div><div class=\"detailmodule_text\"></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S1b0f69cb938d4a04808f45bb0cfbea917.png\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Features</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Specification</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Power supply: USB interface</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Voltage: DC5V</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Current: 2A</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Installation method: Tear off the adhesive and paste it</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Control method: 24-key infrared remote control</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S92f3365798aa4928baa1200ae4e508923.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S380435e5d86d4c1d95fe95f661ebf88bN.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf8665b23a2ca4f1da87518b1dbf754d6f.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/See4228b9e1e1417f8100d82b3a9ae5e1k.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa15b0f7fffc946ab8af2dbe266d7fd62d.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S0f2df7e4d33e464cadc15270b02a3780D.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204834,
+      "attr_name": "Luminous Flux",
+      "attr_value": "<60"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": -1,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "5v"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 8816,
+      "attr_name": "Voltage",
+      "attr_value": "5V"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004010,
+      "attr_name": "Waterproof",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002649,
+      "attr_name": "Item Type",
+      "attr_value": "Strip"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103838594,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "RADFAST DIRECT Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c11517910571988253628",
+  "_trace_id_": "21013cc017910571988258745e0d92"
+ }
+}

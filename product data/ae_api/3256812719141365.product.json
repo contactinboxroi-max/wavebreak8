@@ -1,0 +1,185 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106;400079803:1983475201",
+      "offer_sale_price": "141.72",
+      "sku_id": "12000059700438440",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "488.68",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "141.72",
+      "sku_available_stock": 199,
+      "id": "200007763:201336106;400079803:1983475201",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "100V-127V US Plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 1983475201,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S74336860fe764078a7d265a52253a39br.jpg;https://ae01.alicdn.com/kf/Sebd6f309ab8c40b4a3531bf9ea05e4deI.jpg;https://ae01.alicdn.com/kf/S61e35f51021148daa9468806714284231.jpg;https://ae01.alicdn.com/kf/S540af920b9884f7f8dad6c782b8e2c6cw.jpg;https://ae01.alicdn.com/kf/Sb8cabd41f93c4b9ba590b84ef03a8e52s.jpg;https://ae01.alicdn.com/kf/Sb321e106e72b42af846a91d25d3c6d9dk.jpg;https://ae01.alicdn.com/kf/S473edf7b04be4fa0ac0a59d198ad076ep.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 32,
+    "package_height": 5,
+    "package_length": 33,
+    "gross_weight": "2.73",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012905456117,
+    "sub_product_id": "{\"US\":3256812719141365}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1. Sturdy Metal Pole with Unlimited Height & Heavy Load Capacity\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from premium solid metal, these light poles stay rigid without bending or shaking. Boasting strong load-bearing performance, they break common height limits and work perfectly on tall walls & high fences. You can hang multiple strands of string lights at once, also compatible with banners, lanterns, wind chimes and various decorative lighting.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37e11c076c1b4c358af7b55f3795cd85t.jpg\",\"style\":{\"width\":944,\"height\":292}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Space-Saving Design with Easy Disassembly & Storage\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wall-mounted structure leaves zero footprint on your ground, preserving the original layout of your backyard, patio or deck while delivering a cleaner, more stunning lighting display. Compact lightweight build enables quick disassembly for convenient storage when not in use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S35eca616ca8445b49b612bed03ffcd79O.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"3. One-Piece Integrated Structure for Tool-Free Easy Installation\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Integrated top and bottom design requires no extra assembly or separate base. Simply secure the pole bottom onto any stable supporting surface, and you can finish installation single-handedly without extra help, super time-saving and user-friendly.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S48cb79a18e2243a6b38a9fbeff0309d1f.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Versatile Indoor & Outdoor Multi-Scenario Application\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Lightweight build supports flexible mounting on walls, fences, door eaves and house rooflines. Widely applicable for backyards, patios, decks, bistros, cafes and more, meeting all your decorative lighting demands both indoors and outdoors.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa037bccc2954b25b9ada0e26da0ec42T.jpg\",\"style\":{\"width\":970,\"height\":600}}}]}",
+    "subject": "400FT IP68 Waterproof RGB Outdoor LED Strip Lights, Self-Adhesive Backing, Bluetooth App & Remote Control, Music Sync Color Changing Exterior Rope Lights for Balcony, Deck, Roof, Pool Holiday Decor",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001051,
+    "product_id": 3256812719141365,
+    "detail": "<p><strong>1. Sturdy Metal Pole with Unlimited Height &amp; Heavy Load Capacity</strong></p><p>Crafted from premium solid metal, these light poles stay rigid without bending or shaking. Boasting strong load-bearing performance, they break common height limits and work perfectly on tall walls &amp; high fences. You can hang multiple strands of string lights at once, also compatible with banners, lanterns, wind chimes and various decorative lighting.<img width=\"944\" height=\"292\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37e11c076c1b4c358af7b55f3795cd85t.jpg\" slate-data-type=\"image\"/><strong>2. Space-Saving Design with Easy Disassembly &amp; Storage</strong></p><p>Wall-mounted structure leaves zero footprint on your ground, preserving the original layout of your backyard, patio or deck while delivering a cleaner, more stunning lighting display. Compact lightweight build enables quick disassembly for convenient storage when not in use.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S35eca616ca8445b49b612bed03ffcd79O.jpg\" slate-data-type=\"image\"/><strong>3. One-Piece Integrated Structure for Tool-Free Easy Installation</strong></p><p>Integrated top and bottom design requires no extra assembly or separate base. Simply secure the pole bottom onto any stable supporting surface, and you can finish installation single-handedly without extra help, super time-saving and user-friendly.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S48cb79a18e2243a6b38a9fbeff0309d1f.jpg\" slate-data-type=\"image\"/><strong>4. Versatile Indoor &amp; Outdoor Multi-Scenario Application</strong></p><p>Lightweight build supports flexible mounting on walls, fences, door eaves and house rooflines. Widely applicable for backyards, patios, decks, bistros, cafes and more, meeting all your decorative lighting demands both indoors and outdoors.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa037bccc2954b25b9ada0e26da0ec42T.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984063824,
+      "attr_name": "Brand Name",
+      "attr_value": "AILBTON"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204622,
+      "attr_name": "Luminous Flux",
+      "attr_value": "2000-82000"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 4744000,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "24V"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 7104,
+      "attr_name": "Voltage",
+      "attr_value": "24v"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002546,
+      "attr_name": "Certification",
+      "attr_value": "UL"
+     },
+     {
+      "attr_name_id": 200000522,
+      "attr_value_id": -1,
+      "attr_name": "Average Life (hrs)",
+      "attr_value": "500000"
+     },
+     {
+      "attr_name_id": 200001264,
+      "attr_value_id": 200008906,
+      "attr_name": "Strip type",
+      "attr_value": "Flat 5-wire"
+     },
+     {
+      "attr_name_id": 235,
+      "attr_value_id": 200003587,
+      "attr_name": "Power Generation",
+      "attr_value": "Touch"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002649,
+      "attr_name": "Item Type",
+      "attr_value": "Strip"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 1982300262,
+      "attr_name": "Certification",
+      "attr_value": "RoHs"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105586002,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "4.8",
+    "store_name": "AILBTON STRING LIGHTING Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155f117910571749632535",
+  "_trace_id_": "2140f89017910571749617758e1120"
+ }
+}

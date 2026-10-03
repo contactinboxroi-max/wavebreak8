@@ -1,0 +1,186 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:202419806#S3",
+      "offer_sale_price": "8.97",
+      "sku_id": "12000060804488489",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.97",
+      "offer_bulk_sale_price": "8.97",
+      "sku_available_stock": 10000,
+      "id": "14:202419806#S3",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Olive",
+         "sku_image": "https://ae01.alicdn.com/kf/S0d0a9ceed5e646f6a95365a5ecd4a8e2N.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S3",
+         "property_value_id": 202419806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202422807#S2",
+      "offer_sale_price": "7.41",
+      "sku_id": "12000060804488488",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.41",
+      "offer_bulk_sale_price": "7.41",
+      "sku_available_stock": 10000,
+      "id": "14:202422807#S2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Fluorescence Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S16f1fd5127bf49739d597f101dbefffbG.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S2",
+         "property_value_id": 202422807,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202422806#S1",
+      "offer_sale_price": "5.16",
+      "sku_id": "12000060804488487",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.16",
+      "offer_bulk_sale_price": "5.16",
+      "sku_available_stock": 10000,
+      "id": "14:202422806#S1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Deep Sapphire",
+         "sku_image": "https://ae01.alicdn.com/kf/Sce6af439a20146d993e63d752e0210bey.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S1",
+         "property_value_id": 202422806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202418806#S4",
+      "offer_sale_price": "27.06",
+      "sku_id": "12000060804488486",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.06",
+      "offer_bulk_sale_price": "27.06",
+      "sku_available_stock": 10000,
+      "id": "14:202418806#S4",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MINT GREEN",
+         "sku_image": "https://ae01.alicdn.com/kf/S8cc4efe35cb34703bd6ec2d6c237baf2d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "S4",
+         "property_value_id": 202418806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S5e6097c44a9546f5bb289f4c714efcada.jpg;https://ae01.alicdn.com/kf/Se7a454983f984ec7a68333e3b4035b85l.jpg;https://ae01.alicdn.com/kf/Sdc97d963b48e44f587bad34528ea8acek.jpg;https://ae01.alicdn.com/kf/S6a2b9e8a79d94b47bed5620242a07039Z.jpg;https://ae01.alicdn.com/kf/S65db64e3ee80442a9982c2e8687ef826I.jpg;https://ae01.alicdn.com/kf/S4ebb636442f54bfa804168b6c74dc031x.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 20,
+    "package_length": 30,
+    "gross_weight": "0.250",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013292283271,
+    "sub_product_id": "{\"US\":3256813105968519}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Features:\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. LED+plastic material: Made of LED+plastic material, with built-in high brightness LED lights that present soft warm light when lit.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Stable design: Simple elk design, paired with ground mount accessories, fixed on the lawn floor, windproof and not easy to topple.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Easy installation: Assembly does not require complex tools, and the layout can be quickly completed.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Multi functional usage scenarios: Suitable for gardens, lawns, balconies, entrance courtyards, as well as store windows, shopping mall holiday displays, Christmas, and New Year&#39;s Eve.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Attention: Due to color differences in computer monitors, the actual color may differ slightly from the image above. We Apologize for Any Inconvenience Caused.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: As shown in the picture\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: LED+Plastic\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Project Number: NB0067\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power supply: button battery LR44\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 30cm * 15cm * 2cm\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to manual measurement, please allow for an error of 0.5-1 inch.\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package includes: Garden Christmas luminous ornament x1\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se7a454983f984ec7a68333e3b4035b85l.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S052b00c45c394e73bf71229b8f5a72cbv.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S65db64e3ee80442a9982c2e8687ef826I.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4ebb636442f54bfa804168b6c74dc031x.jpg\",\"style\":{}}}]}",
+    "subject": "LED Light Up Christmas Deer Ornament Golden Reindeer with Bow, Xmas Patio Lawn Holiday Christmas 2027 New Year Decor",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200223143,
+    "product_id": 3256813105968519,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">Product Features:</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">1. LED+plastic material: Made of LED+plastic material, with built-in high brightness LED lights that present soft warm light when lit.</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">2. Stable design: Simple elk design, paired with ground mount accessories, fixed on the lawn floor, windproof and not easy to topple.</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">3. Easy installation: Assembly does not require complex tools, and the layout can be quickly completed.</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">4. Multi functional usage scenarios: Suitable for gardens, lawns, balconies, entrance courtyards, as well as store windows, shopping mall holiday displays, Christmas, and New Year&#39;s Eve.</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">Attention: Due to color differences in computer monitors, the actual color may differ slightly from the image above. We Apologize for Any Inconvenience Caused.</span></p><p><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">Color: As shown in the picture</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">Material: LED+Plastic</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">Project Number: NB0067</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">Power supply: button battery LR44</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">Size: 30cm * 15cm * 2cm</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">Due to manual measurement, please allow for an error of 0.5-1 inch.</span><br/><span style=\"font-size: 18px; font-family: arial, helvetica, sans-serif;\">Package includes: Garden Christmas luminous ornament x1</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se7a454983f984ec7a68333e3b4035b85l.jpg\" style=\"\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S052b00c45c394e73bf71229b8f5a72cbv.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S65db64e3ee80442a9982c2e8687ef826I.jpg\" style=\"\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4ebb636442f54bfa804168b6c74dc031x.jpg\" style=\"\"/></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102045024,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "WinWin-97 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17910569478161816",
+  "_trace_id_": "2151fd2c17910569478146946e10d8"
+ }
+}

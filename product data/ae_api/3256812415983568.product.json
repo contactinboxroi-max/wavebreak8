@@ -1,0 +1,177 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "47.01",
+      "sku_id": "12000058819142274",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "146.92",
+      "offer_bulk_sale_price": "47.01",
+      "sku_available_stock": 92,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S56a7068e1cd74eb3b47b3119f3de3f97A.jpg;https://ae01.alicdn.com/kf/S59e2a8dff0684ccebc0c98f391015497q.jpg;https://ae01.alicdn.com/kf/S540af920b9884f7f8dad6c782b8e2c6cw.jpg;https://ae01.alicdn.com/kf/S62908de305094e3788fbbcfde2cba16dR.jpg;https://ae01.alicdn.com/kf/S61e35f51021148daa9468806714284231.jpg;https://ae01.alicdn.com/kf/Sb8cabd41f93c4b9ba590b84ef03a8e52s.jpg;https://ae01.alicdn.com/kf/S7e0083c993734fb396896215b7501550f.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 5,
+    "package_length": 29,
+    "gross_weight": "2.15",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012602298320,
+    "sub_product_id": "{\"US\":3256812415983568}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Music Sync Feature\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dance to the rhythm of your tunes with our LED strips that sync to music, creating an immersive lighting experience.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se038919fc6bb4c01baa44dc4a8ef6546Z.png\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"App and Remote Control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Seamlessly manage your lights with ease using the app or remote, offering convenience and flexibility.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S36611c9ec63444c79e5c7299ba848d53a.png\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"Waterproof IP68\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Experience worry-free outdoor lighting with our LED strip lights, designed to withstand harsh weather conditions.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3ffea33a8bc64e6b944836d5aaf1078f3.png\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"Self Adhesive Back\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Enjoy quick and easy installation with the self adhesive back, no need for extra tools or hardware.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High Luminous Flux\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Illuminate your space with a high luminous flux of 2000-82000, ensuring bright and vibrant lighting.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "200ft Outdoor LED Strip Lights Waterproof,IP68 Outside Led Light Strips with App and Remote,Music Sync RGB Exterior Rope Self Adhesive Back for Deck,Balcony,Pool",
+    "evaluation_count": "0",
+    "sales_count": "8",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001051,
+    "product_id": 3256812415983568,
+    "detail": "<p><strong>Music Sync Feature</strong></p><p>Dance to the rhythm of your tunes with our LED strips that sync to music, creating an immersive lighting experience.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se038919fc6bb4c01baa44dc4a8ef6546Z.png\" slate-data-type=\"image\"/></p><p><br/></p><p><strong>App and Remote Control</strong></p><p>Seamlessly manage your lights with ease using the app or remote, offering convenience and flexibility.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S36611c9ec63444c79e5c7299ba848d53a.png\" slate-data-type=\"image\"/></p><p><strong>Waterproof IP68</strong></p><p>Experience worry-free outdoor lighting with our LED strip lights, designed to withstand harsh weather conditions.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3ffea33a8bc64e6b944836d5aaf1078f3.png\" slate-data-type=\"image\"/></p><p><strong>Self Adhesive Back</strong></p><p>Enjoy quick and easy installation with the self adhesive back, no need for extra tools or hardware.</p><p><strong>High Luminous Flux</strong></p><p>Illuminate your space with a high luminous flux of 2000-82000, ensuring bright and vibrant lighting.</p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984063824,
+      "attr_name": "Brand Name",
+      "attr_value": "AILBTON"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204622,
+      "attr_name": "Luminous Flux",
+      "attr_value": "2000-82000"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 4744000,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "24V"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 7104,
+      "attr_name": "Voltage",
+      "attr_value": "24v"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002546,
+      "attr_name": "Certification",
+      "attr_value": "UL"
+     },
+     {
+      "attr_name_id": 200000522,
+      "attr_value_id": -1,
+      "attr_name": "Average Life (hrs)",
+      "attr_value": "500000"
+     },
+     {
+      "attr_name_id": 200001264,
+      "attr_value_id": 200008906,
+      "attr_name": "Strip type",
+      "attr_value": "Flat 5-wire"
+     },
+     {
+      "attr_name_id": 235,
+      "attr_value_id": 200003587,
+      "attr_name": "Power Generation",
+      "attr_value": "Touch"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002649,
+      "attr_name": "Item Type",
+      "attr_value": "Strip"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 1982300262,
+      "attr_name": "Certification",
+      "attr_value": "RoHs"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105586002,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "4.8",
+    "store_name": "AILBTON STRING LIGHTING Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0babf45217910571621724855",
+  "_trace_id_": "2101611117910571621714443e0d2e"
+ }
+}

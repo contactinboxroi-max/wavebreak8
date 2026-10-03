@@ -1,0 +1,191 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#black;200321264:202637857#60cm",
+      "offer_sale_price": "7.23",
+      "sku_id": "12000052194301946",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "14.47",
+      "offer_bulk_sale_price": "7.23",
+      "sku_available_stock": 0,
+      "id": "14:193#black;200321264:202637857#60cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "0.6M",
+         "sku_property_name": "Christmas Tree Height",
+         "property_value_definition_name": "60cm",
+         "property_value_id": 202637857,
+         "sku_property_id": 200321264
+        },
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S1c0452658ce2495a8746b992038fc570V.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#white;200321264:202637857#60cm",
+      "offer_sale_price": "8.06",
+      "sku_id": "12000052194301947",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.11",
+      "offer_bulk_sale_price": "8.06",
+      "sku_available_stock": 25,
+      "id": "14:29#white;200321264:202637857#60cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "0.6M",
+         "sku_property_name": "Christmas Tree Height",
+         "property_value_definition_name": "60cm",
+         "property_value_id": 202637857,
+         "sku_property_id": 200321264
+        },
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb505fb2d67854f8ea5e3dc04b6907e4dH.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "white",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:496#purple;200321264:202637857#60cm",
+      "offer_sale_price": "8.26",
+      "sku_id": "12000052194301948",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.53",
+      "offer_bulk_sale_price": "8.26",
+      "sku_available_stock": 0,
+      "id": "14:496#purple;200321264:202637857#60cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "0.6M",
+         "sku_property_name": "Christmas Tree Height",
+         "property_value_definition_name": "60cm",
+         "property_value_id": 202637857,
+         "sku_property_id": 200321264
+        },
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/S9f9ee0326fdb4e538497ad67c78d7a24N.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "purple",
+         "property_value_id": 496,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S1b7bddbfb79a4fb2ae17a288dcdb0555F.jpg;https://ae01.alicdn.com/kf/S60286dc49f0540f4ae121be037ddef14g.jpg;https://ae01.alicdn.com/kf/S5966b82c455b47fb9a9254efe15c3199h.jpg;https://ae01.alicdn.com/kf/S60d15ed78b024762a68cc7681e8a3882j.jpg;https://ae01.alicdn.com/kf/Sb505fb2d67854f8ea5e3dc04b6907e4dH.jpg;https://ae01.alicdn.com/kf/S7e15fb5a17c84fd7a70b1809b8a36006X.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 8,
+    "package_length": 45,
+    "gross_weight": "0.189",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010376106981,
+    "sub_product_id": "{\"US\":3256810189792229}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1c0452658ce2495a8746b992038fc570V.jpg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S60286dc49f0540f4ae121be037ddef14g.jpg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S072ff9525b67423ba050da3aca087024x.jpg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sde386b6899a94e3eb5cf07a8fae264b9b.jpg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf29354f4f7c045c6aa04d7b43eb0aa5cV.jpg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7e15fb5a17c84fd7a70b1809b8a36006X.jpg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S163906ef85c240838f44bab8ec5b2dech.jpg\"}},{\"type\":\"text\",\"data\":{\"content\":\"Christmas Holiday Decorative Wonderful Christmas Memories For You Christmas Desktop Christmas Tree\\nFeatures\uff1a\\n60cm\\nIdeal Christmas Decoration or Gift.\\nThis tabletop Christmas tree is full of strong festive atmosphere.\\nYou can put it the tabletop, dining table, desk, shop window to light up Christmas, and leave wonderful Christmas memories for you and your guests.\\nIt is also an ideal Christmas gift for family and friends.\\nExquisite Decor Ornaments\\nWe carefully select exquisite Christmas ornaments for you to decor this tree,That the tree will show a unique Christmas atmosphere for your surroundings.\\n1 Pc Christmas Tree\"}}]}",
+    "subject": "Artificial Christmas Tree Black/white/purple Classic Indoor Outdoor Holiday Decorative Desktop Christmas Tree For Home 60cm",
+    "evaluation_count": "3",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200217143,
+    "product_id": 3256810189792229,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><html>\n <head></head>\n <body>\n  <h1 align=\"center\"><span style=\"font-size:14pt;font-family:Arial;\">Christmas Holiday Decorative Wonderful Christmas Memories For You Christmas Desktop Christmas Tree</span></h1> \n  <br>\n  <div> \n   <p style=\"box-sizing:border-box;margin-top:0px;margin-bottom:10px;font-family:\" open sans, sans-serif;font-size:13px;border-radius:0px !important;></p> \n   <h1 class=\"a-size-base-plus a-text-bold\" amazon ember, arial, sans-serif;padding:0px 0px 4px;text-rendering:optimizelegibility;color:#0f1111;font-size:16px !important;font-weight:300 !important;line-height:24px !important; open sans, sans-serif; line-height: 1.1; font-weight: 300 style=\"box-sizing: border-box; margin: 0px; font-size: 36px; font-family: \"><span class=\"standard-edit\" open sans,sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; style=\"box-sizing: border-box; border-radius: 0px !important;\">\n     <div open sans, sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; style=\"box-sizing: border-box; border-radius: 0px !important;\"></div> \n     <div open sans, sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; style=\"box-sizing: border-box; border-radius: 0px !important;\">\n      <ul style=\"box-sizing:border-box;margin-top:0px;margin-bottom:10px;border-radius:0px !important;\"> \n      </ul> \n     </div> </span></h1> \n   <h1 class=\"a-size-base-plus a-text-bold\" amazon ember, arial, sans-serif;padding:0px 0px 4px;text-rendering:optimizelegibility;color:#0f1111;font-size:16px !important;font-weight:300 !important;line-height:24px !important; open sans, sans-serif; line-height: 1.1; font-weight: 300 style=\"box-sizing: border-box; margin: 0px; font-size: 36px; font-family: \"><span class=\"standard-edit\" open sans,sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; style=\"box-sizing: border-box; border-radius: 0px !important;\">\n     <div open sans, sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; style=\"box-sizing: border-box; border-radius: 0px !important;\">\n      <p open sans, sans-serif;font-size:13px;border-radius:0px !important; sans-serif; font-size: 13px; font-weight: 400; border-radius: 0px 300; style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \"><b style=\"box-sizing:border-box;font-weight:bold;\"><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:18px;color:#006600;\">Features\uff1a</span></b></p> \n      <p open sans, sans-serif;font-size:13px;border-radius:0px !important; sans-serif; font-size: 13px; font-weight: 400; border-radius: 0px 300; style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \"></p> \n      <p open sans,sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; sans, sans-serif; font-weight: 300; border-radius: 0px style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \"></p> \n      <p open sans,sans-serif;font-weight:300;border-radius:0px !important; style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \" sans, sans-serif; font-weight: 300; border-radius: 0px></p> \n      <ul open sans,sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; sans, sans-serif; font-weight: 300; border-radius: 0px style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \">\n       <li style=\"box-sizing:border-box;border-radius:0px !important;\"><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:16px;\">60cm</span></li> \n       <li style=\"box-sizing:border-box;border-radius:0px !important;\"><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:16px;\">Ideal Christmas Decoration or Gift.</span></li> \n      </ul> \n      <p open sans,sans-serif;font-weight:300;border-radius:0px !important; style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \" sans, sans-serif; font-weight: 300; border-radius: 0px></p> \n      <ul open sans,sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; sans, sans-serif; font-weight: 300; border-radius: 0px style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \">\n       <li style=\"box-sizing:border-box;border-radius:0px !important;\"><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:16px;\">This tabletop Christmas tree is full of strong festive atmosphere.</span></li> \n       <li style=\"box-sizing:border-box;border-radius:0px !important;\"><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:16px;\">You can put it the tabletop, dining table, desk, shop window to light up Christmas, and leave wonderful Christmas memories for you and your guests.&nbsp;</span></li> \n       <li style=\"box-sizing:border-box;border-radius:0px !important;\"><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:16px;\">It is also an ideal Christmas gift for family and friends.&nbsp;</span></li> \n       <li style=\"box-sizing:border-box;border-radius:0px !important;\"><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:16px;\">Exquisite Decor Ornaments</span></li> \n       <li style=\"box-sizing:border-box;border-radius:0px !important;\"><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:16px;\">We carefully select exquisite Christmas ornaments for you to decor this tree,</span><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:16px;\">That the tree will show a unique Christmas atmosphere for your surroundings.</span></li> \n      </ul> \n      <p open sans,sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; sans, sans-serif; font-weight: 300; border-radius: 0px style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \"></p> \n      <p open sans,sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; sans, sans-serif; font-weight: 300; border-radius: 0px style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \"><span style=\"box-sizing:border-box;border-radius:0px !important;font-family:Arial;font-size:18.6667px;color:#006600;\"><b style=\"box-sizing:border-box;font-weight:bold;\">Package include:</b></span></p> \n      <ul open sans, sans-serif;font-size:13px;border-radius:0px !important; sans-serif; font-size: 13px; font-weight: 400; border-radius: 0px 300; style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \">\n       <li style=\"box-sizing:border-box;border-radius:0px !important;\"><span style=\"box-sizing:border-box;border-radius:0px !important;font-size:16px;\">1 Pc Christmas Tree</span></li> \n      </ul> \n     </div> \n     <div open sans, sans-serif;font-size:13px;font-weight:400;border-radius:0px !important; style=\"box-sizing: border-box; border-radius: 0px !important;\">\n      <ul style=\"box-sizing:border-box;margin-top:0px;margin-bottom:10px;border-radius:0px !important;\"> \n      </ul> \n     </div> </span></h1> \n   <ul class=\"a-unordered-list a-vertical a-spacing-mini\" amazon ember, arial,sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:#ffffff;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial; style=\"box-sizing: border-box; margin: 0px 0px 0px 18px; font-family: \" open sans, sans-serif; font-size: 13px; color: rgb(15, 17, 17); padding: 0px; border-radius: 0px !important;></ul> \n   <ul open sans, sans-serif;font-size:13px;border-radius:0px !important; sans-serif; font-size: 13px; border-radius: 0px style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 10px; font-family: \"></ul> \n  </div> \n  <div> \n   <ul> \n   </ul> \n  </div>\n  <br>\n  <p align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S1c0452658ce2495a8746b992038fc570V.jpg\"></p> \n  <p align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S60286dc49f0540f4ae121be037ddef14g.jpg\"></p> \n  <p align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S072ff9525b67423ba050da3aca087024x.jpg\"></p> \n  <p align=\"center\"><img src=\"https://ae01.alicdn.com/kf/Sde386b6899a94e3eb5cf07a8fae264b9b.jpg\"></p> \n  <p align=\"center\"><img src=\"https://ae01.alicdn.com/kf/Sf29354f4f7c045c6aa04d7b43eb0aa5cV.jpg\"></p> \n  <p align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S7e15fb5a17c84fd7a70b1809b8a36006X.jpg\"></p> \n  <p align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S163906ef85c240838f44bab8ec5b2dech.jpg\"></p> \n </body>\n</html></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200323264,
+      "attr_value_id": 349906,
+      "attr_name": "Luminous",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104162502,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Shop1104161450 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17910569728807607",
+  "_trace_id_": "210152bd17910569728781903e0f7f"
+ }
+}

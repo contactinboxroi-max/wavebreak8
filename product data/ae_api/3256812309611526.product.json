@@ -1,0 +1,179 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "21.15",
+      "sku_id": "12000058546108511",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "75.55",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "21.15",
+      "sku_available_stock": 93,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S01ea6ff356504148a420e2c3d79241c7Z.jpg;https://ae01.alicdn.com/kf/Sf676c04e7f68437abb12774d046e410a6.jpg;https://ae01.alicdn.com/kf/Sd91f39a76a794bc99e6a19d63e92dc53N.jpg;https://ae01.alicdn.com/kf/Sd74b26535f6345d3a59d8ee5eaa3943az.jpg;https://ae01.alicdn.com/kf/S47d31a4ad9e2431bbb2f162a188baef9W.jpg;https://ae01.alicdn.com/kf/Sa347beeb11ee43ff9253f0520e2eeec4m.jpg;https://ae01.alicdn.com/kf/Se67ccc5b0e264c85b9638bb215fde434h.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 22,
+    "package_height": 3,
+    "package_length": 23,
+    "gross_weight": "0.65",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012495926278,
+    "sub_product_id": "{\"US\":3256812309611526}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"IP65 Waterproof for Indoor & Outdoor\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed with IP65 waterproof rating, these LED strip lights work perfectly in both indoor spaces (bedroom, living room) and outdoor areas (balcony, garden, roof).\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5e4dce864d4b4eb5a4b11f6cc7f0456fW.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"Smart App & Remote Control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Control via the Lotus Lantern App with multiple modes: music sync, timer function, color adjustment, and more. Also supports remote control for easy operation.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf423d3e713824f9e9548d2464b2638caH.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"Group Management for Multi-Area Control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Create separate light groups to control different areas independently\u2014ideal for decorating the roof, garden, patio, and more with different lighting styles.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3e52d76d25924e8091f685b9c7b7dd42e.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"24V Low Voltage & ETL Certified\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Equipped with a 24V low voltage power adapter and ETL safety certification, these lights are safe to use around families, kids, and elders.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9459e20a3d2f436c98f1734609a7d7e0H.jpg\",\"style\":{\"width\":1200,\"height\":628}}},{\"type\":\"text\",\"data\":{\"content\":\"Easy Installation with Full Accessories\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comes with fixed clips, straps, and all necessary accessories for quick installation and easy maintenance.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S90c61b00561945a38cc8643f566c8393s.jpg\",\"style\":{\"width\":970,\"height\":300}}}]}",
+    "subject": "Outdoor Waterproof LED Strip Lights,50Ft Music Sync RGB IP65 Led Lights with App Control and Remote,Color Changing Waterproof Led Rope Lights for Outdoor,Balcony,Roof,Garden,Stairs Party",
+    "evaluation_count": "3",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001051,
+    "product_id": 3256812309611526,
+    "detail": "<p><strong><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\">IP65 Waterproof for Indoor &amp; Outdoor</span></strong></p><p>Designed with IP65 waterproof rating, these LED strip lights work perfectly in both indoor spaces (bedroom, living room) and outdoor areas (balcony, garden, roof).<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5e4dce864d4b4eb5a4b11f6cc7f0456fW.jpg\" slate-data-type=\"image\"/></p><p><span style=\"background-color:rgba(0, 0, 0, 0);color:rgb(0, 0, 0);font-size:16px;font-family:ui-sans-serif, system-ui, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;\"><strong>Smart App &amp; Remote Control</strong></span></p><p>Control via the Lotus Lantern App with multiple modes: music sync, timer function, color adjustment, and more. Also supports remote control for easy operation.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf423d3e713824f9e9548d2464b2638caH.jpg\" slate-data-type=\"image\"/></p><p><strong>Group Management for Multi-Area Control</strong></p><p>Create separate light groups to control different areas independently\u2014ideal for decorating the roof, garden, patio, and more with different lighting styles.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3e52d76d25924e8091f685b9c7b7dd42e.jpg\" slate-data-type=\"image\"/></p><p><strong>24V Low Voltage &amp; ETL Certified</strong></p><p>Equipped with a 24V low voltage power adapter and ETL safety certification, these lights are safe to use around families, kids, and elders.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9459e20a3d2f436c98f1734609a7d7e0H.jpg\" slate-data-type=\"image\"/></p><p><strong>Easy Installation with Full Accessories</strong></p><p>Comes with fixed clips, straps, and all necessary accessories for quick installation and easy maintenance.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S90c61b00561945a38cc8643f566c8393s.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984063824,
+      "attr_name": "Brand Name",
+      "attr_value": "AILBTON"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204622,
+      "attr_name": "Luminous Flux",
+      "attr_value": "2000-82000"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 4744000,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "24V"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 7104,
+      "attr_name": "Voltage",
+      "attr_value": "24v"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002546,
+      "attr_name": "Certification",
+      "attr_value": "UL"
+     },
+     {
+      "attr_name_id": 200000522,
+      "attr_value_id": -1,
+      "attr_name": "Average Life (hrs)",
+      "attr_value": "500000"
+     },
+     {
+      "attr_name_id": 200001264,
+      "attr_value_id": 200008906,
+      "attr_name": "Strip type",
+      "attr_value": "Flat 5-wire"
+     },
+     {
+      "attr_name_id": 235,
+      "attr_value_id": 200003587,
+      "attr_name": "Power Generation",
+      "attr_value": "Touch"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002649,
+      "attr_name": "Item Type",
+      "attr_value": "Strip"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 1982300262,
+      "attr_name": "Certification",
+      "attr_value": "RoHs"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105586002,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "4.8",
+    "store_name": "AILBTON STRING LIGHTING Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217910571471796380",
+  "_trace_id_": "2141315917910571471783681e0e79"
+ }
+}

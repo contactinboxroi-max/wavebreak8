@@ -1,0 +1,246 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:9131278654#3m;200007763:201336106;400079803:21897913863",
+      "offer_sale_price": "8.09",
+      "sku_id": "12000060772727974",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "50.51",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "8.09",
+      "sku_available_stock": 898,
+      "id": "136:9131278654#3m;200007763:201336106;400079803:21897913863",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Emitting Color8",
+         "sku_image": "https://ae01.alicdn.com/kf/S77d68a0b292940dab8c960b4f7fc8af4c.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "3m",
+         "property_value_id": 9131278654,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "No plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 21897913863,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:9131245839#2m;200007763:201336106;400079803:21897913863",
+      "offer_sale_price": "7.61",
+      "sku_id": "12000060772727973",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.61",
+      "sku_available_stock": 501,
+      "id": "136:9131245839#2m;200007763:201336106;400079803:21897913863",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Emitting Color2",
+         "sku_image": "https://ae01.alicdn.com/kf/S1569a45a066343f5a8553913d951785fR.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "2m",
+         "property_value_id": 9131245839,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "No plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 21897913863,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:173#1m;200007763:201336106;400079803:21897913863",
+      "offer_sale_price": "7.03",
+      "sku_id": "12000060772727972",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.96",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "7.03",
+      "sku_available_stock": 613,
+      "id": "136:173#1m;200007763:201336106;400079803:21897913863",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S211bd9ff31054495b9d09951164a0668m.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "1m",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "No plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 21897913863,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S47d8f1fd4f78440a97acb39d86c8e9a0z.jpg;https://ae01.alicdn.com/kf/S52ff146125e94488afbc6fe5308ea1797.jpg;https://ae01.alicdn.com/kf/Sfb8d9ea75efe4d908211568386f761e65.jpg;https://ae01.alicdn.com/kf/S4170728c532f4fb3b61e828cf24e6743G.jpg;https://ae01.alicdn.com/kf/Sc38524547932400cbf470830f1d50cb8G.jpg;https://ae01.alicdn.com/kf/S118c37ebff2b4e44aafc83626a90efaad.jpg;https://ae01.alicdn.com/kf/Sfa430993908448fa8f7fd1e6c0a1ad68n.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 6,
+    "package_length": 18,
+    "gross_weight": "0.32",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013311658865,
+    "sub_product_id": "{\"US\":3256813125344113}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Ambience Redefined: Enhance your gaming setup, living room, or bedroom with these stylish neon RGB LED strip lights. With various color combinations, you can create the perfect mood and atmosphere for any occasion.\\nElevate your gaming room decor with our Neon Gaming Lights! Our flexible neon LED strip lights come equipped with music sync, let the light and frequency change according to the surrounding sound. Perfect for gamers and streamers alike, these flexible neon lights offer complete customization to suit your style.\\nVersatility and Flexibility: With its unparalleled flexibility, this neon strip can be easily bent into any shape or design, and cut to fit your desired length. Perfect for DIY neon signs or adding a pop of color to any space, these neon lights are ideal for parties, bars and decorating rooms.\\nSmart Design: Our neon smart LED strip lights come with a wide range of features that make them easy to use and control. With the use of remote, you can change the lighting settings and colors to match your mood and environment, and you can also use the timer switch function to turn on all the neon LED lights in your room along with the morning alarm clock.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4170728c532f4fb3b61e828cf24e6743G.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S50cfabc57b764ca5927250b492fc55c8a.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S52ff146125e94488afbc6fe5308ea1797.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfb8d9ea75efe4d908211568386f761e65.jpg\",\"style\":{\"width\":1500,\"height\":1500}}}]}",
+    "subject": "RGB Neon Rope Lights, Flexible LED Neon Strip Lights, Remote Control & Music Sync, Multiple Lighting Modes, DIY Neon Lights for Bedroom, Gaming Room, Outdoor Party Wall Decor",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001051,
+    "product_id": 3256813125344113,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>Ambience Redefined: Enhance your gaming setup, living room, or bedroom with these stylish neon RGB LED strip lights. With various color combinations, you can create the perfect mood and atmosphere for any occasion.</p>\n\n<p>Elevate your gaming room decor with our Neon Gaming Lights! Our flexible neon LED strip lights come equipped with music sync, let the light and frequency change according to the surrounding sound. Perfect for gamers and streamers alike, these flexible neon lights offer complete customization to suit your style.</p>\n\n<p>Versatility and Flexibility: With its unparalleled flexibility, this neon strip can be easily bent into any shape or design, and cut to fit your desired length. Perfect for DIY neon signs or adding a pop of color to any space, these neon lights are ideal for parties, bars and decorating rooms.</p>\n\n<p>Smart Design: Our neon smart LED strip lights come with a wide range of features that make them easy to use and control. With the use of remote, you can change the lighting settings and colors to match your mood and environment, and you can also use the timer switch function to turn on all the neon LED lights in your room along with the morning alarm clock.</p>\n\n<p>&nbsp;</p>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4170728c532f4fb3b61e828cf24e6743G.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S50cfabc57b764ca5927250b492fc55c8a.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S52ff146125e94488afbc6fe5308ea1797.jpg\"><img referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfb8d9ea75efe4d908211568386f761e65.jpg\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204835,
+      "attr_name": "Luminous Flux",
+      "attr_value": "249-2000"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2467,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 4001,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "12 V"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 4001,
+      "attr_name": "Voltage",
+      "attr_value": "12 V"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Manufacturer",
+      "attr_value": "11"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Bluetooth/Wifi",
+      "attr_value": "Not Applicable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Power Supply",
+      "attr_value": "USB"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Smart Equipment",
+      "attr_value": "Not Smart Devices"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature",
+      "attr_value": "Color Changing"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105839827,
+    "store_name": "HomingHome Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017910572748116901",
+  "_trace_id_": "21013cc617910572748075959e0e9a"
+ }
+}

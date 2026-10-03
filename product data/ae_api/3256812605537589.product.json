@@ -1,0 +1,152 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "16.08",
+      "sku_id": "12000059370982141",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "100.49",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "16.08",
+      "sku_available_stock": 20,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S392a46e4787f49d1a625875b99f5f3c9r.jpg;https://ae01.alicdn.com/kf/S4e0df3dbcd404456ad0e71aad5e566e6X.jpg;https://ae01.alicdn.com/kf/Se94a47d470dc4014b7c82e10ce0c383aG.jpg;https://ae01.alicdn.com/kf/S7f908319c3144614a4394b35f6e65b6ew.jpg;https://ae01.alicdn.com/kf/S291429b54f2f439b95d82adafbfed44aU.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "1.0",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012791852341,
+    "sub_product_id": "{\"US\":3256812605537589}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S392a46e4787f49d1a625875b99f5f3c9r.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4e0df3dbcd404456ad0e71aad5e566e6X.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se94a47d470dc4014b7c82e10ce0c383aG.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f908319c3144614a4394b35f6e65b6ew.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S291429b54f2f439b95d82adafbfed44aU.jpg\",\"style\":{\"width\":900,\"height\":900}}}]}",
+    "subject": "LED Strip Lights IP68 Outdoor Waterproof, 5V USB Powered, Music Sync Bluetooth APP/RF Remote Control Lights for Balcony, Deck,",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200323146,
+    "product_id": 3256812605537589,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S392a46e4787f49d1a625875b99f5f3c9r.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4e0df3dbcd404456ad0e71aad5e566e6X.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se94a47d470dc4014b7c82e10ce0c383aG.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f908319c3144614a4394b35f6e65b6ew.jpg\" alt=\"description\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S291429b54f2f439b95d82adafbfed44aU.jpg\" alt=\"description\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 349906,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 2468,
+      "attr_name": "Assembly Required",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 3625,
+      "attr_name": "Voltage",
+      "attr_value": "380V"
+     },
+     {
+      "attr_name_id": 200007025,
+      "attr_value_id": 200844187,
+      "attr_name": "Installation Method",
+      "attr_value": "Assembly"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349906,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2468,
+      "attr_name": "Is Smart Device",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 350525,
+      "attr_name": "Power Source",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204622,
+      "attr_name": "Luminous Flux",
+      "attr_value": "2000-82000"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105502782,
+    "store_name": "Lyvian1 Store",
+    "store_country_code": "US"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c11517910571447237200",
+  "_trace_id_": "2140da8b17910571447212501e0f5d"
+ }
+}
