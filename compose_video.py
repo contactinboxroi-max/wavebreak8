@@ -1165,9 +1165,14 @@ REEL_JOBS["mop_grey_full"] = dict(REEL_JOBS["mop_grey"], out="mop_grey_full_reel
                                   beats=[REEL_JOBS["mop_grey"]["beats"][0],
                                          dict(REEL_JOBS["mop_grey"]["beats"][1], clip=(0.1, 1.15)),
                                          *REEL_JOBS["mop_grey"]["beats"][2:]])
+# Its opening words are Hooksmith option 1 (owner 2026-10-03, "yes option 1"): the first line names
+# the viewer and the second finishes the sentence. closet_black keeps its own words.
 REEL_JOBS["closet_black_full"] = dict(REEL_JOBS["closet_black"], out="closet_black_full_reel.mp4", full=True,
-                                      beats=[dict(REEL_JOBS["closet_black"]["beats"][0], clip=(30.8, 32.75)),
-                                             *REEL_JOBS["closet_black"]["beats"][1:]])
+                                      beats=[dict(REEL_JOBS["closet_black"]["beats"][0], clip=(30.8, 32.75),
+                                                  say="If your closet rod is packed hanger to hanger"),
+                                             dict(REEL_JOBS["closet_black"]["beats"][1],
+                                                  say="one hook, five hangers, one spot on the rod"),
+                                             *REEL_JOBS["closet_black"]["beats"][2:]])
 
 
 def _ease_back(t):
