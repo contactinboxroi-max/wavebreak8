@@ -76,6 +76,24 @@
       "via": "metricool",
       "verified": "API GET /v5/pins read board and link 2026-10-03",
       "note": "Metricool post 387201390 (owner 'yes post it'); the listing's own explainer card, square; words from Pinterest Trends via the API"
+    },
+    "pants-hanger-multilayer-white::value": {
+      "pinId": "1124774075720397500",
+      "board": "Home Organization",
+      "style": "value",
+      "ts": 1791017420,
+      "via": "metricool",
+      "verified": "API GET /v5/pins read board and link 2026-10-03",
+      "note": "Metricool post 387207788 (owner 'yes to all 4'); weekly batch 1 of 4; search words: closet organization hacks"
+    },
+    "mop-holder-6-colors::value": {
+      "pinId": "1124774075720397739",
+      "board": "Home Organization",
+      "style": "value",
+      "ts": 1791017779,
+      "via": "metricool",
+      "verified": "API GET /v5/pins read board and link 2026-10-03",
+      "note": "Metricool post 387209038 (owner 'yes to all 4'); weekly batch 2 of 4; search words: mop and broom storage ideas"
     }
   },
   "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."
