@@ -1,0 +1,241 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#1 Set",
+      "offer_sale_price": "19.57",
+      "sku_id": "12000058419881751",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.55",
+      "offer_bulk_sale_price": "19.57",
+      "sku_available_stock": 38,
+      "id": "14:29#1 Set",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S75a06dc535c04edc8859cec23989ecb0b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 Set",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006155#1 Set",
+      "offer_sale_price": "19.36",
+      "sku_id": "12000058419881750",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.09",
+      "offer_bulk_sale_price": "19.36",
+      "sku_available_stock": 4,
+      "id": "14:200006155#1 Set",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "DARK GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S74933b19c97b4a71afc0bd20c88ee47af.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 Set",
+         "property_value_id": 200006155,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002130#1 Piece",
+      "offer_sale_price": "2.81",
+      "sku_id": "12000058419881753",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.86",
+      "offer_bulk_sale_price": "2.81",
+      "sku_available_stock": 48,
+      "id": "14:200002130#1 Piece",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Ivory",
+         "sku_image": "https://ae01.alicdn.com/kf/Se20db04bfca34fcdb39bede827352457n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 Piece",
+         "property_value_id": 200002130,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#1 Set",
+      "offer_sale_price": "18.91",
+      "sku_id": "12000058419881752",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.02",
+      "offer_bulk_sale_price": "18.91",
+      "sku_available_stock": 5,
+      "id": "14:1052#1 Set",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd18e0f004b9e42659bf46ec31307b4cck.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1 Set",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7124a13b0afe4faa90e23764fa039ca56.jpg",
+       "ali_member_id": 6004017645,
+       "media_id": 5000526576943,
+       "media_url": "https://video.aliexpress-media.com/play/5000526576943.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sb0c1188373354415990975f76825031fl.jpg;https://ae01.alicdn.com/kf/Sb1d41631082e453ea502f947c30f06f1M.jpg;https://ae01.alicdn.com/kf/S7cf84116580c4abbac92ec138f1d51b02.png;https://ae01.alicdn.com/kf/Sfdb8fb755a994116ad88264ff368fbaeI.png;https://ae01.alicdn.com/kf/S8152577c959e445686b3d2fc594fdf9b8.png;https://ae01.alicdn.com/kf/Se1fea830bb8a48a4adf033ff2fed3f4aY.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 24,
+    "package_height": 6,
+    "package_length": 30,
+    "gross_weight": "0.363",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012460226879,
+    "sub_product_id": "{\"US\":3256812273912127}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb0c1188373354415990975f76825031fl.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1d41631082e453ea502f947c30f06f1M.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb861a14265a74cbba773cc1e8d8df28fP.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7cf84116580c4abbac92ec138f1d51b02.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfdb8fb755a994116ad88264ff368fbaeI.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8152577c959e445686b3d2fc594fdf9b8.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3ead3c33abb94ccea49e56740c8f80b8V.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd453d878927946cd8951980cc5bd1261B.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6570aed1ca8f4695b9fc52e0b226e5e4i.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S66054e9fdb694b0db7f07d7e9f1a83a8u.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b620d24e1e84fdc9cfb9d41558151dbh.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S64aa667d41ec4815b0da0537ce92e9bcD.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S74933b19c97b4a71afc0bd20c88ee47af.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S75a06dc535c04edc8859cec23989ecb0b.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd18e0f004b9e42659bf46ec31307b4cck.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se20db04bfca34fcdb39bede827352457n.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"media\",\"data\":{\"mediaId\":5000526584244,\"previewImage\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7124a13b0afe4faa90e23764fa039ca56.jpg\"}}]}",
+    "subject": "1 Set of Manicure and Pedicure Polishing and Shaping Tools, Electric Nail Grinder Set with USB Rechargeable Battery - 32 Adjusta",
+    "evaluation_count": "2",
+    "sales_count": "42",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001309,
+    "product_id": 3256812273912127,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb0c1188373354415990975f76825031fl.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1d41631082e453ea502f947c30f06f1M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb861a14265a74cbba773cc1e8d8df28fP.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7cf84116580c4abbac92ec138f1d51b02.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfdb8fb755a994116ad88264ff368fbaeI.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8152577c959e445686b3d2fc594fdf9b8.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3ead3c33abb94ccea49e56740c8f80b8V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd453d878927946cd8951980cc5bd1261B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6570aed1ca8f4695b9fc52e0b226e5e4i.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S66054e9fdb694b0db7f07d7e9f1a83a8u.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8b620d24e1e84fdc9cfb9d41558151dbh.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S64aa667d41ec4815b0da0537ce92e9bcD.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S74933b19c97b4a71afc0bd20c88ee47af.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S75a06dc535c04edc8859cec23989ecb0b.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd18e0f004b9e42659bf46ec31307b4cck.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se20db04bfca34fcdb39bede827352457n.jpg\" slate-data-type=\"image\"/></p><div><div><div><div class=\"detailmodule_media\"><div class=\"video-container-5000526584244\"><div class=\"detail-video\" id=\"5000526584244\" data-previewUrl=\"https://ae-pic-a1.aliexpress-media.com/kf/S7124a13b0afe4faa90e23764fa039ca56.jpg\"></div></div></div></dada-widget:video></div></div></div><p><br/></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000914,
+      "attr_value_id": 353078,
+      "attr_name": "Power Source",
+      "attr_value": "Battery powered"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1983486025,
+      "attr_name": "Voltage",
+      "attr_value": "Below-50V AC (Safety Extra-Low Voltage AC, SELV AC)"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 186,
+      "attr_value_id": 100009342,
+      "attr_name": "Output Voltage",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 19261,
+      "attr_value_id": 100009342,
+      "attr_name": "Power (W)",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002965,
+      "attr_name": "Item Type",
+      "attr_value": "Electric Manicure Drill & Accessory"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105260737,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105261632 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2102ece217910316041375105",
+  "_trace_id_": "2151fd3a17910316041376272e0fd9"
+ }
+}

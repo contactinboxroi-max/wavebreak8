@@ -1,0 +1,203 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193#A",
+      "offer_sale_price": "28.35",
+      "sku_id": "12000055860295247",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "32.96",
+      "offer_bulk_sale_price": "28.35",
+      "sku_available_stock": 12,
+      "id": "14:193#A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbdf229fd25b945b6b065612fb996e4ef8.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "A",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7702036d48b04848b1a6424800545ccdc.jpg",
+       "ali_member_id": 246254697,
+       "media_id": 5000501900965,
+       "media_url": "https://video.aliexpress-media.com/play/5000501900965.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S978adb07bd29496ab3b42b30e16f2ed7G.png;https://ae01.alicdn.com/kf/Sdcc6a9fb3c09465f8b1cb010f2c8070fK.png;https://ae01.alicdn.com/kf/Sfc14b913a4444a49a3a655fe05ab6982A.png;https://ae01.alicdn.com/kf/Se880964d9608427c89aa9f9dd64db71a5.png;https://ae01.alicdn.com/kf/Sb0825480c19946da9f34aba0ef780a32z.png;https://ae01.alicdn.com/kf/Sb0ee5079612b4f168672cd5cd320f485Y.png"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 10,
+    "package_length": 20,
+    "gross_weight": "0.400",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009288152571,
+    "sub_product_id": "{\"US\":3256809101837819}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S63273dd0b0ec45e49f7fb666b5e37bc7J.png\",\"style\":{\"width\":800,\"height\":66}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Introduction:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Scale: 1/32\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:About 13cm long\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: alloy+plastic\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: As shown in the picture\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Purpose: Collect displays, gifts, and static decorations\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note: This is just a model\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"There are no 100% perfect products, please purchase with caution\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Like it, don't miss it.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If you have any questions, please contact customer service.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf7c7b02a5783435c877681c77e3fe4ffT.png\",\"style\":{\"width\":798,\"height\":66}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S733737d3eb464bfe9a36984891e8b197m.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6b2d40ca499c4f2da7f9a168ff3020ccY.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se64ddb9b57714bd69616fc91cc1d017eH.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8cf8b7a636af43f48414da762d32366eL.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S567fd6a24d0646548677760809563cfaZ.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa253645396c540ff9c1b5b8236fc68d4S.png\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "American Authentic Jada 1:32 Cadi ECTO-1 White Simulation Alloy Car Model Adult Classic Collection Display Gift Souvenir Boy Toy",
+    "evaluation_count": "1",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 100001793,
+    "product_id": 3256809101837819,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S63273dd0b0ec45e49f7fb666b5e37bc7J.png\" slate-data-type=\"image\"/></p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Product Introduction:</span></p><p><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Scale: 1/32</span></p><p><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Size:About 13cm long</span></p><p><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Material: alloy+plastic</span></p><p><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Color: As shown in the picture</span></p><p><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Purpose: Collect displays, gifts, and static decorations</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(244, 78, 59);font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Note: This is just a model</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(244, 78, 59);font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">There are no 100% perfect products, please purchase with caution</span></p><p><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">Like it, don&#x27;t miss it.</span></p><p><span style=\"font-size:20px;font-family:&quot;comic sans ms&quot;, cursive\">If you have any questions, please contact customer service.</span></p><p><img width=\"798\" height=\"66\" src=\"https://ae01.alicdn.com/kf/Sf7c7b02a5783435c877681c77e3fe4ffT.png\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S733737d3eb464bfe9a36984891e8b197m.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6b2d40ca499c4f2da7f9a168ff3020ccY.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se64ddb9b57714bd69616fc91cc1d017eH.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8cf8b7a636af43f48414da762d32366eL.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S567fd6a24d0646548677760809563cfaZ.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa253645396c540ff9c1b5b8236fc68d4S.png\" slate-data-type=\"image\"/><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201301530,
+      "attr_name": "Brand Name",
+      "attr_value": "WELLY"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 385160229,
+      "attr_name": "Recommend Age",
+      "attr_value": "14+y"
+     },
+     {
+      "attr_name_id": 284246618,
+      "attr_value_id": 1252564184,
+      "attr_name": "Is Electric",
+      "attr_value": "No battery"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 622,
+      "attr_value_id": 1252564184,
+      "attr_name": "Battery",
+      "attr_value": "No battery"
+     },
+     {
+      "attr_name_id": 200310261,
+      "attr_value_id": 349906,
+      "attr_name": "Barcode",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": 200003304,
+      "attr_name": "Features",
+      "attr_value": "Diecast"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Cadi ECTO-1"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": -1,
+      "attr_name": "Voltage",
+      "attr_value": "0"
+     },
+     {
+      "attr_name_id": 200001484,
+      "attr_value_id": 200010656,
+      "attr_name": "Ship/Naval Vessel",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 20705,
+      "attr_value_id": 200003318,
+      "attr_name": "Scale",
+      "attr_value": "1:32"
+     },
+     {
+      "attr_name_id": 200000600,
+      "attr_value_id": -1,
+      "attr_name": "Warning",
+      "attr_value": "This is just a model"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100016672,
+      "attr_name": "Type",
+      "attr_value": "Finished Goods"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "As  Shows"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Use",
+      "attr_value": "Collection Gift Decoration"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "About 13cm long"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101553107,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "HYINUO CAR MODEL Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c5a217910308998035085",
+  "_trace_id_": "2101611117910308998024192e0fc4"
+ }
+}

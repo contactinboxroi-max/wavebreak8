@@ -1,0 +1,394 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:206750969#C;14:29#White;200007763:201336100",
+      "offer_sale_price": "27.59",
+      "sku_id": "12000050097242060",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.59",
+      "offer_bulk_sale_price": "27.59",
+      "sku_available_stock": 0,
+      "id": "5:206750969#C;14:29#White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S94fe2d2be34b4ba887ef60c3c3e6e3f8Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "0.8*1.4",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "C",
+         "property_value_id": 206750969,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200008327#B;14:29#White;200007763:201336100",
+      "offer_sale_price": "18.65",
+      "sku_id": "12000050097242061",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.65",
+      "offer_bulk_sale_price": "18.65",
+      "sku_available_stock": 0,
+      "id": "5:200008327#B;14:29#White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S94fe2d2be34b4ba887ef60c3c3e6e3f8Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "2*2.6",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "B",
+         "property_value_id": 200008327,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200008328#A;14:29#White;200007763:201336100",
+      "offer_sale_price": "8.70",
+      "sku_id": "12000050097242062",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.70",
+      "offer_bulk_sale_price": "8.70",
+      "sku_available_stock": 9,
+      "id": "5:200008328#A;14:29#White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S94fe2d2be34b4ba887ef60c3c3e6e3f8Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "5*2.6",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "A",
+         "property_value_id": 200008328,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200008329#D;14:29#White;200007763:201336100",
+      "offer_sale_price": "55.91",
+      "sku_id": "12000050097242063",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.91",
+      "offer_bulk_sale_price": "55.91",
+      "sku_available_stock": 0,
+      "id": "5:200008329#D;14:29#White;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S94fe2d2be34b4ba887ef60c3c3e6e3f8Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "3*1.4",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "D",
+         "property_value_id": 200008329,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3e20223c5c884fa6bc220d0e4df0318cU.jpg;https://ae01.alicdn.com/kf/S33223413a4d54fa18123cbf7e0aa0034j.jpg;https://ae01.alicdn.com/kf/S4b85896571094798b78a2ac519468780z.jpg;https://ae01.alicdn.com/kf/Sf636a8a2df11426a968e81fef9d3f57dx.jpg;https://ae01.alicdn.com/kf/Sb411b1b75a9341ae85a5183e7847e4374.jpg;https://ae01.alicdn.com/kf/Sab010583f6ed4bee863e5891b176ba35l.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 22,
+    "package_height": 1,
+    "package_length": 26,
+    "gross_weight": "0.528",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009766666820,
+    "sub_product_id": "{\"US\":3256809580352068}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\\nEnhances your home with this Lace Curtain, features vintaged flower embroidery and a sheer voile designin that elegant to any room.\\nUsing advanced jacquard knitting techniques, this lace curtains durability lightweighted, and feature perfectly for home decoration.\\nFor vintaged Curtain enthusiasts, renters, and homeowners who appreciatehome decoration, this lace curtain offers both fashion and functionality.\\nPerfectly for living room, bedrooms, dining area, or kitchens, these curtains create a warm and fashion while allowing naturally light to filter through.\\nEasy installation designing, machine washable lace curtain enhances privacy in your home.\\nSpecifications:\\nWidth about 140cm/55.11in\\nLength:about 100cm/39.37in 160cm/62.99in 200cm/78.74in 260cm/102.36in Optional\\nComponent:Polyester\\nColor As Pictures White\\nPackage Includes:\\n1PC Lace Curtain\\nNote:\\nDue to problem of light effects,there might be tolerances in product, please understand.\\nPlease allow 0-1cm error due to the measurements\\n\\n\\n\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S30ce1fe03cc2498793bdf826d133d415m.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S33223413a4d54fa18123cbf7e0aa0034j.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4b85896571094798b78a2ac519468780z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf636a8a2df11426a968e81fef9d3f57dx.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb411b1b75a9341ae85a5183e7847e4374.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sab010583f6ed4bee863e5891b176ba35l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4fb159148f284b78bdd125ac4360ada0g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S244fce3de0594aae89c0c05bb24b96c46.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfc2a9346a96f4d02ad41fb8b0e3b7f5cq.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sab37555b517442aca70f257440b9f0c0m.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "H7ED Vintaged Lace Curtains Flower Embroidery For Bedroom Living Room Decoration",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 40502,
+    "product_id": 3256809580352068,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-size: 18px;\"><b>Features:</b><br><span style=\"background: white; color: #fff;\">OOTDTY</span> &nbsp;<br>Enhances your home with this Lace Curtain, features vintaged flower embroidery and a sheer voile designin that elegant to any room.<br>Using advanced jacquard knitting techniques, this lace curtains durability lightweighted, and feature perfectly for home decoration.<br>For vintaged Curtain enthusiasts, renters, and homeowners who appreciatehome decoration, this lace curtain offers both fashion and functionality.<br>Perfectly for living room, bedrooms, dining area, or kitchens, these curtains create a warm and fashion while allowing naturally light to filter through.<br>Easy installation designing, machine washable lace curtain enhances privacy in your home.<br><br><b>Specifications:</b><br>Width about 140cm/55.11in<br>Length:about 100cm/39.37in 160cm/62.99in 200cm/78.74in 260cm/102.36in Optional<br>Component:Polyester<br>Color As Pictures White<br><br><b>Package Includes:</b><br>1PC Lace Curtain<br><br><b>Note:</b><br>Due to problem of light effects,there might be tolerances in product, please understand.<br>Please allow 0-1cm error due to the measurements<br><br><img src=\"https://ae01.alicdn.com/kf/S30ce1fe03cc2498793bdf826d133d415m.jpg\" style=\"width:800px;\"><br><img src=\"https://ae01.alicdn.com/kf/S33223413a4d54fa18123cbf7e0aa0034j.jpg\" style=\"width:800px;\"><br><img src=\"https://ae01.alicdn.com/kf/S4b85896571094798b78a2ac519468780z.jpg\" style=\"width:800px;\"><br><img src=\"https://ae01.alicdn.com/kf/Sf636a8a2df11426a968e81fef9d3f57dx.jpg\" style=\"width:800px;\"><br><img src=\"https://ae01.alicdn.com/kf/Sb411b1b75a9341ae85a5183e7847e4374.jpg\" style=\"width:800px;\"><br><img src=\"https://ae01.alicdn.com/kf/Sab010583f6ed4bee863e5891b176ba35l.jpg\" style=\"width:800px;\"><br><img src=\"https://ae01.alicdn.com/kf/S4fb159148f284b78bdd125ac4360ada0g.jpg\" style=\"width:800px;\"><br><img src=\"https://ae01.alicdn.com/kf/S244fce3de0594aae89c0c05bb24b96c46.jpg\" style=\"width:800px;\"><br><img src=\"https://ae01.alicdn.com/kf/Sfc2a9346a96f4d02ad41fb8b0e3b7f5cq.jpg\" style=\"width:800px;\"><br><img src=\"https://ae01.alicdn.com/kf/Sab37555b517442aca70f257440b9f0c0m.jpg\" style=\"width:800px;\">\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 275931195,
+      "attr_value_id": 497808393,
+      "attr_name": "Number of panels",
+      "attr_value": "1 panel"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 340863826,
+      "attr_value_id": 104727278,
+      "attr_name": "Craft of Weaving",
+      "attr_value": "Non-Woven"
+     },
+     {
+      "attr_name_id": 400064808,
+      "attr_value_id": 16088519,
+      "attr_name": "Fabric Square Weight",
+      "attr_value": "70gsm"
+     },
+     {
+      "attr_name_id": 200000867,
+      "attr_value_id": 1753,
+      "attr_name": "Type",
+      "attr_value": "Curtain"
+     },
+     {
+      "attr_name_id": 78,
+      "attr_value_id": 462,
+      "attr_name": "Location",
+      "attr_value": "Window"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 200011183,
+      "attr_name": "Installation Type",
+      "attr_value": "Exterior Installation"
+     },
+     {
+      "attr_name_id": 100004171,
+      "attr_value_id": 100013397,
+      "attr_name": "Type",
+      "attr_value": "Furniture Films"
+     },
+     {
+      "attr_name_id": 200001516,
+      "attr_value_id": 200011793,
+      "attr_name": "Applicable Window Type",
+      "attr_value": "Bay Window"
+     },
+     {
+      "attr_name_id": 263,
+      "attr_value_id": 100006012,
+      "attr_name": "Technics",
+      "attr_value": "Plain Dyed"
+     },
+     {
+      "attr_name_id": 229,
+      "attr_value_id": 3113,
+      "attr_name": "Surface Treatment",
+      "attr_value": "Opaque"
+     },
+     {
+      "attr_name_id": 229,
+      "attr_value_id": 100013395,
+      "attr_name": "Surface Treatment",
+      "attr_value": "Stained"
+     },
+     {
+      "attr_name_id": 200001517,
+      "attr_value_id": 200011199,
+      "attr_name": "Format",
+      "attr_value": "ROPE"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 361883,
+      "attr_name": "Function",
+      "attr_value": "blackout"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200001519,
+      "attr_value_id": 200011230,
+      "attr_name": "Opening and Closing Method",
+      "attr_value": "Left and Right Biparting Open"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001248,
+      "attr_name": "Pattern Type",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": 275938739,
+      "attr_value_id": 2467,
+      "attr_name": "double layer",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 764,
+      "attr_name": "Style",
+      "attr_value": "Classic Style"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 83,
+      "attr_name": "Use",
+      "attr_value": "Home"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 1594,
+      "attr_name": "Use",
+      "attr_value": "Hospital"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200,
+      "attr_name": "Use",
+      "attr_value": "Hotel"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 201441329,
+      "attr_name": "Type",
+      "attr_value": "Roman Shades"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 268981108,
+      "attr_value_id": 3262824,
+      "attr_name": "Tiebacks",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 275937347,
+      "attr_value_id": 2467,
+      "attr_name": "with blackout coating",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101361931,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Shop5434136 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517910314137455137",
+  "_trace_id_": "2151fd3a17910314137447711e0d87"
+ }
+}

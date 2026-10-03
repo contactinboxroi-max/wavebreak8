@@ -1,0 +1,143 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193;200007763:201336106",
+      "offer_sale_price": "13.88",
+      "sku_id": "12000057536809936",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "55.53",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "13.88",
+      "sku_available_stock": 25,
+      "id": "14:193;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S0e7ff35999fc485caea335eabc42385ff.jpg;https://ae01.alicdn.com/kf/Sdec9e403db26469fbc228f37640a4b82a.jpg;https://ae01.alicdn.com/kf/Sf71aa95bbd8e4633910436613108518ag.jpg;https://ae01.alicdn.com/kf/Sc3067397f29f4995b84e074e63a3f4c18.jpg;https://ae01.alicdn.com/kf/S87efc15ad0bc4d9c904f77c45554a830x.jpg;https://ae01.alicdn.com/kf/Sfbd06c002f6642c293f07f8686579afe7.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 3,
+    "package_length": 16,
+    "gross_weight": "0.46",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012110769082,
+    "sub_product_id": "{\"US\":3256811924454330}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Quiet Operation & \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0Speed Settings:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0Equipped with an ultra-quiet motor, this efile nail drill runs smoothly with minimal vibration, providing a comfortable and undisturbed manicure experience. It offers 5\u00a0adjustable speed levels to adapt to different tasks: crank up the speed for fast gel polish removal or dial it down for precise nail shaping and detailed cuticle care. Customize your manicure process exactly to your preferences with easy speed control.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Multi-Functional Kit:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0As an all-in-one nail care solution, this kit includes interchangeable heads designed for filing, buffing, polishing and trimming. It\u2019s suitable for fingernails, toenails, cuticles and even your pet\u2019s claws\u2014its gentle operation makes it safe for sensitive skin. Whether you\u2019re a beginner exploring DIY nail art or a seasoned nail lover, this electric nail drill covers every nail care need in one box, saving you the cost of purchasing multiple tools.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fast Gel Curing:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0This electric nail drill kit comes with an integrated UV lamp that quickly cures gel X nails and regular gel nails. Featuring 2 convenient timer options (20s/60s) and one-button control, it ensures every layer of gel hardens fully, leaving no sticky residue or half-cured polish. It takes the guesswork out of at-home manicures, helping you achieve salon-worthy, long-lasting results effortlessly without additional curing tools.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Intuitive LCD Display:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0The built-in LED display clearly shows real-time speed, remaining battery life and curing time at a glance, keeping you fully informed of the tool\u2019s status. It also features on/off mode, speed adjustment and one-touch UV light control. Even if you\u2019ve never used an electric nail drill or nail file before, you can master all operations in minutes, making professional nail care accessible to everyone.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Hassle-Free Cordless Design:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0Powered by a high-capacity lithium battery, this cordless nail drill delivers hassle-free nail care with its wireless and portable build. Say goodbye to tangled cords forever whether you\u2019re using it as an at-home electric nail file, packing it in your bag for travel or touching up nails on the go, it offers maximum flexibility. A single charge supports weeks of use, perfectly matching the rhythm of busy lifestyles and eliminating the trouble of frequent recharging.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Name: Electric Nail Grinder\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Metal+ABS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Pink/Black\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size: 13.5*1.9cm/5.31*0.74inch\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Maximum Speed: 20000rpm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Battery Capacity: 180mAh\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Adjustable Speed:\u00a0Five Levels\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Rotation Direction: Forward/Reverse\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1\u00d7Nail Drill\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"6\u00d7Sanding Rings\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"12\u00d7Sanding Bits\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1\u00d7USB Cable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seed14b3e6e854be194ebadfa208adf07f.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Multi-Functional  Wireless Nail Drill  with UV Lamp & Screen Manicure Cutter Nail Repair Pedicure Milling Cutter Polisher Sander",
+    "evaluation_count": "0",
+    "sales_count": "2",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200001309,
+    "product_id": 3256811924454330,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><span><p><b><span style=\"font-family: Arial;font-size: 16px\">Description:</span></b><b></b></p><p><b><span style=\"font-family: Arial;font-size: 16px\">Quiet Operation &amp; </span></b><b><span style=\"font-family: \u5b8b\u4f53;font-size: 16px\"><span style=\"font-family:Arial\">5</span></span></b><b><span style=\"font-family: Arial;font-size: 16px\">&nbsp;Speed Settings:</span></b><span style=\";font-family:Arial;font-size:16px\">&nbsp;Equipped with an ultra-quiet motor, this efile nail drill runs smoothly with minimal vibration, providing a comfortable and undisturbed manicure experience. It offers </span><span style=\";font-family:\u5b8b\u4f53;font-size:16px\"><span style=\"font-family:Arial\">5</span></span><span style=\";font-family:Arial;font-size:16px\">&nbsp;adjustable speed levels to adapt to different tasks: crank up the speed for fast gel polish removal or dial it down for precise nail shaping and detailed cuticle care. Customize your manicure process exactly to your preferences with easy speed control.</span><b></b></p><p><b><span style=\"font-family: Arial;font-size: 16px\">Multi-Functional Kit:</span></b><span style=\";font-family:Arial;font-size:16px\">&nbsp;As an all-in-one nail care solution, this kit includes interchangeable heads designed for filing, buffing, polishing and trimming. It\u2019s suitable for fingernails, toenails, cuticles and even your pet\u2019s claws\u2014its gentle operation makes it safe for sensitive skin. Whether you\u2019re a beginner exploring DIY nail art or a seasoned nail lover, this electric nail drill covers every nail care need in one box, saving you the cost of purchasing multiple tools.</span><b></b></p><p><b><span style=\"font-family: Arial;font-size: 16px\">Fast Gel Curing:</span></b><span style=\";font-family:Arial;font-size:16px\">&nbsp;This electric nail drill kit comes with an integrated UV lamp that quickly cures gel X nails and regular gel nails. Featuring 2 convenient timer options (20s/60s) and one-button control, it ensures every layer of gel hardens fully, leaving no sticky residue or half-cured polish. It takes the guesswork out of at-home manicures, helping you achieve salon-worthy, long-lasting results effortlessly without additional curing tools.</span></p><p><b><span style=\"font-family: Arial;font-size: 16px\">Intuitive LCD Display:</span></b><span style=\";font-family:Arial;font-size:16px\">&nbsp;The built-in LED display clearly shows real-time speed, remaining battery life and curing time at a glance, keeping you fully informed of the tool\u2019s status. It also features on/off mode, speed adjustment and one-touch UV light control. Even if you\u2019ve never used an electric nail drill or nail file before, you can master all operations in minutes, making professional nail care accessible to everyone.</span></p><p><b><span style=\"font-family: Arial;font-size: 16px\">Hassle-Free Cordless Design:</span></b><span style=\";font-family:Arial;font-size:16px\">&nbsp;Powered by a high-capacity lithium battery, this cordless nail drill delivers hassle-free nail care with its wireless and portable build. Say goodbye to tangled cords forever whether you\u2019re using it as an at-home electric nail file, packing it in your bag for travel or touching up nails on the go, it offers maximum flexibility. A single charge supports weeks of use, perfectly matching the rhythm of busy lifestyles and eliminating the trouble of frequent recharging.</span></p><p><span style=\";font-family:Arial;font-size:16px\">&nbsp;</span></p><p><b><span style=\"font-family: Arial;font-size: 16px\">Specifications:</span></b><b></b></p><p><span style=\";font-family:Arial;font-size:16px\">Name: </span><span style=\";font-family:Arial;font-size:16px\">Electric Nail </span><span style=\"font-family: Helvetica;color: rgb(34, 34, 34);letter-spacing: 0;font-size: 16px;background: rgb(255, 255, 255)\">Grinder</span></p><p><span style=\";font-family:Arial;font-size:16px\">Material: Metal</span><span style=\";font-family:\u5b8b\u4f53;font-size:16px\"><span style=\"font-family:Arial\">+</span></span><span style=\";font-family:Arial;font-size:16px\">ABS</span></p><p><span style=\";font-family:Arial;font-size:16px\">Color: Pink/Black</span></p><p><span style=\";font-family:Arial;font-size:16px\">Size: 13.5</span><span style=\";font-family:\u5b8b\u4f53;font-size:16px\"><span style=\"font-family:Arial\">*</span></span><span style=\";font-family:Arial;font-size:16px\">1.9</span><span style=\";font-family:Arial;font-size:16px\">cm/</span><span style=\";font-family:Arial;font-size:16px\">5.31</span><span style=\";font-family:\u5b8b\u4f53;font-size:16px\"><span style=\"font-family:Arial\">*</span></span><span style=\";font-family:Arial;font-size:16px\">0.74inch</span></p><p><span style=\";font-family:Arial;font-size:16px\">Maximum Speed: </span><span style=\";font-family:\u5b8b\u4f53;font-size:16px\"><span style=\"font-family:Arial\">20</span></span><span style=\";font-family:Arial;font-size:16px\">000rpm</span></p><p><span style=\";font-family:Arial;font-size:16px\">Battery Capacity: 180mAh</span></p><p><span style=\"font-family: Arial;letter-spacing: 0;font-size: 16px\">Adjustable Speed:</span><span style=\"font-family: \u5b8b\u4f53;letter-spacing: 0;font-size: 16px\">&nbsp;</span><span style=\";font-family:Arial;font-size:16px\">Five </span><span style=\"font-family: Arial;letter-spacing: 0;font-size: 16px\">Levels</span></p><p style=\"margin-top:5px;margin-right:0;margin-bottom:5px;margin-left:0;text-indent:0\"><span style=\"font-family: Arial;letter-spacing: 0;font-size: 16px\">Rotation Direction: </span><span style=\";font-family:\u5b8b\u4f53;font-size:16px\"><span style=\"font-family:Arial\">F</span></span><span style=\";font-family:Arial;font-size:16px\">orward/</span><span style=\";font-family:\u5b8b\u4f53;font-size:16px\"><span style=\"font-family:Arial\">R</span></span><span style=\";font-family:Arial;font-size:16px\">everse</span></p><p><b><span style=\"font-family: Arial;font-size: 16px\">&nbsp;</span></b></p><p><b><span style=\"font-family: Arial;font-size: 16px\">Package Included:</span></b><b></b></p><p><span style=\";font-family:Arial;font-size:16px\">1</span><span style=\";font-family:Arial;font-size:16px\">\u00d7</span><span style=\";font-family:Arial;font-size:16px\">Nail Drill</span></p><p><span style=\";font-family:Arial;font-size:16px\">6</span><span style=\";font-family:Arial;font-size:16px\">\u00d7</span><span style=\";font-family:Arial;font-size:16px\">Sanding Rings</span></p><p><span style=\";font-family:Arial;font-size:16px\">12</span><span style=\";font-family:Arial;font-size:16px\">\u00d7</span><span style=\";font-family:Arial;font-size:16px\">Sanding Bits</span></p><p><span style=\";font-family:Arial;font-size:16px\">1</span><span style=\";font-family:Arial;font-size:16px\">\u00d7</span><span style=\";font-family:Arial;font-size:16px\">USB Cable</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seed14b3e6e854be194ebadfa208adf07f.jpg\" alt=\"1143304344578428928.jpg\"/></p></span></div><p><br/></p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1983485816,
+      "attr_name": "Voltage",
+      "attr_value": "Below-75V DC (Safety Extra-Low Voltage DC, SELV DC)"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 855,
+      "attr_value_id": 48851917,
+      "attr_name": "No-Load Speed",
+      "attr_value": "20000rpm"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002965,
+      "attr_name": "Item Type",
+      "attr_value": "Electric Manicure Drill & Accessory"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105329425,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.4",
+    "store_name": "EvoMotive Store",
+    "store_country_code": "US",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517910315353727254",
+  "_trace_id_": "0b8ded7b17910315353704864e0f26"
+ }
+}

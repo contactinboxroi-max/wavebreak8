@@ -1,0 +1,204 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004891#Green;200007763:201336100;400079803:1983475403",
+      "offer_sale_price": "17.18",
+      "sku_id": "12000059462948045",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "35.78",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "17.18",
+      "sku_available_stock": 497,
+      "id": "14:200004891#Green;200007763:201336100;400079803:1983475403",
+      "sku_bulk_order": 3,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lavender",
+         "sku_image": "https://ae01.alicdn.com/kf/S30ed919eebcf4630beb86c0c024d7da9q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 200004891,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "100V-240V EU Plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 1983475403,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#Blue;200007763:201336100;400079803:1983475403",
+      "offer_sale_price": "17.31",
+      "sku_id": "12000059462948047",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "36.06",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "17.31",
+      "sku_available_stock": 496,
+      "id": "14:173#Blue;200007763:201336100;400079803:1983475403",
+      "sku_bulk_order": 3,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa91382dc663b4cddb231bea88aa10f85W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "100V-240V EU Plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 1983475403,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#Yellow;200007763:201336100;400079803:1983475403",
+      "offer_sale_price": "17.27",
+      "sku_id": "12000059462948046",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "35.99",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "17.27",
+      "sku_available_stock": 500,
+      "id": "14:366#Yellow;200007763:201336100;400079803:1983475403",
+      "sku_bulk_order": 3,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S67a7f091931e4b1da91430dc2061d463Y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "100V-240V EU Plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 1983475403,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc941608d1e5f4674a8809f8c68b0c9f0e.jpg;https://ae01.alicdn.com/kf/S2099da8b9e4d49bc9e9a3a51906710bfX.jpg;https://ae01.alicdn.com/kf/S12965ac51f9a40b7a6611a6a87fe39dea.jpg;https://ae01.alicdn.com/kf/S4da0b14c131f40e6b64e90fd22c6f464F.jpg;https://ae01.alicdn.com/kf/Sed59270917944231979bf83aa7b2d1ebT.jpg;https://ae01.alicdn.com/kf/S2c87193eef784340abacea67221eff3fQ.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 11,
+    "package_length": 19,
+    "gross_weight": "0.463",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012455031172,
+    "sub_product_id": "{\"US\":3256812268716420}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb14609bf603c4bd996505690eb9355f1f.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Portable Fruit and Vegetable Washing Machine Portable Fruit and Vegetable Purifier Cleaner Machine No Scrubbing USB Powered for Cleaning Veggie Grains Rice Meat Seafood\\nFeatures:\\n1.Deep Purification with Hydroxyl Ions: Utilizing advanced electrolysis, this produce cleaner effectively transforms regular tap water into a powerful cleaning solution, easily removing surface residues and restoring the natural taste of grapes, leafy greens, and other foods without chemical additives.\\n2.Comprehensive Cleaning Results: Surpassing standard rinsing, this fruit cleaner employs cutting-edge ion purification to efficiently cleanse berries, meats, grains, and more, ensuring thorough removal of contaminants for healthier daily meals and greater peace of mind for your family.\\n3.Effortless One-Touch Operation: Designed for convenience, the portable fruit and vegetable washing machine offers gentle, hands-free cleaning great even for delicate produce like raspberries. Simply immerse, press a button, and let it quietly work-no manual scrubbing required.\\n4.USB Rechargeable &amp; Wireless Portability: With a compact body and cordless, rechargeable design, this oh-ion food purifier is great for kitchens, camping, or RV use. No tangled wires or complicated installations-just grab and clean wherever you need.\\n5.Filter-Free Eco-Friendly Maintenance: The fruit and vegetable purifier cleaner machine operates purely on water electrolysis, requiring zero filter changes or ongoing costs. Comes with a charging base and manual, making it a practical, cost-effective kitchen companion.Specification:\\nOrigin: Mainland China\\nProduct dimensions: 6.38 x 3.86 x 3.86 inches\\nMaterial: ABSNote:\\nDue to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!\\nPlease allow a 1-2 cm difference in measurements due to manual measuring.\\nPortable Fruit and Vegetable Washing Machine Portable Fruit and Vegetable Purifier Cleaner Machine No Scrubbing USB Powered for Cleaning Veggie Grains Rice Meat Seafood\\nFeatures:\\n1.Deep Purification with Hydroxyl Ions: Utilizing advanced electrolysis, this produce cleaner effectively transforms regular tap water into a powerful cleaning solution, easily removing surface residues and restoring the natural taste of grapes, leafy greens, and other foods without chemical additives.\\n2.Comprehensive Cleaning Results: Surpassing standard rinsing, this fruit cleaner employs cutting-edge ion purification to efficiently cleanse berries, meats, grains, and more, ensuring thorough removal of contaminants for healthier daily meals and greater peace of mind for your family.\\n3.Effortless One-Touch Operation: Designed for convenience, the portable fruit and vegetable washing machine offers gentle, hands-free cleaning great even for delicate produce like raspberries. Simply immerse, press a button, and let it quietly work-no manual scrubbing required.\\n4.USB Rechargeable &amp; Wireless Portability: With a compact body and cordless, rechargeable design, this oh-ion food purifier is great for kitchens, camping, or RV use. No tangled wires or complicated installations-just grab and clean wherever you need.\\n5.Filter-Free Eco-Friendly Maintenance: The fruit and vegetable purifier cleaner machine operates purely on water electrolysis, requiring zero filter changes or ongoing costs. Comes with a charging base and manual, making it a practical, cost-effective kitchen companion.Specification:\\nOrigin: Mainland China\\nProduct dimensions: 6.38 x 3.86 x 3.86 inches\\nMaterial: ABSNote:\\nDue to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!\\nPlease allow a 1-2 cm difference in measurements due to manual measuring.\\nPortable Fruit and Vegetable Washing Machine Portable Fruit and Vegetable Purifier Cleaner Machine No Scrubbing USB Powered for Cleaning Veggie Grains Rice Meat Seafood\\nFeatures:\\n1.Deep Purification with Hydroxyl Ions: Utilizing advanced electrolysis, this produce cleaner effectively transforms regular tap water into a powerful cleaning solution, easily removing surface residues and restoring the natural taste of grapes, leafy greens, and other foods without chemical additives.\\n2.Comprehensive Cleaning Results: Surpassing standard rinsing, this fruit cleaner employs cutting-edge ion purification to efficiently cleanse berries, meats, grains, and more, ensuring thorough removal of contaminants for healthier daily meals and greater peace of mind for your family.\\n3.Effortless One-Touch Operation: Designed for convenience, the portable fruit and vegetable washing machine offers gentle, hands-free cleaning great even for delicate produce like raspberries. Simply immerse, press a button, and let it quietly work-no manual scrubbing required.\\n4.USB Rechargeable &amp; Wireless Portability: With a compact body and cordless, rechargeable design, this oh-ion food purifier is great for kitchens, camping, or RV use. No tangled wires or complicated installations-just grab and clean wherever you need.\\n5.Filter-Free Eco-Friendly Maintenance: The fruit and vegetable purifier cleaner machine operates purely on water electrolysis, requiring zero filter changes or ongoing costs. Comes with a charging base and manual, making it a practical, cost-effective kitchen companion.Specification:\\nOrigin: Mainland China\\nProduct dimensions: 6.38 x 3.86 x 3.86 inches\\nMaterial: ABSNote:\\nDue to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!\\nPlease allow a 1-2 cm difference in measurements due to manual measuring.\\nPortable Fruit and Vegetable Washing Machine Portable Fruit and Vegetable Purifier Cleaner Machine No Scrubbing USB Powered for Cleaning Veggie Grains Rice Meat Seafood\\nFeatures:\\n1.Deep Purification with Hydroxyl Ions: Utilizing advanced electrolysis, this produce cleaner effectively transforms regular tap water into a powerful cleaning solution, easily removing surface residues and restoring the natural taste of grapes, leafy greens, and other foods without chemical additives.\\n2.Comprehensive Cleaning Results: Surpassing standard rinsing, this fruit cleaner employs cutting-edge ion purification to efficiently cleanse berries, meats, grains, and more, ensuring thorough removal of contaminants for healthier daily meals and greater peace of mind for your family.\\n3.Effortless One-Touch Operation: Designed for convenience, the portable fruit and vegetable washing machine offers gentle, hands-free cleaning great even for delicate produce like raspberries. Simply immerse, press a button, and let it quietly work-no manual scrubbing required.\\n4.USB Rechargeable &amp; Wireless Portability: With a compact body and cordless, rechargeable design, this oh-ion food purifier is great for kitchens, camping, or RV use. No tangled wires or complicated installations-just grab and clean wherever you need.\\n5.Filter-Free Eco-Friendly Maintenance: The fruit and vegetable purifier cleaner machine operates purely on water electrolysis, requiring zero filter changes or ongoing costs. Comes with a charging base and manual, making it a practical, cost-effective kitchen companion.Specification:\\nOrigin: Mainland China\\nProduct dimensions: 6.38 x 3.86 x 3.86 inches\\nMaterial: ABSNote:\\nDue to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!\\nPlease allow a 1-2 cm difference in measurements due to manual measuring.\\n\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2b79aad7ffe149d4b76d3776a0926d50m.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"1 xProduce Cleaner\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S30ed919eebcf4630beb86c0c024d7da9q.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa91382dc663b4cddb231bea88aa10f85W.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc136ff47c3684a5c8ff2264d7c9d51526.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69b6626c821b489c9fd8b8696a344f5dd.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0e4327261e84481984f6f2fdae117d53g.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9bef2df77f2e4ffc8a981daf8966bc4dt.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12965ac51f9a40b7a6611a6a87fe39dea.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc941608d1e5f4674a8809f8c68b0c9f0e.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S67e1232b22f845b5bb98a4553b8683f5h.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2c87193eef784340abacea67221eff3fQ.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4da0b14c131f40e6b64e90fd22c6f464F.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sed59270917944231979bf83aa7b2d1ebT.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9e8303d56a7f4e578ad8c99e3ca07607Q.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4366af297bdf42d384795720f748a4adD.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfccaaeac5e26467abe6117d832114742P.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc681ed5edaa247a58e580d8e6b5085abS.jpg\",\"style\":{\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S42a7c980c2d1469ba9c267d6051f834c0.jpg\",\"style\":{\"paddingBottom\":10}}}]}",
+    "subject": "Fruit Cleaner No Scrubbing Fruit and Vegetable Purifier Cleaner Machine USB Powered for Cleaning Veggie Grains Rice Meat Seafood",
+    "evaluation_count": "6",
+    "sales_count": "119",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 64315,
+    "product_id": 3256812268716420,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p>\r\n\t<span><br />\r\n</span> \r\n\t<table class=\"ke-zeroborder\" width=\"100%\" cellspacing=\"0\" cellpadding=\"0\" border=\"0\">\r\n\t\t<tbody>\r\n\t\t\t<tr>\r\n\t\t\t\t<td>\r\n\t\t\t\t\t<div>\r\n\t\t\t\t\t\t<div>\r\n\t\t\t\t\t\t\t<p class=\"MsoNormal\">\r\n\t\t\t\t\t\t\t\t<div style=\"font-size: 28px; font-family: tahoma, geneva, sans-serif; font-weight: bold; padding: 2px 2px;\">\n\t\t\t\t<kse:widget data-widget-type=\"customText\" id=\"1005000005886825\" title=\"Code\" type=\"custom\"></kse:widget>\n\t\t\t\t</div>\r\n\t\t\t\t\t\t\t</p>\r\n\t\t\t\t\t\t</div>\r\n<img src=\"https://ae01.alicdn.com/kf/Sb14609bf603c4bd996505690eb9355f1f.jpg\" width=\"960\" height=\"78\" alt=\"\" /> \r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<div style=\"padding:15px;border:solid 1px #aeaeae;\">\r\n\t\t\t\t\t\t \r\n\t\t\tPortable Fruit and Vegetable Washing Machine Portable Fruit and Vegetable Purifier Cleaner Machine No Scrubbing USB Powered for Cleaning Veggie Grains Rice Meat Seafood<br />\n<b>Features:</b><br />\n<b>1.Deep Purification with Hydroxyl Ions:</b> Utilizing advanced electrolysis, this produce cleaner effectively transforms regular tap water into a powerful cleaning solution, easily removing surface residues and restoring the natural taste of grapes, leafy greens, and other foods without chemical additives.<br />\n<b>2.Comprehensive Cleaning Results:</b> Surpassing standard rinsing, this fruit cleaner employs cutting-edge ion purification to efficiently cleanse berries, meats, grains, and more, ensuring thorough removal of contaminants for healthier daily meals and greater peace of mind for your family.<br />\n<b>3.Effortless One-Touch Operation:</b> Designed for convenience, the portable fruit and vegetable washing machine offers gentle, hands-free cleaning great even for delicate produce like raspberries. Simply immerse, press a button, and let it quietly work-no manual scrubbing required.<br />\n<b>4.USB Rechargeable &amp; Wireless Portability:</b> With a compact body and cordless, rechargeable design, this oh-ion food purifier is great for kitchens, camping, or RV use. No tangled wires or complicated installations-just grab and clean wherever you need.<br />\n<b>5.Filter-Free Eco-Friendly Maintenance:</b> The fruit and vegetable purifier cleaner machine operates purely on water electrolysis, requiring zero filter changes or ongoing costs. Comes with a charging base and manual, making it a practical, cost-effective kitchen companion.<br /><br/><br/><strong>Specification:</strong><br />\nOrigin: Mainland China<br />\nProduct dimensions: 6.38 x 3.86 x 3.86 inches<br />\nMaterial: ABS<br />\n<br />\n<br />\n<strong>Note:</strong><br />\nDue to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!<br />\nPlease allow a 1-2 cm difference in measurements due to manual measuring.<br /><br>Portable Fruit and Vegetable Washing Machine Portable Fruit and Vegetable Purifier Cleaner Machine No Scrubbing USB Powered for Cleaning Veggie Grains Rice Meat Seafood<br />\n<b>Features:</b><br />\n<b>1.Deep Purification with Hydroxyl Ions:</b> Utilizing advanced electrolysis, this produce cleaner effectively transforms regular tap water into a powerful cleaning solution, easily removing surface residues and restoring the natural taste of grapes, leafy greens, and other foods without chemical additives.<br />\n<b>2.Comprehensive Cleaning Results:</b> Surpassing standard rinsing, this fruit cleaner employs cutting-edge ion purification to efficiently cleanse berries, meats, grains, and more, ensuring thorough removal of contaminants for healthier daily meals and greater peace of mind for your family.<br />\n<b>3.Effortless One-Touch Operation:</b> Designed for convenience, the portable fruit and vegetable washing machine offers gentle, hands-free cleaning great even for delicate produce like raspberries. Simply immerse, press a button, and let it quietly work-no manual scrubbing required.<br />\n<b>4.USB Rechargeable &amp; Wireless Portability:</b> With a compact body and cordless, rechargeable design, this oh-ion food purifier is great for kitchens, camping, or RV use. No tangled wires or complicated installations-just grab and clean wherever you need.<br />\n<b>5.Filter-Free Eco-Friendly Maintenance:</b> The fruit and vegetable purifier cleaner machine operates purely on water electrolysis, requiring zero filter changes or ongoing costs. Comes with a charging base and manual, making it a practical, cost-effective kitchen companion.<br /><br/><br/><strong>Specification:</strong><br />\nOrigin: Mainland China<br />\nProduct dimensions: 6.38 x 3.86 x 3.86 inches<br />\nMaterial: ABS<br />\n<br />\n<br />\n<strong>Note:</strong><br />\nDue to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!<br />\nPlease allow a 1-2 cm difference in measurements due to manual measuring.<br /><br>Portable Fruit and Vegetable Washing Machine Portable Fruit and Vegetable Purifier Cleaner Machine No Scrubbing USB Powered for Cleaning Veggie Grains Rice Meat Seafood<br />\n<b>Features:</b><br />\n<b>1.Deep Purification with Hydroxyl Ions:</b> Utilizing advanced electrolysis, this produce cleaner effectively transforms regular tap water into a powerful cleaning solution, easily removing surface residues and restoring the natural taste of grapes, leafy greens, and other foods without chemical additives.<br />\n<b>2.Comprehensive Cleaning Results:</b> Surpassing standard rinsing, this fruit cleaner employs cutting-edge ion purification to efficiently cleanse berries, meats, grains, and more, ensuring thorough removal of contaminants for healthier daily meals and greater peace of mind for your family.<br />\n<b>3.Effortless One-Touch Operation:</b> Designed for convenience, the portable fruit and vegetable washing machine offers gentle, hands-free cleaning great even for delicate produce like raspberries. Simply immerse, press a button, and let it quietly work-no manual scrubbing required.<br />\n<b>4.USB Rechargeable &amp; Wireless Portability:</b> With a compact body and cordless, rechargeable design, this oh-ion food purifier is great for kitchens, camping, or RV use. No tangled wires or complicated installations-just grab and clean wherever you need.<br />\n<b>5.Filter-Free Eco-Friendly Maintenance:</b> The fruit and vegetable purifier cleaner machine operates purely on water electrolysis, requiring zero filter changes or ongoing costs. Comes with a charging base and manual, making it a practical, cost-effective kitchen companion.<br /><br/><br/><strong>Specification:</strong><br />\nOrigin: Mainland China<br />\nProduct dimensions: 6.38 x 3.86 x 3.86 inches<br />\nMaterial: ABS<br />\n<br />\n<br />\n<strong>Note:</strong><br />\nDue to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!<br />\nPlease allow a 1-2 cm difference in measurements due to manual measuring.<br /><br>Portable Fruit and Vegetable Washing Machine Portable Fruit and Vegetable Purifier Cleaner Machine No Scrubbing USB Powered for Cleaning Veggie Grains Rice Meat Seafood<br />\n<b>Features:</b><br />\n<b>1.Deep Purification with Hydroxyl Ions:</b> Utilizing advanced electrolysis, this produce cleaner effectively transforms regular tap water into a powerful cleaning solution, easily removing surface residues and restoring the natural taste of grapes, leafy greens, and other foods without chemical additives.<br />\n<b>2.Comprehensive Cleaning Results:</b> Surpassing standard rinsing, this fruit cleaner employs cutting-edge ion purification to efficiently cleanse berries, meats, grains, and more, ensuring thorough removal of contaminants for healthier daily meals and greater peace of mind for your family.<br />\n<b>3.Effortless One-Touch Operation:</b> Designed for convenience, the portable fruit and vegetable washing machine offers gentle, hands-free cleaning great even for delicate produce like raspberries. Simply immerse, press a button, and let it quietly work-no manual scrubbing required.<br />\n<b>4.USB Rechargeable &amp; Wireless Portability:</b> With a compact body and cordless, rechargeable design, this oh-ion food purifier is great for kitchens, camping, or RV use. No tangled wires or complicated installations-just grab and clean wherever you need.<br />\n<b>5.Filter-Free Eco-Friendly Maintenance:</b> The fruit and vegetable purifier cleaner machine operates purely on water electrolysis, requiring zero filter changes or ongoing costs. Comes with a charging base and manual, making it a practical, cost-effective kitchen companion.<br /><br/><br/><strong>Specification:</strong><br />\nOrigin: Mainland China<br />\nProduct dimensions: 6.38 x 3.86 x 3.86 inches<br />\nMaterial: ABS<br />\n<br />\n<br />\n<strong>Note:</strong><br />\nDue to different monitor settings and lighting conditions, the actual color of the item may vary slightly from the pictures. Thanks for your understanding!<br />\nPlease allow a 1-2 cm difference in measurements due to manual measuring.<br /> <br />\r\n\r\n\t\t\t\t\t</div>\r\n<br />\r\n\t\t\t\t\t<div>\r\n\t\t\t\t\t\t<img src=\"https://ae01.alicdn.com/kf/S2b79aad7ffe149d4b76d3776a0926d50m.jpg\" width=\"960\" height=\"78\" alt=\"\" /> \r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<div style=\"padding:15px;border:solid 1px #aeaeae;\">\r\n\t\t\t\t\t\t \r\n\t\t1 x&nbsp;Produce Cleaner<br>or<br>1 x&nbsp;Produce Cleaner<br>or<br>1 x&nbsp;Produce Cleaner<br>or<br>1 x&nbsp;Produce Cleaner <br />\r\n\r\n\t\t\t\t\t</div>\r\n<br />\r\n\t\t\t\t\t<div style=\"text-align:center;\">\r\n\t\t\t\t\t\t <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S30ed919eebcf4630beb86c0c024d7da9q.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa91382dc663b4cddb231bea88aa10f85W.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc136ff47c3684a5c8ff2264d7c9d51526.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69b6626c821b489c9fd8b8696a344f5dd.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0e4327261e84481984f6f2fdae117d53g.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9bef2df77f2e4ffc8a981daf8966bc4dt.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S12965ac51f9a40b7a6611a6a87fe39dea.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc941608d1e5f4674a8809f8c68b0c9f0e.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S67e1232b22f845b5bb98a4553b8683f5h.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2c87193eef784340abacea67221eff3fQ.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4da0b14c131f40e6b64e90fd22c6f464F.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sed59270917944231979bf83aa7b2d1ebT.jpg\" alt=\"\" width=\"auto\" />  <img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9e8303d56a7f4e578ad8c99e3ca07607Q.jpg\" alt=\"\" width=\"auto\" /> \r\n\t\t\t\t\t</div>\r\n<br />\r\n<br />\r\n\t\t\t\t\t<div>\r\n\t\t\t\t\t\t<img src=\"https://ae01.alicdn.com/kf/S4366af297bdf42d384795720f748a4adD.jpg\" width=\"960\" height=\"78\" alt=\"\" /> \r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<div style=\"padding:15px;border:solid 1px #aeaeae;\">\r\n\t\t\t\t\t\t<p class=\"MsoNormal\">\r\n\t\t\t\t\t\t\t<div style=\"font-size: 28px; font-family: tahoma, geneva, sans-serif; font-weight: bold; padding: 2px 2px;\">\n\t\t\t\t<kse:widget data-widget-type=\"relatedProduct\" id=\"1005000004368449\" title=\"\u5bb6\u7535\" type=\"relation\"></kse:widget>\n\t\t\t\t</div>\r\n\t\t\t\t\t\t</p>\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<p>\r\n\t\t\t\t\t\t<img src=\"https://ae01.alicdn.com/kf/Sfccaaeac5e26467abe6117d832114742P.jpg\" width=\"960\" height=\"453\" alt=\"\" /> \r\n\t\t\t\t\t</p>\r\n\t\t\t\t\t<p>\r\n\t\t\t\t\t\t<img src=\"https://ae01.alicdn.com/kf/Sc681ed5edaa247a58e580d8e6b5085abS.jpg\" width=\"960\" height=\"582\" alt=\"\" /> \r\n\t\t\t\t\t</p>\r\n\t\t\t\t\t<p>\r\n\t\t\t\t\t\t<img src=\"https://ae01.alicdn.com/kf/S42a7c980c2d1469ba9c267d6051f834c0.jpg\" width=\"960\" height=\"588\" alt=\"\" /> \r\n\t\t\t\t\t</p>\r\n\t\t\t\t\t<p>\r\n\t\t\t\t\t\t<br />\r\n\t\t\t\t\t</p>\r\n\t\t\t\t</td>\r\n\t\t\t</tr>\r\n\t\t</tbody>\r\n\t</table>\r\n</p></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 26,
+      "attr_value_id": 200007370,
+      "attr_name": "Capacity",
+      "attr_value": "<4L"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 349,
+      "attr_value_id": 200009926,
+      "attr_name": "Structure",
+      "attr_value": "No Washing Basket"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101349090,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "HEYHEY Worldwide Dropshipping Store Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517910313278965734",
+  "_trace_id_": "2140d33617910313278944303e111e"
+ }
+}

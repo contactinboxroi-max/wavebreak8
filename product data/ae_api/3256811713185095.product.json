@@ -1,0 +1,164 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006151#3cm",
+      "offer_sale_price": "4.18",
+      "sku_id": "12000056947639288",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.37",
+      "offer_bulk_sale_price": "4.18",
+      "sku_available_stock": 1,
+      "id": "14:200006151#3cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S7daa130f0bcf4a20b91f6272016d132aN.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3cm",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#4-4.5",
+      "offer_sale_price": "6.20",
+      "sku_id": "12000056947639289",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.40",
+      "offer_bulk_sale_price": "6.20",
+      "sku_available_stock": 1,
+      "id": "14:200006152#4-4.5",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S3e08e16f49a74dcda935e180e20fecbbs.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "4-4.5",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006153#5-5.5",
+      "offer_sale_price": "8.89",
+      "sku_id": "12000056947639290",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.77",
+      "offer_bulk_sale_price": "8.89",
+      "sku_available_stock": 0,
+      "id": "14:200006153#5-5.5",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S9b60786d3ee241c4b855252913cbcde7C.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5-5.5",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9b60786d3ee241c4b855252913cbcde7C.jpg;https://ae01.alicdn.com/kf/S1448f6b587284a0cb39e9f5050f34bdas.jpg;https://ae01.alicdn.com/kf/S1deb4e3049874995ae5d7f8d10820130F.jpg;https://ae01.alicdn.com/kf/S32f4c7f21ace4362931f7d546bd526b6p.jpg;https://ae01.alicdn.com/kf/Sf350d21c52da4e66b07b9a4c82e4eec77.jpg;https://ae01.alicdn.com/kf/S3e08e16f49a74dcda935e180e20fecbbs.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 4,
+    "package_length": 15,
+    "gross_weight": "0.046",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011899499847,
+    "sub_product_id": "{\"US\":3256811713185095}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Artificially Created\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" As an artificially created stone, it combines the beauty of nature with modern craftsmanship.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Elegant Home Decor\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" This Blue Smelting Quartz Crystal Ball serves as an elegant home decor, adding a touch of sophistication to any room.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High-Quality Material\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Crafted from high-quality crystal material, this crystal ball ensures durability and longevity.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile Size\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Available in sizes ranging from 30mm to 60mm, this crystal ball can be placed anywhere for maximum impact.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Perfect Gift\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" It makes an ideal gift for holidays such as Halloween, Christmas, Easter, and Thanksgiving, offering a unique and thoughtful present.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Blue Smelting Quartz Crystal Ball 30mm-60mm Elegant Home Decor Perfect Holiday Gift for Halloween Christmas Easter Thanksgiving",
+    "evaluation_count": "8",
+    "sales_count": "37",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042146,
+    "product_id": 3256811713185095,
+    "detail": "<p><strong>Artificially Created</strong></p><p>As an artificially created stone, it combines the beauty of nature with modern craftsmanship.</p><p><strong>Elegant Home Decor</strong></p><p>This Blue Smelting Quartz Crystal Ball serves as an elegant home decor, adding a touch of sophistication to any room.</p><p><strong>High-Quality Material</strong></p><p>Crafted from high-quality crystal material, this crystal ball ensures durability and longevity.</p><p><strong>Versatile Size</strong></p><p>Available in sizes ranging from 30mm to 60mm, this crystal ball can be placed anywhere for maximum impact.</p><p><strong>Perfect Gift</strong></p><p>It makes an ideal gift for holidays such as Halloween, Christmas, Easter, and Thanksgiving, offering a unique and thoughtful present.</p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1878967342,
+      "attr_name": "Brand Name",
+      "attr_value": "WORRY STONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 275069851,
+      "attr_value_id": 2467,
+      "attr_name": "Is Natural Material",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 394,
+      "attr_name": "Material",
+      "attr_value": "CRYSTAL"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104994179,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "CUPIDCRYSTAL Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c11517910310169474956",
+  "_trace_id_": "21013cc617910310169455371e0e9e"
+ }
+}

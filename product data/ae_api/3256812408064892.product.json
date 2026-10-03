@@ -1,0 +1,158 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:173#Blue",
+      "offer_sale_price": "19.61",
+      "sku_id": "12000058812638184",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.62",
+      "offer_bulk_sale_price": "19.61",
+      "sku_available_stock": 18,
+      "id": "14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S520f179a41dd495d8da86e59e88e9e19F.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#Green",
+      "offer_sale_price": "19.65",
+      "sku_id": "12000058812638182",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.72",
+      "offer_bulk_sale_price": "19.65",
+      "sku_available_stock": 20,
+      "id": "14:175#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa19922639d5840449bbc8d376483b048t.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#Yellow",
+      "offer_sale_price": "20.62",
+      "sku_id": "12000058812638183",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.87",
+      "offer_bulk_sale_price": "20.62",
+      "sku_available_stock": 3,
+      "id": "14:366#Yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf077af12bb17484faad38ad734603543w.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S969ed2629b5746c5b57fd02541649afbF.jpg;https://ae01.alicdn.com/kf/S8b8c3acaa6e94f7591bfcee014d9ec17o.jpg;https://ae01.alicdn.com/kf/Sb1bd54bace5147069ebe746b0e2fc003q.jpg;https://ae01.alicdn.com/kf/S01887c4c54684746b4bc75cc23b04759u.jpg;https://ae01.alicdn.com/kf/Sa0729529ea73431ca8edabe78f56555eX.jpg;https://ae01.alicdn.com/kf/S09180176083c4f34b9b7618dff39e0b7i.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 10,
+    "package_length": 21,
+    "gross_weight": "0.465",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012594379644,
+    "sub_product_id": "{\"US\":3256812408064892}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Efficient Food Purification: Elevate your food safety with our advanced fruit and vegetable purifier. This innovative device is engineered to effectively target and eliminate pesticide residues, boasting an impressive **95.2% residue removal rate**. Enjoy the peace of mind that comes with knowing your produce is thoroughly cleaned and ready for consumption.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Advanced Hydroxyl Ion Technology: Experience purification at its best, powered by cutting-edge hydroxyl ion technology. Our cleaner utilizes water as its primary resource, generating powerful cleansing agents without the need for **any consumables, ozone, or additional additives**. This method ensures deep purification while preserving the natural taste and nutritional integrity of your food.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Wireless and Portable Convenience: Designed for modern living, this cleaner offers unparalleled convenience with its completely wireless operation, allowing you to purify food in any container you choose. Its compact and portable design makes it perfect for both home kitchens and travel. Further enhance your experience with **contact fast charging, speeding up by 50%**, and a simple one-key start for effortlessly cleaning fruits, vegetables, meats, and seafood.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Superior Sterilization Performance: Prioritize your family's health with a cleaning solution that delivers an exceptional **sterilization rate of over 99.99%**. Through an efficient oxidation reaction, it actively works to eliminate pathogenic microorganisms, ensuring your ingredients are not just clean but also hygienically safe for eating directly after purification.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Quality Construction and Compact Size: Crafted from high-quality plastic, this purifier combines reliability with a functional aesthetic, featuring design in green, yellow, and blue. Its sleek and space-saving dimensions of **19 x 11 x 11 cm (7.48\\\" x 4.33\\\" x 4.33\\\")** make it an unobtrusive yet essential appliance for any kitchen.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package list\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Fruit and Vegetable Purifier\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dear buyer,Welcome to our store. We guarantee the quality of our products.we will be ready to reply you ASAP.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf44fcca03d254e78aa9486ec342a86edT.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S16ab3df36cc24926bcd67e80d842f198z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S603a90d58b67405a8b76418ca473333dk.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S969ed2629b5746c5b57fd02541649afbF.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b8c3acaa6e94f7591bfcee014d9ec17o.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1bd54bace5147069ebe746b0e2fc003q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S01887c4c54684746b4bc75cc23b04759u.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5847e9e77c73456fb3c2fbd2a1464e7ap.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4ea7bb08ae4c4b60bccd46e9711b22beg.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4bd942ad1ebe42c98c8a6ce11d1df04fd.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0f7baa0104f84f3688c80d565f241467D.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se3cece7c73774e1c9e9a53725431458f1.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0729529ea73431ca8edabe78f56555eX.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S09180176083c4f34b9b7618dff39e0b7i.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S187b0b279fc741d6a9acb3ec2af7dcbfh.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4e979bd85fc4a37a294358a0e3b8a3fJ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc6b85f8af1d143359e2143665f4a8e222.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4119e963eabd46a1beb147f36c5dc5f7P.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S58f69422288747dcb5a67e109bfe8151l.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S53459d9a1fe54cd9a643564d140bb6406.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4c2b1f09f3c4447906d52160cc624742.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S74505b9467164074a63d2edc7dc8453df.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Portable Fruit and Vegetable Cleaner OH-Ion Food Purifier Washer for Produce Meat Seafood Rechargeable IPX7 Waterproof Device",
+    "evaluation_count": "3",
+    "sales_count": "45",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 64315,
+    "product_id": 3256812408064892,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Description<br><br>1.  Efficient Food Purification: Elevate your food safety with our advanced fruit and vegetable purifier. This innovative device is engineered to effectively target and eliminate pesticide residues, boasting an impressive **95.2% residue removal rate**. Enjoy the peace of mind that comes with knowing your produce is thoroughly cleaned and ready for consumption.<br>2.  Advanced Hydroxyl Ion Technology: Experience purification at its best, powered by cutting-edge hydroxyl ion technology. Our cleaner utilizes water as its primary resource, generating powerful cleansing agents without the need for **any consumables, ozone, or additional additives**. This method ensures deep purification while preserving the natural taste and nutritional integrity of your food.<br>3.  Wireless and Portable Convenience: Designed for modern living, this cleaner offers unparalleled convenience with its completely wireless operation, allowing you to purify food in any container you choose. Its compact and portable design makes it perfect for both home kitchens and travel. Further enhance your experience with **contact fast charging, speeding up by 50%**, and a simple one-key start for effortlessly cleaning fruits, vegetables, meats, and seafood.<br>4.  Superior Sterilization Performance: Prioritize your family's health with a cleaning solution that delivers an exceptional **sterilization rate of over 99.99%**. Through an efficient oxidation reaction, it actively works to eliminate pathogenic microorganisms, ensuring your ingredients are not just clean but also hygienically safe for eating directly after purification.<br>5.  Quality Construction and Compact Size: Crafted from high-quality plastic, this purifier combines reliability with a functional aesthetic, featuring design in green, yellow, and blue. Its sleek and space-saving dimensions of **19 x 11 x 11 cm (7.48\" x 4.33\" x 4.33\")** make it an unobtrusive yet essential appliance for any kitchen.<br><br>Package list<br><br>1 x Fruit and Vegetable Purifier<br></p>\n\t<div><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf44fcca03d254e78aa9486ec342a86edT.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S16ab3df36cc24926bcd67e80d842f198z.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S603a90d58b67405a8b76418ca473333dk.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S969ed2629b5746c5b57fd02541649afbF.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8b8c3acaa6e94f7591bfcee014d9ec17o.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1bd54bace5147069ebe746b0e2fc003q.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S01887c4c54684746b4bc75cc23b04759u.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5847e9e77c73456fb3c2fbd2a1464e7ap.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4ea7bb08ae4c4b60bccd46e9711b22beg.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4bd942ad1ebe42c98c8a6ce11d1df04fd.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0f7baa0104f84f3688c80d565f241467D.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se3cece7c73774e1c9e9a53725431458f1.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0729529ea73431ca8edabe78f56555eX.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S09180176083c4f34b9b7618dff39e0b7i.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S187b0b279fc741d6a9acb3ec2af7dcbfh.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4e979bd85fc4a37a294358a0e3b8a3fJ.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc6b85f8af1d143359e2143665f4a8e222.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4119e963eabd46a1beb147f36c5dc5f7P.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S58f69422288747dcb5a67e109bfe8151l.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S53459d9a1fe54cd9a643564d140bb6406.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4c2b1f09f3c4447906d52160cc624742.jpg\"><br><img style=\"max-width: 100%;width: 800px;vertical-align: middle;\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S74505b9467164074a63d2edc7dc8453df.jpg\"><br></div>\n\t<p style=\"font-size: 16px;font-family: Comic Sans MS, Verdana, Georgia;\">Dear buyer,Welcome to our store. We guarantee the quality of our products.we will be ready to reply you ASAP.</p>\n</div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 26,
+      "attr_value_id": 200006356,
+      "attr_name": "Capacity",
+      "attr_value": "4.1-6L"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105178382,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1105180362 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917910313414534919",
+  "_trace_id_": "212a7b8d17910313414514426e0d4f"
+ }
+}

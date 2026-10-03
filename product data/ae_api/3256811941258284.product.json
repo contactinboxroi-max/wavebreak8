@@ -1,0 +1,397 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#15 x 24cm",
+      "offer_sale_price": "5.24",
+      "sku_id": "12000057579319963",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.91",
+      "offer_bulk_sale_price": "5.24",
+      "sku_available_stock": 86,
+      "id": "14:10#15 x 24cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S058e93b6e0fe4c96b15faf584d9ab471d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "15 x 24cm",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#28 x 39cm",
+      "offer_sale_price": "13.00",
+      "sku_id": "12000057579319966",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.67",
+      "offer_bulk_sale_price": "13.00",
+      "sku_available_stock": 79,
+      "id": "14:175#28 x 39cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/Seb55c00f789749579fe7b501fa108e78h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "28 x 39cm",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#23 x 34cm",
+      "offer_sale_price": "9.36",
+      "sku_id": "12000057579319965",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.91",
+      "offer_bulk_sale_price": "9.36",
+      "sku_available_stock": 10,
+      "id": "14:173#23 x 34cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc89a55ae63c542aba0fcb9aa0752d201m.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "23 x 34cm",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#20 x 30cm",
+      "offer_sale_price": "7.47",
+      "sku_id": "12000057579319964",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.90",
+      "offer_bulk_sale_price": "7.47",
+      "sku_available_stock": 17,
+      "id": "14:29#20 x 30cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S844ec742b6c3494f9bfcad8c656ecdefN.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "20 x 30cm",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S331128f017624ea4bfb789d3db8506c1t.jpg",
+       "ali_member_id": 6004913089,
+       "media_id": 5000483444056,
+       "media_url": "https://video.aliexpress-media.com/play/5000483444056.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se731669bd3d443808eb289c3d6ae1a53C.jpg;https://ae01.alicdn.com/kf/S8d6b69a494c04694930d1e1654fc8804X.jpg;https://ae01.alicdn.com/kf/S94b536c4132345c389d9c6e5281a7409C.jpg;https://ae01.alicdn.com/kf/Sa2717f99fa2d472ab0a0e64b10efc186R.jpg;https://ae01.alicdn.com/kf/Se8bd9bbf59194506ad083111d98c8cbck.jpg;https://ae01.alicdn.com/kf/Sf19dcc50f67a4e30904bec7002e7b392H.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 0,
+    "package_length": 25,
+    "gross_weight": "0.166",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012127573036,
+    "sub_product_id": "{\"US\":3256811941258284}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Titanium Cutting Stainless Boards for Kitchen Board 316 Steel Thickened Double Sided Food Grade Portable Fruit Meat Chopping\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Bullet Points:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Titanium Cutting Board Maximizes Efficiency: As a titanium cutting board that measures 11.02 x 15.35 inches, it provides ample space to cater to all your culinary prep needs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Heavy-Duty Resilience: Made from a solid stainless steel titanium alloy, this Titanium Cutting Board ensures heavy-duty chopping and slicing, making it reusable and sturdy for long-term use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Cutting Made Easy: Enjoy stress-free cooking with our titanium cutting board. Its easy-to-clean surfaces requires just a wipe with water, making maintenance a breeze. The lightweight design and portability further increase efficiency in the kitchen, letting you focused on the art of cooking.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.Modernized Kitchen Organization: Our titanium cutting board is a clean and tidy solution to reduce kitchen clutter. Easily suspend it up when not in use for a touch of elegance in your space, simplifying your life and enhancing your home.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5.Versatile Uses: With this titanium cutting board, effortlessly prep meals that require slicing fruits, dicing vegetables, rolling pie dough or kneading bread. Its versatility suits a variety of cooking tasks like processing vegetables, making sandwiches, and more, making it a multi-tasking superstar for your kitchen.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Introducing the Titanium Cutting Board, the perfect solution to meet all your cutting needs. This cutting board is not only safe, but also easy to carry. It adds a touch of elegance to your kitchen while cutting fruits, vegetables, and bread.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product name: Titanium cutting board for kitchen\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: 316 stainless steel alloy\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Style: small, medium, large\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product size: about\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Extra small: 15x25x0.15cm/5.91x9.84x0.06in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Small: 20x29x0.15cm/7.87x14.42x0.06in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Medium: 23x34x0.15cm/9.06x13.39x0.06in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Large: 28x39x0.15cm/11.02x15.35x0.06in\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Titanium Cutting Board\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Due to the different display and lighting effects, the actual color of the product may be slightly different from the color shown in the picture. Thanks!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Due to manual measurement, a measurement deviation of 1-3cm is allowed.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S686188d1b6df4997bc26a419c584161cd.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1f568e0a89a945a189204d9f41c3f299l.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S55f1dc0911154a21aa51bb204e27285cc.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S020a0726ad924093b1016df66874b3e8E.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7d2a376cf22742f4a90f9fcbcfd728da6.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S52de41a794254c7f886a5b1e999702ebF.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S42a3dd77e00440ad87d140ff8c910f7eJ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfc2ebfe02d4a401e973950ecf1164a695.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sce94bef5788f46d1a6fb598fbf3a4c19E.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se7c08af9e61a43edbed7da185fe235c2y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7d69331fe1ae45259bb93b8fafc1ae10Z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Titanium Cutting Stainless Boards for Kitchen Board 316 Steel Thickened Double Sided Food Grade Portable Fruit Meat Chopping",
+    "evaluation_count": "238",
+    "sales_count": "1000+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003283,
+    "product_id": 3256811941258284,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"text-align:center\" align=\"center\"><span style=\"color:rgb(244, 78, 59);font-size:24px\"><strong>Titanium Cutting Stainless Boards for Kitchen Board 316 Steel Thickened Double Sided Food Grade Portable Fruit Meat Chopping</strong></span></p><p><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Bullet Points:</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">1.Titanium Cutting Board Maximizes Efficiency: As a titanium cutting board that measures 11.02 x 15.35 inches, it provides ample space to cater to all your culinary prep needs.</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">2.Heavy-Duty Resilience: Made from a solid stainless steel titanium alloy, this Titanium Cutting Board ensures heavy-duty chopping and slicing, making it reusable and sturdy for long-term use.</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">3.Cutting Made Easy: Enjoy stress-free cooking with our titanium cutting board. Its easy-to-clean surfaces requires just a wipe with water, making maintenance a breeze. The lightweight design and portability further increase efficiency in the kitchen, letting you focused on the art of cooking.</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">4.Modernized Kitchen Organization: Our titanium cutting board is a clean and tidy solution to reduce kitchen clutter. Easily suspend it up when not in use for a touch of elegance in your space, simplifying your life and enhancing your home.</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">5.Versatile Uses: With this titanium cutting board, effortlessly prep meals that require slicing fruits, dicing vegetables, rolling pie dough or kneading bread. Its versatility suits a variety of cooking tasks like processing vegetables, making sandwiches, and more, making it a multi-tasking superstar for your kitchen.</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Introducing the Titanium Cutting Board, the perfect solution to meet all your cutting needs. This cutting board is not only safe, but also easy to carry. It adds a touch of elegance to your kitchen while cutting fruits, vegetables, and bread.</span></strong></span><br/><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Specifications:</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Product name: Titanium cutting board for kitchen</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Material: 316 stainless steel alloy</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Style: small, medium, large</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Product size: about</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Extra small: 15x25x0.15cm/5.91x9.84x0.06in</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Small: 20x29x0.15cm/7.87x14.42x0.06in</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Medium: 23x34x0.15cm/9.06x13.39x0.06in</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Large: 28x39x0.15cm/11.02x15.35x0.06in</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Packing List:</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">1 x Titanium Cutting Board</span></strong></span><br/><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">Note:</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">1. Due to the different display and lighting effects, the actual color of the product may be slightly different from the color shown in the picture. Thanks!</span></strong></span><br/><span style=\"color:rgb(34, 34, 34);font-size:14px;font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun\"><strong><span style=\"font-size:16px;font-family:&quot;&quot;\">2. Due to manual measurement, a measurement deviation of 1-3cm is allowed.</span></strong></span><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S686188d1b6df4997bc26a419c584161cd.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S1f568e0a89a945a189204d9f41c3f299l.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S55f1dc0911154a21aa51bb204e27285cc.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S020a0726ad924093b1016df66874b3e8E.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S7d2a376cf22742f4a90f9fcbcfd728da6.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S52de41a794254c7f886a5b1e999702ebF.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S42a3dd77e00440ad87d140ff8c910f7eJ.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/Sfc2ebfe02d4a401e973950ecf1164a695.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/Sce94bef5788f46d1a6fb598fbf3a4c19E.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/Se7c08af9e61a43edbed7da185fe235c2y.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S7d69331fe1ae45259bb93b8fafc1ae10Z.jpg\" slate-data-type=\"image\"/></p><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 148,
+      "attr_value_id": 200010117,
+      "attr_name": "Packaging",
+      "attr_value": "Single Piece Package"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Cutting Boards for Kitchen Stainless Board 304 Steel Double Sided Food"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 1600,
+      "attr_name": "Shape",
+      "attr_value": "Rectangle"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007476,
+      "attr_name": "Type",
+      "attr_value": "Chopping Blocks"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 100007066,
+      "attr_name": "Certification",
+      "attr_value": "CIQ"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product Name",
+      "attr_value": "Cutting Boards for Kitchen Stainless Board 304 Steel Double Sided Food Grade Portable Fruit Meat Chopping Household Thickened"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Steel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Applicable Scenarios",
+      "attr_value": "House, Home, Kitchen, Bathroom, Wardrobe, Office, Living Room, Bedroom, Car etc."
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "29*20CM 25*15CM 34*23CM 39*28CM"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 1",
+      "attr_value": "Thickened design for durability"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 2",
+      "attr_value": "Double-sided use for efficiency"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 3",
+      "attr_value": "Food-grade material for safety and health"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 4",
+      "attr_value": "Portable and lightweight for easy carrying"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 5",
+      "attr_value": "Stain-resistant and easy to clean"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 6",
+      "attr_value": "Non-slip surface for safe use"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 7",
+      "attr_value": "Odorless to preserve food flavor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 8",
+      "attr_value": "Suitable for cutting fruits"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 9",
+      "attr_value": "Antibacterial and hygienic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 10",
+      "attr_value": "Eco-friendly and reusable material"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 11",
+      "attr_value": "Heat-resistant to prevent deformation"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 12",
+      "attr_value": "Smooth surface protects knife blades"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 13",
+      "attr_value": "Unique design reduces food residue"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 14",
+      "attr_value": "Lightweight and easy to handle"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 15",
+      "attr_value": "prevents bacteria growth"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 16",
+      "attr_value": "Scratch-resistant and wear-resistant"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 17",
+      "attr_value": "Dishwasher safe for easy cleaning"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 18",
+      "attr_value": "Rounded edges to prevent finger cuts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 19",
+      "attr_value": "Juice groove design to prevent spills"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 20",
+      "attr_value": "Long service life and cost-effective"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 21",
+      "attr_value": "Suitable for various kitchen environments"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 22",
+      "attr_value": "Simple and stylish, fits modern aesthetics"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 23",
+      "attr_value": "Non-toxic and complies with food safety standards"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features 24",
+      "attr_value": "Easy storage, space-saving design"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105442015,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.4",
+    "store_name": "YYQM Dropshipping Choice Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.1"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e81a17910313674273145",
+  "_trace_id_": "2141149b17910313674257408e0d54"
+ }
+}

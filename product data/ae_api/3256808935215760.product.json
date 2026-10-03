@@ -1,0 +1,228 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#Yellow",
+      "offer_sale_price": "4.74",
+      "sku_id": "12000047989249656",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.74",
+      "offer_bulk_sale_price": "4.74",
+      "sku_available_stock": 199,
+      "id": "14:366#Yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S78c6d4f727ee45ae9be4e863efbb2a1as.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Yellow",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#Orange",
+      "offer_sale_price": "4.56",
+      "sku_id": "12000047989249654",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.56",
+      "offer_bulk_sale_price": "4.56",
+      "sku_available_stock": 1,
+      "id": "14:350852#Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sac03f0ceef84401bb6758806446ea233w.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#25mm",
+      "offer_sale_price": "9.27",
+      "sku_id": "12000047989249653",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.27",
+      "offer_bulk_sale_price": "9.27",
+      "sku_available_stock": 3,
+      "id": "14:350850#25mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S4772679d32cf4b35b3e45933d6ce8041h.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "25mm",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350686#20mm",
+      "offer_sale_price": "8.65",
+      "sku_id": "12000047989249652",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.65",
+      "offer_bulk_sale_price": "8.65",
+      "sku_available_stock": 22,
+      "id": "14:350686#20mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S9e540a97dd0a4b648ff8204aa45afe08e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "20mm",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/4000058466476.jpg",
+       "ali_member_id": 251281521,
+       "media_id": 4000058466476,
+       "media_url": "https://video.aliexpress-media.com/play/4000058466476.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sac90d30031c6462584641bfc3b6f52bcc.jpg;https://ae01.alicdn.com/kf/S24b240f361a44044a5ae18826499f2ad0.jpg;https://ae01.alicdn.com/kf/S60ab534936874d4da16918fbbacb618ea.jpg;https://ae01.alicdn.com/kf/S4d00c424ef7449898c0fd1bffd1b470df.jpg;https://ae01.alicdn.com/kf/Se2d9fd05a6554809959525c6ef021283z.jpg;https://ae01.alicdn.com/kf/S39b1b73699b94333acc045111dfb4166P.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 1,
+    "package_height": 1,
+    "package_length": 1,
+    "gross_weight": "0.237",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009121530512,
+    "sub_product_id": "{\"US\":3256808935215760}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H5bb4a3279990496a889af07d9d5ab31eC.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H1a7e3843e0a2496a9a08a6b5d6aca9054.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc4a4377e309b466f9595b6491b8de9f7c.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9e4264c7bf0b4e7f96b764f7915e1b8eM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd842df117c324b33844cd4fe6e3bb7b13.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc759f3f7ea4e4901b837d9dfcaa3f8cdK.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se8d30b491ae2456b924f7ee7902c81efX.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb0b02768c5a24637a263d859119505e7y.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf75a15f5a0164fe5a4860465652b61e8E.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf933c136eb2c432eb44bfdbcf1de665fa.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H79983ea5e36c4361bb43b84872d41364J.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "\u200b\u200bRubber Eraser Wheel for Car Adhesive Removal\u200b\u200b Polishing Disc Removes Stickers Glue Residue From Paint Surface Auto Detail",
+    "evaluation_count": "26",
+    "sales_count": "97",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200212148,
+    "product_id": 3256808935215760,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"margin:10px auto 0px;margin-bottom:0px;margin-top:10px;margin-left:auto;margin-right:auto;display:inline-block;max-width:100%\">\n <div>\n  <img style=\"width:932px\" width=\"932px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd5d5ca63e227404c8a2badf7c6633568l.jpg\" slate-data-type=\"image\" />\n </div>\n <div style=\"margin-top:-74.46%\">\n  <div style=\"margin-top:0%;margin-left:0%;width:25%\">\n   <a href=\"http://www.aliexpress.com/item/detail/1005011565177698.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:347px\" width=\"233px\" height=\"347px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbbb72ca52ac4012a03f23f1140c85591.png?width=233&amp;height=347&amp;hash=580\" slate-data-type=\"image\" /></a>\n  </div>\n  <div style=\"margin-top:-37.23%;margin-left:25%;width:25%\">\n   <a href=\"http://www.aliexpress.com/item/detail/1005012259507706.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:347px\" width=\"233px\" height=\"347px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbbb72ca52ac4012a03f23f1140c85591.png?width=233&amp;height=347&amp;hash=580\" slate-data-type=\"image\" /></a>\n  </div>\n  <div style=\"margin-top:-37.23%;margin-left:50%;width:25%\">\n   <a href=\"http://www.aliexpress.com/item/detail/1005012264070207.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:347px\" width=\"233px\" height=\"347px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbbb72ca52ac4012a03f23f1140c85591.png?width=233&amp;height=347&amp;hash=580\" slate-data-type=\"image\" /></a>\n  </div>\n  <div style=\"margin-top:-37.23%;margin-left:75%;width:25%\">\n   <a href=\"http://www.aliexpress.com/item/detail/1005011661000643.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:347px\" width=\"233px\" height=\"347px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbbb72ca52ac4012a03f23f1140c85591.png?width=233&amp;height=347&amp;hash=580\" slate-data-type=\"image\" /></a>\n  </div>\n  <div style=\"margin-top:0%;margin-left:0%;width:25%\">\n   <a href=\"http://www.aliexpress.com/item/detail/1005010414641207.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:347px\" width=\"233px\" height=\"347px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbbb72ca52ac4012a03f23f1140c85591.png?width=233&amp;height=347&amp;hash=580\" slate-data-type=\"image\" /></a>\n  </div>\n  <div style=\"margin-top:-37.23%;margin-left:25%;width:25%\">\n   <a href=\"http://www.aliexpress.com/item/detail/1005009992155122.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:347px\" width=\"233px\" height=\"347px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbbb72ca52ac4012a03f23f1140c85591.png?width=233&amp;height=347&amp;hash=580\" slate-data-type=\"image\" /></a>\n  </div>\n  <div style=\"margin-top:-37.23%;margin-left:50%;width:25%\">\n   <a href=\"http://www.aliexpress.com/item/detail/1005010504708866.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:347px\" width=\"233px\" height=\"347px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbbb72ca52ac4012a03f23f1140c85591.png?width=233&amp;height=347&amp;hash=580\" slate-data-type=\"image\" /></a>\n  </div>\n  <div style=\"margin-top:-37.23%;margin-left:75%;width:25%\">\n   <a href=\"http://www.aliexpress.com/item/detail/1005008971470775.html\" target=\"_blank\" class=\"\"><img style=\"width:233px;height:347px\" width=\"233px\" height=\"347px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbbb72ca52ac4012a03f23f1140c85591.png?width=233&amp;height=347&amp;hash=580\" slate-data-type=\"image\" /></a>\n  </div>\n </div>\n</div><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae01.alicdn.com/kf/H5bb4a3279990496a889af07d9d5ab31eC.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/H1a7e3843e0a2496a9a08a6b5d6aca9054.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/Sc4a4377e309b466f9595b6491b8de9f7c.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/S9e4264c7bf0b4e7f96b764f7915e1b8eM.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/Sd842df117c324b33844cd4fe6e3bb7b13.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/Sc759f3f7ea4e4901b837d9dfcaa3f8cdK.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/Se8d30b491ae2456b924f7ee7902c81efX.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/Sb0b02768c5a24637a263d859119505e7y.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/Sf75a15f5a0164fe5a4860465652b61e8E.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/Sf933c136eb2c432eb44bfdbcf1de665fa.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /><br /><img src=\"https://ae01.alicdn.com/kf/H79983ea5e36c4361bb43b84872d41364J.jpg?width=800&amp;height=800&amp;hash=1600\" slate-data-type=\"image\" /></p><br /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model number",
+      "attr_value": "Q797"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature",
+      "attr_value": "Car Decal Remover"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature2",
+      "attr_value": "Rubber Eraser Wheel"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "Eraser Wheel 4in"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 4",
+      "attr_value": "Car Sticker Eraser"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 5",
+      "attr_value": "Car Decal Adapter Arbor"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101702503,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Automobiles & Motorcycles 133 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017910308122901019",
+  "_trace_id_": "21013cc617910308122897367e0edf"
+ }
+}

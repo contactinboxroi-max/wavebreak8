@@ -1,0 +1,27 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "Other",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 34,
+      "tracking": false,
+      "delivery_date_desc": "Oct. 27 - Nov. 06",
+      "company": "Seller's Shipping Method",
+      "ship_from_country": "CN",
+      "min_delivery_days": 24
+     }
+    ]
+   }
+  },
+  "request_id": "2140c11517910313329236127",
+  "_trace_id_": "2140f88817910313329228054e110a"
+ }
+}

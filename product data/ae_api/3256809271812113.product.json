@@ -1,0 +1,245 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:10#Red 2PCS;1628:9170;200000531:193;272777098:1636#Not included",
+      "offer_sale_price": "6.20",
+      "sku_id": "12000049166172271",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.20",
+      "offer_bulk_sale_price": "6.20",
+      "sku_available_stock": 4,
+      "id": "136:10#Red 2PCS;1628:9170;200000531:193;272777098:1636#Not included",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S6ad7debf813a4b508c9a31f41faa3e09X.png",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Red 2PCS",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "black",
+         "sku_property_name": "Body Color",
+         "property_value_id": 193,
+         "sku_property_id": 200000531
+        },
+        {
+         "sku_property_value": "Fixed focus",
+         "sku_property_name": "Optical Zoom",
+         "property_value_id": 9170,
+         "sku_property_id": 1628
+        },
+        {
+         "sku_property_value": "AAA",
+         "sku_property_name": "Battery Type",
+         "property_value_definition_name": "Not included",
+         "property_value_id": 1636,
+         "sku_property_id": 272777098
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:173#Red 1PCS;1628:9170;200000531:193;272777098:1636#Not included",
+      "offer_sale_price": "3.94",
+      "sku_id": "12000049166172270",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.38",
+      "offer_bulk_sale_price": "3.94",
+      "sku_available_stock": 4,
+      "id": "136:173#Red 1PCS;1628:9170;200000531:193;272777098:1636#Not included",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S16da6c41283e4f6d90d43ef05f94259fM.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Red 1PCS",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "black",
+         "sku_property_name": "Body Color",
+         "property_value_id": 193,
+         "sku_property_id": 200000531
+        },
+        {
+         "sku_property_value": "Fixed focus",
+         "sku_property_name": "Optical Zoom",
+         "property_value_id": 9170,
+         "sku_property_id": 1628
+        },
+        {
+         "sku_property_value": "AAA",
+         "sku_property_name": "Battery Type",
+         "property_value_definition_name": "Not included",
+         "property_value_id": 1636,
+         "sku_property_id": 272777098
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S6ad7debf813a4b508c9a31f41faa3e09X.png;https://ae01.alicdn.com/kf/See305660afe14f90bc1aac037c96b907R.png;https://ae01.alicdn.com/kf/S450d1605def84e8ca27ab46dd3349a89x.png;https://ae01.alicdn.com/kf/Sd124f63bfbe34609809432574aa83f4a6.jpg;https://ae01.alicdn.com/kf/S0bb6a32b55c047d4aee851f92c458dccN.jpg;https://ae01.alicdn.com/kf/S3f041d312481419e93f3808971ea2673N.png"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 2,
+    "package_length": 17,
+    "gross_weight": "0.066",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009458126865,
+    "sub_product_id": "{\"US\":3256809271812113}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Feature:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. With a clip, it's suitable to carry.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Anti slip, wear resistance and common waterproof design.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. The design of first gear switch mode.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Portable mini size, pen shaped, only 13.2cm long.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Main material: aluminum alloy\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product color: Black\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Light color: Red\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product size: about 13.2*1.4cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Net weight: about 25g\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Led type: XPE-R3\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Switch: tail cover push switch (on/off)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Waterproof grade: IPX4 life waterproof\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power supply: 2 * AAA batteries (Not included)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power: 3W\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Zoom mode: no, fixed focus\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Application areas: Red Light One Mode Red Light Flashlight for Camping Hiking Animal Protecting Beekeeping Detecting Aviation Night Vision\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to the different monitor and light effect, the actual color of the item\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"might be slightly different from the color showed on the pictures. Thank you!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please allow 1-3cm measuring deviation due to manual measurement.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6ad7debf813a4b508c9a31f41faa3e09X.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/See305660afe14f90bc1aac037c96b907R.png\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S450d1605def84e8ca27ab46dd3349a89x.png\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd124f63bfbe34609809432574aa83f4a6.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0bb6a32b55c047d4aee851f92c458dccN.jpg\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3f041d312481419e93f3808971ea2673N.png\",\"style\":{\"width\":944,\"height\":944}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sadab4ae2a8f743c4b1ce2edd2f450d5fL.jpg\",\"style\":{\"width\":944,\"height\":944}}}]}",
+    "subject": "1pc/2pcs Portable Red Light Flashlights Pen Light Pocket Astrology Activities Outdoor Sized Torch for Camping Hiking Beeeeping",
+    "evaluation_count": "41",
+    "sales_count": "61",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 150410,
+    "product_id": 3256809271812113,
+    "detail": "<p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Feature:</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>1. With a clip, it&#x27;s suitable to carry.</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>2. Anti slip, wear resistance and common waterproof design.</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>3. The design of first gear switch mode.</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>4. Portable mini size, pen shaped, only 13.2cm long.</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Specification:</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Main material: aluminum alloy</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Product color: Black</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Light color: Red</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Product size: about 13.2*1.4cm</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Net weight: about 25g</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Led type: XPE-R3</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Switch: tail cover push switch (on/off)</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Waterproof grade: IPX4 life waterproof</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Power supply: 2 * AAA batteries (</span></span><span class=\"slate-node-text\"><span><span style=\"color:rgb(159, 5, 0)\">Not included)</span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Power: 3W</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Zoom mode: no, fixed focus</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Application areas: Red Light  One Mode Red Light Flashlight for Camping Hiking Animal Protecting Beekeeping Detecting Aviation Night Vision</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Note:</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Due to the different monitor and light effect, the actual color of the item</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>might be slightly different from the color showed on the pictures. Thank you!</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span>Please allow 1-3cm measuring deviation due to manual measurement.</span></span></p><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:pre-wrap;color:rgb(34, 34, 34);margin-bottom:0px;margin-top:0px;box-sizing:border-box\" align=\"start\"><span class=\"slate-node-text\"><span></span></span><img style=\"background-color:transparent;border:0px;display:flex;max-height:100%;max-width:100%;width:800px;height:800px;box-sizing:border-box\" width=\"800px\" height=\"800px\" src=\"https://ae01.alicdn.com/kf/S6ad7debf813a4b508c9a31f41faa3e09X.png\" slate-data-type=\"image\"/><span class=\"slate-node-text\"><span></span></span><img style=\"background-color:transparent;border:0px;display:flex;max-height:100%;max-width:100%;width:944px;height:944px;box-sizing:border-box\" width=\"944px\" height=\"944px\" src=\"https://ae01.alicdn.com/kf/See305660afe14f90bc1aac037c96b907R.png\" slate-data-type=\"image\"/><span class=\"slate-node-text\"><span></span></span><img style=\"background-color:transparent;border:0px;display:flex;max-height:100%;max-width:100%;width:944px;height:944px;box-sizing:border-box\" width=\"944px\" height=\"944px\" src=\"https://ae01.alicdn.com/kf/S450d1605def84e8ca27ab46dd3349a89x.png\" slate-data-type=\"image\"/><span class=\"slate-node-text\"><span></span></span><img style=\"background-color:transparent;border:0px;display:flex;max-height:100%;max-width:100%;width:944px;height:944px;box-sizing:border-box\" width=\"944px\" height=\"944px\" src=\"https://ae01.alicdn.com/kf/Sd124f63bfbe34609809432574aa83f4a6.jpg\" slate-data-type=\"image\"/><span class=\"slate-node-text\"><span></span></span><img style=\"background-color:transparent;border:0px;display:flex;max-height:100%;max-width:100%;width:944px;height:944px;box-sizing:border-box\" width=\"944px\" height=\"944px\" src=\"https://ae01.alicdn.com/kf/S0bb6a32b55c047d4aee851f92c458dccN.jpg\" slate-data-type=\"image\"/><span class=\"slate-node-text\"><span></span></span><img style=\"background-color:transparent;border:0px;display:flex;max-height:100%;max-width:100%;width:944px;height:944px;box-sizing:border-box\" width=\"944px\" height=\"944px\" src=\"https://ae01.alicdn.com/kf/S3f041d312481419e93f3808971ea2673N.png\" slate-data-type=\"image\"/><span class=\"slate-node-text\"><span></span></span><img style=\"background-color:transparent;border:0px;display:flex;max-height:100%;max-width:100%;width:944px;height:944px;box-sizing:border-box\" width=\"944px\" height=\"944px\" src=\"https://ae01.alicdn.com/kf/Sadab4ae2a8f743c4b1ce2edd2f450d5fL.jpg\" slate-data-type=\"image\"/></p><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201480851,
+      "attr_name": "Brand Name",
+      "attr_value": "SolarStorm"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200001259,
+      "attr_value_id": 200006532,
+      "attr_name": "Lighting Distance",
+      "attr_value": "< 50 m"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2467,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 249,
+      "attr_value_id": -1,
+      "attr_name": "Wattage",
+      "attr_value": "3W"
+     },
+     {
+      "attr_name_id": 200000846,
+      "attr_value_id": 200006528,
+      "attr_name": "Lumen",
+      "attr_value": "< 100"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 732,
+      "attr_name": "Body Material",
+      "attr_value": "Aluminum alloy"
+     },
+     {
+      "attr_name_id": 14,
+      "attr_value_id": 10,
+      "attr_name": "Color",
+      "attr_value": "Red"
+     },
+     {
+      "attr_name_id": 200000837,
+      "attr_value_id": 200004040,
+      "attr_name": "Zoom",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000865,
+      "attr_value_id": 200006553,
+      "attr_name": "Support Dimmer",
+      "attr_value": "Single File"
+     },
+     {
+      "attr_name_id": 631,
+      "attr_value_id": 200008913,
+      "attr_name": "Focal Length",
+      "attr_value": "Non-adjustable"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002691,
+      "attr_name": "Item Type",
+      "attr_value": "FLASHLIGHTS"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103739720,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1103729767 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b83c70d17910315084275007",
+  "_trace_id_": "2141149b17910315084268322e0d52"
+ }
+}

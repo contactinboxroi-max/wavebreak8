@@ -1,0 +1,202 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:1052#45000RPM-Pink;400079803:23313063559",
+      "offer_sale_price": "23.66",
+      "sku_id": "12000059544588798",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "51.44",
+      "offer_bulk_sale_price": "23.66",
+      "sku_available_stock": 19,
+      "id": "14:1052#45000RPM-Pink;400079803:23313063559",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf9e76bfaece64ed6a3092635195a4f08l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "45000RPM-Pink",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "USB Type-C",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 23313063559,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S29a56b3ab4754848b560f8845c5b70d5j.jpg;https://ae01.alicdn.com/kf/S1e8e3e95e09843dda3e519e855235f6eQ.jpg;https://ae01.alicdn.com/kf/S7e528d29eefa40be923c65bf0bac3609O.jpg;https://ae01.alicdn.com/kf/S3e3fa34e13dc4334b9e8c371b0e55a7f4.jpg;https://ae01.alicdn.com/kf/Sbe685e5dbcb7497ea190edb3ad222f29t.jpg;https://ae01.alicdn.com/kf/S31cba623bfe24ccc8e9f3173f14c0a86L.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 6,
+    "package_length": 23,
+    "gross_weight": "0.401",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012845413559,
+    "sub_product_id": "{\"US\":3256812659098807}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd2fcc59c889a47919c8bca64615bb867M.jpg\",\"style\":{\"width\":790,\"height\":1408}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5513fc503cfa47378f01b42e979eee957.jpg\",\"style\":{\"width\":790,\"height\":657}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S72a8067978eb46f7988bb1cd863ae5b0Q.jpg\",\"style\":{\"width\":790,\"height\":1347}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7620d67ec7a749f78324b035a941db72g.jpg\",\"style\":{\"width\":790,\"height\":1594}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5656702dd92640c9ae292e6eb62ded48N.jpg\",\"style\":{\"width\":790,\"height\":1344}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1cc266f47d9341ed99c67e4231a18488c.jpg\",\"style\":{\"width\":790,\"height\":1819}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95fa406b3b2c40709c6adf20b797acdf7.jpg\",\"style\":{\"width\":790,\"height\":1388}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6f5a197ffef74df2a5352bb8f17229e5a.jpg\",\"style\":{\"width\":790,\"height\":1492}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4632f383cbe4634bfc226b1391171b9W.jpg\",\"style\":{\"width\":790,\"height\":802}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0f5bade81cd24dcfab754ff88a7150acG.jpg\",\"style\":{\"width\":790,\"height\":1866}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se2e3265a9585477ba0f44b6b975845a5J.jpg\",\"style\":{\"width\":790,\"height\":1536}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se59f16e700f6479fa06aec7f14910a5au.jpg\",\"style\":{\"width\":790,\"height\":2142}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saeb3c907e98044aeba9f1b3cfc68a2abF.jpg\",\"style\":{\"width\":790,\"height\":1377}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se1f46bcae39f49aeab4ef9cc7981128ar.jpg\",\"style\":{\"width\":790,\"height\":1112}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9183d83815d944999bdbc4a9592237775.jpg\",\"style\":{\"width\":790,\"height\":762}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8a80e57f99f243c294f81656dcd5c3d3Q.jpg\",\"style\":{\"width\":790,\"height\":1928}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2702cde06ad340179ba6f6949c9adc24c.jpg\",\"style\":{\"width\":790,\"height\":935}}}]}",
+    "subject": "TFSCLOIN 45000RPM High-Speed Electric Rechargeable Nail Drill Machine Portable Nail Sander File Low Noise With Large LED Display",
+    "evaluation_count": "6",
+    "sales_count": "44",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001309,
+    "product_id": 3256812659098807,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd2fcc59c889a47919c8bca64615bb867M.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5513fc503cfa47378f01b42e979eee957.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S72a8067978eb46f7988bb1cd863ae5b0Q.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7620d67ec7a749f78324b035a941db72g.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5656702dd92640c9ae292e6eb62ded48N.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1cc266f47d9341ed99c67e4231a18488c.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95fa406b3b2c40709c6adf20b797acdf7.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6f5a197ffef74df2a5352bb8f17229e5a.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4632f383cbe4634bfc226b1391171b9W.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0f5bade81cd24dcfab754ff88a7150acG.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se2e3265a9585477ba0f44b6b975845a5J.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se59f16e700f6479fa06aec7f14910a5au.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saeb3c907e98044aeba9f1b3cfc68a2abF.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se1f46bcae39f49aeab4ef9cc7981128ar.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9183d83815d944999bdbc4a9592237775.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8a80e57f99f243c294f81656dcd5c3d3Q.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2702cde06ad340179ba6f6949c9adc24c.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203075814,
+      "attr_name": "Brand Name",
+      "attr_value": "TFSCLOIN"
+     },
+     {
+      "attr_name_id": 200000914,
+      "attr_value_id": 353078,
+      "attr_name": "Power Source",
+      "attr_value": "Battery powered"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": -1,
+      "attr_name": "Voltage",
+      "attr_value": "110-240V"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 186,
+      "attr_value_id": 100009342,
+      "attr_name": "Output Voltage",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 360587,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 491,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "145*70*25MM"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002965,
+      "attr_name": "Item Type",
+      "attr_value": "Electric Manicure Drill & Accessory"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "BM-607"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Pink"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Plugs Type",
+      "attr_value": "USB"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Variable Speed",
+      "attr_value": "0 - 45000RPM"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features",
+      "attr_value": "Cordless Nail Drill"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102767638,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.8",
+    "store_name": "Tfscloin-Nailsupplies Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bafcbae17910315639306473",
+  "_trace_id_": "2151fd3a17910315639291349e0e4d"
+ }
+}

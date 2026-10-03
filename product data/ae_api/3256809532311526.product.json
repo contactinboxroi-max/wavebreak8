@@ -1,0 +1,193 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#8LED Orange 1pc",
+      "offer_sale_price": "3.74",
+      "sku_id": "12000056400607292",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.95",
+      "offer_bulk_sale_price": "3.74",
+      "sku_available_stock": 3,
+      "id": "14:29#8LED Orange 1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S7108aa4e710e469bb2f9304b89c517174.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "8LED Orange 1pc",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#8LED Orange",
+      "offer_sale_price": "3.92",
+      "sku_id": "12000049941360719",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.83",
+      "offer_bulk_sale_price": "3.92",
+      "sku_available_stock": 0,
+      "id": "14:173#8LED Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S19f27bbe88e245cf829d4558cc4b9ec0w.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "8LED Orange",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#8LED Orange 2pc",
+      "offer_sale_price": "6.41",
+      "sku_id": "12000052444091134",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.82",
+      "offer_bulk_sale_price": "6.41",
+      "sku_available_stock": 0,
+      "id": "14:366#8LED Orange 2pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Se68a7a98936747be889e0ee87df70582m.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "8LED Orange 2pc",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#EMO-CS-1PC",
+      "offer_sale_price": "4.99",
+      "sku_id": "12000057705699741",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.61",
+      "offer_bulk_sale_price": "4.99",
+      "sku_available_stock": 3,
+      "id": "14:350852#EMO-CS-1PC",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Secd3470ddf7e4ad88249b778f9c8b09ab.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "EMO-CS-1PC",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9b1127ccf0f545d89f6b2e0c2779db0ch.jpg",
+       "ali_member_id": 6000297741,
+       "media_id": 5000450324185,
+       "media_url": "https://video.aliexpress-media.com/play/5000450324185.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sf1e788844a854209b513986a637f6c542.jpg;https://ae01.alicdn.com/kf/Sd866b29d9af24e6eb19eb1f11b28fd713.png;https://ae01.alicdn.com/kf/S92d961df696047fdab8cf79699d547d4H.png;https://ae01.alicdn.com/kf/Sb94ed4fdce6744b1adcd6fea1ea64c96E.png;https://ae01.alicdn.com/kf/S739cc1eab50f4307b1c90bdbac7015e6p.png;https://ae01.alicdn.com/kf/Se76b718e199645c584e7bf66afddfbf9y.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 3,
+    "package_length": 10,
+    "gross_weight": "0.052",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009718626278,
+    "sub_product_id": "{\"US\":3256809532311526}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Built-in magnets that can be glued to metal surfaces\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Three modes, rotating bright, three consecutive flash, single flash, to meet the needs of daily use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.Small and portable, can be combined with mountaineering buckle hanging bag, night walkers must\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.Suitable for car breakdown, field camping, family power outage emergency lights\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color:Orange\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:6.2*6.2*2.4cm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Materials:Aluminum and plastics\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Battery model: 2*Button battery CR2032\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1/2pc Orange warning light\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Noted:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Due to shooting or light reasons, there may be some color difference, this is a normal phenomenon, please refer to the actual color\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6e9df7207348480c8f78a988ff603262N.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd866b29d9af24e6eb19eb1f11b28fd713.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf499ce6dacd2469f8e64f850c0816e46N.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1ffcf8a21fff45a79fe4a1ec86b7e755L.png\",\"style\":{\"width\":762,\"height\":769}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S739cc1eab50f4307b1c90bdbac7015e6p.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb94ed4fdce6744b1adcd6fea1ea64c96E.png\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se76b718e199645c584e7bf66afddfbf9y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf1e788844a854209b513986a637f6c542.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S19f27bbe88e245cf829d4558cc4b9ec0w.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se052a0099de34aaba487c5c80bd324f1Z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd9e7d7b2f1474d3b8b4f81fe2f664f83z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seb94285a69d24f64aa522f3e29bf114bl.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "8Led Flares Emergency Lights Roadside Safety Beacon Disc Flashing Warning Flare Kit With Magnetic Roadside Warning Flasher",
+    "evaluation_count": "157",
+    "sales_count": "500+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200327175,
+    "product_id": 3256809532311526,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\"><strong>Features:</strong></span></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">1.Built-in magnets that can be glued to metal surfaces</span></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">2.Three modes, rotating bright, three consecutive flash, single flash, to meet the needs of daily use</span></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">3.Small and portable, can be combined with mountaineering buckle hanging bag, night walkers must</span></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">4.Suitable for car breakdown, field camping, family power outage emergency lights</span></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\"><strong>Specification:</strong></span></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">Color:Orange</span></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">Size:6.2*6.2*2.4cm</span></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">Materials:Aluminum and plastics</span></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">Battery model: 2*Button battery CR2032</span></p><p><strong><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">Package included:</span></strong></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">1/2pc Orange warning light</span></p><p><strong><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">Noted:</span></strong></p><p><span style=\"font-size:18px;font-family:verdana, geneva, sans-serif\">Due to shooting or light reasons, there may be some color difference, this is a normal phenomenon, please refer to the actual color</span></p><div><br/></div><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/S6e9df7207348480c8f78a988ff603262N.png\" slate-data-type=\"image\"/></p><div><br/></div><p style=\"text-align:center\" align=\"center\"><img src=\"https://ae01.alicdn.com/kf/Sd866b29d9af24e6eb19eb1f11b28fd713.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf499ce6dacd2469f8e64f850c0816e46N.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1ffcf8a21fff45a79fe4a1ec86b7e755L.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S739cc1eab50f4307b1c90bdbac7015e6p.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb94ed4fdce6744b1adcd6fea1ea64c96E.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se76b718e199645c584e7bf66afddfbf9y.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Sf1e788844a854209b513986a637f6c542.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S19f27bbe88e245cf829d4558cc4b9ec0w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se052a0099de34aaba487c5c80bd324f1Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd9e7d7b2f1474d3b8b4f81fe2f664f83z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Seb94285a69d24f64aa522f3e29bf114bl.jpg\" slate-data-type=\"image\"/></p></div></div><p><img src=\"https://ae01.alicdn.com/kf/S699d2dcbbb5d42edbc2b39a7c83335b6C.jpg\" slate-data-type=\"image\"/></p><img width=\"750\" height=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3d9012e0166a4bf4af042c1e08906870N.png\" slate-data-type=\"image\"/><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S49f006407e81481ba4fed340b41b56eex.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa64b1614d86d4bfc813b1e202eac8427e.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb0dd257a7e844ba788f16a39f2ab7e70j.jpg?has_lang=1&amp;ver=2_220x220q75.jpg_.avif\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd33e5c1aa3394f67bd1a39ff41f8c467j.png\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400077202,
+      "attr_value_id": 23399554847,
+      "attr_name": "Whether or Not 50Vac or 75Vdc or Higher Power Supply",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103947085,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "Shop1103940091 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf014817910314981625527",
+  "_trace_id_": "2140d33617910314981605976e0ecc"
+ }
+}

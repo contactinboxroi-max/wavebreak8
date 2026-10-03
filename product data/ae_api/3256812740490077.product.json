@@ -1,0 +1,160 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:115#VS1N-S3 three sets o",
+      "offer_sale_price": "90.55",
+      "sku_id": "12000059777288527",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "196.84",
+      "offer_bulk_sale_price": "90.55",
+      "sku_available_stock": 30,
+      "id": "14:115#VS1N-S3 three sets o",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Linen",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "VS1N-S3 three sets o",
+         "property_value_id": 115,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:371#VS1N-S5 five sets of",
+      "offer_sale_price": "95.65",
+      "sku_id": "12000059777288528",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "207.94",
+      "offer_bulk_sale_price": "95.65",
+      "sku_available_stock": 30,
+      "id": "14:371#VS1N-S5 five sets of",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "STONE",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "VS1N-S5 five sets of",
+         "property_value_id": 371,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000588130463.jpg",
+       "ali_member_id": 6004992179,
+       "media_id": 5000588130463,
+       "media_url": "https://video.aliexpress-media.com/play/5000588130463.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sea1c1fe22c044c879e4f795d66e4de87w.jpg;https://ae01.alicdn.com/kf/S038234edc221476e979654c729f8a619Y.jpg;https://ae01.alicdn.com/kf/Sf1c9046c53014b138be717f289b1077f3.jpg;https://ae01.alicdn.com/kf/S8d6b7d736e8a4b9882b5814af7be91a7K.jpg;https://ae01.alicdn.com/kf/S45febc055c884268ac10a9744fa5a870r.jpg;https://ae01.alicdn.com/kf/S6a48faa0d49747e4a1a298944df60309Q.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 32,
+    "package_height": 10,
+    "package_length": 25,
+    "gross_weight": "3.100",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012926804829,
+    "sub_product_id": "{\"US\":3256812740490077}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6714a85dd21c42f380100c304ba6f40d9.jpg\",\"style\":{\"width\":790,\"height\":1500,\"paddingBottom\":10}}}]}",
+    "subject": "Automatic Electric Vegetable Cutter Multi\u2011Function Potato Cheese Slicer Shredder Kitchen Tool",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 3712,
+    "product_id": 3256812740490077,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img cke-id=\"img55\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6714a85dd21c42f380100c304ba6f40d9.jpg?width=790&height=1500&hash=2290\"> &nbsp;&nbsp;&nbsp;</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 1610,
+      "attr_name": "Type",
+      "attr_value": "Veneer"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 57,
+      "attr_name": "Material",
+      "attr_value": "BAMBOO"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "item number",
+      "attr_value": "VS1N-S"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color classification",
+      "attr_value": "VS1N-S3 (three sets of knives), VS1N-S5 (five sets of knives)"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105528581,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "LONGSEN001 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517910307913053623",
+  "_trace_id_": "2140d33617910307913047545e0f92"
+ }
+}

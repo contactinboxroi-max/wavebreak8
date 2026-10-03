@@ -1,0 +1,146 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "400079803:23313063559",
+      "offer_sale_price": "21.02",
+      "sku_id": "12000060229610397",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "44.72",
+      "offer_bulk_sale_price": "21.02",
+      "sku_available_stock": 16,
+      "id": "400079803:23313063559",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "USB Type-C",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 23313063559,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd1a30d84e6a34159a9b2dbe52a66ec7bM.jpg",
+       "ali_member_id": 6000225878,
+       "media_id": 5000607982486,
+       "media_url": "https://video.aliexpress-media.com/play/5000607982486.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S769ba8feb91e4d1e85d118a891125052O.jpg;https://ae01.alicdn.com/kf/Se6aeb90f687740ab9b34bde172c0e157G.jpg;https://ae01.alicdn.com/kf/S39196bbfb4214049a9827f5bf87c5a78G.jpg;https://ae01.alicdn.com/kf/Scb7ba45dbf5644858cdd9738b70262916.jpg;https://ae01.alicdn.com/kf/S19f6c0b587854767a0c4b3953789fa9cy.jpg;https://ae01.alicdn.com/kf/S3b8545a0f2f741b6890b3cefb4104c7ck.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 5,
+    "package_length": 28,
+    "gross_weight": "0.365",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013074051905,
+    "sub_product_id": "{\"US\":3256812887737153}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"This rechargeable electric nail drill delivers up to 45000 RPM adjustable speed, built\u2011in high\u2011performance motor features low noise, low heat and low vibration for stable manicure work. Designed with shiny rhinestone surface and unique heart\u2011shaped LCD screen, it clearly shows real\u2011time speed, rotation direction and remaining battery, helping you keep full control during nail polishing, shaping and gel removing.\\n\\nEquipped with dual 800mAh large\u2011capacity batteries, this cordless nail drill supports up to 8 hours continuous working time after only 2\u2011hour full USB\u2011C charging. The practical back clip allows you to clip the main unit on your belt or pocket, bringing great mobility for mobile nail technicians, home DIY manicure and on\u2011the\u2011go nail care without cable restriction.\\n\\nForward and reverse rotation modes fit both right\u2011handed and left\u2011handed users. One\u2011tap pause & resume function plus rotary speed knob make operation straightforward for beginners and professional nail techs. The lightweight handpiece offers comfortable grip, reduces hand fatigue during long\u2011time nail work.\\n\\nComes with multiple nail drill bits and 20 sanding bands, this nail drill kit meets all\u2011around nail demands. It works perfectly for grinding, shaping, buffing, removing gel polish, acrylic nails and dip powder nails, suitable for manicure and pedicure on natural and artificial nails.\\n\\nSolid internal gear structure provides high torque for tough nail material processing. It stays smooth while running, will not cause excessive heating to hurt your nails and cuticles. Compact body size saves storage space, easy to put into your cosmetic bag for travel or salon use.\\n\\nIdeal gift choice for nail lovers, home manicure users and professional nail artists. This portable nail drill set brings salon\u2011grade nail experience at home. All accessories are ready out of box, you can start your nail creation right after unboxing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scb0e408a80e54aa68fa6ef82a03eae6aH.jpg\",\"style\":{\"width\":790,\"height\":1050}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S58dd8f598861406db801d3876b38a094r.jpg\",\"style\":{\"width\":790,\"height\":1042}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S258dca68862542018bb2f28c83a24820i.jpg\",\"style\":{\"width\":790,\"height\":1050}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S621902a0365d45b7a07d29c29fcfff70n.jpg\",\"style\":{\"width\":790,\"height\":1050}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6190596fef274848a227f3643a24e95bn.jpg\",\"style\":{\"width\":790,\"height\":1050}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8dc9a692db044787bfe04383399f5587m.jpg\",\"style\":{\"width\":790,\"height\":1050}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sda4991b0b0184ece8367fcd5fc187d25k.jpg\",\"style\":{\"width\":790,\"height\":1050}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Secefb15cb8c645268c0f7c5c2ac748c1V.jpg\",\"style\":{\"width\":790,\"height\":1051}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S95fc95b315e8425eb4101f07ebce3503z.jpg\",\"style\":{\"width\":790,\"height\":1051}}}]}",
+    "subject": "Electric Nail Drill Machine, 45000 RPM Rechargeable Nail File with Rhinestone Heart\u2011Shape Display, Portable Nail Drill",
+    "evaluation_count": "0",
+    "sales_count": "19",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001309,
+    "product_id": 3256812887737153,
+    "detail": "<div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">This rechargeable electric nail drill delivers up to 45000 RPM adjustable speed, built\u2011in high\u2011performance motor features low noise, low heat and low vibration for stable manicure work. Designed with shiny rhinestone surface and unique heart\u2011shaped LCD screen, it clearly shows real\u2011time speed, rotation direction and remaining battery, helping you keep full control during nail polishing, shaping and gel removing.<br/><br/>Equipped with dual 800mAh large\u2011capacity batteries, this cordless nail drill supports up to 8 hours continuous working time after only 2\u2011hour full USB\u2011C charging. The practical back clip allows you to clip the main unit on your belt or pocket, bringing great mobility for mobile nail technicians, home DIY manicure and on\u2011the\u2011go nail care without cable restriction.<br/><br/>Forward and reverse rotation modes fit both right\u2011handed and left\u2011handed users. One\u2011tap pause &amp; resume function plus rotary speed knob make operation straightforward for beginners and professional nail techs. The lightweight handpiece offers comfortable grip, reduces hand fatigue during long\u2011time nail work.<br/><br/>Comes with multiple nail drill bits and 20 sanding bands, this nail drill kit meets all\u2011around nail demands. It works perfectly for grinding, shaping, buffing, removing gel polish, acrylic nails and dip powder nails, suitable for manicure and pedicure on natural and artificial nails.<br/><br/>Solid internal gear structure provides high torque for tough nail material processing. It stays smooth while running, will not cause excessive heating to hurt your nails and cuticles. Compact body size saves storage space, easy to put into your cosmetic bag for travel or salon use.<br/><br/>Ideal gift choice for nail lovers, home manicure users and professional nail artists. This portable nail drill set brings salon\u2011grade nail experience at home. All accessories are ready out of box, you can start your nail creation right after unboxing.</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scb0e408a80e54aa68fa6ef82a03eae6aH.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S58dd8f598861406db801d3876b38a094r.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S258dca68862542018bb2f28c83a24820i.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S621902a0365d45b7a07d29c29fcfff70n.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6190596fef274848a227f3643a24e95bn.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8dc9a692db044787bfe04383399f5587m.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sda4991b0b0184ece8367fcd5fc187d25k.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Secefb15cb8c645268c0f7c5c2ac748c1V.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S95fc95b315e8425eb4101f07ebce3503z.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000914,
+      "attr_value_id": 353078,
+      "attr_name": "Power Source",
+      "attr_value": "Battery powered"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1983485816,
+      "attr_name": "Voltage",
+      "attr_value": "Below-75V DC (Safety Extra-Low Voltage DC, SELV DC)"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002965,
+      "attr_name": "Item Type",
+      "attr_value": "Electric Manicure Drill & Accessory"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103879821,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "NailTech Hub Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c5a217910315479332264",
+  "_trace_id_": "21013cc017910315479318860e0ebb"
+ }
+}

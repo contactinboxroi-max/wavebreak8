@@ -1,0 +1,172 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350686#Type C",
+      "offer_sale_price": "5.94",
+      "sku_id": "12000057623735979",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.37",
+      "offer_bulk_sale_price": "5.94",
+      "sku_available_stock": 2,
+      "id": "14:350686#Type C",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S28feb751291340a6b68dd6db9d12cc26d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Type C",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb1f46177c75e45a996e51ec77da29c126.jpg",
+       "ali_member_id": 6514720707,
+       "media_id": 5000483568253,
+       "media_url": "https://video.aliexpress-media.com/play/5000483568253.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S23d888e1365742c2be8c91e11a5847b2G.png;https://ae01.alicdn.com/kf/S17b7eb41d97d4e9f8a71641c8462b052P.jpg;https://ae01.alicdn.com/kf/Scb6a306f052548f992101f6f2a4a0b65r.jpg;https://ae01.alicdn.com/kf/S1c67cf6ae3724ab6a5705a6e0a698c44d.jpg;https://ae01.alicdn.com/kf/S0944f7377a3d4fca88b3ecb223661f11n.jpg;https://ae01.alicdn.com/kf/S120452e4ae1d43c19e3d056e5e3d72b4d.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 11,
+    "gross_weight": "0.073",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012147353704,
+    "sub_product_id": "{\"US\":3256811961038952}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Mini and compact body: With a small size that doesn't take up space, the tool kit and pockets can be easily stored, allowing you to hear wherever you go.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Super penetrating power: The leakage signal is converted into an analog signal through the probe sensor, which can quickly locate the leakage point.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Long battery life: Built in 200mah battery, type c charging interface, can be recharged repeatedly, easy to use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. High sensitivity detection: Adjust the volume through a knob, come with headphones for clear sound quality, and quickly locate and troubleshoot problems.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Wide range of applications: Suitable for leak detection, detecting pipeline leaks, underfloor heating pipelines, fire protection pipelines, underground garages and other multiple scenarios by amplifying sound.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Parameters: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product name: pipeline leakage tester \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: abs+electronic components \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Current consumption: 12ma \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Voltage: 3.7v lithium battery \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Battery capacity: 200mah \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Sensitivity: 0-60db \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Working current: 12ma \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Charging time: 3h \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Working hours: 4h \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Voltage: 3.7v lithium battery \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Answering method: 32\u03a9 earphones \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Working temperature: -10 \u2103~50 \u2103 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Measurement object: Underground pipeline hidden on the wall\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package include: \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Host*1 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Earphones * 1 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Usb data cable * 1 \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Instruction manual * 1\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S17b7eb41d97d4e9f8a71641c8462b052P.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scb6a306f052548f992101f6f2a4a0b65r.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c67cf6ae3724ab6a5705a6e0a698c44d.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0944f7377a3d4fca88b3ecb223661f11n.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S120452e4ae1d43c19e3d056e5e3d72b4d.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2362de25b7cb40699aaaee5a6be4e144M.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4371f4ea1f664153bd731714da77d23eK.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc5c7c2c2e6434536bd1e72ff60411f28A.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se0196212d4624181bcb37358a62033d8I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2f75487fe8be4946a2e9212981b7f7f0k.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S31577bc50d4448bb92cc2f0df77f2132z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S72fd8c631de949aeaeae16991c7cad75P.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S59e3296cb4024538bcec5c1659e44a3eB.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69ece059202a4dfda0da0fdf69e4371bp.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Portable Pipeline Leak Detector Small Sound Collection Leak Pickup High Sensitivity Detection Wall Mounted Sound Amplifier",
+    "evaluation_count": "14",
+    "sales_count": "100",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 153713,
+    "product_id": 3256811961038952,
+    "detail": "<p><strong><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Features:</span></strong></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">1. Mini and compact body: With a small size that doesn&#x27;t take up space, the tool kit and pockets can be easily stored, allowing you to hear wherever you go.</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">2. Super penetrating power: The leakage signal is converted into an analog signal through the probe sensor, which can quickly locate the leakage point.</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">3. Long battery life: Built in 200mah battery, type c charging interface, can be recharged repeatedly, easy to use.</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">4. High sensitivity detection: Adjust the volume through a knob, come with headphones for clear sound quality, and quickly locate and troubleshoot problems.</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">5. Wide range of applications: Suitable for leak detection, detecting pipeline leaks, underfloor heating pipelines, fire protection pipelines, underground garages and other multiple scenarios by amplifying sound.</span></p><p><br/></p><p><br/><br/></p><p><strong><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Parameters:</span></strong></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Product name: pipeline leakage tester</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Material: abs+electronic components</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Current consumption: 12ma</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Voltage: 3.7v lithium battery</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Battery capacity: 200mah</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Sensitivity: 0-60db</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Working current: 12ma</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Charging time: 3h</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Working hours: 4h</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Voltage: 3.7v lithium battery</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Answering method: 32\u03a9 earphones</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Working temperature: -10 \u2103~50 \u2103</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Measurement object: Underground pipeline hidden on the wall</span></p><p><br/></p><p><br/><br/></p><p><strong><span style=\"font-size:22px;font-family:arial, helvetica, sans-serif\">Package include:</span></strong></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Host*1</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Earphones * 1</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Usb data cable * 1</span></p><p><span style=\"font-size:22px;font-family:&quot;times new roman&quot;, times, serif\">Instruction manual * 1</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S17b7eb41d97d4e9f8a71641c8462b052P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scb6a306f052548f992101f6f2a4a0b65r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c67cf6ae3724ab6a5705a6e0a698c44d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0944f7377a3d4fca88b3ecb223661f11n.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S120452e4ae1d43c19e3d056e5e3d72b4d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2362de25b7cb40699aaaee5a6be4e144M.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4371f4ea1f664153bd731714da77d23eK.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc5c7c2c2e6434536bd1e72ff60411f28A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se0196212d4624181bcb37358a62033d8I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2f75487fe8be4946a2e9212981b7f7f0k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S31577bc50d4448bb92cc2f0df77f2132z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S72fd8c631de949aeaeae16991c7cad75P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S59e3296cb4024538bcec5c1659e44a3eB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69ece059202a4dfda0da0fdf69e4371bp.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203541198,
+      "attr_name": "Brand Name",
+      "attr_value": "Gaqqee"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 201441181,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Electrical"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electronic",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": -1,
+      "attr_name": "Type",
+      "attr_value": "Mini"
+     },
+     {
+      "attr_name_id": 400062001,
+      "attr_value_id": 24097551176,
+      "attr_name": "Data Record",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": -1,
+      "attr_name": "Style",
+      "attr_value": "High Sensitivity"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Pipeline Leak Detector"
+     },
+     {
+      "attr_name_id": 5,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "37.4mm*54mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105377591,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "AccuTools Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17910308043551485",
+  "_trace_id_": "2140d36217910308043541146e100f"
+ }
+}
