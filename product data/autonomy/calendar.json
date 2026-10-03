@@ -340,6 +340,15 @@
    "then": "Ask the owner what eBay replied (developer portal, Support, My Tickets). Read the limit live: GET /developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy (scout.check_quota). If raised, say the new limit; if eBay asked questions, draft the answers for the owner. Mark this done.",
    "repeat_days": null,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "video-steering-wheel-cover-38cm-grey",
+   "due": "2026-10-06",
+   "what": "Build and attach steering-wheel-cover-38cm-grey's listing video",
+   "why": "Owner, 2026-10-01: a new listing goes live before its video, and the video is added when it is made.",
+   "then": "Make a mascot video (compose_video.py reel) from the supplier clip it records, read its contact sheet, have the owner watch it, then video_upload.py <job> --stage and video_attach.py <job> --commit (docs/video.md). video_audit.py is the only proof. Mark this done.",
+   "repeat_days": null,
+   "goal": "orders-arrive"
   }
  ]
 }
