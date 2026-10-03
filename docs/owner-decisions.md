@@ -869,3 +869,21 @@ neither, the size can't be checked and the product does not pass."
 and re-proposing with the owner's yes copied over (four times to 2026-10-03).
 **Not done:** judging a supplier item that does not match on its own eBay sales. Today's 17 rejects
 had none, so it waits for the 2026-10-08 read of the batch method.
+
+## 2026-10-03, night: TikTok waits on a registered business (owner: "3")
+The owner asked to sell on TikTok. Selling inside TikTok (TikTok Shop US) needs a US company with a
+US person owning at least 25%, so the plan was TikTok as a free channel to eBay, like Instagram.
+The owner's old TikTok business account (Sofia Mercer) was renamed `@wavebreak8`, but its Account
+screen reads "personal account": since 2026 a TikTok business account needs business verification
+with official documents, and a personal account gets a clickable profile link only at 1,000
+followers. Of three choices (wait, post without a link, register a business) the owner chose to
+register a business. As read 2026-10-03 from TikTok's help pages and Israeli sources, not yet
+tried: TikTok verifies businesses in Israel and accepts a VAT registration certificate, whose name
+and address must match the account; an exempt dealer (osek patur) file opens online at gov.il, for
+annual turnover up to 122,833 shekels in 2026. Registering is the owner's own act (identity,
+government forms) and carries yearly VAT and income tax reports and National Insurance payments
+that depend on hours and income; an accountant's answer comes before it. **Nothing posts to TikTok
+and no charter line exists** until the account is verified as a business and the owner says yes to
+the TikTok wording (at most 1 a day under goal 7's rules; stop after 10 posts if fewer than half
+the viewers are in the US). Still open, either way: TikTok tests a new account's videos on viewers
+in the country it thinks the account is in, here Israel.
