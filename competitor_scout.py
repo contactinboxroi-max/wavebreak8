@@ -153,10 +153,12 @@ def _hdr(tok):
     return {"Authorization": f"Bearer {tok}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_US"}
 
 
-def search(tok, q=None, cat=None, seller=None, limit=100, offset=0, sort=None):
+def search(tok, q=None, cat=None, seller=None, limit=100, offset=0, sort=None, location=None):
     filters = ["buyingOptions:{FIXED_PRICE}", "conditions:{NEW}"]
     if seller:
         filters.append("sellers:{%s}" % seller)
+    if location:                 # where the item ships from, one country code (CN, HK, US)
+        filters.append("itemLocationCountry:%s" % location)
     params = {"limit": limit, "offset": offset, "filter": ",".join(filters)}
     if sort:
         params["sort"] = sort

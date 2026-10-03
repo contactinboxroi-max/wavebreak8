@@ -18,6 +18,7 @@ LIMITS, stated up front:
     python demand_scan.py                  # every category, 25 listings each
     python demand_scan.py --per-cat 10 20635 20742
     python demand_scan.py --new            # NEW_CATS: run once scout.py says its list is used up
+    python demand_scan.py --anywhere ...   # sellers in every country (before 2026-10-03, the default)
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -29,6 +30,10 @@ import competitor_scout as CS
 import lane_deep as LD
 
 HERE = Path(__file__).parent
+# Since 2026-10-03 (owner "yes"): only sellers shipping from China or Hong Kong. Their products
+# passed 2 of 48 (4.2%) against 6 of 509 (1.2%) for US sellers delivering in under 10 days: the
+# fast sellers mostly buy cheaper than one AliExpress order costs. --anywhere reads every country.
+LOCATIONS = ("CN", "HK")
 LO, HI = 12.0, 80.0   # price band worth reading: under $12 cannot absorb shipping, over $80 is rarely generic
 
 CATS = {
@@ -82,8 +87,12 @@ NEW_CATS = {
 ALL_CATS = {**CATS, **NEW_CATS}
 
 
-def scan(tok, cat, per_cat):
-    total, rows = CS.search(tok, cat=cat, limit=100)
+def scan(tok, cat, per_cat, where=LOCATIONS):
+    total, rows, seen = 0, [], set()
+    for loc in where:
+        n, got = CS.search(tok, cat=cat, limit=100, location=loc)
+        total += n or 0
+        rows += [r for r in got if r["legacyId"] not in seen and not seen.add(r["legacyId"])]
     band = [r for r in rows if LO <= r["price"] <= HI]
     out, groups = [], 0
     for r in band[:per_cat]:
@@ -108,10 +117,11 @@ def main():
     ap.add_argument("cats", nargs="*")
     ap.add_argument("--per-cat", type=int, default=25)
     ap.add_argument("--new", action="store_true", help="read NEW_CATS instead of CATS")
+    ap.add_argument("--anywhere", action="store_true", help="sellers in every country, not LOCATIONS")
     a = ap.parse_args()
     tok = CS.token()
     def one(c):
-        r = scan(tok, c, a.per_cat)
+        r = scan(tok, c, a.per_cat, (None,) if a.anywhere else LOCATIONS)
         best = max((x["perMo"] for x in r["rows"]), default=0)
         print(f"{c:>7} {r['name']:26} read {r['read']:2} skipped {r['skipped']:2}  best {best}/mo", flush=True)
         return r

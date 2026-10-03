@@ -75,6 +75,16 @@ rules; the code is how they are applied.
    and sign categories were mostly branded or licensed copies) and the everyday categories held
    only 4 slow rows in 960 read. Back to slow rows FIRST, then the faster ones; the test of a
    product is the $1.00 floor and on-time delivery, both already checked in step 3.
+   **SINCE 2026-10-03 THE LIST READS ONLY SELLERS IN CHINA OR HONG KONG (owner "yes" to Claude's
+   proposal under goal 3's rule).** 241 products failed 2026-09-26 to 2026-10-03 because the
+   closest AliExpress option loses money at the price that sells (median price $19.89, median net
+   -$8.62; only 58 within $2 of the floor): the fast sellers buy cheaper than one AliExpress order.
+   Joined to their list rows, eBay sellers in China or Hong Kong passed 2 of 48 (4.2%), US sellers
+   delivering in 10 days or more 7 of 165 (4.2%), US sellers delivering faster 6 of 509 (1.2%).
+   `demand_scan.py` now adds eBay's `itemLocationCountry` filter for `demand_scan.LOCATIONS`
+   (CN, HK); `--anywhere` reads every country again. **Stop rule:** if the rows read this way do
+   not beat 2.4% (the week to 2026-10-02) after 100 products checked, go back and tell the owner
+   (calendar `china-sellers-readout`). 48 is a small sample.
    **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
    product from a later group still passes if it clears every check in step 3.
    - **Group B, first:** a category where a seller shipping from OUTSIDE the US already sells

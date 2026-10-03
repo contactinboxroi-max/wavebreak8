@@ -324,6 +324,15 @@
    "last_result": "Blue pliers Reel attached 2026-10-01, videoId f6c2cec01a00ab8e4243137affff50aa, GetItem confirmed (owner: 'yes fishing pliers video, good job')."
   },
   {
+   "id": "china-sellers-readout",
+   "due": "2026-10-07",
+   "what": "Read the China and Hong Kong sellers change to the daily batch's list (goal 3)",
+   "why": "Owner, 2026-10-03: yes to demand_scan.py reading only eBay sellers located in CN or HK (docs/feedback-batch.md step 2), on 2 of 48 passing against 6 of 509 for fast US sellers. 48 is a small sample.",
+   "then": "Join every batch_log line with an (ebay-<id>) key dated 2026-10-04 or later to its demand_scan row. Count products checked and passed for rows whose country is CN or HK. If 100 or more were checked and the pass rate is not above 2.4%, switch back (demand_scan.py --anywhere, or empty LOCATIONS), tell the owner, and propose the next change; if fewer than 100, re-date this 3 days on; else say so in one line. Also report eBay reads spent per usable list row against the 2026-10-03c scan. Mark this done.",
+   "repeat_days": null,
+   "goal": "feedback-runway"
+  },
+  {
    "id": "slow-sellers-readout",
    "due": "2026-10-08",
    "what": "Read the slow-sellers-first change to the daily batch (goal 3)",
