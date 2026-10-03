@@ -1,0 +1,207 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200002130#Coconut",
+      "offer_sale_price": "6.43",
+      "sku_id": "12000060769600171",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.86",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.43",
+      "sku_available_stock": 90,
+      "id": "14:200002130#Coconut",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Ivory",
+         "sku_image": "https://ae01.alicdn.com/kf/S8e89562732c443988397bfa311b78f73S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Coconut",
+         "property_value_id": 200002130,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200003699#Potpourri",
+      "offer_sale_price": "6.43",
+      "sku_id": "12000060769600170",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.86",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.43",
+      "sku_available_stock": 90,
+      "id": "14:200003699#Potpourri",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MULTI",
+         "sku_image": "https://ae01.alicdn.com/kf/Se262b0e9048a4b668cf71f65f1edbf65J.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Potpourri",
+         "property_value_id": 200003699,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#Three fragrances",
+      "offer_sale_price": "15.91",
+      "sku_id": "12000060769600173",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.01",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "15.91",
+      "sku_available_stock": 90,
+      "id": "14:350850#Three fragrances",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S5cb1caaa2fc8428691a838c5a3891cabN.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Three fragrances",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:365458#Lavender",
+      "offer_sale_price": "6.43",
+      "sku_id": "12000060769600172",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.86",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "6.43",
+      "sku_available_stock": 90,
+      "id": "14:365458#Lavender",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf46ca90aa3ea45d58d093d9bfe3b6bcfk.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Lavender",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S2d1ae1fad501488ba86dd18e792f47d8H.jpg;https://ae01.alicdn.com/kf/Sad61897791704b85ba05b2b8a77f23d1Z.jpg;https://ae01.alicdn.com/kf/Safa7459580dc4f82bb2bf2f28e6b45a2O.jpg;https://ae01.alicdn.com/kf/Sc94a0dc749b3414fb207b75fabd3d1300.jpg;https://ae01.alicdn.com/kf/S64f87475d6b34d2dba987ff45c03b19cq.jpg;https://ae01.alicdn.com/kf/S297178db5f2042eba962cb48c1d030f3w.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 8,
+    "package_length": 23,
+    "gross_weight": "0.34",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013291876681,
+    "sub_product_id": "{\"US\":3256813105561929}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Easy Dissolution: the laundry scent booster beads are designed to dissolve easily in water, leaving no residue on your clothes or washing machine; Give your clothing the nice wash without worrying about unwanted bead remains; Manufactured from material that ensures a nice blend with your laundry detergents, that leaves your clothes pleasantly scented\\nLong Lasting Fragrance: discover a scent that's both soothing yet enduring; Our laundry scent beads infuse your clothes with a fresh fragrance that remains long after washing; Stay fresh and invigorated throughout your day with this scent booster\\nEasy to Use: open, pour, and wash, it is that simple; Using our scent booster beads is an effortless process that enhances your laundry routine; With easy to follow instructions, getting that fresh laundry smell has never been easier; Please remember to keep this product out of the reach of children, always prioritize safety by keeping such items securely stored away from your children's access\\nSize: experience the power of fragrance in a compact size; Each bag of our laundry freshener beads weighs 9.2 ounce/ 260 g, delivering ample beads to keep your laundry fresh and clean; A little goes a long way with our powerful yet tiny laundry beads\\nHow to use\uff1a\\nMachine wash method\uff1a\\nStep 1: Sprinkle the fragrance beads directly into the washing machine (do not put them in the detergent tank or softener tank)\\nStep 2: Put the clothes in the washing machine\\nStep 3: Put in other washing products such as laundry detergent and start the machine washing process.\\nHand washing method\uff1a\\nStep 1: Stir with 50-60\u00b0C warm water until completely melted.\\nStep 2: Soak the washed clothes for a few minutes.\\nStep 3: After stirring moderately, wring the water dry and hang it for drying.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0c954dc6c5e94750be891c2926944e0d5.jpg\",\"style\":{\"width\":1000,\"height\":1537}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4b569ea549c4aa0a768601d7548e5f87.jpg\",\"style\":{\"width\":1000,\"height\":1780}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S26e4b28c964e477eb1a8cb9bea9b3913b.jpg\",\"style\":{\"width\":1000,\"height\":1291}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd85a7ad793d349e4bac6ced4f545daaaJ.jpg\",\"style\":{\"width\":1000,\"height\":1747}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8b2f4c9a0ee04e08b219ca07b10fce72s.jpg\",\"style\":{\"width\":1000,\"height\":1318}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2083131a59ad400eac684a99dc7730b6B.jpg\",\"style\":{\"width\":1000,\"height\":1166}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd211c9495bee443390d60c5d22e794aep.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2a871b0062094fddb2935681783c576cd.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se4cece8d28fd45bda10f2365b3f5d43a8.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc479260313384471a798b350f907ada7o.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8f585278648f49bc9af6d01450196d42s.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Scent Booster Beads Lavender Coconut Laundry Boosters Fragrance Long Lasting Deodorizing Drying Room Clothes Wash Freshener Pack",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 151603,
+    "product_id": 3256813105561929,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\">Easy Dissolution: the laundry scent booster beads are designed to dissolve easily in water, leaving no residue on your clothes or washing machine; Give your clothing the nice wash without worrying about unwanted bead remains; Manufactured from material that ensures a nice blend with your laundry detergents, that leaves your clothes pleasantly scented<br />\nLong Lasting Fragrance: discover a scent that&#39;s both soothing yet enduring; Our laundry scent beads infuse your clothes with a fresh fragrance that remains long after washing; Stay fresh and invigorated throughout your day with this scent booster<br />\nEasy to Use: open, pour, and wash, it is that simple; Using our scent booster beads is an effortless process that enhances your laundry routine; With easy to follow instructions, getting that fresh laundry smell has never been easier; Please remember to keep this product out of the reach of children, always prioritize safety by keeping such items securely stored away from your children&#39;s access<br />\nSize: experience the power of fragrance in a compact size; Each bag of our laundry freshener beads weighs 9.2 ounce/ 260 g, delivering ample beads to keep your laundry fresh and clean; A little goes a long way with our powerful yet tiny laundry beads<br />\nHow to use\uff1a<br />\nMachine wash method\uff1a<br />\nStep 1: Sprinkle the fragrance beads directly into the washing machine (do not put them in the detergent tank or softener tank)<br />\nStep 2: Put the clothes in the washing machine<br />\nStep 3: Put in other washing products such as laundry detergent and start the machine washing process.<br />\nHand washing method\uff1a<br />\nStep 1: Stir with 50-60&deg;C warm water until completely melted.<br />\nStep 2: Soak the washed clothes for a few minutes.<br />\nStep 3: After stirring moderately, wring the water dry and hang it for drying.<br />\n<img cke-id=\"img36\" height=\"1537px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0c954dc6c5e94750be891c2926944e0d5.jpg\" style=\"width:1000px;height:1537px\" width=\"1000px\" /> <img cke-id=\"img37\" height=\"1780px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd4b569ea549c4aa0a768601d7548e5f87.jpg\" style=\"width:1000px;height:1780px\" width=\"1000px\" /> <img cke-id=\"img38\" height=\"1291px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S26e4b28c964e477eb1a8cb9bea9b3913b.jpg\" style=\"width:1000px;height:1291px\" width=\"1000px\" /> <img cke-id=\"img39\" height=\"1747px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd85a7ad793d349e4bac6ced4f545daaaJ.jpg\" style=\"width:1000px;height:1747px\" width=\"1000px\" /> <img cke-id=\"img40\" height=\"1318px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8b2f4c9a0ee04e08b219ca07b10fce72s.jpg\" style=\"width:1000px;height:1318px\" width=\"1000px\" /> <img cke-id=\"img41\" height=\"1166px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2083131a59ad400eac684a99dc7730b6B.jpg\" style=\"width:1000px;height:1166px\" width=\"1000px\" /><br />\n<img cke-id=\"img42\" height=\"1000px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd211c9495bee443390d60c5d22e794aep.jpg\" style=\"width:1000px;height:1000px\" width=\"1000px\" /> <img cke-id=\"img43\" height=\"1000px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2a871b0062094fddb2935681783c576cd.jpg\" style=\"width:1000px;height:1000px\" width=\"1000px\" /> <img cke-id=\"img44\" height=\"1000px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se4cece8d28fd45bda10f2365b3f5d43a8.jpg\" style=\"width:1000px;height:1000px\" width=\"1000px\" /> <img cke-id=\"img45\" height=\"1000px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc479260313384471a798b350f907ada7o.jpg\" style=\"width:1000px;height:1000px\" width=\"1000px\" /> <img cke-id=\"img46\" height=\"1000px\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8f585278648f49bc9af6d01450196d42s.jpg\" style=\"width:1000px;height:1000px\" width=\"1000px\" /></div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 365210,
+      "attr_name": "Material",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 213726505,
+      "attr_value_id": 23399582356,
+      "attr_name": "Item Form",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Fragrant"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200006131,
+      "attr_name": "Use",
+      "attr_value": "Cleaning"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105819658,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.8",
+    "store_name": "After Dark Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c5a217910305492858958",
+  "_trace_id_": "2140d36217910305492846467e0f06"
+ }
+}

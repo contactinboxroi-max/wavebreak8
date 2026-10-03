@@ -1,0 +1,159 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350850#type A",
+      "offer_sale_price": "16.51",
+      "sku_id": "12000052970602815",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "35.90",
+      "offer_bulk_sale_price": "16.51",
+      "sku_available_stock": 9,
+      "id": "14:350850#type A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S28c0b0f790724f00b384d6e833091835x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "type A",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#Type B",
+      "offer_sale_price": "19.05",
+      "sku_id": "12000052970602814",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.33",
+      "offer_bulk_sale_price": "19.05",
+      "sku_available_stock": 1,
+      "id": "14:350852#Type B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S16defd76927d44628fdfaeb649c15da8k.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Type B",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S55d014d2494a44d092c222a3eb523b4a9.jpg;https://ae01.alicdn.com/kf/Sd9fdbcf0a6db426d88ef59ab63b4c0e1H.jpg;https://ae01.alicdn.com/kf/S037b65a005ed414994364bf39df9419ae.jpeg;https://ae01.alicdn.com/kf/S7bbc5c8f58c547369deecfeff1bd2aeaS.jpeg;https://ae01.alicdn.com/kf/Sde2d7f43eeae4241ad577dfbd11d9346V.jpg;https://ae01.alicdn.com/kf/Sd4adf315633e44ffa1a97c55d5d654a4e.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 3,
+    "package_length": 13,
+    "gross_weight": "0.175",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010612532720,
+    "sub_product_id": "{\"US\":3256810426217968}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1.the device is not waterproff, When installed outdoors, the wireless transmitter should be avoided from rain and sunlight.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.If the sensor signal connection is interrupted, press and hold the clear button for 3 seconds to restore the signal connection.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color:White\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: ABS\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Screen Display Type\uff1aLCD\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Transmission range: 100M/328ft (open area) \uff0cIf there are obstacles or interference, the transmission distance will be reduced.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Indoor range: 0\u2103~ 60\u2103 (30\u2109~ 140\u2109)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Outdoor range: -40\u2103~ 60\u2103 (-40\u2109~140\u2109)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Wireless frequency:433MHZ\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Powered by: 2 x AAA batteries/ Transmitter: 2xAA batteries (Not Included)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 set Thermometer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x English Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S037b65a005ed414994364bf39df9419ae.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7bbc5c8f58c547369deecfeff1bd2aeaS.jpeg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd9fdbcf0a6db426d88ef59ab63b4c0e1H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S16defd76927d44628fdfaeb649c15da8k.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd4adf315633e44ffa1a97c55d5d654a4e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sde2d7f43eeae4241ad577dfbd11d9346V.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Digital Wireless Weather Station Thermometer Temperature Meter C/F Indoor Outdoor Wireless Transmitter",
+    "evaluation_count": "14",
+    "sales_count": "26",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 153709,
+    "product_id": 3256810426217968,
+    "detail": "<p><span style=\"font-size:18px\">1.the device is not waterproff, When installed outdoors, the wireless transmitter should be avoided from rain and sunlight.</span></p><p><br/></p><p><span style=\"font-size:18px\">2.If the sensor signal connection is interrupted, press and hold the clear button for 3 seconds to restore the signal connection.</span></p><p><br/></p><p><span style=\"font-size:18px\"><strong>Specification:</strong></span></p><p><br/></p><p><span style=\"font-size:18px\">Color:White</span></p><p><span style=\"font-size:18px\">Material: ABS</span></p><p><span style=\"font-size:18px\">Screen Display Type\uff1aLCD</span></p><p><span style=\"font-size:18px\"><span style=\"background-color:rgb(247, 247, 247);color:rgb(17, 17, 17);font-size:18px;font-family:Arial, Helvetica, sans-serif\">Transmission range: 100M/328ft (open area) \uff0cIf there are obstacles or interference, the transmission distance will be reduced.</span></span></p><p><span style=\"font-size:18px\">Indoor range: 0\u2103~ 60\u2103 (30\u2109~ 140\u2109)</span></p><p><span style=\"font-size:18px\">Outdoor range: -40\u2103~ 60\u2103 (-40\u2109~140\u2109)</span></p><p><span style=\"font-size:18px\">Wireless frequency:433MHZ</span></p><p><br/></p><p><span style=\"color:rgb(211, 49, 21);font-size:18px\"><span style=\"font-size:18px\">Powered by: 2 x AAA batteries/ Transmitter: 2xAA batteries    (Not Included)</span></span></p><p><br/><br/></p><p><span style=\"font-size:18px\"><strong>Package Included:</strong></span></p><p><br/><br/></p><p><span style=\"font-size:18px\">1 set Thermometer</span></p><p><br/></p><p><span style=\"font-size:18px\">1 x English Manual</span></p><p><br/></p><p><img src=\"https://ae01.alicdn.com/kf/S037b65a005ed414994364bf39df9419ae.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7bbc5c8f58c547369deecfeff1bd2aeaS.jpeg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd9fdbcf0a6db426d88ef59ab63b4c0e1H.jpg\" slate-data-type=\"image\"/><img width=\"800\" height=\"800\" src=\"https://ae01.alicdn.com/kf/S16defd76927d44628fdfaeb649c15da8k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd4adf315633e44ffa1a97c55d5d654a4e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sde2d7f43eeae4241ad577dfbd11d9346V.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electronic",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 293,
+      "attr_value_id": 2013,
+      "attr_name": "Theory",
+      "attr_value": "Temperature Sensor"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 400086809,
+      "attr_value_id": 23399554847,
+      "attr_name": "Semi-finishedproduct",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102859267,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Kitchen And Tool Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742e9b117910304463905385",
+  "_trace_id_": "2140da8b17910304463898175e0d4a"
+ }
+}

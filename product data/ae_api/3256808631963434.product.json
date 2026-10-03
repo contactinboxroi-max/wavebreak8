@@ -1,0 +1,235 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:201456597#24 inch",
+      "offer_sale_price": "45.80",
+      "sku_id": "12000046800059930",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "95.43",
+      "offer_bulk_sale_price": "45.80",
+      "sku_available_stock": 92,
+      "id": "14:201456597#24 inch",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red, Silver Tone",
+         "sku_image": "https://ae01.alicdn.com/kf/S8cec889d983e4c968ea7510b919045fa5.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "24 inch",
+         "property_value_id": 201456597,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173#16 inch",
+      "offer_sale_price": "42.01",
+      "sku_id": "12000046800059928",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "87.51",
+      "offer_bulk_sale_price": "42.01",
+      "sku_available_stock": 4,
+      "id": "14:173#16 inch",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S0cd800c06d6e4c519c07b434ecd9a820e.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "16 inch",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#12 and 16 inch",
+      "offer_sale_price": "45.32",
+      "sku_id": "12000046800059929",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "94.43",
+      "offer_bulk_sale_price": "45.32",
+      "sku_available_stock": 2,
+      "id": "14:29#12 and 16 inch",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S711cfa9802664ff38607b308165311f8n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12 and 16 inch",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#12 inch",
+      "offer_sale_price": "37.33",
+      "sku_id": "12000046800059927",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "76.18",
+      "offer_bulk_sale_price": "37.33",
+      "sku_available_stock": 89,
+      "id": "14:10#12 inch",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd5388e393eb24068b0b586ea37914c13G.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12 inch",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1cbdaa52492746e0bbbb0756c9496275m.jpg",
+       "ali_member_id": 2673264407,
+       "media_id": 5000235988791,
+       "media_url": "https://video.aliexpress-media.com/play/5000235988791.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S5147f213021d4c4285c762ec7186c470a.jpg;https://ae01.alicdn.com/kf/S5ac62d76cdd6499c878fdad7e1880026W.jpg;https://ae01.alicdn.com/kf/Sd5388e393eb24068b0b586ea37914c13G.jpg;https://ae01.alicdn.com/kf/S0cd800c06d6e4c519c07b434ecd9a820e.jpg;https://ae01.alicdn.com/kf/S711cfa9802664ff38607b308165311f8n.jpg;https://ae01.alicdn.com/kf/S8cec889d983e4c968ea7510b919045fa5.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 5,
+    "package_length": 71,
+    "gross_weight": "1.815",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008818278186,
+    "sub_product_id": "{\"US\":3256808631963434}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5147f213021d4c4285c762ec7186c470a.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5ac62d76cdd6499c878fdad7e1880026W.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se077b61acf7549848d885890e0e4d329y.jpg\",\"style\":{\"width\":1000,\"height\":1832}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfb080a13c68a4f06b0aeb0cb906cac34h.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sef8ce71b8c9b408ab7c88daf9dd8d2636.jpg\",\"style\":{\"width\":1000,\"height\":3305}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0f9b4272d50340f291d07026965b670eu.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S84789410ac544a71a94b2acda0650ea69.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1ca4362b648145ea86ac229643263f10D.jpg\",\"style\":{\"width\":1500,\"height\":1473}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1172d55c18224947a2a50588c5303dc5l.jpg\",\"style\":{\"width\":1200,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S42321f385a144f48a7b8b08521b6a915e.jpg\",\"style\":{\"width\":1200,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8b404e0773c4d8d83cdc9e6e26f2648p.jpg\",\"style\":{\"width\":1200,\"height\":1500}}}]}",
+    "subject": "Center Stud Layout 12/16/24 Inch Wall Accurate Measurement Framing Spacing Positioning Jig Aluminum Alloy Wall Stud Framing Tool",
+    "evaluation_count": "2",
+    "sales_count": "28",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "3.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100007505,
+    "product_id": 3256808631963434,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5147f213021d4c4285c762ec7186c470a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5ac62d76cdd6499c878fdad7e1880026W.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se077b61acf7549848d885890e0e4d329y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfb080a13c68a4f06b0aeb0cb906cac34h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sef8ce71b8c9b408ab7c88daf9dd8d2636.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0f9b4272d50340f291d07026965b670eu.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S84789410ac544a71a94b2acda0650ea69.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1ca4362b648145ea86ac229643263f10D.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1172d55c18224947a2a50588c5303dc5l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S42321f385a144f48a7b8b08521b6a915e.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8b404e0773c4d8d83cdc9e6e26f2648p.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 12502965980,
+      "attr_name": "Brand Name",
+      "attr_value": "QDS"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352913,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 160,
+      "attr_value_id": 23399582356,
+      "attr_name": "Pattern",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 6864,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Woodworking"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 3221,
+      "attr_name": "Type",
+      "attr_value": "Combination"
+     },
+     {
+      "attr_name_id": 200419261,
+      "attr_value_id": 1182,
+      "attr_name": "Package",
+      "attr_value": "Case"
+     },
+     {
+      "attr_name_id": 139,
+      "attr_value_id": 8064,
+      "attr_name": "Application",
+      "attr_value": "Wood Working Tool"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102819057,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1102814120 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "213ba8d017910304892672409",
+  "_trace_id_": "2140d36117910304892667955e0ede"
+ }
+}

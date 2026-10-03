@@ -1,0 +1,146 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193;200007763:201336106",
+      "offer_sale_price": "87.96",
+      "sku_id": "12000060150993099",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "303.29",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "87.96",
+      "sku_available_stock": 10,
+      "id": "14:193;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "black",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S68042209a53148ce8a16f0f4307f67d2k.jpg;https://ae01.alicdn.com/kf/S845ec196a6134849b37359f59d590107D.jpg;https://ae01.alicdn.com/kf/S448831538deb4035840a3f365084eb2ah.jpg;https://ae01.alicdn.com/kf/Sd6632610bf104feab3b1ec92322a059dS.jpg;https://ae01.alicdn.com/kf/Sd082e2ceeb5643a7a1c0f2967e168754s.jpg;https://ae01.alicdn.com/kf/S3d76eafc10a745faaad1393a99f95330E.jpg;https://ae01.alicdn.com/kf/Sa9e9aad2ba72412cabb0a67c7137462am.jpg;https://ae01.alicdn.com/kf/S9a8d8c19943042cc80f2d5c5f69bd9a9V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 63,
+    "package_height": 144,
+    "package_length": 68,
+    "gross_weight": "2.3",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013071234333,
+    "sub_product_id": "{\"US\":3256812884919581}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\".aplus-v2 .aplus-content-wrapper { position: relative; overflow: hidden; } .aplus-v2 .container-with-background-image { width: 100%; height: 100%; background-repeat: no-repeat; background-size: cover; } \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1014438b7556473298e54a538a4ae230B.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n          \u00a0\\n         \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1f2d3742759e49f0a348c84f8ac3a841S.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n          \u00a0\\n         \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1832e3a16ccf4b4a8f5f15771b332a18u.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n          \u00a0\\n         \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3bcb949a10a24c75abc2674481d64832C.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n          \u00a0\\n         \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "4 Tier Heavy Duty Tote Rack for 27 Gal Bins No Stack Vertical Storage Black",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003887,
+    "product_id": 3256812884919581,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"aplus\">\n<hr class=\"bucketDivider\" noshade=\"true\" size=\"1\">\n<style type=\"text/css\">.aplus-v2 .aplus-content-wrapper {\n        position: relative;\n        overflow: hidden;\n    }\n\n    .aplus-v2 .container-with-background-image {\n        width: 100%;\n        height: 100%;\n        background-repeat: no-repeat;\n        background-size: cover;\n    }\n</style>\n<h2>Product description</h2>\n\n<div lang=\"en_US\">\n<div cel_widget_id=\"aplus\">\n<div>\n<div cel_widget_id=\"aplus-premium-module-2-fullbackground-image\">\n<div>\n<div>\n<div><img alt=\"1\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1014438b7556473298e54a538a4ae230B.jpg\"></div>\n</div>\n\n<div>&nbsp;</div>\n</div>\n</div>\n\n<div cel_widget_id=\"aplus-premium-module-2-fullbackground-image\">\n<div>\n<div>\n<div><img alt=\"1\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1f2d3742759e49f0a348c84f8ac3a841S.jpg\"></div>\n</div>\n\n<div>&nbsp;</div>\n</div>\n</div>\n\n<div cel_widget_id=\"aplus-premium-module-2-fullbackground-image\">\n<div>\n<div>\n<div><img alt=\"1\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1832e3a16ccf4b4a8f5f15771b332a18u.jpg\"></div>\n</div>\n\n<div>&nbsp;</div>\n</div>\n</div>\n\n<div cel_widget_id=\"aplus-premium-module-2-fullbackground-image\">\n<div>\n<div>\n<div><img alt=\"1\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3bcb949a10a24c75abc2674481d64832C.jpg\"></div>\n</div>\n\n<div>&nbsp;</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<script src=\"chrome-extension://fpelahbljekknahkcaegamhcndkfpfnc/iFrame.js\" type=\"text/javascript\"></script>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400093608,
+      "attr_value_id": 24097551176,
+      "attr_name": "Is stain resistant",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 23399620951,
+      "attr_name": "Function",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 23399620951,
+      "attr_name": "Feature",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 906,
+      "attr_value_id": 124,
+      "attr_name": "Frame Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 361466,
+      "attr_name": "Use",
+      "attr_value": "Tools"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9442295690,
+      "attr_name": "Origin",
+      "attr_value": "US(Origin)"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 351785,
+      "attr_name": "Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 2468,
+      "attr_name": "Assembly Required",
+      "attr_value": "Yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105807073,
+    "store_name": "Premium Yiquo Jewelry Factory2 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c5a217910303655191608",
+  "_trace_id_": "2140d36117910303655172276e0e3b"
+ }
+}

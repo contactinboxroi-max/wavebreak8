@@ -1,0 +1,105 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106;200321266:352993#Fresh Burst",
+      "offer_sale_price": "17.87",
+      "sku_id": "12000060160722860",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "111.72",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "17.87",
+      "sku_available_stock": 100,
+      "id": "200007763:201336106;200321266:352993#Fresh Burst",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Jasmine",
+         "sku_property_name": "Scent Type",
+         "property_value_definition_name": "Fresh Burst",
+         "property_value_id": 352993,
+         "sku_property_id": 200321266
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sbf740178dab04a2891990ec6b49bf87en.jpg;https://ae01.alicdn.com/kf/Seb2a03e7120d4a7a870c3700f2a3082b5.jpg;https://ae01.alicdn.com/kf/Sa53d2545fb4e4753804c99b91914ad98b.jpg;https://ae01.alicdn.com/kf/S7d112a5a2e0944ff8db207912e508672S.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 15,
+    "package_length": 20,
+    "gross_weight": "0.6",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013053954762,
+    "sub_product_id": "{\"US\":3256812867640010}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n  Item Specifics : \\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Dimensions:11 x 10.3 x 4.97 inches; 11.16 pounds\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item model number:10033200003998\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Manufacturer:Church & Dwight\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size:158.6 Fl Oz (Pack of 1)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Description : \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Removes tough odors: 158.6 fl oz bottle of ARM & HAMMER Plus OxiClean with Odor Blasters Liquid Laundry Detergent in a Fresh Burst Scent\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3X odor power: Concentrated with 3X odor fighters in every load (vs. leading value detergent) for fresh, clean laundry\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fights tough odors: Powered by Odor Blasters, this liquid detergent tackles tough odors like pet odors, damp clothes, sweat, musty towels, and body odor\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Triple power action: Powered by OxiClean, this dermatologist-tested detergent fights tough odors, boosts lasting freshness, and blasts away stains\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Trusted ARM & HAMMER Plus OxiClean: Harness the power of OxiClean plus the cleaning power you know and trust from ARM & HAMMER\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf740178dab04a2891990ec6b49bf87en.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seb2a03e7120d4a7a870c3700f2a3082b5.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa53d2545fb4e4753804c99b91914ad98b.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7d112a5a2e0944ff8db207912e508672S.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "ARM & HAMMER Plus OxiClean with Odor Blasters Liquid Laundry Detergent",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 127866011,
+    "product_id": 3256812867640010,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">Item Specifics : <br>Product Dimensions:11 x 10.3 x 4.97 inches; 11.16 pounds<br>Item model number:10033200003998<br>Manufacturer:Church & Dwight<br>Size:158.6 Fl Oz (Pack of 1)<br>Description : <br>Removes tough odors: 158.6 fl oz bottle of ARM & HAMMER Plus OxiClean with Odor Blasters Liquid Laundry Detergent in a Fresh Burst Scent<br>3X odor power: Concentrated with 3X odor fighters in every load (vs. leading value detergent) for fresh, clean laundry<br>Fights tough odors: Powered by Odor Blasters, this liquid detergent tackles tough odors like pet odors, damp clothes, sweat, musty towels, and body odor<br>Triple power action: Powered by OxiClean, this dermatologist-tested detergent fights tough odors, boosts lasting freshness, and blasts away stains<br>Trusted ARM & HAMMER Plus OxiClean: Harness the power of OxiClean plus the cleaning power you know and trust from ARM & HAMMER<img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf740178dab04a2891990ec6b49bf87en.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seb2a03e7120d4a7a870c3700f2a3082b5.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa53d2545fb4e4753804c99b91914ad98b.jpg\"><img alt=\"description\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7d112a5a2e0944ff8db207912e508672S.jpg\"></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105693397,
+    "store_name": "RGWEGWSFGSD Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e8f117910305519753838",
+  "_trace_id_": "2141149b17910305519747307e1111"
+ }
+}

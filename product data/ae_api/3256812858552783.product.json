@@ -1,0 +1,98 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336106",
+      "offer_sale_price": "12.85",
+      "sku_id": "12000060113981689",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "80.30",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "12.85",
+      "sku_available_stock": 100,
+      "id": "200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S548d6d065a4345bd84fbaf12b04ae9cd6.png;https://ae01.alicdn.com/kf/Sb336e20604d34cdf9a1f84e6d59a74ddh.jpg;https://ae01.alicdn.com/kf/S74bd1ace74a848dd8da4fe5d2b5cdc99u.jpg;https://ae01.alicdn.com/kf/S667228edbe1b4c15b472a46e1b4735d3y.jpg;https://ae01.alicdn.com/kf/S43c87b01dee74abebe0de2716c4ed055A.jpg;https://ae01.alicdn.com/kf/Sc3c156efeafe47d7ae366f4e30b8cc3dJ.png"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 15,
+    "package_length": 20,
+    "gross_weight": "0.6",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013044867535,
+    "sub_product_id": "{\"US\":3256812858552783}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n  Item Specifics : \\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Dimensions:7.63 x 11.4 x 5.42 inches; 7.83 pounds\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item model number:10033200977343\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Manufacturer:Church & Dwight\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Description : \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Powerful liquid detergent: 110 fl oz bottle of ARM & HAMMER Baking Soda Fresh Liquid Laundry Detergent, Sparkling Fresh Scent washes 110 loads per bottle when used as directed\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"10x more baking soda: This detergent contains 10X more baking soda (vs. the ARM & HAMMER original formula)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"A powerful clean: This phosphate-free liquid detergent powers out tough dirt and odors, whitens and brightens clothing, and provides long-lasting freshness\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Attacks stains: Concentrated with 2X powerful stain fighters in every load* (*vs. leading value detergent) to get out tough dirt and odors\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Trusted Clean: ARM & HAMMER is the #1 liquid laundry detergent brand (based on total wash loads sold, L52W ending 1/08/26)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S43c87b01dee74abebe0de2716c4ed055A.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb336e20604d34cdf9a1f84e6d59a74ddh.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S74bd1ace74a848dd8da4fe5d2b5cdc99u.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S667228edbe1b4c15b472a46e1b4735d3y.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "ARM & HAMMER Baking Soda Fresh Liquid Laundry Detergent",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 127866011,
+    "product_id": 3256812858552783,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">Item Specifics : <br/>Product Dimensions:7.63 x 11.4 x 5.42 inches; 7.83 pounds<br/>Item model number:10033200977343<br/>Manufacturer:Church &amp; Dwight<br/>Description : <br/>Powerful liquid detergent: 110 fl oz bottle of ARM &amp; HAMMER Baking Soda Fresh Liquid Laundry Detergent, Sparkling Fresh Scent washes 110 loads per bottle when used as directed<br/>10x more baking soda: This detergent contains 10X more baking soda (vs. the ARM &amp; HAMMER original formula)<br/>A powerful clean: This phosphate-free liquid detergent powers out tough dirt and odors, whitens and brightens clothing, and provides long-lasting freshness<br/>Attacks stains: Concentrated with 2X powerful stain fighters in every load* (*vs. leading value detergent) to get out tough dirt and odors<br/>Trusted Clean: ARM &amp; HAMMER is the #1 liquid laundry detergent brand (based on total wash loads sold, L52W ending 1/08/26)<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S43c87b01dee74abebe0de2716c4ed055A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb336e20604d34cdf9a1f84e6d59a74ddh.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S74bd1ace74a848dd8da4fe5d2b5cdc99u.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S667228edbe1b4c15b472a46e1b4735d3y.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105693397,
+    "store_name": "RGWEGWSFGSD Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210155f117910305226534298",
+  "_trace_id_": "2140f88817910305226513465e0db0"
+ }
+}

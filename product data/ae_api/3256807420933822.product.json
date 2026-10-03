@@ -1,0 +1,187 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "14.18",
+      "sku_id": "12000041484494104",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.96",
+      "offer_bulk_sale_price": "14.18",
+      "sku_available_stock": 0,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/H9995fade5a074cb392c841b21e829eadF.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "14.32",
+      "sku_id": "12000041484494103",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "44.74",
+      "offer_bulk_sale_price": "14.32",
+      "sku_available_stock": 9,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/H4d3a8f3733b94d4eab639c57b36ed64cF.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3885f1d9f19a4c2fb99a1835688121e58.jpg",
+       "ali_member_id": 6000588364,
+       "media_id": 5000536240102,
+       "media_url": "https://video.aliexpress-media.com/play/5000536240102.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Had462aa4ab354e87aef2c3453f74a3e1X.jpg;https://ae01.alicdn.com/kf/H60b1a91bee224633b4de56e6f66a93cfQ.jpg;https://ae01.alicdn.com/kf/H96b4f6df4cc940508d6e6b56677d5299f.jpg;https://ae01.alicdn.com/kf/H35c63bf5ee3746c98422f0b794704c5aN.jpg;https://ae01.alicdn.com/kf/Hb9b4a5bd14574fe8ae260f5da07ce72cw.jpg;https://ae01.alicdn.com/kf/H62c96266313e43448591c2ea49b30211v.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 3,
+    "package_length": 17,
+    "gross_weight": "0.057",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007607248574,
+    "sub_product_id": "{\"US\":3256807420933822}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/Hfd735a0ecdf24a6caee09d286f1d7e2aT.jpg\",\"style\":{\"width\":970,\"height\":300}}},{\"type\":\"text\",\"data\":{\"content\":\"ThermoPro TP49\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"TP49 is a mini indoor thermometer and humidity monitor  with extremely sensitive humidity sensor will quickly inform you of the comfort level (DRY, COMFORTABLE, WET) in the room based off the humidity.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/H485a87f5b34d45e58734edde6faa0f5cR.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cf Temperature range: -58 \u00b0F ~ 158\u00b0F (-50 \u00b0C~ 70 \u00b0C).\\n\u25cf Humidity range: 10% ~ 99%.\\n\u25cf Temperature Accuracy:  \u00b11\u00b0F/\u00b0C\\n\u25cf Humidity Accuracy: +/-2% from 30% to 80%\\n\u25cf C/\u00b0F Button: Press once to change the temperature display to either \u00b0C or \u00b0F.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/Hb7d5dbec461a4ed399c84af1f6026f076.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"3 Icons Comfort Level\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cf If humidity is below 30%: Dry\\n\u25cf If humidity is between 30% to 60% AND temperature is between 68\u00b0F-79\u00b0F(20\u00b0C-26\u00b0C): Comfort\\n\u25cf If humidity is above 60%: Wet\\n\u25cf If none of these conditions are met: No Icon\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/H8edcb922088b472998ebce2b94856f1cn.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Mini Size\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"6.6CM x 5.5CM x 5.1CM\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/H31d5b064402e4fe68c68ddd276fa8768B.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Two Colors For Option\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Black And White are both Available\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/Hf19a8be641634e199d3fd39b4ba23f3eD.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"3 Placement Ways\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Totally wireless tabletop and magnet-mountable design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/Hb114a1fcaf3b449e94f6a57e3dab5d81u.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Where can be used?\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"TP49 can be placed at home, school and office to monitor the temperature and humidity\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/Hcf127bf8b6c4418588e7d2e83d8e4f03y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Content\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Thermometer\\n1 x  Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"//ae-pic-a1.aliexpress-media.com/kf/H85ec1e108206467c94fdae4abb18487ai.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"Why choose ThermoPro? \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. We are factory with our brand ThermoPro, Only offer the high quality.\\n\\n2. We are the Official Store for ThermoPro, you can get the Best Quality, Price and Service from here. \\n\\n3. ThermoPro is a New Rising Brand based on High Quality to customers, it has good reputation.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shipping:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1) We ship to in the next two working day after you made the payment. \\n\\n2) If you can't receive your item in 6 weeks, please let us now, we will check it for you. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Feedback:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25cf Once you have received your product, please take a moment to leave us a positive feedback. \\n\\n\u25cf Please contact us before leave Neutral or Negative Feedback, We'll try our best to work out the problem for you. \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Return Policy:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"We will check every item before shipment, to avoid returns for defective or incorrect. So after receipt of the goods, please check it face to face. \\n\\n\u25cf If there are any damages, please claim for compensation to the courier company immediately(We will assist in the claim). \\n\\n\u25cf If you are not satisfied with your purchase, you can exchange the item. The buyer is responsible for all further shipping fees. \\n\\n\u25cf Please Note: We do not cover any items for damage after use or as the result of water damage. Should returns be required: \\n\\nContact us via message center Provide as much detail as possible about the problem you are having \\n\\nAuthorization to return the item will be issued \\n\\nReturn the item for the agreed exchange or refund \\n\\nAll return shipping costs are the responsibility of the buyer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "ThermoPro TP-49 Mini Weather Station Indoor Thermometer Hygrometer Balck White Thermometer Humidity Monitor",
+    "evaluation_count": "63",
+    "sales_count": "188",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100004782,
+    "product_id": 3256807420933822,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hfd735a0ecdf24a6caee09d286f1d7e2aT.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">ThermoPro TP49</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">TP49 is a mini indoor thermometer and humidity monitor  with extremely sensitive humidity sensor will quickly inform you of the comfort level (DRY, COMFORTABLE, WET) in the room based off the humidity.</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H485a87f5b34d45e58734edde6faa0f5cR.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Specification</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">\u25cf Temperature range: -58 \u00b0F ~ 158\u00b0F (-50 \u00b0C~ 70 \u00b0C).<br/>\u25cf Humidity range: 10% ~ 99%.<br/>\u25cf Temperature Accuracy:  \u00b11\u00b0F/\u00b0C<br/>\u25cf Humidity Accuracy: +/-2% from 30% to 80%<br/>\u25cf C/\u00b0F Button: Press once to change the temperature display to either \u00b0C or \u00b0F.</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hb7d5dbec461a4ed399c84af1f6026f076.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">3 Icons Comfort Level</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">\u25cf If humidity is below 30%: Dry<br/>\u25cf If humidity is between 30% to 60% AND temperature is between 68\u00b0F-79\u00b0F(20\u00b0C-26\u00b0C): Comfort<br/>\u25cf If humidity is above 60%: Wet<br/>\u25cf If none of these conditions are met: No Icon</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H8edcb922088b472998ebce2b94856f1cn.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Mini Size</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">6.6CM x 5.5CM x 5.1CM</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H31d5b064402e4fe68c68ddd276fa8768B.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Two Colors For Option</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Black And White are both Available</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hf19a8be641634e199d3fd39b4ba23f3eD.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">3 Placement Ways</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Totally wireless tabletop and magnet-mountable design</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hb114a1fcaf3b449e94f6a57e3dab5d81u.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Where can be used?</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">TP49 can be placed at home, school and office to monitor the temperature and humidity</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Hcf127bf8b6c4418588e7d2e83d8e4f03y.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Package Content</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1 x Thermometer<br/>1 x  Manual</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H85ec1e108206467c94fdae4abb18487ai.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Why choose ThermoPro?</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1. We are factory with our brand ThermoPro, Only offer the high quality.<br/><br/>2. We are the Official Store for ThermoPro, you can get the Best Quality, Price and Service from here. <br/><br/>3. ThermoPro is a New Rising Brand based on High Quality to customers, it has good reputation.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Shipping:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1) We ship to in the next two working day after you made the payment. <br/><br/>2) If you can&#x27;t receive your item in 6 weeks, please let us now, we will check it for you.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Feedback:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">\u25cf Once you have received your product, please take a moment to leave us a positive feedback. <br/><br/>\u25cf Please contact us before leave Neutral or Negative Feedback, We&#x27;ll try our best to work out the problem for you.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Return Policy:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">We will check every item before shipment, to avoid returns for defective or incorrect. So after receipt of the goods, please check it face to face. <br/><br/>\u25cf If there are any damages, please claim for compensation to the courier company immediately(We will assist in the claim). <br/><br/>\u25cf If you are not satisfied with your purchase, you can exchange the item. The buyer is responsible for all further shipping fees. <br/><br/>\u25cf Please Note: We do not cover any items for damage after use or as the result of water damage. Should returns be required: <br/><br/>Contact us via message center Provide as much detail as possible about the problem you are having <br/><br/>Authorization to return the item will be issued <br/><br/>Return the item for the agreed exchange or refund <br/><br/>All return shipping costs are the responsibility of the buyer</p></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1981159012,
+      "attr_name": "Brand Name",
+      "attr_value": "TempPro"
+     },
+     {
+      "attr_name_id": 100002308,
+      "attr_value_id": 100008395,
+      "attr_name": "Thermometer Type",
+      "attr_value": "Digital"
+     },
+     {
+      "attr_name_id": 400050001,
+      "attr_value_id": 1954460430,
+      "attr_name": "Smart Home Ecosystem Types",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 100002309,
+      "attr_value_id": 5210796910,
+      "attr_name": "Thermometer Use",
+      "attr_value": "Garden Thermometer"
+     },
+     {
+      "attr_name_id": 1238,
+      "attr_value_id": 202668814,
+      "attr_name": "Product Type",
+      "attr_value": "Temperature Humidity Meters"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "TP49"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014119,
+      "attr_name": "Type",
+      "attr_value": "Household Thermometers"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104060679,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "Thermo Pro Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bafcbae17910304374916219",
+  "_trace_id_": "214114e317910304374902921e0e38"
+ }
+}

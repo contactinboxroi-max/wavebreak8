@@ -1,0 +1,264 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#GL-MT3600BE;200000828:201335940#GL-MT3600BE-US;200007763:201336106",
+      "offer_sale_price": "128.06",
+      "sku_id": "12000056095374367",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "291.04",
+      "offer_bulk_sale_price": "128.06",
+      "sku_available_stock": 68,
+      "id": "14:175#GL-MT3600BE;200000828:201335940#GL-MT3600BE-US;200007763:201336106",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S627c7514256c4ce6ad8c75275b447d66I.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "GL-MT3600BE",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Bundle1",
+         "sku_property_name": "Bundle",
+         "property_value_definition_name": "GL-MT3600BE-US",
+         "property_value_id": 201335940,
+         "sku_property_id": 200000828
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd449ef9a57884295a4cfdbf92442515bO.jpg",
+       "ali_member_id": 6001257722,
+       "media_id": 5000605338007,
+       "media_url": "https://video.aliexpress-media.com/play/5000605338007.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S627c7514256c4ce6ad8c75275b447d66I.jpg;https://ae01.alicdn.com/kf/Sd5cea24533744940bae96867799e3f3dh.jpg;https://ae01.alicdn.com/kf/Sfb7392e02e0c4519b3df4ed506c55a40i.jpg;https://ae01.alicdn.com/kf/S4efba867c53e4d94b3cd87ad5705b299u.jpg;https://ae01.alicdn.com/kf/Sa332171b52f94a9a8d9c732b322c9cf6o.jpg;https://ae01.alicdn.com/kf/S4ef2b1d86aba4c9da3e729b11df1c381A.jpg;https://ae01.alicdn.com/kf/Sd5034764738b41989c71fa7422191737h.jpg;https://ae01.alicdn.com/kf/S413a9dcf76f7437783f20826c3f776b6u.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 4,
+    "package_length": 13,
+    "gross_weight": "0.4",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011608442425,
+    "sub_product_id": "{\"US\":3256811422127673}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Description\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u3010DUAL BAND WIFI 7 TRAVEL ROUTER\u3011Dual band network with wireless speed 688Mbps (2.4G)+2882Mbps (5G); Dual 2.5G Ethernet Ports (1x WAN and 1x LAN Port); USB 3.0 port. Enjoy gaming and streaming across up to 120 devices.\\n\\n\u3010HIGH SPEED VPN CLIENT & SERVER\u3011Max. VPN speed of 1100 Mbps (WireGuard); 1000 Mbps (OpenVPN-DCO). OpenVPN and WireGuard are pre-installed, compatible with 30+ VPN service providers (active subscription required). Simply log in to your existing account with our portable wifi device, and Beryl 7 automatically encrypts all network traffic within the connected network. *Speed tests are conducted on a local network. Real-world speeds may differ depending on your network configuration.*\\n\\n\u3010OpenWrt 21.02 FIRMWARE\u3011The Beryl 7 (GL-MT3600BE) is a high-performance Wi-Fi 7 travel router, built with OpenWrt 21.02 (Kernel 5.4.281) for maximum customization and advanced networking capabilities. With 512MB storage, total customization with open-source freedom and flexible installation of OpenWrt plugins.\\n\\n\u3010PERFECT PORTABLE WIFI ROUTER FOR TRAVEL\u3011The Beryl 7 is an ideal international wireless portable wifi travel router. With its mini size and travel-friendly features, the pocket Wi-Fi router is the perfect companion for travelers in need of a secure internet connectivity on the go. portable wi-fi for traveling, hotels or cruise ships.\\n\\n\u3010PROTECT YOUR NETWORK SECURITY\u3011Our pocket wifi, unlike other vulnerable portable wifi hotspot devices for travel purposes supports WPA3 protocol\u2013Preventive measures against password brute-force attacks; DNS over HTTPS & DNS over TLS\u2013Protecting domain name system traffic and preventing data eavesdropping from malicious parties; IPv6\u2013Built-in authentication for privacy protection, eliminating the need for network address translation.\\n\\n\u3010VPN CASCADING AT EASE\u3011Surpassing the mediocre performance of most VPN routers for home usage, the Beryl 7 is capable of hosting a VPN server and VPN client at the same time within the same device, enabling users to remote access local network resources like Wi-Fi printers or local web servers, and accessing the public internet as a VPN client simultaneously.\\n\\n\u3010ENABLE VPN OR ADGUARD HOME EASILY\u3011Immediately enable/disable your selected feature (AdGuard Home or OpenVPN Client or WireGuard Client) through the physical toggle switch. The default setting of the button has NO Function, you need to set it in the admin panel before using this function.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specification\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Other Special Features of the Product: Access Point Mode, Guest Mode, Internet Security, QoS\\nFrequency Band Class: Dual\u2011Band\\nWireless Compability: 802.11.be, 802.11a, 802.11ax, 802.11b, 802.11g\\nCompatible Devices: Gaming Console, Personal Computer, Smartphone, Tablet\\nAntenna Location: Business, Gaming, Home, Travel\\nConnectivity Technology: Ethernet, Wi\u2011Fi\\nAntenna Type: Retractable\\nOperating System: OpenWrt\\nSecurity Protocol: DHS over TLS, DNS over HTTPS, WPA3\\nNumber of Ports: 2\\nControl Method: App\\nData Transfer Rate: 3600 megabits_per_second\\nLAN Port Bandwidth: 10/100/1000/2500 Mbps\\nVoltage: 5 volts_of_direct_current, 9 volts_of_direct_current\\nMaximum Upstream Data Transfer Rate: 2500 megabits_per_second\\nRAM Memory Installed: 512 MB\\nRouter Firewall Security Level: Advanced\\nWi\u2011Fi Generation: Wi\u2011Fi 7\\nRouter Network Type: hybrid\\nConnectivity Protocol: Wi\u2011Fi, Ethernet\\nCoverage: Up to 120 devices, global\\nFrequency: 2.4 GHz\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"GL.iNet's Fastest VPN Dual-band Wi-Fi 7 Travel Router\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Beryl 7 \u2014 The new performance pinnacle of the GL.iNet Travel Router series. This compact Wi-Fi 7 dual-band router is built for mobile living, delivering unprecedented speed: WireGuard VPN speeds up to 1100Mbps provide fast, stable, and secure connectivity on the go. It supports the PD protocol, allowing power delivery via a standard smartphone charging cable. Say goodbye to bulky adapters, lighten your luggage, and keep your desk clutter-free. Its sleek, portable design packs powerful connectivity, supporting over 120 devices simultaneously with rock-solid stability. No matter how far your journey takes you, efficiency travels with you.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S627c7514256c4ce6ad8c75275b447d66I.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\" Robust VPN performance: Max. 1,100 Mbps on WireGuard and OpenVPN-DCO\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa332171b52f94a9a8d9c732b322c9cf6o.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Streamlined travel convenience: Universal USB-C charging compatibility\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S06fba63e586045acb0817564d81e85c16.jpg\",\"style\":{\"width\":1600,\"height\":1600,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile high-speed connectivity: Dual 2.5GbE ports and support for 120+ client devices\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd5cea24533744940bae96867799e3f3dh.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"text\",\"data\":{\"content\":\"Versatile all-scenario connectivity: Portable design and stable performance for air travel, hotel stays, RV camping, and home use\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sea66c39ab6204c58958739da0d2243dap.jpg\",\"style\":{\"width\":1600,\"height\":1600,\"paddingBottom\":10}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Detail Showcase\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4ef2b1d86aba4c9da3e729b11df1c381A.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4d792471f2094d47b4d2f548bbb83afbw.jpg\",\"style\":{\"width\":1600,\"height\":1202,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S413a9dcf76f7437783f20826c3f776b6u.jpg\",\"style\":{\"width\":1600,\"height\":1600,\"paddingBottom\":10}}}]}",
+    "subject": "GL.iNet GL-MT3600BE Beryl 7 Dual-Band Wi-Fi 7 Travel Router, Wireless Portable Wifi Travel Router, Dual 2.5G ports, USB 3.0, WireGuard VPN 1100Mbps, OpenWrt, WPA3, AdGuard Home, network Privacy protection",
+    "evaluation_count": "10",
+    "sales_count": "114",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.6",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 70803001,
+    "product_id": 3256811422127673,
+    "detail": "<div class=\"detailmodule_text-image\"><br/><div class=\"detailmodule_text-image\"><h1><strong>Description:</strong></h1><p>\u3010DUAL BAND WIFI 7 TRAVEL ROUTER\u3011Dual band network with wireless speed 688Mbps (2.4G)+2882Mbps (5G); Dual 2.5G Ethernet Ports (1x WAN and 1x LAN Port); USB 3.0 port. Enjoy gaming and streaming across up to 120 devices.</p><br/><p>\r</p><p>\u3010HIGH SPEED VPN CLIENT &amp; SERVER\u3011Max. VPN speed of 1100 Mbps (WireGuard); 1000 Mbps (OpenVPN-DCO). OpenVPN and WireGuard are pre-installed, compatible with 30+ VPN service providers (active subscription required). Simply log in to your existing account with our portable wifi device, and Beryl 7 automatically encrypts all network traffic within the connected network. *Speed tests are conducted on a local network. Real-world speeds may differ depending on your network configuration.*</p><br/><p>\r</p><p>\u3010OpenWrt 21.02 FIRMWARE\u3011The Beryl 7 (GL-MT3600BE) is a high-performance Wi-Fi 7 travel router, built with OpenWrt 21.02 (Kernel 5.4.281) for maximum customization and advanced networking capabilities. With 512MB storage, total customization with open-source freedom and flexible installation of OpenWrt plugins.</p><br/><p>\r</p><p>\u3010PERFECT PORTABLE WIFI ROUTER FOR TRAVEL\u3011The Beryl 7 is an ideal international wireless portable wifi travel router. With its mini size and travel-friendly features, the pocket Wi-Fi router is the perfect companion for travelers in need of a secure internet connectivity on the go. portable wi-fi for traveling, hotels or cruise ships.</p><br/><p>\r</p><p>\u3010PROTECT YOUR NETWORK SECURITY\u3011Our pocket wifi, unlike other vulnerable portable wifi hotspot devices for travel purposes supports WPA3 protocol\u2013Preventive measures against password brute-force attacks; DNS over HTTPS &amp; DNS over TLS\u2013Protecting domain name system traffic and preventing data eavesdropping from malicious parties; IPv6\u2013Built-in authentication for privacy protection, eliminating the need for network address translation.</p><br/><p>\r</p><p>\u3010VPN CASCADING AT EASE\u3011Surpassing the mediocre performance of most VPN routers for home usage, the Beryl 7 is capable of hosting a VPN server and VPN client at the same time within the same device, enabling users to remote access local network resources like Wi-Fi printers or local web servers, and accessing the public internet as a VPN client simultaneously.</p><br/><p>\r</p><p>\u3010ENABLE VPN OR ADGUARD HOME EASILY\u3011Immediately enable/disable your selected feature (AdGuard Home or OpenVPN Client or WireGuard Client) through the physical toggle switch. The default setting of the button has NO Function, you need to set it in the admin panel before using this function.</p><br/><h1 style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Specification:</h1><p>Other Special Features of the Product: Access Point Mode, Guest Mode, Internet Security, QoS<br/>Frequency Band Class: Dual\u2011Band<br/>Wireless Compability: 802.11.be, 802.11a, 802.11ax, 802.11b, 802.11g<br/>Compatible Devices: Gaming Console, Personal Computer, Smartphone, Tablet<br/>Antenna Location: Business, Gaming, Home, Travel<br/>Connectivity Technology: Ethernet, Wi\u2011Fi<br/>Antenna Type: Retractable<br/>Operating System: OpenWrt<br/>Security Protocol: DHS over TLS, DNS over HTTPS, WPA3<br/>Number of Ports: 2<br/>Control Method: App<br/>Data Transfer Rate: 3600 megabits_per_second<br/>LAN Port Bandwidth: 10/100/1000/2500 Mbps<br/>Voltage: 5 volts_of_direct_current, 9 volts_of_direct_current<br/>Maximum Upstream Data Transfer Rate: 2500 megabits_per_second<br/>RAM Memory Installed: 512 MB<br/>Router Firewall Security Level: Advanced<br/>Wi\u2011Fi Generation: Wi\u2011Fi 7<br/>Router Network Type: hybrid<br/>Connectivity Protocol: Wi\u2011Fi, Ethernet<br/>Coverage: Up to 120 devices, global<br/>Frequency: 2.4 GHz</p><br/><br/></div><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">GL.iNet&#x27;s Fastest VPN Dual-band Wi-Fi 7 Travel Router</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Beryl 7 \u2014 The new performance pinnacle of the GL.iNet Travel Router series. This compact Wi-Fi 7 dual-band router is built for mobile living, delivering unprecedented speed: WireGuard VPN speeds up to 1100Mbps provide fast, stable, and secure connectivity on the go. It supports the PD protocol, allowing power delivery via a standard smartphone charging cable. Say goodbye to bulky adapters, lighten your luggage, and keep your desk clutter-free. Its sleek, portable design packs powerful connectivity, supporting over 120 devices simultaneously with rock-solid stability. No matter how far your journey takes you, efficiency travels with you.</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S627c7514256c4ce6ad8c75275b447d66I.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Robust VPN performance: Max. 1,100 Mbps on WireGuard and OpenVPN-DCO</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa332171b52f94a9a8d9c732b322c9cf6o.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Streamlined travel convenience: Universal USB-C charging compatibility</p><div><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S06fba63e586045acb0817564d81e85c16.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Versatile high-speed connectivity: Dual 2.5GbE ports and support for 120+ client devices</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd5cea24533744940bae96867799e3f3dh.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Versatile all-scenario connectivity: Portable design and stable performance for air travel, hotel stays, RV camping, and home use</p><div><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sea66c39ab6204c58958739da0d2243dap.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Product Detail Showcase</p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4ef2b1d86aba4c9da3e729b11df1c381A.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4d792471f2094d47b4d2f548bbb83afbw.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S413a9dcf76f7437783f20826c3f776b6u.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1982309431,
+      "attr_name": "Brand Name",
+      "attr_value": "GL iNet"
+     },
+     {
+      "attr_name_id": 200001062,
+      "attr_value_id": 349906,
+      "attr_name": "With Modem Function",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 273279448,
+      "attr_value_id": 23399579801,
+      "attr_name": "Recommended Uses",
+      "attr_value": "Home"
+     },
+     {
+      "attr_name_id": 400039421,
+      "attr_value_id": 1983110210,
+      "attr_name": "Wireless Communication Standard",
+      "attr_value": "802.11.be"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400042414,
+      "attr_value_id": 1875805075,
+      "attr_name": "Frequency Band Class",
+      "attr_value": "Dual-Band"
+     },
+     {
+      "attr_name_id": 436,
+      "attr_value_id": 1983109679,
+      "attr_name": "Frequency",
+      "attr_value": "5 GHz"
+     },
+     {
+      "attr_name_id": 400087809,
+      "attr_value_id": 24097551176,
+      "attr_name": "Telecomcableconnected",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 19078,
+      "attr_value_id": 100007746,
+      "attr_name": "Antenna Type",
+      "attr_value": "Retractable"
+     },
+     {
+      "attr_name_id": 246797506,
+      "attr_value_id": 10540396,
+      "attr_name": "Wireless transmission rate",
+      "attr_value": "3000M"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 272,
+      "attr_name": "Type",
+      "attr_value": "WireLess"
+     },
+     {
+      "attr_name_id": 400042817,
+      "attr_value_id": 1951221651,
+      "attr_name": "Support Mesh",
+      "attr_value": "Not Supported"
+     },
+     {
+      "attr_name_id": 1065,
+      "attr_value_id": 201335917,
+      "attr_name": "Standards And Protocols",
+      "attr_value": "Wi-Fi 802.11ac"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Interface",
+      "attr_value": "1 x WAN Ethernet port 1 x LAN Ethernet port 1 x USB 3.0 port 1 x Type-C Power port 1 x Reset button 1 x Toggle button"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "CPU",
+      "attr_value": "MediaTek, Quad-core @2.0GHz"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Memory / Storage",
+      "attr_value": "DDR4 512MB / NAND Flash 512MB"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Protocol",
+      "attr_value": "IEEE 802.11a/b/g/n/ac/ax/be"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Wi-Fi Speed",
+      "attr_value": "688Mbps (2.4GHz), 2882Mbps (5GHz)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Antennas",
+      "attr_value": "2 x foldable external Wi-Fi antennas"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Ethernet Speed",
+      "attr_value": "10/100/1000/2500Mbps"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Power Input",
+      "attr_value": "Type-C, 5V/3A, 9V/3A, 12V/2.5A"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Power Consumption",
+      "attr_value": "<12W (without USB)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Operating Temperature",
+      "attr_value": "0 ~ 40\u00b0C (32 ~ 104\u00b0F)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Storage Temperature",
+      "attr_value": "-20 ~ 70\u00b0C (-4 ~ 158\u00b0F)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Dimension / Weight",
+      "attr_value": "120 x 83 x 34mm / 205g"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104407547,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "GL-iNet Overseas Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21015bde17910304715991947",
+  "_trace_id_": "2101611117910304715987277e1006"
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350850#Black",
+      "offer_sale_price": "9.96",
+      "sku_id": "12000033494598918",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.32",
+      "offer_bulk_sale_price": "9.96",
+      "sku_available_stock": 969,
+      "id": "14:350850#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S31a41dbdf9cd4fa0b76fd94b0cc5cf10S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350853#Wooden",
+      "offer_sale_price": "11.04",
+      "sku_id": "12000033494598919",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.07",
+      "offer_bulk_sale_price": "11.04",
+      "sku_available_stock": 15,
+      "id": "14:350853#Wooden",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver",
+         "sku_image": "https://ae01.alicdn.com/kf/S6b9bc18d0cfb4b4e9479acbae5a92d69p.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Wooden",
+         "property_value_id": 350853,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#White",
+      "offer_sale_price": "10.13",
+      "sku_id": "12000033494598920",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.68",
+      "offer_bulk_sale_price": "10.13",
+      "sku_available_stock": 922,
+      "id": "14:350852#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sab016b62747b475f951670e79403c451A.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sf7251dafcdbb4da39b33413917b5b7665.jpg;https://ae01.alicdn.com/kf/Sd328fe2cd059492d89a302b4a6d409eeu.jpg;https://ae01.alicdn.com/kf/S76451c15f2c34ac589fcc90bbe12da31Q.jpg;https://ae01.alicdn.com/kf/S020eb9a72c034952a6b794c87831f580b.jpg;https://ae01.alicdn.com/kf/Sb171a0fa0b984bfcb133f9947cff638bP.jpg;https://ae01.alicdn.com/kf/Sbad2676286704e59aba5b054c346b1adg.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 2,
+    "package_length": 15,
+    "gross_weight": "0.086",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005530322262,
+    "sub_product_id": "{\"US\":3256805344007510}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"NOKLEAD Room Thermometer Hygrometer Small Digital Temperature Humidity Meter Indoor Thermometers Sensor Air Monitor with Clock Comfort Display Calibration\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(102, 102, 102)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Time: clock 12/24 hour conversion\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Temperature detection range: the temperature range is - 9.9 \u2103~60 \u2103 (14.18 \u02da F~140 \u02da F\uff09\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Humidity measurement range: 20%~95%\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color automatic environment climate prompt:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Drying: any temperature, humidity less than or equal to 29%, DRY diagram is displayed\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Comfortable: When the temperature is 18 \u2103\uff5e 26 \u2103 and the humidity is 30% \uff5e 69%, COMFORT is displayed\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Humidity: WET diagram is displayed at any temperature and humidity \u2265 70%~95%\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Temperature switching: F/C switching\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Power supply mode: 2032 batteries\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Include:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(102, 102, 102)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * 5253 Lcd Digital Thermometer Hygrometer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 * User Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Smiley Mini LCD Digital Thermometer Hygrometer Indoor Room Temperature Humidity Meter Sensor Gauge Weather Station\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Mini LCD Digital Thermometer Hygrometer Temperature Indoor Convenient Temperature Sensor Humidity Meter Gauge Instruments Cable\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(102, 102, 102)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"New Mini LCD Digital Thermometer Hygrometer Indoor Electronic Temperature Hygrometer Sensor Meter Household Thermometer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(102, 102, 102)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Digital LCD Indoor Convenient Temperature Sensor Humidity Meter Thermometer Hygrometer Gauge\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(102, 102, 102)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"LCD Digital Thermometer Hygrometer Indoor Room Electronic Temperature Humidity Meter Sensor Gauge Weather Station For Home\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(102, 102, 102)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"LCD Digital Clock Hygrothermograph Indoor Thermometer Hygrometer Home Office Desktop Table Monitor Temperature Humidity Meter\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"rgb(0, 0, 0)\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S76451c15f2c34ac589fcc90bbe12da31Q.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbad2676286704e59aba5b054c346b1adg.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb171a0fa0b984bfcb133f9947cff638bP.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd328fe2cd059492d89a302b4a6d409eeu.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S020eb9a72c034952a6b794c87831f580b.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S61eab6c247b9493aab470c64857ea3c1J.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa9b641dd978d4a739757e2c403f436e03.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6c08b03aa9094bb28fed50093d1450f9w.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sdfd5f0d3f8bc4b1bb413997e41e7e48fZ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0356e17f358445d7816343302add42e1a.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Seb99a946ad8040ce96643dc00497d002Y.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf6b32f68ce0847f08d64fb46d5fd6e53x.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd4871ea64e904822beef26ba3201cdf9E.png\",\"style\":{\"width\":891,\"height\":470}}}]}",
+    "subject": "NOKLEAD New Digital Home Indoor Temperature Humidity Meter LCD Digital Thermometer Hygrometer Sensor Gauge Weather Station",
+    "evaluation_count": "198",
+    "sales_count": "600+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 153709,
+    "product_id": 3256805344007510,
+    "detail": "<div class=\"detailmodule_dynamic\"><kse:widget data-widget-type=\"customText\" id=\"1005000001540416\" type=\"relation\"></kse:widget></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_dynamic\"></div><h1 id=\"title\" style=\"font-family:&quot;Amazon Ember&quot;, Arial, sans-serif;font-size:24px;font-weight:400;letter-spacing:normal;line-height:32px;text-align:start;white-space:normal;color:rgb(15, 17, 17);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"a-size-large a-spacing-none\" align=\"start\"><span class=\"a-size-large product-title-word-break\" style=\"font-size:24px\">NOKLEAD Room Thermometer Hygrometer Small Digital Temperature Humidity Meter Indoor Thermometers Sensor Air Monitor with Clock Comfort Display Calibration</span></h1><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);padding:10px 16px;padding-bottom:10px;padding-top:10px;padding-left:16px;padding-right:16px;display:block;width:100%\" align=\"left\"><strong>Features:</strong></p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Time: clock 12/24 hour conversion</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Temperature detection range: the temperature range is - 9.9 \u2103~60 \u2103 (14.18 \u02da F~140 \u02da F\uff09</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Humidity measurement range: 20%~95%</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Color automatic environment climate prompt:</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1. Drying: any temperature, humidity less than or equal to 29%, DRY diagram is displayed</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">2. Comfortable: When the temperature is 18 \u2103\uff5e 26 \u2103 and the humidity is 30% \uff5e 69%, COMFORT is displayed</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">3. Humidity: WET diagram is displayed at any temperature and humidity \u2265 70%~95%</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Temperature switching: F/C switching</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Power supply mode: 2032 batteries</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);padding:10px 16px;padding-bottom:10px;padding-top:10px;padding-left:16px;padding-right:16px;display:block;width:100%\" align=\"left\">Package Include:</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1 * 5253 Lcd Digital Thermometer Hygrometer</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1 * User Manual</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"color:rgb(255, 255, 255)\">Smiley Mini LCD Digital Thermometer Hygrometer Indoor Room Temperature Humidity Meter Sensor Gauge Weather Station</span></p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);padding:10px 16px;padding-bottom:10px;padding-top:10px;padding-left:16px;padding-right:16px;display:block;width:100%\" align=\"left\"><span style=\"color:rgb(255, 255, 255)\">Mini LCD Digital Thermometer Hygrometer Temperature Indoor Convenient Temperature Sensor Humidity Meter Gauge Instruments Cable</span></p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);padding:10px 16px;padding-bottom:10px;padding-top:10px;padding-left:16px;padding-right:16px;display:block;width:100%\" align=\"left\"><span style=\"color:rgb(255, 255, 255)\">New Mini LCD Digital Thermometer Hygrometer Indoor Electronic Temperature Hygrometer Sensor Meter Household Thermometer</span></p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);padding:10px 16px;padding-bottom:10px;padding-top:10px;padding-left:16px;padding-right:16px;display:block;width:100%\" align=\"left\"><span style=\"color:rgb(255, 255, 255)\">Digital LCD Indoor Convenient Temperature Sensor Humidity Meter Thermometer Hygrometer Gauge</span></p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;text-align:left;color:rgb(102, 102, 102);background-color:rgb(255, 255, 255);padding:10px 16px;padding-bottom:10px;padding-top:10px;padding-left:16px;padding-right:16px;display:block;width:100%\" align=\"left\"><span style=\"color:rgb(255, 255, 255)\">LCD Digital Thermometer Hygrometer Indoor Room Electronic Temperature Humidity Meter Sensor Gauge Weather Station For Home</span></p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\"><span style=\"color:rgb(255, 255, 255)\">LCD Digital Clock Hygrothermograph Indoor Thermometer Hygrometer Home Office Desktop Table Monitor Temperature Humidity Meter</span></p></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S76451c15f2c34ac589fcc90bbe12da31Q.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sbad2676286704e59aba5b054c346b1adg.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sb171a0fa0b984bfcb133f9947cff638bP.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sd328fe2cd059492d89a302b4a6d409eeu.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S020eb9a72c034952a6b794c87831f580b.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S61eab6c247b9493aab470c64857ea3c1J.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sa9b641dd978d4a739757e2c403f436e03.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S6c08b03aa9094bb28fed50093d1450f9w.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sdfd5f0d3f8bc4b1bb413997e41e7e48fZ.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S0356e17f358445d7816343302add42e1a.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Seb99a946ad8040ce96643dc00497d002Y.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sf6b32f68ce0847f08d64fb46d5fd6e53x.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sd4871ea64e904822beef26ba3201cdf9E.png\" slate-data-type=\"image\"/></div><div><br/></div></div></div><p><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 965788703,
+      "attr_name": "Brand Name",
+      "attr_value": "NOKLEAD"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2468,
+      "attr_name": "Electronic",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2468,
+      "attr_name": "Battery Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 293,
+      "attr_value_id": 1878606880,
+      "attr_name": "Theory",
+      "attr_value": "Thermometer Hygrometer"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400086809,
+      "attr_value_id": 23399554847,
+      "attr_name": "Semi-finishedproduct",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200057263,
+      "attr_value_id": 201719817,
+      "attr_name": "Max Measuring Temperature",
+      "attr_value": "50\u00b0C  - 69\u00b0C"
+     },
+     {
+      "attr_name_id": 999,
+      "attr_value_id": 201719821,
+      "attr_name": "Display Type",
+      "attr_value": "DIGITAL"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 201,
+      "attr_name": "Use",
+      "attr_value": "Household"
+     },
+     {
+      "attr_name_id": 355,
+      "attr_value_id": 201734807,
+      "attr_name": "Style",
+      "attr_value": "Standing and Wall Hanging"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 201721821,
+      "attr_name": "Power Source",
+      "attr_value": "Button Battery"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "5253"
+     },
+     {
+      "attr_name_id": 232977856,
+      "attr_value_id": 1983133416,
+      "attr_name": "Humidity accuracy",
+      "attr_value": "\u00b15%RH"
+     },
+     {
+      "attr_name_id": 231316988,
+      "attr_value_id": 21963373,
+      "attr_name": "Measure Type",
+      "attr_value": "CU50"
+     },
+     {
+      "attr_name_id": 200000233,
+      "attr_value_id": 201721819,
+      "attr_name": "Display Size",
+      "attr_value": "2.0 - 3.9 Inches"
+     },
+     {
+      "attr_name_id": 997,
+      "attr_value_id": 201721821,
+      "attr_name": "Power Type",
+      "attr_value": "Button Battery"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 21963373,
+      "attr_name": "Type",
+      "attr_value": "CU50"
+     },
+     {
+      "attr_name_id": 905,
+      "attr_value_id": 360837,
+      "attr_name": "Display Type",
+      "attr_value": "DIGITAL"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102812406,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "NOKLEAD Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e398317910304337073982",
+  "_trace_id_": "2140f88817910304337057398e118e"
+ }
+}
