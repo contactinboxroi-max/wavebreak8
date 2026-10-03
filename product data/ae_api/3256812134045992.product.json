@@ -1,0 +1,216 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350686#Asia  Australia 1- 2",
+      "offer_sale_price": "25.67",
+      "sku_id": "12000058084928975",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.02",
+      "offer_bulk_sale_price": "25.67",
+      "sku_available_stock": 206,
+      "id": "14:350686#Asia  Australia 1- 2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Asia  Australia 1- 2",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#Europe 3-8",
+      "offer_sale_price": "25.67",
+      "sku_id": "12000058084928976",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.02",
+      "offer_bulk_sale_price": "25.67",
+      "sku_available_stock": 206,
+      "id": "14:350850#Europe 3-8",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Europe 3-8",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350852#North America 7-8",
+      "offer_sale_price": "25.67",
+      "sku_id": "12000058084928977",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.02",
+      "offer_bulk_sale_price": "25.67",
+      "sku_available_stock": 206,
+      "id": "14:350852#North America 7-8",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "North America 7-8",
+         "property_value_id": 350852,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8ab164a4323b494c8494a767fa7772a1G.jpg",
+       "ali_member_id": 2684282057,
+       "media_id": 5000508566061,
+       "media_url": "https://video.aliexpress-media.com/play/5000508566061.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S3a813671cf6c44f899c1f4455e4f7da2Y.jpg;https://ae01.alicdn.com/kf/S7a6cae6319914ee7af45ee3594e38c1e9.jpg;https://ae01.alicdn.com/kf/Sb19b82c87bb24913b30031109a4a69d77.jpg;https://ae01.alicdn.com/kf/S69846a70903e44fdbd7539cfaa14ac10c.jpg;https://ae01.alicdn.com/kf/S3ce190b53d1a47609b80dde7b97e13deG.jpg;https://ae01.alicdn.com/kf/S47946394759843cf891d65c849a1f52cD.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 35,
+    "package_length": 15,
+    "gross_weight": "1.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012320360744,
+    "sub_product_id": "{\"US\":3256812134045992}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0ed1c485c654a58a74762fc737820d02.jpg\",\"style\":{\"width\":2622,\"height\":1598,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a813671cf6c44f899c1f4455e4f7da2Y.jpg\",\"style\":{\"width\":1200,\"height\":1200,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7a6cae6319914ee7af45ee3594e38c1e9.jpg\",\"style\":{\"width\":1200,\"height\":1200,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb19b82c87bb24913b30031109a4a69d77.jpg\",\"style\":{\"width\":1200,\"height\":1200,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69846a70903e44fdbd7539cfaa14ac10c.jpg\",\"style\":{\"width\":1555,\"height\":1555,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3ce190b53d1a47609b80dde7b97e13deG.jpg\",\"style\":{\"width\":1126,\"height\":1126,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S47946394759843cf891d65c849a1f52cD.jpg\",\"style\":{\"width\":1200,\"height\":1461,\"paddingBottom\":10}}}]}",
+    "subject": "Easy installation No electric filter washer Double nozzle smart toilet cover",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 153713,
+    "product_id": 3256812134045992,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"text-align:left;margin:0;\"><img cke-id=\"img110\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0ed1c485c654a58a74762fc737820d02.jpg?width=2622&height=1598&hash=4220\"><img cke-id=\"img111\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a813671cf6c44f899c1f4455e4f7da2Y.jpg\"><img cke-id=\"img112\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7a6cae6319914ee7af45ee3594e38c1e9.jpg\"><img cke-id=\"img113\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb19b82c87bb24913b30031109a4a69d77.jpg\"><img cke-id=\"img114\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69846a70903e44fdbd7539cfaa14ac10c.jpg\"><img cke-id=\"img115\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3ce190b53d1a47609b80dde7b97e13deG.jpg\"><img cke-id=\"img116\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S47946394759843cf891d65c849a1f52cD.jpg\"></p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 201441181,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Electrical"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electronic",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "item number",
+      "attr_value": "510013"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "hole spacing",
+      "attr_value": "136-200MM"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Model",
+      "attr_value": "510013"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "suit color",
+      "attr_value": "solid color"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Certificate number",
+      "attr_value": "11428"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "style",
+      "attr_value": "standard"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "style",
+      "attr_value": "Modern minimalism"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103790155,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "5.0",
+    "store_name": "u15200231096@163.com Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117910393956222009",
+  "_trace_id_": "2140f89017910393956211342e0d42"
+ }
+}

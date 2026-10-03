@@ -1,0 +1,142 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:350686#Silver",
+      "offer_sale_price": "4.54",
+      "sku_id": "12000052858366650",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.88",
+      "offer_bulk_sale_price": "4.54",
+      "sku_available_stock": 5,
+      "id": "200000182:350686#Silver",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S7314310d15e64c148d4a86ad7086c4f73.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Silver",
+         "property_value_id": 350686,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0b4fca3bdaf2449c995f04afffe01161X.jpg",
+       "ali_member_id": 2681856088,
+       "media_id": 5000401748491,
+       "media_url": "https://video.aliexpress-media.com/play/5000401748491.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sc1ce77f615bf421d9e83b4725864f5513.jpg;https://ae01.alicdn.com/kf/S02ad24d5da1b4fdc9361331734f81edd2.jpg;https://ae01.alicdn.com/kf/S0af5fd9c9ead46d5964059480f183a9fW.jpg;https://ae01.alicdn.com/kf/S50899beb3ad34f0ab4b5d064289346d6q.jpg;https://ae01.alicdn.com/kf/Sb0fd7206f9944accb7e77e2c50d94906m.jpg;https://ae01.alicdn.com/kf/S5afdf8cf31f84b09ad2abe52bae21eb0t.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 1,
+    "package_length": 18,
+    "gross_weight": "0.032",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010572707244,
+    "sub_product_id": "{\"US\":3256810386392492}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1133787-00-A Key Car Seat Buckle Release Aid Tool for Tesla Model 3 & Y Unbuckle Car Seat Release Tool Seat Belt Release Tool\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"media\",\"data\":{\"mediaId\":5000401748816,\"previewImage\":\"https://ae01.alicdn.com/kf/S0b4fca3bdaf2449c995f04afffe01161X.jpg\",\"src\":\"https://video.aliexpress-media.com/play/u/2681856088/v/5000401748816\",\"style\":{\"width\":854,\"height\":480}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 A special tool for removing the seat belt buckle specially designed for Tesla Model 3/Y models (1133787-00-A ).\\n\u2705 Unique key shape design can be accurately inserted into the seat belt buckle. By holding the seat belt buckle with one hand and inserting the tool with the other hand, the seat belt can be quickly released. \\n\u2705 Made of high-quality metal materials,  wear-resistant and durable, will not break or deform easily, and can be used for a long time.\\n\u2705 Easy to use, with this seat belt buckle removal tool, you can quickly and easily loosen the seat belt buckle in just 3-5 seconds, saving you time and energy.\",\"style\":{\"fontSize\":16}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd5ce95c037af413989f426d493720dc1S.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S18a2d9686ef54d8b88ba6aeed913358dz.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S02ad24d5da1b4fdc9361331734f81edd2.jpg\",\"style\":{\"width\":900,\"height\":1105}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0af5fd9c9ead46d5964059480f183a9fW.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb0fd7206f9944accb7e77e2c50d94906m.jpg\",\"style\":{\"width\":900,\"height\":1007}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S50899beb3ad34f0ab4b5d064289346d6q.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5afdf8cf31f84b09ad2abe52bae21eb0t.jpg\",\"style\":{\"width\":900,\"height\":990}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sff5c64b5047b4b0c8f10646ecf2d53ed0.jpg\",\"style\":{\"width\":900,\"height\":900}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7314310d15e64c148d4a86ad7086c4f73.jpg\",\"style\":{\"width\":900,\"height\":900}}}]}",
+    "subject": "1133787-00-A Key Car Seat Buckle Release Aid Tool for Tesla Model 3 & Model Y Unbuckle Car Seat Release Tool Seat Belt Release",
+    "evaluation_count": "6",
+    "sales_count": "70",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100005331,
+    "product_id": 3256810386392492,
+    "detail": "<p><br/></p><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">1133787-00-A Key Car Seat Buckle Release Aid Tool for Tesla Model 3 &amp; Y Unbuckle Car Seat Release Tool Seat Belt Release Tool</p></div><div class=\"detailmodule_text\"><p style=\"font-size:16px\">\u2705 A special tool for removing the seat belt buckle specially designed for Tesla Model 3/Y models (1133787-00-A ).<br/>\u2705 Unique key shape design can be accurately inserted into the seat belt buckle. By holding the seat belt buckle with one hand and inserting the tool with the other hand, the seat belt can be quickly released. <br/>\u2705 Made of high-quality metal materials,  wear-resistant and durable, will not break or deform easily, and can be used for a long time.<br/>\u2705 Easy to use, with this seat belt buckle removal tool, you can quickly and easily loosen the seat belt buckle in just 3-5 seconds, saving you time and energy.</p><div><br/></div></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sd5ce95c037af413989f426d493720dc1S.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S18a2d9686ef54d8b88ba6aeed913358dz.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S02ad24d5da1b4fdc9361331734f81edd2.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S0af5fd9c9ead46d5964059480f183a9fW.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sb0fd7206f9944accb7e77e2c50d94906m.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S50899beb3ad34f0ab4b5d064289346d6q.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S5afdf8cf31f84b09ad2abe52bae21eb0t.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/Sff5c64b5047b4b0c8f10646ecf2d53ed0.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae01.alicdn.com/kf/S7314310d15e64c148d4a86ad7086c4f73.jpg\" slate-data-type=\"image\"/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1654636230,
+      "attr_name": "Brand Name",
+      "attr_value": "ZOCI"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "metal"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001697,
+      "attr_name": "Item Type",
+      "attr_value": "Fastener & Clip"
+     },
+     {
+      "attr_name_id": 200000187,
+      "attr_value_id": -1,
+      "attr_name": "Model Name",
+      "attr_value": "1133787-00-A Key"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Car Seat Buckle Release Aid Tool Key",
+      "attr_value": "for Tesla Model 3 & Y"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103739589,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1103732545 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17910393497453809",
+  "_trace_id_": "2151fca717910393497457206e1014"
+ }
+}

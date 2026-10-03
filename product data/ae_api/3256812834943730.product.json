@@ -1,0 +1,259 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:173#3 star slices",
+      "offer_sale_price": "8.80",
+      "sku_id": "12000060021065335",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.59",
+      "offer_bulk_sale_price": "8.80",
+      "sku_available_stock": 985,
+      "id": "136:173#3 star slices",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S8d80682ba8c848d7aaeefb4f84763a9dJ.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "3 star slices",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:865#12 star slices",
+      "offer_sale_price": "15.70",
+      "sku_id": "12000060021065337",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.40",
+      "offer_bulk_sale_price": "15.70",
+      "sku_available_stock": 1,
+      "id": "136:865#12 star slices",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa0bbccb417384a1f8f0caac07368092do.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "12 star slices",
+         "property_value_id": 865,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:504#6 star slices",
+      "offer_sale_price": "9.94",
+      "sku_id": "12000060021065336",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "19.88",
+      "offer_bulk_sale_price": "9.94",
+      "sku_available_stock": 1,
+      "id": "136:504#6 star slices",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf6b5fd005aa1419fa6be48e5801340078.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "6 star slices",
+         "property_value_id": 504,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:1063#24 star slices",
+      "offer_sale_price": "18.51",
+      "sku_id": "12000060021065338",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.01",
+      "offer_bulk_sale_price": "18.51",
+      "sku_available_stock": 2,
+      "id": "136:1063#24 star slices",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Navy Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S73cb308320b944ea803c7259d6a220d0L.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "24 star slices",
+         "property_value_id": 1063,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S76b4239bf4fc4f62abcd7c0e0fad3318o.jpg",
+       "ali_member_id": 6004214656,
+       "media_id": 5000604874811,
+       "media_url": "https://video.aliexpress-media.com/play/5000604874811.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S2b2be86150b149ce958c89c82cde16dfc.jpg;https://ae01.alicdn.com/kf/S2af91920c9224c8db2591083ec3fe8620.jpg;https://ae01.alicdn.com/kf/Sfc40d496802e4412b737c33fb784ad0bz.jpg;https://ae01.alicdn.com/kf/S3c75dae55d8647238e94b62a02df93cay.jpg;https://ae01.alicdn.com/kf/S90c3ce070c8a435e8f75da3228f2acc0S.jpg;https://ae01.alicdn.com/kf/S8a9415cf1ce74e7aa6fb88d9dd429423a.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 6,
+    "package_length": 15,
+    "gross_weight": "0.102",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013021258482,
+    "sub_product_id": "{\"US\":3256812834943730}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd11b082caa7b4ef0ab88caae712fa5dbp.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa3dc082a288a45f1b1fa9e063b0bd9c3s.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69e2c65eeb7744618de00e98c5fb2edae.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S93efa6b9576347629209a1bf8463a672n.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4a7bca07f02a421bacf401e5f1eb90a4e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf57b657c6d94454a15a229277ad6911g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7705c256f4f3411aa754211fc75a6480e.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3e4faa489f0a4095a580c0ad883c0ba7S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa20f3579524407eb35e8f7bea4d1e08a.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0cf4dd085d9c45838b86a1a5484abf5fI.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd82016ed6c714182a638ef5c0da436f4m.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8f247544fbb45dba76660a0a7f12c75c.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "New HD Smart Starry Sky Projector Night Light 360\u00b0 Adjustable Galaxy Atmosphere Lamp USB Plug And Play For Car Interior Bedroom",
+    "evaluation_count": "18",
+    "sales_count": "199",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.1",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 39050508,
+    "product_id": 3256812834943730,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><br/></div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd11b082caa7b4ef0ab88caae712fa5dbp.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa3dc082a288a45f1b1fa9e063b0bd9c3s.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69e2c65eeb7744618de00e98c5fb2edae.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S93efa6b9576347629209a1bf8463a672n.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4a7bca07f02a421bacf401e5f1eb90a4e.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf57b657c6d94454a15a229277ad6911g.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7705c256f4f3411aa754211fc75a6480e.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3e4faa489f0a4095a580c0ad883c0ba7S.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfa20f3579524407eb35e8f7bea4d1e08a.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0cf4dd085d9c45838b86a1a5484abf5fI.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd82016ed6c714182a638ef5c0da436f4m.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8f247544fbb45dba76660a0a7f12c75c.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1284,
+      "attr_name": "Voltage",
+      "attr_value": "5V"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204834,
+      "attr_name": "Luminous Flux",
+      "attr_value": "<60"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 200005262,
+      "attr_name": "Type",
+      "attr_value": "Projector"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 349906,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 353,
+      "attr_name": "Shape",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349907,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": -1,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "5V"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 124,
+      "attr_name": "Body Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 235,
+      "attr_value_id": 200003587,
+      "attr_name": "Power Generation",
+      "attr_value": "Touch"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002645,
+      "attr_name": "Item Type",
+      "attr_value": "Night Lights"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "KC Certification Information",
+      "attr_value": "Unavailable (seller does not provide)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105252833,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "YUSATAN Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21410da317910391988305607",
+  "_trace_id_": "2151fce817910391988296790e0f38"
+ }
+}

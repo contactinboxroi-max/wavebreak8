@@ -1,0 +1,155 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385#Uniform code;14:10#red",
+      "offer_sale_price": "10.90",
+      "sku_id": "12000051774932841",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.19",
+      "offer_bulk_sale_price": "10.90",
+      "sku_available_stock": 86,
+      "id": "5:361385#Uniform code;14:10#red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S7a071ad31eb648baa4c4404c5b32a2bea.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "red",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "Uniform code",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385#Uniform code;14:29#yellow",
+      "offer_sale_price": "11.15",
+      "sku_id": "12000051774932842",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "23.73",
+      "offer_bulk_sale_price": "11.15",
+      "sku_available_stock": 84,
+      "id": "5:361385#Uniform code;14:29#yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Saa0da2ecc05b4113b0c407e37d8c7dcdS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "yellow",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "Uniform code",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S059b4ca7966e4fd3a83854c41a4feb8bJ.jpg;https://ae01.alicdn.com/kf/S8c3c83cdd1324028bb863e7ff6789b2fp.jpg;https://ae01.alicdn.com/kf/S277de852384c41ff82155189a13faa79H.jpg;https://ae01.alicdn.com/kf/S7fab4128710d48d99d2d5c63fdda7709n.jpg;https://ae01.alicdn.com/kf/Saa0da2ecc05b4113b0c407e37d8c7dcdS.jpg;https://ae01.alicdn.com/kf/S2e773568c8514d0cb3167a41ff195d71G.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 2,
+    "package_length": 22,
+    "gross_weight": "0.149",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010282374582,
+    "sub_product_id": "{\"US\":3256810096059830}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Multi-functional Home Kitchen Knife Sharpener Portable Outdoor Quick Knife Sharpener Barbecue Camping Diamond Whetstone Tools\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S059b4ca7966e4fd3a83854c41a4feb8bJ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8c3c83cdd1324028bb863e7ff6789b2fp.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S277de852384c41ff82155189a13faa79H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7fab4128710d48d99d2d5c63fdda7709n.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa0da2ecc05b4113b0c407e37d8c7dcdS.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2e773568c8514d0cb3167a41ff195d71G.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Multi-functional Home Kitchen Knife Sharpener Portable Outdoor Quick Knife Sharpener Barbecue Camping Diamond Whetstone Tools",
+    "evaluation_count": "9",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.3",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100003286,
+    "product_id": 3256810096059830,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"offer-template-0\">Multi-functional Home Kitchen Knife Sharpener Portable Outdoor Quick Knife Sharpener Barbecue Camping Diamond Whetstone Tools<br/><img src=\"https://ae01.alicdn.com/kf/S059b4ca7966e4fd3a83854c41a4feb8bJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8c3c83cdd1324028bb863e7ff6789b2fp.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S277de852384c41ff82155189a13faa79H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7fab4128710d48d99d2d5c63fdda7709n.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Saa0da2ecc05b4113b0c407e37d8c7dcdS.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2e773568c8514d0cb3167a41ff195d71G.jpg\" slate-data-type=\"image\"/></div><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 747,
+      "attr_name": "Material",
+      "attr_value": "Ceramic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007479,
+      "attr_name": "Type",
+      "attr_value": "Sharpeners"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105165546,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1105167557 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17910392735773623",
+  "_trace_id_": "2141149b17910392735751234e10ce"
+ }
+}

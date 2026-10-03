@@ -1,0 +1,236 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:29#Front Right Black",
+      "offer_sale_price": "43.01",
+      "sku_id": "12000058758953065",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "60.58",
+      "offer_bulk_sale_price": "43.01",
+      "sku_available_stock": 10000,
+      "id": "200000182:29#Front Right Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S16a228cdfaa549e59986c7a2bc30ad54e.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Front Right Black",
+         "property_value_id": 29,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#Front Left Black",
+      "offer_sale_price": "43.01",
+      "sku_id": "12000058758953064",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "60.58",
+      "offer_bulk_sale_price": "43.01",
+      "sku_available_stock": 10000,
+      "id": "200000182:193#Front Left Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S233db6843de14372be2c85ba2a3836c7x.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Front Left Black",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:691#Front Left Red",
+      "offer_sale_price": "43.01",
+      "sku_id": "12000058803857384",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "60.58",
+      "offer_bulk_sale_price": "43.01",
+      "sku_available_stock": 10000,
+      "id": "200000182:691#Front Left Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/S1b62e9a2332842849523ba75646837bbn.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Front Left Red",
+         "property_value_id": 691,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:10#Front Right Red",
+      "offer_sale_price": "43.01",
+      "sku_id": "12000058803857385",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "60.58",
+      "offer_bulk_sale_price": "43.01",
+      "sku_available_stock": 10000,
+      "id": "200000182:10#Front Right Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S954912ba1567447882073a6c757370d2F.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Front Right Red",
+         "property_value_id": 10,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sa80c651539504688a7ac15fadf3db9f5x.jpg;https://ae01.alicdn.com/kf/S0558ea9ad8fe4ca8a7a571f4f8542758V.jpg;https://ae01.alicdn.com/kf/Sa11818b7dec042bba8b81476880a821a9.jpg;https://ae01.alicdn.com/kf/Sb603bfff9dc340eda5f97c2399fe2e6fK.jpg;https://ae01.alicdn.com/kf/S0510ffe1c40743f79940df0f140bb4aeG.jpg;https://ae01.alicdn.com/kf/Sdd38f304b01c4d7e84736d34a7f7f9860.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 10,
+    "package_length": 33,
+    "gross_weight": "0.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012590206680,
+    "sub_product_id": "{\"US\":3256812403891928}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7ef9e1c3d86048a28382af37577b1aeeo.jpg\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Replacement Use: The front seat armrest is made for cracked, worn, loose, or missing seat armrest parts during interior seat trim repair\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material Build: Plastic and iron and leather construction supports regular cabin use and helps refresh the seat control area appearance\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Vehicle Compatibility: Compatible with Fiat 500 2016-2019\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Part Number Reference: Matching part numbers 6BV31KRLAA, 6BV48KRLAA, 6BV31JXWAA, 6BU68JXWAA (NOTE: Please check on your car model details and exact OE number to confirm if this item is fitted)\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Installation Guidance: Professional installation is advised to match the selected front left or front right inboard seat position and confirm armrest movement after fitting\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications:\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Front Seat Armrest\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: Plastic and Iron and Leather\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color: Black\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Placement On Vehicle (Optional): Front Left or Front Right\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Part Number: 6BV31KRLAA, 6BV48KRLAA, 6BV31JXWAA, 6BU68JXWAA\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note: Please check on your car model details and exact OE number to confirm if this item is fitted\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fitment: Left Hand Drive Models Only\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Compatible with Fiat 500 2016-2019\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note: Please check on your car model details and exact OE number to confirm if this item is fitted\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included:\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 x Front Seat Armrest\",\"style\":{\"fontSize\":16,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#000\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S934de3b06ffd4d25b43bf1c330f3edccI.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c765379b18f4430ba7f5b632957cc05G.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S02639f9aa5d0401089e990cb04f96c0dN.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S73790b2dda3b4a289c2f3f28ac9fe187I.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0558ea9ad8fe4ca8a7a571f4f8542758V.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb603bfff9dc340eda5f97c2399fe2e6fK.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa11818b7dec042bba8b81476880a821a9.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa80c651539504688a7ac15fadf3db9f5x.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1ceaa8f7ee754f6baa809dca09e8e331A.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc927494b02eb4013a5eef593e42861e4Y.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6b8f6e7361f34eac90c8913fae7a963b9.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S19b432a7457c4f9db7b53878c44efaf1o.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S50d846f4019549e6a0d9996e368e8dfcd.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8257396bdc59491eb0bb796966df47a6J.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S59d4abef31d14a37a768e5f8715226b5V.jpg\",\"style\":{}}}]}",
+    "subject": "For Fiat 500 2016 2017 2018 2019 PU Leather Car Front Left / Right Inboard Rest  Seat Armrest Arm Rest Handles 6BV31KRLAA",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000474,
+    "product_id": 3256812403891928,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img id=\"custom-1005000000898541\" class=\"kse-widget\" title=\"\u81ea\u5b9a\u4e49(\u81ea\u5b9a\u4e49\u6a21\u5757)\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb89999fbcd8d444887b0d7ee293d36d6S.jpg\" slate-data-type=\"image\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7ef9e1c3d86048a28382af37577b1aeeo.jpg\" slate-data-type=\"image\"/></p><p><br/></p><div><br/><p><strong><span>Features:</span></strong></p><p><span>Replacement Use: The front seat armrest is made for cracked, worn, loose, or missing seat armrest parts during interior seat trim repair</span></p><p><span>Material Build: Plastic and iron and leather construction supports regular cabin use and helps refresh the seat control area appearance</span></p><p><span>Vehicle Compatibility: Compatible with Fiat 500 2016-2019</span></p><p><span>Part Number Reference: Matching part numbers 6BV31KRLAA, 6BV48KRLAA, 6BV31JXWAA, 6BU68JXWAA (NOTE: Please check on your car model details and exact OE number to confirm if this item is fitted)</span></p><p><span>Installation Guidance: Professional installation is advised to match the selected front left or front right inboard seat position and confirm armrest movement after fitting</span></p><p><span><br/></span></p><p><span>Specifications:</span></p><p><span>Product Name: Front Seat Armrest</span></p><p><span>Material: Plastic and Iron and Leather</span></p><p><span>Color: Black</span></p><p><span>Placement On Vehicle (Optional): Front Left or Front Right</span></p><p><span>Part Number: 6BV31KRLAA, 6BV48KRLAA, 6BV31JXWAA, 6BU68JXWAA</span></p><p><span>Note: Please check on your car model details and exact OE number to confirm if this item is fitted</span></p><p><span><br/></span></p><p><span>Fitment: Left Hand Drive Models Only</span></p><p><span>Compatible with Fiat 500 2016-2019</span></p><p><span>Note: Please check on your car model details and exact OE number to confirm if this item is fitted</span></p><p><span><br/></span></p><p><span>Package Included:</span></p><p><span>1 x Front Seat Armrest</span></p><br/></div><p><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S934de3b06ffd4d25b43bf1c330f3edccI.jpg\" slate-data-type=\"image\"/></p><p><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c765379b18f4430ba7f5b632957cc05G.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S02639f9aa5d0401089e990cb04f96c0dN.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S73790b2dda3b4a289c2f3f28ac9fe187I.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0558ea9ad8fe4ca8a7a571f4f8542758V.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb603bfff9dc340eda5f97c2399fe2e6fK.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa11818b7dec042bba8b81476880a821a9.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa80c651539504688a7ac15fadf3db9f5x.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1ceaa8f7ee754f6baa809dca09e8e331A.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc927494b02eb4013a5eef593e42861e4Y.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6b8f6e7361f34eac90c8913fae7a963b9.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S19b432a7457c4f9db7b53878c44efaf1o.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S50d846f4019549e6a0d9996e368e8dfcd.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8257396bdc59491eb0bb796966df47a6J.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S59d4abef31d14a37a768e5f8715226b5V.jpg\" slate-data-type=\"image\"/><br/></p></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Hign-concerned chemical",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202659037,
+      "attr_name": "Brand Name",
+      "attr_value": "TOP-MAX"
+     },
+     {
+      "attr_name_id": 252174973,
+      "attr_value_id": -1,
+      "attr_name": "OEM NO.",
+      "attr_value": "6BV31KRLAA, 6BV48KRLAA, 6BV31JXWAA, 6BU68JXWAA"
+     },
+     {
+      "attr_name_id": 200000192,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "Co"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "Co"
+     },
+     {
+      "attr_name_id": 200000194,
+      "attr_value_id": -1,
+      "attr_name": "Item Height",
+      "attr_value": "For Le"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "For Left Hand Drive Models Only-99999999999"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": -1,
+      "attr_name": "Special Features",
+      "attr_value": "For Left Hand Drive Models Only"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001435,
+      "attr_name": "Item Type",
+      "attr_value": "Armrests"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000187,
+      "attr_value_id": -1,
+      "attr_name": "Model Name",
+      "attr_value": "Front Seat Armrest"
+     },
+     {
+      "attr_name_id": 1009,
+      "attr_value_id": -1,
+      "attr_name": "Year",
+      "attr_value": "Front Left or Front Right"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Plastic and Iron and Leather"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101807731,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Voilamart Outlet Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617910395015458755",
+  "_trace_id_": "0b8ded7b17910395015441548e1013"
+ }
+}

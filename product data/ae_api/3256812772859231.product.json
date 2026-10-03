@@ -1,0 +1,240 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200002984#B-6PCS",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000059935630092",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059322284803,
+      "sku_price": "5.97",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 155,
+      "id": "14:200002984#B-6PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Saa7af43e0b8d48ffa40f274d3e2229bfq.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "B-6PCS",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#24PCS-1SET",
+      "offer_sale_price": "20.10",
+      "sku_id": "12000059935630093",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059322284802,
+      "sku_price": "40.20",
+      "offer_bulk_sale_price": "20.10",
+      "sku_available_stock": 4,
+      "id": "14:10#24PCS-1SET",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Se2bd7cdc45474169ae5390ae9fcd0648J.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "24PCS-1SET",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#6PCS-1SET",
+      "offer_sale_price": "15.94",
+      "sku_id": "12000059935630094",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059322284801,
+      "sku_price": "31.89",
+      "offer_bulk_sale_price": "15.94",
+      "sku_available_stock": 205,
+      "id": "14:366#6PCS-1SET",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S547ba46eeede45189dfcbd8e31eba14eb.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "6PCS-1SET",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#3PCS-1SET",
+      "offer_sale_price": "19.63",
+      "sku_id": "12000059935630095",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059322284800,
+      "sku_price": "39.25",
+      "offer_bulk_sale_price": "19.63",
+      "sku_available_stock": 211,
+      "id": "14:29#3PCS-1SET",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S66c5f164ba1b410ea81311ead9a65c545.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3PCS-1SET",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Saa7c9602e89748f5a5913db74653dcbam.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000568164003,
+       "media_url": "https://video.aliexpress-media.com/play/5000568164003.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S23037498303f4808a6a83aab1822cabeo.jpg;https://ae01.alicdn.com/kf/S39b9d503b00440e18be2af7392bb95c5x.jpg;https://ae01.alicdn.com/kf/Sbba79984170c454d9a69deba3a7cc63cU.jpg;https://ae01.alicdn.com/kf/S974d0ac232854ef8ba41824b2dc647df9.jpg;https://ae01.alicdn.com/kf/Sf6d4c22cc6164358ae44ae827741911bN.jpg;https://ae01.alicdn.com/kf/Sfb344024cd5f4bb2b03d4548447350a8o.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 16,
+    "package_height": 3,
+    "package_length": 19,
+    "gross_weight": "0.049",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012959173983,
+    "sub_product_id": "{\"US\":3256812772859231}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc546caf427ee467c91f15ab22227c43dJ.jpg\",\"style\":{\"width\":931,\"height\":931}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12d1e870ab604ebdbb6707d59620e6fe4.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d6374b7037e475f885fcbc0fd8fa52du.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0a0cd00d63fe41dbaf3a4c389c9e4e2ae.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa958acbb683444b6b182d4d3f0dcb74e0.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S66c5f164ba1b410ea81311ead9a65c545.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S547ba46eeede45189dfcbd8e31eba14eb.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se2bd7cdc45474169ae5390ae9fcd0648J.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saa7af43e0b8d48ffa40f274d3e2229bfq.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1496610758ab4c97a04e3d5dfc316b4dn.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5f269bc753a3488ab195a6b5ef6f84cal.jpg\",\"style\":{\"width\":790,\"height\":896}}}]}",
+    "subject": "\ufeff USB Starry Sky Projector Night Light 2 in 1 Galaxy Star Projector Lamp with HD Slides Portable for Bedroom Car Ceiling Decor",
+    "evaluation_count": "40",
+    "sales_count": "700+",
+    "sl_related_product_id": 1005012767551940,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 200001067,
+    "product_id": 3256812772859231,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div id=\"productDescription_feature_div\" class=\"a-row feature\"><div class=\"a-divider a-divider-section\"><div class=\"a-divider-inner\"><p style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\" align=\"left\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc546caf427ee467c91f15ab22227c43dJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S12d1e870ab604ebdbb6707d59620e6fe4.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d6374b7037e475f885fcbc0fd8fa52du.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0a0cd00d63fe41dbaf3a4c389c9e4e2ae.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa958acbb683444b6b182d4d3f0dcb74e0.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S66c5f164ba1b410ea81311ead9a65c545.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S547ba46eeede45189dfcbd8e31eba14eb.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se2bd7cdc45474169ae5390ae9fcd0648J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saa7af43e0b8d48ffa40f274d3e2229bfq.jpg\" slate-data-type=\"image\"/></p></div><div><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1496610758ab4c97a04e3d5dfc316b4dn.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5f269bc753a3488ab195a6b5ef6f84cal.jpg\" slate-data-type=\"image\"/></div></div></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 4001,
+      "attr_name": "Voltage",
+      "attr_value": "12 V"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349907,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 135,
+      "attr_name": "Power Source",
+      "attr_value": "DC"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204623,
+      "attr_name": "Luminous Flux",
+      "attr_value": "60-249"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 349906,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200001278,
+      "attr_name": "Style",
+      "attr_value": "Novelty"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17910395020902231",
+  "_trace_id_": "2140d33617910395020882554e0f2f"
+ }
+}
