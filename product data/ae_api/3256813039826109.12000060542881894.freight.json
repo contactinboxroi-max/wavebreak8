@@ -1,0 +1,45 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "AE_OVERSIZED_STANDARD",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 65,
+      "tracking": true,
+      "shipping_fee_format": "$27.52",
+      "delivery_date_desc": "Nov. 15 - Dec. 07",
+      "company": "AliExpress Shipping for Large Goods by Sea",
+      "ship_from_country": "CN",
+      "min_delivery_days": 43,
+      "shipping_fee_cent": "27.52"
+     },
+     {
+      "code": "CAINIAO_STANDARD_SG_AIR",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 28,
+      "tracking": true,
+      "shipping_fee_format": "$52.95",
+      "delivery_date_desc": "Oct 25 - 31",
+      "company": "AliExpress Standard Fast for Special Goods",
+      "ship_from_country": "CN",
+      "min_delivery_days": 22,
+      "shipping_fee_cent": "52.95"
+     }
+    ]
+   }
+  },
+  "request_id": "21410da317910370921087035",
+  "_trace_id_": "2141149b17910370921068247e108a"
+ }
+}
