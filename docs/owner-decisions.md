@@ -821,3 +821,19 @@ that share a word with a seller (uxcell, gardeneeds) were left. Old copies stay 
 which was not rewritten (told to the owner before the yes). Then the privacy page went live exactly
 as shown (`cloudflare/pages/public/privacy.html`, deployed 2026-10-02 21:20 UTC; the live page
 matches the file byte for byte, the home page is unchanged, and the eBay endpoint still answers).
+
+## 2026-10-03: the first pin through Metricool (owner: "yes post it")
+The owner connected Metricool (free plan: 1 brand, 20 scheduled posts a month) and linked the
+store's Pinterest business account to it (handle hugiliron, display name Wavebreak8; confirmed the
+same account through the store's own Pinterest key). Asked to read Pinterest's search
+suggestions by hand, the owner said "search pinterest yourself": search words now come from Pinterest
+Trends through Pinterest's own API (`.claude/skills/pinterest-seo/VENDOR.md` point 3); the
+search-suggestion endpoints need the `ads:read` permission the key lacks, and Pinterest's pages
+are never scripted. Shown first as a card, one pin went out: the closet hanger, title "Maximize
+Small Closet Space | 5 Shirts in the Space of One | Space Saving Closet Hanger", on Home
+Organization, linking to its eBay listing, with the listing's own explainer card. Published
+08:32 UTC (Metricool post 387201390, pin 1124774075720396688) and read back through the API:
+board, link, title, description and alt text as shown (`docs/marketing/pinterest_posted.json`).
+**This is one approved pin, not a new standing route.** The rule in
+`docs/marketing/growth_sop.md` (nothing posts until Pinterest grants Standard access) and goal
+6's work line are unchanged until the owner says yes to their new wording.
