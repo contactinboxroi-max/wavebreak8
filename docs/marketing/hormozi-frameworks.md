@@ -238,7 +238,7 @@ Source: a transcript of a Hormozi YouTube video that the owner pasted into chat 
 The video opens with about a minute of one-line rules and then answers questions about focus,
 triage, strategy, risk, content, AI and which business to start. The transcript is not stored.
 Everything below is this repo's own wording, as in the blocks above. The owner asked for the
-conflicts and a fix. Changes to the charter were shown in exact wording, and the owner chose one.
+conflicts and a fix. Three changes were shown in exact wording, and the owner chose two of them.
 
 **Changed with the owner's yes: Amazon is parked until 2026-11-15** (charter goal 8, check-in
 `amazon-account-live`, `docs/owner-decisions.md` 2026-10-03). It conflicts with two of his points.
@@ -250,10 +250,12 @@ them while bringing problems of its own. His test is to ask: is this a problem t
 missed opportunity that exists only in our heads? The problem is goal 3, with 1 of 20 sales and 43
 days left.
 
+**Also changed with the owner's yes ("yes 2", the same evening): new channel ideas are held until
+2026-11-15** (charter goal 3). A new platform, a website or a new kind of ad gets a one-line
+answer and waits for that date, unless the owner says to go ahead anyway. Two days before this
+reading, TikTok, Shopify, Meta's Muse and AI shopping agents had all been looked into.
+
 **Shown, and not chosen by the owner, so nothing changed:**
-- Holding every new channel idea until 2026-11-15, with a one-line answer instead of research.
-  Two days before this reading, TikTok, Shopify, Meta's Muse and AI shopping agents were all
-  looked into.
 - A note to each buyer the day tracking goes up, giving eBay's delivery window and asking them to
   message the store if the parcel has not arrived by the last date. His example is a train
   platform: a countdown to the next train makes the same wait feel shorter. Both of the store's

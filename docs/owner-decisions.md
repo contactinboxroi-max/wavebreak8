@@ -925,6 +925,18 @@ of listings." The check-in `amazon-account-live` moves from 2026-10-06 to 2026-1
 come from two of his points: enter a new marketplace only when you are far better than what is
 there, and a new opportunity takes attention from the problem in front of you (goal 3: 1 of 20
 sales, 43 days left). The AMAZON dial and the kits freeze are unchanged.
-**Shown and not chosen, so nothing changed:** holding new channel ideas until 2026-11-15, and a
-note to each buyer, sent the day tracking goes up, giving eBay's delivery window. The full reading
-is in `docs/marketing/hormozi-frameworks.md`, 2026-10-03 block.
+**Shown and not chosen, so nothing changed:** a note to each buyer, sent the day tracking goes
+up, giving eBay's delivery window. The full reading is in `docs/marketing/hormozi-frameworks.md`,
+2026-10-03 block.
+
+## 2026-10-03, night, later: new channel ideas held until 2026-11-15; posts stay at 1 a day (owner: "yes 2. keep 1 a day.")
+The owner asked whether the earlier question had held more than one yes. It had: it showed three
+changes, and the owner had picked only Amazon. Shown again, the owner said yes to the second one.
+**Added to goal 3, word for word as shown:** "Until 2026-11-15, a new sales channel or marketplace
+idea (a new platform, a website, a new kind of ad) is answered in one line and held for that date,
+unless the owner says to go ahead anyway. Facebook, Instagram and Pinterest carry on as they are."
+The buyer note is still not chosen. **Posts:** the owner thought the store was posting 3 a day. It
+did post 2 or 3 a day from 2026-09-29 to 2026-10-02. The owner's "Yes to all" on 2026-10-02 (item
+4, one topic) cut it to the 9 home products, about 1 a day at 15:00 UTC. Told that 3 a day is the
+charter's ceiling and not a target, the owner chose to keep 1 a day. Nothing changes before the
+2026-10-13 targets proposal (`meta-day-14-targets`).
