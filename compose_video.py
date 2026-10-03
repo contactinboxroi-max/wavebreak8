@@ -1161,8 +1161,10 @@ REEL_JOBS["pliers_blue_meta"] = dict(REEL_JOBS["pliers_blue"], out="pliers_blue_
 # Full-screen Instagram copies (owner 2026-10-02, "Yes to all"): the footage fills the screen with
 # the words on it, the mascot only on the end card, and the first second shows the fix done.
 # Step 1 uses 0.1-1.15s, where the cloth is on the wall the whole time (0.8-2.0s is mostly bare wall).
+# Its opening words are Hooksmith option 3 (owner 2026-10-03, "yes option 3"); mop_grey keeps its own.
 REEL_JOBS["mop_grey_full"] = dict(REEL_JOBS["mop_grey"], out="mop_grey_full_reel.mp4", full=True,
-                                  beats=[REEL_JOBS["mop_grey"]["beats"][0],
+                                  beats=[dict(REEL_JOBS["mop_grey"]["beats"][0],
+                                              say="You don't need a drill to hang a mop"),
                                          dict(REEL_JOBS["mop_grey"]["beats"][1], clip=(0.1, 1.15)),
                                          *REEL_JOBS["mop_grey"]["beats"][2:]])
 # Its opening words are Hooksmith option 1 (owner 2026-10-03, "yes option 1"): the first line names
