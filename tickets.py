@@ -145,7 +145,7 @@ def approve(cid, quote):
     if not str(quote or "").strip():
         raise TicketError("an approval records the owner's own words; none were given")
     expires = today + dt.timedelta(days=TICKET_DAYS)
-    if c["kind"] == "SOCIAL_POST":   # a weekly batch: each post's yes lasts to the day after its slot
+    if c["kind"] == "SOCIAL_POST" and c["fields"].get("when"):   # a batch post's yes lasts to the day after its slot; a removal has no slot
         expires = max(expires, dt.date.fromisoformat(c["fields"]["when"][:10]) + dt.timedelta(days=1))
     return _append({"type": "approve", "card": cid, "quote": quote, "date": today.isoformat(),
                     "expires": expires.isoformat()})
