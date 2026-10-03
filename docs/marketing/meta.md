@@ -178,7 +178,10 @@ sticker is not established; if it cannot, the owner adds it by hand or the Story
 ## Marketing skills
 
 The vendored `social` skill (`.claude/skills/social/`, taken 2026-09-28) is the craft reference
-for Reels, carousels and captions; its `VENDOR.md` lists what it must not be used for. The
+for Reels, carousels and captions; its `VENDOR.md` lists what it must not be used for. Since
+2026-10-03 the vendored `hooksmith` skill (`.claude/skills/hooksmith/`) is the reference for a
+Reel's opening seconds and its caption hook; its `VENDOR.md` says why no caption may promise a
+message or a link by message. The
 owner's claude.ai account also shows Anthropic's "Marketing", "Customer Support" and "Design"
 plugins, all added about 2026-09-23 (account level, not vendored here). Whether account plugins
 load in these code sessions is not established: none of their skills appeared in the

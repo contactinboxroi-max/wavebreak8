@@ -16,8 +16,10 @@ is: markdown only (no runtime), no credentials, no network call, and no path to 
 | `ponytail`, `ponytail-review`, `ponytail-audit`, `ponytail-debt` | github.com/DietrichGebert/ponytail | `e3ba2aa6` (v4.10.0, 2026-09-14) | MIT | code shape and code review only |
 | `ab-testing` | github.com/coreyhaines31/marketingskills | `5b2c0007` (2026-09-05) | MIT | test DESIGN only, and it authorizes nothing |
 | `social` | github.com/coreyhaines31/marketingskills | `5b2c0007` (2026-09-05) | MIT | Facebook and Instagram craft for goal 7; three network or scraping files left out |
+| `pinterest-seo` | clawhub.ai/social-media-skills/pinterest-seo | version `1.0.0` (2026-07-24) | MIT-0 | pin search words for goal 6; no publishing path |
+| `hooksmith` | github.com/arhamhi/hooksmith | `1a1c13c3` (v0.2.0, 2026-06-10) | MIT | Reel openings and caption hooks for goal 7; its one script left out |
 
-**No set can reach the live store.** All four are methodology. None has credentials, network
+**No set can reach the live store.** All six are methodology. None has credentials, network
 access, a script, or a write path. None extends the `--commit` autonomy rules in the root
 `CLAUDE.md`. The `ab-testing` skill is the one that sounds closest to an authorization and is
 not one: it teaches how to design a test, and the rehab velocity cap, the per-action confirm and
@@ -27,9 +29,10 @@ Each set has a `VENDOR.md` beside it carrying the full record: what was copied, 
 left out and why, the precedence rule, and the refresh procedure. The table above is a routing aid.
 The `VENDOR.md` is the authority.
 
-**All three sets keep upstream bytes untouched**, which means they contain em dashes that this repo's
-root `CLAUDE.md` forbids in output. That is intentional. They are vendored input, not output. The
-rule still binds everything Claude writes, including anything generated with their help.
+**All five sources keep upstream bytes untouched**, which means most contain em dashes that this
+repo's root `CLAUDE.md` forbids in output (`hooksmith` happens to have none). That is intentional.
+They are vendored input, not output. The rule still binds everything Claude writes, including
+anything generated with their help.
 
 ## MCP servers (`.mcp.json`)
 
@@ -221,6 +224,34 @@ repo. No external resource was needed, which is the point.
 
 **Revisit if:** the store ever gets a real website, or if a lane is chosen that genuinely cannot be
 photographed from supplier frames. Neither is true today.
+
+### The 2026-10-03 search for warmer leads: two taken, six declined
+
+The owner asked for skills or repositories that bring more and warmer leads, alongside the
+Metricool, Canva and vidIQ connectors being weighed. `pinterest-seo` and `hooksmith` were taken
+(Installed table). Each of these was read, and declined:
+
+- **`kostja94/marketing-skills`** (MIT, 172 skills): 102 of them are website pages, Google search
+  and page components, and its Pinterest skill is 64 lines quoting percentages with no source.
+  Revisit if the store gets a website.
+- **`jmsktm/claude-settings`** (ID8Labs, 250 skills plus hooks and scripts): the four skills read
+  were each 127 lines of the same template text. Its README says MIT but there is no LICENSE
+  file. No revisit.
+- **`psaxde/skills` (`pinterest-content-ops`)**: the most careful Pinterest workflow found, but it
+  publishes by operating Pinterest's website in a signed-in browser, which Pinterest's rules
+  forbid (`docs/marketing/growth_sop.md`, the parked `pinterest_pins_ui.py`), and it has no
+  license. Revisit only if it gains an API route and a license.
+- **`agricidaniel/claude-repurpose`** (MIT): built to turn articles and videos into posts through
+  its own orchestrator and scripts, with AI image generation. Not product pins.
+- **`bradautomates/head-of-content` (`video-content-analyzer`)**: sends videos to Google's Gemini
+  API, which needs a key and a network path. vidIQ's own Reel analysis covers the same need if
+  the owner connects vidIQ.
+- **`canva-sdks/canva-claude-skills`** (Apache 2.0, Canva's official set): its resize sizes are
+  Facebook, Instagram and LinkedIn (no 2:3 pin) and its bulk tool needs Canva Enterprise, while
+  the store builds its images in code. Revisit if the owner connects Canva and designs there.
+
+Lead-generation skills for selling to businesses (prospect lists, cold email) were also passed
+over: this store sells to eBay shoppers.
 
 ## Adding a new vendored set
 
