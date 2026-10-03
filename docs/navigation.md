@@ -102,6 +102,10 @@ warnings attached to each route. Read the entry for the work at hand, not the wh
   profile as `icm-architect`.
 - What third-party agent tooling is vendored here, what it may touch, and what was considered and
   declined (`MiroFish`, 49 of marketingskills' 50 skills, `free-claude-code`) -> READ `docs/vendor.md`.
+- Writing a caption, card text, Reel words or a pin title, or "how do I make this line better" ->
+  READ `docs/marketing/harry-dry-copywriting.md` (added 2026-10-03, owner asked): Harry Dry's three
+  questions (can I see it, can it be checked, could only we say it) and his working habits, mapped
+  onto this store. Craft habits, not rules: the product record and every existing rule win.
 - "Why do the listings not get clicked", or "is the hero image the problem", or "what raises the
   feedback badge", or "what would Hormozi do for free external traffic" -> READ
   `docs/marketing/hormozi-frameworks.md` (added 2026-09-18; a fourth block added 2026-09-26).

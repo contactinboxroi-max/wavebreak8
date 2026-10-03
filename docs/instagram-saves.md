@@ -34,7 +34,7 @@ it here. Have: the store already has it.
 | 12 | 2026-10-03 | `aspirenest0b9`, [post](https://www.instagram.com/p/DXeiMdRiYEw/) | Five Claude Code skills to replace a Meta ads agency: competitor ad spying, gap analysis, 20 ad variations, account audit, ad scoring | C | The store runs no Meta ads (no paid boosting, `docs/marketing/meta.md`), and the spying step cannot work as described for US sellers: Meta's Ad Library API returns commercial ads only when they ran in the EU or UK. The free part worth keeping: the Ad Library website shows any advertiser's active ads by hand, a way to see which hooks other sellers of the same product use. |
 | 13 | 2026-10-01 | `thesenuka`, [post](https://www.instagram.com/p/DdJd5j8iNw6/) | An ad for an Instagram coaching program | C | Sells coaching to businesses that win clients through lead generation; the store does not. |
 | 14 | 2026-05-26 | `evolving.ai`, [post](https://www.instagram.com/p/DX9TVLojYTa/) | Boris Cherny's eight tips for Claude Code | Have | This repo already runs on them: `CLAUDE.md`, planning first, checks, routines. |
-| 15 | 2026-05-13 | `seanwerbowskii`, [reel](https://www.instagram.com/reel/DYREDP-OMPQ/) | Watched: four free YouTube videos. Caleb Ralston, "How to Build a Personal Brand (Full Course)", 6:22:28; orenmeetsworld, "The Creative's Guide to Personal Branding (Full Playbook)", 35:36; Tristan Workman with Briar Cochran, "How to make $100K a month with content in 2026", 3:07:33; David Perell with Harry Dry, "Learn Copywriting in 76 Minutes", 1:11:37 | A, small | The Harry Dry copywriting talk fits the store: concrete hooks and saying what only you can say, for titles and captions. The three personal-brand videos matter only if the owner builds a business on their own face and name (B). The "$100K a month" is a video title, not shown. |
+| 15 | 2026-05-13 | `seanwerbowskii`, [reel](https://www.instagram.com/reel/DYREDP-OMPQ/) | Watched: four free YouTube videos. Caleb Ralston, "How to Build a Personal Brand (Full Course)", 6:22:28; orenmeetsworld, "The Creative's Guide to Personal Branding (Full Playbook)", 35:36; Tristan Workman with Briar Cochran, "How to make $100K a month with content in 2026", 3:07:33; David Perell with Harry Dry, "Learn Copywriting in 76 Minutes", 1:11:37 | A, small | The Harry Dry copywriting talk fits the store; written up for it on 2026-10-03 in `docs/marketing/harry-dry-copywriting.md` (owner asked). The three personal-brand videos matter only if the owner builds a business on their own face and name (B). The "$100K a month" is a video title, not shown. |
 
 ## What the list says as a whole
 
@@ -46,13 +46,13 @@ it here. Have: the store already has it.
 - Do not copy the "comment a word for the link" trick: no caption of the store's may promise a
   message or a link by message (`docs/marketing/meta.md`, Marketing skills).
 - 12 of the 16 were saved in 20 minutes on 2026-10-03 (16:32 to 16:51 UTC); the other 4 run from
-  March to October. If the owner's daily saving happens on another Instagram account, those saves
-  are not in this file.
+  March to October. The owner's daily saving happens on their personal Instagram account (owner,
+  2026-10-03), whose saves are not in this file; the owner may export them later (choose only
+  "Saved").
 
 ## Next
 
 - Two tests wait for the running Meta tests to read (`meta-card-vs-full-reel-2026-10` reads after
   2026-10-25), one at a time, order the owner's: a carousel against a single photo (needs a change
   to `meta_post.py`), and openings borrowed from home-organising Reels over 1 million views.
-- The Harry Dry talk can be read from its YouTube transcript at no credit cost, if the owner wants
-  its lessons written up for listing titles and captions.
+- If the owner exports the personal account's saves, sort them the same way into this file.
