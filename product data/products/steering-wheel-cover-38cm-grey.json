@@ -1,0 +1,153 @@
+{
+  "_note": "Started 2026-10-03 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "steering-wheel-cover-38cm-grey",
+  "status": "draft",
+  "ebay": {
+    "sku": "STEERING-WHEEL-COVER-38CM-GREY",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": null,
+    "offerId": null,
+    "categoryId": "180120",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. 180120 Steering Wheel Covers, read 2026-10-03: for 'suede steering wheel cover 38cm' 25 of 50 results sat there, for 'grey suede steering wheel cover' 27 of 50, and the look-alike 147274009312 is in it.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 12,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Steering Wheel Cover Dark Grey Suede Leather 38cm Non-slip Fits 37-38cm Wheels",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Steering Wheel Cover, Dark Grey Suede, 38 cm</h2><p>A round suede cover that fits over the rim of your steering wheel. It is made for wheels 37 to 38 cm across (about 14.6 to 15 in), so please measure your wheel before you buy.</p><ul><li>In the pack: 1 cover</li><li>Colour: dark grey suede, with a small mark of darker grey stitches at the top</li><li>Shape: round (O shape). It is not made for a wheel with a flat bottom.</li><li>Size: 38 cm across, for wheels 37 to 38 cm across, the supplier's measurement</li><li>Material: cowhide suede on the outside, the supplier's spec</li><li>Inside: a textured lining that sits against your wheel</li></ul><p>How to measure: measure straight across your steering wheel, from the outside edge on one side to the outside edge on the other. This is a steering wheel cover, not a steering wheel: leave your wheel as it is and fit the cover over it.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Manufacturer Part Number": [
+        "Does Not Apply"
+      ],
+      "Color": [
+        "Gray"
+      ],
+      "Material": [
+        "Suede"
+      ],
+      "Features": [
+        "Anti-Slip"
+      ],
+      "Item Diameter (Exterior)": [
+        "15 in"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "OE/OEM Part Number": "an unbranded aftermarket cover has no original equipment part number in its record"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/steering_wheel_cover_hero.png",
+        "slug": "steering-wheel-cover-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/FWQAAeSw8pNqwOkY/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/steering_wheel_cover_value.png",
+        "slug": "steering-wheel-cover-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/SHgAAeSw9HBqwOka/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/steering_wheel_cover_front.png",
+        "slug": "steering-wheel-cover-front",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/m20AAeSwjdRqwOka/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/steering_wheel_cover_angle.png",
+        "slug": "steering-wheel-cover-angle",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/FCMAAeSwttBqwOkc/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/steering_wheel_cover_suede.png",
+        "slug": "steering-wheel-cover-suede",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/eQYAAeSwc~RqwOkd/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/steering_wheel_cover_lining.png",
+        "slug": "steering-wheel-cover-lining",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/mREAAeSwCcBqwOke/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "31.59",
+    "promotedPct": 0.12,
+    "costBeforeTax": 10.99,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "universal",
+      "alcantara",
+      "black",
+      "genuine",
+      "breathable",
+      "wear-resistant",
+      "wear resistant",
+      "durable",
+      "premium",
+      "luxury",
+      "high quality",
+      "warranty",
+      "volkswagen",
+      "vw",
+      "passat",
+      "tiguan",
+      "jetta",
+      "golf",
+      "bmw",
+      "audi",
+      "d shape",
+      "d-shape",
+      "fits all",
+      "heated"
+    ],
+    "required": [
+      "in the pack: 1 cover",
+      "37 to 38 cm",
+      "measure",
+      "not a steering wheel"
+    ],
+    "negated": [],
+    "why": "The supplier's title says Universal (it fits wheels 37 to 38 cm only) and Breathable, its spec adds Wear-resistant, and its notes name Volkswagen models; the look-alike's title says Alcantara (a trademark) and Black. The option sold is named O Shape Black but the cover is dark grey suede (option photo, colour grid and the supplier's own video, 2026-10-03), so the copy never says black. Genuine leather is not claimed: the spec says top layer leather and the description says suede, so the copy says cowhide suede, the supplier's spec. No warranty is in the supplier record. D shape is a different option that does not ship.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "suede steering wheel cover, round, 38 cm, dark grey",
+      "supplierUrl": "https://www.aliexpress.us/item/3256806810150425.html",
+      "option": "O Shape Black",
+      "cost": 9.0,
+      "isChoice": true,
+      "note": "Stone's Store (store 1103576287; item as described 5.0, communication 4.8, shipping speed 4.8); the item is rated 4.9 from 2270 reviews, 5000+ sold. Choice item. Option O Shape Black (a dark grey suede cover with a darker grey stitched mark, checked by eye on the option photo, the colour grid and the supplier's video), sku 12000038988200545, $9.00, stock 21, freight $1.99 from CN 6 to 12 days, read 2026-10-03. Spec: Brand Name NONE, Material Top layer leather, Item Diameter 38, Special Features Breathable, Wear-resistant, Non-slip, Origin Mainland China; title: Cowhide Suede, 37-38cm; description: Product material Suede, a steering wheel cover, not a steering wheel."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $9.00 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000500426933.mp4"
+    ],
+    "showsWhatShips": true,
+    "note": "Watched 2026-10-03 (contact sheet and full frames): 21.1 s of the dark grey O shape cover alone, leaning on an office wall, no coloured mark, nothing else that could read as part of the pack. Whole cover in frame at about 0 to 3 s, 10 s, 19 s and 20.75 s; around 4 to 9 s and 12 to 17 s the left side runs off the frame. A small wire lies on the floor in the background (not in the pack). Phone footage, slightly soft."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "3e28849c",
+    "research": "product data/batch_log.md (2026-10-03, ebay-147274009312) and product data/ae_api/3256806810150425.product.json",
+    "summary": "Single product from the daily feedback batch, card 3e28849c (owner: 'Yes'; cards b11b0301, d9ec3630 and 7ca23fc4 were voided: a trademark and 'Universal' in the title, then the colour, since the supplier's O Shape Black cover is dark grey suede, owner 'Yes 1'), in the 12% arm of the ad test. Suede steering wheel cover, round, 38 cm, dark grey, category 180120 Steering Wheel Covers, a look-alike of the listing 147274009312 (11 sold in 162 days at $31.59). Found by scout.py on 2026-10-03."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}

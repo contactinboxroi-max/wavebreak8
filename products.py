@@ -201,6 +201,12 @@ def aspect_gaps(r):
     try:
         res = requests.get(TAXONOMY, params={"category_id": r["ebay"]["categoryId"]},
                            headers={"Authorization": f"Bearer {L.app_token()}"}, timeout=60)
+        if res.status_code == 400 and "62005" in res.text:
+            # eBay Motors Parts & Accessories (taxonomy tree 100, e.g. 180120 Steering Wheel Covers):
+            # its publish was refused under EBAY_US (25005 invalid category ID) and the Inventory API
+            # rejects EBAY_MOTORS_US as a marketplaceId (2026-10-03), so it cannot be listed from here.
+            return [f"category {r['ebay']['categoryId']} is an eBay Motors category, not in the US tree; "
+                    f"eBay refuses to publish one from this tool (25005, 2026-10-03): pick a US-tree category"]
         res.raise_for_status()
         rec = [a["localizedAspectName"] for a in res.json().get("aspects", [])
                if (a.get("aspectConstraint") or {}).get("aspectUsage") == "RECOMMENDED"]
