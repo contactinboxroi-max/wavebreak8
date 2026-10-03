@@ -52,10 +52,15 @@ fabricate volume" matches the honesty bar.
    here. Read results from the store's own Pinterest statistics (the goal 6 gauge in
    `inbox.py`), never from these files.
 2. **Pin volume is the charter's.** No number in these files raises goal 6's pin limits.
-3. **Search terms are read by a person.** The skill's own scope says the agent cannot query
-   Pinterest's tools. Autocomplete, Guided Search and Trends are read by a person in Pinterest's
-   own app or site. Nothing here may script Pinterest's pages: `docs/marketing/growth_sop.md`
-   records why `pinterest_pins_ui.py` is parked on Pinterest's own rules.
+3. **Search terms come from Pinterest itself, never from scripting its pages.** Since 2026-10-03
+   (owner: "search pinterest yourself") Claude reads Pinterest Trends through Pinterest's own API
+   with the store's key: `GET /v5/trends/keywords/US/top/<monthly|yearly|seasonal|growing>` with
+   `include_keywords`, which answers growth percentages, never volumes. The search-suggestion
+   endpoints (`/v5/terms/suggested`, `/v5/terms/related`) answered 401 without the `ads:read`
+   permission, and adding a permission to the key is the owner's. Autocomplete and Guided Search
+   are otherwise read by a person in Pinterest's own app or site. Nothing here may script
+   Pinterest's pages: `docs/marketing/growth_sop.md` records why `pinterest_pins_ui.py` is parked
+   on Pinterest's own rules.
 4. **"Page" is the eBay listing, and the pin bends to the listing, never the reverse.** A
    listing's title, photos and price change only through their own dials and the 28-day
    life-cycle rule (`lifecycle.py`). Pin, Board and Page alignment is never a reason to revise a
