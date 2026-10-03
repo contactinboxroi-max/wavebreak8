@@ -295,7 +295,8 @@ def pin_work(goal, today, posted=None, cal=None):
     if ob is None:
         return UNKNOWN, f"diary item {w['waits_on']} not found"
     if not ob.get("done"):
-        return OK, "Pins: waiting on Pinterest's approval, so none can be posted yet"
+        return OK, ("Pins: the 2-a-day count is waiting on Pinterest's approval; until then pins go "
+                    "through Metricool, at most 20 a month (owner 2026-10-03)")
     if posted is None:
         import pinterest_metrics as PM
         try:
