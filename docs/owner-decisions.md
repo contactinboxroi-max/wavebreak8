@@ -870,7 +870,7 @@ and re-proposing with the owner's yes copied over (four times to 2026-10-03).
 **Not done:** judging a supplier item that does not match on its own eBay sales. Today's 17 rejects
 had none, so it waits for the 2026-10-08 read of the batch method.
 
-## 2026-10-03, night: TikTok waits on a registered business (owner: "3")
+## 2026-10-03, night: TikTok waits (owner: "3", then "Im not doing all of that actually")
 The owner asked to sell on TikTok. Selling inside TikTok (TikTok Shop US) needs a US company with a
 US person owning at least 25%, so the plan was TikTok as a free channel to eBay, like Instagram.
 The owner's old TikTok business account (Sofia Mercer) was renamed `@wavebreak8`, but its Account
@@ -887,3 +887,7 @@ and no charter line exists** until the account is verified as a business and the
 the TikTok wording (at most 1 a day under goal 7's rules; stop after 10 posts if fewer than half
 the viewers are in the US). Still open, either way: TikTok tests a new account's videos on viewers
 in the country it thinks the account is in, here Israel.
+**Withdrawn minutes later (owner: "Im not doing all of that actually").** No business is being
+registered, so TikTok waits: no posts, no charter line, no tool. The account stays as renamed;
+cleaning its old bio and adding a password were suggested to the owner. Raise TikTok again only if
+the owner asks.
