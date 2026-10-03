@@ -21,9 +21,12 @@ survivors are exact photo matches or eBay's reads run low. The day's 40 is a min
 then `python scout.py daily --log` again. It adds one rule
 the owner set that day: **an eBay listing with fewer than 2 sales in the last 30 days is skipped
 before any supplier work, and a skip is never counted toward the target.** Every check below is in
-it; a product whose option clears them all is only a SURVIVOR. Claude opens its sheet
-(`product data/scout/eye/<key>.jpg`: the eBay photo beside the option's own photo), then
-`python scout.py confirm <key> --title "..."` (the card and the PASS line) or
+it; a product whose option clears them all is only a SURVIVOR. Claude opens its two sheets
+(`product data/scout/eye/<key>.jpg`: the eBay photo beside the option's own photo; and
+`<key>_all.jpg`: every supplier picture, gallery and description, owner "yes to all 4",
+2026-10-03), then `python scout.py confirm <key> --name <product-key> --title "..."` (the card,
+filed under the product's own key so the card the owner approves is the card that publishes, and
+the PASS line; refused while any supplier picture did not load) or
 `python scout.py reject <key> "what the photos show"` (the FAIL line). `python scout.py watch`
 re-reads the near misses (a photo-matched option short only of stock). The rules below stay the
 rules; the code is how they are applied.
@@ -109,6 +112,10 @@ rules; the code is how they are applied.
      neck pillow's $5.94, 2026-09-24). It is not the cost of the second order, so it does not pass.
    - **The supplier's spec field over its gallery** for any rating or size. Two "IP65" lights
      were ip44 in the spec. Claim only what the spec shows.
+     **When the spec gives no size (owner "yes to all 4", 2026-10-03):** the supplier's own written
+     description counts. A size shown only in a picture counts only if the description or another
+     picture agrees and nothing in the record contradicts it. If there is neither, the size cannot
+     be checked and the product does not pass.
    - **Nothing that is a brand, trademark or licence** (never "Rummikub"), no weapon parts,
      brand-compatible batteries, food, live plants or anything the listing would overclaim.
    - **Cost = item + freight, before sales tax.** The buyer's tax is not known until an order
@@ -124,7 +131,7 @@ rules; the code is how they are applied.
      cards", 2026-09-29; `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`).** A pass
      whose profit at 12% is still $1.00 or more for the highest-tax buyer is IN the test; the
      in-test cards alternate by the order they are proposed, across days, starting with 12%
-     (`python scout.py confirm <key> --title "..." --ad 0.12`), then 2%, then 12%. A pass under
+     (`python scout.py confirm <key> --name <product-key> --title "..." --ad 0.12`), then 2%, then 12%. A pass under
      $1.00 at 12% goes at 2% and is OUT of the test. Say in the owner message which cards are
      12% test, 2% test, or out. Never change the ad on a listing after it is live.
    - **Delivery:** the supplier's own MAX days for the variant sold, from the freight read. It goes
@@ -153,7 +160,8 @@ rules; the code is how they are applied.
 7. **Wait for the owner's reply.** It names the approved cards. Record each yes in the owner's own
    words: `python tickets.py approve <card> --quote "<the reply>"` (commit and push the ledger).
    Publish each ONE AT A TIME as a product file, never a new builder script (owner, 2026-09-28):
-   `python products.py new <key>` with the card's key, fill every `REPLACE-ME` from the card and
+   `python products.py new <key>` with the card's key (the product's own key since 2026-10-03, so
+   no re-keying), fill every `REPLACE-ME` from the card and
    the research, `python products.py build <key>` (dry run), then `--commit`. **5 to 6 photos**
    (owner, 2026-09-30; the build refuses fewer than 5): the product photo, what is in the pack,
    size, in use, and supplier photos that pass the honesty record (no colour, part or count we

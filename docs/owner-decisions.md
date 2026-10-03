@@ -849,3 +849,23 @@ plan, at most 20 a month)." **Unchanged:** the 2-a-day work target and its daily
 on Pinterest's approval (20 a month is under 1 a day); Metricool pins count toward the 5,000 views
 and 50 clicks like any pin. The header of `docs/marketing/pinterest_pins.md` (and its generator)
 and the diary item `pinterest-standard-access-check` now say the same.
+
+## 2026-10-03, evening: four fixes to the daily product batch (owner: "yes to all 4")
+Proposed after the shoe box card (6e326999) was judged on part of the supplier's pictures, then
+wrongly reversed at build, then rechecked and published. Shown first in plain words; each change is
+in `docs/feedback-batch.md` and the code it names.
+**1. Every supplier picture before a card.** `scout.py` now makes a second eye sheet,
+`product data/scout/eye/<key>_all.jpg`, with every picture in the supplier's gallery and its
+description, each labelled, and `confirm` refuses a card while any of them did not load.
+**2. A second scan the same day keeps the first.** `demand_scan.py` saves it as
+`demand_scan_<date>a.json`, `b` and so on instead of overwriting, and `scout.py` counts every scan
+of the day when it names the next categories to read.
+**3. The size rule when the spec is silent** (wording approved as shown): "When the supplier's spec
+gives no size, its own written description counts. A size shown only in a picture counts only if
+the description or another picture agrees and nothing in the record contradicts it. If there is
+neither, the size can't be checked and the product does not pass."
+**4. The card is filed under the product's own key.** `scout.py confirm` takes `--name
+<product-key>`, so the card the owner approves is the card `products.py` publishes; no more voiding
+and re-proposing with the owner's yes copied over (four times to 2026-10-03).
+**Not done:** judging a supplier item that does not match on its own eBay sales. Today's 17 rejects
+had none, so it waits for the 2026-10-08 read of the batch method.

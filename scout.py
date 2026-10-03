@@ -30,9 +30,10 @@ ONE PRODUCT, START TO END
      listing and the option state them, a pack count and a length no smaller than the listing's.
      A check that cannot be read fails.
   6. An option that clears every check makes the product a SURVIVOR, never a pass. Claude looks at
-     its sheet (eBay photo beside the option's photo), then `confirm` (card + PASS line) or
-     `reject` (FAIL line). Every other product is one FAIL line naming what failed on its closest
-     option, or NOT EVALUATED when it could not be read (the laptop stand's filter kept nothing).
+     its two sheets (eBay photo beside the option's photo; then every supplier picture, gallery and
+     description, owner 2026-10-03), then `confirm` (card under the product's own key + PASS line;
+     refused while any supplier picture did not load) or `reject` (FAIL line). Every other
+     product is one FAIL line naming what failed on its closest option, or NOT EVALUATED when it could not be read (the laptop stand's filter kept nothing).
 
 SOURCES. `daily` reads eBay's best-seller list (owner yes, 2026-09-29): the unbranded listings that
 sell 2 or more a month in demand_scan.py's reads, car, home, and nail and beauty first, then a
@@ -54,7 +55,7 @@ has nothing to do here; copy and money never go to it anyway.
     python scout.py daily [--candidates FILE] [--log]   # the list, then FILE, to 5 photo matches
                                                    # any read: --workers N products side by side (default 3)
     python scout.py watch                          # near misses, one read each
-    python scout.py confirm <key> --title "..." [--pick N] [--price P] [--ad 0.02]
+    python scout.py confirm <key> --name <product-key> --title "..." [--pick N] [--price P] [--ad 0.02]
     python scout.py reject <key> "what the eye saw"
     python scout.py --selftest                     # offline
 """
@@ -812,6 +813,54 @@ def sheet(o):
     return path
 
 
+def supplier_pictures(pid):
+    """[(label, url)]: every picture in the supplier's gallery and in its description, from the
+    saved reply. The eye sheet shows only the first gallery photo; a card judged on part of the
+    pictures was proposed, then wrongly reversed, on 2026-10-03 (owner: every picture first)."""
+    raw = json.loads((A.RAW_DIR / f"{pid}.product.json").read_text())
+    gallery = [u for u in str(A.find(raw, "image_urls") or "").split(";") if u]
+    desc = re.findall(r'<img[^>]+src="([^"]+)"', str(A.find(raw, "detail") or ""))
+    try:
+        mobile = json.loads(A.find(raw, "mobile_detail") or "{}").get("moduleList", [])
+        desc += [m["data"]["url"] for m in mobile if m.get("type") == "image" and m.get("data", {}).get("url")]
+    except (ValueError, AttributeError):
+        pass
+    seen, out = set(), []
+    for label, urls in (("gallery", gallery), ("description", desc)):
+        for u in urls:
+            name = u.rsplit("/", 1)[-1]
+            if name not in seen:
+                seen.add(name)
+                out.append((f"{label} {sum(1 for x in out if x[0].startswith(label)) + 1}", u))
+    return out
+
+
+def all_sheet(o):
+    """Every supplier picture of every product on the eye sheet, 4 to a row, each labelled, a
+    picture that would not load marked NOT LOADED. (path, loaded, total)."""
+    from PIL import ImageDraw
+    pics = [(f"AE {p} {label}", u) for p in dict.fromkeys(r["pid"] for r in o["survivors"])
+            for label, u in supplier_pictures(p)]
+    with cf.ThreadPoolExecutor(8) as ex:
+        raws = list(ex.map(fetch, [u for _, u in pics]))
+    rows = max(1, -(-len(pics) // 4))
+    out = Image.new("RGB", (1200, 330 * rows), "white")
+    d = ImageDraw.Draw(out)
+    loaded = 0
+    for i, ((label, _), raw) in enumerate(zip(pics, raws)):
+        x, y = 300 * (i % 4), 330 * (i // 4)
+        try:
+            out.paste(Image.open(io.BytesIO(raw)).convert("RGB").resize((296, 296)), (x, y))
+            loaded += 1
+        except Exception:
+            d.text((x + 90, y + 140), "NOT LOADED", fill="red")
+        d.text((x + 4, y + 304), label, fill="black")
+    path = RUNS / "eye" / f"{o['key']}_all.jpg"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    out.save(path, quality=85)
+    return path, loaded, len(pics)
+
+
 # ---------- runs ----------
 
 class Run:
@@ -829,15 +878,21 @@ class Run:
             return self._record(o)
 
     def _record(self, o):
+        tail = ""
+        if o["verdict"] == "SURVIVOR":
+            try:
+                path, n, total = all_sheet(o)
+                o["pictures"] = {"sheet": str(path.relative_to(HERE)), "loaded": n, "total": total}
+            except Exception as e:  # noqa: BLE001, a sheet that cannot be made blocks confirm, not the run
+                o["pictures"] = {"sheet": f"not made: {e}", "loaded": 0, "total": 0}
+            tail = (f"  eye sheets: {sheet(o).relative_to(HERE)} and {o['pictures']['sheet']} "
+                    f"(every supplier picture: {o['pictures']['loaded']} of {o['pictures']['total']} loaded)")
         self.rows.append(o)
         if self.log:
             with SEEN.open("a") as f:
                 f.write(json.dumps({"date": today(), "key": o["key"], "verdict": o["verdict"]}) + "\n")
         self.path.write_text(json.dumps(dict(started=self.t0, seconds=round(time.time() - self.t0),
                                              rows=no_names(self.rows)), indent=1) + "\n", encoding="utf-8")
-        tail = ""
-        if o["verdict"] == "SURVIVOR":
-            tail = f"  eye sheet: {sheet(o).relative_to(HERE)}"
         print(f"  {o['verdict']:13} {o['key']}: {o['reason']} ({o['seconds']}s){tail}", flush=True)
         # A FAIL is always a line. A skip is a line only for a candidate someone chose (a file or
         # an item); a shop's or a feed's slow listing is just not a candidate, and is kept only in
@@ -1048,11 +1103,26 @@ def last_survivor(key):
     raise SystemExit(f"{key}: no scout read on file")
 
 
-def confirm(key, title, price=None, ad=None, pick=1):
+def confirm(key, title, name, price=None, ad=None, pick=1):
     """After the eye check: survivor number `pick` on the sheet becomes a card and a PASS line.
-    The price defaults to the price that sells; tickets.propose refuses one under the floor."""
+    The price defaults to the price that sells; tickets.propose refuses one under the floor.
+
+    The card is filed under `name`, the product's own key (owner, 2026-10-03), because that is the
+    key products.py publishes under: a card filed under the competitor's eBay id had to be voided
+    and re-proposed with the owner's yes copied over, four times. It is refused while any supplier
+    picture on the all-pictures sheet did not load: every picture is seen before a card."""
     import tickets
     o = last_survivor(key)
+    pic = o.get("pictures") or {}
+    if not pic or not pic["total"] or pic["loaded"] < pic["total"]:
+        raise SystemExit(f"{key}: {pic.get('loaded', 0)} of {pic.get('total', '?')} supplier pictures loaded "
+                         f"({pic.get('sheet', 'no all-pictures sheet')}). Every picture is seen before a card: "
+                         f"read it again (python scout.py item <eBay id>) and open both eye sheets.")
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)+", name or ""):
+        raise SystemExit(f"--name {name!r}: the product's own key, lower case words joined by hyphens, "
+                         "for example shoe-boxes-12pk-black")
+    if (HERE / "product data" / "products" / f"{name}.json").exists():
+        raise SystemExit(f"--name {name}: a product file with that key already exists")
     b = o["best"] = o["survivors"][pick - 1]
     price = float(price or b["sells"])
     ad = float(ad if ad is not None else charter.limit("new_product_default_ad"))
@@ -1062,11 +1132,11 @@ def confirm(key, title, price=None, ad=None, pick=1):
                f"{b['policy']}), stock {b['stock']}, {b['photo']}; sells at ${b['sells']:.2f} "
                f"({ev['legacyId']}, {ev['sold']} in {ev['age']} days); supplier video: "
                + (", ".join(b.get("video") or []) or "none"))
-    card = tickets.propose("NEW_LISTING", key, {"price": price, "cost": b["cost"], "ad": ad, "title": title},
-                           summary=summary)
+    card = tickets.propose("NEW_LISTING", name, {"price": price, "cost": b["cost"], "ad": ad, "title": title},
+                           summary=f"from {key}. {summary}")
     b["sells"], b["nets"] = price, nets(price, b["cost"])
-    append_log(line(o, verdict=f"PASS, card {card['id']}, photos checked by Claude"))
-    print(f"card {card['id']} proposed; PASS line written")
+    append_log(line(o, verdict=f"PASS, card {card['id']} ({name}), photos checked by Claude"))
+    print(f"card {card['id']} proposed under {name}; PASS line written")
 
 
 def reject(key, why):
@@ -1256,6 +1326,7 @@ def main():
     ap.add_argument("--limit", type=int, default=20)
     ap.add_argument("--candidates")
     ap.add_argument("--title")
+    ap.add_argument("--name", help="confirm: the product's own key, which the card is filed under")
     ap.add_argument("--price", type=float)
     ap.add_argument("--ad", type=float)
     ap.add_argument("--pick", type=int, default=1, help="confirm: survivor number on the eye sheet")
@@ -1271,7 +1342,7 @@ def main():
     if a.cmd == "confirm":
         if not a.title:
             raise SystemExit("confirm needs --title (the listing title the card shows the owner)")
-        return confirm(a.args[0], a.title, a.price, a.ad, a.pick)
+        return confirm(a.args[0], a.title, a.name, a.price, a.ad, a.pick)
     if a.cmd == "reject":
         return reject(a.args[0], " ".join(a.args[1:]))
     if a.cmd not in ("lanes", "item", "feed", "daily"):
@@ -1321,7 +1392,7 @@ def main():
     run.summary()
     if a.cmd == "daily" and not stopped and not enough():
         # The refill pivots too: the best-scoring categories not already read today, deeper.
-        done = {c["cat"] for p in DATA.glob(f"demand_scan_{today()}.json") for c in json.loads(p.read_text())}
+        done = {c["cat"] for p in DATA.glob(f"demand_scan_{today()}*.json") for c in json.loads(p.read_text())}
         nxt = [c for c, _ in sorted(cat_scores().items(), key=lambda x: -x[1][0])
                if c not in done and c not in GATED_CATS][:20]
         print("\nTHE eBay BEST-SELLER LIST IS USED UP. Refill it from the 20 best-scoring categories "

@@ -118,7 +118,10 @@ def main():
     with ThreadPoolExecutor(6) as pool:      # 6 categories at once
         res = list(pool.map(one, a.cats or list(NEW_CATS if a.new else CATS)))
     stamp = dt.date.today().isoformat()
-    out = HERE / "product data" / f"demand_scan_{stamp}.json"
+    # A second scan the same day gets its own file (2026-10-03a, b, ...): one name per day
+    # overwrote the morning's scan on 2026-10-03, about 1,000 eBay reads lost.
+    out = next(p for s in [""] + list("abcdefghijklmnopqrstuvwxyz")
+               for p in [HERE / "product data" / f"demand_scan_{stamp}{s}.json"] if not p.exists())
     out.write_text(json.dumps(res, indent=1), encoding="utf-8")
     wins = sorted((x for r in res for x in r["rows"]), key=lambda x: -x["perMo"])
     print(f"\nTOP 60 by units/month (of {sum(r['read'] for r in res)} read), saved {out.name}")
