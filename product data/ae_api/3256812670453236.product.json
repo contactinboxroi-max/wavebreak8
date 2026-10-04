@@ -1,0 +1,161 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200001034:5740#1",
+      "offer_sale_price": "3.31",
+      "sku_id": "12000059578270851",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.62",
+      "offer_bulk_sale_price": "3.31",
+      "sku_available_stock": 100,
+      "id": "200001034:5740#1",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Hot Stamping",
+         "sku_image": "https://ae01.alicdn.com/kf/S91054b96341b472296960265891b6aaeY.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "1",
+         "property_value_id": 5740,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S91054b96341b472296960265891b6aaeY.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 15,
+    "package_length": 15,
+    "gross_weight": "0.040",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012856767988,
+    "sub_product_id": "{\"US\":3256812670453236}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se02aa08bd7ef4b59b6bc5231de7c3ceeD.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "bracelet sardonyx   Natural stone hand accessory - purple crystal and black onyx combined bracelet",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000147,
+    "product_id": 3256812670453236,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se02aa08bd7ef4b59b6bc5231de7c3ceeD.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006040,
+      "attr_name": "Gender",
+      "attr_value": "Women"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 350525,
+      "attr_name": "Metals Type",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000220,
+      "attr_value_id": 100016548,
+      "attr_name": "Bracelets Type",
+      "attr_value": "Chain & Link Bracelets"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 200000171,
+      "attr_value_id": 200003454,
+      "attr_name": "Chain Type",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000868,
+      "attr_name": "Item Type",
+      "attr_value": "Bracelets"
+     },
+     {
+      "attr_name_id": 200000172,
+      "attr_value_id": 200000462,
+      "attr_name": "Clasp Type",
+      "attr_value": "Lobster-claw-clasps"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 100013307,
+      "attr_name": "Style",
+      "attr_value": "Classic"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103929145,
+    "shipping_speed_rating": "4.2",
+    "communication_rating": "4.2",
+    "store_name": "Shop1103920184 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717910999904516571",
+  "_trace_id_": "2101611117910999904496967e10ab"
+ }
+}
