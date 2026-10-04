@@ -1,0 +1,151 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000639:1438;200000783:193",
+      "offer_sale_price": "3.11",
+      "sku_id": "12000045969553754",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.21",
+      "offer_bulk_sale_price": "3.11",
+      "sku_available_stock": 17,
+      "id": "200000639:1438;200000783:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "20cm",
+         "sku_property_name": "Length",
+         "property_value_id": 1438,
+         "sku_property_id": 200000639
+        },
+        {
+         "sku_property_value": "black",
+         "sku_property_name": "Main Stone Color",
+         "property_value_id": 193,
+         "sku_property_id": 200000783
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sb364a6530c1b447a8675206c91e786aaT.jpg;https://ae01.alicdn.com/kf/S7e5c75455be94bff893d71060737efff7.png;https://ae01.alicdn.com/kf/S1be34bc39ef742c2ae2638dde1f81b3dp.png;https://ae01.alicdn.com/kf/S402dc55644e54d6fbc35c7daf82aa65d1.png;https://ae01.alicdn.com/kf/S6338a0327cf64fbab463f3b6512635975.png"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 1,
+    "package_length": 11,
+    "gross_weight": "0.021",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008617590835,
+    "sub_product_id": "{\"US\":3256808431276083}"
+   },
+   "ae_item_base_info_dto": {
+    "subject": "Black PU Leather Magnetic Bracelet Men's Mature and Stable and Elegant Giving Men The Best Gift for Men",
+    "evaluation_count": "67",
+    "sales_count": "366",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000147,
+    "product_id": 3256808431276083,
+    "detail": "<p>Product name: leather bracelet</p><p><br/></p><p>Material: zinc alloy</p><p><br/></p><p>Size: opening adjustable</p><p><br/></p><p>Color: black</p><p><br/></p><p>Number of pieces: one piece</p><p><br/></p><p>Weight: 20g (error 1-3g)</p><p><br/></p><p>Packaging: opp ziplock bag</p><p>Things to note:</p><p>1. Manual measurement allows a little error.</p><p>2. Due to the differences between different monitors. Pictures may not reflect the actual color of the item. We guarantee the style will be the same as shown in the pictures<img src=\"https://ae01.alicdn.com/kf/S1be34bc39ef742c2ae2638dde1f81b3dp.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S402dc55644e54d6fbc35c7daf82aa65d1.png\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb364a6530c1b447a8675206c91e786aaT.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se14c4e0f253549dcba9639f7116d9045O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S7e5c75455be94bff893d71060737efff7.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 350525,
+      "attr_name": "Metals Type",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000220,
+      "attr_value_id": 100016549,
+      "attr_name": "Bracelets Type",
+      "attr_value": "Cuff Bracelets"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000868,
+      "attr_name": "Item Type",
+      "attr_value": "Bracelets"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 100006966,
+      "attr_name": "Material",
+      "attr_value": "Leather"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104307458,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1104303432 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0baf723f17910998924006154",
+  "_trace_id_": "0b8ded7b17910998923981918e1013"
+ }
+}
