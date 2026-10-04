@@ -1,0 +1,267 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:175#60M;200007763:201336106;400079803:1983475201",
+      "offer_sale_price": "70.35",
+      "sku_id": "12000059330171683",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "242.59",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "70.35",
+      "sku_available_stock": 100,
+      "id": "136:175#60M;200007763:201336106;400079803:1983475201",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S719ebb0463214e2e9e54caa69a7d6609B.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "60M",
+         "property_value_id": 175,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "100V-127V US Plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 1983475201,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:29#30M;200007763:201336106;400079803:1983475201",
+      "offer_sale_price": "35.12",
+      "sku_id": "12000059330171682",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "140.45",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "35.12",
+      "sku_available_stock": 97,
+      "id": "136:29#30M;200007763:201336106;400079803:1983475201",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S3545b3f178a74dec8be7ee0f18eec634E.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "30M",
+         "property_value_id": 29,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "100V-127V US Plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 1983475201,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:173#15M;200007763:201336106;400079803:1983475201",
+      "offer_sale_price": "26.18",
+      "sku_id": "12000059330171681",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "104.70",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "26.18",
+      "sku_available_stock": 98,
+      "id": "136:173#15M;200007763:201336106;400079803:1983475201",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Scab7713f924643f38f49601008f2d5cd0.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "15M",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "100V-127V US Plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 1983475201,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S0b4412134c4b4f5c91c72f199ef9f6dfy.jpg;https://ae01.alicdn.com/kf/S28892e2fec0942aea6befa30d1969922y.jpg;https://ae01.alicdn.com/kf/Se1cf30fbb474411e832e5bedbca15353q.jpg;https://ae01.alicdn.com/kf/S93288a1f9e6d4becb37ca451feea94a6Y.jpg;https://ae01.alicdn.com/kf/S33dcfe333e554bb0ba4e3b97430f8007f.jpg;https://ae01.alicdn.com/kf/Sf57b83fa4425440192ff6ac3d5b9c7efJ.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 31,
+    "package_height": 12,
+    "package_length": 35,
+    "gross_weight": "3.3",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012791222877,
+    "sub_product_id": "{\"US\":3256812604908125}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"IP67 Waterproof\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"With IP67 waterproof certification, these lights can withstand harsh weather conditions, perfect for outdoor use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Long Length Options\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Choose between 15M and 30M lengths to perfectly fit your garden or house roof lighting needs.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Smart App Control\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Easily manage your outdoor lighting with the smart app control, allowing you to adjust brightness and colors effortlessly.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"DIY Shape\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The DIY shape allows for creative installation, making it easy to wrap around eaves or other structures.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Batteries Included\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Comes with batteries included, so you can start enjoying your new lights right out of the box.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S34f8d40c7b03438fbba27023d6d641f0l.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S28892e2fec0942aea6befa30d1969922y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S93288a1f9e6d4becb37ca451feea94a6Y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se1cf30fbb474411e832e5bedbca15353q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S33dcfe333e554bb0ba4e3b97430f8007f.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf57b83fa4425440192ff6ac3d5b9c7efJ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scab7713f924643f38f49601008f2d5cd0.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3545b3f178a74dec8be7ee0f18eec634E.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "\ufeff RGBIC Permanent Outdoor Lights PRO IP67 Waterproof LED Eave Lights Bluetooth APP Remote Control Music Sync DIY Scene Outdoor House Roof Christmas Decor String Lights",
+    "evaluation_count": "0",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001714,
+    "product_id": 3256812604908125,
+    "detail": "<p><strong>IP67 Waterproof</strong></p><p>With IP67 waterproof certification, these lights can withstand harsh weather conditions, perfect for outdoor use.</p><p><strong>Long Length Options</strong></p><p>Choose between 15M and 30M lengths to perfectly fit your garden or house roof lighting needs.</p><p><strong>Smart App Control</strong></p><p>Easily manage your outdoor lighting with the smart app control, allowing you to adjust brightness and colors effortlessly.</p><p><strong>DIY Shape</strong></p><p>The DIY shape allows for creative installation, making it easy to wrap around eaves or other structures.</p><p><strong>Batteries Included</strong></p><p>Comes with batteries included, so you can start enjoying your new lights right out of the box.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S34f8d40c7b03438fbba27023d6d641f0l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S28892e2fec0942aea6befa30d1969922y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S93288a1f9e6d4becb37ca451feea94a6Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se1cf30fbb474411e832e5bedbca15353q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S33dcfe333e554bb0ba4e3b97430f8007f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf57b83fa4425440192ff6ac3d5b9c7efJ.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scab7713f924643f38f49601008f2d5cd0.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3545b3f178a74dec8be7ee0f18eec634E.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 7104,
+      "attr_name": "Voltage",
+      "attr_value": "24v"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2468,
+      "attr_name": "Is Smart Device",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 394727676,
+      "attr_value_id": 23399582356,
+      "attr_name": "Bulb base",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204835,
+      "attr_name": "Luminous Flux",
+      "attr_value": "249-2000"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 200003397,
+      "attr_name": "Shape",
+      "attr_value": "DIY"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 4744000,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "24V"
+     },
+     {
+      "attr_name_id": 200007025,
+      "attr_value_id": 200844193,
+      "attr_name": "Installation Method",
+      "attr_value": "self-contained"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351628,
+      "attr_name": "Certification",
+      "attr_value": "RoHS"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 135,
+      "attr_name": "Power Source",
+      "attr_value": "DC"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 3737,
+      "attr_name": "Waterproof",
+      "attr_value": "IP67"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200003837,
+      "attr_name": "Item Type",
+      "attr_value": "Beads"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105510346,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.5",
+    "store_name": "AuraLume Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.3"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101521417911004218857501",
+  "_trace_id_": "2140da8b17911004218847654e0e97"
+ }
+}
