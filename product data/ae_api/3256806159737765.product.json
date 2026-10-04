@@ -1,0 +1,316 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200001034:361181#8mm",
+      "offer_sale_price": "4.19",
+      "sku_id": "12000037009938726",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.98",
+      "offer_bulk_sale_price": "4.19",
+      "sku_available_stock": 99710,
+      "id": "200001034:361181#8mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold-color",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "8mm",
+         "property_value_id": 361181,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:361187#10mm",
+      "offer_sale_price": "5.56",
+      "sku_id": "12000037009938727",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.27",
+      "offer_bulk_sale_price": "5.56",
+      "sku_available_stock": 99876,
+      "id": "200001034:361187#10mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Rhodium Plated",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "10mm",
+         "property_value_id": 361187,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:361180#6mm",
+      "offer_sale_price": "2.99",
+      "sku_id": "12000037009938725",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.99",
+      "offer_bulk_sale_price": "2.99",
+      "sku_available_stock": 99668,
+      "id": "200001034:361180#6mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Yellow Gold Color",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "6mm",
+         "property_value_id": 361180,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200001034:361188#12mm",
+      "offer_sale_price": "7.93",
+      "sku_id": "12000037009938728",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.21",
+      "offer_bulk_sale_price": "7.93",
+      "sku_available_stock": 99936,
+      "id": "200001034:361188#12mm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Silver Plated",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "12mm",
+         "property_value_id": 361188,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S9485fc75a9344bda91c3adbd96bebb51L.jpg;https://ae01.alicdn.com/kf/Se0c75ca88ad34613aeb3eeab1f1905fbk.jpg;https://ae01.alicdn.com/kf/S08120825c579453da5210d627f38e5ffc.jpg;https://ae01.alicdn.com/kf/S2879e1c27e54437bb8d05824e2e4d28dT.jpg;https://ae01.alicdn.com/kf/S104c33d5f7cb40eea5a02c96e6e9c52dM.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 6,
+    "package_length": 6,
+    "gross_weight": "0.050",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 5,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006346052517,
+    "sub_product_id": "{\"US\":3256806159737765}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae03.alicdn.com/kf/H6b5340732dfd451087f85f786ae2ec8fV.jpg\",\"style\":{\"width\":750,\"height\":612},\"targetUrl\":\"http://www.aliexpress.com/store/5499007\"}},{\"type\":\"text\",\"data\":{\"content\":\"Material\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yellow Tiger Eye Stone\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Size\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"6mm/8mm/10mm/12mm\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Color\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Yellow\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Quantity\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"About 32pcs/23pcs/18pcs/16pcs\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Jewelry Type\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Bracelet\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H746e8c1f1f564aa88decc6508b87e4d3k.jpg\",\"style\":{\"width\":800,\"height\":80},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S05d55b5414434496bda3bab049ee0cb8e.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5fe9ea43186a4fed9a0bdf81d60232f6R.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4c2c878117524b5a8d1322133443cee5E.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa1ed98418558427aaa96e0f22d5fc9982.jpg\",\"style\":{\"width\":800,\"height\":800,\"paddingBottom\":10},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H5f1489e68285462b97d9a158d8973c64Q.jpg\",\"style\":{\"width\":800,\"height\":80},\"targetUrl\":\"\"}},{\"type\":\"text\",\"data\":{\"content\":\"Dear customer, because different stones come from different\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"factories, the size may be different, and the quantity of each\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"stone will be different. Each stone has a length of 37-39cm,\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"and the number of each stone has an error of 1-3.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H8d4fa5f8017444dab1dfa532ef004acck.jpg\",\"style\":{\"width\":800,\"height\":975},\"targetUrl\":\"\"}},{\"type\":\"text\",\"data\":{\"content\":\"(1)If the order value more than $12(Most countries),the items will be free shipping Aliexpress\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Standard Shipping or China Post Air Mail\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(2) If the order value under $5,the items will be free shipping Cainiao Super Economy or China\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Post Air Mail\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(3)If the order value more than $150(remote area\u2265\uff04180), the items will free shipping via\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"DHL,EMS,Fedex,TNT express delivery.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(4)Order more than $300, you can contact us, we will give you a incredible discount.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/H68dba4a10f5247d6af0e15d2ec2a6b8fc.jpg\",\"style\":{\"width\":800,\"height\":435},\"targetUrl\":\"\"}},{\"type\":\"text\",\"data\":{\"content\":\"(1)If you have any problem about the shipping, pls feel free to contact with us we will do\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"our best to help you.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(2)When we get the order, we will send the package out as soon as possible,usually within\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"24-48hours except holiday here.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(3)Any problem, please contact with us before open thedispute or leaving us a negative\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"feedback.We will try our best to solve the problem.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"(4)You can contact us by leaving message on Aliexpress,Email, Whatsapp or Wechat\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Contact with us to get more contacts information.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Hf6cbcbb187ed43d78e81311f1d78d34c6.jpg\",\"style\":{\"width\":800,\"height\":598},\"targetUrl\":\"\"}}]}",
+    "subject": "High Quality Yellow Tiger Eye Stone Bracelet Natural Stone Handmade Fine Bangles Handmade Healing Reiki Yoga Jewelry 6/8/10/12mm",
+    "evaluation_count": "84",
+    "sales_count": "55",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200001687,
+    "product_id": 3256806159737765,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p align=\"left\" style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><a href=\"http://www.aliexpress.com/store/group/Natural-Gemstone-Beads/5499007_518490748.html?spm=2114.12010612.8148362.6.312a4b83tEvvH2&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Hd8997f0a564146b2b4c61f5aeddd9414b.jpg?width=197&amp;height=210&amp;hash=407\"></a><a href=\"http://www.aliexpress.com/store/group/Tiger-Eye-Beads/5499007_518828257.html?spm=2114.12010612.8148362.6.59b06e2337eniU&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H4f692d12546a49f1afec44197b5fb828r.jpg?width=184&amp;height=210&amp;hash=394\"></a><a href=\"http://www.aliexpress.com/store/group/Turquoises-Beads/5499007_518828327.html?spm=2114.12010612.8148362.6.442e1135Dh51TH&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Hd860bdf80cb347bb9311671f0268e554s.jpg?width=185&amp;height=210&amp;hash=395\"></a><a href=\"http://www.aliexpress.com/store/group/Agates-Beads/5499007_518494151.html?spm=2114.12010612.8148362.6.ebe34a79ydTVKI&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H15520a07c62f4478b17395b9c5ee98f9g.jpg?width=184&amp;height=209&amp;hash=393\"></a><br>\n<a href=\"http://www.aliexpress.com/store/group/Facetd-Beads/5499007_518828299.html?spm=2114.12010612.8148362.6.3af569afXC3jEY&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H3ec5a26cf0da44a8bca26c7ca14ab9ddz.jpg?width=197&amp;height=201&amp;hash=398\"></a><a href=\"http://www.aliexpress.com/store/group/Matte-Beads/5499007_518494166.html?spm=2114.12010612.8148362.6.4e2051f03tTG0p&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H2bc06c6377174705a646f54e8434a26bE.jpg?width=184&amp;height=201&amp;hash=385\"></a><a href=\"http://www.aliexpress.com/store/group/Rondelle-Beads/5499007_518494162.html?spm=2114.12010612.8148362.6.2d345604Cj5hVQ&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Hbc7f34b8e7894c96a53050d831939c2aZ.jpg?width=184&amp;height=201&amp;hash=385\"></a><a href=\"http://www.aliexpress.com/store/group/2mm-3mm-Beads/5499007_519112033.html?spm=2114.12010612.8148362.6.5fb949a787FkYJ&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H35ca1125ff434e598b0235c8b5bc4b67d.jpg?width=185&amp;height=200&amp;hash=385\"></a><br>\n<a href=\"http://www.aliexpress.com/store/group/Hematite-Beads/5499007_10000000268491.html?spm=2114.12010612.8148362.6.2ba64ddf6OOM9g&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H11969073692c4f02939c768f91cbac41b.jpg?width=183&amp;height=202&amp;hash=385\"></a><a href=\"http://www.aliexpress.com/store/group/Quartz-Crystal-Glass-Beads/5499007_517553182.html?spm=2114.12010612.8148362.6.325f4606QRO6zV&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H8be238e1d26a44caae3bdcbe9d28de5eM.jpg?width=198&amp;height=201&amp;hash=399\"></a><a href=\"http://www.aliexpress.com/store/group/Cat-Eye-Beads/5499007_519067256.html?spm=2114.12010612.8148362.6.23b47c99sINgtw&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Hc99c7a9cad5843f4b17d7feabd528a6cz.jpg?width=185&amp;height=202&amp;hash=387\"></a><a href=\"http://www.aliexpress.com/store/group/Volcanic-Rock-Beads/5499007_518827781.html?spm=2114.12010612.8148362.6.7c0b5be03oiJGJ&amp;origin=n&amp;SortType=orders_desc&amp;g=y\" target=\"_blank\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H8c641e43e78347a4ab6891e77c4de770Q.jpg?width=185&amp;height=202&amp;hash=387\"></a></p>\n\n<table class=\"MsoTableGrid\" style=\"border-collapse:collapse;border:1pt solid rgb(0, 0, 0)\">\n<tbody>\n<tr>\n<td style=\"background-color:rgb(255, 255, 255);width:80.25pt\" width=\"107\">\n<p><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>Material</span></span></span></span></span></p>\n</td>\n<td style=\"background-color:rgb(255, 255, 255);width:259.5pt\" width=\"346\">\n<p align=\"left\" style=\"text-align:left;padding:0pt 5.4pt 0pt 5em;padding-bottom:0pt;padding-top:0pt;padding-left:5em;padding-right:5.4pt\"><span style=\"font-size:14px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span><span style=\"font-size:14px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>Yellow&nbsp;</span></span></span></span></span></span></span>Tiger Eye Stone</span></span></span></span></span></span></span></p>\n</td>\n</tr>\n<tr>\n<td style=\"background-color:rgb(255, 255, 255);width:80.25pt\" width=\"107\">\n<p><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>Size</span></span></span></span></span></p>\n</td>\n<td style=\"background-color:rgb(255, 255, 255);width:259.5pt\" width=\"346\">\n<p align=\"left\" class=\"p\" style=\"text-align:left;margin-bottom:0pt;margin-top:0pt;margin-right:0pt;padding:0pt 5.4pt 0pt 5em;padding-bottom:0pt;padding-top:0pt;padding-left:5em;padding-right:5.4pt\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>6mm/8mm/10mm/12mm</span></span></span></span></span></p>\n</td>\n</tr>\n<tr>\n<td style=\"background-color:rgb(255, 255, 255);width:80.25pt\" width=\"107\">\n<p><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>Color</span></span></span></span></span></p>\n</td>\n<td style=\"background-color:rgb(255, 255, 255);width:259.5pt\" width=\"346\">\n<p align=\"left\" style=\"text-align:left;padding:0pt 5.4pt 0pt 5em;padding-bottom:0pt;padding-top:0pt;padding-left:5em;padding-right:5.4pt\"><span style=\"font-size:14px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span><span style=\"font-size:14px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span><span style=\"font-size:14px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span><span style=\"font-size:14px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span><span style=\"font-size:14px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span><span style=\"font-size:14px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>Yellow</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>\n</td>\n</tr>\n<tr>\n<td style=\"background-color:rgb(255, 255, 255);width:80.25pt\" width=\"107\">\n<p><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>Quantity</span></span></span></span></span></p>\n</td>\n<td style=\"background-color:rgb(255, 255, 255);width:259.5pt\" width=\"346\">\n<p align=\"left\" style=\"text-align:left;padding:0pt 5.4pt 0pt 5em;padding-bottom:0pt;padding-top:0pt;padding-left:5em;padding-right:5.4pt\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>About 32pcs/23pcs/18pcs/16pcs</span></span></span></span></span></p>\n</td>\n</tr>\n<tr>\n<td style=\"background-color:rgb(255, 255, 255);width:80.25pt\" width=\"107\">\n<p><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>Jewelry Type</span></span></span></span></span></p>\n</td>\n<td style=\"background-color:rgb(255, 255, 255);width:259.5pt\" width=\"346\">\n<p align=\"left\" style=\"text-align:left;padding:0pt 5.4pt 0pt 5em;padding-bottom:0pt;padding-top:0pt;padding-left:5em;padding-right:5.4pt\"><span style=\"font-size:10.5pt\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:Tahoma\"><span style=\"color:rgb(0, 0, 0)\"><span>Bracelet</span></span></span></span></span></p>\n</td>\n</tr>\n</tbody>\n</table>\n\n<p align=\"left\" style=\"text-align:left;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H746e8c1f1f564aa88decc6508b87e4d3k.jpg?width=800&amp;height=80&amp;hash=880\"><br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S05d55b5414434496bda3bab049ee0cb8e.jpg?width=800&amp;height=800&amp;hash=1600\"><br>\n<br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S5fe9ea43186a4fed9a0bdf81d60232f6R.jpg?width=800&amp;height=800&amp;hash=1600\"><br>\n<br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/S4c2c878117524b5a8d1322133443cee5E.jpg?width=800&amp;height=800&amp;hash=1600\"><br>\n<br>\n<img referrerpolicy=\"no-referrer\" src=\"https://ae01.alicdn.com/kf/Sa1ed98418558427aaa96e0f22d5fc9982.jpg?width=800&amp;height=800&amp;hash=1600\"><br>\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H5f1489e68285462b97d9a158d8973c64Q.jpg?width=800&amp;height=80&amp;hash=880\"></p>\n\n<p style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px\"><span style=\"color:rgb(192, 57, 43)\"><strong><span style=\"font-size:24px\">Dear customer, because different stones come from different<br>\nfactories, the size may be different, and the quantity of each<br>\nstone will be different. Each stone has a length of 37-39cm,<br>\nand the number of each stone has an error of 1-3.</span></strong></span> <img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H8d4fa5f8017444dab1dfa532ef004acck.jpg?width=800&amp;height=975&amp;hash=1775\"></p>\n\n<div>\n<p align=\"start\" style=\"text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><span style=\"font-size:18px\"><span style=\"color:rgb(0, 0, 0)\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span><strong> (1)</strong></span></span></span></span></span></span><span style=\"font-size:18px\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span><span style=\"color:rgb(0, 0, 0)\">If the order value more than $12(Most countries),the items will be free shipping Aliexpress<br>\nStandard Shipping or China Post Air Mail </span></span></span></span></span></span></p>\n\n<p align=\"start\" style=\"text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><span style=\"font-size:18px\"><span style=\"color:rgb(0, 0, 0)\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><strong> (2)</strong></span></span></span></span></span></span><span style=\"font-size:18px\"><span style=\"color:rgb(0, 0, 0)\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span><span style=\"font-family:&quot;times new roman&quot;, times, serif\"> If the order value under $5,the items will be free shipping Cainiao Super Economy or China<br>\nPost Air Mail </span></span></span></span></span></span></p>\n\n<p align=\"start\" style=\"text-align:start;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><span style=\"font-size:18px\"><span style=\"color:rgb(0, 0, 0)\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span><strong> (3)</strong></span></span></span></span></span></span><span style=\"font-size:18px\"><span style=\"color:rgb(0, 0, 0)\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span>If the order value more than $150(remote area\u2265\uff04180), the items will free shipping via<br>\nDHL,EMS,Fedex,TNT express delivery.</span></span></span></span></span></span></p>\n\n<p align=\"start\" style=\"text-align:start;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"><strong><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"font-size:18px\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"><span><span style=\"font-family:&quot;times new roman&quot;, times, serif\"> (4)</span></span></span></span></span></span></span></span></strong><span style=\"font-size:18px\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span style=\"color:rgb(0, 0, 0)\"><span>Order more than $300, you can contact us, we will give you a incredible discount.</span></span></span></span></span></span><br>\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/H68dba4a10f5247d6af0e15d2ec2a6b8fc.jpg?width=800&amp;height=435&amp;hash=1235\"><br>\n<span style=\"font-size:22px\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-size:20px\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span style=\"color:rgb(0, 0, 0)\"><span>(1)If you have any problem about the shipping, pls feel free to contact with us we will do<br>\nour best to help you.</span></span></span></span></span></span></span><br>\n<span style=\"font-size:22px\"><span style=\"font-size:20px\"><strong><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span style=\"color:rgb(0, 0, 0)\"><span>(2)</span></span></span></span></span></strong></span></span><span style=\"font-size:22px\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-size:20px\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span style=\"color:rgb(0, 0, 0)\"><span>When we get the order, we will send the package out as soon as possible,usually within<br>\n24-48hours except holiday here.</span></span></span></span></span></span></span><br>\n<span style=\"font-size:22px\"><span style=\"font-size:20px\"><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span style=\"color:rgb(0, 0, 0)\"><span>(3)</span></span></span></span></span></span></span></span><span style=\"font-size:22px\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-size:20px\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span style=\"color:rgb(0, 0, 0)\"><span>Any problem, please contact with us before open thedispute or leaving us a negative<br>\nfeedback.We will try our best to solve the problem.</span></span></span></span></span></span></span><br>\n<strong><span style=\"font-family:arial, helvetica, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"font-size:20px\"><span style=\"font-size:22px\"><span style=\"color:rgb(0, 0, 0);font-size:16px;font-family:arial, helvetica, sans-serif\"><span style=\"color:rgb(0, 0, 0)\"><span><span style=\"font-family:&quot;times new roman&quot;, times, serif\">(4)</span></span></span></span></span></span></span></span></span></strong><span style=\"font-size:22px\"><span style=\"font-family:&quot;Open Sans&quot;, sans-serif\"><span style=\"background-color:rgb(255, 255, 255)\"><span style=\"font-size:20px\"><span style=\"font-family:&quot;times new roman&quot;, times, serif\"><span style=\"color:rgb(0, 0, 0)\"><span>You can contact us by leaving message on Aliexpress,Email, Whatsapp or Wechat<br>\nContact with us to get more contacts information. </span></span></span></span></span></span></span><br>\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Hf6cbcbb187ed43d78e81311f1d78d34c6.jpg?width=800&amp;height=598&amp;hash=1398\"></p>\n</div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": true,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Yellow Tiger Eye Stone"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "6mm/8mm/10mm/12mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Yellow"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Quantity",
+      "attr_value": "About 32pcs/23pcs/18pcs/16pcs"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Jewelry Type1",
+      "attr_value": "Beads for jewelry making"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Jewelry Type2",
+      "attr_value": "Handmade by hand DIY Bead Perles"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Jewelry Type3",
+      "attr_value": "Charms Bracelet,Accessories"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Jewelry Type4",
+      "attr_value": "Women's Bracelet Necklace"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Jewelry Type5",
+      "attr_value": "Spacer beads"
+     },
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 8299834365,
+      "attr_name": "Brand Name",
+      "attr_value": "JIOWEF"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000784,
+      "attr_value_id": 353,
+      "attr_name": "Shape\\pattern",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": 200000220,
+      "attr_value_id": 200000577,
+      "attr_name": "Bracelets Type",
+      "attr_value": "Strand Bracelets"
+     },
+     {
+      "attr_name_id": 20252,
+      "attr_value_id": 202623807,
+      "attr_name": "Main Stone",
+      "attr_value": "Tiger's Eye"
+     },
+     {
+      "attr_name_id": 1186,
+      "attr_value_id": 200002407,
+      "attr_name": "Occasion",
+      "attr_value": "Party"
+     },
+     {
+      "attr_name_id": 920,
+      "attr_value_id": 2468,
+      "attr_name": "Certificate",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 350525,
+      "attr_name": "Metals Type",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 200000069,
+      "attr_name": "Gender",
+      "attr_value": "LOVERS'"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003777,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "Fine"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 100013307,
+      "attr_name": "Style",
+      "attr_value": "Classic"
+     },
+     {
+      "attr_name_id": 200000085,
+      "attr_value_id": 200000166,
+      "attr_name": "Certificate Type",
+      "attr_value": "Third Party Appraisal"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "50g"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 166,
+      "attr_value_id": -1,
+      "attr_name": "Diameter",
+      "attr_value": "6/8/10/12mm"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000868,
+      "attr_name": "Item Type",
+      "attr_value": "Bracelets"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "800"
+     },
+     {
+      "attr_name_id": 200103261,
+      "attr_value_id": 201877808,
+      "attr_name": "Side Stone",
+      "attr_value": "Other Natrual material"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101365537,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Forest Beads Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a715417910997242712988",
+  "_trace_id_": "212a7b8d17910997242703007e1088"
+ }
+}
