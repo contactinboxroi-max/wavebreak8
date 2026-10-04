@@ -87,6 +87,17 @@ def feedback(tok):
             if OP.tagval("Role", f) == "Seller"]
 
 
+def stock(it):
+    """(units, value) one live listing offers: each option's units listed minus sold at its own
+    price, or a single listing's available units at its price. eBay counts these toward the
+    monthly selling limit (goals.limit_words). A missing quantity or price raises, never 0."""
+    price = lambda name, s: float(re.search(rf"<{name}(?:\s[^>]*)?>([^<]*)</{name}>", s).group(1))
+    rows = [(int(OP.tagval("Quantity", v)) - int(OP.tagval("QuantitySold", v) or 0),
+             price("StartPrice", v)) for v in re.findall(r"<Variation>(.*?)</Variation>", it, re.S)]
+    rows = rows or [(int(OP.tagval("QuantityAvailable", it)), price("CurrentPrice", it))]
+    return sum(q for q, _ in rows), sum(q * p for q, p in rows)
+
+
 def live_listings(tok):
     out, page = [], 1
     while True:
@@ -94,8 +105,9 @@ def live_listings(tok):
                       f"<EntriesPerPage>200</EntriesPerPage><PageNumber>{page}</PageNumber>"
                       "</Pagination></ActiveList>", tok)
         for it in re.findall(r"<Item>(.*?)</Item>", xml, re.S):
+            units, value = stock(it)
             out.append({"item": OP.tagval("ItemID", it), "title": OP.tagval("Title", it),
-                        "start": when(OP.tagval("StartTime", it))})
+                        "start": when(OP.tagval("StartTime", it)), "units": units, "value": value})
         pages = re.search(r"<TotalNumberOfPages>(\d+)</TotalNumberOfPages>", xml)
         if not pages or page >= int(pages.group(1)):
             return out

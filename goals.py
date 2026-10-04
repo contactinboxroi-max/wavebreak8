@@ -207,18 +207,46 @@ def g_work(goal, today, lines=None, cards=None):
     return state, words
 
 
+def limit_words(cap, live, sold, today):
+    """eBay's monthly selling limit (Account API getPrivileges `sellingLimit`) against what eBay
+    counts toward it: the units on every live listing at their price, plus what sold this month
+    (eBay help page id=4107 and developer KB 5104, read 2026-10-04). The owner asked for it in the
+    daily message on 2026-10-04, after Claude found 5 new listings a day would fill it in about a
+    month. Words only: it never changes goal 3's state."""
+    if not cap:
+        return "eBay sets no monthly selling limit on this account"
+    # ponytail: the calendar month by the sale's UTC time. eBay's own month may run on Pacific
+    # time, so a sale in the hours around a month's edge can land in the other month.
+    month = [s for s in sold if (s["at"].year, s["at"].month) == (today.year, today.month)]
+    units = sum(l["units"] for l in live) + sum(s["qty"] for s in month)
+    value = sum(l["value"] for l in live) + sum(s["qty"] * s["price"] for s in month)
+    return (f"eBay's monthly selling limit: ${value:,.2f} of ${float(cap['amount']['value']):,.2f} "
+            f"and {units:,} of {cap['quantity']:,} units used (stock on live listings plus this "
+            f"month's sales)")
+
+
 def g_sales(goal, today):
     import list as L
+    import requests
     import scorecard as SC
     try:
         now = dt.datetime.now(dt.timezone.utc)
-        sold = SC.sales(L.mint_access_token(), now)
+        tok = L.mint_access_token()
+        sold = SC.sales(tok, now)
     except (Exception, SystemExit) as e:
         state, words = UNKNOWN, f"could not read eBay orders ({type(e).__name__}: {str(e)[:80]})"
     else:
         since = dt.date.fromisoformat(goal["since"])
         n = len({s["order"] for s in sold if s["at"].date() >= since})
         state, words = pace(n, goal["target"], since, dt.date.fromisoformat(goal["by"]), today)
+        try:   # requests, not L.api, which prints each call into the message
+            r = requests.get(f"{L.base_url()}/sell/account/v1/privilege",
+                             headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+            r.raise_for_status()
+            words += ". " + limit_words(r.json().get("sellingLimit"), SC.live_listings(tok), sold, today)
+        except (Exception, SystemExit) as e:
+            words += (f". eBay's monthly selling limit: could not check "
+                      f"({type(e).__name__}: {str(e)[:60]})")
     work_state, work_words = g_work(goal, today)
     return worst(state, work_state), f"{words}. {work_words}"
 
@@ -534,6 +562,27 @@ def selftest():
          pay_words(unpaid, 24) == "To pay: order A sold 30 hours ago, over the 24-hour limit; "
                                   "order B sold 10 hours ago, 14 hours left of 24")
     want("no unpaid order says so", pay_words([], 24) == "Every open order is paid")
+
+    cap = {"amount": {"value": "13000", "currency": "USD"}, "quantity": 1100}
+    sold = [{"qty": 1, "price": 16.99, "at": dt.datetime(2026, 10, 2, tzinfo=utc)},
+            {"qty": 2, "price": 9.00, "at": dt.datetime(2026, 9, 30, tzinfo=utc)}]
+    words = limit_words(cap, [{"units": 3, "value": 30.0}, {"units": 6, "value": 72.0}], sold,
+                        d(2026, 10, 4))
+    want(f"the limit counts live stock plus this month's sales only ({words})",
+         "$118.99 of $13,000.00 and 10 of 1,100 units used" in words)
+    want("no limit on the account is said plainly",
+         "no monthly selling limit" in limit_words(None, [], [], d(2026, 10, 4)))
+    import scorecard as SC
+    multi = ('<Variations><Variation><StartPrice currencyID="USD">10.00</StartPrice><Quantity>3'
+             '</Quantity><SellingStatus><QuantitySold>1</QuantitySold></SellingStatus></Variation>'
+             '<Variation><StartPrice currencyID="USD">5.00</StartPrice><Quantity>3</Quantity>'
+             '</Variation></Variations>')
+    want("a listing with options counts each option's units left at its own price",
+         SC.stock(multi) == (5, 35.0))
+    single = ('<Quantity>4</Quantity><SellingStatus><CurrentPrice currencyID="USD">7.50'
+              '</CurrentPrice><QuantitySold>1</QuantitySold></SellingStatus>'
+              '<QuantityAvailable>3</QuantityAvailable>')
+    want("a single listing counts its available units at its price", SC.stock(single) == (3, 22.5))
 
     pg6 = {"work": {"pins_per_day": 2, "waits_on": "pins-access"}}
     ts = lambda y, m, dd: dt.datetime(y, m, dd, 12).timestamp()

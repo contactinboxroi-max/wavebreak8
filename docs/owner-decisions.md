@@ -956,3 +956,21 @@ one after the photo evidence, and when more than 5 pass in a day the Expedited o
 first (`docs/feedback-batch.md` step 3; `scout.delivery`, `scout.add_freight`, `scout.rank`). The
 profit floor is unchanged. Of the 31 passes logged to that night, 15 had suppliers of 12 days or
 fewer, 10 of 13 or 14, and 6 of 15 or more.
+
+## 2026-10-04: eBay's monthly selling limit in the daily message (owner: "Yes")
+Asked what $10,000 a month would take, Claude read eBay's selling limit for the first time
+(Account API getPrivileges, 2026-10-04): **$13,000 and 1,100 units a month**. eBay counts the
+stock on every live listing at its price, plus what sold that month (eBay help page id=4107: "your
+active and sold listings count toward your monthly limit"; developer KB 5104: each unit of a
+listing's quantity counts), and listings that renew each month on their own do not renew once the
+limit is reached. Read the same day: 216 units worth $5,516.22 live (every option shows 3). A new
+single product adds about $56.82 of stock (3 units of each option at the current singles' prices),
+so with no sales, no ends and no change by eBay the $13,000 is reached around 2026-10-30 at 5 new
+listings a day, around 2026-11-14 at the last 10 days' pace (32 listings), and around 2026-10-17
+at 10 a day. eBay reviews the limit every month on sales volume and buyer feedback, and its
+message near the limit carries a request for more. **Built on the owner's "Yes":** goal 3's line
+in the daily message shows the limit used, read live (`goals.limit_words`, `scorecard.stock`). A
+failed read says "could not check" and never changes the goal's state. No warning level was set:
+the line shows the numbers only. Told with it: the first read in chat counted 189 units and
+$4,340.61, because 9 offers (the pro dive kit's 8 options and the snorkel care kit) keep their
+stock on the inventory item rather than the offer; the figures above are the corrected ones.
