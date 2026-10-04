@@ -136,6 +136,12 @@ rules; the code is how they are applied.
      so plainly, so the owner decides each one. It still fails if it is a different item, a
      different count or size, a brand, or is missing a part the eBay listing includes.
    - **The price that actually sells for THIS product**, not the median of look-alikes.
+     **SINCE 2026-10-04, THE CARD IS PRICED JUST UNDER IT (owner "Yes 1 and 2", for goal 3):**
+     $0.50 under the cheapest identical listing, or only as far under it as still nets $1.00 for a
+     buyer at the highest US tax at the card's ad, never above it (`scout.undercut`, the default in
+     `scout.py confirm`). The $1.00 floor is unchanged. Why: views are the bottleneck (1,957 showings
+     and 112 views across 43 listings in the 14 days to 2026-10-02, 1 sale), and a lower price than
+     the identical listing helps both eBay's ranking and the buyer's choice.
    - **AliExpress search WITHOUT `sortBy` orders** (it hides relevant items), then the exact
      variant through `aliexpress.ds.product.get`, **the option's OWN photo** (the cheap option is
      often a different item), freight for that variant, and stock of 20+ on it (say so if less).
@@ -159,7 +165,7 @@ rules; the code is how they are applied.
      buyer at the highest US tax**. Show the no-tax best case beside it (`tax=0`). Propose 2%
      unless there is a reason, and show 2% and 12% both.
    - **AD TEST, cards proposed 2026-09-30 to 2026-10-06 (owner "yes, test ads on tomorrow's
-     cards", 2026-09-29; `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`).** A pass
+     cards", 2026-09-29; `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`; read early, on 2026-10-18, owner "Yes 1 and 2", 2026-10-04, calendar `ad-test-early-readout`, because a 2026-11-04 read is too late for goal 3).** A pass
      whose profit at 12% is still $1.00 or more for the highest-tax buyer is IN the test; the
      in-test cards alternate by the order they are proposed, across days, starting with 12%
      (`python scout.py confirm <key> --name <product-key> --title "..." --ad 0.12`), then 2%, then 12%. A pass under
