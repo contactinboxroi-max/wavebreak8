@@ -1,0 +1,189 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:200004186#1 Piece;14:29#White Storage Bag",
+      "offer_sale_price": "4.08",
+      "sku_id": "12000060808890070",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.16",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "4.08",
+      "sku_available_stock": 22,
+      "id": "5:200004186#1 Piece;14:29#White Storage Bag",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sad8206acc0084fd996bdf2e56aa237eds.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White Storage Bag",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1 Piece",
+         "property_value_id": 200004186,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004186#1 Piece;14:193#Black Storage Bag",
+      "offer_sale_price": "3.95",
+      "sku_id": "12000060808890069",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.74",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.95",
+      "sku_available_stock": 22,
+      "id": "5:200004186#1 Piece;14:193#Black Storage Bag",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S5823eca13f7e486fa15c7c065d84b1b58.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black Storage Bag",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1 Piece",
+         "property_value_id": 200004186,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000631674990.jpg",
+       "ali_member_id": 6004128205,
+       "media_id": 5000631674990,
+       "media_url": "https://video.aliexpress-media.com/play/5000631674990.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sfeeae5dc060e43079ae06d7b17142ab7t.jpg;https://ae01.alicdn.com/kf/S972c6192a37149f1855d79349ad151eem.jpg;https://ae01.alicdn.com/kf/Sa1cb48e39f6946e4bd6046aaabd7019bZ.jpg;https://ae01.alicdn.com/kf/See4a366620434234a404089da6ca32021.jpeg;https://ae01.alicdn.com/kf/Sb785161ba1804c41b161ba73be7ed085c.jpg;https://ae01.alicdn.com/kf/Sdefd3f1e4ee540b79099639633e731e2Z.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 2,
+    "package_length": 20,
+    "gross_weight": "0.22",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013305846221,
+    "sub_product_id": "{\"US\":3256813119531469}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2b6d6f9a7cf410a8c9d34602bd710aet.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S972c6192a37149f1855d79349ad151eem.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1cb48e39f6946e4bd6046aaabd7019bZ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/See4a366620434234a404089da6ca32021.jpeg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb785161ba1804c41b161ba73be7ed085c.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdefd3f1e4ee540b79099639633e731e2Z.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S38deb96cb21241c78717c297cc010af3y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5f96f1748867404385788b877fe446c1u.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7beda21c51fc4229be1da2c40d9b3277s.jpg\",\"style\":{\"width\":2048,\"height\":2048}}},{\"type\":\"text\",\"data\":{\"content\":\"Manual Measurement, Please Allow 0-3CM Error, Thank You!  \",\"style\":{\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#434649\"}}}]}",
+    "subject": "Tear-Resistant Wrapping Paper Storage Box With Handle - Portable Plastic Roll Holder For Gift Wrap Containers, Xmas Gift Bags",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200379143,
+    "product_id": 3256813119531469,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img cke-id=\"img84\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa2b6d6f9a7cf410a8c9d34602bd710aet.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img85\" height=\"800\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S972c6192a37149f1855d79349ad151eem.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"800\" /><img cke-id=\"img86\" height=\"800\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1cb48e39f6946e4bd6046aaabd7019bZ.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"800\" /><img cke-id=\"img87\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/See4a366620434234a404089da6ca32021.jpeg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img88\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb785161ba1804c41b161ba73be7ed085c.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img89\" height=\"1500\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdefd3f1e4ee540b79099639633e731e2Z.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1500\" /><img cke-id=\"img90\" height=\"1000\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S38deb96cb21241c78717c297cc010af3y.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"1000\" /><img cke-id=\"img91\" height=\"2048\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5f96f1748867404385788b877fe446c1u.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"2048\" /><img cke-id=\"img92\" height=\"2048\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7beda21c51fc4229be1da2c40d9b3277s.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"2048\" />\n<p class=\"word-break white-space mt-10\" style=\"text-align:left;color:#434649;font-size:16px;font-weight:bold;\">Manual Measurement, Please Allow 0-3CM Error, Thank You!</p>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 439,
+      "attr_name": "Material",
+      "attr_value": "PVC"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 353,
+      "attr_name": "Shape",
+      "attr_value": "Round"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Main Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Holidays",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105238468,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Cozy Home 1 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517910981632188094",
+  "_trace_id_": "212a7b8d17910981632167924e1067"
+ }
+}
