@@ -61,6 +61,14 @@ except (AttributeError, OSError):
     pass
 
 
+def same_price(live, want):
+    """eBay drops a trailing zero: "13.90" is stored and read back as "13.9". The same amount."""
+    try:
+        return float(live["price"]["value"]) == float(want["price"]["value"])
+    except (TypeError, KeyError, ValueError):
+        return False
+
+
 def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
@@ -525,7 +533,7 @@ def do_check(key):
             diffs.append(f"LIVE item {f}: differs" + ("" if f in ("description",) else
                                                       f" (record {v!r} vs live {p.get(f)!r})"))
     for f in ("categoryId", "listingDescription", "pricingSummary", "availableQuantity"):
-        if off.get(f) != want_o[f]:
+        if off.get(f) != want_o[f] and not (f == "pricingSummary" and same_price(off.get(f), want_o[f])):
             diffs.append(f"LIVE offer {f}: record {str(want_o[f])[:80]!r} vs live {str(off.get(f))[:80]!r}")
     # The offer GET of a published listing carries no policy ids (read 2026-09-28: only
     # eBayPlusIfEligible), so the shipping promise is checked where buyers see it.
@@ -599,7 +607,7 @@ def do_check_group(key, r):
             if p.get(f) != val:
                 diffs.append(f"LIVE {x['value']} item {f}: differs")
         for f in ("categoryId", "listingDescription", "pricingSummary", "availableQuantity"):
-            if off.get(f) != want_o[f]:
+            if off.get(f) != want_o[f] and not (f == "pricingSummary" and same_price(off.get(f), want_o[f])):
                 diffs.append(f"LIVE {x['value']} offer {f}: record {str(want_o[f])[:60]!r} vs live {str(off.get(f))[:60]!r}")
     shown = SP.check_shown(r["ebay"]["itemId"], r["ebay"]["supplierMaxDays"])
     if shown is None:

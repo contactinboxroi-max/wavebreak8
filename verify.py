@@ -705,8 +705,10 @@ def _run():
                     drift += 1
                 # listingId should match the listing's itemId (single) or be the
                 # group's published id; flag only if present and clearly mismatched.
-                st = "OK" if p == want else "DRIFT"
-                if p != want:
+                # eBay drops a trailing zero ("13.90" is stored and read back as "13.9"): compare amounts.
+                same = p is not None and float(p) == float(want)
+                st = "OK" if same else "DRIFT"
+                if not same:
                     drift += 1
                 if not quiet or st != "OK":
                     rows.append((f"{label} [{oid}]", want, p, st))
