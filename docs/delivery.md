@@ -155,3 +155,13 @@ owner's choice, with 1 to 3 spare days instead of the 3-day margin (AliExpress q
 13 for an order placed that day, eBay promises Oct 16), so buy the same day as each sale.
 `products.py check` keeps reporting it; the way back, if the owner changes the call:
 `python shipping_policy_apply.py emotional-support-turtle --expedited --revert --commit`.
+**SAME EXCEPTION FOR FOUR CARDS OF 2026-10-04, owner "2".** Cards 9dfeecff (heart-bracelet-braided-red),
+d6c12c1a (stone-bead-bracelet-multicolor), 7ae73f86 (stone-bead-bracelet-purple-braided) and c4f49ba5
+(leather-bracelet-tiger-eye-2stone) each have a supplier max of 14 days, so `policy_for` gives Standard
+(14 + 2 to buy + 3 margin = 19 against Expedited's 17). Claude set out three choices: keep the 3-day
+margin, the turtle's exception for these four only, or a 1-day margin for every new product; the owner
+chose the second. So each of the four, if approved, is built as usual and then moved to Expedited after
+publish (`python shipping_policy_apply.py <key> --expedited`, dry run first, then `--commit`), and each
+of its sales is bought the same day (1 to 2 spare days instead of 3). The rule itself is unchanged:
+`MARGIN` stays 3 for every other product. Claude reports any late delivery on these four. The way back
+for one: `python shipping_policy_apply.py <key> --expedited --revert --commit`.
