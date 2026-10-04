@@ -1,0 +1,461 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:1216#122x39x55cm;14:193#blsck",
+      "offer_sale_price": "14.44",
+      "sku_id": "12000060760575807",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.26",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "14.44",
+      "sku_available_stock": 500,
+      "id": "5:1216#122x39x55cm;14:193#blsck",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S47f56ed5dc9a4e0d873810e8d0b45b94n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blsck",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "122x39x55cm",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#122x39x55cm;14:10#Gray",
+      "offer_sale_price": "14.44",
+      "sku_id": "12000060760575813",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.26",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "14.44",
+      "sku_available_stock": 500,
+      "id": "5:1216#122x39x55cm;14:10#Gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S46ac577156fb48df8bd0509c17f73e9br.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gray",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "122x39x55cm",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004167#173x76x51cm;14:175#green",
+      "offer_sale_price": "16.63",
+      "sku_id": "12000060760575812",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "16.63",
+      "sku_available_stock": 500,
+      "id": "5:200004167#173x76x51cm;14:175#green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S706df339fb0b4ea29dc4a5edeb3797565.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "173x76x51cm",
+         "property_value_id": 200004167,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004167#173x76x51cm;14:10#Gray",
+      "offer_sale_price": "16.63",
+      "sku_id": "12000060760575815",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "16.63",
+      "sku_available_stock": 500,
+      "id": "5:200004167#173x76x51cm;14:10#Gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S46ac577156fb48df8bd0509c17f73e9br.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gray",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "173x76x51cm",
+         "property_value_id": 200004167,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004166#116x47x51cm;14:10#Gray",
+      "offer_sale_price": "13.34",
+      "sku_id": "12000060760575814",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.23",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "13.34",
+      "sku_available_stock": 500,
+      "id": "5:200004166#116x47x51cm;14:10#Gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S46ac577156fb48df8bd0509c17f73e9br.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gray",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "116x47x51cm",
+         "property_value_id": 200004166,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004167#173x76x51cm;14:193#blsck",
+      "offer_sale_price": "16.63",
+      "sku_id": "12000060760575809",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "47.52",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "16.63",
+      "sku_available_stock": 500,
+      "id": "5:200004167#173x76x51cm;14:193#blsck",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S47f56ed5dc9a4e0d873810e8d0b45b94n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blsck",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "173x76x51cm",
+         "property_value_id": 200004167,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004166#116x47x51cm;14:193#blsck",
+      "offer_sale_price": "13.34",
+      "sku_id": "12000060760575808",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.23",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "13.34",
+      "sku_available_stock": 500,
+      "id": "5:200004166#116x47x51cm;14:193#blsck",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S47f56ed5dc9a4e0d873810e8d0b45b94n.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "blsck",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "116x47x51cm",
+         "property_value_id": 200004166,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004166#116x47x51cm;14:175#green",
+      "offer_sale_price": "13.34",
+      "sku_id": "12000060760575811",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "39.23",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "13.34",
+      "sku_available_stock": 500,
+      "id": "5:200004166#116x47x51cm;14:175#green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S706df339fb0b4ea29dc4a5edeb3797565.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "116x47x51cm",
+         "property_value_id": 200004166,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:1216#122x39x55cm;14:175#green",
+      "offer_sale_price": "14.44",
+      "sku_id": "12000060760575810",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.26",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "14.44",
+      "sku_available_stock": 500,
+      "id": "5:1216#122x39x55cm;14:175#green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S706df339fb0b4ea29dc4a5edeb3797565.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "122x39x55cm",
+         "property_value_id": 1216,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S3bf001781d714373aab40460c1aac072j.jpg;https://ae01.alicdn.com/kf/S4185403998eb4e24befd1daf699f69e90.jpg;https://ae01.alicdn.com/kf/S3a180edf377543158f97391153db9f83m.jpg;https://ae01.alicdn.com/kf/Sd82b343d676543fe8c11263893cb56fcT.jpg;https://ae01.alicdn.com/kf/S5a5723fc054b440aa5a466c410baa9f73.jpg;https://ae01.alicdn.com/kf/S4bc4b74c8ff14b2b89ce3c8142d590b2F.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 24,
+    "package_height": 4,
+    "package_length": 28,
+    "gross_weight": "0.45",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013296065312,
+    "sub_product_id": "{\"US\":3256813109750560}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"High-concerned chemical : none Shape : Rectangular Specification : 173*76*51cm Model Number : Furniture storage bag Feature : Eco-Friendly,Folding,Stocked Form : Rolling Type Use : Multi-Purpose Material : Oxford Product : Dustproof Cover Brand Name : willkey Origin : Mainland China CN : Guangdong Pattern Type : Three-dimensional Type Type : Storage Bags\\nFeature:\\n[Durable Material] Made from heavy-duty 210D oxford fiber, this storage bag protects your furniture cushions from external forces such as wind, sandstorms, and the sun. Tear-Resistant and UV\\n[Long-Lasting] Provides full protection from the amazing hydrophobic material and bonded edges to the storage bag from cracking. The UV-resistant design provides exceptional durability to the sun.\\n[Protection] Furniture cushion bag should avoid collision between furniture and sharp metal quick mouth during use.\\n[Easy to Clean and Store] You can wipe it off with a damp cloth. Zipper storage pocket for easy storage.\\nSpecification:\\nProduct Name: Waterproof Cover\\nMaterial: 210D oxford fiber\\nColor(Optional): Black, Green, Gray\\nSize: 116x47x51cm/ 122x39x55cm/173x76x51cm\\nPackage Including:\\n1*Furniture Storage bag\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4185403998eb4e24befd1daf699f69e90.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S24dc8f80ce11434084fc5ad36ace8fa1M.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2b4ee834f0a747278ea29391c5c907c83.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd82b343d676543fe8c11263893cb56fcT.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3bf001781d714373aab40460c1aac072j.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3a180edf377543158f97391153db9f83m.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5a5723fc054b440aa5a466c410baa9f73.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4bc4b74c8ff14b2b89ce3c8142d590b2F.jpg\",\"style\":{\"width\":1200,\"height\":1200}}}]}",
+    "subject": "Cushion Storage Bag Large Capacity Furniture Protective Cover Outdoor Garden Waterproof Dustproof Christmas Tree Organizer New",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 154101,
+    "product_id": 3256813109750560,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\">High-concerned chemical : none Shape : Rectangular Specification : 173*76*51cm Model Number : Furniture storage bag Feature : Eco-Friendly,Folding,Stocked Form : Rolling Type Use : Multi-Purpose Material : Oxford Product : Dustproof Cover Brand Name : willkey Origin : Mainland China CN : Guangdong Pattern Type : Three-dimensional Type Type : Storage Bags\n<div class=\"detailmodule_html\">\n<div class=\"detail-desc-decorate-richtext\">\n<p align=\"left\" style=\"font-size:16px;font-weight:bold;text-align:left;color:rgb(67, 70, 73)\">Feature:</p>\n\n<p align=\"left\" style=\"font-size:13px;text-align:left;color:rgb(67, 70, 73)\">[Durable Material] Made from heavy-duty 210D oxford fiber, this storage bag protects your furniture cushions from external forces such as wind, sandstorms, and the sun. Tear-Resistant and UV<br />\n<br />\n[Long-Lasting] Provides full protection from the amazing hydrophobic material and bonded edges to the storage bag from cracking. The UV-resistant design provides exceptional durability to the sun.<br />\n<br />\n[Protection] Furniture cushion bag should avoid collision between furniture and sharp metal quick mouth during use.<br />\n<br />\n[Easy to Clean and Store] You can wipe it off with a damp cloth. Zipper storage pocket for easy storage.</p>\n\n<p align=\"left\" style=\"font-size:16px;font-weight:bold;text-align:left;color:rgb(67, 70, 73)\">Specification:</p>\n\n<p align=\"left\" style=\"font-size:13px;text-align:left;color:rgb(67, 70, 73)\">Product Name: Waterproof Cover<br />\nMaterial: 210D oxford fiber<br />\nColor(Optional): Black, Green, Gray<br />\nSize: 116x47x51cm/ 122x39x55cm/173x76x51cm</p>\n\n<p align=\"left\" style=\"font-size:16px;font-weight:bold;text-align:left;color:rgb(67, 70, 73)\">Package Including:</p>\n\n<p align=\"left\" style=\"font-size:13px;text-align:left;color:rgb(67, 70, 73)\">1*Furniture Storage bag</p>\n\n<div><img cke-id=\"img36\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4185403998eb4e24befd1daf699f69e90.jpg\" style=\"width:100%;height:auto\" width=\"100%\" /><img cke-id=\"img37\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S24dc8f80ce11434084fc5ad36ace8fa1M.jpg\" style=\"width:100%;height:auto\" width=\"100%\" /><img cke-id=\"img38\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2b4ee834f0a747278ea29391c5c907c83.jpg\" style=\"width:100%;height:auto\" width=\"100%\" /><img cke-id=\"img39\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd82b343d676543fe8c11263893cb56fcT.jpg\" style=\"width:100%;height:auto\" width=\"100%\" /><img cke-id=\"img40\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3bf001781d714373aab40460c1aac072j.jpg\" style=\"width:100%;height:auto\" width=\"100%\" /><img cke-id=\"img41\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3a180edf377543158f97391153db9f83m.jpg\" style=\"width:100%;height:auto\" width=\"100%\" /><img cke-id=\"img42\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5a5723fc054b440aa5a466c410baa9f73.jpg\" style=\"width:100%;height:auto\" width=\"100%\" /><img cke-id=\"img43\" height=\"auto\" referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4bc4b74c8ff14b2b89ce3c8142d590b2F.jpg\" style=\"width:100%;height:auto\" width=\"100%\" /></div>\n\n<div>&nbsp;</div>\n</div>\n</div>\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 217,
+      "attr_value_id": 1983458058,
+      "attr_name": "Feature",
+      "attr_value": "Multiple Uses"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 360758,
+      "attr_name": "Material",
+      "attr_value": "Oxford"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 3138,
+      "attr_name": "Function",
+      "attr_value": "Reusable"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 350022,
+      "attr_name": "Feature",
+      "attr_value": "Folding"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007610,
+      "attr_name": "Feature",
+      "attr_value": "Stocked"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 2615,
+      "attr_name": "Shape",
+      "attr_value": "Rectangular"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200012791,
+      "attr_name": "Pattern Type",
+      "attr_value": "Three-dimensional Type"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 100014141,
+      "attr_name": "Use",
+      "attr_value": "Multi-Purpose"
+     },
+     {
+      "attr_name_id": 305,
+      "attr_value_id": 200012762,
+      "attr_name": "Product",
+      "attr_value": "Dustproof Cover"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Furniture storage bag"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100014107,
+      "attr_name": "Type",
+      "attr_value": "Storage Bags"
+     },
+     {
+      "attr_name_id": 1594,
+      "attr_value_id": 200012790,
+      "attr_name": "Form",
+      "attr_value": "Rolling Type"
+     },
+     {
+      "attr_name_id": 183,
+      "attr_value_id": -1,
+      "attr_name": "Specification",
+      "attr_value": "173*76*51cm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104972254,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Shop1104983215 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317910980318836020",
+  "_trace_id_": "21013cc017910980318826680e1088"
+ }
+}
