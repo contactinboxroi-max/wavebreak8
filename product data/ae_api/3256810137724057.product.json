@@ -1,0 +1,154 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "355:203282808#B;200007763:201336100",
+      "offer_sale_price": "15.73",
+      "sku_id": "12000051955703486",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.15",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "15.73",
+      "sku_available_stock": 0,
+      "id": "355:203282808#B;200007763:201336100",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Style2",
+         "sku_image": "https://ae01.alicdn.com/kf/Se2c046b698354d738969ef401bd28e2a3.jpg",
+         "sku_property_name": "Style",
+         "property_value_definition_name": "B",
+         "property_value_id": 203282808,
+         "sku_property_id": 355
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "355:203282807#A;200007763:201336100",
+      "offer_sale_price": "15.75",
+      "sku_id": "12000051955703485",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "22.19",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "15.75",
+      "sku_available_stock": 499,
+      "id": "355:203282807#A;200007763:201336100",
+      "sku_bulk_order": 5,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "Style1",
+         "sku_image": "https://ae01.alicdn.com/kf/S72389459908745b0a59b012f7ce3ad8ck.jpg",
+         "sku_property_name": "Style",
+         "property_value_definition_name": "A",
+         "property_value_id": 203282807,
+         "sku_property_id": 355
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sc9f6d317ba3f453db1fa6b40db9b10cfk.jpg;https://ae01.alicdn.com/kf/S9367e844fff04826af2dfb153971583aF.jpg;https://ae01.alicdn.com/kf/S4f7b7cdca5cd461fb0fbb4ed8fdca4d9n.jpg;https://ae01.alicdn.com/kf/S2e6046c5996641abb9852cd0852b0f70D.jpg;https://ae01.alicdn.com/kf/Sd4796bee8dd24c0bbbd20495383af11fZ.jpg;https://ae01.alicdn.com/kf/S92fbf370090e464e8779889c3cf898120.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 13,
+    "package_length": 48,
+    "gross_weight": "0.284",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010324038809,
+    "sub_product_id": "{\"US\":3256810137724057}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Transform your vehicle into a festive centerpiece with the reindeer car kit designed to spread holiday cheer. This cute and eye-catching costume set includes all necessary accessories to decorate your truck or car, creating a memorable seasonal celebration. The reindeer-themed design is perfect for adorning the roof or top of your vehicle, making it an ideal choice for holiday parties and festive drives. Crafted to enhance your celebrations, this kit brings a touch of magic to any trip. Whether used for community events or personal enjoyment, the reindeer car kit ensures your vehicle stands out during the most wonderful time of the year.\\n\\nSpecification\\nProduct name: Christmas car LED light-up antlers decoration\\nProduct size: about 43x9x10cm/16.93x3.54x3.94 inches\\nMaterial: short plush\\n\\nPack List:\\nReindeer antler for cars*1\\n\\n\\nNote:\\nDue to different lighting and screen settings, the item color may be slightly different from the picture.\\nDue to different manual measurements, please allow a 1-2cm difference in size.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4f7b7cdca5cd461fb0fbb4ed8fdca4d9n.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd62dd457044843a1a1ab552ca089e0d6d.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf7fe4d5804be483184a2012f26c641ebA.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S179080a9bb21435aabfbc9ab677acccag.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se42efc7a6a5a42a8910217a55a23e4deO.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S78307117cc014a7fba54038143a2cd8dX.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S40d4260db5ca4e5cb6670ba135b10204U.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S613a3807a06a48c98b624aa6f96bdbedG.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S92fbf370090e464e8779889c3cf898120.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"text\",\"data\":{\"content\":\"See more product details\\n\\n1.Effortless Install: Reindeer antler for cars features a quick mount mechanism that ensures secure attachment and compatibility with all vehicles, allowing users to achieve an instant holiday setup ideal for themed parties, winter festivals, or spontaneous decorations \\n\\n2.Glow Effect for Safety: These reindeer car antlers feature a glow effect powered by bright LEDs, improving visibility at night and making your car more noticeable to other drivers, perfect for nighttime commutes or seasonal events\\n\\n3.Holiday Design: This car reindeer antler kit includes 3D reindeer antlers designed to transform your vehicle into a joyful Christmas display, creating a delightful atmosphere for family trips and neighborhood festivities \\n\\n4.Weatherproof Solution: These Christmas reindeer antlers for car provide excellent resistance to snow, rain, and high-speed winds, ensuring lasting performance and festive appeal throughout the holiday season regardless of climate changes\\n\\n5.Scope of Application: This Christmas reindeer antlers car kit fits both sedans and SUVs, allowing easy roof-mount installation for eye-catching holiday decor that transforms your vehicle into a centerpiece at themed parties and community celebrations \\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Reindeer Antler For Cars Holiday Decoration With LED Lights Reindeer Car Kit For Holiday Van Party Seasonal Celebration Festive",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 202172203,
+    "product_id": 3256810137724057,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style = \"font-size:18px\";>Transform your vehicle into a festive centerpiece with the reindeer car kit designed to spread holiday cheer. This cute and eye-catching costume set includes all necessary accessories to decorate your truck or car, creating a memorable seasonal celebration. The reindeer-themed design is perfect for adorning the roof or top of your vehicle, making it an ideal choice for holiday parties and festive drives. Crafted to enhance your celebrations, this kit brings a touch of magic to any trip. Whether used for community events or personal enjoyment, the reindeer car kit ensures your vehicle stands out during the most wonderful time of the year.<br /><br />Specification<br />Product name: Christmas car LED light-up antlers decoration<br />Product size: about 43x9x10cm/16.93x3.54x3.94 inches<br />Material: short plush<br /><br />Pack List:<br />Reindeer antler for cars*1<br /><br /><br /><strong><span style=\"color: black;\">Note:</span></strong><br />Due to different lighting and screen settings, the item color may be slightly different from the picture.<br />Due to different manual measurements, please allow a 1-2cm difference in size.<br /><img src=\"https://ae01.alicdn.com/kf/S4f7b7cdca5cd461fb0fbb4ed8fdca4d9n.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sd62dd457044843a1a1ab552ca089e0d6d.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Sf7fe4d5804be483184a2012f26c641ebA.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S179080a9bb21435aabfbc9ab677acccag.jpg\" /><img src=\"https://ae01.alicdn.com/kf/Se42efc7a6a5a42a8910217a55a23e4deO.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S78307117cc014a7fba54038143a2cd8dX.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S40d4260db5ca4e5cb6670ba135b10204U.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S613a3807a06a48c98b624aa6f96bdbedG.jpg\" /><img src=\"https://ae01.alicdn.com/kf/S92fbf370090e464e8779889c3cf898120.jpg\" /><br />See more product details<br /><br />1.Effortless Install: Reindeer antler for cars features a quick mount mechanism that ensures secure attachment and compatibility with all vehicles, allowing users to achieve an instant holiday setup ideal for themed parties, winter festivals, or spontaneous decorations <br /><br />2.Glow Effect for Safety: These reindeer car antlers feature a glow effect powered by bright LEDs, improving visibility at night and making your car more noticeable to other drivers, perfect for nighttime commutes or seasonal events<br /><br />3.Holiday Design: This car reindeer antler kit includes 3D reindeer antlers designed to transform your vehicle into a joyful Christmas display, creating a delightful atmosphere for family trips and neighborhood festivities <br /><br />4.Weatherproof Solution: These Christmas reindeer antlers for car provide excellent resistance to snow, rain, and high-speed winds, ensuring lasting performance and festive appeal throughout the holiday season regardless of climate changes<br /><br />5.Scope of Application: This Christmas reindeer antlers car kit fits both sedans and SUVs, allowing easy roof-mount installation for eye-catching holiday decor that transforms your vehicle into a centerpiece at themed parties and community celebrations <br /></div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "suitable_for",
+      "attr_value": "women, men"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "usage_scenarios",
+      "attr_value": "car, truck"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101767223,
+    "shipping_speed_rating": "4.4",
+    "communication_rating": "4.4",
+    "store_name": "Morden Car Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.2"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217910986801775737",
+  "_trace_id_": "21013cc617910986801761466e0fa6"
+ }
+}
