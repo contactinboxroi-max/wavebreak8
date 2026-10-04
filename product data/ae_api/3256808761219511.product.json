@@ -1,0 +1,198 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#Spaghetti",
+      "offer_sale_price": "6.40",
+      "sku_id": "12000047316185641",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.33",
+      "offer_bulk_sale_price": "6.40",
+      "sku_available_stock": 93,
+      "id": "14:29#Spaghetti",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf8a7fa9d4115417781eb618ef6066f73F.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Spaghetti",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Corn",
+      "offer_sale_price": "6.36",
+      "sku_id": "12000047316185640",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.25",
+      "offer_bulk_sale_price": "6.36",
+      "sku_available_stock": 13,
+      "id": "14:193#Corn",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S7bcc9b0b6e4541dea796e5a83d8f9ee2Q.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Corn",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:691#Tomato",
+      "offer_sale_price": "6.39",
+      "sku_id": "12000047316185643",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.31",
+      "offer_bulk_sale_price": "6.39",
+      "sku_available_stock": 1,
+      "id": "14:691#Tomato",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Se18417391a384e6589110f94add65cddS.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Tomato",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350850#Beef",
+      "offer_sale_price": "6.40",
+      "sku_id": "12000047316185642",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.33",
+      "offer_bulk_sale_price": "6.40",
+      "sku_available_stock": 90,
+      "id": "14:350850#Beef",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Gold",
+         "sku_image": "https://ae01.alicdn.com/kf/S655749fe07ac471db00cc06194f75321S.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Beef",
+         "property_value_id": 350850,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:350686#Meatball",
+      "offer_sale_price": "6.40",
+      "sku_id": "12000047316185644",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.34",
+      "offer_bulk_sale_price": "6.40",
+      "sku_available_stock": 89,
+      "id": "14:350686#Meatball",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S1c23b03f8ee54782bb5f7d158eb1ef75j.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Meatball",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sabc0ef96b7b341a98c87ca30a3b1a4e5x.jpg;https://ae01.alicdn.com/kf/Sc5788ecd1444496c950ed73d581cc7e9U.jpg;https://ae01.alicdn.com/kf/Sfeab48cf6e744a05bbf5e4b389c11124Y.jpg;https://ae01.alicdn.com/kf/S5dd50be99bf54a44958b4f5a3ab7cb51R.jpg;https://ae01.alicdn.com/kf/S44b0fb0ecc4e47c4ad642fdf537ef416r.jpg;https://ae01.alicdn.com/kf/S1a096a9f82fa4085a09a794ce3648549J.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 8,
+    "package_length": 17,
+    "gross_weight": "0.105",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008947534263,
+    "sub_product_id": "{\"US\":3256808761219511}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"* This Diversion Safe Can is the same size and the same material as real thing,\\nso can't tell the differences when it next to canned items in the fridge, cupboard, cabinets, or pantry.\\n* The Secret Stora ge Stash Safe Hides cash, jewelry, valuables in plain sight, all your secret is safe.\\n* This All In Stash Can stores up more than 100 sheets $100, or hold earphone, car key, bank card\\n* Bottom is easy to open and close, neither too tight nor too loose, just perfect for usage.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S517a72f8117041f7840539d0b2218fccg.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd58a1ca61096452c863ab44a479dd001q.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S97dbffc61f7942529dda18205a609d21V.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6d72936977554a5186c82e27fa741b14N.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S44b0fb0ecc4e47c4ad642fdf537ef416r.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfeab48cf6e744a05bbf5e4b389c11124Y.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc5788ecd1444496c950ed73d581cc7e9U.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5dd50be99bf54a44958b4f5a3ab7cb51R.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1a096a9f82fa4085a09a794ce3648549J.jpg\",\"style\":{\"width\":0,\"height\":0}}}]}",
+    "subject": "Hidden Safe Compartment Diversion Safe Food Cans Secret Stash Hiding Container Kitchen Cupboard Hide Cash Hidden Wholesale",
+    "evaluation_count": "46",
+    "sales_count": "98",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200328216,
+    "product_id": 3256808761219511,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;text-align:left;border:0px none;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"left\"><span style=\"font-size:16px\"><strong><span style=\"font-family:inherit\">* This Diversion Safe Can is the same size and the same material as real thing,</span></strong></span><br/></div><div style=\"font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;text-align:left;border:0px none;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"left\"><strong><span style=\"font-size:16px\"><span style=\"font-family:inherit\">so can&#x27;t tell the differences when it next to canned items in the fridge, cupboard, cabinets, or pantry.</span></span></strong><strong><br/></strong><strong><span style=\"font-size:16px\"><span style=\"font-family:inherit\">* The Secret Storage Stash Safe Hides cash, jewelry, valuables in plain sight, all your secret is safe.</span></span></strong><strong><span style=\"font-size:inherit;font-family:inherit\"><br/>*</span></strong><strong><span style=\"font-size:16px\"><span style=\"font-family:inherit\"> This All In Stash Can stores up more than 100 sheets $100, or hold earphone, car key, bank card<br/>* Bottom is easy to open and close, neither too tight nor too loose, just perfect for usage.</span></span></strong><img src=\"https://ae01.alicdn.com/kf/S517a72f8117041f7840539d0b2218fccg.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd58a1ca61096452c863ab44a479dd001q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S97dbffc61f7942529dda18205a609d21V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S6d72936977554a5186c82e27fa741b14N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S44b0fb0ecc4e47c4ad642fdf537ef416r.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae01.alicdn.com/kf/Sfeab48cf6e744a05bbf5e4b389c11124Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc5788ecd1444496c950ed73d581cc7e9U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5dd50be99bf54a44958b4f5a3ab7cb51R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1a096a9f82fa4085a09a794ce3648549J.jpg\" slate-data-type=\"image\"/></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102826869,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "QH-MOTO Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917910989402258451",
+  "_trace_id_": "2102f1cd17910989402241579e0e15"
+ }
+}

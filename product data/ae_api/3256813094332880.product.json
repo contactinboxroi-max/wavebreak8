@@ -1,0 +1,255 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:202419806#2pcs",
+      "offer_sale_price": "3.26",
+      "sku_id": "12000060715433726",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.32",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.26",
+      "sku_available_stock": 500,
+      "id": "14:202419806#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Olive",
+         "sku_image": "https://ae01.alicdn.com/kf/S75ce735a00d24bebb0842cabc90dc5feg.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 202419806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202418806#Packaging box",
+      "offer_sale_price": "1.83",
+      "sku_id": "12000060715433727",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.72",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.83",
+      "sku_available_stock": 500,
+      "id": "14:202418806#Packaging box",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "MINT GREEN",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfdd894dfda6f4dfd9fd600ea1f2f0eaaq.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Packaging box",
+         "property_value_id": 202418806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202422806#Alloy version",
+      "offer_sale_price": "2.14",
+      "sku_id": "12000060715433724",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.18",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.14",
+      "sku_available_stock": 500,
+      "id": "14:202422806#Alloy version",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Deep Sapphire",
+         "sku_image": "https://ae01.alicdn.com/kf/Sefc4612ab628407ca126a702151c7c7bH.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Alloy version",
+         "property_value_id": 202422806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202422807#Stainless steel",
+      "offer_sale_price": "2.27",
+      "sku_id": "12000060715433725",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.31",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.27",
+      "sku_available_stock": 500,
+      "id": "14:202422807#Stainless steel",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Fluorescence Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb2ede682021e4dfc8bf0b644942cf1fbp.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Stainless steel",
+         "property_value_id": 202422807,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S467ef939b0654602b10bcaa4526f4692U.jpg;https://ae01.alicdn.com/kf/S5ae8618b374344fab6c479eb8cf0b8b3I.jpg;https://ae01.alicdn.com/kf/S75ce735a00d24bebb0842cabc90dc5feg.jpg;https://ae01.alicdn.com/kf/S79bde65efd6340c2970ace824f912b6fd.jpg;https://ae01.alicdn.com/kf/Sb2ede682021e4dfc8bf0b644942cf1fbp.jpg;https://ae01.alicdn.com/kf/S5128dae99ec845bd8b1565db7c24b918p.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 3,
+    "package_length": 9,
+    "gross_weight": "0.055",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013280647632,
+    "sub_product_id": "{\"US\":3256813094332880}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Welcome To My Shop\",\"style\":{\"fontSize\":24,\"fontWeight\":\"bold\",\"align\":\"center\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Note:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Due to the light and screen difference, the item's color may be slightly different from the pictures.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.Please allow 2-3cm errors due to manual measurement\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.If you want to buy products wholesale, please contact our customer service. We will give maximum preferential treatment.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S467ef939b0654602b10bcaa4526f4692U.jpg\",\"style\":{\"width\":1340,\"height\":1340}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1e0fcb7ac4f4fe99a74a6577afd3144K.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5128dae99ec845bd8b1565db7c24b918p.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2ede682021e4dfc8bf0b644942cf1fbp.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79bde65efd6340c2970ace824f912b6fd.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S75ce735a00d24bebb0842cabc90dc5feg.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Creative Food Six-Sided Dice Wonderful Action Game for Birthdays Christmases and Memorial Days The Perfect Choice as Party Gifts",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200222143,
+    "product_id": 3256813094332880,
+    "detail": "<p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:center;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"center\"><strong><span style=\"font-size:32px;font-family:&quot;times new roman&quot;, times, serif\">Welcome To My Shop</span></strong></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:left;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"left\"><strong><span style=\"font-size:20px\">Note:</span></strong></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">1. Due to the light and screen difference, the item&#x27;s color may be slightly different from the pictures.</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">2.Please allow 2-3cm errors due to manual measurement</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\">3.If you want to buy products wholesale, please contact our customer service. We will give maximum preferential treatment.</span></p><p style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S467ef939b0654602b10bcaa4526f4692U.jpg\" slate-data-type=\"image\"/><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1e0fcb7ac4f4fe99a74a6577afd3144K.jpg\" slate-data-type=\"image\"/><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5128dae99ec845bd8b1565db7c24b918p.jpg\" slate-data-type=\"image\"/><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2ede682021e4dfc8bf0b644942cf1fbp.jpg\" slate-data-type=\"image\"/><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79bde65efd6340c2970ace824f912b6fd.jpg\" slate-data-type=\"image\"/><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\"></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S75ce735a00d24bebb0842cabc90dc5feg.jpg\" slate-data-type=\"image\"/><span style=\"font-size:18px;font-family:&quot;times new roman&quot;, times, serif\"></span></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 15573778,
+      "attr_name": "Recommend Age",
+      "attr_value": "18+"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1343,
+      "attr_value_id": 1981568652,
+      "attr_name": "Scent",
+      "attr_value": "No smell"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 232976045,
+      "attr_value_id": 111932795,
+      "attr_name": "Finish Type",
+      "attr_value": "Polished"
+     },
+     {
+      "attr_name_id": 340062610,
+      "attr_value_id": 23399582356,
+      "attr_name": "Mounting Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 275067263,
+      "attr_value_id": 2467,
+      "attr_name": "Assembly Required",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 482,
+      "attr_name": "Occasion",
+      "attr_value": "Party"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 499,
+      "attr_name": "Material",
+      "attr_value": "Alloy"
+     },
+     {
+      "attr_name_id": 100002046,
+      "attr_value_id": 2467,
+      "attr_name": "Set Type",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105414318,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "BACD Party Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517910990008971054",
+  "_trace_id_": "2151fd3a17910990008963625e0e4d"
+ }
+}

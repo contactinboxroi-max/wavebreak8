@@ -1,0 +1,110 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:350686",
+      "offer_sale_price": "3.19",
+      "sku_id": "12000035842356358",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.38",
+      "offer_bulk_sale_price": "3.19",
+      "sku_available_stock": 7,
+      "id": "14:350686",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Seee4da46d2134ef18475c4148265b01eA.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 350686,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S26c8ae0c86f14382bfb9d3ad1b9934feU.jpg;https://ae01.alicdn.com/kf/S38e601a6e249455a9493b8e4b0676f8dd.jpg;https://ae01.alicdn.com/kf/S21587f56d899449b849e96add6f6946cY.jpg;https://ae01.alicdn.com/kf/S8bd3926377c94b8da885f143b9d78828q.jpg;https://ae01.alicdn.com/kf/Se4b70457ed9e4e8886e80ffeeafc8a44e.jpg;https://ae01.alicdn.com/kf/S941575c238c34858941c3b3b53b3f3b5d.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 2,
+    "package_length": 14,
+    "gross_weight": "0.043",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006120201364,
+    "sub_product_id": "{\"US\":3256805933886612}"
+   },
+   "ae_item_base_info_dto": {
+    "subject": "United States City of Boston Police Department Collectible Copper Plated Soouvenir Coin Saint Micheal Commemorative Coin",
+    "evaluation_count": "2",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200042143,
+    "product_id": 3256805933886612,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img src=\"https://ae03.alicdn.com/kf/Sc21eba15837142c0bf170753022b0a7dJ.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S368b734dac9f4e33a40440ecd3797b35r.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S9d6741566e1d41d7aca7d6120cd63bf5d.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/Se8af819b1d9843b9b78913dafb39d6deb.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/Sbb84fdb29fa249a99e87b561240ad92bI.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S941575c238c34858941c3b3b53b3f3b5d.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S20281f978902459a80bf36c001ed6210d.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S3b1ef88e09a84f17807d3da37f70ba049.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S66f25a4f9024455bb9199a9872d7012ey.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/Sf428977707484b4996039fad9dc141c7t.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/Saa7517aff4c54d278dd5ce69b30464d9b.jpg\" slate-data-type=\"image\"/><br/><img src=\"https://ae03.alicdn.com/kf/S150cd3abca334d7492645ea9568f2a50x.jpg\" slate-data-type=\"image\"/></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103065523,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "COIN Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0b8deea517910989278636676",
+  "_trace_id_": "212a7b8d17910989278617996e0ce6"
+ }
+}
