@@ -1,0 +1,218 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004889#10PCS",
+      "offer_sale_price": "1.58",
+      "sku_id": "12000060476429880",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.86",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.58",
+      "sku_available_stock": 2984,
+      "id": "14:200004889#10PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S7183f44025874adf8cf40f1b380e85b1Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10PCS",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004890#30PCS",
+      "offer_sale_price": "1.85",
+      "sku_id": "12000060476429881",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.63",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.85",
+      "sku_available_stock": 2976,
+      "id": "14:200004890#30PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Dark Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S7183f44025874adf8cf40f1b380e85b1Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30PCS",
+         "property_value_id": 200004890,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004891#50PCS",
+      "offer_sale_price": "2.03",
+      "sku_id": "12000060476429882",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.21",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.03",
+      "sku_available_stock": 2940,
+      "id": "14:200004891#50PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Lavender",
+         "sku_image": "https://ae01.alicdn.com/kf/S7183f44025874adf8cf40f1b380e85b1Z.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "50PCS",
+         "property_value_id": 200004891,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2f82979144b540e39f9734054c92db59Z.jpg",
+       "ali_member_id": 6002184107,
+       "media_id": 5000589866787,
+       "media_url": "https://video.aliexpress-media.com/play/5000589866787.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sd95bb9687d29440badc0d314be8b3eeaB.jpg;https://ae01.alicdn.com/kf/S4f0a07389ec145b6b4f9a39b5d157423Y.jpg;https://ae01.alicdn.com/kf/S7183f44025874adf8cf40f1b380e85b1Z.jpg;https://ae01.alicdn.com/kf/Se0a987bd934946f4a06eb9ce334cc584q.jpg;https://ae01.alicdn.com/kf/Sfce58663509d47c6a9da268e92e0bb82r.jpg;https://ae01.alicdn.com/kf/Saf819b451909469abdd65f7348c61343I.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 1,
+    "package_length": 10,
+    "gross_weight": "0.018",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013185425711,
+    "sub_product_id": "{\"US\":3256812999110959}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4f0a07389ec145b6b4f9a39b5d157423Y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7183f44025874adf8cf40f1b380e85b1Z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se0a987bd934946f4a06eb9ce334cc584q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfce58663509d47c6a9da268e92e0bb82r.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saf819b451909469abdd65f7348c61343I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa66fb9de7cfa400fabb5951bfe18b759n.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "10/30/50pcs World Travel Landscape Landmark Stickers Funny Graffiti Sticker Luggage Phone Notebook Cartoon Waterproof Decals Toy",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003295,
+    "product_id": 3256812999110959,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4f0a07389ec145b6b4f9a39b5d157423Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7183f44025874adf8cf40f1b380e85b1Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se0a987bd934946f4a06eb9ce334cc584q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfce58663509d47c6a9da268e92e0bb82r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saf819b451909469abdd65f7348c61343I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa66fb9de7cfa400fabb5951bfe18b759n.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 679158109,
+      "attr_name": "Brand Name",
+      "attr_value": "Charile"
+     },
+     {
+      "attr_name_id": 140,
+      "attr_value_id": -1,
+      "attr_name": "Weight",
+      "attr_value": "62g"
+     },
+     {
+      "attr_name_id": 380,
+      "attr_value_id": -1,
+      "attr_name": "Length",
+      "attr_value": "2-7cm"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 385160229,
+      "attr_name": "Recommend Age",
+      "attr_value": "14+y"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 328,
+      "attr_value_id": -1,
+      "attr_name": "Width",
+      "attr_value": "2-7cm"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Cartoon Stickers"
+     },
+     {
+      "attr_name_id": 200000520,
+      "attr_value_id": -1,
+      "attr_name": "Warranty",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 166,
+      "attr_value_id": -1,
+      "attr_name": "Diameter",
+      "attr_value": "2-7cm"
+     },
+     {
+      "attr_name_id": 152,
+      "attr_value_id": -1,
+      "attr_name": "Height",
+      "attr_value": "0.01mm"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104673461,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Shop1104686129 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117910984632655660",
+  "_trace_id_": "21013cc017910984632652648e0e79"
+ }
+}

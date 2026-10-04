@@ -1,0 +1,219 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:100014064#1PC;14:200006155#Gray",
+      "offer_sale_price": "3.84",
+      "sku_id": "12000060830102979",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.45",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.84",
+      "sku_available_stock": 100,
+      "id": "5:100014064#1PC;14:200006155#Gray",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "DARK GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc852a112670744bba8d93168fd5fe8040.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Gray",
+         "property_value_id": 200006155,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1PC",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#1PC;14:10",
+      "offer_sale_price": "3.84",
+      "sku_id": "12000060830102980",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.45",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.84",
+      "sku_available_stock": 100,
+      "id": "5:100014064#1PC;14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S6d2aac0740914320b8b28f0023259530D.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1PC",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:100014064#1PC;14:175",
+      "offer_sale_price": "3.84",
+      "sku_id": "12000060830102981",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "17.45",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "3.84",
+      "sku_available_stock": 100,
+      "id": "5:100014064#1PC;14:175",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S1cb4f4cc85b74930900f04e609f75ef9M.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "1PC",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S1aa696ee40f646aa95d4fb61e69904ebJ.jpg;https://ae01.alicdn.com/kf/S1f54c28193d244e4ac225c4529906ffdZ.jpg;https://ae01.alicdn.com/kf/S6d2aac0740914320b8b28f0023259530D.jpg;https://ae01.alicdn.com/kf/Sbaffc243fd274ad895f0dc3cbdb005e1T.jpg;https://ae01.alicdn.com/kf/S1cb4f4cc85b74930900f04e609f75ef9M.jpg;https://ae01.alicdn.com/kf/Sd376922eafa74debb55b4914dc644c74j.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 20,
+    "package_height": 2,
+    "package_length": 30,
+    "gross_weight": "0.1",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013301821383,
+    "sub_product_id": "{\"US\":3256813115506631}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1aa696ee40f646aa95d4fb61e69904ebJ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd376922eafa74debb55b4914dc644c74j.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1f54c28193d244e4ac225c4529906ffdZ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d2aac0740914320b8b28f0023259530D.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1cb4f4cc85b74930900f04e609f75ef9M.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbaffc243fd274ad895f0dc3cbdb005e1T.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "Collectible Figurines Holiday Christmas Gnome Doll Decoration Nordic Style Faceless Old for Man Decoration Christmas",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200220143,
+    "product_id": 3256813115506631,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img cke-id=\"img76\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1aa696ee40f646aa95d4fb61e69904ebJ.jpg\" /><img cke-id=\"img77\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd376922eafa74debb55b4914dc644c74j.jpg\" /><img cke-id=\"img78\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1f54c28193d244e4ac225c4529906ffdZ.jpg\" /><img cke-id=\"img79\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d2aac0740914320b8b28f0023259530D.jpg\" /><img cke-id=\"img80\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1cb4f4cc85b74930900f04e609f75ef9M.jpg\" /><img cke-id=\"img81\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbaffc243fd274ad895f0dc3cbdb005e1T.jpg\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 482,
+      "attr_name": "Occasion",
+      "attr_value": "Party"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 544,
+      "attr_name": "Occasion",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 1856,
+      "attr_name": "Occasion",
+      "attr_value": "Halloween"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1984038666,
+      "attr_name": "Voltage",
+      "attr_value": "NO AC/DC"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105579264,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.6",
+    "store_name": "Shop1105581237 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140faf117910985631306437",
+  "_trace_id_": "2140d33617910985631295298e0e66"
+ }
+}
