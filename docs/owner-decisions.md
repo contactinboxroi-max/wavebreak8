@@ -974,3 +974,24 @@ failed read says "could not check" and never changes the goal's state. No warnin
 the line shows the numbers only. Told with it: the first read in chat counted 189 units and
 $4,340.61, because 9 offers (the pro dive kit's 8 options and the snorkel care kit) keep their
 stock on the inventory item rather than the offer; the figures above are the corrected ones.
+
+## 2026-10-04, later: 3 posts a day, and carousels instead of one-photo posts (owner: "Yes, one" and "yes, two as well")
+The owner asked for carousels in place of the one-photo posts, starting the same day, with the
+mascot as the face of a commercial brand rather than a personal brand, and for 3 posts a day again
+(the night before, 2026-10-03, the owner had chosen to keep 1 a day). Built the same afternoon on
+that request: `compose_carousel.py` and the design system `docs/marketing/carousel.md`, carousel
+posting in `meta_post.py` with every slide checked like a caption and every picture the listing's
+own, the slides served from `wavebreak8.pages.dev/c/`, and the routine `wavebreak8 daily carousels`
+(10:41 UTC) that fills the next day's three slots. The first carousel (closet hanger, post 50) went
+out at 16:10 UTC and read back as 5 slides on Instagram and on Facebook. **Charter, as shown:**
+(1) "Exactly 3 Facebook and Instagram posts a day, at 01:00, 15:00 and 20:00 UTC, never past Meta's
+own daily limit": the owner said "Yes, one". (2) "Reels where real footage of the product is on
+file; carousels for every other product, from 2026-10-04": the owner asked whether that means every
+product without a supplier video gets a carousel, "if that's so, then yes, two as well". It is so,
+with one precision written into the charter: a supplier video counts only when it shows exactly
+what ships (the product file's `supplierVideo.showsWhatShips`, `docs/video.md`), so a product whose
+supplier clip shows something else (the bracelets) gets a carousel too. Goal 7's work line now
+reads 3 posts a day against those scheduled. Told with it: starting carousels the same day mixes
+the running time-of-day test (read after 2026-10-19) and the Reel against photo test (read after
+2026-10-25); they are read as they are, with the change noted.
+

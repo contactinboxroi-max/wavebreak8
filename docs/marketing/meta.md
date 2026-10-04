@@ -162,7 +162,8 @@ left out. A dropped batch post does not count as scheduled.
    (Instagram's API cannot edit a bio), suggested text "Small everyday fixes and gifts for home,
    car and outdoors. Ships to the US with tracking. Tap the link below."
 7c. **Since 2026-10-04 (owner): carousels replace the one-photo posts, from that day, 3 posts a
-   day.** Reels stay where real footage is on file; every other post is a carousel with the mascot
+   day.** A Reel only when a supplier video that shows exactly what ships is on file; every
+   other product gets a carousel, with the mascot
    as the brand's face. The design system, the slide types, the honesty checks and how to make
    one: `docs/marketing/carousel.md`. The routine `wavebreak8 daily carousels` fills the next
    day's three slots (01:00, 15:00, 20:00 UTC).

@@ -1,8 +1,10 @@
 # Carousels for Instagram and Facebook (owner, 2026-10-04)
 
 The owner's words that day: carousels instead of the one-photo posts, starting that day, 3 posts a
-day; a commercial brand with the mascot as its face, not a personal brand. Reels stay where real
-footage of the product is on file (`docs/marketing/meta.md`); every other post is a carousel.
+day; a commercial brand with the mascot as its face, not a personal brand. A Reel only
+when a supplier video that shows exactly what ships is on file (`docs/marketing/meta.md`, the
+product file's `supplierVideo.showsWhatShips`); every other product gets a carousel (charter goal
+7, owner "yes, two as well", 2026-10-04).
 Code: `compose_carousel.py` draws, `meta_post.py` posts. Brand colours and type: `docs/brand.md`.
 
 ## The face of the brand: the mascot
