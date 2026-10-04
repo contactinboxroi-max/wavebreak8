@@ -1,0 +1,215 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "380:-1;200007763:201336106;400079803:1983475201",
+      "offer_sale_price": "58.66",
+      "sku_id": "12000060658722016",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "195.53",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "58.66",
+      "sku_available_stock": 199,
+      "id": "380:-1;200007763:201336106;400079803:1983475201",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "100FT",
+         "sku_property_name": "Length",
+         "property_value_id": -1,
+         "sku_property_id": 380
+        },
+        {
+         "sku_property_value": "United States",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336106,
+         "sku_property_id": 200007763
+        },
+        {
+         "sku_property_value": "100V-127V US Plug",
+         "sku_property_name": "Voltage/Plug Type",
+         "property_value_id": 1983475201,
+         "sku_property_id": 400079803
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S505bb4d9db9540a882275fd88efc5ac89.jpg;https://ae01.alicdn.com/kf/S76dd53da3b99458caef226c27710e0c6u.jpg;https://ae01.alicdn.com/kf/S3d4909051ff5438a9e0d10cb79aecc61c.jpg;https://ae01.alicdn.com/kf/S8aae27a5e9524de7aceecbf62314e457K.jpg;https://ae01.alicdn.com/kf/Sc386b91b38ef40d3bd8d736e56d34bf2I.jpg;https://ae01.alicdn.com/kf/S44be2446791444eea8485c389b71e99bv.jpg;https://ae01.alicdn.com/kf/Sbd43f2334bfc4061b2ef942d2662f8d0j.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 9,
+    "package_length": 16,
+    "gross_weight": "0.934",
+    "package_type": true,
+    "product_unit": 100078584
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013236217778,
+    "sub_product_id": "{\"US\":3256813049903026}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Advanced RGB+IC Individual Control Technology\uff1aOur 100FT permanent RGB+IC eave lights adopt independent IC control, each LED light unit displays separate colors, creating smooth gradient multi-color lighting effects. Different from ordinary single RGB roof lights, it supports rich dynamic flowing light effects to decorate your house roofline.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7e2570eb537460da21ec650780dfd8aJ.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Smart Dual Control & Music Sync Function\uff1aThis 100FT LED eave lighting supports mobile APP control & infrared remote control. Built-in microphone enables music sync mode, lights rhythmically change color following music beats. Custom brightness, lighting speed and exclusive DIY scene modes for parties, festivals and daily outdoor decoration.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb77dc8a41bab4406a71728729c4c7442M.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 Timer Schedule Function & Two Easy Installation Ways\uff1aSupport auto on/off timer setting via APP. Features 2-step simple installation: adhesive tape mounting or screw fastening. Flexible to install along roof eaves, gutters, villa wall and patio without complicated operations, stable and firm for long-term use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1ecbaa9d5591486789517d0d75c28cabX.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 IP67 All-Weather Waterproof Outdoor Performance 100FT RGB+IC eave lights come with IP67 waterproof rating. It withstands rain, snow, high temperature up to 140\u00b0F and low temperature down to -4\u00b0F. Stable performance works all year round, perfect for long-term permanent outdoor house decoration.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2ad7628c68d64bb58c948803ff204e343.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705Wide Application for All Scenes & Holiday DecorationPermanent outdoor RGB+IC roof eave lights deliver wider, brighter lighting coverage. Ideal for villa roofline, gutters, patio, backyard. Perfect decoration for Christmas, Halloween, wedding, family gathering and all holiday events, replacing temporary disposable string lights.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5d4a5b5b00674f908e3046de98c0ed60p.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S80b63960c3614a64a2a835363eecde890.jpg\",\"style\":{\"width\":1464,\"height\":600}}}]}",
+    "subject": "100FT Permanent Outdoor Lights RGBIC Eave Decor, IP67 Waterproof Color Changing LED House Eave Lighting, Smart APP & Remote Control Music Sync Outdoor LED Roof Lights, Timable DIY Scene Lights for Holiday, Patio,",
+    "evaluation_count": "1",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "1.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001051,
+    "product_id": 3256813049903026,
+    "detail": "<p><br/></p><ul style=\"font-family:EverydaySans, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px solid;margin:0px 0px 1em;margin-bottom:1em;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;display:inline-block;list-style:inside disc;box-sizing:inherit\" align=\"start\"><li style=\"font-family:EverydaySans, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;border:0px solid;box-sizing:inherit\"><p>\u2705 Advanced RGB+IC Individual Control Technology\uff1aOur 100FT permanent RGB+IC eave lights adopt independent IC control, each LED light unit displays separate colors, creating smooth gradient multi-color lighting effects. Different from ordinary single RGB roof lights, it supports rich dynamic flowing light effects to decorate your house roofline.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7e2570eb537460da21ec650780dfd8aJ.jpg\" slate-data-type=\"image\"/></p></li><li style=\"font-family:EverydaySans, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;border:0px solid;box-sizing:inherit\"><p>\u2705 Smart Dual Control &amp; Music Sync Function\uff1aThis 100FT LED eave lighting supports mobile APP control &amp; infrared remote control. Built-in microphone enables music sync mode, lights rhythmically change color following music beats. Custom brightness, lighting speed and exclusive DIY scene modes for parties, festivals and daily outdoor decoration.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb77dc8a41bab4406a71728729c4c7442M.jpg\" slate-data-type=\"image\"/></p></li><li style=\"font-family:EverydaySans, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;border:0px solid;box-sizing:inherit\"><p>\u2705 Timer Schedule Function &amp; Two Easy Installation Ways\uff1aSupport auto on/off timer setting via APP. Features 2-step simple installation: adhesive tape mounting or screw fastening. Flexible to install along roof eaves, gutters, villa wall and patio without complicated operations, stable and firm for long-term use.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1ecbaa9d5591486789517d0d75c28cabX.jpg\" slate-data-type=\"image\"/></p></li><li style=\"font-family:EverydaySans, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;border:0px solid;box-sizing:inherit\"><p>\u2705 IP67 All-Weather Waterproof Outdoor Performance 100FT RGB+IC eave lights come with IP67 waterproof rating. It withstands rain, snow, high temperature up to 140\u00b0F and low temperature down to -4\u00b0F. Stable performance works all year round, perfect for long-term permanent outdoor house decoration.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2ad7628c68d64bb58c948803ff204e343.jpg\" slate-data-type=\"image\"/></p></li><li style=\"font-family:EverydaySans, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;border:0px solid;box-sizing:inherit\"><p>\u2705Wide Application for All Scenes &amp; Holiday DecorationPermanent outdoor RGB+IC roof eave lights deliver wider, brighter lighting coverage. Ideal for villa roofline, gutters, patio, backyard. Perfect decoration for Christmas, Halloween, wedding, family gathering and all holiday events, replacing temporary disposable string lights.<img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5d4a5b5b00674f908e3046de98c0ed60p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S80b63960c3614a64a2a835363eecde890.jpg\" slate-data-type=\"image\"/></p></li></ul><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984063824,
+      "attr_name": "Brand Name",
+      "attr_value": "AILBTON"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204622,
+      "attr_name": "Luminous Flux",
+      "attr_value": "2000-82000"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 4744000,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "24V"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 7104,
+      "attr_name": "Voltage",
+      "attr_value": "24v"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002546,
+      "attr_name": "Certification",
+      "attr_value": "UL"
+     },
+     {
+      "attr_name_id": 200000522,
+      "attr_value_id": -1,
+      "attr_name": "Average Life (hrs)",
+      "attr_value": "500000"
+     },
+     {
+      "attr_name_id": 200001264,
+      "attr_value_id": 200008906,
+      "attr_name": "Strip type",
+      "attr_value": "Flat 5-wire"
+     },
+     {
+      "attr_name_id": 235,
+      "attr_value_id": 1644,
+      "attr_name": "Power Generation",
+      "attr_value": "Switch"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2468,
+      "attr_name": "Is Smart Device",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 135,
+      "attr_name": "Power Source",
+      "attr_value": "DC"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "ALS-24V01"
+     },
+     {
+      "attr_name_id": 200001225,
+      "attr_value_id": -1,
+      "attr_name": "Specifications (light beads / m)",
+      "attr_value": "1"
+     },
+     {
+      "attr_name_id": 200000831,
+      "attr_value_id": -1,
+      "attr_name": "LEDs Number/M",
+      "attr_value": "1"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002649,
+      "attr_name": "Item Type",
+      "attr_value": "Strip"
+     },
+     {
+      "attr_name_id": 1186,
+      "attr_value_id": 352026,
+      "attr_name": "Occasion",
+      "attr_value": "Living room"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Size",
+      "attr_value": "100FT"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105586002,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "4.8",
+    "store_name": "AILBTON STRING LIGHTING Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e81a17910978582202996",
+  "_trace_id_": "2141315917910978582198540e0fa2"
+ }
+}
