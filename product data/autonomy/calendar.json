@@ -213,8 +213,8 @@
   },
   {
    "id": "pinterest-standard-access-check",
-   "due": "2026-10-03",
-   "what": "Check whether Pinterest has granted Standard access to app 1594926 (applied 2026-09-26)",
+   "due": "2026-10-11",
+   "what": "Check whether Pinterest has granted Standard access to app 1594926 (applied 2026-09-26; not granted when read 2026-10-04, no email from Pinterest since the 2026-09-26 acknowledgement; the owner is opening a support ticket the same day)",
    "why": "Owner, 2026-09-26: no pins by hand, posting waits for approval. Until then pins go out only through Metricool, at most 20 a month (owner 2026-10-03), and goal 6's 2-a-day count waits.",
    "then": "Not yet: move due 7 days on, say nothing else. Granted: show the owner (1) creating the 5 new boards through marketing_pins_post.py --create-board, one yes, and (2) the first dry-run batch of 2 to 3 singles; post only on the owner's go, per docs/marketing/growth_sop.md.",
    "repeat_days": 7,
