@@ -153,6 +153,14 @@ left out. A dropped batch post does not count as scheduled.
    mascot only on the end card; the eBay listing videos keep the framed look. Why: Instagram
    leaves accounts that mostly post other people's content out of recommendations (since
    2026-04-30, as reported), and an account with one topic gives it one audience to find.
+7b. **Since 2026-10-04 (owner "option 2"): bracelets join from 2026-10-12.** The one-topic rule
+   above is widened to a second topic, gifts: the five bracelets published 2026-10-04 get one
+   post a day, 2026-10-12 to 2026-10-16 at 15:00 UTC (posts 45 to 49), each labelled with the
+   test "a bracelet gift post against the home products, clicks per view". Still 1 a day, our own
+   explainer card as the photo, no Reels (no bracelet supplier has a clip that shows only what
+   ships). The Instagram bio still says "home, car and outdoors": changing it is the owner's
+   (Instagram's API cannot edit a bio), suggested text "Small everyday fixes and gifts for home,
+   car and outdoors. Ships to the US with tracking. Tap the link below."
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that
