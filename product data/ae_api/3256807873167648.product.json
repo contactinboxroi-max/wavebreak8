@@ -1,0 +1,147 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:175#green",
+      "offer_sale_price": "6.70",
+      "sku_id": "12000043490794228",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "13.96",
+      "offer_bulk_sale_price": "6.70",
+      "sku_available_stock": 14,
+      "id": "14:175#green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S8d3220302f8a47b68ab3889a6a7bd9c9K.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "green",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8d3220302f8a47b68ab3889a6a7bd9c9K.jpg;https://ae01.alicdn.com/kf/S18d6d39b49934f9197827d1dcd90adf1Q.jpg;https://ae01.alicdn.com/kf/Sb5400f5038804438afaee6e90d6280574.jpg;https://ae01.alicdn.com/kf/Sd9f7390740ab42f2bb190ba9f0a3ea3ar.jpg;https://ae01.alicdn.com/kf/S861b4eb223014ccba78ce5e983671fa6l.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 24,
+    "package_height": 1,
+    "package_length": 25,
+    "gross_weight": "0.131",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008059482400,
+    "sub_product_id": "{\"US\":3256807873167648}"
+   },
+   "ae_item_base_info_dto": {
+    "subject": "Christmas Door Cover Whoville Green Elf Christmas Decoration Winter Holiday Party Supply Front Porch Sign Background for",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200220143,
+    "product_id": 3256807873167648,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S8d3220302f8a47b68ab3889a6a7bd9c9K.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S18d6d39b49934f9197827d1dcd90adf1Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd9f7390740ab42f2bb190ba9f0a3ea3ar.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S861b4eb223014ccba78ce5e983671fa6l.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 2467,
+      "attr_name": "Electronic",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "polyester"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 482,
+      "attr_name": "Occasion",
+      "attr_value": "Party"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 544,
+      "attr_name": "Occasion",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 6827,
+      "attr_name": "Occasion",
+      "attr_value": "anniversary"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104262874,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "PartyTown Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d42a17911003037243677",
+  "_trace_id_": "21013cc617911003037226315e102b"
+ }
+}
