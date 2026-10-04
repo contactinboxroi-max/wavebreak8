@@ -1,0 +1,455 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:200004166#5FT;14:200006151#Green",
+      "offer_sale_price": "36.33",
+      "sku_id": "12000051536512911",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "72.65",
+      "offer_bulk_sale_price": "36.33",
+      "sku_available_stock": 888,
+      "id": "5:200004166#5FT;14:200006151#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "5FT",
+         "property_value_id": 200004166,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd775c52309084c7fa18d29f3ed67447dF.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004166#5FT;14:202010806#Dark green",
+      "offer_sale_price": "36.33",
+      "sku_id": "12000051536512910",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "72.65",
+      "offer_bulk_sale_price": "36.33",
+      "sku_available_stock": 888,
+      "id": "5:200004166#5FT;14:202010806#Dark green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "5FT",
+         "property_value_id": 200004166,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/S9916804e9d42412796ce1e662e6856eaB.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark green",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004166#5FT;14:10",
+      "offer_sale_price": "36.33",
+      "sku_id": "12000051536512909",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "72.65",
+      "offer_bulk_sale_price": "36.33",
+      "sku_available_stock": 888,
+      "id": "5:200004166#5FT;14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "M",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "5FT",
+         "property_value_id": 200004166,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Se63dcb777da64b50a2f32c2553b59e18d.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004186#4FT;14:200006151#Green",
+      "offer_sale_price": "35.37",
+      "sku_id": "12000051536512908",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "70.75",
+      "offer_bulk_sale_price": "35.37",
+      "sku_available_stock": 888,
+      "id": "5:200004186#4FT;14:200006151#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "4FT",
+         "property_value_id": 200004186,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd775c52309084c7fa18d29f3ed67447dF.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004186#4FT;14:202010806#Dark green",
+      "offer_sale_price": "35.37",
+      "sku_id": "12000051536512907",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "70.75",
+      "offer_bulk_sale_price": "35.37",
+      "sku_available_stock": 887,
+      "id": "5:200004186#4FT;14:202010806#Dark green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "4FT",
+         "property_value_id": 200004186,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/S9916804e9d42412796ce1e662e6856eaB.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark green",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004186#4FT;14:10",
+      "offer_sale_price": "35.37",
+      "sku_id": "12000051536512906",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "70.75",
+      "offer_bulk_sale_price": "35.37",
+      "sku_available_stock": 888,
+      "id": "5:200004186#4FT;14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "XXL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "4FT",
+         "property_value_id": 200004186,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Se63dcb777da64b50a2f32c2553b59e18d.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004185#9FT;14:200006151#Green",
+      "offer_sale_price": "40.25",
+      "sku_id": "12000051536512905",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "80.49",
+      "offer_bulk_sale_price": "40.25",
+      "sku_available_stock": 887,
+      "id": "5:200004185#9FT;14:200006151#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "9FT",
+         "property_value_id": 200004185,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd775c52309084c7fa18d29f3ed67447dF.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004185#9FT;14:202010806#Dark green",
+      "offer_sale_price": "40.25",
+      "sku_id": "12000051536512904",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "80.49",
+      "offer_bulk_sale_price": "40.25",
+      "sku_available_stock": 888,
+      "id": "5:200004185#9FT;14:202010806#Dark green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "9FT",
+         "property_value_id": 200004185,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/S9916804e9d42412796ce1e662e6856eaB.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark green",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004185#9FT;14:10",
+      "offer_sale_price": "40.25",
+      "sku_id": "12000051536512903",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "80.49",
+      "offer_bulk_sale_price": "40.25",
+      "sku_available_stock": 888,
+      "id": "5:200004185#9FT;14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "XL",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "9FT",
+         "property_value_id": 200004185,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Se63dcb777da64b50a2f32c2553b59e18d.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004167#3FT;14:200006151#Green",
+      "offer_sale_price": "34.74",
+      "sku_id": "12000051536512914",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "69.48",
+      "offer_bulk_sale_price": "34.74",
+      "sku_available_stock": 888,
+      "id": "5:200004167#3FT;14:200006151#Green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "3FT",
+         "property_value_id": 200004167,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd775c52309084c7fa18d29f3ed67447dF.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004167#3FT;14:202010806#Dark green",
+      "offer_sale_price": "34.74",
+      "sku_id": "12000051536512913",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "69.48",
+      "offer_bulk_sale_price": "34.74",
+      "sku_available_stock": 888,
+      "id": "5:200004167#3FT;14:202010806#Dark green",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "3FT",
+         "property_value_id": 200004167,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/S9916804e9d42412796ce1e662e6856eaB.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Dark green",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:200004167#3FT;14:10",
+      "offer_sale_price": "34.74",
+      "sku_id": "12000051536512912",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "69.48",
+      "offer_bulk_sale_price": "34.74",
+      "sku_available_stock": 888,
+      "id": "5:200004167#3FT;14:10",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "3FT",
+         "property_value_id": 200004167,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Se63dcb777da64b50a2f32c2553b59e18d.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Se63dcb777da64b50a2f32c2553b59e18d.jpg;https://ae01.alicdn.com/kf/S74c5d4d36c964e059d771d841144428eA.jpg;https://ae01.alicdn.com/kf/S01d51be026a742c7a1d1193fdd6d7e51D.jpg;https://ae01.alicdn.com/kf/S859c798a4dca4a45b6317198f8979031V.jpg;https://ae01.alicdn.com/kf/Sb31ff773a4b14adb8d04a4fb621ff346W.jpg;https://ae01.alicdn.com/kf/Sa356305fadf2416c9d88be148308b221W.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 25,
+    "package_height": 25,
+    "package_length": 10,
+    "gross_weight": "25.000",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010211685274,
+    "sub_product_id": "{\"US\":3256810025370522}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"New Christmas tree storage bag\\n Size :3FT Height :36 inches Width :25 inches\\n Size :4FT Height :48 inches Width :25 inches\\n Size :5FT Height :60 inches Width :25 inches\\n Size :9FT Height :108 inches Width :25 inches\\n The above package size is about :18*26*7cm\\n Material: Default 210D waterproof silver-coated Oxford cloth \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1aa1680d63c74e41beda6a5529353d03c.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd775c52309084c7fa18d29f3ed67447dF.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9916804e9d42412796ce1e662e6856eaB.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa356305fadf2416c9d88be148308b221W.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S74c5d4d36c964e059d771d841144428eA.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S01d51be026a742c7a1d1193fdd6d7e51D.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S74fa7904c46848b6931f07dfc64aa4edo.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb31ff773a4b14adb8d04a4fb621ff346W.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sea8bf343847144f8be996d0261d31a69U.jpg\",\"style\":{\"width\":0,\"height\":0}}}]}",
+    "subject": "Waterproof and Dustproof Storage Bag,Vertical Christmas Tree Storage Bag, Oxford Cloth Organizer,Xmas Wreath Save and Preserve",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200375144,
+    "product_id": 3256810025370522,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"\"><div class=\"\"><div id=\"offer-template-0\"><span style=\"font-size:22pt\"><span style=\"font-size:22px\"><span style=\"font-family:&quot;Times New Roman&quot;, Times, serif\">New Christmas tree storage bag<br>\r\nSize :3FT Height :36 inches Width :25 inches<br>\r\nSize :4FT Height :48 inches Width :25 inches<br>\r\nSize :5FT Height :60 inches Width :25 inches<br>\r\nSize :9FT Height :108 inches Width :25 inches<br>\r\nThe above package size is about :18*26*7cm<br>\r\nMaterial: Default 210D waterproof silver-coated Oxford cloth</span></span></span> <span style=\"font-size:22pt\"></span><br>\r\n<br>\r\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S2527595be5cc42a59a6580a39acfec39y.jpg?width=1000&height=1000&hash=2000\"></div>\r\n\r\n<p><span style=\"font-size:22pt\"></span><br>\r\n<br>\r\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S9494b6a6f9184fd7991b6969725ac97eN.jpg?width=1000&height=1000&hash=2000\"><span style=\"font-size:22pt\"></span><br>\r\n<br>\r\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S33efe49676674ef19394d4f66e215a62x.jpg?width=1000&height=1000&hash=2000\"><span style=\"font-size:22pt\"></span><br>\r\n<br>\r\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sb759cf070aef428684af43f060ef5282W.jpg?width=1000&height=1000&hash=2000\"><span style=\"font-size:22pt\"></span><br>\r\n<br>\r\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sb7b98589854048ea8b6f3c50266904bad.jpg?width=1000&height=1000&hash=2000\"><span style=\"font-size:22pt\"></span><br>\r\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sa99e5404314d4d3cad4a4532a103e612v.jpg?width=1000&height=1000&hash=2000\"><span style=\"font-size:22pt\"></span><br>\r\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S890f325a27634d47a6dc26846053c921n.jpg?width=1000&height=1000&hash=2000\"><span style=\"font-size:22pt\"></span><br>\r\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/Sbe6737d3a31b4b0a872a1f83fd2c7ba5W.jpg?width=1000&height=1000&hash=2000\"><span style=\"font-size:22pt\"></span><br>\r\n<br>\r\n<img referrerpolicy=\"no-referrer\" slate-data-type=\"image\" src=\"https://ae01.alicdn.com/kf/S5106c3def5c04dafbcff9743220f983c2.jpg?width=1000&height=1000&hash=2000\"></p>\r\n\r\n<p>&nbsp;</p>\r\n</div></div>\r\n\r\n\r\n</div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 353163,
+      "attr_name": "Material",
+      "attr_value": "Cotton"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 100012550,
+      "attr_name": "Shape",
+      "attr_value": "Polygon"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "CN",
+      "attr_value": "Henan"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105177787,
+    "store_name": "Peace And joy. Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717911007880914216",
+  "_trace_id_": "2140d36117911007880891127e0f64"
+ }
+}
