@@ -1,0 +1,192 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:691",
+      "offer_sale_price": "6.76",
+      "sku_id": "12000057705054188",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.15",
+      "offer_bulk_sale_price": "6.76",
+      "sku_available_stock": 20,
+      "id": "14:691",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/See79acde63e7485eba12fe35eeb737adu.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:173",
+      "offer_sale_price": "6.71",
+      "sku_id": "12000057705054187",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "7.10",
+      "offer_bulk_sale_price": "6.71",
+      "sku_available_stock": 31,
+      "id": "14:173",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sace429e8faff4f859ce6ceceb86a1c768.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5b3d2fcf88bf49ce8a66470640ca52e0i.jpg",
+       "ali_member_id": 251132938,
+       "media_id": 5000106662413,
+       "media_url": "https://video.aliexpress-media.com/play/5000106662413.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/See79acde63e7485eba12fe35eeb737adu.jpg;https://ae01.alicdn.com/kf/Sace429e8faff4f859ce6ceceb86a1c768.jpg;https://ae01.alicdn.com/kf/S6aaa1fb601c94cc1b88b4b9b94e2a44fX.jpg;https://ae01.alicdn.com/kf/S880168156fbd4a1ba2f72c35ac3600d9a.jpg;https://ae01.alicdn.com/kf/S5b5aa2848c634cc3ae8b472fc6808186V.jpg;https://ae01.alicdn.com/kf/Sfc9aa4193df04941adf8abade8a70d539.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 11,
+    "package_length": 17,
+    "gross_weight": "0.100",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012178770713,
+    "sub_product_id": "{\"US\":3256811992455961}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf93099d91b7c4445afd4359395bcbeb8V.jpg\",\"style\":{},\"targetUrl\":\"\"}}]}",
+    "subject": "1/66 Chevrolet Chevelle 454 Miniature Model CCA 1:64 3\" Zinc Alloy Toy Car Vehicle Free Wheels Diecast Collection Gift For Kid",
+    "evaluation_count": "35",
+    "sales_count": "94",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100001793,
+    "product_id": 3256811992455961,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><img src=\"https://ae01.alicdn.com/kf/Sf93099d91b7c4445afd4359395bcbeb8V.jpg\" slate-data-type=\"image\"/></div><p><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201653827,
+      "attr_name": "Brand Name",
+      "attr_value": "caipo"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 249398369,
+      "attr_value_id": 385160229,
+      "attr_name": "Recommend Age",
+      "attr_value": "14+y"
+     },
+     {
+      "attr_name_id": 284246618,
+      "attr_value_id": 1252564184,
+      "attr_name": "Is Electric",
+      "attr_value": "No battery"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 398,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 622,
+      "attr_value_id": 1252564184,
+      "attr_name": "Battery",
+      "attr_value": "No battery"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": 200003304,
+      "attr_name": "Features",
+      "attr_value": "Diecast"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "1970 Chevrolet Chevelle 454"
+     },
+     {
+      "attr_name_id": 20705,
+      "attr_value_id": 200003319,
+      "attr_name": "Scale",
+      "attr_value": "1:64"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 366242,
+      "attr_name": "Type",
+      "attr_value": "Car"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101960248,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Diecast Miniauto Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2141138a17910987365811052",
+  "_trace_id_": "2141149b17910987365785470e0d53"
+ }
+}
