@@ -1,0 +1,180 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193;200323261:100009342#31in",
+      "offer_sale_price": "9.51",
+      "sku_id": "12000060833434855",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.72",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "9.51",
+      "sku_available_stock": 50,
+      "id": "14:193;200323261:100009342#31in",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sc03528757e26409abcc4c2cf63e1288am.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Other",
+         "sku_property_name": "Gift Box Size",
+         "property_value_definition_name": "31in",
+         "property_value_id": 100009342,
+         "sku_property_id": 200323261
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000632372379.jpg",
+       "ali_member_id": 6004109066,
+       "media_id": 5000632372379,
+       "media_url": "https://video.aliexpress-media.com/play/5000632372379.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sc03528757e26409abcc4c2cf63e1288am.jpg;https://ae01.alicdn.com/kf/S7b4eb0be0a9b4dd3aa28febaae86cc14y.jpg;https://ae01.alicdn.com/kf/S1bdd4b2e841c4d9d8fcdf2d76ac03d11b.jpeg;https://ae01.alicdn.com/kf/Sb6a839f488284e72aaa296c4f08eeaf9x.jpg;https://ae01.alicdn.com/kf/S27501a99c5284f668d08d2bee90f52cbK.jpg;https://ae01.alicdn.com/kf/S4b351ce99c6e479b81084d6ed6808020j.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 21,
+    "package_height": 3,
+    "package_length": 35,
+    "gross_weight": "0.45",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013314662553,
+    "sub_product_id": "{\"US\":3256813128347801}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se1334af0aaf04321a041d6910982782cB.jpg\",\"style\":{\"width\":3200,\"height\":3200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4aa42616697e4561800a0f84202f8898Z.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7e218de2f46442ebb2ab3f5b9deffefb5.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "1pc Wrapping Paper Storage Bag, Tear-Resistant Portable with Handle, Fits 31-In Rolls for Christmas Holiday Gift Wrap Organizer",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200223144,
+    "product_id": 3256813128347801,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img cke-id=\"img54\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se1334af0aaf04321a041d6910982782cB.jpg\" /><br />\n<img cke-id=\"img55\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4aa42616697e4561800a0f84202f8898Z.jpg\" /><br />\n<img cke-id=\"img56\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7e218de2f46442ebb2ab3f5b9deffefb5.jpg\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 200660996,
+      "attr_name": "Occasion",
+      "attr_value": "Birthday Party"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 482,
+      "attr_name": "Occasion",
+      "attr_value": "Party"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 544,
+      "attr_name": "Occasion",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 1856,
+      "attr_name": "Occasion",
+      "attr_value": "Halloween"
+     },
+     {
+      "attr_name_id": 20640,
+      "attr_value_id": 6816,
+      "attr_name": "Occasion",
+      "attr_value": "New Year"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 200257272,
+      "attr_value_id": 2468,
+      "attr_name": "Foldable",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105233523,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Fun Digging Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e87717910981471751461",
+  "_trace_id_": "2151fca717910981471744027e0f6e"
+ }
+}
