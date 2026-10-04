@@ -6,7 +6,9 @@ One "post" is one product photo with one caption, sent to BOTH accounts: a Faceb
 whose caption carries the eBay link (clickable there), and an Instagram image post whose caption
 points to the bio link (Instagram captions do not make links clickable). A post with "video" (and
 "reel_job") is a Reel instead (owner, 2026-09-30): a Facebook Page Reel and an Instagram Reel, both
-uploaded from the file in reels/, made by compose_video.py for that same product.
+uploaded from the file in reels/, made by compose_video.py for that same product. A post with
+"carousel" (and "images") is a carousel (owner, 2026-10-04): a Facebook post with every slide attached
+and an Instagram carousel, from the slides compose_carousel.py drew and Cloudflare Pages serves.
 
     python meta_post.py check            # read-only: is the key valid, what can it reach
     python meta_post.py plan             # the batch in product data/meta_batch.json, every gate run
@@ -128,6 +130,31 @@ def reel_problems(post):
     return out
 
 
+def carousel_problems(post, p):
+    """A carousel must be a compose_carousel.py job made for this exact product, drawn only from the
+    listing's own photos, posted with exactly that job's slide addresses, every slide on disk, and
+    every word on its slides passing the same checks as a caption (the price on file included)."""
+    import compose_carousel
+    try:
+        j = compose_carousel.job(post["carousel"])
+    except FileNotFoundError:
+        return [f"carousel {post['carousel']!r} has no job in product data/carousels"]
+    out = []
+    if j["key"] != post["key"]:
+        out.append(f"carousel {post['carousel']} was made for {j['key']}, not {post['key']}")
+    own = {g["file"] for g in p["listing"]["gallery"]}
+    out += [f"slide {i} uses {s['photo']}, not one of the listing's own photos"
+            for i, s in enumerate(j["slides"], 1) if s.get("photo") and s["photo"] not in own]
+    if post.get("images") != compose_carousel.urls(post["carousel"]):
+        out.append("the post's images are not the job's slide addresses")
+    if not 2 <= len(j["slides"]) <= 10:
+        out.append(f"{len(j['slides'])} slides; a carousel here has 2 to 10")
+    out += [f"slide {i} is not drawn ({post['carousel']}/{i}.jpg missing)" for i in range(1, len(j["slides"]) + 1)
+            if not (compose_carousel.OUT / post["carousel"] / f"{i}.jpg").exists()]
+    out += [f"on the slides: {x}" for x in caption_problems({"key": post["key"], "caption": compose_carousel.words(j)}, p)]
+    return out
+
+
 def schedule_problems(at, history, gap_min, per_day):
     """Gap since the last post and the day's count, both from the posted record."""
     out = []
@@ -149,6 +176,8 @@ def gates(post, now, history, need_card=True):
         problems.append("the SOCIAL_POST dial reads never")
     if post.get("video"):
         problems += reel_problems(post)
+    elif post.get("carousel"):
+        problems += carousel_problems(post, p)
     elif post.get("image") not in photos(p):
         problems.append("the photo is not one of the listing's own photos")
     problems += caption_problems(post, p)
@@ -167,7 +196,8 @@ def gates(post, now, history, need_card=True):
 
 
 def card_fields(post):
-    media = {"video": post["video"]} if post.get("video") else {"image": post["image"]}
+    media = ({"video": post["video"]} if post.get("video") else
+             {"carousel": post["carousel"]} if post.get("carousel") else {"image": post["image"]})
     return {"when": post["when"], "caption": post["caption"], **media}
 
 
@@ -242,6 +272,24 @@ def fb_reel(post, p):
     raise RuntimeError(f"Facebook Reel {vid} was still processing after 5 minutes")
 
 
+def wait_ig(cid, note=""):
+    """An Instagram container must finish before it can publish (a Reel takes longer)."""
+    for _ in range(60):
+        if call("GET", cid, fields="status_code").get("status_code") == "FINISHED":
+            return
+        time.sleep(5)
+    raise RuntimeError(f"Instagram container {cid} never finished{note}")
+
+
+def fb_carousel(post, p):
+    """A Facebook Page post with every slide attached: each slide uploaded unpublished, then one
+    feed post carrying them all and the eBay link."""
+    ids = [call("POST", f"{PAGE_ID}/photos", url=u, published="false")["id"] for u in post["images"]]
+    fb = call("POST", f"{PAGE_ID}/feed", message=f"{post['caption']}\n\nOn eBay: {link(p)}",
+              attached_media=json.dumps([{"media_fbid": i} for i in ids]))
+    return fb["id"]
+
+
 def send(post, p):
     """Facebook first, then Instagram. Returns the record, read back from Meta."""
     ig_caption = f"{post['caption']}\n\nLink in bio: all our items on eBay, newest first."
@@ -250,17 +298,18 @@ def send(post, p):
         ig = call("POST", f"{IG_ID}/media", media_type="REELS", upload_type="resumable",
                   caption=ig_caption, share_to_feed="true")
         upload(f"https://rupload.facebook.com/ig-api-upload/v21.0/{ig['id']}", HERE / post["video"])
+    elif post.get("carousel"):
+        fb_id = fb_carousel(post, p)
+        kids = [call("POST", f"{IG_ID}/media", image_url=u, is_carousel_item="true")["id"] for u in post["images"]]
+        for k in kids:
+            wait_ig(k)
+        ig = call("POST", f"{IG_ID}/media", media_type="CAROUSEL", children=",".join(kids), caption=ig_caption)
     else:
         fb = call("POST", f"{PAGE_ID}/photos", url=post["image"],
                   caption=f"{post['caption']}\n\nOn eBay: {link(p)}")
         fb_id = fb.get("post_id") or fb["id"]
         ig = call("POST", f"{IG_ID}/media", image_url=post["image"], caption=ig_caption)
-    for _ in range(60):     # the container must finish before it can publish (a Reel takes longer)
-        if call("GET", ig["id"], fields="status_code").get("status_code") == "FINISHED":
-            break
-        time.sleep(5)
-    else:
-        raise RuntimeError(f"Instagram container {ig['id']} never finished; Facebook post {fb_id} IS live")
+    wait_ig(ig["id"], f"; Facebook post {fb_id} IS live")
     ig_id = call("POST", f"{IG_ID}/media_publish", creation_id=ig["id"])["id"]
     fb_url = call("GET", fb_id, fields="permalink_url").get("permalink_url")
     ig_url = call("GET", ig_id, fields="permalink").get("permalink")
@@ -373,7 +422,7 @@ def cmd_plan(propose):
             continue
         sim.append({"at": post["when"]})
         print(f"[{post['n']}] {at:%a %d %b %H:%M} UTC  {post['key']}  tests: {post.get('tests')}\n"
-              f"    {post['caption']}\n    {'video ' + post['video'] if post.get('video') else 'photo ' + post['image']}\n    link  {link(p)}")
+              f"    {post['caption']}\n    {'video ' + post['video'] if post.get('video') else 'carousel ' + post['carousel'] if post.get('carousel') else 'photo ' + post['image']}\n    link  {link(p)}")
     if bad:
         print("\nREFUSED:\n  " + "\n  ".join(bad))
         return 1
@@ -483,6 +532,12 @@ def selftest():
         want("no approved card means no post", False)
     except Stop as e:
         want("no approved card means no post", "card" in str(e))
+    hanger = product("closet-hanger-5tier-black")
+    car = {"n": 50, "key": "closet-hanger-5tier-black", "carousel": "closet-hanger-1", "when": "2026-10-04T17:00:00Z",
+           "caption": "x", "images": __import__("compose_carousel").urls("closet-hanger-1")}
+    want("a carousel drawn for this product from its own photos passes", carousel_problems(car, hanger) == [])
+    want("a carousel made for another product is refused",
+         any("was made for" in x for x in carousel_problems(dict(car, key="remote-organizer-4"), p)))
     import unittest.mock as um
     recs = [{"at": "2026-10-02T15:08:08+00:00", "facebook": {"id": "fb7", "url": "p"},
              "instagram": {"id": "ig7"}, "instagram_gone": "2026-10-02"},

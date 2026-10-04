@@ -1,0 +1,78 @@
+# Carousels for Instagram and Facebook (owner, 2026-10-04)
+
+The owner's words that day: carousels instead of the one-photo posts, starting that day, 3 posts a
+day; a commercial brand with the mascot as its face, not a personal brand. Reels stay where real
+footage of the product is on file (`docs/marketing/meta.md`); every other post is a carousel.
+Code: `compose_carousel.py` draws, `meta_post.py` posts. Brand colours and type: `docs/brand.md`.
+
+## The face of the brand: the mascot
+
+The wave mascot (`compose_video._mascot_frame`, the owner's design of 2026-09-30) is the brand's
+face, the way a store has a logo and a character rather than a founder. It appears on the FIRST
+slide (small, bottom left, with a speech bubble) and the LAST slide (large, centre), never on the
+slides between, so the product owns the middle. It speaks in the first person, short and friendly
+("Swipe, I'll show you how it hangs."). It is a cartoon, never presented as a person, a buyer or
+a review: nothing it says may read as a testimonial (`docs/marketing/meta.md` rule 8).
+
+## The format
+
+- 1080 x 1350 (Instagram's 4:5 portrait), JPEG. 5 or 6 slides; Meta allows 2 to 10.
+- Palette C from `brand.py`: sky to white background for photo slides, `deep` for word slides and
+  the end card, `gold` for the price pill, the slide counter on dark slides, numbers and ticks.
+  White text only on `deep`. Headlines in Anton capitals, body in Arial bold.
+- Every slide carries the slide counter (top right) and, except the end card, the wordmark (top
+  left). Every slide but the last says "swipe" bottom right.
+
+## The slide types (`kind` in the job file)
+
+| kind | What it is | Used for |
+|---|---|---|
+| `cover` | listing photo in a rounded card, headline under it, the mascot and its bubble | slide 1, the thumbnail: it must stop the scroll alone |
+| `statement` | words only on `deep`: a big question or claim, a gold rule, 1 to 3 short lines | the problem, or what the product is NOT |
+| `photo` | listing photo card, headline, then ticks (`lines`) or numbered gold discs (`steps`) | how it works, sizes, what is in the pack |
+| `end` | the mascot large, "Want one?", the price pill, "Tap the link in our bio." | always the last slide |
+
+A photo is `fit: "cover"` (fills the card) by default; a diagram or size chart is
+`fit: "contain"`, so no part or measurement is cut off.
+
+## The story: product story (5 or 6 slides)
+
+1. **Cover**: the problem the buyer recognises, as a headline ("Closet rod full again?" style or
+   "5 shirts. One spot on the rod."), the best real photo, the mascot inviting the swipe.
+2. **Statement**: the problem, then the fix in one line.
+3. **Photo with steps**: how it works, 3 numbered steps from the listing's own description.
+4. **Photo with ticks**: sizes and what is in the pack, the record's required lines word for word.
+5. Optional **statement** "What it is not": the record's negated and limiting lines (the draft
+   stopper's "Not a pest or insect barrier").
+6. **End** card with the price on file.
+
+## The honesty rules (enforced by `meta_post.carousel_problems` before anything is sent)
+
+- Every picture is a crop of the listing's own photos (`kit images/`, the product file's gallery).
+  A photo that shows more than one unit is followed by a slide saying what is in the pack.
+- Every word on every slide passes the same check as a caption: no word the product's record bans,
+  no global ban, no en or em dash, and exactly one price, equal to the price on file. A banned word
+  stays banned even inside a warning, so say it another way ("windows with two layers of glass").
+- Read the product's record (`python products.py show <key>`) before writing a slide; its
+  `required` lines belong on the slides.
+
+## Making one
+
+1. Write `product data/carousels/<job>.json` (the key, then the slides as above; jobs are named
+   `<product>-<n>`).
+2. `python compose_carousel.py render <job>` and look at every slide and the contact sheet
+   (`product data/carousels/<job>_sheet.jpg`).
+3. `python compose_carousel.py deploy` publishes the slides on `wavebreak8.pages.dev/c/<job>/`
+   and checks each answers as a JPEG. A deployment replaces the whole site, so it is always the
+   whole `cloudflare/pages/public` folder from master plus the new slides.
+4. Add the post to `product data/meta_batch.json`: `carousel` (the job), `images`
+   (`compose_carousel.py urls <job>`), `caption`, `when`, `tests`. `python meta_post.py plan` runs
+   every gate; the posting routine sends it at its slot.
+5. Commit the job, its slides and the batch to master the same day.
+
+## The schedule
+
+Three slots a day, 01:00, 15:00 and 20:00 UTC (9pm, 11am and 4pm US Eastern; the routine
+`wavebreak8 Meta posting` runs at 5 past each). Reels where footage is on file, carousels for
+everything else. How a carousel did is read on reach, saves and shares per post (Instagram counts
+bio link taps for the whole account, never per post).

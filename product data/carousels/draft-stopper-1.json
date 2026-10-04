@@ -1,0 +1,16 @@
+{
+ "job": "draft-stopper-1",
+ "key": "door_draft_stopper_36in_black",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/draft_stopper_hero.png", "crop": [0.08, 0.08, 0.94, 0.92], "fit": "contain",
+   "title": "Feel a draft under the door?", "say": "Swipe, this one slides right under."},
+  {"kind": "statement", "title": "The gap under the door", "lines": ["It lets the draft in.", "It lets the light in.", "One stopper covers it on both sides of the door."]},
+  {"kind": "photo", "photo": "kit images/draft_stopper_size.png", "crop": [0.12, 0.19, 0.88, 0.79], "fit": "contain",
+   "title": "Measure your door first", "lines": ["93 cm (36.6 in) long", "Measure the width of your door and the height of the gap", "Sizes from the supplier's size chart"]},
+  {"kind": "photo", "photo": "kit images/draft_stopper_value.png", "crop": [0.02, 0.26, 0.47, 0.75], "fit": "contain",
+   "title": "In the pack", "lines": ["One stopper in the pack, black", "Fabric cover over two foam tubes", "Push it under the door by hand"]},
+  {"kind": "statement", "title": "What it is not", "lines": ["Not a pest or insect barrier.", "No warmth, cold or sound rating is claimed.", "It blocks the draft and the light."]},
+  {"kind": "end", "title": "Want one?", "price": "8.98", "say": "Tap the link in our bio."}
+ ]
+}

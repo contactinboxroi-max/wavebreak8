@@ -161,6 +161,11 @@ left out. A dropped batch post does not count as scheduled.
    ships). The Instagram bio still says "home, car and outdoors": changing it is the owner's
    (Instagram's API cannot edit a bio), suggested text "Small everyday fixes and gifts for home,
    car and outdoors. Ships to the US with tracking. Tap the link below."
+7c. **Since 2026-10-04 (owner): carousels replace the one-photo posts, from that day, 3 posts a
+   day.** Reels stay where real footage is on file; every other post is a carousel with the mascot
+   as the brand's face. The design system, the slide types, the honesty checks and how to make
+   one: `docs/marketing/carousel.md`. The routine `wavebreak8 daily carousels` fills the next
+   day's three slots (01:00, 15:00, 20:00 UTC).
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that

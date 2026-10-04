@@ -1,0 +1,59 @@
+{
+ "job": "pants-hanger-1",
+ "key": "pants-hanger-multilayer-white",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/pants_hanger_value.png",
+   "crop": [
+    0.03,
+    0.255,
+    0.506,
+    0.73
+   ],
+   "title": "7 pairs of pants, one hanger",
+   "say": "Swipe, the bars swing out."
+  },
+  {
+   "kind": "statement",
+   "title": "Pants piled on a chair?",
+   "lines": [
+    "Hang seven pairs on one hanger.",
+    "Each bar holds one pair."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/pants_hanger_hero.png",
+   "crop": [
+    0.2,
+    0.02,
+    0.8,
+    0.98
+   ],
+   "fit": "contain",
+   "title": "How it works",
+   "steps": [
+    "Hang it on the closet rod by its hook",
+    "Lay one pair over each of the 7 bars",
+    "Swing a bar out to reach the pair you want"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "In the pack",
+   "lines": [
+    "In the pack: 1 pants hanger",
+    "7 bars, one pair of pants on each",
+    "White frame, metal bars"
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.05",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
