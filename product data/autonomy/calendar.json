@@ -367,6 +367,15 @@
    "then": "If product data/candidates/christmas_2025.json does not exist, the desktop read (desktop queue terapeak-christmas-2025) has not happened: say so to the owner in one line and re-date this 3 days on. Else join every batch_log line whose (ebay-<id>) key is in that file and count products checked and passed. If 100 or more were checked and the pass rate is not above 2.4%, stop: drop --candidates from the daily run, tell the owner, and mark this done. If fewer than 100, re-date 3 days on. Also report the two windows' sold totals in product data/sold_scout.json (lanes ending '(2025-10-04 to 2025-11-15)' against '(2025-11-16 to 2025-12-05)'): how much of last year's Christmas buying came before goal 3's date. The source ends 2026-12-05 whatever this shows.",
    "repeat_days": null,
    "goal": "feedback-runway"
+  },
+  {
+   "id": "ad-test-early-readout",
+   "due": "2026-10-18",
+   "what": "Read the 12% against 2% ad test early (ebay-ad-rate-new-singles-2026-09) for goal 3",
+   "why": "Owner \"Yes 1 and 2\", 2026-10-04: the planned 2026-11-04 read is too late to help 20 sales by 2026-11-15. Views are the bottleneck (1,957 showings and 112 views across 43 listings in the 14 days to 2026-10-02, 1 sale).",
+   "then": "Read impressions per listing-day for both arms over each listing's days live (up to 14), pooled per arm, with the win rule in product data/brand_ab.json (12% wins only at 1.5 times the 2% arm). If 12% wins, show the owner the exact list of new and non-kit live listings that would move to 12%, each still at or over the $1.00 worst-case floor, and move them only after that yes. If not, say so and keep 2%.",
+   "repeat_days": null,
+   "done": false
   }
  ]
 }

@@ -1116,9 +1116,25 @@ def last_survivor(key):
     raise SystemExit(f"{key}: no scout read on file")
 
 
+UNDERCUT = 0.50   # owner "Yes 1 and 2", 2026-10-04: price just under the cheapest identical listing
+
+
+def undercut(sells, cost, ad):
+    """The card's price: UNDERCUT under the cheapest identical listing's price, raised back toward
+    it only as far as the $1.00 worst-case floor needs, never above it (owner, 2026-10-04). A
+    product that does not clear the floor at the competitor's own price already failed."""
+    floor = charter.limit("new_product_min_net_usd")
+    cents = round(sells * 100)
+    for c in range(max(cents - round(UNDERCUT * 100), 1), cents + 1):
+        if charter.new_product_net(c / 100, cost, ad) >= floor:
+            return c / 100
+    return sells
+
+
 def confirm(key, title, name, price=None, ad=None, pick=1):
     """After the eye check: survivor number `pick` on the sheet becomes a card and a PASS line.
-    The price defaults to the price that sells; tickets.propose refuses one under the floor.
+    The price defaults to undercut(): $0.50 under the price that sells, or as close under it as the
+    $1.00 floor allows; tickets.propose refuses one under the floor.
 
     The card is filed under `name`, the product's own key (owner, 2026-10-03), because that is the
     key products.py publishes under: a card filed under the competitor's eBay id had to be voided
@@ -1137,8 +1153,8 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
     if (HERE / "product data" / "products" / f"{name}.json").exists():
         raise SystemExit(f"--name {name}: a product file with that key already exists")
     b = o["best"] = o["survivors"][pick - 1]
-    price = float(price or b["sells"])
     ad = float(ad if ad is not None else charter.limit("new_product_default_ad"))
+    price = float(price or undercut(b["sells"], b["cost"], ad))
     ev = b["evidence"][0]
     summary = (f"AE {b['pid']} {', '.join(map(str, b['props'].values())) or 'one option'} sku {b['sku']} "
                f"${b['price']:.2f} + ${b['ship']:.2f} from {b['shipFrom']}, {b['days']} days (policy "
