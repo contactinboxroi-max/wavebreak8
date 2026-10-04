@@ -376,6 +376,46 @@
    "then": "Read impressions per listing-day for both arms over each listing's days live (up to 14), pooled per arm, with the win rule in product data/brand_ab.json (12% wins only at 1.5 times the 2% arm). If 12% wins, show the owner the exact list of new and non-kit live listings that would move to 12%, each still at or over the $1.00 worst-case floor, and move them only after that yes. If not, say so and keep 2%. THEN the five bracelets of 2026-10-04 (owner \"After 10-18\", 2026-10-04): re-read the cheapest identical listing for each, work out scout.undercut at its live ad, and show the owner the exact new prices beside today's (as shown 2026-10-04: heart 13.90 to 13.40, multicolor 12.98 to 12.48, purple 12.51 to 12.01, tiger eye 15.90 to 15.40, wristband 8.90 to 8.40); reprice each only after that yes, one at a time (reprice_apply.py, docs/rules/price-promo.md).",
    "repeat_days": null,
    "done": false
+  },
+  {
+   "id": "fulfilment-dial-expiry",
+   "due": "2026-10-27",
+   "what": "The FULFILMENT dial (tracking uploaded with no yes per order) ends 2026-10-31",
+   "why": "After that date each tracking upload waits for the owner's yes, which the owner wants to avoid during the semester (owner, 2026-10-04: 'start my semester without having to think about this business'), and late tracking risks goal 1.",
+   "then": "Show the owner the dial in plain words and ask whether to extend it (a date, or no end). Commit the answer to the charter the same day.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "orders-arrive"
+  },
+  {
+   "id": "selling-limit-backup",
+   "due": "2026-11-07",
+   "what": "Has eBay raised the monthly selling limit ($13,000 and 1,100 units)? The owner asked eBay before 2026-10-04.",
+   "why": "At the pace of the 10 days to 2026-10-04 the $13,000 is reached around 2026-11-14, at 5 new listings a day around 2026-10-30 (docs/owner-decisions.md 2026-10-04). The daily message reads the limit live every morning.",
+   "then": "If the daily message shows the limit raised, mark this done. If not, show the owner a card to lower stock to 2 per listing (roughly doubles the room) and wait for the yes.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "feedback-runway"
+  },
+  {
+   "id": "meta-data-access-renewal",
+   "due": "2026-12-13",
+   "what": "Meta data access for META_PAGE_TOKEN ends 2026-12-27 06:40 UTC (docs/marketing/meta.md)",
+   "why": "On that date Facebook and Instagram posting and the goal 7 reads stop until the owner renews data access in Meta. Renewing is the owner's (CREDENTIAL).",
+   "then": "Tell the owner two weeks ahead, with the steps: Meta for Developers, the app Wavebreak8 Posting, renew data access. After it, run python meta_post.py check and record the new date.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "meta-clicks"
+  },
+  {
+   "id": "curtain-lights-hero-photo",
+   "due": "2026-10-06",
+   "what": "Does the curtain lights' first listing photo read as longer than the product's 1 m (3.3 ft) drop?",
+   "why": "Seen 2026-10-04 while choosing carousel photos: the hero shows the lights over a whole window; its band says 3.3 ft drop, and the record bans 'floor-length'. Left out of carousels until read.",
+   "then": "Compare the hero with the record (python products.py show curtain-lights-100). If it can mislead, put the size diagram first in the gallery (MEDIA dial auto until 2026-11-15) and report it; if not, mark done and allow it in carousels.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "no-loss"
   }
  ]
 }

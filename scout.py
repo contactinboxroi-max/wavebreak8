@@ -788,13 +788,19 @@ def today():
 
 def logged(key):
     """True when a batch_log line names this key and none of its lines says to re-check it after a
-    date that has passed (feedback-batch.md step 1)."""
+    date that has passed (feedback-batch.md step 1). A NOT EVALUATED line from a failed read (eBay
+    or AliExpress timing out, or the daily limit) never blocks a later check: on 2026-10-04, 346
+    products were logged that way during an eBay outage and would otherwise never be read again."""
     text = LOG.read_text(encoding="utf-8") if LOG.exists() else ""
-    lines = [l for l in text.splitlines() if f"({key})" in l]
+    lines = [l for l in text.splitlines() if f"({key})" in l and not READ_FAILED.search(l)]
     if not lines:
         return False
     after = [m.group(1) for l in lines for m in [re.search(r"[Rr]e-check after (\d{4}-\d\d-\d\d)", l)] if m]
     return not (after and max(after) <= today())
+
+
+READ_FAILED = re.compile(r"NOT EVALUATED, (?:eBay listing \d+ could not be read|AliExpress item \d+ could not be read|"
+                         r"no eBay listing of it could be read|a read failed after retries|.*the eBay daily limit)")
 
 
 def append_log(text):
