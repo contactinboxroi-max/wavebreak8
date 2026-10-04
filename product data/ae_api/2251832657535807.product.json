@@ -1,0 +1,398 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:10;249:200002600#B22",
+      "offer_sale_price": "4.81",
+      "sku_id": "12000053540001899",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.81",
+      "offer_bulk_sale_price": "4.81",
+      "sku_available_stock": 998,
+      "id": "136:10;249:200002600#B22",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_property_name": "Emitting Color",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "7w",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "B22",
+         "property_value_id": 200002600,
+         "sku_property_id": 249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:10;249:200003602#E14 220V",
+      "offer_sale_price": "4.08",
+      "sku_id": "12000053244739027",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.08",
+      "offer_bulk_sale_price": "4.08",
+      "sku_available_stock": 994,
+      "id": "136:10;249:200003602#E14 220V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_property_name": "Emitting Color",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "6w",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "E14 220V",
+         "property_value_id": 200003602,
+         "sku_property_id": 249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:10;249:200003600#E12 Red",
+      "offer_sale_price": "4.08",
+      "sku_id": "12000055873560876",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.08",
+      "offer_bulk_sale_price": "4.08",
+      "sku_available_stock": 999,
+      "id": "136:10;249:200003600#E12 Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_property_name": "Emitting Color",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "12w",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "E12 Red",
+         "property_value_id": 200003600,
+         "sku_property_id": 249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:10;249:200002596#E27 Red",
+      "offer_sale_price": "4.81",
+      "sku_id": "12000055873560877",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.81",
+      "offer_bulk_sale_price": "4.81",
+      "sku_available_stock": 995,
+      "id": "136:10;249:200002596#E27 Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_property_name": "Emitting Color",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "14w",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "E27 Red",
+         "property_value_id": 200002596,
+         "sku_property_id": 249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:10;249:200002590#E27 220V",
+      "offer_sale_price": "4.81",
+      "sku_id": "12000055873560874",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.81",
+      "offer_bulk_sale_price": "4.81",
+      "sku_available_stock": 992,
+      "id": "136:10;249:200002590#E27 220V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_property_name": "Emitting Color",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "10w",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "E27 220V",
+         "property_value_id": 200002590,
+         "sku_property_id": 249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:10;249:200002592#E14 Red",
+      "offer_sale_price": "4.08",
+      "sku_id": "12000055873560875",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.08",
+      "offer_bulk_sale_price": "4.08",
+      "sku_available_stock": 989,
+      "id": "136:10;249:200002592#E14 Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_property_name": "Emitting Color",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "11w",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "E14 Red",
+         "property_value_id": 200002592,
+         "sku_property_id": 249
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:10;249:200002603#E12 220V",
+      "offer_sale_price": "3.82",
+      "sku_id": "12000055873560873",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.82",
+      "offer_bulk_sale_price": "3.82",
+      "sku_available_stock": 986,
+      "id": "136:10;249:200002603#E12 220V",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_property_name": "Emitting Color",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "9w",
+         "sku_property_name": "Wattage",
+         "property_value_definition_name": "E12 220V",
+         "property_value_id": 200002603,
+         "sku_property_id": 249
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S10df7f43c6a548919271488500a435f2m.jpg;https://ae01.alicdn.com/kf/HTB15SaPf9_I8KJjy0Foq6yFnVXae.jpg;https://ae01.alicdn.com/kf/HTB1741Hb3jN8KJjSZFkq6yboXXa8.jpg;https://ae01.alicdn.com/kf/HTB1xdGLbWLN8KJjSZFvq6xW8VXaM.jpg;https://ae01.alicdn.com/kf/HTB1tvW1fZbI8KJjy1zdq6ze1VXaZ.jpg;https://ae01.alicdn.com/kf/HTB1KxOKf22H8KJjy0Fcq6yDlFXal.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 4,
+    "package_length": 14,
+    "gross_weight": "0.033",
+    "package_type": true,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 3,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 32843850559,
+    "sub_product_id": "{\"US\":2251832657535807}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa71b9e3503f44f87a42f67689a1ba1c0o.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9ab6025f2288440daa2ba0a9cc0d6da3z.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc72c8f584f434202990ca930f902742cd.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S845d2f77f1ed46b3b58e0fffc6e47f7fF.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6f2bab3aa6684e89ace90209d8853022q.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S901b9fa902c54061abf8a9a825647a8bo.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S97e3f76b08044d959c73572bf9b9bee34.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB11HnQGVXXXXXsaXXXq6xXFXXXU/221087041/HTB11HnQGVXXXXXsaXXXq6xXFXXXU.jpg\",\"style\":{\"width\":0,\"height\":0}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1DJzKGpXXXXXzapXXq6xXFXXX8/221087041/HTB1DJzKGpXXXXXzapXXq6xXFXXX8.jpg\",\"style\":{\"width\":0,\"height\":0}}}]}",
+    "subject": "2PCS Candle Light E12 E27 E14 B22 LED Bulbs AC220V Landscape Lighting Red 360 Degree Lighting PC Plastic LED Lamp",
+    "evaluation_count": "11",
+    "sales_count": "19",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.5",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 390402,
+    "product_id": 2251832657535807,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"http://sc01.alicdn.com/kf/HTB1nQ5Nf0rJ8KJjSspaq6xuKpXaS.jpg\" slate-data-type=\"image\"/><img src=\"http://sc01.alicdn.com/kf/HTB1GGDdf_nI8KJjy0Ffq6AdoVXaa.jpg\" slate-data-type=\"image\"/><img src=\"http://sc02.alicdn.com/kf/HTB1jzyEf_nI8KJjSszbq6z4KFXaV.jpg\" slate-data-type=\"image\"/><img src=\"http://sc02.alicdn.com/kf/HTB1LC1_f_vI8KJjSspjq6AgjXXa8.jpg\" slate-data-type=\"image\"/><img src=\"http://sc02.alicdn.com/kf/HTB12KiLbWLN8KJjSZFvq6xW8VXaN.jpg\" slate-data-type=\"image\"/><img src=\"http://sc02.alicdn.com/kf/HTB1sEuzf0zJ8KJjSspkq6zF7VXav.jpg\" slate-data-type=\"image\"/><img src=\"http://sc02.alicdn.com/kf/HTB1OiiSf8DH8KJjSspnq6zNAVXag.jpg\" slate-data-type=\"image\"/></p><p><img style=\"font-family:arial;font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" width=\"810\" height=\"474\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB11HnQGVXXXXXsaXXXq6xXFXXXU/221087041/HTB11HnQGVXXXXXsaXXXq6xXFXXXU.jpg\" slate-data-type=\"image\"/><img style=\"font-family:arial;font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" width=\"811\" height=\"525\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1DJzKGpXXXXXzapXXq6xXFXXX8/221087041/HTB1DJzKGpXXXXXzapXXq6xXFXXX8.jpg\" slate-data-type=\"image\"/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 8393886965,
+      "attr_name": "Brand Name",
+      "attr_value": "zxjien"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 134,
+      "attr_name": "Power Source",
+      "attr_value": "AC"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002537,
+      "attr_name": "Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002544,
+      "attr_name": "Certification",
+      "attr_value": "ROHS"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204835,
+      "attr_name": "Luminous Flux",
+      "attr_value": "249-2000"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1983482619,
+      "attr_name": "Voltage",
+      "attr_value": "241\u4f0f-260\u4f0f"
+     },
+     {
+      "attr_name_id": 200494265,
+      "attr_value_id": 23399582356,
+      "attr_name": "Control Method",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 1438,
+      "attr_value_id": 200004047,
+      "attr_name": "Occasion",
+      "attr_value": "Living room"
+     },
+     {
+      "attr_name_id": 200001039,
+      "attr_value_id": 203053806,
+      "attr_name": "Luminous Flux",
+      "attr_value": "249 Lumens & Under"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 1094,
+      "attr_name": "Shape",
+      "attr_value": "FLAME"
+     },
+     {
+      "attr_name_id": 200000522,
+      "attr_value_id": -1,
+      "attr_name": "Average Life (hrs)",
+      "attr_value": "50000"
+     },
+     {
+      "attr_name_id": 380,
+      "attr_value_id": -1,
+      "attr_name": "Length",
+      "attr_value": "70/90MM"
+     },
+     {
+      "attr_name_id": 200000834,
+      "attr_value_id": 200004026,
+      "attr_name": "Led Bulb Type",
+      "attr_value": "Candle Bulb"
+     },
+     {
+      "attr_name_id": 200000523,
+      "attr_value_id": 200004000,
+      "attr_name": "Beam Angle(\u00b0)",
+      "attr_value": "360\u00b0"
+     },
+     {
+      "attr_name_id": 200000519,
+      "attr_value_id": 1418,
+      "attr_name": "Base Type",
+      "attr_value": "E14"
+     },
+     {
+      "attr_name_id": 200009061,
+      "attr_value_id": 201441925,
+      "attr_name": "Power Tolerance",
+      "attr_value": "1%"
+     },
+     {
+      "attr_name_id": 180,
+      "attr_value_id": 200002567,
+      "attr_name": "Color Temperature",
+      "attr_value": "<2700K"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002587,
+      "attr_name": "Item Type",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101245211,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop2883051 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c5a217911003708321313",
+  "_trace_id_": "210152bd17911003708317797e0d4c"
+ }
+}
