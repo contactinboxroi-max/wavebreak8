@@ -1,0 +1,204 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200006153#Green-Oxford Cloth",
+      "offer_sale_price": "40.19",
+      "sku_id": "12000060526986345",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "40.19",
+      "offer_bulk_sale_price": "40.19",
+      "sku_available_stock": 499,
+      "id": "14:200006153#Green-Oxford Cloth",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": " Light Yellow",
+         "sku_image": "https://ae01.alicdn.com/kf/S0972eb97b77b49a9aaaa356712593c5aV.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green-Oxford Cloth",
+         "property_value_id": 200006153,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006152#Red-PE",
+      "offer_sale_price": "37.23",
+      "sku_id": "12000060526986344",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.23",
+      "offer_bulk_sale_price": "37.23",
+      "sku_available_stock": 499,
+      "id": "14:200006152#Red-PE",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "light green",
+         "sku_image": "https://ae01.alicdn.com/kf/S8cbc8ced74a1441eae48acf2ab8e2db7O.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red-PE",
+         "property_value_id": 200006152,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151#Green-Non Woven",
+      "offer_sale_price": "37.21",
+      "sku_id": "12000060526986343",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.21",
+      "offer_bulk_sale_price": "37.21",
+      "sku_available_stock": 499,
+      "id": "14:200006151#Green-Non Woven",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S0e23421b6b904f318f426d0bbe5158ead.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Green-Non Woven",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:202010806#Red-Non Woven",
+      "offer_sale_price": "37.24",
+      "sku_id": "12000060526986342",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.24",
+      "offer_bulk_sale_price": "37.24",
+      "sku_available_stock": 499,
+      "id": "14:202010806#Red-Non Woven",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Bronze",
+         "sku_image": "https://ae01.alicdn.com/kf/S2f2f9c0679f64c7f84e8676300ddf46e4.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Red-Non Woven",
+         "property_value_id": 202010806,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa6f0577bd345468787ebbf0cdb05399co.jpg",
+       "ali_member_id": 2680200029,
+       "media_id": 5000626184503,
+       "media_url": "https://video.aliexpress-media.com/play/5000626184503.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S73b02d08e5aa4959bb14a6f5d72d89adf.jpg;https://ae01.alicdn.com/kf/S849d63ca3ddc4490a389397107833e6bI.jpg;https://ae01.alicdn.com/kf/S709efb14fda44f09a8157a42d0751ba5k.jpg;https://ae01.alicdn.com/kf/Sfec79a4bea274a988f93c3f660279c11s.jpg;https://ae01.alicdn.com/kf/S9f77ce00fdfd4cf9904a6878b5b2b03cE.jpg;https://ae01.alicdn.com/kf/S94b3e6d7057d448f88cea72b715ff1d5C.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "1.155",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013185311291,
+    "sub_product_id": "{\"US\":3256812998996539}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Name: Christmas Ornament Storage Box\\r\\nMaterial: Non-woven fabric / 600D Oxford Fabric (Optional)\\r\\nColor: Red, Green\\r\\nClosure: Hook and loop lid\\r\\nCapacity: Up to 64 Christmas baubles\\r\\nCompartment: Removable cardboard dividers\\r\\nFolded Size: 30x30x5cm(11.81x11.81x1.97in)\\r\\nOuter Dimension: 30x30x30cm(11.81x11.81x11.81in)\\r\\nAccessories: 2 reinforced side handles, label window\\n\\nFeatures:\\r\\n1. 64 individual divided compartments, safely store Christmas baubles, ornaments and holiday decorations, prevent scratches and collision damage.\\r\\n2. Made of durable non-woven fabric or thick 600D oxford cloth, dustproof and moisture resistant, protect your seasonal ornaments all year round.\\r\\n3. Foldable design, can be flattened when not in use to save storage space, easy to store in closet, garage or attic.\\r\\n4. Equipped with two sturdy fabric side handles for easy carrying; transparent label slot to quickly identify contents.\\r\\n5. Removable cardboard dividers allow flexible layout; hook-and-loop sealed lid keeps dust out and ornaments secure.\\r\\n6. Ideal for Christmas balls, festive trinkets, small holiday decor; perfect for home seasonal storage after Christmas party.\\r\\n\\r\\nNotes:\\r\\n1.Transition: 1cm(0.39in)=10mm=0.39inch\\r\\n2.Please allow 1-3mm(0.04-0.12in) error due to manual measurement. pls make sure you do not mind before you bid.\\r\\n3.Due to the difference between different monitors, the picture may not reflect the actual color of the item. Thank you!\\r\\n\\r\\nPacking:\\r\\n1 x Christmas Ornament Storage Box (dividers included, ornaments not included)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S94b3e6d7057d448f88cea72b715ff1d5C.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa47c71422d3f47b0931bc960941700c7G.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1b60ed0e6d4440c90619a3be5c76cb5P.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S961216d1254145f6b04b96a305e17b21j.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2fc0cdc575b34aa3bab192cd2303d4ddS.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S11cdc0e862ff4438a5bca309723f76ac3.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S849d63ca3ddc4490a389397107833e6bI.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S709efb14fda44f09a8157a42d0751ba5k.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8a6e15d4ccf246f5b934e01657ff614dz.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S302624db0d124a6c94cdad0e16fd9ddb8.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9f77ce00fdfd4cf9904a6878b5b2b03cE.jpg\",\"style\":{}}}]}",
+    "subject": "Non Woven Fabric Christmas Ornament Storage Box 64 Compartment Foldable Xmas Decor Organizer Seasonal Decoration Storage Box",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200379145,
+    "product_id": 3256812998996539,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Product Name: Christmas Ornament Storage Box<br>Material: Non-woven fabric / 600D Oxford Fabric (Optional)<br>Color: Red, Green<br>Closure: Hook and loop lid<br>Capacity: Up to 64 Christmas baubles<br>Compartment: Removable cardboard dividers<br>Folded Size: 30x30x5cm(11.81x11.81x1.97in)<br>Outer Dimension: 30x30x30cm(11.81x11.81x11.81in)<br>Accessories: 2 reinforced side handles, label window\n\nFeatures:<br>1. 64 individual divided compartments, safely store Christmas baubles, ornaments and holiday decorations, prevent scratches and collision damage.<br>2. Made of durable non-woven fabric or thick 600D oxford cloth, dustproof and moisture resistant, protect your seasonal ornaments all year round.<br>3. Foldable design, can be flattened when not in use to save storage space, easy to store in closet, garage or attic.<br>4. Equipped with two sturdy fabric side handles for easy carrying; transparent label slot to quickly identify contents.<br>5. Removable cardboard dividers allow flexible layout; hook-and-loop sealed lid keeps dust out and ornaments secure.<br>6. Ideal for Christmas balls, festive trinkets, small holiday decor; perfect for home seasonal storage after Christmas party.<br><br>Notes:<br>1.Transition: 1cm(0.39in)=10mm=0.39inch<br>2.Please allow 1-3mm(0.04-0.12in) error due to manual measurement. pls make sure you do not mind before you bid.<br>3.Due to the difference between different monitors, the picture may not reflect the actual color of the item. Thank you!<br><br>Packing:<br>1 x Christmas Ornament Storage Box (dividers included, ornaments not included)</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S94b3e6d7057d448f88cea72b715ff1d5C.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa47c71422d3f47b0931bc960941700c7G.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb1b60ed0e6d4440c90619a3be5c76cb5P.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S961216d1254145f6b04b96a305e17b21j.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2fc0cdc575b34aa3bab192cd2303d4ddS.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S11cdc0e862ff4438a5bca309723f76ac3.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S849d63ca3ddc4490a389397107833e6bI.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S709efb14fda44f09a8157a42d0751ba5k.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S8a6e15d4ccf246f5b934e01657ff614dz.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S302624db0d124a6c94cdad0e16fd9ddb8.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9f77ce00fdfd4cf9904a6878b5b2b03cE.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 360758,
+      "attr_name": "Material",
+      "attr_value": "Oxford"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103793198,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "YOLO HOME Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210142ba17911006182365726",
+  "_trace_id_": "21013cc017911006182351459e0db3"
+ }
+}
