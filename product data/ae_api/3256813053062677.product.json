@@ -1,0 +1,332 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:200002573#Black",
+      "offer_sale_price": "24.34",
+      "sku_id": "12000060614383187",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "48.68",
+      "offer_bulk_sale_price": "24.34",
+      "sku_available_stock": 469,
+      "id": "136:200002573#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "RGB",
+         "sku_image": "https://ae01.alicdn.com/kf/Hbd39644664f74aa9b18b628856c99efeO.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 200002573,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:175#White",
+      "offer_sale_price": "24.34",
+      "sku_id": "12000060614383186",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "48.68",
+      "offer_bulk_sale_price": "24.34",
+      "sku_available_stock": 99,
+      "id": "136:175#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/H1ee6bf12b3924ebba715dca38457c0a7X.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 175,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:29#Blue",
+      "offer_sale_price": "24.34",
+      "sku_id": "12000060614383189",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "48.68",
+      "offer_bulk_sale_price": "24.34",
+      "sku_available_stock": 471,
+      "id": "136:29#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/H6f7bab5c163049c6a49029e72d18601eq.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 29,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:10#Pink",
+      "offer_sale_price": "24.34",
+      "sku_id": "12000060614383188",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "48.68",
+      "offer_bulk_sale_price": "24.34",
+      "sku_available_stock": 472,
+      "id": "136:10#Pink",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Hd3d0be7431bb43e7898f554786ee8c0cw.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Pink",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://img.alicdn.com/imgextra/i4/6000000001674/O1CN01RrQPXg1OEjbpoo3Kx_!!6000000001674-0-tbvideo.jpg",
+       "ali_member_id": 231407414,
+       "media_id": 260761875238,
+       "media_url": "https://video.aliexpress-media.com/play/260761875238.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/H64ceca94b5154533bcb28d05ba354651h.jpg;https://ae01.alicdn.com/kf/H4d81caee03494b1f9eb32e9455d2fe4aL.jpg;https://ae01.alicdn.com/kf/Hee6c9d25987f4cf4ab0be2a812e7166bZ.jpg;https://ae01.alicdn.com/kf/H6f46147b26ca494da0ce17a30302725bd.jpg;https://ae01.alicdn.com/kf/H5e6d99a139e9421a93e5030d7429d3eeY.jpg;https://ae01.alicdn.com/kf/Hcd4ced11f91243ee9811413935f24c05m.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 13,
+    "package_length": 17,
+    "gross_weight": "0.300",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013239377429,
+    "sub_product_id": "{\"US\":3256813053062677}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Enjoy Two Projection Theme: Colorful Underwater World and Starry Sky, A great projector which can projected various patterns included jellyfish, sea horses, dolphins, clown fish, starfish, algae, shell, conch(Sea World Theme), stars and moons(Starry Sky Theme) and so on. fully arousing your kids' interests to learn more about the world and creatures.Note: pls make sure the top cover and one of the film been removed before use the projection theme.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Different Colors Mode: Warm white and red / bule / green LEDs project 8 colors light, nice different patterns make you feel like staying in the middle of UNDERWATER or becoming a star rover, it all depends on which projection theme you are using.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"More Amazing: The projector lamp could be 360\u00b0 rotation, either you want it rotate dynamic or become static, it can offer you an amazing&vivid vision, baby would love it.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Perfect Romantic Light And Best Warranty: enjoy the fabulous sea world in your room, creat an enjoyable and relaxing bedtime experience for children, soothe and comfort kids to sleep\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Buttons on the Light Base:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Right button:Power on/off\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Middle button:8 kinds of projection lighting effects.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Left button:Turn on/off the rotation and the warm light.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product Specification:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material : Plastic\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Input Voltage: DC 5V 1A\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Assembly Size: 13*12*13cm\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Included:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*Projector Lamp\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2*Projection Film (Undersea World&Starry Sky)\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*USB Charge Cable\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1*User Manual\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Notes:\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. The projector lamp can be powered by 4*AAA battery or DC 5V input. But don't use the batteries and USB DC5V at the same time, or it may damage the product.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. The lamp could be a night light or projector lamp. If you don\u2019t remove the top cover, it will be a night light in that case. And if you remove the top cover, it will be a projector lamp.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. When using the projection mode, please turn off the white light, the projection effect will be better.\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/Hd24d82a454104a8283269a28265cb5b6T.jpg\",\"style\":{\"width\":800,\"height\":1248}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/H08b02033194f45008402506a6af0aa07L.jpg\",\"style\":{\"width\":800,\"height\":755}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/Hcf211ade5ad34e2888111fc37a5664beY.jpg\",\"style\":{\"width\":800,\"height\":1152}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/Hd9575e82d2924c3e95a1667ef05e81dct.jpg\",\"style\":{\"width\":800,\"height\":936}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/H5d9b70de2d294d6daaa40c7fe0aa83bcZ.jpg\",\"style\":{\"width\":800,\"height\":1432}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/H479e8dd4630842c3b9c4d8b992424280l.jpg\",\"style\":{\"width\":800,\"height\":1207}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/H51c2022437094e87b2bfa4c3eec10f6a2.jpg\",\"style\":{\"width\":800,\"height\":1068}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/Hd15f021c69194dddbe8e54fc9434cbfer.jpg\",\"style\":{\"width\":800,\"height\":1027}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/H5ce0b54b289349f18c381d0a8976ff4ar.jpg\",\"style\":{\"width\":679,\"height\":679}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/H1e9e1c1e987443f8b47d9e4973cdc0f0z.jpg\",\"style\":{\"width\":1001,\"height\":1001}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/H45dd06f9a4da4822bedd78148acdfabf5.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/H41441afd5e744abb9f9c7de299228302z.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae-pic-a1.aliexpress-media.com/kf/H3727ef4521874b1bb9c69c9aa623cf41y.jpg\",\"style\":{\"width\":750,\"height\":750}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 X LED Night Light \",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 X USB Cable\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1 X User Manual\",\"style\":{\"color\":\"rgb(0, 0, 0)\"}}}]}",
+    "subject": "LED Rotating Night Light Projector Starry Sky for Kids - Star Master Sleep Aid Romantic USB Lamp Child Gift",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 39050508,
+    "product_id": 3256813053062677,
+    "detail": "<div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Features</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Enjoy Two Projection Theme: Colorful Underwater World and Starry Sky, A great projector which can projected various patterns included jellyfish, sea horses, dolphins, clown fish, starfish, algae, shell, conch(Sea World Theme), stars and moons(Starry Sky Theme) and so on. fully arousing your kids&#x27; interests to learn more about the world and creatures.Note: pls make sure the top cover and one of the film been removed before use the projection theme.<br/>Different Colors Mode: Warm white and red / bule / green LEDs project 8 colors light, nice different patterns make you feel like staying in the middle of UNDERWATER or becoming a star rover, it all depends on which projection theme you are using.<br/>More Amazing: The projector lamp could be 360\u00b0 rotation, either you want it rotate dynamic or become static, it can offer you an amazing&amp;vivid vision, baby would love it.<br/>Perfect Romantic Light And Best Warranty: enjoy the fabulous sea world in your room, creat an enjoyable and relaxing bedtime experience for children, soothe and comfort kids to sleep<br/>Buttons on the Light Base:<br/>Right button:Power on/off<br/>Middle button:8 kinds of projection lighting effects.<br/>Left button:Turn on/off the rotation and the warm light.<br/><br/>Product Specification:<br/>Material : Plastic<br/>Input Voltage: DC 5V 1A<br/>Assembly Size: 13*12*13cm<br/><br/>Package Included:<br/>1*Projector Lamp<br/>2*Projection Film (Undersea World&amp;Starry Sky)<br/>1*USB Charge Cable<br/>1*User Manual<br/><br/>Notes:<br/>1. The projector lamp can be powered by 4*AAA battery or DC 5V input. But don&#x27;t use the batteries and USB DC5V at the same time, or it may damage the product.<br/>2. The lamp could be a night light or projector lamp. If you don\u2019t remove the top cover, it will be a night light in that case. And if you remove the top cover, it will be a projector lamp.<br/>3. When using the projection mode, please turn off the white light, the projection effect will be better.<br/><br/></p><div><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/Hd24d82a454104a8283269a28265cb5b6T.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/H08b02033194f45008402506a6af0aa07L.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/Hcf211ade5ad34e2888111fc37a5664beY.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/Hd9575e82d2924c3e95a1667ef05e81dct.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/H5d9b70de2d294d6daaa40c7fe0aa83bcZ.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/H479e8dd4630842c3b9c4d8b992424280l.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/H51c2022437094e87b2bfa4c3eec10f6a2.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/Hd15f021c69194dddbe8e54fc9434cbfer.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/H5ce0b54b289349f18c381d0a8976ff4ar.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/H1e9e1c1e987443f8b47d9e4973cdc0f0z.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/H45dd06f9a4da4822bedd78148acdfabf5.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/H41441afd5e744abb9f9c7de299228302z.jpg\" slate-data-type=\"image\"/><img style=\"margin-bottom:10px\" class=\"detail-desc-decorate-image\" src=\"http://ae-pic-a1.aliexpress-media.com/kf/H3727ef4521874b1bb9c69c9aa623cf41y.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Packing List</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1 X LED Night Light <br/>1 X USB Cable<br/>1 X User Manual<br/></p></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203412024,
+      "attr_name": "Brand Name",
+      "attr_value": "Himist"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 1284,
+      "attr_name": "Voltage",
+      "attr_value": "5V"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204623,
+      "attr_name": "Luminous Flux",
+      "attr_value": "60-249"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 201446961,
+      "attr_name": "Type",
+      "attr_value": "Night light"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 349906,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 200003595,
+      "attr_name": "Shape",
+      "attr_value": "Ball"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349906,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 4000,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "4.5V"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 135,
+      "attr_name": "Power Source",
+      "attr_value": "DC"
+     },
+     {
+      "attr_name_id": 249,
+      "attr_value_id": 200006305,
+      "attr_name": "Wattage",
+      "attr_value": "0-5W"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "XK-1652"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 899,
+      "attr_name": "Body Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 235,
+      "attr_value_id": 1644,
+      "attr_name": "Power Generation",
+      "attr_value": "Switch"
+     },
+     {
+      "attr_name_id": 200000534,
+      "attr_value_id": 349906,
+      "attr_name": "Is Batteries Required",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002645,
+      "attr_name": "Item Type",
+      "attr_value": "Night Lights"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200001689,
+      "attr_name": "Use",
+      "attr_value": "HOLIDAY"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 1982300262,
+      "attr_name": "Certification",
+      "attr_value": "RoHs"
+     },
+     {
+      "attr_name_id": 272777098,
+      "attr_value_id": 200003454,
+      "attr_name": "Battery Type",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Product Name",
+      "attr_value": "LED Rotating Night Light Projector Starry Sky Star Master"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Features",
+      "attr_value": "Romantic Rotation Projector Starry Sky Undersea world"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Applicable",
+      "attr_value": "For Baby Kids Room Party Decorate Holiday Gifts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Function",
+      "attr_value": "Color Starry Sky Ocean Wave Projector Music Player"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101276126,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Himist Nightlight Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17910992713102799",
+  "_trace_id_": "2140da8b17910992713096609e0eb8"
+ }
+}
