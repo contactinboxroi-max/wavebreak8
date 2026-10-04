@@ -1,0 +1,267 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200001034:5740#NAO08-9",
+      "offer_sale_price": "3.16",
+      "sku_id": "12000056717806984",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.16",
+      "offer_bulk_sale_price": "3.16",
+      "sku_available_stock": 3,
+      "id": "200001034:5740#NAO08-9",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Hot Stamping",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf10d779b52fc4788b898e9da5cc2d4960.jpg",
+         "sku_property_name": "Metal Color",
+         "property_value_definition_name": "NAO08-9",
+         "property_value_id": 5740,
+         "sku_property_id": 200001034
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S62f3c809e02a43e0a386293b3669a5ebN.jpg",
+       "ali_member_id": 221450272,
+       "media_id": 5000477232522,
+       "media_url": "https://video.aliexpress-media.com/play/5000477232522.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se09372e3435945588115b7d61be773e1V.jpg;https://ae01.alicdn.com/kf/S885b2883d52b4d6d8ba7b930726d6304h.jpg;https://ae01.alicdn.com/kf/Sb9c9b9f8edc44390a6178699cf5c7e331.jpg;https://ae01.alicdn.com/kf/Sf10d779b52fc4788b898e9da5cc2d4960.jpg;https://ae01.alicdn.com/kf/Sa1c62a2c33a8497a9b559583a05b61d1C.jpg;https://ae01.alicdn.com/kf/Sf21142a76ec2460095c53a6f3d8b6e08t.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 5,
+    "package_length": 9,
+    "gross_weight": "0.030",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011830068211,
+    "sub_product_id": "{\"US\":3256811643753459}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S59d57830c71047ddacd5c4d51c57647bC.jpg\",\"style\":{\"width\":1200,\"height\":260}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H0e574e02b570495689319674249b54a4T.jpg\",\"style\":{\"width\":1000,\"height\":421}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ha7819f0df29244c9b7063b14565ab83aB.jpg\",\"style\":{\"width\":1000,\"height\":421},\"targetUrl\":\"https://www.aliexpress.com/store/1357161/pages/custom.html?spm=a2g0o.store_home.slider_6000396882628.0\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/H22f88829723e4a40b9873d3be32bd16fM.jpg\",\"style\":{\"width\":1000,\"height\":421},\"targetUrl\":\"https://www.aliexpress.com/store/1357161/pages/custom.html?spm=a2g0o.store_home.slider_6000396882628.0\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7aa4f4103f84f3fbdafdc76331a903dm.jpg\",\"style\":{\"width\":1000,\"height\":95}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0be6f9e1d1d046499353e0bb65711e760.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256805995454542.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4086be3ae61b4fd5935f7b2af6fa35efM.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256806013044350.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdcca56fe1fd84da0b187bede1426a5e05.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256806511367321.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S28e415c91045450fa016af31c0a54564P.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256806478530607.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb643e35baa59438caf1c0663c0548280B.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256806122956398.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se51c9352631041d9a5c1df365ad164a9C.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256805534739178.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S592e1e414e6c431998dc98ffb4f65d022.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256806621979930.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S60bda54017de405cb50643e4c018963fp.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256805774719225.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3148e92616234cc2a904779a61711e72t.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/2255799828297808.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6812b1e44c584188bb214bb7cd1f08a6w.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256805788191580.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7d026640e6b043f79b849cc64b4c1b79Q.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256805602756787.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S15ad0f91ba3544c8a623c4892cab5814u.jpg\",\"style\":{\"width\":230,\"height\":271},\"targetUrl\":\"https://vi.aliexpress.com/item/3256805700897535.html?gatewayAdapt=glo2vnm4itemAdapt\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1_fVNaBmWBuNkSndVq6AsApXad.jpg\",\"style\":{\"width\":1000,\"height\":73}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S83060311c6e6409da3c17bc5033af6857.jpg\",\"style\":{\"width\":800,\"height\":411}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S885b2883d52b4d6d8ba7b930726d6304h.jpg\",\"style\":{\"width\":1188,\"height\":1188}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0e16e28c3c294d168e2e6313938155f8v.jpg\",\"style\":{\"width\":1200,\"height\":2465}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se728649eb638408abbe65104e99ff6015.jpg\",\"style\":{\"width\":1200,\"height\":5792}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1OtRZbkY2gK0jSZFgq6A5OFXar.jpg\",\"style\":{\"width\":1000,\"height\":577},\"targetUrl\":\"https://www.aliexpress.com/item/4000028358886.html?spm=2114.12010612.8148356.49.65926ff2XSkVn9\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB15tMKSXXXXXb9XFXXq6xXFXXXg.jpg?size=47090&height=471&width=1000&hash=5e03cb41c50d056f89116185fdf38923\",\"style\":{\"width\":1000,\"height\":471}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S54b6440e813a4b4da8e69cb9e1320bd5k.jpg\",\"style\":{\"width\":750,\"height\":205}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1UIokSXXXXXanapXXq6xXFXXXt.jpg?size=9386&height=72&width=1000&hash=e366f3d5d99ae770a2f35abb40078d04\",\"style\":{\"width\":1000,\"height\":72}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1lkosSXXXXXcRaXXXq6xXFXXXR.jpg?size=109423&height=355&width=1000&hash=16890e6da443854f17c1ae1ce2a267c3\",\"style\":{\"width\":1000,\"height\":355}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1Ok.kSXXXXXanapXXq6xXFXXXG.jpg?size=92539&height=568&width=1000&hash=8257bc76cb76f73f0da65a5e1cbbf0f3\",\"style\":{\"width\":1000,\"height\":568}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1ro7sSXXXXXbGaXXXq6xXFXXX3.jpg?size=129618&height=725&width=1000&hash=7d2a01aab48d0bb7d6ff47d363206af2\",\"style\":{\"width\":1000,\"height\":725}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1BUgqSXXXXXbDaXXXq6xXFXXXX.jpg?size=103635&height=824&width=1000&hash=0f2934365267c90591169754d5c1ac7e\",\"style\":{\"width\":1000,\"height\":824}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1oJQhSXXXXXbLapXXq6xXFXXXE.jpg?size=73349&height=484&width=1000&hash=128a2cc1d5dca44141da9825c33eb0f4\",\"style\":{\"width\":1000,\"height\":484}}}]}",
+    "subject": "MHS.SUN New Colorful Natural Stone Beaded Bracelets Bohemian Braided Rope Bracelet Adjustable Jewelry Gifts For Women Men",
+    "evaluation_count": "1",
+    "sales_count": "14",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200000147,
+    "product_id": 3256811643753459,
+    "detail": "<div style=\"text-align:center\" class=\"detailmodule_dynamic\" align=\"center\"><kse:widget data-widget-type=\"customText\" id=\"1005000000914501\" type=\"relation\"></kse:widget><br/></div><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_html\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:center;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"center\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S59d57830c71047ddacd5c4d51c57647bC.jpg\" slate-data-type=\"image\"/><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H0e574e02b570495689319674249b54a4T.jpg\" slate-data-type=\"image\"/></p><h1 style=\"font-family:arial, helvetica, sans-serif;font-size:3em;font-weight:400;letter-spacing:normal;line-height:1;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px;margin:0px 0px 0.5em;margin-bottom:0.5em;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><a style=\"font-weight:inherit;color:rgb(255, 255, 255);background-color:transparent;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" href=\"https://www.aliexpress.com/store/1357161/pages/custom.html?spm=a2g0o.store_home.slider_6000396882628.0\" target=\"_self\" class=\"\"><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ha7819f0df29244c9b7063b14565ab83aB.jpg\" slate-data-type=\"image\"/><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/H22f88829723e4a40b9873d3be32bd16fM.jpg\" slate-data-type=\"image\"/></a><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd7aa4f4103f84f3fbdafdc76331a903dm.jpg\" slate-data-type=\"image\"/><a href=\"https://vi.aliexpress.com/item/3256805995454542.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0be6f9e1d1d046499353e0bb65711e760.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256806013044350.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4086be3ae61b4fd5935f7b2af6fa35efM.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256806511367321.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdcca56fe1fd84da0b187bede1426a5e05.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256806478530607.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S28e415c91045450fa016af31c0a54564P.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256806122956398.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb643e35baa59438caf1c0663c0548280B.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256805534739178.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se51c9352631041d9a5c1df365ad164a9C.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256806621979930.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S592e1e414e6c431998dc98ffb4f65d022.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256805774719225.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S60bda54017de405cb50643e4c018963fp.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/2255799828297808.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3148e92616234cc2a904779a61711e72t.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256805788191580.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6812b1e44c584188bb214bb7cd1f08a6w.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256805602756787.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7d026640e6b043f79b849cc64b4c1b79Q.jpg\" slate-data-type=\"image\"/></a><a href=\"https://vi.aliexpress.com/item/3256805700897535.html?gatewayAdapt=glo2vnm4itemAdapt\" target=\"_self\" class=\"\"><img width=\"230\" height=\"271\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S15ad0f91ba3544c8a623c4892cab5814u.jpg\" slate-data-type=\"image\"/></a></h1><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_html\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_html\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"></div></div></div></div></div></div></div></div></div></div></div></div><p style=\"font-family:arial, helvetica, sans-serif;font-size:3em;font-weight:400;letter-spacing:normal;line-height:1;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px;margin:0px 0px 0.5em;margin-bottom:0.5em;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><img style=\"font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;width:auto;box-sizing:border-box\" width=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1_fVNaBmWBuNkSndVq6AsApXad.jpg\" slate-data-type=\"image\"/></p></div></div></div></div></div></div><p style=\"font-family:arial, helvetica, sans-serif;font-size:3em;font-weight:400;letter-spacing:normal;line-height:1;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);border:0px;margin:0px 0px 0.5em;margin-bottom:0.5em;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"start\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S83060311c6e6409da3c17bc5033af6857.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S885b2883d52b4d6d8ba7b930726d6304h.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0e16e28c3c294d168e2e6313938155f8v.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se728649eb638408abbe65104e99ff6015.jpg\" slate-data-type=\"image\"/><a style=\"font-family:&quot;Open Sans&quot;, Arial, Helvetica, sans-serif, Heiti;font-size:14px;text-align:center;color:rgb(88, 176, 207);background-color:transparent;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" href=\"https://www.aliexpress.com/item/4000028358886.html?spm=2114.12010612.8148356.49.65926ff2XSkVn9\" target=\"_self\" class=\"\"><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1OtRZbkY2gK0jSZFgq6A5OFXar.jpg\" slate-data-type=\"image\"/></a><br/></p></div></div><div style=\"font-family:&quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_html\" align=\"start\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detail-desc-decorate-richtext\"><div style=\"margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\"><p style=\"font-family:arial, helvetica, sans-serif;font-size:16px;line-height:inherit;text-align:center;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"center\"><img style=\"font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;width:auto;box-sizing:content-box\" width=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB15tMKSXXXXXb9XFXXq6xXFXXXg.jpg?size=47090&amp;height=471&amp;width=1000&amp;hash=5e03cb41c50d056f89116185fdf38923\" slate-data-type=\"image\"/></p><table style=\"border-collapse:collapse;font-family:arial, helvetica, sans-serif;font-size:16px;text-align:center;color:rgb(0, 0, 0)\" width=\"90%\" border=\"0\" cellPadding=\"0\" cellSpacing=\"0\" align=\"center\"><tbody><tr style=\"font-size:inherit\"><td style=\"font-size:22px;border:0px;padding:5px\"><p style=\"line-height:inherit;text-align:center;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"center\">We provide 15 days Return Service</p></td></tr><tr style=\"font-size:inherit\"><td style=\"font-size:20px;border:0px;padding:2px\"><p style=\"line-height:inherit;text-align:center;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"center\">Quality Problem</p></td></tr><tr style=\"font-size:inherit\"><td style=\"border:0px;padding:2px\"><p style=\"line-height:inherit;text-align:center;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"center\">We will check every piece of products carefully before shipping, however some of them may get damaged during the transit, If you find any quality problem, please contact us within 15 days after receipt, we will resend you a new product or refund you payment.</p></td></tr><tr style=\"font-size:inherit\"><td style=\"font-size:20px;border:0px;padding:2px\"><p style=\"line-height:inherit;text-align:center;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"center\">Any Other Reason You want to refund</p></td></tr><tr style=\"font-size:inherit\"><td style=\"border:0px;padding:2px\"><p style=\"line-height:inherit;text-align:center;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"center\">For any reason,you don&#x27;t like it or simply want to return, please contact us within 15 days after receipt, keep the products in the original condition and pay the shipping cost by yourself, we will full refund after receive returned products.</p></td></tr><tr style=\"font-size:inherit\"><td style=\"background-color:rgb(115, 205, 198);border:0px;padding:2px\"><p style=\"line-height:inherit;text-align:center;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"center\">For any reason you are not satisfied with the your order, please do not rush to leave feedback or open dispute, please don&#x27;t hesitate to contact me. We pride ourselves on our excellent service and will do everything we can solve any problem you may have.</p></td></tr></tbody></table><p style=\"font-family:arial, helvetica, sans-serif;font-size:16px;line-height:inherit;text-align:center;color:rgb(0, 0, 0);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" align=\"center\"><img style=\"font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;width:auto;box-sizing:content-box\" width=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1UIokSXXXXXanapXXq6xXFXXXt.jpg?size=9386&amp;height=72&amp;width=1000&amp;hash=e366f3d5d99ae770a2f35abb40078d04\" slate-data-type=\"image\"/><img style=\"font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;width:auto;box-sizing:content-box\" width=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1lkosSXXXXXcRaXXXq6xXFXXXR.jpg?size=109423&amp;height=355&amp;width=1000&amp;hash=16890e6da443854f17c1ae1ce2a267c3\" slate-data-type=\"image\"/><img style=\"font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;width:auto;box-sizing:content-box\" width=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1Ok.kSXXXXXanapXXq6xXFXXXG.jpg?size=92539&amp;height=568&amp;width=1000&amp;hash=8257bc76cb76f73f0da65a5e1cbbf0f3\" slate-data-type=\"image\"/><img style=\"font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;width:auto;box-sizing:content-box\" width=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1ro7sSXXXXXbGaXXXq6xXFXXX3.jpg?size=129618&amp;height=725&amp;width=1000&amp;hash=7d2a01aab48d0bb7d6ff47d363206af2\" slate-data-type=\"image\"/><img style=\"font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;width:auto;box-sizing:content-box\" width=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1BUgqSXXXXXbDaXXXq6xXFXXXX.jpg?size=103635&amp;height=824&amp;width=1000&amp;hash=0f2934365267c90591169754d5c1ac7e\" slate-data-type=\"image\"/><img style=\"font-size:0px;font-weight:inherit;line-height:inherit;color:transparent;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;width:auto;box-sizing:content-box\" width=\"auto\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/HTB1oJQhSXXXXXbLapXXq6xXFXXXE.jpg?size=73349&amp;height=484&amp;width=1000&amp;hash=128a2cc1d5dca44141da9825c33eb0f4\" slate-data-type=\"image\"/></p></div></div></div></div></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202261075,
+      "attr_name": "Brand Name",
+      "attr_value": "MHS.SUN"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352915,
+      "attr_name": "Material",
+      "attr_value": "Stone"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100005859,
+      "attr_value_id": 350525,
+      "attr_name": "Metals Type",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000220,
+      "attr_value_id": 200000577,
+      "attr_name": "Bracelets Type",
+      "attr_value": "Strand Bracelets"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 200000171,
+      "attr_value_id": 201454680,
+      "attr_name": "Chain Type",
+      "attr_value": "Beaded Bracelet"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000868,
+      "attr_name": "Item Type",
+      "attr_value": "Bracelets"
+     },
+     {
+      "attr_name_id": 200000172,
+      "attr_value_id": 200003454,
+      "attr_name": "Clasp Type",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 99,
+      "attr_value_id": 200744531,
+      "attr_name": "Compatibility",
+      "attr_value": "All Compatible"
+     },
+     {
+      "attr_name_id": 200000784,
+      "attr_value_id": 200001255,
+      "attr_name": "Shape\\pattern",
+      "attr_value": "Geometric"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Bracelet"
+     },
+     {
+      "attr_name_id": 20258,
+      "attr_value_id": 200005697,
+      "attr_name": "Setting Type",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 200000785,
+      "attr_value_id": 200003778,
+      "attr_name": "Fine or Fashion",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 200572191,
+      "attr_name": "Style",
+      "attr_value": "Bohemia"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Bracelets style",
+      "attr_value": "Beads Bracelet"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Colorful"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Packing",
+      "attr_value": "1Pc"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Use For",
+      "attr_value": "Women/Men/Ladies"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Natural Stone"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Name",
+      "attr_value": "Colorful Natural Stone Bead Bracelet"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item name",
+      "attr_value": "Braided Bead Bracelets"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Weight",
+      "attr_value": "About 5.6g"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Use",
+      "attr_value": "Party/Gifts/Birthday/Daily"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Style",
+      "attr_value": "Bohemian"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1100914432,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Etsy Fashion Jewelry--free shipping over USD13 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517910994435396753",
+  "_trace_id_": "2141149b17910994435372925e0f83"
+ }
+}
