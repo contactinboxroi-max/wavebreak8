@@ -165,3 +165,15 @@ publish (`python shipping_policy_apply.py <key> --expedited`, dry run first, the
 of its sales is bought the same day (1 to 2 spare days instead of 3). The rule itself is unchanged:
 `MARGIN` stays 3 for every other product. Claude reports any late delivery on these four. The way back
 for one: `python shipping_policy_apply.py <key> --expedited --revert --commit`.
+**EXPEDITED SHRANK TO 16 DAYS, READ 2026-10-04 (a Sunday).** All 17 Expedited listings show buyers
+2026-10-16 to 2026-10-20, latest 16 days (17 on 2026-09-29, a Tuesday; eBay counts business days, so
+the calendar span may move with the weekday of the order). `check_shown` caught it on
+leather-bracelet-braided-black-21cm (supplier max 12, needs 17). `SHOWN_LATEST` now holds 16, so
+`policy_for` gives Expedited only up to an 11-day supplier and Standard from 12 days; the scout's
+preference for options that fit Expedited (owner "12 days or fewer", 2026-10-03) now means 11 days
+or fewer. Listings already on Expedited were not moved. With no margin, the 16 days still cover
+supplier max + 2 days to buy for every one of them; the margin they keep: 11-day suppliers 3 days
+(the full rule), 12-day suppliers (peacock-figurine-metal, steering-wheel-cover-38cm-grey,
+leather-bracelet-braided-black-21cm) 2 days, 14-day suppliers (emotional-support-turtle,
+heart-bracelet-braided-red) none, so those two are bought the same day as each sale. Shown to the
+owner the same day.
