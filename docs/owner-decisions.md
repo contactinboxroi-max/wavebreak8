@@ -1007,3 +1007,14 @@ before profit, and when more than 5 pass in a day, after the Expedited ones, tho
 become cards first (`docs/feedback-batch.md` step 3). A clip is checked by eye at confirm before
 the product file says it shows what ships. The profit floor and every check are unchanged.
 
+
+
+## 2026-10-04, evening: automatic tracking uploads with no end date, and a product search that never stops short (owner: "extend 1 with no end. keep the daily yes but don't stop the product research if 0 passed (or just 1 for that matter) unless you ran out of API calls.")
+Asked to make the store run without the owner's attention during the semester. **Charter:** the
+FULFILMENT dial (tracking uploaded as soon as the supplier issues it, no yes per order) loses its
+2026-10-31 end date; paying for supplier orders stays the owner's. The NEW_LISTING dial stays
+batch: the owner keeps the one daily yes on new-listing cards. **The daily search:** it no longer
+stops because the best-seller list ran out. It refills the list from the next best-scoring
+categories by itself and goes on until the day has 5 cards (cards confirmed earlier that day
+count) or eBay's reads run down to the 80-read reserve (`scout.py`, `docs/feedback-batch.md`).
+The profit floor and every check are unchanged.

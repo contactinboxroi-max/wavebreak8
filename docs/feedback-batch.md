@@ -17,8 +17,12 @@ the method). `python scout.py daily --log` reads a candidate file given with `--
 (since 2026-10-03: last year's Christmas sellers, step 2), then eBay's best-seller list (since
 2026-09-29, owner yes: the unbranded listings selling 2 or more a month in
 `product data/demand_scan_*.json`, car, home, and nail and beauty first), until 5 survivors are exact photo matches or eBay's reads run low. The day's 40 is a minimum, never a stop
-(owner, 2026-09-29). When the list is used up it says so: run `python demand_scan.py --new` once,
-then `python scout.py daily --log` again. It adds one rule
+(owner, 2026-09-29). **Since 2026-10-04 the run never stops for having found too few (owner: "don't
+stop the product research if 0 passed, or just 1, unless you ran out of API calls"):** when the
+list is used up it refills itself from the next best-scoring categories and goes on, until the
+day has 5 cards (cards confirmed earlier that day count) or eBay's reads run down to the reserve.
+After Claude's eye check, if fewer than 5 cards stand and reads remain, run `python scout.py daily
+--log` again: it looks only for the cards still missing. It adds one rule
 the owner set that day: **an eBay listing with fewer than 2 sales in the last 30 days is skipped
 before any supplier work, and a skip is never counted toward the target.** Every check below is in
 it; a product whose option clears them all is only a SURVIVOR. Claude opens its two sheets
@@ -52,8 +56,8 @@ rules; the code is how they are applied.
    with the biggest head start, signs and car parts (`LOW_CATS`) the smallest, so a category that
    keeps failing sinks below untried ones and one that passes rises. The run takes at most 15
    rows from a category before the next gets a turn, and prints the order it used. When the list
-   is used up, the scout names the next 20 categories by the same score: run the
-   `demand_scan.py --per-cat 50 ...` line it prints, then `scout.py daily --log` again.
+   is used up, the scout reads the next 20 categories by the same score itself
+   (`demand_scan.py --per-cat 50 ...`) and goes on (since 2026-10-04, above).
    **SINCE 2026-10-01 SLOW SELLERS GO FIRST (owner "yes" to Claude's proposal under goal 3's
    rule).** In the 7 days to 2026-09-30 only 22 of 674 passed. Of the list's rows checked to
    2026-10-01, those whose eBay listing delivers in 10 days or more passed 5 of 74; those

@@ -38,8 +38,8 @@ ONE PRODUCT, START TO END
 SOURCES. `daily` reads a candidate file given with --candidates first (since 2026-10-03, owner yes:
 last year's Christmas sellers from sold_scout.py, which have a deadline), then eBay's best-seller
 list (owner yes, 2026-09-29): the unbranded listings that sell 2 or more a month in demand_scan.py's
-reads, car, home, and nail and beauty first. When the list is used up it says so, and
-`python demand_scan.py --new` refills it. Why: to 2026-09-29, 14 of 275 products passed; the list
+reads, car, home, and nail and beauty first. When the list is used up it refills itself
+from the next best-scoring categories and goes on (owner, 2026-10-04). Why: to 2026-09-29, 14 of 275 products passed; the list
 gave 3 of 13, AliExpress's best-sellers and the reseller shops 6 of 139 then 0 of 51, and the
 US-warehouse feed 0 of 11 (eBay also bars this account from listing US stock without its
 approval). Two stay readable by hand (the third, the saved reseller shops, was a list of other
@@ -1398,44 +1398,61 @@ def main():
         # 2026-12-05. Its products carry their own group; logged ones are skipped either way.
         sources = ([("file", load_candidates(a.candidates))] if a.candidates else []) + [("C", demand_items())]
     cap = charter.limit("new_listings_per_day")
-    # Stop at `cap` survivors that are exact photo matches, at eBay's read reserve (Quota) or when
-    # the list is used up. The day's 40 is a minimum, never a stop (owner, 2026-09-29): at 3 passes
+    # Stop at `cap` survivors that are exact photo matches (with the day's confirmed cards) or at
+    # eBay's read reserve (Quota); a used-up list is refilled, below. The day's 40 is a minimum, never a stop (owner, 2026-09-29): at 3 passes
     # in 105, 40 checks found about 1 card of the 5 allowed. A look-alike survivor never stops a
     # run: on 2026-09-29, 10 of 11 failed Claude's eye, and stopping at 5 ended runs after 9 and 18.
     matched = lambda: sum(1 for o in list(run.rows)
                           if o["verdict"] == "SURVIVOR" and o["reason"].startswith("photo-matched"))
-    enough = lambda: a.cmd == "daily" and matched() >= cap
-    futs, pending, stopped = [], set(), False
+    # Cards already confirmed today count too, so a rerun after Claude's eye check rejected some
+    # survivors looks only for the cards still missing (owner, 2026-10-04: never stop at 0 or 1).
+    passed = sum(1 for l in (LOG.read_text(encoding="utf-8") if LOG.exists() else "").splitlines()
+                 if l.startswith(today()) and "| PASS" in l)
+    enough = lambda: a.cmd == "daily" and matched() + passed >= cap
+    futs, stopped = [], False
     # Products side by side: while one waits on eBay or photos, another uses the AliExpress turn.
     with cf.ThreadPoolExecutor(a.workers) as ex:
-        try:
-            for name, items in sources:
-                print(f"\nsource {name}")
-                for c in items:
+        while True:
+            pending = set()
+            try:
+                for name, items in sources:
+                    print(f"\nsource {name}")
+                    for c in items:
+                        if enough():
+                            break
+                        check_quota()
+                        futs.append(ex.submit(run.add, c))
+                        pending.add(futs[-1])
+                        if len(pending) >= a.workers:
+                            _, pending = cf.wait(pending, return_when=cf.FIRST_COMPLETED)
                     if enough():
                         break
-                    check_quota()
-                    futs.append(ex.submit(run.add, c))
-                    pending.add(futs[-1])
-                    if len(pending) >= a.workers:
-                        _, pending = cf.wait(pending, return_when=cf.FIRST_COMPLETED)
-                if enough():
-                    break
-        except Quota as e:
-            stopped = True
-            print(f"\nSTOPPED: {e}. The products already started finish; what was read is in the run file.")
+            except Quota as e:
+                stopped = True
+                print(f"\nSTOPPED: {e}. The products already started finish; what was read is in the run file.")
+            cf.wait(pending)
+            if a.cmd != "daily" or stopped or enough():
+                break
+            # The list is used up and cards are still missing: refill it and go on, until the cards
+            # are found or eBay's reads run out (owner, 2026-10-04). The refill pivots too: the
+            # best-scoring categories not already read today, deeper.
+            done = {c["cat"] for p in DATA.glob(f"demand_scan_{today()}*.json") for c in json.loads(p.read_text())}
+            nxt = [c for c, _ in sorted(cat_scores().items(), key=lambda x: -x[1][0])
+                   if c not in done and c not in GATED_CATS][:20]
+            if not nxt:
+                print("\nEVERY SCORED CATEGORY WAS READ TODAY: no list left to refill from. Stopped.")
+                break
+            print(f"\nTHE eBay BEST-SELLER LIST IS USED UP. Refilling from {len(nxt)} categories and going on.")
+            import subprocess
+            subprocess.run([sys.executable, str(HERE / "demand_scan.py"), "--per-cat", "50", *nxt], check=False)
+            items = demand_items()
+            if not items:
+                print("\nTHE REFILL ADDED NO PRODUCT NOT ALREADY CHECKED. Stopped.")
+                break
+            sources = [("C", items)]
     for f in futs:
         f.result()                   # a crash in any product is shown, never swallowed
     run.summary()
-    if a.cmd == "daily" and not stopped and not enough():
-        # The refill pivots too: the best-scoring categories not already read today, deeper.
-        done = {c["cat"] for p in DATA.glob(f"demand_scan_{today()}*.json") for c in json.loads(p.read_text())}
-        nxt = [c for c, _ in sorted(cat_scores().items(), key=lambda x: -x[1][0])
-               if c not in done and c not in GATED_CATS][:20]
-        print("\nTHE eBay BEST-SELLER LIST IS USED UP. Refill it from the 20 best-scoring categories "
-              f"not read today, then run `python scout.py daily --log` again:\n  python demand_scan.py "
-              f"--per-cat 50 {' '.join(nxt)}")
-
 
 if __name__ == "__main__":
     main()
