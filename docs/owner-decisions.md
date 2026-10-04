@@ -995,3 +995,15 @@ reads 3 posts a day against those scheduled. Told with it: starting carousels th
 the running time-of-day test (read after 2026-10-19) and the Reel against photo test (read after
 2026-10-25); they are read as they are, with the change noted.
 
+## 2026-10-04, evening: the daily batch favours suppliers with a video clip (owner: "Yes")
+Asked what going all in on social media would look like, Claude's answer: all in on unpaid posts,
+not on paid ads (at about 100 listing visits per sale and about $3.50 profit a sale, even 50 cents
+a click loses money, and the charter bars paid boosting); 3 posts a day, Reels wherever footage
+exists, Pinterest once approved; samples, TikTok, YouTube Shorts and a website brought to the
+2026-11-15 decision. Only 4 of 32 live products had a supplier clip that shows what ships. The
+owner said yes to favouring products whose supplier has a clip. **The rule, a preference and
+never a check:** `scout.rank` puts an option with a supplier clip after the delivery promise and
+before profit, and when more than 5 pass in a day, after the Expedited ones, those with a clip
+become cards first (`docs/feedback-batch.md` step 3). A clip is checked by eye at confirm before
+the product file says it shows what ships. The profit floor and every check are unchanged.
+

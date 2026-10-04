@@ -185,6 +185,14 @@ rules; the code is how they are applied.
      Expedited ahead of a slower one after the photo evidence and before profit; and when more
      than 5 products pass in a day, the ones on Expedited become cards first. A slower supplier
      still passes if it clears every check.
+     **SINCE 2026-10-04, A SUPPLIER VIDEO IS FAVOURED NEXT (owner "Yes", after Claude's read that
+     only 4 of 32 live products had a supplier clip that shows what ships, and a Reel needs one
+     while every other product gets a carousel).** Also a preference, never a check: `scout.rank`
+     puts an option whose supplier has a video clip after the delivery promise and before profit,
+     and when more than 5 products pass in a day, after the Expedited ones, those with a clip
+     become cards first. A clip is only a candidate: at confirm, look at its frames and record in
+     the product file's `supplierVideo` whether it shows exactly what ships (`docs/video.md`). The
+     profit floor and every check are unchanged.
    Anything that cannot be evaluated does not pass.
 4. **Log every product checked**, pass or fail, one line each, in `product data/batch_log.md`:
    date, product, supplier id and option, price that sells, cost before tax, profit (worst to best

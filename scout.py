@@ -546,10 +546,12 @@ def rank(r):
     """Closest option first: fewest failed checks, photo evidence, the faster delivery promise
     (since 2026-10-03, owner "12 days or fewer": an option whose freight fits Expedited, which
     buyers see as about 2 to 3 weeks against 4 to 5), most profit, then US warehouse (last since
-    2026-10-02, owner yes: 0 of 82 US-warehouse options passed in the week before)."""
+    2026-10-02, owner yes: 0 of 82 US-warehouse options passed in the week before). Since
+    2026-10-04 (owner "Yes"), a supplier with a video clip ranks after the delivery promise and
+    before profit: a clip that shows what ships is what a Reel needs (charter goal 7)."""
     import shipping_policy_apply as SP
     return (len(r["fails"]), r["photo"] == "look-alike", r["photo"] != "photo-matched",
-            r.get("policy") != SP.EXPEDITED, -r["nets"]["worst"], not r["us"])
+            r.get("policy") != SP.EXPEDITED, not r.get("video"), -r["nets"]["worst"], not r["us"])
 
 
 def follow(anchor, lane_rows, text_ids, seed_ids=()):
