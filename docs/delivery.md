@@ -177,3 +177,10 @@ supplier max + 2 days to buy for every one of them; the margin they keep: 11-day
 leather-bracelet-braided-black-21cm) 2 days, 14-day suppliers (emotional-support-turtle,
 heart-bracelet-braided-red) none, so those two are bought the same day as each sale. Shown to the
 owner the same day.
+**THE FOUR CARDS STAY ON STANDARD, owner "Yes to your recommendation", 2026-10-04.** Once Expedited
+read 16 days, the four 14-day cards would have had no spare day (14 + 2 to buy = 16), or about one if
+bought the same day, against the 1 to 2 the owner had approved. Claude recommended Standard for all
+four; the owner agreed. heart-bracelet-braided-red moved back the same day (offer 297133064011 verified
+on 424678066022, buyers see 2026-10-15 to 2026-11-03); the other three never left Standard. The 12-day
+listings (peacock-figurine-metal, steering-wheel-cover-38cm-grey, leather-bracelet-braided-black-21cm)
+stay on Expedited with 2 spare days, as recommended. The turtle's exception (above) is unchanged.

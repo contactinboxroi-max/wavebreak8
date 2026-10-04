@@ -1,220 +1,220 @@
 {
-  "_note": "Started 2026-10-04 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
-  "key": "stone-bead-bracelet-multicolor",
-  "status": "live",
-  "ebay": {
-    "sku": "STONE-BRACELET-MULTI",
-    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": "960011518873",
-    "offerId": "297151235011",
-    "categoryId": "261987",
-    "_categoryNote": "The leaf id, from live comps. 261987 Fashion Jewelry > Bracelets & Charms, read 2026-10-04: the copied listing 167017035125 sits there, and 47 of 50 results for 'stone bead bracelet 4mm adjustable'.",
-    "quantity": 3,
-    "_quantityNote": "Low on hand on purpose, not a typo.",
-    "supplierMaxDays": 14,
-    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+ "_note": "Started 2026-10-04 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+ "key": "stone-bead-bracelet-multicolor",
+ "status": "live",
+ "ebay": {
+  "sku": "STONE-BRACELET-MULTI",
+  "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+  "itemId": "960011518873",
+  "offerId": "297151235011",
+  "categoryId": "261987",
+  "_categoryNote": "The leaf id, from live comps. 261987 Fashion Jewelry > Bracelets & Charms, read 2026-10-04: the copied listing 167017035125 sits there, and 47 of 50 results for 'stone bead bracelet 4mm adjustable'.",
+  "quantity": 3,
+  "_quantityNote": "Low on hand on purpose, not a typo.",
+  "supplierMaxDays": 14,
+  "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+ },
+ "listing": {
+  "title": "Multicolor Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Unisex",
+  "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+  "descriptionHtml": "<h2>Multicolor Stone Bead Bracelet, 4 mm Beads, Gold Tone Spacers</h2><p>A single strand of small stone beads in mixed colours (blue, green, red, brown and purple tones), with gold tone spacer beads between them. It closes with a sliding knot on brown cord: pull the cords to tighten, slide them back to loosen.</p><ul><li>In the pack: 1 bracelet</li><li>Beads: 4 mm, the supplier's size</li><li>Fits about 16 to 26 cm around (6.3 to 10.2 in), the size the supplier's photo gives</li><li>Closure: sliding knot with pull cords</li><li>For men and women</li></ul><p>Stone beads vary a little in colour and pattern from one bracelet to the next. The bracelet comes on its own, with no box or bag.</p>",
+  "aspects": {
+   "Brand": [
+    "Unbranded"
+   ],
+   "Type": [
+    "Bracelet"
+   ],
+   "Style": [
+    "Beaded"
+   ],
+   "Color": [
+    "Multicolor"
+   ],
+   "Main Stone Color": [
+    "Multicolor"
+   ],
+   "Material": [
+    "Stone"
+   ],
+   "Closure": [
+    "Slide"
+   ],
+   "Main Stone Width": [
+    "4 mm"
+   ],
+   "Department": [
+    "Unisex Adults"
+   ],
+   "Item Length": [
+    "6.3-10.2 in"
+   ],
+   "Country of Origin": [
+    "China"
+   ],
+   "MPN": [
+    "Does Not Apply"
+   ]
   },
-  "listing": {
-    "title": "Multicolor Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Unisex",
-    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
-    "descriptionHtml": "<h2>Multicolor Stone Bead Bracelet, 4 mm Beads, Gold Tone Spacers</h2><p>A single strand of small stone beads in mixed colours (blue, green, red, brown and purple tones), with gold tone spacer beads between them. It closes with a sliding knot on brown cord: pull the cords to tighten, slide them back to loosen.</p><ul><li>In the pack: 1 bracelet</li><li>Beads: 4 mm, the supplier's size</li><li>Fits about 16 to 26 cm around (6.3 to 10.2 in), the size the supplier's photo gives</li><li>Closure: sliding knot with pull cords</li><li>For men and women</li></ul><p>Stone beads vary a little in colour and pattern from one bracelet to the next. The bracelet comes on its own, with no box or bag.</p>",
-    "aspects": {
-      "Brand": [
-        "Unbranded"
-      ],
-      "Type": [
-        "Bracelet"
-      ],
-      "Style": [
-        "Beaded"
-      ],
-      "Color": [
-        "Multicolor"
-      ],
-      "Main Stone Color": [
-        "Multicolor"
-      ],
-      "Material": [
-        "Stone"
-      ],
-      "Closure": [
-        "Slide"
-      ],
-      "Main Stone Width": [
-        "4 mm"
-      ],
-      "Department": [
-        "Unisex Adults"
-      ],
-      "Item Length": [
-        "6.3-10.2 in"
-      ],
-      "Country of Origin": [
-        "China"
-      ],
-      "MPN": [
-        "Does Not Apply"
-      ]
-    },
-    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
-    "aspectsSkipped": {
-      "Materials sourced from": "the record gives where it is made (Mainland China), not where the materials come from",
-      "Main Stone Creation": "the record does not show whether the stone is natural, treated or made",
-      "Main Stone Treatment": "the record does not show any treatment or its absence",
-      "Setting Style": "fashion jewelry with no set gemstone setting named in the record",
-      "Cut Grade": "no cut grade in the record; a fashion bracelet",
-      "Metal Purity": "no precious metal in the record",
-      "Base Metal": "the record names no base metal",
-      "Metal": "the spec says Metals Type: None; the spacers are gold tone in the photos but no metal is named",
-      "Main Stone": "the supplier's spec says only 'Material: Stone' and names no stone",
-      "Secondary Stone": "the supplier's spec says only 'Material: Stone' and names no stone",
-      "Charm Type": "no charm: a plain strand of beads",
-      "Shape": "a plain round strand with no shaped charm",
-      "Number of Gemstones": "the record gives no bead count",
-      "Main Stone Shape": "the beads are short tubes in the photos; the record gives only '4x4 mm'"
-    },
-    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
-    "gallery": [
-      {
-        "file": "kit images/multicolor_bracelet_hero.png",
-        "slug": "multicolor-bracelet-hero",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PMQAAeSw-ndqwg7G/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/multicolor_bracelet_flat.png",
-        "slug": "multicolor-bracelet-flat",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LxAAAeSwi0lqwg7H/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/multicolor_bracelet_side.png",
-        "slug": "multicolor-bracelet-side",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/AuwAAeSwgA5qwg7I/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/multicolor_bracelet_value.png",
-        "slug": "multicolor-bracelet-value",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QCoAAeSw9nRqwg7J/$_12.PNG?set_id=880000500F"
-      },
-      {
-        "file": "kit images/multicolor_bracelet_size.png",
-        "slug": "multicolor-bracelet-size",
-        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/dEsAAeSwPjJqwg7K/$_12.PNG?set_id=880000500F"
-      }
-    ],
-    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+  "aspectsSkipped": {
+   "Materials sourced from": "the record gives where it is made (Mainland China), not where the materials come from",
+   "Main Stone Creation": "the record does not show whether the stone is natural, treated or made",
+   "Main Stone Treatment": "the record does not show any treatment or its absence",
+   "Setting Style": "fashion jewelry with no set gemstone setting named in the record",
+   "Cut Grade": "no cut grade in the record; a fashion bracelet",
+   "Metal Purity": "no precious metal in the record",
+   "Base Metal": "the record names no base metal",
+   "Metal": "the spec says Metals Type: None; the spacers are gold tone in the photos but no metal is named",
+   "Main Stone": "the supplier's spec says only 'Material: Stone' and names no stone",
+   "Secondary Stone": "the supplier's spec says only 'Material: Stone' and names no stone",
+   "Charm Type": "no charm: a plain strand of beads",
+   "Shape": "a plain round strand with no shaped charm",
+   "Number of Gemstones": "the record gives no bead count",
+   "Main Stone Shape": "the beads are short tubes in the photos; the record gives only '4x4 mm'"
   },
-  "money": {
-    "price": "12.98",
-    "promotedPct": 0.02,
-    "costBeforeTax": 6.36,
-    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
-  },
-  "honesty": {
-    "banned": [
-      "natural",
-      "genuine",
-      "jasper",
-      "sea sediment",
-      "imperial",
-      "emperor",
-      "turquoise",
-      "healing",
-      "chakra",
-      "reiki",
-      "energy",
-      "crystal",
-      "gemstone",
-      "gift bag",
-      "gift box",
-      "pouch",
-      "stainless",
-      "sterling",
-      "silver plated",
-      "handmade",
-      "hand made",
-      "premium",
-      "high quality"
-    ],
-    "required": [
-      "in the pack: 1 bracelet",
-      "no box or bag"
-    ],
-    "negated": [],
-    "why": "The supplier's spec says 'Material: Stone' and its title 'Natural Stone', so no stone is named and 'natural' is not claimed (the copied listing says imperial jasper and sea sediment). 4 mm is the supplier's title ('4x4 mm'); 16 to 26 cm is the size printed on the supplier's own photo, agreed by its title's 'Adjustable', nothing in the record contradicting it. Unisex is the spec's Gender. 'Handmade' is in the title but not shown, so it is not said.",
-    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
-  },
-  "parts": [
-    {
-      "name": "Multicolor stone bead bracelet",
-      "supplierUrl": "https://www.aliexpress.us/item/3256809641818418.html",
-      "option": "Main Stone Color: MULTI (sku 12000050294925045)",
-      "cost": 4.37,
-      "isChoice": true,
-      "note": "Shop1103235117 Store (store 1103240107), rated 4.8 with 4 reviews, read 2026-10-04. Choice item. Option MULTI, sku 12000050294925045, $4.37, stock 498, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Gender Unisex, Material Stone, Metals Type None, Origin Mainland China; title: 4x4 mm, adjustable."
-    }
+  "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+  "gallery": [
+   {
+    "file": "kit images/multicolor_bracelet_hero.png",
+    "slug": "multicolor-bracelet-hero",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/PMQAAeSw-ndqwg7G/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/multicolor_bracelet_flat.png",
+    "slug": "multicolor-bracelet-flat",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/LxAAAeSwi0lqwg7H/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/multicolor_bracelet_side.png",
+    "slug": "multicolor-bracelet-side",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/AuwAAeSwgA5qwg7I/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/multicolor_bracelet_value.png",
+    "slug": "multicolor-bracelet-value",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/QCoAAeSw9nRqwg7J/$_12.PNG?set_id=880000500F"
+   },
+   {
+    "file": "kit images/multicolor_bracelet_size.png",
+    "slug": "multicolor-bracelet-size",
+    "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/dEsAAeSwPjJqwg7K/$_12.PNG?set_id=880000500F"
+   }
   ],
-  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
-  "cartRule": "One Choice cart, one item. $4.37 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout. Buy the same day as each sale (owner option 2, 2026-10-04: Expedited with 1 to 2 spare days).",
-  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
-  "supplierVideo": {
-    "urls": [],
-    "showsWhatShips": null,
-    "note": "The supplier has no clip. No video on this listing."
-  },
-  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
-  "evidence": {
-    "card": "d6c12c1a",
-    "research": "product data/batch_log.md (2026-10-04, ebay-167017035125) and product data/scout/2026-10-04_070847.json",
-    "summary": "Single product from the daily feedback batch, card d6c12c1a (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Multicolor stone bead bracelet with gold tone spacers, category 261987, a look-alike of 167017035125 ($12.98, 276 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2)."
-  },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
-  "registry": {
-    "listing": {
-      "key": "stone-bead-bracelet-multicolor",
-      "itemId": "960011518873",
-      "title": "Multicolor Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Unisex",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single",
-          "price": "12.98",
-          "landed": 7.22,
-          "costBeforeTax": 6.36,
-          "skus": [
-            "STONE-BRACELET-MULTI"
-          ],
-          "offers": [
-            "297151235011"
-          ]
-        }
-      ],
-      "promotedPct": 0.02,
-      "_note": "LIVE 2026-10-04 (offer 297151235011). Built by products.py from product data/products/stone-bead-bracelet-multicolor.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card d6c12c1a (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Multicolor stone bead bracelet with gold tone spacers, category 261987, a look-alike of 167017035125 ($12.98, 276 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
-    },
-    "listingsOrder": 45,
-    "fulfillment": {
-      "itemId": "960011518873",
-      "title": "Multicolor Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Unisex",
-      "groupKey": "",
-      "tiers": [
-        {
-          "tier": "Single, $12.98, SKU STONE-BRACELET-MULTI (offer 297151235011)",
-          "sku": "STONE-BRACELET-MULTI",
-          "components": [
-            {
-              "name": "Multicolor stone bead bracelet",
-              "supplierUrl": "https://www.aliexpress.us/item/3256809641818418.html",
-              "isChoice": true,
-              "variantPick": "Main Stone Color: MULTI (sku 12000050294925045)",
-              "cost": 4.37,
-              "note": "Shop1103235117 Store (store 1103240107), rated 4.8 with 4 reviews, read 2026-10-04. Choice item. Option MULTI, sku 12000050294925045, $4.37, stock 498, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Gender Unisex, Material Stone, Metals Type None, Origin Mainland China; title: 4x4 mm, adjustable."
-            }
-          ],
-          "cartRule": "One Choice cart, one item. $4.37 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout. Buy the same day as each sale (owner option 2, 2026-10-04: Expedited with 1 to 2 spare days)."
-        }
-      ],
-      "_note": "LIVE 2026-10-04 (offer 297151235011). Built by products.py from product data/products/stone-bead-bracelet-multicolor.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card d6c12c1a (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Multicolor stone bead bracelet with gold tone spacers, category 261987, a look-alike of 167017035125 ($12.98, 276 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
-    },
-    "fulfillmentOrder": 46
+  "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+ },
+ "money": {
+  "price": "12.98",
+  "promotedPct": 0.02,
+  "costBeforeTax": 6.36,
+  "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+ },
+ "honesty": {
+  "banned": [
+   "natural",
+   "genuine",
+   "jasper",
+   "sea sediment",
+   "imperial",
+   "emperor",
+   "turquoise",
+   "healing",
+   "chakra",
+   "reiki",
+   "energy",
+   "crystal",
+   "gemstone",
+   "gift bag",
+   "gift box",
+   "pouch",
+   "stainless",
+   "sterling",
+   "silver plated",
+   "handmade",
+   "hand made",
+   "premium",
+   "high quality"
+  ],
+  "required": [
+   "in the pack: 1 bracelet",
+   "no box or bag"
+  ],
+  "negated": [],
+  "why": "The supplier's spec says 'Material: Stone' and its title 'Natural Stone', so no stone is named and 'natural' is not claimed (the copied listing says imperial jasper and sea sediment). 4 mm is the supplier's title ('4x4 mm'); 16 to 26 cm is the size printed on the supplier's own photo, agreed by its title's 'Adjustable', nothing in the record contradicting it. Unisex is the spec's Gender. 'Handmade' is in the title but not shown, so it is not said.",
+  "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+ },
+ "parts": [
+  {
+   "name": "Multicolor stone bead bracelet",
+   "supplierUrl": "https://www.aliexpress.us/item/3256809641818418.html",
+   "option": "Main Stone Color: MULTI (sku 12000050294925045)",
+   "cost": 4.37,
+   "isChoice": true,
+   "note": "Shop1103235117 Store (store 1103240107), rated 4.8 with 4 reviews, read 2026-10-04. Choice item. Option MULTI, sku 12000050294925045, $4.37, stock 498, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Gender Unisex, Material Stone, Metals Type None, Origin Mainland China; title: 4x4 mm, adjustable."
   }
+ ],
+ "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+ "cartRule": "One Choice cart, one item. $4.37 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout.",
+ "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+ "supplierVideo": {
+  "urls": [],
+  "showsWhatShips": null,
+  "note": "The supplier has no clip. No video on this listing."
+ },
+ "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+ "evidence": {
+  "card": "d6c12c1a",
+  "research": "product data/batch_log.md (2026-10-04, ebay-167017035125) and product data/scout/2026-10-04_070847.json",
+  "summary": "Single product from the daily feedback batch, card d6c12c1a (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Multicolor stone bead bracelet with gold tone spacers, category 261987, a look-alike of 167017035125 ($12.98, 276 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. On Standard: the owner chose Expedited (option 2), then Standard once Expedited read 16 days (2026-10-04, owner 'Yes to your recommendation')."
+ },
+ "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+ "registry": {
+  "listing": {
+   "key": "stone-bead-bracelet-multicolor",
+   "itemId": "960011518873",
+   "title": "Multicolor Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Unisex",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single",
+     "price": "12.98",
+     "landed": 7.22,
+     "costBeforeTax": 6.36,
+     "skus": [
+      "STONE-BRACELET-MULTI"
+     ],
+     "offers": [
+      "297151235011"
+     ]
+    }
+   ],
+   "promotedPct": 0.02,
+   "_note": "LIVE 2026-10-04 (offer 297151235011). Built by products.py from product data/products/stone-bead-bracelet-multicolor.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card d6c12c1a (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Multicolor stone bead bracelet with gold tone spacers, category 261987, a look-alike of 167017035125 ($12.98, 276 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
+  },
+  "listingsOrder": 45,
+  "fulfillment": {
+   "itemId": "960011518873",
+   "title": "Multicolor Stone Bead Bracelet 4mm Beads Gold Tone Spacers Adjustable Unisex",
+   "groupKey": "",
+   "tiers": [
+    {
+     "tier": "Single, $12.98, SKU STONE-BRACELET-MULTI (offer 297151235011)",
+     "sku": "STONE-BRACELET-MULTI",
+     "components": [
+      {
+       "name": "Multicolor stone bead bracelet",
+       "supplierUrl": "https://www.aliexpress.us/item/3256809641818418.html",
+       "isChoice": true,
+       "variantPick": "Main Stone Color: MULTI (sku 12000050294925045)",
+       "cost": 4.37,
+       "note": "Shop1103235117 Store (store 1103240107), rated 4.8 with 4 reviews, read 2026-10-04. Choice item. Option MULTI, sku 12000050294925045, $4.37, stock 498, freight $1.99 from CN 10 to 14 days. Spec: Brand Name NONE, Gender Unisex, Material Stone, Metals Type None, Origin Mainland China; title: 4x4 mm, adjustable."
+      }
+     ],
+     "cartRule": "One Choice cart, one item. $4.37 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout. Buy the same day as each sale (owner option 2, 2026-10-04: Expedited with 1 to 2 spare days)."
+    }
+   ],
+   "_note": "LIVE 2026-10-04 (offer 297151235011). Built by products.py from product data/products/stone-bead-bracelet-multicolor.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card d6c12c1a (owner: 'Yes 1 to 5'), in the 2% arm of the ad test. Multicolor stone bead bracelet with gold tone spacers, category 261987, a look-alike of 167017035125 ($12.98, 276 sold). Found by scout.py on 2026-10-04 in last year's Christmas sellers. Expedited after publish by the owner's choice (option 2).)."
+  },
+  "fulfillmentOrder": 46
+ }
 }
