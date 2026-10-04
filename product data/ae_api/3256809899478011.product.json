@@ -1,0 +1,198 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#1pc-fast food",
+      "offer_sale_price": "10.19",
+      "sku_id": "12000051084896931",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.10",
+      "offer_bulk_sale_price": "10.19",
+      "sku_available_stock": 1,
+      "id": "14:29#1pc-fast food",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf9e10474202d47cf9385018b1d73244bj.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc-fast food",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200002984#3 pcs of A set",
+      "offer_sale_price": "29.29",
+      "sku_id": "12000051084896934",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.49",
+      "offer_bulk_sale_price": "29.29",
+      "sku_available_stock": 3,
+      "id": "14:200002984#3 pcs of A set",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Burgundy",
+         "sku_image": "https://ae01.alicdn.com/kf/Sbbc3216c21594b72bdc5eb4a99a24217G.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3 pcs of A set",
+         "property_value_id": 200002984,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#1pc-burgers",
+      "offer_sale_price": "10.19",
+      "sku_id": "12000051084896932",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.10",
+      "offer_bulk_sale_price": "10.19",
+      "sku_available_stock": 4,
+      "id": "14:366#1pc-burgers",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S0b0443a7ca244c48ab1495585750998aH.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc-burgers",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#1pc--movie",
+      "offer_sale_price": "11.21",
+      "sku_id": "12000051084896933",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.12",
+      "offer_bulk_sale_price": "11.21",
+      "sku_available_stock": 5,
+      "id": "14:10#1pc--movie",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb2b4b482f722440cb8f45306327de44dC.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "1pc--movie",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S2ecf2eda85ee4fd09a806873caa5c8917.jpg;https://ae01.alicdn.com/kf/S43e5d42022864a7e853a4912d1211e53J.jpg;https://ae01.alicdn.com/kf/Se52daec2c4d94502ad9ff6777b791b4eE.jpg;https://ae01.alicdn.com/kf/S9305a77ce8d1486b975a068bceec1e83p.jpg;https://ae01.alicdn.com/kf/S5fddd800fed640ffa1a3164907972685t.jpg;https://ae01.alicdn.com/kf/S26d8585620d04ea8a23af15a95b5e75bn.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 3,
+    "package_length": 8,
+    "gross_weight": "0.050",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010085792763,
+    "sub_product_id": "{\"US\":3256809899478011}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S43e5d42022864a7e853a4912d1211e53J.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2ecf2eda85ee4fd09a806873caa5c8917.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0b0443a7ca244c48ab1495585750998aH.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2b4b482f722440cb8f45306327de44dC.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbc3216c21594b72bdc5eb4a99a24217G.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9305a77ce8d1486b975a068bceec1e83p.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Creative Food & Dating Hexahedron Dice - Exciting Action Game (Ages 14 ) - Perfect for Birthdays, Christmas, and Anniversaries",
+    "evaluation_count": "3",
+    "sales_count": "5",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100005400,
+    "product_id": 3256809899478011,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S43e5d42022864a7e853a4912d1211e53J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2ecf2eda85ee4fd09a806873caa5c8917.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0b0443a7ca244c48ab1495585750998aH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2b4b482f722440cb8f45306327de44dC.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbbc3216c21594b72bdc5eb4a99a24217G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9305a77ce8d1486b975a068bceec1e83p.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352913,
+      "attr_name": "Material",
+      "attr_value": "Metal"
+     },
+     {
+      "attr_name_id": 400092205,
+      "attr_value_id": 23399582356,
+      "attr_name": "Subject character",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000631,
+      "attr_value_id": 349906,
+      "attr_name": "is_customized",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103519140,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.8",
+    "store_name": "AIUAZA Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21410da317910990183761936",
+  "_trace_id_": "2151fca717910990183745121e0d1d"
+ }
+}
