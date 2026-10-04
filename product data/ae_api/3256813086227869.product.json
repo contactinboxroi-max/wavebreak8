@@ -1,0 +1,188 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200004889#SWO-42 43",
+      "offer_sale_price": "1.46",
+      "sku_id": "12000060717840331",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.57",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.46",
+      "sku_available_stock": 10,
+      "id": "14:200004889#SWO-42 43",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "army green",
+         "sku_image": "https://ae01.alicdn.com/kf/S4b2a8bb54d6a45d181f8dc409f24eb64E.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "SWO-42 43",
+         "property_value_id": 200004889,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#SWO-211 42",
+      "offer_sale_price": "1.46",
+      "sku_id": "12000060717840330",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.57",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.46",
+      "sku_available_stock": 10,
+      "id": "14:175#SWO-211 42",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S867bc45fadc944b389b49d7eda440122y.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "SWO-211 42",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#SWO-209 152",
+      "offer_sale_price": "1.46",
+      "sku_id": "12000060717840332",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "4.57",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "1.46",
+      "sku_available_stock": 10,
+      "id": "14:10#SWO-209 152",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S278c670a408f4f8c9675adc07f8de8100.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "SWO-209 152",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S68a1d50ad3054fcfa583239c8b0d3780y.jpg;https://ae01.alicdn.com/kf/Se8676af273a74badb8f4c034987796ecL.jpg;https://ae01.alicdn.com/kf/Sa4102944adef49ab8afbec91e0c3b798C.jpg;https://ae01.alicdn.com/kf/S928858dc60c64e8e9c60be96b032cad7r.jpg;https://ae01.alicdn.com/kf/S0572e21c12be4b769cb8483fd9665175i.jpg;https://ae01.alicdn.com/kf/S69aa85dd95ee47d7bfd28c303b42e798z.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 0,
+    "package_length": 10,
+    "gross_weight": "0.01",
+    "package_type": true,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013272542621,
+    "sub_product_id": "{\"US\":3256813086227869}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S93984c1a8923409b98c34116f74909c8e.jpg\",\"style\":{\"width\":930,\"height\":930}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S68a1d50ad3054fcfa583239c8b0d3780y.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se8676af273a74badb8f4c034987796ecL.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4102944adef49ab8afbec91e0c3b798C.jpg\",\"style\":{\"width\":930,\"height\":930}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S28dd7bbd2d704e7889cd41ce62778951Q.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S928858dc60c64e8e9c60be96b032cad7r.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0572e21c12be4b769cb8483fd9665175i.jpg\",\"style\":{\"width\":950,\"height\":950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S69aa85dd95ee47d7bfd28c303b42e798z.jpg\",\"style\":{\"width\":930,\"height\":930}}}]}",
+    "subject": "2pcs Christmas Nail Stickers Cute Gingerbread Candy Cane Lollipop Cupcake Holly Bow Snowflake Nail Decal Xmas DIY Manicure Decor",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001152,
+    "product_id": 3256813086227869,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><img cke-id=\"img66\" height=\"930\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S93984c1a8923409b98c34116f74909c8e.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"930\" /><img cke-id=\"img67\" height=\"950\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S68a1d50ad3054fcfa583239c8b0d3780y.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"950\" /><img cke-id=\"img68\" height=\"950\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se8676af273a74badb8f4c034987796ecL.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"950\" /><img cke-id=\"img69\" height=\"930\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa4102944adef49ab8afbec91e0c3b798C.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"930\" /><img cke-id=\"img70\" height=\"950\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S28dd7bbd2d704e7889cd41ce62778951Q.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"950\" /><img cke-id=\"img71\" height=\"950\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S928858dc60c64e8e9c60be96b032cad7r.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"950\" /><img cke-id=\"img72\" height=\"950\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0572e21c12be4b769cb8483fd9665175i.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"950\" /><img cke-id=\"img73\" height=\"930\" referrerpolicy=\"no-referrer\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S69aa85dd95ee47d7bfd28c303b42e798z.jpg\" style=\"width: 100%; height: auto; vertical-align: middle;\" width=\"930\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 202019872,
+      "attr_name": "Brand Name",
+      "attr_value": "SWEET TREND"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 3849,
+      "attr_name": "Number of Pieces",
+      "attr_value": "Combo"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "paper"
+     },
+     {
+      "attr_name_id": 327,
+      "attr_value_id": -2,
+      "attr_name": "Style",
+      "attr_value": "SWO-211"
+     },
+     {
+      "attr_name_id": 967,
+      "attr_value_id": -3,
+      "attr_name": "Quantity",
+      "attr_value": "2pcs"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002955,
+      "attr_name": "Item Type",
+      "attr_value": "Sticker & Decal"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102651911,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Sara Nail Art Products Wholesale Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517910988368171799",
+  "_trace_id_": "2151fd2c17910988368161370e1017"
+ }
+}
