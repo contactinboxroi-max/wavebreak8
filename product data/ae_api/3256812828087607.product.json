@@ -1,0 +1,255 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:10#Warm White",
+      "offer_sale_price": "20.66",
+      "sku_id": "12000060030025914",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "43.04",
+      "offer_bulk_sale_price": "20.66",
+      "sku_available_stock": 4,
+      "id": "136:10#Warm White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sce97eadebb224751a0d399151265dbbaK.png",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Warm White",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:29#Yellow",
+      "offer_sale_price": "20.56",
+      "sku_id": "12000060030025915",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "42.83",
+      "offer_bulk_sale_price": "20.56",
+      "sku_available_stock": 5,
+      "id": "136:29#Yellow",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb959cdcc13194a84b4f3550ab25c5fc23.png",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Yellow",
+         "property_value_id": 29,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sa7f56dcc77aa4b3eac9bef6439a25348N.jpg;https://ae01.alicdn.com/kf/Sdbe801a5dd6a4b30b921649a5d8a2592i.png;https://ae01.alicdn.com/kf/S05f760b532614fe6b337db05fc397e44Y.jpg;https://ae01.alicdn.com/kf/S862ea423883847a29db2d4ba4e3b1a3dH.png;https://ae01.alicdn.com/kf/S160b5ecb00ce4b4db49fc4011ccb543ch.png;https://ae01.alicdn.com/kf/Sbc84b016c59a4f37a51e428b30a8f187X.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 7,
+    "package_length": 36,
+    "gross_weight": "0.393",
+    "package_type": true,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013014402359,
+    "sub_product_id": "{\"US\":3256812828087607}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"12pcs Hanging Floating Candle Set, Flameless Candles with Magic Wand Remote for Chriatmas Halloween Wedding Valentine Home Decor\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Specifications:\\n\",\"style\":{}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Product Name: LED Taper Candles+Magic Wand Remote Control\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Material: LED+PP\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n LED color: yellow flash/warm white flash\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Product size: diameter 2.0cm/ 0.79inches, height 17.0cm/ 6.69inches\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Magic wand remote control size: 2.1x33.5cm/ 0.82x13.19inches\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Candle Function: 2-button remote control flashing.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Battery: The floating candle is powered by 2*AA batteries and the magic wand is powered by 1*AAA battery (the above price does not include batteries)\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Switch: Rotary switch on the back cover, install the battery, turn on the light after tightening, and the battery is easy to replace\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n \u00a0\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n Package includes:\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 12pcs x LED Taper Candle Lights\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n 1pc x Base Magic wand remote control\\n \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n \u00a0\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S05f760b532614fe6b337db05fc397e44Y.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6a12d5aaed214a75ba87d8e2bf0decaeK.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S862ea423883847a29db2d4ba4e3b1a3dH.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c913003c0404948ba1aa4f55dd8a540z.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc90567cacd9c4ab5a239093d857c5181B.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdbe801a5dd6a4b30b921649a5d8a2592i.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4c91b1ac77ff410ca1ece843953dd0000.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S05fa216b3e834030a9960fbbc92ff6c5I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4da461bf4e0d43a9ac2fa3da5bf5ae8eN.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7f56dcc77aa4b3eac9bef6439a25348N.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S760bd7c1b9754b88830830c7295210fe9.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0714ebcc11e24de7a099ce5372068505V.png\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc84b016c59a4f37a51e428b30a8f187X.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "12pcs Hanging Floating Candle Set, Flameless Candles with Magic Wand Remote for Chriatmas Halloween Wedding Valentine Home Decor",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202195001,
+    "product_id": 3256812828087607,
+    "detail": "<p><span style=\"color:rgb(0, 0, 0)\">12pcs Hanging Floating Candle Set, Flameless Candles with Magic Wand Remote for Chriatmas Halloween Wedding Valentine Home Decor</span></p><div style=\"font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\"></div><div style=\"font-family:inherit;font-size:inherit;font-weight:inherit;line-height:inherit;border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px\">Specifications:</div><div>Product Name: LED Taper Candles+Magic Wand Remote Control</div><div>Material: LED+PP</div><div>LED color: yellow flash/warm white flash</div><div>Product size: diameter 2.0cm/ 0.79inches, height 17.0cm/ 6.69inches</div><div>Magic wand remote control size: 2.1x33.5cm/ 0.82x13.19inches</div><div>Candle Function: 2-button remote control flashing.</div><div>Battery: The floating candle is powered by 2*AA batteries and the magic wand is powered by 1*AAA battery (the above price does not include batteries)</div><div>Switch: Rotary switch on the back cover, install the battery, turn on the light after tightening, and the battery is easy to replace</div><div>\u00a0</div><div>Package includes:</div><div>12pcs x LED Taper Candle Lights</div><div>1pc x Base Magic wand remote control<br/></div><div>\u00a0</div><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S05f760b532614fe6b337db05fc397e44Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6a12d5aaed214a75ba87d8e2bf0decaeK.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S862ea423883847a29db2d4ba4e3b1a3dH.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c913003c0404948ba1aa4f55dd8a540z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc90567cacd9c4ab5a239093d857c5181B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdbe801a5dd6a4b30b921649a5d8a2592i.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4c91b1ac77ff410ca1ece843953dd0000.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S05fa216b3e834030a9960fbbc92ff6c5I.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4da461bf4e0d43a9ac2fa3da5bf5ae8eN.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7f56dcc77aa4b3eac9bef6439a25348N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S760bd7c1b9754b88830830c7295210fe9.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0714ebcc11e24de7a099ce5372068505V.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbc84b016c59a4f37a51e428b30a8f187X.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 278442389,
+      "attr_value_id": 2467,
+      "attr_name": "Battery Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 796,
+      "attr_name": "Power Source",
+      "attr_value": "DRY BATTERY"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349907,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002539,
+      "attr_name": "Certification",
+      "attr_value": "EMC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002544,
+      "attr_name": "Certification",
+      "attr_value": "ROHS"
+     },
+     {
+      "attr_name_id": 200009719,
+      "attr_value_id": 100018975,
+      "attr_name": "Plug The Tail",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 124,
+      "attr_name": "Body Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 3999,
+      "attr_name": "Voltage",
+      "attr_value": "3V"
+     },
+     {
+      "attr_name_id": 200000536,
+      "attr_value_id": 349906,
+      "attr_name": "Is Dimmable",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 14,
+      "attr_value_id": 771,
+      "attr_name": "Color",
+      "attr_value": "Beige"
+     },
+     {
+      "attr_name_id": 272777098,
+      "attr_value_id": 200000420,
+      "attr_name": "Battery Type",
+      "attr_value": "AA"
+     },
+     {
+      "attr_name_id": 481,
+      "attr_value_id": 544,
+      "attr_name": "Holiday Name",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 200001241,
+      "attr_value_id": 350525,
+      "attr_name": "Music",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 1186,
+      "attr_value_id": 352026,
+      "attr_name": "Occasion",
+      "attr_value": "Living room"
+     },
+     {
+      "attr_name_id": 100002159,
+      "attr_value_id": 2468,
+      "attr_name": "Remote Control",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 200001259,
+      "attr_value_id": 200007862,
+      "attr_name": "Lighting Distance",
+      "attr_value": "1-5m"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 5652,
+      "attr_name": "Certification",
+      "attr_value": "EMC"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351628,
+      "attr_name": "Certification",
+      "attr_value": "RoHS"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200001689,
+      "attr_name": "Use",
+      "attr_value": "HOLIDAY"
+     },
+     {
+      "attr_name_id": 725,
+      "attr_value_id": 201450663,
+      "attr_name": "Head Number",
+      "attr_value": "1-19 head"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104816598,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.5",
+    "store_name": "Heuluced Home Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21016c2317910984050114386",
+  "_trace_id_": "21013cc617910984050107813e0e9a"
+ }
+}

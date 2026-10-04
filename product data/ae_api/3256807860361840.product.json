@@ -1,0 +1,378 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:173#Christmas Tree",
+      "offer_sale_price": "4.39",
+      "sku_id": "12000043416648305",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.15",
+      "offer_bulk_sale_price": "4.39",
+      "sku_available_stock": 5,
+      "id": "136:173#Christmas Tree",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S7f5332b2898b42058ee010d642237f3fI.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Christmas Tree",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:200002572#Christmas elk",
+      "offer_sale_price": "4.47",
+      "sku_id": "12000043416648306",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.30",
+      "offer_bulk_sale_price": "4.47",
+      "sku_available_stock": 5,
+      "id": "136:200002572#Christmas elk",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "changeable",
+         "sku_image": "https://ae01.alicdn.com/kf/Sb6ba6e24e09b4d53b5fff8c2508785aaR.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Christmas elk",
+         "property_value_id": 200002572,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:1052#Santa Claus",
+      "offer_sale_price": "4.60",
+      "sku_id": "12000043416648307",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.58",
+      "offer_bulk_sale_price": "4.60",
+      "sku_available_stock": 5,
+      "id": "136:1052#Santa Claus",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/S6663ba516604428b9073b1dd189efae9O.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Santa Claus",
+         "property_value_id": 1052,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:496#Snowman",
+      "offer_sale_price": "4.72",
+      "sku_id": "12000043416648308",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.84",
+      "offer_bulk_sale_price": "4.72",
+      "sku_available_stock": 4,
+      "id": "136:496#Snowman",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "PURPLE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd5eb62e2ceb940258bb1cb0e851166bdW.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Snowman",
+         "property_value_id": 496,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:200003939#Snowflake",
+      "offer_sale_price": "4.53",
+      "sku_id": "12000043416648309",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.44",
+      "offer_bulk_sale_price": "4.53",
+      "sku_available_stock": 4,
+      "id": "136:200003939#Snowflake",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Cold White",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfaca97505a2e47b381e4f89bd05cb1a6Z.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "Snowflake",
+         "property_value_id": 200003939,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S8103dd684cfc45b0ac68e0562b71bb4aO.jpg;https://ae01.alicdn.com/kf/Sfd82ff1845a145a3812f49f1311f8c7bs.jpg;https://ae01.alicdn.com/kf/S4c668cd55cc94e3d9e960ee482db6826N.jpg;https://ae01.alicdn.com/kf/S48157ae4df4d43f9b38ffba996fd9738V.jpg;https://ae01.alicdn.com/kf/S17576c5c5f9d4cd2847fe9149e55ceeer.jpg;https://ae01.alicdn.com/kf/S2977e5d1323846199163d6121d7dfab9x.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 19,
+    "package_height": 3,
+    "package_length": 22,
+    "gross_weight": "0.071",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008046676592,
+    "sub_product_id": "{\"US\":3256807860361840}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product Description:\\nBeautiful LED Christmas Window Lights Pre-lit Window Silhouette Decorations for Christmas!\\nWishing you a happy and good mood for the upcoming holidays. Are you still bored looking for the right decorative Christmas silhouette lights?\\nDon't worry, now you're here at the right time!\\nKey features:\\n1. No peculiar smell, no harmful elements, safety first\\n2. Unique graphics or patterns are appealing when illuminated at night\\n3. When the light is dimmed, replace the drained battery with a new one\\n4. Keep batteries out of reach of children\\nProduct name: Christmas Suction Cup Light Decorative Light\\nLight color: Warm light\\nNote: 3 AA batteries are required to use this product (you will need to purchase them yourself)\",\"style\":{\"fontSize\":16,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S41bb4e3f565a4f0d8788a87419d47145I.jpg\",\"style\":{\"width\":679,\"height\":679},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7be42e80575b486698e2afaf825244b45.jpg\",\"style\":{\"width\":679,\"height\":679},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf9117f7646214da7aafa5377e9f28e0aA.jpg\",\"style\":{\"width\":679,\"height\":679},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb7d3889b5dda438c80ab00bbc15521f22.jpg\",\"style\":{\"width\":1500,\"height\":1500},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2283a478a4ad4a2aa0644af99675ee82q.jpg\",\"style\":{\"width\":960,\"height\":1278},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc3efb00ed3ac44deb24285882d2193caV.jpg\",\"style\":{\"width\":800,\"height\":800},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S275a047c746944c3b524b49b7ca6fa4fs.jpg\",\"style\":{\"width\":771,\"height\":1029},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S17f668e640df4be7994e677e65450de2b.jpg\",\"style\":{\"width\":790,\"height\":496},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S30c734b9d1074633b86b56587d5a7d2cF.jpg\",\"style\":{\"width\":986,\"height\":1278},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scf266bff6cee4b26b75446492c28f63fu.jpg\",\"style\":{\"width\":889,\"height\":1278},\"targetUrl\":\"\"}}]}",
+    "subject": "LED Christmas Window Lights Silhouette Decoration Bell Christmas Tree Santa Claus For New Year Christmas Decor Fairy String Lamp",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 150403,
+    "product_id": 3256807860361840,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p style=\"font-size:16px;text-align:left;color:rgb(67, 70, 73)\" align=\"left\">Product Description:<br/>Beautiful LED Christmas Window Lights Pre-lit Window Silhouette Decorations for Christmas!<br/>Wishing you a happy and good mood for the upcoming holidays. Are you still bored looking for the right decorative Christmas silhouette lights?<br/>Don&#x27;t worry, now you&#x27;re here at the right time!<br/>Key features:<br/>1. No peculiar smell, no harmful elements, safety first<br/>2. Unique graphics or patterns are appealing when illuminated at night<br/>3. When the light is dimmed, replace the drained battery with a new one<br/>4. Keep batteries out of reach of children<br/>Product name: Christmas Suction Cup Light Decorative Light<br/>Light color: Warm light<br/>Note: 3 AA batteries are required to use this product (you will need to purchase them yourself)</p><div><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S41bb4e3f565a4f0d8788a87419d47145I.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S7be42e80575b486698e2afaf825244b45.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sf9117f7646214da7aafa5377e9f28e0aA.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sb7d3889b5dda438c80ab00bbc15521f22.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S2283a478a4ad4a2aa0644af99675ee82q.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Sc3efb00ed3ac44deb24285882d2193caV.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S275a047c746944c3b524b49b7ca6fa4fs.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S17f668e640df4be7994e677e65450de2b.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S30c734b9d1074633b86b56587d5a7d2cF.jpg\" slate-data-type=\"image\"/><img style=\"width:100%;height:auto\" width=\"100%\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/Scf266bff6cee4b26b75446492c28f63fu.jpg\" slate-data-type=\"image\"/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 3999,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "3V"
+     },
+     {
+      "attr_name_id": 234747215,
+      "attr_value_id": 2467,
+      "attr_name": "Is Smart Device",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351629,
+      "attr_name": "Certification",
+      "attr_value": "UL"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351628,
+      "attr_name": "Certification",
+      "attr_value": "RoHS"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200002542,
+      "attr_name": "Certification",
+      "attr_value": "LVD"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 1213,
+      "attr_name": "Certification",
+      "attr_value": "CQC"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002537,
+      "attr_name": "Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002542,
+      "attr_name": "Certification",
+      "attr_value": "LVD"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002544,
+      "attr_name": "Certification",
+      "attr_value": "ROHS"
+     },
+     {
+      "attr_name_id": 200000554,
+      "attr_value_id": 1981204835,
+      "attr_name": "Luminous Flux",
+      "attr_value": "249-2000"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2467,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 33,
+      "attr_value_id": 796,
+      "attr_name": "Power Source",
+      "attr_value": "DRY BATTERY"
+     },
+     {
+      "attr_name_id": 200000535,
+      "attr_value_id": 349907,
+      "attr_name": "Is Bulbs Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 35,
+      "attr_value_id": 3999,
+      "attr_name": "Voltage",
+      "attr_value": "3V"
+     },
+     {
+      "attr_name_id": 481,
+      "attr_value_id": 544,
+      "attr_name": "Holiday Name",
+      "attr_value": "Christmas"
+     },
+     {
+      "attr_name_id": 200001241,
+      "attr_value_id": 350525,
+      "attr_name": "Music",
+      "attr_value": "None"
+     },
+     {
+      "attr_name_id": 1438,
+      "attr_value_id": 200004047,
+      "attr_name": "Occasion",
+      "attr_value": "Living room"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 100002159,
+      "attr_value_id": 2467,
+      "attr_name": "Remote Control",
+      "attr_value": "no"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 200001689,
+      "attr_name": "Use",
+      "attr_value": "HOLIDAY"
+     },
+     {
+      "attr_name_id": 725,
+      "attr_value_id": 201450663,
+      "attr_name": "Head Number",
+      "attr_value": "1-19 head"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Christmas decoration light"
+     },
+     {
+      "attr_name_id": 100002145,
+      "attr_value_id": -1,
+      "attr_name": "Features",
+      "attr_value": "table lamp"
+     },
+     {
+      "attr_name_id": 12,
+      "attr_value_id": 200002670,
+      "attr_name": "Usage",
+      "attr_value": "HOLIDAY"
+     },
+     {
+      "attr_name_id": 200000520,
+      "attr_value_id": -1,
+      "attr_name": "Warranty",
+      "attr_value": "1 year"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 124,
+      "attr_name": "Body Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 200000536,
+      "attr_value_id": 349906,
+      "attr_name": "Is Dimmable",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 272777098,
+      "attr_value_id": 1636,
+      "attr_name": "Battery Type",
+      "attr_value": "AAA"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103059481,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "YXC Feime Lighting Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e41c17910984060153854",
+  "_trace_id_": "214114e317910984060143398e1027"
+ }
+}
