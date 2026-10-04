@@ -1,0 +1,273 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:365458#Coffee",
+      "offer_sale_price": "17.62",
+      "sku_id": "12000059299851350",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.49",
+      "offer_bulk_sale_price": "17.62",
+      "sku_available_stock": 17,
+      "id": "14:365458#Coffee",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf90cfafa40a74318873254efb5e4a883x.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Coffee",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Black",
+      "offer_sale_price": "17.48",
+      "sku_id": "12000059299851349",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "37.19",
+      "offer_bulk_sale_price": "17.48",
+      "sku_available_stock": 19,
+      "id": "14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S94d411a9396b447c8d2da7db00efd43aD.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Se2695f65cc3f40f390e96e639529074dw.jpg;https://ae01.alicdn.com/kf/S60320561c2d74226b0b49c1d83bd6c11B.jpg;https://ae01.alicdn.com/kf/Sf9138b8ea718477fa66f06360f9b94d2h.jpg;https://ae01.alicdn.com/kf/Sde56936ff7714712b651fbd2552caab7u.jpg;https://ae01.alicdn.com/kf/S6fb34e4e203e4cd0b1e544e48e61243ae.jpg;https://ae01.alicdn.com/kf/Sd0acd35b06dd4477a3386b0d00b21846k.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 3,
+    "package_length": 17,
+    "gross_weight": "0.113",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012781648588,
+    "sub_product_id": "{\"US\":3256812595333836}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Multi-Card Slot Design\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Features multiple card slots for efficient storage, keeping your cards organized and easily accessible.\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"High-End Anti-Theft Features\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Equipped with anti-theft brush and anti-degaussing technology, ensuring your valuables are secure.\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Genuine Leather Material\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Crafted from high-quality genuine leather, this wallet offers durability and a luxurious feel.\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Fashionable Solid Pattern\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The solid pattern adds a touch of sophistication, making it a stylish addition to any outfit.\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Convenient Closure Type\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Designed without a zipper, this wallet provides quick access to your items while maintaining security.\",\"style\":{\"color\":\"rgb(34, 34, 34)\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5dca7abc49f2412685353522ef6c85c7V.jpg\",\"style\":{\"width\":790,\"height\":1299}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb92d8e52d9954fd7865da7cd56d08746G.jpg\",\"style\":{\"width\":790,\"height\":1191}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb7c7bd0f950c48ba92c6e4a7157f7a35j.jpg\",\"style\":{\"width\":790,\"height\":1346}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S26f7cb63efa14a68a537d5ba578a16d4f.jpg\",\"style\":{\"width\":790,\"height\":1232}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf48ecee680848d5a04dbe66a5e14858a.jpg\",\"style\":{\"width\":790,\"height\":1299}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa0a1cc42f26640b5b0a07b134a521863i.jpg\",\"style\":{\"width\":790,\"height\":1348}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S16e3b67549f14cbbaf1df50f2c74c4dfB.jpg\",\"style\":{\"width\":790,\"height\":1315}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0b9b476af83b4844a18312cac6a444a9x.jpg\",\"style\":{\"width\":790,\"height\":1435}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1774b4c7d78486394ec24d928d3a06c3.jpg\",\"style\":{\"width\":790,\"height\":1271}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6ca0fd2da3544f3a9ab6821d5a14dd14p.jpg\",\"style\":{\"width\":790,\"height\":1342}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S31515ef03864468383aaf4d4e7ede6dax.jpg\",\"style\":{\"width\":790,\"height\":1294}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S949ec7d5b75e4d709d4e8bf76445e9ect.jpg\",\"style\":{\"width\":790,\"height\":584}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8d08df2824041d1bcdd21a5e3d999fa0.jpg\",\"style\":{\"width\":790,\"height\":1483}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S85c1b0079964471bb77eb9eda8c66ba7o.jpg\",\"style\":{\"width\":790,\"height\":1496}}}]}",
+    "subject": "LION VERA Slim RFID Shielded Genuine Leather Wallet for Men-Dark Brown with Embellishments Multifunctional ID & Credit Card Hold",
+    "evaluation_count": "3",
+    "sales_count": "4",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 152405,
+    "product_id": 3256812595333836,
+    "detail": "<p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\"><strong>Multi-Card Slot Design</strong></p><p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\">Features multiple card slots for efficient storage, keeping your cards organized and easily accessible.</p><p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\"><strong>High-End Anti-Theft Features</strong></p><p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\">Equipped with anti-theft brush and anti-degaussing technology, ensuring your valuables are secure.</p><p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\"><strong>Genuine Leather Material</strong></p><p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\">Crafted from high-quality genuine leather, this wallet offers durability and a luxurious feel.</p><p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\"><strong>Fashionable Solid Pattern</strong></p><p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\">The solid pattern adds a touch of sophistication, making it a stylish addition to any outfit.</p><p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\"><strong>Convenient Closure Type</strong></p><p style=\"font-family:PingFangSC, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:20px;text-align:start;white-space:normal;color:rgb(34, 34, 34);background-color:rgb(255, 255, 255);margin-bottom:1em;margin-top:0px;box-sizing:border-box\" align=\"start\">Designed without a zipper, this wallet provides quick access to your items while maintaining security.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5dca7abc49f2412685353522ef6c85c7V.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb92d8e52d9954fd7865da7cd56d08746G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sb7c7bd0f950c48ba92c6e4a7157f7a35j.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S26f7cb63efa14a68a537d5ba578a16d4f.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbf48ecee680848d5a04dbe66a5e14858a.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa0a1cc42f26640b5b0a07b134a521863i.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S16e3b67549f14cbbaf1df50f2c74c4dfB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0b9b476af83b4844a18312cac6a444a9x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa1774b4c7d78486394ec24d928d3a06c3.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6ca0fd2da3544f3a9ab6821d5a14dd14p.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S31515ef03864468383aaf4d4e7ede6dax.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S949ec7d5b75e4d709d4e8bf76445e9ect.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8d08df2824041d1bcdd21a5e3d999fa0.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S85c1b0079964471bb77eb9eda8c66ba7o.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1984050295,
+      "attr_name": "Brand Name",
+      "attr_value": "LION VERA"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 100004114,
+      "attr_value_id": 48,
+      "attr_name": "Lining Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 20205,
+      "attr_value_id": 1042,
+      "attr_name": "Main Material",
+      "attr_value": "Genuine Leather"
+     },
+     {
+      "attr_name_id": 200028261,
+      "attr_value_id": 201551808,
+      "attr_name": "Genuine Leather Type",
+      "attr_value": "Cow Leather"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 493,
+      "attr_name": "Gender",
+      "attr_value": "Men"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000400,
+      "attr_value_id": -1,
+      "attr_name": "Material Composition",
+      "attr_value": "cowhide"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 200003909,
+      "attr_name": "Interior",
+      "attr_value": "Interior Slot Pocket"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 200003913,
+      "attr_name": "Interior",
+      "attr_value": "Interior Compartment"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 201335412,
+      "attr_name": "Interior",
+      "attr_value": "Note Compartment"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 201335413,
+      "attr_name": "Interior",
+      "attr_value": "Photo Holder"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 201335414,
+      "attr_name": "Interior",
+      "attr_value": "Card Holder"
+     },
+     {
+      "attr_name_id": 200007726,
+      "attr_value_id": 1876,
+      "attr_name": "Wallet Length",
+      "attr_value": "Short (4 - 16 Inch)"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 361279,
+      "attr_name": "Style",
+      "attr_value": "fashion"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "QB07"
+     },
+     {
+      "attr_name_id": 200000063,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "9.5"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 4702,
+      "attr_name": "Item Type",
+      "attr_value": "Wallet"
+     },
+     {
+      "attr_name_id": 200005985,
+      "attr_value_id": 200660004,
+      "attr_name": "Place Of Origin",
+      "attr_value": "China (mainland)"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "2.5cm"
+     },
+     {
+      "attr_name_id": 19150,
+      "attr_value_id": 200572202,
+      "attr_name": "Decoration",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 200000194,
+      "attr_value_id": -1,
+      "attr_name": "Item Height",
+      "attr_value": "12cm"
+     },
+     {
+      "attr_name_id": 200000306,
+      "attr_value_id": 200001600,
+      "attr_name": "Closure Type",
+      "attr_value": "No Zipper"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "150g"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200001248,
+      "attr_name": "Pattern Type",
+      "attr_value": "Solid"
+     },
+     {
+      "attr_name_id": 200000392,
+      "attr_value_id": 200001633,
+      "attr_name": "Wallets",
+      "attr_value": "Standard Wallets"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105466224,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "LION VERA Leather Bag Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c11517910999961292066",
+  "_trace_id_": "21013cc017910999961282997e1005"
+ }
+}
