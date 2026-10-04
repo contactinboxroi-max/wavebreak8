@@ -1,0 +1,179 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#10x8.3cm",
+      "offer_sale_price": "2.15",
+      "sku_id": "12000060665947117",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.97",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.15",
+      "sku_available_stock": 10,
+      "id": "14:366#10x8.3cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S350696d3566b4a6991fe1ef94af1f79aQ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "10x8.3cm",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#7x7cm",
+      "offer_sale_price": "2.12",
+      "sku_id": "12000060665947116",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.84",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.12",
+      "sku_available_stock": 10,
+      "id": "14:29#7x7cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Scbed72144673402691fb734b7151350cE.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "7x7cm",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#7x8.8cm",
+      "offer_sale_price": "2.13",
+      "sku_id": "12000060665947118",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "8.88",
+      "buy_amount_limit_set_by_promotion": "1",
+      "offer_bulk_sale_price": "2.13",
+      "sku_available_stock": 10,
+      "id": "14:10#7x8.8cm",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S29c5a7dcdba84658b3406785b8acd88bl.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "7x8.8cm",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S229861f87c7c4dcda5c398920691ee1fO.jpg;https://ae01.alicdn.com/kf/Sa9003d5442f5411bbdd7a07bab181e2eW.jpg;https://ae01.alicdn.com/kf/S977a44f38a674938bda1ce301339ebcey.jpg;https://ae01.alicdn.com/kf/S5020820ad55e487b9237078eafec214fM.jpg;https://ae01.alicdn.com/kf/Sa768ad62498a4d819b3cf32e6d42cccf4.jpg;https://ae01.alicdn.com/kf/Sc8182669b2b2406aacaf14e40284df18v.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 1,
+    "package_length": 12,
+    "gross_weight": "0.022",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013272988029,
+    "sub_product_id": "{\"US\":3256813086673277}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S229861f87c7c4dcda5c398920691ee1fO.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa9003d5442f5411bbdd7a07bab181e2eW.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S977a44f38a674938bda1ce301339ebcey.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5020820ad55e487b9237078eafec214fM.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa768ad62498a4d819b3cf32e6d42cccf4.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8182669b2b2406aacaf14e40284df18v.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Custom Magnet with Photo Fridge, Creative Home Decoration, Kitchen Decoration, Party Decoration, Family Photo Album",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 100004562,
+    "product_id": 3256813086673277,
+    "detail": "<div class=\"detailmodule_image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S229861f87c7c4dcda5c398920691ee1fO.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa9003d5442f5411bbdd7a07bab181e2eW.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S977a44f38a674938bda1ce301339ebcey.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5020820ad55e487b9237078eafec214fM.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa768ad62498a4d819b3cf32e6d42cccf4.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc8182669b2b2406aacaf14e40284df18v.jpg\" slate-data-type=\"image\"/></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 183,
+      "attr_value_id": 200012093,
+      "attr_name": "Specification",
+      "attr_value": "Single-piece Package"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007885,
+      "attr_name": "Type",
+      "attr_value": "Fridge Magnets"
+     },
+     {
+      "attr_name_id": 200001593,
+      "attr_value_id": 100006331,
+      "attr_name": "Magnetic Sticker Style",
+      "attr_value": "People"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200005099,
+      "attr_name": "Pattern Type",
+      "attr_value": "PORTRAIT"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105780568,
+    "store_name": "Shop1105778629 Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212e59e617911005189601932",
+  "_trace_id_": "2151fce817911005189603215e0fff"
+ }
+}
