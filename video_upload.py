@@ -75,6 +75,9 @@ VIDEO_MAP = {
     # ADDED 2026-10-01: the blue pliers Reel, approved by the owner after watching ("yes fishing pliers video").
     "pliers_colors": {"mp4": "../reels/pliers_blue_reel.mp4", "key": "fishing-pliers-colors",
                       "title": "Fishing Pliers Black or Blue"},
+    # ADDED 2026-10-05: the travel underwear bag's eBay Reel, approved by the owner after watching ("Yes").
+    "bag_yellow": {"mp4": "../reels/bag_yellow_reel.mp4", "key": "travel-underwear-bag-yellow",
+                   "title": "Travel Underwear Bag Yellow"},
 }
 
 
