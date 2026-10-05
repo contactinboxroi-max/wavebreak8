@@ -1177,6 +1177,38 @@ REEL_JOBS["closet_black_full"] = dict(REEL_JOBS["closet_black"], out="closet_bla
                                              *REEL_JOBS["closet_black"]["beats"][2:]])
 
 
+# travel-underwear-bag-yellow (owner 2026-10-05, "Yes 1 and 2"): the eBay copy first, from the
+# supplier's clip of the yellow bag. Never used: 0-2.9s (a blue bag beside it, another colour),
+# 15.4-18.9s (water drops wiped off: a water resistance claim the record does not make) and
+# 21.3s on (black). Checked on a sheet every half second of 3-15.5s and every second of the rest.
+REEL_JOBS["bag_yellow"] = {
+    "src": "_reel_underwear-bag.mp4", "out": "bag_yellow_reel.mp4",
+    "record": "travel-underwear-bag-yellow", "steps": 3, "hero": "underwear_bag_open.png",
+    "beats": [
+        {"dur": 2.6, "clip": (4.0, 4.9), "say": "Bras and socks all over your case?", "sfx": "pop",
+         "at": (250, 1405), "look": (540, 700)},
+        {"dur": 2.6, "clip": (5.0, 7.4), "say": "A row of elastic pockets inside.", "sfx": "glide",
+         "at": (830, 1405), "look": (520, 760)},
+        {"dur": 3.0, "clip": (7.5, 11.4), "step": 1, "say": "Roll socks into the pockets.", "sfx": "glide",
+         "at": (260, 1425), "look": (600, 700)},
+        {"dur": 2.6, "clip": (11.5, 13.4), "step": 2, "say": "Bras go in the middle.", "sfx": "glide",
+         "at": (830, 1395), "look": (540, 800)},
+        {"dur": 2.6, "clip": (13.5, 15.2), "step": 3, "say": "Zip it shut. Done!", "sfx": "glide",
+         "at": (270, 1405), "look": (600, 600)},
+        {"dur": 2.6, "clip": (19.3, 21.0), "say": "All in one bag, into the case!", "sfx": "pling",
+         "at": (820, 1405), "look": (540, 750), "hops": 3},
+        {"dur": 4.0, "end": ["1 bag.", "Lemon yellow."], "small": "Bras, socks and underwear not included.",
+         "say": "One bag for the lot!", "sfx": "pling", "at": (250, 1410),
+         "look": (540, 900), "rock": True, "cta": "Buy it now"},
+    ],
+}
+# Its full-screen Instagram copy: the same beats, the end card says "Link in bio".
+REEL_JOBS["bag_yellow_full"] = dict(REEL_JOBS["bag_yellow"], out="bag_yellow_full_reel.mp4", full=True, beats=[
+    *REEL_JOBS["bag_yellow"]["beats"][:-1],
+    {k: v for k, v in REEL_JOBS["bag_yellow"]["beats"][-1].items() if k != "cta"}
+    | {"say": "One bag for the lot. Link in bio!"}])
+
+
 def _ease_back(t):
     """0..1 with a small overshoot: the springy settle used for every pop-in."""
     t = min(max(t, 0.0), 1.0)
