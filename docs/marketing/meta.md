@@ -167,6 +167,11 @@ left out. A dropped batch post does not count as scheduled.
    as the brand's face. The design system, the slide types, the honesty checks and how to make
    one: `docs/marketing/carousel.md`. The routine `wavebreak8 daily carousels` fills the next
    day's three slots (01:00, 15:00, 20:00 UTC).
+7d. **Since 2026-10-05 (owner "Yes 1 and 2"): the travel underwear bag joins the topics.**
+   travel-underwear-bag-yellow may be posted like the home products of rule 7: its full-screen
+   Reel (`compose_video.py reel bag_yellow_full`, once the owner has watched it) and carousels.
+   Only the yellow bag is shown: never 0 to 2.9 s or 15.4 to 18.9 s of its supplier clip (a blue
+   bag; a water drop demo the record does not back). `docs/owner-decisions.md`, 2026-10-05.
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that

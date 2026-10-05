@@ -1018,3 +1018,14 @@ stops because the best-seller list ran out. It refills the list from the next be
 categories by itself and goes on until the day has 5 cards (cards confirmed earlier that day
 count) or eBay's reads run down to the 80-read reserve (`scout.py`, `docs/feedback-batch.md`).
 The profit floor and every check are unchanged.
+
+## 2026-10-05: the travel underwear bag joins the posting topics, with a Reel (owner: "Yes 1 and 2")
+Asked whether any of the day's five new listings had a supplier clip fit for a branded video,
+Claude's answer: only the travel underwear bag (travel-underwear-bag-yellow, 960018643329), whose
+clip shows the yellow bag alone at 3 to 15.2 s and 19.3 to 21 s. The owner said yes to both
+offers: **1.** build its branded mascot video from those seconds and attach it to the listing after
+the owner watches it (`docs/video.md`; jobs `bag_yellow` for eBay, `bag_yellow_full` for
+Instagram); **2.** add the bag to the Facebook and Instagram posting topics, beside the home
+products (rule 7) and the bracelets (rule 7b), so its Reel and carousels can be posted
+(`docs/marketing/meta.md` rule 7d). The Instagram bio still says "home, car and outdoors";
+changing it stays the owner's.
