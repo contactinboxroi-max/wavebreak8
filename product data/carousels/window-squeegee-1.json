@@ -1,0 +1,59 @@
+{
+ "job": "window-squeegee-1",
+ "key": "window-squeegee-2in1-green",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/window_squeegee_value.png",
+   "crop": [
+    0.03,
+    0.24,
+    0.42,
+    0.73
+   ],
+   "title": "Scrub, flip, wipe",
+   "say": "Swipe, I'll show you both sides."
+  },
+  {
+   "kind": "statement",
+   "title": "Glass out of reach?",
+   "lines": [
+    "The pole slides out for higher glass.",
+    "Sponge on one side, rubber blade on the other."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/window_squeegee_hero.png",
+   "crop": [
+    0.25,
+    0.0,
+    0.75,
+    1.0
+   ],
+   "fit": "contain",
+   "title": "How it works",
+   "steps": [
+    "Slide the pole out to the length you need",
+    "Scrub the glass with the sponge side",
+    "Turn it over and wipe with the rubber blade"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "In the pack",
+   "lines": [
+    "In the pack: 1 squeegee with pole",
+    "Pole from about 50 to 80 cm (20 to 31 in)",
+    "Head about 20 cm (8 in) wide, green"
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "14.99",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
