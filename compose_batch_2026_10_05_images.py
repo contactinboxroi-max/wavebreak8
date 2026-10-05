@@ -20,6 +20,12 @@ SOURCE FRAMES are each supplier's own photos of the OPTION WE BUY, read 2026-10-
     gallery 3 (inside the yellow bag), whole and cropped. LEFT OUT: gallery 1 (three bags, one
     with a HO-ZUN label), gallery 2 (a blue bag overlaps the yellow one), gallery 5 (grey, HO-ZUN
     label), gallery 6 (blue-grey), and the description frames showing two yellow bags.
+  - dragon: gallery 1 (no text), gallery 3 (the 2-step stake fitting) and gallery 6 (outdoor
+    spaces). LEFT OUT: gallery 2 ("up to 8-10 hours"), gallery 4 ("weather-resistant resin";
+    the spec says plastic), gallery 5 ("waterproof, rust-resistant metal stake"). The size card
+    is the owner's call (2026-10-05, "publish it with the size"): about 15 x 15 x 9 cm, the size
+    six other sellers of this design state, which our supplier's 27 x 24 x 11 cm box and 334 g
+    fit; our supplier states none.
 
 NOT CLAIMED, though a supplier title, a frame or the copied listing does: wool (the copied
 listing says wool blend; the spec says polyester), windproof, waterproof, warm to any degree. Brush: heat, hot steam, red light, ionic, a USB
@@ -27,9 +33,9 @@ cable (the record never says one is in the box), any number of functions above t
 supplier's frames show (mist spray, vibration massage, one click self-cleaning). Flapper:
 universal fit, fits all toilets, OEM or genuine American Standard, a perfect seal, water saving
 figures, the flush valves (grey in gallery 4). Bag: any material (the spec says silk, which the photos
-do not support), waterproof, dustproof, more than one bag.
+do not support), waterproof, dustproof, more than one bag. Dragon: waterproof, rust-resistant, resin, metal, hours of glow, "#1".
 
-    python compose_batch_2026_10_05_images.py [balaclava|brush|flapper|bag]
+    python compose_batch_2026_10_05_images.py [balaclava|brush|flapper|bag|dragon]
 """
 import sys
 
@@ -55,6 +61,10 @@ C.SOURCES.update({
     "ub_open": ("_ub_S873eda1e9c1f491fb688d8954c4b4e55M.jpg", "S873eda1e9c1f491fb688d8954c4b4e55M.png", None),
     "ub_close": ("_ub_S873eda1e9c1f491fb688d8954c4b4e55M.jpg", "S873eda1e9c1f491fb688d8954c4b4e55M.png",
                  (120, 60, 720, 660)),
+    # solar dragon, black, sku 12000060404789775
+    "sd_main": ("_sd_main.jpg", "Sd503adf0105c4e8f931fa6941e714c21a.jpg", None),
+    "sd_fit": ("_sd_fit.jpg", "Se8957075c3bd481d80b361365f687ff0d.jpg", None),
+    "sd_spaces": ("_sd_spaces.jpg", "S2b9b049108ee44cd97ec2accbb366b97Q.jpg", None),
 })
 
 
@@ -140,7 +150,26 @@ def bag():
             ], "1 bag, lemon yellow")
 
 
-JOBS = {"bag": (bag, "underwear_bag"), "flapper": (flapper, "toilet_flapper"), "balaclava": (balaclava, "funny_balaclava"), "brush": (brush, "steam_brush")}
+def dragon():
+    C.hero("sd_main", "solar_dragon_hero.png")
+    C.hero("sd_fit", "solar_dragon_fit.png")
+    C.hero("sd_spaces", "solar_dragon_spaces.png")
+    C.value("sd_main", "solar_dragon_value.png", "SOLAR DRAGON LIGHT",
+            "Fire breathing garden stake", [
+                ("SOLAR PANEL", "on its back, no wiring"),
+                ("FIBRE OPTIC FLAME", "glows from the mouth"),
+                ("GARDEN STAKE", "push it into the soil"),
+                ("BLACK DRAGON", "finish can differ a little"),
+            ], "In the pack: 1 dragon light and stake")
+    C.value("sd_main", "solar_dragon_size.png", "ABOUT 15 CM",
+            "About 5.9 in, the dragon only", [
+                ("ABOUT 15 x 15 x 9 CM", "5.9 x 5.9 x 3.5 in"),
+                ("STAKE EXTRA", "not counted in the size"),
+                ("A SMALL ORNAMENT", "for a bed or a path edge"),
+            ], "Size is approximate")
+
+
+JOBS = {"dragon": (dragon, "solar_dragon"), "bag": (bag, "underwear_bag"), "flapper": (flapper, "toilet_flapper"), "balaclava": (balaclava, "funny_balaclava"), "brush": (brush, "steam_brush")}
 
 
 def main():
