@@ -7,11 +7,18 @@ SOURCE FRAMES are each supplier's own photos of the OPTION WE BUY, read 2026-10-
   - balaclava: only the option 2 photo shows the toothless grin face; every gallery frame shows
     the moustache face or both, so its five photos are that one frame: whole, a close-up crop,
     and three cards built on it.
+  - steam brush: the With Box Beige option photo (gallery 1), gallery 3 and 4 (beige), and the
+    beige retractable bristle description frame, cropped to drop a YUFAN bottle at its left.
+    LEFT OUT: gallery 2 (its handle tip is pink: another option), gallery 5 and the purple
+    description frame (purple), gallery 6 (its tip reads pink too). The supplier's clip shows
+    purple, blue and white brushes with a red light, so this listing has no video.
 
 NOT CLAIMED, though a supplier title, a frame or the copied listing does: wool (the copied
-listing says wool blend; the spec says polyester), windproof, waterproof, warm to any degree.
+listing says wool blend; the spec says polyester), windproof, waterproof, warm to any degree. Brush: heat, hot steam, red light, ionic, a USB
+cable (the record never says one is in the box), any number of functions above the three the
+supplier's frames show (mist spray, vibration massage, one click self-cleaning).
 
-    python compose_batch_2026_10_05_images.py [balaclava]
+    python compose_batch_2026_10_05_images.py [balaclava|brush]
 """
 import sys
 
@@ -23,6 +30,11 @@ C.SOURCES.update({
     # balaclava, option 2 (toothless grin), sku 12000060836292657
     "fb_opt": ("_fb_opt.jpg", "Sbfe0e444e1bf4bb686742d697cddf7cdB.jpg", None),
     "fb_face": ("_fb_face.jpg", "Sbfe0e444e1bf4bb686742d697cddf7cdB.jpg", (190, 230, 850, 890)),
+    # steam brush, With Box Beige, sku 12000058797160174
+    "sb_opt": ("_sb_opt.jpg", "Sab5ccb2d5be44847abedddc33524fcd6Z.jpg", None),
+    "sb_hair": ("_sb_hair.jpg", "S938276dfd9de431180a22b06f8963d70i.jpg", None),
+    "sb_clean": ("_sb_clean.jpg", "S3e37d8788b824b679641e2104cbe1cfcK.jpg", None),
+    "sb_retract": ("_sb_retract.jpg", "Sbeb11298f57046a3813a4fb57f651779i.jpg", (210, 0, 800, 725)),
 })
 
 
@@ -50,7 +62,27 @@ def balaclava():
             ], "1 balaclava, grin face")
 
 
-JOBS = {"balaclava": (balaclava, "funny_balaclava")}
+def brush():
+    C.hero("sb_opt", "steam_brush_hero.png")
+    C.hero("sb_retract", "steam_brush_retract.png")
+    C.hero("sb_hair", "steam_brush_clean.png")
+    C.hero("sb_clean", "steam_brush_tank.png")
+    C.value("sb_opt", "steam_brush_value.png", "3 IN 1 STEAM BRUSH",
+            "Mist spray, massage, self-cleaning", [
+                ("MIST SPRAY", "fill the tank with water"),
+                ("VIBRATION", "press power for scalp massage"),
+                ("SELF-CLEANING", "one click lifts out hair"),
+                ("USB-C CHARGING", "rechargeable, cordless"),
+            ], "In the pack: 1 brush, beige, boxed")
+    C.value("sb_retract", "steam_brush_size.png", "21.7 x 7.8 CM",
+            "8.5 x 3.1 in, 138 g, the supplier's size", [
+                ("LENGTH 21.7 CM", "about 8.5 in"),
+                ("HEAD 7.8 CM WIDE", "about 3.1 in"),
+                ("WEIGHT 138 G", "about 4.9 oz"),
+            ], "Beige with a yellow handle tip")
+
+
+JOBS = {"balaclava": (balaclava, "funny_balaclava"), "brush": (brush, "steam_brush")}
 
 
 def main():
