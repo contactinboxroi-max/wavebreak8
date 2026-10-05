@@ -12,13 +12,19 @@ SOURCE FRAMES are each supplier's own photos of the OPTION WE BUY, read 2026-10-
     LEFT OUT: gallery 2 (its handle tip is pink: another option), gallery 5 and the purple
     description frame (purple), gallery 6 (its tip reads pink too). The supplier's clip shows
     purple, blue and white brushes with a red light, so this listing has no video.
+  - toilet flapper: gallery 1 (the kit), gallery 2 (the seals), gallery 4 (in place over grey
+    valve parts that do not ship; the card says so). LEFT OUT: gallery 3 ("Perfect Seal Every
+    Time", a claim), gallery 5 (the same scene inside a tank), gallery 6 (another, installed
+    assembly with a brand name painted out).
 
 NOT CLAIMED, though a supplier title, a frame or the copied listing does: wool (the copied
 listing says wool blend; the spec says polyester), windproof, waterproof, warm to any degree. Brush: heat, hot steam, red light, ionic, a USB
 cable (the record never says one is in the box), any number of functions above the three the
-supplier's frames show (mist spray, vibration massage, one click self-cleaning).
+supplier's frames show (mist spray, vibration massage, one click self-cleaning). Flapper:
+universal fit, fits all toilets, OEM or genuine American Standard, a perfect seal, water saving
+figures, the flush valves (grey in gallery 4).
 
-    python compose_batch_2026_10_05_images.py [balaclava|brush]
+    python compose_batch_2026_10_05_images.py [balaclava|brush|flapper]
 """
 import sys
 
@@ -35,6 +41,10 @@ C.SOURCES.update({
     "sb_hair": ("_sb_hair.jpg", "S938276dfd9de431180a22b06f8963d70i.jpg", None),
     "sb_clean": ("_sb_clean.jpg", "S3e37d8788b824b679641e2104cbe1cfcK.jpg", None),
     "sb_retract": ("_sb_retract.jpg", "Sbeb11298f57046a3813a4fb57f651779i.jpg", (210, 0, 800, 725)),
+    # toilet flapper kit, As Shown, sku 12000059609120101
+    "tf_kit": ("_tf_kit.jpg", "S96c2bef505a64718bf51deb1e8b2f992J.jpg", None),
+    "tf_seal": ("_tf_seal.jpg", "Sb13ee467d64c487bad5f72e9e1849bb6u.jpg", None),
+    "tf_place": ("_tf_place.jpg", "S0ebed7c913b64031a73c1cc684420642X.jpg", None),
 })
 
 
@@ -82,7 +92,26 @@ def brush():
             ], "Beige with a yellow handle tip")
 
 
-JOBS = {"balaclava": (balaclava, "funny_balaclava"), "brush": (brush, "steam_brush")}
+def flapper():
+    C.hero("tf_kit", "toilet_flapper_hero.png")
+    C.hero("tf_seal", "toilet_flapper_seals.png")
+    C.hero("tf_place", "toilet_flapper_place.png")
+    C.value("tf_kit", "toilet_flapper_value.png", "DUAL FLAPPER KIT",
+            "For American Standard Vormax 3 inch", [
+                ("2 FLAPPERS", "black and red, as shown"),
+                ("SILICONE SEALS", "on both flappers"),
+                ("TEETER BAR", "with chains and floats"),
+                ("NO TOOLS", "the supplier's word"),
+            ], "In the pack: 1 flapper kit")
+    C.value("tf_place", "toilet_flapper_pack.png", "IN THE PACK",
+            "Exactly what arrives", [
+                ("1 x KIT", "bar, 2 chains, 2 floats, 2 flappers"),
+                ("GREY PARTS", "flush valves NOT included"),
+                ("CHECK FIRST", "match your old part to the photos"),
+            ], "Replacement for 7381657-200.0070A")
+
+
+JOBS = {"flapper": (flapper, "toilet_flapper"), "balaclava": (balaclava, "funny_balaclava"), "brush": (brush, "steam_brush")}
 
 
 def main():
