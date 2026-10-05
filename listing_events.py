@@ -117,15 +117,27 @@ def volume(commit=True):
             buf = io.StringIO()
             with contextlib.redirect_stdout(buf):
                 V.sync_listings(p["promotionId"], token, True, add=True)
-            if "all wanted listings enrolled" in buf.getvalue():
-                for _, _, card in gates:
-                    if card:
-                        tickets.redeem(card["id"])
-                out.append(f"Volume discount: added {', '.join(ok)} (charter dial VOLUME_JOIN=auto).")
-                adds = [i for i in adds if i not in ok]
+            # eBay answers 200 and then drops a listing published minutes earlier (all five on
+            # 2026-10-05; each joined on a later try). Only the ids the re-read shows are used
+            # up; a dropped one keeps its approved card and the next sync retries it.
+            got = buf.getvalue()
+            m = re.search(r"STILL MISSING \[([^\]]*)\]", got)
+            if not m and "all wanted listings enrolled" not in got:
+                out.append(f"Volume discount: the update for {', '.join(ok)} failed before eBay took it; "
+                           f"read python volume_pricing_apply.py. The next sync retries it.")
             else:
-                out.append(f"Volume discount: adding {', '.join(ok)} did not verify; read "
-                           f"python volume_pricing_apply.py.")
+                missing = re.findall(r"\d{9,}", m.group(1)) if m else []
+                joined = [i for i in ok if i not in missing]
+                for i, (_, _, card) in zip(ok, gates):
+                    if card and i in joined:
+                        tickets.redeem(card["id"])
+                if joined:
+                    out.append(f"Volume discount: added {', '.join(joined)} (charter dial VOLUME_JOIN=auto).")
+                if missing:
+                    out.append(f"Volume discount: eBay took the request but has not added {', '.join(missing)} "
+                               f"yet. A listing published minutes ago is often dropped at first; the next "
+                               f"sync retries it under the same approval. No yes is needed.")
+            adds = [i for i in adds if i not in ok]
     if adds:
         out.append(f"Volume discount: {len(adds)} live listing(s) could join it ({', '.join(adds)}); "
                    f"not added here (a PRICING freeze, or the VOLUME_JOIN dial refused): "
