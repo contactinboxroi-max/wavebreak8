@@ -288,6 +288,10 @@ automatically via the refresh token, so the channel cannot silently die once a m
    The scope-grant script's message was fixed first (`61fb375`) so the demo no longer suggests the
    parked UI fallback. **SUBMITTED 2026-09-26** with `pinterest-demo2.mp4`. Reviews are periodic;
    update this note when the outcome is known.
+   **REJECTED AGAIN, 2026-10-05.** Pinterest support (Omaira): the video showed the OAuth flow
+   but not the app's actual API integration; send one continuous video with the full sign-in AND
+   real API calls with their result, for example creating a pin and verifying it on Pinterest.
+   The third demo's steps: `docs/marketing/pinterest_demo_3.md` (the owner records and submits).
 2. Once Standard access is granted, the same command that fails today just works:
    `python marketing_pins_post.py --commit --max 3`.
 
