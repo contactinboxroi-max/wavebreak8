@@ -16,15 +16,20 @@ SOURCE FRAMES are each supplier's own photos of the OPTION WE BUY, read 2026-10-
     valve parts that do not ship; the card says so). LEFT OUT: gallery 3 ("Perfect Seal Every
     Time", a claim), gallery 5 (the same scene inside a tank), gallery 6 (another, installed
     assembly with a brand name painted out).
+  - underwear bag: gallery 4 (the Lemon Yellow option photo, with the supplier's size) and
+    gallery 3 (inside the yellow bag), whole and cropped. LEFT OUT: gallery 1 (three bags, one
+    with a HO-ZUN label), gallery 2 (a blue bag overlaps the yellow one), gallery 5 (grey, HO-ZUN
+    label), gallery 6 (blue-grey), and the description frames showing two yellow bags.
 
 NOT CLAIMED, though a supplier title, a frame or the copied listing does: wool (the copied
 listing says wool blend; the spec says polyester), windproof, waterproof, warm to any degree. Brush: heat, hot steam, red light, ionic, a USB
 cable (the record never says one is in the box), any number of functions above the three the
 supplier's frames show (mist spray, vibration massage, one click self-cleaning). Flapper:
 universal fit, fits all toilets, OEM or genuine American Standard, a perfect seal, water saving
-figures, the flush valves (grey in gallery 4).
+figures, the flush valves (grey in gallery 4). Bag: any material (the spec says silk, which the photos
+do not support), waterproof, dustproof, more than one bag.
 
-    python compose_batch_2026_10_05_images.py [balaclava|brush|flapper]
+    python compose_batch_2026_10_05_images.py [balaclava|brush|flapper|bag]
 """
 import sys
 
@@ -45,6 +50,11 @@ C.SOURCES.update({
     "tf_kit": ("_tf_kit.jpg", "S96c2bef505a64718bf51deb1e8b2f992J.jpg", None),
     "tf_seal": ("_tf_seal.jpg", "Sb13ee467d64c487bad5f72e9e1849bb6u.jpg", None),
     "tf_place": ("_tf_place.jpg", "S0ebed7c913b64031a73c1cc684420642X.jpg", None),
+    # underwear bag, Color 2 (Lemon Yellow), sku 12000058237597695; PNGs saved as JPEG by hand
+    "ub_size": ("_ub_S654d81597eb140a5b9297faa466b94dfY.jpg", "S654d81597eb140a5b9297faa466b94dfY.png", None),
+    "ub_open": ("_ub_S873eda1e9c1f491fb688d8954c4b4e55M.jpg", "S873eda1e9c1f491fb688d8954c4b4e55M.png", None),
+    "ub_close": ("_ub_S873eda1e9c1f491fb688d8954c4b4e55M.jpg", "S873eda1e9c1f491fb688d8954c4b4e55M.png",
+                 (120, 60, 720, 660)),
 })
 
 
@@ -111,7 +121,26 @@ def flapper():
             ], "Replacement for 7381657-200.0070A")
 
 
-JOBS = {"flapper": (flapper, "toilet_flapper"), "balaclava": (balaclava, "funny_balaclava"), "brush": (brush, "steam_brush")}
+def bag():
+    C.hero("ub_size", "underwear_bag_hero.png")
+    C.hero("ub_open", "underwear_bag_open.png")
+    C.hero("ub_close", "underwear_bag_inside.png")
+    C.value("ub_open", "underwear_bag_value.png", "3 IN 1 TRAVEL BAG",
+            "Bras, underwear and socks in one", [
+                ("ELASTIC POCKETS", "a row inside, for rolled items"),
+                ("BRA SPACE", "in the middle"),
+                ("ZIP AROUND", "opens flat to pack"),
+                ("LEMON YELLOW", "with a blue zip"),
+            ], "In the pack: 1 bag")
+    C.value("ub_size", "underwear_bag_size.png", "27 x 11 x 17.5 CM",
+            "10.6 x 4.3 x 6.9 in, the supplier's size", [
+                ("1 x BAG", "the yellow one shown"),
+                ("NO CONTENTS", "bras and socks not included"),
+                ("SIZE MAY VARY", "measured by hand, 1 to 2 cm"),
+            ], "1 bag, lemon yellow")
+
+
+JOBS = {"bag": (bag, "underwear_bag"), "flapper": (flapper, "toilet_flapper"), "balaclava": (balaclava, "funny_balaclava"), "brush": (brush, "steam_brush")}
 
 
 def main():

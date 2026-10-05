@@ -1,0 +1,207 @@
+{
+  "_note": "Started 2026-10-05 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "travel-underwear-bag-yellow",
+  "status": "live",
+  "ebay": {
+    "sku": "TRAVEL-UNDERWEAR-BAG-YELLOW",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960018643329",
+    "offerId": "298999660011",
+    "categoryId": "43504",
+    "_categoryNote": "43504 Storage Bags, read 2026-10-05: 24 of 50 results for 'travel underwear storage bag', and the copied listing 188971815994 sits there.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "3 in 1 Travel Underwear Storage Bag Bra Sock Panties Organizer Pouch Yellow",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>3 in 1 Travel Underwear Bag, Lemon Yellow</h2><p>A soft, rounded zip bag that keeps bras, underwear and socks together in one place when you travel. The zip runs around the bag so it opens wide to pack, with a row of elastic pockets inside for rolled underwear and socks and room for bras in the middle.</p><ul><li>In the pack: 1 bag, lemon yellow with a blue zip</li><li>Size: 27 x 11 x 17.5 cm (about 10.6 x 4.3 x 6.9 in), the supplier's size, measured by hand</li><li>Inside: a row of elastic pockets</li><li>Closure: zip</li></ul><p>The bras, underwear and socks in the photos are not included.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Storage Bag"
+      ],
+      "Color": [
+        "Yellow"
+      ],
+      "Features": [
+        "Zipper"
+      ],
+      "Item Length": [
+        "10.6 in"
+      ],
+      "Item Width": [
+        "4.3 in"
+      ],
+      "Item Height": [
+        "6.9 in"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Number in Pack": [
+        "1"
+      ],
+      "Size": [
+        "27 x 11 x 17.5 cm"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Number of Items in Set": [
+        "1"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Material": "the spec says Silk, which the photos do not support; no material is claimed",
+      "Model": "no model in the record",
+      "Capacity": "the record gives no capacity, only the outside size",
+      "Item Depth": "the supplier's size is 27 x 11 x 17.5 cm, set as length, width and height",
+      "Item Weight": "the record gives only a 79 g package gross weight, not the bag's own weight"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/underwear_bag_open.png",
+        "slug": "underwear-bag-open",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/iPkAAeSwjjpqw7F4/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/underwear_bag_hero.png",
+        "slug": "underwear-bag-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/DYMAAeSwkNpqw7F5/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/underwear_bag_inside.png",
+        "slug": "underwear-bag-inside",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/oTEAAeSwYa5qw7F6/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/underwear_bag_value.png",
+        "slug": "underwear-bag-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/GTgAAeSwGNdqw7F8/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/underwear_bag_size.png",
+        "slug": "underwear-bag-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/U~kAAeSwH1Fqw7F9/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "12.49",
+    "promotedPct": 0.02,
+    "costBeforeTax": 6.61,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "silk",
+      "waterproof",
+      "dustproof",
+      "water resistant",
+      "moisture",
+      "nylon",
+      "set of 3",
+      "3 bags",
+      "3 pack",
+      "3pcs",
+      "2 pack",
+      "grey",
+      "gray",
+      "blue-gray",
+      "ho-zun"
+    ],
+    "required": [
+      "in the pack: 1 bag",
+      "27 x 11 x 17.5 cm"
+    ],
+    "negated": [
+      "not included"
+    ],
+    "why": "One bag: the option is Color 2, Lemon Yellow (gallery 4, captioned '3-In-1 Underwear Bag', 27x11x17.5cm); '3 in 1' is the supplier's and the copied listing's name for one bag that holds bras, underwear and socks, so the count is said plainly. The spec gives Material: Silk, which the photos do not support, so no material is said. 'Dustproof and moisture-resistant' is only a description caption, so it is not repeated. The grey bag's HO-ZUN label and the other colours are never shown.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "3 in 1 travel underwear bag, lemon yellow",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812201880183.html",
+      "option": "Color: 2 (Lemon Yellow; sku 12000058237597695)",
+      "cost": 4.62,
+      "isChoice": true,
+      "note": "Shop1105458040 Store (store 1105464037), item as described 4.4, rated 5.0, 45 sold, 3 reviews, read 2026-10-05. Choice item. Option 2 (Lemon Yellow), sku 12000058237597695, $4.62, stock 1000, freight $1.99 from CN 10 to 13 days. Option 1 (blue-grey) had 0 stock."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $4.62 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000517086302.mp4"
+    ],
+    "showsWhatShips": true,
+    "note": "Read 2026-10-05 (21.3 s, a frame every second). Safe: 3 to 15 s (the yellow bag alone: opened, the elastic pockets, packing bras and socks, the zip) and 19 to 21 s (into a suitcase). NOT safe: 0 to 2.9 s (a blue bag beside it, another colour) and 16 to 18 s (water drops wiped off, a water resistance demo the record does not back). 21.3 s on is black."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "0c8a2aeb",
+    "research": "product data/batch_log.md (2026-10-05, ebay-188971815994) and product data/scout/2026-10-05_122101.json",
+    "summary": "Single product from the daily feedback batch, card 0c8a2aeb (owner: 'Yes 1 to 5'), out of the ad test (under $1.00 at 12%), at 2%. 3 in 1 travel underwear bag, lemon yellow, category 43504, a look-alike of 188971815994 ($12.99, 2 in 12 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 13 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "travel-underwear-bag-yellow",
+      "itemId": "960018643329",
+      "title": "3 in 1 Travel Underwear Storage Bag Bra Sock Panties Organizer Pouch Yellow",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "12.49",
+          "landed": 7.5,
+          "costBeforeTax": 6.61,
+          "skus": [
+            "TRAVEL-UNDERWEAR-BAG-YELLOW"
+          ],
+          "offers": [
+            "298999660011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-05 (offer 298999660011). Built by products.py from product data/products/travel-underwear-bag-yellow.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 0c8a2aeb (owner: 'Yes 1 to 5'), out of the ad test (under $1.00 at 12%), at 2%. 3 in 1 travel underwear bag, lemon yellow, category 43504, a look-alike of 188971815994 ($12.99, 2 in 12 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "listingsOrder": 52,
+    "fulfillment": {
+      "itemId": "960018643329",
+      "title": "3 in 1 Travel Underwear Storage Bag Bra Sock Panties Organizer Pouch Yellow",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $12.49, SKU TRAVEL-UNDERWEAR-BAG-YELLOW (offer 298999660011)",
+          "sku": "TRAVEL-UNDERWEAR-BAG-YELLOW",
+          "components": [
+            {
+              "name": "3 in 1 travel underwear bag, lemon yellow",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812201880183.html",
+              "isChoice": true,
+              "variantPick": "Color: 2 (Lemon Yellow; sku 12000058237597695)",
+              "cost": 4.62,
+              "note": "Shop1105458040 Store (store 1105464037), item as described 4.4, rated 5.0, 45 sold, 3 reviews, read 2026-10-05. Choice item. Option 2 (Lemon Yellow), sku 12000058237597695, $4.62, stock 1000, freight $1.99 from CN 10 to 13 days. Option 1 (blue-grey) had 0 stock."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $4.62 is under the $10 US free-ship threshold, so the supplier's $1.99 freight applies. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-05 (offer 298999660011). Built by products.py from product data/products/travel-underwear-bag-yellow.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 0c8a2aeb (owner: 'Yes 1 to 5'), out of the ad test (under $1.00 at 12%), at 2%. 3 in 1 travel underwear bag, lemon yellow, category 43504, a look-alike of 188971815994 ($12.99, 2 in 12 days). Found by scout.py on 2026-10-05. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "fulfillmentOrder": 53
+  }
+}
