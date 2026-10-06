@@ -416,8 +416,10 @@
    "why": "Seen 2026-10-04 while choosing carousel photos: the hero shows the lights over a whole window; its band says 3.3 ft drop, and the record bans 'floor-length'. Left out of carousels until read.",
    "then": "Compare the hero with the record (python products.py show curtain-lights-100). If it can mislead, put the size diagram first in the gallery (MEDIA dial auto until 2026-11-15) and report it; if not, mark done and allow it in carousels.",
    "repeat_days": null,
-   "done": false,
-   "goal": "no-loss"
+   "done": true,
+   "goal": "no-loss",
+   "last_read": "2026-10-06",
+   "outcome": "Read 2026-10-06: the hero shows the lights from the ceiling to below the window sill, about three times the real 1 m (3.3 ft) drop, so it can mislead despite its 3.3 ft band. Owner 'Yes': the size diagram moved to first in the gallery (reskin_apply.py, journal 742629c57972, undo: python reskin_apply.py curtain-lights-100 --restore --commit); GetItem shows size, hero, modes in that order. The hero (now second) also shows a remote with a TIMER button while the record bans 'timer': asked the owner whether the remote ships with a timer. Carousels: the size diagram is safe; the hero stays out until that is answered."
   },
   {
    "id": "video-travel-underwear-bag-yellow",
