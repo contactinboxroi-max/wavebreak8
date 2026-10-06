@@ -1,0 +1,74 @@
+{
+ "job": "window-cleaner-2",
+ "key": "window-cleaner-magnetic-blue",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/window_cleaner_hero.png",
+   "crop": [
+    0.1,
+    0.2,
+    0.95,
+    0.95
+   ],
+   "title": "One hand, both sides of the glass",
+   "say": "Swipe, I'll show you the trick."
+  },
+  {
+   "kind": "statement",
+   "title": "Outside of the window hard to reach?",
+   "lines": [
+    "Magnets hold two halves together through the glass.",
+    "Move the inside half and the outside half follows."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/window_cleaner_value.png",
+   "crop": [
+    0.02,
+    0.25,
+    0.52,
+    0.75
+   ],
+   "fit": "contain",
+   "title": "How it works",
+   "steps": [
+    "Put one half on the inside of the glass",
+    "Put the other half on the outside",
+    "Move the inside half and the outside half follows"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/window_cleaner_hero.png",
+   "crop": [
+    0.1,
+    0.3,
+    0.9,
+    0.95
+   ],
+   "title": "What you get",
+   "lines": [
+    "1 window cleaner (two magnetic halves) with a safety rope",
+    "For single pane glass 3 to 8 mm thick",
+    "About 6.29 x 5.3 x 1.57 in, as the supplier measures it"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "What it is not",
+   "lines": [
+    "Not for windows with two layers of glass",
+    "Not for glass thicker than 8 mm"
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "29.99",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

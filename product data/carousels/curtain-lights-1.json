@@ -1,0 +1,76 @@
+{
+ "job": "curtain-lights-1",
+ "key": "curtain-lights-100",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/curtain_lights_hero.png",
+   "crop": [
+    0.06,
+    0.0,
+    0.94,
+    0.88
+   ],
+   "title": "A soft glow for a window",
+   "say": "Swipe, I'll show you the size."
+  },
+  {
+   "kind": "statement",
+   "title": "Want a soft glow on a window or wall?",
+   "lines": [
+    "Ten strands hang from one top wire.",
+    "100 warm white LEDs, 8 light modes."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/curtain_lights_modes.png",
+   "crop": [
+    0.05,
+    0.28,
+    0.95,
+    0.75
+   ],
+   "fit": "contain",
+   "title": "How you run it",
+   "steps": [
+    "Plug the USB cable into a wall adapter, power bank or computer",
+    "Press ON on the remote",
+    "Pick one of 8 modes, then dim it up or down"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/curtain_lights_size.png",
+   "crop": [
+    0.05,
+    0.2,
+    0.95,
+    0.68
+   ],
+   "fit": "contain",
+   "title": "What arrives",
+   "lines": [
+    "100 warm white LEDs on 10 strands",
+    "3 m wide x 1 m drop (9.8 x 3.3 ft)",
+    "USB cable about 2 m (6.5 ft), for indoor use"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "What it is not",
+   "lines": [
+    "The short size: the drop is 1 m (3.3 ft)",
+    "Not a curtain that reaches the floor",
+    "Remote battery not included"
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "8.99",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
