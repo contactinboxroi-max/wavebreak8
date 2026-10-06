@@ -8,7 +8,8 @@
     "offerId": "276092871011",
     "categoryId": "116022",
     "quantity": 3,
-    "supplierMaxDays": 11
+    "supplierMaxDays": 11,
+    "_deliveryNote": "Owner 2026-10-06, 'Keep it on expedited with 2 day buffer': stays on Expedited 426049561022, which shows buyers 15 days at the latest (read 2026-10-06), against the rule's 16 (supplier 11 + buy 2 + margin 3). With a 2-day margin it needs 15, so it fits. The store-wide margin stays 3 (owner left the choice to Claude, 2026-10-06). products.py check reports that difference on purpose. If eBay's shown latest drops under 15 days, this exception no longer holds: move it to Standard 424678066022 with the owner's yes."
   },
   "listing": {
     "title": "100 LED Curtain Fairy String Lights USB Remote 8 Modes Warm White 9.8 x 3.3 ft",
