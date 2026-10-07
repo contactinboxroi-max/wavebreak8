@@ -1209,6 +1209,34 @@ REEL_JOBS["bag_yellow_full"] = dict(REEL_JOBS["bag_yellow"], out="bag_yellow_ful
     | {"say": "One bag for the lot. Link in bio!"}])
 
 
+# cap-carrier-case-black (owner 2026-10-07, "Yes 1 and 2"): the eBay copy first, from the
+# supplier's clip. Used only 0-9.9s: the black case with air holes held by its handle, then the
+# supplier's size drawing. Never used: 10-14.9s (a shoulder strap the record does not back),
+# 15-19.9s (the "rice letters" option), 20-24.9s (camouflage), 25-30s (caps that do not ship).
+REEL_JOBS["cap_black"] = {
+    "src": "_reel_cap-carrier.mp4", "out": "cap_black_reel.mp4",
+    "record": "cap-carrier-case-black", "steps": 0, "hero": "cap_carrier_hero.png",
+    "beats": [
+        {"dur": 2.6, "clip": (0.0, 2.4), "say": "Caps crushed in your suitcase?", "sfx": "pop",
+         "at": (250, 1405), "look": (540, 700)},
+        {"dur": 2.6, "clip": (2.5, 4.9), "say": "A hard shell, carried by the handle.", "sfx": "glide",
+         "at": (830, 1405), "look": (520, 760)},
+        {"dur": 3.0, "clip": (5.0, 7.4), "say": "About 13 x 10 x 5 inches.", "sfx": "glide",
+         "at": (260, 1425), "look": (600, 700)},
+        {"dur": 2.6, "clip": (7.5, 9.9), "say": "Zips shut, air holes on the front.", "sfx": "glide",
+         "at": (830, 1395), "look": (540, 800)},
+        {"dur": 4.0, "end": ["1 case.", "Black, air holes."], "small": "Caps not included.",
+         "say": "Keep your caps in shape!", "sfx": "pling", "at": (250, 1410),
+         "look": (540, 900), "rock": True, "cta": "Buy it now"},
+    ],
+}
+# Its full-screen Instagram copy: the same beats, the end card says "Link in bio".
+REEL_JOBS["cap_black_full"] = dict(REEL_JOBS["cap_black"], out="cap_black_full_reel.mp4", full=True, beats=[
+    *REEL_JOBS["cap_black"]["beats"][:-1],
+    {k: v for k, v in REEL_JOBS["cap_black"]["beats"][-1].items() if k != "cta"}
+    | {"say": "Keep your caps in shape. Link in bio!"}])
+
+
 def _ease_back(t):
     """0..1 with a small overshoot: the springy settle used for every pop-in."""
     t = min(max(t, 0.0), 1.0)

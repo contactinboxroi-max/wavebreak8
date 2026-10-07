@@ -1046,3 +1046,14 @@ live listing's title itself when it is over 80 characters or names something the
 does not back, keeping the product, price, cost and ad the same, and reports it after (charter
 NEW_LISTING and COPY). The three cards fixed that day (986d3625, 38ae5a4a, d2e099c2) were approved
 on the owner's "Of Course you can change it".
+
+## 2026-10-07: four new listings join the posting topics, and the cap carrier gets a Reel (owner: "Yes 1 and 2")
+Asked whether that day's five listings had supplier videos for the Facebook and Instagram pages,
+Claude's answer: only the cap carrier's clip shows what ships, and only 0 to 9.9 s of it; the gap
+brush's clip carries burned-in Chinese captions and a licensed cartoon at 22 to 23 s, the plastic
+restorer's is an animated slideshow of claims, and the meatball spoon and fryer basket have none.
+The owner said yes to both offers: **1.** the gap brush, meatball spoon set and fryer basket join
+the posting topics as carousels; **2.** the cap carrier joins with carousels and a short Reel
+(jobs `cap_black` for the eBay listing, `cap_black_full` for Instagram), sent to the owner to
+watch first; the owner's yes after watching is also the yes to attach it to the listing (MEDIA
+dial). `docs/marketing/meta.md` rule 7e. The car plastic restorer stays out of the topics.
