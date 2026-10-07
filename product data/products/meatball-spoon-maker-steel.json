@@ -1,0 +1,186 @@
+{
+  "_note": "Started 2026-10-07 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "meatball-spoon-maker-steel",
+  "status": "live",
+  "ebay": {
+    "sku": "MEATBALL-SPOON-SET-STEEL",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960028931158",
+    "offerId": "303049479011",
+    "categoryId": "20651",
+    "_categoryNote": "20651 Other Kitchen Tools & Gadgets, where the comp 178455605851 sits (13 of 50 results for 'meatball maker spoon', read 2026-10-07). 20649 Cooking Utensils had 32 of 50, but eBay refused it on publish 2026-10-07 (25019: 'Your account isn't currently approved to list items in this high-risk category').",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Stainless Steel Meatball Maker Spoon Set with Scoop Kitchen Tool",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Stainless Steel Meatball Maker Spoon Set</h2><p>A two piece set for shaping meatballs without rolling them by hand. Scoop the mixture onto the large spoon, press it through the oval hole to shape a ball, then lift it off with the small scoop. Works for meatballs, fish balls and other balls of soft mixture.</p><ul><li>In the pack: 1 meatball spoon and 1 scoop</li><li>Meatball spoon: about 26 cm (10.2 in) long, bowl about 6 cm (2.4 in) wide, with an oval hole</li><li>Scoop: about 14 cm (5.5 in) long, about 4.5 cm (1.8 in) wide</li><li>Material: stainless steel, the supplier's material</li><li>Hanging loop on the end of the meatball spoon's handle</li></ul><p>Utensils only: no bowl, meat or cutting board. Sizes are the supplier's measurements and can differ slightly.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Meatball Maker"
+      ],
+      "Material": [
+        "Stainless Steel"
+      ],
+      "Color": [
+        "Silver"
+      ],
+      "Number of Pieces": [
+        "2"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Set Includes": [
+        "Meatball Spoon",
+        "Scoop"
+      ],
+      "Handle Material": [
+        "Stainless Steel"
+      ],
+      "Number of Items in Set": [
+        "2"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/meatball_spoon_hero.png",
+        "slug": "meatball-spoon-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/31cAAeSwjvhqxfQY/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/meatball_spoon_use.png",
+        "slug": "meatball-spoon-use",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/akgAAeSwn2NqxfQa/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/meatball_spoon_value.png",
+        "slug": "meatball-spoon-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/RE4AAeSwOHZqxfQb/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/meatball_spoon_size.png",
+        "slug": "meatball-spoon-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/MmUAAeSwMH1qxfQc/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/meatball_spoon_helper.png",
+        "slug": "meatball-spoon-helper",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/6L4AAeSwzZpqxfQe/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "16.49",
+    "promotedPct": 0.02,
+    "costBeforeTax": 7.84,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "dishwasher safe",
+      "food grade",
+      "rust proof",
+      "rustproof",
+      "non-stick",
+      "nonstick",
+      "high quality",
+      "3 sets",
+      "set of 3"
+    ],
+    "required": [
+      "in the pack: 1 meatball spoon and 1 scoop",
+      "stainless steel"
+    ],
+    "negated": [],
+    "why": "The spec gives Material: Stainless Steel; the option is named '304-1 set' and one supplier frame says 304, but nothing else in the record proves the grade, so the copy says stainless steel only. The supplier's gallery 1 shows three sets; the option we buy is 1 set (its own photo shows one meatball spoon and one small scoop), so the pack line is said on the image and in the copy. Sizes come from the supplier's size drawing (26 cm and 14 cm). Nothing about dishwashers, rust or food grade is in the record.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Stainless steel meatball spoon set (meatball spoon and scoop)",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812910680766.html",
+      "option": "Color: 304-1 set (sku 12000060286754409)",
+      "cost": 5.85,
+      "isChoice": true,
+      "note": "Shop1104752103 Store (store 1104762043), item as described 4.7, shipping 4.8, 7 sold, no reviews yet, read 2026-10-07. Option 304-1 set, sku 12000060286754409, $5.85, stock 492, freight $1.99 from CN 9 to 13 days. Spec: Brand Name NONE, Material Stainless Steel."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $5.85 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The scout read no supplier clip on 2026-10-07. No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "4d83ceb6",
+    "research": "product data/batch_log.md (2026-10-07, ebay-178455605851) and product data/scout/2026-10-06_234720.json",
+    "summary": "Single product from the daily feedback batch, card 4d83ceb6 (owner: 'yes 1 to 5'), at a 2% ad. Stainless steel meatball spoon with scoop, look-alike of 178455605851 ($16.99, 3 in 36 days), category 20649 Cooking Utensils. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "meatball-spoon-maker-steel",
+      "itemId": "960028931158",
+      "title": "Stainless Steel Meatball Maker Spoon Set with Scoop Kitchen Tool",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "16.49",
+          "landed": 8.9,
+          "costBeforeTax": 7.84,
+          "skus": [
+            "MEATBALL-SPOON-SET-STEEL"
+          ],
+          "offers": [
+            "303049479011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-07 (offer 303049479011). Built by products.py from product data/products/meatball-spoon-maker-steel.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 4d83ceb6 (owner: 'yes 1 to 5'), at a 2% ad. Stainless steel meatball spoon with scoop, look-alike of 178455605851 ($16.99, 3 in 36 days), category 20649 Cooking Utensils. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "listingsOrder": 53,
+    "fulfillment": {
+      "itemId": "960028931158",
+      "title": "Stainless Steel Meatball Maker Spoon Set with Scoop Kitchen Tool",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $16.49, SKU MEATBALL-SPOON-SET-STEEL (offer 303049479011)",
+          "sku": "MEATBALL-SPOON-SET-STEEL",
+          "components": [
+            {
+              "name": "Stainless steel meatball spoon set (meatball spoon and scoop)",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812910680766.html",
+              "isChoice": true,
+              "variantPick": "Color: 304-1 set (sku 12000060286754409)",
+              "cost": 5.85,
+              "note": "Shop1104752103 Store (store 1104762043), item as described 4.7, shipping 4.8, 7 sold, no reviews yet, read 2026-10-07. Option 304-1 set, sku 12000060286754409, $5.85, stock 492, freight $1.99 from CN 9 to 13 days. Spec: Brand Name NONE, Material Stainless Steel."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $5.85 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-07 (offer 303049479011). Built by products.py from product data/products/meatball-spoon-maker-steel.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 4d83ceb6 (owner: 'yes 1 to 5'), at a 2% ad. Stainless steel meatball spoon with scoop, look-alike of 178455605851 ($16.99, 3 in 36 days), category 20649 Cooking Utensils. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "fulfillmentOrder": 54
+  }
+}

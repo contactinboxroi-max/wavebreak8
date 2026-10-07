@@ -1,0 +1,170 @@
+{
+  "_note": "Started 2026-10-07 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "fryer-basket-steel-18cm",
+  "status": "live",
+  "ebay": {
+    "sku": "FRYER-BASKET-18CM",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960028963995",
+    "offerId": "303064801011",
+    "categoryId": "258599",
+    "_categoryNote": "258599 Deep Fryer Parts & Accessories, read 2026-10-07: 9 of 50 results for 'stainless steel fryer basket handle' (25 in 185033 Fryers, which is for the appliances; 5 in 20636 Colanders, Strainers & Sifters, where the comp 407257719068 sits). A basket is an accessory, not a fryer.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Stainless Steel Fryer Basket with Handle 18 cm Round Mesh Frying Strainer",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Stainless Steel Fryer Basket, 18 cm</h2><p>A round wire mesh basket with a long handle, for frying, blanching or draining. Lower it into the pot, then lift the food out in one go and let it drain.</p><ul><li>In the pack: 1 basket</li><li>Size: about 18 cm (7.1 in) across the top, 12 cm (4.7 in) across the base, 11 cm (4.3 in) deep</li><li>Handle: about 13.5 cm (5.3 in), folds for storage, the supplier's description</li><li>Material: stainless steel, the supplier's material</li><li>Wire mesh body</li></ul><p>A basket only: no pot, fryer or oil. Sizes are the supplier's measurements and can differ by 1 to 3 cm.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Fryer Basket"
+      ],
+      "Material": [
+        "Stainless Steel"
+      ],
+      "Color": [
+        "Silver"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/fryer_basket_hero.png",
+        "slug": "fryer-basket-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/DQAAAeSwoyJqxfVf/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/fryer_basket_use.png",
+        "slug": "fryer-basket-use",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/br0AAeSw3OdqxfVg/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/fryer_basket_value.png",
+        "slug": "fryer-basket-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/qugAAeSwOJ1qxfVh/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/fryer_basket_size.png",
+        "slug": "fryer-basket-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ehkAAeSwz5dqxfVi/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/fryer_basket_detail.png",
+        "slug": "fryer-basket-detail",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/M~4AAeSwtChqxfVj/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "14.79",
+    "promotedPct": 0.02,
+    "costBeforeTax": 6.63,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "food grade",
+      "rust",
+      "wear-resistant",
+      "dishwasher",
+      "304",
+      "non-stick",
+      "nonstick",
+      "fits all fryers",
+      "universal"
+    ],
+    "required": [
+      "in the pack: 1 basket",
+      "18 cm"
+    ],
+    "negated": [],
+    "why": "The spec gives Metal Type: Stainless Steel; the description claims food grade and rust resistance and a detail frame shows a 304 stamp, but nothing else in the record proves either, so the copy says stainless steel only. The size is the 18 cm option's own drawing (18 cm top, 12 cm base, 11 cm deep, 13.5 cm handle); the description warns of 1 to 3 cm deviation, which the copy repeats. The folding handle is in the supplier's description. The pots in the supplier frames do not ship. The store's own rating is low (3.1 from 8 reviews on 2026-10-07).",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Stainless steel fryer basket, 18 cm",
+      "supplierUrl": "https://www.aliexpress.us/item/3256807400989343.html",
+      "option": "Color: 18cm (sku 12000041401636118) (NOT 15cm)",
+      "cost": 4.64,
+      "isChoice": true,
+      "note": "Home Goods Series Store (store 1104073575), item as described 4.6, shipping 4.7, 48 sold, 8 reviews at 3.1, read 2026-10-07. Option 18cm, sku 12000041401636118, $4.64, stock 26, freight $1.99 from CN 9 to 13 days. Spec: Brand Name NONE, Metal Type Stainless Steel."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $4.64 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The scout read no supplier clip on 2026-10-07. No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "f8b1bf78",
+    "research": "product data/batch_log.md (2026-10-07, ebay-407257719068) and product data/scout/2026-10-06_234720.json",
+    "summary": "Single product from the daily feedback batch, card f8b1bf78 (owner: 'yes 1 to 5'; it took the place of the voided knife sharpener card 02929248), at a 2% ad. Stainless steel fryer basket, 18 cm, look-alike of 407257719068 ($15.29, 2 in 6 days), category 258599 Deep Fryer Parts & Accessories. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "fryer-basket-steel-18cm",
+      "itemId": "960028963995",
+      "title": "Stainless Steel Fryer Basket with Handle 18 cm Round Mesh Frying Strainer",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "14.79",
+          "landed": 7.53,
+          "costBeforeTax": 6.63,
+          "skus": [
+            "FRYER-BASKET-18CM"
+          ],
+          "offers": [
+            "303064801011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-07 (offer 303064801011). Built by products.py from product data/products/fryer-basket-steel-18cm.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f8b1bf78 (owner: 'yes 1 to 5'; it took the place of the voided knife sharpener card 02929248), at a 2% ad. Stainless steel fryer basket, 18 cm, look-alike of 407257719068 ($15.29, 2 in 6 days), category 258599 Deep Fryer Parts & Accessories. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "listingsOrder": 54,
+    "fulfillment": {
+      "itemId": "960028963995",
+      "title": "Stainless Steel Fryer Basket with Handle 18 cm Round Mesh Frying Strainer",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $14.79, SKU FRYER-BASKET-18CM (offer 303064801011)",
+          "sku": "FRYER-BASKET-18CM",
+          "components": [
+            {
+              "name": "Stainless steel fryer basket, 18 cm",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807400989343.html",
+              "isChoice": true,
+              "variantPick": "Color: 18cm (sku 12000041401636118) (NOT 15cm)",
+              "cost": 4.64,
+              "note": "Home Goods Series Store (store 1104073575), item as described 4.6, shipping 4.7, 48 sold, 8 reviews at 3.1, read 2026-10-07. Option 18cm, sku 12000041401636118, $4.64, stock 26, freight $1.99 from CN 9 to 13 days. Spec: Brand Name NONE, Metal Type Stainless Steel."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $4.64 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-07 (offer 303064801011). Built by products.py from product data/products/fryer-basket-steel-18cm.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card f8b1bf78 (owner: 'yes 1 to 5'; it took the place of the voided knife sharpener card 02929248), at a 2% ad. Stainless steel fryer basket, 18 cm, look-alike of 407257719068 ($15.29, 2 in 6 days), category 258599 Deep Fryer Parts & Accessories. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "fulfillmentOrder": 55
+  }
+}

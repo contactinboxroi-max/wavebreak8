@@ -1,0 +1,137 @@
+{
+  "_note": "Started 2026-10-07 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "gap-brush-telescopic-white",
+  "status": "draft",
+  "ebay": {
+    "sku": "GAP-BRUSH-TELESCOPIC-WHITE",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": null,
+    "offerId": null,
+    "categoryId": "259344",
+    "_categoryNote": "259344 Cleaning Brushes, read 2026-10-07: 16 of 50 results for 'telescopic crevice cleaning brush' (25 in 259621 Cleaning Products, 5 in 260133 Mops, Brooms & Scrubbers); a brush, so the brush leaf. The comp 147614747843 sits in Motors 179459 Washing Brushes, which is for car washing.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Telescopic Gap Cleaning Brush Long Handle Narrow Crevice Cleaner Extends White",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Telescopic Gap Cleaning Brush, White</h2><p>A long handled crevice brush with a narrow, angled head for the places a normal brush does not fit: floor seams, tile joints, window tracks, wall corners and the edges around a toilet or tub. The handle extends from 38.5 cm to 115 cm (about 15 to 45 in), so you can reach floor gaps without bending.</p><ul><li>In the pack: 1 brush</li><li>Length: 38.5 cm retracted, 115 cm extended (about 15 to 45 in)</li><li>Head: narrow and angled, about 10.2 cm (4 in) wide and 2 cm thick</li><li>Colour: white handle, grey bristles</li><li>Material: plastic, the supplier's material</li><li>Hanging hole at the top of the handle for storage</li></ul><p>A brush only: no cleaning liquid, bucket or wall hook. Sizes are the supplier's measurements and can differ slightly.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Cleaning Brush"
+      ],
+      "Color": [
+        "White"
+      ],
+      "Material": [
+        "Plastic"
+      ],
+      "Number in Pack": [
+        "1"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "For": [
+        "Floor"
+      ],
+      "Head Material": [
+        "Plastic"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Bristle Material": "the spec names only 'Material: Plastic' for the brush, not the bristles",
+      "Handle Material": "the pole looks metal in the photos but the record names no handle material",
+      "Capacity": "a brush holds nothing"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/gap_brush_hero.png",
+        "slug": "gap-brush-hero"
+      },
+      {
+        "file": "kit images/gap_brush_use.png",
+        "slug": "gap-brush-use"
+      },
+      {
+        "file": "kit images/gap_brush_value.png",
+        "slug": "gap-brush-value"
+      },
+      {
+        "file": "kit images/gap_brush_size.png",
+        "slug": "gap-brush-size"
+      },
+      {
+        "file": "kit images/gap_brush_howto.png",
+        "slug": "gap-brush-howto"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "18.63",
+    "promotedPct": 0.02,
+    "costBeforeTax": 6.92,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "stainless",
+      "durable",
+      "eco-friendly",
+      "mold",
+      "mould",
+      "stain",
+      "dries quickly",
+      "labor-saving",
+      "high quality",
+      "cleaning solution included",
+      "hook included"
+    ],
+    "required": [
+      "in the pack: 1 brush",
+      "38.5 cm",
+      "115 cm"
+    ],
+    "negated": [],
+    "why": "The spec gives Material: Plastic and the size 38.5 cm retracted, 115 cm extended; the head is 10.2 x 2 cm on the supplier's size drawing. The pole looks metal in the photos but nothing in the record names stainless steel, so it is never said. Supplier frames claim 'ventilates and dries quickly', 'labor-saving', mould removal (a before/after frame) and 'durable'; none is a fact the record shows, so none is said and those frames are left out. The pack is 1 brush only.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Telescopic crevice cleaning brush, white",
+      "supplierUrl": "https://www.aliexpress.us/item/3256813029844601.html",
+      "option": "Color: White (sku 12000060545587558)",
+      "cost": 4.93,
+      "isChoice": true,
+      "note": "Midi House Store (store 1101353732), item as described 4.6, shipping 4.7, 7 sold, no reviews yet, read 2026-10-07. Option White, sku 12000060545587558, $4.93, stock 492, freight $1.99 from CN 9 to 13 days. Spec: Brand Name NONE, Material Plastic, Size 38.5 cm retracted, 115 cm extended."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $4.93 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000625062499.mp4"
+    ],
+    "showsWhatShips": null,
+    "note": "Not watched: the clip came back empty when downloaded on 2026-10-07 from a cloud session. Until its frames are checked, no video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "986d3625",
+    "research": "product data/batch_log.md (2026-10-07, ebay-147614747843) and product data/scout/2026-10-06_234720.json",
+    "summary": "Single product from the daily feedback batch, card 986d3625 (replaces 918b21bd, approved 'yes 1 to 5', whose title was 81 characters), at a 2% ad (the ad test took cards to 2026-10-06). Telescopic crevice brush, white, look-alike of 147614747843 ($19.13, 2 in 4 days), category 259344 Cleaning Brushes. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}
