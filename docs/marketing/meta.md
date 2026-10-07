@@ -177,10 +177,9 @@ left out. A dropped batch post does not count as scheduled.
    (meatball-spoon-maker-steel) and the 18 cm fryer basket (fryer-basket-steel-18cm) are posted
    like the home products of rule 7, as carousels: none has a supplier clip fit to use (the
    brush's carries burned-in captions and a cartoon character; the other two have none). The cap
-   carrier (cap-carrier-case-black) joins with carousels and its full-screen Reel
-   (`compose_video.py reel cap_black_full`, once the owner has watched it), built only from 0 to
-   9.9 s of its supplier clip: never 10 s on (a shoulder strap the record does not back, other
-   colours, caps that do not ship). The car plastic restorer stays out of the topics.
+   carrier (cap-carrier-case-black) joins with carousels only: its clip's usable seconds are a
+   still shot and a size drawing, so the Reel cut from them was a photo showcase and the owner
+   rejected it the same day. The car plastic restorer stays out of the topics.
    `docs/owner-decisions.md`, 2026-10-07.
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as

@@ -1057,3 +1057,9 @@ the posting topics as carousels; **2.** the cap carrier joins with carousels and
 (jobs `cap_black` for the eBay listing, `cap_black_full` for Instagram), sent to the owner to
 watch first; the owner's yes after watching is also the yes to attach it to the listing (MEDIA
 dial). `docs/marketing/meta.md` rule 7e. The car plastic restorer stays out of the topics.
+**Amended the same day (owner: "It's a photo showcase. It's not a video"):** the cap carrier Reel
+was cut from a still shot of the case and the supplier's size drawing, so it was a photo
+showcase, which the 2026-10-01 rule forbids. Both Reels and their jobs are deleted, the cap
+carrier's product file says its clip does not qualify, and it joins the posting topics as
+carousels only. Lesson for the next clip: footage counts only if something moves or is used on
+screen; a still or a drawing held for seconds is a photo.

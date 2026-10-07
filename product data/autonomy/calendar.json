@@ -440,7 +440,8 @@
    "then": "Make a mascot video (compose_video.py reel) from the supplier clip it records, read its contact sheet, have the owner watch it, then video_upload.py <job> --stage and video_attach.py <job> --commit (docs/video.md). video_audit.py is the only proof. Mark this done.",
    "repeat_days": null,
    "last_read": "2026-10-07",
-   "outcome": "Built 2026-10-07: jobs cap_black (eBay, kit images/cap_black_reel.mp4) and cap_black_full (Instagram), 14.8 s each, only 0 to 9.9 s of the supplier clip. Sent to the owner to watch; their yes is also the yes to upload and attach cap_black (MEDIA dial).",
+   "done": true,
+   "outcome": "Done with no video, 2026-10-07: the only usable seconds of the supplier clip (0 to 9.9 s) are a still shot and a size drawing; the Reel built from them was a photo showcase, and the owner rejected it ('It's a photo showcase. It's not a video'). Jobs cap_black and cap_black_full deleted.",
    "goal": "orders-arrive"
   }
  ]

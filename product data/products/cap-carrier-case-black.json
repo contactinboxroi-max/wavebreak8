@@ -113,8 +113,8 @@
     "urls": [
       "https://video.aliexpress-media.com/play/5000566358311.mp4"
     ],
-    "showsWhatShips": true,
-    "note": "Watched 2026-10-07 (compose_video.py sheet, 30 s). SAFE: 0 to 9.9 s (the black case with holes, held by its handle, then the supplier's size drawing). NOT SAFE: 10 to 14.9 s (a shoulder strap the record does not back), 15 to 19.9 s (the 'rice letters' option, a different case), 20 to 24.9 s (the camouflage option), 25 to 30 s (open with caps that do not ship). Use only 0 to 9.9 s."
+    "showsWhatShips": false,
+    "note": "Watched 2026-10-07 (compose_video.py sheet, 30 s). The only seconds true to the record, 0 to 9.9 s, are a still shot of the case held by its handle and the supplier's size drawing; a Reel cut from them was a photo showcase, which the owner rejected the same day ('It's a photo showcase. It's not a video'), as the 2026-10-01 rule says. The rest shows a shoulder strap the record does not back, other options and caps that do not ship. No video."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {
