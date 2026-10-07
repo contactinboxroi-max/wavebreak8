@@ -78,6 +78,10 @@ VIDEO_MAP = {
     # ADDED 2026-10-05: the travel underwear bag's eBay Reel, approved by the owner after watching ("Yes").
     "bag_yellow": {"mp4": "../reels/bag_yellow_reel.mp4", "key": "travel-underwear-bag-yellow",
                    "title": "Travel Underwear Bag Yellow"},
+    # ADDED 2026-10-07: the cap carrier's photo-showcase Reel, uploaded as a test of that format
+    # (owner: "upload it as a test for wether a photo showcase video performs well").
+    "cap_black": {"mp4": "../reels/cap_black_reel.mp4", "key": "cap-carrier-case-black",
+                  "title": "Baseball Cap Carrier Case Black"},
 }
 
 

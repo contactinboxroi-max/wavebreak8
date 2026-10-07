@@ -179,7 +179,9 @@ left out. A dropped batch post does not count as scheduled.
    brush's carries burned-in captions and a cartoon character; the other two have none). The cap
    carrier (cap-carrier-case-black) joins with carousels only: its clip's usable seconds are a
    still shot and a size drawing, so the Reel cut from them was a photo showcase and the owner
-   rejected it the same day. The car plastic restorer stays out of the topics.
+   rejected it the same day, then asked to post it once as a test of photo-showcase Reels (post 61,
+   2026-10-08 20:00 UTC; `product data/brand_ab.json` meta-photo-showcase-reel-2026-10). Until that
+   test is read, no other photo-showcase Reel is made. The car plastic restorer stays out of the topics.
    `docs/owner-decisions.md`, 2026-10-07.
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as

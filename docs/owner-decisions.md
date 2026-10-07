@@ -1063,3 +1063,11 @@ showcase, which the 2026-10-01 rule forbids. Both Reels and their jobs are delet
 carrier's product file says its clip does not qualify, and it joins the posting topics as
 carousels only. Lesson for the next clip: footage counts only if something moves or is used on
 screen; a still or a drawing held for seconds is a photo.
+**Amended again the same day (owner: "You know what, upload it as a test for wether a photo
+showcase video performs well"):** the cap carrier Reels are restored and used once, as a test:
+`cap_black` is attached to the eBay listing 960029050979 and `cap_black_full` posts on Instagram
+and Facebook as post 61 (2026-10-08, 20:00 UTC). The test is registered in
+`product data/brand_ab.json` (meta-photo-showcase-reel-2026-10, read after 2026-10-12): its
+72-hour reach and watch time against the full-screen Reels cut from real footage. The
+2026-10-01 rule (no photo showcase) stands until that test is read; no other photo-showcase Reel
+is made before then.
