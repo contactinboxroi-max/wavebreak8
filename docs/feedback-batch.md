@@ -178,8 +178,8 @@ rules; the code is how they are applied.
    - **Delivery:** the supplier's own MAX days for the variant sold, from the freight read. It goes
      in the builder as `SUPPLIER_MAX_DAYS` and decides the shipping (since 2026-09-25, owner "build
      it"): `shipping_policy_apply.policy_for` picks Expedited, which buyers are shown as up to 17
-     days since 2026-09-29 (`docs/delivery.md`), when max + 2 days to buy + 3 days margin fits, so
-     a supplier of 12 days or fewer (11 since 2026-10-04: Expedited reads 16 days, `docs/delivery.md`), else Standard (up to 32 days). A supplier slower than that
+     days since 2026-09-29 (`docs/delivery.md`), when max + 2 days to buy + 2 days margin fits (3 until 2026-10-07, owner: "Up to 11 days (2 spare)"), so
+     a supplier of 11 days or fewer (Expedited reads 15 days on 2026-10-07, `docs/delivery.md`), else Standard (up to 32 days). A supplier slower than that
      fails. Write the max days in the log line.
      **SINCE 2026-10-03, 12 DAYS OR FEWER IS FAVOURED (owner chose "12 days or fewer" after
      Claude's read that eBay shows the listings too rarely: 1,957 showings and 112 views across 43

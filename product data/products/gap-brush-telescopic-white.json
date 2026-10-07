@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-10-07 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "gap-brush-telescopic-white",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "GAP-BRUSH-TELESCOPIC-WHITE",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "960028987662",
+    "offerId": "303103951011",
     "categoryId": "259344",
     "_categoryNote": "259344 Cleaning Brushes, read 2026-10-07: 16 of 50 results for 'telescopic crevice cleaning brush' (25 in 259621 Cleaning Products, 5 in 260133 Mops, Brooms & Scrubbers); a brush, so the brush leaf. The comp 147614747843 sits in Motors 179459 Washing Brushes, which is for car washing.",
     "quantity": 3,
@@ -57,23 +57,28 @@
     "gallery": [
       {
         "file": "kit images/gap_brush_hero.png",
-        "slug": "gap-brush-hero"
+        "slug": "gap-brush-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/7gMAAeSw1N1qxfkQ/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/gap_brush_use.png",
-        "slug": "gap-brush-use"
+        "slug": "gap-brush-use",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/AGwAAeSw~XZqxfkR/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/gap_brush_value.png",
-        "slug": "gap-brush-value"
+        "slug": "gap-brush-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/4MEAAeSwaYpqxfkS/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/gap_brush_size.png",
-        "slug": "gap-brush-size"
+        "slug": "gap-brush-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/BnwAAeSwJfJqxfkT/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/gap_brush_howto.png",
-        "slug": "gap-brush-howto"
+        "slug": "gap-brush-howto",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/u0oAAeSwt7tqxfkU/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -124,8 +129,8 @@
     "urls": [
       "https://video.aliexpress-media.com/play/5000625062499.mp4"
     ],
-    "showsWhatShips": null,
-    "note": "Not watched: the clip came back empty when downloaded on 2026-10-07 from a cloud session. Until its frames are checked, no video on this listing."
+    "showsWhatShips": false,
+    "note": "Watched 2026-10-07 (compose_video.py sheet, 28 s): the white and grey brush in real use, but Chinese captions are burned into the middle of nearly every second, and 22 to 23 s show a toilet lid with a licensed cartoon character (Crayon Shin-chan). Not safe to use as it is, so no video."
   },
   "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
   "evidence": {
@@ -133,5 +138,54 @@
     "research": "product data/batch_log.md (2026-10-07, ebay-147614747843) and product data/scout/2026-10-06_234720.json",
     "summary": "Single product from the daily feedback batch, card 986d3625 (replaces 918b21bd, approved 'yes 1 to 5', whose title was 81 characters), at a 2% ad (the ad test took cards to 2026-10-06). Telescopic crevice brush, white, look-alike of 147614747843 ($19.13, 2 in 4 days), category 259344 Cleaning Brushes. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days)."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "gap-brush-telescopic-white",
+      "itemId": "960028987662",
+      "title": "Telescopic Gap Cleaning Brush Long Handle Narrow Crevice Cleaner Extends White",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "18.63",
+          "landed": 7.85,
+          "costBeforeTax": 6.92,
+          "skus": [
+            "GAP-BRUSH-TELESCOPIC-WHITE"
+          ],
+          "offers": [
+            "303103951011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-07 (offer 303103951011). Built by products.py from product data/products/gap-brush-telescopic-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 986d3625 (replaces 918b21bd, approved 'yes 1 to 5', whose title was 81 characters), at a 2% ad (the ad test took cards to 2026-10-06). Telescopic crevice brush, white, look-alike of 147614747843 ($19.13, 2 in 4 days), category 259344 Cleaning Brushes. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "listingsOrder": 55,
+    "fulfillment": {
+      "itemId": "960028987662",
+      "title": "Telescopic Gap Cleaning Brush Long Handle Narrow Crevice Cleaner Extends White",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $18.63, SKU GAP-BRUSH-TELESCOPIC-WHITE (offer 303103951011)",
+          "sku": "GAP-BRUSH-TELESCOPIC-WHITE",
+          "components": [
+            {
+              "name": "Telescopic crevice cleaning brush, white",
+              "supplierUrl": "https://www.aliexpress.us/item/3256813029844601.html",
+              "isChoice": true,
+              "variantPick": "Color: White (sku 12000060545587558)",
+              "cost": 4.93,
+              "note": "Midi House Store (store 1101353732), item as described 4.6, shipping 4.7, 7 sold, no reviews yet, read 2026-10-07. Option White, sku 12000060545587558, $4.93, stock 492, freight $1.99 from CN 9 to 13 days. Spec: Brand Name NONE, Material Plastic, Size 38.5 cm retracted, 115 cm extended."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $4.93 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-07 (offer 303103951011). Built by products.py from product data/products/gap-brush-telescopic-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 986d3625 (replaces 918b21bd, approved 'yes 1 to 5', whose title was 81 characters), at a 2% ad (the ad test took cards to 2026-10-06). Telescopic crevice brush, white, look-alike of 147614747843 ($19.13, 2 in 4 days), category 259344 Cleaning Brushes. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "fulfillmentOrder": 56
+  }
 }

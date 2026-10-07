@@ -1029,3 +1029,20 @@ Instagram); **2.** add the bag to the Facebook and Instagram posting topics, bes
 products (rule 7) and the bracelets (rule 7b), so its Reel and carousels can be posted
 (`docs/marketing/meta.md` rule 7d). The Instagram bio still says "home, car and outdoors";
 changing it stays the owner's.
+
+## 2026-10-07: a 2-day delivery buffer, and Claude fixes titles itself (owner: "Up to 11 days (2 spare)", "Yes, fix titles yourself")
+Asked to set the shipping rule straight after the owner kept three 12-day listings on Expedited
+("I'd rather eBay buyers see faster shipping than get an extra safety day"). **Shipping:** a
+listing goes on Expedited when the supplier's own maximum days + 2 days to buy + 2 spare days fit
+inside the latest date eBay shows on Expedited (15 days, read 2026-10-07), so suppliers of up to
+11 days; slower ones go on Standard (30 days). The spare days were 3 (`shipping_policy_apply.py`
+MARGIN, `docs/feedback-batch.md` step 3). The curtain lights, remote organizer and fuse kit
+(11 days) now fit the rule, so their exception notes are gone. The steering wheel cover, peacock
+figurine and black braided bracelet (12 days, 1 spare day) stay on Expedited as the owner's
+earlier "no move to standard", recorded on each product file; the emotional support turtle stays
+the 2026-09-29 exception. The Expedited window shrank from 19 days (2026-09-25) to 15, so
+`products.py check` flags any listing that stops fitting. **Titles:** Claude fixes a card's or a
+live listing's title itself when it is over 80 characters or names something the supplier record
+does not back, keeping the product, price, cost and ad the same, and reports it after (charter
+NEW_LISTING and COPY). The three cards fixed that day (986d3625, 38ae5a4a, d2e099c2) were approved
+on the owner's "Of Course you can change it".
