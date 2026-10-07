@@ -331,6 +331,9 @@
    "why": "Owner, 2026-10-03: yes to demand_scan.py reading only eBay sellers located in CN or HK (docs/feedback-batch.md step 2), on 2 of 48 passing against 6 of 509 for fast US sellers. 48 is a small sample.",
    "then": "Join every batch_log line with an (ebay-<id>) key dated 2026-10-04 or later to its demand_scan row. Count products checked and passed for rows whose country is CN or HK. If 100 or more were checked and the pass rate is not above 2.4%, switch back (demand_scan.py --anywhere, or empty LOCATIONS), tell the owner, and propose the next change; if fewer than 100, re-date this 3 days on; else say so in one line. Also report eBay reads spent per usable list row against the 2026-10-03c scan. Mark this done.",
    "repeat_days": null,
+   "done": true,
+   "last_read": "2026-10-07",
+   "outcome": "Read 2026-10-07: KEEP. List rows from sellers in China or Hong Kong, 2026-10-04 to 2026-10-07: 134 checked, 10 passed (7.5%), above the 2.4% bar (5 of 75 on 2026-10-05, 5 of 59 on 2026-10-07, last log line per product). The cost: eBay reads per usable row (unbranded, 2 or more sales a month) rose from 6.7 on the 2026-10-03c scan to 13.3 to 35.7 on the six China scans since (5,897 reads for 315 usable rows, 18.7 each). Per 1,000 reads that is about 4.0 passes against about 3.6 before, so the change is better per product checked and about even per read. Group B (last year's Christmas sellers) is 7 of 100 (7.0%) in the same days, also above its 2.4% stop rule (calendar christmas-readout, 2026-10-17).",
    "goal": "feedback-runway"
   },
   {
@@ -353,11 +356,13 @@
   },
   {
    "id": "video-steering-wheel-cover-38cm-grey",
-   "due": "2026-10-06",
+   "due": "2026-10-13",
    "what": "Build and attach steering-wheel-cover-38cm-grey's listing video",
    "why": "Owner, 2026-10-01: a new listing goes live before its video, and the video is added when it is made.",
    "then": "Make a mascot video (compose_video.py reel) from the supplier clip it records, read its contact sheet, have the owner watch it, then video_upload.py <job> --stage and video_attach.py <job> --commit (docs/video.md). video_audit.py is the only proof. Mark this done.",
    "repeat_days": null,
+   "last_read": "2026-10-07",
+   "outcome": "Held 2026-10-07 to 2026-10-13: the supplier clip (21.1 s) is real phone footage but only shows the cover leaning on a wall while the camera drifts; nothing is fitted or used. That is close to the photo showcase the owner rejected on 2026-10-07, so it waits for the test meta-photo-showcase-reel-2026-10 (read after 2026-10-12). If that test passes, build it; if not, mark this done with no video.",
    "goal": "orders-arrive"
   },
   {
