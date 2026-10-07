@@ -38,6 +38,16 @@ C.SOURCES.update({
     "fb_size": ("_fb_size.jpg", "S07990b7d1e9240288e4d968d72db1626m.jpg", None),
     "fb_pasta": ("_fb_pasta.jpg", "S50907f70a6934797b5ded508676c37f6W.jpg", None),
     "fb_detail": ("_fb_detail.jpg", "S1a6a354789fb4473bd3290abf10890dcA.jpg", None),
+    # plastic restorer, 1PCS, sku 12000058900532625
+    "pr_opt": ("_pr_opt.jpg", "S9eff240b7f8d433fa28b886f9b4b3335s.jpg", None),
+    "pr_plain": ("_pr_plain.jpg", "Sf43151d95f4b48eea24994a9687dfebeX.jpg", None),
+    "pr_door": ("_pr_door.jpg", "S9f9f378bb40745f994491ab746ad42edS.jpg", None),
+    "pr_mirror": ("_pr_mirror.jpg", "Sf8f31c39f2fe40a8a4d12e1d16c9d688I.jpg", None),
+    # cap carrier, Black with holes, sku 12000055994544817
+    "cc_opt": ("_cc_opt.jpg", "Sd92db754e6994f5bbf45507c58ab1a8bl.jpg", None),
+    "cc_open": ("_cc_open.jpg", "Sece5a1446cdb4dddb381db33d94ebb9a0.jpg", None),
+    "cc_carry": ("_cc_carry.jpg", "S746fe74976a0425c9f0d18ceea953c1do.jpg", None),
+    "cc_size": ("_cc_size.jpg", "S2336d37204d545ba8d925e63aadf6ff8w.jpg", None),
 })
 
 
@@ -83,7 +93,37 @@ def fryer():
     C.hero("fb_detail", "fryer_basket_detail.png")
 
 
-PRODUCTS = {"gapbrush": gapbrush, "meatball": meatball, "fryer": fryer}
+def restorer():
+    C.hero("pr_opt", "plastic_restorer_hero.png")
+    C.value("pr_opt", "plastic_restorer_value.png", "PLASTIC RESTORER",
+            "Black lotion with applicator sponge", [
+                ("100 ML BOTTLE", "3.38 fl oz, the label's content"),
+                ("SPONGE INCLUDED", "about 7 x 3 x 1.5 cm"),
+                ("WATER BASED", "the supplier's description"),
+                ("TRIM AND DASH", "faded black plastic parts"),
+            ], "In the pack: 1 bottle and 1 sponge")
+    C.hero("pr_plain", "plastic_restorer_pack.png")
+    C.hero("pr_door", "plastic_restorer_door.png")
+    C.hero("pr_mirror", "plastic_restorer_mirror.png")
+
+
+def cap():
+    C.hero("cc_opt", "cap_carrier_hero.png")
+    C.value("cc_open", "cap_carrier_value.png", "CAP CARRIER CASE",
+            "Hard shell, black with air holes", [
+                ("HARD SHELL", "keeps caps in shape"),
+                ("32.5 x 25 x 13 CM", "about 12.8 x 9.8 x 5.1 in"),
+                ("ZIP AND HANDLE", "carry it by the top handle"),
+                ("PA + PE", "the supplier's material"),
+            ], "In the pack: 1 case",
+            note="Caps are not included.")
+    C.hero("cc_open", "cap_carrier_open.png")
+    C.hero("cc_carry", "cap_carrier_carry.png")
+    C.hero("cc_size", "cap_carrier_size.png")
+
+
+PRODUCTS = {"gapbrush": gapbrush, "meatball": meatball, "fryer": fryer, "restorer": restorer,
+            "cap": cap}
 
 
 def main():
