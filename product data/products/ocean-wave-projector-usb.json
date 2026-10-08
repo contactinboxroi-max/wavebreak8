@@ -1,0 +1,160 @@
+{
+  "_note": "Started 2026-10-08 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "ocean-wave-projector-usb",
+  "status": "draft",
+  "ebay": {
+    "sku": "OCEAN-PROJECTOR-BLUE",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": null,
+    "offerId": null,
+    "categoryId": "20702",
+    "_categoryNote": "20702 Lamps, Lighting & Ceiling Fans > Night Lights, where the comp 366061467082 sells (20 in 296 days).",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 11,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Ocean Wave Night Light Projector USB with Remote Rotating Color Changing Lamp",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Ocean Wave Night Light Projector with Remote</h2><p>A small dome night light that throws a moving wave pattern across the ceiling and walls. It runs from a USB port and is worked with the remote.</p><ul><li>In the pack: 1 projector, 1 remote and 1 USB cable</li><li>Power: 5 V USB, the supplier's spec. No power adapter is included: plug it into any USB port or USB wall plug</li><li>Remote: runs on a button cell battery, included per the supplier's spec</li><li>Colours: 7 colour settings on the remote (red, green, blue and mixes)</li><li>The dome rotates, slow or fast, set from the remote</li><li>Body: ABS plastic, black with a blue band</li></ul><p>For indoor use. The room photos are the supplier's: how the pattern looks depends on the room and how dark it is.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Night Light"
+      ],
+      "Color": [
+        "Black",
+        "Blue"
+      ],
+      "Features": [
+        "With Remote Control",
+        "Color Changing",
+        "USB Powered"
+      ],
+      "Power Source": [
+        "USB"
+      ],
+      "Lighting Technology": [
+        "LED"
+      ],
+      "Material": [
+        "ABS"
+      ],
+      "Theme": [
+        "Stars & Sky"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Light Color": [
+        "Multicolor"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Sensor Type": "the spec names no sensor",
+      "Character Family": "no character",
+      "Character": "no character",
+      "Occasion": "the spec says Usage HOLIDAY, too loose to pick an eBay occasion from",
+      "Room": "the supplier shows bedrooms but states no room",
+      "Department": "no department in the record",
+      "Finish": "no finish in the record",
+      "Installation Area": "the spec does not say indoor or outdoor",
+      "Energy Star": "no Energy Star rating in the record",
+      "LED String/Strip Type": "not a string or strip light",
+      "MPN": "unbranded; the supplier's model number XKL-Q6S is theirs, not a maker's part number",
+      "EC Range": "no energy class in the record"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/ocean_projector_hero.png",
+        "slug": "ocean-projector-hero",
+        "url": null
+      },
+      {
+        "file": "kit images/ocean_projector_value.png",
+        "slug": "ocean-projector-value",
+        "url": null
+      },
+      {
+        "file": "kit images/ocean_projector_box.png",
+        "slug": "ocean-projector-box",
+        "url": null
+      },
+      {
+        "file": "kit images/ocean_projector_tiles.png",
+        "slug": "ocean-projector-tiles",
+        "url": null
+      },
+      {
+        "file": "kit images/ocean_projector_night.png",
+        "slug": "ocean-projector-night",
+        "url": null
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "11.99",
+    "promotedPct": 0.02,
+    "costBeforeTax": 6.97,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "laser",
+      "bluetooth",
+      "speaker",
+      "music",
+      "sound activated",
+      "sound-activated",
+      "waterproof",
+      "outdoor",
+      "app control",
+      "alexa",
+      "star shower",
+      "galaxy",
+      "timer",
+      "fcc",
+      "7.8 cm",
+      "8 cm"
+    ],
+    "required": [
+      "in the pack: 1 projector, 1 remote and 1 usb cable"
+    ],
+    "negated": [],
+    "why": "The spec gives 5V DC, Body Material ABS, LED, Night light, Battery Type Button Cell, Is Batteries Included Yes, Model XKL-Q6S. The remote frame shows A1 to A7 colour keys and motor speed keys, so 7 colour settings and a rotating dome are said; its MUSIC and sound modes are not, nor is any size: only one picture gives 7.8 x 8 cm and nothing agrees (card 51e8b90c replaced 8bd5b98a for that). The card's source 306015728450 is a branded Star Shower laser, never named; the price comes from the unbranded 366061467082. CE, RoHS and FC badges on supplier frames are not repeated.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Ocean wave night light projector with remote, blue",
+      "supplierUrl": "https://www.aliexpress.us/item/3256806884023853.html",
+      "option": "Emitting Color: Blue (sku 12000039307588158) (NOT BROWN)",
+      "cost": 4.98,
+      "isChoice": true,
+      "note": "SAIMILI Flagship Store (store 1102664254), item as described 4.4, shipping 4.6, 2000+ sold, 373 reviews at 4.4, read 2026-10-08. Option Blue, sku 12000039307588158, $4.98 (list $10.38), stock 26, freight $1.99 from CN 7 to 11 days. Spec: Brand Name NONE, 5V, ABS, Model XKL-Q6S."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $4.98 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000221096540.mp4"
+    ],
+    "showsWhatShips": null,
+    "note": "Not watched yet (2026-10-08). Until its frames are checked against this file, no video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "51e8b90c",
+    "research": "product data/batch_log.md (2026-10-08, ebay-306015728450)",
+    "summary": "Single product from the daily feedback batch, card 51e8b90c (owner: 'yes 1 to 4'; replaces 8bd5b98a, whose title gave a size only one picture shows), at a 2% ad. Ocean wave night light projector with remote, blue, priced under the unbranded 366061467082 ($12.49, 20 in 296 days), category 20702. Found by scout.py on 2026-10-08. Expedited by rule (supplier max 11 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}

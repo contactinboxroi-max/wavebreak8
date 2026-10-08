@@ -1,0 +1,128 @@
+{
+  "_note": "Started 2026-10-08 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "fan-blade-puller-kit",
+  "status": "draft",
+  "ebay": {
+    "sku": "FAN-PULLER-42MM",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": null,
+    "offerId": null,
+    "categoryId": "303",
+    "_categoryNote": "303 Home & Garden > Tools & Workshop Equipment > Hand Tools > Other Hand Tools, eBay's first US-tree suggestion for 'gear puller' and 'bearing puller tool' (2026-10-08). The comp 198017395576 sits in 35625, an eBay Motors category this tool cannot publish to (25005).",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 13,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Fan Blade Puller Kit Range Hood Impeller Wheel Removal Tool with Hex Wrench",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Fan Blade Puller with Hex Wrench</h2><p>A ring puller for taking a fan or impeller wheel off its motor shaft, for example in a kitchen range hood. Three short screws clamp the shaft from the sides, then the long centre screw pushes against the shaft end and draws the wheel off.</p><ul><li>In the pack: 1 puller and 1 hex wrench</li><li>Inner ring: 42 mm across, 16.5 mm high, 6.5 mm thick, about 214 g, the supplier's measurements</li><li>Screws: 3 short clamp screws and 1 long centre screw, hex socket heads</li><li>The hex wrench turns every screw</li></ul><p>How to use: 1. align the centre screw with the motor shaft; 2. tighten the three screws to clamp the shaft; 3. turn the centre screw with the wrench to draw the wheel off. Check that your wheel's hub fits inside a 42 mm ring before you buy.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Puller"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Number of Pieces": [
+        "2"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Material": "the spec gives no material; only the supplier's frames say carbon steel",
+      "Model": "the size frame shows P2604, a supplier code, not a maker's model",
+      "Manufacturer Warranty": "no warranty in the record",
+      "MPN": "unbranded; no maker's part number in the record"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/fan_puller_hero.png",
+        "slug": "fan-puller-hero",
+        "url": null
+      },
+      {
+        "file": "kit images/fan_puller_value.png",
+        "slug": "fan-puller-value",
+        "url": null
+      },
+      {
+        "file": "kit images/fan_puller_size.png",
+        "slug": "fan-puller-size",
+        "url": null
+      },
+      {
+        "file": "kit images/fan_puller_steps.png",
+        "slug": "fan-puller-steps",
+        "url": null
+      },
+      {
+        "file": "kit images/fan_puller_use.png",
+        "slug": "fan-puller-use",
+        "url": null
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "18.45",
+    "promotedPct": 0.02,
+    "costBeforeTax": 11.9,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "carbon steel",
+      "forged",
+      "forging",
+      "rust",
+      "corrosion",
+      "wear-resistant",
+      "universal",
+      "fits all",
+      "scraper",
+      "durable",
+      "heavy duty",
+      "professional"
+    ],
+    "required": [
+      "in the pack: 1 puller and 1 hex wrench",
+      "42 mm"
+    ],
+    "negated": [],
+    "why": "The spec gives only Brand Name NONE, so the material is not said (frames claim carbon steel forging and corrosion resistance; the spec does not). The size is said because four supplier pictures agree: 42 mm inner diameter, 16.5 mm high, 6.5 mm thick, 214 g. The bought option is 'Flywheel Puller Kit' ($9.91); its own small photo also shows two scraper tools while the dearer 'Impeller Puller Kit' ($13.79) shows only the puller and wrench, so the copy promises only the puller and the hex wrench, and no photo shows the scrapers. The comp 198017395576 is a look-alike. Store reviews are thin (1 review, item as described 4.2).",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Fan blade (impeller) puller with hex wrench, 42 mm",
+      "supplierUrl": "https://www.aliexpress.us/item/3256811603154634.html",
+      "option": "Color: Flywheel Puller Kit (sku 12000056564934860) (NOT Impeller Puller Kit, NOT Left Right Scraper)",
+      "cost": 9.91,
+      "isChoice": true,
+      "note": "ToolVault OmniForge Tools Store (store 1104559667), item as described 4.2, shipping 4.5, 1 review at 4.0, read 2026-10-08. Option Flywheel Puller Kit, sku 12000056564934860, $9.91 (list $19.82), stock 98, freight $1.99 from CN 8 to 13 days. Spec: Brand Name NONE only. The option photo shows the puller, a hex wrench and two scraper tools; only the puller and wrench are promised."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $9.91 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000485550789.mp4"
+    ],
+    "showsWhatShips": null,
+    "note": "Not watched yet (2026-10-08). Until its frames are checked against this file, no video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "e017585a",
+    "research": "product data/batch_log.md (2026-10-08, ebay-198017395576)",
+    "summary": "Single product from the daily feedback batch, card e017585a (owner: 'yes 1 to 4'), at a 2% ad. Fan blade puller with hex wrench, 42 mm ring, look-alike of 198017395576 ($18.80, 30 in 271 days), category 35625. Found by scout.py on 2026-10-08. Standard shipping by rule (supplier max 13 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+}
