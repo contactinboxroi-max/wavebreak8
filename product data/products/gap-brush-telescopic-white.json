@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-07 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "gap-brush-telescopic-white",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "GAP-BRUSH-TELESCOPIC-WHITE",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -187,5 +187,6 @@
       "_note": "LIVE 2026-10-07 (offer 303103951011). Built by products.py from product data/products/gap-brush-telescopic-white.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 986d3625 (replaces 918b21bd, approved 'yes 1 to 5', whose title was 81 characters), at a 2% ad (the ad test took cards to 2026-10-06). Telescopic crevice brush, white, look-alike of 147614747843 ($19.13, 2 in 4 days), category 259344 Cleaning Brushes. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 13 days).)."
     },
     "fulfillmentOrder": 56
-  }
+  },
+  "_endedNote": "Ended 2026-10-08: the supplier is dead and no backup exists"
 }
