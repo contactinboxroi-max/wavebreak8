@@ -64,7 +64,9 @@ def done_today(today):
 def needs_owner(today, results):
     out = []
     for g, state, words in results:
-        if g["id"] == "orders-arrive" and state == G.BEHIND:
+        # A paid order waiting on the supplier is not the owner's job (2026-10-08: it read
+        # "Paying the cart is yours only" beside "Every open order is paid").
+        if g["id"] == "orders-arrive" and state == G.BEHIND and "Every open order is paid" not in words:
             out.append(f"An order needs you: {words}. Paying the cart is yours only.")
     try:
         queue = json.loads(DESKTOP_QUEUE.read_text(encoding="utf-8"))
