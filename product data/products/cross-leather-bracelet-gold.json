@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-10-08 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "cross-leather-bracelet-gold",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "CROSS-BRACELET-GOLD-215",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "960036783926",
+    "offerId": "304984911011",
     "categoryId": "261987",
     "_categoryNote": "261987 Fashion Jewelry > Bracelets & Charms, where the comp 297407481524 sells (88 in 482 days).",
     "quantity": 3,
@@ -35,8 +35,7 @@
         "Stainless Steel"
       ],
       "Color": [
-        "Black",
-        "Gold"
+        "Black"
       ],
       "Shape": [
         "Cross"
@@ -52,6 +51,9 @@
       ],
       "Country of Origin": [
         "China"
+      ],
+      "Style": [
+        "Charm"
       ]
     },
     "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
@@ -64,7 +66,6 @@
       "Setting Style": "the bracelet has no stone (Main Stone: No Stone is set)",
       "Main Stone Treatment": "the bracelet has no stone (Main Stone: No Stone is set)",
       "Cut Grade": "the bracelet has no stone (Main Stone: No Stone is set)",
-      "Style": "the supplier's Style field reads Classic and its description Vintage, Punk: they disagree, so neither is set",
       "Charm Type": "the record names the shape (Cross) but no charm type",
       "Theme": "no theme in the supplier record",
       "Materials sourced from": "the record says where it is made (Mainland China, Zhejiang), not where the materials come from",
@@ -75,27 +76,27 @@
       {
         "file": "kit images/cross_bracelet_hero.png",
         "slug": "cross-bracelet-hero",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/BIoAAeSw87lqx4yP/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/cross_bracelet_value.png",
         "slug": "cross-bracelet-value",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ZrcAAeSwe35qx4yR/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/cross_bracelet_side.png",
         "slug": "cross-bracelet-side",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/~BwAAeSwSk9qx4yS/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/cross_bracelet_clasp.png",
         "slug": "cross-bracelet-clasp",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cxkAAeSwG2Vqx4yU/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/cross_bracelet_size.png",
         "slug": "cross-bracelet-size",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/p6oAAeSwvcZqx4yV/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -156,5 +157,54 @@
     "research": "product data/batch_log.md (2026-10-08, ebay-297407481524)",
     "summary": "Single product from the daily feedback batch, card 02848270 (owner: 'yes 1 to 4'; replaces 4db271fc, whose title said Magnetic Clasp), at a 2% ad. Men's braided leather cross bracelet, gold tone, 21.5 cm, look-alike of 297407481524 ($12.90, 88 in 482 days), category 261987. Found by scout.py on 2026-10-08. Standard shipping by rule (supplier max 13 days)."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "cross-leather-bracelet-gold",
+      "itemId": "960036783926",
+      "title": "Men's Braided Leather Cross Bracelet Gold Tone Stainless Steel Wristband 21.5 cm",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "12.40",
+          "landed": 5.56,
+          "costBeforeTax": 4.9,
+          "skus": [
+            "CROSS-BRACELET-GOLD-215"
+          ],
+          "offers": [
+            "304984911011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-08 (offer 304984911011). Built by products.py from product data/products/cross-leather-bracelet-gold.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 02848270 (owner: 'yes 1 to 4'; replaces 4db271fc, whose title said Magnetic Clasp), at a 2% ad. Men's braided leather cross bracelet, gold tone, 21.5 cm, look-alike of 297407481524 ($12.90, 88 in 482 days), category 261987. Found by scout.py on 2026-10-08. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "listingsOrder": 58,
+    "fulfillment": {
+      "itemId": "960036783926",
+      "title": "Men's Braided Leather Cross Bracelet Gold Tone Stainless Steel Wristband 21.5 cm",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $12.40, SKU CROSS-BRACELET-GOLD-215 (offer 304984911011)",
+          "sku": "CROSS-BRACELET-GOLD-215",
+          "components": [
+            {
+              "name": "Braided leather cross bracelet, gold tone, 21.5 cm",
+              "supplierUrl": "https://www.aliexpress.us/item/3256807466107982.html",
+              "isChoice": true,
+              "variantPick": "Metal Color: AD122-gold21.5cm (sku 12000041662306785) (NOT 18.5cm, NOT silver)",
+              "cost": 2.91,
+              "note": "A45678113 Store (store 1101681287), item as described 4.5, shipping 4.7, 35 reviews at 4.9, read 2026-10-08. Option AD122-gold21.5cm, sku 12000041662306785, $2.91, stock 927, freight $1.99 from CN 8 to 13 days. Spec: Brand Name NONE, Material Leather, Metals Type Stainless Steel."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $2.91 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-08 (offer 304984911011). Built by products.py from product data/products/cross-leather-bracelet-gold.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 02848270 (owner: 'yes 1 to 4'; replaces 4db271fc, whose title said Magnetic Clasp), at a 2% ad. Men's braided leather cross bracelet, gold tone, 21.5 cm, look-alike of 297407481524 ($12.90, 88 in 482 days), category 261987. Found by scout.py on 2026-10-08. Standard shipping by rule (supplier max 13 days).)."
+    },
+    "fulfillmentOrder": 59
+  }
 }

@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-10-08 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "ocean-wave-projector-usb",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "OCEAN-PROJECTOR-BLUE",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "960036805175",
+    "offerId": "304986563011",
     "categoryId": "20702",
     "_categoryNote": "20702 Lamps, Lighting & Ceiling Fans > Night Lights, where the comp 366061467082 sells (20 in 296 days).",
     "quantity": 3,
@@ -26,7 +26,6 @@
         "Night Light"
       ],
       "Color": [
-        "Black",
         "Blue"
       ],
       "Features": [
@@ -73,27 +72,27 @@
       {
         "file": "kit images/ocean_projector_hero.png",
         "slug": "ocean-projector-hero",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/y6cAAeSwm7Rqx40V/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/ocean_projector_value.png",
         "slug": "ocean-projector-value",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/jOsAAeSwkIlqx40W/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/ocean_projector_box.png",
         "slug": "ocean-projector-box",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/RwIAAeSwHeFqx40Y/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/ocean_projector_tiles.png",
         "slug": "ocean-projector-tiles",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/RukAAeSwo29qx40Z/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/ocean_projector_night.png",
         "slug": "ocean-projector-night",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/oAEAAeSwED5qx40b/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -156,5 +155,54 @@
     "research": "product data/batch_log.md (2026-10-08, ebay-306015728450)",
     "summary": "Single product from the daily feedback batch, card 51e8b90c (owner: 'yes 1 to 4'; replaces 8bd5b98a, whose title gave a size only one picture shows), at a 2% ad. Ocean wave night light projector with remote, blue, priced under the unbranded 366061467082 ($12.49, 20 in 296 days), category 20702. Found by scout.py on 2026-10-08. Expedited by rule (supplier max 11 days)."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "ocean-wave-projector-usb",
+      "itemId": "960036805175",
+      "title": "Ocean Wave Night Light Projector USB with Remote Rotating Color Changing Lamp",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "11.99",
+          "landed": 7.91,
+          "costBeforeTax": 6.97,
+          "skus": [
+            "OCEAN-PROJECTOR-BLUE"
+          ],
+          "offers": [
+            "304986563011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-08 (offer 304986563011). Built by products.py from product data/products/ocean-wave-projector-usb.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 51e8b90c (owner: 'yes 1 to 4'; replaces 8bd5b98a, whose title gave a size only one picture shows), at a 2% ad. Ocean wave night light projector with remote, blue, priced under the unbranded 366061467082 ($12.49, 20 in 296 days), category 20702. Found by scout.py on 2026-10-08. Expedited by rule (supplier max 11 days).)."
+    },
+    "listingsOrder": 59,
+    "fulfillment": {
+      "itemId": "960036805175",
+      "title": "Ocean Wave Night Light Projector USB with Remote Rotating Color Changing Lamp",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $11.99, SKU OCEAN-PROJECTOR-BLUE (offer 304986563011)",
+          "sku": "OCEAN-PROJECTOR-BLUE",
+          "components": [
+            {
+              "name": "Ocean wave night light projector with remote, blue",
+              "supplierUrl": "https://www.aliexpress.us/item/3256806884023853.html",
+              "isChoice": true,
+              "variantPick": "Emitting Color: Blue (sku 12000039307588158) (NOT BROWN)",
+              "cost": 4.98,
+              "note": "SAIMILI Flagship Store (store 1102664254), item as described 4.4, shipping 4.6, 2000+ sold, 373 reviews at 4.4, read 2026-10-08. Option Blue, sku 12000039307588158, $4.98 (list $10.38), stock 26, freight $1.99 from CN 7 to 11 days. Spec: Brand Name NONE, 5V, ABS, Model XKL-Q6S."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $4.98 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-08 (offer 304986563011). Built by products.py from product data/products/ocean-wave-projector-usb.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 51e8b90c (owner: 'yes 1 to 4'; replaces 8bd5b98a, whose title gave a size only one picture shows), at a 2% ad. Ocean wave night light projector with remote, blue, priced under the unbranded 366061467082 ($12.49, 20 in 296 days), category 20702. Found by scout.py on 2026-10-08. Expedited by rule (supplier max 11 days).)."
+    },
+    "fulfillmentOrder": 60
+  }
 }
