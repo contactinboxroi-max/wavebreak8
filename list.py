@@ -26,6 +26,7 @@ import base64
 import json
 import os
 import sys
+import time
 from pathlib import Path
 
 from dotenv import dotenv_values
@@ -378,9 +379,23 @@ def api(method, path, token, body=None):
     headers = {"Authorization": f"Bearer {token}",
                "Content-Type": "application/json",
                "Content-Language": "en-US"}
-    r = requests.request(method, url, headers=headers,
-                         data=json.dumps(body) if body is not None else None,
-                         timeout=30)
+    # A read that times out or meets an eBay 5xx is tried twice more (2026-10-08: one 30s
+    # timeout turned the whole morning's pricing check into "could not check"). Writes are
+    # never retried: a write that timed out may have landed.
+    tries = 3 if str(method).upper() == "GET" else 1
+    for i in range(tries):
+        try:
+            r = requests.request(method, url, headers=headers,
+                                 data=json.dumps(body) if body is not None else None,
+                                 timeout=30)
+        except (requests.Timeout, requests.ConnectionError):
+            if i == tries - 1:
+                raise
+            time.sleep(5 * (i + 1))
+            continue
+        if r.status_code < 500 or i == tries - 1:
+            break
+        time.sleep(5 * (i + 1))
     ok = r.status_code < 300
     print(f"  {method} {path} -> {r.status_code}")
     if not ok:

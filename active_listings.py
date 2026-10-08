@@ -11,6 +11,7 @@ Run:  python active_listings.py
 
 import re
 import sys
+import time
 
 import requests
 
@@ -37,7 +38,19 @@ def trading(call, token, xml_inner):
             f'<WarningLevel>High</WarningLevel>'
             f'{xml_inner}'
             f'</{call}Request>')
-    r = requests.post(url, headers=headers, data=body.encode("utf-8"), timeout=30)
+    # Get* calls are reads: retried twice on a timeout or an eBay 5xx, like list.api().
+    tries = 3 if call.startswith("Get") else 1
+    for i in range(tries):
+        try:
+            r = requests.post(url, headers=headers, data=body.encode("utf-8"), timeout=30)
+        except (requests.Timeout, requests.ConnectionError):
+            if i == tries - 1:
+                raise
+            time.sleep(5 * (i + 1))
+            continue
+        if r.status_code < 500 or i == tries - 1:
+            break
+        time.sleep(5 * (i + 1))
     return r.text
 
 

@@ -39,8 +39,13 @@ rules; the code is how they are applied.
 
 0. `python inbox.py` (since 2026-09-24 the one start command: store health, the goals, any card
    still waiting from an earlier day, what only the owner can do, what comes due). On exit 1,
-   report which line could not be read, run `python due.py` for what is owed, and stop. Lead the
-   report with anything it marks BEHIND or UNKNOWN.
+   report which line could not be read and run `python due.py` for what is owed, then go on with
+   the batch: a failed store check does not stop it (2026-10-08, after the operator skipped the
+   day). Lead the report with anything it marks BEHIND or UNKNOWN.
+   **No browser is needed anywhere in this batch.** `scout.py` reads eBay and AliExpress through
+   their APIs, and the eye sheets are image files that Claude opens with its Read tool. "The
+   browser cannot open here" is never a reason to skip the batch (the 2026-10-08 operator skipped
+   it for exactly that).
 1. Read `product data/batch_log.md`. **Never re-check a product already logged** unless its line
    says to re-check after a date that has passed.
 2. Candidates. **SINCE 2026-09-29 (owner yes to Claude's proposal under goal 3's rule) the daily
