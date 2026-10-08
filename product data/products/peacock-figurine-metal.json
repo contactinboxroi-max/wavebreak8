@@ -12,7 +12,8 @@
     "quantity": 3,
     "_quantityNote": "Low on hand on purpose, not a typo.",
     "supplierMaxDays": 12,
-    "_deliveryNote": "Owner 2026-10-07, 'no move to standard. Id rather eBay buyers to see faster shipping than get an extra safety day': stays on Expedited 426049561022, which shows buyers 15 days at the latest (read 2026-10-07), against the store rule's 16 (supplier 12 + buy 2 + margin 2). That leaves 1 spare day. products.py check reports that difference on purpose. If eBay's shown latest drops under 14 days, this exception no longer holds: move it to Standard 424678066022 with the owner's yes.",
+    "_deliveryNote": "Owner 2026-10-07, 'no move to standard. Id rather eBay buyers to see faster shipping than get an extra safety day': stays on Expedited 426049561022, which shows buyers 15 days at the latest (read 2026-10-07), against the store rule's 16 (supplier 12 + buy 2 + margin 2). That leaves 1 spare day. products.py check accepts it and flags only a latest date under minLatestDays, 14 (owner 2026-10-08). If eBay's shown latest drops under 14 days, this exception no longer holds: move it to Standard 424678066022 with the owner's yes.",
+    "minLatestDays": 14,
     "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
   },
   "listing": {

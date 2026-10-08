@@ -64,10 +64,11 @@ def policy_for(supplier_max_days):
     sys.exit(f"Stopped: a {supplier_max_days}-day supplier fits no shipping policy honestly.")
 
 
-def check_shown(item_id, supplier_max_days):
+def check_shown(item_id, supplier_max_days, need=None):
     """After a publish: does the latest date buyers are shown cover real delivery? SHOWN_LATEST
     is a reading, not a promise from eBay, so this is what catches it drifting. True, False, or
-    None when eBay shows no dates yet (a fresh listing can lag)."""
+    None when eBay shows no dates yet (a fresh listing can lag). `need` overrides the store rule
+    for a listing the owner kept on Expedited (its product file's ebay.minLatestDays)."""
     import clock
     r = rendered(item_id)
     if not r or not r[2]:
@@ -76,10 +77,12 @@ def check_shown(item_id, supplier_max_days):
         return None
     import datetime as dt
     days = (dt.date.fromisoformat(r[2]) - clock.today()[0]).days
-    need = int(supplier_max_days) + BUY_DAYS + MARGIN
+    why = "the owner's exception" if need else \
+        f"supplier {supplier_max_days} + buy {BUY_DAYS} + margin {MARGIN}"
+    need = need or int(supplier_max_days) + BUY_DAYS + MARGIN
     ok = days >= need
     print(f"SHIPPING CHECK {'OK' if ok else 'FAIL'}: buyers see {r[0]}, {r[1]} to {r[2]}, latest "
-          f"{days} days; needs {need} (supplier {supplier_max_days} + buy {BUY_DAYS} + margin {MARGIN})")
+          f"{days} days; needs {need} ({why})")
     return ok
 
 

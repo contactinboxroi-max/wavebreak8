@@ -538,7 +538,11 @@ def do_check(key):
     # The offer GET of a published listing carries no policy ids (read 2026-09-28: only
     # eBayPlusIfEligible), so the shipping promise is checked where buyers see it.
     import shipping_policy_apply as SP
-    shown = SP.check_shown(r["ebay"]["itemId"], r["ebay"]["supplierMaxDays"])
+    # An owner's exception (ebay.minLatestDays, see its _deliveryNote) is checked against its own
+    # floor, not the store rule, so the daily check stops re-raising a settled decision (owner
+    # 2026-10-08: "I already confirmed ... like 1000 times").
+    shown = SP.check_shown(r["ebay"]["itemId"], r["ebay"]["supplierMaxDays"],
+                           r["ebay"].get("minLatestDays"))
     if shown is False:
         diffs.append("LIVE delivery promise is sooner than the supplier's own maximum")
     elif shown is None:
@@ -609,7 +613,11 @@ def do_check_group(key, r):
         for f in ("categoryId", "listingDescription", "pricingSummary", "availableQuantity"):
             if off.get(f) != want_o[f] and not (f == "pricingSummary" and same_price(off.get(f), want_o[f])):
                 diffs.append(f"LIVE {x['value']} offer {f}: record {str(want_o[f])[:60]!r} vs live {str(off.get(f))[:60]!r}")
-    shown = SP.check_shown(r["ebay"]["itemId"], r["ebay"]["supplierMaxDays"])
+    # An owner's exception (ebay.minLatestDays, see its _deliveryNote) is checked against its own
+    # floor, not the store rule, so the daily check stops re-raising a settled decision (owner
+    # 2026-10-08: "I already confirmed ... like 1000 times").
+    shown = SP.check_shown(r["ebay"]["itemId"], r["ebay"]["supplierMaxDays"],
+                           r["ebay"].get("minLatestDays"))
     if shown is None:
         # A multi-option listing shows buyers no dates to read (2026-10-01, both colour
         # listings), but its offers carry the shipping policy: check that it is the one

@@ -13,7 +13,8 @@
     "_quantityNote": "Low on hand on purpose, not a typo.",
     "supplierMaxDays": 14,
     "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage.",
-    "_deliveryNote": "Owner 2026-09-29, 'Keep it': stays on Expedited 426049561022, which shows buyers 17 days at the latest, although the rule wants 19 (supplier 14 + buy 2 + margin 3). products.py check reports that difference on purpose. Buy on AliExpress the same day as each sale: that keeps 2 to 3 spare days."
+    "_deliveryNote": "Owner 2026-09-29, 'Keep it': stays on Expedited 426049561022, which shows buyers 17 days at the latest, although the rule wants 19 (supplier 14 + buy 2 + margin 3). products.py check accepts it and flags only a latest date under minLatestDays, 14 (owner 2026-10-08). Buy on AliExpress the same day as each sale: that keeps 2 to 3 spare days.",
+    "minLatestDays": 14
   },
   "listing": {
     "title": "Emotional Support Turtle Resin Figurine with Encouragement Card Gift",
