@@ -94,6 +94,33 @@
       "via": "metricool",
       "verified": "API GET /v5/pins read board and link 2026-10-03",
       "note": "Metricool post 387209038 (owner 'yes to all 4'); weekly batch 2 of 4; search words: mop and broom storage ideas"
+    },
+    "heatless-curl-headband-coffee::value": {
+      "pinId": "1124774075720839513",
+      "board": "Self Care and Gift Ideas",
+      "style": "value",
+      "ts": 1791444600,
+      "via": "metricool",
+      "verified": "API GET /v5/pins read board and link 2026-10-08",
+      "note": "Metricool post 390935563 (owner 'Yes', 2026-10-08, batch of 3); search words: heatless curls overnight"
+    },
+    "shoe-boxes-12pk-black::value": {
+      "pinId": "1124774075720841745",
+      "board": "Home Organization",
+      "style": "value",
+      "ts": 1791447840,
+      "via": "metricool",
+      "verified": "API GET /v5/pins read board and link 2026-10-08",
+      "note": "Metricool post 390968414 (owner 'Yes', 2026-10-08, batch of 3); search words: shoe storage ideas closet"
+    },
+    "curtain-lights-100::value": {
+      "pinId": "1124774075720842184",
+      "board": "Indoor Christmas Lights Ideas",
+      "style": "value",
+      "ts": 1791448200,
+      "via": "metricool",
+      "verified": "API GET /v5/pins read board and link 2026-10-08",
+      "note": "Metricool post 390971592 (owner 'Yes', 2026-10-08, batch of 3); search words: fairy lights bedroom ideas; the size card, not the hero photo, whose remote shows a TIMER button the record does not back"
     }
   },
   "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."
