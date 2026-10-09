@@ -1,0 +1,16 @@
+{
+ "job": "knife-sharpener-1",
+ "key": "knife_sharpener_4stage_red",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/knife_sharpener_hero.png", "crop": [0.05, 0.3, 0.95, 0.78],
+   "title": "Dull knife, slow dinner?", "say": "Swipe, four slots to see."},
+  {"kind": "statement", "title": "A dull knife slows you down", "lines": ["One hand-held tool with four sharpening slots.", "Hold the handle, rest the base on the counter."]},
+  {"kind": "photo", "photo": "kit images/knife_sharpener_slots.png", "crop": [0.17, 0.19, 0.83, 0.76], "fit": "contain",
+   "title": "How it works", "steps": ["Hold the handle, base on the counter", "Draw the blade through a slot", "Start with a few light strokes and check the edge"]},
+  {"kind": "photo", "photo": "kit images/knife_sharpener_value.png", "crop": [0.02, 0.25, 0.52, 0.75], "fit": "contain",
+   "title": "What you get", "lines": ["Four sharpening slots, each with its own cutters", "Anti-slip base, the red pads in the photos", "Red and black, with a hanging loop", "One sharpener in the pack"]},
+  {"kind": "statement", "title": "What it is not", "lines": ["Not an electric sharpener.", "Hand-held: you draw the blade yourself.", "No sizes or angles are claimed."]},
+  {"kind": "end", "title": "Want one?", "price": "7.99", "say": "Tap the link in our bio."}
+ ]
+}
