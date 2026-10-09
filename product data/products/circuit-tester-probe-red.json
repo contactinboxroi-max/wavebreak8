@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-08 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "circuit-tester-probe-red",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "CIRCUIT-RELAY-TESTER-RED",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -183,5 +183,6 @@
       "_note": "LIVE 2026-10-08 (offer 304989347011). Built by products.py from product data/products/circuit-tester-probe-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 1f6300d8 (owner: 'yes 1 to 4', then 'Yes all' after being told the supplier read 482 to the US on 2026-10-01; replaces b37f49ea, whose title said Power Probe), at a 2% ad. 2 in 1 automotive circuit and relay tester, red, photo-matched to 336760071597 ($39.42, 48 in 44 days), category 126406. Found by scout.py on 2026-10-08. Standard shipping by rule (supplier max 12 days, 2 spare days kept, owner 2026-10-08).)."
     },
     "fulfillmentOrder": 62
-  }
+  },
+  "_endedNote": "Ended 2026-10-09: the supplier is dead and no backup exists"
 }
