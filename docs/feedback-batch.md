@@ -218,8 +218,11 @@ rules; the code is how they are applied.
    case), the ad %, the
    supplier link with its rating and sales, delivery estimate, stock, and the honesty bans the
    copy must keep. **Zero passes is a valid answer**: say so, and say what was checked.
-6. Commit ONLY `product data/batch_log.md` and `product data/autonomy/tickets.jsonl` to master and
-   push.
+6. Commit ONLY `product data/batch_log.md`, `product data/autonomy/tickets.jsonl`,
+   `product data/scout_seen.jsonl` and the day's `product data/demand_scan_*.json` to master and
+   push. The seen list is what stops tomorrow re-reading today's products (a cloud session starts
+   fresh), and `cat_scores` needs the scans to credit each verdict to its category; the 2026-10-09
+   run left both behind.
 7. **Wait for the owner's reply.** It names the approved cards. Record each yes in the owner's own
    words: `python tickets.py approve <card> --quote "<the reply>"` (commit and push the ledger).
    Publish each ONE AT A TIME as a product file, never a new builder script (owner, 2026-09-28):
