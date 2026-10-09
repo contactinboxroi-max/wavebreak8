@@ -448,6 +448,16 @@
    "done": true,
    "outcome": "Done with no video, 2026-10-07: the only usable seconds of the supplier clip (0 to 9.9 s) are a still shot and a size drawing; the Reel built from them was a photo showcase, and the owner rejected it ('It's a photo showcase. It's not a video'). Jobs cap_black and cap_black_full deleted, then restored the same day for one test (owner: 'upload it as a test for wether a photo showcase video performs well'): cap_black attached to the listing (videoId 15b7c4881a10a45b31978ee1ffffb282), cap_black_full queued as post 61.",
    "goal": "orders-arrive"
+  },
+  {
+   "id": "batch-2026-10-09-shipping-check",
+   "due": "2026-10-10",
+   "what": "Read the delivery dates buyers see on the 3 listings published 2026-10-09 (AC port caps 960041332498, heated wheel cover 960041344764, chicken feet socks 960041358682)",
+   "why": "At publish eBay Browse answered 429 (the 5,000 a day read limit was used up by the day's product search), so the SHIPPING CHECK could not read the shown dates. All three are on Standard 424678066022 by rule (supplier max 15, 14 and 15 days), read off the live offers; the shown latest date is still unread, and a check that cannot read is not a pass.",
+   "then": "python -c \"import shipping_policy_apply as S; S.check_shown('960041332498', 15); S.check_shown('960041344764', 14); S.check_shown('960041358682', 15)\". Each must print SHIPPING CHECK OK. A FAIL means move that listing with shipping_policy_apply.py, with the owner's yes.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "orders-arrive"
   }
  ]
 }

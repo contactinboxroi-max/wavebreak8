@@ -1,0 +1,188 @@
+{
+  "_note": "Started 2026-10-09 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "heated-steering-wheel-cover-12v-black",
+  "status": "live",
+  "ebay": {
+    "sku": "HEATED-WHEEL-COVER-12V-BLACK",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960041344764",
+    "offerId": "305852764011",
+    "categoryId": "74723",
+    "_categoryNote": "74723 Collectibles > Transportation > Automobilia > Steering Wheels & Knobs, eBay's first US-tree suggestion for 'heated steering wheel cover 12v' (2026-10-09), and the category the owner chose for steering-wheel-cover-38cm-grey (2026-10-03, 'Yes 1'). The comp 227525204581 sits in 180120 Steering Wheel Covers, an eBay Motors category this tool cannot publish to (25005). Buyers browsing eBay Motors pages do not see it; keyword search does.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Heated Steering Wheel Cover 12V Car Cigarette Lighter Plug Winter Warmer",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Heated Steering Wheel Cover, 12 V</h2><p>A plush steering wheel cover with a heating wire inside. It plugs into your car's 12 V cigarette lighter socket, so the rim of the wheel warms up on cold days.</p><ul><li>In the pack: 1 heated steering wheel cover, with its cable and 12 V plug</li><li>Cover size: 39 cm (15.35 in), made for steering wheels 14.5 to 15 in across, the supplier's measurement</li><li>Power: 12 V, from the cigarette lighter socket</li><li>Power cable: about 1.5 m (59 in), the supplier's spec</li><li>Material: black plush, the supplier's spec</li></ul><p>Before you buy: measure straight across your steering wheel, from the outside edge on one side to the outside edge on the other. It needs a 12 V cigarette lighter socket. Unplug the cover when you leave the car.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Heated Steering Wheel Cover"
+      ],
+      "Color": [
+        "Black"
+      ],
+      "Material": [
+        "Plush"
+      ],
+      "Diameter": [
+        "39 cm"
+      ],
+      "Voltage": [
+        "12 V"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/heated_wheel_cover_hero.png",
+        "slug": "heated-wheel-cover-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/aX8AAeSwrCBqyMoy/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heated_wheel_cover_value.png",
+        "slug": "heated-wheel-cover-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/eesAAeSwg49qyMoz/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heated_wheel_cover_pack.png",
+        "slug": "heated-wheel-cover-pack",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/de0AAeSwes5qyMo0/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heated_wheel_cover_size.png",
+        "slug": "heated-wheel-cover-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/sxEAAeSwwf1qyMo1/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/heated_wheel_cover_dash.png",
+        "slug": "heated-wheel-cover-dash",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/fhgAAeSwfglqyMo3/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "24.49",
+    "promotedPct": 0.02,
+    "costBeforeTax": 12.36,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "95%",
+      "universal",
+      "fits all",
+      "all vehicles",
+      "most vehicles",
+      "most cars",
+      "thermo",
+      "temperature control",
+      "automatic",
+      "minute",
+      "degree",
+      "110",
+      "120",
+      "90-",
+      "durable",
+      "eco-friendly",
+      "healthy",
+      "24 v",
+      "24v",
+      "truck"
+    ],
+    "required": [
+      "12 v",
+      "14.5 to 15 in",
+      "in the pack: 1 heated steering wheel cover"
+    ],
+    "negated": [],
+    "why": "The supplier's spec gives plush, 39 cm/15.35 in, heating length 1.2 m, power cable 1.5 m, 1 cover in the pack, 12 V cigarette lighter power; frame 4 and the text agree on wheels 14.5 to 15 in. Not said: '95% of vehicles' and 'universal' (claims), any temperature or heat-up time (the text says 0 to 60 C, a frame says 90 to 110 F, they disagree), automatic temperature control (a frame claim only), trucks or 24 V (trucks often run 24 V; the plug is 12 V). The comp sold only 3 in 22 days.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Heated steering wheel cover, 12 V cigarette lighter plug, black plush, 39 cm",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812734565974.html",
+      "option": "the only option (sku 12000059719213218)",
+      "cost": 10.37,
+      "isChoice": true,
+      "note": "SolidRide Auto Parts Store (store 1105663429), item as described 4.5, shipping 4.7, communication 4.6, 2 sold, no reviews, read 2026-10-09. sku 12000059719213218 $10.37 (list $20.75), stock 24 (40 on the card read), freight $1.99 AliExpress Selection Standard from CN 9 to 14 days. Spec: Brand NONE; text: plush, 39 cm, 1.5 m cable, 1 cover."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $10.37 is just over the $10 US free-ship threshold; the cost on file counts the $1.99 shipping anyway (the freight read quotes it), so the landed cost is not understated. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no video (read 2026-10-09). No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "2b17d9d2",
+    "research": "product data/batch_log.md (2026-10-09, ebay-227525204581)",
+    "summary": "Single product from the daily feedback batch, card 2b17d9d2 (owner: 'Yes on all today’s cards'), at a 2% ad. 12 V heated steering wheel cover, 39 cm, black plush, photo match of 227525204581 ($24.99, 3 in 22 days), whose category 180120 is eBay Motors; listed in 74723 as the grey cover is. Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 14 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "heated-steering-wheel-cover-12v-black",
+      "itemId": "960041344764",
+      "title": "Heated Steering Wheel Cover 12V Car Cigarette Lighter Plug Winter Warmer",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "24.49",
+          "landed": 14.03,
+          "costBeforeTax": 12.36,
+          "skus": [
+            "HEATED-WHEEL-COVER-12V-BLACK"
+          ],
+          "offers": [
+            "305852764011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-09 (offer 305852764011). Built by products.py from product data/products/heated-steering-wheel-cover-12v-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 2b17d9d2 (owner: 'Yes on all today’s cards'), at a 2% ad. 12 V heated steering wheel cover, 39 cm, black plush, photo match of 227525204581 ($24.99, 3 in 22 days), whose category 180120 is eBay Motors; listed in 74723 as the grey cover is. Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 14 days).)."
+    },
+    "listingsOrder": 63,
+    "fulfillment": {
+      "itemId": "960041344764",
+      "title": "Heated Steering Wheel Cover 12V Car Cigarette Lighter Plug Winter Warmer",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $24.49, SKU HEATED-WHEEL-COVER-12V-BLACK (offer 305852764011)",
+          "sku": "HEATED-WHEEL-COVER-12V-BLACK",
+          "components": [
+            {
+              "name": "Heated steering wheel cover, 12 V cigarette lighter plug, black plush, 39 cm",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812734565974.html",
+              "isChoice": true,
+              "variantPick": "the only option (sku 12000059719213218)",
+              "cost": 10.37,
+              "note": "SolidRide Auto Parts Store (store 1105663429), item as described 4.5, shipping 4.7, communication 4.6, 2 sold, no reviews, read 2026-10-09. sku 12000059719213218 $10.37 (list $20.75), stock 24 (40 on the card read), freight $1.99 AliExpress Selection Standard from CN 9 to 14 days. Spec: Brand NONE; text: plush, 39 cm, 1.5 m cable, 1 cover."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $10.37 is just over the $10 US free-ship threshold; the cost on file counts the $1.99 shipping anyway (the freight read quotes it), so the landed cost is not understated. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-09 (offer 305852764011). Built by products.py from product data/products/heated-steering-wheel-cover-12v-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 2b17d9d2 (owner: 'Yes on all today’s cards'), at a 2% ad. 12 V heated steering wheel cover, 39 cm, black plush, photo match of 227525204581 ($24.99, 3 in 22 days), whose category 180120 is eBay Motors; listed in 74723 as the grey cover is. Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 14 days).)."
+    },
+    "fulfillmentOrder": 64
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "_note": "Started 2026-10-09 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "ac-service-port-caps-brass-pair",
+  "status": "live",
+  "ebay": {
+    "sku": "AC-PORT-CAPS-BRASS-HL",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960041332498",
+    "offerId": "305851533011",
+    "categoryId": "42912",
+    "_categoryNote": "42912 Business & Industrial > HVAC & Refrigeration > Other HVAC & Refrigeration, eBay's first US-tree suggestion for 'ac service port caps' (2026-10-09). The comp 297921865984 sits in 34998, an eBay Motors category this tool cannot publish to (25005). Buyers browsing eBay Motors pages do not see it; keyword search does.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 15,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Brass AC Service Port Caps High and Low Side with O-Rings Pair",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Brass A/C Service Port Caps, High and Low Side</h2><p>A pair of screw-on caps for the two service ports of a car's R134a air conditioning system: one cap for the high side port and one for the low side port. An O-ring seal sits inside each cap. Use them to replace a lost or broken port cap.</p><ul><li>In the pack: 2 caps, 1 marked H (high side) and 1 marked L (low side)</li><li>An O-ring seal fitted inside each cap</li><li>Material: brass, gold colour, the supplier's spec</li><li>Made for R134a systems, the supplier's spec</li><li>A ridged edge for turning by hand</li></ul><p>Before you buy: check that your car's A/C system is R134a, and compare these caps with your service ports in the photos.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Material": [
+        "Brass"
+      ],
+      "Color": [
+        "Gold"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {},
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/ac_port_caps_hero.png",
+        "slug": "ac-port-caps-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ZhoAAeSwjJ1qyMnI/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/ac_port_caps_value.png",
+        "slug": "ac-port-caps-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cFwAAeSwes5qyMnJ/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/ac_port_caps_inside.png",
+        "slug": "ac-port-caps-inside",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/dk8AAeSwd7dqyMnL/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/ac_port_caps_angle.png",
+        "slug": "ac-port-caps-angle",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/bWsAAeSws2pqyMnM/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/ac_port_caps_inset.png",
+        "slug": "ac-port-caps-inset",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/7b0AAeSwYn9qyMnN/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "11.56",
+    "promotedPct": 0.02,
+    "costBeforeTax": 6.64,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "leak proof",
+      "leak-proof",
+      "leakproof",
+      "universal",
+      "fits all",
+      "all vehicles",
+      "high quality",
+      "durable",
+      "easy installation",
+      "r1234yf",
+      "r12 "
+    ],
+    "required": [
+      "in the pack: 2 caps",
+      "r134a",
+      "o-ring"
+    ],
+    "negated": [],
+    "why": "The spec gives Brand NONE, Material Brass, Color Gold, 'Compatible with: For With R134a Systems' and 'Package Content: 1*AC Valve Cap Kit'; every photo shows 2 caps, H and L, and the inside view shows an O-ring seated in each. 'Leak proof' and 'high universality' are the supplier title's claims, not specs, so they are banned. No thread size is given, so none is said. The loose O-ring frame is left out so the pack does not read as spare rings.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Brass A/C service port caps, high (H) and low (L) side, O-ring in each",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812160956822.html",
+      "option": "Ships From: China Mainland (sku 12000058138739069), the only option",
+      "cost": 4.65,
+      "isChoice": true,
+      "note": "Car Accsessories Store Store (store 1102989101), item as described 4.5, shipping 4.6, communication 4.5, 7 sold, no reviews, read 2026-10-09. sku 12000058138739069 $4.65, stock 30, freight $1.99 AliExpress Selection Standard from CN 9 to 15 days. Spec: Brand NONE, Material Brass, Color Gold, for R134a systems, package 1 AC Valve Cap Kit (2 caps in every photo)."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $4.65 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no video (read 2026-10-09). No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "42789a1e",
+    "research": "product data/batch_log.md (2026-10-09, ebay-297921865984)",
+    "summary": "Single product from the daily feedback batch, card 42789a1e (owner: 'Yes on all today’s cards'), at a 2% ad. Brass R134a A/C service port caps, H and L with O-rings, photo match of 297921865984 ($12.06, 83 in 272 days), whose category 34998 is eBay Motors; listed in 42912. Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 15 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "ac-service-port-caps-brass-pair",
+      "itemId": "960041332498",
+      "title": "Brass AC Service Port Caps High and Low Side with O-Rings Pair",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "11.56",
+          "landed": 7.54,
+          "costBeforeTax": 6.64,
+          "skus": [
+            "AC-PORT-CAPS-BRASS-HL"
+          ],
+          "offers": [
+            "305851533011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-09 (offer 305851533011). Built by products.py from product data/products/ac-service-port-caps-brass-pair.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 42789a1e (owner: 'Yes on all today’s cards'), at a 2% ad. Brass R134a A/C service port caps, H and L with O-rings, photo match of 297921865984 ($12.06, 83 in 272 days), whose category 34998 is eBay Motors; listed in 42912. Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 15 days).)."
+    },
+    "listingsOrder": 62,
+    "fulfillment": {
+      "itemId": "960041332498",
+      "title": "Brass AC Service Port Caps High and Low Side with O-Rings Pair",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $11.56, SKU AC-PORT-CAPS-BRASS-HL (offer 305851533011)",
+          "sku": "AC-PORT-CAPS-BRASS-HL",
+          "components": [
+            {
+              "name": "Brass A/C service port caps, high (H) and low (L) side, O-ring in each",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812160956822.html",
+              "isChoice": true,
+              "variantPick": "Ships From: China Mainland (sku 12000058138739069), the only option",
+              "cost": 4.65,
+              "note": "Car Accsessories Store Store (store 1102989101), item as described 4.5, shipping 4.6, communication 4.5, 7 sold, no reviews, read 2026-10-09. sku 12000058138739069 $4.65, stock 30, freight $1.99 AliExpress Selection Standard from CN 9 to 15 days. Spec: Brand NONE, Material Brass, Color Gold, for R134a systems, package 1 AC Valve Cap Kit (2 caps in every photo)."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $4.65 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-09 (offer 305851533011). Built by products.py from product data/products/ac-service-port-caps-brass-pair.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 42789a1e (owner: 'Yes on all today’s cards'), at a 2% ad. Brass R134a A/C service port caps, H and L with O-rings, photo match of 297921865984 ($12.06, 83 in 272 days), whose category 34998 is eBay Motors; listed in 42912. Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 15 days).)."
+    },
+    "fulfillmentOrder": 63
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "_note": "Started 2026-10-09 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "chicken-feet-socks-novelty-onesize",
+  "status": "live",
+  "ebay": {
+    "sku": "SOCKS-CHICKEN-FEET-ONESIZE",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960041358682",
+    "offerId": "305853728011",
+    "categoryId": "11511",
+    "_categoryNote": "11511 Clothing, Shoes & Accessories > Men > Men's Clothing > Socks, eBay's first US-tree suggestion for 'novelty socks chicken feet' (2026-10-09). Its Department allows 'Unisex Adults', which the supplier title supports ('for Women Men ... Unisex'); 163588 Women's Socks has no unisex value. The comp's category could not be read: eBay Browse answered 429 (daily limit) on 2026-10-09.",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 15,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Chicken Feet Socks Funny Novelty 3D Print Animal Foot Socks One Size",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Chicken Feet Socks, Funny Novelty Print</h2><p>Mid calf socks printed with a life-like pink chicken foot, claws and all, on black. A silly gift for a farm lover, a chicken keeper or a white elephant swap.</p><ul><li>In the pack: 1 pair of socks</li><li>Print: pink chicken feet on black, the option shown in every photo</li><li>Size: one size, about 40 cm (15.7 in) long, the supplier's measurement</li><li>Height: mid calf, the supplier's spec</li><li>Material: polyester, the supplier's spec</li></ul><p>One size only. If you are unsure about fit, compare the 40 cm length with a pair of socks you already own.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Size": [
+        "One Size"
+      ],
+      "Style": [
+        "Novelty"
+      ],
+      "Color": [
+        "Multicolor"
+      ],
+      "Department": [
+        "Unisex Adults"
+      ],
+      "Type": [
+        "Socks"
+      ],
+      "Sock Length": [
+        "Mid Calf"
+      ],
+      "Material": [
+        "Polyester"
+      ],
+      "Fabric Type": [
+        "Polyester"
+      ],
+      "Theme": [
+        "Animals",
+        "3D"
+      ],
+      "Country of Origin": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Features": "the supplier's text claims anti-slip, sweat-absorbent and odour resistant; no spec or photo shows any of them",
+      "Performance/Activity": "novelty socks; the record names no sport",
+      "Handmade": "the record does not say",
+      "Personalize": "the record does not say",
+      "Character": "no named character; a chicken foot print",
+      "Size Type": "the record gives one size only, no Regular or Big & Tall"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/chicken_feet_socks_hero.png",
+        "slug": "chicken-feet-socks-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/hVsAAeSweRJqyMqo/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/chicken_feet_socks_value.png",
+        "slug": "chicken-feet-socks-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/zSoAAeSwIwdqyMqp/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/chicken_feet_socks_size.png",
+        "slug": "chicken-feet-socks-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/BBcAAeSwXPVqyMqr/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/chicken_feet_socks_pair.png",
+        "slug": "chicken-feet-socks-pair",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ceUAAeSw7G9qyMqs/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/chicken_feet_socks_claws.png",
+        "slug": "chicken-feet-socks-claws",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/vLkAAeSw9~pqyMqt/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "19.14",
+    "promotedPct": 0.02,
+    "costBeforeTax": 5.86,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "anti-slip",
+      "anti slip",
+      "non-slip",
+      "non slip",
+      "grip",
+      "sweat",
+      "odor",
+      "odour",
+      "friction",
+      "durable",
+      "high quality",
+      "fits most",
+      "fits all",
+      "cat",
+      "tiger",
+      "dog",
+      "2 pairs",
+      "two pairs"
+    ],
+    "required": [
+      "in the pack: 1 pair of socks",
+      "one size",
+      "40 cm"
+    ],
+    "negated": [],
+    "why": "The spec gives polyester, mid tube, print, Gender Women (the title says unisex), and the text gives 40 cm length and 1 pair in the pack (the 'Pieces: 2pcs' line is the two socks of one pair). The option bought is F-1pair, and its own option photo is the only frame of the chicken feet print, so every picture comes from it. Anti-slip, sweat-wicking, odour and friction resistance are text claims with no spec or photo behind them. Other prints (cat, tiger, dog) do not ship. A look-alike of the comp, which is a multi-style listing.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Chicken feet print novelty socks, 1 pair, one size",
+      "supplierUrl": "https://www.aliexpress.us/item/3256810465112331.html",
+      "option": "Color: F-1pair, Size: One Size (sku 12000053081851908) (the chicken feet print; NOT A, B, C, D or E, which are cat, tiger and dog prints)",
+      "cost": 3.87,
+      "isChoice": true,
+      "note": "Susan Jewelry Store (store 1101349409), item as described 4.4, shipping 4.7, communication 4.6, 1 sold, 1 review at 5.0, read 2026-10-09. F-1pair sku 12000053081851908 $3.87, stock 100000, freight $1.99 AliExpress Selection Standard from CN 9 to 15 days (the card's read; the 2026-10-09 re-read of this option's freight answered 506, the other options read 9 to 15 days). Spec: polyester, mid tube, 40 cm, 1 pair."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $3.87 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no video (read 2026-10-09). No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "cc6f2907",
+    "research": "product data/batch_log.md (2026-10-09, ebay-127483604838)",
+    "summary": "Single product from the daily feedback batch, card cc6f2907 (owner: 'Yes on all today’s cards'), at a 2% ad. Chicken feet novelty socks, 1 pair, one size, look-alike of the multi-style 127483604838 ($19.64, 22 in 332 days). Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 15 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "chicken-feet-socks-novelty-onesize",
+      "itemId": "960041358682",
+      "title": "Chicken Feet Socks Funny Novelty 3D Print Animal Foot Socks One Size",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "19.14",
+          "landed": 6.65,
+          "costBeforeTax": 5.86,
+          "skus": [
+            "SOCKS-CHICKEN-FEET-ONESIZE"
+          ],
+          "offers": [
+            "305853728011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-09 (offer 305853728011). Built by products.py from product data/products/chicken-feet-socks-novelty-onesize.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card cc6f2907 (owner: 'Yes on all today’s cards'), at a 2% ad. Chicken feet novelty socks, 1 pair, one size, look-alike of the multi-style 127483604838 ($19.64, 22 in 332 days). Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 15 days).)."
+    },
+    "listingsOrder": 64,
+    "fulfillment": {
+      "itemId": "960041358682",
+      "title": "Chicken Feet Socks Funny Novelty 3D Print Animal Foot Socks One Size",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $19.14, SKU SOCKS-CHICKEN-FEET-ONESIZE (offer 305853728011)",
+          "sku": "SOCKS-CHICKEN-FEET-ONESIZE",
+          "components": [
+            {
+              "name": "Chicken feet print novelty socks, 1 pair, one size",
+              "supplierUrl": "https://www.aliexpress.us/item/3256810465112331.html",
+              "isChoice": true,
+              "variantPick": "Color: F-1pair, Size: One Size (sku 12000053081851908) (the chicken feet print; NOT A, B, C, D or E, which are cat, tiger and dog prints)",
+              "cost": 3.87,
+              "note": "Susan Jewelry Store (store 1101349409), item as described 4.4, shipping 4.7, communication 4.6, 1 sold, 1 review at 5.0, read 2026-10-09. F-1pair sku 12000053081851908 $3.87, stock 100000, freight $1.99 AliExpress Selection Standard from CN 9 to 15 days (the card's read; the 2026-10-09 re-read of this option's freight answered 506, the other options read 9 to 15 days). Spec: polyester, mid tube, 40 cm, 1 pair."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $3.87 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-09 (offer 305853728011). Built by products.py from product data/products/chicken-feet-socks-novelty-onesize.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card cc6f2907 (owner: 'Yes on all today’s cards'), at a 2% ad. Chicken feet novelty socks, 1 pair, one size, look-alike of the multi-style 127483604838 ($19.64, 22 in 332 days). Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 15 days).)."
+    },
+    "fulfillmentOrder": 65
+  }
+}
