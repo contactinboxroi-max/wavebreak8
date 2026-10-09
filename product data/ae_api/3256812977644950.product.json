@@ -5,13 +5,13 @@
     "ae_item_sku_info_d_t_o": [
      {
       "sku_attr": "14:10#black",
-      "offer_sale_price": "23.48",
+      "offer_sale_price": "23.51",
       "sku_id": "12000060404789775",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "49.97",
-      "offer_bulk_sale_price": "23.48",
-      "sku_available_stock": 69,
+      "sku_price": "50.01",
+      "offer_bulk_sale_price": "23.51",
+      "sku_available_stock": 67,
       "id": "14:10#black",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -29,6 +29,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf3885cb797e34e8791b9e7168a5d630aI.jpg",
+       "ali_member_id": 6004699375,
+       "media_id": 5000618972708,
+       "media_url": "https://video.aliexpress-media.com/play/5000618972708.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/Sd503adf0105c4e8f931fa6941e714c21a.jpg;https://ae01.alicdn.com/kf/S8cd5e4ee33ed4ec1bc93293ef055b30aq.jpg;https://ae01.alicdn.com/kf/Se8957075c3bd481d80b361365f687ff0d.jpg;https://ae01.alicdn.com/kf/S092d18552d6b435c9e6fb54fb7b33eb6x.jpg;https://ae01.alicdn.com/kf/Seb64d436c64b410db3235c2ef82c7b15f.jpg;https://ae01.alicdn.com/kf/S2b9b049108ee44cd97ec2accbb366b97Q.jpg"
    },
    "package_info_dto": {
@@ -51,7 +63,7 @@
     "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd503adf0105c4e8f931fa6941e714c21a.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S8cd5e4ee33ed4ec1bc93293ef055b30aq.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se8957075c3bd481d80b361365f687ff0d.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S092d18552d6b435c9e6fb54fb7b33eb6x.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2b9b049108ee44cd97ec2accbb366b97Q.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seb64d436c64b410db3235c2ef82c7b15f.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
     "subject": "Solar Dragon Fire Garden Light, Fire Breathing Dragon Solar Light Glowing Fiber Optic Dragon Stake,Solar Dragon Fire Garden",
     "evaluation_count": "2",
-    "sales_count": "28",
+    "sales_count": "31",
     "product_status_type": "onSelling",
     "avg_evaluation_rating": "4.5",
     "separated_listing": false,
@@ -118,7 +130,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "0b8deea517914409809663212",
-  "_trace_id_": "2151fd2c17914409809644567e0e43"
+  "request_id": "212a715417915274850473816",
+  "_trace_id_": "2141149b17915274850458289e1049"
  }
 }
