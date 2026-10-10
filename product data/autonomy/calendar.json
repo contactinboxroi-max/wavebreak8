@@ -213,10 +213,10 @@
   },
   {
    "id": "pinterest-standard-access-check",
-   "due": "2026-10-11",
-   "what": "Check whether Pinterest has granted Standard access to app 1594926 (applied 2026-09-26; not granted when read 2026-10-04, no email from Pinterest since the 2026-09-26 acknowledgement; the owner submitted a support ticket through help.pinterest.com the same day, with the 403 code 29 error; Pinterest answers by email to the owner's Gmail)",
+   "due": "2026-10-17",
+   "what": "Check whether Pinterest has granted Standard access to app 1594926 (applied 2026-09-26; not granted when read 2026-10-04, no email from Pinterest since the 2026-09-26 acknowledgement; the owner submitted a support ticket through help.pinterest.com the same day, with the 403 code 29 error; Pinterest answers by email to the owner's Gmail). READ 2026-10-10 in the owner's Gmail: Pinterest declined the request on 2026-10-05 (pinbot email; the support reply from Omaira the same day said the video showed the sign-in but not the app using Pinterest, docs/marketing/growth_sop.md); support closed the ticket unanswered (its survey email came 2026-10-10); no new submission since. The third demo video is the owner's to record and submit (docs/marketing/pinterest_demo_3.md).",
    "why": "Owner, 2026-09-26: no pins by hand, posting waits for approval. Until then pins go out only through Metricool, at most 20 a month (owner 2026-10-03), and goal 6's 2-a-day count waits.",
-   "then": "Not yet: move due 7 days on, say nothing else. Granted: show the owner (1) creating the 5 new boards through marketing_pins_post.py --create-board, one yes, and (2) the first dry-run batch of 2 to 3 singles; post only on the owner's go, per docs/marketing/growth_sop.md.",
+   "then": "Read the owner's Gmail for Pinterest's answer. Not submitted yet: remind the owner of the third demo video (docs/marketing/pinterest_demo_3.md) in one line and move due 7 days on. Submitted, no answer: move due 7 days on, say nothing else. Granted: show the owner (1) creating the 5 new boards through marketing_pins_post.py --create-board, one yes, and (2) the first dry-run batch of 2 to 3 singles; post only on the owner's go, per docs/marketing/growth_sop.md.",
    "repeat_days": 7,
    "done": false,
    "goal": "pin-attention",
@@ -297,10 +297,10 @@
   },
   {
    "id": "fulfilment-auto-after-first-upload",
-   "due": "2026-10-08",
-   "what": "Watch the first tracking upload by hand, then turn on automatic uploads in the daily routine",
+   "due": "2026-10-11",
+   "what": "Watch the first tracking upload by hand, then turn on automatic uploads in the daily routine. READ 2026-10-10: 10-15236-15568 was delivered 2026-10-08 and eBay already carries its tracking (order_guard.py upload said 'Nothing to do'), so the first upload to watch is 12-15259-30044's.",
    "why": "Owner, 2026-10-01 (FIFTEENTH amendment): FULFILMENT is auto until 2026-10-31 on the condition that the first upload is watched. Only a run of `order_guard.py --auto` uploads by itself, and the daily operator routine does not pass that flag, so until someone adds it the dial is armed and nothing uses it. 2026-10-08 is eBay's ship-by for order 10-15236-15568, the first order it serves.",
-   "then": "When python order_guard.py shows 10-15236-15568 as TRACKING READY: run the dry run python order_guard.py upload 10-15236-15568, show it to the owner, and on their yes run it with --commit and read the VERIFIED line. After one VERIFIED upload, change step 4b of the 'wavebreak8 daily operator' routine to run python order_guard.py --auto, and mark this done. If the upload fails (for example eBay refuses the carrier name), do not add --auto: tell the owner what eBay said.",
+   "then": "When python order_guard.py shows 12-15259-30044 as TRACKING READY: run the dry run python order_guard.py upload 12-15259-30044, show it to the owner, and on their yes run it with --commit and read the VERIFIED line. After one VERIFIED upload, change step 4b of the 'wavebreak8 daily operator' routine to run python order_guard.py --auto, and mark this done. If the upload fails (for example eBay refuses the carrier name), do not add --auto: tell the owner what eBay said. Not ready yet: move due 1 day on.",
    "repeat_days": null,
    "goal": "orders-arrive"
   },
@@ -350,10 +350,10 @@
   },
   {
    "id": "ebay-growth-check-reply",
-   "due": "2026-10-09",
-   "what": "Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems)",
+   "due": "2026-10-17",
+   "what": "Follow up eBay's Application Growth Check (raise the Buy Browse limit from 5,000 a day; ask for getItems). READ 2026-10-10 in the owner's Gmail: eBay Developer Support answered incident 261002-000054 on 2026-10-03 that they are checking with the eBay business team and will keep us informed; no answer since. The live limit read the same day is still 5,000 calls a day (5,170 counted, 0 left, resets 07:00 UTC).",
    "why": "Owner submitted it 2026-10-02 in the developer portal (eBay incident 261002-000054, answer promised in 1 to 2 business days, reply by email to _EDP_CSPORTAL@dts.ebay.com between the marker lines) (Support, Application Growth Check, purpose Increase My Call Limit, 25,000 a day asked). The daily batch stops at eBay's 5,000 Browse reads (4,960 used 2026-10-02), about 140 products checked a day, which caps goal 3's new listings. Since the same night the app is SUBSCRIBED to Marketplace Account Deletion notifications (endpoint https://wavebreak8.pages.dev/ebay-deletion), no longer exempt; the form says this is required.",
-   "then": "Ask the owner what eBay replied (developer portal, Support, My Tickets). Read the limit live: GET /developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy (scout.check_quota). If raised, say the new limit; if eBay asked questions, draft the answers for the owner. Mark this done.",
+   "then": "Read eBay's answer in the owner's Gmail (eBay Developer Support, incident 261002-000054; the developer portal's Support, My Tickets shows the same). Read the limit live: GET /developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy (scout.check_quota). If raised, say the new limit; if eBay asked questions, draft the answers for the owner. Mark this done. Still being checked and the limit unchanged: move due 7 days on.",
    "repeat_days": null,
    "goal": "feedback-runway"
   },
