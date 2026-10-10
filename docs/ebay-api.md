@@ -236,7 +236,8 @@ Both were assumed to need a browser. Neither had ever been tested.
   authorized. Combined with GetMyMessages below, the whole read-and-reply loop can run from any
   device with no Seller Hub. NOT yet wired into a script, and a reply is still a per-action-confirm
   category. `AddMemberMessageAAQToPartner` (initiating rather than replying) returned a generic
-  10007 and is UNRESOLVED, so do not assume initiating works.
+  10007 on the 2026-08-04 probe, but **WORKS on a real order: Ack Success on 2026-10-10** (eBay
+  12-15259-30044, ItemID + RecipientID + QuestionType Shipping, ticket 4653d532, owner's yes).
 - **Trading `GetMyMessages` WORKS** (Ack Success). Buyer mail is readable from any device, no extra
   scope. **Query it with `ReturnHeaders`.** Asking for `ReturnMessages` without explicit MessageIDs
   returns NOTHING, which reads as an empty mailbox rather than a wrong query, the same
