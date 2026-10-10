@@ -1911,7 +1911,36 @@
               "isChoice": true,
               "variantPick": "Metal Color: AD122-gold21.5cm (sku 12000041662306785) (NOT 18.5cm, NOT silver)",
               "cost": 2.91,
-              "note": "A45678113 Store (store 1101681287), item as described 4.5, shipping 4.7, 35 reviews at 4.9, read 2026-10-08. Option AD122-gold21.5cm, sku 12000041662306785, $2.91, stock 927, freight $1.99 from CN 8 to 13 days. Spec: Brand Name NONE, Material Leather, Metals Type Stainless Steel."
+              "note": "A45678113 Store (store 1101681287), item as described 4.5, shipping 4.7, 35 reviews at 4.9, read 2026-10-08. Option AD122-gold21.5cm, sku 12000041662306785, $2.91, stock 927, freight $1.99 from CN 8 to 13 days. Spec: Brand Name NONE, Material Leather, Metals Type Stainless Steel.",
+              "backups": [
+                {
+                  "supplierItem": "3256807425025296",
+                  "supplierUrl": "https://www.aliexpress.us/item/3256807425025296.html",
+                  "option": {
+                    "Metal Color": "gold",
+                    "Length": "21.5cm"
+                  },
+                  "skuId": "12000041498113955",
+                  "cost": 3.16,
+                  "stock": 937,
+                  "photoMatch": "partial",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 8,
+                      "max_delivery_days": 14
+                    }
+                  ],
+                  "read": "2026-10-10",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "A45678113 Store",
+                  "sharesStock": false
+                }
+              ]
             }
           ],
           "cartRule": "One Choice cart, one item. $2.91 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
