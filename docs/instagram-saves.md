@@ -13,6 +13,14 @@ credits, 1 a reel, not the 10 the tool lists. Tool and repository names in those
 read them off the screen. **No GitHub repository named here is installed without a review first**
 (`docs/vendor.md`): each would run beside the store's eBay and Meta keys.
 
+A second export of the same account was read 2026-10-10 (`saved_posts.html` and
+`saved_collections.html`, covering 2026-10-02 to 2026-10-09; not kept either): 19 saves not in the
+first, sorted in the second table below the same way, also by Claude and not `route.py`. The
+owner gathered 16 of them in a private collection named "After 3/10", made 2026-10-03; 2 of the 19
+appear only in that collection. The 6 reels whose caption said little were watched the same day
+(balance 68 to 62, 1 a reel); 4 saves are photo carousels, which vidIQ cannot read (refunded), so
+only their caption is known.
+
 **Piles:** A helps this store. B a real opportunity outside eBay. C does not hold up, or is not worth
 it here. Have: the store already has it.
 
@@ -21,7 +29,7 @@ it here. Have: the store already has it.
 | # | Saved | Creator, link | What it says | Pile | Verdict |
 |---|---|---|---|---|---|
 | 1 | 2026-10-03 | `nick_saraev`, [reel](https://www.instagram.com/reel/DdZPRfiStXv/) | Three Claude Code add-ons for SEO: a Google Search Console connector, OpenSEO (free keyword research and site audits), and a skill for getting cited by AI assistants | B | All three work on a website you own. The store has none: it sells on eBay, and Instagram product tags were declined for the same reason (`docs/marketing/meta.md`). Reopen only if the owner opens a web store of their own. |
-| 2 | 2026-10-03 | `jayantcreates.ai`, [post](https://www.instagram.com/p/Ddygd0nIMoz/) | Claude builds Instagram carousels as code (1080x1350), copying the structure of posts the niche saves, and posts them | A, later | The best fit in the list: the store already draws its explainer cards in code. `meta_post.py` posts single photos and Reels only, so a carousel needs a change to it (owner's yes). Two claims do not hold as written: the view numbers are the creator's own and cannot be checked, and as far as known Instagram shows save counts only to the account that posted, so "finds what your niche is saving" cannot come from Instagram's official API. Fit: one carousel against one single photo, after the two running Meta tests read (2026-10-19, 2026-10-25). |
+| 2 | 2026-10-03 | `jayantcreates.ai`, [post](https://www.instagram.com/p/Ddygd0nIMoz/) | Claude builds Instagram carousels as code (1080x1350), copying the structure of posts the niche saves, and posts them | A, done | Adopted 2026-10-04: carousels replaced the one-photo posts (`docs/marketing/carousel.md`, `compose_carousel.py`), so the test proposed here was overtaken. As first written: the best fit in the list: the store already draws its explainer cards in code. `meta_post.py` posts single photos and Reels only, so a carousel needs a change to it (owner's yes). Two claims do not hold as written: the view numbers are the creator's own and cannot be checked, and as far as known Instagram shows save counts only to the account that posted, so "finds what your niche is saving" cannot come from Instagram's official API. Fit: one carousel against one single photo, after the two running Meta tests read (2026-10-19, 2026-10-25). |
 | 3 | 2026-10-03 and 2026-03-14 | `hormozi`, [reel](https://www.instagram.com/reel/DaJxCAgOFrj/), [reel](https://www.instagram.com/reel/DUPYKArCPpN/) | A free "scaling roadmap" for commenting MAP (saved twice) | Have | A lead form for Acquisition.com. The useful part, his frameworks, is already mapped onto this store in `docs/marketing/hormozi-frameworks.md` (2026-09-18). |
 | 4 | 2026-10-03 | `benkimball.ai`, [reel](https://www.instagram.com/reel/Da1vl5dtj1q/) | Claude recognising what is in an image | Have | In daily use: listing photos, video contact sheets (`docs/video.md`). |
 | 5 | 2026-10-03 | `benkimball.ai`, [reel](https://www.instagram.com/reel/DduqYBaPFFr/) | A Claude skill that finds the right skill for a task | Have | These sessions already search and suggest skills. |
@@ -36,23 +44,52 @@ it here. Have: the store already has it.
 | 14 | 2026-05-26 | `evolving.ai`, [post](https://www.instagram.com/p/DX9TVLojYTa/) | Boris Cherny's eight tips for Claude Code | Have | This repo already runs on them: `CLAUDE.md`, planning first, checks, routines. |
 | 15 | 2026-05-13 | `seanwerbowskii`, [reel](https://www.instagram.com/reel/DYREDP-OMPQ/) | Watched: four free YouTube videos. Caleb Ralston, "How to Build a Personal Brand (Full Course)", 6:22:28; orenmeetsworld, "The Creative's Guide to Personal Branding (Full Playbook)", 35:36; Tristan Workman with Briar Cochran, "How to make $100K a month with content in 2026", 3:07:33; David Perell with Harry Dry, "Learn Copywriting in 76 Minutes", 1:11:37 | A, small | The Harry Dry copywriting talk fits the store; written up for it on 2026-10-03 in `docs/marketing/harry-dry-copywriting.md` (owner asked). The three personal-brand videos matter only if the owner builds a business on their own face and name (B). The "$100K a month" is a video title, not shown. |
 
-## What the list says as a whole
+## The second export (read 2026-10-10)
 
-- 11 of the 16 are about AI tools, all of them Claude add-ons; 3 are about growing on social media;
-  2 are the same Hormozi offer. 10 ask the viewer to comment a word to get a link. None is about
-  what to sell, where to source it, or eBay, so none acts on the store's bottleneck (eBay search
-  impressions). The three store fits (carousels, borrowed hooks, the copywriting talk) all serve
-  goal 7 or the copy.
+| # | Saved | Creator, link | What it says | Pile | Verdict |
+|---|---|---|---|---|---|
+| 16 | 2026-10-03 | `jens.heitmann`, [reel](https://www.instagram.com/reel/Db1USzsMNnZ/) | Turn a YouTube tutorial into a Claude Code agent: `bradautomates/claude-video` reads the frames and transcript, Google's Gemini watches the same link, the two reads are reconciled, and skill-creator writes the skill | Have | The watching half is what vidIQ already does for these saves. Gemini needs a Google key the store does not hold; the same author's video analyser was passed over in `docs/vendor.md` for that reason. Turning a tutorial into a new skill is new tooling, held until 2026-11-15. |
+| 17 | 2026-10-03 | `therealbrianmark`, [post](https://www.instagram.com/p/Dd_4l5rmr_-/) | Not read (a carousel). Caption: comment GAME, and grow your fitness business | C | A lead magnet for fitness business coaching. Nothing in the caption touches the store. |
+| 18 | 2026-10-04 | `marketing.shekhar`, [post](https://www.instagram.com/p/DeCCVM8mcdW/) | Open each of your last 5 Reels' retention graph (View insights, the share still watching at each second), find the drop that repeats, fix only that, and test the fix as a trial Reel shown to non-followers first | A, small | Free, and the store now has 6 Instagram Reels in `meta_posted.json`. The graph is in the Instagram app, so the owner would screenshot it; whether Meta's API gives the same per-second graph, and whether a trial Reel can be posted through the API, are not checked. Fit: read the Reels' graphs beside the card-vs-Reel test when it reads (after 2026-10-25). |
+| 19 | 2026-10-04 | `contenize`, [reel](https://www.instagram.com/reel/Dcf-XBpEf77/) | A call to action is fine when it serves the viewer's next step, bad when it interrupts | Have | The store's captions and the carousel end card already end on the viewer's next step ("Tap the link in our bio"), with no pitch mid-post. |
+| 20 | 2026-10-04 | `thesenuka`, [post](https://www.instagram.com/p/Dd7lurVgeVW/), [post](https://www.instagram.com/p/DeCsSdOiH7N/), [post](https://www.instagram.com/p/DeFN881gcm_/) | Three ads for a done-for-you Instagram service and a coaching program | C | Same as row 13: lead generation for businesses that sell to clients; the store does not. |
+| 21 | 2026-10-04 | `markbuildsbrands`, [reel](https://www.instagram.com/reel/Dd7NiuDBr2A/) | Watched: AI ads in four steps. Aim the ad at buyers' shame, guilt or apathy (David Hawkins' "Map of Consciousness"); research the buyer with Claude; copy a winning ad from another industry and have Claude rewrite it; make the image with Nano Banana Pro or the video with Kling, Veo or Seedance through Higgsfield, then run it in Ads Manager | C | Paid ads, and the store runs none (goal 7, no paid boosting). The examples on screen ("12 years of acne ... went in 9 days") are the kind of claim no listing record backs. AI-made product images can show what does not ship. Higgsfield is already due for its revisit on 2026-10-13. |
+| 22 | 2026-10-04 | `ollysung`, [reel](https://www.instagram.com/reel/Dd7JCsZNnAf/) | Watched: a dashboard that splits every Reel of one brand's creator campaign into hook, setup, method, benefit and call to action, plots each by views and shows which format wins; on screen "AI cost est $2.01"; credited to "Jev, the newest AI model" | Have | Finding Reels that beat their creator's usual views is what vidIQ's outlier search does, and row 7's borrowed-hooks test already covers using them. The store holds a Jev key too (TypeSafe AI's model, `docs/jev.md`), where it runs as a logged second opinion after failing one of its three bars; whether the reel's Jev is the same model is not shown, and the dashboard is the creator's own (comment CONTENT for it). |
+| 23 | 2026-10-04 | `sharransrivatsaa`, [reel](https://www.instagram.com/reel/Ddpqq7dJhQw/) | Watched: ten life lessons at 46 ("to do great things, you must do fewer things", "make reversible decisions fast") | C | General advice, no money idea. "Two billion dollar businesses" is his own claim, not shown. |
+| 24 | 2026-10-04 | `peter.visuals`, [post](https://www.instagram.com/p/DeE4NydD18h/) | Not read (a carousel). Caption: "Your content should open 3 doors." | Unknown | The three doors are on the slides, which vidIQ cannot read. |
+| 25 | 2026-10-05 | `hormozi`, [post](https://www.instagram.com/p/DeFqRSLDDo8/) | Not read (a carousel, no caption) | Unknown | Nothing to judge from the export. |
+| 26 | 2026-10-05 | `aipagedaily`, [post](https://www.instagram.com/p/DeF4ffvGdAk/) | Anthropic's free 37-minute talk by Isabella He on building a first managed AI agent ([YouTube](https://www.youtube.com/watch?v=19HDQ9HppOA)) | C, for now | The video was not watched or checked. The store's unattended work already runs as Claude Code routines (`docs/autonomy.md`); moving it to another way of running agents is new building, held until 2026-11-15. |
+| 27 | 2026-10-05 | `hormozi`, [post](https://www.instagram.com/p/DdQCadgFA_O/) | Three ways to charge more: speed (deliver faster), risk (take it on or remove it), ease (remove effort) | Have | The value equation already mapped onto the store (`docs/marketing/hormozi-frameworks.md` section 2): speed is its time delay, risk its perceived likelihood, ease its effort. The store cut delivery time on 2026-09-16 and ships free. |
+| 28 | 2026-10-06 | `jayantcreates.ai`, [reel](https://www.instagram.com/reel/DeJi6Z3FBeT/) | "Claude Content Skills": 52 free skills (MIT, on GitHub) that write Reels from hook formulas, build carousels, make a Reel with a voiceover, answer comments, plan the month and research what goes viral in the niche | Have | The repository is not named (comment INSTAGRAM for it). The store has each part: the `social` and `hooksmith` skills, the carousel system, the daily carousel routine and vidIQ research. Two parts are ruled out here: a voiceover Reel (only real footage) and answering comments by machine (Guy answers real people, rule 8 in `docs/marketing/meta.md`). |
+| 29 | 2026-10-06 | `sharransrivatsaa`, [post](https://www.instagram.com/p/Dd2bdvhGfje/) | Not read (a carousel). Caption: "15 Lessons I'd tell my 20-yr old self" | C | Most likely more of row 23. |
+| 30 | 2026-10-07 | `lostandlucky` (Jake Van Clief), [reel](https://www.instagram.com/reel/DeJ2RkAmsWE/) | Watched: one paid community went from $5,000 to $62,270 a month in 7 months (his own dashboard on screen). Three things: sell what someone last paid you for, as teaching; post short videos that answer the questions people ask (his figures: 50,700 members, 37,000 of them in 90 days with no ads); hold a take that goes against the usual one, with the how right behind it | B | A business built on the owner's own skill and name, like the personal-brand videos of row 15. The revenue and member numbers are his and cannot be checked. Under goal 3 a new channel or business idea is held until 2026-11-15 unless the owner says go ahead anyway. |
+| 31 | collection only | `charles.zhengg`, [reel](https://www.instagram.com/reel/DeON0MOB5oi/) | Watched: `goodnight000/api-anything` copies a website's hidden network calls so an agent can use the site without a browser or a paid API; claims half the time and half the cost; he uses it for LinkedIn outreach and Reddit marketing | C | Row 9 again, with more risk: copying a site's private calls breaks most sites' terms, and eBay already refuses automated reads of its pages. The store reads eBay through eBay's own APIs. Unreviewed code beside the keys. |
+| 32 | collection only | `markbuildsbrands`, [reel](https://www.instagram.com/reel/DaybwWNRvN5/) | Watched: AI image ads. "Direct" ads show the product, "indirect" ones look like a story; write research, buyer, offer and beliefs documents first; copy ads with a Gemini Gem; make images with Nano Banana Pro in Higgsfield; ask Claude for new ad ideas | C | Same as row 21: paid ads, which the store does not run, and AI images of the product. |
+
+## What the lists say as a whole
+
+- First export: 11 of the 16 are about AI tools, all of them Claude add-ons; 3 are about growing on
+  social media; 2 are the same Hormozi offer. 10 ask the viewer to comment a word to get a link.
+- Second export: of the 19, 7 are about growing on Instagram (4 of them selling coaching or a
+  done-for-you service), 5 are AI tools, 5 are business or life advice (one unread) and 2 are
+  paid AI ads. 7 ask for a comment or a message to get a link.
+- Across all 35, none is about what to sell, where to source it, or eBay, so none acts on the
+  store's bottleneck (eBay search impressions). The store fits so far (carousels, now adopted;
+  borrowed hooks; the copywriting talk; the retention graphs) all serve goal 7 or the copy.
 - Do not copy the "comment a word for the link" trick: no caption of the store's may promise a
   message or a link by message (`docs/marketing/meta.md`, Marketing skills).
-- 12 of the 16 were saved in 20 minutes on 2026-10-03 (16:32 to 16:51 UTC); the other 4 run from
-  March to October. The owner's daily saving happens on their personal Instagram account (owner,
+- 12 of the first 16 were saved in 20 minutes on 2026-10-03 (16:32 to 16:51 UTC, from the first
+  export; the second export's clock shows the same saves at 8:32 to 8:51, so the two exports do not
+  agree on the time zone and only the dates are relied on here); the other 4 run from March to
+  October. The owner's daily saving happens on their personal Instagram account (owner,
   2026-10-03), whose saves are not in this file; the owner may export them later (choose only
   "Saved").
 
 ## Next
 
-- Two tests wait for the running Meta tests to read (`meta-card-vs-full-reel-2026-10` reads after
-  2026-10-25), one at a time, order the owner's: a carousel against a single photo (needs a change
-  to `meta_post.py`), and openings borrowed from home-organising Reels over 1 million views.
+- Wait for the running Meta tests to read (`meta-card-vs-full-reel-2026-10` reads after
+  2026-10-25), then, one at a time and in the owner's order: openings borrowed from
+  home-organising Reels over 1 million views (row 7), and the store's own Reels' retention graphs
+  read side by side for the drop that repeats (row 18; the owner screenshots them from the app
+  unless Meta's API turns out to give the same graph).
 - If the owner exports the personal account's saves, sort them the same way into this file.
