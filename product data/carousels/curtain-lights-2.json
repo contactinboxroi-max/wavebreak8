@@ -1,0 +1,16 @@
+{
+ "job": "curtain-lights-2",
+ "key": "curtain-lights-100",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/curtain_lights_hero.png", "crop": [0.1, 0.0, 0.9, 0.7],
+   "title": "Dim it up. Dim it down.", "say": "Swipe, I'll show you the remote."},
+  {"kind": "statement", "title": "A small curtain of warm light", "lines": ["10 strands hang from one top wire.", "Warm white, for a window, wall or photo backdrop."]},
+  {"kind": "photo", "photo": "kit images/curtain_lights_hero.png", "crop": [0.05, 0.45, 0.62, 0.87], "fit": "contain",
+   "title": "Three steps", "steps": ["Plug the USB cable into an adapter, power bank or computer", "Press ON on the remote", "Choose one of 8 modes and dim it up or down"]},
+  {"kind": "photo", "photo": "kit images/curtain_lights_size.png", "crop": [0.05, 0.2, 0.95, 0.68], "fit": "contain",
+   "title": "Size and pack", "lines": ["100 warm white LEDs on 10 strands", "3 m wide x 1 m drop (9.8 x 3.3 ft)", "USB cable about 2 m (6.5 ft), 5 V", "One curtain light with USB controller and remote"]},
+  {"kind": "statement", "title": "What it is not", "lines": ["This is the short size: the drop is 1 m (3.3 ft).", "Not a curtain that reaches the floor.", "For indoor use. Remote battery not included."]},
+  {"kind": "end", "title": "Want one?", "price": "8.99", "say": "Tap the link in our bio."}
+ ]
+}

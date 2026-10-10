@@ -1,0 +1,15 @@
+{
+ "job": "window-squeegee-2",
+ "key": "window-squeegee-2in1-green",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/window_squeegee_hero.png", "crop": [0.2, 0.0, 0.8, 1.0], "fit": "contain",
+   "title": "Reach the top of the glass", "say": "Swipe, the pole slides out."},
+  {"kind": "statement", "title": "Mirror or shower door too high?", "lines": ["One tool, two sides: a sponge and a rubber blade.", "A pole that slides out to reach higher."]},
+  {"kind": "photo", "photo": "kit images/window_squeegee_value.png", "crop": [0.03, 0.24, 0.42, 0.73], "fit": "contain",
+   "title": "Wash, then wipe", "steps": ["Pull the pole out to the length you need", "Wash the glass with the sponge side", "Flip it and wipe dry with the rubber blade"]},
+  {"kind": "photo", "photo": "kit images/window_squeegee_hero.png", "crop": [0.3, 0.55, 0.8, 0.98], "fit": "contain",
+   "title": "What you get", "lines": ["In the pack: 1 squeegee with pole", "Pole adjustable from about 50 to 80 cm (20 to 31 in)", "Head about 20 cm (8 in) wide", "PP plastic head, color green"]},
+  {"kind": "end", "title": "Want one?", "price": "14.99", "say": "Tap the link in our bio."}
+ ]
+}

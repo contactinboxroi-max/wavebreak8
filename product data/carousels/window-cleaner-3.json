@@ -1,0 +1,16 @@
+{
+ "job": "window-cleaner-3",
+ "key": "window-cleaner-magnetic-blue",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {"kind": "cover", "photo": "kit images/window_cleaner_value.png", "crop": [0.02, 0.27, 0.52, 0.72], "fit": "contain",
+   "title": "Wipe the outside from the inside", "say": "Swipe, I'll show you how."},
+  {"kind": "statement", "title": "Upstairs glass, outer side", "lines": ["Two halves with magnets inside.", "One half on each side of the single pane glass."]},
+  {"kind": "photo", "photo": "kit images/window_cleaner_hero.png", "crop": [0.15, 0.25, 0.75, 0.75],
+   "title": "Three steps", "steps": ["Hold one half on the inside of the glass", "Place the other half on the outside", "Slide the inside half and the outside half follows"]},
+  {"kind": "photo", "photo": "kit images/window_cleaner_hero.png", "crop": [0.12, 0.22, 0.95, 0.95],
+   "title": "In the pack", "lines": ["1 window cleaner (two magnetic halves)", "Comes with a safety rope", "For single pane glass 3 to 8 mm thick", "About 6.29 x 5.3 x 1.57 in, as the supplier measures it"]},
+  {"kind": "statement", "title": "What it is not", "lines": ["Not for windows with two layers of glass.", "Not for glass thicker than 8 mm: the magnets will not hold through it."]},
+  {"kind": "end", "title": "Want one?", "price": "29.99", "say": "Tap the link in our bio."}
+ ]
+}
