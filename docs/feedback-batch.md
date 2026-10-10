@@ -174,7 +174,7 @@ rules; the code is how they are applied.
      buyer at the highest US tax**. Show the no-tax best case beside it (`tax=0`). Propose 2%
      unless there is a reason, and show 2% and 12% both.
    - **AD TEST, cards proposed 2026-09-30 to 2026-10-06 (owner "yes, test ads on tomorrow's
-     cards", 2026-09-29; `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`; read early, on 2026-10-18, owner "Yes 1 and 2", 2026-10-04, calendar `ad-test-early-readout`, because a 2026-11-04 read is too late for goal 3).** A pass
+     cards", 2026-09-29; `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`; read early, on 2026-10-13: moved from 2026-11-04 to 2026-10-18, owner "Yes 1 and 2", 2026-10-04, because a 2026-11-04 read is too late for goal 3, then to 2026-10-13, owner "Yes all", 2026-10-10; calendar `ad-test-early-readout`).** A pass
      whose profit at 12% is still $1.00 or more for the highest-tax buyer is IN the test; the
      in-test cards alternate by the order they are proposed, across days, starting with 12%
      (`python scout.py confirm <key> --name <product-key> --title "..." --ad 0.12`), then 2%, then 12%. A pass under

@@ -261,7 +261,7 @@
    "due": "2026-10-13",
    "what": "Set the Facebook and Instagram targets 14 days after the first post (goal 7)",
    "why": "The first post went live 2026-09-29 (post 1, remote-organizer-4). The calendar item meta-first-post said to add this 14 days after it.",
-   "then": "Read the clicks and views of the posts so far and show the owner the targets for one yes. Weigh the post count too: Hormozi's 2026-10-03 talk (docs/marketing/hormozi-frameworks.md) says the sellers doing best post the most, and the store posts about 1 a day under a cap of 3.",
+   "then": "Read the clicks and views of the posts so far and show the owner the targets for one yes. Weigh the post count too: Hormozi's 2026-10-03 talk (docs/marketing/hormozi-frameworks.md) says the sellers doing best post the most, and the store posts about 1 a day under a cap of 3. The three Facebook and Instagram tests read the same day, after 15:08 UTC (product data/brand_ab.json, moved 2026-10-10, owner \"Yes all\"): show their results with the targets.",
    "repeat_days": null,
    "done": false,
    "goal": "meta-clicks"
@@ -379,12 +379,13 @@
   },
   {
    "id": "ad-test-early-readout",
-   "due": "2026-10-18",
+   "due": "2026-10-13",
    "what": "Read the 12% against 2% ad test early (ebay-ad-rate-new-singles-2026-09) for goal 3",
-   "why": "Owner \"Yes 1 and 2\", 2026-10-04: the planned 2026-11-04 read is too late to help 20 sales by 2026-11-15. Views are the bottleneck (1,957 showings and 112 views across 43 listings in the 14 days to 2026-10-02, 1 sale).",
-   "then": "Read impressions per listing-day for both arms over each listing's days live (up to 14), pooled per arm, with the win rule in product data/brand_ab.json (12% wins only at 1.5 times the 2% arm). If 12% wins, show the owner the exact list of new and non-kit live listings that would move to 12%, each still at or over the $1.00 worst-case floor, and move them only after that yes. If not, say so and keep 2%. THEN the five bracelets of 2026-10-04 (owner \"After 10-18\", 2026-10-04): re-read the cheapest identical listing for each, work out scout.undercut at its live ad, and show the owner the exact new prices beside today's (as shown 2026-10-04: heart 13.90 to 13.40, multicolor 12.98 to 12.48, purple 12.51 to 12.01, tiger eye 15.90 to 15.40, wristband 8.90 to 8.40); reprice each only after that yes, one at a time (reprice_apply.py, docs/rules/price-promo.md).",
+   "why": "Owner \"Yes 1 and 2\", 2026-10-04: the planned 2026-11-04 read is too late to help 20 sales by 2026-11-15. Views are the bottleneck (1,957 showings and 112 views across 43 listings in the 14 days to 2026-10-02, 1 sale). MOVED AGAIN 2026-10-10 (owner \"Yes all\"): read on 2026-10-13, not 2026-10-18, the same day as the three Facebook and Instagram tests (product data/brand_ab.json).",
+   "then": "Read impressions per listing-day for both arms over each listing's days live (up to 14), pooled per arm, with the win rule in product data/brand_ab.json (12% wins only at 1.5 times the 2% arm). If 12% wins, show the owner the exact list of new and non-kit live listings that would move to 12%, each still at or over the $1.00 worst-case floor, and move them only after that yes. If not, say so and keep 2%. THEN the five bracelets of 2026-10-04 (owner \"After 10-18\", 2026-10-04; brought forward to right after this read, owner \"Yes all\", 2026-10-10): re-read the cheapest identical listing for each, work out scout.undercut at its live ad, and show the owner the exact new prices beside today's (as shown 2026-10-04: heart 13.90 to 13.40, multicolor 12.98 to 12.48, purple 12.51 to 12.01, tiger eye 15.90 to 15.40, wristband 8.90 to 8.40); reprice each only after that yes, one at a time (reprice_apply.py, docs/rules/price-promo.md).",
    "repeat_days": null,
-   "done": false
+   "done": false,
+   "goal": "feedback-runway"
   },
   {
    "id": "fulfilment-dial-expiry",

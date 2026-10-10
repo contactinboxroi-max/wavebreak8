@@ -1071,3 +1071,28 @@ and Facebook as post 61 (2026-10-08, 20:00 UTC). The test is registered in
 72-hour reach and watch time against the full-screen Reels cut from real footage. The
 2026-10-01 rule (no photo showcase) stands until that test is read; no other photo-showcase Reel
 is made before then.
+
+## 2026-10-10: the four running tests read on 2026-10-13 (owner: "Yes all")
+Asked to bring the tests' read dates forward ("I want to advance the test's deadlines"), Claude
+showed what each could take, and the owner said "Yes all". **1.** The Reel against the explainer
+card photo (`meta-card-vs-full-reel-2026-10`) reads on 2026-10-13, not 2026-10-25: both arms were
+complete on 2026-10-10 (posts 38 to 42 were dropped for carousels from 2026-10-04, so 2 card posts
+against 2 Reels), and its measure is reach at 72 hours, which the last Reel (post 44) reaches at
+15:08 UTC that day. At the read the Reels have had 3 to 5 days and the card posts 9 to 10, which
+can only make the Reels look weaker. **2.** Posting time (`meta-time-of-day-2026-09`) reads on
+2026-10-13, not 2026-10-19, the end of goal 7's 14 measuring days; its posts are 10 to 14 days old
+by then. **3.** The photo-showcase Reel (`meta-photo-showcase-reel-2026-10`) reads one day LATER,
+2026-10-13, not 2026-10-12, because its third footage Reel (post 44) reaches 72 hours only then.
+**4.** The 12% against 2% eBay ad test (`ebay-ad-rate-new-singles-2026-09`) reads on 2026-10-13,
+not 2026-10-18: its listings will have been live 8 to 12 days, not 14, a less certain read but not
+tilted, since both arms went live on nearly the same days; if 12% wins, the other new listings can
+move five days sooner (goal 3, the reason it was moved once already on 2026-10-04). **5.** The
+bracelet price cuts set for after 2026-10-18 (owner "After 10-18", 2026-10-04) come right after the
+13 October read instead, each still shown with exact prices for its own yes. Told with it: Claude
+had read the Reels' reach and watch time the same day for another question
+(`docs/instagram-saves.md` row 18) before the dates moved, and later saw one eBay test listing's
+28-day numbers while looking up the listings' ages; the new dates follow each test's own rule
+(72 hours after the last post, up to 14 days a listing), not those numbers. Every test's win rule
+and kill condition are unchanged. All four are read with the goal 7 targets (calendar
+`meta-day-14-targets`), after 15:08 UTC (18:08 in Israel). `product data/brand_ab.json`, calendar
+`ad-test-early-readout`.
