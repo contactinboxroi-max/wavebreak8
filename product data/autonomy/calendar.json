@@ -343,7 +343,10 @@
    "why": "Owner, 2026-10-01: yes to reading eBay listings delivered in 10 days or more first, on 5 of 74 passing against 3 of 372 faster ones. 5 of 74 is a small sample. UPDATED 2026-10-02: owner yes to SLOW-DELIVERY ROWS ONLY (docs/feedback-batch.md step 2); faster rows are no longer checked, so read the slow rows' pass rate from 2026-10-02 on, and whether the deep scans keep the list supplied.",
    "then": "Join every batch_log line with an (ebay-<id>) key dated 2026-10-01 or later to its demand_scan row: pass rate for shipDays 10 or more against the rest. If the slow rows pass under 1 in 20, tell the owner and propose the next change; else say so in one line. Mark this done.",
    "repeat_days": null,
-   "goal": "feedback-runway"
+   "goal": "feedback-runway",
+   "done": true,
+   "last_read": "2026-10-10",
+   "outcome": "Done 2026-10-10: batch_log lines with an (ebay-<id>) key joined to the 2026-10 demand_scan rows, SKIPPED lines left out. From 2026-10-02 on, slow rows (shipDays 10 or more) passed 20 of 283 (7.1%), above the 1 in 20 bar, against 4 of 104 (3.8%) for faster rows. 2026-10-01: slow 1 of 26, fast 0 of 114. No change proposed. The daily target of 40 checked was met on 2026-10-09 (40), so the scans keep the list supplied."
   },
   {
    "id": "ebay-growth-check-reply",
@@ -456,8 +459,10 @@
    "why": "At publish eBay Browse answered 429 (the 5,000 a day read limit was used up by the day's product search), so the SHIPPING CHECK could not read the shown dates. All three are on Standard 424678066022 by rule (supplier max 15, 14 and 15 days), read off the live offers; the shown latest date is still unread, and a check that cannot read is not a pass.",
    "then": "python -c \"import shipping_policy_apply as S; S.check_shown('960041332498', 15); S.check_shown('960041344764', 14); S.check_shown('960041358682', 15)\". Each must print SHIPPING CHECK OK. A FAIL means move that listing with shipping_policy_apply.py, with the owner's yes.",
    "repeat_days": null,
-   "done": false,
-   "goal": "orders-arrive"
+   "done": true,
+   "goal": "orders-arrive",
+   "last_read": "2026-10-10",
+   "outcome": "Done 2026-10-10: products.py check read SHIPPING CHECK OK on both live listings. AC port caps 960041332498: buyers see Standard, 2026-10-21 to 2026-11-09, latest 30 days, needs 19. Heated wheel cover 960041344764: 2026-10-21 to 2026-11-09, latest 30 days, needs 18. Both 0 differences against the registry. Chicken feet socks 960041358682 not read: ended 2026-10-10, supplier dead (604)."
   }
  ]
 }
