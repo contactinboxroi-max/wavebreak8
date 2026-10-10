@@ -1,0 +1,213 @@
+{
+  "_note": "Started 2026-10-10 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "false-nail-tips-coffin-xxl-504pc",
+  "status": "live",
+  "ebay": {
+    "sku": "NAIL-TIPS-COFFIN-XXL-504",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960047658881",
+    "offerId": "306966777011",
+    "categoryId": "112562",
+    "_categoryNote": "112562 Health & Beauty > Nail Care, Manicure & Pedicure > Nail Art > Artificial Nail Tips, the comp 124657507141's primary category (Trading GetItem, 2026-10-10; Browse was at its daily limit).",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "504pcs False Nail Tips XXL Coffin Extra Long Half Cover Fake Nails Natural",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>504 False Nail Tips, Extra Long Coffin, Half Cover</h2><p>A bag of 504 extra long coffin shaped nail tips in natural colour, half cover with a French style well. For building long nails at home or at the salon.</p><ul><li>In the pack: 504 nail tips in one bag</li><li>Colour: natural, the colour shown in every photo</li><li>Sizes: numbered 0 to 11 on the supplier's chart, from 37.9 mm long and 13.2 mm wide (size 0) down to 6.3 mm wide (size 11)</li><li>Material: acrylic, the supplier's spec</li><li>Type: half cover tips, the supplier's spec</li></ul><p>Nail glue is not included. The tips come plain, with no paint or decoration.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Color": [
+        "Natural"
+      ],
+      "Material": [
+        "Acrylic"
+      ],
+      "Shape": [
+        "Coffin"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Type": [
+        "French Tips"
+      ],
+      "Effect": [
+        "French"
+      ],
+      "Nail Size": [
+        "Extra Long"
+      ],
+      "Length": [
+        "31.7-37.9 mm"
+      ],
+      "Width": [
+        "6.3-13.2 mm"
+      ],
+      "Features": [
+        "Half Cover",
+        "Coffin"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Theme": "plain tips with no design; the record names no theme (the comp's 'Nature' is the comp's own word)"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/nail_tips_coffin_hero.png",
+        "slug": "nail-tips-coffin-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/E4YAAeSwVT5qyidH/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/nail_tips_coffin_value.png",
+        "slug": "nail-tips-coffin-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/dgYAAeSw0z9qyidI/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/nail_tips_coffin_sizes.png",
+        "slug": "nail-tips-coffin-sizes",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/9owAAeSwi21qyidJ/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/nail_tips_coffin_size.png",
+        "slug": "nail-tips-coffin-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/4HQAAeSwWYRqyidK/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/nail_tips_coffin_pack.png",
+        "slug": "nail-tips-coffin-pack",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/xUgAAeSwlMpqyidL/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/nail_tips_coffin_bag.png",
+        "slug": "nail-tips-coffin-bag",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/7vMAAeSwajxqyidM/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "12.99",
+    "promotedPct": 0.02,
+    "costBeforeTax": 7.75,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "10 sizes",
+      "12 sizes",
+      "ultra-thin",
+      "ultra thin",
+      "seamless",
+      "comfortable",
+      "high quality",
+      "brand new",
+      "reusable",
+      "glue included",
+      "with glue",
+      "press on",
+      "press-on",
+      "clear",
+      "transparent",
+      "gel",
+      "fiberglass",
+      "fibreglass",
+      "durable",
+      "500pcs",
+      "500 pcs"
+    ],
+    "required": [
+      "in the pack: 504 nail tips",
+      "nail glue is not included",
+      "natural"
+    ],
+    "negated": [
+      "no paint"
+    ],
+    "why": "The spec gives 504PCS, acrylic, half nail tips, French style, max length 37.9 mm and width 6.3 to 13.2 mm. Its Size field says '10 sizes' while the chart and a gallery frame show 12 (0 to 11), so no size count is stated, only the chart's numbers. The option bought is 504pcs Natural; Clear is the other option, so no clear or transparent claim. The description's ultra-thin, seamless, comfortable and gel or fibreglass use have no spec behind them. No glue in any frame, so the copy says glue is not included. The decorated-nail frames show nail art that does not ship and are left out. The comp says 500pcs; this option is 504."
+  },
+  "parts": [
+    {
+      "name": "False nail tips, extra long coffin, half cover, natural, 504 pcs",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812103724782.html",
+      "option": "Color: 504pcs Natural (sku 12000058000826782)",
+      "cost": 5.76,
+      "isChoice": true,
+      "note": "AE 3256812103724782, Choice item, 0 reviews, 2 sales (API read 2026-10-10). 504pcs Natural sku 12000058000826782 $5.76, stock 56, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-10). Spec: acrylic, half nail tips, 504PCS, max length 37.9 mm, width 6.3 to 13.2 mm. NOT the 504pcs Clear option."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $5.76 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no video (ae_video_dto empty, read 2026-10-10). No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "0cec841e",
+    "research": "product data/batch_log.md (2026-10-10, ebay-124657507141)",
+    "summary": "Single product from the 2026-10-10 daily batch (daily operator routine), card 0cec841e (owner: 'Yes both'), at a 2% ad. 504 natural coffin half-cover nail tips, photo match of 124657507141 ($13.49, 321 in 2021 days). Standard shipping by rule (supplier max 14 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "false-nail-tips-coffin-xxl-504pc",
+      "itemId": "960047658881",
+      "title": "504pcs False Nail Tips XXL Coffin Extra Long Half Cover Fake Nails Natural",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "12.99",
+          "landed": 8.8,
+          "costBeforeTax": 7.75,
+          "skus": [
+            "NAIL-TIPS-COFFIN-XXL-504"
+          ],
+          "offers": [
+            "306966777011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-10 (offer 306966777011). Built by products.py from product data/products/false-nail-tips-coffin-xxl-504pc.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-10 daily batch (daily operator routine), card 0cec841e (owner: 'Yes both'), at a 2% ad. 504 natural coffin half-cover nail tips, photo match of 124657507141 ($13.49, 321 in 2021 days). Standard shipping by rule (supplier max 14 days).)."
+    },
+    "listingsOrder": 65,
+    "fulfillment": {
+      "itemId": "960047658881",
+      "title": "504pcs False Nail Tips XXL Coffin Extra Long Half Cover Fake Nails Natural",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $12.99, SKU NAIL-TIPS-COFFIN-XXL-504 (offer 306966777011)",
+          "sku": "NAIL-TIPS-COFFIN-XXL-504",
+          "components": [
+            {
+              "name": "False nail tips, extra long coffin, half cover, natural, 504 pcs",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812103724782.html",
+              "isChoice": true,
+              "variantPick": "Color: 504pcs Natural (sku 12000058000826782)",
+              "cost": 5.76,
+              "note": "AE 3256812103724782, Choice item, 0 reviews, 2 sales (API read 2026-10-10). 504pcs Natural sku 12000058000826782 $5.76, stock 56, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-10). Spec: acrylic, half nail tips, 504PCS, max length 37.9 mm, width 6.3 to 13.2 mm. NOT the 504pcs Clear option."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $5.76 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-10 (offer 306966777011). Built by products.py from product data/products/false-nail-tips-coffin-xxl-504pc.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-10 daily batch (daily operator routine), card 0cec841e (owner: 'Yes both'), at a 2% ad. 504 natural coffin half-cover nail tips, photo match of 124657507141 ($13.49, 321 in 2021 days). Standard shipping by rule (supplier max 14 days).)."
+    },
+    "fulfillmentOrder": 66
+  }
+}

@@ -463,6 +463,16 @@
    "goal": "orders-arrive",
    "last_read": "2026-10-10",
    "outcome": "Done 2026-10-10: products.py check read SHIPPING CHECK OK on both live listings. AC port caps 960041332498: buyers see Standard, 2026-10-21 to 2026-11-09, latest 30 days, needs 19. Heated wheel cover 960041344764: 2026-10-21 to 2026-11-09, latest 30 days, needs 18. Both 0 differences against the registry. Chicken feet socks 960041358682 not read: ended 2026-10-10, supplier dead (604)."
+  },
+  {
+   "id": "batch-2026-10-10-shipping-check",
+   "due": "2026-10-11",
+   "what": "Read the delivery dates buyers see on the nail tips published 2026-10-10 (false-nail-tips-coffin-xxl-504pc 960047658881)",
+   "why": "At publish eBay Browse answered 429 (the 5,000 a day read limit was used up by the day's product search), so the SHIPPING CHECK could not read the shown dates. It is on Standard 424678066022 by rule (supplier max 14 days); a check that cannot read is not a pass.",
+   "then": "python -c \"import shipping_policy_apply as S; S.check_shown('960047658881', 14)\" must print SHIPPING CHECK OK. A FAIL means move that listing with shipping_policy_apply.py, with the owner's yes. Mark this done.",
+   "repeat_days": null,
+   "done": false,
+   "goal": "orders-arrive"
   }
  ]
 }
