@@ -414,3 +414,8 @@
 {"card": "4653d532", "date": "2026-10-10", "expires": "2026-10-13", "quote": "Yes buyer note", "type": "approve"}
 {"card": "4653d532", "date": "2026-10-10", "type": "redeem"}
 {"card": "02e89711", "date": "2026-10-10", "reason": "supplier part 3256810465112331 dead (604, all options unsaleable to the US, re-read 2026-10-10); no same-print backup found; listing to be ended", "type": "void"}
+{"date": "2026-10-10", "fields": {"action": "end", "itemId": 960041358682.0}, "id": "c2dc20a2", "key": "chicken-feet-socks-novelty-onesize", "kind": "LISTING", "summary": "Waiting for the owner's yes (LISTING).", "type": "card"}
+{"date": "2026-10-10", "fields": {"action": "end", "itemId": 960041358682.0}, "id": "b175a131", "key": "chicken-feet-socks-novelty-onesize", "kind": "LISTING_END_DEAD_SUPPLIER", "summary": "Under the charter dial LISTING_END_DEAD_SUPPLIER=auto.", "type": "card"}
+{"card": "b175a131", "date": "2026-10-10", "expires": "2026-10-13", "quote": "charter dial LISTING_END_DEAD_SUPPLIER=auto", "type": "approve"}
+{"card": "b175a131", "date": "2026-10-10", "type": "redeem"}
+{"card": "c2dc20a2", "date": "2026-10-10", "reason": "wrong dial: ended under LISTING_END_DEAD_SUPPLIER instead (end_listing.py --dead-supplier)", "type": "void"}

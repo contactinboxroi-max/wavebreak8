@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-09 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "chicken-feet-socks-novelty-onesize",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "SOCKS-CHICKEN-FEET-ONESIZE",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -202,5 +202,6 @@
       "_note": "LIVE 2026-10-09 (offer 305853728011). Built by products.py from product data/products/chicken-feet-socks-novelty-onesize.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card cc6f2907 (owner: 'Yes on all today’s cards'), at a 2% ad. Chicken feet novelty socks, 1 pair, one size, look-alike of the multi-style 127483604838 ($19.64, 22 in 332 days). Found by scout.py on 2026-10-09. Standard shipping by rule (supplier max 15 days).)."
     },
     "fulfillmentOrder": 65
-  }
+  },
+  "_endedNote": "Ended 2026-10-10: supplier 3256810465112331 unsaleable to the US (604, re-read 2026-10-10); 13 candidates compared by photo, none carries this print"
 }
