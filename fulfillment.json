@@ -1964,7 +1964,34 @@
               "variantPick": "Emitting Color: Blue, Ships From: China Mainland (sku 12000046136059104) (NOT BROWN)",
               "cost": 4.73,
               "note": "SWAPPED 2026-10-11 from 3256806884023853 (owner: 'Yes, switch to the cheaper supplier now'; see `replaced`, do not re-order it). Stone's Store (store 1103576287), item as described 5.0, shipping 4.8, 3000+ sold, 585 reviews at 4.9, read 2026-10-11. Option Blue, Ships From China Mainland, sku 12000046136059104, $4.73, stock 68, freight $1.99 from CN 6 to 11 days. Spec: Brand Name NONE, 5V, ABS, Model XKL-Q6S, Choice yes. Same photo files as the old part.",
-              "backups": [],
+              "backups": [
+                {
+                  "supplierItem": "3256806884023853",
+                  "supplierUrl": "https://www.aliexpress.us/item/3256806884023853.html",
+                  "option": {
+                    "Emitting Color": "Blue"
+                  },
+                  "skuId": "12000039307588158",
+                  "cost": 4.99,
+                  "stock": 69,
+                  "photoMatch": "same",
+                  "freight": [
+                    {
+                      "code": "CAINIAO_FULFILLMENT_STD",
+                      "ship_from_country": "CN",
+                      "free_shipping": false,
+                      "shipping_fee_cent": "1.99",
+                      "free_shipping_threshold": null,
+                      "min_delivery_days": 6,
+                      "max_delivery_days": 11
+                    }
+                  ],
+                  "read": "2026-10-11",
+                  "via": "backups.py add (aliexpress_api product.get + freight.query)",
+                  "store": "SAIMILI Flagship Store",
+                  "sharesStock": false
+                }
+              ],
               "replaced": [
                 {
                   "supplierUrl": "https://www.aliexpress.us/item/3256806884023853.html",
