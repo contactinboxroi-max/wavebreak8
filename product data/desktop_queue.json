@@ -85,5 +85,18 @@
       "biggest": "christmas lights, christmas decorations and christmas ornaments carry almost all the volume in both windows. The storage keywords (ornament storage, christmas tree storage bag, wrapping paper storage) sell in the low hundreds or less, but at the highest medians, and ornament storage is the only keyword whose median rose between the windows ($20.00 to $24.75)",
       "note": "The first attempt reported FAILED READ on every keyword and the cause was NOT the window: Terapeak served Oct 4 to Nov 15 correctly. With the account registered in Israel the table printed the shekel sign on amounts that were already dollars (the page's own data call says currency USD and the same digits), so the old price reader, which took only a '$', discarded every row. sold_scout.py now reads the rows out of that data call, where the currency is a field it can refuse, instead of scraping the rendered table. The owner's eBay ship-to setting was changed to the United States during the diagnosis and made no difference; it was never the cause"
     }
+  },
+  {
+    "id": "terapeak-christmas-2025-gifts",
+    "name": "last year's Christmas GIFT sales on eBay's research tool, second read (start Claude on your computer, signed in to eBay)",
+    "added": "2026-10-11",
+    "why": "Owner \"Yes, start\", 2026-10-11, to a Christmas push for goal 3. The first read (terapeak-christmas-2025) is used up: all 906 listings went through the daily batch by 2026-10-11, 157 were checked and 10 passed (6.4%, over the 2.4% stop rule), and 6 of the 10 passes came from its two gift keywords (bracelets). This read refills the source with gift keywords. Terapeak reads only from a signed-in computer; a cloud session cannot.",
+    "questions": [
+      "Same commands as terapeak-christmas-2025 (sold_scout.py dated read), into the SAME file so the daily batch picks them up: python sold_scout.py \"<keyword>\" --from 2025-10-04 --to 2025-11-15 --candidates \"product data/candidates/christmas_2025.json\" --no-jev --headless, then the same keyword with --from 2025-11-16 --to 2025-12-05.",
+      "Keywords: mens bracelet gift; womens bracelet gift; secret santa gifts; white elephant gifts; gag gifts; gifts for dad; gifts for mom; gifts for teens; stocking stuffers for men; stocking stuffers for women; christmas jewelry; novelty socks.",
+      "sold_scout.py already skips a listing that is in the file or named in the batch log (its candidates step, read 2026-10-11), so the 906 already checked are not filed twice.",
+      "Commit product data/candidates/christmas_2025.json and product data/sold_scout.json to master, push, and mark this entry read with the number of NEW candidates filed."
+    ],
+    "status": "pending"
   }
 ]

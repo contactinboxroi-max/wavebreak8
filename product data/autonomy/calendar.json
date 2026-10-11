@@ -375,7 +375,9 @@
    "why": "Owner \"Yes\", 2026-10-03, to reading last year's Christmas sellers from Terapeak first in the daily batch (docs/feedback-batch.md step 2). Stop rule set the same day: not above 2.4% after 100 checked.",
    "then": "If product data/candidates/christmas_2025.json does not exist, the desktop read (desktop queue terapeak-christmas-2025) has not happened: say so to the owner in one line and re-date this 3 days on. Else join every batch_log line whose (ebay-<id>) key is in that file and count products checked and passed. If 100 or more were checked and the pass rate is not above 2.4%, stop: drop --candidates from the daily run, tell the owner, and mark this done. If fewer than 100, re-date 3 days on. Also report the two windows' sold totals in product data/sold_scout.json (lanes ending '(2025-10-04 to 2025-11-15)' against '(2025-11-16 to 2025-12-05)'): how much of last year's Christmas buying came before goal 3's date. The source ends 2026-12-05 whatever this shows.",
    "repeat_days": null,
-   "goal": "feedback-runway"
+   "goal": "feedback-runway",
+   "done": true,
+   "outcome": "Read early 2026-10-11 (owner \"Yes, start\" to a Christmas push). Of the 906 listings in christmas_2025.json, every one has a batch log line: 157 distinct products checked (PASS or FAIL), 10 passed, 6.4%, above the 2.4% stop rule, so the source stays in the daily run until 2026-12-05. 512 could not be read (most likely last year's listings that have ended; scout retries a failed read, so they cost reads each day) and 237 were skipped for under 2 sales in 30 days. 6 of the 10 passes are bracelets from 'christmas gifts for women' and 'christmas gifts for men'. Both windows are in the file: 530 rows from 2025-10-04 to 2025-11-15, 376 from 2025-11-16 to 2025-12-05; the desktop read counted 18,570 units sold in the first and 20,431 in the second, so slightly more than half of last year's Christmas buying in these keywords came after goal 3's date. Refill queued for the owner's computer: desktop queue terapeak-christmas-2025-gifts (12 gift keywords)."
   },
   {
    "id": "ad-test-early-readout",
