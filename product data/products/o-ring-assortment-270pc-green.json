@@ -1,0 +1,206 @@
+{
+  "_note": "Started 2026-10-11 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "o-ring-assortment-270pc-green",
+  "status": "live",
+  "ebay": {
+    "sku": "O-RING-KIT-270-GREEN",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960052254421",
+    "offerId": "308087328011",
+    "categoryId": "259667",
+    "_categoryNote": "259667 Seals & O-Rings, the category 61 of the 150 live O-ring kits returned by Browse search used (2026-10-11). The comp 365082387785 sits in eBay Motors 43998, which this tool cannot publish to (25005).",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "270 Piece Green O-Ring Assortment Kit 18 Sizes Seal Washer Set with Case",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>270 Piece Green O-Ring Assortment Kit, 18 Sizes, with Case</h2><p>A clear case of 270 green rubber O-rings in 18 sizes, each size in its own compartment, with the size printed on the lid above it. For keeping spare seals and washers on hand for the garage, the workshop or the house.</p><ul><li>In the pack: 270 O-rings in 1 case</li><li>18 sizes, as printed on the lid: 120 small rings, 5.29 to 8 mm, 20 of each size; 90 medium rings, 8.8 to 13.9 mm, 10 to 15 of each; 60 large rings, 13.95 to 17.17 mm, 10 of each</li><li>Ring thickness: 1.78 to 3.53 mm, as printed on the lid</li><li>Material: rubber, the supplier's spec</li><li>Colour: green</li></ul><p>Check the size and material you need against the chart before you buy. No pressure, temperature or refrigerant rating is given for these rings.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "O-Ring"
+      ],
+      "Color": [
+        "Green"
+      ],
+      "Material": [
+        "Rubber"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Bundle Description": [
+        "270 Rubber O-Rings in 18 Sizes with Storage Case"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Part Type": [
+        "O-Ring"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Compatible Equipment Make": "a general assortment; the supplier names no machine or make, and its car A/C fit claim is not in the spec"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/o_ring_kit_hero.png",
+        "slug": "o-ring-kit-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/KIEAAeSw0u1qy22n/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/o_ring_kit_value.png",
+        "slug": "o-ring-kit-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/310AAeSwET5qy22p/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/o_ring_kit_chart.png",
+        "slug": "o-ring-kit-chart",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/lbgAAeSwhNRqy22q/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/o_ring_kit_sizes.png",
+        "slug": "o-ring-kit-sizes",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/YRQAAeSwFhRqy22r/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/o_ring_kit_option.png",
+        "slug": "o-ring-kit-option",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/7eEAAeSwx7Rqy22s/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/o_ring_kit_open.png",
+        "slug": "o-ring-kit-open",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/Et0AAeSw2epqy22t/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "13.49",
+    "promotedPct": 0.02,
+    "costBeforeTax": 7.53,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "high pressure",
+      "high temperature",
+      "heat resistant",
+      "temperature resistant",
+      "acid",
+      "alkali",
+      "corrosion",
+      "environmental",
+      "eco",
+      "no radiation",
+      "pollution",
+      "wear resistant",
+      "durable",
+      "r134a",
+      "r12",
+      "hnbr",
+      "viton",
+      "oil resistant",
+      "universal",
+      "fits most",
+      "most car",
+      "leak proof",
+      "leakproof",
+      "high quality",
+      "brand new",
+      "metric"
+    ],
+    "required": [
+      "in the pack: 270 o-rings in 1 case",
+      "18 sizes",
+      "no pressure, temperature or refrigerant rating"
+    ],
+    "negated": [],
+    "why": "The spec says Material: Rubber; the description says nitrile (NBR), and that is not repeated as a rating. The lid chart in the supplier's photo lists 18 sizes, 20 x 6 + (20 + 15 x 4 + 10) + 10 x 6 = 270, from 5.29 x 1.78 mm to 17.17 x 1.78 mm and 17.04 x 3.53 mm. Several sizes are given in inches as well, so the comp's 'metric' is not claimed. The supplier's frames and video claim temperature range, corrosion, acid and alkali resistance, environmental rubber and car A/C fit; none is in the spec, so those frames are left out and nothing of it is claimed. The video is not used: its box carries a blue printed label no photo shows, claims are written over it, and it carries a mark.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "O-ring assortment kit, green rubber, 270 pcs in 18 sizes, with case",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812533496986.html",
+      "option": "Color: 270pcs green (sku 12000059142759603)",
+      "cost": 5.54,
+      "isChoice": true,
+      "note": "AE 3256812533496986, Choice item, Shop1105671455 Store (no store ratings yet), 0 reviews, 1 sale (API read 2026-10-11). 270pcs green sku 12000059142759603 $5.54, stock 300, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-11). Spec: rubber, model G358."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $5.54 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [
+      "https://video.aliexpress-media.com/play/5000561872121.mp4"
+    ],
+    "showsWhatShips": false,
+    "note": "Watched 2026-10-11 (compose_video.py sheet, 39 s). 0 to 10 s: a case with a blue printed '270PC GREEN O-RING ASSORTMENT' label, which none of the supplier's photos of the option shows. 11 to 38 s: temperature range, heat, corrosion and solvent claims written over the frames, with nothing in the spec behind them. A mark in the corner of every frame. No second is safe to use. No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "ccdcbbc2",
+    "research": "product data/batch_log.md (2026-10-11, ebay-365082387785)",
+    "summary": "Single product from the 2026-10-11 daily batch, card ccdcbbc2 (owner: 'Yes 1 to 5'), at a 2% ad. 270 green O-rings in 18 sizes with case, a look-alike of 365082387785 ($13.99, 89 in 779 days, same count, sizes and colour). Standard shipping by rule (supplier max 14 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "o-ring-assortment-270pc-green",
+      "itemId": "960052254421",
+      "title": "270 Piece Green O-Ring Assortment Kit 18 Sizes Seal Washer Set with Case",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "13.49",
+          "landed": 8.55,
+          "costBeforeTax": 7.53,
+          "skus": [
+            "O-RING-KIT-270-GREEN"
+          ],
+          "offers": [
+            "308087328011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-11 (offer 308087328011). Built by products.py from product data/products/o-ring-assortment-270pc-green.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-11 daily batch, card ccdcbbc2 (owner: 'Yes 1 to 5'), at a 2% ad. 270 green O-rings in 18 sizes with case, a look-alike of 365082387785 ($13.99, 89 in 779 days, same count, sizes and colour). Standard shipping by rule (supplier max 14 days).)."
+    },
+    "listingsOrder": 67,
+    "fulfillment": {
+      "itemId": "960052254421",
+      "title": "270 Piece Green O-Ring Assortment Kit 18 Sizes Seal Washer Set with Case",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $13.49, SKU O-RING-KIT-270-GREEN (offer 308087328011)",
+          "sku": "O-RING-KIT-270-GREEN",
+          "components": [
+            {
+              "name": "O-ring assortment kit, green rubber, 270 pcs in 18 sizes, with case",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812533496986.html",
+              "isChoice": true,
+              "variantPick": "Color: 270pcs green (sku 12000059142759603)",
+              "cost": 5.54,
+              "note": "AE 3256812533496986, Choice item, Shop1105671455 Store (no store ratings yet), 0 reviews, 1 sale (API read 2026-10-11). 270pcs green sku 12000059142759603 $5.54, stock 300, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-11). Spec: rubber, model G358."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $5.54 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-11 (offer 308087328011). Built by products.py from product data/products/o-ring-assortment-270pc-green.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-11 daily batch, card ccdcbbc2 (owner: 'Yes 1 to 5'), at a 2% ad. 270 green O-rings in 18 sizes with case, a look-alike of 365082387785 ($13.99, 89 in 779 days, same count, sizes and colour). Standard shipping by rule (supplier max 14 days).)."
+    },
+    "fulfillmentOrder": 68
+  }
+}
