@@ -36,8 +36,9 @@ API returns them.
 It compares against the CURRENT part. After a swap to a `same` backup that is still the
 listing's photo set; after a swap to anything else it is not, which is why those need a look.
 
-WHAT `swap --commit` CHANGES. fulfillment.json: the part's supplierUrl, cost and note, and the
-old part is kept under `replaced`. listings.json: costBeforeTax moves by the cost difference and
+WHAT `swap --commit` CHANGES. fulfillment.json: the part's supplierUrl, cost, note, variantPick
+(the backup's option and sku) and isChoice, and the old part is kept under `replaced`, which
+`undo` puts back. listings.json: costBeforeTax moves by the cost difference and
 landed moves with it at the tier's own tax ratio, but ONLY where each order tier maps to exactly
 one listing tier. Otherwise it stops and names the tiers to edit by hand. No eBay call, ever.
 Run `python verify.py` after it.
@@ -379,6 +380,11 @@ def swap(part, backup, commit):
         return 1
     import clock
     day, _ = clock.today_str()
+    pick = b.get("variantPick")   # set by undo: the option text from before the swap
+    if not pick:
+        o = b.get("option")
+        pick = ", ".join(f"{k}: {v}" for k, v in o.items()) if isinstance(o, dict) else str(o)
+        pick += f" (sku {b['skuId']})" if b.get("skuId") else ""
     print(f"SWAP {part} -> {b['supplierItem']}  (photos {b['photoMatch']}, "
           f"${b['cost']}, stock {b['stock']}, read {b['read']})")
     paid = [o for o in b["freight"] if isinstance(o, dict) and not o.get("free_shipping")] \
@@ -408,14 +414,17 @@ def swap(part, backup, commit):
             print(f"      listings.json {lt['tier']}: costBeforeTax {lt['costBeforeTax']} -> "
                   f"{new_cost}, landed {lt['landed']} -> {new_landed}")
             edits.append((lt, new_cost, new_landed))
+        print(f"      variantPick: {c.get('variantPick')} -> {pick}")
         if commit:
-            old = {k: c.get(k) for k in ("supplierUrl", "cost", "note")}
+            old = {k: c.get(k) for k in ("supplierUrl", "cost", "note", "variantPick", "isChoice")}
             old["replaced"] = day
             c["replaced"] = c.get("replaced", []) + [old]
             c["supplierUrl"], c["cost"] = b["supplierUrl"], b["cost"]
-            c["isChoice"] = None
+            # The old part's option and sku are wrong for the new part: order_prep.py reads
+            # variantPick first (seen 2026-10-11 on the projector swap).
+            c["variantPick"], c["isChoice"] = pick, b.get("isChoice")
             c["note"] = (f"SWAPPED {day} by backups.py from {part} (see `replaced`, do not "
-                         f"re-order it). Pick {b['option']}. Backup read {b['read']}: "
+                         f"re-order it). Pick {pick}. Backup read {b['read']}: "
                          f"${b['cost']}, stock {b['stock']}, photos {b['photoMatch']}. "
                          f"Choice not read; the cart is the authority.")
             c["backups"] = [x for x in c.get("backups", [])
@@ -530,7 +539,11 @@ def undo(new_part):
     oid = item_id(old["supplierUrl"])
     row = {"supplierItem": oid, "supplierUrl": old["supplierUrl"], "cost": old["cost"],
            "option": "as before the swap", "stock": None, "photoMatch": "same",
-           "freight": [], "read": old["replaced"], "via": "backups.py undo"}
+           "freight": [], "read": old["replaced"], "via": "backups.py undo",
+           "variantPick": old.get("variantPick"), "isChoice": old.get("isChoice")}
+    if not old.get("variantPick"):
+        print(f"   NOTE this swap was recorded before variantPick was kept: after the undo it "
+              f"reads 'as before the swap'. Set it to {oid}'s option and sku by hand.")
     for _, _, c in hits:
         c["backups"] = [x for x in c.get("backups", []) if x["supplierItem"] != oid] + [row]
     save(FULFILLMENT, ful)
