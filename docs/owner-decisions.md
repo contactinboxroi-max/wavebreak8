@@ -1096,3 +1096,13 @@ had read the Reels' reach and watch time the same day for another question
 and kill condition are unchanged. All four are read with the goal 7 targets (calendar
 `meta-day-14-targets`), after 15:08 UTC (18:08 in Israel). `product data/brand_ab.json`, calendar
 `ad-test-early-readout`.
+
+## 2026-10-11: from 2026-11-20, Christmas products only on fast shipping (owner: "Yes, only fast-shipping gifts after November 20")
+Asked to start a Christmas push ("Yes, start"), Claude read the Christmas source early: 157 products checked, 10 passed
+(6.4%, over the 2.4% stop rule), 6 of them bracelets from the gift keywords; a second, gift-focused Terapeak read is queued
+for the owner's computer (desktop queue `terapeak-christmas-2025-gifts`). Claude then put the delivery deadline to the owner:
+Standard shows buyers up to 29 days, so a slow product sold after about 2026-11-26 may not arrive by Christmas. The owner said
+yes to passing Christmas products only on Expedited (up to 15 days) from 2026-11-20. **Read as:** a product from last year's
+Christmas sellers file passes only when its supplier fits Expedited; products from the best-seller list are unchanged, since
+the search cannot tell which of them would be bought as gifts. `docs/feedback-batch.md` step 3 (Delivery); `scout.py`
+`CHRISTMAS_FAST_FROM` and `fast_only`, with three self-test checks.

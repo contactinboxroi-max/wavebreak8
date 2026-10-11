@@ -194,6 +194,12 @@ rules; the code is how they are applied.
      Expedited ahead of a slower one after the photo evidence and before profit; and when more
      than 5 products pass in a day, the ones on Expedited become cards first. A slower supplier
      still passes if it clears every check.
+     **FROM 2026-11-20, A CHRISTMAS PRODUCT PASSES ONLY ON EXPEDITED (owner, 2026-10-11: "Yes, only
+     fast-shipping gifts after November 20").** A product from last year's Christmas sellers (the
+     `--candidates` file, whose rows say "Terapeak") needs a supplier that fits Expedited, because
+     Standard shows buyers up to 29 days: a sale after about 2026-11-26 would not land before
+     Christmas, while Expedited (up to 15 days) covers sales to about 2026-12-10. Every other
+     product is unchanged. In code: `scout.CHRISTMAS_FAST_FROM` and `scout.fast_only`.
      **SINCE 2026-10-04, A SUPPLIER VIDEO IS FAVOURED NEXT (owner "Yes", after Claude's read that
      only 4 of 32 live products had a supplier clip that shows what ships, and a Reel needs one
      while every other product gets a carousel).** Also a preference, never a check: `scout.rank`

@@ -517,6 +517,16 @@ def add_freight(r):
         reprice(r, r["sells"], r["evidence"], charter.limit("new_product_min_net_usd"))
         if not any(f[0] == "net" for f in r["fails"]):
             break
+    fast_only(r)
+
+
+def fast_only(r):
+    """A Christmas-file option from CHRISTMAS_FAST_FROM fails unless its freight fits Expedited."""
+    import shipping_policy_apply as SP
+    why = (f"a Christmas product from {CHRISTMAS_FAST_FROM} must fit Expedited; the supplier's "
+           f"{r.get('maxDays')}-day delivery does not")
+    if r.get("needFast") and "cost" in r and r.get("policy") != SP.EXPEDITED and ["delivery", why] not in r["fails"]:
+        r["fails"].append(["delivery", why])
 
 
 def own_photo(r):
@@ -678,6 +688,13 @@ def decide(out, t0):
             k, cur = (r["pid"], r["sku"]), merged.get((r["pid"], r["sku"]))
             if cur is None or (r["photo"] != "photo-matched", r["sells"]) < (cur["photo"] != "photo-matched", cur["sells"]):
                 merged[k] = r
+    # From CHRISTMAS_FAST_FROM a product from last year's Christmas sellers passes only on
+    # Expedited, so a sale still lands before Christmas (owner, 2026-10-11: "Yes, only
+    # fast-shipping gifts after November 20"). Standard shows buyers up to 29 days.
+    if today() >= CHRISTMAS_FAST_FROM and str((out.get("spec") or {}).get("why", "")).startswith("Terapeak"):
+        for r in merged.values():
+            r["needFast"] = True
+            fast_only(r)      # an option whose freight judge() already read
     if not merged:
         errs = "; ".join(f.get("error") or f"AliExpress photo search failed ({f['aeError']})"
                          for f in out["followed"] if f.get("error") or f.get("aeError"))
@@ -1003,6 +1020,7 @@ TITLE_SKIP = re.compile(r"\b(dvd|blu-?ray|\d+-?bd|\d+-?discs?|season|series|regi
                         r"marvel|star wars|great value|needoh|keurig|force factor|nfl|nba|mickey|chiefs|department of sanitation)\b", re.I)
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
 SLOW_DAYS = 10    # demand_items reads listings delivered in this many days or more first
+CHRISTMAS_FAST_FROM = "2026-11-20"   # Christmas-file products need Expedited from this day (decide)
 
 
 def cat_scores():
@@ -1255,6 +1273,23 @@ def selftest():
         time.time())
     want("photo-identical evidence beats a look-alike's higher price", o["verdict"] == "FAIL"
          and "-$0.32" in o["reason"])
+    # Christmas-file products from 2026-11-20 pass only on Expedited (owner, 2026-10-11).
+    import shipping_policy_apply as SP
+    xmas = lambda sku, pol: dict(opt("photo-matched", 12.99, [], 2.0), sku=sku, cost=6.0, policy=pol,
+                                 maxDays=11 if pol == SP.EXPEDITED else 14)
+    spec = {"why": "Terapeak christmas lights (2025-10-04 to 2025-11-15): 10 sold at $12.99"}
+    with um.patch(f"{__name__}.today", return_value="2026-11-21"):
+        slow = decide(dict(key="x", name="lights", group="B", spec=spec, followed=[
+            {"price": 12.99, "sellers": [], "options": [xmas("s", SP.FAST)]}]), time.time())
+        both = decide(dict(key="x", name="lights", group="B", spec=spec, followed=[
+            {"price": 12.99, "sellers": [], "options": [xmas("s", SP.FAST), xmas("e", SP.EXPEDITED)]}]), time.time())
+    with um.patch(f"{__name__}.today", return_value="2026-11-19"):
+        early = decide(dict(key="x", name="lights", group="B", spec=spec, followed=[
+            {"price": 12.99, "sellers": [], "options": [xmas("s", SP.FAST)]}]), time.time())
+    want("from 2026-11-20 a Christmas product on Standard fails", slow["verdict"] == "FAIL"
+         and "must fit Expedited" in slow["reason"])
+    want("its Expedited option still passes", both["verdict"] == "SURVIVOR" and both["best"]["sku"] == "e")
+    want("before 2026-11-20 Standard is still allowed", early["verdict"] == "SURVIVOR")
     # The peeler, 2026-09-28: a look-alike found beside a $13.45 listing is judged at the $6.99
     # the same product also sells for.
     seller = dict(seller="s", legacyId="2", title="2 PCS peeler", total=6.99, sold=20, age=92, fast=True,
