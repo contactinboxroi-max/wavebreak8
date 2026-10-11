@@ -1,0 +1,75 @@
+{
+ "job": "pants-hanger-3",
+ "key": "pants-hanger-multilayer-white",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/pants_hanger_value.png",
+   "crop": [
+    0.03,
+    0.26,
+    0.5,
+    0.72
+   ],
+   "title": "Pants piled on the rod?",
+   "say": "Swipe, I'll show you the 7 bars."
+  },
+  {
+   "kind": "statement",
+   "title": "One hanger, 7 pairs",
+   "lines": [
+    "A pair of pants on each bar.",
+    "Swing a bar out to reach the pair you want."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/pants_hanger_hero.png",
+   "crop": [
+    0.12,
+    0.02,
+    0.88,
+    0.98
+   ],
+   "fit": "contain",
+   "title": "How it works",
+   "steps": [
+    "Hang it from the rod by its hook",
+    "Put one pair of pants on each bar",
+    "Swing a bar out to reach the pair you want"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/pants_hanger_hero.png",
+   "crop": [
+    0.12,
+    0.45,
+    0.88,
+    0.98
+   ],
+   "fit": "contain",
+   "title": "What you get",
+   "lines": [
+    "In the pack: 1 pants hanger",
+    "7 bars, one pair of pants on each",
+    "White frame, metal bars"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "What it is not",
+   "lines": [
+    "Pants are not included.",
+    "No weight limit is claimed."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.05",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
