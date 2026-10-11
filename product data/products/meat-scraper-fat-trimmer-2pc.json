@@ -1,0 +1,200 @@
+{
+  "_note": "Started 2026-10-11 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "meat-scraper-fat-trimmer-2pc",
+  "status": "live",
+  "ebay": {
+    "sku": "MEAT-SCRAPER-2PC-WHITE",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960052237088",
+    "offerId": "308079940011",
+    "categoryId": "20641",
+    "_categoryNote": "20641 Home & Garden > Kitchen, Dining & Bar > Kitchen Tools & Gadgets > Peelers & Slicers, the primary category of both comps 820113541238 and 147543708019 (Trading GetItem, 2026-10-11).",
+    "quantity": 3,
+    "_quantityNote": "Low on hand on purpose, not a typo.",
+    "supplierMaxDays": 14,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Handheld Meat Scraper Fat Trimmer Pork Skin Hair Remover Tool 2 Piece Set",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Meat Scraper and Fat Trimmer Set, 2 Trimmers and 20 Blades</h2><p>A handheld scraper set for trimming fat off brisket, pork shoulder and other cuts, and for scraping hair off pork skin before cooking. Two sizes: the large one for broad cuts, the small one for tight spots.</p><ul><li>In the pack: 2 trimmers and 20 blades</li><li>Large trimmer: 10 cm (3.94 in) blade head, 16.7 cm (6.57 in) long</li><li>Small trimmer: 5 cm (1.97 in) blade head, 14 cm (5.51 in) long</li><li>Spare blades: 10 for the large trimmer and 10 for the small one</li><li>Colour: white handles</li><li>Blade head: stainless steel, per the supplier's description</li></ul><p>Rinse with water or wipe with a cloth after use. The blades are sharp: keep them away from children.</p>",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Type": [
+        "Fat Trimmer for Meat"
+      ],
+      "Color": [
+        "White"
+      ],
+      "Country of Origin": [
+        "China"
+      ],
+      "Set Includes": [
+        "Large Trimmer",
+        "Small Trimmer",
+        "20 Blades"
+      ],
+      "Number of Items in Set": [
+        "2"
+      ],
+      "Food Compatibility": [
+        "Meat"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Material": "the spec says Metal for the whole item, the description says stainless steel for the trimming head only, and the white handles' material is not stated anywhere, so no one material is true of the item"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/meat_scraper_hero.png",
+        "slug": "meat-scraper-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/M54AAeSwlMpqy2sb/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/meat_scraper_value.png",
+        "slug": "meat-scraper-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/FxwAAeSwdIZqy2sc/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/meat_scraper_size.png",
+        "slug": "meat-scraper-size",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/cwQAAeSw2rlqy2sd/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/meat_scraper_slate.png",
+        "slug": "meat-scraper-slate",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/uW0AAeSwGMFqy2se/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/meat_scraper_pair.png",
+        "slug": "meat-scraper-pair",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/NmYAAeSwwHhqy2sf/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/meat_scraper_use.png",
+        "slug": "meat-scraper-use",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/NDkAAeSwgJRqy2sh/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "15.51",
+    "promotedPct": 0.02,
+    "costBeforeTax": 6.23,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "ergonomic",
+      "comfortable",
+      "eco-friendly",
+      "eco friendly",
+      "food grade",
+      "dishwasher",
+      "rust proof",
+      "rustproof",
+      "stainless steel handle",
+      "high quality",
+      "durable",
+      "sturdy",
+      "anti-slip",
+      "non-slip",
+      "fatigue",
+      "brand new",
+      "21 blades",
+      "22 blades",
+      "10 blades",
+      "certified",
+      "universal"
+    ],
+    "required": [
+      "in the pack: 2 trimmers and 20 blades",
+      "keep them away from children"
+    ],
+    "negated": [],
+    "why": "The supplier's product list is 1 large trimmer, 1 small trimmer and 20 trimming heads, and its pack photo shows 10 short and 10 long blades. Sizes from the supplier's option photo: 10 cm head, 16.7 cm long; 5 cm head, 14 cm long. The spec says Material: Metal and the description says stainless steel for the trimming head only; the handle's material is not stated, so no handle material is claimed. Ergonomic, comfort, eco-friendly and sturdy are the supplier's selling words with nothing in the spec behind them. CIQ certification is a Chinese inspection mark, not claimed. Left out of the gallery: the frame with a Chinese-labelled blade box (another product's packaging) and the cyan collage.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "Handheld meat scraper fat trimmer set, white, 2 trimmers and 20 blades",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812923689645.html",
+      "option": "Color: White (sku 12000060292542421)",
+      "cost": 4.24,
+      "isChoice": true,
+      "note": "AE 3256812923689645, Choice item, Shop1104492332 Store (as described 4.4), 0 reviews, 2 sales (API read 2026-10-11). White sku 12000060292542421 $4.24, stock 46, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-11). The only option. Product list: 1 large, 1 small trimmer, 20 trimming heads."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One Choice cart, one item. $4.24 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no video (ae_video_dtos empty, read 2026-10-11). No video on this listing."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "4bf1d2a7",
+    "research": "product data/batch_log.md (2026-10-11, ebay-147543708019)",
+    "summary": "Single product from the 2026-10-11 daily batch, card 4bf1d2a7 (owner: 'Yes 1 to 5'), at a 2% ad. Meat scraper and fat trimmer set, 2 trimmers and 20 blades, photo match of 820113541238 ($16.01, 4 in 30 days) and 147543708019 ($16.98, 6 in 39 days). Standard shipping by rule (supplier max 14 days)."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "meat-scraper-fat-trimmer-2pc",
+      "itemId": "960052237088",
+      "title": "Handheld Meat Scraper Fat Trimmer Pork Skin Hair Remover Tool 2 Piece Set",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "15.51",
+          "landed": 7.07,
+          "costBeforeTax": 6.23,
+          "skus": [
+            "MEAT-SCRAPER-2PC-WHITE"
+          ],
+          "offers": [
+            "308079940011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-11 (offer 308079940011). Built by products.py from product data/products/meat-scraper-fat-trimmer-2pc.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-11 daily batch, card 4bf1d2a7 (owner: 'Yes 1 to 5'), at a 2% ad. Meat scraper and fat trimmer set, 2 trimmers and 20 blades, photo match of 820113541238 ($16.01, 4 in 30 days) and 147543708019 ($16.98, 6 in 39 days). Standard shipping by rule (supplier max 14 days).)."
+    },
+    "listingsOrder": 66,
+    "fulfillment": {
+      "itemId": "960052237088",
+      "title": "Handheld Meat Scraper Fat Trimmer Pork Skin Hair Remover Tool 2 Piece Set",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $15.51, SKU MEAT-SCRAPER-2PC-WHITE (offer 308079940011)",
+          "sku": "MEAT-SCRAPER-2PC-WHITE",
+          "components": [
+            {
+              "name": "Handheld meat scraper fat trimmer set, white, 2 trimmers and 20 blades",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812923689645.html",
+              "isChoice": true,
+              "variantPick": "Color: White (sku 12000060292542421)",
+              "cost": 4.24,
+              "note": "AE 3256812923689645, Choice item, Shop1104492332 Store (as described 4.4), 0 reviews, 2 sales (API read 2026-10-11). White sku 12000060292542421 $4.24, stock 46, freight $1.99 from CN 8 to 14 days (the card's read, 2026-10-11). The only option. Product list: 1 large, 1 small trimmer, 20 trimming heads."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $4.24 is under the $10 US free-ship threshold, so shipping is the $1.99 flat rate. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-11 (offer 308079940011). Built by products.py from product data/products/meat-scraper-fat-trimmer-2pc.json, which holds the copy, the honesty bans and the evidence (Single product from the 2026-10-11 daily batch, card 4bf1d2a7 (owner: 'Yes 1 to 5'), at a 2% ad. Meat scraper and fat trimmer set, 2 trimmers and 20 blades, photo match of 820113541238 ($16.01, 4 in 30 days) and 147543708019 ($16.98, 6 in 39 days). Standard shipping by rule (supplier max 14 days).)."
+    },
+    "fulfillmentOrder": 67
+  }
+}
