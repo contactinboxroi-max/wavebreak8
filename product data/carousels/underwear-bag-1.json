@@ -1,0 +1,75 @@
+{
+ "job": "underwear-bag-1",
+ "key": "travel-underwear-bag-yellow",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/underwear_bag_open.png",
+   "crop": [
+    0.04,
+    0.14,
+    0.8,
+    0.96
+   ],
+   "title": "Packing bras and socks?",
+   "say": "Swipe, I'll show you the inside."
+  },
+  {
+   "kind": "statement",
+   "title": "Underwear all over your suitcase?",
+   "lines": [
+    "One soft zip bag for bras, underwear and socks.",
+    "It keeps them together in one place when you travel."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/underwear_bag_inside.png",
+   "crop": [
+    0.0,
+    0.1,
+    0.95,
+    1.0
+   ],
+   "title": "How it packs",
+   "steps": [
+    "Unzip it around, it opens wide",
+    "Roll underwear and socks into the elastic pockets",
+    "Put bras in the middle and zip it shut"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/underwear_bag_hero.png",
+   "crop": [
+    0.0,
+    0.2,
+    1.0,
+    0.88
+   ],
+   "fit": "cover",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 bag",
+    "Lemon yellow with a blue zip",
+    "27 x 11 x 17.5 cm (10.6 x 4.3 x 6.9 in)",
+    "A row of elastic pockets inside"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "What it is not",
+   "lines": [
+    "The bras, underwear and socks in the photos are not included.",
+    "The size is the supplier's, measured by hand."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.49",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

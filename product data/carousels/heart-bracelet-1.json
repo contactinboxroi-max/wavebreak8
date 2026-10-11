@@ -1,0 +1,74 @@
+{
+ "job": "heart-bracelet-1",
+ "key": "heart-bracelet-braided-red",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/heart_bracelet_hero.png",
+   "crop": [
+    0.05,
+    0.2,
+    0.95,
+    0.85
+   ],
+   "title": "A small gift for her?",
+   "say": "Swipe, I'll show you the heart."
+  },
+  {
+   "kind": "statement",
+   "title": "A red heart on her wrist",
+   "lines": [
+    "A heart charm in a gold tone frame.",
+    "Two rows of stone beads braided onto light brown cord."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/heart_bracelet_hero.png",
+   "crop": [
+    0.03,
+    0.2,
+    0.97,
+    0.82
+   ],
+   "fit": "cover",
+   "title": "How to fit it",
+   "steps": [
+    "Slide the knot back to make it larger",
+    "Put it on your wrist",
+    "Pull the cords to make it smaller"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/heart_bracelet_close.png",
+   "crop": [
+    0.1,
+    0.25,
+    0.9,
+    0.95
+   ],
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 bracelet",
+    "Fits wrists from 16 to 26 cm around (6.3 to 10.2 in)",
+    "Stone beads in red, blue-green and brown"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "What it is not",
+   "lines": [
+    "No box or bag, the bracelet comes on its own.",
+    "Stone beads vary a little in colour and pattern."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "13.90",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
