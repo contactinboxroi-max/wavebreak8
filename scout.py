@@ -807,9 +807,15 @@ def logged(key):
     """True when a batch_log line names this key and none of its lines says to re-check it after a
     date that has passed (feedback-batch.md step 1). A NOT EVALUATED line from a failed read (eBay
     or AliExpress timing out, or the daily limit) never blocks a later check: on 2026-10-04, 346
-    products were logged that way during an eBay outage and would otherwise never be read again."""
+    products were logged that way during an eBay outage and would otherwise never be read again.
+    Except an eBay listing that failed to read on GONE_DAYS different days: it has ended. From
+    2026-10-09 to 2026-10-12, 511 of last year's Christmas listings failed every day, at 2 reads
+    each, about 1,000 of the 5,000 a day (owner, 2026-10-12: "fix the search")."""
     text = LOG.read_text(encoding="utf-8") if LOG.exists() else ""
-    lines = [l for l in text.splitlines() if f"({key})" in l and not READ_FAILED.search(l)]
+    lines = [l for l in text.splitlines() if f"({key})" in l]
+    if len({l[:10] for l in lines if EBAY_GONE.search(l)}) >= GONE_DAYS:
+        return True
+    lines = [l for l in lines if not READ_FAILED.search(l)]
     if not lines:
         return False
     after = [m.group(1) for l in lines for m in [re.search(r"[Rr]e-check after (\d{4}-\d\d-\d\d)", l)] if m]
@@ -818,6 +824,8 @@ def logged(key):
 
 READ_FAILED = re.compile(r"NOT EVALUATED, (?:eBay listing \d+ could not be read|AliExpress item \d+ could not be read|"
                          r"no eBay listing of it could be read|a read failed after retries|.*the eBay daily limit)")
+EBAY_GONE = re.compile(r"NOT EVALUATED, eBay listing \d+ could not be read")
+GONE_DAYS = 3   # an outage is a day; an ended listing fails every day
 
 
 def append_log(text):
@@ -1385,6 +1393,16 @@ def selftest():
     want("no dash characters in a line", not re.search("[\\u2013\\u2014]", "".join(lines)))
     want("a listing with options counts once", [r["itemId"] for r in uniq([
         {"legacyId": "1", "itemId": "a"}, {"legacyId": "2", "itemId": "b"}, {"legacyId": "1", "itemId": "c"}])] == ["a", "b"])
+    # A failed eBay read is tried again, until it has failed on GONE_DAYS different days.
+    global LOG
+    import tempfile
+    real, LOG = LOG, Path(tempfile.mkdtemp()) / "log.md"
+    gone = lambda d: f"{d} | x (ebay-1) | - | NOT EVALUATED, eBay listing 1 could not be read (scout) | B | n/a"
+    LOG.write_text("\n".join(gone(d) for d in ("2026-01-01", "2026-01-02")) + "\n")
+    want("a listing that failed to read on 2 days is read again", not logged("ebay-1"))
+    append_log(gone("2026-01-03"))
+    want("one that failed on 3 days is not", logged("ebay-1"))
+    LOG = real
     return ok
 
 

@@ -106,7 +106,9 @@ rules; the code is how they are applied.
    outside its window is a failed read and files nothing. Once that file exists, run
    `python scout.py daily --log --candidates "product data/candidates/christmas_2025.json"`: its
    listings, best sellers first, go through every check in step 3 unchanged as group B, and the
-   list follows in the same run. Halloween is too late to start, and branded or licensed Christmas
+   list follows in the same run. Many of last year's listings have ended: one that eBay fails to
+   read on 3 different days is skipped from then on (`scout.GONE_DAYS`, owner "fix the search",
+   2026-10-12, after 511 of them cost about 1,000 reads a day). Halloween is too late to start, and branded or licensed Christmas
    items fail as before. The speed filter averages an older listing's sales over its whole life, so
    a listing that sold well last December clears it now even if it sells little in October; the
    price that sells is still read from today's listings. **Ends 2026-12-05** with group B's holiday
