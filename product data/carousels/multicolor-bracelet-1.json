@@ -1,0 +1,76 @@
+{
+ "job": "multicolor-bracelet-1",
+ "key": "stone-bead-bracelet-multicolor",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/multicolor_bracelet_hero.png",
+   "crop": [
+    0.05,
+    0.2,
+    0.95,
+    0.8
+   ],
+   "title": "Colour for every outfit?",
+   "say": "Swipe, I'll show you the beads."
+  },
+  {
+   "kind": "statement",
+   "title": "Small beads, lots of colour",
+   "lines": [
+    "One strand of stone beads in blue, green, red, brown and purple tones.",
+    "Gold tone spacer beads between them."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/multicolor_bracelet_side.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.85
+   ],
+   "fit": "cover",
+   "title": "How to fit it",
+   "steps": [
+    "Slide the knot back to make it larger",
+    "Put it on your wrist",
+    "Pull the cords to make it smaller"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/multicolor_bracelet_flat.png",
+   "crop": [
+    0.1,
+    0.25,
+    0.9,
+    0.8
+   ],
+   "fit": "cover",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 bracelet",
+    "Beads: 4 mm",
+    "Fits about 16 to 26 cm around (6.3 to 10.2 in)",
+    "For men and women"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "What it is not",
+   "lines": [
+    "No box or bag, the bracelet comes on its own.",
+    "Stone beads vary a little in colour and pattern."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "12.98",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}

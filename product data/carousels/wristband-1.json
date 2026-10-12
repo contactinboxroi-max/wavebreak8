@@ -1,0 +1,76 @@
+{
+ "job": "wristband-1",
+ "key": "leather-bracelet-braided-black-21cm",
+ "framework": "product story (docs/marketing/carousel.md)",
+ "slides": [
+  {
+   "kind": "cover",
+   "photo": "kit images/leather_wristband_angle.png",
+   "crop": [
+    0.1,
+    0.2,
+    0.9,
+    0.8
+   ],
+   "title": "Plain and simple?",
+   "say": "Swipe, I'll show you the band."
+  },
+  {
+   "kind": "statement",
+   "title": "One flat braided band",
+   "lines": [
+    "Tightly braided black leather.",
+    "Closes with a black magnetic clasp."
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/leather_wristband_clasp.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.85
+   ],
+   "fit": "cover",
+   "title": "How to fit it",
+   "steps": [
+    "Check your wrist against 21 cm (8.3 in)",
+    "Bring the two ends of the clasp together",
+    "The magnetic clasp closes it"
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "kit images/leather_wristband_upright.png",
+   "crop": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "fit": "contain",
+   "title": "Size and pack",
+   "lines": [
+    "In the pack: 1 bracelet",
+    "Length: 21 cm (about 8.3 in)",
+    "Band: leather",
+    "Clasp: magnetic, zinc alloy"
+   ]
+  },
+  {
+   "kind": "statement",
+   "title": "What it is not",
+   "lines": [
+    "No box or bag, the bracelet comes on its own.",
+    "Not adjustable: one length, 21 cm."
+   ]
+  },
+  {
+   "kind": "end",
+   "title": "Want one?",
+   "price": "8.90",
+   "say": "Tap the link in our bio."
+  }
+ ]
+}
