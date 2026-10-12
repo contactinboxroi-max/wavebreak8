@@ -302,7 +302,9 @@
    "why": "Owner, 2026-10-01 (FIFTEENTH amendment): FULFILMENT is auto until 2026-10-31 on the condition that the first upload is watched. Only a run of `order_guard.py --auto` uploads by itself, and the daily operator routine does not pass that flag, so until someone adds it the dial is armed and nothing uses it. 2026-10-08 is eBay's ship-by for order 10-15236-15568, the first order it serves.",
    "then": "When python order_guard.py shows 12-15259-30044 as TRACKING READY: run the dry run python order_guard.py upload 12-15259-30044, show it to the owner, and on their yes run it with --commit and read the VERIFIED line. After one VERIFIED upload, change step 4b of the 'wavebreak8 daily operator' routine to run python order_guard.py --auto, and mark this done. If the upload fails (for example eBay refuses the carrier name), do not add --auto: tell the owner what eBay said. Not ready yet: move due 1 day on.",
    "repeat_days": null,
-   "goal": "orders-arrive"
+   "goal": "orders-arrive",
+   "done": true,
+   "outcome": "Done 2026-10-12: AliExpress 1123202623366963 issued tracking YT2628021606021086 (carrier YunExpress Standard Shipping). order_guard.py upload 12-15259-30044 --commit refused without a card (the dial waits for one hand-approved upload), card cc386015 shown to the owner, owner \"yes\", then CompleteSale Ack Success and VERIFIED: eBay's order shows the tracking. eBay accepted the carrier name. The daily operator's step 4b already runs order_guard.py --auto (routine trig_01TM3ttuNw46bpuQhgo41Gqp), so the routine needs no change. The upload came after eBay's ship-by date of 2026-10-09."
   },
   {
    "id": "video-closet-hanger-5tier-black",
