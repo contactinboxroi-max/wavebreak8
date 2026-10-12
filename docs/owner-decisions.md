@@ -1106,3 +1106,6 @@ yes to passing Christmas products only on Expedited (up to 15 days) from 2026-11
 Christmas sellers file passes only when its supplier fits Expedited; products from the best-seller list are unchanged, since
 the search cannot tell which of them would be bought as gifts. `docs/feedback-batch.md` step 3 (Delivery); `scout.py`
 `CHRISTMAS_FAST_FROM` and `fast_only`, with three self-test checks.
+
+## 2026-10-12: the Canada read moves to 2026-11-27, with its pass rule set first (owner: "Yes, set that rule for Canada but for a november 27")
+Claude proposed a pass bar for the Canada test before any result came in (the read had none: only "keep, extend to Australia, or remove Canada"). The owner said yes and moved the read from 2026-10-27 to 2026-11-27. Canada passes only if all three hold for Canadian orders since 2026-09-27: at least one came in; every one netted $1.00 or more in eBay Finances after the international fee; none was lost or arrived after eBay's latest promised date. An order still in transit before its promised date is not yet known. Pass: keep Canada and propose Australia (docs/expansion-review-2026-10-12.md, rank 1). Fail on any one: propose removing Canada from policy 426049561022. Either change still needs the owner's yes. Calendar canada-test-read; docs/international.md.

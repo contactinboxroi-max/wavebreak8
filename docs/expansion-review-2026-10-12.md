@@ -1,5 +1,7 @@
 <!-- Written 2026-10-12 by a read-only review (owner: "Aside from the eBay shop, how can I expand the business using the principles from the existing repo including everything?"). 5 readers, 4 idea angles, 18 ideas merged to 11, one skeptic per idea checking the repo and outside facts, a completeness critic. A dated research record, not a live fact: re-read anything it quotes before acting on it. Facts marked 'web read' are not in the repo and must be checked on the platform's own page. Checked by Claude after the review: order_prep.py refuses non-US addresses (ae_address); the AliExpress approval ends 2026-11-22 07:29 UTC (aliexpress_api.stored(), refresh_token_valid_time). -->
 
+**Since written (2026-10-12):** the Canada read moved to 2026-11-27, and the owner set its pass rule: at least one Canadian order, every one netting $1.00 or more in Finances, none lost or late (calendar canada-test-read). Where this review says 2026-10-27 for the Canada read, read 2026-11-27.
+
 # Growing beyond the eBay shop: what held up
 
 This is a read-only review of /home/user/wavebreak8, done on 2026-10-11 and 2026-10-12. No store API was called.

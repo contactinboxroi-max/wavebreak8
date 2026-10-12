@@ -236,10 +236,10 @@
   },
   {
    "id": "canada-test-read",
-   "due": "2026-10-27",
+   "due": "2026-11-27",
    "what": "Read the Canada test: Canadian orders, views from Canada if readable, and on the first Canadian order the fees in Finances (1.65% or 1.30% international fee, or both) and whether the buyer paid anything at the door.",
-   "why": "Owner, 2026-09-27: test shipping to Canada. docs/international.md lists what is not established (demand, ranking on ebay.ca, the fee).",
-   "then": "Report to the owner in plain words: keep, extend to Australia, or remove Canada.",
+   "why": "Owner, 2026-09-27: test shipping to Canada. docs/international.md lists what is not established (demand, ranking on ebay.ca, the fee). MOVED 2026-10-12 from 2026-10-27 to 2026-11-27, and the pass rule below set before any result (owner: \"Yes, set that rule for Canada but for a november 27\").",
+   "then": "PASS RULE, set by the owner on 2026-10-12, before any result: Canada passes only if ALL three hold for the Canadian orders since 2026-09-27: (1) at least one Canadian order came in; (2) every Canadian order netted $1.00 or more in eBay Finances (after the international fee); (3) no Canadian parcel was lost or arrived after the latest date eBay promised the buyer. An order still in transit whose promised date has not passed is not yet known: if that leaves no decided order, re-date this 7 days on. If Canada passes: tell the owner, keep Canada, and propose Australia for their yes (docs/expansion-review-2026-10-12.md, rank 1). If it fails on any one: tell the owner which, and propose removing Canada from policy 426049561022 for their yes. Plain words either way.",
    "repeat_days": null,
    "done": false,
    "goal": "feedback-runway"
