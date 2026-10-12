@@ -1184,3 +1184,12 @@ were not touched. `cross_links.py`, `docs/marketing/cross_links.md` and the 13 f
 exception for one false claim, and nothing else on the 16 kits may change before 2026-11-15. Found the same day and
 left for the owner: the store's website home page (`cloudflare/pages/public/index.html`, wavebreak8.pages.dev) also says
 "Fast tracked shipping", in its search description and in one of its cards.
+
+## 2026-10-12: the website says "Tracked shipping", not "Fast tracked shipping" (owner: "sure, go")
+`cloudflare/pages/public/index.html` (wavebreak8.pages.dev), two places: the search description now reads "Tracked
+shipping, honest specs, 30-day guarantee." and the card heading reads "Tracked shipping" (its line "Every order ships
+with tracking." is unchanged and true under goal 1). Published with `python compose_carousel.py deploy`: 1 file
+uploaded, 145 unchanged, every carousel slide answered as a JPEG; the live home page shows the new words, the privacy
+page answers (308 to /privacy, then 200) and `/ebay-deletion` still answers its challenge (200). **Not checked, left as
+it was:** the page's "30-day guarantee ... we cover return shipping" against the live eBay return policy, and its
+description of the store as water-gear bundles, which no longer matches the single products it mostly sells.
