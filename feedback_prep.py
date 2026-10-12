@@ -40,13 +40,13 @@ from pathlib import Path
 import list as L
 import active_listings as A
 
-DEFAULT_LOOKBACK = 60   # days of orders to scan
+DEFAULT_LOOKBACK = 30   # days of orders to scan: GetOrders answers Failure past 30 (2026-10-12)
 DEFAULT_SHIP_MIN = 12   # min days since ship to assume delivered + used
 DEFAULT_SHIP_MAX = 60   # don't nag orders older than this
 
 REQUEST_MESSAGE = (
-    "Hi, thanks for your order from wavebreak8. Hope the kit is working out on "
-    "the water. If you have a minute, a quick feedback rating really helps a "
+    "Hi, thanks for your order from wavebreak8. Hope it is working out well. "
+    "If you have a minute, a quick feedback rating really helps a "
     "small shop like ours. Any issue at all, reply here first and we will make "
     "it right, no hassle."
 )
@@ -84,6 +84,8 @@ def days_ago(dt, now):
 def get_orders(token, days):
     xml = A.trading("GetOrders", token,
                     f"<NumberOfDays>{days}</NumberOfDays><OrderStatus>All</OrderStatus>")
+    if tagval("Ack", xml) == "Failure":   # a failed read, never "nothing to request"
+        sys.exit(f"GetOrders failed: {tagval('ShortMessage', xml)}")
     return re.findall(r"<Order>(.*?)</Order>", xml, re.S)
 
 
