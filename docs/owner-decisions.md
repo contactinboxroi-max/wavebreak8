@@ -1109,3 +1109,34 @@ the search cannot tell which of them would be bought as gifts. `docs/feedback-ba
 
 ## 2026-10-12: the Canada read moves to 2026-11-27, with its pass rule set first (owner: "Yes, set that rule for Canada but for a november 27")
 Claude proposed a pass bar for the Canada test before any result came in (the read had none: only "keep, extend to Australia, or remove Canada"). The owner said yes and moved the read from 2026-10-27 to 2026-11-27. Canada passes only if all three hold for Canadian orders since 2026-09-27: at least one came in; every one netted $1.00 or more in eBay Finances after the international fee; none was lost or arrived after eBay's latest promised date. An order still in transit before its promised date is not yet known. Pass: keep Canada and propose Australia (docs/expansion-review-2026-10-12.md, rank 1). Fail on any one: propose removing Canada from policy 426049561022. Either change still needs the owner's yes. Calendar canada-test-read; docs/international.md.
+
+## 2026-10-12: a four-test plan to 2026-11-15, built on Alex Hormozi's public frameworks (owner: "Yes 1 to 6")
+Asked what Hormozi would say about the business model and for "the plan he would write", Claude wrote a test plan from the
+store's own numbers (Claude Docs page "Wavebreak8 Test Plan",
+https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61; facts gathered, drafted twice, merged, then fact-
+and rules-checked). The finding: being shown in eBay search is the limit (the 51 singles, 28 days to 2026-10-11: 3,050
+showings, 254 views, 2 sales). The owner said yes to all six decisions:
+1. **Start tests T1 to T4**, and count this as the owner's request for new tests before 2026-11-15. Nothing new is built;
+   every live change still gets its own yes. Registered before any data in `product data/brand_ab.json`:
+   `t1-five-a-day-2026-10` (up to 5 new singles every day, 2026-10-14 to 2026-10-27, read 2026-11-10),
+   `t2-sold-groups-first-2026-10` (balaclava, ski mask, manicure, pedicure and nail rows checked first, read 2026-11-10),
+   `t3-day28-fix-copy-twin-2026-10` (a listing's first fix copies the identical listing that sells: $0.50 under it, or its
+   search words in the title, read 2026-11-15) and `t4-watcher-offers-2026-10` (one-time offers to a single's watchers,
+   the owner sends by hand; offer 1 is the balaclava's of 2026-10-12, read 2026-11-15). `docs/feedback-batch.md` step 2;
+   calendar `t4-offer1-read`, `t3-first-fixes`, `t1-early-check`, `t3-stop-check`.
+2. **If 12% wins the 2026-10-13 ad read:** new cards at 12% wherever they still net $1.00, else 2%; charter
+   `limits.new_product_default_ad` from 0.02 to 0.12 (committed the same day, already approved); young singles that still net
+   $1.00 at 12% and whose first fix comes after 2026-11-02 move too, one yes each, at most 2 a day, an exception to the
+   no-change-in-28-days rule. Calendar `ad-test-early-readout`.
+3. **The five bracelet price cuts are held** to each bracelet's day 28 (about 2026-11-02), then the fix lifecycle.py names,
+   under T3. reprice_apply.py is never run for them: it is the 2026-07-17 one-off, and --commit would reprice the frozen
+   pro-dive-kit (found by the plan's rules check).
+4. **New product files carry 2 units, not 3** (`_templates/product.json`), so each new single adds $37.88, not $56.82,
+   toward eBay's $13,000 monthly selling limit. Live listings keep their stock.
+5. **A plain feedback request after delivery, never with a reward:** GROWTH ask, one yes each, the owner clicks Request
+   feedback in Seller Hub; the manicure buyer now, the balaclava buyer after about 2026-10-21 (calendar
+   `feedback-request-balaclava`). Found the same day: `feedback_prep.py` asked eBay for 60 days of orders, past GetOrders'
+   30-day limit, so every run had said "no ripe candidates"; fixed.
+6. **No bundle test and no policy change** (guarantee, shipping, eBay Store) before 2026-11-15.
+A warning given with it: even at full pace, store averages project 18.56 sales by 2026-11-15, short of 20, and that rests on
+2 sales. Every result is a lead, not proof.

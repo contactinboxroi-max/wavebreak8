@@ -386,7 +386,7 @@
    "due": "2026-10-13",
    "what": "Read the 12% against 2% ad test early (ebay-ad-rate-new-singles-2026-09) for goal 3",
    "why": "Owner \"Yes 1 and 2\", 2026-10-04: the planned 2026-11-04 read is too late to help 20 sales by 2026-11-15. Views are the bottleneck (1,957 showings and 112 views across 43 listings in the 14 days to 2026-10-02, 1 sale). MOVED AGAIN 2026-10-10 (owner \"Yes all\"): read on 2026-10-13, not 2026-10-18, the same day as the three Facebook and Instagram tests (product data/brand_ab.json).",
-   "then": "Read impressions per listing-day for both arms over each listing's days live (up to 14), pooled per arm, with the win rule in product data/brand_ab.json (12% wins only at 1.5 times the 2% arm). If 12% wins, show the owner the exact list of new and non-kit live listings that would move to 12%, each still at or over the $1.00 worst-case floor, and move them only after that yes. If not, say so and keep 2%. THEN the five bracelets of 2026-10-04 (owner \"After 10-18\", 2026-10-04; brought forward to right after this read, owner \"Yes all\", 2026-10-10): re-read the cheapest identical listing for each, work out scout.undercut at its live ad, and show the owner the exact new prices beside today's (as shown 2026-10-04: heart 13.90 to 13.40, multicolor 12.98 to 12.48, purple 12.51 to 12.01, tiger eye 15.90 to 15.40, wristband 8.90 to 8.40); reprice each only after that yes, one at a time (docs/rules/price-promo.md). NEVER run reprice_apply.py for this: it is the 2026-07-17 one-off with fixed targets, and --commit would set the frozen pro-dive-kit's 4 Mask offers to $39.99 and reprice the snorkel care kit (found 2026-10-12). Use a path that names the bracelet's own offer and show its dry run first, or the owner edits it in Seller Hub. The test plan of 2026-10-12 also asks the owner whether to hold these cuts to each bracelet's day 28 (about 2026-11-02).",
+   "then": "Read impressions per listing-day for both arms over each listing's days live (up to 14), pooled per arm, with the win rule in product data/brand_ab.json (12% wins only at 1.5 times the 2% arm). IF 12% WINS (owner \"Yes 1 to 6\", 2026-10-12, decision 2 of the test plan): (a) new cards from 2026-10-14 go out at 12% wherever they still net $1.00 worst case, else at 2%; (b) change charter limits.new_product_default_ad from 0.02 to 0.12, shown in plain words and committed to master the same day (the owner already said yes to it); (c) show the owner the exact list of young non-kit live singles that still net $1.00 at 12% and whose first fix (day 28) comes after 2026-11-02, and move each only after its own yes, at most 2 a day (the owner granted these an exception to the no-change-in-28-days rule). Older listings keep their ad and go to test T3. If 12% does not win, say so and keep 2%. THE FIVE BRACELET PRICE CUTS ARE HELD (owner \"Yes 1 to 6\", 2026-10-12, decision 3): no reprice now. Each bracelet gets the fix lifecycle.py names at its day 28 (about 2026-11-02), under test T3 (product data/brand_ab.json). NEVER run reprice_apply.py: it is the 2026-07-17 one-off with fixed targets, and --commit would set the frozen pro-dive-kit's 4 Mask offers to $39.99 and reprice the snorkel care kit.",
    "repeat_days": null,
    "done": false,
    "goal": "feedback-runway"
@@ -490,6 +490,72 @@
    "last_read": null,
    "outcome": null,
    "goal": "orders-arrive"
+  },
+  {
+   "id": "t4-offer1-read",
+   "due": "2026-10-19",
+   "goal": "feedback-runway",
+   "what": "Read test T4's first watcher offer (the balaclava, sent 2026-10-12)",
+   "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json; Claude Docs page https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61). The owner sent 10% to funny-face-balaclava-grin's 3 watchers on 2026-10-12 at $16.20.",
+   "then": "Did 960018509670 sell between 2026-10-12 and 2026-10-19? Read the orders (order_guard.py / sales), then write the result into t4-watcher-offers-2026-10's listing_set in product data/brand_ab.json. Kill rule: the first 3 offers bring 0 sales within 7 days -> stop offers until 2026-11-15. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null
+  },
+  {
+   "id": "seller-level-read-after-oct-eval",
+   "due": "2026-10-20",
+   "goal": "standing",
+   "what": "Ask the owner to read the seller level after eBay's 2026-10-20 evaluation (test plan gate)",
+   "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json; Claude Docs page https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61). eBay evaluates on the 20th; the level reads only in a signed-in browser (seller-standards-check). Last read Above Standard, 2026-09-21.",
+   "then": "Ask the owner, in plain words, to open sellerstandards.ebay.com/dashboard?region=US signed in and say the level. If it is below Above Standard, make no new T1 to T3 changes until the owner has seen it. Record the read on seller-standards-check (last_read, last_result). Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null
+  },
+  {
+   "id": "feedback-request-balaclava",
+   "due": "2026-10-21",
+   "goal": "feedback-runway",
+   "what": "Feedback request for the balaclava buyer (order 12-15259-30044), if delivered",
+   "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json; Claude Docs page https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61). Decision 5: a plain feedback request after delivery, never with any reward; GROWTH ask, one yes, the owner clicks Request feedback in Seller Hub. AliExpress estimated delivery 2026-10-21; tracking YT2628021606021086.",
+   "then": "Check the tracking shows delivered, then python feedback_prep.py --ship-min 3 (it must list the order). Show the owner the order and ask for the one yes; the owner clicks Seller Hub > Orders > the order > Request feedback. It shares the 1-a-day GROWTH slot with T4 offers. Not delivered yet: move the due date 3 days. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null
+  },
+  {
+   "id": "t1-early-check",
+   "due": "2026-10-31",
+   "goal": "feedback-runway",
+   "what": "Test T1 early check: are the first new singles (2026-10-14 to 2026-10-17) shown enough?",
+   "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json; Claude Docs page https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61).",
+   "then": "From lifecycle.py's live read: pooled showings per listing-day of the singles published 2026-10-14 to 2026-10-17. Under 2.8595 -> the reruns stop and the search runs once a day; tell the owner. Write the number into t1-five-a-day-2026-10 in product data/brand_ab.json. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null
+  },
+  {
+   "id": "t3-stop-check",
+   "due": "2026-11-05",
+   "goal": "feedback-runway",
+   "what": "Test T3 stop check: day-28 price and title fixes against their own before-rates",
+   "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json; Claude Docs page https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61).",
+   "then": "Per half, pooled after-to-before ratio (price half: views per listing-day, title half: showings per listing-day) and the photo-fix group's ratio. A half at 1.0 or lower stops taking new listings, once it has 60 (price) or 40 (title) listing-days since its fixes. Fewer than 4 listings in a half by 2026-11-03 -> NOT ENOUGH LISTINGS. Tell the owner in plain words. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null
+  },
+  {
+   "id": "t3-first-fixes",
+   "due": "2026-10-24",
+   "goal": "feedback-runway",
+   "what": "Test T3 starts: day-28 fixes copy the identical listing that sells",
+   "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json t3-day28-fix-copy-twin-2026-10). fuse-kit-300 reaches day 28 about 2026-10-24.",
+   "then": "From today, when lifecycle.py says FIX DUE on a listing in t3-day28-fix-copy-twin-2026-10's listing_set, the fix follows that entry: one change only; price half = scout.undercut on a fresh read of the identical listing, only if lower than today's price and still $1.00 or more worst case; title half = the selling twin's search words, 80 characters, every word backed by the supplier record, no brand names, honesty bans kept. One PRICING or COPY yes per listing, at most 3 changes a day; a Canada-policy listing's card flags the Canadian-net risk. The owner makes the change in Seller Hub by default, then update the records and run verify.py, then lifecycle.py fixed <key> offer|visibility. NEVER reprice_apply.py. Mark this done once the first T3 fix is recorded.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null
   }
  ]
 }

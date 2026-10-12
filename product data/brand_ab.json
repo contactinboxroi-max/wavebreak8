@@ -209,6 +209,264 @@
       "kill_condition": "Post 61 not out by 2026-10-09: report NOT POSTED and name no result.",
       "also": "The eBay copy (cap_black, videoId 15b7c4881a10a45b31978ee1ffffb282) is attached to listing 960029050979 the same day; its effect on one listing cannot be read apart from the listing's own age, so it is not an arm.",
       "results": null
+    },
+    {
+      "id": "t1-five-a-day-2026-10",
+      "status": "REGISTERED",
+      "surface": "ebay",
+      "registeredOn": "2026-10-12",
+      "type": "dated measurement (no comparison group; several things change at once)",
+      "readAfter": "2026-11-10",
+      "readRule": "Early check 2026-10-31 on the singles published 2026-10-14 to 2026-10-17 (14 days or more live). Full read 2026-11-10, when the last cards have been live 14 days. Showings (eBay impressions) per listing-day over each listing's days live, pooled, from lifecycle.py's live read. A listing-day is one listing live one day, at most 28 each.",
+      "question": "Do up to 5 new single listings a day, every day, bring their own showings, without taking them from the older listings?",
+      "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's volume-negates-luck idea, applied: nobody can tell in advance which listing eBay will show 77.0 times a day, as it did the balaclava. In the 28 days to 2026-10-11 the 51 singles were shown 3,050 times, 254 views, 2 sales; 57 cards went out 2026-09-25 to 2026-10-12, 3.167 a day against the cap of 5.",
+      "change": "No rule changes: the cap of 5 cards a day and the rerun-until-5 rule already exist (docs/feedback-batch.md). No day is skipped; the search runs again for missing cards while eBay reads remain; the owner answers each day's cards the same day. The $1.00 floor, photo checks and delivery rule are unchanged. New product files carry 2 units (decision 4).",
+      "one_variable": "NOT one variable. The ad rule (decided on the 2026-10-13 read), 2 units, the season, T2's product mix and Facebook and Instagram posts change at the same time, so T1 cannot separate the effect of more listings. The read says so.",
+      "primary_metric": "showings per listing-day of every new single published 2026-10-14 to 2026-10-27 (up to 70, no kits), pooled",
+      "secondary_metrics": [
+        "showings per listing-day of the 26 older singles in baseline.older26 (6.9842 on the 2026-10-12 saved read: 1,327 showings over 190 listing-days)",
+        "cards published per day (tickets.jsonl)",
+        "sales",
+        "Facebook and Instagram posts of T1 listings"
+      ],
+      "baseline": {
+        "newestUnsoldSingles": 5.719,
+        "older26": 6.9842,
+        "older26_keys": [
+          "ac-service-port-caps-brass-pair",
+          "balaclava-hood-black",
+          "black-cat-head-figurine",
+          "cap-carrier-case-black",
+          "car-plastic-restorer-100ml",
+          "christmas-table-runner-poinsettia-150cm",
+          "closet-hanger-5tier-black",
+          "cross-leather-bracelet-gold",
+          "curtain-lights-100",
+          "false-nail-tips-coffin-xxl-504pc",
+          "fan-blade-puller-kit",
+          "fryer-basket-steel-18cm",
+          "heated-steering-wheel-cover-12v-black",
+          "heatless-curl-headband-coffee",
+          "meatball-spoon-maker-steel",
+          "nail_liner_brush_5pc_pink",
+          "ocean-wave-projector-usb",
+          "pants-hanger-multilayer-white",
+          "remote-organizer-4",
+          "solar-dragon-garden-light-black",
+          "steam-hair-brush-3in1-beige",
+          "steering-wheel-cover-38cm-grey",
+          "toilet-flapper-vormax-kit",
+          "travel-underwear-bag-yellow",
+          "window-cleaner-magnetic-blue",
+          "window-squeegee-2in1-green"
+        ],
+        "source": "product data/lifecycle_status.json read 2026-10-12; older26 = singles live before 2026-10-14, not in T3, not sold, age over 0, solar-eye-car-light-red (ended 2026-10-12) left out"
+      },
+      "win_rule": "PASS only if all three: at least 42 new singles published 2026-10-14 to 2026-10-27; they average at least 5.0 showings per listing-day; the older 26 average at least 3.4921 (half of 6.9842). Then keep up to 5 a day to 2026-11-15 and bring the pace to the 2026-11-15 review. A pass is a lead, not proof.",
+      "kill_condition": "2026-10-31: singles published 2026-10-14 to 2026-10-17 under 2.8595 showings per listing-day (half of 5.719) -> the reruns stop, one search a day. 2026-11-10: the older 26 under 3.4921 -> Claude proposes one run a day. Fewer than 28 published by 2026-10-27 -> NOT ENOUGH LISTINGS. Room under eBay's $13,000 monthly selling limit under $568.20 -> publishing pauses until the owner decides.",
+      "listing_set": [],
+      "listing_set_note": "Filled from tickets.jsonl at the read: every NEW_LISTING card redeemed 2026-10-14 to 2026-10-27.",
+      "results": null
+    },
+    {
+      "id": "t2-sold-groups-first-2026-10",
+      "status": "REGISTERED",
+      "surface": "ebay",
+      "registeredOn": "2026-10-12",
+      "type": "dated measurement with a decision rule (brand_ab not_testable: markets are measured, not tested)",
+      "readAfter": "2026-11-10",
+      "readRule": "Read 2026-11-10 from lifecycle.py's live read: showings per listing-day over each listing's days live, pooled per group.",
+      "question": "Are new singles from the two groups that already sold (winter and novelty face masks, nail tools) shown more often than other new singles published on the same days?",
+      "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's starving crowd: both sales came from these groups (balaclava 77.0 showings a day, manicure set 17.33). Growing winter demand is assumed, not measured.",
+      "change": "Each morning before the normal run, Claude checks rows from these groups first, one at a time (python scout.py item <eBay id> --log), then fresh rows from python demand_scan.py --per-cat 100 36259 47945 260764 260772 (Winter Sports and three nail categories; 62175 Hats & Headwear is not in demand_scan.py's list). Passing cards join T1's daily 5. No card is a Halloween product or names Halloween (docs/feedback-batch.md: too late to start). A new product must differ from every live listing (dedupe.py).",
+      "one_variable": "THE PRODUCT GROUP ONLY, inside T1: same days, same ad rule. Products differ between groups, so a pass is a lead, not proof.",
+      "arms": [
+        "A: title names balaclava, ski mask, manicure, pedicure or nail (none naming Halloween)",
+        "B: every other new single published the same days"
+      ],
+      "arms_note": "Groups are decided by the title words at the read. funny-face-balaclava-grin, balaclava-hood-black and manicure_set_18pc_green are in neither group.",
+      "primary_metric": "showings per listing-day, pooled per group, new singles published 2026-10-14 to 2026-10-27",
+      "secondary_metrics": [
+        "views per showing",
+        "sales per group",
+        "passes per product checked per group (batch_log.md)",
+        "Facebook and Instagram posts of each group's listings"
+      ],
+      "win_rule": "Group A's pooled showings per listing-day at least 1.5 times Group B's, with at least 5 listings in Group A (the store's own 1.5 bar, as in ebay-ad-rate-new-singles-2026-09). Then Claude proposes checking these groups first every day from 2026-11-11, for one yes.",
+      "kill_condition": "Fewer than 5 Group A listings published by 2026-10-27 -> NOT ENOUGH LISTINGS, no winner (likely: 3 of 26 earlier such rows passed). If the batch's pass rate falls under 1 in 20 over 7 days (it read 25 of 238, 10.5%, 2026-10-06 to 2026-10-12), stop checking these groups first that day. The $1.00 floor and the photo check are never loosened to fill Group A.",
+      "listing_set": [],
+      "listing_set_note": "Filled at the read from T1's listings by title words.",
+      "results": null
+    },
+    {
+      "id": "t3-day28-fix-copy-twin-2026-10",
+      "status": "REGISTERED",
+      "surface": "ebay",
+      "registeredOn": "2026-10-12",
+      "readAfter": "2026-11-15",
+      "readRule": "Stop check 2026-11-05, final read 2026-11-15. Each half pooled: after-fix rate against the listing's own 28 days before (lifecycle.py saves the before numbers when the fix is recorded), compared with the same ratio for the photo-fix group over the same days.",
+      "question": "At a listing's first fix (day 28, no sale), does copying the identical listing that sells work better than the usual fix? Price half: $0.50 under the cheapest identical listing. Title half: the selling twin's search words.",
+      "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's value equation (next to the identical item our feedback is lower and delivery no faster, so price is the part we can move) and naming (on eBay a name only works as the phrase buyers type). Evidence so far is weak: cheaper new singles drew 0.526 views a day against 0.276 but were shown about equally (5.719 against 5.779), with photos and the search changed at the same time; the one measured title rewrite (a kit) went from 86 to 61 showings.",
+      "change": "Only at the listing's first fix, when lifecycle.py says FIX DUE, and only one change. Price half: scout.undercut from a fresh read of the identical listing; the new price must be below today's and net $1.00 or more worst case, else no price fix. Title half: the twin's search words, 80 characters at most, every word backed by our supplier record, no brand names, every honesty ban kept, no category change. PRICING and COPY are ask: one yes per listing, at most 3 price and title changes a day in all. The change is made by the owner in Seller Hub by default, then Claude updates the records and verify.py must read in sync; or by a tool that names that one listing, its dry run shown first. NEVER reprice_apply.py (the 2026-07-17 one-off: --commit would reprice the frozen pro-dive-kit). Then lifecycle.py fixed <key> offer|visibility.",
+      "one_variable": "ONE change per listing, at its first fix step. Listings, ages and season differ, so the photo-fix group is the comparison.",
+      "arms": [
+        "price half",
+        "title half",
+        "comparison: the 7 two-photo listings getting their planned photo fix on 2026-10-27 and 2026-10-28"
+      ],
+      "primary_metric": "price half: views per listing-day after the fix over the 28 days before, pooled; title half: showings per listing-day, the same way",
+      "secondary_metrics": [
+        "sales",
+        "Facebook and Instagram posts of T3 listings"
+      ],
+      "win_rule": "Each half on its own: pooled after-to-before ratio at least 1.5 and higher than the photo group's. The price half also passes with 2 or more sales by 2026-11-15. A pass is a lead, not proof; then that method is proposed for each later fix of its kind, one yes each.",
+      "kill_condition": "2026-11-05: a half whose pooled ratio is 1.0 or lower stops taking new listings, once the price half has 60 or more listing-days since its fixes or the title half 40. Fewer than 4 listings in a half by 2026-11-03 -> that half reports NOT ENOUGH LISTINGS. No fix is undone inside its 28-day step. A cut that would not lower the price or would leave under $1.00 worst-case net is never made.",
+      "listing_set": [
+        {
+          "key": "fuse-kit-300",
+          "half": "price",
+          "itemId": "158337861157",
+          "day28About": "2026-10-24"
+        },
+        {
+          "key": "knife_sharpener_4stage_red",
+          "half": "price",
+          "itemId": "158343684528",
+          "day28About": "2026-10-25"
+        },
+        {
+          "key": "tool_roll_14pocket_black",
+          "half": "price",
+          "itemId": "158348214966",
+          "day28About": "2026-10-26"
+        },
+        {
+          "key": "windshield_wand_4pad_blue",
+          "half": "price",
+          "itemId": "158348238944",
+          "day28About": "2026-10-26"
+        },
+        {
+          "key": "emotional-support-turtle",
+          "half": "price",
+          "itemId": "158360250116",
+          "day28About": "2026-10-28"
+        },
+        {
+          "key": "fishing-pliers-colors",
+          "half": "price",
+          "itemId": "158373481301",
+          "day28About": "2026-10-30"
+        },
+        {
+          "key": "peacock-figurine-metal",
+          "half": "price",
+          "itemId": "960003223263",
+          "day28About": "2026-10-31"
+        },
+        {
+          "key": "parrot-eggs-5pc-white",
+          "half": "price",
+          "itemId": "960003421015",
+          "day28About": "2026-10-31"
+        },
+        {
+          "key": "car_seat_gap_filler_2pc_black",
+          "half": "title",
+          "itemId": "158343217704",
+          "day28About": "2026-10-25"
+        },
+        {
+          "key": "door_draft_stopper_36in_black",
+          "half": "title",
+          "itemId": "158343288196",
+          "day28About": "2026-10-25"
+        },
+        {
+          "key": "bike_mirror_2pack_black",
+          "half": "title",
+          "itemId": "158349639998",
+          "day28About": "2026-10-26"
+        },
+        {
+          "key": "mop-holder-6-colors",
+          "half": "title",
+          "itemId": "158370028128",
+          "day28About": "2026-10-29"
+        },
+        {
+          "key": "el-wire-3m-7-colors",
+          "half": "title",
+          "itemId": "960009429264",
+          "day28About": "2026-11-01"
+        },
+        {
+          "key": "shoe-boxes-12pk-black",
+          "half": "title",
+          "itemId": "960007837634",
+          "day28About": "2026-11-01"
+        },
+        {
+          "key": "heart-bracelet-braided-red",
+          "half": "lifecycle decides",
+          "itemId": "960011480439",
+          "day28About": "2026-11-02 to 2026-11-03"
+        },
+        {
+          "key": "leather-bracelet-braided-black-21cm",
+          "half": "lifecycle decides",
+          "itemId": "960011525302",
+          "day28About": "2026-11-02 to 2026-11-03"
+        },
+        {
+          "key": "leather-bracelet-tiger-eye-2stone",
+          "half": "lifecycle decides",
+          "itemId": "960011522479",
+          "day28About": "2026-11-02 to 2026-11-03"
+        },
+        {
+          "key": "stone-bead-bracelet-multicolor",
+          "half": "lifecycle decides",
+          "itemId": "960011518873",
+          "day28About": "2026-11-02 to 2026-11-03"
+        },
+        {
+          "key": "stone-bead-bracelet-purple-braided",
+          "half": "lifecycle decides",
+          "itemId": "960011520781",
+          "day28About": "2026-11-02 to 2026-11-03"
+        }
+      ],
+      "listing_set_note": "Candidates on 2026-10-12 counts; a listing joins only if lifecycle.py names that kind of fix on the day (fewer than 100 showings = title, else price). Day-28 dates are approximate (2026-10-12 + 28 - age). The five bracelets join at day 28 (owner decision 3, 2026-10-12: their cuts are held). Left out: remote-organizer-4 and nail_liner_brush_5pc_pink ($0.50 leaves $0.63 and $0.70), steering-wheel-cover-38cm-grey (video due), curtain-lights-100 (already being fixed). Four price-half listings are on policy 426049561022, which ships to Canada (fuse-kit-300, fishing-pliers-colors, emotional-support-turtle, peacock-figurine-metal): each card flags that a cut could make a Canadian order net under $1.00 (calendar canada-test-read). No watcher offer on a T3 listing during its step.",
+      "results": null
+    },
+    {
+      "id": "t4-watcher-offers-2026-10",
+      "status": "REGISTERED",
+      "surface": "ebay",
+      "registeredOn": "2026-10-12",
+      "type": "dated measurement (no comparison group)",
+      "readAfter": "2026-11-15",
+      "readRule": "Offer 1 read on 2026-10-19. All offers read on 2026-11-15, counting offers sent up to 2026-11-08 so each has had 7 days. A sale of the offered listing within 7 days of its offer, read from the order, then product data/order_actuals.jsonl.",
+      "question": "Does a one-time offer to a single's watchers turn into a sale within 7 days, at least 1 time in 3?",
+      "why": "Claude Docs page 'Wavebreak8 Test Plan' (https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61), owner \"Yes 1 to 6\", 2026-10-12. Hormozi's core four: warm outreach. On eBay the only warm contact is an offer to a listing's watchers.",
+      "change": "When the watcher check flags a single (python watchers_prep.py --min-watchers 2), Claude shows the owner a card: the discount, the buyer's price and the worst-case net. Kits and multi-option listings do not qualify; the owner's brother's watch does not count. The detector caps a single at 5%, so 10% needs the owner's yes to that depth each time; shallower if any option would fall under the 6% offer floor or $1.00 worst-case net. The owner sends it by hand in Seller Hub, 'Send automated offer' unticked. GROWTH is ask; at most 1 a day (autonomy.py), shared with feedback requests.",
+      "one_variable": "the offer only; it changes no price, title or photo",
+      "primary_metric": "a sale of the offered listing within 7 days of its offer",
+      "secondary_metrics": [
+        "the price paid"
+      ],
+      "win_rule": "At least 1 sale for every 3 offers, each within 7 days of its offer. Then keep offering whenever the detector flags a single, one yes each, to the 2026-11-15 review.",
+      "kill_condition": "The first 3 offers bring 0 sales within 7 days -> stop offers until 2026-11-15. Fewer than 2 offers sent by 2026-11-08 -> NOT ENOUGH OFFERS, no result (the most likely outcome).",
+      "listing_set": [
+        {
+          "key": "funny-face-balaclava-grin",
+          "itemId": "960018509670",
+          "offer": "10% to 3 watchers, sent by the owner 2026-10-12, buyer price $16.20, worst-case net $2.56 at the 12% ad (was $3.81 at $18.00); journal notes 3b4fa9b13c02 and f44bfe668e5c"
+        }
+      ],
+      "listing_set_note": "Later offers are added as they are sent.",
+      "results": null
     }
   ],
 

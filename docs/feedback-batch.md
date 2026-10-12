@@ -117,6 +117,17 @@ rules; the code is how they are applied.
    **Expected, to be checked against the two windows' sold counts:** most Christmas buying comes
    after 2026-11-15, so this may help the badge in December (8 positives expire 2026-11-27 to
    2026-12-30) more than the count of 20 sales by 2026-11-15.
+   **TESTS T1 AND T2, 2026-10-14 TO 2026-10-27 (owner "Yes 1 to 6", 2026-10-12; registered in
+   `product data/brand_ab.json` as `t1-five-a-day-2026-10` and `t2-sold-groups-first-2026-10`).**
+   T1: no day is skipped, and the search runs again for missing cards while eBay reads remain, up
+   to 5 cards a day; nothing else changes. T2: each morning BEFORE the normal run, check the rows
+   whose title names balaclava, ski mask, manicure, pedicure or nail first, one at a time
+   (`python scout.py item <eBay id> --log`), then fresh rows from `python demand_scan.py --per-cat
+   100 36259 47945 260764 260772` (62175 Hats & Headwear is not in its list). Passing cards join
+   the day's 5. No card is a Halloween product or names Halloween. The $1.00 floor and every check
+   in step 3 are unchanged, and are never loosened to fill T2. New product files carry 2 units, not
+   3 (decision 4, `_templates/product.json`). If the batch's pass rate falls under 1 in 20 over 7
+   days, stop checking T2's groups first that day.
    **The order is a PREFERENCE, never a check** (owner "apply it", 2026-09-25): a
    product from a later group still passes if it clears every check in step 3.
    - **Group B, first:** a category where a seller shipping from OUTSIDE the US already sells
