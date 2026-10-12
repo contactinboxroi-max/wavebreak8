@@ -1,0 +1,216 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:203603266#2pcs",
+      "offer_sale_price": "9.01",
+      "sku_id": "12000058402434723",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "18.01",
+      "offer_bulk_sale_price": "9.01",
+      "sku_available_stock": 999,
+      "id": "14:203603266#2pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3aab05c45bc47aba4017c7847c879ff1.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "2pcs",
+         "property_value_id": 203603266,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366#100ml",
+      "offer_sale_price": "5.33",
+      "sku_id": "12000058402434722",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "10.66",
+      "offer_bulk_sale_price": "5.33",
+      "sku_available_stock": 997,
+      "id": "14:366#100ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/Sde2537613be64a379262da74bebd9d7ah.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "100ml",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:366106#30ml",
+      "offer_sale_price": "3.42",
+      "sku_id": "12000058402434721",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "6.83",
+      "offer_bulk_sale_price": "3.42",
+      "sku_available_stock": 999,
+      "id": "14:366106#30ml",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/Sec64be44b4344eacb6f03678bc45e9e3R.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "30ml",
+         "property_value_id": 366106,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:100017025#5pcs",
+      "offer_sale_price": "28.13",
+      "sku_id": "12000058402434725",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "56.25",
+      "offer_bulk_sale_price": "28.13",
+      "sku_available_stock": 999,
+      "id": "14:100017025#5pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Green",
+         "sku_image": "https://ae01.alicdn.com/kf/S1380d2bb3deb40288ba174e02b5b90ef6.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "5pcs",
+         "property_value_id": 100017025,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#3pcs",
+      "offer_sale_price": "13.28",
+      "sku_id": "12000058402434724",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.56",
+      "offer_bulk_sale_price": "13.28",
+      "sku_available_stock": 998,
+      "id": "14:193#3pcs",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Se542f93e5b46465c9fe09dffb34dd399o.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "3pcs",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S45e06eec975c49cf80462bdcb23f9db9f.png;https://ae01.alicdn.com/kf/Sfbc5ce97d0274b81a8a401fec2ab3c79p.jpg;https://ae01.alicdn.com/kf/S0bf5726d602943a69c1e13afc39af326A.jpg;https://ae01.alicdn.com/kf/S26741873e77e4cf6a966f4c84cbc0e09O.jpg;https://ae01.alicdn.com/kf/S4a874c00d8ac426988af5f462c8a870bK.jpg;https://ae01.alicdn.com/kf/S56fa66de7f70403bbce6f98ef1a6e06e1.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 6,
+    "package_height": 8,
+    "package_length": 17,
+    "gross_weight": "0.306",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012443692351,
+    "sub_product_id": "{\"US\":3256812257377599}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Product name:Automotive Rust Remover Spray\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product color: As shown in the figure\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"product features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. This rust cleaning agent takes effect right after contact, clearing rust marks and bringing fine finishing effect.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Eliminates haze layer, oxidized traces and tiny foreign particles. Works well on aluminum, stainless steel and lamp metal parts.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. This iron remover features gentle composition, simple operation to clear common rust spots and dirt, fit diverse vehicle parts.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Shake the liquid evenly first, spray onto target area then wipe thoroughly till dirt gets eliminated.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"5. Perfect for cleaning marks left by metal fittings, fasteners and iron accessories on vehicles.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Precautions:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. As we all know , the different computers display colors differently, the color of the actual item may vary slightly from the following images.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. If you feel difficult to choose the size, you can feel free to contact mewe will give you some suggestion, but it is for you reference only.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Shipment includes:1pcs Automotive Rust Remover Spray+1pcs Sponge+1pcs Towel\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Thank you for your support!Welcome to buy from us!if you want buy more than we listed, please contact us.Have a nice day!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S56fa66de7f70403bbce6f98ef1a6e06e1.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7d2ca1903abf4ad292a4f80bc691be1a8.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7e72bb56ddbe4fd98734f3338477d4b1B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf8b1550b3be34115bbef9e0b8202ac6dp.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4a874c00d8ac426988af5f462c8a870bK.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0bf5726d602943a69c1e13afc39af326A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbc5ce97d0274b81a8a401fec2ab3c79p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S559cf23c14ff4824a9599a2ff27df17bB.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6581a2ffa20e4520a57ae0af9ce9ea2bx.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0a8244bdf80343ba9bfe1de6b15b5970T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S26741873e77e4cf6a966f4c84cbc0e09O.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7a17da8f0e084dfa95bc1da4f5bbaf10T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2a0c0803374a4f3e9b0d3dbbe54a872dZ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbef3e8fbf7e24cb3a11a13f068e27dd3d.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9aa41e503d9b4fdea6850d60ddf92f28S.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S379c206be062481b8fb0b3bbf3d9a1edt.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "30/100ML Car Iron Powder Remover Spray Fast Acting Effective Auto Paint Wheel Rust Spot Cleaner Metal Surface Care Liquid",
+    "evaluation_count": "0",
+    "sales_count": "3",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201317201,
+    "product_id": 3256812257377599,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">Product name:Automotive Rust Remover Spray<br/>Product color: As shown in the figure<br/><br/>product features:<br/>1. This rust cleaning agent takes effect right after contact, clearing rust marks and bringing fine finishing effect.<br/>2. Eliminates haze layer, oxidized traces and tiny foreign particles. Works well on aluminum, stainless steel and lamp metal parts.<br/>3. This iron remover features gentle composition, simple operation to clear common rust spots and dirt, fit diverse vehicle parts.<br/>4. Shake the liquid evenly first, spray onto target area then wipe thoroughly till dirt gets eliminated.<br/>5. Perfect for cleaning marks left by metal fittings, fasteners and iron accessories on vehicles.<br/><br/>Precautions:<br/>1. As we all know , the different computers display colors differently, the color of the actual item may vary slightly from the following images.<br/>2. If you feel difficult to choose the size, you can feel free to contact mewe will give you some suggestion, but it is for you reference only.<br/>Shipment includes:1pcs Automotive Rust Remover Spray+1pcs Sponge+1pcs Towel<br/></p><div><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S56fa66de7f70403bbce6f98ef1a6e06e1.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7d2ca1903abf4ad292a4f80bc691be1a8.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7e72bb56ddbe4fd98734f3338477d4b1B.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf8b1550b3be34115bbef9e0b8202ac6dp.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4a874c00d8ac426988af5f462c8a870bK.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0bf5726d602943a69c1e13afc39af326A.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbc5ce97d0274b81a8a401fec2ab3c79p.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S559cf23c14ff4824a9599a2ff27df17bB.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6581a2ffa20e4520a57ae0af9ce9ea2bx.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0a8244bdf80343ba9bfe1de6b15b5970T.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S26741873e77e4cf6a966f4c84cbc0e09O.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7a17da8f0e084dfa95bc1da4f5bbaf10T.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2a0c0803374a4f3e9b0d3dbbe54a872dZ.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbef3e8fbf7e24cb3a11a13f068e27dd3d.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9aa41e503d9b4fdea6850d60ddf92f28S.jpg\" slate-data-type=\"image\"/><br/><img style=\"max-width:100%;width:800px\" width=\"800px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S379c206be062481b8fb0b3bbf3d9a1edt.jpg\" slate-data-type=\"image\"/><br/></div><p style=\"font-family:&quot;Comic Sans MS&quot;, Verdana, Georgia;font-size:16px\">Thank you for your support!Welcome to buy from us!if you want buy more than we listed, please contact us.Have a nice day!</p></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000197,
+      "attr_value_id": -1,
+      "attr_name": "Item Volume",
+      "attr_value": "100ML"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 256569290,
+      "attr_value_id": 23399582356,
+      "attr_name": "Surface recommendation",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200000191,
+      "attr_value_id": 1212,
+      "attr_name": "External Testing Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105202688,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "CareSelect Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "d742e9b117918055359387375",
+  "_trace_id_": "2140f89017918055359354707e0d34"
+ }
+}
