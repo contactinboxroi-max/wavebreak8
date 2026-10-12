@@ -1,0 +1,138 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:201447612#1pc",
+      "offer_sale_price": "9.22",
+      "sku_id": "12000060549434105",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000059712467965,
+      "sku_price": "18.43",
+      "offer_bulk_sale_price": "9.22",
+      "sku_available_stock": 872,
+      "id": "136:201447612#1pc",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "3000K Golden",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd3eb401d5dd54aeb9ad416b1b50e76f3w.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "1pc",
+         "property_value_id": 201447612,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S69f9de7e5cc649eabca72e70bb776796a.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000587324634,
+       "media_url": "https://video.aliexpress-media.com/play/5000587324634.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sabeb9964675744449288eb9b78cf6340m.jpg;https://ae01.alicdn.com/kf/Sf1e81f5191e94947a1027f30f849db2cR.jpg;https://ae01.alicdn.com/kf/Se877247bc0d6478a99ee26c125e65e8dT.jpg;https://ae01.alicdn.com/kf/S5addfacbaa9f4c2ab47c063daa8dfb52H.jpg;https://ae01.alicdn.com/kf/S02d9a34cc04e4806a9417d061afd357ca.jpg;https://ae01.alicdn.com/kf/Saaaa1aadd2c34b219a69abf6b67d0828G.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 3,
+    "package_length": 18,
+    "gross_weight": "0.074",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013195167159,
+    "sub_product_id": "{\"US\":3256813008852407}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sabeb9964675744449288eb9b78cf6340m.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1e81f5191e94947a1027f30f849db2cR.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se877247bc0d6478a99ee26c125e65e8dT.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5addfacbaa9f4c2ab47c063daa8dfb52H.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S02d9a34cc04e4806a9417d061afd357ca.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Saaaa1aadd2c34b219a69abf6b67d0828G.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S461ff31a5eb3436e95fd2ff7bd2035e9k.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se09ffd19b74a4907844f7baf13b2f054w.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S431ad31a56e548a69c213d95c004e6eaa.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S86c1c4c0e8d74fe38a72d81051b86931O.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S32925590f4d344afab406c7c2e07cc7fb.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S481b37514772404c8e3991bb57869251g.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5a388f4674946d598dd6d5cfae595a06.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Little Devil's Eye Car Solar Triangle Window Rear Window Atmosphere Light Car Interior Wireless Wireless Charging Decoration",
+    "evaluation_count": "53",
+    "sales_count": "418",
+    "sl_related_product_id": 1005012911399016,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 200187142,
+    "product_id": 1005013195167159,
+    "detail": "<p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sabeb9964675744449288eb9b78cf6340m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf1e81f5191e94947a1027f30f849db2cR.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se877247bc0d6478a99ee26c125e65e8dT.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5addfacbaa9f4c2ab47c063daa8dfb52H.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S02d9a34cc04e4806a9417d061afd357ca.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Saaaa1aadd2c34b219a69abf6b67d0828G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S461ff31a5eb3436e95fd2ff7bd2035e9k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se09ffd19b74a4907844f7baf13b2f054w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S431ad31a56e548a69c213d95c004e6eaa.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S86c1c4c0e8d74fe38a72d81051b86931O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S32925590f4d344afab406c7c2e07cc7fb.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S481b37514772404c8e3991bb57869251g.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5a388f4674946d598dd6d5cfae595a06.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 340062610,
+      "attr_value_id": 23399582356,
+      "attr_name": "Mounting Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 202549806,
+      "attr_name": "Item Type",
+      "attr_value": "Atmosphere lamp"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400092413,
+      "attr_value_id": 23399554847,
+      "attr_name": "remotely controlled\uff1f",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210126a717918049639433634",
+  "_trace_id_": "2140d36217918049639418730e0f49"
+ }
+}
