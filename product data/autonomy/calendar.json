@@ -58,7 +58,7 @@
   {
    "id": "credential-rotation-review",
    "due": "2026-11-01",
-   "what": "Check the refresh-token expiry runway",
+   "what": "Check the refresh-token expiry runway READ 2026-10-12: the AliExpress approval (refresh_token_valid_time) ends 2026-11-22 07:29 UTC and a refresh does not move it; only a fresh owner approval does (aliexpress_api.renew). Ask the owner for it before then.",
    "why": "Token expiry is the system's only total-stop failure and its remedy is OWNER-ONLY. The mint date of the current token is UNRECORDED, so remaining life is unmeasurable until someone records it or rotates.",
    "then": "python cred_health.py. If it still reads UNKNOWN, either record the real mint date or rotate via oauth.py to start the clock.",
    "repeat_days": 180,
@@ -204,7 +204,7 @@
   {
    "id": "us-stock-reinvest-hold",
    "due": "2026-11-15",
-   "what": "HELD by the owner until profits can be reinvested: cost US stock on paper for 2 or 3 proven-demand products (first the 300 pc car fuse kit and the car rust remover paste): bulk price, US import duty, a US warehouse quote, US postage, against the $1.00 floor",
+   "what": "HELD by the owner until profits can be reinvested: cost US stock on paper for 2 or 3 proven-demand products (first the 300 pc car fuse kit and the car rust remover paste): bulk price, US import duty, a US warehouse quote, US postage, against the $1.00 floor Read docs/expansion-review-2026-10-12.md first: every channel beyond eBay was reviewed for this date.",
    "why": "Owner, 2026-09-26: 'hold for when reinvesting profits into the business is possible' (same call as 2026-09-25, docs/us-suppliers.md section 5). The higher-leverage move after the draft stopper price cut: both products have proven US demand (fuse kit sellers of the identical box at 176 in 71 days, 109 in 141, 41 in 34, 36 in 16; rust paste lane 169 a month in the sample) and lose today on cost, speed or supplier stock. eBay check done 2026-09-26: an Israel-registered account needs eBay's approval to list US-warehouse stock (docs/us-suppliers.md section 6).",
    "then": "Ask the owner whether reinvesting is possible yet (profit to date from scorecard.py and the orders). No: move due 30 days on, say nothing else. Yes: step zero is eBay's overseas-warehouse approval (owner applies; confirm the address in Seller Hub first), then the paper costing. No money moves and nothing is listed before both.",
    "repeat_days": null,
@@ -279,7 +279,7 @@
   {
    "id": "amazon-account-live",
    "due": "2026-11-15",
-   "what": "Amazon parked: the owner decides in one reply whether it starts (goal 8)",
+   "what": "Amazon parked: the owner decides in one reply whether it starts (goal 8) Read docs/expansion-review-2026-10-12.md first: every channel beyond eBay was reviewed for this date.",
    "why": "Owner, 2026-09-30: registration paused at the deposit step while Payoneer approves a USD receiving account (up to 3 business days); Payoneer approved the same day. 2026-10-01: Amazon emailed that the proof of address (a Hebrew bank statement) is not in a supported language; a different document must be uploaded in Seller Central within 10 days, so by 2026-10-11. Tried: the Interactive Brokers statement (no address on it) and First International's English account letter (branch address only). Left: a written request to the bank through its app or site for an English letter with the home address, or a notarized English translation of the Hebrew statement (notary fee, the owner's call). The due date is a check-in, not a deadline the owner set. 2026-10-03: goal 8 parked to 2026-11-15 (owner chose 'Park Amazon to Nov 15'); finishing the paperwork before then is the owner's choice, and no Amazon listing is prepared until the owner says Amazon starts.",
    "then": "On 2026-11-15: show the owner goal 3's result and ask in one reply whether Amazon starts. Not starting: mark this done and propose dropping goal 8. Starting but the account is not approved: ask the owner where it is stuck (Payoneer, the identity check or the video call) and move due 7 days on. Starting and approved: mark this done, check 2-step codes moved to the owner's authenticator app, then prepare the first Amazon listing from a live non-kit single that clears $1.00 with Amazon's fees, for the owner's yes (AMAZON dial, ask). Build it ONLY from the supplier record (AliExpress cost, options, stock, delivery, the supplier's photos and video), our own work (our copy, our image files in kit images/, item specific values the supplier record proves) and Amazon's own data (Amazon search, Amazon's fees and category rules). Never from eBay API data: not the eBay price (it was set from other sellers' eBay prices and sales counts), not the product file's evidence block, not eBay sales counts, other sellers' listings or eBay's category data, and not the eBay-hosted copies of our photos. The eBay API License Agreement forbids using eBay content to build or augment a service competitive to eBay (owner asked for this check, 2026-10-02).",
    "repeat_days": null,
