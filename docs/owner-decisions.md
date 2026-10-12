@@ -1193,3 +1193,11 @@ uploaded, 145 unchanged, every carousel slide answered as a JPEG; the live home 
 page answers (308 to /privacy, then 200) and `/ebay-deletion` still answers its challenge (200). **Not checked, left as
 it was:** the page's "30-day guarantee ... we cover return shipping" against the live eBay return policy, and its
 description of the store as water-gear bundles, which no longer matches the single products it mostly sells.
+**Checked the same evening (owner: "Do this task here"), nothing changed:** the website's "30-day guarantee ... Full refund,
+we cover return shipping" matches the live eBay terms. The account has two return policies: 417870064022 "WB8 Returns"
+(30 days, money back, the seller pays return shipping, the same for international buyers) and 417882478022 (30 days,
+the buyer pays). Offer records put 56 of the 67 live listings on WB8 Returns; the other 11 (the first singles, published
+2026-09-24 to 26) carry no return policy id in their offer, but Trading GetItem shows WB8 Returns, 30 days, seller pays,
+on every one of them, so no live listing uses the buyer-pays policy. eBay's Browse API answered 2001 "Too many requests"
+all evening (its daily limit), which is also why delivery dates could not be read earlier. Still open: the page
+describes the store as water-gear bundles.
