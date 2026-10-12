@@ -53,7 +53,10 @@ tier at or above the 6% net floor, and use that number. Never exceed the "max %"
 | scuba-mesh-gear-bag-kit | 34.99 | 12% | ~30.79 | 31.5% margin, room; pooling-conditional |
 
 **Message tone:** short, friendly, no pressure, no em dashes. Example:
-> Thanks for watching. Here is a little off to get you out on the water. Fast tracked shipping.
+> Thanks for watching. Here is a little off the price if you still want it.
+
+(Changed 2026-10-12, owner "Yes 1 to 4": the earlier example said "get you out on the water" and
+"Fast tracked shipping". The first fitted only the water kits; no record backs the second.)
 
 **Cadence guard (rehab):** send offers on at most 2 to 3 listings per day, not all at once. Looks
 organic, avoids any velocity flag.

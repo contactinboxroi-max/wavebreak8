@@ -78,9 +78,10 @@ OFFER_CAP = {
     "scuba-mesh-gear-bag-kit": 0.12,
 }
 
+# Owner "Yes 1 to 4", 2026-10-12: "out on the water" fitted only the water kits, and no record
+# backs "Fast tracked shipping" (delivery is eBay's estimate from the shipping policy).
 OFFER_MESSAGE = (
-    "Thanks for watching. Here is a little off to get you out on the water. "
-    "Fast tracked shipping."
+    "Thanks for watching. Here is a little off the price if you still want it."
 )
 
 

@@ -1140,3 +1140,34 @@ showings, 254 views, 2 sales). The owner said yes to all six decisions:
 6. **No bundle test and no policy change** (guarantee, shipping, eBay Store) before 2026-11-15.
 A warning given with it: even at full pace, store averages project 18.56 sales by 2026-11-15, short of 20, and that rests on
 2 sales. Every result is a lead, not proof.
+
+## 2026-10-12: the copy review, and four copy changes (owner: "Yes 1 to 4")
+Asked what the most successful copywriters would do with the copy buyers see, Claude wrote a review (artifact page
+"Wavebreak8 Copy Review", https://claude.ai/artifact/VjDxU4xWWVXY7P3UMnDegL) from Hopkins, Caples, Ogilvy, Bernbach,
+Schwartz, Sugarman and Halbert, with every rewrite checked against the product's record. The finding: the copy is
+honest and specific; the gaps are the order (what the product is comes before what it does for the buyer), honesty
+shown only as warnings, and a few lines that promise more than the record. It repeated the test plan's finding that
+being shown in search is the limit, so the title's search words (T3) matter more than any other copy. The owner said
+yes to four things:
+1. **Watcher-offer text** in `watchers_prep.py` (and the example in `docs/marketing/growth_sop.md`) is now "Thanks for
+   watching. Here is a little off the price if you still want it." The old text said "get you out on the water"
+   (written for the water kits) and "Fast tracked shipping", which no record backs.
+2. **The draft stopper's live title** (158343288196) is now "Under Door Draft Stopper 36.6 in Fabric Draft and Light
+   Blocker Black" (69 characters), was "Under Door Draft Stopper 36.6 in Fabric Blocker Noise and Light Guard Black". Its
+   record bans noise and sound claims and its description says no sound rating is claimed. Card e9743147: PUT 200,
+   GET-verify match, redeemed; product file, `listings.json` and `fulfillment.json` updated. Made on day 15 of its
+   28-day test on the owner's go. It is not a lifecycle fix step, so its day 28 stays where it was. Side effect: ending
+   the solar eye light earlier the same day had left 30 product files' order numbers one off, and the registry
+   renumbered them. eBay's delivery dates could not be read from this session for this listing or for the untouched
+   knife sharpener, so that read failure is the session's, not the title change's.
+3. **The frozen kits, read live.** All 67 live descriptions were read; exactly three carry "Bundle and save. Fast
+   tracked shipping on every kit." in their cross-link box: dive-light-kit 158124480574, kayak-deck-bag-kit
+   158124606956 and scuba-mesh-gear-bag-kit 158125441569. Nothing was changed, because removing it breaks the kits
+   freeze; the owner was asked to choose. `cross_links.py` still writes the same sentence into any new box.
+4. **New listings are written in a new order** (`_descriptionNote` in `_templates/product.json`, `docs/feedback-batch.md`
+   step 7): what the buyer gets first, in words they can picture; how it works with the number that matters; in the
+   pack; before you buy; then the store line "Everything that ships is listed above. If a photo shows something that
+   does not ship, we say so.", added only once every item a photo shows that does not ship is named. The value card's
+   big headline says what the buyer gets and the product name goes in its small line. Live listings keep their copy.
+Shown and not chosen, so unchanged: a caption first-line test after the 2026-10-13 read, and reordering the feedback
+request in `feedback_prep.py`.
