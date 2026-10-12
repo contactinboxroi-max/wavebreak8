@@ -9,8 +9,9 @@
       "sku_id": "12000056564934858",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "27.60",
+      "sku_price": "27.61",
       "offer_bulk_sale_price": "13.80",
+      "sku_available_stock": 100,
       "id": "14:691#Impeller Puller Kit",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -27,12 +28,13 @@
      },
      {
       "sku_attr": "14:1052#Left Right Scraper",
-      "offer_sale_price": "58.12",
+      "offer_sale_price": "58.16",
       "sku_id": "12000056564934859",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "116.25",
-      "offer_bulk_sale_price": "58.12",
+      "sku_price": "116.33",
+      "offer_bulk_sale_price": "58.16",
+      "sku_available_stock": 100,
       "id": "14:1052#Left Right Scraper",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -49,12 +51,13 @@
      },
      {
       "sku_attr": "14:200005100#Flywheel Puller Kit",
-      "offer_sale_price": "9.91",
+      "offer_sale_price": "9.93",
       "sku_id": "12000056564934860",
       "price_include_tax": false,
       "currency_code": "USD",
-      "sku_price": "19.83",
-      "offer_bulk_sale_price": "9.91",
+      "sku_price": "19.85",
+      "offer_bulk_sale_price": "9.93",
+      "sku_available_stock": 98,
       "id": "14:200005100#Flywheel Puller Kit",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -72,6 +75,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S93fd3f98d76244b29b67d47d557f6279C.jpg",
+       "ali_member_id": 6001576853,
+       "media_id": 5000485550789,
+       "media_url": "https://video.aliexpress-media.com/play/5000485550789.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/Sc174cf0280f94bb6b78a5917dfe25e98s.jpg;https://ae01.alicdn.com/kf/S0a9715bf1b924ecea4af2d2d5acf14deT.jpg;https://ae01.alicdn.com/kf/Sefa0d61896904d0abb0e598901fd648av.jpg;https://ae01.alicdn.com/kf/S06b7f1397cb84740bbd8e5965d63dd5cp.jpg;https://ae01.alicdn.com/kf/Sb2700c2ec69d4703b164c0021e72d3f1a.jpg;https://ae01.alicdn.com/kf/S886c5f108c9144ab8aac8431ec4900c0x.jpg"
    },
    "package_info_dto": {
@@ -143,7 +158,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "2151e81a17917002747742008",
-  "_trace_id_": "2102f1cd17917002747728952e10ca"
+  "request_id": "212a640e17917868214068626",
+  "_trace_id_": "2151fca717917868214043705e0f6e"
  }
 }
