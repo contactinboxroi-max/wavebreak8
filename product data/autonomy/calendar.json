@@ -479,6 +479,17 @@
    "done": true,
    "goal": "orders-arrive",
    "outcome": "Done 2026-10-11: products.py check read SHIPPING CHECK OK on 960047658881: buyers see Standard Shipping from outside US, 2026-10-21 to 2026-11-09, latest 29 days, needs 18 (supplier 14 + buy 2 + margin 2). 0 differences against the registry."
+  },
+  {
+   "id": "iron-remover-publish-followups",
+   "due": "2026-10-13",
+   "what": "Read the new iron powder remover listing's delivery dates and retry its volume discount",
+   "why": "Published 2026-10-12 (960057014092) after eBay's Browse reads were used up, so the delivery-date check could not run; the volume discount PUT returned 200 but eBay dropped the new id (normal for a fresh listing).",
+   "then": "After 07:00 UTC: python -c \"import shipping_policy_apply as S; S.check_shown('960057014092', 14)\" (must read OK, latest at least supplier 14 + buy + margin days), then python volume_pricing_apply.py and, if it still lists + 960057014092, python volume_pricing_apply.py --commit (dial VOLUME_JOIN auto). python products.py check iron-powder-rust-remover-100ml should then read 0 differences. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "orders-arrive"
   }
  ]
 }
