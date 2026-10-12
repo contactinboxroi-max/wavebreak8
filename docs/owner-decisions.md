@@ -1171,3 +1171,16 @@ yes to four things:
    big headline says what the buyer gets and the product name goes in its small line. Live listings keep their copy.
 Shown and not chosen, so unchanged: a caption first-line test after the 2026-10-13 read, and reordering the feedback
 request in `feedback_prep.py`.
+
+## 2026-10-12: one sentence removed from three frozen kits, an exception to the kits freeze (owner: "A")
+Shown two choices for the three kits found above (A: remove the one sentence now as an exception to the freeze, and from
+the tool that writes the boxes; B: leave it to 2026-11-15), the owner chose A. **Done:** "Bundle and save. Fast tracked
+shipping on every kit." now reads "Bundle and save." in the offer description buyers see on dive-light-kit
+(offer 217583260011, card 608d52d7), kayak-deck-bag-kit (offer 217606946011, card 4778013b) and scuba-mesh-gear-bag-kit
+(offer 217747245011, card 1e6c4869). Each: PUT 204, GET-verify showed the description exactly as intended, and price,
+quantity, policies, category and status unchanged; card redeemed. The inventory items carried no description, so they
+were not touched. `cross_links.py`, `docs/marketing/cross_links.md` and the 13 files in
+`docs/marketing/cross_link_blocks/` no longer carry the sentence. **The freeze itself is unchanged:** this was one
+exception for one false claim, and nothing else on the 16 kits may change before 2026-11-15. Found the same day and
+left for the owner: the store's website home page (`cloudflare/pages/public/index.html`, wavebreak8.pages.dev) also says
+"Fast tracked shipping", in its search description and in one of its cards.

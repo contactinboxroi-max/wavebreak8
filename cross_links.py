@@ -89,7 +89,7 @@ def build_block(by_key, key):
         '<ul style="list-style:none;padding:0;margin:0;font-size:16px;">'
         f"{items}</ul>"
         '<div style="font-size:13px;color:#6b7280;margin-top:10px;">'
-        "Bundle and save. Fast tracked shipping on every kit.</div>"
+        "Bundle and save.</div>"
         "</div>"
     )
 
