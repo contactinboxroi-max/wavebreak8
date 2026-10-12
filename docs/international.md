@@ -97,7 +97,7 @@ The owner added Standard International Shipping, $0.00, Canada only, to policy 4
 carries it, and a Toronto buyer (Browse, contextualLocation CA M5V3L9) sees free shipping with
 delivery estimated 2026-10-13 to 2026-12-01. The latest date sits far past real delivery (about
 4 handling days plus AliExpress's 7 to 11), so the promise is honest; the cost is that the window
-looks slow next to US sellers. Read on 2026-10-27 (calendar canada-test-read).
+looks slow next to US sellers. Read on 2026-11-27, moved from 2026-10-27 by the owner on 2026-10-12, with a pass rule set before any result (calendar canada-test-read).
 2026-09-27, later: fishing-pliers 158307060803 (not a frozen kit, but on the kits' policy
 424678066022) was moved to 426049561022 with the owner's yes (card 13eceffe). A Toronto buyer
 now sees free, 2026-10-13 to 2026-12-01; a US buyer's window went from 2026-10-07 to 10-27 to
