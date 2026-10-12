@@ -1,7 +1,7 @@
 {
   "_note": "Started 2026-10-02 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "solar-eye-car-light-red",
-  "status": "live",
+  "status": "ended",
   "ebay": {
     "sku": "SOLAR-EYE-CAR-LIGHT-RED",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
@@ -187,5 +187,6 @@
       "_note": "LIVE 2026-10-02 (offer 293723022011). Built by products.py from product data/products/solar-eye-car-light-red.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, second round, card 9aed4ea6 (owner: 'yes new title'; the first card c30b2b30, 'Yes', was voided because its title promised a USB cable the supplier's pack list does not name), in the 2% arm of the ad test. Solar eye LED car window light, red, category 71536 Car Lighting, a look-alike of the listing 407062854670 (33 sold in 84 days at $13.42). Found by scout.py on 2026-10-02.)."
     },
     "fulfillmentOrder": 40
-  }
+  },
+  "_endedNote": "Ended 2026-10-12: the supplier is dead and no backup exists"
 }
