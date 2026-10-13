@@ -562,7 +562,21 @@
         }
       ],
       "promotedPct": 0.02,
-      "_note": "LIVE 2026-09-26 (offer 277311055011). Single product from the daily feedback batch, card edfc5987 (owner: 'yes 1 and 2'). One fabric covered twin foam tube stopper, 93 cm (36.6 in), black, category 36022 Home & Garden: Decorative Accessories: Doorstops, published on the first attempt (no missing aspect). $13.79 at a 2% promoted bid: nets $6.24 for a buyer at the highest US tax, $7.09 with none; clears the floor at $8.98 too ($2.35). The lane is quiet: 9.3 units a month across 20 sampled sellers. Supplier AE 1005008219029146 option C (its own option photo says Black; the option name mislabels it chocolate) $1.98 + $1.99, stock 88 on 2026-09-26. Honesty bans in product data/products/door_draft_stopper_36in_black.json: no pest or insect claim, no warmth, cold or sound rating, no soundproofing wording; the buyer measures the door and the gap; the size is the supplier's own chart. Research record product data/kits/door_draft_stopper_36in.json. REPRICED 2026-09-26 13.79 -> 8.98 by door_draft_stopper_reprice_apply.py, card 54bec866: the one-product push; nets $2.35 at the highest US tax."
+      "_note": "LIVE 2026-09-26 (offer 277311055011). Single product from the daily feedback batch, card edfc5987 (owner: 'yes 1 and 2'). One fabric covered twin foam tube stopper, 93 cm (36.6 in), black, category 36022 Home & Garden: Decorative Accessories: Doorstops, published on the first attempt (no missing aspect). $13.79 at a 2% promoted bid: nets $6.24 for a buyer at the highest US tax, $7.09 with none; clears the floor at $8.98 too ($2.35). The lane is quiet: 9.3 units a month across 20 sampled sellers. Supplier AE 1005008219029146 option C (its own option photo says Black; the option name mislabels it chocolate) $1.98 + $1.99, stock 88 on 2026-09-26. Honesty bans in product data/products/door_draft_stopper_36in_black.json: no pest or insect claim, no warmth, cold or sound rating, no soundproofing wording; the buyer measures the door and the gap; the size is the supplier's own chart. Research record product data/kits/door_draft_stopper_36in.json. REPRICED 2026-09-26 13.79 -> 8.98 by door_draft_stopper_reprice_apply.py, card 54bec866: the one-product push; nets $2.35 at the highest US tax.",
+      "lifecycle": {
+        "fixes": [
+          {
+            "date": "2026-10-13",
+            "kind": "visibility",
+            "what": "detected by lifecycle.py --live: title 'Under Door Draft Stopper 36.6 in Fabric Blocker Noise and Light Guard Black' -> 'Under Door Draft Stopper 36.6 in Fabric Draft and Light Blocker Black'",
+            "before": {
+              "views": 1,
+              "impressions": 72
+            },
+            "before_window": "the 28 days to yesterday"
+          }
+        ]
+      }
     },
     {
       "key": "manicure_set_18pc_green",
