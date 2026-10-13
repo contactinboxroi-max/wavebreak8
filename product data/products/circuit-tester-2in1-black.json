@@ -1,12 +1,12 @@
 {
   "_note": "Started 2026-10-13 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
   "key": "circuit-tester-2in1-black",
-  "status": "draft",
+  "status": "live",
   "ebay": {
     "sku": "CIRCUIT-TESTER-2IN1-BLACK",
     "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
-    "itemId": null,
-    "offerId": null,
+    "itemId": "960061297270",
+    "offerId": "310631344011",
     "categoryId": "126406",
     "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. 126406 Electrical Testers, as the same tester (car-circuit-relay-tester-black, ended 2026-10-01) published in it. The comps 407223651813 and 407251588764 sit in eBay Motors 179478 (Electrical Testers, Test Leads), read 2026-10-13, which this tool cannot publish to (25005 under EBAY_US).",
     "quantity": 2,
@@ -57,27 +57,27 @@
       {
         "file": "kit images/circuit_tester_2in1_hero.png",
         "slug": "circuit-tester-2in1-hero",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/iZoAAeSwtEVqzf0e/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/circuit_tester_2in1_value.png",
         "slug": "circuit-tester-2in1-value",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/BJMAAeSwnSVqzf0g/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/circuit_tester_2in1_front.png",
         "slug": "circuit-tester-2in1-front",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/V5UAAeSwCiVqzf0g/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/circuit_tester_2in1_display.png",
         "slug": "circuit-tester-2in1-display",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ziQAAeSwqbtqzf0i/$_12.PNG?set_id=880000500F"
       },
       {
         "file": "kit images/circuit_tester_2in1_howto.png",
         "slug": "circuit-tester-2in1-howto",
-        "url": null
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/eaIAAeSwffVqzf0j/$_12.PNG?set_id=880000500F"
       }
     ],
     "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
@@ -148,5 +148,54 @@
     "research": "product data/batch_log.md (2026-10-12, ebay-407223651813) and product data/ae_api/3256812853317484.product.json",
     "summary": "Single product from the daily feedback batch, card 23e28c17 (replaces 7e85582b, owner 'Yes 1', after the supplier's price rose $0.04). A 2 in 1 automotive circuit and relay tester, black, category 126406 Electrical Testers, photo-matched to 407223651813 (2 sold in 25 days at $41.80 with shipping) and 407251588764 (8 in 14 days). Found by scout.py on 2026-10-12. Five own-composed photos of the black tester only: the red and blue units, the relays and the supplier's claim panels are left out, and a neighbouring unit's clamp is painted out of the colours frame."
   },
-  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish."
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "circuit-tester-2in1-black",
+      "itemId": "960061297270",
+      "title": "2in1 Automotive Circuit Tester Relay Tester Display Universal 12V 24V Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "41.30",
+          "landed": 30.4,
+          "costBeforeTax": 26.78,
+          "skus": [
+            "CIRCUIT-TESTER-2IN1-BLACK"
+          ],
+          "offers": [
+            "310631344011"
+          ]
+        }
+      ],
+      "promotedPct": 0.02,
+      "_note": "LIVE 2026-10-13 (offer 310631344011). Built by products.py from product data/products/circuit-tester-2in1-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 23e28c17 (replaces 7e85582b, owner 'Yes 1', after the supplier's price rose $0.04). A 2 in 1 automotive circuit and relay tester, black, category 126406 Electrical Testers, photo-matched to 407223651813 (2 sold in 25 days at $41.80 with shipping) and 407251588764 (8 in 14 days). Found by scout.py on 2026-10-12. Five own-composed photos of the black tester only: the red and blue units, the relays and the supplier's claim panels are left out, and a neighbouring unit's clamp is painted out of the colours frame.)."
+    },
+    "listingsOrder": 67,
+    "fulfillment": {
+      "itemId": "960061297270",
+      "title": "2in1 Automotive Circuit Tester Relay Tester Display Universal 12V 24V Black",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $41.30, SKU CIRCUIT-TESTER-2IN1-BLACK (offer 310631344011)",
+          "sku": "CIRCUIT-TESTER-2IN1-BLACK",
+          "components": [
+            {
+              "name": "2 in 1 automotive circuit and relay tester, black",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812853317484.html",
+              "isChoice": true,
+              "variantPick": "black",
+              "cost": 24.79,
+              "note": "KEBEDUMEI-Intercom Store (store 1103857094; item as described 4.6, communication 4.7, shipping 4.7). Choice item. Option black, sku 12000060119706097, $24.79 (list $52.74), stock 35, no one-per-buyer limit, freight $1.99 from CN 7 to 12 days (CAINIAO_FULFILLMENT_STD), read 2026-10-13 (the card of 2026-10-12 read $24.75 and 8 to 13 days). The item has 37 sales and 0 reviews. Spec: Brand Name NONE, Material ABS, Origin Mainland China, batteries not included, certification CE. Spec table frame: model DW833, circuit test DC 3.5 to 36 V, relay test 12 V / 24 V, 4 and 5 pin relays, LED work light, polarity lights."
+            }
+          ],
+          "cartRule": "One Choice cart, one item. $24.79 clears the $10 US free-ship threshold, but the freight read for this option gave $1.99, so the cost keeps the $1.99 (the higher figure). Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-13 (offer 310631344011). Built by products.py from product data/products/circuit-tester-2in1-black.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 23e28c17 (replaces 7e85582b, owner 'Yes 1', after the supplier's price rose $0.04). A 2 in 1 automotive circuit and relay tester, black, category 126406 Electrical Testers, photo-matched to 407223651813 (2 sold in 25 days at $41.80 with shipping) and 407251588764 (8 in 14 days). Found by scout.py on 2026-10-12. Five own-composed photos of the black tester only: the red and blue units, the relays and the supplier's claim panels are left out, and a neighbouring unit's clamp is painted out of the colours frame.)."
+    },
+    "fulfillmentOrder": 68
+  }
 }
