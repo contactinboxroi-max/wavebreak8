@@ -564,6 +564,17 @@
    "repeat_days": null,
    "last_read": null,
    "outcome": null
+  },
+  {
+   "id": "donkey-publish-followups",
+   "due": "2026-10-14",
+   "what": "Read the new donkey figurine listing's delivery dates and retry its volume discount",
+   "why": "Published 2026-10-13 (960063207679) after eBay's Browse reads for the day were used up, so the delivery-date check could not run (products.py check: 'LIVE delivery promise could not be read'); the volume discount request was taken but eBay had not added the new id yet (normal for a fresh listing).",
+   "then": "After 07:00 UTC: python -c \"import shipping_policy_apply as S; S.check_shown('960063207679', 14)\" (must read OK, latest at least supplier 14 + buy + margin days), then python volume_pricing_apply.py and, if it still lists + 960063207679, python volume_pricing_apply.py --commit (dial VOLUME_JOIN auto). python products.py check donkey-figurine-resin-black should then read 0 differences. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "orders-arrive"
   }
  ]
 }
