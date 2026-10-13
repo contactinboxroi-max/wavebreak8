@@ -111,9 +111,9 @@
  ],
  "limits": {
   "new_product_min_net_usd": {
-   "value": 1.0,
-   "plain": "A new single product must make at least $1.00 net per sale at the price that actually sells, even for a buyer at the highest US sales tax (buyer_tax_ceiling). That tax is added to the supplier's item and shipping AND to eBay's fee basis, and the ad is included. On Amazon the same $1.00 floor holds, with Amazon's fees ($0.99 per item on the Individual plan plus the category referral fee) in place of eBay's.",
-   "source": "docs/owner-decisions.md FIFTH amendment rule 1, 2026-09-24; worst-case tax added by owner go 2026-09-24; Amazon: owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries)",
+   "value": 3.0,
+   "plain": "A new single product must make at least $3.00 net per sale at the price that actually sells, even for a buyer at the highest US sales tax (buyer_tax_ceiling). That tax is added to the supplier's item and shipping AND to eBay's fee basis, and the ad is included. It applies to new cards only: live listings are not judged by it. On Amazon a $1.00 floor holds (set 2026-09-30, not part of the 2026-10-13 raise), with Amazon's fees ($0.99 per item on the Individual plan plus the category referral fee) in place of eBay's.",
+   "source": "owner \"yes 3$\", chat 2026-10-13, after Claude's read of the batch log: 30 of the 58 products that passed 2026-09-25 to 2026-10-13 make $3.00 or more at a 2% ad (docs/owner-decisions.md, 2026-10-13). Was 1.0: docs/owner-decisions.md FIFTH amendment rule 1, 2026-09-24; worst-case tax added by owner go 2026-09-24; Amazon: owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries)",
    "review_on": "2026-11-15"
   },
   "buyer_tax_ceiling": {
@@ -124,7 +124,7 @@
   },
   "new_product_default_ad": {
    "value": 0.12,
-   "plain": "The ad rate a new single product's card goes out at wherever it still nets the $1.00 floor for a buyer at the highest US tax; a card that does not goes out at 2%. Cards show profit at both.",
+   "plain": "The ad rate a new single product's card goes out at wherever it still nets the new-product floor (new_product_min_net_usd) for a buyer at the highest US tax; a card that does not goes out at 2%. Cards show profit at both.",
    "source": "owner \"go 12%\", 2026-10-13, after 12% won the ad test read that day (ebay-ad-rate-new-singles-2026-09: 2.9401 times the 2% arm's search impressions per listing-day), under decision 2 of \"Yes 1 to 6\", 2026-10-12. Was 0.02 (docs/feedback-batch.md, owner decision 2026-09-24)",
    "review_on": "2026-11-15"
   },

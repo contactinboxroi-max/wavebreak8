@@ -3,7 +3,7 @@
 **What it is for.** About 20 sales by 2026-11-15, because 8 of the 10 supporting positives age out
 between 2026-11-27 and 2026-12-30 and only about half of buyers leave feedback (29 feedbacks on 56
 items sold). `python scorecard.py` tracks it. The rules come from the FIFTH amendment (`docs/owner-decisions.md`; live values in the charter):
-**$1.00 net per sale or more, up to 5 new listings a day, the owner approves the batch in one
+**$3.00 net per sale or more (the charter's `new_product_min_net_usd`; $1.00 until owner "yes 3$", 2026-10-13), up to 5 new listings a day, the owner approves the batch in one
 reply, Claude publishes them one at a time.** Every other guardrail still binds.
 **The daily work behind it** (TWELFTH amendment, 2026-09-28) is in the charter, goal 3's `work`:
 a minimum of products checked a day, and a pass rate that, if it stays low for a week, means
@@ -124,7 +124,7 @@ rules; the code is how they are applied.
    whose title names balaclava, ski mask, manicure, pedicure or nail first, one at a time
    (`python scout.py item <eBay id> --log`), then fresh rows from `python demand_scan.py --per-cat
    100 36259 47945 260764 260772` (62175 Hats & Headwear is not in its list). Passing cards join
-   the day's 5. No card is a Halloween product or names Halloween. The $1.00 floor and every check
+   the day's 5. No card is a Halloween product or names Halloween. The floor and every check
    in step 3 are unchanged, and are never loosened to fill T2. New product files carry 2 units, not
    3 (decision 4, `_templates/product.json`). If the batch's pass rate falls under 1 in 20 over 7
    days, stop checking T2's groups first that day.
@@ -159,9 +159,9 @@ rules; the code is how they are applied.
      different count or size, a brand, or is missing a part the eBay listing includes.
    - **The price that actually sells for THIS product**, not the median of look-alikes.
      **SINCE 2026-10-04, THE CARD IS PRICED JUST UNDER IT (owner "Yes 1 and 2", for goal 3):**
-     $0.50 under the cheapest identical listing, or only as far under it as still nets $1.00 for a
+     $0.50 under the cheapest identical listing, or only as far under it as still nets the floor for a
      buyer at the highest US tax at the card's ad, never above it (`scout.undercut`, the default in
-     `scout.py confirm`). The $1.00 floor is unchanged. Why: views are the bottleneck (1,957 showings
+     `scout.py confirm`). The floor is unchanged by it. Why: views are the bottleneck (1,957 showings
      and 112 views across 43 listings in the 14 days to 2026-10-02, 1 sale), and a lower price than
      the identical listing helps both eBay's ranking and the buyer's choice.
    - **AliExpress search WITHOUT `sortBy` orders** (it hides relevant items), then the exact
@@ -183,10 +183,12 @@ rules; the code is how they are applied.
      2026-09-24, owner go; it replaced a 7.5% estimate that was right for one Florida address).
    - **Profit = `charter.new_product_net(price, cost, ad)`.** That tax is added to the cost AND
      to eBay's fee basis (eBay charges its fee and the ad on price plus the buyer's tax), with
-     the fee rates from `list.fees_basis()`. It must be **$1.00 or more at the proposed ad for a
-     buyer at the highest US tax**. Show the no-tax best case beside it (`tax=0`). **Since
+     the fee rates from `list.fees_basis()`. It must be **$3.00 or more at the proposed ad for a
+     buyer at the highest US tax** (the charter's `new_product_min_net_usd`, raised from $1.00 by the
+     owner's "yes 3$", 2026-10-13: 30 of the 58 products that passed 2026-09-25 to 2026-10-13 cleared
+     $3.00 at a 2% ad; live listings are not judged by it). Show the no-tax best case beside it (`tax=0`). **Since
      2026-10-14 a card goes at 12% (the charter's `new_product_default_ad`) wherever its worst case
-     still nets $1.00 at the card's price, else at 2%** (owner "go 12%", 2026-10-13, decision 2 of
+     still nets the floor at the card's price, else at 2%** (owner "go 12%", 2026-10-13, decision 2 of
      2026-10-12, after the ad test below). `scout.card_ad` picks it; `scout.py confirm` with no
      `--ad` uses it. Show 2% and 12% both. Was: propose 2% unless there is a reason.
    - **AD TEST, ENDED: read 2026-10-13, 12% won by its rule** (2.9401 times the 2% arm's search
@@ -210,7 +212,7 @@ rules; the code is how they are applied.
      **SINCE 2026-10-03, 12 DAYS OR FEWER IS FAVOURED (owner chose "12 days or fewer" after
      Claude's read that eBay shows the listings too rarely: 1,957 showings and 112 views across 43
      listings in the 14 days to 2026-10-02, 1 sale).** A preference, never a check: when a supplier
-     quotes a freight option that fits Expedited and the option still nets the $1.00 floor with
+     quotes a freight option that fits Expedited and the option still nets the floor with
      it, `scout.add_freight` takes it over a cheaper, slower one; `scout.rank` puts an option on
      Expedited ahead of a slower one after the photo evidence and before profit; and when more
      than 5 products pass in a day, the ones on Expedited become cards first. A slower supplier
@@ -236,7 +238,7 @@ rules; the code is how they are applied.
    supplier's max delivery days.
 5. **Record each pass as a card**, so the owner's yes can be checked later (since 2026-09-24):
    `python tickets.py propose NEW_LISTING <key> price=<p> cost=<c> ad=<a> title="<title>"
-   --summary "<supplier id and option, delivery, stock>"`. It refuses a card under the $1.00 floor
+   --summary "<supplier id and option, delivery, stock>"`. It refuses a card under the floor
    and a sixth card in one day, both read from the charter. **Show up to 5 passes in ONE message**:
    since 2026-09-24 that message is `python inbox.py --owner`, sent unchanged, which already
    numbers the cards and prints each one's title, price, cost, ad and net. Add after it, per card,

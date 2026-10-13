@@ -23,7 +23,7 @@ ONE PRODUCT, START TO END
      pass the speed filter. Conservative on purpose: a buyer can get it there. An option that only
      looks alike is judged at the lowest price ANY listing followed for the product sells at, or
      lower if its own photo sells for less.
-  5. EVERY option of every supplier product read is checked: net at that price $1.00 or more for a
+  5. EVERY option of every supplier product read is checked: net at that price at the floor or more for a
      buyer at the charter's highest US tax at the proposed ad (charter.new_product_net), no
      one-per-buyer promo, 20+ in stock, no brand in the spec, freight read (every survivor's),
      delivery that fits a shipping policy (shipping_policy_apply.policy_for), and, when both the
@@ -1173,7 +1173,7 @@ UNDERCUT = 0.50   # owner "Yes 1 and 2", 2026-10-04: price just under the cheape
 
 def undercut(sells, cost, ad):
     """The card's price: UNDERCUT under the cheapest identical listing's price, raised back toward
-    it only as far as the $1.00 worst-case floor needs, never above it (owner, 2026-10-04). A
+    it only as far as the worst-case floor needs, never above it (owner, 2026-10-04). A
     product that does not clear the floor at the competitor's own price already failed."""
     floor = charter.limit("new_product_min_net_usd")
     cents = round(sells * 100)
@@ -1186,7 +1186,7 @@ def undercut(sells, cost, ad):
 def confirm(key, title, name, price=None, ad=None, pick=1):
     """After the eye check: survivor number `pick` on the sheet becomes a card and a PASS line.
     The price defaults to undercut(): $0.50 under the price that sells, or as close under it as the
-    $1.00 floor allows; tickets.propose refuses one under the floor.
+    floor allows; tickets.propose refuses one under the floor.
 
     The card is filed under `name`, the product's own key (owner, 2026-10-03), because that is the
     key products.py publishes under: a card filed under the competitor's eBay id had to be voided

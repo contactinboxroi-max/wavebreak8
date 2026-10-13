@@ -1222,3 +1222,22 @@ charter goal `meta-clicks` (`targets`, `by`); `goals.g_meta_metrics` paces them.
 one thing, two such stretches stop the channel) is unchanged. The same day's test reads: no winner on posting time (9
 clicks, under 10), Reels lead card photos on reach (5.3077 times, 2 posts each), and the photo showcase Reel did not pass,
 so the steering wheel cover gets no video and Higgsfield is held to 2026-11-15.
+
+## 2026-10-13: new cards must make $3.00 a sale, not $1.00 (owner: "yes 3$")
+The owner asked about going viral, Shopify, and more profit per sale. Claude's answer: profit per sale first, because a viral
+post or a Shopify store pays little at today's margins. `verify.py --full` the same day: 53 live singles, middle price
+$14.99, middle worst-case profit $2.55; 21 of 53 make under $2.00 and 9 make $5.00 or more. The owner said yes to a read of
+the batch log: of the 58 different products that passed every check from 2026-09-25 to 2026-10-13 (19 days, about 3 a
+day), 30 make $3.00 or more at a 2% ad (about 1.6 a day), 15 to 17 at 12% (6 older rows record no 12% figure); 40 clear
+$2.00, 23 clear $4.00, 17 clear $5.00. The 30 average $6.44 a sale and the 28 below average $1.81; if every product sold
+equally often (not known), the 30 hold 79.2% of the profit. Both sales since 2026-09-24 (the manicure set, $3.22 at 2%;
+the funny face balaclava, $3.81 at 12%) would have passed. Said before the yes: about half as many new listings, which
+works against goal 3's count; the search would have to look about twice as long per card, and on 2026-10-13 it ran out of
+eBay's 5,000 daily reads; with 2 sales nothing shows whether pricier products sell more or less often. **The change:**
+charter `limits.new_product_min_net_usd` 1.0 to 3.0, from the 2026-10-14 batch. Every gate reads it (`scout.reprice`,
+`scout.card_ad`, `scout.undercut`, `tickets.propose`, `shortlist.clears_new_floor`, `winner_match`), so a card goes at
+12% where it still makes $3.00, else at 2%, and no card under $3.00 at 2%. Live listings are not judged by it. Amazon's
+$1.00 floor (2026-09-30) is not part of it. The selftests in `tickets.py` and `shortlist.py` used $1.00 examples and now
+use a $12.99 card at a $5.93 cost ($3.37 at 2%). The daily operator routine's step 4d (a backup for a live
+listing's dead supplier) named `new_product_min_net_usd`; it now names $1.00, the floor live listings were listed under,
+so a dead supplier cannot end a live listing that a $1.00 backup would keep.
