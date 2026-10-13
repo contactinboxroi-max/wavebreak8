@@ -150,7 +150,8 @@
     },
     {
       "id": "ebay-ad-rate-new-singles-2026-09",
-      "status": "REGISTERED",
+      "status": "CLOSED",
+      "outcome": "READ 2026-10-13: 12% WINS by the win rule, 2.9401 times (search impressions per listing-day: 12% arm 381 over 59 = 6.4576, 2% arm 123 over 56 = 2.1964). Two independent reads agreed. Sales 0 in both arms; views 7 against 4. A lead, not a finding: window-cleaner-magnetic-blue holds 236 of the 381 (without it 1.4046, no win); the four bracelets read 1.125 against 1.1875 (0.9474); eBay's all-pages TOTAL_IMPRESSION_TOTAL reads 12% at 23.1525 against 26.7143 a day (0.8667); 408 of the 924 possible 6/6 splits of the same 12 listings reach 1.5. Owner \"go 12%\", 2026-10-13, after seeing these caveats: charter new_product_default_ad 0.02 to 0.12, and scout.card_ad sends a card at 2% where 12% misses the $1.00 floor (decision 2 of 2026-10-12).",
       "surface": "ebay",
       "registeredOn": "2026-09-29",
       "readAfter": "2026-10-13",
@@ -182,7 +183,145 @@
         {"key": "leather-bracelet-tiger-eye-2stone", "arm": "ad12", "itemId": "960011522479"}, {"key": "leather-bracelet-braided-black-21cm", "arm": "ad2", "itemId": "960011525302"}
       ],
       "listing_set_note": "Filled 2026-10-02 from the cards (tickets.jsonl) and each product's worst-case net at 12% (charter.new_product_net), in the order proposed: 12, 2, 12, 2, 12. Out of the test, at 2%: window-squeegee-2in1-green ($0.72 at 12%) and the solar dragon card d8f513f0 (-$2.19 at 12%, not published). The 2% arm has 2 of the 3 the kill condition needs: the next in-test card proposed by 2026-10-06 goes at 2%. 2026-10-02, second round: solar-eye-car-light-red (card 9aed4ea6, $2.34 worst case at 12%, so in the test) went live at 2%, the third in the 2% arm; both arms now have 3. 2026-10-03: steering-wheel-cover-38cm-grey (card 3e28849c, $9.07 worst case at 12%) went live at 12%, the fourth in the 12% arm; it sits in 74723 Collectibles > Automobilia, not the comps' eBay Motors category 180120, which eBay refused from this tool (owner \"Yes 1\"), so its impressions are not comparable like for like. Later 2026-10-03: shoe-boxes-12pk-black (card 6e326999, -$4.08 worst case at 12%) went live at 2%, out of the test; el-wire-3m-blue-battery (card 6362dda3, $1.63 worst case at 12%, so in the test) went live at 2%, the fourth in the 2% arm, in 116022 String Lights, Fairy Lights. The same night it was replaced by el-wire-3m-7-colors (card 883c4642, owner \"yes\", the same wire in 7 colours at the same $12.99 and 2%, $1.48 worst case at 12% for pink): 960009205239 ended after about 2 hours with no sales, and 960009429264 takes its place in the 2% arm. Strict alternation would have put a new in-test card at 12%; the owner was shown that and chose 2% to keep the arms at 4 and 4. 2026-10-04 (owner \"Yes 1 to 5\"), in the order proposed, alternating from 12%: heart-bracelet-braided-red (card 9dfeecff, $1.38 worst case at 12%) at 12%, stone-bead-bracelet-multicolor (d6c12c1a, $1.40) at 2%, leather-bracelet-tiger-eye-2stone (c4f49ba5, $2.05) at 12%, leather-bracelet-braided-black-21cm (f7a401fe, $1.06) at 2%. Out of the test at 2%: stone-bead-bracelet-purple-braided (7ae73f86, $0.12 worst case at 12%). Arms now 6 and 6. All four sit in 261987 or 261999 jewelry categories, unlike the earlier home and car items, so they compare with each other better than with the rest.",
-      "results": null
+      "results": {
+        "readOn": "2026-10-13",
+        "metric": "LISTING_IMPRESSION_TOTAL (search results page plus store; store was 0) per listing-day, complete US Pacific days after the go-live day through 2026-10-12, live dates from eBay StartTime",
+        "ad12": {
+          "listings": 6,
+          "listing_days": 59,
+          "impressions": 381,
+          "imp_per_listing_day": 6.4576,
+          "views": 7,
+          "views_per_listing_day": 0.1186,
+          "sales": 0
+        },
+        "ad2": {
+          "listings": 6,
+          "listing_days": 56,
+          "impressions": 123,
+          "imp_per_listing_day": 2.1964,
+          "views": 4,
+          "views_per_listing_day": 0.0714,
+          "sales": 0
+        },
+        "ratio": 2.9401,
+        "rows": [
+          {
+            "key": "window-cleaner-magnetic-blue",
+            "arm": "ad12",
+            "itemId": "158368606307",
+            "days_counted": 12,
+            "impressions": 236,
+            "views": 3,
+            "sales": 0
+          },
+          {
+            "key": "closet-hanger-5tier-black",
+            "arm": "ad2",
+            "itemId": "158368615328",
+            "days_counted": 12,
+            "impressions": 10,
+            "views": 1,
+            "sales": 0
+          },
+          {
+            "key": "pants-hanger-multilayer-white",
+            "arm": "ad12",
+            "itemId": "158368670254",
+            "days_counted": 12,
+            "impressions": 9,
+            "views": 0,
+            "sales": 0
+          },
+          {
+            "key": "peacock-figurine-metal",
+            "arm": "ad2",
+            "itemId": "960003223263",
+            "days_counted": 10,
+            "impressions": 61,
+            "views": 0,
+            "sales": 0
+          },
+          {
+            "key": "parrot-eggs-5pc-white",
+            "arm": "ad12",
+            "itemId": "960003421015",
+            "days_counted": 10,
+            "impressions": 49,
+            "views": 1,
+            "sales": 0
+          },
+          {
+            "key": "solar-eye-car-light-red",
+            "arm": "ad2",
+            "itemId": "960004471801",
+            "days_counted": 9,
+            "impressions": 20,
+            "views": 0,
+            "sales": 0
+          },
+          {
+            "key": "steering-wheel-cover-38cm-grey",
+            "arm": "ad12",
+            "itemId": "960007583822",
+            "days_counted": 9,
+            "impressions": 69,
+            "views": 3,
+            "sales": 0
+          },
+          {
+            "key": "el-wire-3m-7-colors",
+            "arm": "ad2",
+            "itemId": "960009429264",
+            "days_counted": 9,
+            "impressions": 13,
+            "views": 2,
+            "sales": 0
+          },
+          {
+            "key": "heart-bracelet-braided-red",
+            "arm": "ad12",
+            "itemId": "960011480439",
+            "days_counted": 8,
+            "impressions": 8,
+            "views": 0,
+            "sales": 0
+          },
+          {
+            "key": "stone-bead-bracelet-multicolor",
+            "arm": "ad2",
+            "itemId": "960011518873",
+            "days_counted": 8,
+            "impressions": 6,
+            "views": 1,
+            "sales": 0
+          },
+          {
+            "key": "leather-bracelet-tiger-eye-2stone",
+            "arm": "ad12",
+            "itemId": "960011522479",
+            "days_counted": 8,
+            "impressions": 10,
+            "views": 0,
+            "sales": 0
+          },
+          {
+            "key": "leather-bracelet-braided-black-21cm",
+            "arm": "ad2",
+            "itemId": "960011525302",
+            "days_counted": 8,
+            "impressions": 13,
+            "views": 0,
+            "sales": 0
+          }
+        ],
+        "variants": {
+          "with go-live day": "6.5692 against 2.7143, ratio 2.4202",
+          "exact hours live": "6.6773 against 2.8283, ratio 2.3609",
+          "all-pages TOTAL_IMPRESSION_TOTAL": "23.1525 against 26.7143, ratio 0.8667",
+          "without window-cleaner-magnetic-blue": "3.0851 against 2.1964, ratio 1.4046"
+        }
+      }
     },
     {
       "id": "meta-photo-showcase-reel-2026-10",

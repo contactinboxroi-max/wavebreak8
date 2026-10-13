@@ -405,8 +405,20 @@ def delivery(opts):
 
 # ---------- the checks ----------
 
-def nets(price, cost):
+FALLBACK_AD = 0.02   # owner "go 12%", 2026-10-13: the charter's ad where it nets the floor, else 2%
+
+
+def card_ad(price, cost):
+    """The ad a card goes out at: the charter's default where the worst case still nets the
+    floor at `price`, else FALLBACK_AD (decision 2 of 2026-10-12, applied 2026-10-13)."""
     ad = charter.limit("new_product_default_ad")
+    if charter.new_product_net(price, cost, ad) >= charter.limit("new_product_min_net_usd"):
+        return ad
+    return min(ad, FALLBACK_AD)
+
+
+def nets(price, cost):
+    ad = card_ad(price, cost)
     f = lambda a, tax: round(charter.new_product_net(price, cost, a, tax=tax), 2)
     return {"worst": f(ad, None), "best": f(ad, 0), "worst12": f(PROMO_AD, None), "best12": f(PROMO_AD, 0),
             "ad": ad}
@@ -1187,7 +1199,10 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
     if (HERE / "product data" / "products" / f"{name}.json").exists():
         raise SystemExit(f"--name {name}: a product file with that key already exists")
     b = o["best"] = o["survivors"][pick - 1]
-    ad = float(ad if ad is not None else charter.limit("new_product_default_ad"))
+    if ad is None:
+        top = charter.limit("new_product_default_ad")
+        ad = card_ad(price or undercut(b["sells"], b["cost"], top), b["cost"])
+    ad = float(ad)
     price = float(price or undercut(b["sells"], b["cost"], ad))
     ev = b["evidence"][0]
     summary = (f"AE {b['pid']} {', '.join(map(str, b['props'].values())) or 'one option'} sku {b['sku']} "
@@ -1265,7 +1280,10 @@ def selftest():
     want("a $14.00 option at $12.99 fails on net", "net" in [f[0] for f in rows["dear"]["fails"]])
     want("the closest option ranks first", sorted(rows.values(), key=rank)[0]["sku"] == "ok")
     want("its net is the worst case, at the highest tax", rows["ok"]["nets"]["worst"] ==
-         round(charter.new_product_net(12.99, 4.99, charter.limit("new_product_default_ad")), 2))
+         round(charter.new_product_net(12.99, 4.99, card_ad(12.99, 4.99)), 2))
+    # The circuit tester, 2026-10-13: -$2.10 at 12% but $2.58 at 2%, so its card goes at 2%.
+    want("a card that misses the floor at the charter's ad goes at 2%", card_ad(41.30, 26.78) == FALLBACK_AD
+         and nets(41.30, 26.78)["worst"] == 2.58)
     _FREIGHT.clear()
     with um.patch.object(A, "freight", return_value=([{**opts[0], "max_delivery_days": 40}], None)):
         rows = judge(dict(prod, brand="FEICAN", skus=[sku("ok", "3.00", 50)]), 12.99, [], [], 0)

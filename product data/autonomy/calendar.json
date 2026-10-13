@@ -388,8 +388,10 @@
    "why": "Owner \"Yes 1 and 2\", 2026-10-04: the planned 2026-11-04 read is too late to help 20 sales by 2026-11-15. Views are the bottleneck (1,957 showings and 112 views across 43 listings in the 14 days to 2026-10-02, 1 sale). MOVED AGAIN 2026-10-10 (owner \"Yes all\"): read on 2026-10-13, not 2026-10-18, the same day as the three Facebook and Instagram tests (product data/brand_ab.json).",
    "then": "Read impressions per listing-day for both arms over each listing's days live (up to 14), pooled per arm, with the win rule in product data/brand_ab.json (12% wins only at 1.5 times the 2% arm). IF 12% WINS (owner \"Yes 1 to 6\", 2026-10-12, decision 2 of the test plan): (a) new cards from 2026-10-14 go out at 12% wherever they still net $1.00 worst case, else at 2%; (b) change charter limits.new_product_default_ad from 0.02 to 0.12, shown in plain words and committed to master the same day (the owner already said yes to it); (c) show the owner the exact list of young non-kit live singles that still net $1.00 at 12% and whose first fix (day 28) comes after 2026-11-02, and move each only after its own yes, at most 2 a day (the owner granted these an exception to the no-change-in-28-days rule). Older listings keep their ad and go to test T3. If 12% does not win, say so and keep 2%. THE FIVE BRACELET PRICE CUTS ARE HELD (owner \"Yes 1 to 6\", 2026-10-12, decision 3): no reprice now. Each bracelet gets the fix lifecycle.py names at its day 28 (about 2026-11-02), under test T3 (product data/brand_ab.json). NEVER run reprice_apply.py: it is the 2026-07-17 one-off with fixed targets, and --commit would set the frozen pro-dive-kit's 4 Mask offers to $39.99 and reprice the snorkel care kit.",
    "repeat_days": null,
-   "done": false,
-   "goal": "feedback-runway"
+   "done": true,
+   "goal": "feedback-runway",
+   "last_read": "2026-10-13",
+   "outcome": "Done 2026-10-13: 12% WON by the rule, 2.9401 times (6.4576 against 2.1964 search impressions per listing-day; 0 sales in both arms); a lead, not a finding (caveats in product data/brand_ab.json). Owner \"go 12%\" the same day: (a) and (b) applied, charter new_product_default_ad 0.12 and scout.card_ad (2% where 12% misses the $1.00 floor). (c) 7 young singles qualify (car-plastic-restorer-100ml, iron-powder-rust-remover-100ml, meat-scraper-fat-trimmer-2pc, cross-leather-bracelet-gold, heated-steering-wheel-cover-12v-black, fryer-basket-steel-18cm, meatball-spoon-maker-steel); 3 more have day 28 ON 2026-11-02 (steam-hair-brush-3in1-beige, toilet-flapper-vormax-kit, solar-dragon-garden-light-black), the owner's call. Each moves on its own PROMO yes, at most 2 a day."
   },
   {
    "id": "fulfilment-dial-expiry",
@@ -487,9 +489,10 @@
    "why": "Published 2026-10-12 (960057014092) after eBay's Browse reads were used up, so the delivery-date check could not run; the volume discount PUT returned 200 but eBay dropped the new id (normal for a fresh listing).",
    "then": "After 07:00 UTC: python -c \"import shipping_policy_apply as S; S.check_shown('960057014092', 14)\" (must read OK, latest at least supplier 14 + buy + margin days), then python volume_pricing_apply.py and, if it still lists + 960057014092, python volume_pricing_apply.py --commit (dial VOLUME_JOIN auto). python products.py check iron-powder-rust-remover-100ml should then read 0 differences. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "orders-arrive"
+   "last_read": "2026-10-13",
+   "outcome": "Done 2026-10-13: SHIPPING CHECK OK on 960057014092: buyers see Standard Shipping from outside US, 2026-10-23 to 2026-11-12, latest 30 days, needs 18 (supplier 14 + buy 2 + margin 2). volume_pricing_apply.py dry run: already enrolled (57 of 57 wanted, nothing to add; the daily operator redeemed VOLUME_JOIN ticket 135e0249 at 08:57 UTC). products.py check: 0 differences.",
+   "goal": "orders-arrive",
+   "done": true
   },
   {
    "id": "t4-offer1-read",

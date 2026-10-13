@@ -121,9 +121,9 @@
    "review_on": "2026-12-31"
   },
   "new_product_default_ad": {
-   "value": 0.02,
-   "plain": "The ad rate proposed for a new single product unless there is a reason for another. Cards show profit at this rate and at 12%.",
-   "source": "docs/feedback-batch.md, owner decision 2026-09-24",
+   "value": 0.12,
+   "plain": "The ad rate a new single product's card goes out at wherever it still nets the $1.00 floor for a buyer at the highest US tax; a card that does not goes out at 2%. Cards show profit at both.",
+   "source": "owner \"go 12%\", 2026-10-13, after 12% won the ad test read that day (ebay-ad-rate-new-singles-2026-09: 2.9401 times the 2% arm's search impressions per listing-day), under decision 2 of \"Yes 1 to 6\", 2026-10-12. Was 0.02 (docs/feedback-batch.md, owner decision 2026-09-24)",
    "review_on": "2026-11-15"
   },
   "new_listings_per_day": {

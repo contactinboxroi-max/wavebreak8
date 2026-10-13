@@ -1201,3 +1201,14 @@ the buyer pays). Offer records put 56 of the 67 live listings on WB8 Returns; th
 on every one of them, so no live listing uses the buyer-pays policy. eBay's Browse API answered 2001 "Too many requests"
 all evening (its daily limit), which is also why delivery dates could not be read earlier. Still open: the page
 describes the store as water-gear bundles.
+
+## 2026-10-13: new cards go at 12% where they still net $1.00, else 2% (owner: "go 12%")
+The ad test (`ebay-ad-rate-new-singles-2026-09`) was read on 2026-10-13 by two independent reads that agreed: 12% won by
+its rule, 2.9401 times the 2% arm's search impressions per listing-day (6.4576 against 2.1964), with 0 sales in both arms.
+Claude showed the owner why it is a lead, not a finding: one listing (the window cleaner) holds 236 of the 12% arm's 381
+impressions and without it the ratio is 1.4046; the four bracelets show no lift; eBay's all-pages impression total puts
+12% at 0.8667 times 2%; and 44.2% of random 6/6 splits of the same 12 listings reach the 1.5 bar. The owner said "go
+12%", applying decision 2 of 2026-10-12: charter `limits.new_product_default_ad` 0.02 to 0.12, and `scout.card_ad` sends a
+card at 2% where its worst case at 12% misses the $1.00 floor (without it, the new default would have failed every
+product that clears $1.00 only at 2%). The young singles that qualify to move (7, plus 3 whose day 28 falls on 2026-11-02
+itself) move one PROMO yes each, at most 2 a day. Results in `product data/brand_ab.json`; calendar `ad-test-early-readout`.

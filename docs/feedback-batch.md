@@ -184,9 +184,17 @@ rules; the code is how they are applied.
    - **Profit = `charter.new_product_net(price, cost, ad)`.** That tax is added to the cost AND
      to eBay's fee basis (eBay charges its fee and the ad on price plus the buyer's tax), with
      the fee rates from `list.fees_basis()`. It must be **$1.00 or more at the proposed ad for a
-     buyer at the highest US tax**. Show the no-tax best case beside it (`tax=0`). Propose 2%
-     unless there is a reason, and show 2% and 12% both.
-   - **AD TEST, cards proposed 2026-09-30 to 2026-10-06 (owner "yes, test ads on tomorrow's
+     buyer at the highest US tax**. Show the no-tax best case beside it (`tax=0`). **Since
+     2026-10-14 a card goes at 12% (the charter's `new_product_default_ad`) wherever its worst case
+     still nets $1.00 at the card's price, else at 2%** (owner "go 12%", 2026-10-13, decision 2 of
+     2026-10-12, after the ad test below). `scout.card_ad` picks it; `scout.py confirm` with no
+     `--ad` uses it. Show 2% and 12% both. Was: propose 2% unless there is a reason.
+   - **AD TEST, ENDED: read 2026-10-13, 12% won by its rule** (2.9401 times the 2% arm's search
+     impressions per listing-day, 6.4576 against 2.1964; 0 sales in both arms). A lead, not a
+     finding: the window cleaner carried 236 of the 12% arm's 381 impressions (without it, 1.4046),
+     the four bracelets showed no lift, and eBay's all-pages impression total put 12% at 0.8667
+     times 2%. Results in `product data/brand_ab.json`. The text below is the record of how it ran.
+     **AD TEST, cards proposed 2026-09-30 to 2026-10-06 (owner "yes, test ads on tomorrow's
      cards", 2026-09-29; `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`; read early, on 2026-10-13: moved from 2026-11-04 to 2026-10-18, owner "Yes 1 and 2", 2026-10-04, because a 2026-11-04 read is too late for goal 3, then to 2026-10-13, owner "Yes all", 2026-10-10; calendar `ad-test-early-readout`).** A pass
      whose profit at 12% is still $1.00 or more for the highest-tax buyer is IN the test; the
      in-test cards alternate by the order they are proposed, across days, starting with 12%

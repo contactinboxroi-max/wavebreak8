@@ -347,7 +347,7 @@ def selftest():
     want("PURCHASE reads never", dial("PURCHASE")[0] == "never")
 
     # The remote organizer: $7.99, $2.52 + $1.99 before tax, 2% ad (2026-09-24 figures).
-    worst, best = new_product_net(7.99, 4.51), new_product_net(7.99, 4.51, tax=0)
+    worst, best = new_product_net(7.99, 4.51, 0.02), new_product_net(7.99, 4.51, 0.02, tax=0)
     want("the organizer's worst case ($1.04) is under its no-tax case ($1.83)",
          round(worst, 2) == 1.04 and round(best, 2) == 1.83)
     want("the buyer's tax moves eBay's fee too, not only the cost",
