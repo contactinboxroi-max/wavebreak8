@@ -87,7 +87,8 @@
     },
     {
       "id": "meta-time-of-day-2026-09",
-      "status": "REGISTERED",
+      "status": "CLOSED",
+      "outcome": "READ 2026-10-13 at 13:48 UTC (early, at the owner's request): NOT ENOUGH EXPOSURE, no winner. 9 clicks can be tied to the test posts (0 Facebook link clicks; 9 Instagram bio taps: post 2 curtain lights 7, post 13 balaclava 2), under the kill condition's 10 (account-wide bio taps 2026-09-29 to 2026-10-02: 11). By the time each post actually went out, Instagram: morning 0 taps in 58 views, afternoon 2 in 61, evening 7 in 88; Facebook 0 link clicks in every arm. Across all posts to 2026-10-13, the 01:00 UTC posts drew 13 of the 15 taps Meta ties to a post: a lead only, the products differ. The rule's next step: swap the arms in the next batch.",
       "surface": "facebook and instagram",
       "registeredOn": "2026-09-28",
       "readAfter": "2026-10-13",
@@ -132,7 +133,8 @@
     },
     {
       "id": "meta-card-vs-full-reel-2026-10",
-      "status": "REGISTERED",
+      "status": "CLOSED",
+      "outcome": "READ 2026-10-13 at 13:46 UTC (early, at the owner's request; post 44 was 70.64 hours old): FULL_REEL LEADS, median Instagram reach 34.5 (post 43: 48, post 44: 21) against 6.5 (post 36: 7, post 37: 6), 5.3077 times. A lead, not a finding: 2 posts per arm, different products. Saves and shares 0 on all four; a Reel carries no link, so its clicks cannot be read. Re-check of post 44 after 72 hours set for 15:12 UTC.",
       "surface": "facebook and instagram",
       "registeredOn": "2026-10-02",
       "readAfter": "2026-10-13",
@@ -146,7 +148,40 @@
       "secondary_metrics": ["Instagram views, shares and saves per post", "Reel average watch time against its length", "Facebook views per post", "Instagram bio taps per day, account-wide, read beside the posts made that day"],
       "win_rule": "An arm wins only if its median reach per post is at least 1.5 times the other's. 7 card posts against at most 2 Reels, and the Reels are different products: a win is a lead, not a finding.",
       "kill_condition": "Fewer than 2 Reels posted by 2026-10-11: report NOT ENOUGH REELS and name no winner.",
-      "results": null
+      "results": {
+        "readOn": "2026-10-13T13:46Z",
+        "card": {
+          "36": {
+            "ig_reach": 7,
+            "ig_views": 16,
+            "fb_views": 2
+          },
+          "37": {
+            "ig_reach": 6,
+            "ig_views": 12,
+            "fb_views": 6
+          }
+        },
+        "full_reel": {
+          "43": {
+            "ig_reach": 48,
+            "ig_views": 47,
+            "ig_avg_watch_ms": 4076,
+            "length_s": 22.8
+          },
+          "44": {
+            "ig_reach": 21,
+            "ig_views": 32,
+            "ig_avg_watch_ms": 4518,
+            "length_s": 20
+          }
+        },
+        "median_reach": {
+          "card": 6.5,
+          "full_reel": 34.5
+        },
+        "ratio": 5.3077
+      }
     },
     {
       "id": "ebay-ad-rate-new-singles-2026-09",
@@ -325,7 +360,8 @@
     },
     {
       "id": "meta-photo-showcase-reel-2026-10",
-      "status": "REGISTERED",
+      "status": "CLOSED",
+      "outcome": "READ 2026-10-13 at 13:50 UTC (early, at the owner's request; post 44 was 70.70 hours old): DOES NOT PASS. Post 61 reached 21 Instagram accounts against a bar of 36 (0.75 times the footage Reels' median of 48; it is 0.4375 times), and held viewers 2,141 ms on average against a bar of 3,057 ms (0.75 times the median 4,076 ms; it is 0.525 times). Both are below. The 2026-10-01 rule (no photo showcase videos) stands.",
       "surface": "facebook and instagram",
       "registeredOn": "2026-10-07",
       "readAfter": "2026-10-13",
@@ -347,7 +383,42 @@
       "win_rule": "The photo showcase passes only if its 72-hour reach and average watch time are both at least 0.75 times the footage Reels' median. One post against three: a pass is a lead to try once more, not a rule change.",
       "kill_condition": "Post 61 not out by 2026-10-09: report NOT POSTED and name no result.",
       "also": "The eBay copy (cap_black, videoId 15b7c4881a10a45b31978ee1ffffb282) is attached to listing 960029050979 the same day; its effect on one listing cannot be read apart from the listing's own age, so it is not an arm.",
-      "results": null
+      "results": {
+        "readOn": "2026-10-13T13:50Z",
+        "photo_showcase_reel": {
+          "61": {
+            "ig_reach": 21,
+            "ig_views": 29,
+            "ig_avg_watch_ms": 2141,
+            "length_s": 14.8
+          }
+        },
+        "footage_reel": {
+          "58": {
+            "ig_reach": 80,
+            "ig_views": 82,
+            "ig_avg_watch_ms": 4071,
+            "length_s": 20
+          },
+          "43": {
+            "ig_reach": 48,
+            "ig_views": 47,
+            "ig_avg_watch_ms": 4076,
+            "length_s": 22.8
+          },
+          "44": {
+            "ig_reach": 21,
+            "ig_views": 32,
+            "ig_avg_watch_ms": 4518,
+            "length_s": 20
+          }
+        },
+        "bars": {
+          "reach": 36,
+          "avg_watch_ms": 3057
+        },
+        "verdict": "DOES NOT PASS"
+      }
     },
     {
       "id": "t1-five-a-day-2026-10",

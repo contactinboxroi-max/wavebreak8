@@ -264,7 +264,9 @@
    "then": "Read the clicks and views of the posts so far and show the owner the targets for one yes. Weigh the post count too: Hormozi's 2026-10-03 talk (docs/marketing/hormozi-frameworks.md) says the sellers doing best post the most, and the store posts about 1 a day under a cap of 3. The three Facebook and Instagram tests read the same day, after 15:08 UTC (product data/brand_ab.json, moved 2026-10-10, owner \"Yes all\"): show their results with the targets.",
    "repeat_days": null,
    "done": false,
-   "goal": "meta-clicks"
+   "goal": "meta-clicks",
+   "last_read": "2026-10-13",
+   "outcome": "Read 2026-10-13 (13:55 UTC): 38 posts, 18 clicks (all Instagram bio taps, 0 Facebook link clicks), 858 views since 2026-09-29; days 1 to 7: 16 clicks, 508 views from 17 posts; days 8 to 14: 2 clicks, 331 views from 19 recorded posts (post 59 was missing from meta_posted.json and was added). Proposed to the owner: 40 clicks and 2,500 views by 2026-11-15, 3 posts a day, no paid boosting. Waiting for the owner's yes."
   },
   {
    "id": "higgsfield-revisit",
@@ -273,8 +275,10 @@
    "why": "Owner, 2026-09-29: asked about integrating Higgsfield; answered not now. Findings and open questions in docs/marketing/meta.md, section Higgsfield.",
    "then": "With 14 days of photo-post clicks in hand, tell the owner in plain words whether a clip test is worth it. First check whether Meta requires an AI label and whether eBay allows AI-generated video. A test needs the owner's yes to change the 'only real footage' rule, and the account and payment are the owner's.",
    "repeat_days": null,
-   "done": false,
-   "goal": "meta-clicks"
+   "done": true,
+   "goal": "meta-clicks",
+   "last_read": "2026-10-13",
+   "outcome": "Done 2026-10-13: not worth a test now. Goal 7's main number is clicks, and every click Meta ties to a post came from a photo post or carousel (15 of 15); a Reel carries no link and Meta does not tie bio taps to a Reel, so a clip test could not be read on clicks. Reels do reach more (median 34.5 against 6.5 for card photos), but the photo showcase Reel failed its test. Meta asks for a hand-applied AI label on photorealistic AI video and meta_post.py cannot set one on a Facebook Reel; eBay allows AI video only if it shows exactly what ships, and bars other people's photos without permission. Price per Higgsfield's own blog of 2026-09-15: $15 a month for 200 credits, $49 for 1,000, $129 for 3,000; the free plan has no credits. Held to 2026-11-15 with the other new ideas."
   },
   {
    "id": "amazon-account-live",
@@ -366,9 +370,10 @@
    "why": "Owner, 2026-10-01: a new listing goes live before its video, and the video is added when it is made.",
    "then": "Make a mascot video (compose_video.py reel) from the supplier clip it records, read its contact sheet, have the owner watch it, then video_upload.py <job> --stage and video_attach.py <job> --commit (docs/video.md). video_audit.py is the only proof. Mark this done.",
    "repeat_days": null,
-   "last_read": "2026-10-07",
-   "outcome": "Held 2026-10-07 to 2026-10-13: the supplier clip (21.1 s) is real phone footage but only shows the cover leaning on a wall while the camera drifts; nothing is fitted or used. That is close to the photo showcase the owner rejected on 2026-10-07, so it waits for the test meta-photo-showcase-reel-2026-10 (read after 2026-10-12). If that test passes, build it; if not, mark this done with no video.",
-   "goal": "orders-arrive"
+   "last_read": "2026-10-13",
+   "outcome": "Done 2026-10-13 with no video, as this item said: meta-photo-showcase-reel-2026-10 did not pass (post 61 reach 21 against a bar of 36, average watch 2,141 ms against 3,057 ms), and the supplier clip only shows the cover leaning on a wall. The listing stays photo-only.",
+   "goal": "orders-arrive",
+   "done": true
   },
   {
    "id": "christmas-readout",
