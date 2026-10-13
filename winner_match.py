@@ -99,7 +99,8 @@ def ae_cost(tok, p):
 
 def main():
     cands = json.loads(Path(sys.argv[1]).read_text())
-    new_ad, new_floor = charter.limit("new_product_default_ad"), charter.limit("new_product_min_net_usd")
+    # The lowest ad a new card goes at (owner "go 12%", 2026-10-13: 12% where it nets $1.00, else 2%).
+    new_ad, new_floor = min(charter.limit("new_product_default_ad"), 0.02), charter.limit("new_product_min_net_usd")
     etok, atok = CS.token(), A.token()
     out = []
     for c in cands:

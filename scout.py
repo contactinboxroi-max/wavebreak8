@@ -417,11 +417,12 @@ def card_ad(price, cost):
     return min(ad, FALLBACK_AD)
 
 
-def nets(price, cost):
-    ad = card_ad(price, cost)
+def nets(price, cost, ad=None):
+    """Profit at the card's ad (card_ad unless given), plus at 12% and at 2% so a line can show both."""
+    ad = card_ad(price, cost) if ad is None else ad
     f = lambda a, tax: round(charter.new_product_net(price, cost, a, tax=tax), 2)
     return {"worst": f(ad, None), "best": f(ad, 0), "worst12": f(PROMO_AD, None), "best12": f(PROMO_AD, 0),
-            "ad": ad}
+            "worst2": f(FALLBACK_AD, None), "best2": f(FALLBACK_AD, 0), "ad": ad}
 
 
 def compact(rows):
@@ -573,7 +574,7 @@ def rank(r):
     before profit: a clip that shows what ships is what a Reel needs (charter goal 7)."""
     import shipping_policy_apply as SP
     return (len(r["fails"]), r["photo"] == "look-alike", r["photo"] != "photo-matched",
-            r.get("policy") != SP.EXPEDITED, not r.get("video"), -r["nets"]["worst"], not r["us"])
+            r.get("policy") != SP.EXPEDITED, not r.get("video"), -r["nets"]["worst12"], not r["us"])
 
 
 def follow(anchor, lane_rows, text_ids, seed_ids=()):
@@ -801,8 +802,13 @@ def line(o, verdict=None, day=None):
         sells = f"lane: {ln['read']} read of {ln['kept']} kept, {ln['fast']} with {MIN_SALES_30D}+ sales in 30 days"
     cost = f"${b.get('cost', b.get('price', 0)):.2f} before tax" + ("" if "cost" in b else " (item only)") if b else "-"
     n = b.get("nets")
-    profit = (f"{money(n['worst'])} to {money(n['best'])} at {n['ad']:.0%}, {money(n['worst12'])} to "
-              f"{money(n['best12'])} at 12%, at ${b['sells']:.2f}") if n else "-"
+    if n:   # the card's ad first, then the other rate (a 12% card shows 2%, a 2% card shows 12%)
+        alt = ((FALLBACK_AD, n.get("worst2"), n.get("best2")) if n["ad"] == PROMO_AD and "worst2" in n
+               else (PROMO_AD, n["worst12"], n["best12"]))
+        profit = (f"{money(n['worst'])} to {money(n['best'])} at {n['ad']:.0%}, {money(alt[1])} to "
+                  f"{money(alt[2])} at {alt[0]:.0%}, at ${b['sells']:.2f}")
+    else:
+        profit = "-"
     v = verdict or f"{o['verdict']}, {o['reason']}"
     text = (f"{day or today()} | {o['name']} ({o['key']}) | {sup} | {sells} | {cost} | {profit} | "
             f"{v} (scout) | {o['group']} | {b.get('maxDays', 'not read') if b else 'n/a'}")
@@ -862,7 +868,7 @@ def sheet(o):
                 out.paste(Image.open(io.BytesIO(raw)).convert("RGB").resize((396, 396)), (400 * i, 430 * j))
         d.text((4, 430 * j + 402), f"{j + 1}. eBay {ev['legacyId']} ${ev['total']:.2f} | AE {r['pid']} "
                f"{', '.join(map(str, r['props'].values()))} ${r['cost']:.2f} | {r['photo']} | "
-               f"nets ${r['nets']['worst']:.2f} | supplier video: {'yes' if r.get('video') else 'none'}",
+               f"nets ${r['nets']['worst']:.2f} at {r['nets']['ad']:.0%} | supplier video: {'yes' if r.get('video') else 'none'}",
                fill="black")
         d.text((4, 430 * j + 416), f"eBay title: {ev.get('title', '')}", fill="black")
     path = RUNS / "eye" / f"{o['key']}.jpg"
@@ -1212,7 +1218,7 @@ def confirm(key, title, name, price=None, ad=None, pick=1):
                + (", ".join(b.get("video") or []) or "none"))
     card = tickets.propose("NEW_LISTING", name, {"price": price, "cost": b["cost"], "ad": ad, "title": title},
                            summary=f"from {key}. {summary}")
-    b["sells"], b["nets"] = price, nets(price, b["cost"])
+    b["sells"], b["nets"] = price, nets(price, b["cost"], ad)
     append_log(line(o, verdict=f"PASS, card {card['id']} ({name}), photos checked by Claude"))
     print(f"card {card['id']} proposed under {name}; PASS line written")
 
@@ -1284,6 +1290,10 @@ def selftest():
     # The circuit tester, 2026-10-13: -$2.10 at 12% but $2.58 at 2%, so its card goes at 2%.
     want("a card that misses the floor at the charter's ad goes at 2%", card_ad(41.30, 26.78) == FALLBACK_AD
          and nets(41.30, 26.78)["worst"] == 2.58)
+    # Review of 2026-10-13: a $7.00 option that clears only at 2% outranked a $6.00 one that clears at 12%.
+    two = lambda c: dict(fails=[], photo="photo-matched", policy=None, video=[], us=False, cost=c, nets=nets(12.99, c))
+    want("options rank by profit at one rate, not each at its own ad",
+         sorted([two(7.00), two(6.00)], key=rank)[0]["cost"] == 6.00)
     _FREIGHT.clear()
     with um.patch.object(A, "freight", return_value=([{**opts[0], "max_delivery_days": 40}], None)):
         rows = judge(dict(prod, brand="FEICAN", skus=[sku("ok", "3.00", 50)]), 12.99, [], [], 0)

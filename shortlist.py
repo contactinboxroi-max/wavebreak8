@@ -52,6 +52,7 @@ OUT_DIR = HERE / "product data" / "shortlist"
 SLACK = W.STAGE_B_SLACK
 PER_LANE = 3          # as-is reads per lane, cheapest distinct products first
 STOP_AFTER = 4        # runs in a row with no new pass (docs/sourcing-system.md section 6)
+CARD_AD_LOW = 0.02    # the lowest ad a new card goes at (owner "go 12%", 2026-10-13: 12% where it nets $1.00, else 2%)
 COLOURS = {"black", "white", "blue", "red", "green", "pink", "grey", "gray", "brown", "purple",
            "yellow", "orange", "beige", "silver", "gold", "navy", "multicolor", "khaki"}
 
@@ -183,7 +184,7 @@ def clears_new_floor(j):
         return False
     failed = [t for t, ok in j["tests"].items() if not ok]
     return (failed == ["20% at typical"] and
-            charter.new_product_net(j["typical"], j["landed"]) >= charter.limit("new_product_min_net_usd"))
+            charter.new_product_net(j["typical"], j["landed"], CARD_AD_LOW) >= charter.limit("new_product_min_net_usd"))
 
 
 def report(date, date_src, rows, seen, runs):
@@ -226,10 +227,10 @@ def report(date, date_src, rows, seen, runs):
     md += ["", "## Near misses (failed exactly one test)", ""]
     md += [f"- {m['title'][:60]} ({m['lane']}): failed "
            f"{', '.join(t for t, ok in m['tests'].items() if not ok)}" for m in misses] or ["None."]
-    floor, ad = charter.limit("new_product_min_net_usd"), charter.limit("new_product_default_ad")
+    floor, ad = charter.limit("new_product_min_net_usd"), CARD_AD_LOW
     md += ["", f"## Fail 20% but make ${floor:.2f} a sale at a {ad:.0%} ad (feedback-product candidates)", ""]
     md += [f"- {m['title'][:60]} ({m['lane']}): typical ${m['typical']}, landed ${m['landed']}, "
-           f"${charter.new_product_net(m['typical'], m['landed']):.2f} a sale" for m in feedback] or ["None."]
+           f"${charter.new_product_net(m['typical'], m['landed'], ad):.2f} a sale" for m in feedback] or ["None."]
     md += ["", "## What this report cannot tell you", "",
            "- Whether the product looks good, is well made, or copies someone's design (a takedown risk).",
            "- Whether the supplier's price is a one-off deal. The first real order is the test (owner decision, 2026-09-23).",

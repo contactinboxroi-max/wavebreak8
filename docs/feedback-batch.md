@@ -241,7 +241,7 @@ rules; the code is how they are applied.
    since 2026-09-24 that message is `python inbox.py --owner`, sent unchanged, which already
    numbers the cards and prints each one's title, price, cost, ad and net. Add after it, per card,
    what it cannot know: the supplier's option photo, the
-   proposed title, price, cost before tax, profit at the proposed ad and at 12% (worst and best
+   proposed title, price, cost before tax, profit at 2% and at 12% (worst and best
    case), the ad %, the
    supplier link with its rating and sales, delivery estimate, stock, and the honesty bans the
    copy must keep. **Zero passes is a valid answer**: say so, and say what was checked.

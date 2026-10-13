@@ -41,7 +41,7 @@ COUNTRIES = {"GB": 0.20, "CA": 0.0, "AU": 0.10, "DE": 0.19}
 FLAGS = {"DE": "BLOCKED: eBay's IOSS number cannot go on an AliExpress parcel",
          "CA": "buyer may pay tax at the door; eBay does not collect it"}
 EXTRA_INTL_FEE = 0.0165      # added on the tax-inclusive basis, worst case (see docstring)
-AD = 0.02
+AD = 0.02                    # only when a listing row has no promotedPct; each listing's own ad is used
 
 
 def singles():
@@ -60,7 +60,8 @@ def singles():
             continue   # the 16 kits are frozen and multi-part; this screen is for singles
         skus = sorted(set(re.findall(r"12000\d{12}", t)))
         out.append((key, float(rows[key]["tiers"][0]["price"]), pid,
-                    skus[0] if len(skus) == 1 else None, str(c.get("variantPick") or "")))
+                    skus[0] if len(skus) == 1 else None, str(c.get("variantPick") or ""),
+                    float(rows[key].get("promotedPct", AD))))
     return out
 
 
@@ -84,7 +85,7 @@ def main():
     tok = A.token()
     today = date.today().isoformat()
     rows = []
-    for key, price, pid, sku, pick in singles():
+    for key, price, pid, sku, pick, ad in singles():
         if not sku:
             sku, why = pick_sku(pid, pick, tok)
             if not sku:
@@ -119,23 +120,23 @@ def main():
                 continue
             cost = item + fee
             if cc == "US":
-                net = charter.new_product_net(price, cost, AD)
+                net = charter.new_product_net(price, cost, ad)
                 print(f"  US: ship ${fee:.2f}, {o['min_delivery_days']}-{o['max_delivery_days']} days, "
                       f"cost ${cost:.2f}, net ${net:.2f} (highest US tax)")
-                rows.append({"key": key, "country": cc, "ships": True, "fee": fee, "cost": cost,
+                rows.append({"key": key, "country": cc, "ships": True, "fee": fee, "cost": cost, "ad": ad,
                              "days": [o["min_delivery_days"], o["max_delivery_days"]], "net": net})
                 continue
             tax = COUNTRIES[cc]
-            net = charter.new_product_net(price, cost, AD, tax=tax) - price * (1 + tax) * EXTRA_INTL_FEE
+            net = charter.new_product_net(price, cost, ad, tax=tax) - price * (1 + tax) * EXTRA_INTL_FEE
             flag = FLAGS.get(cc, "")
             print(f"  {cc}: ship ${fee:.2f}, {o['min_delivery_days']}-{o['max_delivery_days']} days, "
                   f"cost ${cost:.2f}, net ${net:.2f} at {tax:.0%} tax{'  ' + flag if flag else ''}")
-            rows.append({"key": key, "country": cc, "ships": True, "fee": fee, "cost": cost,
+            rows.append({"key": key, "country": cc, "ships": True, "fee": fee, "cost": cost, "ad": ad,
                          "days": [o["min_delivery_days"], o["max_delivery_days"]],
                          "tax": tax, "net": round(net, 2), "flag": flag})
     if "--json" in sys.argv:
         out = HERE / "product data" / f"intl_screen_{today}.json"
-        out.write_text(json.dumps({"date": today, "ad": AD, "extraIntlFee": EXTRA_INTL_FEE,
+        out.write_text(json.dumps({"date": today, "ad": "each listing's promotedPct (listings.json)", "extraIntlFee": EXTRA_INTL_FEE,
                                    "rows": rows}, indent=1) + "\n")
         print(f"\nwrote {out.relative_to(HERE)}")
 
