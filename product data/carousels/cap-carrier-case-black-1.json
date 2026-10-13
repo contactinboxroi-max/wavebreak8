@@ -1,0 +1,77 @@
+{
+  "job": "cap-carrier-case-black-1",
+  "key": "cap-carrier-case-black",
+  "framework": "product story (docs/marketing/carousel.md)",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/cap_carrier_hero.png",
+      "crop": [
+        0.2,
+        0.15,
+        0.8,
+        0.9
+      ],
+      "title": "Caps squashed in the bag?",
+      "say": "Swipe, I'll show you the case.",
+      "fit": "contain"
+    },
+    {
+      "kind": "statement",
+      "title": "Keep your caps in shape",
+      "lines": [
+        "A hard shell case shaped like a cap.",
+        "Zip it shut and carry it by the top handle."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/cap_carrier_value.png",
+      "crop": [
+        0.04,
+        0.24,
+        0.5,
+        0.73
+      ],
+      "fit": "cover",
+      "title": "How it works",
+      "steps": [
+        "Stack your caps inside",
+        "Zip it shut",
+        "Carry it by the top handle"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/cap_carrier_size.png",
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.65
+      ],
+      "fit": "contain",
+      "title": "Size and pack",
+      "lines": [
+        "In the pack: 1 case",
+        "About 32.5 x 25 x 13 cm (12.8 x 9.8 x 5.1 in)",
+        "Black, with air holes",
+        "Caps are not included"
+      ]
+    },
+    {
+      "kind": "statement",
+      "title": "What it is not",
+      "lines": [
+        "Caps are not included.",
+        "Sizes are the supplier's measurements and can differ slightly."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "18.99",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}

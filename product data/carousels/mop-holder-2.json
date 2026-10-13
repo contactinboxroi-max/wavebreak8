@@ -1,0 +1,76 @@
+{
+  "job": "mop-holder-2",
+  "key": "mop-holder-6-colors",
+  "framework": "product story (docs/marketing/carousel.md)",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/mop_colors_in_use.png",
+      "crop": [
+        0.5,
+        0.12,
+        0.72,
+        0.82
+      ],
+      "title": "Where does the broom go?",
+      "say": "Swipe, it hangs on the wall.",
+      "fit": "contain"
+    },
+    {
+      "kind": "statement",
+      "title": "Handle off the floor",
+      "lines": [
+        "Peel, press and slide on the clip.",
+        "No drilling."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/mop_colors_value.png",
+      "crop": [
+        0.03,
+        0.2,
+        0.51,
+        0.75
+      ],
+      "fit": "contain",
+      "title": "How it goes up",
+      "steps": [
+        "Wipe the wall clean",
+        "Peel the pad and press it on without bubbles",
+        "Slide the clip onto the pad"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/mop_colors_in_use.png",
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.9
+      ],
+      "fit": "contain",
+      "title": "In the pack",
+      "lines": [
+        "6 clips of that one colour",
+        "Pick white or grey",
+        "Mop and broom not included"
+      ]
+    },
+    {
+      "kind": "statement",
+      "title": "What it is not",
+      "lines": [
+        "For smooth, clean walls only",
+        "Not for stucco, wallpaper or natural marble"
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "11.99",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}

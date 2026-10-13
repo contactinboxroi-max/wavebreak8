@@ -1,0 +1,76 @@
+{
+  "job": "multicolor-bracelet-2",
+  "key": "stone-bead-bracelet-multicolor",
+  "framework": "product story (docs/marketing/carousel.md)",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/multicolor_bracelet_size.png",
+      "crop": [
+        0.03,
+        0.25,
+        0.51,
+        0.74
+      ],
+      "title": "Need a bracelet that adjusts?",
+      "say": "Swipe, I'll show you the fit."
+    },
+    {
+      "kind": "statement",
+      "title": "Slides to fit",
+      "lines": [
+        "Pull the cords to tighten, slide them back to loosen.",
+        "About 16 to 26 cm around (6.3 to 10.2 in)."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/multicolor_bracelet_value.png",
+      "crop": [
+        0.03,
+        0.25,
+        0.51,
+        0.74
+      ],
+      "fit": "cover",
+      "title": "How to wear it",
+      "steps": [
+        "Slide the knot back to loosen",
+        "Put it on your wrist",
+        "Pull the cords to tighten"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/multicolor_bracelet_flat.png",
+      "crop": [
+        0.1,
+        0.2,
+        0.9,
+        0.85
+      ],
+      "fit": "cover",
+      "title": "In the pack",
+      "lines": [
+        "In the pack: 1 bracelet",
+        "4 mm beads, gold tone spacers",
+        "Sliding knot closure",
+        "For men and women"
+      ]
+    },
+    {
+      "kind": "statement",
+      "title": "What it is not",
+      "lines": [
+        "No box or bag, the bracelet comes on its own.",
+        "Stone beads vary a little in colour and pattern."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "12.98",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}
