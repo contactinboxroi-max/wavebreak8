@@ -79,7 +79,7 @@
   },
   "money": {
     "price": "18.49",
-    "promotedPct": 0.02,
+    "promotedPct": 0.12,
     "costBeforeTax": 6.58,
     "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
   },
@@ -153,7 +153,7 @@
           ]
         }
       ],
-      "promotedPct": 0.02,
+      "promotedPct": 0.12,
       "_note": "LIVE 2026-10-07 (offer 303134945011). Built by products.py from product data/products/car-plastic-restorer-100ml.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch, card 38ae5a4a (replaces aa53fad4, approved 'yes 1 to 5', whose title was 81 characters; fixed under the owner's 'Of Course you can change it'), at a 2% ad. Car plastic restorer black lotion with sponge, photo-matched to 178167151235 ($18.99, 11 in 133 days), category 179462. Found by scout.py on 2026-10-07. Standard shipping by rule (supplier max 14 days).)."
     },
     "listingsOrder": 54,
