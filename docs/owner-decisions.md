@@ -1212,3 +1212,13 @@ impressions and without it the ratio is 1.4046; the four bracelets show no lift;
 card at 2% where its worst case at 12% misses the $1.00 floor (without it, the new default would have failed every
 product that clears $1.00 only at 2%). The young singles that qualify to move (7, plus 3 whose day 28 falls on 2026-11-02
 itself) move one PROMO yes each, at most 2 a day. Results in `product data/brand_ab.json`; calendar `ad-test-early-readout`.
+
+## 2026-10-13: goal 7's targets, 40 clicks and 2,500 views by 2026-11-15 (owner: "Yes targets")
+Day 14 of goal 7 (first post 2026-09-29). The read the same day: 38 posts, 18 clicks (all Instagram bio taps; 0 Facebook
+link clicks) and 858 views; 16 clicks in days 1 to 7 and 2 in days 8 to 14; every click Meta ties to a post came from a
+photo post or carousel. Claude proposed, and the owner said yes to: 40 clicks and 2,500 views by 2026-11-15, counted from
+2026-09-29 (about 4.7 clicks and 352 views a week from here), with 3 posts a day and no paid boosting unchanged. Written to
+charter goal `meta-clicks` (`targets`, `by`); `goals.g_meta_metrics` paces them. The 28-day rule (under 10 clicks changes
+one thing, two such stretches stop the channel) is unchanged. The same day's test reads: no winner on posting time (9
+clicks, under 10), Reels lead card photos on reach (5.3077 times, 2 posts each), and the photo showcase Reel did not pass,
+so the steering wheel cover gets no video and Higgsfield is held to 2026-11-15.
