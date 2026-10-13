@@ -581,7 +581,7 @@
       "currency_code": "USD",
       "sku_price": "7.48",
       "offer_bulk_sale_price": "3.59",
-      "sku_available_stock": 295,
+      "sku_available_stock": 294,
       "id": "136:200002572#White;355:200043543#3x1M 100LEDS",
       "ae_sku_property_dtos": {
        "ae_sku_property_d_t_o": [
@@ -726,6 +726,18 @@
     ]
    },
    "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/seller/cover/4000183412238.jpg",
+       "ali_member_id": 6000060234,
+       "media_id": 4000183412238,
+       "media_url": "https://video.aliexpress-media.com/play/4000183412238.mp4"
+      }
+     ]
+    },
     "image_urls": "https://ae01.alicdn.com/kf/Sf14e112876224b17ac25659e1a45dc352.jpg;https://ae01.alicdn.com/kf/S3238299c64f142fcb4e36b8c2578c290i.jpg;https://ae01.alicdn.com/kf/Se5c6996198054c7fa87ccf40de3b85b7L.jpg;https://ae01.alicdn.com/kf/S68eb65d6562f493bba426daee38ca612h.jpg;https://ae01.alicdn.com/kf/S2b463bd3175942689043b294876dfc97Y.jpg;https://ae01.alicdn.com/kf/Scdb2f3b683b446c1a60ce1b08b6f32bcl.jpg"
    },
    "package_info_dto": {
@@ -959,7 +971,7 @@
   },
   "rsp_code": 200,
   "rsp_msg": "Call succeeds",
-  "request_id": "0bb49d8517918738896154538",
-  "_trace_id_": "2140da8b17918738896135938e0d05"
+  "request_id": "0babf45217918744052005751",
+  "_trace_id_": "2140f89017918744051977393e106e"
  }
 }
