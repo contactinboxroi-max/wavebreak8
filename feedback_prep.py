@@ -10,7 +10,9 @@ choice here. Checked 2026-08-04: Trading answers ErrorCode 2 "Unsupported API
 call" for both RequestFeedback and SendFeedbackReminder, the same answer an
 invented verb gets, while GetFeedback succeeds and LeaveFeedback returns a
 validation error (10009) proving a real verb behind it. There is no REST
-feedback API either. So "Request feedback" is a Seller Hub click, full stop.
+feedback API either. Nor is there a "Request feedback" button: the owner looked
+through every Seller Hub order menu on 2026-10-13 and found none, so the request
+is a Seller Hub "Message buyer" with the paste message below, sent by the owner.
 Unlike offers-to-watchers, which looked browser-bound and turned out to have a
 complete API (see watchers_send.py), this one really is browser-bound.
 Do not go looking for it again.
@@ -18,6 +20,7 @@ Do not go looking for it again.
     python feedback_prep.py                 # default window
     python feedback_prep.py --ship-min 10   # loosen "likely delivered" cutoff
     python feedback_prep.py --json          # also emit machine-readable list
+    python feedback_prep.py sent <order id> # record a request the owner sent, so it is never asked twice
 
 Candidate rule (per order line):
   * order has a ShippedTime (it left the door), AND
@@ -43,6 +46,7 @@ import active_listings as A
 DEFAULT_LOOKBACK = 30   # days of orders to scan: GetOrders answers Failure past 30 (2026-10-12)
 DEFAULT_SHIP_MIN = 12   # min days since ship to assume delivered + used
 DEFAULT_SHIP_MAX = 60   # don't nag orders older than this
+SENT = Path(__file__).with_name("product data") / "feedback_requests.json"   # order id -> date the owner asked
 
 REQUEST_MESSAGE = (
     "Hi, thanks for your order from wavebreak8. Hope it is working out well. "
@@ -130,6 +134,13 @@ def get_reviewed_pairs(token):
 
 
 def main():
+    if sys.argv[1:2] == ["sent"]:
+        if len(sys.argv) != 3 or not re.fullmatch(r"\d{2}-\d{5}-\d{5}", sys.argv[2]):
+            sys.exit("usage: python feedback_prep.py sent <order id, like 10-15236-15568>")
+        sent = json.loads(SENT.read_text(encoding="utf-8")) if SENT.exists() else {}
+        sent[sys.argv[2]] = datetime.now(timezone.utc).date().isoformat()
+        SENT.write_text(json.dumps(sent, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        return print(f"recorded: order {sys.argv[2]} asked for feedback on {sent[sys.argv[2]]}; it will not be listed again")
     flags = [a for a in sys.argv[1:] if a.startswith("--")]
 
     def opt(name, default):
@@ -149,6 +160,7 @@ def main():
     now = datetime.now(timezone.utc)
     token = L.mint_access_token()
 
+    sent = json.loads(SENT.read_text(encoding="utf-8")) if SENT.exists() else {}
     orders = [parse_order(o) for o in get_orders(token, lookback)]
     reviewed = get_reviewed_pairs(token)
 
@@ -158,6 +170,8 @@ def main():
             continue
         d = days_ago(parse_dt(o["shippedTime"]), now)
         if d is None or d < ship_min or d > ship_max:
+            continue
+        if o["orderId"] in sent:   # asked once already; never ask a buyer twice
             continue
         # skip if buyer already left feedback on every line item
         unreviewed = [ln for ln in o["lines"]
@@ -187,9 +201,11 @@ def main():
             print(f"  item {ln['itemId']}  {ln['title'][:52]}")
     print("=" * 60)
     print("\nOWNER STEPS (per buyer above):")
-    print("  1. Seller Hub > Orders > select the delivered order > Request feedback.")
+    print("  1. Seller Hub > Orders > the order's three-dot menu > Message buyer, and paste the message.")
+    print("     (eBay has no Request feedback button. Offer nothing in return.)")
     print("  2. (optional) Leave the buyer a positive - reciprocity nudges them back.")
     print("  3. If any buyer messages a complaint, refund-first via the guarantee.")
+    print("  4. Then: python feedback_prep.py sent <order id>, so the buyer is never asked twice.")
     print("\nPASTE MESSAGE:")
     print(f"  {REQUEST_MESSAGE}")
 

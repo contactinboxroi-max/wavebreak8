@@ -215,7 +215,8 @@ GET**, because a Seller-Hub-set videoId is invisible to the GET and a full repla
 Trading returns **ErrorCode 2 "Unsupported API call"** for both `RequestFeedback` and
 `SendFeedbackReminder`, which is the same answer a made-up verb gets. Controls in the same run:
 `GetFeedback` -> Ack Success, `LeaveFeedback` -> 10009 "No <CommentText> exists", a VALIDATION
-error that proves a real verb behind it. So Seller Hub's "Request feedback" button is UI-only and
+error that proves a real verb behind it. (Seller Hub has no "Request feedback" button either: the owner
+checked every order menu on 2026-10-13. The request is a Seller Hub "Message buyer" by the owner.) So it is UI-only and
 `feedback_prep.py` stays a detector whose last step is an owner click. There is no REST feedback
 API in the Sell suite either. **This is the one growth action that genuinely cannot leave the
 browser**, unlike offers-to-watchers (now `watchers_send.py`) which turned out to have a full API.

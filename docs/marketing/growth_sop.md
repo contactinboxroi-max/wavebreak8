@@ -69,8 +69,9 @@ Account is in rehab. Rising feedback % and count both lift search rank and conve
 delivered order is a feedback opportunity.
 
 **Request timing:** 5 to 7 days after delivery confirmation (buyer has used the kit, not just
-received a box). eBay's "Request feedback" tool: Seller Hub > Orders > select delivered > Request
-feedback. Free, one click.
+received a box). **There is no "Request feedback" button** (the owner checked every Seller Hub
+order menu on 2026-10-13): Seller Hub > Orders > the order's three-dot menu > Message buyer, and
+paste the message below. Then `python feedback_prep.py sent <order id>`, so no buyer is asked twice.
 
 **Message (paste-ready, no em dashes):**
 > Hi, thanks for your order from wavebreak8. Hope the kit is working out on the water. If you have a
@@ -92,7 +93,7 @@ positives during rehab.
 2. Watchers sweep: run `python watchers_prep.py` (lists >= 3 watchers + no 7-day sale, with the
    capped offer % + floor per listing) -> Send Offer (section 1 caps). Sunday reminder routine live.
 3. Feedback sweep: run `python feedback_prep.py` (lists orders shipped 12 to 60 days ago whose buyer
-   has not left feedback, + paste message) -> Request feedback (section 2 copy). Daily reminder live.
+   has not left feedback, + paste message) -> Message buyer (section 2 copy), then `feedback_prep.py sent`.
 4. Cross-link: if any listing description still lacks the "You may also like" block, run
    `python cross_links_apply.py <key> --commit` for ONE listing (rehab: one per day max).
 5. Pinterest: post 2 to 3 pins from docs/marketing/pinterest_pins.md, rotate boards (owner account).

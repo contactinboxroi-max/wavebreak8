@@ -527,7 +527,7 @@
    "goal": "feedback-runway",
    "what": "Feedback request for the balaclava buyer (order 12-15259-30044), if delivered",
    "why": "Test plan of 2026-10-12 (owner \"Yes 1 to 6\"; product data/brand_ab.json; Claude Docs page https://claude.ai/code/artifact/97954f0e-5423-40d7-8644-80f53182dd61). Decision 5: a plain feedback request after delivery, never with any reward; GROWTH ask, one yes, the owner clicks Request feedback in Seller Hub. AliExpress estimated delivery 2026-10-21; tracking YT2628021606021086.",
-   "then": "Check the tracking shows delivered, then python feedback_prep.py --ship-min 3 (it must list the order). Show the owner the order and ask for the one yes; the owner clicks Seller Hub > Orders > the order > Request feedback. It shares the 1-a-day GROWTH slot with T4 offers. Not delivered yet: move the due date 3 days. Mark this done.",
+   "then": "Check the tracking shows delivered, then python feedback_prep.py --ship-min 3 (it must list the order). Show the owner the order and ask for the one yes; the owner sends it from Seller Hub > Orders > the order's three-dot menu > Message buyer, with feedback_prep.py's paste message (there is no Request feedback button, owner 2026-10-13), then run python feedback_prep.py sent <order id>. It shares the 1-a-day GROWTH slot with T4 offers. Not delivered yet: move the due date 3 days. Mark this done.",
    "repeat_days": null,
    "last_read": null,
    "outcome": null
