@@ -1266,3 +1266,7 @@ social media adds a sale now and then before 2026-11-15, not an income; paid ads
 4. Judged by eBay visits and sales: `analytics_report.py` shows views from outside eBay (OFFEB); the daily operator's
    Monday step reports them with sales for every product posted or pinned that week (an upper bound for social, since
    Google counts too).
+The same day, after watching the three new Reel cuts: "yes reels" (bag_yellow_full2, mop_grey_full2, closet_black_full2,
+scheduled as posts 83 to 85, 2026-10-16 01:00 and 20:00 UTC and 2026-10-17 01:00 UTC), and "no 1 for now": the Story
+link added by hand after each post is paused, so the posting routine's report no longer asks for it (the STORY line stays
+in `meta_post.py due`'s output for a restart). The Pinterest pins of change 1 were already out (3 of 4) or scheduled.

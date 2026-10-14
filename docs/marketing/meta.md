@@ -189,9 +189,10 @@ left out. A dropped batch post does not count as scheduled.
    shows what ships). Never call a balaclava a Halloween item. Each day's first empty slot goes to an in-season product
    (these four, the curtain lights or a bracelet). Approved Reels are scheduled into slots ahead and carousels fill only
    the slots left; a new Reel cut is watched by the owner first (rule 4). Instagram captions end with the price line and
-   then "Link in bio: all our items on eBay, newest first." After each post, `meta_post.py due` prints a STORY line: a
-   person shares the post to the Instagram Story and adds a link sticker to that listing by hand (Instagram's API cannot
-   add the sticker; the bio link opens the whole store). Posts are judged by eBay visits and sales, not views:
+   then "Link in bio: all our items on eBay, newest first." After each post, `meta_post.py due` prints a STORY line with
+   the listing link (Instagram's API cannot add a link sticker; the bio link opens the whole store). Sharing the post to
+   the Story with that sticker by hand is PAUSED (owner "no 1 for now", 2026-10-14), so the posting routine's report
+   does not ask for it. Posts are judged by eBay visits and sales, not views:
    `analytics_report.py` (the OFFEB column), read on Mondays by the daily operator. `docs/owner-decisions.md`, 2026-10-14.
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
