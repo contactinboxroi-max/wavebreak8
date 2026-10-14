@@ -839,7 +839,9 @@ def logged(key):
     if not lines:
         return False
     after = [m.group(1) for l in lines for m in [re.search(r"[Rr]e-check after (\d{4}-\d\d-\d\d)", l)] if m]
-    return not (after and max(after) <= today())
+    # A line dated on or after the re-check date is that re-check: without this, one "re-check after
+    # 2026-10-05" brought the live cross bracelet back every day to 2026-10-14.
+    return not (after and max(after) <= today() and all(l[:10] < max(after) for l in lines))
 
 
 READ_FAILED = re.compile(r"NOT EVALUATED, (?:eBay listing \d+ could not be read|AliExpress item \d+ could not be read|"
