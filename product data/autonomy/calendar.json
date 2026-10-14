@@ -575,6 +575,17 @@
    "last_read": null,
    "outcome": null,
    "goal": "orders-arrive"
+  },
+  {
+   "id": "nails-publish-followups",
+   "due": "2026-10-15",
+   "what": "Read the delivery dates buyers see on the two new nail listings",
+   "why": "Published 2026-10-14 (manicure-kit-19pc-black 960066229923, electric-nail-clipper-grey 960066232518) after eBay's Browse reads for the day were used up, so the delivery-date check could not run (products.py check: 'LIVE delivery promise could not be read'). Both joined the volume discount the same day (60 of 60 enrolled).",
+   "then": "After 07:00 UTC: python -c \"import shipping_policy_apply as S; S.check_shown('960066229923', 10)\" and python -c \"import shipping_policy_apply as S; S.check_shown('960066232518', 12)\" (each must read OK), then python products.py check manicure-kit-19pc-black and python products.py check electric-nail-clipper-grey should read 0 differences. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "orders-arrive"
   }
  ]
 }

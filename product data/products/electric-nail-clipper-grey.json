@@ -1,0 +1,213 @@
+{
+  "_note": "Started 2026-10-14 from _templates/product.json. Layout and who writes what: product data/products/CONTEXT.md.",
+  "key": "electric-nail-clipper-grey",
+  "status": "live",
+  "ebay": {
+    "sku": "ELECTRIC-NAIL-CLIPPER-GREY",
+    "_skuNote": "Upper case, unique in the store (build refuses a SKU any listing already uses, because a PUT to it would rewrite that live listing).",
+    "itemId": "960066232518",
+    "offerId": "312087112011",
+    "categoryId": "11872",
+    "_categoryNote": "The leaf id, from live comps: tally the category of the listings a buyer would compare against and record how many agreed in the research file. GetSuggestedCategories is blocked on this account and Taxonomy answers 403. 11872 Health & Beauty > Nail Care, Manicure & Pedicure > Nail Care Tools > Manicure & Pedicure Tools & Kits: the comp 178405969939's own category (Trading GetItem, 2026-10-14), the same as 407237523030 (2 of 2 comps agree).",
+    "quantity": 2,
+    "_quantityNote": "Low on hand on purpose, not a typo. 2 since 2026-10-12 (owner \"Yes 1 to 6\", decision 4): each new single adds less toward eBay's $13,000 monthly selling limit. Live listings keep their stock.",
+    "supplierMaxDays": 12,
+    "_supplierMaxDaysNote": "A whole number: the supplier's own MAXIMUM delivery days for the option sold (the freight read on the card). It picks the shipping policy, so buyers are never promised sooner than the supplier can manage."
+  },
+  "listing": {
+    "title": "Electric Nail Clipper and Grinder 2 in 1 USB C Rechargeable Nail Trimmer Grey",
+    "_titleNote": "80 characters at most. Lead with the words buyers type, and a size word if the lane uses one. Exactly the approved card's title.",
+    "descriptionHtml": "<h2>Trims and Files Your Nails in One Small Electric Clipper</h2><p>An alloy cutter head trims the nail and a grinding disc smooths the edge, so you are not left reaching for a file. Two speeds: low for thin or sensitive nails, high for hard nails. The clippings collect inside the clear top, a small LED light shows the nail, and it charges by USB-C (400 mAh battery).</p><ul><li>In the pack: 1 electric nail clipper</li><li>Colour: light grey with a gold trim and a smoked clear top</li><li>2 in 1: alloy cutter head and grinding disc</li><li>2 speeds, LED light, built-in clipping storage</li><li>USB-C charging, 400 mAh battery</li></ul><p>Before you buy: the supplier does not list a charging cable, so plan to use your own USB-C cable. The supplier does not say it is waterproof, so keep it dry.</p><p>Everything that ships is listed above. If a photo shows something that does not ship, we say so.</p>",
+    "_descriptionNote": "Owner \"Yes 1 to 4\", 2026-10-12 (copy review, docs/owner-decisions.md): in this order. 1. An <h2> that says what the buyer gets, in words they can picture, built on a fact in this record. 2. One or two sentences on how it works, with the number that matters. 3. In the pack, as a list. 4. Before you buy: the fit or size check. 5. The store line, only once every item a photo shows that does not ship is named above: \"Everything that ships is listed above. If a photo shows something that does not ship, we say so.\" Keep every honesty.required phrase. Never write quality checked, inspected or fast shipping: the store never holds the product and no record backs fast. eBay shows at most 800 characters of text on a phone.",
+    "aspects": {
+      "Brand": [
+        "Unbranded"
+      ],
+      "Type": [
+        "Electric Nail Clipper"
+      ],
+      "Color": [
+        "Gray"
+      ],
+      "Power Source": [
+        "Rechargeable Battery"
+      ],
+      "Features": [
+        "USB-C Rechargeable",
+        "LED Light",
+        "Two Speeds"
+      ],
+      "Set Includes": [
+        "Electric Nail Clipper"
+      ],
+      "MPN": [
+        "Does Not Apply"
+      ],
+      "Country/Region of Manufacture": [
+        "China"
+      ]
+    },
+    "_aspectsNote": "Names are category-specific: confirm each one on live comps in THIS leaf, and each value on the supplier record. An invented spec is worse than a missing aspect. eBay names a missing required aspect one per publish attempt (25002): add it here and run --commit again.",
+    "aspectsSkipped": {
+      "Material": "the supplier's spec says Stainless Steel, which fits the cutter head, not the body; the body's material is not stated, so a single value would mislead",
+      "Power": "the supplier states no wattage; its description gives only the 400 mAh battery, and the 5 V charging figure appears in one picture"
+    },
+    "_aspectsSkippedNote": "Owner 2026-10-02: every item specific eBay RECOMMENDS for the category is either in aspects (its value proven by the supplier record or live comps) or named here with why the record cannot prove it, for example {\"Material\": \"the supplier's spec and its photos disagree\"}. build lists the ones left out. Never invent a value to fill one.",
+    "gallery": [
+      {
+        "file": "kit images/electric_nail_clipper_grey_hero.png",
+        "slug": "electric-nail-clipper-grey-hero",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/IO4AAeSwNgZqz250/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/electric_nail_clipper_grey_value.png",
+        "slug": "electric-nail-clipper-grey-value",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/IU4AAeSw4MJqz251/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/electric_nail_clipper_grey_top.png",
+        "slug": "electric-nail-clipper-grey-top",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/H74AAeSwx7Rqz252/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/electric_nail_clipper_grey_buttons.png",
+        "slug": "electric-nail-clipper-grey-buttons",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/HosAAeSw24Zqz253/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/electric_nail_clipper_grey_cutter.png",
+        "slug": "electric-nail-clipper-grey-cutter",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/CxAAAeSwu1pqz254/$_12.PNG?set_id=880000500F"
+      },
+      {
+        "file": "kit images/electric_nail_clipper_grey_disc.png",
+        "slug": "electric-nail-clipper-grey-disc",
+        "url": "https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/WI4AAeSw1Oxqz255/$_12.PNG?set_id=880000500F"
+      }
+    ],
+    "_galleryNote": "Own-composed images only; a raw supplier frame carries another seller's branding. build uploads each file with no url and writes the url back here."
+  },
+  "money": {
+    "price": "26.49",
+    "promotedPct": 0.12,
+    "costBeforeTax": 12.32,
+    "_note": "price is a string (\"7.49\"), promotedPct a fraction (0.02), costBeforeTax the supplier's item plus shipping to the US before sales tax. All three must equal the approved card exactly: --commit checks. The landed cost is worked out, never written."
+  },
+  "honesty": {
+    "banned": [
+      "madridwind",
+      "waterproof",
+      "water resistant",
+      "painless",
+      "pain free",
+      "baby",
+      "babies",
+      "infant",
+      "newborn",
+      "child safe",
+      "safe for kids",
+      "safety sensor",
+      "sensor",
+      "quiet",
+      "low noise",
+      "silent",
+      "decibel",
+      "fast charging",
+      "fast charge",
+      "cable included",
+      "cleaning brush",
+      "professional",
+      "premium",
+      "high quality",
+      "durable",
+      "long-lasting",
+      "long lasting",
+      "quality checked",
+      "inspected",
+      "fast shipping"
+    ],
+    "required": [
+      "in the pack: 1 electric nail clipper",
+      "the supplier does not list a charging cable"
+    ],
+    "negated": [
+      "waterproof"
+    ],
+    "why": "The supplier's spec gives Brand Name NONE, Number of Pieces One Unit, Material Stainless Steel (the cutter), Choice yes; its written description gives 2 in 1 trimming and grinding, 2 speeds, an alloy cutter head, built-in clipping storage, an LED light and Type-C charging with a 400 mAh battery, which is all the copy claims. It also says low noise, safe for babies and children, and fast charging, none backed by a spec field, so none is claimed; the size, weight and model number appear only in one picture, so none is claimed. It lists no cable, so the copy says so; it does not say waterproof, so the copy says keep it dry (the negated phrase). The comp's title names Madridwind, a seller's brand: never used. Only the option photo shows the Light Grey body: three photos are crops of it, and the other two are the cutter and the grinding disc close up, which show no body colour; every white, orange and blue frame is left out.",
+    "_note": "Written for THIS product: the words its supplier's title claims that the record does not show (banned), the line that must survive (required), and phrases that may appear negated (negated). The guard strips tags, so markup cannot hide a banned word. An empty guard is a decision, not a default; say why in `why`."
+  },
+  "parts": [
+    {
+      "name": "electric nail clipper with grinder, light grey",
+      "supplierUrl": "https://www.aliexpress.us/item/3256812304420771.html",
+      "option": "Light Grey",
+      "cost": 10.33,
+      "isChoice": true,
+      "note": "Shop1105597875 Store (store rating 4.4, 9 sold, 4.5 stars on the card: a new seller). Option Light Grey, sku 12000058513881794, $10.33 (list $21.52), stock 65, no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 12 days, read 2026-10-14 and re-read before publishing, unchanged. Spec: Brand Name NONE, Material Stainless Steel, Number of Pieces One Unit, Choice yes."
+    }
+  ],
+  "_partsNote": "One entry per supplier part. option is exactly the option name to put in the cart; cost is the item price before shipping and tax; note carries the store, rating, orders and stock read on the card, with its date.",
+  "cartRule": "One cart, one item. $10.33 is over the $10 US free-ship threshold, but the freight read for this option still gave $1.99 (Cainiao Fulfillment Standard, 8 to 12 days); the cost counts it. Plus the buyer-state sales tax at checkout.",
+  "_cartRuleNote": "One Choice cart or several, and whether the subtotal clears the $10 US free-shipping threshold. verify.py checks the landed cost against the summed part costs as a floor, so an understated cost inflates every margin.",
+  "supplierVideo": {
+    "urls": [],
+    "showsWhatShips": null,
+    "note": "The supplier has no clip (product.get returns no video, read 2026-10-14), so no Reel."
+  },
+  "_supplierVideoNote": "Read at the card (scout.py writes 'supplier video:' into its summary). urls: the supplier's clip links, [] when it has none. showsWhatShips: true only when Claude has watched the clip's frames (python compose_video.py sheet <clip>) and every second used shows exactly what ships, against this file's honesty block; false or null (no clip) otherwise. note: which seconds are safe and which are not, and why. true means the listing gets a mascot Reel (compose_video.py reel); anything else means no video at all (owner, 2026-10-01).",
+  "evidence": {
+    "card": "6154eedd",
+    "research": "product data/batch_log.md (2026-10-14, ebay-178405969939), product data/scout/2026-10-14_095423.json",
+    "summary": "Single product from the daily feedback batch (test T2's nail tools group), card 6154eedd (owner: 'Yes 1 and 2'), at a 12% ad. A light grey 2 in 1 electric nail clipper and grinder, category 11872, a look-alike of 178405969939 (6 sold in 60 days at $26.99; same shape and the same four colours), priced $0.50 under it. Found by scout.py on 2026-10-14; Claude's eye check passed. The supplier is new (9 sold), named to the owner."
+  },
+  "_evidenceNote": "card is the tickets.py card id; research is the research file (stamped from _templates/kit.json); summary is one line on why this product, written into the registry notes at publish.",
+  "registry": {
+    "listing": {
+      "key": "electric-nail-clipper-grey",
+      "itemId": "960066232518",
+      "title": "Electric Nail Clipper and Grinder 2 in 1 USB C Rechargeable Nail Trimmer Grey",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single",
+          "price": "26.49",
+          "landed": 13.98,
+          "costBeforeTax": 12.32,
+          "skus": [
+            "ELECTRIC-NAIL-CLIPPER-GREY"
+          ],
+          "offers": [
+            "312087112011"
+          ]
+        }
+      ],
+      "promotedPct": 0.12,
+      "_note": "LIVE 2026-10-14 (offer 312087112011). Built by products.py from product data/products/electric-nail-clipper-grey.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (test T2's nail tools group), card 6154eedd (owner: 'Yes 1 and 2'), at a 12% ad. A light grey 2 in 1 electric nail clipper and grinder, category 11872, a look-alike of 178405969939 (6 sold in 60 days at $26.99; same shape and the same four colours), priced $0.50 under it. Found by scout.py on 2026-10-14; Claude's eye check passed. The supplier is new (9 sold), named to the owner.)."
+    },
+    "listingsOrder": 70,
+    "fulfillment": {
+      "itemId": "960066232518",
+      "title": "Electric Nail Clipper and Grinder 2 in 1 USB C Rechargeable Nail Trimmer Grey",
+      "groupKey": "",
+      "tiers": [
+        {
+          "tier": "Single, $26.49, SKU ELECTRIC-NAIL-CLIPPER-GREY (offer 312087112011)",
+          "sku": "ELECTRIC-NAIL-CLIPPER-GREY",
+          "components": [
+            {
+              "name": "electric nail clipper with grinder, light grey",
+              "supplierUrl": "https://www.aliexpress.us/item/3256812304420771.html",
+              "isChoice": true,
+              "variantPick": "Light Grey",
+              "cost": 10.33,
+              "note": "Shop1105597875 Store (store rating 4.4, 9 sold, 4.5 stars on the card: a new seller). Option Light Grey, sku 12000058513881794, $10.33 (list $21.52), stock 65, no one-per-buyer limit, freight $1.99 CAINIAO_FULFILLMENT_STD from CN 8 to 12 days, read 2026-10-14 and re-read before publishing, unchanged. Spec: Brand Name NONE, Material Stainless Steel, Number of Pieces One Unit, Choice yes."
+            }
+          ],
+          "cartRule": "One cart, one item. $10.33 is over the $10 US free-ship threshold, but the freight read for this option still gave $1.99 (Cainiao Fulfillment Standard, 8 to 12 days); the cost counts it. Plus the buyer-state sales tax at checkout."
+        }
+      ],
+      "_note": "LIVE 2026-10-14 (offer 312087112011). Built by products.py from product data/products/electric-nail-clipper-grey.json, which holds the copy, the honesty bans and the evidence (Single product from the daily feedback batch (test T2's nail tools group), card 6154eedd (owner: 'Yes 1 and 2'), at a 12% ad. A light grey 2 in 1 electric nail clipper and grinder, category 11872, a look-alike of 178405969939 (6 sold in 60 days at $26.99; same shape and the same four colours), priced $0.50 under it. Found by scout.py on 2026-10-14; Claude's eye check passed. The supplier is new (9 sold), named to the owner.)."
+    },
+    "fulfillmentOrder": 71
+  }
+}
