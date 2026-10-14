@@ -481,6 +481,9 @@ def cmd_due(commit):
                    f"python meta_post.py delete {post['n']}  (Facebook only; Instagram by hand)",
                    after=rec, metric="meta_clicks", window_days=14, play=post.get("tests"))
     print(f"POSTED {rec['facebook']['url']}\n       {rec['instagram']['url']}")
+    # Instagram's API cannot add a link sticker, so a person shares the post to the Story and adds
+    # this link by hand: the bio link opens the whole store, not this product (owner "Yes all", 2026-10-14).
+    print(f"STORY  {link(p)}")
     print("Commit product data/meta_posted.json, tickets.jsonl and the journal to master.")
     return 0
 
