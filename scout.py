@@ -1503,6 +1503,11 @@ def main():
                     for c in items:
                         if enough():
                             break
+                        if run.log and logged(c["key"]):
+                            # Before the quota read (1.3 s each): 906 Christmas rows, mostly
+                            # logged, cost about 20 minutes on 2026-10-14.
+                            print(f"  {c['key']}: already logged, not re-checked")
+                            continue
                         check_quota()
                         futs.append(ex.submit(run.add, c))
                         pending.add(futs[-1])
