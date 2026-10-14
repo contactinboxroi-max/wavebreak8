@@ -183,6 +183,16 @@ left out. A dropped batch post does not count as scheduled.
    2026-10-08 20:00 UTC; `product data/brand_ab.json` meta-photo-showcase-reel-2026-10). Until that
    test is read, no other photo-showcase Reel is made. The car plastic restorer stays out of the topics.
    `docs/owner-decisions.md`, 2026-10-07.
+7f. **Since 2026-10-14 (owner "Yes all"): in season, Reels first, and every post leads to its listing.** The funny
+   face balaclava (funny-face-balaclava-grin), the hood balaclava (balaclava-hood-black) and the two nail tools published
+   that day (manicure-kit-19pc-black, electric-nail-clipper-grey) join the topics, as carousels (none has a clip that
+   shows what ships). Never call a balaclava a Halloween item. Each day's first empty slot goes to an in-season product
+   (these four, the curtain lights or a bracelet). Approved Reels are scheduled into slots ahead and carousels fill only
+   the slots left; a new Reel cut is watched by the owner first (rule 4). Instagram captions end with the price line and
+   then "Link in bio: all our items on eBay, newest first." After each post, `meta_post.py due` prints a STORY line: a
+   person shares the post to the Instagram Story and adds a link sticker to that listing by hand (Instagram's API cannot
+   add the sticker; the bio link opens the whole store). Posts are judged by eBay visits and sales, not views:
+   `analytics_report.py` (the OFFEB column), read on Mondays by the daily operator. `docs/owner-decisions.md`, 2026-10-14.
 8. **No team or family engagement as customers.** On 2026-10-02 every one of the 9 comments on
    the store's posts came from the owner, Guy, Guy's second account or family, and two read as
    customer testimonials no order backs (deleted the same day, journal). A testimonial that

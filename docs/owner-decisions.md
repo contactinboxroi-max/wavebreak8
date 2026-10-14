@@ -1241,3 +1241,28 @@ $1.00 floor (2026-09-30) is not part of it. The selftests in `tickets.py` and `s
 use a $12.99 card at a $5.93 cost ($3.37 at 2%). The daily operator routine's step 4d (a backup for a live
 listing's dead supplier) named `new_product_min_net_usd`; it now names $1.00, the floor live listings were listed under,
 so a dead supplier cannot end a live listing that a $1.00 backup would keep.
+
+## 2026-10-14: social media is judged by money, Reels first, and every post leads to its listing (owner: "Yes all")
+The owner asked how to make more money from social media. Claude's read the same day: no sale is traceable to a post (the
+manicure set sold 2026-09-30, a day before its first post; the funny face balaclava sold 2026-10-07 and was never posted).
+eBay's traffic report, 2026-09-29 to 2026-10-13: 338 listing views, 2 sales, 52 views from outside eBay (Instagram,
+Facebook, Pinterest and Google together); 23 of them went to the never-posted balaclava, 11 to the posted products across
+41 posts; the mop holder (3 posts, Reels reaching 26 and 48 people) had 0 eBay views and the travel bag (a Reel reaching 80)
+0 from outside eBay. Instagram per format (38 posts with numbers): Reels median reach 24, photo posts 8.5, carousels 4
+(mostly 1 to 3 in the week to 2026-10-14); posting time made no difference. All 18 clicks were Instagram bio taps, and the
+bio opens the whole store, newest first. Said before the yes: at about 1 sale per 170 listing views and $4 to $5 a sale,
+social media adds a sale now and then before 2026-11-15, not an income; paid ads stay out (charter). **The changes:**
+1. Every post leads to its own listing: `meta_post.py due` prints a STORY line with the listing link, and the posting
+   routine's report asks for the post to be shared to the Instagram Story with a link sticker to it, by hand (Instagram's
+   API cannot add the sticker). Pinterest restarts: the 4 bracelet pins approved 2026-10-04, which never went out (both
+   scheduled runs failed to start), go through Metricool, then weekly pin batches for the season.
+2. Post what sells now: the funny face balaclava, the hood balaclava and the two nail tools published 2026-10-14 join the
+   topics (`docs/marketing/meta.md` rule 7f), and the daily carousels routine gives each day's first empty slot to an
+   in-season product (rule 7f, the curtain lights or a bracelet).
+3. Reels first: Claude makes new Reel cuts with new openings from the clips that show what ships, the owner watches each,
+   and approved Reels are scheduled into slots ahead; the carousel routine fills only slots still empty. The approved
+   caption ending "Link in bio: all our items on eBay, newest first." (2026-09-29), dropped by the carousel routine on
+   2026-10-04, is restored.
+4. Judged by eBay visits and sales: `analytics_report.py` shows views from outside eBay (OFFEB); the daily operator's
+   Monday step reports them with sales for every product posted or pinned that week (an upper bound for social, since
+   Google counts too).

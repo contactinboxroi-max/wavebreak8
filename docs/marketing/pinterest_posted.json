@@ -121,6 +121,33 @@
       "via": "metricool",
       "verified": "API GET /v5/pins read board and link 2026-10-08",
       "note": "Metricool post 390971592 (owner 'Yes', 2026-10-08, batch of 3); search words: fairy lights bedroom ideas; the size card, not the hero photo, whose remote shows a TIMER button the record does not back"
+    },
+    "heart-bracelet-braided-red::value": {
+      "pinId": "1124774075721391805",
+      "board": "Bracelet Gift Ideas",
+      "style": "value",
+      "ts": 1791980963,
+      "via": "metricool",
+      "verified": "API GET /v5/pins read board and link 2026-10-14",
+      "note": "Metricool post 395835659 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 1 of 4"
+    },
+    "stone-bead-bracelet-multicolor::value": {
+      "pinId": "1124774075721392056",
+      "board": "Bracelet Gift Ideas",
+      "style": "value",
+      "ts": 1791981203,
+      "via": "metricool",
+      "verified": "API GET /v5/pins read board and link 2026-10-14",
+      "note": "Metricool post 395840550 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 2 of 4"
+    },
+    "leather-bracelet-tiger-eye-2stone::value": {
+      "pinId": "1124774075721392296",
+      "board": "Bracelet Gift Ideas",
+      "style": "value",
+      "ts": 1791981503,
+      "via": "metricool",
+      "verified": "API GET /v5/pins read board and link 2026-10-14",
+      "note": "Metricool post 395843443 (owner 'yes pins, board created, option 2', 2026-10-04, re-confirmed 'Yes all' 2026-10-14); bracelet batch 3 of 4"
     }
   },
   "_note": "RECONCILED FROM THE BOARDS, NOT FROM THIS FILE'S OWN HISTORY. A crash truncated this file on 2026-09-19 and a live pin read as pinId null, so it is rebuilt by reading each pin page with pinterest_audit.py. Two known defects are NOT recorded here because they are not useful pins: an ORPHAN with no destination (1124774075719156653) and a cruise-kit pin on the WRONG BOARD (1124774075719157287, on Dry Bags and Water Carry instead of Cruise and Travel). Board URL format is /hugiliron/<board-slug>/: the handle is hugiliron, NOT wavebreak8, which is only the display name."

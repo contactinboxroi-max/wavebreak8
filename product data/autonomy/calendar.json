@@ -586,6 +586,17 @@
    "last_read": null,
    "outcome": null,
    "goal": "orders-arrive"
+  },
+  {
+   "id": "bracelet-pin-4-readback",
+   "due": "2026-10-15",
+   "what": "Read back bracelet pin 4 of 4 (the black braided bracelet) after it posts at 15:00 UTC",
+   "why": "Owner 'yes pins, board created, option 2' (2026-10-04), re-confirmed 'Yes all' (2026-10-14). Pins 1 to 3 went out 2026-10-14 through Metricool and read back OK; pin 4 is Metricool post 395847699, scheduled 2026-10-15 18:00 Asia/Jerusalem, so no day carries more than 3 pins.",
+   "then": "After 15:05 UTC: read the Bracelet Gift Ideas board (1124774144377530312) through Pinterest's API (pinterest_metrics._headers(), GET /v5/boards/<board>/pins, then GET /v5/pins/<id>): a pin linking to https://www.ebay.com/itm/960011525302 on that board. If it reads back, add it to docs/marketing/pinterest_posted.json as leather-bracelet-braided-black-21cm::value (style value, via metricool, Metricool post 395847699, note 'bracelet batch 4 of 4') and commit; if not, tell the owner plainly. Mark this done.",
+   "repeat_days": null,
+   "last_read": null,
+   "outcome": null,
+   "goal": "pin-attention"
   }
  ]
 }
