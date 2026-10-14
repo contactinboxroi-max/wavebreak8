@@ -64,6 +64,7 @@ import argparse
 import base64
 import concurrent.futures as cf
 import datetime as dt
+import functools
 import io
 import json
 import re
@@ -816,6 +817,7 @@ def line(o, verdict=None, day=None):
     return re.sub("[\u2013\u2014]", "-", text)
 
 
+@functools.cache  # one clock read a run: per log line it cost 4,636 reads, about 50 minutes (2026-10-14)
 def today():
     import clock
     return clock.today_str()[0]
