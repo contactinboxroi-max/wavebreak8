@@ -1237,6 +1237,20 @@ REEL_JOBS["cap_black_full"] = dict(REEL_JOBS["cap_black"], out="cap_black_full_r
     | {"say": "Keep your caps in shape. Link in bio!"}])
 
 
+# Second full-screen cuts (owner "Yes all", 2026-10-14: Reels first): the same footage and steps
+# under a new opening line, so each post also tests its first two seconds. The bag and the
+# closet open on the finished result, as the mop already does.
+REEL_JOBS["mop_grey_full2"] = dict(REEL_JOBS["mop_grey_full"], out="mop_grey_full2_reel.mp4", beats=[
+    dict(REEL_JOBS["mop_grey_full"]["beats"][0], say="Six mop clips, and you won't need a drill"),
+    *REEL_JOBS["mop_grey_full"]["beats"][1:]])
+REEL_JOBS["closet_black_full2"] = dict(REEL_JOBS["closet_black_full"], out="closet_black_full2_reel.mp4", beats=[
+    dict(REEL_JOBS["closet_black_full"]["beats"][0], say="Five shirts. One spot on the rod."),
+    REEL_JOBS["closet_black"]["beats"][1], *REEL_JOBS["closet_black_full"]["beats"][2:]])
+REEL_JOBS["bag_yellow_full2"] = dict(REEL_JOBS["bag_yellow_full"], out="bag_yellow_full2_reel.mp4", beats=[
+    dict(REEL_JOBS["bag_yellow_full"]["beats"][5], say="Socks and bras, packed in one bag", sfx="pop", hops=0),
+    *REEL_JOBS["bag_yellow_full"]["beats"][1:]])
+
+
 def _ease_back(t):
     """0..1 with a small overshoot: the springy settle used for every pop-in."""
     t = min(max(t, 0.0), 1.0)
