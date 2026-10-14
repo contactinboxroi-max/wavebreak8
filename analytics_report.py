@@ -39,6 +39,7 @@ ANALYTICS_SCOPE = "https://api.ebay.com/oauth/api_scope/sell.analytics.readonly"
 METRICS = [
     "LISTING_IMPRESSION_TOTAL",
     "LISTING_VIEWS_TOTAL",
+    "LISTING_VIEWS_SOURCE_OFF_EBAY",   # Instagram, Facebook, Pinterest, Google (owner "Yes all", 2026-10-14)
     "CLICK_THROUGH_RATE",
     "SALES_CONVERSION_RATE",
     "TRANSACTION",
@@ -221,7 +222,7 @@ def main():
     # eBay returns metrics in ITS OWN order under header.metrics - map by returned key.
     metric_keys = [m.get("key") for m in resp.get("header", {}).get("metrics", [])]
     agecol = f"{'AGEd':>6}" if args.all else ""
-    print(f"\n{'LISTING':<40}{'VIEWS':>7}{'IMPR':>8}{agecol}{'CTR%':>8}{'CVR%':>8}{'TXN':>5}")
+    print(f"\n{'LISTING':<40}{'VIEWS':>7}{'OFFEB':>7}{'IMPR':>8}{agecol}{'CTR%':>8}{'CVR%':>8}{'TXN':>5}")
     for rec in resp.get("records", []):
         dv = [x.get("value") for x in rec.get("dimensionValues", [])]
         iid = str(dv[0]) if dv else "?"
@@ -238,6 +239,7 @@ def main():
             agev = f"{a:>6}" if a is not None else f"{'?':>6}"
         print(f"{name:<40}"
               f"{str(g('LISTING_VIEWS_TOTAL')):>7}"
+              f"{str(g('LISTING_VIEWS_SOURCE_OFF_EBAY')):>7}"
               f"{str(g('LISTING_IMPRESSION_TOTAL')):>8}"
               f"{agev}"
               f"{str(g('CLICK_THROUGH_RATE')):>8}"
@@ -245,7 +247,8 @@ def main():
               f"{str(g('TRANSACTION')):>5}")
     if not resp.get("records"):
         print("(no records - listings may have zero traffic in window, or data lag ~1 day)")
-    print("\nCTR = impressions->click. CVR = sales conversion rate (sales / listing page "
+    print("\nOFFEB = views from outside eBay (Instagram, Facebook, Pinterest, Google and the like).")
+    print("CTR = impressions->click. CVR = sales conversion rate (sales / listing page "
           "views), eBay definition.")
     print("Low-traffic rows are noisy; need ~100+ views before CVR means much.")
 
