@@ -1,0 +1,61 @@
+{
+  "job": "purple-bracelet-1",
+  "key": "stone-bead-bracelet-purple-braided",
+  "framework": "product story (docs/marketing/carousel.md)",
+  "slides": [
+    {
+      "kind": "cover",
+      "photo": "kit images/purple_bracelet_hero.png",
+      "crop": [0.03, 0.3, 0.97, 0.8],
+      "title": "Pink, purple and blue on one wrist?",
+      "say": "Swipe, I'll show you the knot."
+    },
+    {
+      "kind": "statement",
+      "title": "Two rows, braided",
+      "lines": [
+        "Purple, pink and blue stone beads in two braided rows.",
+        "Small silver tone beads between them."
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/purple_bracelet_open.png",
+      "crop": [0.0, 0.25, 1.0, 0.95],
+      "fit": "cover",
+      "title": "How it closes",
+      "steps": [
+        "Slide the knot to open it",
+        "Put it on your wrist",
+        "Pull the cords to close it"
+      ]
+    },
+    {
+      "kind": "photo",
+      "photo": "kit images/purple_bracelet_side.png",
+      "crop": [0.1, 0.25, 0.95, 0.95],
+      "fit": "cover",
+      "title": "Size and pack",
+      "lines": [
+        "In the pack: 1 bracelet",
+        "4 mm stone beads",
+        "16.5 cm (6.5 in), the supplier's length",
+        "Sliding knot with pull cords"
+      ]
+    },
+    {
+      "kind": "statement",
+      "title": "What it is not",
+      "lines": [
+        "No box or bag, the bracelet comes on its own.",
+        "Stone beads vary a little in colour and pattern."
+      ]
+    },
+    {
+      "kind": "end",
+      "title": "Want one?",
+      "price": "12.51",
+      "say": "Tap the link in our bio."
+    }
+  ]
+}
