@@ -273,9 +273,11 @@ def selftest():
          any("Paying the cart is yours only" in o for o in owner))
     want("the pivot readout shows up once it is within a week",
          any("STOP-OR-PIVOT" in o for o in coming_due(dt.date(2026, 10, 12))))
-    later = coming_due(dt.date(2026, 10, 12))
-    want("a registered experiment shows up in its week",
-         any(o.startswith("Experiment meta-time-of-day-2026-09") for o in later))
+    import due as D   # a live experiment, not a fixed id: meta-time-of-day closed 2026-10-13 and broke this
+    reg = next((e for e in D.experiments() if str(e.get("status", "")).upper() == "REGISTERED"
+                and e.get("readAfter")), None)
+    want("a registered experiment shows up in its week", not reg or any(
+        o.startswith(f"Experiment {reg['id']}") for o in coming_due(dt.date.fromisoformat(reg["readAfter"]))))
     want("an overdue item carries its next step",
          any("next:" in o for o in coming_due(dt.date(2026, 10, 20))))
     want("a diary item is not listed as the owner's job",

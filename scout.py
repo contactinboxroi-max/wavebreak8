@@ -1046,8 +1046,13 @@ FOCUS_CATS = {"259338", "43502", "20620", "46534", "259341", "259344", "112579",
 # passes came from (added above), sink holiday decor and party supply (1 pass in 82 checks, 40
 # failed as brands or licences), and skip disc sets and named brands before any check (TITLE_SKIP).
 LOW_CATS = {"31587", "6028", "170090", "16086"}
+# Owner "yes 3", 2026-10-15: car, tool and collectible brands that Claude's eye check failed every time
+# (108 checked to 2026-10-14, 0 passed; 146 of October's 349 eye-check fails were brands or licences).
 TITLE_SKIP = re.compile(r"\b(dvd|blu-?ray|\d+-?bd|\d+-?discs?|season|series|region ?1|pokemon|disney|"
-                        r"marvel|star wars|great value|needoh|keurig|force factor|nfl|nba|mickey|chiefs|department of sanitation)\b", re.I)
+                        r"marvel|star wars|great value|needoh|keurig|force factor|nfl|nba|mickey|chiefs|department of sanitation|"
+                        r"honda|toyota|ford|f-?150|chevrolet|chevy|silverado|bmw|porsche|hyundai|mazda|nissan|yamaha|suzuki|"
+                        r"land rover|range rover|jeep|dewalt|milwaukee|snap-?on|craftsman|porter cable|black ?(?:&|and) ?decker|"
+                        r"kobalt|swarovski|hallmark|lego|lemax|grinch|lionel)\b", re.I)
 PER_CAT = 15      # at most this many rows from one category before the next gets a turn
 SLOW_DAYS = 10    # demand_items reads listings delivered in this many days or more first
 CHRISTMAS_FAST_FROM = "2026-11-20"   # Christmas-file products need Expedited from this day (decide)

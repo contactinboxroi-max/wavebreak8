@@ -216,7 +216,8 @@ def report(show_all=False):
         print(f"Skipped {len(ended)} fulfillment.json entr(y/ies) whose listing is not live.")
 
     if dead:
-        line = f"ACTION: {len(dead)} DEAD part(s): " + ", ".join(i["name"][:24] for _, i, _ in dead)
+        line = f"ACTION: {len(dead)} DEAD part(s): " + ", ".join(
+            f"{i['name'].split(' / ')[0][:40]} (in {', '.join(sorted(i['kits']))})" for _, i, _ in dead)
         return 10, line
     if unread or stale or never:
         n = len(unread) + len(stale) + len(never)
