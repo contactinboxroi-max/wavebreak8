@@ -57,7 +57,7 @@
    "id": "kits-readout",
    "rank": 5,
    "name": "The kit verdict (called early: pivot)",
-   "plain": "The kit verdict is called early, 2026-09-26: pivot. The 16 kits stay live and untouched until 2026-11-15, when the owner decides their future in one reply. The confirmation pull still runs on 2026-10-16.",
+   "plain": "The kit verdict is called early, 2026-09-26: pivot. The 16 kits (15 since the ski bag was ended for a dead supplier, owner 2026-10-15) stay live and untouched until 2026-11-15, when the owner decides their future in one reply. The confirmation pull still runs on 2026-10-16.",
    "gauge": "obligation",
    "obligation": "pivot-readout-2026-10-16",
    "why": "The owner called it early on the evidence in hand. The freeze, dive-nav position 0 and the 10-16 pull all stay: the pull now confirms the call or is a surprise, and the open delivery question (did fixing the promise produce clicks) is still worth an answer.",
@@ -186,7 +186,7 @@
  "freezes": [
   {
    "id": "kits-frozen",
-   "plain": "The 16 kits: no copy, price, gallery, title or bid change, no end or republish, no Facebook, Instagram or new Pinterest post about them, and no Amazon listing of them. They stay live, so a sale on one still counts. On 2026-11-15 the owner decides their future in one reply.",
+   "plain": "The 15 kits (the ski bag left the freeze on 2026-10-15 to be ended for a dead supplier): no copy, price, gallery, title or bid change, no end or republish, no Facebook, Instagram or new Pinterest post about them, and no Amazon listing of them. They stay live, so a sale on one still counts. On 2026-11-15 the owner decides their future in one reply.",
    "keys": [
     "pro-dive-kit",
     "snorkel-care-kit",
@@ -202,12 +202,11 @@
     "kayak-deck-bag-kit",
     "scuba-mesh-gear-bag-kit",
     "surf-changing-mat-kit",
-    "ski-snowboard-travel-kit",
     "fishing-tool-kit"
    ],
    "classes": ["COPY", "PRICING", "PROMO", "MEDIA", "LISTING", "SOCIAL_POST", "AMAZON"],
    "until": "2026-11-15",
-   "source": "docs/owner-decisions.md, the 2026-09-16 freeze as restated in its FOURTH amendment, 2026-09-23; SOCIAL_POST added by the EIGHTH amendment, 2026-09-28; extended from 2026-10-16 to 2026-11-15 by the FOURTEENTH amendment, owner 'Yes all', 2026-09-29 (it also covers dive-nav position 0, so that listing's separate freeze, due to end 2026-10-16, was removed); AMAZON added by owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries)"
+   "source": "docs/owner-decisions.md, the 2026-09-16 freeze as restated in its FOURTH amendment, 2026-09-23; SOCIAL_POST added by the EIGHTH amendment, 2026-09-28; extended from 2026-10-16 to 2026-11-15 by the FOURTEENTH amendment, owner 'Yes all', 2026-09-29 (it also covers dive-nav position 0, so that listing's separate freeze, due to end 2026-10-16, was removed); AMAZON added by owner 'yes charter', chat 2026-09-30 (docs/owner-decisions.md, 2026-09-29 and 2026-09-30 Amazon entries); ski-snowboard-travel-kit removed so it could be ended (its strap supplier cannot ship to the US, no backup), owner \"yes 1\", chat 2026-10-15"
   }
  ],
  "dials": {

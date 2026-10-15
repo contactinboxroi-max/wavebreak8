@@ -1270,3 +1270,13 @@ The same day, after watching the three new Reel cuts: "yes reels" (bag_yellow_fu
 scheduled as posts 83 to 85, 2026-10-16 01:00 and 20:00 UTC and 2026-10-17 01:00 UTC), and "no 1 for now": the Story
 link added by hand after each post is paused, so the posting routine's report no longer asks for it (the STORY line stays
 in `meta_post.py due`'s output for a restart). The Pinterest pins of change 1 were already out (3 of 4) or scheduled.
+
+## 2026-10-15: the ski bag leaves the kits freeze and is ended for a dead supplier (owner: "yes 1")
+The daily supplier check of 2026-10-15 read the strap part of `ski-snowboard-travel-kit` (AliExpress 3256810386577265,
+"2 ski fastener straps") as DEAD: every option unsaleable to the US, no backup on record. The kits freeze would only
+report it. Claude showed the owner the listing (item 158137955003, $39.99, 75 days live, 0 sales, 102 impressions and
+3 views in 28 days, 1 watcher), that ending cannot be undone, and that only this kit leaves the freeze. The owner said
+"remove the dead listing from the shop", then "yes 1". Charter: `ski-snowboard-travel-kit` removed from the
+`kits-frozen` keys (15 kits stay frozen to 2026-11-15). `end_listing.py --dead-supplier --commit` ended it at
+2026-10-15 08:01 UTC under the LISTING_END_DEAD_SUPPLIER dial (card a9132d6d); GetItem reads Ended, its rows left
+listings.json and fulfillment.json, the volume discount dropped it, and `verify.py` reads IN SYNC after.
