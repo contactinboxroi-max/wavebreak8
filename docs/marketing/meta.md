@@ -93,9 +93,7 @@ the daily message must say plainly when a read fails rather than go quiet.
   `product data/meta_posted.json`, the journal and the card. A routine runs it at each slot.
 - Undo: `delete <n>` removes the Facebook post; Instagram has no API delete, so the owner
   removes that one by hand.
-- Week 1 is photo posts: none of the 12 singles has real footage on file, and the charter allows
-  photo posts for products without it. Its test is time of day (`brand_ab.json`,
-  `meta-time-of-day-2026-09`).
+- Week 1 (photo posts, testing time of day; that test closed 2026-10-13): `docs/history.md`.
 
 ## How goal 7 is read (since 2026-09-30, owner "Yes")
 
@@ -231,27 +229,7 @@ nothing: the charter dials, the honesty bar and the freezes bind anything made w
 plugins' connectors to services the store does not use (HubSpot, Klaviyo, Intercom, Ahrefs and
 the rest) stay unconnected.
 
-## Higgsfield (AI video from a photo), read 2026-09-29, NOT adopted
+## Higgsfield (AI video from a photo): NOT adopted
 
-The owner asked about integrating it; the answer was "not now". Revisit on 2026-10-13 (calendar
-`higgsfield-revisit`), after 14 days of photo posts give a click baseline.
-
-- **Price** (costbench.com, "last verified" 2026-08-19; higgsfield.ai/pricing loads by script and
-  could not be read): Free $0 (about 2 videos a month, 5 s, watermark, 720p); Starter $19 a month,
-  270 credits, about 15 "Seedance 2.0 Fast" videos; Plus $59, 1,200 credits, about 53 videos;
-  Ultra $129, 3,000 credits, about 133 videos. Roughly $1.10 to $1.30 a video, against $1 to $2
-  profit a sale on most singles. Subscription credits expire after 90 days (same source).
-- **API** (docs.higgsfield.ai): prepaid US dollar balance, separate from the plans; charged only
-  on a successful generation; API credits expire one year after they are added; output kept at
-  least 7 days, so it must be downloaded. Photo plus prompt in, short video out. No per-model
-  price is published in the docs.
-- **Rights** (Higgsfield help center and Terms of Use section 4.4): the user owns the outputs and
-  commercial use, including ads and brand social media, is not restricted.
-- **Not checked:** whether Meta requires an AI label on generated product video, and whether eBay
-  allows AI-generated listing video. Check both before any use.
-- **Why not now:** it does not act on the bottleneck (eBay search impressions); it conflicts with
-  "Only real footage" above, which is the owner's to change; every clip would need checking
-  against the product's honesty record (a generated clip can show what the record bans, such as
-  a fleece lining on the balaclava); an account, terms and payment are the owner's.
-- **If tested:** some products get a clip made from their real first listing photo, checked
-  against their record, the rest stay photo posts; compare clicks per view.
+Read 2026-09-29, revisited 2026-10-13 (not worth a test now), held to 2026-11-15
+(`docs/owner-decisions.md`, 2026-10-13). The full read, prices and rights: `docs/history.md`.

@@ -70,20 +70,7 @@ rules; the code is how they are applied.
    item at a cost that fits). `scout.demand_items` takes every row with `shipDays` of
    `scout.SLOW_DAYS` (10) or more first, in the category order above, then the rest as before.
    5 of 74 is a small sample: calendar `slow-sellers-readout` reads it again on 2026-10-08.
-   **SINCE 2026-10-02 SLOW-DELIVERY ROWS ONLY (owner "Yes, run it now" to Claude's proposal under
-   goal 3's rule).** 2026-09-29 to 2026-10-02 the slow rows passed 6 of 90, the faster rows 3 of
-   469; on 2026-10-01 the slow rows ran out after 22 and the run checked 140 faster rows for 0
-   passes. `scout.demand_items` now yields only rows with `shipDays` of `SLOW_DAYS` or more. When
-   they run out, scan deeper with `python demand_scan.py --per-cat 100 <cats>`, the categories
-   where slow rows cluster first (party supply 16086 and holiday decor 170090: 17 and 14 of 25),
-   never faster rows. All 6 passes were US-located sellers with long delivery; China-located rows
-   passed 0 of 10, so the filter is the delivery promise, not the country. The day's 40 can fall
-   short when slow rows run out, and a deep scan uses eBay's 5,000 daily reads. The 2026-10-08
-   readout reads this too. **ENDED THE SAME DAY (owner, 2026-10-02: "Just find profitable listings that
-   we can deliver on time"):** the slow-only run found 1 pass in 84 (the slow rows in party, holiday
-   and sign categories were mostly branded or licensed copies) and the everyday categories held
-   only 4 slow rows in 960 read. Back to slow rows FIRST, then the faster ones; the test of a
-   product is the $1.00 floor and on-time delivery, both already checked in step 3.
+   (A slow-delivery-rows-only rule ran on 2026-10-02 and ended the same day: `docs/history.md`.)
    **SINCE 2026-10-03 THE LIST READS ONLY SELLERS IN CHINA OR HONG KONG (owner "yes" to Claude's
    proposal under goal 3's rule).** 241 products failed 2026-09-26 to 2026-10-03 because the
    closest AliExpress option loses money at the price that sells (median price $19.89, median net
@@ -144,9 +131,7 @@ rules; the code is how they are applied.
      options passed 2026-09-25 to 2026-10-02: the US-warehouse cost sat at or above the eBay
      price. `scout.rank` now puts profit before the US warehouse. Titles naming disc sets or a
      brand are skipped before any check (`scout.TITLE_SKIP`).
-   Why (written for the old order, A first): winning sellers mostly deliver in 4 to 9 days from the US, so where only they sell our
-   later date loses; where slow shippers already sell, it matters less. The 2026-10-09 read of the
-   groups against each other (calendar `candidate-groups-readout`) was settled early, 2026-09-29.
+   (Why the old order put group A first: `docs/history.md`.)
 3. Every candidate gets ALL of these checks. Each one exists because it caught a bad product on
    2026-09-24 (detail in `docs/lanes.md` from "DEMAND FIRST" on):
    - **The eBay lane read as the product actually is** (n=20), photo-matched to the sellers. Read
@@ -191,18 +176,8 @@ rules; the code is how they are applied.
      still nets the floor at the card's price, else at 2%** (owner "go 12%", 2026-10-13, decision 2 of
      2026-10-12, after the ad test below). `scout.card_ad` picks it; `scout.py confirm` with no
      `--ad` uses it. Show 2% and 12% both. Was: propose 2% unless there is a reason.
-   - **AD TEST, ENDED: read 2026-10-13, 12% won by its rule** (2.9401 times the 2% arm's search
-     impressions per listing-day, 6.4576 against 2.1964; 0 sales in both arms). A lead, not a
-     finding: the window cleaner carried 236 of the 12% arm's 381 impressions (without it, 1.4046),
-     the four bracelets showed no lift, and eBay's all-pages impression total put 12% at 0.8667
-     times 2%. Results in `product data/brand_ab.json`. The text below is the record of how it ran.
-     **AD TEST, cards proposed 2026-09-30 to 2026-10-06 (owner "yes, test ads on tomorrow's
-     cards", 2026-09-29; `product data/brand_ab.json` `ebay-ad-rate-new-singles-2026-09`; read early, on 2026-10-13: moved from 2026-11-04 to 2026-10-18, owner "Yes 1 and 2", 2026-10-04, because a 2026-11-04 read is too late for goal 3, then to 2026-10-13, owner "Yes all", 2026-10-10; calendar `ad-test-early-readout`).** A pass
-     whose profit at 12% is still $1.00 or more for the highest-tax buyer is IN the test; the
-     in-test cards alternate by the order they are proposed, across days, starting with 12%
-     (`python scout.py confirm <key> --name <product-key> --title "..." --ad 0.12`), then 2%, then 12%. A pass under
-     $1.00 at 12% goes at 2% and is OUT of the test. Say in the owner message which cards are
-     12% test, 2% test, or out. Never change the ad on a listing after it is live.
+   - **The 12% against 2% ad test is closed** (read 2026-10-13: 12% won by its rule, a lead, not a
+     finding; results in `product data/brand_ab.json`). How it ran: `docs/history.md`.
    - **Delivery:** the supplier's own MAX days for the variant sold, from the freight read. It goes
      in the builder as `SUPPLIER_MAX_DAYS` and decides the shipping (since 2026-09-25, owner "build
      it"): `shipping_policy_apply.policy_for` picks Expedited, which buyers are shown as up to 17
