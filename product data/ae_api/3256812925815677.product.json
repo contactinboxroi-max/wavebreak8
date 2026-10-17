@@ -1,0 +1,142 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:365458#New Aftermarket",
+      "offer_sale_price": "56.79",
+      "sku_id": "12000060250027485",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "123.46",
+      "offer_bulk_sale_price": "56.79",
+      "sku_available_stock": 25,
+      "id": "14:365458#New Aftermarket",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/Se9bf6a38d5e54ea9a999afc68129eaf0D.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "New Aftermarket",
+         "property_value_id": 365458,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se6b68930ace94374a30b4b7363152911h.jpg",
+       "ali_member_id": 6005839444,
+       "media_id": 5000611584145,
+       "media_url": "https://video.aliexpress-media.com/play/5000611584145.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S568b0c85b9f940c593badf9fce020992q.png;https://ae01.alicdn.com/kf/Sdb6093e0ac8446148c80efee17df8a96d.png;https://ae01.alicdn.com/kf/S74152269a94c4a8b92e57bce088775cfe.png;https://ae01.alicdn.com/kf/S035cd3595bc346de978bede51f6723872.png;https://ae01.alicdn.com/kf/S630702936e9c44969940bee69cc73bf0l.png;https://ae01.alicdn.com/kf/S80316382197842b6a61ae440dde7466fd.png"
+   },
+   "package_info_dto": {
+    "package_width": 33,
+    "package_height": 10,
+    "package_length": 36,
+    "gross_weight": "0.817",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013112130429,
+    "sub_product_id": "{\"US\":3256812925815677}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Designed for Herman Miller Classic Aeron Size B chairs, this back support kit includes the Y-frame support, lumbar pad, and adjustment cable assembly. It is ideal for replacing worn, damaged, or missing back support components and helps restore proper lumbar support and adjustment function. The black finish matches the original chair style for a clean and integrated look.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S207e0d4861954e4b97541c0e05432150n.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb6093e0ac8446148c80efee17df8a96d.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se9bf6a38d5e54ea9a999afc68129eaf0D.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S65b31411b88447a58693a39bbe6b296ei.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S990abb80812e4a51a67ec8e1bf922abf7.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scf0ad025961247a6971a6e29e2a4d01b8.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc96f4875b83c4edc88dddd1d14c9daa2B.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9c479818ce174a3ba8a302d44bc8d07fa.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S949c9b41eb4543f6a27353d751951465t.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8fb909d51674c65b81350d9893065860.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa69231751d034454aae3c1ec1d254f02u.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0da2dd55d51549df85adefb4db0188f9N.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S80316382197842b6a61ae440dde7466fd.png\",\"style\":{\"width\":1254,\"height\":1254}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S582cde512ec741a7a7bca56c7ec5e16bq.png\",\"style\":{\"width\":1254,\"height\":1254}}}]}",
+    "subject": "Herman Miller Aeron Classic Size B Back Support Kit Ergonomic Chair Backrest Support Replacement Parts Brand New Aftermarket",
+    "evaluation_count": "4",
+    "sales_count": "21",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 370802,
+    "product_id": 3256812925815677,
+    "detail": "<p><span style=\"font-size:14px\">Designed for Herman Miller Classic Aeron Size B chairs, this back support kit includes the Y-frame support, lumbar pad, and adjustment cable assembly. It is ideal for replacing worn, damaged, or missing back support components and helps restore proper lumbar support and adjustment function. The black finish matches the original chair style for a clean and integrated look.</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S207e0d4861954e4b97541c0e05432150n.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdb6093e0ac8446148c80efee17df8a96d.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9bf6a38d5e54ea9a999afc68129eaf0D.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S65b31411b88447a58693a39bbe6b296ei.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S990abb80812e4a51a67ec8e1bf922abf7.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scf0ad025961247a6971a6e29e2a4d01b8.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc96f4875b83c4edc88dddd1d14c9daa2B.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9c479818ce174a3ba8a302d44bc8d07fa.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S949c9b41eb4543f6a27353d751951465t.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa8fb909d51674c65b81350d9893065860.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa69231751d034454aae3c1ec1d254f02u.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0da2dd55d51549df85adefb4db0188f9N.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S80316382197842b6a61ae440dde7466fd.png\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S582cde512ec741a7a7bca56c7ec5e16bq.png\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "Herman Miller Aeron Classic"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 360995,
+      "attr_name": "Type",
+      "attr_value": "Furniture Frame"
+     },
+     {
+      "attr_name_id": 139,
+      "attr_value_id": 362,
+      "attr_name": "Application",
+      "attr_value": "Chair"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105760235,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.8",
+    "store_name": "YueDot Gallery Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "21411fe917922731389483692",
+  "_trace_id_": "214114e317922731389478497e0f1d"
+ }
+}

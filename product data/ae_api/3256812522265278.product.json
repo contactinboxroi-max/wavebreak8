@@ -1,0 +1,125 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336100",
+      "offer_sale_price": "19.45",
+      "sku_id": "12000059130914419",
+      "limit_strategy": "create_order_fail",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "38.90",
+      "buy_amount_limit_set_by_promotion": "999",
+      "offer_bulk_sale_price": "19.45",
+      "sku_available_stock": 997,
+      "id": "200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S169353635740413888cfee93ae9feaa7e.jpeg;https://ae01.alicdn.com/kf/S866218a7827340b593ac2abb47132fcfK.jpeg;https://ae01.alicdn.com/kf/S21fb64ba8c6d4acf821ee2a1d168fe52m.jpeg;https://ae01.alicdn.com/kf/Sdccd90c29d254faa8ec681117ada1fe2b.jpeg;https://ae01.alicdn.com/kf/S76a5624efcef41e2ad3f3e8f143694c5J.jpeg;https://ae01.alicdn.com/kf/S0ec93d247ac2454ba360224cd09c4bf8G.jpeg"
+   },
+   "package_info_dto": {
+    "package_width": 9,
+    "package_height": 6,
+    "package_length": 10,
+    "gross_weight": "0.093",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012708580030,
+    "sub_product_id": "{\"US\":3256812522265278}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\\n* Strict quality control: Each nozzle will be strictly tested, and the effect of the nozzle will be tested with a print test paper.\\n* Good printing effect: The color print head has a good printing effect, and the print head can be replaced to print color pictures, photos and documents.\\n* Simple: Easy to use, just replace the old bad print head, it is an indispensable accessory for printers and scanners.\\n\\nSpecifications:\\nPart Name: Print Head\\nMaterial: Plastic + Metal\\nPrint Color: Color\\nSize: Standard\\nCompatible Model: Suitable for WF-7610/7620/7611/7111/7621/3641/3640/7110/7710 WF362 for Series Printers.\\nQuantity: 1 piece\\n\\nPackage Contents:\\n1 x Print Head\\n\\nNote:\\n1.The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.\\n2.Please allow slight manual measurement deviation for the data.\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scc92e6d74927434b8c3be3db74e0545fX.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S71864d116c8949e6a82f37a92ba6a5ff1.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S466073f33aca4f8d8ed1736aa605dbf2D.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se8dd3b631d934c239d13012396606e16i.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S178ffc7df1a44a1788ba147617cdf026u.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seeff6046dcdc49b28c3b8218abc4988eO.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdccd90c29d254faa8ec681117ada1fe2b.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sed6582714c034de6b27ce52defab76bdV.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S21fb64ba8c6d4acf821ee2a1d168fe52m.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdccd90c29d254faa8ec681117ada1fe2b.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sace36c6cb9b34c339dbdcc97b56e2edaU.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ec93d247ac2454ba360224cd09c4bf8G.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S76a5624efcef41e2ad3f3e8f143694c5J.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ec93d247ac2454ba360224cd09c4bf8G.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S866218a7827340b593ac2abb47132fcfK.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Seeff6046dcdc49b28c3b8218abc4988eO.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4eb3f5aedc6b4d809fd59c016043eef1C.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sba0c0ba7c4d543a180325708c922870cx.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S169353635740413888cfee93ae9feaa7e.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c0a043592654816adf00fdfb90b2521x.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S659dc3fd235e4e7eb46427d2e180b4a1l.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6de398e81aaa44edb57a071bc3c499daV.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S87e3ce6210c14d13aeaea4a7da8b192eu.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se8e8712fb37b4ab9a2950995263d2dfbm.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf66e5b4bacfe4b33af6b7121ce36881ap.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S87270eb5a73c41f7898e59c82d318dfeU.jpeg\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S33f73128aa0c4853b8b4cfc0b36a065b5.jpeg\"}}]}",
+    "subject": "Color Print Head For WF-7610 WF-7620 WF-3640 WF-7110 WF-7710 Series Printer Replacement Nozzle Repair Parts",
+    "evaluation_count": "0",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 153713,
+    "product_id": 3256812522265278,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><kse:widget data-widget-type=\"relatedProduct\" id=\"1005000021885202\" title=\"title\" type=\"relation\"></kse:widget><div style=\"font-size: 20px\"><p><span style=\"font-size: 20px; font-family: times new roman;\"></span><strong>Features:</strong><br/>* Strict quality control: Each nozzle will be strictly tested, and the effect of the nozzle will be tested with a print test paper.<br/>* Good printing effect: The color print head has a good printing effect, and the print head can be replaced to print color pictures, photos and documents.<br/>* Simple: Easy to use, just replace the old bad print head, it is an indispensable accessory for printers and scanners.<br/><br/><strong>Specifications:</strong><br/>Part Name: Print Head<br/>Material: Plastic + Metal<br/>Print Color: Color<br/>Size: Standard<br/>Compatible Model: Suitable for &nbsp;WF-7610/7620/7611/7111/7621/3641/3640/7110/7710 WF362 &nbsp;for Series Printers.<br/>Quantity: 1 piece<br/><br/><strong>Package Contents:</strong><br/>1 x Print Head<br/><br/><strong>Note:</strong><br/>1.The real color of the item may be slightly different from the pictures shown on website caused by many factors such as brightness of your monitor and light brightness.<br/>2.Please allow slight manual measurement deviation for the data.</p></div><div><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scc92e6d74927434b8c3be3db74e0545fX.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S71864d116c8949e6a82f37a92ba6a5ff1.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S466073f33aca4f8d8ed1736aa605dbf2D.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se8dd3b631d934c239d13012396606e16i.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S178ffc7df1a44a1788ba147617cdf026u.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seeff6046dcdc49b28c3b8218abc4988eO.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdccd90c29d254faa8ec681117ada1fe2b.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sed6582714c034de6b27ce52defab76bdV.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S21fb64ba8c6d4acf821ee2a1d168fe52m.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdccd90c29d254faa8ec681117ada1fe2b.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sace36c6cb9b34c339dbdcc97b56e2edaU.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0ec93d247ac2454ba360224cd09c4bf8G.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S76a5624efcef41e2ad3f3e8f143694c5J.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0ec93d247ac2454ba360224cd09c4bf8G.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S866218a7827340b593ac2abb47132fcfK.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Seeff6046dcdc49b28c3b8218abc4988eO.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4eb3f5aedc6b4d809fd59c016043eef1C.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sba0c0ba7c4d543a180325708c922870cx.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S169353635740413888cfee93ae9feaa7e.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c0a043592654816adf00fdfb90b2521x.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S659dc3fd235e4e7eb46427d2e180b4a1l.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6de398e81aaa44edb57a071bc3c499daV.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S87e3ce6210c14d13aeaea4a7da8b192eu.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se8e8712fb37b4ab9a2950995263d2dfbm.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf66e5b4bacfe4b33af6b7121ce36881ap.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S87270eb5a73c41f7898e59c82d318dfeU.jpeg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S33f73128aa0c4853b8b4cfc0b36a065b5.jpeg\" /></div></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 6499286372,
+      "attr_name": "Brand Name",
+      "attr_value": "TOOLTOP"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 400086809,
+      "attr_value_id": 23399554847,
+      "attr_name": "Semi-finishedproduct",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200008885,
+      "attr_value_id": 201441181,
+      "attr_name": "DIY Supplies",
+      "attr_value": "Electrical"
+     },
+     {
+      "attr_name_id": 200009715,
+      "attr_value_id": 23399554847,
+      "attr_name": "Electronic",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 200003454,
+      "attr_name": "Certification",
+      "attr_value": "NONE"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103375298,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "CS Instrumentation And Meters Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101694617922731497676992",
+  "_trace_id_": "2140d36217922731497644767e0e00"
+ }
+}

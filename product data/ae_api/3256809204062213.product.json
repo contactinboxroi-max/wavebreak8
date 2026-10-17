@@ -1,0 +1,138 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336100",
+      "offer_sale_price": "65.50",
+      "sku_id": "12000048954606480",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "65.50",
+      "offer_bulk_sale_price": "65.50",
+      "sku_available_stock": 96,
+      "id": "200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1c728a4dfb14a3aaf86870b9ac762e47.jpg",
+       "ali_member_id": 222564043,
+       "media_id": 5000454696844,
+       "media_url": "https://video.aliexpress-media.com/play/5000454696844.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sbf84c2160683499ca874ae606216f6aa2.jpg;https://ae01.alicdn.com/kf/S6d8403e69e074c0292ec2d5b32efa98dx.jpg;https://ae01.alicdn.com/kf/S8c60c4955fbf410ba1bc8727c801ce85d.jpg;https://ae01.alicdn.com/kf/S4cca1fa2d0d14d1dae63c6fc4147edd0Y.jpg;https://ae01.alicdn.com/kf/Sb864cf00ab6642cc904f947c6804f5e4V.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 12,
+    "package_height": 12,
+    "package_length": 40,
+    "gross_weight": "1.500",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009390376965,
+    "sub_product_id": "{\"US\":3256809204062213}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"4PCS x\uff08120K \uff09OPC Drum For Xerox WC7425 7428 7435 7525 7535 7545 7500 7830 7835 7845 7855 C8030 C8045 C8070 CT350851 013R00647\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8c60c4955fbf410ba1bc8727c801ce85d.jpg\",\"style\":{\"width\":1440,\"height\":1440}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4cca1fa2d0d14d1dae63c6fc4147edd0Y.jpg\",\"style\":{\"width\":1440,\"height\":1440}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbf84c2160683499ca874ae606216f6aa2.jpg\",\"style\":{\"width\":1440,\"height\":1440}}}]}",
+    "subject": "4PCS x\uff08120K \uff09OPC Drum For Xerox WC7425 7428 7435 7525 7535 7545 7500 7830 7835 7845 7855 C8030 C8045 C8070 CT350851 013R00647",
+    "evaluation_count": "1",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "1.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 200003340,
+    "product_id": 3256809204062213,
+    "detail": "<p><strong>4PCS x\uff08120K \uff09OPC Drum For Xerox WC7425 7428 7435 7525 7535 7545 7500 7830 7835 7845 7855 C8030 C8045 C8070 CT350851 013R00647</strong></p><p><br/></p><p><img src=\"https://ae01.alicdn.com/kf/S8c60c4955fbf410ba1bc8727c801ce85d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4cca1fa2d0d14d1dae63c6fc4147edd0Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sbf84c2160683499ca874ae606216f6aa2.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 7243730031,
+      "attr_name": "Brand Name",
+      "attr_value": "GZXIEJIN"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 6,
+      "attr_value_id": 100007909,
+      "attr_name": "Type",
+      "attr_value": "OPC Drum"
+     },
+     {
+      "attr_name_id": 1140,
+      "attr_value_id": 100007899,
+      "attr_name": "Feature",
+      "attr_value": "Compatible"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "WC7425 7428 7435 7525 7535 7545 7500 7830 7835 7845 7855 C8030 C8045 C"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Quality",
+      "attr_value": "Good quality"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Unit",
+      "attr_value": "1PCS/Box"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102060528,
+    "store_name": "XINLIANXING Store",
+    "store_country_code": "CN"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140c5a217922731027958200",
+  "_trace_id_": "21013cc617922731027935724e0fd3"
+ }
+}

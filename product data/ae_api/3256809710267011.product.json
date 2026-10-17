@@ -1,0 +1,169 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:193",
+      "offer_sale_price": "5.29",
+      "sku_id": "12000050509275837",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.26",
+      "offer_bulk_sale_price": "5.29",
+      "sku_available_stock": 8,
+      "id": "14:193",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Seb60dd50b48d44b39706c3f16e4b6e49u.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29",
+      "offer_sale_price": "5.29",
+      "sku_id": "12000050509275838",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "11.26",
+      "offer_bulk_sale_price": "5.29",
+      "sku_available_stock": 5,
+      "id": "14:29",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/Sff199f91f2f04072ad9bf89b2e9833c3W.jpg",
+         "sku_property_name": "Color",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S77e2694618df434abe42127ac5add36fu.jpg",
+       "ali_member_id": 2675233280,
+       "media_id": 5000591302144,
+       "media_url": "https://video.aliexpress-media.com/play/5000591302144.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S267cf8830c2b4b688fd4ade3f3f658e7y.jpg;https://ae01.alicdn.com/kf/Sb7d0d362eec54ea69724831c4930563a7.jpg;https://ae01.alicdn.com/kf/S4fc18d4c706948cbb9e421cee1daeb60s.jpg;https://ae01.alicdn.com/kf/S68eca22e9dfc48c988c43f6ecbcdf77fW.jpg;https://ae01.alicdn.com/kf/Sc14a68768c6f4ba083cda4898dd8af15l.jpg;https://ae01.alicdn.com/kf/S949fcb838a374d34b57a5e2cf1471cfec.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 13,
+    "package_height": 1,
+    "package_length": 16,
+    "gross_weight": "0.047",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005009896581763,
+    "sub_product_id": "{\"US\":3256809710267011}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"For Samsung Galaxy 8/7/6/6 Classic/Watch 5/5 Pro/4/3/Active/2USB Charger Smart Watch Accessories Fast Charger Replacement Charger\\nProduct Description:\\n1. Output short-circuit protection\\n2. Overvoltage and overload filter protection\\n3. Small DC ripple, high efficiency and fast charging speed\\n4. Lightweight, durable, and portable, convenient for travelers and business users.\\nName: Samsung Smart Watch Smart Watch Charger\\nColor: Black\\nInput/output: 5V-1A\\nProduct net weight: 50 grams\\nPackage includes: 1 x charger\\nNote: Only the smartwatch charger is included, and the other accessories in the picture are not included!\\nDue to the difference in display and lighting effects, the actual color of the item may be slightly different from the color shown on the picture.\\nDue to manual measurements, please allow a measurement deviation of 1-2cm.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9a6a0c7f89ce4b9e8de0effe7c865a7as.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S267cf8830c2b4b688fd4ade3f3f658e7y.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S702c0ca5e6bd463bba5cdebc0ee0603f6.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7d0d362eec54ea69724831c4930563a7.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S4fc18d4c706948cbb9e421cee1daeb60s.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S68eca22e9dfc48c988c43f6ecbcdf77fW.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"text\",\"data\":{\"content\":\"Please note:\\n1. We recommend using a computer, laptop, or power bank to charge the watch, as the current is more stable.\\n2.Do not use an AC adapter with a power of more than 5V/2A to charge, as this may damage the charger or fitness band.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"normal\",\"align\":\"left\",\"color\":\"#434649\"}}}]}",
+    "subject": "For Samsung Galaxy 8/7/6/6 Classic/Watch 5/5 Pro/4/Active/2USB Charger Smart Watch Accessories Fast Charger Replacement Charger",
+    "evaluation_count": "139",
+    "sales_count": "600+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003654,
+    "product_id": 3256809710267011,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">For Samsung Galaxy 8/7/6/6 Classic/Watch 5/5 Pro/4/3/Active/2USB Charger Smart Watch Accessories Fast Charger Replacement Charger</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Product Description:<br/> 1. Output short-circuit protection<br/> 2. Overvoltage and overload filter protection<br/> 3. Small DC ripple, high efficiency and fast charging speed<br/> 4. Lightweight, durable, and portable, convenient for travelers and business users.<br/> Name: Samsung Smart Watch Smart Watch Charger<br/> Color: Black<br/> Input/output: 5V-1A<br/> Product net weight: 50 grams<br/> Package includes: 1 x charger<br/> Note: Only the smartwatch charger is included, and the other accessories in the picture are not included!<br/> Due to the difference in display and lighting effects, the actual color of the item may be slightly different from the color shown on the picture.<br/> Due to manual measurements, please allow a measurement deviation of 1-2cm.</p><div><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9a6a0c7f89ce4b9e8de0effe7c865a7as.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S267cf8830c2b4b688fd4ade3f3f658e7y.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S702c0ca5e6bd463bba5cdebc0ee0603f6.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb7d0d362eec54ea69724831c4930563a7.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S4fc18d4c706948cbb9e421cee1daeb60s.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S68eca22e9dfc48c988c43f6ecbcdf77fW.jpg\" slate-data-type=\"image\"/></div></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Please note:<br/> 1. We recommend using a computer, laptop, or power bank to charge the watch, as the current is more stable.<br/> 2.Do not use an AC adapter with a power of more than 5V/2A to charge, as this may damage the charger or fitness band.</p></div><div><br/></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 23895493435,
+      "attr_name": "Brand Name",
+      "attr_value": "Indekos"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 175,
+      "attr_value_id": -1,
+      "attr_name": "Input Voltage",
+      "attr_value": "5v"
+     },
+     {
+      "attr_name_id": 988,
+      "attr_value_id": 23710544761,
+      "attr_name": "Electric",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 351,
+      "attr_value_id": 201451466,
+      "attr_name": "Type",
+      "attr_value": "Chargers"
+     },
+     {
+      "attr_name_id": 200000053,
+      "attr_value_id": 23399582356,
+      "attr_name": "Clasp Type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 124,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102937609,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "Yutong Tech Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2101119a17922731298828954",
+  "_trace_id_": "210152bd17922731298805138e109e"
+ }
+}

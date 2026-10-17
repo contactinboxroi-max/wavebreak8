@@ -1,0 +1,30 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "FEDEX",
+      "shipping_fee_currency": "USD",
+      "free_shipping": false,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 13,
+      "tracking": true,
+      "shipping_fee_format": "$58.77",
+      "delivery_date_desc": "Oct 19 - 30",
+      "company": "Fedex IP",
+      "ship_from_country": "CN",
+      "min_delivery_days": 2,
+      "shipping_fee_cent": "58.77"
+     }
+    ]
+   }
+  },
+  "request_id": "0babf45217922731773554698",
+  "_trace_id_": "2140d33617922731773536861e0ec6"
+ }
+}

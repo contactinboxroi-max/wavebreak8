@@ -1,0 +1,165 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:366#WF-7610",
+      "offer_sale_price": "113.99",
+      "sku_id": "12000058573237953",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "113.99",
+      "offer_bulk_sale_price": "113.99",
+      "sku_available_stock": 1000,
+      "id": "14:366#WF-7610",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "YELLOW",
+         "sku_image": "https://ae01.alicdn.com/kf/S7cc020ca2f33461299ffbd02defd2eb7A.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "WF-7610",
+         "property_value_id": 366,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#WF-7710",
+      "offer_sale_price": "113.99",
+      "sku_id": "12000058573237952",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "113.99",
+      "offer_bulk_sale_price": "113.99",
+      "sku_available_stock": 1000,
+      "id": "14:175#WF-7710",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S7cc020ca2f33461299ffbd02defd2eb7A.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "WF-7710",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:504#ink cartridge",
+      "offer_sale_price": "12.39",
+      "sku_id": "12000058573237954",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.39",
+      "offer_bulk_sale_price": "12.39",
+      "sku_available_stock": 0,
+      "id": "14:504#ink cartridge",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "BROWN",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf02da9a6c8704c6283e2cb23ab271270b.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "ink cartridge",
+         "property_value_id": 504,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5f8eb7b8cd98438e8bd7ae92414d040c9.jpg",
+       "ali_member_id": 6005287540,
+       "media_id": 5000514472211,
+       "media_url": "https://video.aliexpress-media.com/play/5000514472211.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sb1f303691e784ce884a706f8c79147c58.jpg;https://ae01.alicdn.com/kf/S7cc020ca2f33461299ffbd02defd2eb7A.jpg;https://ae01.alicdn.com/kf/Sf63f5432896e4ea88cbef250312a24c6B.jpg;https://ae01.alicdn.com/kf/S4830ba73a179462fa18ba8ae8ec3211eh.jpg;https://ae01.alicdn.com/kf/Sbb0096a89f97406f8199eece60e43a51Y.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 10,
+    "package_length": 18,
+    "gross_weight": "0.300",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012511017429,
+    "sub_product_id": "{\"US\":3256812324702677}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"media\",\"data\":{\"mediaId\":5000534590930,\"previewImage\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5f8eb7b8cd98438e8bd7ae92414d040c9.jpg\"}},{\"type\":\"text\",\"data\":{\"content\":\"1,Original and brand new, no further warranty\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2,For inkjet printer\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3,Fast delivery\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Attention\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. The printhead is required to be installed by professional persons.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Due to the nature of Printer Parts and the many factors that go into installing them,\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"we do not accept returns or give refunds on electronic or service parts. Once the package is delivered,\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"it is the customer's responsibility to check the package for damage. If there is any visible damage on the package,\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"please refuse the shipment and call us\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Please seriously pay attention on information of printhead model while purchasing from\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"us. Once received your item, please inspect if the printhead matches up with the model you required.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"If you have any problems, it is very important that contact us as soon as possible before installing it onto machine.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Please be aware that we don't accept any return and refund once the printhead is installed on the machine.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37eecf28f9b04aa3972f55e42b949344Y.jpg\",\"style\":{\"width\":750,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7cc020ca2f33461299ffbd02defd2eb7A.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf63f5432896e4ea88cbef250312a24c6B.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb0096a89f97406f8199eece60e43a51Y.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "WF7610 Printhead for Epson WF7210 7610 7720 7710 3640 3620 5790 7620 Printer - Original T1881 WF-3641 WF-3760",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 201232002,
+    "product_id": 3256812324702677,
+    "detail": "<br/><div><div class=\"detailmodule_media\"><div class=\"video-container-5000534590930\"><div class=\"detail-video\" id=\"5000534590930\" data-previewUrl=\"https://ae-pic-a1.aliexpress-media.com/kf/S5f8eb7b8cd98438e8bd7ae92414d040c9.jpg\"></div></div></div></dada-widget:video></div><p>1,Original and brand new, no further warranty</p><br/><br/><p>2,For inkjet printer</p><br/><p>3,Fast delivery</p><br/><p>Attention</p><br/><p>1. The printhead is required to be installed by professional persons.</p><br/><p>2. Due to the nature of Printer Parts and the many factors that go into installing them,</p><br/><p>we do not accept returns or give refunds on electronic or service parts. Once the package is delivered,</p><br/><p>it is the customer&#x27;s responsibility to check the package for damage. If there is any visible damage on the package,</p><br/><p>please refuse the shipment and call us</p><br/><p>3. Please seriously pay attention on information of printhead model while purchasing from</p><br/><p>us. Once received your item, please inspect if the printhead matches up with the model you required.</p><br/><p>If you have any problems, it is very important that contact us as soon as possible before installing it onto machine.</p><br/><p>Please be aware that we don&#x27;t accept any return and refund once the printhead is installed on the machine.</p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37eecf28f9b04aa3972f55e42b949344Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7cc020ca2f33461299ffbd02defd2eb7A.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf63f5432896e4ea88cbef250312a24c6B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbb0096a89f97406f8199eece60e43a51Y.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1982258867,
+      "attr_name": "Brand Name",
+      "attr_value": "CEYYOR"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "7610"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105501870,
+    "shipping_speed_rating": "5.0",
+    "communication_rating": "4.9",
+    "store_name": "Professional Office Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17922731458553431",
+  "_trace_id_": "2151fce817922731458531658e0d7c"
+ }
+}
