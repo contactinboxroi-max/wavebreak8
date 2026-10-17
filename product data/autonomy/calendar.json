@@ -572,9 +572,10 @@
    "why": "Published 2026-10-13 (960063207679) after eBay's Browse reads for the day were used up, so the delivery-date check could not run (products.py check: 'LIVE delivery promise could not be read'); the volume discount request was taken but eBay had not added the new id yet (normal for a fresh listing).",
    "then": "After 07:00 UTC: python -c \"import shipping_policy_apply as S; S.check_shown('960063207679', 14)\" (must read OK, latest at least supplier 14 + buy + margin days), then python volume_pricing_apply.py and, if it still lists + 960063207679, python volume_pricing_apply.py --commit (dial VOLUME_JOIN auto). python products.py check donkey-figurine-resin-black should then read 0 differences. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "orders-arrive"
+   "last_read": "2026-10-17",
+   "outcome": "Done 2026-10-17: SHIPPING CHECK OK on 960063207679: buyers see Standard Shipping from outside US, 2026-10-28 to 2026-11-17, latest 31 days, needs 18 (supplier 14 + buy 2 + margin 2). volume_pricing_apply.py dry run: already enrolled (only the new cat bowl 960080344477 was missing, added the same day, 60 of 60). products.py check: 0 differences.",
+   "goal": "orders-arrive",
+   "done": true
   },
   {
    "id": "nails-publish-followups",
@@ -583,9 +584,10 @@
    "why": "Published 2026-10-14 (manicure-kit-19pc-black 960066229923, electric-nail-clipper-grey 960066232518) after eBay's Browse reads for the day were used up, so the delivery-date check could not run (products.py check: 'LIVE delivery promise could not be read'). Both joined the volume discount the same day (60 of 60 enrolled).",
    "then": "After 07:00 UTC: python -c \"import shipping_policy_apply as S; S.check_shown('960066229923', 10)\" and python -c \"import shipping_policy_apply as S; S.check_shown('960066232518', 12)\" (each must read OK), then python products.py check manicure-kit-19pc-black and python products.py check electric-nail-clipper-grey should read 0 differences. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "orders-arrive"
+   "last_read": "2026-10-17",
+   "outcome": "Done 2026-10-17: SHIPPING CHECK OK on both. 960066229923 (manicure kit): Expedited, 2026-10-29 to 2026-11-02, latest 16 days, needs 14 (supplier 10 + buy 2 + margin 2). 960066232518 (electric clipper): Standard, 2026-10-28 to 2026-11-17, latest 31 days, needs 16 (supplier 12 + buy 2 + margin 2). products.py check: 0 differences on both. The clipper's VOLUME_JOIN card 950909f4 redeemed: it was already enrolled.",
+   "goal": "orders-arrive",
+   "done": true
   },
   {
    "id": "bracelet-pin-4-readback",
@@ -594,9 +596,10 @@
    "why": "Owner 'yes pins, board created, option 2' (2026-10-04), re-confirmed 'Yes all' (2026-10-14). Pins 1 to 3 went out 2026-10-14 through Metricool and read back OK; pin 4 is Metricool post 395847699, scheduled 2026-10-15 18:00 Asia/Jerusalem, so no day carries more than 3 pins.",
    "then": "After 15:05 UTC: read the Bracelet Gift Ideas board (1124774144377530312) through Pinterest's API (pinterest_metrics._headers(), GET /v5/boards/<board>/pins, then GET /v5/pins/<id>): a pin linking to https://www.ebay.com/itm/960011525302 on that board. If it reads back, add it to docs/marketing/pinterest_posted.json as leather-bracelet-braided-black-21cm::value (style value, via metricool, Metricool post 395847699, note 'bracelet batch 4 of 4') and commit; if not, tell the owner plainly. Mark this done.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "pin-attention"
+   "last_read": "2026-10-17",
+   "outcome": "Done 2026-10-17: pin 1124774075721493374 on the Bracelet Gift Ideas board, created 2026-10-15 15:06 UTC, links to https://www.ebay.com/itm/960011525302 (read through Pinterest's API once the token fix let a cloud session read it). Added to docs/marketing/pinterest_posted.json as leather-bracelet-braided-black-21cm::value. All 4 bracelet pins are up.",
+   "goal": "pin-attention",
+   "done": true
   },
   {
    "id": "ads-12-day2",
@@ -605,15 +608,16 @@
    "why": "Owner 'yes 2 all', 2026-10-15: the 8 young singles left at 2% after the 2026-10-13 'go 12%' move to 12%, at most 2 a day. 2 moved 2026-10-15 (meat scraper, gold cross bracelet). The first plan stalled after 2 of 7 because nothing dated was left to show it.",
    "then": "Same steps as 2026-10-15 (commit 'Move the meat scraper and gold cross bracelet ads from 2% to 12%'): run verify.py; for each card, tickets.allowed('PROMO', key, listing=<itemId>, bid=12.0) must allow it; one POST /sell/marketing/v1/ad_campaign/92119803014/bulk_update_ads_bid_by_listing_id with bidPercentage '12.0'; GET-verify each reads 12.0 (promoted_bid_ab.get_ads); tickets.redeem each card; promoted_bid_ab.sync_registry('12.0', keys); verify.py IN SYNC; commit to master. The cards expire after 2026-10-18: a card not used by then needs a new yes.",
    "repeat_days": null,
-   "last_read": null,
-   "outcome": null,
-   "goal": "feedback-runway"
+   "last_read": "2026-10-17",
+   "outcome": "Done 2026-10-17, a day late: bulk_update_ads_bid_by_listing_id on campaign 92119803014 for 960041344764 and 960028963995 (both 200); GET-verify reads 12.0 on both (2.0 before); cards 72fae63a and e76d207a redeemed; promotedPct 0.12 written back, including each product file's money block (left at 0.02 by the sync here and on the 2026-10-15 pair, fixed for all four); products.py check 0 differences; verify.py IN SYNC.",
+   "goal": "feedback-runway",
+   "done": true
   },
   {
    "id": "ads-12-day3",
-   "due": "2026-10-17",
+   "due": "2026-10-18",
    "what": "Move 2 ads from 2% to 12% (day 3 of 4): meatball-spoon-maker-steel 960028931158 (card 1d9df83f) and steam-hair-brush-3in1-beige 960018570171 (card 03f14f60)",
-   "why": "Owner 'yes 2 all', 2026-10-15: the 8 young singles left at 2% after the 2026-10-13 'go 12%' move to 12%, at most 2 a day. 2 moved 2026-10-15 (meat scraper, gold cross bracelet). The first plan stalled after 2 of 7 because nothing dated was left to show it.",
+   "why": "Owner 'yes 2 all', 2026-10-15: the 8 young singles left at 2% after the 2026-10-13 'go 12%' move to 12%, at most 2 a day. 2 moved 2026-10-15 (meat scraper, gold cross bracelet). The first plan stalled after 2 of 7 because nothing dated was left to show it. MOVED 2026-10-17 to 2026-10-18: day 2 ran a day late, and the owner's yes allows at most 2 a day.",
    "then": "Same steps as 2026-10-15 (commit 'Move the meat scraper and gold cross bracelet ads from 2% to 12%'): run verify.py; for each card, tickets.allowed('PROMO', key, listing=<itemId>, bid=12.0) must allow it; one POST /sell/marketing/v1/ad_campaign/92119803014/bulk_update_ads_bid_by_listing_id with bidPercentage '12.0'; GET-verify each reads 12.0 (promoted_bid_ab.get_ads); tickets.redeem each card; promoted_bid_ab.sync_registry('12.0', keys); verify.py IN SYNC; commit to master. The cards expire after 2026-10-18: a card not used by then needs a new yes.",
    "repeat_days": null,
    "last_read": null,
@@ -624,7 +628,7 @@
    "id": "ads-12-day4",
    "due": "2026-10-18",
    "what": "Move 2 ads from 2% to 12% (day 4 of 4): toilet-flapper-vormax-kit 960018601102 (card c8bd8367) and solar-dragon-garden-light-black 960018673887 (card 46989887)",
-   "why": "Owner 'yes 2 all', 2026-10-15: the 8 young singles left at 2% after the 2026-10-13 'go 12%' move to 12%, at most 2 a day. 2 moved 2026-10-15 (meat scraper, gold cross bracelet). The first plan stalled after 2 of 7 because nothing dated was left to show it.",
+   "why": "Owner 'yes 2 all', 2026-10-15: the 8 young singles left at 2% after the 2026-10-13 'go 12%' move to 12%, at most 2 a day. 2 moved 2026-10-15 (meat scraper, gold cross bracelet). The first plan stalled after 2 of 7 because nothing dated was left to show it. 2026-10-17: with day 2 a day late and at most 2 a day, day 3 runs 2026-10-18, the last day the cards are good, so these 2 cards expire unused unless the owner says yes again (or allows 4 in one day). Asked the owner 2026-10-17.",
    "then": "Same steps as 2026-10-15 (commit 'Move the meat scraper and gold cross bracelet ads from 2% to 12%'): run verify.py; for each card, tickets.allowed('PROMO', key, listing=<itemId>, bid=12.0) must allow it; one POST /sell/marketing/v1/ad_campaign/92119803014/bulk_update_ads_bid_by_listing_id with bidPercentage '12.0'; GET-verify each reads 12.0 (promoted_bid_ab.get_ads); tickets.redeem each card; promoted_bid_ab.sync_registry('12.0', keys); verify.py IN SYNC; commit to master. The cards expire after 2026-10-18: a card not used by then needs a new yes.",
    "repeat_days": null,
    "last_read": null,
