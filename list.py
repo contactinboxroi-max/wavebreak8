@@ -285,10 +285,16 @@ def build_offer(kit, sku, qty):
 
 # ---------- network (only reached on --live) ----------
 
+_MINTED = {}   # one refresh per run: the daily message minted 5 at about 3.5 s each (2026-10-17)
+
+
 def mint_access_token():
     import requests
     tok = cfg("EBAY_OAUTH_TOKEN")
     if tok:
+        return tok
+    tok, at = _MINTED.get("user", (None, 0))
+    if tok and time.time() - at < 3600:   # eBay's user token lives 7200 s
         return tok
     refresh = cfg("EBAY_REFRESH_TOKEN", required=True)
     app = cfg("EBAY_APP_ID", required=True)
@@ -304,7 +310,8 @@ def mint_access_token():
     )
     if r.status_code != 200:
         sys.exit(f"Token refresh failed {r.status_code}: {r.text}")
-    return r.json()["access_token"]
+    _MINTED["user"] = (r.json()["access_token"], time.time())
+    return _MINTED["user"][0]
 
 
 def app_token():

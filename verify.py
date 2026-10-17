@@ -74,6 +74,7 @@ import io
 import json
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import list as L
@@ -81,6 +82,13 @@ from active_listings import trading, tag
 
 STATE = Path(__file__).with_name("listings.json")
 CAMPAIGN = "92119803014"   # WB8 COST_PER_SALE campaign
+READERS = 8   # one-at-a-time reads made the daily message's store check take 3 of its 4.5 minutes (2026-10-17)
+
+
+def read_all(fn, keys):
+    """{key: fn(key)}, read READERS at a time. Same calls as a plain loop, just side by side."""
+    with ThreadPoolExecutor(READERS) as pool:
+        return dict(zip(keys, pool.map(fn, keys)))
 
 
 def live_title(item_id, token, retry=True):
@@ -168,9 +176,10 @@ def fees(price, m, promoted_pct=None):
 def check_titles(state, token, quiet):
     """Diff listings.json `title` against Trading GetItem. Returns (rows, drift)."""
     rows, drift = [], 0
+    first = read_all(lambda i: live_title(i, token), [lst["itemId"] for lst in state["listings"]])
     for lst in state["listings"]:
         want = lst.get("title")
-        live, ack = live_title(lst["itemId"], token)
+        live, ack = first[lst["itemId"]]
         if live is not None and want is not None and live != want:
             # GetItem flakes. A second read before crying drift (see live_title docstring).
             live2, ack2 = live_title(lst["itemId"], token)
@@ -675,6 +684,8 @@ def _run():
     import charter
     ceil = charter.limit("buyer_tax_ceiling")
     seen = {}  # offerId -> the offer body, reused by check_skus (costs no extra GETs)
+    offers = read_all(lambda o: live_offer(o, token),
+                      [o for lst in state["listings"] for t in lst["tiers"] for o in t["offers"]])
 
     for lst in state["listings"]:
         item_id = lst["itemId"]
@@ -683,7 +694,7 @@ def _run():
             label = f"{lst['key']} / {t['tier']}"
             live_prices = set()
             for oid in t["offers"]:
-                off, err = live_offer(oid, token)
+                off, err = offers[oid]
                 if off is None:
                     rows.append((f"{label} [{oid}]", want, f"GET-FAIL {err}", "ERROR"))
                     drift += 1

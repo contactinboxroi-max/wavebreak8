@@ -333,12 +333,9 @@ def stats(since, until):
     gone: posts marked removed (`deleted` on Facebook, `instagram_gone` on Instagram). Meta keeps
     no numbers for a removed post, and one read of it made goal 7 unreadable (Instagram post 7,
     2026-10-02), so it is skipped and counted here, never guessed."""
-    fb_clicks = fb_views = ig_views = n = gone = 0
-    for h in posted():
-        if not since <= dt.datetime.fromisoformat(h["at"]).date() < until:
-            continue
-        n += 1
-        gone += bool(h.get("deleted")) + bool(h.get("instagram_gone"))
+    def one(h):
+        """(Facebook link clicks, Facebook views, Instagram views) for one post."""
+        fb_clicks = fb_views = ig_views = 0
         if h.get("deleted"):
             pass
         elif "/reel/" in h["facebook"].get("url", ""):
@@ -356,6 +353,14 @@ def stats(since, until):
         if not h.get("instagram_gone"):
             ig = call("GET", f"{h['instagram']['id']}/insights", metric="views")["data"]
             ig_views += int(ig[0]["values"][0]["value"] or 0)
+        return fb_clicks, fb_views, ig_views
+
+    hs = [h for h in posted() if since <= dt.datetime.fromisoformat(h["at"]).date() < until]
+    n, gone = len(hs), sum(bool(h.get("deleted")) + bool(h.get("instagram_gone")) for h in hs)
+    # 8 posts side by side: one at a time this was about a minute of the daily message (2026-10-17).
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as pool:
+        fb_clicks, fb_views, ig_views = (sum(c) for c in zip((0, 0, 0), *pool.map(one, hs)))
     bio, day = 0, since
     while day < until:          # Meta reads at most 30 days per call
         end = min(day + dt.timedelta(days=30), until)
