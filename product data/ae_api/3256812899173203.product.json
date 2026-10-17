@@ -1,0 +1,204 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#Blue",
+      "offer_sale_price": "12.39",
+      "sku_id": "12000060262612043",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.39",
+      "offer_bulk_sale_price": "12.39",
+      "sku_available_stock": 100,
+      "id": "14:10#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S36db8f4578fc437684771632e54450b3N.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:1052#Orange",
+      "offer_sale_price": "12.92",
+      "sku_id": "12000060262612046",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.92",
+      "offer_bulk_sale_price": "12.92",
+      "sku_available_stock": 100,
+      "id": "14:1052#Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Pink",
+         "sku_image": "https://ae01.alicdn.com/kf/Sdf728a8ed1814ec09a153adaaa67747eO.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Orange",
+         "property_value_id": 1052,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#Grey",
+      "offer_sale_price": "12.33",
+      "sku_id": "12000060262612045",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.33",
+      "offer_bulk_sale_price": "12.33",
+      "sku_available_stock": 100,
+      "id": "14:193#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sba0b7303fc5a49cfb8bbdbb52e02171d4.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:29#White",
+      "offer_sale_price": "12.33",
+      "sku_id": "12000060262612044",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "12.33",
+      "offer_bulk_sale_price": "12.33",
+      "sku_available_stock": 100,
+      "id": "14:29#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S5510ab950e864544967e0643275b3244T.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbb72e35644594503a65d29798393bff7s.jpg",
+       "ali_member_id": 248492702,
+       "media_id": 5000615332955,
+       "media_url": "https://video.aliexpress-media.com/play/5000615332955.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S2eedc9d1fa3a4990b21e5e695494a518z.jpg;https://ae01.alicdn.com/kf/Sae1593d86f13463590fd452b858dc22eR.jpg;https://ae01.alicdn.com/kf/S88df242f7afe4fa69652cf90b0230f46A.jpg;https://ae01.alicdn.com/kf/Sc15ec2a3bf7e4204a39f9eecb7b320abh.jpg;https://ae01.alicdn.com/kf/Sfbcc42cf77924508beb20ba1b6fb2cd1g.jpg;https://ae01.alicdn.com/kf/Sf3ff4dcd235c4030b744fff0ec0f0343C.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.152",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013085487955,
+    "sub_product_id": "{\"US\":3256812899173203}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Item Type: Automatic Nail Clipper\\r\\nMaterial: PC, Stainless steel\\r\\nColor: Natural Black, Brown Black, Light Brown, Dark Brown   \\r\\nProduct Size: About 8.8*7.2 cm(3.46*2.83 in)\\r\\nBattery Capacity: 400mAh\\r\\nCharging Voltage: 5V\\r\\nPackage include: 1 piece Automatic Nail Clipper\\n\\nNotice:\\r\\n1.Actual color may be slightly different from the image due to different light effect\\r\\n2.Please allow 1-3 cm(0.39-1.18 in) deviation due to manual measurement\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbcc42cf77924508beb20ba1b6fb2cd1g.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3ff4dcd235c4030b744fff0ec0f0343C.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0cea41770884e96a4eb8c2ae5d1bfbbd.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S790db1efff384ed6a05ff6674820d3d68.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c11aad5a4d7432abe3f8857173b9341y.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0b9182e158fe428fbb35e0cecdd2d0f4p.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3daa2fc35f244df099e7860cc0e03541k.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se4062ccfdccb4e2391d36525ccbb4d1fj.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc15ec2a3bf7e4204a39f9eecb7b320abh.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37b2985dfa8146cf8d8ba9f2f78d3fbdE.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7edf03cd10741c58affc3a265144be0s.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2dc47ff13b3449e8603aa3ad5b588c03.jpg\",\"style\":{}}}]}",
+    "subject": "Electric Automatic Nail Clipper Mini Portable Manicure Nail Trimmer Low Noise Nail Cutter Nail Clipper Polisher Personal Care",
+    "evaluation_count": "0",
+    "sales_count": "0",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001305,
+    "product_id": 3256812899173203,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Item Type: Automatic Nail Clipper<br>Material: PC, Stainless steel<br>Color: Natural Black, Brown Black, Light Brown, Dark Brown   <br>Product Size: About 8.8*7.2 cm(3.46*2.83 in)<br>Battery Capacity: 400mAh<br>Charging Voltage: 5V<br>Package include: 1 piece Automatic Nail Clipper\n\nNotice:<br>1.Actual color may be slightly different from the image due to different light effect<br>2.Please allow 1-3 cm(0.39-1.18 in) deviation due to manual measurement</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfbcc42cf77924508beb20ba1b6fb2cd1g.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf3ff4dcd235c4030b744fff0ec0f0343C.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0cea41770884e96a4eb8c2ae5d1bfbbd.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S790db1efff384ed6a05ff6674820d3d68.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c11aad5a4d7432abe3f8857173b9341y.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0b9182e158fe428fbb35e0cecdd2d0f4p.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3daa2fc35f244df099e7860cc0e03541k.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se4062ccfdccb4e2391d36525ccbb4d1fj.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc15ec2a3bf7e4204a39f9eecb7b320abh.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37b2985dfa8146cf8d8ba9f2f78d3fbdE.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sc7edf03cd10741c58affc3a265144be0s.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb2dc47ff13b3449e8603aa3ad5b588c03.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 206,
+      "attr_name": "Material",
+      "attr_value": "Stainless Steel"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101593793,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.5",
+    "store_name": "Women Beautiful Secret Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb49d8517922717335472110",
+  "_trace_id_": "21013cc017922717335458172e0df3"
+ }
+}

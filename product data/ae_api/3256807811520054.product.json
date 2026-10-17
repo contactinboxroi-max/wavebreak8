@@ -1,0 +1,335 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:310#45x32x15cm;14:691#Grey",
+      "offer_sale_price": "32.59",
+      "sku_id": "12000043229567004",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "70.85",
+      "offer_bulk_sale_price": "32.59",
+      "sku_available_stock": 5,
+      "id": "5:310#45x32x15cm;14:691#Grey",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "GRAY",
+         "sku_image": "https://ae01.alicdn.com/kf/Sddb65e5158a14a7a840442dc8866a9217.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Grey",
+         "property_value_id": 691,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "12 inches",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "45x32x15cm",
+         "property_value_id": 310,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:310#45x32x15cm;14:173#Blue",
+      "offer_sale_price": "34.29",
+      "sku_id": "12000043229567003",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "74.54",
+      "offer_bulk_sale_price": "34.29",
+      "sku_available_stock": 6,
+      "id": "5:310#45x32x15cm;14:173#Blue",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S4a575691820947b18676c6250873d605w.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Blue",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "12 inches",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "45x32x15cm",
+         "property_value_id": 310,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:310#45x32x15cm;14:193#Black",
+      "offer_sale_price": "34.49",
+      "sku_id": "12000043229567002",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "74.98",
+      "offer_bulk_sale_price": "34.49",
+      "sku_available_stock": 21,
+      "id": "5:310#45x32x15cm;14:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S918f20e6a4a84e47832a7bfa67102aebJ.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "12 inches",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "45x32x15cm",
+         "property_value_id": 310,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbe2a7100f05e4bd69f7ad85aa9282deao.jpg",
+       "ali_member_id": 2672449101,
+       "media_id": 5000196888282,
+       "media_url": "https://video.aliexpress-media.com/play/5000196888282.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S11b0328404634592bbd22c0a75f56a2cs.jpg;https://ae01.alicdn.com/kf/S919e453930174c0dabe8dca8fd9aecf6Y.jpg;https://ae01.alicdn.com/kf/Scef80ef379d64dbdaf3cc7179bd15693Q.jpg;https://ae01.alicdn.com/kf/Sc41ae1becaca4e61a68f859347a3a3c9o.jpg;https://ae01.alicdn.com/kf/S1c4dc960b26e44b0b07e1539a905f5976.jpg;https://ae01.alicdn.com/kf/S15641ea7d8f0416db16530d373ed0cfbf.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 26,
+    "package_height": 12,
+    "package_length": 39,
+    "gross_weight": "0.858",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005007997834806,
+    "sub_product_id": "{\"US\":3256807811520054}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8b6da8510fb74223a509bfbabe07de53t.jpg\",\"style\":{\"width\":790,\"height\":500},\"targetUrl\":\"https://www.aliexpress.com/item/1005009419773537.html\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3108166b792c43e9ae884ee8f2c4ba2ez.jpg\",\"style\":{\"width\":790,\"height\":500},\"targetUrl\":\"https://www.aliexpress.com//item/1005009827518217.html\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2f766433f1b7402398883c0af6f0e913a.jpg\",\"style\":{\"width\":790,\"height\":1288}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1ee74add8b35461d88fa55a1d6e386ae3.jpg\",\"style\":{\"width\":790,\"height\":1469}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S45ffef51d4b74d95956c2de919cb782cm.jpg\",\"style\":{\"width\":790,\"height\":1124}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S662b00a8e9514b149239a4a52412a85fE.jpg\",\"style\":{\"width\":790,\"height\":1062}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S57bf1742430848618218e6d934f9944a5.jpg\",\"style\":{\"width\":790,\"height\":957}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0898736d414046008c16c1db1687a6c6z.jpg\",\"style\":{\"width\":790,\"height\":969}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se08ecd010a1341e0a83f096fac88192fg.jpg\",\"style\":{\"width\":790,\"height\":888}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S6c6cbf88a32b47fca87279f121abb7cct.jpg\",\"style\":{\"width\":790,\"height\":843}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scfec30b32b0b47d1863c44b0975c896cc.jpg\",\"style\":{\"width\":790,\"height\":1085}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3ca62d4b8edf4307b2c2b65a60679d80J.jpg\",\"style\":{\"width\":790,\"height\":1009}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd85d1a8b3a9b4691ae32c5019664f48dC.jpg\",\"style\":{\"width\":790,\"height\":1150}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S540fa3710b064241b73db42dd9d5a3abP.jpg\",\"style\":{\"width\":790,\"height\":1020}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S17d0869eb1ba4b5292f26652b51a3096Q.jpg\",\"style\":{\"width\":790,\"height\":1007}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8ddf69c9964e445688c82133eafd27a9G.jpg\",\"style\":{\"width\":790,\"height\":860}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0a2a6406d4eb4aecbd6f4c80850cd8eeJ.jpg\",\"style\":{\"width\":790,\"height\":880}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S293b872889eb4482acda65868cc0cdc3p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2bdef0a7afda4239b92fdab7a12aeee8p.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa27d4a25e4b44521b2c95f7cfe6a61c75.jpg\",\"style\":{\"width\":790,\"height\":1414}}},{\"type\":\"text\",\"data\":{\"content\":\"\u00a0\\n \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se67606c1279148cd804b224279ef2d348.jpg\",\"style\":{\"width\":790,\"height\":1413}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S011143b28b5d4e1dbc0675f0cec44c8fZ.jpg\",\"style\":{\"width\":790,\"height\":1635}}}]}",
+    "subject": "BANGE Travel Waterproof Backpack with USB Charging Port Fit 15.6 Inch Laptop Backpacks for Men and Women, Teenager School Bags",
+    "evaluation_count": "87",
+    "sales_count": "202",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 152401,
+    "product_id": 3256807811520054,
+    "detail": "<p>Delivery time:</p><p>1. Processing time: Your order will be carefully checked and shipped out within 1-3 business days after payment is cleared. We will send you tracking number immediately after delivery.</p><p>2. Standard shipping by Aliexpress Standard Shipping:</p><p>Russia: 10-20 days</p><p>USA/Canada: 7 \u2013 15 days</p><p>Australia/New Zealand: 7 \u2013 15 days</p><p>Euro:7 \u2013 10 days to reach UK, France, Belgium, Czech, Netherlands, Norway, Spain, Sweden, Switzerland, Slovakia, Turkey, Ukraine</p><p>Japan/Thailand:7 \u2013 12 days</p><p>Other countries: 20 to 60 days</p><p><br/></p><p>Package included : Oxford Backpack * 1 (Power Bank is not included)</p><p><br/></p><p>Custom charge and import tax:</p><p>Buyer will be responsible for any custom clearance charge, import tax and duty, and value added tax that may be payable on your parcel importation.</p><p><br/></p><p>After sale Policy:</p><p>1. If the size do not fit: you can return the item to us for a free replacement, but buyer is responsible for return shipping cost, or we can offer you 30% discount for second piece with correct size if you keep it.</p><p>2. If receive flawed item: please take a picture of the item where the place has flaw and send to us, we will check if it is a quality issue, and then we will send you another piece for free if it does have quality issue.</p><p><br/></p><p>Feedback:</p><p>Your satisfaction is number one thing we care about. Please contact us to resolve the problem before leaving a negative feedback or opening dispute, we always reply to message within 24 hours.<br/></p><p style=\"text-align:left\" align=\"left\"><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S2f766433f1b7402398883c0af6f0e913a.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S1ee74add8b35461d88fa55a1d6e386ae3.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S45ffef51d4b74d95956c2de919cb782cm.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S662b00a8e9514b149239a4a52412a85fE.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S57bf1742430848618218e6d934f9944a5.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S0898736d414046008c16c1db1687a6c6z.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/Se08ecd010a1341e0a83f096fac88192fg.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S6c6cbf88a32b47fca87279f121abb7cct.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/Scfec30b32b0b47d1863c44b0975c896cc.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S3ca62d4b8edf4307b2c2b65a60679d80J.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/Sd85d1a8b3a9b4691ae32c5019664f48dC.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S540fa3710b064241b73db42dd9d5a3abP.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S17d0869eb1ba4b5292f26652b51a3096Q.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S8ddf69c9964e445688c82133eafd27a9G.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S0a2a6406d4eb4aecbd6f4c80850cd8eeJ.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:center;white-space:normal;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S293b872889eb4482acda65868cc0cdc3p.jpg\" slate-data-type=\"image\"/><img style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:center;white-space:normal;color:rgb(34, 34, 34);border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/S2bdef0a7afda4239b92fdab7a12aeee8p.jpg\" slate-data-type=\"image\"/></p><div style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:content-box\" class=\"detailmodule_dynamic\" align=\"start\"><img style=\"border:0px;margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;max-width:100%;box-sizing:border-box\" src=\"https://ae01.alicdn.com/kf/Sa27d4a25e4b44521b2c95f7cfe6a61c75.jpg\" slate-data-type=\"image\"/><span>\u00a0</span><img src=\"https://ae01.alicdn.com/kf/Se67606c1279148cd804b224279ef2d348.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S011143b28b5d4e1dbc0675f0cec44c8fZ.jpg\" slate-data-type=\"image\"/><br/></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 2336717636,
+      "attr_name": "Brand Name",
+      "attr_value": "Bange"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015190,
+      "attr_name": "CN",
+      "attr_value": "Guangdong"
+     },
+     {
+      "attr_name_id": 20205,
+      "attr_value_id": 360758,
+      "attr_name": "Main Material",
+      "attr_value": "Oxford"
+     },
+     {
+      "attr_name_id": 284,
+      "attr_value_id": 100006039,
+      "attr_name": "Gender",
+      "attr_value": "Unisex"
+     },
+     {
+      "attr_name_id": 100004114,
+      "attr_value_id": 48,
+      "attr_name": "Lining Material",
+      "attr_value": "POLYESTER"
+     },
+     {
+      "attr_name_id": 26,
+      "attr_value_id": 200005151,
+      "attr_name": "Capacity",
+      "attr_value": "Below 20 Litre"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 200000459,
+      "attr_value_id": 365216,
+      "attr_name": "Backpacks Type",
+      "attr_value": "Softback"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 708,
+      "attr_name": "Function",
+      "attr_value": "Waterproof"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 200003909,
+      "attr_name": "Interior",
+      "attr_value": "Interior Slot Pocket"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 200003910,
+      "attr_name": "Interior",
+      "attr_value": "Cell Phone Pocket"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 200003911,
+      "attr_name": "Interior",
+      "attr_value": "Interior Zipper Pocket"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 200003912,
+      "attr_name": "Interior",
+      "attr_value": "Interior Key Chain Holder"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 200003913,
+      "attr_name": "Interior",
+      "attr_value": "Interior Compartment"
+     },
+     {
+      "attr_name_id": 200000808,
+      "attr_value_id": 201335402,
+      "attr_name": "Interior",
+      "attr_value": "Computer Interlayer"
+     },
+     {
+      "attr_name_id": 200007725,
+      "attr_value_id": 201335407,
+      "attr_name": "Handle/Strap Type",
+      "attr_value": "soft handle"
+     },
+     {
+      "attr_name_id": 200000809,
+      "attr_value_id": 200661026,
+      "attr_name": "Exterior",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 19150,
+      "attr_value_id": 360698,
+      "attr_name": "Decoration",
+      "attr_value": "Letter"
+     },
+     {
+      "attr_name_id": 263,
+      "attr_value_id": 100006171,
+      "attr_name": "Technics",
+      "attr_value": "Jacquard"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001583,
+      "attr_name": "Item Type",
+      "attr_value": "Backpacks"
+     },
+     {
+      "attr_name_id": 200005985,
+      "attr_value_id": 200660004,
+      "attr_name": "Place Of Origin",
+      "attr_value": "China (mainland)"
+     },
+     {
+      "attr_name_id": 200001023,
+      "attr_value_id": 200005176,
+      "attr_name": "Carrying System",
+      "attr_value": "Arcuate Shoulder Strap"
+     },
+     {
+      "attr_name_id": 200000306,
+      "attr_value_id": 6830,
+      "attr_name": "Closure Type",
+      "attr_value": "Zipper"
+     },
+     {
+      "attr_name_id": 200001025,
+      "attr_value_id": 100018975,
+      "attr_name": "Rain Cover",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "BG-1921"
+     },
+     {
+      "attr_name_id": 326,
+      "attr_value_id": 100013307,
+      "attr_name": "Style",
+      "attr_value": "Classic"
+     },
+     {
+      "attr_name_id": 200000329,
+      "attr_value_id": 200004096,
+      "attr_name": "Pattern Type",
+      "attr_value": "Patchwork"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102732456,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "BANGE Factory Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517922715125422601",
+  "_trace_id_": "214114e317922715125412522e0edb"
+ }
+}

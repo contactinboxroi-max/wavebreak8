@@ -1,0 +1,353 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:100014064#3 MODE;136:173#T1X;1628:9170;272777098:200006549#18650 3000mAh",
+      "offer_sale_price": "40.48",
+      "sku_id": "12000056030187945",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "41.68",
+      "offer_bulk_sale_price": "40.48",
+      "sku_available_stock": 50,
+      "id": "5:100014064#3 MODE;136:173#T1X;1628:9170;272777098:200006549#18650 3000mAh",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sd76adc758809419e8239cafe033bb8b2X.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "T1X",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        },
+        {
+         "sku_property_value": "S",
+         "sku_property_name": "Size",
+         "property_value_definition_name": "3 MODE",
+         "property_value_id": 100014064,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "Fixed focus",
+         "sku_property_name": "Optical Zoom",
+         "property_value_id": 9170,
+         "sku_property_id": 1628
+        },
+        {
+         "sku_property_value": "18650",
+         "sku_property_name": "Battery Type",
+         "property_value_definition_name": "18650 3000mAh",
+         "property_value_id": 200006549,
+         "sku_property_id": 272777098
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S54ab0452e8ba47ef9aabfc4e9b29c9dfd.jpg",
+       "ali_member_id": 223107897,
+       "media_id": 5000432258106,
+       "media_url": "https://video.aliexpress-media.com/play/5000432258106.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S91b9a4343a354bb98143aa6f795c80d4Z.jpg;https://ae01.alicdn.com/kf/S2ad39c3ff5e84a01bc18ea42f9a1d1990.jpg;https://ae01.alicdn.com/kf/S91eb78d71b264693802394943e9fc0cbb.jpg;https://ae01.alicdn.com/kf/S3e82722bd4354cfe8a6a78494cca3badO.jpg;https://ae01.alicdn.com/kf/Sd4868725045b4ce7b98da6a48559f9c6b.jpg;https://ae01.alicdn.com/kf/S890a45a55a544eb78f34b8d257f7fa862.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 5,
+    "package_length": 18,
+    "gross_weight": "0.340",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005011601593798,
+    "sub_product_id": "{\"US\":3256811415279046}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Quick Tips for First Use:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Remove the insulating sheet inside the battery compartment before turning it on.\\n* The battery arrives at 30%\u2014please fully charge via USB-C upon receipt for maximum performance!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"UltraFire T1X Tactical Flashlight Kit\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The \\\"Always Ready\\\" duty light featuring a quick-draw magnetic holster and 1200-lumen power.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Core Specs at a Glance\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Max Output: 1200 Lumens\\n* Beam Distance: 280 Meters\\n* Battery Life: Up to 5 Hours (Low Mode)\\n* Durability: IP65 Weatherproof | 1m Drop Resistant\\n* Material: AL6061-T6 Aircraft Aluminum (Military-Grade Hard Anodized)\\n* Dimensions & Weight: 145mm \u00d7 30mm \u00d7 25mm | 115g\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Key Tactical Features\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* Quick-Draw Magnetic Holster: The exclusive duty holster features a strong magnetic base that secures to belts up to 6cm wide. No fumbling with buttons or snaps\u2014just grab and deploy instantly.\\n* Tactical Tail Switch: Built for stress-free, one-handed operation. Easily cycle through three adaptable modes: High (1200LM) for maximum search visibility, Low (400LM) for extended tasks, and Flash for emergency signaling.\\n* Smart USB-C Charging: Fast, convenient charging directly on the flashlight via any standard Type-C cable, car charger, or power bank.\\n* Intelligent Protection: Built-in temperature control prevents overheating during prolonged use, while reverse polarity protection keeps your electronics completely safe.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"What\u2019s in the Box?\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"* 1x UltraFire T1X Flashlight\\n* 1x Quick-Draw Magnetic Holster\\n* 1x 18650 Rechargeable Battery\\n* 1x USB-C Charging Cable\\n* 1x Hand Strap\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7f3cd059f4e84180bee737249aba862fo.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb205bdb010d548c5a0898fc726813905P.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S66e1939906914420a49b33a2828e9a14Y.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S126a2c56203b4ff682dc9fa0f4ad7f55D.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S79188dc092964a16b4cebb821feced85l.jpg\",\"style\":{\"width\":970,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S15740c81391f4062877b23c20ea62256o.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7c4ee299f60141d189a74dfb342a654et.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd210b0e266604760af9b304cbe9358cb8.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S7426dda08a3d437793bfeb2b6d64891cy.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3de3d983418e49daa8ea74e3899e8ca8r.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe01e0dc9f594f0fa123c0a6e7e23455U.jpg\",\"style\":{\"width\":1600,\"height\":1600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5436cc3fa6f487aa7c5804e129cf3f9J.jpg\",\"style\":{\"width\":1600,\"height\":1600}}}]}",
+    "subject": "UltraFire T1X Tactical Flashlight Kit 1200lm LED Torch with Magnetic Quick-Draw Holster 18650 USB-C Rechargeable Police Security",
+    "evaluation_count": "2",
+    "sales_count": "9",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 150410,
+    "product_id": 3256811415279046,
+    "detail": "<p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>Quick Tips for First Use:</strong></span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Remove the insulating sheet inside the battery compartment before turning it on.</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* The battery arrives at 30%\u2014please fully charge via USB-C upon receipt for maximum performance!</span></p><br/><p><br/></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>UltraFire T1X Tactical Flashlight Kit</strong></span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">The &quot;Always Ready&quot; duty light featuring a quick-draw magnetic holster and 1200-lumen power.</span></p><br/><p><br/></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>Core Specs at a Glance</strong></span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Max Output: 1200 Lumens</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Beam Distance: 280 Meters</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Battery Life: Up to 5 Hours (Low Mode)</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Durability: IP65 Weatherproof | 1m Drop Resistant</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Material: AL6061-T6 Aircraft Aluminum (Military-Grade Hard Anodized)</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Dimensions &amp; Weight: 145mm \u00d7 30mm \u00d7 25mm | 115g</span></p><br/><p><br/></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>Key Tactical Features</strong></span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Quick-Draw Magnetic Holster: The exclusive duty holster features a strong magnetic base that secures to belts up to 6cm wide. No fumbling with buttons or snaps\u2014just grab and deploy instantly.</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Tactical Tail Switch: Built for stress-free, one-handed operation. Easily cycle through three adaptable modes: High (1200LM) for maximum search visibility, Low (400LM) for extended tasks, and Flash for emergency signaling.</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Smart USB-C Charging: Fast, convenient charging directly on the flashlight via any standard Type-C cable, car charger, or power bank.</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* Intelligent Protection: Built-in temperature control prevents overheating during prolonged use, while reverse polarity protection keeps your electronics completely safe.</span></p><br/><p><br/></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\"><strong>What\u2019s in the Box?</strong></span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* 1x UltraFire T1X Flashlight</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* 1x Quick-Draw Magnetic Holster</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* 1x 18650 Rechargeable Battery</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* 1x USB-C Charging Cable</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:16px\">* 1x Hand Strap</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7f3cd059f4e84180bee737249aba862fo.jpg\" slate-data-type=\"image\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb205bdb010d548c5a0898fc726813905P.jpg\" slate-data-type=\"image\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S66e1939906914420a49b33a2828e9a14Y.jpg\" slate-data-type=\"image\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S126a2c56203b4ff682dc9fa0f4ad7f55D.jpg\" slate-data-type=\"image\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S79188dc092964a16b4cebb821feced85l.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S15740c81391f4062877b23c20ea62256o.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7c4ee299f60141d189a74dfb342a654et.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd210b0e266604760af9b304cbe9358cb8.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S7426dda08a3d437793bfeb2b6d64891cy.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3de3d983418e49daa8ea74e3899e8ca8r.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sfe01e0dc9f594f0fa123c0a6e7e23455U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5436cc3fa6f487aa7c5804e129cf3f9J.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203223831,
+      "attr_name": "Brand Name",
+      "attr_value": "UltraFire"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 232986366,
+      "attr_value_id": -1,
+      "attr_name": "Runtime",
+      "attr_value": "2.5h"
+     },
+     {
+      "attr_name_id": 276794429,
+      "attr_value_id": 23399582356,
+      "attr_name": "Lamp type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200001259,
+      "attr_value_id": 200006535,
+      "attr_name": "Lighting Distance",
+      "attr_value": "200-500 m"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002537,
+      "attr_name": "Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002544,
+      "attr_name": "Certification",
+      "attr_value": "ROHS"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 249,
+      "attr_value_id": -1,
+      "attr_name": "Wattage",
+      "attr_value": "10w"
+     },
+     {
+      "attr_name_id": 200000846,
+      "attr_value_id": 8654,
+      "attr_name": "Lumen",
+      "attr_value": "1200"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 477,
+      "attr_name": "Body Material",
+      "attr_value": "aluminum"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 23399582356,
+      "attr_name": "Theme",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200000835,
+      "attr_value_id": -1,
+      "attr_name": "Flashlight Type",
+      "attr_value": "Outdoor adventures, tactical operations, camping, night patrols"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 200003420,
+      "attr_name": "Function",
+      "attr_value": "Shock Resistant"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 202133806,
+      "attr_name": "Function",
+      "attr_value": "Self Defense"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 202518806,
+      "attr_name": "Function",
+      "attr_value": "Hard Light"
+     },
+     {
+      "attr_name_id": 200000837,
+      "attr_value_id": 200004040,
+      "attr_name": "Zoom",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000865,
+      "attr_value_id": 200006555,
+      "attr_name": "Support Dimmer",
+      "attr_value": "2 - 4 Files"
+     },
+     {
+      "attr_name_id": 200000838,
+      "attr_value_id": 200004044,
+      "attr_name": "Switch Mode",
+      "attr_value": "Zoom In"
+     },
+     {
+      "attr_name_id": 631,
+      "attr_value_id": 200008912,
+      "attr_name": "Focal Length",
+      "attr_value": "Adjustable"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002691,
+      "attr_name": "Item Type",
+      "attr_value": "FLASHLIGHTS"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "T1X"
+     },
+     {
+      "attr_name_id": 1361,
+      "attr_value_id": 200009185,
+      "attr_name": "Charger",
+      "attr_value": "Multifunctional Charging"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Maximum Brightness",
+      "attr_value": "1200 lumens"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Maximum Beam Distance",
+      "attr_value": "280 meters"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Charging Port",
+      "attr_value": "USB-C Fast Charging"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "AL6061-T6 Aerospace-Grade Aluminum"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Surface Finish",
+      "attr_value": "Military-Grade Hard Anodized"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Protection Rating",
+      "attr_value": "IP65 Water and Dust Resistant"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Drop Resistance",
+      "attr_value": "1 meter"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Control Method",
+      "attr_value": "Tactical tail switch (one-handed instant operation)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Operating Modes",
+      "attr_value": "High Beam (1200LM) / Low Beam (400LM) / Strobe"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Smart Protection",
+      "attr_value": "Thermal cut-off, reverse polarity protection"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101165466,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "UltraFire Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517922715225385267",
+  "_trace_id_": "21013cc017922715225374688e0fa0"
+ }
+}

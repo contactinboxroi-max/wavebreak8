@@ -1,0 +1,312 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "5:361385;14:173#Mixed 2PCS",
+      "offer_sale_price": "5.39",
+      "sku_id": "12000038107777615",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000041251696564,
+      "sku_price": "11.23",
+      "offer_bulk_sale_price": "5.39",
+      "sku_available_stock": 33,
+      "id": "5:361385;14:173#Mixed 2PCS",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa2d78dd7a3db4b1fa8da758769b03958l.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Mixed 2PCS",
+         "property_value_id": 173,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:175#Stiff coconut 1PC",
+      "offer_sale_price": "3.75",
+      "sku_id": "12000060783024472",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000041251696566,
+      "sku_price": "7.81",
+      "offer_bulk_sale_price": "3.75",
+      "sku_available_stock": 1,
+      "id": "5:361385;14:175#Stiff coconut 1PC",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S934a5ec2a08642e9a88c71f5dca571dci.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Stiff coconut 1PC",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "5:361385;14:193#Sisal  1PC",
+      "offer_sale_price": "1.95",
+      "sku_id": "12000060783024473",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sl_related_skuId": 12000041251696565,
+      "sku_price": "4.06",
+      "offer_bulk_sale_price": "1.95",
+      "sku_available_stock": 26,
+      "id": "5:361385;14:193#Sisal  1PC",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "L",
+         "sku_property_name": "Size",
+         "property_value_id": 361385,
+         "sku_property_id": 5
+        },
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S94956c927b4c4cb3a84c587957d6d3e8d.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "Sisal  1PC",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfa427d63748748a4af89a1110061c492H.jpg",
+       "ali_member_id": 2678280160,
+       "media_id": 5000134240063,
+       "media_url": "https://video.aliexpress-media.com/play/5000134240063.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S654c0a84e087463a911dcc4e151193afV.jpg;https://ae01.alicdn.com/kf/S94956c927b4c4cb3a84c587957d6d3e8d.jpg;https://ae01.alicdn.com/kf/Sbe8e02d1a6e94eebb9f6b018f906d766F.jpg;https://ae01.alicdn.com/kf/S84dd150a1fc843458cbeb99edba21615D.jpg;https://ae01.alicdn.com/kf/Sdf12dcb0d3e24457b7f78bb0b155e1bex.jpg;https://ae01.alicdn.com/kf/S00c74cbd34dd46e4a03cc77998bc3fd9S.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 6,
+    "package_length": 15,
+    "gross_weight": "0.135",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005006727849142,
+    "sub_product_id": "{\"US\":3256806541534390}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\u2022 Made of natural sisal and coconut :The brush is made of natural materials that are eco-friendly and durable, making it a sustainable choice for cleaning your dishes.\\n\u2022 Portable and easy to use :The brush is lightweight and compact, making it easy to carry with you wherever you go. Its design also makes it easy to use, even in tight spaces.\\n\u2022 Zero waste cleaning :The brush is designed to be zero waste, meaning that it won't create any waste materials during use. This makes it a great choice for those who want to reduce their environmental impact.\\n\u2022 Suitable for all types of dishes :The brush is suitable for use on all types of dishes, including delicate ones like China and glass. It's gentle enough to use on these items without causing any damage.\\nProduct description\\nFeatures:\\nMade of natural sisal and coconut :The brush is made of natural materials that are eco-friendly and durable, making it a sustainable choice for your kitchen.\\nPortable and easy to use :The compact size of the brush makes it easy to carry around, allowing you to clean your dishes wherever you go.\\nZero waste design :The brush is designed to be zero waste, meaning it's a waste-free alternative to traditional cleaning brushes.\\nDurable and long-lasting :The brush is made of high-quality materials that are built to last, ensuring you won't have to replace it anytime soon.\\nSpecification:\\nName: Palm Pot Brush\\nMaterial:Bamboo, sisal fiber, stiff coconut fiber\\nColor: As show\\nSize:As show\\nPackage included:\\n1 * sisal brush, 1 * coir brush\\nNOTES:\\nDue to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures.Thank you!\\nPlease allow 1-2cm measuring deviation due to manual measurement.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2a3aaeab56cb4c799db6c678007a8866k.jpg\",\"style\":{\"width\":458,\"height\":395},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sd09227bbc9b04c9eb43353a4dae17322E.jpg\",\"style\":{\"width\":458,\"height\":276},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb9429a2c2b3647aa81eefaca3f8762d9R.jpg\",\"style\":{\"width\":458,\"height\":755},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5f331cd07db455183f42366d5bf1567N.jpg\",\"style\":{\"width\":458,\"height\":799},\"targetUrl\":\"\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa14501281e6a437784cf14c63e04226c4.jpg\",\"style\":{\"width\":458,\"height\":794},\"targetUrl\":\"\"}},{\"type\":\"text\",\"data\":{\"content\":\"Notice\\n*The picture is for reference only, the actual design of the product may vary.\\n*Due to the light and screen setting difference, the item's color may be slightly different from the pictures.\\n*Please allow slight dimension difference due to different manual measurement.\",\"style\":{\"fontSize\":13,\"fontWeight\":\"\",\"align\":\"left\",\"color\":\"#434649\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf7e3d80c51554620875bc88c09fe72af7.jpg\",\"style\":{\"width\":458,\"height\":458},\"targetUrl\":\"http://www.aliexpress.com/item/1005007511289173.html\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdffa3f0c4db4444a91b0a8951774a18fD.jpg\",\"style\":{\"width\":458,\"height\":458},\"targetUrl\":\"http://www.aliexpress.com/item/1005007504714221.html\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2e13d4bf6c4742838fda62f520aa81b7I.jpg\",\"style\":{\"width\":458,\"height\":458},\"targetUrl\":\"http://www.aliexpress.com/item/1005007498030371.html\"}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S88f612b4bbec485caf5ad7283c9957ffH.jpg\",\"style\":{\"width\":458,\"height\":458},\"targetUrl\":\"http://www.aliexpress.com/item/1005007505050201.html\"}}]}",
+    "subject": "2pcs/set Kitchen Cleaning Brush Wooden Dish Brush with Natural Sisal and Coconut Durable Portable Eco Friendly Zero Waste",
+    "evaluation_count": "496",
+    "sales_count": "1000+",
+    "sl_related_product_id": 1005007548478946,
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.9",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": true,
+    "category_id": 151402,
+    "product_id": 3256806541534390,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><div><div><div><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><a href=\"http://www.aliexpress.com/item/1005007511289173.html\" target=\"_blank\" class=\"\"><img style=\"display:initial;width:200px;height:200px\" width=\"200px\" height=\"200px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf7e3d80c51554620875bc88c09fe72af7.jpg\" slate-data-type=\"image\"/></a><a href=\"http://www.aliexpress.com/item/1005007504714221.html\" target=\"_blank\" class=\"\"><img style=\"display:initial;width:200px;height:200px\" width=\"200px\" height=\"200px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdffa3f0c4db4444a91b0a8951774a18fD.jpg\" slate-data-type=\"image\"/></a><a href=\"http://www.aliexpress.com/item/1005007498030371.html\" target=\"_blank\" class=\"\"><img style=\"display:initial;width:200px;height:200px\" width=\"200px\" height=\"200px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2e13d4bf6c4742838fda62f520aa81b7I.jpg\" slate-data-type=\"image\"/></a><a href=\"http://www.aliexpress.com/item/1005007505050201.html\" target=\"_blank\" class=\"\"><img style=\"display:initial;width:200px;height:200px\" width=\"200px\" height=\"200px\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S88f612b4bbec485caf5ad7283c9957ffH.jpg\" slate-data-type=\"image\"/></a><span style=\"background-color:rgb(255, 255, 255)\"><strong><br/>\u2022 Made of natural sisal and coconut :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The brush is made of natural materials that are eco-friendly and durable, making it a sustainable choice for cleaning your dishes.</span></p><div><br/></div><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Portable and easy to use :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The brush is lightweight and compact, making it easy to carry with you wherever you go. Its design also makes it easy to use, even in tight spaces.</span></p><div><br/></div><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Zero waste cleaning :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The brush is designed to be zero waste, meaning that it won&#x27;t create any waste materials during use. This makes it a great choice for those who want to reduce their environmental impact.</span></p><div><br/></div><p style=\"font-family:&quot;Open Sans&quot;, sans-serif;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(0, 0, 0);background-color:rgb(255, 255, 255);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><span style=\"background-color:rgb(255, 255, 255)\"><strong>\u2022 Suitable for all types of dishes :</strong></span><span style=\"background-color:rgb(255, 255, 255)\">The brush is suitable for use on all types of dishes, including delicate ones like China and glass. It&#x27;s gentle enough to use on these items without causing any damage.</span></p><div><br/></div></div></div><p><strong><span style=\"color:black;font-size:21pt\">Product description</span></strong></p><div><br/></div><p class=\"MsoNormal\"><strong><span style=\"color:black;font-size:15pt\">Features</span></strong><strong><span style=\"color:black;font-size:12pt\">:</span></strong></p><ul><li><p><span style=\"color:black;font-size:12pt\">Made of natural sisal and coconut :The brush is made of natural materials that are eco-friendly and durable, making it a sustainable choice for your kitchen.</span></p></li><li><p><span style=\"color:black;font-size:12pt\">Portable and easy to use :The compact size of the brush makes it easy to carry around, allowing you to clean your dishes wherever you go.</span></p></li><li><p><span style=\"color:black;font-size:12pt\">Zero waste design :The brush is designed to be zero waste, meaning it&#x27;s a waste-free alternative to traditional cleaning brushes.</span></p></li><li><p><span style=\"color:black;font-size:12pt\">Durable and long-lasting :The brush is made of high-quality materials that are built to last, ensuring you won&#x27;t have to replace it anytime soon.</span></p></li></ul><div><br/></div><p class=\"MsoNormal\"><strong><span style=\"color:black;font-size:15pt\">Specification:</span></strong></p><ul><li><p><span style=\"color:rgb(0, 0, 0)\"><strong>Name: </strong></span><span style=\"color:rgb(0, 0, 0)\">Palm Pot Brush</span></p></li><li><p><span style=\"color:rgb(0, 0, 0)\"><strong>Material:</strong></span><span style=\"color:rgb(0, 0, 0)\">Bamboo, sisal fiber, stiff coconut fiber</span></p></li><li><p><span style=\"color:rgb(0, 0, 0)\"><strong>Color: </strong></span><span style=\"color:rgb(0, 0, 0)\">As show</span></p></li><li><p><span style=\"color:rgb(0, 0, 0)\"><strong>Size:</strong></span><span style=\"color:rgb(0, 0, 0)\">As show</span></p></li></ul><div><br/></div><p class=\"MsoNormal\"><strong><span style=\"color:black;font-size:15pt\">Package included:</span></strong></p><p><span style=\"color:rgb(0, 0, 0)\">1 * sisal brush, 1 * coir brush</span></p><div><br/></div><p class=\"MsoNormal\"><span style=\"color:rgb(249, 56, 79);font-size:12pt\">NOTES:</span></p><p><span style=\"color:rgb(244, 78, 59)\">Due to the different monitor and light effect, the actual color of the item might be slightly different from the color showed on the pictures.Thank you!</span></p><p><span style=\"color:rgb(244, 78, 59)\">Please allow 1-2cm measuring deviation due to manual measurement.</span></p><div><br/></div><p class=\"MsoNormal\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2a3aaeab56cb4c799db6c678007a8866k.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sd09227bbc9b04c9eb43353a4dae17322E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb9429a2c2b3647aa81eefaca3f8762d9R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa5f331cd07db455183f42366d5bf1567N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa14501281e6a437784cf14c63e04226c4.jpg\" slate-data-type=\"image\"/></p><p class=\"MsoNormal\"><br/></p><p class=\"MsoNormal\"><strong><span style=\"color:black;font-size:21pt\">Notice</span></strong></p><div><br/></div><p class=\"MsoNormal\"><span style=\"color:black;font-size:12pt\">*The picture is for reference only, the actual design of the product may vary.</span></p><div><br/></div><p class=\"MsoNormal\"><span style=\"color:black;font-size:12pt\">*Due to the light and screen setting difference, the item&#x27;s color may be slightly different from the pictures. </span></p><div><br/></div><p><span style=\"color:black;font-size:12pt;font-family:\u7b49\u7ebf\">*</span><span style=\"color:black;font-size:12pt\">Please allow slight dimension difference due to different manual measurement.</span></p></div></div></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 348,
+      "attr_name": "Material",
+      "attr_value": "Wooden"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 988,
+      "attr_value_id": 23710544761,
+      "attr_name": "Electric",
+      "attr_value": "N"
+     },
+     {
+      "attr_name_id": 324,
+      "attr_value_id": 365210,
+      "attr_name": "Shape",
+      "attr_value": "others"
+     },
+     {
+      "attr_name_id": 521,
+      "attr_value_id": 860,
+      "attr_name": "Use",
+      "attr_value": "Pan"
+     },
+     {
+      "attr_name_id": 20662,
+      "attr_value_id": 100007613,
+      "attr_name": "Feature",
+      "attr_value": "Eco-Friendly"
+     },
+     {
+      "attr_name_id": 9,
+      "attr_value_id": 845,
+      "attr_name": "Style",
+      "attr_value": "Hand"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "cleaning supplies",
+      "attr_value": "window cleaner"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "cleaning",
+      "attr_value": "cleaning brush"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "cleaning tools",
+      "attr_value": "cleaning products"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "kitchen accessories",
+      "attr_value": "brush cleaner"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "car cleaning",
+      "attr_value": "drill brush"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "dryer vent cleaner",
+      "attr_value": "coconut brush"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "ferramentas de limpeza",
+      "attr_value": "outils de nettoyage"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "function 1",
+      "attr_value": "for Wash Dishes Pots Pans Ve!"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "function 2",
+      "attr_value": "for Washing cast lron Pan/Pot"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "function3",
+      "attr_value": "Environmental Friendly"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "function 4",
+      "attr_value": "Easy Use convenient"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "function 5",
+      "attr_value": "Pot Dish Bowl Washing Brush"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "function 6",
+      "attr_value": "Wet cleaning Scrubber"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "function 7",
+      "attr_value": "Kitchen cleaning Brush"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "cn",
+      "attr_value": "guangdong"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1103576287,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "Stone's Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "5.0"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a73a517922714331587198",
+  "_trace_id_": "2102f1cd17922714331561820e0e35"
+ }
+}

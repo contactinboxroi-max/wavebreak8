@@ -1,0 +1,118 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200007763:201336100",
+      "offer_sale_price": "17.85",
+      "sku_id": "12000057336324008",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "20.28",
+      "offer_bulk_sale_price": "17.85",
+      "sku_available_stock": 9977,
+      "id": "200007763:201336100",
+      "sku_bulk_order": 6,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S12c109c9eab04bccb7bdae4bd652a7bcq.jpg",
+       "ali_member_id": 248952342,
+       "media_id": 5000552456946,
+       "media_url": "https://video.aliexpress-media.com/play/5000552456946.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S8f5bd52152a542a4a1cdbeeb2c80b91dl.jpg;https://ae01.alicdn.com/kf/Sc3d1b1343ee6473dac0571b495dfee15T.jpg;https://ae01.alicdn.com/kf/S40baa9b546c74937a6ca4bc50ecf8cfdu.jpg;https://ae01.alicdn.com/kf/S802a25fa2bf44be3aa9de8f19eab8affQ.jpg;https://ae01.alicdn.com/kf/S9d8fd4aa7fe54559b9de09bc89eb55b1D.jpg;https://ae01.alicdn.com/kf/S59820989d4004933b4dcb84a894a5df88.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 8,
+    "package_height": 8,
+    "package_length": 47,
+    "gross_weight": "0.227",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012030870636,
+    "sub_product_id": "{\"US\":3256811844555884}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\\nMake of premium plastic, this wheel brush effectively removes stubborn dirt and brake dust from rims. Perfect for regular wheel maintenance to keep your car looking brand new with thorough cleaning results.\\nFeatures a comfortable grip that follows hand grip for easy use during extended cleaning. for both home users and professional car wash services to enhances cleaning efficiency effortlessly.\\nMiddle length bristles penetrate into wheel crevices to remove embedded grime and brake dust completely. Solves hard to reach cleaning challenges for all vehicle types with precisions brushing action.\\nCompact and easy to store in your car trunk or toolbox for on the go wheel maintenance. A must have travel accessory for road trip enthusiasts to maintain clean throughout journeys.\\nConstructed with environmentally safe plastic that won't damage wheel surfaces. Provides easy cleaning for users who prioritize safe and sustainable care solution.\\nSpecifications:\\nComponent: Plastic\\nLength: about. 43.8cm/17.24in\\nPackage Includes:\\n1pc Wheel Brush\\nNote:\\nPlease allow 1-2cm errors due to manual measurement, make sure that you do not mind before you order.\\nDue to the difference between different monitors, the picture may not reflect the actual color of the item.\\n\\n\\n\\n\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8f5bd52152a542a4a1cdbeeb2c80b91dl.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc3d1b1343ee6473dac0571b495dfee15T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S40baa9b546c74937a6ca4bc50ecf8cfdu.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S802a25fa2bf44be3aa9de8f19eab8affQ.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9d8fd4aa7fe54559b9de09bc89eb55b1D.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S59820989d4004933b4dcb84a894a5df88.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc3d1b1343ee6473dac0571b495dfee15T.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfbdb7df696f64bf6a75aa9426ee1cda5v.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd094f6bbfcd14acda505f94c134d31c3v.jpg\",\"style\":{\"width\":800,\"height\":800}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2acc8e0e7cfe4ccbb03467402e34ffe89.jpg\",\"style\":{\"width\":800,\"height\":800}}}]}",
+    "subject": "Alloy Wheel Cleaning Tool Ergonomic Design Rims Cleaner Tool With Handle For Effortless Scrubbing",
+    "evaluation_count": "4",
+    "sales_count": "16",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "2.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000269,
+    "product_id": 3256811844555884,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div style=\"font-size:18px\"><strong>Features:</strong><br/><span style=\"background-color:white;color:rgb(255, 255, 255)\">OOTDTY</span><br/>Make of premium plastic, this wheel brush effectively removes stubborn dirt and brake dust from rims. Perfect for regular wheel maintenance to keep your car looking brand new with thorough cleaning results.<br/>Features a comfortable grip that follows hand grip for easy use during extended cleaning. for both home users and professional car wash services to enhances cleaning efficiency effortlessly.<br/>Middle length bristles penetrate into wheel crevices to remove embedded grime and brake dust completely. Solves hard to reach cleaning challenges for all vehicle types with precisions brushing action.<br/>Compact and easy to store in your car trunk or toolbox for on the go wheel maintenance. A must have travel accessory for road trip enthusiasts to maintain clean throughout journeys.<br/>Constructed with environmentally safe plastic that won&#x27;t damage wheel surfaces. Provides easy cleaning for users who prioritize safe and sustainable care solution.<br/><br/><strong>Specifications:</strong><br/>Component: Plastic<br/>Length: about. 43.8cm/17.24in<br/><br/><strong>Package Includes:</strong><br/>1pc Wheel Brush<br/><br/><strong>Note:</strong><br/>Please allow 1-2cm errors due to manual measurement, make sure that you do not mind before you order.<br/>Due to the difference between different monitors, the picture may not reflect the actual color of the item.<br/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S8f5bd52152a542a4a1cdbeeb2c80b91dl.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Sc3d1b1343ee6473dac0571b495dfee15T.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S40baa9b546c74937a6ca4bc50ecf8cfdu.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S802a25fa2bf44be3aa9de8f19eab8affQ.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S9d8fd4aa7fe54559b9de09bc89eb55b1D.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S59820989d4004933b4dcb84a894a5df88.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Sc3d1b1343ee6473dac0571b495dfee15T.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Sfbdb7df696f64bf6a75aa9426ee1cda5v.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/Sd094f6bbfcd14acda505f94c134d31c3v.jpg\" slate-data-type=\"image\"/><br/><img style=\"width:800px\" width=\"800px\" src=\"https://ae01.alicdn.com/kf/S2acc8e0e7cfe4ccbb03467402e34ffe89.jpg\" slate-data-type=\"image\"/></div></div></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200001356,
+      "attr_name": "Item Type",
+      "attr_value": "Rim Care"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101747000,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.6",
+    "store_name": "Car accessories shop Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140fd5217922713747357072",
+  "_trace_id_": "21013cc617922713747336971e0f92"
+ }
+}

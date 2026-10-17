@@ -1,0 +1,185 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:200002130",
+      "offer_sale_price": "14.29",
+      "sku_id": "12000057943420914",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.07",
+      "offer_bulk_sale_price": "14.29",
+      "sku_available_stock": 3,
+      "id": "14:200002130",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Ivory",
+         "sku_image": "https://ae01.alicdn.com/kf/S064365bc527c406fbe029afcd97272a8p.png",
+         "sku_property_name": "Color",
+         "property_value_id": 200002130,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200004870",
+      "offer_sale_price": "15.55",
+      "sku_id": "12000057943420913",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.08",
+      "offer_bulk_sale_price": "15.55",
+      "sku_available_stock": 0,
+      "id": "14:200004870",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "DEEP BLUE",
+         "sku_image": "https://ae01.alicdn.com/kf/S9c58788412514a809486b55590d97ae2G.png",
+         "sku_property_name": "Color",
+         "property_value_id": 200004870,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:200006151",
+      "offer_sale_price": "14.29",
+      "sku_id": "12000057943420912",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "31.06",
+      "offer_bulk_sale_price": "14.29",
+      "sku_available_stock": 5,
+      "id": "14:200006151",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Light Grey",
+         "sku_image": "https://ae01.alicdn.com/kf/S2845efe8c92c493aa9583515dfd2b0ebJ.png",
+         "sku_property_name": "Color",
+         "property_value_id": 200006151,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb897a7415a2440288997bd62de86c165p.jpg",
+       "ali_member_id": 6002289741,
+       "media_id": 5000253652601,
+       "media_url": "https://video.aliexpress-media.com/play/5000253652601.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S61e66f1d0e524915ab53624971e0744aj.jpg;https://ae01.alicdn.com/kf/Sed3c8eab95b742478f56c432687dc8f2t.jpg;https://ae01.alicdn.com/kf/S1b764a95937d4977b2c0a4bc3fd079f0W.jpg;https://ae01.alicdn.com/kf/S529a315f3acd4a2a8ccc63429afd516ct.jpg;https://ae01.alicdn.com/kf/S1d67f2a59cd14aa0bd3dc72fa58ffe539.jpg;https://ae01.alicdn.com/kf/S3dacd12f9abc45829bbaeff9028ac509a.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 4,
+    "package_length": 12,
+    "gross_weight": "0.176",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012272094633,
+    "sub_product_id": "{\"US\":3256812085779881}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"1.\u00a0Multifunctional electric nail scissors, trim nails + polish nails + polish nails, allowing you to easily harvest beautiful nails.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2.\u00a0The auxiliary light helps you trim nails safely in dimly lit places without damaging them.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3.\u00a0One-button operation, two-speed adjustment, convenient and comfortable to use, adults and children can use it with confidence.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4.\u00a0The compact electric nail clipper is easy to store and carry, allowing you to trim nails anytime, anywhere, whether on the go, traveling or at home.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Material: ABS body, alloy cutter head imported from Germany, nano-glass polished nail polish\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Product size: 85*68*33mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1. Trim, with the product facing upwards, put your finger on the finger position, insert the nail into the hole, and turn the finger left and right to complete the round cutting.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"2. Nail grinding: the nail is perpendicular to the nail head, gently polish the nail tip and turn the finger left and right to complete the round polishing.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"3. Bright nail: The nail is parallel to the bright nail head, gently polish the nail surface, and move the finger slowly to complete the round polish.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"4. Cleaning: Press the mark on the upper side of the debris storage compartment cover to pour out the nail debris.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Packing List:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* White Host\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* Type-C Charging Cable (White or black USB cable randomly shipped)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* Cleaning Brush\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* English User Manual\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8ae936959713449eb499a5437dcc0301X.jpg\",\"style\":{\"width\":790,\"height\":1242}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3895f4821c934052b205d09e2d927ae89.jpg\",\"style\":{\"width\":790,\"height\":846}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1fd57f0a18a64ac9847ed33be810885aw.jpg\",\"style\":{\"width\":790,\"height\":1319}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8864aa0d937e48d595b655c684c71d64w.jpg\",\"style\":{\"width\":790,\"height\":1392}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfbc14c071ee546859cbae0fadf5c512bb.jpg\",\"style\":{\"width\":790,\"height\":1689}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scbad9bb9f5d444428d781a5c572b0869m.jpg\",\"style\":{\"width\":790,\"height\":1276}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sbeb10119010249fbac2e3304c55db12bt.jpg\",\"style\":{\"width\":790,\"height\":1120}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S770b949017f64cee8bdfdd93f25c2cc3F.jpg\",\"style\":{\"width\":790,\"height\":706}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Scb5eab5a3513418c90adf28f73f72ae7Z.jpg\",\"style\":{\"width\":790,\"height\":1362}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8347f0517add4b5dae30c07e8c2f788fH.jpg\",\"style\":{\"width\":790,\"height\":590}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa69a03628cd94c829ca9d05791d800f7U.jpg\",\"style\":{\"width\":790,\"height\":1439}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd9657cf40309409dad85ae870fe2a6b2x.jpg\",\"style\":{\"width\":790,\"height\":1216}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S1fa628fab2ce4c87a34987f83f7f0645B.jpg\",\"style\":{\"width\":790,\"height\":1165}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S71ac9acb30ad4b359a596b6e5a057fd36.jpg\",\"style\":{\"width\":790,\"height\":1457}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S146589bfe3524a1eaefeff8991832572O.jpg\",\"style\":{\"width\":790,\"height\":1555}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc259e03f790a4ce799d7700143f50ff6U.jpg\",\"style\":{\"width\":790,\"height\":1331}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S87ea56368573444db2c0b07733a9fbebB.jpg\",\"style\":{\"width\":790,\"height\":1351}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S187187d5516a425bb9f0599461ee1af9J.jpg\",\"style\":{\"width\":790,\"height\":1229}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S92c699a87a0b44fe9ecbfa9727feac194.jpg\",\"style\":{\"width\":790,\"height\":1310}}}]}",
+    "subject": "Electric Nail Trimmer with Light Rechargeable Nail Cutter for Manicure Baby Adult Grinding And Polishing",
+    "evaluation_count": "22",
+    "sales_count": "99",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.3",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200001305,
+    "product_id": 3256812085779881,
+    "detail": "<p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\"><span>1.\u00a0</span></span><span style=\"font-size:12pt;font-family:Verdana\">Multifunctional electric nail scissors, trim nails + polish nails + polish nails, allowing you to easily harvest beautiful nails.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\"><span>2.\u00a0</span></span><span style=\"font-size:12pt;font-family:Verdana\">The auxiliary light helps you trim nails safely in dimly lit places without damaging them.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\"><span>3.\u00a0</span></span><span style=\"font-size:12pt;font-family:Verdana\">One-button operation, two-speed adjustment, convenient and comfortable to use, adults and children can use it with confidence.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\"><span>4.\u00a0</span></span><span style=\"font-size:12pt;font-family:Verdana\">The compact electric nail clipper is easy to store and carry, allowing you to trim nails anytime, anywhere, whether on the go, traveling or at home.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">Material: ABS body, alloy cutter head imported from Germany, nano-glass polished nail polish</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">Product size: 85*68*33mm</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">1. Trim, with the product facing upwards, put your finger on the finger position, insert the nail into the hole, and turn the finger left and right to complete the round cutting.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">2. Nail grinding: the nail is perpendicular to the nail head, gently polish the nail tip and turn the finger left and right to complete the round polishing.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">3. Bright nail: The nail is parallel to the bright nail head, gently polish the nail surface, and move the finger slowly to complete the round polish.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">4. Cleaning: Press the mark on the upper side of the debris storage compartment cover to pour out the nail debris.</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">Packing List:</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">1* White Host</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">1* Type-C Charging Cable (White or black USB cable randomly shipped)</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">1* Cleaning Brush</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" class=\"MsoNormal\" align=\"start\"><span style=\"font-size:12pt;font-family:Verdana\">1* English User Manual</span></p><p style=\"font-family:&quot;TT Norms Pro&quot;, &quot;Open Sans&quot;, Roboto, Arial, Helvetica, sans-serif, SimSun;font-size:14px;font-weight:400;letter-spacing:normal;line-height:inherit;text-align:start;white-space:normal;color:rgb(34, 34, 34);margin:0px;margin-bottom:0px;margin-top:0px;margin-left:0px;margin-right:0px;padding:0px;padding-bottom:0px;padding-top:0px;padding-left:0px;padding-right:0px;box-sizing:border-box\" align=\"start\"><br/><img src=\"https://ae01.alicdn.com/kf/S8ae936959713449eb499a5437dcc0301X.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3895f4821c934052b205d09e2d927ae89.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1fd57f0a18a64ac9847ed33be810885aw.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8864aa0d937e48d595b655c684c71d64w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfbc14c071ee546859cbae0fadf5c512bb.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scbad9bb9f5d444428d781a5c572b0869m.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sbeb10119010249fbac2e3304c55db12bt.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S770b949017f64cee8bdfdd93f25c2cc3F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Scb5eab5a3513418c90adf28f73f72ae7Z.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8347f0517add4b5dae30c07e8c2f788fH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa69a03628cd94c829ca9d05791d800f7U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sd9657cf40309409dad85ae870fe2a6b2x.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S1fa628fab2ce4c87a34987f83f7f0645B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S71ac9acb30ad4b359a596b6e5a057fd36.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S146589bfe3524a1eaefeff8991832572O.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc259e03f790a4ce799d7700143f50ff6U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S87ea56368573444db2c0b07733a9fbebB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S187187d5516a425bb9f0599461ee1af9J.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S92c699a87a0b44fe9ecbfa9727feac194.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 100006020,
+      "attr_value_id": 11927795513,
+      "attr_name": "Number of Pieces",
+      "attr_value": "One Unit"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Plastic"
+     },
+     {
+      "attr_name_id": 1131,
+      "attr_value_id": 353026,
+      "attr_name": "Application",
+      "attr_value": "Finger"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002961,
+      "attr_name": "Item Type",
+      "attr_value": "Clipper & Trimmer"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104697933,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Health And Beauty Super Discount Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17922717494421029",
+  "_trace_id_": "2140d36217922717494417028e1016"
+ }
+}

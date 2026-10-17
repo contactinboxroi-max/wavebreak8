@@ -1,0 +1,276 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "200000182:10#Red",
+      "offer_sale_price": "4.59",
+      "sku_id": "12000060475315433",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.18",
+      "offer_bulk_sale_price": "4.59",
+      "sku_available_stock": 10,
+      "id": "200000182:10#Red",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S6ac5fee5224c4438a5f890f64eb4978dV.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Red",
+         "property_value_id": 10,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:350686#Brown",
+      "offer_sale_price": "4.82",
+      "sku_id": "12000060475315432",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.64",
+      "offer_bulk_sale_price": "4.82",
+      "sku_available_stock": 10,
+      "id": "200000182:350686#Brown",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Brown",
+         "sku_image": "https://ae01.alicdn.com/kf/S6d48f70c022b41b0a88fd4c02b5ba114P.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Brown",
+         "property_value_id": 350686,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:193#Black",
+      "offer_sale_price": "4.79",
+      "sku_id": "12000060475315429",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.60",
+      "offer_bulk_sale_price": "4.79",
+      "sku_available_stock": 9,
+      "id": "200000182:193#Black",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/Sf6d4e7dd8c4e41169db23b4f72bc2f4dL.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Black",
+         "property_value_id": 193,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:350852#Orange",
+      "offer_sale_price": "4.85",
+      "sku_id": "12000060475315431",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.71",
+      "offer_bulk_sale_price": "4.85",
+      "sku_available_stock": 10,
+      "id": "200000182:350852#Orange",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Orange",
+         "sku_image": "https://ae01.alicdn.com/kf/S76e2db2c2f6b4206b38af271b7a4e09eU.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "Orange",
+         "property_value_id": 350852,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "200000182:29#White",
+      "offer_sale_price": "4.59",
+      "sku_id": "12000060475315430",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "9.18",
+      "offer_bulk_sale_price": "4.59",
+      "sku_available_stock": 0,
+      "id": "200000182:29#White",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S928744c74f7f424d9f4df9f81c85ce32G.jpg",
+         "sku_property_name": "Color Name",
+         "property_value_definition_name": "White",
+         "property_value_id": 29,
+         "sku_property_id": 200000182
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/S982b0095a72841d6bcec5a16ac32719dz.jpg;https://ae01.alicdn.com/kf/Sbc41c1e3f5114a438a5013169349fd43N.jpg;https://ae01.alicdn.com/kf/S89e8cfb79ade47a08697985fd420f701E.jpg;https://ae01.alicdn.com/kf/S2df3085436744f94b761d2f63e59c74e8.jpg;https://ae01.alicdn.com/kf/S9c72c7f845a5413eb95c76d10f468cadn.jpg;https://ae01.alicdn.com/kf/Sbe9ca6cc2f3045b18da572b0213dbb2eJ.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 14,
+    "package_height": 8,
+    "package_length": 16,
+    "gross_weight": "0.075",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013195388902,
+    "sub_product_id": "{\"US\":3256813009074150}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Bullet Points:\\n1.Quick Access Car Organizer: This car door cup holder gives you quick access convenience with a secure phone slot and versatile storage. It prevents item loss on every ride, promoting a tidy commute and an organized car interior on daily drives\\n2.Easy Clip Use: This door cup holder is sedan and SUV ready and fits most cars. With a universal vehicle fit and easy clip installation, no tool required, it provides steady daily use for commutes, road trips, or family drives\\n3.Reduced Driver Distraction: This window cup holder keeps drinks secure with anti spill design, delivering smooth ride comfort and bumpy road stability; it acts as a stable drink holder, reduces driver distraction, and provides effortless reach ability for daily driving\\n4.Sleek Wipe-Clean Durability: These vehicles door cup holders combine stain resistant material with PU leather, giving you wipe clean surfaces and long lasting quality. A sleek interior look is preserved while maintaining a new look through commutes and daily use\\n5.Practical Car Cup Holder: A car window cup holder makes a practical car accessory perfect for drivers, holding beverages securely for a smoother ride. This thoughtful gift idea is ideal for birthdays, shows care for friends, and enhances the driving experience on any trip\\nThis car door pocket bottle drink holder uses an easy clip for a secure fit. Scratch-resistant surfaces protect your car door pocket. Universal multifunctional design holds bottles, cups, and small items. Works for roadtrip, commute, travel, highway, camping, driving, parking. This car door pocket bottle drink holder keeps drinks within reach.\\nSpecification\\nMaterial: PU leather\\nProduct size: 26.5*10.5cm/10.43*4.13in\\nProduct weight: 81g\\nList\\ncar door cup holder*1\\nNote:\\n1. Due to lighting effects and display angles, there may be color differences in the product.\\n2. Due to manual measurement, there may be errors in product size, please understand.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scb464ce9971c498693603d9854027e26O.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5cea37ce779345ea8fea7cf58dc3ba08C.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3bbaf4b03b19477ba2663ab099adfd22s.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbe827ff8cdbf43ba8c019272bdb94ab4w.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf13b71f8c0374403a0810aee4746eedbe.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2f76371293274d2796490da855da27bdy.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7e95302cb7e4504bfb5a4b7437e9029p.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sbe9ca6cc2f3045b18da572b0213dbb2eJ.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf5fada800d0b4249a38cece3b3f39fbeG.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S89e8cfb79ade47a08697985fd420f701E.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S826750f970fd4de385ce120151884eecS.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2df3085436744f94b761d2f63e59c74e8.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5f317ffc6d574fdb9552b38bf83430d0A.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf07ce1533da640b39f2c3f55cfd3d13dL.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S9703a2fccdd8461781369963e8dfcd43O.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "PU Leather Car Door Hanging Cup Holder Adhesive Mount Water Bottle Drink Storage Pocket Window-friendly Auto Interior Organizer",
+    "evaluation_count": "2",
+    "sales_count": "7",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200000491,
+    "product_id": 3256813009074150,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><span style=\"font-size:16px;\">Bullet Points:</span><br /><span style=\"font-size:16px;\">1.Quick Access Car Organizer: This car door cup holder gives you quick access convenience with a secure phone slot and versatile storage. It prevents item loss on every ride, promoting a tidy commute and an organized car interior on daily drives</span><br /><span style=\"font-size:16px;\">2.Easy Clip Use: This door cup holder is sedan and SUV ready and fits most cars. With a universal vehicle fit and easy clip installation, no tool required, it provides steady daily use for commutes, road trips, or family drives</span><br /><span style=\"font-size:16px;\">3.Reduced Driver Distraction: This window cup holder keeps drinks secure with anti spill design, delivering smooth ride comfort and bumpy road stability; it acts as a stable drink holder, reduces driver distraction, and provides effortless reach ability for daily driving</span><br /><span style=\"font-size:16px;\">4.Sleek Wipe-Clean Durability: These vehicles door cup holders combine stain resistant material with PU leather, giving you wipe clean surfaces and long lasting quality. A sleek interior look is preserved while maintaining a new look through commutes and daily use</span><br /><span style=\"font-size:16px;\">5.Practical Car Cup Holder: A car window cup holder makes a practical car accessory perfect for drivers, holding beverages securely for a smoother ride. This thoughtful gift idea is ideal for birthdays, shows care for friends, and enhances the driving experience on any trip</span><br /><span style=\"font-size:16px;\">This car door pocket bottle drink holder uses an easy clip for a secure fit. Scratch-resistant surfaces protect your car door pocket. Universal multifunctional design holds bottles, cups, and small items. Works for roadtrip, commute, travel, highway, camping, driving, parking. This car door pocket bottle drink holder keeps drinks within reach.</span><br /><br /><span style=\"font-size:16px;\">Specification</span><br /><span style=\"font-size:16px;\">Material: PU leather</span><br /><span style=\"font-size:16px;\">Product size: 26.5*10.5cm/10.43*4.13in</span><br /><span style=\"font-size:16px;\">Product weight: 81g</span><br /><br /><span style=\"font-size:16px;\">List</span><br /><span style=\"font-size:16px;\">car door cup holder*1</span><br /><br /><span style=\"font-size:16px;\">Note:</span><br /><span style=\"font-size:16px;\">1. Due to lighting effects and display angles, there may be color differences in the product.</span><br /><span style=\"font-size:16px;\">2. Due to manual measurement, there may be errors in product size, please understand.</span<br /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scb464ce9971c498693603d9854027e26O.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5cea37ce779345ea8fea7cf58dc3ba08C.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3bbaf4b03b19477ba2663ab099adfd22s.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbe827ff8cdbf43ba8c019272bdb94ab4w.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf13b71f8c0374403a0810aee4746eedbe.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2f76371293274d2796490da855da27bdy.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa7e95302cb7e4504bfb5a4b7437e9029p.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sbe9ca6cc2f3045b18da572b0213dbb2eJ.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf5fada800d0b4249a38cece3b3f39fbeG.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S89e8cfb79ade47a08697985fd420f701E.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S826750f970fd4de385ce120151884eecS.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2df3085436744f94b761d2f63e59c74e8.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5f317ffc6d574fdb9552b38bf83430d0A.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf07ce1533da640b39f2c3f55cfd3d13dL.jpg\" /><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S9703a2fccdd8461781369963e8dfcd43O.jpg\" /></div></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 100006966,
+      "attr_name": "Material",
+      "attr_value": "Leather"
+     },
+     {
+      "attr_name_id": 200000191,
+      "attr_value_id": 803,
+      "attr_name": "External Testing Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 200000192,
+      "attr_value_id": -1,
+      "attr_name": "Item Length",
+      "attr_value": "0.00"
+     },
+     {
+      "attr_name_id": 100004609,
+      "attr_value_id": 1981797066,
+      "attr_name": "Installation Type",
+      "attr_value": "Door back type"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200000646,
+      "attr_name": "Item Type",
+      "attr_value": "Drinks holders"
+     },
+     {
+      "attr_name_id": 200000202,
+      "attr_value_id": 32455404837,
+      "attr_name": "Special Features",
+      "attr_value": "Anti-slip"
+     },
+     {
+      "attr_name_id": 200000193,
+      "attr_value_id": -1,
+      "attr_name": "Item Width",
+      "attr_value": "0.00"
+     },
+     {
+      "attr_name_id": 200000187,
+      "attr_value_id": -1,
+      "attr_name": "Model Name",
+      "attr_value": "Cup Holder"
+     },
+     {
+      "attr_name_id": 200000194,
+      "attr_value_id": -1,
+      "attr_name": "Item Height",
+      "attr_value": "0.00"
+     },
+     {
+      "attr_name_id": 200000195,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "1.00"
+     },
+     {
+      "attr_name_id": 200000196,
+      "attr_value_id": -1,
+      "attr_name": "Item Diameter",
+      "attr_value": "0.00"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "suitable_for",
+      "attr_value": "families"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "usage_scenarios",
+      "attr_value": "car"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104085859,
+    "shipping_speed_rating": "4.6",
+    "communication_rating": "4.5",
+    "store_name": "Shop1104085858 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.4"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a640e17922715876797799",
+  "_trace_id_": "0b8ded7b17922715876767975e0ee5"
+ }
+}

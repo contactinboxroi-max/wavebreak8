@@ -1,0 +1,204 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:29#StyleA-Dornex",
+      "offer_sale_price": "5.39",
+      "sku_id": "12000060784423755",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.39",
+      "offer_bulk_sale_price": "5.39",
+      "sku_available_stock": 0,
+      "id": "14:29#StyleA-Dornex",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S584eb06371af4cf6afc317cdd35c46eeV.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "StyleA-Dornex",
+         "property_value_id": 29,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:175#StyleB-Dornex",
+      "offer_sale_price": "5.09",
+      "sku_id": "12000060784423757",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "5.09",
+      "offer_bulk_sale_price": "5.09",
+      "sku_available_stock": 0,
+      "id": "14:175#StyleB-Dornex",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "green",
+         "sku_image": "https://ae01.alicdn.com/kf/S3da69d427e1e4dbcb005d4b256d93798v.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "StyleB-Dornex",
+         "property_value_id": 175,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:193#StyleA-Ice Silk",
+      "offer_sale_price": "3.65",
+      "sku_id": "12000060784423756",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.84",
+      "offer_bulk_sale_price": "3.65",
+      "sku_available_stock": 60,
+      "id": "14:193#StyleA-Ice Silk",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "black",
+         "sku_image": "https://ae01.alicdn.com/kf/S584eb06371af4cf6afc317cdd35c46eeV.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "StyleA-Ice Silk",
+         "property_value_id": 193,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#StyleB-Ice Silk",
+      "offer_sale_price": "3.75",
+      "sku_id": "12000060784423758",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "3.95",
+      "offer_bulk_sale_price": "3.75",
+      "sku_available_stock": 99,
+      "id": "14:10#StyleB-Ice Silk",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S3da69d427e1e4dbcb005d4b256d93798v.png",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "StyleB-Ice Silk",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a04e308c3904756a2616466171fd368B.jpg",
+       "ali_member_id": 6002520209,
+       "media_id": 5000641388950,
+       "media_url": "https://video.aliexpress-media.com/play/5000641388950.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S7250be3581614b47be98cf48d6db0ceag.jpg;https://ae01.alicdn.com/kf/S513ed775f98d45f288f0facb5a8f87470.jpg;https://ae01.alicdn.com/kf/S797d99fb1e364459a0a2f8bcfccc6ed4R.jpg;https://ae01.alicdn.com/kf/Se7c64afb75c0447dae4e3bf556c4c2c6W.jpg;https://ae01.alicdn.com/kf/S03f0b45a5a4341b0bbd2173c0989e696q.jpg;https://ae01.alicdn.com/kf/S37b239b6e7944cd5a1b3c8fd6ac1448ej.png"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 5,
+    "package_length": 10,
+    "gross_weight": "0.105",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005013305247694,
+    "sub_product_id": "{\"US\":3256813118932942}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Name: Cycling Face Mask\\r\\nMaterial: Ice Silk / Dornex\\r\\nSize: Unisex size(40*20cm(15.75*7.87in))\\r\\nApplicable scenarios:Halloween Party,Motorcycle Riding\\r\\nIncluding: 1 piece cycling face mask\\n\\n1. Realistic 3D funny face print, eye-catching for party and prank\\r\\n2. Two fabric options: 280g Dralon fleece for warmth, ice-silk for breathable comfort\\r\\n3. Precise eye opening, clear vision, perfect as helmet liner under helmet\\r\\n4. High stretch one-size-fitsmost, snug fit for most adults\\r\\n5. Multi-use: motorcycle riding, skiing, Halloween cosplay, party prank\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S37b239b6e7944cd5a1b3c8fd6ac1448ej.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3476fe2591e34b399900696ae1a6e489s.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S10342717338e4365a26952a2b22e9885R.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scc5adb10300e42e7911380a964bc214bG.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S91ac05421655484095dae525e5c94236A.png\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0ec69ca45334428f81f927c2afe0e9676.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S25d3265bde374725bd380f02466f556cD.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S318af1fdffbf4d3bbb6f1bb01446f630i.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2fd29c7bc9ae4662ba7d52814f54fb27H.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S03f0b45a5a4341b0bbd2173c0989e696q.jpg\",\"style\":{}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S936d8ad25fac44b48dac9e4abc8f204bv.jpg\",\"style\":{}}}]}",
+    "subject": "Unisex Size Funny Prank Mask Funny 3D Print Motorcycle Riding Mask Breathable Windproof Neck Hood Helmet Liner Halloween Party",
+    "evaluation_count": "0",
+    "sales_count": "15",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 200003597,
+    "product_id": 3256813118932942,
+    "detail": "<div class=\"detailmodule_text\"><p class=\"detail-desc-decorate-title\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 900;font-size: 20px;line-height: 28px;color: #000;margin-bottom: 12px;\"></p><p class=\"detail-desc-decorate-content\" style=\"text-overflow: ellipsis;font-family: 'OpenSans';color:'#000';word-wrap: break-word;white-space: pre-wrap;font-weight: 300;font-size: 14px;line-height: 20px;color: #000;margin-bottom: 12px;\">Name: Cycling Face Mask<br>Material: Ice Silk / Dornex<br>Size: Unisex size(40*20cm(15.75*7.87in))<br>Applicable scenarios:Halloween Party,Motorcycle Riding<br>Including: 1 piece cycling face mask\n\n1. Realistic 3D funny face print, eye-catching for party and prank<br>2. Two fabric options: 280g Dralon fleece for warmth, ice-silk for breathable comfort<br>3. Precise eye opening, clear vision, perfect as helmet liner under helmet<br>4. High stretch one-size-fitsmost, snug fit for most adults<br>5. Multi-use: motorcycle riding, skiing, Halloween cosplay, party prank</p></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S37b239b6e7944cd5a1b3c8fd6ac1448ej.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3476fe2591e34b399900696ae1a6e489s.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S10342717338e4365a26952a2b22e9885R.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scc5adb10300e42e7911380a964bc214bG.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S91ac05421655484095dae525e5c94236A.png\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0ec69ca45334428f81f927c2afe0e9676.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S25d3265bde374725bd380f02466f556cD.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S318af1fdffbf4d3bbb6f1bb01446f630i.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2fd29c7bc9ae4662ba7d52814f54fb27H.jpg\"  class=\"detail-desc-decorate-image\" ><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S03f0b45a5a4341b0bbd2173c0989e696q.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n<div class=\"detailmodule_image\"><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S936d8ad25fac44b48dac9e4abc8f204bv.jpg\"  class=\"detail-desc-decorate-image\" ></div>\r\n"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 202604815,
+      "attr_name": "Material",
+      "attr_value": "ice silk"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 266081643,
+      "attr_value_id": 100015203,
+      "attr_name": "CN",
+      "attr_value": "Zhejiang"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1104782028,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "Shop1104783049 Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.7"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a6b7f17922713662007907",
+  "_trace_id_": "2102f1cd17922713661995998e0f3e"
+ }
+}

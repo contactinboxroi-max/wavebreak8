@@ -1,0 +1,374 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:173#PACKAGE B",
+      "offer_sale_price": "25.31",
+      "sku_id": "12000032222105101",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.47",
+      "offer_bulk_sale_price": "25.31",
+      "sku_available_stock": 8,
+      "id": "136:173#PACKAGE B",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Blue",
+         "sku_image": "https://ae01.alicdn.com/kf/S98e9708802804eadac8f18b5413f79b04.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "PACKAGE B",
+         "property_value_id": 173,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:200002572#PACKAGE A",
+      "offer_sale_price": "27.30",
+      "sku_id": "12000032119270025",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "28.75",
+      "offer_bulk_sale_price": "27.30",
+      "sku_available_stock": 4,
+      "id": "136:200002572#PACKAGE A",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "changeable",
+         "sku_image": "https://ae01.alicdn.com/kf/A14bb61eeb5ce441585f69bd96a74749f8.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "PACKAGE A",
+         "property_value_id": 200002572,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8e7ff4bb4e4947c8b1f5b2f8f9132fc3j.jpg",
+       "ali_member_id": 223107897,
+       "media_id": 5000191078574,
+       "media_url": "https://video.aliexpress-media.com/play/5000191078574.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Sd6a01f5023454052b8a7063285c41ee1P.jpg;https://ae01.alicdn.com/kf/Sb55e141086b042df818ca8cb5612a5bff.jpg;https://ae01.alicdn.com/kf/S931d9d16826846729c179d55ad429f9dN.jpg;https://ae01.alicdn.com/kf/S68081b415f9644e6adbac6ad7c7faa53O.jpg;https://ae01.alicdn.com/kf/S45e398ca928b4c5c989071a9351aec20Q.jpg;https://ae01.alicdn.com/kf/Sda04405c0bf0447d85941b7b04ec5506n.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 5,
+    "package_height": 5,
+    "package_length": 15,
+    "gross_weight": "0.300",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 2,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005004962944546,
+    "sub_product_id": "{\"US\":3256804776629794}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"UltraFire WF-501B LED Tactical Police Flashlight 1200LM Military Torch with Duty Belt Holster Rechargeable Battery and Charger\",\"style\":{\"fontWeight\":\"bold\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1c1b624198454307b9b02e832b95b76bi.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udd26 UltraFire WF-501B Tactical Flashlight with Holster \u2013 1200LM, Rugged Build, Ready-to-Go Kit \",\"style\":{\"fontWeight\":\"bold\",\"color\":\"#ff0000\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udf1f Key Features at a Glance\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"- Super Bright 1200 Lumens \u2013 Long-range beam throws up to 280 meters (920 feet)\\n- Simple Single-Mode Operation \u2013 Quick ON/OFF, no confusion, just reliable power\\n- Tough & Durable \u2013 Aerospace-grade aluminum alloy with IPX-65 waterproofing\\n- Complete Kit \u2013 Includes rechargeable 18650 battery, USB charger, cable & holster\\n- #402 Rotating Clip Holster \u2013 360\u00b0 rotation, 20 lock positions, expandable to fit multiple flashlight sizes\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S0da0f8ccd4c94c49a24873cd72e0b378f.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\ude80 Power Meets Simplicity\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The UltraFire WF-501B is designed for users who want pure brightness without complexity. With a powerful 1200 lumens output and a beam reaching up to 280 meters, it\u2019s perfect for hiking, camping, security, or emergency use. Its single-mode design makes it incredibly simple: just click and light up your path.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S612d26c9650c43a4ae2a7bf188b22e43a.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S759249e62229449391579e434597257cT.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udee0 Rugged Durability\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Built from aerospace-grade aluminum alloy, this tactical flashlight withstands rough handling, drops, and harsh weather. With IPX-65 waterproof protection, it\u2019s safe to use in rain, storms, or outdoor adventures.\\n\u2714 Compact size: 5.2 \u00d7 1.26 \u00d7 1.02 in\\n\u2714 Lightweight kit: just 290g (0.63 lbs)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S38a476ba7e3e4b57a1875539b383310dE.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udfaf Premium Flashlight Holster (UltraFire #402)\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"This isn\u2019t just a flashlight holster\u2014it\u2019s an upgrade in carry convenience:\\n\u2714 Stretch-fit design \u2013 Holds almost any flashlight securely\\n\u2714 360\u00b0 Rotating Clip \u2013 20 lock positions for multiple angles & hands-free lighting\\n\u2714 Strong Clip-On System \u2013 Attaches to belts, vests & straps up to 2.375\\\" wide\\n\u2714 Accessory Pocket \u2013 Store small tools or spare batteries\\n\u2714 Durable Construction \u2013 Ballistic nylon + EVA foam for toughness\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scccf78d568d846e6b76216d3cde1e1d4e.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udce6 Complete Kit \u2013 Everything You Need\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u2705 1 \u00d7 UltraFire WF-501B Tactical LED Flashlight\\n\u2705 1 \u00d7 Nylon Flashlight Holster (402# or 119#)\\n\u2705 1 \u00d7 18650 Rechargeable Lithium-Ion Battery (1800mAh)\\n\u2705 1 \u00d7 Micro USB Charging Cable\\n\u2705 1 \u00d7 Battery Charger\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S5829afb8a50e4a06a3f77fd468604d866.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83c\udf0c Why Choose UltraFire WF-501B?\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"The WF-501B is built for simplicity, power, and reliability. Whether you\u2019re an outdoor adventurer, security professional, or everyday user, this kit gives you everything you need in one package.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb08b766b68da44208026f5f7ac5882e7T.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S754fbf187eee47b9b6829750d9d7285bG.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S433e8209e9de4867a760c60fd1db4816T.jpg\",\"style\":{\"width\":2016,\"height\":864}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S813878edca18499bb49344d613ca1edfm.jpg\",\"style\":{\"width\":1464,\"height\":600}}},{\"type\":\"text\",\"data\":{\"content\":\"\ud83d\udca1 Don\u2019t just buy a flashlight\u2014get a complete tactical lighting solution with holster, battery, and charger included! \ud83d\udd26\u2728\",\"style\":{\"fontWeight\":\"bold\",\"color\":\"#ff0000\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A14bb61eeb5ce441585f69bd96a74749f8.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S2e1a65524a41481b81c5b528cdd56630Y.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S6d3155541add44209f9a54f6cf9355a7Q.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A488711ff3e564dc7a9772bf72cba952f9.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/A9889c5d47cdf4f9ebdc5be5da57dca46l.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ae70da2c2e47b47d49aa542922a4ac81eC.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S26cd362d8bf4475aa1b1c26449a78e84s.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S3062c846306f405e8812471fbd0809f0w.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ac5338644c0164ffcbf192f00baaab62fd.jpg\",\"style\":{\"width\":1200,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S98e9708802804eadac8f18b5413f79b04.jpg\",\"style\":{\"width\":1500,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Ad462d574e0034d9e8bf80f22c079a215z.png\",\"style\":{\"width\":1126,\"height\":866}}},{\"type\":\"text\",\"data\":{\"content\":\"FAQ\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Q: Who are we?\\nA: We are the UltraFire Official Flagship Store. Our vision is to become a premier flashlight manufacturer and retailer by offering an unparalleled selection of high-quality flashlights and accessories, an exceptional shopping experience, fast shipping, and outstanding customer service that exceeds expectations.\\n\\nQ: Can I become a distributor?\\nA: Yes, you can contact us to become a wholesaler, distributor, or dropshipper. Bulk orders qualify for discounted pricing. Inquire for wholesale rates!\\n\\nQ: About Products\\nA: All products are 100% authentic and undergo comprehensive testing before shipment. Display images are photographed using actual UltraFire products.\\n\\nQ: About Warranty\\nA: Each product comes with a one-year warranty (excluding damage caused by human error).\\n\\nQ: About Shipping\\nA: Regularly stocked items ship within 1-3 business days after payment confirmation on Aliexpress. If a popular item is temporarily out of stock, we will contact you immediately to discuss delivery delays, product substitutions, or other solutions.\\n\\nQ: About Reviews\\nA: We treat our customers as friends and want you to shop with confidence and enjoyment! We hope you'll give us a five-star review! Let more buyers experience our products!\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Pls leave us 5 stars feedback\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S1529cf60dbcc473ca9d6891ff9436931Z.jpg\",\"style\":{\"width\":1455,\"height\":450}}}]}",
+    "subject": "UltraFire WF-501B LED Tactical Police Flashlight 1200LM Military Torch with Duty Belt Holster Rechargeable Battery and Charger",
+    "evaluation_count": "148",
+    "sales_count": "600+",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 150410,
+    "product_id": 3256804776629794,
+    "detail": "<p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\"><strong>UltraFire WF-501B LED Tactical Police Flashlight 1200LM Military Torch with Duty Belt Holster Rechargeable Battery and Charger</strong></span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1c1b624198454307b9b02e832b95b76bi.jpg\" slate-data-type=\"image\"/></p><p><span style=\"color:rgb(244, 78, 59);font-size:14px;font-family:arial, helvetica, sans-serif\"><strong>\ud83d\udd26 UltraFire WF-501B Tactical Flashlight with Holster \u2013 1200LM, Rugged Build, Ready-to-Go Kit</strong></span></p><p><strong><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">\ud83c\udf1f Key Features at a Glance</span></strong></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">- Super Bright 1200 Lumens \u2013 Long-range beam throws up to 280 meters (920 feet)</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">- Simple Single-Mode Operation \u2013 Quick ON/OFF, no confusion, just reliable power</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">- Tough &amp; Durable \u2013 Aerospace-grade aluminum alloy with IPX-65 waterproofing</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">- Complete Kit \u2013 Includes rechargeable 18650 battery, USB charger, cable &amp; holster</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">- #402 Rotating Clip Holster \u2013 360\u00b0 rotation, 20 lock positions, expandable to fit multiple flashlight sizes</span><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S0da0f8ccd4c94c49a24873cd72e0b378f.jpg\" slate-data-type=\"image\"/><br/></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\"><strong>\ud83d\ude80 Power Meets Simplicity</strong></span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">The UltraFire WF-501B is designed for users who want pure brightness without complexity. With a powerful 1200 lumens output and a beam reaching up to 280 meters, it\u2019s perfect for hiking, camping, security, or emergency use. Its single-mode design makes it incredibly simple: just click and light up your path.</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S612d26c9650c43a4ae2a7bf188b22e43a.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S759249e62229449391579e434597257cT.jpg\" slate-data-type=\"image\"/><br/></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\"><strong>\ud83d\udee0 Rugged Durability</strong></span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">Built from aerospace-grade aluminum alloy, this tactical flashlight withstands rough handling, drops, and harsh weather. With IPX-65 waterproof protection, it\u2019s safe to use in rain, storms, or outdoor adventures.</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">\u2714 Compact size: 5.2 \u00d7 1.26 \u00d7 1.02 in</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">\u2714 Lightweight kit: just 290g (0.63 lbs)</span><br/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S38a476ba7e3e4b57a1875539b383310dE.jpg\" slate-data-type=\"image\"/></p><p><strong><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">\ud83c\udfaf Premium Flashlight Holster (UltraFire #402)</span></strong></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">This isn\u2019t just a flashlight holster\u2014it\u2019s an upgrade in carry convenience:</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">\u2714 Stretch-fit design \u2013 Holds almost any flashlight securely</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">\u2714 360\u00b0 Rotating Clip \u2013 20 lock positions for multiple angles &amp; hands-free lighting</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">\u2714 Strong Clip-On System \u2013 Attaches to belts, vests &amp; straps up to 2.375&quot; wide</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">\u2714 Accessory Pocket \u2013 Store small tools or spare batteries</span></p><p><span style=\"color:rgb(0, 0, 0);font-size:14px;font-family:arial, helvetica, sans-serif\">\u2714 Durable Construction \u2013 Ballistic nylon + EVA foam for toughness</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scccf78d568d846e6b76216d3cde1e1d4e.jpg\" slate-data-type=\"image\"/></p><p><strong><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">\ud83d\udce6 Complete Kit \u2013 Everything You Need</span></strong></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">\u2705 1 \u00d7 UltraFire WF-501B Tactical LED Flashlight</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">\u2705 1 \u00d7 Nylon Flashlight Holster (402# or 119#)</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">\u2705 1 \u00d7 18650 Rechargeable Lithium-Ion Battery (1800mAh)</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">\u2705 1 \u00d7 Micro USB Charging Cable</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">\u2705 1 \u00d7 Battery Charger</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S5829afb8a50e4a06a3f77fd468604d866.jpg\" slate-data-type=\"image\"/></p><p><strong><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">\ud83c\udf0c Why Choose UltraFire WF-501B?</span></strong></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">The WF-501B is built for simplicity, power, and reliability. Whether you\u2019re an outdoor adventurer, security professional, or everyday user, this kit gives you everything you need in one package.</span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb08b766b68da44208026f5f7ac5882e7T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S754fbf187eee47b9b6829750d9d7285bG.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S433e8209e9de4867a760c60fd1db4816T.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S813878edca18499bb49344d613ca1edfm.jpg\" slate-data-type=\"image\"/></p><p><span style=\"color:rgb(244, 78, 59);font-size:14px;font-family:arial, helvetica, sans-serif\"><strong>\ud83d\udca1 Don\u2019t just buy a flashlight\u2014get a complete tactical lighting solution with holster, battery, and charger included! \ud83d\udd26\u2728</strong></span></p><div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A14bb61eeb5ce441585f69bd96a74749f8.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S2e1a65524a41481b81c5b528cdd56630Y.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S6d3155541add44209f9a54f6cf9355a7Q.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A488711ff3e564dc7a9772bf72cba952f9.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/A9889c5d47cdf4f9ebdc5be5da57dca46l.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ae70da2c2e47b47d49aa542922a4ac81eC.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S26cd362d8bf4475aa1b1c26449a78e84s.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S3062c846306f405e8812471fbd0809f0w.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ac5338644c0164ffcbf192f00baaab62fd.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S98e9708802804eadac8f18b5413f79b04.jpg\" slate-data-type=\"image\"/><br/></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Ad462d574e0034d9e8bf80f22c079a215z.png\" slate-data-type=\"image\"/><br/></p></div></div><p><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\"><strong>FAQ</strong></span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Q: Who are we?</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">A: We are the UltraFire Official Flagship Store. Our vision is to become a premier flashlight manufacturer and retailer by offering an unparalleled selection of high-quality flashlights and accessories, an exceptional shopping experience, fast shipping, and outstanding customer service that exceeds expectations.</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Q: Can I become a distributor?</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">A: Yes, you can contact us to become a wholesaler, distributor, or dropshipper. Bulk orders qualify for discounted pricing. Inquire for wholesale rates!</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Q: About Products</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">A: All products are 100% authentic and undergo comprehensive testing before shipment. Display images are photographed using actual UltraFire products.</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Q: About Warranty</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">A: Each product comes with a one-year warranty (excluding damage caused by human error).</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Q: About Shipping</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">A: Regularly stocked items ship within 1-3 business days after payment confirmation on Aliexpress. If a popular item is temporarily out of stock, we will contact you immediately to discuss delivery delays, product substitutions, or other solutions.</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">Q: About Reviews</span></p><p><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\">A: We treat our customers as friends and want you to shop with confidence and enjoyment! We hope you&#x27;ll give us a five-star review! Let more buyers experience our products!</span></p><p><br/></p><p><br/></p><p><span style=\"font-size:18px;font-family:arial, helvetica, sans-serif\"><strong>Pls leave us 5 stars feedback</strong></span><span style=\"font-size:14px;font-family:arial, helvetica, sans-serif\"><br/></span></p><p><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S1529cf60dbcc473ca9d6891ff9436931Z.jpg\" slate-data-type=\"image\"/><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 203223831,
+      "attr_name": "Brand Name",
+      "attr_value": "UltraFire"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 232986366,
+      "attr_value_id": -1,
+      "attr_name": "Runtime",
+      "attr_value": "2.5h"
+     },
+     {
+      "attr_name_id": 276794429,
+      "attr_value_id": 23399582356,
+      "attr_name": "Lamp type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200001259,
+      "attr_value_id": 200006533,
+      "attr_name": "Lighting Distance",
+      "attr_value": "100-200 m"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002537,
+      "attr_name": "Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002540,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 249,
+      "attr_value_id": -1,
+      "attr_name": "Wattage",
+      "attr_value": "10W"
+     },
+     {
+      "attr_name_id": 200000846,
+      "attr_value_id": 8654,
+      "attr_name": "Lumen",
+      "attr_value": "1200"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 732,
+      "attr_name": "Body Material",
+      "attr_value": "Aluminum alloy"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 23399582356,
+      "attr_name": "Theme",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200000835,
+      "attr_value_id": -1,
+      "attr_name": "Flashlight Type",
+      "attr_value": "Military, Outdoor Lighting, Exploring, Hunting, Fishing"
+     },
+     {
+      "attr_name_id": 14,
+      "attr_value_id": 193,
+      "attr_name": "Color",
+      "attr_value": "black"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 200003420,
+      "attr_name": "Function",
+      "attr_value": "Shock Resistant"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 202133806,
+      "attr_name": "Function",
+      "attr_value": "Self Defense"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 202518806,
+      "attr_name": "Function",
+      "attr_value": "Hard Light"
+     },
+     {
+      "attr_name_id": 200000837,
+      "attr_value_id": 200004040,
+      "attr_name": "Zoom",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000865,
+      "attr_value_id": 200006553,
+      "attr_name": "Support Dimmer",
+      "attr_value": "Single File"
+     },
+     {
+      "attr_name_id": 200000838,
+      "attr_value_id": 200004044,
+      "attr_name": "Switch Mode",
+      "attr_value": "Zoom In"
+     },
+     {
+      "attr_name_id": 631,
+      "attr_value_id": 200008913,
+      "attr_name": "Focal Length",
+      "attr_value": "Non-adjustable"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002691,
+      "attr_name": "Item Type",
+      "attr_value": "FLASHLIGHTS"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "WF-501B"
+     },
+     {
+      "attr_name_id": 1361,
+      "attr_value_id": 5482,
+      "attr_name": "Charger",
+      "attr_value": "Rechargeable"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item Weight",
+      "attr_value": "0.63 Pounds(290g)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item Dimensions",
+      "attr_value": "5.2\"D x 1.02\"W x 1.26\"H(13.2 x 3.2 x 2.6cm)"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Waterproof Specification",
+      "attr_value": "IPX-65"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Brightness",
+      "attr_value": "1200 lumens"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Runtime",
+      "attr_value": "100000 hours"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Voltage",
+      "attr_value": "3.7 Volts"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Light Path Distance",
+      "attr_value": "280 Meters"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Number of Batteries",
+      "attr_value": "1 Lithium Ion battery"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Recommended Uses For Product",
+      "attr_value": "hiking, camping, fishing, running, power outages, emergency situations"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 1",
+      "attr_value": "Long Range"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 2",
+      "attr_value": "Lightweight"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Feature 3",
+      "attr_value": "High Power"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101165466,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.6",
+    "store_name": "UltraFire Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140f54817922715256425701",
+  "_trace_id_": "2140da8b17922715256405375e0d46"
+ }
+}

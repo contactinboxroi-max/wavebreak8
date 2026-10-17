@@ -1,0 +1,114 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "",
+      "offer_sale_price": "17.09",
+      "sku_id": "12000059137106979",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "26.29",
+      "offer_bulk_sale_price": "17.09",
+      "sku_available_stock": 87,
+      "id": "",
+      "sku_bulk_order": 10
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://video.aliexpress-media.com/cover/5000365786107.jpg",
+       "ali_member_id": 220527622,
+       "media_id": 5000365786107,
+       "media_url": "https://video.aliexpress-media.com/play/5000365786107.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S796d8be9d7db44d49deb1801d3ecdda4s.jpg;https://ae01.alicdn.com/kf/Sbd3249ea24574d3a9e2fc87f25ade3aet.jpg;https://ae01.alicdn.com/kf/Se6eaa64a581b442e9a206eeab3f34e59Z.jpg;https://ae01.alicdn.com/kf/S348ba388410d40b8b05fcac9622ddf5aR.jpg;https://ae01.alicdn.com/kf/Sb214ad18aa2d4d99801b07978bb889601.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 10,
+    "package_height": 10,
+    "package_length": 10,
+    "gross_weight": "0.220",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010265844788,
+    "sub_product_id": "{\"US\":3256810079530036}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"\\n   \u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Outdoor Camo travel Leg Warmers Hiking Leg Gaiter Waterproof Legging Shoes Hunt Climbing Camping Winter Tourist Snow Foot Cover\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   \u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Product Name: Wear resistant, breathable, waterproof hiking camouflage snow cover\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Material: 400D polyester, 210T polyester taffeta lining, TPU strap\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Size: Height 40cm, upper leg circumference 43cm, lower leg circumference 50cm\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Suitable for shoe sizes 36-48\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   Weight about 220g\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   \u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S51bac47187b84875b5ab46389d9db872G.jpg\",\"style\":{\"width\":790,\"height\":1098}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0b63529dc4240c4ac2913a7426249e52.jpg\",\"style\":{\"width\":790,\"height\":952}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa073cb9c900145388ae2bf042823e96ct.jpg\",\"style\":{\"width\":790,\"height\":1882}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S12d55b6d4edd4085b7aa6d4ece5a794cV.jpg\",\"style\":{\"width\":790,\"height\":942}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S48b13d4328024566ac05ff1cfec64e61y.jpg\",\"style\":{\"width\":790,\"height\":1624}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   \u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   \u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\\n   \u00a0\\n  \",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Outdoor Camo Travel Leg Warmers Hiking Leg Gaiter Waterproof Legging Shoes Hunt Climbing Camping Winter Tourist Snow Foot Cover",
+    "evaluation_count": "0",
+    "sales_count": "1",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "0.0",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202183203,
+    "product_id": 3256810079530036,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div><kse:widget data-widget-type=\"customText\" id=\"31848171\" type=\"relation\"></kse:widget></div><div>\u00a0</div><div>Outdoor Camo travel Leg Warmers Hiking Leg Gaiter Waterproof Legging Shoes Hunt Climbing Camping Winter Tourist Snow Foot Cover</div><div>\u00a0</div><div>Product Name: Wear resistant, breathable, waterproof hiking camouflage snow cover</div><div>Material: 400D polyester, 210T polyester taffeta lining, TPU strap</div><div>Size: Height 40cm, upper leg circumference 43cm, lower leg circumference 50cm</div><div>Suitable for shoe sizes 36-48</div><div>Weight about 220g</div><div>\u00a0</div><div><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S51bac47187b84875b5ab46389d9db872G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf0b63529dc4240c4ac2913a7426249e52.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa073cb9c900145388ae2bf042823e96ct.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S12d55b6d4edd4085b7aa6d4ece5a794cV.jpg\" slate-data-type=\"image\"/><img src=\"https://ae-pic-a1.aliexpress-media.com/kf/S48b13d4328024566ac05ff1cfec64e61y.jpg\" slate-data-type=\"image\"/></div><div>\u00a0</div><div>\u00a0</div><div><br/></div><p><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201512802,
+      "attr_name": "Brand Name",
+      "attr_value": "NONE"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 200005181,
+      "attr_name": "Function",
+      "attr_value": "Softshell"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 400087206,
+      "attr_value_id": 23399554847,
+      "attr_name": "Designedforpersonalprotectiveuse",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "20251112-001"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1100783320,
+    "shipping_speed_rating": "4.5",
+    "communication_rating": "4.5",
+    "store_name": "Weisure Outdoor Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.5"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2140d6a517922715570724926",
+  "_trace_id_": "2140f88817922715570695914e0ea0"
+ }
+}

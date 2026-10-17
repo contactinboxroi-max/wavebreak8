@@ -1,0 +1,298 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:200002573#U8",
+      "offer_sale_price": "14.79",
+      "sku_id": "12000052059575624",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "30.81",
+      "offer_bulk_sale_price": "14.79",
+      "sku_available_stock": 9,
+      "id": "136:200002573#U8",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "RGB",
+         "sku_image": "https://ae01.alicdn.com/kf/Sa2d77cee47d14169813286022ab41458j.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "U8",
+         "property_value_id": 200002573,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S203adbcf95c84ca481cb1c8a87acbc56b.jpg",
+       "ali_member_id": 6003924182,
+       "media_id": 5000377128750,
+       "media_url": "https://video.aliexpress-media.com/play/5000377128750.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/Se191d3f9fcce4741b4f876070d4a27bek.jpg;https://ae01.alicdn.com/kf/S5ef216886c0f41ec822a906b381df9695.png;https://ae01.alicdn.com/kf/S8ba7cfd4f7c742939a5b869e8c8edf66A.png;https://ae01.alicdn.com/kf/Scce4f47eb090477cb0cfb792f0bc143bm.png;https://ae01.alicdn.com/kf/S2bdb0ebb289842d4ba0609ec16126c6eO.png;https://ae01.alicdn.com/kf/S27fb4ee5b64944788bdcb78c6677bd4bm.png"
+   },
+   "package_info_dto": {
+    "package_width": 11,
+    "package_height": 4,
+    "package_length": 16,
+    "gross_weight": "0.128",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005010345744608,
+    "sub_product_id": "{\"US\":3256810159429856}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Features:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u25c8\u25c8Ultra-Bright Main LED with Multiple Modes \u2013 Three 351B LEDs deliver up to 650 lumens Turbo (steps down to 200LM for heat protection) plus High (187LM), Medium (73LM) and Low (21LM). Easy one-click ON/OFF, long-press brightness switching, double-click Turbo, triple-click Strobe/SOS, and memory mode for quick access.\\n\\n\u25c8\u25c8Dual Side Light with RGB & Warm Yellow \u2013 Integrated 351B yellow LED + 0807 RGB LEDs offer versatile lighting: warm yellow beam, RGB mixed white, color constant, breathing, guiding and flowing modes, plus red/blue police flash. Long-press color cycles let you fine-tune brightness and color combinations.\\n\\n\u25c8\u25c8Long Runtime & Smart Battery Indicator \u2013 Built-in 1000mAh polymer lithium battery gives up to 38+ hours runtime (side light low) and 19 hours (main light low). Red/blue status LEDs show power at a glance (blue >70%, red <30%, flashing red <10%) for better energy management.\\n\\n\u25c8\u25c8Rugged IP67 Waterproof Aluminum Build \u2013 One-piece die-cast aluminum body with USB-C waterproof port and rain-proof sealing ensures durability in tough environments. Compact and lightweight (120\u00d730\u00d79.5 mm, 68 g) \u2014 perfect for outdoor adventures, emergency kits, and everyday carry.\\n\\n\u25c8\u25c8Fast USB-C Charging & Safety Features \u2013 Fully recharges in about 2 hours via included 0.5 m black Type-C cable. Intelligent charging indicator (red flashing while charging, blue when full) plus multiple signal modes (Strobe, SOS, police flash) make it ideal for camping, signaling, repairs, and safety use.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Dimming instructions:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"\u273f\u273fMain Light\\n\u25c6\u25c6 Single click the switch to turn on main light. Long press to switch gears: low--middle--high, Single click to turn off.\\n\u25c6\u25c6 Double-click the switch to turn on turbo light, Single click to turn off.\\n\u25c6\u25c6 Triple-click to torn on strobe mode, Long press to switch sos mode, Single click to turn off.\\n\\n\u273f\u273fSide Light\\n\u25c6\u25c6Single click the side light switch to turn on side light, Double-click to switch gears, Long press to switch light color.\\n\u25c6\u25c6Triple-click to torn on red & blue strobe.\\n\\n\u273f\u273fAll gears have memory function\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Specifications\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Model: U8 EDC Flashlight\\nLuminous Flux: Max.650lm\\nPower: 7W\\nMaterial: Aluminum Alloy\\nColor Rendering Index (Ra): 85\\nCharging Time: 2 hours\\nCharging Port: Type-C\\nBattery Type: Built-in polymer 602560 1000mAh lithium battery\\nIllumination Distance: 50 meters\\nWaterproof Rating: IP67\\nNet Weight: 68g\\nDimensions: 9.5mm*30mm*120mm\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Package Include:\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1* Flashlight\\n1* Charging Cable\\n1* Instruction Manual\\n1* Color Box\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sd479aa0adc5d4fb78296dc3c3e8f9dc7W.jpg\",\"style\":{\"width\":1000,\"height\":1667,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S7df4ac0fff6b426a813278619c6cb46dH.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se0ca3fe1ae9f4c55be893ac35ef5b47ec.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S566204b52f80450e8f679a1164de1bd9F.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S74c709a325f64fae97f8d92b043075c64.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S23debb70c7954a809f5c5bb14705ac9dF.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa754d31641824b0c9d7135b0da0780295.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S9a5a3a89f7e446c5b72e6ee3eb73dabes.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2e8e2df0ffc048d497c031b94282a46eu.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S2b5e9dc790b04cfe9f664fe7771150ffv.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4b83c983c2284ed0b6a5788ccfb0662bw.jpg\",\"style\":{\"width\":1000,\"height\":1000,\"paddingBottom\":10}}},{\"type\":\"image\",\"data\":{\"url\":\"http://ae01.alicdn.com/kf/H4a0b8ae136b146c9bf6b2e896271def2Q.jpg\",\"style\":{\"width\":1000,\"height\":1905,\"paddingBottom\":10}}}]}",
+    "subject": "BORUiT U8 650LM EDC LED Flashlight Type-C Rechargeable Work Light Torch with Magnet Waterproof Camping Pocket Lantern",
+    "evaluation_count": "26",
+    "sales_count": "115",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.8",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 202228631,
+    "product_id": 3256810159429856,
+    "detail": "<div class=\"detailmodule_html\"><div class=\"detail-desc-decorate-richtext\"><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Features:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">\u25c8\u25c8Ultra-Bright Main LED with Multiple Modes \u2013 Three 351B LEDs deliver up to 650 lumens Turbo (steps down to 200LM for heat protection) plus High (187LM), Medium (73LM) and Low (21LM). Easy one-click ON/OFF, long-press brightness switching, double-click Turbo, triple-click Strobe/SOS, and memory mode for quick access.<br/><br/>\u25c8\u25c8Dual Side Light with RGB &amp; Warm Yellow \u2013 Integrated 351B yellow LED + 0807 RGB LEDs offer versatile lighting: warm yellow beam, RGB mixed white, color constant, breathing, guiding and flowing modes, plus red/blue police flash. Long-press color cycles let you fine-tune brightness and color combinations.<br/><br/>\u25c8\u25c8Long Runtime &amp; Smart Battery Indicator \u2013 Built-in 1000mAh polymer lithium battery gives up to 38+ hours runtime (side light low) and 19 hours (main light low). Red/blue status LEDs show power at a glance (blue &gt;70%, red &lt;30%, flashing red &lt;10%) for better energy management.<br/><br/>\u25c8\u25c8Rugged IP67 Waterproof Aluminum Build \u2013 One-piece die-cast aluminum body with USB-C waterproof port and rain-proof sealing ensures durability in tough environments. Compact and lightweight (120\u00d730\u00d79.5 mm, 68 g) \u2014 perfect for outdoor adventures, emergency kits, and everyday carry.<br/><br/>\u25c8\u25c8Fast USB-C Charging &amp; Safety Features \u2013 Fully recharges in about 2 hours via included 0.5 m black Type-C cable. Intelligent charging indicator (red flashing while charging, blue when full) plus multiple signal modes (Strobe, SOS, police flash) make it ideal for camping, signaling, repairs, and safety use.</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Dimming instructions:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">\u273f\u273fMain Light<br/>\u25c6\u25c6 Single click the switch to turn on main light. Long press to switch gears: low--middle--high, Single click to turn off.<br/>\u25c6\u25c6 Double-click the switch to turn on turbo light, Single click to turn off.<br/>\u25c6\u25c6 Triple-click to torn on strobe mode, Long press to switch sos mode, Single click to turn off.<br/><br/>\u273f\u273fSide Light<br/>\u25c6\u25c6Single click the side light switch to turn on side light, Double-click to switch gears, Long press to switch light color.<br/>\u25c6\u25c6Triple-click to torn on red &amp; blue strobe.<br/><br/>\u273f\u273fAll gears have memory function</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Specifications</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Model: U8 EDC Flashlight<br/>Luminous Flux: Max.650lm<br/>Power: 7W<br/>Material: Aluminum Alloy<br/>Color Rendering Index (Ra): 85<br/>Charging Time: 2 hours<br/>Charging Port: Type-C<br/>Battery Type: Built-in polymer 602560 1000mAh lithium battery<br/>Illumination Distance: 50 meters<br/>Waterproof Rating: IP67<br/>Net Weight: 68g<br/>Dimensions: 9.5mm*30mm*120mm</p></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Package Include:</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1* Flashlight<br/>1* Charging Cable<br/>1* Instruction Manual<br/>1* Color Box</p></div><div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/Sd479aa0adc5d4fb78296dc3c3e8f9dc7W.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img src=\"https://ae01.alicdn.com/kf/S7df4ac0fff6b426a813278619c6cb46dH.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se0ca3fe1ae9f4c55be893ac35ef5b47ec.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S566204b52f80450e8f679a1164de1bd9F.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S74c709a325f64fae97f8d92b043075c64.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S23debb70c7954a809f5c5bb14705ac9dF.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa754d31641824b0c9d7135b0da0780295.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S9a5a3a89f7e446c5b72e6ee3eb73dabes.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2e8e2df0ffc048d497c031b94282a46eu.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S2b5e9dc790b04cfe9f664fe7771150ffv.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S4b83c983c2284ed0b6a5788ccfb0662bw.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_image\"><img src=\"http://ae01.alicdn.com/kf/H4a0b8ae136b146c9bf6b2e896271def2Q.jpg\" slate-data-type=\"image\"/></div><p><br/></p></div></div><p><br/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201479139,
+      "attr_name": "Brand Name",
+      "attr_value": "BORUIT"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 249,
+      "attr_value_id": -1,
+      "attr_name": "Wattage",
+      "attr_value": "5w"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 732,
+      "attr_name": "Body Material",
+      "attr_value": "Aluminum alloy"
+     },
+     {
+      "attr_name_id": 200001259,
+      "attr_value_id": 200006532,
+      "attr_name": "Lighting Distance",
+      "attr_value": "< 50 m"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200000846,
+      "attr_value_id": 200006529,
+      "attr_name": "Lumen",
+      "attr_value": "> 350"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002691,
+      "attr_name": "Item Type",
+      "attr_value": "FLASHLIGHTS"
+     },
+     {
+      "attr_name_id": 14,
+      "attr_value_id": 193,
+      "attr_name": "Color",
+      "attr_value": "black"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002540,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002544,
+      "attr_name": "Certification",
+      "attr_value": "ROHS"
+     },
+     {
+      "attr_name_id": 1361,
+      "attr_value_id": 5482,
+      "attr_name": "Charger",
+      "attr_value": "Rechargeable"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 202518806,
+      "attr_name": "Function",
+      "attr_value": "Hard Light"
+     },
+     {
+      "attr_name_id": 631,
+      "attr_value_id": 200008913,
+      "attr_name": "Focal Length",
+      "attr_value": "Non-adjustable"
+     },
+     {
+      "attr_name_id": 200000835,
+      "attr_value_id": -1,
+      "attr_name": "Flashlight Type",
+      "attr_value": "Camping\\Hunting\\Fishing\\Biking\\Riding\\Caving\\Running\\Hiking\\Cycling"
+     },
+     {
+      "attr_name_id": 200000836,
+      "attr_value_id": -1,
+      "attr_name": "Model of LED Beads",
+      "attr_value": "LED"
+     },
+     {
+      "attr_name_id": 200000837,
+      "attr_value_id": 200004040,
+      "attr_name": "Zoom",
+      "attr_value": "No"
+     },
+     {
+      "attr_name_id": 200000865,
+      "attr_value_id": 200006557,
+      "attr_name": "Support Dimmer",
+      "attr_value": "> 8 Files"
+     },
+     {
+      "attr_name_id": 200000838,
+      "attr_value_id": 200004239,
+      "attr_name": "Switch Mode",
+      "attr_value": "High/Low"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "BORUIT U8"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Warranty",
+      "attr_value": "1 Year"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Battery",
+      "attr_value": "Built-in 1000mAh Battery"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Waterproof Level",
+      "attr_value": "IP67"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Charging Time",
+      "attr_value": "3 H"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Working Time",
+      "attr_value": "1.8-28H"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Brightness",
+      "attr_value": "Max.650LM"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Application 1",
+      "attr_value": "USB-C Rechargeable Torch"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Application 2",
+      "attr_value": "With Magnet Clip Flashlight"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Application 3",
+      "attr_value": "RGB Side Light Lantern"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1105224134,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.7",
+    "store_name": "BORUiT Home Garden Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "210137bd17922714733563063",
+  "_trace_id_": "2140f88817922714733547184e102c"
+ }
+}

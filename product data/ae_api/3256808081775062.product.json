@@ -1,0 +1,249 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "14:10#12 in 1;200007763:201336103",
+      "offer_sale_price": "15.45",
+      "sku_id": "12000044425655938",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "15.45",
+      "offer_bulk_sale_price": "15.45",
+      "sku_available_stock": 0,
+      "id": "14:10#12 in 1;200007763:201336103",
+      "sku_bulk_order": 2,
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S67458df914fd41cc9d6722f26d9ad3d7W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12 in 1",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "Russian Federation",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336103,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "14:10#12 in 1;200007763:201336100",
+      "offer_sale_price": "16.05",
+      "sku_id": "12000044425655937",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "16.05",
+      "offer_bulk_sale_price": "16.05",
+      "sku_available_stock": 18,
+      "id": "14:10#12 in 1;200007763:201336100",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S67458df914fd41cc9d6722f26d9ad3d7W.jpg",
+         "sku_property_name": "Color",
+         "property_value_definition_name": "12 in 1",
+         "property_value_id": 10,
+         "sku_property_id": 14
+        },
+        {
+         "sku_property_value": "China Mainland",
+         "sku_property_name": "Ships From",
+         "property_value_id": 201336100,
+         "sku_property_id": 200007763
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "image_urls": "https://ae01.alicdn.com/kf/Sa8076ab2de65477e8495793600197636E.jpg;https://ae01.alicdn.com/kf/S5e6ab159e88e4bd5a707c48ea5a6c8a1U.jpg;https://ae01.alicdn.com/kf/Sf9a5663910b84e0f9a759e9a693a29b9I.jpg;https://ae01.alicdn.com/kf/Se4049386c9e24584b36a3aa35cbb59642.jpg;https://ae01.alicdn.com/kf/S08f6ecec48964f16aed07857db0be2589.jpg;https://ae01.alicdn.com/kf/Sc03ffd2209444a469ad24d46b299daceE.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 7,
+    "package_height": 4,
+    "package_length": 20,
+    "gross_weight": "0.280",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005008268089814,
+    "sub_product_id": "{\"US\":3256808081775062}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S07826eb9b9d9488f951f51561b03285fB.jpg\",\"style\":{\"width\":1940,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa8076ab2de65477e8495793600197636E.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5e6ab159e88e4bd5a707c48ea5a6c8a1U.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S134ca0f4e8384bb1bb4ab7434813be434.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Se4049386c9e24584b36a3aa35cbb59642.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S08f6ecec48964f16aed07857db0be2589.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sc03ffd2209444a469ad24d46b299daceE.jpg\",\"style\":{\"width\":1000,\"height\":1000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sf9a5663910b84e0f9a759e9a693a29b9I.jpg\",\"style\":{\"width\":1000,\"height\":1000}}}]}",
+    "subject": "ValueMax 12 in 1 Ratcheting Multi-Bit Screwdriver Set Magnetic Screwdriver Kit Precision Bits PH2 Ratchet Screwdriver Bit Set",
+    "evaluation_count": "25",
+    "sales_count": "34",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.7",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 14200310,
+    "product_id": 3256808081775062,
+    "detail": "<p><img src=\"https://ae01.alicdn.com/kf/S07826eb9b9d9488f951f51561b03285fB.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa8076ab2de65477e8495793600197636E.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5e6ab159e88e4bd5a707c48ea5a6c8a1U.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S134ca0f4e8384bb1bb4ab7434813be434.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Se4049386c9e24584b36a3aa35cbb59642.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S08f6ecec48964f16aed07857db0be2589.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sc03ffd2209444a469ad24d46b299daceE.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sf9a5663910b84e0f9a759e9a693a29b9I.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201480735,
+      "attr_name": "Brand Name",
+      "attr_value": "WORKPRO"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 10,
+      "attr_value_id": 352141,
+      "attr_name": "Material",
+      "attr_value": "Alloy Steel"
+     },
+     {
+      "attr_name_id": 200104261,
+      "attr_value_id": -1,
+      "attr_name": "Screw Head Size",
+      "attr_value": "1/4"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 369,
+      "attr_value_id": 202407820,
+      "attr_name": "Features",
+      "attr_value": "Dismountable"
+     },
+     {
+      "attr_name_id": 369,
+      "attr_value_id": 914,
+      "attr_name": "Features",
+      "attr_value": "Multifunctional"
+     },
+     {
+      "attr_name_id": 369,
+      "attr_value_id": 2371,
+      "attr_name": "Features",
+      "attr_value": "Non-Slip"
+     },
+     {
+      "attr_name_id": 1517,
+      "attr_value_id": 4093,
+      "attr_name": "Screw Head Type",
+      "attr_value": "SLOTTED"
+     },
+     {
+      "attr_name_id": 1517,
+      "attr_value_id": 8520,
+      "attr_name": "Screw Head Type",
+      "attr_value": "Phillips"
+     },
+     {
+      "attr_name_id": 1517,
+      "attr_value_id": 8521,
+      "attr_name": "Screw Head Type",
+      "attr_value": "TORX"
+     },
+     {
+      "attr_name_id": 1517,
+      "attr_value_id": 201854812,
+      "attr_name": "Screw Head Type",
+      "attr_value": "Pozidriv"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Item Name",
+      "attr_value": "12-IN-1 12-in-1 Ratcheting Multi-Bit Screwdriver Set"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Color",
+      "attr_value": "Orange&Black"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Head Size",
+      "attr_value": "1/4\""
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Material",
+      "attr_value": "Alloy Steel, Plastic"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Precision Screwdrivers Bit style1",
+      "attr_value": "Slotted Bit: 4, 5.5,6.5"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Precision Screwdrivers Bit style2",
+      "attr_value": "Phillips Bit: PH1,PH2,PH3"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Precision Screwdrivers Bit style3",
+      "attr_value": "Torx Bit: T10, T15, T20,T25"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_value_id": -1,
+      "attr_name": "Precision Screwdrivers Bit style4",
+      "attr_value": "Pozidriv Bit: PZ1,PZ2"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     },
+     {
+      "attr_name_id": -2,
+      "attr_name": "semi_Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101143693,
+    "shipping_speed_rating": "4.8",
+    "communication_rating": "4.8",
+    "store_name": "WORKPRO Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.8"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "2151e4fa17922715534717624",
+  "_trace_id_": "2151fd3a17922715534705508e0d52"
+ }
+}

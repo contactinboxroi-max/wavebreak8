@@ -1,0 +1,288 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:10#RED",
+      "offer_sale_price": "23.97",
+      "sku_id": "12000060768175091",
+      "ean_code": "6971196513138",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.96",
+      "offer_bulk_sale_price": "23.97",
+      "sku_available_stock": 47,
+      "id": "136:10#RED",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "Red",
+         "sku_image": "https://ae01.alicdn.com/kf/S10026080dd8c439ea3cfdf1caf2e482as.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "RED",
+         "property_value_id": 10,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     },
+     {
+      "sku_attr": "136:29#BLACK",
+      "offer_sale_price": "23.97",
+      "sku_id": "12000060768175092",
+      "ean_code": "6971196513121",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "29.96",
+      "offer_bulk_sale_price": "23.97",
+      "sku_available_stock": 47,
+      "id": "136:29#BLACK",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "WHITE",
+         "sku_image": "https://ae01.alicdn.com/kf/S33f5ebb3e2a6452c8d0d60f71cda3a34r.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "BLACK",
+         "property_value_id": 29,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S023e706093604bf29b1be1c6d279f2f5K.jpg",
+       "ali_member_id": 252695602,
+       "media_id": 5000601756239,
+       "media_url": "https://video.aliexpress-media.com/play/5000601756239.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S7994fe7d616e4887bc6d73081dfb4ba86.jpg;https://ae01.alicdn.com/kf/S61518e3b05cc4418bcc3da557729a029V.png;https://ae01.alicdn.com/kf/Sec621ed3188e45159aa35c66db2d2a30g.png;https://ae01.alicdn.com/kf/Sc810ed95d275458b88379c767824d8275.png;https://ae01.alicdn.com/kf/Sa9a64dbbf5d643718112f7bae67ab3f8P.png;https://ae01.alicdn.com/kf/Sdafcd9d33d67483c8930560912c1fe0ew.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 15,
+    "package_height": 8,
+    "package_length": 18,
+    "gross_weight": "0.030",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005012975135693,
+    "sub_product_id": "{\"US\":3256812788820941}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Scc1d0d877e6f49e2ae43113631bcc319H.jpg\",\"style\":{\"width\":1200,\"height\":1898}}},{\"type\":\"text\",\"data\":{\"content\":\"Wuben E2 Pulse Edc Flashlight\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":16,\"fontWeight\":\"bold\",\"align\":\"left\",\"color\":\"#000000\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"1.Ultra-Light EDC - Just 10.7g with battery \u2013 ultra-light, pocket-friendly, and barely noticeable on your keys.\\n2.3-in-1 Lighting - Main beam, side COB, and signal light \u2013 three useful lighting options in one compact EDC flashlight.\\n3.150 Lumens, Compact Power - Up to 150 lumens with a 26m beam \u2013 plenty of light for everyday tasks, walks, and emergencies.\\n4.Magnetic Hands-Free Lighting - Attach the magnetic tail to metal surfaces for quick, convenient hands-free illumination.\\n5.Carry It Your Way -  Clip it to your keys, backpack, \\nor zipper, or wear it as a necklace with the optional clip.\\n6.Ready for Everyday Adventures - Compact and versatile for daily EDC, commuting, travel, camping, dog walking, and more.\\n7.Tough & Reliable - IP66 water and dust resistance with 1.5m impact protection \u2013 built to handle everyday bumps and bad weather.\\n8.Heartbeat Breathing Light - A rhythmic breathing glow adds extra visibility and personality beyond everyday illumination.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5b20de8c66b4d9bb39c2bbf2a176861Y.jpg\",\"style\":{\"width\":1200,\"height\":1730}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sce5f353654a44a03836e5b95bc5fc235p.jpg\",\"style\":{\"width\":1200,\"height\":1339}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S064adf85ab704c248bf097b0f0b68415y.jpg\",\"style\":{\"width\":1200,\"height\":977}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S91da8773900e4aefb2715849392022dfe.jpg\",\"style\":{\"width\":1200,\"height\":737}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sf8ec35067d5d482ab7a4fa642071feeeR.jpg\",\"style\":{\"width\":1200,\"height\":1395}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sdafcd9d33d67483c8930560912c1fe0ew.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S36b188d1238c4b8e9920e990e423c169z.jpg\",\"style\":{\"width\":2000,\"height\":2000}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0acfb51232a4cbf8d47313856bb0fcaJ.jpg\",\"style\":{\"width\":1200,\"height\":1950}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S14d66472d3474821bcf179a2f2e9a01fN.jpg\",\"style\":{\"width\":1200,\"height\":836}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S048a7c358464461c91c2ed58a037e520j.jpg\",\"style\":{\"width\":1200,\"height\":2600}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/Se9934e0f319e4a67a6920b208d358323l.jpg\",\"style\":{\"width\":1200,\"height\":2720}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S777009762d984be39c1567e026422c39T.jpg\",\"style\":{\"width\":1200,\"height\":1540}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae-pic-a1.aliexpress-media.com/kf/S88682917f7594630b8ba29dc6411e987T.png\",\"style\":{\"width\":1200,\"height\":1868}}},{\"type\":\"text\",\"data\":{\"content\":\"Compact and Portable: WUBEN E2 EDC flashlight weighs only 10.7 grams, about the size of an earphone, making it easy to carry without any burden. It supports two wearing methods: it can be attached to a keychain like a regular keychain, or worn as a necklace with the optional P5 accessory, meeting various daily carrying needs.\\nThree Lighting Options: WUBEN E2 keychain flashlight features three lighting options. The main light up to 150 lumens, sufficient for daily illumination and finding items in the dark; the side lights offer 80 and 10 lumen modes and a heartbeat breathing light, suitable for camping and atmosphere lighting; the RGB signal light supports red flashing and alternating red and blue flashing modes, suitable for emergency warning needs.\\nMagnetic and Memory Function: WUBEN E2 mini flashlight has a magnetic base that allows it to attach to metal surfaces, freeing your hands for convenient use during car repairs and maintenance, and other occasions. It features a mode memory function, retaining the last used brightness and lighting mode after a restart, eliminating the need for repeated adjustments.\\nRugged and Durable: WUBEN E2 pocket flashlight features a polycarbonate body and a CNC-machined 6061 aluminum head, boasting IP66 waterproof rating and 1.5-meter drop resistance, making it suitable for outdoor activities, rain, and daily use. It uses a Type-C charging port and fully charges in 1.5 hours, offering high efficiency and convenience.\\nMulti Use Small Flashlight: WUBEN E2 LED flashlight is suitable for various scenarios, including daily lighting, bedside nightlight, outdoor camping, and parties. Compact and lightweight, it offers a wealth of features to meet the needs of daily lighting, outdoor activities, and emergencies. An optional P5 accessory is also available, which can be worn as a necklace.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}}]}",
+    "subject": "Wuben E2 Pulse Edc Flashlight Ultra Light Heartbeat Strobe Torch Flashlight 150Lm Triple Light Source Led Emergency Flashlights",
+    "evaluation_count": "28",
+    "sales_count": "86",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "5.0",
+    "separated_listing": false,
+    "currency_code": "USD",
+    "sl_product": false,
+    "category_id": 150410,
+    "product_id": 3256812788820941,
+    "detail": "<div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Scc1d0d877e6f49e2ae43113631bcc319H.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><p style=\"font-family:OpenSans;font-size:20px;font-weight:900;line-height:28px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-title\">Wuben E2 Pulse Edc Flashlight</p><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">1.Ultra-Light EDC - Just 10.7g with battery \u2013 ultra-light, pocket-friendly, and barely noticeable on your keys.<br/>2.3-in-1 Lighting - Main beam, side COB, and signal light \u2013 three useful lighting options in one compact EDC flashlight.<br/>3.150 Lumens, Compact Power - Up to 150 lumens with a 26m beam \u2013 plenty of light for everyday tasks, walks, and emergencies.<br/>4.Magnetic Hands-Free Lighting - Attach the magnetic tail to metal surfaces for quick, convenient hands-free illumination.<br/>5.Carry It Your Way -  Clip it to your keys, backpack, <br/>or zipper, or wear it as a necklace with the optional clip.<br/>6.Ready for Everyday Adventures - Compact and versatile for daily EDC, commuting, travel, camping, dog walking, and more.<br/>7.Tough &amp; Reliable - IP66 water and dust resistance with 1.5m impact protection \u2013 built to handle everyday bumps and bad weather.<br/>8.Heartbeat Breathing Light - A rhythmic breathing glow adds extra visibility and personality beyond everyday illumination.</p></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sb5b20de8c66b4d9bb39c2bbf2a176861Y.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sce5f353654a44a03836e5b95bc5fc235p.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S064adf85ab704c248bf097b0f0b68415y.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S91da8773900e4aefb2715849392022dfe.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sf8ec35067d5d482ab7a4fa642071feeeR.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sdafcd9d33d67483c8930560912c1fe0ew.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S36b188d1238c4b8e9920e990e423c169z.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Sa0acfb51232a4cbf8d47313856bb0fcaJ.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S14d66472d3474821bcf179a2f2e9a01fN.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S048a7c358464461c91c2ed58a037e520j.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/Se9934e0f319e4a67a6920b208d358323l.jpg\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text-image\"><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S777009762d984be39c1567e026422c39T.jpg\" slate-data-type=\"image\"/><img class=\"detail-desc-decorate-image\" src=\"https://ae-pic-a1.aliexpress-media.com/kf/S88682917f7594630b8ba29dc6411e987T.png\" slate-data-type=\"image\"/></div><div class=\"detailmodule_text\"><p style=\"font-family:OpenSans;font-size:14px;font-weight:300;line-height:20px;white-space:pre-wrap;color:rgb(0, 0, 0);margin-bottom:12px\" class=\"detail-desc-decorate-content\">Compact and Portable: WUBEN E2 EDC flashlight weighs only 10.7 grams, about the size of an earphone, making it easy to carry without any burden. It supports two wearing methods: it can be attached to a keychain like a regular keychain, or worn as a necklace with the optional P5 accessory, meeting various daily carrying needs.<br/>Three Lighting Options: WUBEN E2 keychain flashlight features three lighting options. The main light up to 150 lumens, sufficient for daily illumination and finding items in the dark; the side lights offer 80 and 10 lumen modes and a heartbeat breathing light, suitable for camping and atmosphere lighting; the RGB signal light supports red flashing and alternating red and blue flashing modes, suitable for emergency warning needs.<br/>Magnetic and Memory Function: WUBEN E2 mini flashlight has a magnetic base that allows it to attach to metal surfaces, freeing your hands for convenient use during car repairs and maintenance, and other occasions. It features a mode memory function, retaining the last used brightness and lighting mode after a restart, eliminating the need for repeated adjustments.<br/>Rugged and Durable: WUBEN E2 pocket flashlight features a polycarbonate body and a CNC-machined 6061 aluminum head, boasting IP66 waterproof rating and 1.5-meter drop resistance, making it suitable for outdoor activities, rain, and daily use. It uses a Type-C charging port and fully charges in 1.5 hours, offering high efficiency and convenience.<br/>Multi Use Small Flashlight: WUBEN E2 LED flashlight is suitable for various scenarios, including daily lighting, bedside nightlight, outdoor camping, and parties. Compact and lightweight, it offers a wealth of features to meet the needs of daily lighting, outdoor activities, and emergencies. An optional P5 accessory is also available, which can be worn as a necklace.</p></div><br/>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 1983356802,
+      "attr_name": "Brand Name",
+      "attr_value": "WUBEN"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 232986366,
+      "attr_value_id": -1,
+      "attr_name": "Runtime",
+      "attr_value": "35HRS"
+     },
+     {
+      "attr_name_id": 276794429,
+      "attr_value_id": 23399582356,
+      "attr_name": "Lamp type",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200001259,
+      "attr_value_id": 200006532,
+      "attr_name": "Lighting Distance",
+      "attr_value": "< 50 m"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002539,
+      "attr_name": "Certification",
+      "attr_value": "EMC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002540,
+      "attr_name": "Certification",
+      "attr_value": "FCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002538,
+      "attr_name": "Certification",
+      "attr_value": "ce"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 249,
+      "attr_value_id": -1,
+      "attr_name": "Wattage",
+      "attr_value": "10W"
+     },
+     {
+      "attr_name_id": 200000846,
+      "attr_value_id": 200658751,
+      "attr_name": "Lumen",
+      "attr_value": "Other"
+     },
+     {
+      "attr_name_id": 241,
+      "attr_value_id": 899,
+      "attr_name": "Body Material",
+      "attr_value": "ABS"
+     },
+     {
+      "attr_name_id": 306657049,
+      "attr_value_id": 1984089219,
+      "attr_name": "Department",
+      "attr_value": "Unisex-adult"
+     },
+     {
+      "attr_name_id": 20259,
+      "attr_value_id": 23399582356,
+      "attr_name": "Theme",
+      "attr_value": "Others"
+     },
+     {
+      "attr_name_id": 200000835,
+      "attr_value_id": -1,
+      "attr_name": "Flashlight Type",
+      "attr_value": "keychain flashlight,pet collar light,dog walking light,pocket flashlig"
+     },
+     {
+      "attr_name_id": 14,
+      "attr_value_id": 10,
+      "attr_name": "Color",
+      "attr_value": "Red"
+     },
+     {
+      "attr_name_id": 14,
+      "attr_value_id": 193,
+      "attr_name": "Color",
+      "attr_value": "black"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 200002587,
+      "attr_name": "Light Source",
+      "attr_value": "LED bulbs"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 6858565091,
+      "attr_name": "Function",
+      "attr_value": "Magnetic charge"
+     },
+     {
+      "attr_name_id": 43,
+      "attr_value_id": 202133806,
+      "attr_name": "Function",
+      "attr_value": "Self Defense"
+     },
+     {
+      "attr_name_id": 200000865,
+      "attr_value_id": 200006555,
+      "attr_name": "Support Dimmer",
+      "attr_value": "2 - 4 Files"
+     },
+     {
+      "attr_name_id": 200000838,
+      "attr_value_id": 200004042,
+      "attr_name": "Switch Mode",
+      "attr_value": "STROBE"
+     },
+     {
+      "attr_name_id": 631,
+      "attr_value_id": 200008913,
+      "attr_name": "Focal Length",
+      "attr_value": "Non-adjustable"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002691,
+      "attr_name": "Item Type",
+      "attr_value": "FLASHLIGHTS"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "E2 Pulse"
+     },
+     {
+      "attr_name_id": 1361,
+      "attr_value_id": 200009185,
+      "attr_name": "Charger",
+      "attr_value": "Multifunctional Charging"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1101817803,
+    "shipping_speed_rating": "4.9",
+    "communication_rating": "4.9",
+    "store_name": "WUBEN Official Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.9"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "212a745617922714866435864",
+  "_trace_id_": "2151fd2c17922714866428650e0e0d"
+ }
+}

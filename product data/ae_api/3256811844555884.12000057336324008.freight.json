@@ -1,0 +1,27 @@
+{
+ "aliexpress_ds_freight_query_response": {
+  "result": {
+   "msg": "Call succeeds",
+   "code": 200,
+   "success": true,
+   "delivery_options": {
+    "delivery_option_d_t_o": [
+     {
+      "code": "YUNEXPRESS_STANDARD",
+      "free_shipping": true,
+      "mayHavePFS": false,
+      "guaranteed_delivery_days": "60",
+      "max_delivery_days": 14,
+      "tracking": true,
+      "delivery_date_desc": "Oct 23 - 31",
+      "company": "YunExpress Standard Shipping",
+      "ship_from_country": "CN",
+      "min_delivery_days": 6
+     }
+    ]
+   }
+  },
+  "request_id": "2151e41c17922713773147525",
+  "_trace_id_": "2151fce817922713773133578e0e65"
+ }
+}

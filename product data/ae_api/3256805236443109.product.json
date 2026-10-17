@@ -1,0 +1,190 @@
+{
+ "aliexpress_ds_product_get_response": {
+  "result": {
+   "ae_item_sku_info_dtos": {
+    "ae_item_sku_info_d_t_o": [
+     {
+      "sku_attr": "136:200002572#W689-2",
+      "offer_sale_price": "9.05",
+      "sku_id": "12000033006750880",
+      "price_include_tax": false,
+      "currency_code": "USD",
+      "sku_price": "27.42",
+      "offer_bulk_sale_price": "9.05",
+      "sku_available_stock": 3,
+      "id": "136:200002572#W689-2",
+      "ae_sku_property_dtos": {
+       "ae_sku_property_d_t_o": [
+        {
+         "sku_property_value": "changeable",
+         "sku_image": "https://ae01.alicdn.com/kf/Sfe2b6067f0994c1689d2ac05c02c90536.jpg",
+         "sku_property_name": "Emitting Color",
+         "property_value_definition_name": "W689-2",
+         "property_value_id": 200002572,
+         "sku_property_id": 136
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "ae_multimedia_info_dto": {
+    "ae_video_dtos": {
+     "ae_video_d_t_o": [
+      {
+       "media_status": "approved",
+       "media_type": "video",
+       "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S57999588fae1404a817505bde8a805b5d.jpg",
+       "ali_member_id": 2671680025,
+       "media_id": 1100139999845,
+       "media_url": "https://video.aliexpress-media.com/play/1100139999845.mp4"
+      }
+     ]
+    },
+    "image_urls": "https://ae01.alicdn.com/kf/S264ccca6b98c45a985606f4c1ce50a718.jpg;https://ae01.alicdn.com/kf/Se4dc5bd33ca74ef9a3479a66b89d984dJ.jpg;https://ae01.alicdn.com/kf/S18b9c804c38b47d198b9b9f5ac7a2f17q.jpg;https://ae01.alicdn.com/kf/S25a7e94c9f96472185d439c959462dccm.jpg;https://ae01.alicdn.com/kf/Sd526cd3eec7c4da8ae7a1968d0507f4at.jpg;https://ae01.alicdn.com/kf/Sc6b22f3b7bd944adb6048fbdd58969479.jpg"
+   },
+   "package_info_dto": {
+    "package_width": 17,
+    "package_height": 6,
+    "package_length": 20,
+    "gross_weight": "0.169",
+    "package_type": false,
+    "product_unit": 100000015
+   },
+   "logistics_info_dto": {
+    "delivery_time": 7,
+    "ship_to_country": "US"
+   },
+   "product_id_converter_result": {
+    "main_product_id": 1005005422757861,
+    "sub_product_id": "{\"US\":3256805236443109}"
+   },
+   "ae_item_base_info_dto": {
+    "mobile_detail": "{\"version\":\"2.0.0\",\"moduleList\":[{\"type\":\"text\",\"data\":{\"content\":\"Portable and Compact\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Its compact design and lightweight build make it easy to carry around, perfect for camping, hiking, or emergency situations.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Safety Certified\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Certified by CCC, this headlamp guarantees safety and quality, giving you peace of mind while using it.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Built-in 18650 Battery\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" The headlamp comes with a built-in 18650 battery, providing long-lasting power for extended use without the need for frequent replacements.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Waterproof Design\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" With its waterproof certification, this headlamp is ideal for outdoor activities in rainy or wet conditions, ensuring reliable performance in various weather scenarios.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\"Powerful LED Lighting\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"text\",\"data\":{\"content\":\" Equipped with XPG+COB LED light sources, this headlamp offers a bright and focused beam for clear visibility in dark environments.\",\"style\":{\"paddingLeft\":16,\"paddingRight\":16,\"paddingTop\":10,\"paddingBottom\":10,\"fontSize\":14,\"fontWeight\":\"regular\",\"align\":\"left\",\"color\":\"#666666\",\"fontFamily\":\"OpenSans\",\"backgroundColor\":\"#FFFFFF\"}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4a4526e8da714129be12c0ad9758e76cr.jpg\",\"style\":{\"width\":790,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S555c91e69b5741a485c1b8c63b759da7D.jpg\",\"style\":{\"width\":790,\"height\":1500}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sb8ba5bb770ed49818d1faafa77d14e67N.jpg\",\"style\":{\"width\":790,\"height\":1057}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8fbde9745f0f4c1f8b718bd7e32ecc29R.jpg\",\"style\":{\"width\":790,\"height\":1067}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S643f047416964c29a520297befcd4fe5S.jpg\",\"style\":{\"width\":790,\"height\":1184}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa93f59a98d6d46628186548d13e38631P.jpg\",\"style\":{\"width\":790,\"height\":790}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S77c6b7c4b69c4316a48887a6f16d7620d.jpg\",\"style\":{\"width\":790,\"height\":1247}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S0929461a3ed446b2a7c45489c0c2ad40B.jpg\",\"style\":{\"width\":790,\"height\":1144}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S96e91dca83ad4a6ba9de21524edafd509.jpg\",\"style\":{\"width\":790,\"height\":1067}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S3c95314db62b420c8b4d34468f6f989bU.jpg\",\"style\":{\"width\":790,\"height\":1200}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S4d49889e88364197bc88f4f2c8f6a26cy.jpg\",\"style\":{\"width\":790,\"height\":1342}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S299a431704e44831a61ae9b985468646S.jpg\",\"style\":{\"width\":790,\"height\":1466}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sa152020c1b954e6cbbd715889d3c958an.jpg\",\"style\":{\"width\":790,\"height\":1074}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/Sfb8a3cd5932f4cb992f3b64648ead2c8G.jpg\",\"style\":{\"width\":790,\"height\":1178}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S5ee251e01ecb43a88fdf7c726f40bc6ar.jpg\",\"style\":{\"width\":790,\"height\":1126}}},{\"type\":\"image\",\"data\":{\"url\":\"https://ae01.alicdn.com/kf/S8d496512e0ed450d9fffb6b05d27710fw.jpg\",\"style\":{\"width\":790,\"height\":790}}}]}",
+    "subject": "Wave Sensor LED Headlamp Powerful XPG+COB Headlight with Built-in 18650 Battery",
+    "evaluation_count": "52",
+    "sales_count": "208",
+    "product_status_type": "onSelling",
+    "avg_evaluation_rating": "4.4",
+    "separated_listing": false,
+    "currency_code": "CNY",
+    "sl_product": false,
+    "category_id": 39050301,
+    "product_id": 3256805236443109,
+    "detail": "<p><strong>Portable and Compact</strong></p><p>Its compact design and lightweight build make it easy to carry around, perfect for camping, hiking, or emergency situations.</p><p><strong>Safety Certified</strong></p><p>Certified by CCC, this headlamp guarantees safety and quality, giving you peace of mind while using it.</p><p><strong>Built-in 18650 Battery</strong></p><p>The headlamp comes with a built-in 18650 battery, providing long-lasting power for extended use without the need for frequent replacements.</p><p><strong>Waterproof Design</strong></p><p>With its waterproof certification, this headlamp is ideal for outdoor activities in rainy or wet conditions, ensuring reliable performance in various weather scenarios.</p><p><strong>Powerful LED Lighting</strong></p><p>Equipped with XPG+COB LED light sources, this headlamp offers a bright and focused beam for clear visibility in dark environments.</p><p><img src=\"https://ae01.alicdn.com/kf/S4a4526e8da714129be12c0ad9758e76cr.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S555c91e69b5741a485c1b8c63b759da7D.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/Sb8ba5bb770ed49818d1faafa77d14e67N.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8fbde9745f0f4c1f8b718bd7e32ecc29R.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S643f047416964c29a520297befcd4fe5S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa93f59a98d6d46628186548d13e38631P.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S77c6b7c4b69c4316a48887a6f16d7620d.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S0929461a3ed446b2a7c45489c0c2ad40B.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S96e91dca83ad4a6ba9de21524edafd509.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S3c95314db62b420c8b4d34468f6f989bU.jpg\" slate-data-type=\"image\"/></p><p><img width=\"790\" height=\"auto\" src=\"https://ae01.alicdn.com/kf/S4d49889e88364197bc88f4f2c8f6a26cy.jpg\" slate-data-type=\"image\"/></p><p><img src=\"https://ae01.alicdn.com/kf/S299a431704e44831a61ae9b985468646S.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sa152020c1b954e6cbbd715889d3c958an.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/Sfb8a3cd5932f4cb992f3b64648ead2c8G.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S5ee251e01ecb43a88fdf7c726f40bc6ar.jpg\" slate-data-type=\"image\"/><img src=\"https://ae01.alicdn.com/kf/S8d496512e0ed450d9fffb6b05d27710fw.jpg\" slate-data-type=\"image\"/></p>"
+   },
+   "has_whole_sale": false,
+   "ae_item_properties": {
+    "ae_item_property": [
+     {
+      "attr_name_id": 2,
+      "attr_value_id": 201469438,
+      "attr_name": "Brand Name",
+      "attr_value": "ESMARTER"
+     },
+     {
+      "attr_name_id": 557,
+      "attr_value_id": 201447542,
+      "attr_name": "Nominal Voltage",
+      "attr_value": "3.7 V"
+     },
+     {
+      "attr_name_id": 400000603,
+      "attr_value_id": 23399591357,
+      "attr_name": "High-concerned chemical",
+      "attr_value": "none"
+     },
+     {
+      "attr_name_id": 219,
+      "attr_value_id": 9441741844,
+      "attr_name": "Origin",
+      "attr_value": "Mainland China"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002537,
+      "attr_name": "Certification",
+      "attr_value": "CCC"
+     },
+     {
+      "attr_name_id": 130,
+      "attr_value_id": 200002544,
+      "attr_name": "Certification",
+      "attr_value": "ROHS"
+     },
+     {
+      "attr_name_id": 200000533,
+      "attr_value_id": 2468,
+      "attr_name": "Is Batteries Included",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 200000137,
+      "attr_value_id": 200002692,
+      "attr_name": "Item Type",
+      "attr_value": "Headlamps"
+     },
+     {
+      "attr_name_id": 1492,
+      "attr_value_id": 200004009,
+      "attr_name": "Waterproof",
+      "attr_value": "Yes"
+     },
+     {
+      "attr_name_id": 252,
+      "attr_value_id": 397,
+      "attr_name": "Light Source",
+      "attr_value": "LED"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351628,
+      "attr_name": "Certification",
+      "attr_value": "RoHS"
+     },
+     {
+      "attr_name_id": 348,
+      "attr_value_id": 351626,
+      "attr_name": "Certification",
+      "attr_value": "CE"
+     },
+     {
+      "attr_name_id": 272993803,
+      "attr_value_id": -1,
+      "attr_name": "Purpose",
+      "attr_value": "lighting,emergency,camping,atmosphere lights,searchlights,portable lam"
+     },
+     {
+      "attr_name_id": 3,
+      "attr_value_id": -1,
+      "attr_name": "Model Number",
+      "attr_value": "W689-2/W678-2"
+     },
+     {
+      "attr_name_id": 200000836,
+      "attr_value_id": -1,
+      "attr_name": "Model of LED Beads",
+      "attr_value": "XPG+COB"
+     },
+     {
+      "attr_name_id": -1,
+      "attr_name": "Choice",
+      "attr_value": "yes"
+     }
+    ]
+   },
+   "ae_store_info": {
+    "store_id": 1102626736,
+    "shipping_speed_rating": "4.7",
+    "communication_rating": "4.7",
+    "store_name": "ESMARTER Store",
+    "store_country_code": "CN",
+    "item_as_described_rating": "4.6"
+   }
+  },
+  "rsp_code": 200,
+  "rsp_msg": "Call succeeds",
+  "request_id": "0bb4a9a517922715071715431",
+  "_trace_id_": "2141149b17922715071691982e0e22"
+ }
+}
