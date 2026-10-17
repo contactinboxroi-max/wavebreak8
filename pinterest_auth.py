@@ -30,7 +30,16 @@ REFRESH_MARGIN = 2 * 24 * 3600
 
 
 def write_env_value(key, value):
-    """Replace or append KEY=value in .env, preserving other lines. Never prints the value."""
+    """Replace or append KEY=value in .env, preserving other lines. Never prints the value.
+
+    Always updates this process's config too, so the rest of the run uses the new value. A cloud
+    session has no .env (credentials are environment variables), so there the new value lives
+    for this run only: crashing here threw away a token Pinterest had already issued (2026-10-17).
+    The stored refresh token still refreshed on a second run that day, so nothing is lost.
+    """
+    L.CFG[key] = value
+    if not ENV_PATH.exists():
+        return
     lines = ENV_PATH.read_text(encoding="utf-8").splitlines()
     out, found = [], False
     for ln in lines:
